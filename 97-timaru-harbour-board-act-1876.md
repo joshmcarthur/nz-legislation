@@ -2,401 +2,711 @@
 title: "Timaru Harbour Board Act 1876"
 work: "act/public/1876/97"
 number: "1876 No 97"
-assent: "1876-10-31"
+assent: "1876-10-30"
 ---
 
 <a id="DLM131985"></a>
 
 # Timaru Harbour Board Act 1876
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1876/97-timaru-harbour-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/97-timaru-harbour-board-act-1876.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1876/97-timaru-harbour-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/97/en/1876-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1876/97-timaru-harbour-board-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/97-timaru-harbour-board-act-1876.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1876/97-timaru-harbour-board-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/97/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2003
 
 **Assent:** 31 October 1876
 
-An Act to constitute a Harbour Board for the Port of Timaru.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+This Act is administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Timaru Harbour Board Act 1876: repealed, on 1 July 2003, pursuant to [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
+
+</details>
+
+An Act to constitute a Harbour Board for the Port of Timaru.
 
 <a id="DLM131990"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-The Short Title of this Act shall be “The Timaru Harbour Board Act, 1876”; and it shall come into operation on the first day of December, one thousand eight hundred and seventy-six.
+<details><summary>Amendment history</summary>
+
+- Section 1: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM131992"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
-In the construction of this Act the following words and expressions shall have the meanings hereby assigned to them, unless there shall be something in the context repugnant thereto:—
+<details><summary>Amendment history</summary>
 
-“Port” means the Port of Timaru as defined at the time of the coming into operation of this Act, or as it may hereafter be defined under “The Marine Act, 1867,” or any Act amending the same.
+- Section 2: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-“Board” means the Harbour Board constituted under the provisions of this Act.
+</details>
 
-“Borough” means the Borough of Timaru.
+*\[Repealed\]*
 
-*“Gazette*” means the *New Zealand Gazette*.
+<a id="DLM131994"></a>
 
-“Gazetted” means inserted in the *Gazette*.
+## Part Constitution of Board
 
-### CONSTITUTION OF BOARD
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM131995"></a>
 
-#### 3 Board constituted.
+#### 3 Board constituted
 
-The Board shall consist of eleven members, of whom the person for the time being holding the office of Mayor of Timaru shall *ex officio* be one, and ten others, of whom six shall be elected and four appointed, as hereinafter provided.
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM131997"></a>
 
-#### 4 Elective members.
+#### 4 Elective members
 
-The six elective members shall consist of the following persons:—
+<details><summary>Amendment history</summary>
 
-(1.) One person elected by the Geraldine Road Board.
+- Section 4: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-(2.) One person elected by the Mount Peel Roard Board.
+</details>
 
-(3.) One person elected by the Temuka Road Board.
-
-(4.) One person elected by the Levels Road Board.
-
-(5.) One person elected by the Waimate Road Board.
-
-(6.) One person elected by the Mount Cook Road Board.
+*\[Repealed\]*
 
 <a id="DLM131999"></a>
 
-#### 5 Appointed members.
+#### 5 Appointed members
 
-The appointed members shall consist of four persons to be from time to time appointed by the Governor, and whose appointment shall be notified in the *Gazette*.
+<details><summary>Amendment history</summary>
 
-### ELECTIONS
+- Section 5: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132301"></a>
+
+## Part Elections
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132302"></a>
 
-#### 6 Election of Board.
+#### 6 Election of Board
 
-On the first Monday in the month of January, one thousand eight hundred and seventy-seven, and on the first Monday in such month in every year thereafter, there shall be an election of the six elective members of the Board for the next succeeding year at which the retiring elective members shall be eligible for re-election, and such retiring members shall continue in office until the whole of their successors are elected or appointed.
+<details><summary>Amendment history</summary>
 
-The election of a member by each of the different Road Boards hereinbefore mentioned shall be held in such manner as each of the Road Boards shall respectively determine.
+- Section 6: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132304"></a>
 
-#### 7 Vacancies.
+#### 7 Vacancies
 
-If any member of a Board shall, by writing addressed to the Chairman of the Board, resign his office of member of the Board, or die, or become of unsound mind, or accept any office of profit under the Board, or become interested either solely or jointly with any other person in any contract with the Board otherwise than as a member of any incorporated or registered company or of any body corporate, or be adjudicated a bankrupt or insolvent, or take the benefit of or be brought under the operation of any Act relating to bankrupt or insolvent debtors, or be absent without leave of the Board from four consecutive meetings thereof, or be convicted of treason felony perjury or any infamous crime, he shall immediately cease to be a member of the Board.
+<details><summary>Amendment history</summary>
 
-No act of the Board shall be questioned on the ground that the seat of any member of the Board is vacant, or that any supposed member thereof is incapable of being a member.
+- Section 7: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132306"></a>
 
-#### 8 How filled up.
+#### 8 How filled up
 
-If the office of any member of a Board shall become vacant from any of the causes last aforesaid, the election or appointment, as the case may be, of a new member shall, as soon as possible, be held or made, and such new member, if elected, shall retain his office so long as the vacating elected member would have retained the same if no vacancy had occurred.
+<details><summary>Amendment history</summary>
+
+- Section 8: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132308"></a>
 
-#### 9 In default of members being elected, Governor may appoint persons to fill vacancies.
+#### 9 In default of members being elected, Governor may appoint persons to fill vacancies
 
-In the event of the electors refusing or neglecting to elect the full number of elective members of the Board required by this Act, or to supply any vacancies in the seats of elective members, it shall be lawful for the Governor to appoint as many members as may be necessary to complete such number or to supply such vacancies, as the case may be.
+<details><summary>Amendment history</summary>
 
-### CHAIRMAN
+- Section 9: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132310"></a>
+
+## Part Chairman
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132311"></a>
 
-#### 10 Election of Chairman.
+#### 10 Election of Chairman
 
-The first Board shall hold its first meeting on a day to be appointed by the Governor as soon as conveniently may be after the constitution thereof, for the election of a Chairman.
+<details><summary>Amendment history</summary>
 
-Every succeeding Board shall hold a similar meeting on the second Tuesday after the election of the members thereof.
+- Section 10: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-At every such meeting the Board, by a majority of the members present, shall elect one of its number to be Chairman, who shall hold office until the election of members of a new Board.
+</details>
 
-At all meetings of the Board the Chairman, or in his absence such member of the Board as the majority of the members assembled shall choose, shall preside, and such Chairman or presiding member shall have a deliberative vote, and in all cases of equality a casting vote also.
+*\[Repealed\]*
 
-If the Chairman shall from any cause cease to be a member of the Board, or resign the office of Chairman, the Board shall, as soon thereafter as conveniently may be, elect another member of the Board to be Chairman in his stead, who shall hold office till the election of his successor.
+<a id="DLM132313"></a>
 
-### MEETINGS
+## Part Meetings
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132314"></a>
 
-#### 11 Annual meetings to be held.
+#### 11 Annual meetings to be held
 
-The Board shall hold an annual meeting, at noon on the first Monday in the month of June in each year, at the office of the Board. They shall also hold ordinary meetings for the transaction of general business, and the ordinary meetings shall be held at the office of the Board at such stated time as the Board shall from time to time appoint.
+<details><summary>Amendment history</summary>
 
-### INCORPORATION OF BOARD
+- Section 11: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132316"></a>
+
+## Part Incorporation of Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132317"></a>
 
-#### 12 Board incorporated under the name of “The Timaru Harbour Board.”
+#### 12 Board incorporated under the name of the Timaru Harbour Board
 
-The Board shall be a corporate body by the name of “The Timaru Harbour Board,” with perpetual succession and a common seal, and with full power and authority by that name to sue and be sued in all Courts whatsoever, and shall be capable in law for the purposes and subject to this Act to do and suffer all such acts and things as bodies corporate may do and suffer, with power to take and hold all such lands tenements or hereditaments as may be in any manner vested **in the Board**.
+<details><summary>Amendment history</summary>
 
-### OFFICERS
+- Section 12: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132319"></a>
+
+## Part Officers
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132320"></a>
 
-#### 13 Board may appoint Secretary and other officers.
+#### 13 Board may appoint Secretary and other officers
 
-The Board may from time to time appoint and employ a Secretary, Treasurer, Wharfinger, Collectors, and all such other officers to assist in the execution of this Act as it shall think proper, and from time to time remove any of such officers, and appoint others in the room of such as shall be so removed, or as may die resign or discontinue their offices, and may out of the Harbour Fund pay such salaries and allowances to the said officers respectively as the Board shall think reasonable.
+<details><summary>Amendment history</summary>
 
-Before any officer intrusted by the Board with the custody or control of moneys by virtue of his office shall enter upon such office, the Board shall take sufficient security from him for the faithful execution thereof.
+- Section 13: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-No member of the Board shall receive any salary or remuneration other than his actual travelling expenses, and no member of the Board shall, if any salary is attached to such office, be capable of being or continuing Clerk or Treasurer or any other such officer of the Board as in this preceding section mentioned.
+</details>
 
-One person may hold two or more of any of the offices hereinbefore mentioned.
+*\[Repealed\]*
 
-### BY-LAWS
+<a id="DLM132322"></a>
+
+## Part By-Laws
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132323"></a>
 
-#### 14 Board may make by-laws.
+#### 14 Board may make by-laws
 
-The Board may from time to time make by-laws for the following purposes:—
+<details><summary>Amendment history</summary>
 
-(1.) Regulating the manner in which and times when meetings shall be called and held.
+- Section 14: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-(2.) Appointing the place of meeting and providing for adjournments of meetings.
+</details>
 
-(3.) Fixing the quorum at meetings; and no such quorum shall be fixed at less than one-third of the Board.
-
-(4.) Regulating the duties of officers.
-
-(5.) Generally for regulating the conduct of the business and proceedings of the Board.
-
-Such by-laws shall not be repugnant to the provisions of this Act or any other Act of the General Assembly, and they shall not come into operation until after a copy under the seal of the Board has been sent to, and the receipt thereof has been acknowledged by, the Colonial Secretary.
+*\[Repealed\]*
 
 <a id="DLM132325"></a>
 
-#### 15 Disallowance of by-laws.
+#### 15 Disallowance of by-laws
 
-The Governor may within six months after receipt of the copy of any such by-law by the Colonial Secretary, disallow the same, and upon such disallowance being gazetted such by-law shall cease to have any force; but such disallowance shall not affect the validity of anything theretofore done under the by-law so disallowed.
+<details><summary>Amendment history</summary>
 
-### HARBOUR FUND
+- Section 15: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132327"></a>
+
+## Part Harbour Fund
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132328"></a>
 
-#### 16 Moneys comprising Harbour Fund.
+#### 16 Moneys comprising Harbour Fund
 
-The Harbour Fund shall consist of the moneys arising from the following sources:—
+<details><summary>Amendment history</summary>
 
-(1.) Wharfage rates.
+- Section 16: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-(2.) Harbour improvement rate.
+</details>
 
-(3.) Rents and profits of land vested in the Board.
-
-(4.) All other moneys which may be received by or become the property of the Board.
-
-Such money shall be paid into an account at such bank as the Board may from time to time determine, to be called “The Harbour Fund Account.”
+*\[Repealed\]*
 
 <a id="DLM132330"></a>
 
-#### 17 Disposal of moneys comprising Harbour Fund.
+#### 17 Disposal of moneys comprising Harbour Fund
 
-The Harbour Fund shall be expended and laid out in the payment of expenses incurred by the Board in carrying out this Act, and in the construction maintenance and repair of harbour works within the port, as hereinafter mentioned, or for the payment of interest and sinking fund, if any, upon moneys borrowed for the purposes of such works.
+<details><summary>Amendment history</summary>
 
-### HARBOUR IMPROVEMENT RATE—EXEMPTIONS
+- Section 17: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132332"></a>
+
+## Part Harbour improvement rate—exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132333"></a>
 
-#### 18 Board may make regulations respecting tonnage dues, &c.
+#### 18 Board may make regulations respecting tonnage dues, etc
 
-The Board may from time to time make alter or revoke regulations providing that a harbour improvement rate not exceeding in any case two shillings per ton, by weight or by measurement, as shall be expressed in such regulation, shall be levied upon all goods and merchandise discharged at or shipped from the port, and in and by such regulations the Board may provide for the manner of levying and collecting such rate, and by whom the same shall be paid, and in what manner the same shall be paid to any authorized officer of the Board.
+<details><summary>Amendment history</summary>
 
-The Board may by any such regulation impose penalties for any breach thereof, not exceeding five pounds for any one offence, and every such regulation shall be so framed as to allow the Court before which any such penalty shall be brought to be recovered to order a part only of such penalty to be paid.
+- Section 18: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-No such regulations or any alteration thereof shall have any force or effect unless and until the same shall have been approved by the Governor in Council, and shall have been published in the *Gazette* and at least one newspaper circulating in the borough.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132335"></a>
 
-#### 19 Goods not to be removed until dues thereon are paid.
+#### 19 Goods not to be removed until dues thereon are paid
 
-No goods wares or merchandise shall he permitted to be removed from any warehouse quay or other place where the same may have been stored landed or discharged, until a receipt or other authority be produced from the Board, or by some officer or servant of the Board authorized for that purpose, of the payment or satisfaction of the harbour improvement rate and all other rates dues and charges lawfully levied by the Board.
+<details><summary>Amendment history</summary>
+
+- Section 19: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132337"></a>
 
-#### 20 Vessels and goods the property of the Crown or Government exempt from tolls and dues.
+#### 20 Vessels and goods the property of the Crown or Government exempt from tolls and dues
 
-The Board shall not levy any rates tolls or dues of any kind in respect of any vessel belonging to or in the service of Her Majesty, or belonging to or in the service of the Government of the colony, or in respect of the landing shipping or wharfing of any goods or merchandise the property of Her Majesty or of the Government of the colony, or landed shipped or wharfed on her or their account.
+<details><summary>Amendment history</summary>
+
+- Section 20: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132339"></a>
 
-#### 21 Steamers carrying mails exempt from certain dues.
+#### 21 Steamers carrying mails exempt from certain dues
 
-The Board shall not levy any pilotage tonnage lighthouse or harbour dues in respect of any steamship carrying mails to or from places outside the Colony of New Zealand under any contract made with the Postmaster-General in cases where it is provided by the terms of such contract that such steamship shall be exempt therefrom.
+<details><summary>Amendment history</summary>
 
-### POWERS OF BOARD (1.) Contracts
+- Section 21: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132341"></a>
+
+## Part Powers of Board
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+### (1) Contracts.
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132343"></a>
 
-#### 22 Board may enter into contracts for certain works.
+#### 22 Board may enter into contracts for certain works
 
-The Board may enter into contracts with any person for the execution of any works permitted or authorized to be done by the Board, or for furnishing materials, or for any other things necessary for the purposes of this Act, and every such contract for the execution of any work shall be in writing, and shall specify the work to be done, and the materials to be furnished, and the price to be paid for the same, and the time or times within which the work is to be completed, and the penalties to be suffered in case of non-performance thereof; and the power hereby granted to the Board to enter into contracts may lawfully be exercised as follows, that is to say,—
+<details><summary>Amendment history</summary>
 
-- Any contract which if made between private persons would be by law required to be in writing and under seal, the Board may make in writing and under the common seal of the Board, and in the same manner may vary or discharge the same.
-- Any contract which if made between private persons would be by law required to be in writing signed by the parties to be charged therewith, the Board may make in writing signed by the members thereof, or any two of their number acting by their direction and on behalf of the Board, and in the same manner may vary or discharge the same.
-- Any contract which if made between private persons would be by law valid although made by parol only, and not reduced into writing, the members of the Board, or any two of them acting by the direction and on behalf of the Board, may make by parol only, without writing, and in the same manner may vary or discharge the same: Provided that any agreement made by parol only shall not be valid for any sum exceeding ten pounds.
+- Section 22: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132345"></a>
 
-#### 23 Contract exceeding twenty pounds to be made only after public tender.
+#### 23 Contract exceeding twenty pounds to be made only after public tender
 
-No contract the amount whereof exceeds twenty pounds shall be made except after public tender, of which notice shall be given in at least one newspaper circulating in the borough; but the Board shall not be compelled to accept the lowest tender.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132347"></a>
 
-#### 24 Power to compound for breach of contracts.
+#### 24 Power to compound for breach of contracts
 
-The Board may compound with any person for such sum of money or other recompense as it thinks fit in respect of the breach of any contract, or any penalty incurred thereunder, or of any debt due to the Board, whether before or after any action or suit is brought for the recovery of the same.
+<details><summary>Amendment history</summary>
 
-### (2.) Letting Lands
+- Section 24: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+### (2) Letting lands.
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132350"></a>
 
-#### 25 Board may lease lands.
+#### 25 Board may lease lands
 
-The Board may let any lands vested in it, or any part thereof, at such rents and profits and upon such terms and conditions as the Board shall determine, so that such leases be for any term not exceeding thirty-five years, to take effect from the time of the execution thereof.
+<details><summary>Amendment history</summary>
 
-### (3.) Harbour Works
+- Section 25: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+### (3) Harbour works.
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132353"></a>
 
-#### 26 Reclamation works.
+#### 26 Reclamation works
 
-The Board may reclaim from the sea any land which may be or become vested in it, and for such purpose may construct and maintain such works as may be necessary.
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132355"></a>
 
-#### 27 Breakwaters, docks, &c.
+#### 27 Breakwaters, docks, etc
 
-The Board may construct such breakwaters embankments walls docks quays wharves piers and jetties as shall be by the Board considered to be necessary for the requirements of the port, and do all things necessary for the improvement of the navigation of the port, and also erect such cranes sheds and works for the improvement of the said port as shall be by the Board judged necessary and proper for the safety convenience or reception of vessels resorting to the said port, and for the more convenient loading and unloading of such vessels, or for the safety and protection of any works constructed or proposed to be constructed by the Board.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132357"></a>
 
-#### 28 No contract for construction of breakwater to be undertaken until plans approved by commission.
+#### 28 No contract for construction of breakwater to be undertaken until plans approved by commission
 
-No contract for the construction of any breakwater or embankment shall be undertaken, nor work commenced, until the plans and estimates of such work shall have been approved by a commission of professional or scientific persons specially appointed by the Governor with a view to taking evidence and obtaining information on the practicability of the plan proposed to be adopted.
+<details><summary>Amendment history</summary>
 
-### (4.) Miscellaneous
+- Section 28: repealed, on 31 October 1936, by [section 44](../1936/54-local-legislation-act-1936.md#DLM221049) of the Local Legislation Act 1936 (1936 No 54).
+
+</details>
+
+*\[Repealed\]*
+
+### (4) Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132360"></a>
 
-#### 29 Powers of Superintendent under sections 30, 31, and 32 of “Marine Act, 1867,” vested in Board.
+#### 29 Powers of Superintendent under sections 30, 31, and 32 of Marine Act 1867, vested in Board
 
-The Board, for the purposes of the port, shall have and may exercise all the powers and authorities which the Superintendent of the Province of Canterbury had and might have exercised under the thirtieth, thirty-first, and thirty-second sections of “The Marine Act, 1867:” Provided that no rates dues and charges such as are mentioned in the thirteenth section, of such last-mentioned Act shall be imposed and levied without the consent of the Governor in Council.
+<details><summary>Amendment history</summary>
 
-All such powers and authorities shall be exercised subject to the provisions of the last-mentioned Act, except that, where any such power or authority is required to be exercised by Proclamation, it shall be sufficient if the Board cause a notification to be inserted in some newspaper circulating in the borough.
+- Section 29: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132362"></a>
 
-#### 30 Certain provisions of “Marine Act, 1867,” and “Harbour Works Act, 1874,” to apply.
+#### 30 Certain provisions of Marine Act 1867, and Harbour Works Act 1874, to apply
 
-All works constructed by the Board, or proposed to be constructed, shall be subject to the provisions of the thirty-third section of “The Marine Act, 1867,” as amended by “The Harbour Works Act, 1874.”
+<details><summary>Amendment history</summary>
 
-If at any time the Board shall make or construct any such harbour works as hereinbefore mentioned without the approval of the Governor in Council, or shall without such approval deviate from the plans and specifications which shall have been approved, or shall refuse or neglect to complete any such work after having commenced the same, although the specifications and plans thereof have been approved, it shall be lawful for any person appointed by the Governor in Council to take such steps as shall be necessary to abate and remove every such harbour work (whether in the course of construction or completed), and restore the site thereof to its former condition, at the cost of the Board, and the amount of such cost shall be a debt due to the Crown, and recoverable against the Board accordingly.
+- Section 30: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-### ACCOUNTS AND AUDIT
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM132364"></a>
+
+## Part Accounts and audit
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132365"></a>
 
-#### 31 Board to keep books of account.
+#### 31 Board to keep books of account
 
-The Board shall cause books to be provided and kept, and true and regular accounts to be entered therein of all sums received and paid for and on account of this Act, and of the several purposes for which such sums of money shall have been received and paid, which books shall at all reasonable times be open to the inspection of any of the members of the Board, and any holder of debentures, and any person being a creditor of the Board, without fee or reward.
+<details><summary>Amendment history</summary>
 
-The members of the Board, and such persons as aforesaid, or any of them, may take copies of or extracts from the said books without paying anything for the same.
+- Section 31: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-Any clerk or other person having the custody of such books, who shall not, on the reasonable demand of any member of the Board or any such person as aforesaid, permit him to inspect the said books, or to take such copies or extracts as aforesaid, shall be liable to a penalty of five pounds for every such offence.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132367"></a>
 
-#### 32 Accounts to be balanced, and statement of accounts to be prepared.
+#### 32 Accounts to be balanced, and statement of accounts to be prepared
 
-The Board shall cause its accounts to be balanced in every year to a period not less than one month before the thirty-first day in the month of March in each year, and shall cause a true statement and account to be drawn out of all contracts entered into and of all moneys received or expended by virtue of this Act during the preceding year, and of all available assets of and of all debts then owing by the Board.
+<details><summary>Amendment history</summary>
 
-Such statement and account shall be laid before the Auditors of the Board, to be appointed as hereinafter mentioned, who are hereby required to attend at the office of the Board as soon as conveniently may be after the balancing of the said accounts and drawing out of the said statement and account, and who shall, in the presence of the Clerk if he desire to be present, proceed to audit the accounts of the year preceding such balancing.
+- Section 32: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132369"></a>
 
-#### 33 Such statement to be laid before Auditors.
+#### 33 Such statement to be laid before Auditors
 
-The Board shall produce and lay before the Auditors the accounts so balanced as aforesaid, together with the said statement and account, accompanied with proper vouchers in support of the same, and all books papers and writings in their custody or power relating thereto.
+<details><summary>Amendment history</summary>
 
-Any person interested in the said accounts, either as a holder of debentures or a creditor of the Board, may be present at the audit of the said accounts by himself or his agent, and may make any objection to any part of such accounts.
+- Section 33: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-If the accounts of the Board be found correct, such Auditors shall sign the same in token of their allowance thereof; but if such Auditors think there is just cause to disapprove of any part of the said accounts, they may disallow any such parts of the said accounts as shall be so disapproved of.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132371"></a>
 
-#### 34 Statement to be printed and left open for inspection.
+#### 34 Statement to be printed and left open for inspection
 
-The Board shall cause such statement and account to be printed, and allow the same to remain for inspection at the office of the Board; and every holder of debentures, creditor, or ratepayer of the city may at all reasonable times inspect such statement and account, and compare the same with the books and documents relating thereto in the possession of the Board.
+<details><summary>Amendment history</summary>
 
-The Clerk shall on demand furnish a printed copy of the said statement and account to every such holder of debentures and creditor of the Board without fee.
+- Section 34: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-Seven days at least before the meeting for examining and settling such accounts as hereinafter mentioned, the Board shall give public notice of such intended meeting, stating in such notice that the said statement and account are printed, and lie at the office of the Board ready for the inspection of the creditors or other parties interested.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132373"></a>
 
-#### 35 Accounts to be finally settled at annual meeting.
+#### 35 Accounts to be finally settled at annual meeting
 
-The accounts of the Board, so balanced and audited, and either allowed or disallowed by the Auditors, together with the said statement and account, shall be produced at the annual meeting of the Board, or at some adjournment thereof, at which meeting all such holders of debentures, creditors, and other persons interested may be present.
+<details><summary>Amendment history</summary>
 
-The accounts shall be then finally examined and settled by the Board, and, if the same be found correct, they shall be allowed by the Board, and certified accordingly under the hand of the Chairman of the Board, or person who shall act as Chairman at such meeting.
+- Section 35: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-After such accounts have been so allowed and signed by such Chairman, and also by the Auditors, they shall be forwarded to the Colonial Secretary, who shall cause an abstract of the same to be published in the *Gazette*, and thereupon the same shall be final in regard to all persons whomsoever.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132375"></a>
 
-#### 36 Governor may appoint Auditors.
+#### 36 Governor may appoint Auditors
 
-The Governor may from time to time appoint one or more persons, as he shall think fit, to be an Auditor or Auditors for the purposes of this Act, and from time to time may remove any such persons; and on the death, resignation, or removal of any such Auditor or Auditors, may appoint any other person or persons in the place of any person so dying, resigning, or being removed.
+<details><summary>Amendment history</summary>
 
-The Governor may direct that such reasonable salary or remuneration as he thinks fit may be paid to such Auditor or Auditors, and the amount thereof shall be paid out of the Harbour Fund.
+- Section 36: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
 
-The Governor may, if he shall think fit, from time to time make regulations regulating the manner in which such Auditor or Auditors shall audit the accounts of the Board.
+</details>
 
-### ENDOWMENTS
+*\[Repealed\]*
+
+<a id="DLM132377"></a>
+
+## Part Endowments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132378"></a>
 
-#### 37 Lands in Schedule to be vested in Board.
+#### 37 Lands in Schedule to be vested in Board
 
-Upon the constitution of the Board the land described in the Schedule hereto shall, without any conveyance or assurance, vest in the Board for an estate in fee-simple.
+<details><summary>Amendment history</summary>
+
+- Section 37: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132380"></a>
 
-#### 38 Existing appropriations made by Provincial Government, and “Timaru and Gladstone Board of Works Act, 1867,” to be disposed of as Board may determine.
+#### 38 Existing appropriations made by Provincial Government, and Timaru and Gladstone Board of Works Act 1867, to be disposed of as Board may determine
 
-The following sums shall be vested in applied and disposed of by the Board, for the purposes of this Act, as the Board may from time to time determine, subject to the approval of the Governor:—
+<details><summary>Amendment history</summary>
 
-(1.) The sum of one hundred thousand pounds appropriated by the Provincial Council of Canterbury towards the construction of a breakwater at Timaru; and
+- Section 38: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
-(2.) The sum of six thousand and twenty pounds thirteen shillings and twopence, being the balance available out of the sum of eight thousand pounds appropriated for harbour works at Timaru by “The Timaru and Gladstone Board of Works Act, 1867,” notwithstanding anything to the contrary contained in such last-mentioned Act.
+</details>
 
-### MISCELLANEOUS
+*\[Repealed\]*
+
+<a id="DLM132383"></a>
+
+## Part Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
 
 <a id="DLM132384"></a>
 
-#### 39 Penalties, &c., how recovered.
+#### 39 Penalties, etc, how recovered
 
-All penalties imposed by this Act, or for the breach of any by-laws or regulations made hereunder, or in pursuance of the powers hereby granted, may be recovered in a summary way.
+<details><summary>Amendment history</summary>
+
+- Section 39: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132386"></a>
 
-#### 40 Board to be deemed a Harbour Board under “Harbour Boards Act, 1870.”
+#### 40 Board to be deemed a Harbour Board under Harbour Boards Act 1870
 
-The Board shall be deemed to be a Harbour Board established under and in pursuance of the provisions of “The Harbour Boards Act, 1870,” and, in addition to the powers conferred by this Act, shall have all the powers and authorities conferred by the said Act upon Harbour Boards constituted thereunder.
+<details><summary>Amendment history</summary>
+
+- Section 40: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132388"></a>
 
-#### 41 Production of *Gazette* to be *primâ facie* evidence of validity of by-laws or regulations.
+#### 41 Production of *Gazette* to be *prima facie* evidence of validity of by-laws or regulations
 
-Where any by-laws or regulations are required to be published in the *Gazette* the production of the *Gazette* containing such by-laws or regulations shall in all proceedings be alone sufficient *primâ facie* evidence that all the provisions of this Act relating to the making and confirmation of such by-laws have been duly complied with, and that such by-laws or regulations are in full force and effect, and the onus of proving the contrary shall in every case be on the party disputing the validity of such by-laws or regulations.
+<details><summary>Amendment history</summary>
+
+- Section 41: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM132390"></a>
 
 ## Schedule
 
-All the land between high and low watermark at spring tides, and lying between a line drawn from Patiti Point, at right angles to the seashore, and the stream which flows from the Waimataitai Lagoon.
+<details><summary>Amendment history</summary>
+
+- Schedule: repealed, on 1 January 1879, by [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324) of the Harbours Act 1878 (1878 No 35).
+
+</details>
+
+*\[Repealed\]*
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Timaru Harbour Board Act 1876 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Local Government Act 2002 (2002 No 84): [section 266](../2002/84-local-government-act-2002.md#DLM174092)
+
+Local Legislation Act 1936 (1936 No 54): [section 44](../1936/54-local-legislation-act-1936.md#DLM221049)
+
+Harbours Act 1878 (1878 No 35): [section 3](../../local/1878/35-ormond-military-grants-act-1878.md#DLM14324)
