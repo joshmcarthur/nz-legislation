@@ -10,7 +10,21 @@ gazetted: "2001-09-20"
 
 # Securities Act (Amendments to Exemption Notices Affecting Australian Issuers) Exemption Notice 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/285-securities-act-amendments-to-exemption-notices-affecting-australian-issuers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/285-securities-act-amendments-to-exemption-notices-affecting-australian-issuers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/285-securities-act-amendments-to-exemption-notices-affecting-australian-issuers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/285/en/2001-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/285-securities-act-amendments-to-exemption-notices-affecting-australian-issuers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/285-securities-act-amendments-to-exemption-notices-affecting-australian-issuers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/285-securities-act-amendments-to-exemption-notices-affecting-australian-issuers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/285/en/2005-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2005
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This notice is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Amendments to Exemption Notices Affecting Australian Issuers) Exemption Notice 2001: expired, on 1 January 2005, pursuant to clause 1(3) of the Securities Act (OM-IP Companies) Exemption Notice 1999 (SR 1999/426).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -221,4 +235,18 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 20 September 2001.
 
-This notice is administered by the Securities Commission.
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Amendments to Exemption Notices Affecting Australian Issuers) Exemption Notice 2001. The eprint incorporates all the amendments to the notice as at 1 January 2005. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 20 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (OM-IP Companies) Exemption Notice 1999 (SR 1999/426): clause 1(3)
