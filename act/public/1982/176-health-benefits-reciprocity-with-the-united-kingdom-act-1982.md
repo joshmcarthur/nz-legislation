@@ -9,13 +9,21 @@ assent: "1982-12-17"
 
 # Health Benefits (Reciprocity with the United Kingdom) Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/176-health-benefits-reciprocity-with-the-united-kingdom-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/176-health-benefits-reciprocity-with-the-united-kingdom-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/176-health-benefits-reciprocity-with-the-united-kingdom-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/176/en/1982-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/176-health-benefits-reciprocity-with-the-united-kingdom-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/176-health-benefits-reciprocity-with-the-united-kingdom-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/176-health-benefits-reciprocity-with-the-united-kingdom-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/176/en/1993-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 1993
 
 **Assent:** 17 December 1982
 
-An Act to provide for reciprocity with the United Kingdom in relation to medical, hospital, and related benefits
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Health.
+
+An Act to provide for reciprocity with the United Kingdom in relation to medical, hospital, and related benefits
 
 <a id="DLM66512"></a>
 
@@ -25,13 +33,23 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (2) This Act shall come into force on a date to be fixed by the Governor-General by Order in Council. The date so fixed may be a date before the date on which the Order in Council is made.
 
+<details><summary>Amendment history</summary>
+
+- Section 1(2): Health Benefits (Reciprocity with the United Kingdom) Act 1982 brought into force, on 1 January 1983, by the [Health Benefits (Reciprocity with the United Kingdom) Act Commencement Order 1984](../../../secondary-legislation/pco-drafted/1984/42-health-benefits-reciprocity-with-the-united-kingdom-act-commencement-order-1984.md#DLM95188) (SR 1984/42).
+
+</details>
+
 <a id="DLM66513"></a>
 
-#### 2 Modification of Part II of Social Security Act 1964
+#### 2 Agreement to have full force and effect
 
-(1) The provisions contained in the agreement set out in the Schedule to this Act shall have full force and effect so far as they relate to New Zealand.
+The provisions contained in the agreement set out in the [Schedule](#DLM1716202) shall have full force and effect so far as they relate to New Zealand.
 
-(2) The provisions of Part II of the Social Security Act 1964 and of the regulations in force under that Part shall have effect subject to such modifications as may be required for the purpose of giving effect to the provisions of the said agreement.
+<details><summary>Amendment history</summary>
+
+- Section 2: substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+
+</details>
 
 <a id="DLM66515"></a>
 
@@ -43,7 +61,7 @@ The Medical, Hospital, and Related Benefits (Reciprocity with United Kingdom) No
 
 ## Schedule Agreement on Health Services Between the Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland
 
-Section 2
+[s 2](#DLM66513)
 
 The Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland (hereinafter referred to as “the Contracting Parties”),
 
@@ -51,66 +69,119 @@ Desiring to provide the nationals of each of their territories during their temp
 
 Have agreed as follows:
 
-<a id="LMS1171223"></a>
+<a id="DLM1716217"></a>
 
-### ARTICLE 1 Definitions
+### Article 1 Definitions
 
-- For the purposes of this Agreement, unless the context otherwise requires—
-  - (a) “medical treatment” means:
-    - (i) in relation to the United Kingdom, medical treatment which, in the opinion of a medical or dental practitioner employed by or under contract with an authority providing medical treatment, is required promptly by a national of New Zealand for a condition which arose after arrival into the territory of the United Kingdom or became, or but for treatment would have become, acutely exacerbated after such arrival; and
-    - (ii) in relation to New Zealand, medical treatment which, in the opinion of a medical practitioner, or dental practitioner (in respect of persons under 19 years), is required promptly by a national of the United Kingdom for a condition which arose after arrival into the territory of New Zealand or became, or but for treatment would have become, acutely exacerbated after such arrival;
-  - (b) “nationals” means:
-    - (i) in relation to the United Kingdom, all persons who are recognised by the Government of the United Kingdom as their nationals, provided they are ordinarily resident in the territory of the United Kingdom as defined in this Agreement; and
-    - (ii) in relation to New Zealand, all New Zealand citizens ordinarily resident in the territory of New Zealand as defined in this Agreement;
-  - (c) “territory” means:
-    - (i) in relation to the United Kingdom, England, Scotland, Wales, Northern Ireland, and also the Isle of Man, the Island of Jersey, and the Bailiwick of Guernsey comprising the islands of Guernsey, Alderney, Herm, Jethou, and Sark; and
-    - (ii) in relation to New Zealand, the territory of New Zealand including Tokelau together with the associated self-governing State of Niue.
+For the purposes of this Agreement, unless the context otherwise requires—
 
-<a id="LMS1171224"></a>
+- (a) “medical treatment” means:
+  - (i) in relation to the United Kingdom, medical treatment which, in the opinion of a medical or dental practitioner employed by or under contract with an authority providing medical treatment, is required promptly by a national of New Zealand for a condition which arose after arrival into the territory of the United Kingdom or became, or but for treatment would have become, acutely exacerbated after such arrival; and
+  - (ii) in relation to New Zealand, medical treatment which, in the opinion of a medical practitioner, or dental practitioner (in respect of persons under 19 years), is required promptly by a national of the United Kingdom for a condition which arose after arrival into the territory of New Zealand or became, or but for treatment would have become, acutely exacerbated after such arrival;
+- (b) “nationals” means:
+  - (i) in relation to the United Kingdom, all persons who are recognised by the Government of the United Kingdom as their nationals, provided they are ordinarily resident in the territory of the United Kingdom as defined in this Agreement; and
+  - (ii) in relation to New Zealand, all New Zealand citizens ordinarily resident in the territory of New Zealand as defined in this Agreement;
+- (c) “territory” means:
+  - (i) in relation to the United Kingdom, England, Scotland, Wales, Northern Ireland, and also the Isle of Man, the Island of Jersey, and the Bailiwick of Guernsey comprising the islands of Guernsey, Alderney, Herm, Jethou, and Sark; and
+  - (ii) in relation to New Zealand, the territory of New Zealand including Tokelau together with the associated self-governing State of Niue.
 
-### ARTICLE 2
+<a id="DLM1716219"></a>
 
-- (1) In the case of a national of one Contracting Party requiring medical treatment, the need for which arose during his temporary stay in the territory of the other Contracting Party, that second Contracting Party shall, on production of evidence satisfactory to it that the person is such a national, afford, in accordance with the health service legislation in force in the territory of that Contracting Party and on the same terms as nationals of that Contracting Party, the medical treatment.
-- (2) The authorities of the Contracting Party providing the medical treatment shall bear all costs arising therefrom apart from charges normally paid by nationals in that territory.
-- (3) The provisions of this Article shall not apply to a national of one Contracting Party who goes to the territory of the other Contracting Party for the express purpose of obtaining medical treatment.
+### Article 2
 
-<a id="LMS1171225"></a>
+(1) In the case of a national of one Contracting Party requiring medical treatment, the need for which arose during his temporary stay in the territory of the other Contracting Party, that second Contracting Party shall, on production of evidence satisfactory to it that the person is such a national, afford, in accordance with the health service legislation in force in the territory of that Contracting Party and on the same terms as nationals of that Contracting Party, the medical treatment.
 
-### ARTICLE 3
+(2) The authorities of the Contracting Party providing the medical treatment shall bear all costs arising therefrom apart from charges normally paid by nationals in that territory.
 
-- (1) The authorities responsible for the implementation of this Agreement are:
-  - (a) in relation to the territory of the United Kingdom, the Department of Health and Social Security, the other United Kingdom Health Departments, and the other authorities of the territory responsible for the provision of health services, whose names and addresses shall be notified to the Government of New Zealand; and
-  - (b) in relation to the territory of New Zealand, the Department of Health, and the other authorities of the territory responsible for the provision of health services, whose names and addresses shall be notified to the Government of the United Kingdom of Great Britain and Northern Ireland.
-- (2) The Contracting Parties shall send to each other as soon as possible details of any changes in laws or regulations operating in their respective territories which may affect the nature and scope of health services provided under this Agreement.
+(3) The provisions of this Article shall not apply to a national of one Contracting Party who goes to the territory of the other Contracting Party for the express purpose of obtaining medical treatment.
 
-<a id="LMS1171226"></a>
+<a id="DLM1716220"></a>
 
-### ARTICLE 4
+### Article 3
 
-- In the event of any disagreement relating to the interpretation or application of this Agreement, the Contracting Parties shall enter into consultations in order to reach an appropriate resolution of the disagreement.
+(1) The authorities responsible for the implementation of this Agreement are:
 
-<a id="LMS1171227"></a>
+- (a) in relation to the territory of the United Kingdom, the Department of Health and Social Security, the other United Kingdom Health Departments, and the other authorities of the territory responsible for the provision of health services, whose names and addresses shall be notified to the Government of New Zealand; and
+- (b) in relation to the territory of New Zealand, the Department of Health, and the other authorities of the territory responsible for the provision of health services, whose names and addresses shall be notified to the Government of the United Kingdom of Great Britain and Northern Ireland.
 
-### ARTICLE 5
+(2) The Contracting Parties shall send to each other as soon as possible details of any changes in laws or regulations operating in their respective territories which may affect the nature and scope of health services provided under this Agreement.
 
-- (1) This Agreement shall remain in force until the expiration of 6 months after the date of delivery of written notice of termination by either Contracting Party to the other.
-- (2) Amendments to this Agreement may be made by agreement in writing between the Contracting Parties.
+<a id="DLM1716221"></a>
 
-<a id="LMS1171228"></a>
+### Article 4
 
-### ARTICLE 6
+In the event of any disagreement relating to the interpretation or application of this Agreement, the Contracting Parties shall enter into consultations in order to reach an appropriate resolution of the disagreement.
 
-- (1) Each Contracting Party shall notify the other, through the diplomatic channel, when the internal procedures required by its law for the bringing into force of this Agreement are completed.
-- (2) This Agreement shall enter into force on a date to be arranged by exchange of letters between the Contracting Parties.
+<a id="DLM1716222"></a>
+
+### Article 5
+
+(1) This Agreement shall remain in force until the expiration of 6 months after the date of delivery of written notice of termination by either Contracting Party to the other.
+
+(2) Amendments to this Agreement may be made by agreement in writing between the Contracting Parties.
+
+<a id="DLM1716223"></a>
+
+### Article 6
+
+(1) Each Contracting Party shall notify the other, through the diplomatic channel, when the internal procedures required by its law for the bringing into force of this Agreement are completed.
+
+(2) This Agreement shall enter into force on a date to be arranged by exchange of letters between the Contracting Parties.
 
 IN WITNESS WHEREOF the undersigned, duly authorised thereto by their respective Governments, have signed this Agreement.
 
 DONE at Wellington this 10th day of December 1982.
 
-For the Government of New Zealand: A. G. MALCOLM
+|  |  |
+| --- | --- |
+| For the Government of New Zealand: | A G Malcolm |
+| For the Government of the United Kingdom of Great Britain and Northern Ireland: | John H Fawcett |
 
-For the Government of the
+**Notes**
 
-United Kingdom of Great Britain and Northern Ireland: JOHN H. FAWCETT
+### 1 General
 
-This Act is administered in the Department of Health.
+This is a reprint of the Health Benefits (Reciprocity with the United Kingdom) Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 1993, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Health Sector (Transfers) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
+
+[Health Benefits (Reciprocity with the United Kingdom) Act Commencement Order 1984](../../../secondary-legislation/pco-drafted/1984/42-health-benefits-reciprocity-with-the-united-kingdom-act-commencement-order-1984.md#DLM95188) (SR 1984/42)
