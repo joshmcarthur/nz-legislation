@@ -9,9 +9,11 @@ assent: "1994-07-01"
 
 # Public Contracts Act Repeal Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/55-public-contracts-act-repeal-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/55-public-contracts-act-repeal-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/55-public-contracts-act-repeal-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/55/en/1994-07-01A/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/55-public-contracts-act-repeal-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/55-public-contracts-act-repeal-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/55-public-contracts-act-repeal-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/55/en/1994-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 July 1994
+
+**Commencement:** 1 July 1994
 
 An Act to repeal the Public Contracts Act 1908
 
@@ -29,4 +31,4 @@ This Act may be cited as the Public Contracts Act Repeal Act 1994.
 
 The Public Contracts Act 1908 is hereby repealed.
 
-This Act is administered in the Department of Internal Affairs.
+This Act is administered by the Department of Internal Affairs.
