@@ -9,7 +9,17 @@ made: "1909-10-18"
 
 # Judicial Committee Jurisdiction and Procedure
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1909/1228/en/1909-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1909/1228-judicial-committee-jurisdiction-and-procedure.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1909/1228/en/2004-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2004
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+<details><summary>Amendment history</summary>
+
+- Judicial Committee Jurisdiction and Procedure: ceased to have effect as part of the law of New Zealand, on 1 January 2004, by [section 49(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+
+</details>
 
 <a id="DLM1119"></a>
 
@@ -28,3 +38,17 @@ Now therefore His Majesty is pleased by and with the advice of His Privy Council
 Whereof all persons whom it may concern are to take notice and govern themselves accordingly.
 
 Almeric FitzRoy.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Judicial Committee Jurisdiction and Procedure that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Supreme Court Act 2003 (2003 No 53): [section 49(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
