@@ -10,9 +10,19 @@ gazetted: "1968-07-18"
 
 # Revocation of Marketing Regulations and Orders
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/125/en/1968-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1968/125-revocation-of-marketing-regulations-and-orders.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/125/en/2003-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Department of Agriculture.
+**Version as at:** 1 August 2003
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Revocation of Marketing Regulations and Orders: revoked, on 1 August 2003, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md) of the Hop Industry Restructuring Act 2003 (2003 No 16).
+
+</details>
 
 PURSUANT to the Agriculture (Emergency Powers) Act 1934 and the Marketing Act 1936, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby revokes the regulations and orders specified in the [Schedule](#DLM28738) hereto.
 
@@ -56,6 +66,20 @@ Clerk of the Executive Council.
 
 This instrument revokes certain marketing regulations and orders now no longer necessary.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 July 1968.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Revocation of Marketing Regulations and Orders that incorporates all the amendments to that instrument as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Hop Industry Restructuring Act 2003 (2003 No 16): [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md)
