@@ -9,27 +9,37 @@ assent: "1997-07-14"
 
 # Royal Society of New Zealand Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/1997-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/1997-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 July 1997
 
 **Assent:** 14 July 1997
 
-An Act—
+**Commencement:** see section 1(2)
 
-- (a) To continue the Royal Society of New Zealand by way of private Act; and
-- (b) To modernise and reorganise the structure of the Royal Society of New Zealand; and
-- (c) To repeal the Royal Society of New Zealand Act 1965
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-WHEREAS:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-- (A.) With the gracious approval of His late Majesty King George the Fifth there is a body called the Royal Society of New Zealand:
-- (B.) The Royal Society of New Zealand, constituted under the Royal Society of New Zealand Act 1965, is the same body as the body of that name existing immediately before the commencement of that Act under the Royal Society of New Zealand Act 1933, which body was originally established under the name of the New Zealand Institute by the New Zealand Institute Act 1867:
-- (C.) The members of the Royal Society of New Zealand desire—
-  - (a) That the Royal Society of New Zealand continue under the existing name of the “Royal Society of New Zealand”; and
-  - (b) That the structure of the Royal Society of New Zealand be modernised and reorganised; and
-  - (c) That the Royal Society of New Zealand Act 1965 be repealed:
-- (D.) Legislation is necessary to repeal the Royal Society of New Zealand Act 1965 and the object of this Act cannot be efficiently or conveniently attained without legislation:
+An Act —
 
-Be it therefore enacted by the Parliament of New Zealand as follows:
+- (a) to continue the Royal Society of New Zealand by way of private Act; and
+- (b) to modernise and reorganise the structure of the Royal Society of New Zealand; and
+- (c) to repeal the Royal Society of New Zealand Act 1965
+
+<a id="DLM117655"></a>
+
+## Preamble
+
+Whereas:
+
+- (A) with the gracious approval of His late Majesty King George the Fifth there is a body called the Royal Society of New Zealand:
+- (B) the Royal Society of New Zealand, constituted under the Royal Society of New Zealand Act 1965, is the same body as the body of that name existing immediately before the commencement of that Act under the Royal Society of New Zealand Act 1933, which body was originally established under the name of the New Zealand Institute by the New Zealand Institute Act 1867:
+- (C) the members of the Royal Society of New Zealand desire—
+  - (a) that the Royal Society of New Zealand continue under the existing name of the “Royal Society of New Zealand”; and
+  - (b) that the structure of the Royal Society of New Zealand be modernised and reorganised; and
+  - (c) that the Royal Society of New Zealand Act 1965 be repealed:
+- (D) legislation is necessary to repeal the Royal Society of New Zealand Act 1965 and the object of this Act cannot be efficiently or conveniently attained without legislation.
 
 <a id="DLM117658"></a>
 
@@ -47,41 +57,41 @@ Be it therefore enacted by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Academy bylaws” means the bylaws of the Academy Council made under section 39 and for the time being in force:
+**Academy bylaws** means the bylaws of the Academy Council made under [section 39](#DLM118040) and for the time being in force
 
-“Academy Council” means the Academy Council constituted under section 37:
+**Academy Council** means the Academy Council constituted under [section 37](#DLM118038)
 
-“Affiliate Organisation” means an organisation that holds affiliate status under section 15:
+**Affiliate Organisation** means an organisation that holds affiliate status under [section 15](#DLM118011)
 
-“Code of professional standards and ethics” means the code of professional standards and ethics issued under section 34:
+**code of professional standards and ethics** means the code of professional standards and ethics issued under [section 34](#DLM118033)
 
-“Companion” means a Companion of the Society elected in accordance with section 12:
+**Companion** means a Companion of the Society elected in accordance with [section 12](#DLM118008)
 
-“Constituent Organisation” means an organisation that is a Constituent Organisation pursuant to a declaration made under section 13:
+**Constituent Organisation** means an organisation that is a Constituent Organisation pursuant to a declaration made under [section 13](#DLM118009)
 
-“Council” means the Council of the Society constituted under section 20:
+**Council** means the Council of the Society constituted under [section 20](#DLM118017)
 
-“Councillor” means a person holding office as a member of the Council in accordance with section 20(2)(b):
+**Councillor** means a person holding office as a member of the Council in accordance with [section 20(2)(b)](#DLM118017)
 
-“Electoral College” means an Electoral College established in accordance with section 21:
+**Electoral College** means an Electoral College established in accordance with [section 21](#DLM118018)
 
-“Fellow” means a Fellow of the Society elected in accordance with section 10:
+**Fellow** means a Fellow of the Society elected in accordance with [section 10](#DLM118006)
 
-“Honorary Fellow” means a person admitted as an Honorary Fellow in accordance with section 17:
+**Honorary Fellow** means a person admitted as an Honorary Fellow in accordance with [section 17](#DLM118013)
 
-“Honorary Member” means a person granted honorary membership of the Society in accordance with section 16:
+**Honorary Member** means a person granted honorary membership of the Society in accordance with [section 16](#DLM118012)
 
-“Member” means a member of the Society as defined in section 9:
+**member** means a member of the Society as defined in [section 9](#DLM118005)
 
-“Ordinary Member” means a person admitted as an Ordinary Member of the Society in accordance with section 11:
+**Ordinary Member** means a person admitted as an Ordinary Member of the Society in accordance with [section 11](#DLM118007)
 
-“Regional Constituent Organisation” means an organisation that is a Regional Constituent Organisation pursuant to a declaration made under section 14:
+**Regional Constituent Organisation** means an organisation that is a Regional Constituent Organisation pursuant to a declaration made under [section 14](#DLM118010)
 
-“Rules” means the rules of the Society made under section 32 and for the time being in force:
+**rules** means the rules of the Society made under [section 32](#DLM118030) and for the time being in force
 
-“Science and technology” includes the applied, biological, earth, engineering, information, mathematical, medical, physical, social, and technological sciences:
+**science and technology** includes the applied, biological, earth, engineering, information, mathematical, medical, physical, social, and technological sciences
 
-“Society” means the Royal Society of New Zealand continued by section 3.
+**Society** means the Royal Society of New Zealand continued by [section 3](#DLM117698).
 
 ### The Royal Society of New Zealand
 
@@ -101,7 +111,7 @@ In this Act, unless the context otherwise requires,—
 
 The Governor-General is, during his or her pleasure, the Honorary Patron of the Society.
 
-1965, No. 38, s. 4
+1965 No 38 s 4
 
 <a id="DLM118000"></a>
 
@@ -109,7 +119,7 @@ The Governor-General is, during his or her pleasure, the Honorary Patron of the 
 
 The object of the Society is the advancement and promotion of science and technology in New Zealand.
 
-1965, No. 38, s. 8
+1965 No 38 s 8
 
 <a id="DLM118001"></a>
 
@@ -117,16 +127,16 @@ The object of the Society is the advancement and promotion of science and techno
 
 For the purpose of advancing and promoting science and technology in New Zealand, the functions of the Society are—
 
-- (a) To foster in the New Zealand community a culture that supports science and technology, including (without limitation)—
-  - (i) The promotion of public awareness, knowledge, and understanding of science and technology; and
-  - (ii) The advancement of science and technology education:
-- (b) To encourage, promote, and recognise excellence in science and technology:
-- (c) To provide an infrastructure and other support for the professional needs and development of scientists and technologists:
-- (d) To establish and administer for members a code of professional standards and ethics in science and technology:
-- (e) To provide expert advice on important public issues to the Government and the community:
-- (f) To do all other lawful things which the Council considers conducive to the advancement and promotion of science and technology in New Zealand.
+- (a) to foster in the New Zealand community a culture that supports science and technology, including (without limitation)—
+  - (i) the promotion of public awareness, knowledge, and understanding of science and technology; and
+  - (ii) the advancement of science and technology education:
+- (b) to encourage, promote, and recognise excellence in science and technology:
+- (c) to provide an infrastructure and other support for the professional needs and development of scientists and technologists:
+- (d) to establish and administer for members a code of professional standards and ethics in science and technology:
+- (e) to provide expert advice on important public issues to the Government and the community:
+- (f) to do all other lawful things which the Council considers conducive to the advancement and promotion of science and technology in New Zealand.
 
-1965, No. 38, s. 8
+1965 No 38 s 8
 
 <a id="DLM118002"></a>
 
@@ -142,14 +152,14 @@ For the purposes of pursuing its object and carrying out its functions, the Soci
 
 (2) This section does not prevent—
 
-- (a) The payment of remuneration to employees of the Society or members in return for services rendered or goods supplied; or
-- (b) The repayment of money borrowed or the payment of interest on money borrowed; or
-- (c) The payment of expenses incurred in the performance of office; or
-- (d) The grant of awards or prizes for—
-  - (i) Achievement in scientific or technological research; or
-  - (ii) The advancement or promotion of science and technology in New Zealand.
+- (a) the payment of remuneration to employees of the Society or members in return for services rendered or goods supplied; or
+- (b) the repayment of money borrowed or the payment of interest on money borrowed; or
+- (c) the payment of expenses incurred in the performance of office; or
+- (d) the grant of awards or prizes for—
+  - (i) achievement in scientific or technological research; or
+  - (ii) the advancement or promotion of science and technology in New Zealand.
 
-1965, No. 38, s. 10
+1965 No 38 s 10
 
 ### Membership of Society
 
@@ -164,11 +174,11 @@ The membership of the Society consists of the following:
 - (c) Companions:
 - (d) Constituent Organisations:
 - (e) Regional Constituent Organisations:
-- (f) Affiliate Organisations that are members in accordance with section 15(2):
+- (f) Affiliate Organisations that are members in accordance with [section 15(2)](#DLM118011):
 - (g) Honorary Members:
 - (h) Honorary Fellows.
 
-1965, No. 38, s. 5
+1965 No 38 s 5
 
 <a id="DLM118006"></a>
 
@@ -180,10 +190,10 @@ The membership of the Society consists of the following:
 
 (3) A Fellow is entitled to use, in connection with his or her name, either—
 
-- (a) The letters “FRSNZ”, which stand for Fellow of the Royal Society of New Zealand; or
-- (b) Such other letters or title as is agreed from time to time between the Academy Council and the Council.
+- (a) the letters “FRSNZ”, which stand for Fellow of the Royal Society of New Zealand; or
+- (b) such other letters or title as is agreed from time to time between the Academy Council and the Council.
 
-1965, No. 38, s. 6
+1965 No 38 s 6
 
 <a id="DLM118007"></a>
 
@@ -193,13 +203,13 @@ The membership of the Society consists of the following:
 
 (2) Subject to subsection (3), an Ordinary Member is entitled to use, in connection with his or her name, either—
 
-- (a) The letters “MRSNZ”, which stand for Member of the Royal Society of New Zealand; or
-- (b) Such other letters or title as is decided from time to time by the Council.
+- (a) the letters “MRSNZ”, which stand for Member of the Royal Society of New Zealand; or
+- (b) such other letters or title as is decided from time to time by the Council.
 
 (3) An Ordinary Member is entitled to use the letters “MRSNZ” if—
 
-- (a) The professional qualifications and the experience of that member are recognised by the Council; and
-- (b) Where the Council requires the payment of any fee as a prerequisite to the use or continued use of those letters, the member has paid any such fee.
+- (a) the professional qualifications and the experience of that member are recognised by the Council; and
+- (b) where the Council requires the payment of any fee as a prerequisite to the use or continued use of those letters, the member has paid any such fee.
 
 <a id="DLM118008"></a>
 
@@ -209,8 +219,8 @@ The membership of the Society consists of the following:
 
 (2) A Companion is entitled to use, in connection with his or her name, either—
 
-- (a) The letters “CRSNZ”, which stand for Companion of the Royal Society of New Zealand; or
-- (b) Such other letters or title as is decided from time to time by the Council.
+- (a) the letters “CRSNZ”, which stand for Companion of the Royal Society of New Zealand; or
+- (b) such other letters or title as is decided from time to time by the Council.
 
 <a id="DLM118009"></a>
 
@@ -218,8 +228,8 @@ The membership of the Society consists of the following:
 
 The Council may from time to time, in accordance with the rules, declare any organisation to be a Constituent Organisation if—
 
-- (a) That organisation declares itself to be able and willing to subscribe to the object of the Society; and
-- (b) The object or objects of the organisation are consistent with the object of the Society.
+- (a) that organisation declares itself to be able and willing to subscribe to the object of the Society; and
+- (b) the object or objects of the organisation are consistent with the object of the Society.
 
 <a id="DLM118010"></a>
 
@@ -227,11 +237,11 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (1) The Council may from time to time, in accordance with the rules, declare any organisation to be a Regional Constituent Organisation if—
 
-- (a) That organisation declares itself to be able and willing to subscribe to the object of the Society; and
-- (b) That organisation agrees to represent the Society on a regional basis; and
-- (c) The object or objects of that organisation are consistent with the object of the Society.
+- (a) that organisation declares itself to be able and willing to subscribe to the object of the Society; and
+- (b) that organisation agrees to represent the Society on a regional basis; and
+- (c) the object or objects of that organisation are consistent with the object of the Society.
 
-(2) If any committee is appointed under section 28(3) and is deemed to be a Regional Constituent Organisation, that organisation must comply with the requirements of subsection (1).
+(2) If any committee is appointed under [section 28(3)](#DLM118025) and is deemed to be a Regional Constituent Organisation, that organisation must comply with the requirements of subsection (1).
 
 <a id="DLM118011"></a>
 
@@ -243,8 +253,8 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (3) The Council may from time to time, in its absolute discretion,—
 
-- (a) Revoke any organisation’s status as an Affiliate Organisation:
-- (b) Revoke any Affiliate Organisation’s membership of the Society.
+- (a) revoke any organisation’s status as an Affiliate Organisation:
+- (b) revoke any Affiliate Organisation’s membership of the Society.
 
 <a id="DLM118012"></a>
 
@@ -254,7 +264,7 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (2) Honorary Members are not required to pay any levies to the Society.
 
-1965, No. 38, s. 16
+1965 No 38 s 16
 
 <a id="DLM118013"></a>
 
@@ -262,13 +272,13 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (1) The Academy Council may, from time to time, in accordance with the Academy bylaws, admit as an Honorary Fellow any person who—
 
-- (a) Is not normally resident in New Zealand; and
-- (b) Has, in the opinion of the Academy Council, rendered eminent service to science or technology.
+- (a) is not normally resident in New Zealand; and
+- (b) has, in the opinion of the Academy Council, rendered eminent service to science or technology.
 
 (2) A person who is admitted as an Honorary Fellow—
 
-- (a) Is not required to pay any levies to the Society; and
-- (b) Is not entitled to vote in respect of any matters before the Academy Council or the Society or to hold office in the Academy Council or the Society.
+- (a) is not required to pay any levies to the Society; and
+- (b) is not entitled to vote in respect of any matters before the Academy Council or the Society or to hold office in the Academy Council or the Society.
 
 <a id="DLM118014"></a>
 
@@ -276,8 +286,8 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (1) The Council may, at any time, in accordance with the rules, revoke a person’s or an organisation’s membership of the Society if—
 
-- (a) That person or organisation has not adhered to the code of professional standards and ethics; or
-- (b) That person or organisation has acted in a manner that is inconsistent with the Society’s object or functions as set out in sections 5 and 6.
+- (a) that person or organisation has not adhered to the code of professional standards and ethics; or
+- (b) that person or organisation has acted in a manner that is inconsistent with the Society’s object or functions as set out in [sections 5](#DLM118000) and [6](#DLM118001).
 
 (2) The Council may at any time, in accordance with the Academy bylaws and on the recommendation of the Academy Council, revoke the fellowship or honorary fellowship of a person.
 
@@ -291,8 +301,8 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (3) Without limiting the generality of subsection (2),—
 
-- (a) Any register published pursuant to that subsection may be in a printed or an electronic form; and
-- (b) Any information included in such a register may be abbreviated.
+- (a) any register published pursuant to that subsection may be in a printed or an electronic form; and
+- (b) any information included in such a register may be abbreviated.
 
 (4) All members are entitled, free of charge, to inspect the register during the Society’s normal office hours.
 
@@ -308,8 +318,8 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (2) The Council consists of—
 
-- (a) The President; and
-- (b) The Councillors elected or appointed or co-opted in accordance with this Act and the rules.
+- (a) the President; and
+- (b) the Councillors elected or appointed or co-opted in accordance with this Act and the rules.
 
 <a id="DLM118018"></a>
 
@@ -355,10 +365,10 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (2) The Council may co-opt members under subsection (1) if, in the opinion of the Council, it is necessary to do so having regard to the desirability of—
 
-- (a) Giving effect to the principles of the Treaty of Waitangi:
-- (b) Giving effect to the principle of equal opportunity for Maori, ethnic or minority groups, women, and people with disabilities:
-- (c) Providing representation for different geographic areas of New Zealand:
-- (d) Providing representation for different areas of science and technology not otherwise represented on the Council.
+- (a) giving effect to the principles of the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (b) giving effect to the principle of equal opportunity for Maori, ethnic or minority groups, women, and people with disabilities:
+- (c) providing representation for different geographic areas of New Zealand:
+- (d) providing representation for different areas of science and technology not otherwise represented on the Council.
 
 (3) A person who holds office as a co-opted Councillor holds office until the elected Councillors next vacate office following elections to the Council.
 
@@ -370,8 +380,8 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (2) The Council must choose the President by—
 
-- (a) Electing 1 of the Councillors; or
-- (b) Appointing a suitable person (whether a member or not).
+- (a) electing one of the Councillors; or
+- (b) appointing a suitable person (whether a member or not).
 
 (3) No person may hold office as the President for more than 3 consecutive years.
 
@@ -383,14 +393,14 @@ The Council may from time to time, in accordance with the rules, declare any org
 
 (2) Without limiting the generality of subsection (1), the Council may,—
 
-- (a) Subject to the provisions of this Act and to the terms of any trust or endowment, dispose in such manner as the Council thinks fit of any grants, devises, bequests, or any gifts of books, specimens, equipment, or real property, made to the Society:
-- (b) For the purpose of providing funds to advance the object of the Society, levy members in accordance with the rules:
-- (c) Spend any funds of the Society, not appropriated or held in trust for any special purpose, to advance the object of the Society:
-- (d) In the name and on behalf of the Society,—
-  - (i) Enter into contracts for the provision of services relevant to the object of the Society:
-  - (ii) Borrow, raise, or secure the payment or repayment of money in such manner as the Council thinks fit.
+- (a) subject to the provisions of this Act and to the terms of any trust or endowment, dispose in such manner as the Council thinks fit of any grants, devises, bequests, or any gifts of books, specimens, equipment, or real property, made to the Society:
+- (b) for the purpose of providing funds to advance the object of the Society, levy members in accordance with the rules:
+- (c) spend any funds of the Society, not appropriated or held in trust for any special purpose, to advance the object of the Society:
+- (d) in the name and on behalf of the Society,—
+  - (i) enter into contracts for the provision of services relevant to the object of the Society:
+  - (ii) borrow, raise, or secure the payment or repayment of money in such manner as the Council thinks fit.
 
-1965, No. 38, s. 14
+1965 No 38 s 14
 
 <a id="DLM118024"></a>
 
@@ -406,9 +416,9 @@ Subject to the rules, the Council must regulate its own procedure.
 
 (2) The Council may at any time discharge, alter, or reconstitute any committee.
 
-(3) The Council may from time to time appoint 1 or more committees to represent the Society within a regional area and may deem any such committee to be a Regional Constituent Organisation for the purpose of appointing Councillors under section 23 or for any other purpose under this Act relating to Regional Constituent Organisations.
+(3) The Council may from time to time appoint 1 or more committees to represent the Society within a regional area and may deem any such committee to be a Regional Constituent Organisation for the purpose of appointing Councillors under [section 23](#DLM118020) or for any other purpose under this Act relating to Regional Constituent Organisations.
 
-1965, No. 38, s. 14(6)
+1965 No 38 s 14(6)
 
 <a id="DLM118026"></a>
 
@@ -436,8 +446,8 @@ Subject to the rules, the Council must regulate its own procedure.
 
 (4) If a person ceases to be a Councillor in accordance with any of subsections (1) to (3) then,—
 
-- (a) Subject to any rules, the vacancy so created may be filled by appointment or election to the vacant office in the sole discretion of the Council; and
-- (b) The person so appointed or elected to fill the vacancy holds office for the residue of the term for which the person’s predecessor was appointed or elected.
+- (a) subject to any rules, the vacancy so created may be filled by appointment or election to the vacant office in the sole discretion of the Council; and
+- (b) the person so appointed or elected to fill the vacancy holds office for the residue of the term for which the person’s predecessor was appointed or elected.
 
 (5) The Council, in its sole discretion, may defer the election or appointment of a Councillor to fill a vacancy if an election of a Councillor or Councillors is to occur within 6 months after the vacancy occurs.
 
@@ -455,8 +465,8 @@ Subject to the rules, the Council must regulate its own procedure.
 
 (4) If a person ceases to be the President in accordance with any of subsections (1) to (3) then,—
 
-- (a) Subject to any rules, the vacancy so created must be filled by the Council in accordance with section 25; and
-- (b) The person chosen to fill the vacancy holds office as President for the residue of the term for which the person’s predecessor held office as President.
+- (a) subject to any rules, the vacancy so created must be filled by the Council in accordance with [section 25](#DLM118022); and
+- (b) the person chosen to fill the vacancy holds office as President for the residue of the term for which the person’s predecessor held office as President.
 
 (5) The powers of the Council are not affected by any vacancy in the presidency.
 
@@ -468,16 +478,16 @@ Subject to the rules, the Council must regulate its own procedure.
 
 (1) Subject to this Act, the Council may from time to time, by resolution passed in accordance with this section, make rules for—
 
-- (a) The regulation, management, and advantage of the Society and its property, and for furthering the object of the Society:
-- (b) Governing the admission and expulsion of members of the Society:
-- (c) Governing the procedure for the nomination, election, and appointment of Councillors:
-- (d) Such other purposes as may be necessary or expedient for duly carrying out the work of the Council or of any committee of the Council.
+- (a) the regulation, management, and advantage of the Society and its property, and for furthering the object of the Society:
+- (b) governing the admission and expulsion of members of the Society:
+- (c) governing the procedure for the nomination, election, and appointment of Councillors:
+- (d) such other purposes as may be necessary or expedient for duly carrying out the work of the Council or of any committee of the Council.
 
 (2) Any such rules may from time to time be amended or revoked by resolution passed in accordance with this section.
 
 (3) Notice of any motion which proposes the making, amending, or revoking of any rules must be forwarded to every Councillor and the President at least 30 clear days before the meeting at which the motion is to be considered.
 
-1965, No. 38, s. 17(1)–(3)
+1965 No 38 s 17(1)–(3)
 
 <a id="DLM118031"></a>
 
@@ -487,9 +497,9 @@ Subject to the rules, the Council must regulate its own procedure.
 
 (2) The rules of the Society must also be available for inspection by any member at the offices of the Royal Society of New Zealand during normal office hours.
 
-1965, No. 38, s. 17(4)–(6)
+1965 No 38 s 17(4)–(6)
 
-### Professional Standards and Ethics
+### Professional standards and ethics
 
 <a id="DLM118033"></a>
 
@@ -501,7 +511,7 @@ Subject to the rules, the Council must regulate its own procedure.
 
 (3) The Council must make the code of professional standards and ethics, and any amendments to it, publicly available.
 
-### Further Provisions Relating to Society and Council
+### Further provisions relating to Society and Council
 
 <a id="DLM118035"></a>
 
@@ -515,7 +525,7 @@ Subject to the rules, the Council must regulate its own procedure.
 
 #### 36 Further provisions relating to management of Society
 
-The provisions set out in the Schedule apply to the Society and the Council.
+The provisions set out in the [Schedule](#DLM118047) apply to the Society and the Council.
 
 ### Academy Council
 
@@ -529,8 +539,8 @@ The provisions set out in the Schedule apply to the Society and the Council.
 
 (3) Without limiting the generality of subsection (2), the Academy Council shall—
 
-- (a) Recognise and encourage excellence and outstanding achievements in science and technology; and
-- (b) Contribute to the intellectual leadership role of the Society.
+- (a) recognise and encourage excellence and outstanding achievements in science and technology; and
+- (b) contribute to the intellectual leadership role of the Society.
 
 (4) Subject to this Act, to the rules, and any Academy bylaws, the Academy Council may regulate its procedure in such manner as it thinks fit.
 
@@ -546,23 +556,23 @@ The Academy Council consists of those Fellows who are, for the time being, elect
 
 (1) The Academy Council may from time to time, in accordance with this section, make bylaws for—
 
-- (a) The regulation, management, and advantage of the Academy Council, and for furthering the object of the Academy Council:
-- (b) Governing the procedure for the nomination, election, admission, and expulsion of Fellows:
-- (c) Governing the procedure for the election of the Academy Council and Academy Council officers:
-- (d) Such other purposes as may be necessary or expedient for duly carrying out the work of the Academy Council—
+- (a) the regulation, management, and advantage of the Academy Council, and for furthering the object of the Academy Council:
+- (b) governing the procedure for the nomination, election, admission, and expulsion of Fellows:
+- (c) governing the procedure for the election of the Academy Council and Academy Council officers:
+- (d) such other purposes as may be necessary or expedient for duly carrying out the work of the Academy Council—
 
 and may, from time to time, amend or revoke such bylaws.
 
 (2) Without limiting the generality of subsection (1), the Academy bylaws may—
 
-- (a) Impose, or provide for the imposition of, a levy on Fellows, for the purpose of providing funds to advance the objects of the Academy Council, which levy may be in addition to any levy imposed under section 26(2)(b):
-- (b) Provide for the appointment of Honorary Fellows:
-- (c) Provide for the grant of awards, medals, and prizes to persons who, in the opinion of the Academy Council, are worthy of them by reason of any research, investigation, or other work in the area of science or technology.
+- (a) impose, or provide for the imposition of, a levy on Fellows, for the purpose of providing funds to advance the objects of the Academy Council, which levy may be in addition to any levy imposed under [section 26(2)(b)](#DLM118023):
+- (b) provide for the appointment of Honorary Fellows:
+- (c) provide for the grant of awards, medals, and prizes to persons who, in the opinion of the Academy Council, are worthy of them by reason of any research, investigation, or other work in the area of science or technology.
 
 (3) An Academy bylaw does not come into force until it has been approved,—
 
-- (a) At a postal ballot of the Fellows held in accordance with the Academy bylaws; or
-- (b) If there are no relevant Academy bylaws, in such manner as the Council thinks fit.
+- (a) at a postal ballot of the Fellows held in accordance with the Academy bylaws; or
+- (b) if there are no relevant Academy bylaws, in such manner as the Council thinks fit.
 
 (4) An Academy bylaw is approved under subsection (3)(a) if, and only if, a majority of not less than two-thirds of the valid votes cast in the ballot favour the bylaw.
 
@@ -570,7 +580,7 @@ and may, from time to time, amend or revoke such bylaws.
 
 (6) In the event that there is any conflict between the rules and the Academy bylaws, the rules prevail.
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM118042"></a>
 
@@ -584,7 +594,7 @@ The Royal Society of New Zealand Act 1965 is repealed.
 
 This Act is a private Act.
 
-### Transitional Provisions
+### Transitional provisions
 
 <a id="DLM118045"></a>
 
@@ -600,7 +610,7 @@ This Act is a private Act.
 
 #### 43 Interim Council
 
-(1) An Interim Council must be in office on the day this Act comes into force, whose primary responsibility is to hold elections with the object of forming a Council pursuant to section 20.
+(1) An Interim Council must be in office on the day this Act comes into force, whose primary responsibility is to hold elections with the object of forming a Council pursuant to [section 20](#DLM118017).
 
 (2) The Interim Council for the purposes of this section is that body which, under delegated power from the Council of the Society, is governing the Society, immediately before the commencement of this Act, as the Interim Board.
 
@@ -608,13 +618,13 @@ This Act is a private Act.
 
 (4) All acts of the Interim Council are as valid as if they were acts of the Council constituted under this Act.
 
-(5) When the first Councillors have been elected pursuant to section 22, the Interim Council ceases to exist.
+(5) When the first Councillors have been elected pursuant to [section 22](#DLM118019), the Interim Council ceases to exist.
 
 <a id="DLM118047"></a>
 
-## Schedule Provisions Relating to Management of Society
+## Schedule Provisions relating to management of Society
 
-Section 36
+[s 36](#DLM118036)
 
 <a id="DLM118048"></a>
 
@@ -642,49 +652,49 @@ Section 36
 
 (2) For the purposes of this clause, a good employer is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
-- (a) Good and safe working conditions; and
-- (b) An equal opportunities employment programme; and
-- (c) The impartial selection of suitably qualified persons for appointment; and
-- (d) Opportunities for the enhancement of the abilities of individual employees; and
-- (e) Recognition of—
-  - (i) The aims and aspirations of Maori; and
-  - (ii) The employment requirements of Maori; and
-  - (iii) Recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-  - (iv) Recognition of the employment requirements of women; and
-  - (v) Recognition of the employment requirements of persons with disabilities.
+- (a) good and safe working conditions; and
+- (b) an equal opportunities employment programme; and
+- (c) the impartial selection of suitably qualified persons for appointment; and
+- (d) opportunities for the enhancement of the abilities of individual employees; and
+- (e) recognition of—
+  - (i) the aims and aspirations of Maori; and
+  - (ii) the employment requirements of Maori; and
+  - (iii) recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
+  - (iv) recognition of the employment requirements of women; and
+  - (v) recognition of the employment requirements of persons with disabilities.
 
 <a id="DLM118051"></a>
 
 #### 4 Equal employment opportunities
 
-For the purposes of clause 3, an equal employment opportunities programme must be implemented by the Chief Executive Officer and must be aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or groups of persons.
+For the purposes of [clause 3](#DLM118050), an equal employment opportunities programme must be implemented by the Chief Executive Officer and must be aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or groups of persons.
 
 <a id="DLM118052"></a>
 
 #### 5 Society deemed to be local authority for purposes of National Provident Fund Act 1950
 
-The Society is deemed to be a local authority for the purposes of the National Provident Fund Act 1950 (as continued by the National Provident Fund Restructuring Act 1990) and section 6 of the Finance Act (No. 2) 1941.
+The Society is deemed to be a local authority for the purposes of the National Provident Fund Act 1950 (as continued by the [National Provident Fund Restructuring Act 1990](../../public/1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563)) and [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md) of the Finance Act (No 2) 1941.
 
 <a id="DLM118053"></a>
 
 #### 6 Superannuation for staff
 
-(1) For the purpose of providing superannuation or retiring allowances for any of the employees of the Society, the Council may, out of the funds of the Society, make payments to or subsidise any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+(1) For the purpose of providing superannuation or retiring allowances for any of the employees of the Society, the Council may, out of the funds of the Society, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-(2) Any person who, immediately before becoming an officer or employee of the Society, is a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to be an officer or employee of the Society; and that Act applies to that person in all respects as if that person’s service as such an officer or employee were Government service.
+(2) Any person who, immediately before becoming an officer or employee of the Society, is a contributor to the Government Superannuation Fund under [Part 2](../../public/1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../../public/1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../../public/1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to be an officer or employee of the Society; and that Act applies to that person in all respects as if that person’s service as such an officer or employee were Government service.
 
-(3) Subject to the Government Superannuation Fund Act 1956, nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the [Government Superannuation Fund Act 1956](../../public/1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who is in the service of the Society as an officer or employee and is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person who is in the service of the Society, means the Society.
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../../public/1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who is in the service of the Society as an officer or employee and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person who is in the service of the Society, means the Society.
 
 <a id="DLM118055"></a>
 
 #### 7 Meetings
 
-At any meeting of the Council, Academy Council, or any committee appointed under section 28, the quorum necessary for the transaction of business is,—
+At any meeting of the Council, Academy Council, or any committee appointed under [section 28](#DLM118025), the quorum necessary for the transaction of business is,—
 
-- (a) If the relevant body has an even number of members, half the number of members; or
-- (b) If the relevant body has an odd number of members, a majority of the number of members,—
+- (a) if the relevant body has an even number of members, half the number of members; or
+- (b) if the relevant body has an odd number of members, a majority of the number of members,—
 
 but in no case may the quorum be fewer than 3 members.
 
@@ -706,7 +716,7 @@ but in no case may the quorum be fewer than 3 members.
 
 #### 9 Annual report
 
-The Council must in each year furnish to the members a report, which must include the annual audited accounts prepared in accordance with clause 10(3), with respect to the operation of the Society and the activities in the previous year.
+The Council must in each year furnish to the members a report, which must include the annual audited accounts prepared in accordance with [clause 10(3)](#DLM118058), with respect to the operation of the Society and the activities in the previous year.
 
 <a id="DLM118058"></a>
 
@@ -716,12 +726,12 @@ The Council must in each year furnish to the members a report, which must includ
 
 (2) The financial year of the Society is—
 
-- (a) The period of 12 consecutive months commencing on 1 January every year; or
-- (b) Such other period as the Society determines in accordance with the rules.
+- (a) the period of 12 consecutive months commencing on 1 January every year; or
+- (b) such other period as the Society determines in accordance with the rules.
 
 (3) The Council must, as soon as practicable after the end of each financial year, cause full and true statements and accounts of all its income and expenditure in that year and of its assets and liabilities at the end of that year to be prepared.
 
-(4) The Council must appoint an auditor in accordance with section 199 of the Companies Act 1993 to audit the accounts of the Society as soon as practicable after the end of each financial year.
+(4) The Council must appoint an auditor in accordance with [section 199](../../public/1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993 to audit the accounts of the Society as soon as practicable after the end of each financial year.
 
 <a id="DLM118059"></a>
 
@@ -729,7 +739,7 @@ The Council must in each year furnish to the members a report, which must includ
 
 The Society is declared to be exempt from the payment of income tax.
 
-1965, No. 38, s. 19
+1965 No 38 s 19
 
 <a id="DLM118060"></a>
 
@@ -737,7 +747,7 @@ The Society is declared to be exempt from the payment of income tax.
 
 Subject to the terms of any deed of trust or endowment, any money belonging to or vested in the Society and available for investment may be invested in any such manner as the Council may, subject to the rules, determine from time to time.
 
-1965, No. 38, s. 22
+1965 No 38 s 22
 
 <a id="DLM118061"></a>
 
@@ -776,3 +786,48 @@ Subject to the provisions of this Act and to the terms of any deed of trust or e
 #### 16 Seal
 
 The common seal of the Society is to be judicially noticed in all courts and for all purposes.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Royal Society of New Zealand Act 1997. The reprint incorporates all the amendments to the Act as at 15 July 1997, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
