@@ -9,29 +9,29 @@ assent: "2005-03-24"
 
 # Te Runanga o Ngati Awa Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/private/2005/1/en/2005-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2005/1-te-runanga-o-ngati-awa-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/private/2005/1/en/2005-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 March 2005
 
 **Assent:** 24 March 2005
+
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM122700"></a>
 
 ## Preamble
 
-(1) Te Runanga o Ngati Awa was constituted by Te Runanga o Ngati Awa Act 1988. That Act declared Te Runanga o Ngati Awa to be a Maori Trust Board within the meaning and for the purposes of the Maori Trust Boards Act 1955. Te Runanga o Ngati Awa acts for and on behalf of nga uri o nga hapu o Ngati Awa, being the members of the Ngati Awa tribe in the Eastern Bay of Plenty:
-
-(2) On 27 March 2003, Ngati Awa entered into a deed of settlement with the Crown to settle all of its historical claims against the Crown under the Treaty of Waitangi:
-
-(3) It is a condition of the deed of settlement that a governance entity be established to receive and administer the settlement for and on behalf of Ngati Awa:
-
-(4) Discussions have occurred both within Ngati Awa and between Ngati Awa and the Crown in order to identify and agree on the nature of the governance entity to be established to receive and administer the settlement redress for and on behalf of Ngati Awa. Te Runanga o Ngati Awa, in its present role as a Maori Trust Board, is not regarded as suitable to undertake this function:
-
-(5) The Crown and Ngati Awa have agreed on the nature of the governance entity to be established to receive and administer the settlement. In establishing this entity, it is not thought desirable to abolish Te Runanga o Ngati Awa, but to make changes to its structure and the way it operates:
-
-(6) The members of Ngati Awa have, by postal ballot, agreed to the reconstitution of Te Runanga o Ngati Awa as proposed by this Act:
-
-(7) This Act is necessary to reconstitute Te Runanga o Ngati Awa and satisfy the condition in the deed of settlement for the establishment of a governance entity to receive and administer the settlement redress for and on behalf of Ngati Awa:
-
-The Parliament of New Zealand therefore enacts as follows:
+- (1) Te Runanga o Ngati Awa was constituted by Te Runanga o Ngati Awa Act 1988. That Act declared Te Runanga o Ngati Awa to be a Maori Trust Board within the meaning and for the purposes of the [Maori Trust Boards Act 1955](../../public/1955/37-maori-trust-boards-act-1955.md#DLM289314). Te Runanga o Ngati Awa acts for and on behalf of nga uri o nga hapu o Ngati Awa, being the members of the Ngati Awa tribe in the Eastern Bay of Plenty:
+- (2) On 27 March 2003, Ngati Awa entered into a deed of settlement with the Crown to settle all of its historical claims against the Crown under the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (3) It is a condition of the deed of settlement that a governance entity be established to receive and administer the settlement for and on behalf of Ngati Awa:
+- (4) Discussions have occurred both within Ngati Awa and between Ngati Awa and the Crown in order to identify and agree on the nature of the governance entity to be established to receive and administer the settlement redress for and on behalf of Ngati Awa. Te Runanga o Ngati Awa, in its present role as a Maori Trust Board, is not regarded as suitable to undertake this function:
+- (5) The Crown and Ngati Awa have agreed on the nature of the governance entity to be established to receive and administer the settlement. In establishing this entity, it is not thought desirable to abolish Te Runanga o Ngati Awa, but to make changes to its structure and the way it operates:
+- (6) The members of Ngati Awa have, by postal ballot, agreed to the reconstitution of Te Runanga o Ngati Awa as proposed by this Act:
+- (7) This Act is necessary to reconstitute Te Runanga o Ngati Awa and satisfy the condition in the deed of settlement for the establishment of a governance entity to receive and administer the settlement redress for and on behalf of Ngati Awa.
 
 <a id="DLM122703"></a>
 
@@ -45,7 +45,7 @@ This Act is Te Runanga o Ngati Awa Act 2005.
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
-<a id="LMS1245712"></a>
+<a id="DLM122705"></a>
 
 ## Part 1 Preliminary provisions
 
@@ -69,12 +69,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **deed of settlement**—
 
-- (a) means the deed signed by representatives of Ngati Awa and the Crown on 27 March 2003 recording the settlement of Ngati Awa’s historical claims against the Crown in respect of the Crown’s breaches of its obligations to Ngati Awa under the Treaty of Waitangi; and
+- (a) means the deed signed by representatives of Ngati Awa and the Crown on 27 March 2003 recording the settlement of Ngati Awa’s historical claims against the Crown in respect of the Crown’s breaches of its obligations to Ngati Awa under the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
 - (b) includes any amendments made to the deed of settlement
 
 **hapu** has the same meaning as in the charter
 
-**member of Ngati Awa** means every individual referred to in paragraph (b)(ii) of the definition of **Ngati Awa**
+**member of Ngati Awa** means every individual referred to in paragraph (b)(ii) of the definition of Ngati Awa
 
 **Ngati Awa**—
 
@@ -100,7 +100,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Te Kahui Kaumatua** has the same meaning as in the charter
 
-**Te Runanga** means Te Runanga o Ngati Awa established by section 5
+**Te Runanga** means Te Runanga o Ngati Awa established by [section 5](#DLM122733)
 
 **Whakaruruhau** has the same meaning as in the charter.
 
@@ -128,7 +128,7 @@ This Act binds the Crown.
 
 (2) Te Runanga is the same body as established by Te Runanga o Ngati Awa Act 1988.
 
-(3) However, Te Runanga ceases to be a Maori Trust Board within the meaning of the Maori Trust Boards Act 1955.
+(3) However, Te Runanga ceases to be a Maori Trust Board within the meaning of the [Maori Trust Boards Act 1955](../../public/1955/37-maori-trust-boards-act-1955.md#DLM289314).
 
 <a id="DLM122734"></a>
 
@@ -186,7 +186,7 @@ This Act binds the Crown.
 - (c) specify the manner in which Te Kahui Kaumatua and Whakaruruhau are to be appointed; and
 - (d) contain any other provisions that are not inconsistent with this Act, any other enactment, or the general law.
 
-(4) The Trustee Act 1956 does not apply in relation to the assets held on trust under subsections (2)(a) and (3)(b).
+(4) The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) does not apply in relation to the assets held on trust under subsections (2)(a) and (3)(b).
 
 (5) The charter may be amended by Te Runanga in accordance with any terms and conditions specified in the charter for its amendment.
 
@@ -202,7 +202,7 @@ This Act binds the Crown.
 
 (3) A change in the location of Te Runanga’s head office does not take effect until the address of the new location is notified in the *Gazette*.
 
-<a id="LMS1245713"></a>
+<a id="DLM122738"></a>
 
 ## Part 3 Transitional provisions and repeals
 
@@ -210,19 +210,19 @@ This Act binds the Crown.
 
 #### 10 Membership of Te Runanga
 
-The persons holding office, immediately before the commencement of this Act, as members of the Board of Te Runanga under the Maori Trust Boards Act 1955 continue to hold office as members of Te Runanga until the election of representatives of Te Runanga is completed under the charter.
+The persons holding office, immediately before the commencement of this Act, as members of the Board of Te Runanga under the [Maori Trust Boards Act 1955](../../public/1955/37-maori-trust-boards-act-1955.md#DLM289314) continue to hold office as members of Te Runanga until the election of representatives of Te Runanga is completed under the charter.
 
 <a id="DLM122740"></a>
 
 #### 11 Taxes and duties
 
-(1) This section applies for the purposes of the Inland Revenue Acts (as defined in section 3(1) of the Tax Administration Act 1994) and any other enactment that imposes or provides for the collection of any tax, duty, levy, rate, or other charge.
+(1) This section applies for the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../../public/1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994) and any other enactment that imposes or provides for the collection of any tax, duty, levy, rate, or other charge.
 
-(2) Any declaration of trust executed by Te Runanga under section 24B of the Maori Trust Boards Act 1955 and approved by the Commissioner under that section before the commencement of this Act—
+(2) Any declaration of trust executed by Te Runanga under [section 24B](../../public/1955/37-maori-trust-boards-act-1955.md#DLM289520) of the Maori Trust Boards Act 1955 and approved by the Commissioner under that section before the commencement of this Act—
 
 - (a) applies only in relation to property that before the commencement of this Act was acquired by or vested in Te Runanga and (before that date) has been subjected to that declaration of trust; but
 - (b) does not apply to—
-  - (i) the redress provided under the deed of settlement or any other property acquired by or vested in Te Runanga pursuant to or consequent upon the settlement of Ngati Awa’s historical claims against the Crown in respect of the Crown’s breaches of its obligations to Ngati Awa under the Treaty of Waitangi; or
+  - (i) the redress provided under the deed of settlement or any other property acquired by or vested in Te Runanga pursuant to or consequent upon the settlement of Ngati Awa’s historical claims against the Crown in respect of the Crown’s breaches of its obligations to Ngati Awa under the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834); or
   - (ii) any property acquired or vested in Te Runanga on or after the commencement of this Act.
 
 <a id="DLM122741"></a>
@@ -239,9 +239,7 @@ The persons holding office, immediately before the commencement of this Act, as 
 
 #### 13 Consequential amendments to Maori Trust Boards Regulations 1985
 
-(1) Regulations 5C to 5K of the Maori Trust Boards Regulations 1985 are consequentially revoked.
-
-(2) The First and Second Schedules of the Maori Trust Boards Regulations 1985 are consequentially amended by omitting the items relating to Te Runanga o Ngati Awa.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md#DLM103022).*
 
 <a id="DLM122743"></a>
 
@@ -251,32 +249,63 @@ The persons holding office, immediately before the commencement of this Act, as 
 
 (2) Subsection (1) does not affect the restoration of the character, mana, and reputations and the pardon granted by section 11 of Te Runanga o Ngati Awa Act 1988.
 
-(3) Section 11 of Te Runanga o Ngati Awa Act 1988 is set out in the Schedule for ease of reference.
+(3) Section 11 of Te Runanga o Ngati Awa Act 1988 is set out in the [Schedule](#DLM122744) for ease of reference.
 
 <a id="DLM122744"></a>
 
 ## Schedule Section 11 of Te Runanga o Ngati Awa Act 1988
 
-s 14(3)
+[s 14(3)](#DLM122743)
 
 <a id="DLM122745"></a>
 
 #### 11 Character, mana, and reputation restored
 
-He panui tenei ki te motu katoa, ka tutuki ana tenei Ture, koinei te wa e whakahokia ai ki a ratou te ihi, te mana, te tapu o nga tangata o Ngati Awa i mauhereheretia, i whakawakia i te tau 1865, ki o ratou whanau hoki, ki o ratou iwi, tae atu ki a Ngati Awa whanui. Ka wetekina katoatia nga whiu o te ture i pa ki a ratou i roto i nga pakanga whenua o Te Tau 1865. It is hereby declared that after the passing of this Part of this Act the character, mana, and reputation of the persons of Ngati Awa descent who were arrested, tried, and labelled as rebels in or about 1865 is restored to them and their whanau and to the iwi of Ngati Awa as a whole, and a full pardon is hereby granted to them in respect of all matters arising out of the land wars in 1865.
+He panui tenei ki te motu katoa, ka tutuki ana tenei Ture, koinei te wa e whakahokia ai ki a ratou te ihi, te mana, te tapu o nga tangata o Ngati Awa i mauhereheretia, i whakawakia i te tau 1865, ki o ratou whanau hoki, ki o ratou iwi, tae atu ki a Ngati Awa whanui. Ka wetekina katoatia nga whiu o te ture i pa ki a ratou i roto i nga pakanga whenua o Te Tau 1865.
 
-**Legislative history**
+It is hereby declared that after the passing of this Part of this Act the character, mana, and reputation of the persons of Ngati Awa descent who were arrested, tried, and labelled as rebels in or about 1865 is restored to them and their whanau and to the iwi of Ngati Awa as a whole, and a full pardon is hereby granted to them in respect of all matters arising out of the land wars in 1865.
 
-11 August 2004 Introduction (Bill 176–1)
+**Notes**
 
-25 August 2004 First reading and referral to Maori Affairs Committee
+### 1 General
 
-1 December 2004 Reported from Maori Affairs Committee (Bill 176–2)
+This is a reprint of Te Runanga o Ngati Awa Act 2005. The reprint incorporates all the amendments to the Act as at 25 March 2005, as specified in the list of amendments at the end of these notes.
 
-9 February 2005 Second reading
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-3 March 2005 Committee of the whole House
+### 2 Status of reprints
 
-16 March 2005 Third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-24 March 2005 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
