@@ -10,9 +10,19 @@ gazetted: "2002-09-26"
 
 # Fishing Industry Board (Dissolution) Amendment Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/309/en/2002-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/309/en/2002-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2002
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 These regulations are administered in the Ministry of Fisheries.
+
+<details><summary>Amendment history</summary>
+
+- Fishing Industry Board (Dissolution) Amendment Regulations 2002: revoked, on 1 October 2002, pursuant to [section 5(1)](../../../act/public/2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
+
+</details>
 
 Pursuant to section 35(1) of the Fishing Industry Board Act 1963, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -105,6 +115,20 @@ The main changes to regulation [5](https://github.com/joshmcarthur/nz-legislatio
 - for the purposes of the Income Tax Act 1994, the vesting of the assets and liabilities is treated as having occurred immediately before the Board's dissolution. The vesting is treated as if it were an arm's length sale and purchase at market value:
 - for the purposes of the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) and the [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md#DLM385591), the Board and SeaFIC are treated as the same person in respect of the vesting of the assets and liabilities.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 26 September 2002.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Fishing Industry Board (Dissolution) Amendment Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Fishing Industry Board Repeal Act 2001 (2001 No 34): [section 5(1)](../../../act/public/2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784)
