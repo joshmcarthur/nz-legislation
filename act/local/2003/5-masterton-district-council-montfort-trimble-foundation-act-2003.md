@@ -9,13 +9,17 @@ assent: "2003-12-10"
 
 # Masterton District Council (Montfort Trimble Foundation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/5/en/2003-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/5/en/2003-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 December 2003
 
 **Assent:** 10 December 2003
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM88312"></a>
 
@@ -41,22 +45,22 @@ In this Act, unless the context otherwise requires,—
 
 **financial year** means a period of 12 months ending with 30 June
 
-**Foundation** means the Montfort Trimble Foundation established by section 4
+**Foundation** means the Montfort Trimble Foundation established by [section 4](#DLM88340)
 
 **Foundation district** means the area that—
 
-- (a) constituted the Masterton County as set out in the Second Schedule of the Notice Redefining Boundaries of the Borough of Masterton, the County of Masterton, and the Opaki Riding and Te Whiti Riding of the County of Masterton in Volume II of the *Gazette* 1931 (page 1461); and
-- (b) is shown in the diagram in Schedule 2 as the Masterton County in 1940
+- (a) constituted the Masterton County as set out in Schedule 2 of the Notice Redefining Boundaries of the Borough of Masterton, the County of Masterton, and the Opaki Riding and Te Whiti Riding of the County of Masterton in Volume II of the *Gazette* 1931 (page 1461); and
+- (b) is shown in the diagram in [Schedule 2](#DLM88377) as the Masterton County in 1940
 
 **Masterton District** means the Masterton District as it was constituted on 1 November 1989 by clause 139 of the Local Government (Wellington Region) Reorganisation Order 1989
 
 **member** means a member of the Board
 
-**ratepayer elector** means a person who is qualified as a ratepayer elector under section 24 of the Local Electoral Act 2001
+**ratepayer elector** means a person who is qualified as a ratepayer elector under [section 24](../../public/2001/35-local-electoral-act-2001.md#DLM93949) of the Local Electoral Act 2001
 
-**residential elector** means a person who is qualified as a residential elector under section 23 of the Local Electoral Act 2001
+**residential elector** means a person who is qualified as a residential elector under [section 23](../../public/2001/35-local-electoral-act-2001.md#DLM93948) of the Local Electoral Act 2001
 
-**triennial general election** means a general election referred to in section 10(2) of the Local Electoral Act 2001
+**triennial general election** means a general election referred to in [section 10(2)](../../public/2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001
 
 **Trimble Forest** means the forestry block of approximately 127 hectares which was purchased and developed by the Masterton County Council, for the purpose of public afforestation using income of the Trimble Trust, as increased or decreased or substituted from time to time
 
@@ -85,7 +89,7 @@ In this Act, unless the context otherwise requires,—
 - (e) providing for the conservation of native and commercial forests:
 - (f) amenity and protection planting and their maintenance.
 
-(2) This section is subject to section 7.
+(2) This section is subject to [section 7](#DLM88343).
 
 <a id="DLM88342"></a>
 
@@ -122,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) This section establishes the Board of the Foundation.
 
-(2) The Board consists of 7 members elected or appointed in accordance with sections 10 to 13.
+(2) The Board consists of 7 members elected or appointed in accordance with [sections 10 to 13](#DLM88347).
 
 <a id="DLM88346"></a>
 
@@ -132,7 +136,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) At any time, the Council may remove any of the members which it has appointed under subsection (1), and the New Zealand Guardian Trust Company Limited may remove the member which it appointed under subsection (1), and appoint a replacement member or members as the case may be.
 
-(3) Unless sooner removed from office, the members appointed under this section hold office until the first elected members come into office as set out in section 11(2).
+(3) Unless sooner removed from office, the members appointed under this section hold office until the first elected members come into office as set out in [section 11(2)](#DLM88348).
 
 (4) The interim Board has the same functions and powers as the Board.
 
@@ -144,9 +148,9 @@ In this Act, unless the context otherwise requires,—
 
 (2) The elected members must be elected by the residential electors and ratepayer electors of the Foundation district.
 
-(3) A person may stand for election as a member if he or she is qualified to be a candidate under section 25 of the Local Electoral Act 2001.
+(3) A person may stand for election as a member if he or she is qualified to be a candidate under [section 25](../../public/2001/35-local-electoral-act-2001.md#DLM93965) of the Local Electoral Act 2001.
 
-(4) Subject to this Act, the electoral officer of the Council must conduct the election of members in accordance with the Local Electoral Act 2001.
+(4) Subject to this Act, the electoral officer of the Council must conduct the election of members in accordance with the [Local Electoral Act 2001](../../public/2001/35-local-electoral-act-2001.md#DLM93300).
 
 (5) The Foundation must pay the reasonable costs and expenses (except expenses of scrutineers and other expenses incurred by or on behalf of candidates) which the Council incurs in conducting any elections under this Act.
 
@@ -184,7 +188,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the Council must appoint 2 members; and
 - (b) the New Zealand Guardian Trust Company Limited must appoint 1 member.
 
-(2) The Council and the New Zealand Guardian Trust Company Limited must make their first appointments under this section as soon as practicable after the first elected members come into office as set out in section 11(2).
+(2) The Council and the New Zealand Guardian Trust Company Limited must make their first appointments under this section as soon as practicable after the first elected members come into office as set out in [section 11(2)](#DLM88348).
 
 (3) An appointed member holds office for a period of 3 years from the date of his or her appointment.
 
@@ -212,9 +216,9 @@ In this Act, unless the context otherwise requires,—
 (1) The office of a member becomes vacant, and the vacancy that is created is an extraordinary vacancy, if—
 
 - (a) a member dies; or
-- (b) a member resigns under section 14; or
+- (b) a member resigns under [section 14](#DLM88351); or
 - (c) a member is absent without leave of the Board from 4 consecutive meetings of the Board; or
-- (d) in the case of an appointed member, the Council or the New Zealand Guardian Trust Company Limited has removed the member under section 13(5).
+- (d) in the case of an appointed member, the Council or the New Zealand Guardian Trust Company Limited has removed the member under [section 13(5)](#DLM88350).
 
 (2) In the event of an extraordinary vacancy of an elected member, the extraordinary vacancy must be filled by the Board appointing a person who is qualified to be an elected member.
 
@@ -240,25 +244,25 @@ The powers of the Board are not affected by a vacancy in the membership of the B
 
 #### 18 Right of member to apply to High Court for directions
 
-A member may apply to the High Court for directions under section 66 of the Trustee Act 1956 as if the member were a trustee.
+A member may apply to the High Court for directions under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 as if the member were a trustee.
 
 <a id="DLM88356"></a>
 
 #### 19 Schedule 1 applies in relation to Board
 
-The provisions of Schedule 1 apply in relation to the Board.
+The provisions of [Schedule 1](#DLM88365) apply in relation to the Board.
 
 <a id="DLM88357"></a>
 
 #### 20 Members not personally liable
 
-No member acting in good faith is personally liable for any default made by the Board or by another member in the course of the Foundation’s operations.
+No member acting in good faith is personally liable for any default made by the Board or by another member in the course of the Foundation's operations.
 
 <a id="DLM88358"></a>
 
 #### 21 Remuneration and allowances
 
-(1) A member of the Board is entitled to receive—
+A member of the Board is entitled to receive—
 
 - (a) remuneration and other benefits at a rate and of a kind determined by the Minister of Local Government in accordance with the fees framework for members of statutory and other bodies; and
 - (b) payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking his or her duties as a member of the Board.
@@ -281,7 +285,7 @@ Without limiting its powers under law, the New Zealand Guardian Trust Company Li
 
 #### 24 Foundation not council-controlled organisation because Council appoints members of Board
 
-The appointment of members of the Board by the Council under section 9 does not make the Foundation a council-controlled organisation under the Local Government Act 2002.
+The appointment of members of the Board by the Council under [section 9](#DLM88346) does not make the Foundation a council controlled organisation under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872).
 
 <a id="DLM88363"></a>
 
@@ -293,19 +297,19 @@ The Council may provide any administrative services to the Foundation as the Cou
 
 #### 26 Public Audit Act 2001 amended
 
-The Public Audit Act 2001 is amended by inserting in Schedule 2, in its appropriate alphabetical order, the item “Montfort Trimble Foundation”.
+*Amendment(s) incorporated in the [Act(s)](../../public/2001/10-public-audit-act-2001.md#DLM88987).*
 
 <a id="DLM88365"></a>
 
 ## Schedule 1 Conduct of business
 
-s 19
+[s 19](#DLM88356)
 
 <a id="DLM88366"></a>
 
 #### 1 Chairperson of Board
 
-(1) The members may appoint 1 of the members to be the Chairperson of the Board.
+(1) The members may appoint one of the members to be the Chairperson of the Board.
 
 (2) On making the appointment, the members must decide on the period for which the Chairperson will hold office.
 
@@ -325,7 +329,7 @@ The quorum for a meeting of the Board is 4 members.
 
 (2) At least 7 days before a Board meeting, written notice must be given to all members of the date, time, and place of the meeting.
 
-(3) The Chairperson must preside at all Board meetings if he or she is present. If the Chairperson is absent, the members present must appoint 1 of them to preside at the meeting. The member presiding has the powers of the Chairperson for the purposes of the meeting.
+(3) The Chairperson must preside at all Board meetings if he or she is present. If the Chairperson is absent, the members present must appoint one of them to preside at the meeting. The member presiding has the powers of the Chairperson for the purposes of the meeting.
 
 (4) All questions and matters arising at Board meetings must be decided by majority resolution of the members present and entitled to vote.
 
@@ -373,9 +377,9 @@ The quorum for a meeting of the Board is 4 members.
   - (iv) such other statements and information as may be required by law or may be necessary to fairly reflect the financial position of the Foundation, the resources available to it, and the financial results of its operations; and
 - (b) contain a report on the activities of the Foundation for that financial year; and
 - (c) assess the performance of the Foundation in that financial year against the policies, objectives, and targets adopted by the Foundation for that year in its annual plan; and
-- (d) contain the auditor’s report on the financial statements and performance targets and other measures by which the performance of the Foundation in that financial year has been judged in relation to its objectives as set out in the Foundation’s annual plan relating to that year.
+- (d) contain the auditor's report on the financial statements and performance targets and other measures by which the performance of the Foundation in that financial year has been judged in relation to its objectives as set out in the Foundation's annual plan relating to that year.
 
-(3) The financial statements included in the annual report must be prepared in accordance with generally accepted accounting practice within the meaning of the Financial Reporting Act 1993.
+(3) The financial statements included in the annual report must be prepared in accordance with generally accepted accounting practice within the meaning of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md).
 
 <a id="DLM88372"></a>
 
@@ -383,8 +387,8 @@ The quorum for a meeting of the Board is 4 members.
 
 The Board must make available for inspection free of charge and for purchase at a reasonable cost copies of—
 
-- (a) the annual plan prepared and adopted under clause 5; and
-- (b) the annual report presented at the annual general meeting of the Foundation under clause 6.
+- (a) the annual plan prepared and adopted under [clause 5](#DLM88370); and
+- (b) the annual report presented at the annual general meeting of the Foundation under [clause 6](#DLM88371).
 
 <a id="DLM88373"></a>
 
@@ -396,10 +400,10 @@ The Board must make available for inspection free of charge and for purchase at 
 
 (3) At the annual general meeting, the Board must consider—
 
-- (a) the annual report prepared under clause 6(1); and
+- (a) the annual report prepared under [clause 6(1)](#DLM88371); and
 - (b) any other special business or general business that has been included in the notice given under subclause (4).
 
-(4) Despite clause 3(2), notice in writing of the business to be conducted at the annual general meeting must be given to all members at least 14 days before the meeting.
+(4) Despite [clause 3(2)](#DLM88368), notice in writing of the business to be conducted at the annual general meeting must be given to all members at least 14 days before the meeting.
 
 (5) The Board must give public notice of the annual general meeting and the business to be conducted at the annual general meeting at least 14 days before the meeting.
 
@@ -457,18 +461,51 @@ Subject to the provisions of this Act, the Board may regulate its own procedure.
 
 ## Schedule 2 Diagram showing the Foundation district
 
-s 3
+[s 3](#DLM88314)
 
-*\[Image\]* Masterton County Boundary 1940<br>Note: The Foundation district is the area that is shown as the Masterton County in 1940
+![Image](5-masterton-district-council-montfort-trimble-foundation-act-2003/mastertonsch2.jpg)
 
-**Legislative history**
+**Notes**
 
-15 October 2002 Introduction (Bill 6–1)
+### 1 General
 
-4 December 2002 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Masterton District Council (Montfort Trimble Foundation) Act 2003. The reprint incorporates all the amendments to the Act as at 11 December 2003, as specified in the list of amendments at the end of these notes.
 
-19 September 2003 Reported from Local Government and Environment Committee (Bill 6–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-3 December 2003 Second reading, committee of the whole House, third reading
+### 2 Status of reprints
 
-10 December 2003 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
