@@ -10,7 +10,9 @@ gazetted: "1970-06-18"
 
 # Periodic Detention Order 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1970/122/en/1970-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1970/122/en/1985-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 1985
 
 Richard Wild, Administrator of the Government
 
@@ -20,7 +22,15 @@ At the Government House at Wellington this 15th day of June 1970
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
 This order is administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Periodic Detention Order 1970: revoked, on 1 October 1985, pursuant to [section 150(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+
+</details>
 
 Pursuant to section 2 of the Criminal Justice Amendment Act 1962, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -50,6 +60,20 @@ This order may be cited as the Periodic Detention Order 1970.
 
 P J Brooks,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 June 1970.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Periodic Detention Order 1970 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Criminal Justice Act 1985 (1985 No 120): [section 150(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
