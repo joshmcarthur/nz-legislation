@@ -9,13 +9,21 @@ assent: "1999-04-07"
 
 # Health Benefits (Reciprocity with Australia) Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/18-health-benefits-reciprocity-with-australia-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/18-health-benefits-reciprocity-with-australia-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/18-health-benefits-reciprocity-with-australia-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/18/en/1999-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/18-health-benefits-reciprocity-with-australia-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/18-health-benefits-reciprocity-with-australia-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/18-health-benefits-reciprocity-with-australia-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/18/en/1999-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 1999
 
 **Assent:** 7 April 1999
 
-An Act to provide for reciprocity with Australia in relation to pharmaceutical, hospital, and maternity benefits
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Health.
+
+An Act to provide for reciprocity with Australia in relation to pharmaceutical, hospital, and maternity benefits
 
 <a id="DLM22739"></a>
 
@@ -25,11 +33,17 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (2) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+<details><summary>Amendment history</summary>
+
+- Section 1(2): Health Benefits (Reciprocity with Australia) Act 1999 brought into force, on 1 September 1999, by the [Health Benefits (Reciprocity with Australia) Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/218-health-benefits-reciprocity-with-australia-act-commencement-order-1999.md#DLM288998) (SR 1999/218).
+
+</details>
+
 <a id="DLM22740"></a>
 
 #### 2 Reciprocity agreement to have effect
 
-The provisions contained in the agreement set out in the Schedule have effect so far as they relate to New Zealand.
+The provisions contained in the agreement set out in the [Schedule](#DLM22742) have effect so far as they relate to New Zealand.
 
 <a id="DLM22741"></a>
 
@@ -37,14 +51,14 @@ The provisions contained in the agreement set out in the Schedule have effect so
 
 The following enactments are repealed:
 
-- (a) The Health Benefits (Reciprocity with Australia) Act 1986:
-- (b) So much of the Fourth Schedule of the Health Reforms (Transitional Provisions) Act 1993 as relates to the Health Benefits (Reciprocity with Australia) Act 1986.
+- (a) the Health Benefits (Reciprocity with Australia) Act 1986:
+- (b) *Amendment(s) incorporated in the [Act(s)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295712).*
 
 <a id="DLM22742"></a>
 
 ## Schedule Agreement on Medical Treatment for Temporary Visitors Between the Government of New Zealand and the Government of Australia
 
-Section 2
+[s 2](#DLM22740)
 
 The Government of New Zealand and the Government of Australia,
 
@@ -52,9 +66,9 @@ Desirous of providing immediately necessary medical treatment for residents of t
 
 Have agreed as follows:
 
-<a id="LMS1222905"></a>
+<a id="DLM2081400"></a>
 
-###### Article 1 *Interpretation*
+### Article 1 Interpretation
 
 For the purpose of this Agreement:
 
@@ -69,7 +83,7 @@ For the purpose of this Agreement:
     - (iii) a current refugee travel document granted by the Government of New Zealand.
 - (3) “medical treatment” means:
   - (a) in relation to Australia, pharmaceutical benefits provided to a general patient as defined under the National Health Act 1953, and any public hospital service provided to a public patient within the public health system provided under the Health Insurance Act 1973, and any determination or authorisation made under the Health Insurance Act 1973; and
-  - (b) in relation to the territory of New Zealand (excluding Niue), pharmaceutical benefits (excluding any additional pharmaceutical benefit provided to a holder of a community services card issued pursuant to the Health Entitlement Cards Regulations 1993 or any replacement regulations), and hospital services and maternity services provided in accordance with the relevant funding agreement (as defined in section 21(1) of the Health and Disability Services Act 1993);
+  - (b) in relation to the territory of New Zealand (excluding Niue) pharmaceutical benefits (excluding any additional pharmaceutical benefit provided to a holder of a community services card issued pursuant to the Health Entitlement Cards Regulations 1993 or any replacement regulations), and hospital services and maternity services provided in accordance with the relevant funding agreement (as defined in section 21(1) of the Health and Disability Services Act 1993);
   - (c) in relation to Niue, pharmaceutical benefits and hospital services provided under the Niue Act 1966.
 - (4) “resident” means:
   - (a) in relation to Australia, a person who is an Australian resident as defined in and for the purposes of the Health Insurance Act 1973; and
@@ -82,47 +96,49 @@ For the purpose of this Agreement:
   - (b) in relation to New Zealand, the territory of New Zealand including Tokelau together with the associated self-governing State of Niue.
 - (7) “public patient” means, in relation to a public hospital service in Australia, a person who is eligible for medical treatment as a public patient under the Health Insurance Act 1973.
 
-<a id="LMS1222913"></a>
+<a id="DLM2081401"></a>
 
-###### Article 2 *Persons to Whom Agreement Applies*
+### Article 2 Persons to whom Agreement applies
 
 - (1) Subject to paragraph (2) of this Article, this Agreement applies to a resident of the territory of one Party who, at the time of seeking medical treatment, is able to provide evidence of residence in that territory and who is temporarily in the territory of the other Party.
 - (2) This Agreement does not apply to any resident of the territory of one Party who enters the territory of the other Party for the specific purpose of seeking medical treatment.
 - (3) Notwithstanding paragraph (2) of this Article, where a resident of the territory of one Party is:
   - (a) a member of the crew or passenger on an aircraft; or
-  - (b) a passenger on any vessel, or crew on any non-commercial vessel; who is travelling to, leaving from, or diverted to the territory of the other Party and the need for medical treatment arose during that flight or voyage, that resident is entitled to that medical treatment.
+  - (b) a passenger on any vessel, or crew on any non-commercial vessel;
 
-<a id="LMS1222914"></a>
+  who is travelling to, leaving from, or diverted to the territory of the other Party and the need for medical treatment arose during that flight or voyage, that resident is entitled to that medical treatment.
 
-###### Article 3 *Medical Treatment*
+<a id="DLM2081402"></a>
+
+### Article 3 Medical treatment
 
 A resident of the territory of one Party (being a person to whom this Agreement applies according to Article 2) who, in the opinion of the provider of medical treatment, needs immediately necessary medical treatment while in the territory of the other Party, shall be provided with such medical treatment as is clinically necessary for the diagnosis, alleviation or care of the condition requiring attention, on terms no less favourable than would apply to a person who is a resident of the latter territory.
 
-<a id="LMS1222915"></a>
+<a id="DLM2081403"></a>
 
-###### Article 4 *Financial Arrangements*
+### Article 4 Financial arrangements
 
 - (1) Neither Party shall be liable to make any payment to the other Party in respect of medical treatment provided under Article 3.
 - (2) Any amount payable for medical treatment provided under Article 3, pursuant to this Agreement, shall be borne by the person in respect of whom the medical treatment is provided.
 
-<a id="LMS1222916"></a>
+<a id="DLM2081404"></a>
 
-###### Article 5 *Communication Between Competent Authorities*
+### Article 5 Communication between competent authorities
 
 - (1) The competent authorities shall send to each other, as soon as possible, details of any changes in legislation, determinations, authorisations or funding agreements in force in their respective territories which may significantly affect the nature and scope of services provided under this Agreement.
 - (2) Matters relating to the interpretation or application of this Agreement shall be resolved by consultation between the competent authorities.
 
-<a id="LMS1222917"></a>
+<a id="DLM2081405"></a>
 
-###### Article 6 *Application of Agreement*
+### Article 6 Application of Agreement
 
 - (1) At any time, the Parties may agree to amend this Agreement in writing.
 - (2) References in this Agreement to any legislation, determination, authorisation, or funding agreement also include any legislation, determination, authorisation, or funding agreement which replaces, amends, supplements, or consolidates the legislation, determination, authorisation, or funding agreement referred to.
 - (3) For the purposes of this Agreement, unless the context otherwise requires, other words and expressions used in the Agreement have the meanings assigned to them respectively under the legislation or funding agreement referred to in Article 1 paragraph (3).
 
-<a id="LMS1222918"></a>
+<a id="DLM2081406"></a>
 
-###### Article 7 *Term of Agreement*
+### Article 7 Term of Agreement
 
 - (1) This Agreement shall enter into force on the date specified in the Notes exchanged between the Parties through diplomatic channels notifying each other in writing that all their respective requirements for the entry into force of this Agreement have been fulfilled.
 - (2) This Agreement shall remain in force until the expiration of 12 months from the date on which either Party receives from the other written notice through diplomatic channels of its intention to terminate this Agreement.
@@ -136,7 +152,51 @@ DONE in duplicate at Melbourne this fourth day of May 1998.
 
 |  |  |
 | --- | --- |
-| ROGER SOWRY | MICHAEL RICHARD LEWIS WOOLDRIDGE |
-| For the Government of New Zealand | For the Government of Australia |
+| Roger Sowry<br>For the Government of New Zealand | Michael Richard Lewis Wooldridge<br>For the Government of Australia |
 
-This Act is administered in the Ministry of Health.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Health Benefits (Reciprocity with Australia) Act 1999. The reprint incorporates all the amendments to the Act as at 1 September 1999, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Health Benefits (Reciprocity with Australia) Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/218-health-benefits-reciprocity-with-australia-act-commencement-order-1999.md#DLM288998) (SR 1999/218)
