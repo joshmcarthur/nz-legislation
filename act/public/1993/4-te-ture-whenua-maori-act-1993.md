@@ -1,0 +1,5799 @@
+---
+title: "Te Ture Whenua Maori Act 1993"
+work: "act/public/1993/4"
+number: "1993 No 4"
+assent: "1993-03-21"
+---
+
+<a id="DLM289881"></a>
+
+# Te Ture Whenua Maori Act 1993
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/1993-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 21 March 1993
+
+An Act to reform the laws relating to Maori land in accordance with the principles set out in the Preamble to this Act
+
+Nā te mea i riro nā te Tiriti o Waitangi i motuhake ai te noho a te iwi me te Karauna: ā, nā te mea e tika ana kia whakaūtia anō te wairua o te wāi riro atu ai te kāwanatanga kia riro mai ai te mau tonu o te rangatiratanga e takoto nei i roto i te Tiriti o Waitangi: ā, nā te mea e tika ana kia mārama ko te whenua he taonga tuku iho e tino whakaaro nuitia ana e te iwi Māori, ā, nā tērā he whakahau kia mau tonu taua whenua ki te iwi nōna, ki ō rātou whānau, hapū hoki, a, hei whakamāmā i te nohotanga, i te whakahaeretanga, i te whakamahitanga o taua whenua hei painga mō te hunga nōna, mō ō rātou whānau, hapū hoki: ā, nā te mea e tika ana kia tū tonu he Kōti, ā, kia whakatakototia he tikanga hei āwhina i te iwi Māori kia taea ai ēnei kaupapa te whakatinana:
+
+Whereas the Treaty of Waitangi established the special relationship between the Maori people and the Crown: And whereas it is desirable that the spirit of the exchange of kawanatanga for the protection of rangatiratanga embodied in the Treaty of Waitangi be reaffirmed: And whereas it is desirable to recognise that land is a taonga tuku iho of special significance to Maori people and, for that reason, to promote the retention of that land in the hands of its owners, their whanau, and their hapu: and to facilitate the occupation, development, and utilisation of that land for the benefit of its owners, their whanau, and their hapu: And whereas it is desirable to maintain a Court and to establish mechanisms to assist the Maori people to achieve the implementation of these principles:
+
+Be it therefore enacted by the Parliament of New Zealand as follows:
+
+<a id="DLM289892"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as—
+
+- (a) Te Ture Whenua Maori Act 1993; or
+- (b) The Maori Land Act 1993.
+
+(2) This Act shall come into force on the 1st day of July 1993.
+
+<a id="DLM289893"></a>
+
+#### 2 Interpretation of Act generally
+
+(1) It is the intention of Parliament that the provisions of this Act shall be interpreted in a manner that best furthers the principles set out in the Preamble to this Act.
+
+(2) Without limiting the generality of subsection (1) of this section, it is the intention of Parliament that powers, duties, and discretions conferred by this Act shall be exercised, as far as possible, in a manner that facilitates and promotes the retention, use, development, and control of Maori land as taonga tuku iho by Maori owners, their whanau, their hapu, and their descendants.
+
+(3) In the event of any conflict in meaning between the Maori and the English versions of the Preamble, the Maori version shall prevail.
+
+<a id="DLM289895"></a>
+
+#### 3 Interpretation of Maori terms
+
+In this Act, unless the context otherwise requires,—
+
+“Ahi ka” means fires of occupation:
+
+“Kai tiaki” means guardian:
+
+“Tikanga Maori” means Maori customary values and practices:
+
+“Tipuna” means ancestor:
+
+“Whanaunga” means a person related by blood:
+
+“Whangai” means a person adopted in accordance with tikanga Maori.
+
+<a id="DLM289897"></a>
+
+#### 4 Interpretation of English terms
+
+In this Act, unless the context otherwise requires,—
+
+“Alienation”, in relation to Maori land,—
+
+- (a) Includes, subject to paragraph (c) of this definition,—
+  - (i) Every form of disposition of Maori land or of any legal or equitable interest in Maori land, whether divided or undivided; and
+  - (ii) The making or grant of any lease, licence, easement, profit, mortgage, charge, encumbrance, or trust over or in respect of Maori land; and
+  - (iii) Any contract or arrangement to dispose of Maori land or of any interest in Maori land; and
+  - (iv) The transfer or variation of a lease or licence, and the variation of the terms of any other disposition of Maori land or of any interest in Maori land; and
+  - (v) A deed of family arrangement relating to succession to Maori land or any interest in Maori land on the death of an owner; and
+  - (vi) An agreement to the taking under the Public Works Act 1981 of Maori land or any interest in Maori land; and
+- (b) Includes, subject to paragraph (c) of this definition, any disposition of Maori land or of any interest in Maori land which is effected by the Maori trustee or any other trustee; but
+- (c) Does not include—
+  - (i) A disposition by will of Maori land or of any interest in Maori land; or
+  - (ii) A disposition of a kind described in paragraph (a) of this definition that is effected by order of the Court; or
+  - (iii) A surrender of a lease or licence over or in respect of Maori land or any interest in Maori land; or
+  - (iv) The granting, for a term of not more than 3 years, of a lease or licence over or in respect of Maori land or any interest in Maori land; or
+  - (v) A contract or arrangement for the granting of a lease or licence of a kind described in subparagraph (iv) of this paragraph; or
+  - (vi) The transfer or variation of a lease or licence of a kind described in subparagraph (iv) of this paragraph (other than a variation extending the term of such a lease or licence); or
+  - (vii) A disposition by way of sale by a mortgagee pursuant to a power expressed or implied in any instrument of mortgage:
+
+“Beneficial estate” or “beneficial interest” does not include an estate or interest vested in any person by way of trust, mortgage, or charge:
+
+“Block”, in relation to any Maori freehold land, means the whole parcel of land comprised and described in an instrument of title:
+
+“Chief Executive” means the chief executive of the Ministry:
+
+“Chief Judge” means the Chief Judge of the Maori Land Court:
+
+“Chief Surveyor” has the meaning given to that term by section 2 of the Survey Act 1986:
+
+“Court” means, as the case may require, the Maori Land Court or the Maori Appellate Court or both:
+
+“Crown land” means land that, in terms of Part VI of this Act, has the status of Crown land:
+
+“District Land Registrar” means the District Land Registrar of the land registration district under the Land Transfer Act 1952 within which any land to be dealt with or affected is situated:
+
+“General land” means land that, in terms of Part VI of this Act, has the status of General land:
+
+“General land owned by Maori” means General land that is owned for a beneficial estate in fee simple by more than 4 persons of whom a majority are Maori:
+
+“Judge” means a Judge of the Maori Land Court; and includes the Chief Judge and the Deputy Chief Judge:
+
+“Land” includes Maori land, General land, and Crown land:
+
+“Lease” includes a tenancy at will, and any other tenancy that confers a leasehold interest upon the tenant, whether at law or in equity; and the terms “sublease”, “lessee”, and “sublessee” have corresponding meanings:
+
+“Maori” means a person of the Maori race of New Zealand; and includes a descendant of any such person:
+
+“Maori customary land” means land that, in terms of Part VI of this Act, has the status of Maori customary land:
+
+“Maori freehold land” means land that, in terms of Part VI of this Act, has the status of Maori freehold land:
+
+“Maori incorporation” or “incorporation” means a body corporate that is established under Part XIII of this Act, or that was established under or continued in existence by the provisions of Part IV of the Maori Affairs Amendment Act 1967 and is still in existence:
+
+“Maori land” means Maori customary land and Maori freehold land:
+
+“Maori reserve” means any lands that are for the time being vested in the Maori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the Maori Reserved Land Act 1955:
+
+“Maori Trustee” means the Maori Trustee appointed under the Maori Trustee Act 1953:
+
+“Minister” means the Minister of Maori Affairs:
+
+“Ministry” means Te Puni Kokiri:
+
+“Occupation order” means an order made under section 328 of this Act:
+
+“Order”, in relation to the Court, means any order, judgment, decision, or determination of the Maori Land Court or the Maori Appellate Court; and includes a refusal to make an order:
+
+“Person under disability” means a person under disability within the meaning of Part XII of this Act:
+
+“Preferred classes of alienees”, in relation to any alienation (other than an alienation of shares in a Maori incorporation), comprise the following:
+
+- (a) Children and remoter issue of the alienating owner:
+- (b) Whanaunga of the alienating owner who are associated in accordance with tikanga Maori with the land:
+- (c) Other beneficial owners of the land who are members of the hapu associated with the land:
+- (d) Trustees of persons referred to in any of paragraphs (a) to (c) of this definition:
+- (e) Descendants of any former owner who is or was a member of the hapu associated with the land:
+
+“Preferred classes of alienees”, in relation to any alienation of shares in a Maori incorporation, comprise the following:
+
+- (a) Children and remoter issue of the alienating owner:
+- (b) Whanaunga of the alienating owner who are associated in accordance with tikanga Maori with the land vested in the incorporation:
+- (c) Other beneficial owners of the land who are members of the hapu associated with the land vested in the incorporation:
+- (d) Trustees of persons referred to in any of paragraphs (a) to (c) of this definition:
+- (e) Descendants of any former owner who is or was a member of the hapu associated with the land vested in the incorporation:
+- (f) The Maori incorporation, in any case where no person, who is, by virtue of paragraphs (a) to (e) of this definition, a member of a preferred class of alienees in relation to the alienation, accepts the owner’s offer of an alienation of the shares to that member:
+
+“Prescribed” means prescribed by this Act or by regulations made for the purposes of this Act or by the rules of Court:
+
+“Registrar” means a Registrar of the Maori Land Court; and includes a Deputy Registrar:
+
+“Road” has the same meaning as in section 315 of the Local Government Act 1974:
+
+“State Loan Department” means—
+
+- (a) The Public Trust Office:
+- (b) The Housing Corporation of New Zealand:
+- (c) The Maori Trust Office:
+
+“Subdivision consent” has the same meaning as in section 2(1) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act:
+
+“Surveyor-General” has the meaning given to that term by section 2 of the Survey Act 1986:
+
+“Territorial authority” has the meaning given to that term by section 2(1) of the Local Government Act 1974:
+
+“Will” includes any testamentary instrument.
+
+1953, No. 94, ss. 2(1), 432(15); 1967, No. 124, ss. 25, 132, 133(1); 1974, No. 3, s. 50; 1974, No. 19, s. 50(1); 1974, No. 73, ss. 2, 5; 1978, No. 43, s. 3(4); 1991, No. 69, s. 362
+
+<a id="DLM290514"></a>
+
+#### 5 Act to bind the Crown
+
+This Act shall bind the Crown.
+
+<a id="DLM290515"></a>
+
+## Part I The Maori Land Court
+
+### Constitution of Court
+
+<a id="DLM290517"></a>
+
+#### 6 Maori Land Court to continue
+
+(1) There shall continue to be a court of record called the Maori Land Court, which shall be the same court as that existing under the same name immediately before the commencement of this Act.
+
+(2) In addition to the jurisdiction and powers expressly conferred on it by this or any other Act, the Maori Land Court shall have all the powers that are inherent in a court of record.
+
+1953, No. 94, s. 15
+
+<a id="DLM290518"></a>
+
+#### 7 Appointment of Judges
+
+(1) The Governor-General may from time to time, by warrant, appoint fit and proper persons to be Judges of the Maori Land Court.
+
+(2) Subject to sections 9 and 10 of this Act, the number of Judges shall not at any time exceed 8.
+
+(3) No person shall be appointed a Judge unless that person has held a practising certificate as a barrister or solicitor for at least 7 years.
+
+(4) No person shall be appointed a Judge after attaining the age of 68 years.
+
+(5) Every Judge shall, by virtue of that office, be a Justice of the Peace for New Zealand.
+
+(6) The office of Judge may be held in conjunction with any other office that, in the opinion of the Governor-General, is not incompatible with judicial office.
+
+(7) No Judge shall practise as a barrister or solicitor.
+
+1953, No. 94, s. 16; 1974, No. 73, s. 43(1)
+
+<a id="DLM290527"></a>
+
+#### 8 Chief Judge and deputy
+
+(1) The Governor-General shall from time to time, by warrant, appoint a Chief Judge of the Maori Land Court and a Deputy Chief Judge of the Maori Land Court.
+
+(2) Subject to subsection (3) of this section, every person appointed as Chief Judge or as Deputy Chief Judge shall hold that office so long as that person holds office as a Judge.
+
+(3) With the prior approval of the Governor-General, the Chief Judge and the Deputy Chief Judge may resign that office without resigning the office of Judge.
+
+(4) Whenever by reason of illness, absence from New Zealand, or any other cause the Chief Judge is prevented from exercising the duties of office, or during any vacancy in the office of Chief Judge, the Deputy Chief Judge shall, until the Chief Judge resumes or takes up the duties of office, have and may perform and exercise all the functions, duties, and powers of the Chief Judge.
+
+1953, No. 94, ss. 16, 17; 1974, No. 73, s. 43(1)
+
+<a id="DLM290530"></a>
+
+#### 9 Temporary Judges
+
+(1) Subject to section 11 of this Act, at any time during the illness or absence of any Judge or for any other temporary purpose, the Governor-General may, by warrant, appoint any one or more persons who would otherwise be eligible for appointment (including a former Judge) to be a Judge for such term, not exceeding 12 months, as the Governor-General may specify.
+
+(2) Any person appointed a Judge under this section shall, during the term of the appointment, be paid the salary and allowances payable by law to a Judge other than the Chief Judge and the Deputy Chief Judge.
+
+1953, No. 94, s. 16a; 1966, No. 106, s. 3; 1968, No. 127, s. 3; 1974, No. 73, s. 44
+
+<a id="DLM290533"></a>
+
+#### 10 Former Judges
+
+(1) Subject to section 11 of this Act, the Governor-General may, by warrant, appoint any former Judge to be an acting Judge for such term not exceeding 2 years or, if the former Judge has attained the age of 72 years, not exceeding one year, as the Governor-General may specify.
+
+(2) During the term of the appointment, the former Judge may act as a Judge during such period or periods only, and in such place or places only, as the Chief Judge may determine.
+
+(3) Every former Judge appointed under this section shall, during each period when the former Judge acts as a Judge, but not otherwise, be paid a salary at the rate for the time being payable by law to a Judge other than the Chief Judge and the Deputy Chief Judge, and shall also be paid such travelling allowances or other incidental or minor allowances as may be fixed from time to time by the Governor-General.
+
+(4) Every former Judge appointed under this section shall, during each period when the former Judge acts as a Judge, have all the jurisdiction, powers, protections, privileges, and immunities of a Judge.
+
+1908, No. 89, s. 11A; 1981, No. 40, s. 2(1)
+
+<a id="DLM290534"></a>
+
+#### 11 Certificate by Chief Judge and one other Judge prerequisite
+
+No appointment may be made under section 9 or section 10 of this Act otherwise than on a certificate signed by the Chief Judge and at least 1 other permanent Judge to the effect that, in their opinion, it is necessary for the due conduct of the business of the Court that one or more temporary Judges, or (as the case may require) one or more acting Judges, be appointed.
+
+1908, No. 89, s. 11B; 1981, No. 40, s. 2(1)
+
+<a id="DLM290535"></a>
+
+#### 12 Tenure of office
+
+(1) The Governor-General may remove a Judge for inability or misbehaviour.
+
+(2) Every Judge shall retire from office on attaining the age of 68 years.
+
+1953, No. 94, s. 19; 1982, No. 124, s. 5(2)
+
+<a id="DLM290539"></a>
+
+#### 13 Salaries and allowances of Judges
+
+(1) There shall be paid to the Chief Judge, to the Deputy Chief Judge, and to the other Judges, out of public money, without further appropriation than this section,—
+
+- (a) Salaries at such rates as the Higher Salaries Commission from time to time determines; and
+- (b) Such allowances as are from time to time determined by the Higher Salaries Commission; and
+- (c) Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Governor-General.
+
+(2) The salary of a Judge shall not be diminished during the continuance of the Judge’s appointment.
+
+(3) Subject to the Higher Salaries Commission Act 1977, any determination made under subsection (1) of this section, and any provision of any such determination, may be made so as to come into force on a date to be specified in that behalf in the determination, being the date of the making of the determination or any other date, whether before or after the date of the making of the determination or the date of the commencement of this section.
+
+(4) Every such determination, and every provision of any such determination, in respect of which no date is so specified shall come into force on the date of the making of the determination.
+
+1953, No. 94, s. 21; 1985, No. 139, s. 2
+
+<a id="DLM290542"></a>
+
+#### 14 Administration of Court
+
+The Department of Justice shall be responsible for all matters relating to the administration of the Court, including the appointment of a Chief Registrar and such other Registrars, Deputy Registrars, and officers of the Court (being officers of the Department of Justice) as may from time to time be required.
+
+1953, No. 94, s. 22
+
+<a id="DLM290544"></a>
+
+#### 15 Court districts
+
+(1) The Governor-General may from time to time, by Order in Council,—
+
+- (a) Divide New Zealand into Maori Land Court districts, and declare the name by which each such district shall be designated; or
+- (b) Abolish any such district, or alter the limits or the designation of any such district, as the Governor-General thinks fit.
+
+(2) The Chief Judge shall from time to time assign a Judge to each district, or to 2 or more districts, as the Chief judge thinks fit.
+
+(3) There shall be a Registrar for each district, but the same person may hold office as Registrar for any 2 or more districts.
+
+1953, No. 94, s. 23
+
+<a id="DLM290545"></a>
+
+#### 16 Seal of Court
+
+(1) The Court shall have, in the custody of each Judge and each Registrar, a seal, which shall be the seal of the Court and shall be used for sealing documents that require to be sealed.
+
+(2) The form of the seal shall be such as the Governor-General from time to time determines.
+
+(3) The seal in use at the commencement of this Act shall continue to be the seal of the Court unless and until a new seal is duly prescribed by the Governor-General.
+
+1953, No. 94, s. 24
+
+### Objectives, Jurisdiction, and Powers
+
+<a id="DLM290547"></a>
+
+#### 17 General objectives
+
+(1) In exercising its jurisdiction and powers under this Act, the primary objective of the Court shall be to promote and assist in—
+
+- (a) The retention of Maori land and General land owned by Maori in the hands of the owners; and
+- (b) The effective use, management, and development, by or on behalf of the owners, of Maori land and General land owned by Maori.
+
+(2) In applying subsection (1) of this section, the Court shall seek to achieve the following further objectives:
+
+- (a) To ascertain and give effect to the wishes of the owners of any land to which the proceedings relate:
+- (b) To provide a means whereby the owners may be kept informed of any proposals relating to any land, and a forum in which the owners might discuss any such proposal:
+- (c) To determine or facilitate the settlement of disputes and other matters among the owners of any land:
+- (d) To protect minority interests in any land against an oppressive majority, and to protect majority interests in the land against an unreasonable minority:
+- (e) To ensure fairness in dealings with the owners of any land in multiple ownership:
+- (f) To promote practical solutions to problems arising in the use or management of any land.
+
+<a id="DLM290548"></a>
+
+#### 18 General jurisdiction of Court
+
+(1) In addition to any jurisdiction specifically conferred on the Court otherwise than by this section, the Court shall have the following jurisdiction:
+
+- (a) To hear and determine any claim, whether at law or in equity, to the ownership or possession of Maori freehold land, or to any right, title, estate, or interest in any such land or in the proceeds of the alienation of any such right, title, estate, or interest:
+- (b) To determine the relative interests of the owners in common, whether at law or in equity, of any Maori freehold land:
+- (c) To hear and determine any claim to recover damages for trespass or any other injury to Maori freehold land:
+- (d) To hear and determine any proceeding founded on contract or on tort where the debt, demand, or damage relates to Maori freehold land:
+- (e) To determine for the purposes of any proceedings in the Court or for any other purpose whether any specified person is a Maori or the descendant of a Maori:
+- (f) To determine for the purposes of this Act whether any person is a member of any of the preferred classes of alienees specified in section 4 of this Act:
+- (g) To determine whether any land or interest in land to which section 8A or section 8HB of the Treaty of Waitangi Act 1975 applies should, under section 338 of this Act, be set aside as a reservation:
+- (h) To determine for the purposes of any proceedings in the Court or for any other purpose whether any specified land is or is not Maori customary land or Maori freehold land or General land owned by Maori or General land or Crown land:
+- (i) To determine for the purposes of any proceedings in the Court or for any other purpose whether any specified land is or is not held by any person in a fiduciary capacity, and, where it is, to make any appropriate vesting order.
+
+(2) Any proceedings commenced in the Maori Land Court may, if the Judge thinks fit, be removed for hearing into any other court of competent jurisdiction.
+
+1953, No. 94, s. 30(1), (3); 1956, No. 61, s. 89(1); 1960, No. 120, s. 5; 1962, No. 45, s. 2; 1974, No. 73, s. 47; 1976, No. 148, s. 5
+
+<a id="DLM290549"></a>
+
+#### 19 Jurisdiction in respect of injunctions
+
+(1) The Court, on application made by any person interested or by the Registrar of the Court, or of its own motion, may at any time issue an order by way of injunction—
+
+- (a) Against any person in respect of any actual or threatened trespass or other injury to any Maori freehold land; or
+- (b) Prohibiting any person, where proceedings are pending before the Court or the Chief Judge, from dealing with or doing any injury to any property that is the subject-matter of the proceedings or that may be affected by any order that may be made in the proceedings; or
+- (c) Prohibiting any owner or any other person or persons without lawful authority from cutting or removing, or authorising the cutting or removal, or otherwise making any disposition, of any timber trees, timber, or other wood, or any flax, tree ferns, sand, topsoil, metal, minerals, or other substances whether usually quarried or mined or not, on or from any Maori freehold land; or
+- (d) Prohibiting the distribution, by any trustee or agent, of rent, purchase money, royalties, or other proceeds of the alienation of land, or of any compensation payable in respect of other revenue derived from the land, affected by any order to which an application under section 45 of this Act or an appeal under Part II of this Act relates.
+
+(2) Notwithstanding anything in the Crown Proceedings Act 1950, any injunction made by the Court under this section may be expressed to be binding on the Maori Trustee.
+
+(3) Any injunction made by the Court under this section may be expressed to be of interim effect only.
+
+(4) Every injunction made by the Court under this section that is not expressed to be of interim effect only shall be of final effect.
+
+1953, No. 94, ss. 30(1)(d), (f), 449, 452(14); 1961, No. 129, s. 10; 1974, No. 73, s. 62; 1982, No. 124, s. 6(3)
+
+<a id="DLM290551"></a>
+
+#### 20 Jurisdiction in actions for recovery of land
+
+Notwithstanding anything to the contrary in the District Courts Act 1947, the Court shall have jurisdiction to hear and determine any proceeding for the recovery of Maori freehold land in the following cases:
+
+- (a) Where—
+  - (i) The term and interest of the lessee of any Maori freehold land has ended or been terminated, either by the lessor or by the lessee, and whether the lessee is or is not liable for the payment of any rent; and
+  - (ii) The lessee or any other person in occupation of the land or part of the land neglects or refuses to quit and deliver up possession of the land:
+- (b) Where the occupier of any Maori freehold land under a lease or licence, either written or verbal, is in arrear in the payment of rent for such period that the lessor or licensor is entitled to exercise a right of re-entry under the terms of the lease or licence:
+- (c) Where the occupier of any Maori freehold land under a lease or licence, either written or verbal, is in arrear in the payment of rent, and deserts the land leaving it uncultivated or unoccupied so that no remedy of forfeiture is available:
+- (d) Where any person without right, title, or licence is in possession of any Maori freehold land.
+
+<a id="DLM290552"></a>
+
+#### 21 Power of Court to grant relief against forfeiture
+
+The Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court by sections 118 and 119 of the Property Law Act 1952.
+
+<a id="DLM290553"></a>
+
+#### 22 Power of Court to grant relief against refusal to grant renewal
+
+The Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court by section 120 of the Property Law Act 1952.
+
+<a id="DLM290556"></a>
+
+#### 23 Power of Court to authorise entry for erecting or repairing buildings, etc.
+
+The Court may exercise with respect to Maori freehold land all of the powers conferred on the District Court by subsections (1), (2), and (4) of section 128 of the Property Law Act 1952.
+
+<a id="DLM290557"></a>
+
+#### 24 Power of Court to grant relief in cases of encroachment
+
+(1) Subject to the provisions of this section, the Court may exercise with respect to Maori freehold land all of the powers conferred on the High Court—
+
+- (a) By subsections (1) to (5) of section 129 of the Property Law Act 1952; and
+- (b) By subsections (1) to (6) of section 129A of the Property Law Act 1952.
+
+(2) Instead of awarding damages to the owner of the land encroached or wrongly built upon, the Court may, in its discretion, award to the owner such portion of the encroaching owner’s land or of the original land as in the Court’s opinion will be reasonable recompense to the owner whose land has been encroached or wrongly built upon, and the Court may make a vesting order accordingly.
+
+(3) An order may be made under this section notwithstanding that the encroachment took place before the commencement of this Act.
+
+(4) Nothing in subsections (1) to (6) of section 129A of the Property Law Act 1952 (as applied by subsection (1)(b) of this section) restricts the operation of subsections (1) to (5) of section 129 of that Act (as applied by subsection (1)(a) of this section).
+
+1953, No. 94, s. 453A; 1959, No. 90, s. 27; 1963, No. 123, s. 13(1)–(2)
+
+<a id="DLM290560"></a>
+
+#### 25 Power of Court to make order to restore effect of lost instruments of alienation
+
+(1) On proof to the satisfaction of the Court that any instrument of alienation of Maori freehold land, whether executed before or after the commencement of this Act, has been lost or destroyed, it may make an order under this section if it is satisfied—
+
+- (a) That the instrument was duly executed by or on behalf of the alienor; and
+- (b) In the case of an instrument requiring confirmation, that it was duly confirmed, or if not so confirmed, that the Court or other competent authority had made a pronouncement in favour of confirmation; and
+- (c) That the instrument was not wilfully destroyed by or with the connivance of the applicant for an order under this section.
+
+(2) By an order under this section, the Court may declare the nature and effect of the instrument to which the order relates, and the instrument shall be deemed to have been of the nature and to have had effect according to its tenor, as declared in the order.
+
+(3) Instead of or in addition to making an order declaring the nature and effect of the instrument, the Court may, on any application under this section, make an order vesting any land or interest in land to which the instrument related in any person or persons claiming under or through the first-mentioned person or persons.
+
+1953, No. 94, s. 446
+
+<a id="DLM290564"></a>
+
+#### 26 Jurisdiction of Court under Fencing Act 1978
+
+(1) Notwithstanding anything to the contrary in the Fencing Act 1978, the Court shall have exclusive jurisdiction to hear and determine all claims, disputes, and questions arising under that Act where every parcel of land to which the claim, dispute, or question relates is Maori freehold land or General land owned by Maori.
+
+(2) In addition to the exclusive jurisdiction conferred on the Court by subsection (1) of this section, the Court shall have jurisdiction, concurrent with that of any other court of competent jurisdiction, to hear and determine any claim, dispute, or question arising under that Act where any parcel of land to which the claim, dispute, or question relates is Maori freehold land or General land owned by Maori.
+
+(3) In the exercise of its jurisdiction under this section, the Court may make an order for the payment of any sum in respect of any claim, dispute, or question under the Fencing Act 1978, and by the same or a subsequent order may direct by whom and to whom respectively any such sum shall be paid.
+
+(4) In the exercise of its jurisdiction under this section, the Court may order payment to be made in respect of the erection or repair of any fence, notwithstanding that any notice required by the Fencing Act 1978 to be given or served has not been so given or served if the Court is satisfied that all reasonable attempts were made to give or serve such notice.
+
+1953, No. 94, s. 441; 1975, No. 135, s. 16
+
+<a id="DLM290754"></a>
+
+#### 27 Governor-General may confer special jurisdiction
+
+(1) The Governor-General may, by Order in Council, confer upon the Court jurisdiction to determine any claim, dispute, issue, question, or other matter affecting the rights of Maori in any real or personal property, or any other matter that, in the opinion of the Governor-General, properly falls within the field of the special expertise of the Court.
+
+(2) Any order made by the Court in any case referred to it under this section shall have the same effect and shall be dealt with as nearly as may be in the same manner as an order or determination of similar nature made by the Court in the exercise of the jurisdiction expressly conferred upon it by this Act.
+
+(3) Nothing in this section shall authorise such an extension of the jurisdiction of the Court as would remove or modify any statutory restriction or limitation of the jurisdiction of the Court, or to confer on the Court authority to vary or annul any order or decision of the Maori Appellate Court.
+
+1953, No. 94, s. 31(1), (2)
+
+<a id="DLM290755"></a>
+
+#### 28 Additional members for purposes of Court’s special jurisdiction
+
+(1) An Order in Council made under section 27(1) of this Act may provide that, for the purpose of any claim, dispute, issue, question, or other matter to which the Order in Council relates, there shall be 1 or 2 additional members of the Maori Land Court or the Maori Appellate Court, as the case may require.
+
+(2) Each additional member shall possess knowledge and experience relevant to the claim, dispute, issue, question, or other matter to which the Order in Council relates.
+
+(3) No additional member shall be a Judge of the Maori Land Court.
+
+(4) The Order in Council may appoint the additional member or additional members or authorise the Chief Judge to appoint the additional member or additional members.
+
+(5) The Chief Judge shall, before appointing any person pursuant to an Order in Council made under section 27(1) of this Act for the purposes of any claim, dispute, issue, question, or other matter, consult with the parties to the proceedings about the knowledge and experience that any such person should possess.
+
+<a id="DLM290756"></a>
+
+#### 29 Reference to Court for inquiry
+
+(1) The Minister, the Chief Executive, or the Chief Judge may at any time refer to the Court for inquiry and report any matter as to which, in the opinion of the Minister, the Chief Executive, or the Chief Judge, it may be necessary or expedient that any such inquiry should be made.
+
+(2) A reference under this section shall be deemed to be an application within the ordinary jurisdiction of the Maori Land Court, and the Maori Land Court shall have full power and authority accordingly to hear the matter and to make such report and recommendations on the matter to the Minister, the Chief Executive, or the Chief Judge as the Maori Land Court thinks proper.
+
+1953, No. 94, s. 453
+
+<a id="DLM290757"></a>
+
+#### 30 Power of Maori Land Court to give advice or make determination as to representatives of class or group of Maori
+
+(1) The Maori Land Court may—
+
+- (a) At the request of any court, commission, or tribunal, supply advice, in relation to any proceedings before that court, commission, or tribunal, as to the persons who, for the purposes of those proceedings, are the most appropriate representatives of any class or group of Maori affected by those proceedings; and
+- (b) At the request of the Chief Executive or the Chief Judge, determine, in relation to any negotiations, consultations, allocation of funding, or other matter, the persons who, for the purposes of the negotiations, consultations, allocation, or other matter, are the most appropriate representatives of any class or group of Maori affected by the negotiations, consultations, allocation, or other matter.
+
+(2) No person shall make a request under subsection (1)(b) of this section unless that person is first satisfied that reasonable steps have been taken to determine the representatives of the class or group of Maori affected and that those steps have been unsuccessful.
+
+(3) A request under this section shall be deemed to be an application within the ordinary jurisdiction of the Maori Land Court, and the Maori Land Court shall have full power and authority accordingly to hear the request and to give such advice or to make such determination, as the case may require, on the request as the Maori Land Court thinks proper.
+
+(4) A court, tribunal, or commission may accept as evidence any advice given to it under this section by the Maori Land Court and the Chief Executive or the Chief Judge may accept as conclusive, for the purpose of any negotiations, consultations, allocation of funding, transfer of assets, or other matter, any determination made under this section by the Maori Land Court.
+
+<a id="DLM290785"></a>
+
+#### 31 Additional members for purposes of inquiry
+
+(1) Where any matter is referred to the Court for inquiry under section 29 of this Act, the Chief Judge may, for the purposes of that inquiry, appoint 1 or 2 additional members (not being Judges of the Maori Land Court) to the Maori Land Court.
+
+(2) Each person appointed under subsection (1) of this section shall possess knowledge and experience relevant to the subject-matter of the inquiry.
+
+(3) The Chief Judge shall, before appointing any person under subsection (1) of this section for the purpose of any inquiry, consult with the parties to the inquiry about the knowledge and experience that any such person should possess.
+
+<a id="DLM290786"></a>
+
+#### 32 Additional members in relation to matter of tikanga Maori
+
+(1) Where a matter of tikanga Maori is referred to the Maori Land Court under section 29 of this Act, the Chief Judge shall, under section 31(1) of this Act, appoint 2 or more additional members to the Maori Land Court.
+
+(2) Where subsection (1) of this section applies in relation to any matter of tikanga Maori, every person appointed under section 31 of this Act in relation to that matter shall possess knowledge and experience of tikanga Maori.
+
+<a id="DLM290787"></a>
+
+#### 33 Additional members in relation to matter of representation
+
+(1) Where a request is made to the Maori Land Court under section 30(1) of this Act, the Chief Judge shall appoint 2 or more additional members (not being Judges of the Maori Land Court) to the Maori Land Court.
+
+(2) Each person appointed under subsection (1) of this section shall possess knowledge and experience relevant to the subject-matter of the request.
+
+(3) The Chief Judge shall, before appointing any person under subsection (1) of this section for the purpose of any request, consult, as the case may require, with the parties to the proceedings or with persons involved in the negotiations, consultations, allocation, or other matter about the knowledge and experience that any such person should possess.
+
+<a id="DLM290790"></a>
+
+#### 34 Oath to be taken by additional member
+
+Before entering upon the exercise of the duties of his or her office, any additional member of the Maori Land Court or Maori Appellate Court appointed under section 28(1) or section 31(1) or section 33(1) of this Act or by an Order in Council made under section 27(1) of this Act shall take an oath before a Judge of the Maori Land Court that he or she will faithfully and impartially perform the duties of his or her office.
+
+<a id="DLM290793"></a>
+
+#### 35 Fees and allowances
+
+There shall be paid to any additional member of the Maori Land Court or Maori Appellate Court appointed under section 28(1) or section 31(1) or section 33(1) of this Act or by an Order in Council made under section 27(1) of this Act, out of public money, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Maori Land Court or the Maori Appellate Court, as the case may require, were a statutory Board within the meaning of that Act.
+
+<a id="DLM290796"></a>
+
+#### 36 Quorum and decisions
+
+(1) Where, for the purposes of any proceedings or matter, an additional member or additional members are appointed to the Maori Land Court under section 28(1) or section 31(1) or section 33(1) of this Act or pursuant to an Order in Council made under section 27(1) of this Act, the presence of a Judge and of at least one additional member shall be necessary to constitute a sitting of the Maori Land Court.
+
+(2) Where the matter before the Court is a matter of tikanga Maori, or a matter arising on a request made under section 30(1) of this Act, the decision of a majority of the members present at a sitting of the Maori Land Court shall be the decision of the Maori Land Court.
+
+(3) Where the matter before the Court is not a matter to which subsection (2) of this section applies, the decision of a majority (including the Judge) of the members present at a sitting of the Maori Land Court shall be the decision of the Maori Land Court. If the members present are equally divided in opinion, the decision of the Judge shall be the decision of the Maori Land Court.
+
+(4) If any question before the Maori Land Court cannot be decided in accordance with subsection (2) or subsection (3) of this section, the question shall be referred to the Maori Appellate Court for decision in accordance with the practice and procedure of that Court, which for that purpose shall have all the powers of the Maori Land Court under this Act. The decision of the Maori Appellate Court in any proceedings under this subsection shall be final and shall take effect and be enforced as if it were a decision of the Maori Land Court under this Act.
+
+(5) Where, for the purposes of any proceedings or matter, an additional member or additional members are appointed to the Maori Appellate Court under section 28(1) of this Act or pursuant to an Order in Council made under section 27(1) of this Act, section 63 of this Act shall apply in relation to the proceedings or matter as if the Maori Appellate Court were constituted, for the purposes of the proceedings or matter, under section 62 of this Act.
+
+<a id="DLM290900"></a>
+
+#### 37 Exercise of jurisdiction generally
+
+(1) Subject to any express provisions of this Act or of the rules of Court relating to the making of applications, the jurisdiction of the Court may be exercised on the application of—
+
+- (a) Any person claiming to have an interest in the matter; or
+- (b) The Minister or the Chief Executive or a Registrar.
+
+(2) Notwithstanding subsection (1) of this section, the Court may grant to any person, body, or association leave to make an application to the Court for the exercise of its jurisdiction where the Court is satisfied—
+
+- (a) That a question of importance to the Maori people or any tribe or group of the Maori people is involved; and
+- (b) That, because of the standing of the proposed applicant among the Maori people concerned and the proposed applicant’s relationship to or connection with any land to which the application relates, it is appropriate that leave be granted to the proposed applicant.
+
+(3) In the course of the proceedings on any application, the Court may, subject to the rules of Court, without further application, and upon such terms as to notice to parties and otherwise as the Court thinks fit, proceed to exercise any other part of its jurisdiction the exercise of which in those proceedings the Court considers necessary or desirable.
+
+1953, No. 94, s. 27; 1974, No. 73, s. 45; 1979, No. 136, s. 19(3)
+
+<a id="DLM290901"></a>
+
+#### 38 Powers of Court may be exercised by any Judge
+
+(1) Any Judge sitting alone, or any 2 or more Judges sitting together, may exercise all the powers of the Court.
+
+(2) With the consent of the parties, proceedings may be continued before a Judge or Judges other than the Judge or Judges before whom they were commenced.
+
+1953, No. 94, s. 26
+
+<a id="DLM290902"></a>
+
+#### 39 Powers of Registrars
+
+(1) Without limiting section 38 of this Act, the jurisdiction and powers conferred on the Court by this or any other Act may be exercised by any Registrar of the Court especially designated for the purposes of this section by the Chief Judge with the concurrence of the Chief Registrar, in all or any of the classes of case specified by the rules of Court, as the Chief Judge may determine.
+
+(2) Every order made by a Registrar in the exercise of any jurisdiction or power pursuant to subsection (1) of this section shall be deemed for all purposes to be an order of the Court.
+
+<a id="DLM290903"></a>
+
+#### 40 Power of Judge to refer matter to Registrar
+
+(1) Subject to the rules of Court, a Judge may refer to a Registrar for inquiry and report—
+
+- (a) Any proceedings that require the preparation of any whakapapa; or
+- (b) Any proceedings that require any prolonged examination of documents or any scientific or local investigation that cannot, in the opinion of the Judge, conveniently be made before the Judge:
+- (c) Any proceedings where the question in dispute consists wholly or in part of matters of account:
+- (d) With the consent of the parties, any other proceedings:
+- (e) Any question arising in any proceedings.
+
+(2) Where any proceedings or questions are referred to a Registrar under this section, a Judge may direct how the reference shall be conducted, and may remit any report for further inquiry and report, and, on consideration of any report or further report, may give such judgment or make such order in the proceedings as may be just.
+
+(3) A Judge may, after deciding or reserving any question of liability, refer to the Registrar or to the Registrar and an accountant any mere matter of account that is in dispute between the parties, and, after deciding the question of liability, may give judgment on the Registrar’s report.
+
+1947, No. 16, s. 62
+
+### Orders and Rehearings
+
+<a id="DLM290905"></a>
+
+#### 41 Orders to be pronounced in open Court, and minute recorded
+
+(1) The substance of every final order of the Court shall be pronounced orally in open Court.
+
+(2) Subject to section 42 of this Act, every such order shall take effect according to its tenor as from the commencement of the day on which it is so pronounced.
+
+(3) A minute of the order shall forthwith be entered in the records of the Court.
+
+1953, No. 94, s. 34(1)
+
+<a id="DLM290906"></a>
+
+#### 42 Commencement of orders
+
+(1) Except as may be provided by the rules of Court, every order of the Court shall be drawn up, sealed, and signed in accordance with the rules of Court.
+
+(2) Every such order shall be dated as of the date of the minute of the order, and shall relate back to that date.
+
+1953, No. 94, s. 34(7)
+
+<a id="DLM290907"></a>
+
+#### 43 Rehearings
+
+(1) Subject to subsection (2) of this section, on an application made in accordance with the rules of Court by any person interested in any matter in respect of which the Court has made an order, the Judge by whom the order was made or any other Judge may order a rehearing to be had upon such terms as the Judge thinks reasonable, and in the meantime may stay the proceedings.
+
+(2) A rehearing under this section shall not be granted on an application made more than 28 days after the order, unless the Judge is satisfied that the application could not reasonably have been made sooner.
+
+(3) An application under this section shall not operate as a stay of proceedings unless the Judge so orders.
+
+(4) The rehearing need not take place before the Judge by whom the proceedings were originally heard.
+
+(5) On any rehearing, the Court may affirm its former determination, or may vary or annul that determination, and may exercise any jurisdiction that it could have exercised on the original hearing.
+
+(6) When a rehearing has been granted, the period allowed for an appeal to the Maori Appellate Court shall not commence to run until the rehearing has been disposed of by a final order of the Court.
+
+1953, No. 94, s. 28; 1961, No. 129, s. 4; 1974, No. 73, s. 46; S.R. 1948/197, r. 230(1), (3), (8)
+
+### Special Powers of Chief Judge
+
+<a id="DLM290911"></a>
+
+#### 44 Chief Judge may correct mistakes and omissions
+
+(1) On any application made under section 45 of this Act, the Chief Judge may, if satisfied that an order made by the Court, or a certificate of confirmation issued by a Registrar under section 160 of this Act, was erroneous in fact or in law because of any mistake or omission on the part of the Court or the Registrar or in the presentation of the facts of the case to the Court or the Registrar, cancel or amend the order or certificate of confirmation or make such other order or issue such certificate of confirmation as, in the opinion of the Chief Judge, is necessary in the interests of justice to remedy the mistake or omission.
+
+(2) Subject to section 48 of this Act but notwithstanding any other provision of this Act, any order under this section may be made to take effect retrospectively to such extent as the Chief Judge thinks necessary for the purpose of giving full effect to that order.
+
+(3) Notwithstanding anything to the contrary in this Act, the powers conferred on the Chief Judge by this section may be exercised in respect of orders to which the provisions of section 77 of this Act would otherwise be applicable.
+
+(4) The powers conferred on the Chief Judge by this section shall not apply with respect to any vesting order made under Part V of this Act in respect of Maori customary land.
+
+(5) The Chief Judge may decline to exercise jurisdiction under this section in respect of any application, and no appeal shall lie to the Maori Appellate Court from the dismissal by the Chief Judge of an application under this section.
+
+1953, No. 94, s. 452(1), (5), (11), (12); 1967, No. 124, s. 144(a); 1974, No. 73, s. 64(1); 1981, No. 112, s. 6(1)
+
+<a id="DLM290914"></a>
+
+#### 45 Applications for exercise of special powers
+
+(1) The jurisdiction conferred on the Chief Judge by section 44 of this Act shall be exercised only on application in writing made by or on behalf of a person who claims to have been adversely affected by the order to which the application relates, or by the Registrar.
+
+(2) On any application under this section, the Chief Judge may require the applicant to deposit in an office of the Court such sum as the Chief Judge thinks fit as security for costs, and may summarily dismiss the application if the amount so fixed is not so deposited within the time allowed.
+
+1953, No. 94, s. 452(1), (2)
+
+<a id="DLM290915"></a>
+
+#### 46 Powers of Chief Judge in respect of applications
+
+(1) The Chief Judge may refer any application under section 45 of this Act to the Court or the Maori Appellate Court for inquiry and report, and may deal with any such application without holding formal sittings or hearing the parties in open court.
+
+(2) The Chief Judge may state a case for the opinion of the High Court on any point of law that arises in relation to any application made under section 45 of this Act; and the provisions of section 72 of this Act shall, with all necessary modifications, extend and apply to any case so stated.
+
+(3) The Chief Judge shall have and may exercise in respect of any application under section 45 of this Act the same power as the Court possesses under section 79 of this Act to make such order as it thinks just as to the payment of costs; and the provisions of that section shall, with any necessary modifications, apply accordingly.
+
+1953, No. 94, s. 452(2), (3), (4); 1965, No. 121, s. 7
+
+<a id="DLM290916"></a>
+
+#### 47 Administrative and consequential matters
+
+(1) Every order made by the Chief Judge under section 44 of this Act shall be signed by the Chief Judge and sealed with the seal of the Maori Land Court.
+
+(2) The Chief Judge may at any time cause duplicates of any order made by the Chief Judge or by any former Chief Judge, or by the Deputy Chief Judge or any former Deputy Chief Judge, under section 44 of this Act or the corresponding provisions of any former enactment, to be signed and sealed.
+
+(3) Every such duplicate shall have the word “Duplicate” written or stamped on it, and shall have the same evidentiary value as the order of which it is a duplicate.
+
+(4) All consequential amendments required to be made in any order, record, or document made, issued, or kept by the Court, because of any order made by the Chief Judge under section 44 of this Act, or made by the Maori Appellate Court on appeal from any such order, may be made by any Judge of the Court; and where it becomes necessary to correct the Land Transfer Register, a copy of the order and a note of the consequential amendments made pursuant to this subsection shall be transmitted by the Registrar of the Court to the District Land Registrar, who shall thereupon make all necessary amendments in the register of the title to the land affected.
+
+(5) No fee shall be payable under this Act or the Land Transfer Act 1952 in respect of the making of any necessary amendments in the register of the title to any land under subsection (4) of this section.
+
+1953, No. 92, s. 452(10), (13); 1958, No. 41, s. 8
+
+<a id="DLM290917"></a>
+
+#### 48 Matters already finalised or pending
+
+(1) No order made by the Chief Judge under section 44 of this Act, or made by the Appellate Court on appeal from any such order, shall take away or affect any right or interest acquired for value and in good faith under any instrument of alienation registered before the making of any such order.
+
+(2) No payment made in good faith pursuant to or for the purposes of the original order shall be deemed to have been made without lawful authority merely because that order has been cancelled or amended by an order made under section 44 of this Act.
+
+(3) Notwithstanding that an application has been made under section 45 of this Act, any trustee or agent holding any money for distribution may, unless an injunction under section 19(1)(d) of this Act has been obtained and served on the trustee, distribute the money to the person entitled to it in accordance with the terms of the order to which the application relates.
+
+(4) Where such an injunction is obtained, the Chief Judge may, in the order made pursuant to the application or by a separate order, determine the persons to whom any money to which the injunction relates shall be paid and their relative shares or interests in the money.
+
+1953, No. 94, s. 452(8), (9), (15), (16)
+
+<a id="DLM290924"></a>
+
+#### 49 Appeals
+
+(1) Every order made by the Chief Judge under section 44 of this Act shall be subject to appeal to the Maori Appellate Court.
+
+(2) On the determination of any such appeal by the Maori Appellate Court, no further application in respect of the same matter shall be made to the Chief Judge under this section.
+
+1953, No. 94, s. 452(6)
+
+<a id="DLM290927"></a>
+
+## Part II The Maori Appellate Court
+
+### Constitution of Court
+
+<a id="DLM290929"></a>
+
+#### 50 Maori Appellate Court to continue
+
+There shall continue to be a court of record called the Maori Appellate Court, which shall be the same court as that existing under the same name immediately before the commencement of this Part of this Act.
+
+1953, No. 94, s. 37
+
+<a id="DLM290930"></a>
+
+#### 51 Constitution of Court
+
+(1) The Judges of the Maori Land Court for the time being shall be the Judges of the Maori Appellate Court.
+
+(2) Any 3 or more Judges shall have power to act as the Maori Appellate Court.
+
+(3) The Maori Appellate Court may sit in 2 or more divisions at the same time, and each division shall have all the powers and jurisdiction of the Maori Appellate Court.
+
+(4) The Chief Judge, or (in the absence of the Chief Judge) the Deputy Chief Judge, or (in the absence of the Chief Judge and the Deputy Chief Judge) either the senior Judge present or another Judge to be appointed in that behalf by the Chief Judge, shall preside in the Maori Appellate Court.
+
+(5) Proceedings in the Maori Appellate Court may be continued before Judges other than those before whom they were commenced.
+
+1953, No. 94, s. 38; 1974, No. 73, s. 48
+
+<a id="DLM290931"></a>
+
+#### 52 Officers of Maori Land Court to be officers of Maori Appellate Court
+
+The Registrars, Deputy Registrars, and other officers of the Maori Land Court shall, without further appointment, act in the same capacity in the Maori Appellate Court.
+
+1953, No. 94, s. 51
+
+<a id="DLM290932"></a>
+
+#### 53 Seal
+
+(1) The Maori Appellate Court shall have, in the custody of each Registrar, a seal, which shall be the seal of the Court and shall be used for sealing documents that require to be sealed.
+
+(2) The form of the seal shall be such as the Governor-General from time to time determines.
+
+(3) The seal in use at the commencement of this Act shall continue to be the seal of the Maori Appellate Court unless and until a new seal is duly prescribed by the Governor-General.
+
+1953, No. 94, s. 52
+
+### Procedural Provisions
+
+<a id="DLM290934"></a>
+
+#### 54 Successive appeals in respect of same matter
+
+Successive appeals to the Maori Appellate Court may be brought in respect of the same order at the suit of different persons, but no matter determined on appeal shall be again brought in question in any other appeal.
+
+1953, No. 94, s. 44
+
+<a id="DLM290935"></a>
+
+#### 55 Appeals to be by way of rehearing
+
+(1) Every appeal to the Maori Appellate Court shall be by way of rehearing.
+
+(2) No party, at the hearing of an appeal, shall be entitled to adduce any evidence that was not adduced at the earlier hearing, but the Maori Appellate Court may allow any such further evidence to be adduced if, in its opinion, it is necessary to enable it to reach a just decision in the case.
+
+(3) Nothing in subsection (2) of this section shall prevent the Maori Appellate Court from referring to any record or other document filed or held in the records of the Court although that record or document may not have been produced or referred to at the earlier hearing.
+
+(4) The evidence adduced at the earlier hearing shall be proved by the records of the Maori Land Court, and no other proof of that evidence shall be admitted except by leave of the Maori Appellate Court.
+
+1953, No. 94, s. 44a; 1962, No. 45, s. 4
+
+<a id="DLM290936"></a>
+
+#### 56 Powers of Court on appeal
+
+(1) On any appeal, the Maori Appellate Court may, by order, do such one or more of the following things as it thinks fit:
+
+- (a) It may affirm the order appealed from:
+- (b) It may annul or revoke that order, with or without the substitution of any other order:
+- (c) It may vary that order:
+- (d) It may direct the Maori Land Court to make such other or additional order as the Maori Appellate Court thinks fit:
+- (e) It may direct a rehearing by the Maori Land Court of the whole or any specified part of the matter to which the order relates:
+- (f) It may make any order that the Maori Land Court could have made in the proceedings:
+- (g) It may dismiss the appeal.
+
+(2) The Maori Appellate Court, in the exercise of the jurisdiction conferred on it by this section, may exercise, as though it were the Maori Land Court, any of the discretionary powers conferred upon that Court.
+
+1953, No. 94, s. 45; 1962, No. 45, s. 5
+
+<a id="DLM290937"></a>
+
+#### 57 Decision of majority to be decision of Court
+
+(1) The decision of the Maori Appellate Court shall be in accordance with the opinion of the majority of the Judges present.
+
+(2) If the Judges present are equally divided in opinion, the order appealed from or under review shall be deemed to be affirmed.
+
+1953, No. 94, s. 39
+
+### Jurisdiction and Orders
+
+<a id="DLM290939"></a>
+
+#### 58 Appeals from Maori Land Court
+
+(1) Except as expressly provided to the contrary in this Act or any other enactment, the Maori Appellate Court shall have jurisdiction to hear and determine appeals from any final order of the Maori Land Court, whether made under this Act or otherwise.
+
+(2) Any such appeal may be brought by or on behalf of any party to the proceedings in which the order is made, or any other person bound by the order or materially affected by it.
+
+(3) Every such appeal shall be commenced by notice of appeal given in the form and manner prescribed by the rules of Court within 2 months after the date of the minute of the order appealed from or within such further period as the Maori Appellate Court may allow.
+
+1953, No. 94, s. 42
+
+<a id="DLM290944"></a>
+
+#### 59 Appeals from provisional determinations
+
+(1) By leave of the Maori Land Court, but not otherwise, an appeal shall lie to the Maori Appellate Court from any provisional or preliminary determination of the Maori Land Court made in the course of any proceedings.
+
+(2) Any such appeal may be brought by or on behalf of any person who is materially affected by the determination appealed from, or who would be bound by an order made in pursuance of it.
+
+(3) The Maori Land Court may decline leave where it is satisfied that the interests of justice and of the parties would best be served by completing the proceedings before any appeal is made to the Maori Appellate Court.
+
+(4) When leave to appeal is so given, the Maori Land Court may either stay further proceedings in the matter or continue the same, but no final order shall be made until the appeal has been finally disposed of or dismissed.
+
+(5) When any such appeal has been determined by the Maori Appellate Court, no further appeal shall lie at the suit of any person from any final order made in those proceedings by the Maori Land Court, so far as the order conforms to the determination of the Maori Appellate Court.
+
+(6) Where no leave to appeal is sought against any provisional or preliminary determination by the Maori Land Court in any proceedings, the Maori Appellate Court may decline to hear any appeal against the final order of the Maori Land Court made in those proceedings if it is satisfied that the appellant had a reasonable opportunity to appeal against the provisional or preliminary determination and that the point that would be in issue on the appeal is substantially the same as that to which the provisional or preliminary determination related.
+
+1953, No. 94, s. 43
+
+<a id="DLM290945"></a>
+
+#### 60 Maori Land Court may state case for Maori Appellate Court
+
+(1) The Maori Land Court may, in any proceedings before it, state a case for the opinion of the Maori Appellate Court on any point of law that arises in those proceedings.
+
+(2) Any case stated under this section may be removed into the High Court under section 72 of this Act.
+
+(3) Subject to removal or appeal under section 72 of this Act, the decision of the Maori Appellate Court on any case stated under this section shall be binding on the Maori Land Court.
+
+<a id="DLM290946"></a>
+
+#### 61 High Court may state case for Maori Appellate Court
+
+(1) Where—
+
+- (a) Any question of fact relating to the interests or rights of Maori in any land or in any personal property arises in the High Court; or
+- (b) Any question of tikanga Maori arises in the High Court,—
+
+that Court may state a case and refer the same to the Maori Appellate Court.
+
+(2) The Maori Appellate Court shall—
+
+- (a) Consider any case referred to it under subsection (1) of this section; and
+- (b) Transmit a certificate of its opinion on the matter to the High Court.
+
+(3) The High Court may refer back any case to the Maori Appellate Court for further consideration.
+
+(4) Subject to subsection (3) of this section, where the High Court has stated a case for the opinion of the Maori Appellate Court on any question of tikanga Maori, the opinion of the Maori Appellate Court on that question shall be binding on the High Court.
+
+<a id="DLM290947"></a>
+
+#### 62 Additional members with knowledge and experience in tikanga Maori
+
+(1) Notwithstanding anything in any other provision of this Act, where any case is stated under section 61(1)(b) of this Act, for the opinion of the Maori Appellate Court, the Chief Judge may, if any party to the proceeding so requests, direct that, for the purpose of the hearing of that case, the Maori Appellate Court shall consist of—
+
+- (a) Three Judges of the Maori Land Court; and
+- (b) One or two other members (not being Judges of the Maori Land Court) to be appointed by the Chief Judge.
+
+(2) Each person appointed under subsection (1)(b) of this section shall possess knowledge and experience of tikanga Maori.
+
+(3) The Chief Judge shall, before appointing any person under subsection (1)(b) of this section for the purpose of any hearing, consult with the parties to the proceedings about the knowledge and experience of tikanga Maori that any such person should possess.
+
+(4) Before entering upon the exercise of the duties of his or her office, any member of the Maori Appellate Court appointed under subsection (1)(b) of this section shall take an oath before a Judge of the Maori Land Court that he or she will faithfully and impartially perform the duties of his or her office.
+
+(5) There shall be paid to any member of the Maori Appellate Court appointed under subsection (1)(b) of this section, out of public money, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Maori Appellate Court were a statutory Board within the meaning of that Act.
+
+<a id="DLM290948"></a>
+
+#### 63 Quorum and decision of Court
+
+(1) Where, in relation to any proceedings, the Maori Appellate Court is constituted under section 62 of this Act, the presence of all 4 members or all 5 members, as the case may require, shall be necessary to constitute a sitting of the Maori Appellate Court for the purposes of those proceedings.
+
+(2) The decision of a majority of the members shall be the decision of the Maori Appellate Court.
+
+(3) The decision of the Maori Appellate Court in every case shall be signed by the presiding member, and may be issued by the presiding member or by any other member of the Maori Appellate Court or by the Registrar of the Maori Appellate Court.
+
+<a id="DLM290949"></a>
+
+#### 64 Commencement of orders
+
+(1) Every order made by the Maori Appellate Court shall, subject to the provisions of this section, take effect or be deemed to have taken effect on a date to be specified in the order.
+
+(2) Different dates may be fixed by the Maori Appellate Court as the dates for the commencement of different provisions of any order.
+
+(3) In so far as an order of the Maori Appellate Court varies an order of the Maori Land Court, the order of the Maori Appellate Court may be made to take effect on a date not earlier than the date on which the order so varied would have taken effect if there had been no appeal.
+
+(4) Any order made by the Maori Land Court by direction of the Maori Appellate Court pursuant to section 56(1)(d) of this Act shall, in accordance with the terms of the order of the Maori Appellate Court, take effect on the date fixed by section 42 of this Act for the taking effect of the order appealed from, or from the date fixed by that section for the taking effect of orders of the Court, or from a date to be specified by the Maori Appellate Court.
+
+(5) If in any case the Maori Appellate Court fails to specify the date on which the order of the Court shall take effect, it shall take effect on the commencement of the day of the date of the minute of the order entered in the records of the Maori Appellate Court.
+
+1953, No. 94, s. 47
+
+<a id="DLM290950"></a>
+
+## Part III Provisions Relating To Both Courts
+
+<a id="DLM290951"></a>
+
+#### 65 Application
+
+The provisions of this Part of this Act apply in respect of the Maori Land Court and the Maori Appellate Court.
+
+1953, No. 94, s. 53
+
+### Procedural Provisions
+
+<a id="DLM290954"></a>
+
+#### 66 Conduct of proceedings generally
+
+(1) Any Judge conducting or presiding over any hearing may—
+
+- (a) Apply to the hearing such rules of marae kawa as the Judge considers appropriate:
+- (b) Make any ruling on the use of te reo Maori during the hearing, additional to the rights provided by section 68 of this Act.
+
+(2) Proceedings before the Court shall be conducted in such a way as, in the opinion of the Judge conducting or presiding over the proceedings, will best avoid unnecessary formality.
+
+(3) Nothing in subsection (1) or subsection (2) of this section shall derogate from any of the powers a Judge has to ensure that the proceedings of the Court are conducted in a proper manner.
+
+(4) No appeal shall lie against any decision of a Judge made for the purposes of this section.
+
+<a id="DLM290955"></a>
+
+#### 67 Powers of Judge to call conference and give directions
+
+(1) For the purpose of ensuring that any application or intended application may be determined in a convenient and expeditious manner, and that all matters in dispute may be effectively and completely determined, a Judge may at any time, either on the application of any party or intended party or without any such application, and on such terms as the Judge thinks fit, direct the holding of a conference of parties or intended parties or their counsel presided over by a Judge.
+
+(2) At any such conference, the Judge presiding may do all or any of the following things:
+
+- (a) With the consent of the applicant, amend the application to give better effect to the applicant’s intention:
+- (b) Settle the issues to be determined:
+- (c) Give directions as to service, and as to the public notification of the application and any hearing:
+- (d) Direct by whom and by what time any notice of intention to appear, or any statement in reply, shall be filed:
+- (e) Direct the filing of further particulars by any party:
+- (f) Direct further research by any party, or by the Registrar from the Court records:
+- (g) Direct the filing by any party of any valuation, land use, or other report that may assist the Court in determining any matter in issue:
+- (h) Fix a time by which affidavits or other documents shall be filed:
+- (i) Exercise any powers of direction or appointment vested in the Court or a Judge by the rules of Court in respect of applications of the class with which the Judge is dealing:
+- (j) Give such consequential directions as may be necessary:
+- (k) Fix a time and place for the hearing of the application.
+
+(3) Notwithstanding any of the foregoing provisions of this section, a Judge may, at any time before the hearing of an application has been commenced, exercise any of the powers specified in subsection (2) of this section without holding a conference under subsection (1) of this section.
+
+1972, No. 130, s. 10; 1977, No. 32, s. 14
+
+<a id="DLM290956"></a>
+
+#### 68 Parties and witnesses may use Maori language
+
+Without limiting anything in the Maori Language Act 1987, any party or witness in any proceedings before the Court may give evidence or address the Court in Maori.
+
+1975, No. 147, Second Schedule, clause 6
+
+<a id="DLM290957"></a>
+
+#### 69 Evidence in proceedings
+
+(1) The Court may act on any testimony, sworn or unsworn, and may receive as evidence any statement, document, information, or matter that, in the opinion of the Court, may assist it to deal effectively with the matters before it, whether the same would, apart from this section, be legally admissible in evidence or not.
+
+(2) The Court may itself cause such inquiries to be made, call such witnesses (including expert witnesses), and seek and receive such evidence, as it considers may assist it to deal effectively with the matters before it, but shall ensure that the parties are kept fully informed of all such matters and, where appropriate, given an opportunity to reply.
+
+(3) Subject to the foregoing provisions of this section, the Evidence Act 1908 shall apply to the Court, and to the Judges of the Court, and to all proceedings in the Court, in the same manner as if the Court were a Court within the meaning of that Act.
+
+1953, No. 94, s. 54
+
+<a id="DLM290959"></a>
+
+#### 70 Representation of parties, etc.
+
+(1) Any party or other person entitled to appear in any proceedings in the Court may appear—
+
+- (a) Personally; or
+- (b) By a barrister or solicitor of the High Court; or
+- (c) With the leave of the Court, by any other agent or representative.
+
+(2) Any leave under subsection (1)(c) of this section may be given on such terms as the Court thinks fit, and may at any time be withdrawn.
+
+(3) In any proceedings under this Act, the Court may appoint a barrister or solicitor—
+
+- (a) To assist the Court, where any application before the Court is unopposed and the Court considers that it should hear argument on any point; or
+- (b) To represent any person or class of person, where the Court considers that the interests of that person or class of person could be affected by any order that may be made in the proceedings.
+
+(4) A barrister or solicitor appointed under subsection (3) of this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the Court.
+
+1953, No. 94, s. 58
+
+<a id="DLM290960"></a>
+
+#### 71 Court may amend proceedings
+
+(1) In the course of any proceedings, the Court may, on the application of any party or of its own motion, amend any defects or errors in the proceedings.
+
+(2) All such amendments may be made on such terms as the Court thinks fit.
+
+1953, No. 94, s. 59
+
+<a id="DLM290961"></a>
+
+#### 72 Case may be stated for High Court
+
+(1) The Maori Appellate Court or, with the leave of the Chief Judge, the Maori Land Court, may, in any proceedings before it, state a case for the opinion of the High Court on any point of law that arises in those proceedings.
+
+(2) The Chief Judge may withdraw any such case at any time before it has been considered by the High Court.
+
+(3) The decision of the High Court on any case stated under this section shall be subject to appeal to the Court of Appeal, and any case so stated for the opinion of the High Court may be removed into the Court of Appeal for hearing.
+
+(4) The decision of the High Court or Court of Appeal, as the case may be, on any case stated under this section shall be binding on the Maori Land Court and the Maori Appellate Court.
+
+1953, No. 94, s. 67
+
+### General Provisions as to Orders
+
+<a id="DLM290965"></a>
+
+#### 73 Orders may be made subject to conditions
+
+(1) Any order may be made subject to the performance of any condition within such period as may be specified in the order.
+
+(2) Notwithstanding anything in section 42 of this Act or the rules of Court, no such order shall be sealed while it remains subject to a condition that has not yet been fulfilled.
+
+(3) Where an order has been made subject to the performance of any conditions, the Court may, without further application but subject to the giving of such notices (if any) as the Court may direct,—
+
+- (a) Amend or cancel the order on the failure to comply with the condition within the specified period; or
+- (b) Extend that period for such further time as the Court thinks fit.
+
+1953, No. 94, s. 34(8a); 1961, No. 129, s. 5(2)
+
+<a id="DLM290966"></a>
+
+#### 74 Orders not invalid for want of form, etc.
+
+(1) No order made by the Court shall be invalid merely because of any error, irregularity, or defect in its form, or in the practice or procedure of the Court.
+
+(2) No order shall be questioned or invalidated on the ground of any variance between the order as drawn up, sealed, and signed and the minute of the order; and, in the case of any such variance, the order shall prevail.
+
+1953, No. 94, ss. 34(8), 64(2)
+
+<a id="DLM290967"></a>
+
+#### 75 Orders nominally in favour of deceased persons
+
+(1) No order shall be invalid merely because it is made in favour or otherwise in respect of any person who is deceased at the time of the making, sealing, or date of the order.
+
+(2) In any such case, the order may, except as otherwise provided in this Act, at any time be amended by the Court so as to conform to the facts of the case as existing at the date of the order, and any such amendment shall take effect from the date of the amended order.
+
+1953, No. 94, s. 35
+
+<a id="DLM290968"></a>
+
+#### 76 Persons bound by orders affecting land
+
+Every order of the Court affecting the title to Maori land or any interest in any such land shall bind all persons having any estate or interest in that land, whether or not they were parties to or had notice of the proceedings in which the order was made, and whether or not they are subject to any disability.
+
+1953, No. 94, s. 63
+
+<a id="DLM290969"></a>
+
+#### 77 Orders affecting Maori land conclusive after 10 years
+
+(1) No order made by the Court with respect to Maori land shall, whether on the ground of want of jurisdiction or on any other ground whatever, be annulled or quashed, or declared or held to be invalid, by any court in any proceedings instituted more than 10 years after the date of the order.
+
+(2) Where there is any repugnancy between 2 orders each of which would otherwise, by reason of the lapse of time, be within the protection of this section, then, to the extent of any such repugnancy, the order that bears the earlier date shall prevail, whether those orders were made by the same or different courts.
+
+(3) Nothing in this section shall limit or affect the authority of the Chief Judge to cancel or amend any order under section 44 of this Act.
+
+1953, No. 94, s. 68; 1967, No. 124, s. 144(2); 1974, No. 73, s. 64(2)
+
+<a id="DLM290970"></a>
+
+#### 78 Exemptions from stamp duty
+
+Except as may be otherwise provided by this Act, no stamp duty shall be payable in respect of any order of the Court.
+
+1953, No. 94, s. 62
+
+<a id="DLM290972"></a>
+
+#### 79 Orders as to costs
+
+(1) In any proceedings, the Court may make such order as it thinks just as to the payment of the costs of those proceedings, or of any proceedings or matters incidental or preliminary to them, by or to any person who is or was a party to those proceedings or to whom leave has been granted by the Court to be heard.
+
+(2) The Court may make an order under subsection (1) of this section for the payment of costs by or to any person notwithstanding that that person is then deceased.
+
+(3) Where the Court is satisfied that any party to the proceedings has acted, not only on his or her own behalf, but on behalf of other persons having a similar interest in the proceedings, the Court shall have the same power to make an order for the payment of the costs of those proceedings by those other persons as it has under subsection (1) of this section in respect of that party.
+
+(4) At any stage of any proceedings, the Court may require any party to deposit any sum of money as security for costs, and, in default of that deposit being made, the Court may stay or dismiss the proceedings either wholly or in respect of the party so in default.
+
+(5) When any sum has been so deposited as security for costs, it shall be disposed of in such manner as the Court directs.
+
+(6) In any proceedings, the Court may make an order charging the whole or any part of the costs of the proceedings, and of any charges, fees, or expenses that, in the opinion of the Court, were reasonably and properly incurred by any party to the proceedings or by any other person for the purposes of or in relation to the proceedings, upon any land or interest in land or any revenues derived from any land or interest in land to which the proceedings relate, whether or not any other order is made in the proceedings in relation to the land.
+
+(7) Any order made under this section for the payment of costs or imposing a charge for costs may, when made in open court, either specify the sum or sums so payable or charged, or leave the amount to be determined by taxation in accordance with the rules of Court; but, in the latter case, the order as drawn up and sealed shall specify the sum or sums so determined by taxation.
+
+1953, No. 94, s. 57; 1962, No. 45, s. 6; 1974, No. 73, s. 49
+
+<a id="DLM290973"></a>
+
+#### 80 Taxation of costs
+
+(1) All costs, charges, or expenses charged or chargeable to any party in connection with or incidental to the prosecution of or opposition to any claim or application to the Court shall be subject to taxation in accordance with this section.
+
+(2) On application by or on behalf of the person chargeable, the Court may either tax any such costs, charges, or expenses or refer the same to the Registrar or other officer of the Court for taxation.
+
+(3) The Court may order a bill of items to be supplied for the purpose of any such taxation, or the taxing officer may require the production of such a bill.
+
+(4) Any such costs, charges, or expenses shall be subject to taxation although the person chargeable may have entered into an agreement as to the amount to be paid, and, if the Court or taxing officer thinks the agreement to be unfair or unreasonable, the Court or taxing officer may reduce the amount payable under the agreement.
+
+(5) The Court or taxing officer shall certify in writing the amount that should, in fairness to the parties, be paid in respect of any such costs, charges, or expenses, and the amount so certified shall be deemed to be the amount properly payable by the person chargeable.
+
+(6) This section shall not apply to any costs, charges, or expenses that are liable to taxation and review in accordance with the provisions of Part VIII of the Law Practitioners Act 1982.
+
+1953, No. 94, s. 451
+
+<a id="DLM290974"></a>
+
+#### 81 Enforcement of orders for payment of money
+
+(1) For the purpose of enforcing any order made by the Court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, transmit a copy of the order, under the Judge’s hand and the seal of the Court by which the order was made, to a District Court, where it shall be filed as of record in that Court.
+
+(2) On the filing of a copy of any such order, the order shall, so long as it remains in force, be deemed to be a Judgment of the District Court in an action for the recovery of a debt, and may be enforced accordingly in accordance with the practice of that Court.
+
+(3) For the purposes of this section, a certificate under the hand of a Judge of the Maori Land Court, with reference to any proceedings of that Court or of the Maori Appellate Court in the matter in which the order to be enforced was made, or setting forth any particulars relating to the performance or non-performance by any person of the requirements of that order, shall, unless the contrary is proved, be accepted by the District Court, and by all officers of that Court, as sufficient evidence of the facts so certified.
+
+(4) The filing in the District Court under this section of a copy of an order made by the Maori Land Court or the Maori Appellate Court shall not limit or affect any right or power of rehearing, appeal, amendment, or cancellation existing in respect of that order.
+
+1953, No. 94, s. 65
+
+<a id="DLM290975"></a>
+
+#### 82 Charging orders
+
+(1) Without limiting anything in section 81 of this Act, for the purpose of enforcing any order made by the Court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, order that the money payable or to become payable under the order shall be a charge on—
+
+- (a) Any Maori land; or
+- (b) Any legal or equitable interest in any Maori land; or
+- (c) Any revenues derived from any Maori land; or
+- (d) The proceeds of the alienation of any Maori land,—
+
+to which the person liable to pay the money is entitled.
+
+(2) Subject in the case of any interest in land to registration under subsection (6) of this section, the property shall become subject to a charge accordingly in favour of the person to whom for the time being and from time to time the money is or becomes payable.
+
+(3) A charging order shall specify, in such manner as to identify it, the property on which the charge is imposed.
+
+(4) A charging order may at any time be varied or discharged by the Court.
+
+(5) Nothing in section 86 of the Accident Rehabilitation and Compensation Insurance Act 1992 shall apply to any charge constituted under this section.
+
+(6) Where a charging order is made in respect of a registered estate or interest in any land, a duplicate or copy of the order under the seal of the Court may be delivered for registration to the appropriate District Land Registrar if the title to the land is under the Land Transfer Act 1952, or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the District Land Registrar in whose office the mining privilege is recorded.
+
+(7) The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate folium of the register book and against any relevant instrument of title, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
+
+(8) An order discharging or varying a charging order may be registered or recorded in the same manner as the charging order.
+
+<a id="DLM290978"></a>
+
+#### 83 Appointment of receiver to enforce charges, etc.
+
+(1) When, by or pursuant to this Act or any other enactment, any charge has been imposed upon—
+
+- (a) Any Maori land; or
+- (b) Any legal or equitable interest in any Maori land; or
+- (c) The revenue derived from any Maori land; or
+- (d) The proceeds of the alienation of any Maori land,—
+
+the Court may at any time and from time to time, for the purpose of enforcing that charge, appoint the Maori Trustee or any other fit person to be a receiver in respect of the property so charged.
+
+(2) The Court shall not appoint the Maori Trustee as a receiver under subsection (1) of this section unless it is satisfied that the Maori Trustee consents to the appointment.
+
+(3) If, in any proceeding before the Court, the title to any property that is the subject-matter of that proceeding is in dispute, the Court may, pending the determination by it of the dispute, appoint the Maori Trustee or any other fit person to be a receiver in respect of that property.
+
+(4) Subject to subsection (5) of this section, a receiver appointed under this section shall have all such rights, powers, duties, and liabilities as may be expressly conferred or imposed on the receiver by the Court, and such other incidental powers as may be reasonably necessary for the exercise of the powers so conferred.
+
+(5) No receiver appointed under this section shall have power to sell any Maori land, or to lease any such land otherwise than as provided in subsection (6) of this section.
+
+(6) Notwithstanding any of the provisions of this Act as to the alienation of Maori land, a receiver appointed under this section for the purpose of enforcing a charge may, in the receiver’s own name and with the leave of the Court, grant leases of any land so charged, or licences to remove timber, flax, kauri gum, minerals, or other substances from the land, for any term not exceeding 21 years, on such conditions and for such rent or other consideration as the receiver thinks fit.
+
+(7) Any lease or licence so granted in respect of land subject to the Land Transfer Act 1952 may be registered under that Act, and the District Land Registrar may register the same accordingly without requiring the production of any certificate of title.
+
+(8) Where a receiver has performed the functions for which he or she was appointed, or where the Court is satisfied for any other reason that the receiver should be discharged, the Court may make an order for the discharge of the receiver, and may, if necessary, appoint some other person to be a receiver in place of the receiver so discharged.
+
+(9) Where the receiver applies for discharge, the receiver shall file final accounts with the application, and, except where the receiver is the Maori Trustee, shall pay into Court any money held by the receiver in respect of the receivership.
+
+1953, No. 94, s. 33; 1964, No. 46, s. 5
+
+<a id="DLM290980"></a>
+
+#### 84 Court may order repayment out of money held by trustee, etc.
+
+If, in any case to which paragraph (a) or paragraph (b) of subsection (1) of section 83 of this Act applies, the Maori Trustee or any other person is holding or is entitled to receive, on trust for the owners or any of the owners of the land upon which the charge has been imposed, any money derived from the land, the Court may, whether or not it appoints a receiver under that section, cause notice of the charge to be given to the Maori Trustee or that other person, and, by order, may require the Maori Trustee or that other person to apply that money, in accordance with the terms of the order, in or towards the repayment of the amount secured by the charge.
+
+<a id="DLM290981"></a>
+
+#### 85 Enforcement by High Court of injunctions
+
+(1) For the purpose of enforcing any injunction issued by the Court, the Chief Judge may, on the application of any party or of the Chief Judge’s own motion, transmit a copy of the injunction, under the hand of the Chief Judge and the seal of the Court by which the injunction was issued, to any Registrar of the High Court, who shall file it as of record in that Court.
+
+(2) On the filing of a copy of any such injunction, the injunction shall be deemed to have been issued by the High Court, and may be enforced by writ of attachment or otherwise in accordance with the practice of that Court.
+
+(3) For the purposes of this section, a certificate under the hand of a Judge of the Maori Land Court, with reference to any proceedings of that Court or of the Maori Appellate Court in the matter in which the injunction was issued, or setting forth any particulars relating to the performance or non-performance by any person of the requirements of that injunction, shall, unless the contrary is proved, be accepted by the High Court and by all officers of that Court as sufficient evidence of the facts so certified.
+
+(4) The filing in the High Court under this section of a copy of an injunction issued by the Maori Land Court or the Maori Appellate Court shall not limit or affect any right or power of rehearing, appeal, amendment, or cancellation existing in respect of that order.
+
+1953, No. 94, s. 66(1)–(4)
+
+### Amendment of Orders, Warrants, and Records
+
+<a id="DLM290983"></a>
+
+#### 86 Amendment of orders, warrants, etc.
+
+(1) The Court or any Judge of the Court may at any time make or authorise to be made in any order, warrant, record, or other document made, issued, or kept by the Court all such amendments as are considered necessary to give effect to the true intention of any decision or determination of the Court, or to record the actual course and nature of any proceedings in the Court.
+
+(2) Every such amendment shall take effect as of the date of commencement of the order, warrant, record, or other document so amended.
+
+(3) Without limiting the foregoing provisions of this section, the Court may at any time during any proceedings direct the Registrar to make any amendment of any entry in the records of the Court that the Registrar is authorised to make under section 87 of this Act.
+
+1953, No. 94, s. 60
+
+<a id="DLM290984"></a>
+
+#### 87 Amendment of names of land owners in Court records and titles
+
+On the application of an owner of Maori freehold land, the Registrar may by order amend any entry in the records of the Court, or in any certificate or other instrument of title relating to the interest of the applicant in the land, if the Registrar is satisfied that an amendment is necessary to show correctly the name or description of the applicant, or the name by which the applicant is or desires to be commonly known, including, where the applicant is a married woman, her married name, or to distinguish between 2 or more persons having the same or similar names.
+
+1953, No. 94, s. 60a; 1974, No. 144, s. 3
+
+<a id="DLM290985"></a>
+
+#### 88 Amendment or cancellation of orders not to affect acquired rights
+
+(1) Where, whether pursuant to any provision of section 86 or section 87 of this Act or otherwise, any order, warrant, record, or other document is amended or cancelled, the amendment or cancellation shall not take away or affect any right or interest acquired in good faith and for value before the making of the amendment or cancellation.
+
+(2) If any order or other document so amended or cancelled has previously been registered by a District Land Registrar, the order of amendment or cancellation shall be transmitted to that Registrar, who shall make all necessary consequential amendments in the registration of the title to any land affected by the amendment or cancellation.
+
+1953, No. 94, s. 61
+
+### Contempt of Court
+
+<a id="DLM290987"></a>
+
+#### 89 Failure to comply with summons, etc.
+
+(1) Every person commits an offence who, after being summoned to attend to give evidence before the Court or to produce to the Court any papers, documents, records, or things, without sufficient cause—
+
+- (a) Fails to attend in accordance with the summons; or
+- (b) Refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Court to answer; or
+- (c) Fails to produce any such paper, document, record, or thing.
+
+(2) Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $300.
+
+(3) No person summoned to attend the Court shall be convicted of an offence against subsection (1) of this section unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed by the rules of Court.
+
+1908, No. 25, s. 9; 1980, No. 2, s. 4
+
+<a id="DLM290988"></a>
+
+#### 90 Power to remove for contempt
+
+If any person—
+
+- (a) Wilfully insults the Court or any member of it or any officer of the Court, during a sitting of the Court, or in going to or returning from any sitting; or
+- (b) Wilfully interrupts the proceedings of the Court or otherwise misbehaves while the Court is sitting; or
+- (c) Wilfully and without lawful excuse disobeys any order or direction of the Judge in the course of any proceedings before the Court,—
+
+any officer of the Court, with or without the assistance of any member of the Police or other person, may, by order of the Judge, take the offender into custody and detain the offender until the rising of the Court.
+
+1977, No. 121, s. 142
+
+<a id="DLM290989"></a>
+
+#### 91 Obstructing officers of Court
+
+Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 who wilfully obstructs or interferes with any Judge, Registrar, Receiver, or other officer of the Court in the execution of his or her powers or duties.
+
+1953, No. 94, s. 70
+
+### Rules of Court
+
+<a id="DLM290991"></a>
+
+#### 92 Constitution of Rules Committee
+
+(1) For the purposes of section 95 of this Act, there shall be a Rules Committee, to consist of—
+
+- (a) The Chief Judge:
+- (b) One other Judge appointed by the Chief Judge:
+- (c) A person nominated by the New Zealand Maori Council and appointed by the Chief Judge:
+- (d) The Secretary for Justice or a person nominated by the Secretary for Justice:
+- (e) The Chief Executive or a person nominated by the Chief Executive:
+- (f) A person appointed jointly by the Minister of Maori Affairs and the Minister of Justice:
+- (g) A barrister or solicitor of the High Court nominated by the Council of the New Zealand Law Society and appointed by the Chief Judge:
+- (h) Not more than 2 other persons appointed by the Minister.
+
+(2) Each appointed member shall hold office for such term, not exceeding 3 years, as may be specified in his or her instrument of appointment, but may from time to time be reappointed.
+
+(3) Any appointed member may resign by notice in writing to the Chief Judge or the Minister, as the case may require.
+
+(4) Without limiting section 8(4) of this Act, whenever the Chief Judge is unable to attend any meeting of the Rules Committee or to perform any other function of a member of that Committee, the Deputy Chief Judge may attend that meeting or perform that function in place of the Chief Judge.
+
+1953, No. 94, s. 70a(1)–(2); 1980, No. 67, s. 3(1); 1991, No. 39, s. 4(1)
+
+<a id="DLM290994"></a>
+
+#### 93 Fees and travelling allowances
+
+(1) The Rules Committee is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+
+(2) There shall be paid out of money appropriated by Parliament for the purpose to the members of the Rules Committee such fees, allowances, travelling allowances, and expenses as may be fixed in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+
+1953, No. 94, s. 70a(3), (4); 1980, No. 67, s. 3(1)
+
+<a id="DLM290995"></a>
+
+#### 94 Principal function of Rules Committee
+
+The principal function of the Rules Committee shall be to review and keep under review the rules of Court, and from time to time to make such recommendations to the Minister as it thinks fit for the amendment or revocation of any rules or the making of any new rules, to ensure that the rules are such as to facilitate the prompt, inexpensive, and just dispatch of the business of the Court and the administration of justice in the Court.
+
+1953, No. 94, s. 70a(5); 1980, No. 67, s. 3(1)
+
+<a id="DLM290996"></a>
+
+#### 95 Rules of Court
+
+(1) The Governor-General, with the concurrence of the Chief Judge and any 2 or more of the other members of the Rules Committee, may from time to time, by Order in Council, make rules of Court for the purposes of facilitating the prompt, inexpensive, and just dispatch of the business of the Court.
+
+(2) The power of making rules under this section shall extend to all matters of practice or procedure and matters relating to or concerning the effect or operation in law of any practice or procedure in any case within the jurisdiction of the Court; but shall not extend to the prescribing of fees.
+
+(3) Without limiting the generality of the foregoing provisions of this section, rules of Court may be made in respect of all or any of the following matters:
+
+- (a) Prescribing forms to be used for the purposes of any proceedings before the Court:
+- (b) Prescribing the district in which proceedings are to be commenced, and the procedure to be adopted where proceedings are commenced in one district but should, under this Act or the rules, have been commenced in another district:
+- (c) Prescribing the circumstances in which proceedings may be transferred from one district to another, and the procedure consequent on such transfer:
+- (d) Prescribing the form of the records of the Court and providing for the custody of such records:
+- (e) Providing for the receipt of and accounts for all money paid into or out of Court:
+- (f) Providing for the appointment and public notification of sitting days of the Court, empowering any Judge to appoint special sittings of the Court at such places and times as the Judge thinks fit, and authorising any Judge to hold a sitting of the Court at any place where the Court does not usually sit:
+- (g) Providing for the public notification of applications to the Court, and prescribing the circumstances in which any application or class of applications may be disposed of without public notification and without a hearing:
+- (h) Prescribing the manner in which and the procedure by which witnesses are to be summoned to appear before the Court:
+- (i) Prescribing the circumstances and manner in which and the procedure by which any Registrar may take evidence for use in any proceedings before the Court:
+- (j) Authorising a Registrar to hear and determine any uncontested proceedings, or to conduct and report upon any inquiry:
+- (k) Prescribing the class or classes of proceedings in which the jurisdiction and powers of the Court may be exercised by a Registrar in accordance with section 39 of this Act:
+- (l) Prescribing, according to the nature of the proceedings and the amount involved, the costs and charges to be paid by any party in any proceedings before the Court to any other party, in addition to the money paid out of pocket:
+- (m) Providing for the drawing up in writing, sealing, and signing of orders of the Court, or the minuting and other evidencing of any such orders or class of order, and the issuing of duplicate orders for evidentiary and registration purposes; and prohibiting the formal issuing of any order until the time for appeal has expired and any conditions attached to the order have been fulfilled or security for the performance of any such conditions has been given to the satisfaction of the Court, or until any necessary plan sufficient for the purposes of registration under the Land Transfer Act 1952 has been prepared, or until any stamp duty payable has been paid:
+- (n) Prescribing the terms and conditions on which appeals to the Maori Appellate Court may be brought, prosecuted, or withdrawn:
+- (o) Requiring any appellant to give security for the costs of the appeal, and providing for the dismissal of an appeal by the Maori Land Court or by a Judge of that Court on the ground of the failure of the appellant to conform to any such requirement, or to prosecute the appeal in accordance with the rules:
+- (p) Prescribing the classes of person before whom affidavits, declarations, or affirmations to be used in any proceedings before the Court may be sworn or made within or outside New Zealand.
+
+(4) Rules of Court made under this section shall take effect from the date specified in that behalf by the Order in Council by which the rules are made.
+
+1953, No. 94, ss. 25, 40; 1980, No. 67, s. 3(2), (3)
+
+### Fees
+
+<a id="DLM291200"></a>
+
+#### 96 Regulations
+
+Notwithstanding anything in section 95 of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) Prescribing the matters in respect of which fees are payable under this Act:
+- (b) Prescribing scales of fees for the purposes of this Act and for the purposes of any proceedings before the Maori Land Court or the Maori Appellate Court, whether under this Act or any other enactment:
+- (c) Prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
+- (d) Conferring on a Judge, a Registrar, a Deputy Registrar, or any other person the power to determine the amount of the fee payable in a particular case and whether any fees should be refunded, remitted, or reduced.
+
+1953, No. 94, s. 70B; 1991, No. 39, s. 5(1)
+
+### Miscellaneous Provisions
+
+<a id="DLM291202"></a>
+
+#### 97 Practice notes
+
+The Chief Judge, with the concurrence of at least 2 other Judges, may from time to time, for the guidance of parties to any class or classes of proceedings and their advisers, issue such instructions or suggestions (not being inconsistent with this Act or the rules of Court) by way of practice notes as may be necessary or desirable for the proper conduct of such proceedings.
+
+1953, No. 94, s. 25A; 1976, No. 148, s. 3
+
+<a id="DLM291203"></a>
+
+#### 98 Maori Land Court Special Aid Fund
+
+(1) There shall be paid out of public money into a fund to be known as the Maori Land Court Special Aid Fund (in this section referred to as the Fund) such amounts as are from time to time appropriated by Parliament for the purpose.
+
+(2) The Fund shall be held by the Chief Registrar of the Maori Land Court.
+
+(3) The Court may from time to time make orders for the payment from the Fund of the reasonable legal costs or the reasonable out-of-pocket expenses or both of—
+
+- (a) Any person or class of person heard or represented in any proceedings before the Court:
+- (b) Any barrister or solicitor appointed to assist the Court under section 70(3)(a) of this Act.
+
+(4) A duplicate of any order made by the Court under subsection (3) of this section shall be forwarded by post to the appropriate District Legal Services Committee as soon as practicable after the making of the order.
+
+(5) No person in whose favour an order has been made under subsection (3) of this section may apply for or be granted assistance under the Legal Services Act 1991 in respect of the same matter.
+
+(6) Where an order is made under subsection (3) of this section, the Court may also make an order charging any real or personal property of the person or class of person in whose favour the first order is made, or of any other owners whose interests are or could have been affected by any order made in the proceedings to which the grant of aid relates, with the whole or any part of the amount so ordered to be paid out of the Fund, and fixing the terms and conditions on which the amount charged is to be repaid.
+
+(7) Every charge created by an order of the Court under subsection (6) of this section shall be in favour of the Maori Trustee on behalf of the Crown.
+
+(8) Any such charge may be registered against any interest in land to which it relates in accordance with Part V of this Act.
+
+(9) Except as the Court may otherwise order, there shall also be paid out of the Fund—
+
+- (a) The reasonable fees and reasonable expenses of any accountant to whom a Judge refers a matter under section 40(3) of this Act; and
+- (b) All reasonable costs and reasonable out-of-pocket expenses of any person called by the Court as a witness under section 69(2) of this Act; and
+- (c) The reasonable fees and reasonable expenses of any barrister or solicitor appointed under section 70(3) of this Act; and
+- (d) The reasonable fees and reasonable expenses of any person appointed as a receiver under section 83 of this Act; and
+- (e) The reasonable fees and reasonable expenses of any person appointed as an examining officer under section 280 of this Act to investigate the affairs of a Maori incorporation.
+
+1953, No. 94, s. 57A; 1974, No. 73, s. 50
+
+<a id="DLM291209"></a>
+
+## Part IV Administration of Estates
+
+<a id="DLM291210"></a>
+
+#### 99 Interpretation
+
+(1) In this Part of this Act, unless the context otherwise requires,—
+
+“Administration” means probate of the will of a deceased person; and includes letters of administration of the estate of a deceased person, granted with or without the will annexed, for general, special, or limited purposes; and, in the case of the Maori Trustee or the Public Trustee or a trustee company, also includes an order to administer and an election to administer:
+
+“Administrator” means any person to whom administration is granted; and includes the Maori Trustee or the Public Trustee or a trustee company where that official or company is deemed to be an executor or administrator by reason of having filed an election to administer:
+
+“Maori freehold land” includes land that is vested in the Maori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955:
+
+“Trustee company” means a trustee company within the meaning of the Trustee Companies Act 1967.
+
+(2) For the purposes of this Part of this Act, a beneficial interest in Maori freehold land shall be deemed to include the interest of the freehold owner in all buildings and other fixtures attached to the land, and all things growing on the land.
+
+1953, No. 94, ss. 132A(1), 146; 1967, No. 124, s. 74
+
+<a id="DLM291222"></a>
+
+#### 100 Application of this Part
+
+(1) Subject to subsection (2) of this section, this Part of this Act applies to all estates of deceased persons (whether or not Maori) comprising in whole or in part any beneficial interest in Maori freehold land.
+
+(2) This Part of this Act does not apply—
+
+- (a) Where administration of the estate of the deceased owner has been granted before the commencement of this Act; or
+- (b) In respect of any beneficial interest in Maori freehold land, owned by the deceased person at his or her death, that has been vested in the person or persons entitled to the interest before the commencement of this Act; or
+- (c) To the estate of a person who dies before the 1st day of July 1994 leaving a will executed before the commencement of this Act;—
+
+and in any such case the law applying immediately before the commencement of this Act shall continue to apply as if this Act had not been passed.
+
+1953, No. 94, ss. 113(1), (2), (8), 116(5); 1967, No. 124, ss. 86(1), 88(14)
+
+<a id="DLM291224"></a>
+
+#### 101 General law to apply subject to this Part
+
+All other enactments and rules of law relating to—
+
+- (a) Applications for and grant of administration of estates of deceased persons; and
+- (b) The administration of such estates; and
+- (c) The bringing and settling of claims against such estates; and
+- (d) Succession to property owned by deceased persons at their death,—
+
+shall, in relation to estates to which this Part of this Act applies, be read subject to this Part.
+
+1953, No. 94, ss. 110, 132(4); 1962, No. 45, s. 34(2); 1967, No. 124, ss. 75, 76(1), 79, 80(1); 1974, No. 73, s. 25; 1976, No. 148, s. 7(2)
+
+### Grant of Administration and Settlement of Claims
+
+<a id="DLM291226"></a>
+
+#### 102 Jurisdiction of High Court continued
+
+The High Court shall continue to have jurisdiction and authority in relation to—
+
+- (a) The granting of administration of estates to which this Part of this Act applies; and
+- (b) The hearing and determining of proceedings in respect of testamentary and other matters relating to such estates.
+
+1969, No. 52, s. 5
+
+<a id="DLM291227"></a>
+
+#### 103 Jurisdiction of High Court where administration granted by Maori Land Court
+
+The High Court may, in respect of any estate of which a grant of administration has previously been made by the Maori Land Court, exercise any jurisdiction that it could have exercised if the grant of administration had been made by the High Court.
+
+1967, No. 124, s. 87(4); 1972, No. 135, s. 13(1)
+
+<a id="DLM291228"></a>
+
+#### 104 Liability of Maori land for payment of debts of estate
+
+(1) No Maori freehold land, and no beneficial interest in any Maori freehold land or in a Maori reserve or in any Maori customary land, owned by any person who died before the 1st day of April 1968 shall be available for the payment of any of that person’s debts or liabilities.
+
+(2) Except as provided in subsection (3) of this section, no Maori freehold land, and no beneficial interest in any Maori freehold land or in a Maori reserve or in any Maori customary land, owned by any person who has died or dies on or after the 1st day of April 1968 shall be available for the payment of any of that person’s debts or liabilities.
+
+(3) Where the owner of any Maori freehold land or any beneficial interest in Maori freehold land has died or dies after the 1st day of April 1968, all revenue derived from that land or interest in land shall be available for the payment of that person’s debts and liabilities.
+
+(4) Subject to subsection (5) of this section, nothing in subsection (3) of this section shall prevent—
+
+- (a) The vesting of any such interest in Maori freehold land in the persons beneficially entitled to the interest; or
+- (b) The making of an assignment vesting in the administrator of the estate of the deceased owner the right to receive revenue from the deceased owner’s Maori freehold land or the deceased owner’s beneficial interest in Maori freehold land.
+
+(5) Where any person is beneficially entitled to a deceased owner’s beneficial interest in Maori freehold land, the vesting of that beneficial interest in that person shall not entitle that person to receive, in priority to any creditor of the deceased person, revenue from that beneficial interest.
+
+(6) When any person has died before the 1st day of April 1968 possessed of a freehold interest in Maori land that is subject to a contract of sale or to any lease or other alienation, the freehold interest of the deceased shall, for the purposes of this section, be deemed to include the deceased’s interest in all purchase money, rent, and other money payable in respect of that alienation and not actually paid before the deceased’s death, whether such money became due and payable before or after that death.
+
+(7) Nothing in subsection (1) or subsection (2) of this section shall limit or affect—
+
+- (a) Any mortgage or charge to which any such land is subject at the death of the owner; or
+- (b) Any liability for the payment of rates or taxes; or
+- (c) Any provision in any will by which any Maori freehold land or any beneficial interest in it is expressly devised in trust for, or charged with, the payment of debts or liabilities, so long as that provision does not authorise or require the sale of that land or interest in land to meet payment of any debts or liabilities; or
+- (d) Any valid assignment or charge of any money arising out of the alienation of Maori freehold land or any beneficial interest in Maori freehold land, or the revenue derived from that money, made in favour of a State Loan Department or of the Crown.
+
+(8) For the purposes of this section, an interest in Maori land shall be deemed to include an interest in personal property to which any person is entitled by virtue of an interest in any land that is subject to Part II of the Maori Affairs Restructuring Act 1989.
+
+1958, No. 94, s. 182; 1962, No. 45, s. 34(2); 1963, No. 123, s. 8(2); 1967, No. 124, ss. 73(3), 77, 88(12)
+
+<a id="DLM291230"></a>
+
+#### 105 Duty payable on succession to Maori land
+
+(1) Notwithstanding anything to the contrary in the Estate and Gift Duties Act 1968, the interests in Maori land owned by any Maori who has died before the 1st day of April 1968 shall not be included as part of the owner’s dutiable estate under that Act.
+
+(2) Subject to the succeeding provisions of this section, the beneficial interests in Maori freehold land of any Maori who has died or dies on or after the 1st day of April 1968 shall be included in the owner’s dutiable estate for the purposes of the Estate and Gift Duties Act 1968.
+
+(3) The duty chargeable on the estate of any Maori who died before the 1st day of April 1975 shall not exceed the total amount that would be chargeable by way of duty and of special succession fee under section 120 of this Act, if the beneficial interests of the deceased in Maori freehold land were not included as part of the dutiable estate for the purposes of the Estate and Gift Duties Act 1968, but there was chargeable in respect of all such interests the special succession fee prescribed by that section.
+
+(4) For the purposes of section 10 of the Estate and Gift Duties Act 1968, any dutiable gift by a Maori of any interest in Maori land made at any time before the 1st day or April 1968 shall be deemed to have been made more than 3 years before the donor’s death.
+
+(5) For the purposes of this section, on application by the administrator of an estate, the Registrar shall certify as to the value of any undivided interest in Maori freehold land belonging to the estate if the value of the interest, in the Registrar’s opinion, does not exceed $15,000; and the value so certified shall be accepted for the purposes of the Estate and Gift Duties Act 1968.
+
+(6) The Registrar shall assess the value of an interest for the purposes of subsection (5) of this section as at the date of the owner’s death from the information available to the Registrar and in accordance with the rules of Court.
+
+(7) For the purposes of the Estate and Gift Duties Act 1968, the dutiable estate of a deceased person shall not include any estate or interest in land set apart under section 338 of this Act as a Maori reservation.
+
+1953, No. 94, s. 131; 1955, No. 106, s. 3; 1967, No. 124, s. 78; 1968, No. 35, s. 99; 1974, No. 73, s. 27(2)(b); 1979, No. 136, s. 13
+
+<a id="DLM291232"></a>
+
+#### 106 Special provisions relating to testamentary promises and family protection
+
+(1) Notwithstanding anything in the Law Reform (Testamentary Promises) Act 1949 but subject to subsection (3) of this section, no order may be made under that Act in respect of any estate to which this Part of this Act applies having the effect of alienating any beneficial interest in Maori freehold land belonging to the estate of any person to whom that interest could not have been left by the deceased owner by will.
+
+(2) Notwithstanding anything in the Family Protection Act 1955 but subject to subsection (3) of this section, no order may be made under that Act in respect of any estate to which this Part of this Act applies having the effect of alienating any beneficial interest in Maori freehold land belonging to the estate of any person other than a child or grandchild of the deceased owner.
+
+(3) Nothing in subsection (1) or subsection (2) of this section shall limit the power of the High Court to make an order conferring the right to reside in any dwelling or affecting any income derived from any beneficial interest in Maori freehold land.
+
+(4) For the purposes of the Family Protection Act 1955, a Maori who, before the 1st day of April 1952, was married to another Maori in accordance with tikanga Maori, and whose marriage to the deceased was subsisting at the time of the death of the deceased, shall be deemed to have been the widower or widow of the deceased unless at the time of the death of the deceased either party was legally married to some other person.
+
+1953, No. 94, s. 118(4), (5); 1962, No. 45, s. 8(1); 1964, No. 46, s. 7; 1967, No. 124, s. 80(2), (3)
+
+<a id="DLM291233"></a>
+
+#### 107 Special provisions relating to status of children, etc.
+
+(1) In any will of a Maori that was made before the 1st day of January 1970 (being the date of the commencement of the Status of Children Act 1969),—
+
+- (a) The term “child”, in relation to the person who made the will or any other person referred to in the will, or any term of the same meaning, shall, unless a contrary intention appears from the will, be construed as including any child of that person, whether legitimate or illegitimate, who is capable in accordance with tikanga Maori of taking Maori freehold land by way of intestate succession from that person:
+- (b) The term “heir”, or “next-of-kin”, or any similar term used in relation to the person who made the will with reference to any specific property, shall, unless it is expressly stated to the contrary in the will, be construed as referring to the person or persons who, in accordance with the provisions of this Part of this Act, would be entitled to succeed to that property on the death of the person who made the will if that person had died intestate with respect to that property.
+
+(2) Where any term referred to in paragraph (a) or paragraph (b) of subsection (1) of this section appears in a will of a Maori who died on or after the 1st day of April 1968 but before the 24th day of October 1969 (being the date of the commencement of subsections (1) to (3) of section 4 of the Maori Purposes Act 1969), that term shall be construed in the same manner as it would have been had the person who made the will not been Maori.
+
+(3) Sections 37 and 38 of the Property Law Act 1952 shall be read subject to the provisions of this section.
+
+1953, No. 94, s. 115(1), (2), (3); 1967, No. 124, ss. 87(2), 88(2); 1969, No. 127, s. 4
+
+### Distribution of Estates
+
+<a id="DLM291238"></a>
+
+#### 108 Disposition by will
+
+(1) Except as provided by subsections (2) and (3) of this section, no owner of any beneficial interest in any Maori freehold land has the capacity to dispose of that interest by will.
+
+(2) An owner of a beneficial interest in Maori freehold land may leave that interest by will to any person who belongs to any one or more of the following classes:
+
+- (a) Children and remoter issue of the testator:
+- (b) Any other persons who would be entitled under section 109(1) of this Act to succeed to the interest if the testator died intestate:
+- (c) Any other persons who are related by blood to the testator and are members of the hapu associated with the land:
+- (d) Other owners of the land who are members of the hapu associated with the land:
+- (e) Whangai of the testator:
+- (f) Trustees of persons referred to in any of paragraphs (a) to (e) of this section.
+
+(3) Subsection (2)(e) of this section shall have effect notwithstanding anything in section 19 of the Adoption Act 1955.
+
+(4) Any owner of a beneficial interest in Maori freehold land may by will leave that interest to the owner’s spouse for life or for any shorter period.
+
+(5) Any provision in a will purporting to leave a beneficial interest in Maori freehold land to any person otherwise than in accordance with subsection (2) or subsection (4) of this section shall be void and of no effect; and that interest shall, unless disposed of in accordance with either of those subsections by some other provision of the will, pass to the persons entitled on intestacy.
+
+(6) Where any beneficial interest in Maori freehold land is left by will to any trustee, the trustee shall not have power under the will or under any Act to sell the interest; and any provision in the will purporting to confer such power shall be void and of no effect.
+
+<a id="DLM291241"></a>
+
+#### 109 Succession to Maori freehold land on intestacy
+
+(1) Subject to subsection (2) of this section, on the death intestate of the owner of any beneficial interest in Maori freehold land, the persons primarily entitled to succeed to that interest, and the proportions in which they are so entitled, shall be determined in accordance with the following provisions:
+
+- (a) Where the deceased leaves issue, the persons entitled shall be the child or children of the deceased living at his or her death, in equal portions if more than one, together with the issue living at the death of the deceased of any child of the deceased who died before the deceased, that issue to take through all degrees, according to their stocks, in equal portions if more than one, the portion to which their parent would have been entitled if living at the death of the deceased:
+- (b) Where the deceased leaves no issue, but leaves brothers and sisters, the persons entitled shall be the deceased’s brothers and sisters living at the death of the deceased (including brothers and sisters of the half blood descended from the parent or other ascendant through whom the deceased received his or her entitlement to that interest), in equal portions if more than one, together with the issue living at the death of the deceased of any such brother or sister of the deceased who died before the deceased, that issue to take through all degrees, according to their stocks, in equal portions if more than one, the portion to which their parent would have been entitled if living at the death of the deceased:
+- (c) Where the deceased leaves no issue and no brothers and sisters, the persons entitled to succeed shall be ascertained always by reference to the derivation of entitlement by the deceased and shall be the issue, living at the deceased’s death, of the person nearest in the chain of title to the deceased who has issue living at the deceased’s death, that issue to take through all degrees, according to their stocks, in equal shares if more than one.
+
+(2) Where the owner of a beneficial interest in any Maori freehold land dies intestate leaving a surviving spouse, that spouse shall, subject to subsection (4) of this section, be entitled as of right to an interest for life or until remarriage in that interest.
+
+(3) Such a surviving spouse may, on the death of the deceased or at any time thereafter, surrender in writing his or her entitlement under subsection (2) of this section, whereupon the Court shall vest the interest absolutely in the persons entitled to succeed to the interest.
+
+(4) A surviving spouse shall not be entitled under subsection (2) of this section if, at the date of the death of the owner, a separation order, or a separation agreement made by deed or other writing, is in force in respect of the marriage between the surviving spouse and the owner.
+
+1967, No. 124, s. 76a(2); 1974, No. 73, s. 25; 1976, No. 148, s. 18; 1978, No. 70, s. 9
+
+<a id="DLM291248"></a>
+
+#### 110 Succession on intestacy to property other than Maori land
+
+(1) Except as otherwise expressly provided in this Act, the persons entitled on the complete or partial intestacy of a Maori to succeed to that person’s estate, so far as it comprises property that is not a beneficial interest in Maori freehold land, shall be determined in accordance with the law governing succession to the estates of persons who are not Maori.
+
+(2) The right of any person to succeed to any property in accordance with subsection (1) of this section shall not be affected by the fact that the claimant or any person through whom his or her claim is derived is or was illegitimate.
+
+1953, No. 94, s. 116(1); 1964, No. 46, s. 6; 1967, No. 124, s. 88(3)
+
+<a id="DLM291249"></a>
+
+#### 111 Interests in General land of deceased Maori
+
+(1) On application by the administrator of any Maori who has died possessed of any freehold interest in General land, the Court may make an order vesting that interest in the administrator or in the person entitled to succeed to the interest under the will or on the intestacy of the deceased.
+
+(2) For the purposes of an application under subsection (1) of this section, the Court may, without further inquiry, accept the certificate of the applicant that the person named in the certificate is entitled to succeed to the interest.
+
+(3) The making of a vesting order under this section shall not absolve the administrator from any liability incurred by the administrator in respect of his or her duties; and, for the purposes of determining any such liability, the making of the vesting order shall be regarded as if it had been a conveyance of the interest by the administrator to the person in whom the interest is vested by the Court.
+
+1953, No. 94, s. 145; 1974, No. 73, s. 24
+
+<a id="DLM291250"></a>
+
+#### 112 Transmission of Maori land to administrator
+
+(1) On application by the administrator of any estate to which this Part of this Act applies, the Maori Land Court may make an order vesting any beneficial interest in Maori freehold land belonging to the estate in the administrator.
+
+(2) An application under subsection (1) of this section may be dealt with by the Court on such conditions as to notice as the Court thinks fit, and the Court may dispense with the appearance of any party.
+
+(3) An order made by the Court under subsection (1) of this section may be registered under the Land Transfer Act 1952.
+
+1953, No. 94, s. 134; 1967, No. 124, s. 81
+
+<a id="DLM291251"></a>
+
+#### 113 Maori Land Court to determine beneficial entitlements to Maori land
+
+(1) On an application by the administrator or by any person interested or by the Registrar, the Court shall determine the persons (in this section referred to as the beneficiaries) who are legally entitled to succeed to any beneficial freehold interest in Maori freehold land belonging to any estate to which this Part of this Act applies, and shall define the proportions of the several beneficiaries.
+
+(2) Every determination made for the purposes of this section shall be recorded in the minutes of the Court, but it shall not be necessary for the Court to draw up in writing any order with respect to its determination.
+
+(3) Where any freehold interest in land has been devised by will to a trustee other than a bare trustee, the trustee shall be deemed for the purposes of this section to be the beneficiary.
+
+(4) In considering any application under this section, the Court may require such evidence as it thinks fit, but may, without further inquiry, accept the certificate of the administrator that the person named in the certificate is entitled to succeed to the interest to which the application relates.
+
+(5) Until the Court has made a determination under this section in respect of any beneficial freehold interest in Maori freehold land belonging to any estate, no vesting order may be made in respect of that interest under section 117 or section 118 of this Act.
+
+(6) The making of a determination under this section shall not absolve the executor or administrator from any liability incurred by the executor or administrator in respect of his or her duties.
+
+1953, No. 94, ss. 135, 145(2); 1974, No. 73, s. 24
+
+<a id="DLM291252"></a>
+
+#### 114 Succession to Maori land on intestacy where no person primarily entitled
+
+(1) If, in respect of any estate to which this Part of this Act applies, the Court is of the opinion that no person is primarily entitled to succeed to any beneficial freehold interest in Maori freehold land in accordance with section 109 of this Act, it shall determine the persons entitled to succeed in accordance with tikanga Maori.
+
+(2) In any case where customary links with the land have been severed or cannot for any reason be ascertained, the Court may determine who is entitled to succeed by taking into account tikanga Maori applicable to the situation, and, in doing so, the Court may consider—
+
+- (a) The means by which the interest was acquired; and
+- (b) The origin and nature of the interest; and
+- (c) The persons entitled to succeed to any other interest owned by the deceased at his or her death, and the nature of that interest; and
+- (d) The nature of any other property owned by the deceased at his or her death.
+
+(3) If, in any case, the Court is of the opinion that no person is entitled to succeed in accordance with section 109 of this Act or with tikanga Maori, it may, by order, vest the interest or shares—
+
+- (a) In the trustees of a putea trust constituted under section 212 of this Act; or
+- (b) In the other owners.
+
+1967, No. 124, s. 76A(1); 1974, No. 73, s. 25
+
+<a id="DLM291253"></a>
+
+#### 115 Court may make provision for whangai
+
+(1) In the exercise of its powers under this Part of this Act in respect of any estate, the Court may determine whether a person is or is not to be recognised for the purposes of this section as having been a whangai of the deceased owner.
+
+(2) Where, in any such case, the Court determines that a person is to be recognised for the purposes of this section as having been a whangai of the deceased owner, it may make either or both of the following orders:
+
+- (a) An order that the whangai shall be entitled to succeed to any beneficial interest in any Maori freehold land belonging to the estate to the same extent, or to any specified lesser extent, as that person would have been so entitled if that person had been the child of the deceased owner:
+- (b) An order that the whangai shall not be entitled to succeed, or shall be entitled to succeed only to a specified lesser extent, to any beneficial interest in Maori freehold land to, or than that, which that person would otherwise be entitled to succeed on the death of that person’s parents or either of them.
+
+(3) Every order under subsection (2) of this section shall have effect notwithstanding anything in section 19 of the Adoption Act 1955.
+
+<a id="DLM291255"></a>
+
+#### 116 Court may make special provision relating to income
+
+(1) Subject to subsection (2) of this section, in the exercise of its powers under this Part of this Act in respect of any estate, the Court may make an order conferring on any person the right to the whole or any part of the income derived from any beneficial interest in Maori freehold land, or to the whole or any part of the proceeds of sale of any such interest, belonging to the estate, for life or for any shorter period.
+
+(2) The Court shall not make an order under this section in favour of any person whose claim, in the opinion of the Court, fell or falls within the jurisdiction of the High Court under the Law Reform (Testamentary Promises) Act 1949 or the Family Protection Act 1955.
+
+(3) In enacting this provision, Parliament has in mind particularly the possibility of injustice arising in individual cases from the prohibitions enacted by this Act against the alienation of beneficial interests in Maori freehold land to persons outside defined classes, and is therefore desirous of conferring on the Court some flexible, if limited, powers to ameliorate any such injustice.
+
+<a id="DLM291256"></a>
+
+#### 117 Vesting in persons beneficially entitled following grant of administration
+
+(1) Subject to section 119 of this Act, where administration of any estate to which this Part of this Act applies has been granted, the Court may, on the application of the administrator or of any person interested, make an order vesting any beneficial interest in Maori freehold land belonging to the estate in the persons (in this section referred to as the beneficiaries) who are legally entitled to succeed to the interest.
+
+(2) An administrator may make an application under this section notwithstanding that the interest to which it relates has not been vested in the administrator under section 112 of this Act.
+
+(3) In disposing of any interest of a deceased owner under this section, the Court may exercise all or any of the following powers:
+
+- (a) The Court may exercise with respect to the whole or any part of the interest any jurisdiction that it would have had authority to exercise under any of the provisions of this Act, if application had been duly made in accordance with this Act and with the rules of Court:
+- (b) The Court may, with the consent of a beneficiary, vest the whole or any part of the interest of that beneficiary in any other person who is entitled to acquire or succeed to that interest:
+- (c) The Court may give effect to any arrangement or agreement whereby the interest of any beneficiary is to be vested in any other beneficiary or in any other person who is entitled to acquire or succeed to that interest, but no person shall be excluded from any interest to which that person is entitled without that person’s consent.
+
+(4) For the purposes of subsection (3)(c) of this section, any agreement or arrangement may, in the case of a person under disability, be entered into or made on behalf of that person by a trustee appointed under Part XII of this Act, or, if no such trustee is appointed, by any other responsible person.
+
+(5) Where any beneficial freehold interest in land has been devised by the will of the deceased owner to a trustee other than a bare trustee, the trustee shall, for the purposes of this section, be deemed to be the beneficiary.
+
+(6) In any case to which subsection (5) of this section applies, the existence of the trust shall be stated on the face of the relevant vesting order.
+
+(7) Nothing in this section shall limit or affect any right or remedy to which any person may be entitled in respect of any act done by any other person as administrator of any estate.
+
+(8) Any money held by the Maori Trustee or any other agent for any person at the date of that person’s death, being the proceeds of the alienation of any Maori freehold land, shall be deemed for the purposes of subsection (3)(c) of this section to be interests in Maori freehold land; and the Court may dispose of that money accordingly by making an order for payment of it under section 242 of this Act.
+
+(9) Nothing in subsection (8) of this section shall impose any liability on the Maori Trustee or other agent in respect of any payment out of the proceeds of sale after the death of the deceased if the payment was made by the Maori Trustee or other agent without knowledge of the owner’s death.
+
+1953, No. 94, s. 136; 1957, No. 81, s. 2(1); 1961, No. 129, s. 7; 1963, No. 123, s. 4; 1967, No. 124, ss. 78a(8), 81a(3); 1973, No. 106, s. 17; 1974, No. 73, ss. 22, 26; 1976, No. 148, ss. 19, 20(1)
+
+<a id="DLM291257"></a>
+
+#### 118 Vesting in persons beneficially entitled where no grant of administration
+
+(1) Subject to section 119 of this Act, where—
+
+- (a) Administration of any estate to which this Part of this Act applies has not been granted; or
+- (b) The administrator of any estate to which this Part of this Act applies has died after a grant of administration has been made,—
+
+the Court may make an order vesting any beneficial interest in Maori freehold land belonging to the estate in the persons entitled to the interest.
+
+(2) An application for an order under this section shall be made by or on behalf of the person or one of the persons claiming to be entitled to the interest under the will or on the intestacy of the deceased person.
+
+(3) No order shall be made under this section unless the Court is satisfied—
+
+- (a) That the person or persons entitled to obtain a grant of administration of the estate of the deceased person does not or do not intend to seek any such grant; and
+- (b) That there is no apparent reason why the estate of the deceased person should be formally administered.
+
+(4) In making an order under this section, the Court shall proceed as if all the persons living at the death of the deceased person who, if they had then attained full age, would have taken an absolutely vested interest in any part of the estate, had then attained full age.
+
+(5) The provisions of subsections (2) to (9) of section 117 of this Act, with any necessary modifications, shall apply to the exercise of the Court’s powers under this section.
+
+(6) Where the known estate of a deceased person has previously been administered and additional interests of the deceased in Maori freehold land are discovered, the Court, notwithstanding any other provisions of this section, may deal with those interests under this section if it is satisfied that any other course would be unduly expensive or difficult having regard to the value of the interests.
+
+1967, No. 124, s. 78A; 1973, No. 106, s. 17; 1974, No. 73, s. 26; 1976, No. 148, s. 19
+
+<a id="DLM291264"></a>
+
+#### 119 Court’s powers in relation to whanau and putea trusts
+
+(1) The Court shall not exercise the powers conferred by section 117 or section 118 of this Act to vest any interest in Maori freehold land in the administrator of the estate of the deceased owner or in any person beneficially entitled to that interest if—
+
+- (a) There is, in respect of any interests in that land, a putea trust constituted under section 212 of this Act or a whanau trust constituted under section 214 of this Act; and
+- (b) The Court has fixed a minimum value in respect of interests in that land below which any interest may be transferred to the trustees for the purposes of the putea trust or whanau trust so constituted; and
+- (c) The value of the interest before the Court is less than the minimum value so fixed,—
+
+unless the trustees of the putea trust or the whanau trust so constituted consent to the exercise of those powers by the Court.
+
+(2) Nothing in section 117 or section 118 of this Act shall limit or affect the powers of the Court to constitute a putea trust under section 212 of this Act or a whanau trust under section 214 of this Act in respect of any interest in any Maori freehold land belonging to an estate to which this Part of this Act applies.
+
+<a id="DLM291267"></a>
+
+#### 120 Special succession fee where death occurred before 1 April 1968
+
+(1) This section applies to interests in Maori land of a person who died before the 1st day of April 1968.
+
+(2) Upon the making of a vesting order under this Part of this Act in respect of any interest to which this section applies, the Court shall determine the value of the interest as at the date of the owner’s death, and the value so determined shall be final and conclusive for the purposes of this section.
+
+(3) Where the value of the interest is not less than $2,000, there shall be payable in respect of the order, in addition to any fee prescribed by regulations made under this Act, a special succession fee equal to 2 percent of the value of the interest; but in no case shall the amount of the succession fee exceed the amount by which the value of the interest exceeds $2,000.
+
+(4) No vesting order in respect of which a special succession fee is payable under subsection (3) of this section shall issue from the Court until the fee has been paid.
+
+1953, No. 94, s. 131; 1955, No. 106, s. 3; 1967, No. 124, ss. 78(4), 88(13); 1968, No. 35, s. 13; 1974, No. 73, s. 21; 1979, No. 136, s. 13
+
+<a id="DLM291268"></a>
+
+#### 121 Special provisions relating to succession to shares in Maori incorporations
+
+(1) Notwithstanding anything in section 113 or section 117(1) of this Act, where administration of any estate to which this Part of this Act applies has been granted, a Maori incorporation may, on the application of the administrator or of any person interested, direct that any shares in the incorporation belonging to the estate be registered in the names of the persons legally entitled to succeed to the shares.
+
+(2) Where the administrator or the incorporation is uncertain as to who is so legally entitled, the administrator or incorporation may apply to the Court for a determination under section 113 of this Act.
+
+(3) An appeal shall lie to the Maori Land Court against any decision of the Maori incorporation made under subsection (1) of this section.
+
+(4) Where the Court makes a determination under section 113 of this Act, or a vesting order under section 117 or section 118 of this Act, in respect of any shares in a Maori incorporation, section 119 of this Act shall apply with any necessary modifications.
+
+<a id="DLM291269"></a>
+
+## Part V Recording of Ownership
+
+<a id="DLM291270"></a>
+
+#### 122 Application of Part
+
+This Part of this Act applies to every order made by the Maori Land Court or the Maori Appellate Court, or by the Chief Judge acting under section 44 of this Act, or by a Registrar exercising any jurisdiction conferred on Registrars by any of the provisions of this Act, affecting or relating to the title in any Maori freehold land, except—
+
+- (a) An order vesting the beneficial ownership of the land or any interest in the land in any person other than a person in whom the legal ownership is vested; or
+- (b) An order amending or cancelling any order to which paragraph (a) of this section applies.
+
+<a id="DLM291271"></a>
+
+#### 123 Orders affecting title to Maori freehold land to be registered
+
+(1) Every order to which this Part of this Act applies shall, in accordance with the succeeding provisions of this Part of this Act, be registered against the title to that land under the Land Transfer Act 1952 or (as the case may require) the Deeds Registration Act 1908.
+
+(2) For the purposes of registration, the order shall be transmitted by the Registrar of the Court to the District Land Registrar or (as the case may require) the Registrar of Deeds; and the District Land Registrar or the Registrar of Deeds shall, except as otherwise provided in this Act, register the same accordingly.
+
+(3) Notwithstanding anything in section 99 of the Land Transfer Act 1952, the production of the outstanding instrument of title shall not be necessary for the purposes of any such registration under that Act.
+
+(4) No fee shall be payable under this Act or the Land Transfer Act 1952 in respect of any order to which this Part of this Act applies.
+
+(5) Until registration has been effected, an order of the Court in respect of land subject to the Land Transfer Act 1952 shall affect only the equitable title to the land.
+
+(6) Notwithstanding anything in this section or in the Land Transfer Act 1952, no separate certificate of title shall be issued under that Act in respect of any undivided interest in any Maori freehold land.
+
+(7) In the case of an aggregation order made under section 308 of this Act, the District Land Registrar shall enter on each instrument of title affected by the order a memorial to the effect that alienation of the interests comprised in that instrument is restricted by section 148(4) of this Act.
+
+(8) Nothing in this section shall limit or affect any special provisions made elsewhere in this Act or in any other Act for the registration of any such order.
+
+1953, No. 94, s. 36; 1983, No. 146, s. 3(1)
+
+<a id="DLM291276"></a>
+
+#### 124 Special provisions where insufficient survey plan or no prior registration
+
+(1) Where any order to which this Part of this Act applies is presented for registration under the Land Transfer Act 1952 but is not supported by a plan of the land affected thereby prepared in form and manner sufficient for the purposes of such registration, the District Land Registrar shall, instead of registering the order, note the making of the order in the register upon the folium constituted by the existing grant or certificate of title of each parcel of land appearing to the Registrar to be affected by the order.
+
+(2) Where the making of an order to which this Part of this Act applies is noted under subsection (1) of this section, any person in whom the beneficial ownership of land or any interest in land is vested by that order may, in accordance with section 167(5) of the Land Transfer Act 1952 and in accordance with the regulations in force in that behalf, deposit a plan in relation to the land or interest in land to which the note relates, which plan shall define the pieces of land affected.
+
+(3) On the deposit of a plan in relation to any land in respect of which the District Land Registrar has, under subsection (1) of this section, noted the making of an order to which this Part of this Act applies, the District Land Registrar shall register that order against the title to that land.
+
+(4) Where any order to which this Part of this Act applies is presented for registration under the Land Transfer Act 1952 and the title to the land affected by the order is not registered or provisionally registered under that Act, the District Land Registrar shall embody the order in the provisional register as a separate folium, and all the provisions of that Act relating to provisional registration shall thereupon apply accordingly.
+
+1953, No. 94, s. 34(9)
+
+<a id="DLM291278"></a>
+
+#### 125 Alterations in registration of title
+
+If any order that is annulled or revoked or varied, or if any other order or any instrument affected by the annulment or variation, has been registered by the District Land Registrar in respect of the title to any land, the later order shall be transmitted to that Registrar for registration, and all necessary consequential amendments in the registration of any title shall be made by the Registrar accordingly.
+
+1953, No. 49, s. 67
+
+<a id="DLM291281"></a>
+
+#### 126 No registration without prior confirmation
+
+The District Land Registrar shall not register any instrument affecting Maori land (other than an order of the Court or of the Registrar) unless the instrument has been confirmed by the Court, or the Registrar of the Court has issued a certificate of confirmation in respect of the instrument, in accordance with the relevant provisions of Part VIII of this Act.
+
+<a id="DLM291283"></a>
+
+#### 127 Registrar of Court to record ownership
+
+(1) The Registrar of the Court shall establish and maintain a record (in subsections (2) and (4) of this section referred to as an ownership list) of the legal and beneficial ownership of all Maori freehold land in the district and of any trusts affecting the land or any individual interest in the land.
+
+(2) Without limiting subsection (1) of this section, it is hereby declared that where the Registrar of the Court is satisfied that any interest for life or until remarriage in respect of any beneficial interest in Maori freehold land (including any such interest created by section 109(2) of this Act) has been extinguished or surrendered, the Registrar of the Court shall note the extinction or surrender of that interest in the ownership list.
+
+(3) On the making of an aggregation order under section 308 of this Act, the Registrar shall establish a common list of owners of all the land affected by the order.
+
+(4) In all proceedings, an ownership list under the signature of the Registrar and the seal of the Court shall be prima facie evidence of the legal and beneficial ownership of the land to which the list relates, and of all trusts affecting the land or any interest in the land recorded in the list, without production of any relevant order of the Court or of any relevant instrument of alienation.
+
+<a id="DLM291285"></a>
+
+#### 128 Court may issue declaratory consolidated order
+
+(1) This section applies to any case where any instrument of title (whether or not registered under the Land Transfer Act 1952) issued with respect to any Maori freehold land does not fully disclose the names of the several persons for the time being entitled to any estate or interest in that land and the several shares and interests to which they are so entitled as a result of changes of ownership effected or evidenced by subsequent orders of the Court or of a Registrar, or certificates or other documents recorded in the records of the Court or in the Land Transfer Office.
+
+(2) In any case to which this section applies, the Court may, in accordance with the provisions of this section, make a consolidated order declaring, as at the date of the order, the names of the persons who, by virtue of the instrument of title or the subsequent orders, certificates, or other documents referred to in subsection (1) of this section, are then entitled to any estate or interest in the land and the several shares and interests to which they are so entitled.
+
+(3) Where a beneficial owner named in the original instrument of title or in any subsequent order has died, whether before or after the commencement of this Act, and in respect of the beneficial interest of that owner a succession order has been made under any former Act or a vesting order has been made under section 136 of the Maori Affairs Act 1953 or under section 117 or section 118 of this Act, vesting the interest of the deceased owner in a trustee pursuant to the will of the deceased, the trustee shall be deemed to be the beneficial owner of that interest for the purposes of the consolidated order, and the existence of the trust shall be disclosed in the order by reference to the will of the deceased owner.
+
+(4) The consolidated order shall be made to incorporate the effect of any order affecting the ownership of any interest made by the Court subsequent to the drawing up of the draft consolidated order.
+
+1953, No. 94, s. 445(1), (4), (11); 1957, No. 81, s. 6(2); 1967, No. 124, s. 126(3)(b); 1982, No. 124, s. 9
+
+<a id="DLM291286"></a>
+
+## Part VI Status of Land
+
+<a id="DLM291287"></a>
+
+#### 129 All land to have particular status for purposes of Act
+
+(1) For the purposes of this Act, all land in New Zealand shall have one of the following statuses:
+
+- (a) Maori customary land:
+- (b) Maori freehold land:
+- (c) General land owned by Maori:
+- (d) General land:
+- (e) Crown land:
+- (f) Crown land reserved for Maori.
+
+(2) For the purposes of this Act,—
+
+- (a) Land that is held by Maori in accordance with tikanga Maori shall have the status of Maori customary land:
+- (b) Land, the beneficial ownership of which has been determined by the Maori Land Court by freehold order, shall have the status of Maori freehold land:
+- (c) Land (other than Maori freehold land) that has been alienated from the Crown for a subsisting estate in fee simple shall, while that estate is beneficially owned by more than 4 persons of whom a majority are Maori, have the status of General land owned by Maori:
+- (d) Land (other than Maori freehold land and General land owned by Maori) that has been alienated from the Crown for a subsisting estate in fee simple shall have the status of General land:
+- (e) Land (other than Maori customary land and Crown land reserved for Maori) that has not been alienated from the Crown for a subsisting estate in fee simple shall have the status of Crown land:
+- (f) Land (other than Maori customary land) that has not been alienated from the Crown for a subsisting estate in fee simple but is set aside or reserved for the use or benefit of Maori shall have the status of Crown land reserved for Maori.
+
+(3) Notwithstanding anything in subsection (2) of this section, where any land had, immediately before the commencement of this Act, any particular status (being a status referred to in subsection (1) of this section) by virtue of any provision of any enactment or of any order made or any thing done in accordance with any such provision, that land shall continue to have that particular status unless and until it is changed in accordance with this Act.
+
+1953, No. 94, s. 2(1)
+
+<a id="DLM291289"></a>
+
+#### 130 Certain status not to change otherwise than in accordance with this Part
+
+No land shall acquire or lose the status of Maori customary land or of Maori freehold land otherwise than in accordance with this Part of this Act, or as expressly provided in any other Act.
+
+1953, No. 94, s. 2(2); 1960, No. 120, s. 3; 1982, No. 124, s. 3
+
+<a id="DLM291292"></a>
+
+#### 131 Court may determine status of land
+
+(1) The Maori Land Court shall have jurisdiction to determine and declare, by a status order, the particular status of any parcel of land, whether or not that matter may involve a question of law.
+
+(2) Without limiting the classes of person who may apply to the Court for the exercise of its jurisdiction, the District Land Registrar for the Land District in which any land is situated may apply to the Court for the exercise of its jurisdiction under this section in respect of that land.
+
+(3) Nothing in subsection (1) of this section shall limit or affect the jurisdiction of the High Court to determine any question relating to the particular status of any land.
+
+1953, No. 94, s. 30(1)(h), (2)
+
+<a id="DLM291293"></a>
+
+#### 132 Change from Maori customary land to Maori freehold land by vesting order
+
+(1) The Maori Land Court shall continue to have exclusive jurisdiction to investigate the title to Maori customary land, and to determine the relative interests of the owners of the land.
+
+(2) Every title to and interest in Maori customary land shall be determined according to tikanga Maori.
+
+(3) In any application for the exercise of the Court’s jurisdiction under this section, the applicant may specify—
+
+- (a) The person or persons in whom it is proposed the land shall be vested; and
+- (b) Any trusts, restrictions, or conditions to which it is proposed the land shall be subject.
+
+(4) On any investigation of title and determination of relative interests under this section, the Court may make an order defining the area dealt with and vesting the land in—
+
+- (a) Such person or persons as the Court may find to be entitled to the land in such relative shares as the Court thinks fit, or otherwise in accordance with the terms of the application; or
+- (b) A Maori incorporation or a Maori Trust Board or trustees for or on behalf of such persons, and on such terms of trust, and in such relative shares, as the Court thinks fit.
+
+1953, No. 94, s. 161
+
+<a id="DLM291294"></a>
+
+#### 133 Change from General land to Maori freehold land by status order
+
+(1) The Maori Land Court shall have jurisdiction in accordance with the succeeding provisions of this section to make a status order declaring that any land shall cease to be General land and shall become Maori freehold land.
+
+(2) Without limiting the classes of person who may apply to the Court for the exercise of its jurisdiction, the District Land Registrar for the land district in which any land that is beneficially owned by more than 10 Maori is situated may apply to the Court for the exercise of its jurisdiction under this section in respect of that land.
+
+(3) The Court shall not make a status order under this section unless it is satisfied that—
+
+- (a) The land is beneficially owned by one or more Maori; and
+- (b) The owners have had adequate opportunity to consider the proposed change of status; and
+- (c) Either—
+  - (i) All the owners agree to the proposed change of status; or
+  - (ii) The land can be managed or utilised effectively as Maori freehold land and a sufficient proportion of the owners agree to the proposed change of status; and
+- (d) It is desirable that the land become Maori freehold land having regard to the history of the land, and to the identity of the owners and their personal association with the land.
+
+1953, No. 94, s. 433A; 1974, No. 73, s. 57
+
+<a id="DLM291297"></a>
+
+#### 134 Change to Maori freehold land by vesting order on change of ownership
+
+(1) This section applies to—
+
+- (a) Any land (other than Maori freehold land) that the beneficial owner wishes to have vested in or held in trust for any Maori or any group or class of Maori, or any Maori incorporation; and
+- (b) Any land (other than Maori freehold land) acquired for or on behalf of any Maori or any group or class of Maori or any Maori incorporation; and
+- (c) Any Maori land or General land owned by Maori that has at any time been acquired by the Crown or by any local authority or public body for a public work or other public purpose and is no longer required for that public work or other public purpose; and
+- (d) Any Crown land reserved for Maori; or
+- (e) Any Crown land (other than Crown land reserved for Maori).
+
+(2) The Maori Land Court shall have jurisdiction in accordance with the succeeding provisions of this section to make a vesting order in respect of any land to which this section applies and to declare in that order that the land shall become Maori freehold land.
+
+(3) An application to the Court for the exercise of its jurisdiction under this section shall be made,—
+
+- (a) In any case to which subsection (1)(a) of this section applies, by or on behalf of the beneficial owner of the land; or
+- (b) In any case to which subsection (1)(b) of this section applies, by or on behalf of the person who has acquired the land; or
+- (c) In any case to which subsection (1)(c) of this section applies, by or on behalf of—
+  - (i) The Minister of the Crown under whose control the land is held or administered; or
+  - (ii) The Chief Executive of the Department of Survey and Land Information; or
+  - (iii) The local authority or public body by which the land was acquired; or
+- (d) In any case to which subsection (1)(d) of this section applies, the Minister of Maori Affairs; or
+- (e) In any case to which subsection (1)(e) of this section applies, any Minister of the Crown.
+
+(4) Notwithstanding anything in subsections (1) to (3) of this section, any Minister of the Crown having responsibility in regard to the matter may apply to the Court for the exercise of its jurisdiction, and on such an application the Court may exercise its jurisdiction, under this section in respect of any Crown land that has not been formally set aside for the benefit of Maori.
+
+(5) An application may be made to the Court, and the Court may exercise its jurisdiction, under this section notwithstanding the provisions of any Act to which the land is subject, and notwithstanding any terms and conditions imposed by the Act on the sale or other disposition of the land.
+
+(6) In any application under this section, the applicant may specify—
+
+- (a) The person or persons in whom it is proposed the land shall be vested; and
+- (b) The price to be paid for the land, and the terms and conditions of payment; and
+- (c) Any other conditions to which it is proposed the order shall be subject.
+
+(7) On an application under this section, the Court may make an order vesting the land in—
+
+- (a) Such person or persons as the Court may find to be entitled to the land or otherwise in accordance with the terms of the application, in such shares as may be specified in the order; or
+- (b) A Maori incorporation or a Maori Trust Board or trustees for or on behalf of such person or persons, and on such terms of trust, as the Court may specify in the order.
+
+1953, No. 94, ss. 436(1) to (3), 437(1), (4)
+
+<a id="DLM291299"></a>
+
+#### 135 Change from Maori land to General land by status order
+
+(1) The Maori Land Court shall have jurisdiction to make, in accordance with section 136 or section 137 of this Act, a status order declaring that any land shall cease to be Maori customary land or Maori freehold land and shall become General land.
+
+(2) The Court shall not make a status order under subsection (1) of this section unless it is satisfied that the order may be made in accordance with section 136 or section 137 of this Act.
+
+(3) A status order under subsection (1) of this section may be made conditional upon the registration of any instrument, order, or notice effecting a conveyance of the fee simple estate in the land to any person or persons specified in the order.
+
+<a id="DLM291500"></a>
+
+#### 136 Power to change status of Maori land owned by not more than 10 persons
+
+The Maori Land Court may make a status order under section 135(1) of this Act where it is satisfied that—
+
+- (a) The land is beneficially owned by not more than 10 persons as tenants in common; and
+- (b) Neither the land nor any interest is subject to any trust (other than a trust imposed by section 250(4) of this Act); and
+- (c) The title to the land is registered under the Land Transfer Act 1952 or is capable of being so registered; and
+- (d) The land can be managed or utilised more effectively as General land; and
+- (e) The owners have had adequate opportunity to consider the proposed change of status and a sufficient proportion of the owners agree to it.
+
+<a id="DLM291502"></a>
+
+#### 137 Power to change status of Maori land
+
+(1) The Maori Land Court may make a status order under section 135(1) of this Act where it is satisfied that—
+
+- (a) The legal estate in fee simple in the land is vested in a Maori incorporation or the trustees of a trust constituted under Part XII of this Act; and
+- (b) The title to the land is registered under the Land Transfer Act 1952 or is capable of being so registered; and
+- (c) The alienation of the land is clearly desirable for the purpose of a rationalisation of the land base or of any commercial operation of the Maori incorporation in which or the trustees in whom the legal estate in fee simple in the land is vested; and
+- (d) The rationalisation referred to in paragraph (c) of this subsection will involve the acquisition of other land by the Maori incorporation in which or the trustees in whom the legal estate in fee simple in the land is vested; and
+- (e) The quorum and voting requirements imposed by regulations made under this Act in relation to the resolution necessary to authorise the alienation referred to in paragraph (c) of this subsection are impractical.
+
+(2) Where the Maori Land Court makes, in accordance with subsection (1) of this section, a status order under section 135(1) of this Act, the status order may be made conditional on the net proceeds of the alienation of the land—
+
+- (a) Being applied towards—
+  - (i) The purchase of a specified piece of land; or
+  - (ii) The improvement of any specified piece of land owned or to be purchased by the Maori incorporation or the trustees; or
+  - (iii) Both; or
+- (b) Being held in trust for the purposes of the acquisition of other land pursuant to a land acquisition plan approved by the Court or for the purposes of the improvement of land pursuant to a land improvement plan approved by the Court; or
+- (c) Both.
+
+<a id="DLM291503"></a>
+
+#### 138 Alternative or additional power of Court
+
+Instead of making a vesting order under this Part of this Act, or in addition to any such order, the Court may, if it thinks it necessary or convenient to do so, amend any existing instrument of title so as to include the land or any part of the land to which the application relates, and the land so included shall thereupon become subject to all reservations, trusts, rights, titles, interests, and encumbrances affecting the other land comprised in that instrument of title.
+
+1953, No. 94, s. 436(4)
+
+<a id="DLM291504"></a>
+
+#### 139 Registration of vesting orders where land formerly Maori customary land
+
+(1) The land to which any vesting order made under section 132 of this Act applies shall, on the making of the order, become subject to the Land Transfer Act 1952.
+
+(2) Every such order, when sealed, shall be transmitted to the District Land Registrar of the district in which the land is situated.
+
+(3) If the land is situated in 2 or more districts, duplicates or certified copies of the order shall be transmitted to the District Land Registrar of each such district, and shall be dealt with by each such Registrar, so far as the order relates to land in that Registrar’s district, in accordance with subsection (4) of this section.
+
+(4) On receipt of the order, the District Land Registrar shall embody the order as a folium in the provisional register, and all the provisions of the Land Transfer Act 1952 as to provisional registration shall, subject to this Act, apply accordingly.
+
+1953, No. 94, ss. 164, 165(1)
+
+<a id="DLM291505"></a>
+
+#### 140 Registration of other orders
+
+Every status order made under this Part of this Act, and every vesting order made under section 134 of this Act, shall be registered under the Land Transfer Act 1952 in accordance with Part V of this Act.
+
+1953, No. 94, ss. 433(4), 433A(3), 436(6), 437(6); 1973, No. 106, s. 13(1); 1974, No. 73, s. 57
+
+<a id="DLM291506"></a>
+
+#### 141 Effect of vesting orders upon registration
+
+(1) Every vesting order made under this Part of this Act shall, upon registration, have the effect of—
+
+- (a) Freeing the land, and every part of the land, from any trusts, restrictions, or conditions to which the land was subject immediately before the making of the order; and
+- (b) Vesting the land in the persons named in the order, and (where more than one are so named) as tenants in common in the shares specified in the order, for a legal estate in fee simple in the same manner as if the land had been granted to those persons by the Crown; and
+- (c) Giving to the land the status of Maori freehold land.
+
+(2) Neither the making nor the registration of a vesting order under this Part of this Act shall affect any lease, licence, mortgage, charge, or other encumbrance over the land unless the Court expressly orders otherwise.
+
+1953, No. 94, ss. 162, 163, 436(3), (5), 437(2), (3)
+
+<a id="DLM291507"></a>
+
+#### 142 Effect of status orders upon registration
+
+Every status order made under this Part of this Act shall, upon registration, or upon noting under section 124 of this Act, have the effect of giving to the land the particular status specified in the order.
+
+1953, No. 94, ss. 433(5), 433A(4); 1973, No. 106, s. 13(1); 1974, No. 73, s. 57
+
+<a id="DLM291508"></a>
+
+#### 143 Other land deemed Maori freehold land for succession purposes in certain circumstances
+
+Where—
+
+- (a) Any land becomes Maori freehold land by virtue of any order made under this Part of this Act; and
+- (b) The owner of any interest in the land has died before the date of the order; and
+- (c) That owner’s interest in the land has not, at that date, been vested in the persons entitled to succeed to it or otherwise disposed of,—
+
+the land shall be deemed for the purposes of succession to that owner’s interest in the land to have been Maori freehold land at the death of the owner.
+
+1953, No. 94, ss. 167, 433A(5); 1974, No. 73, s. 57
+
+<a id="DLM291509"></a>
+
+#### 144 Maori customary land deemed Crown land for certain purposes
+
+(1) Notwithstanding any of the foregoing provisions of this Part of this Act, but subject to subsection (4) of this section, Maori customary land shall be deemed to be Crown land within the meaning of the Land Act 1948 for the purposes of—
+
+- (a) Recovering possession of the land from any person in wrongful occupation of the land; or
+- (b) Preventing any trespass or other injury to the land or recovering damages for any such trespass or injury.
+
+(2) Subject to subsection (4) of this section, no proceedings, other than proceedings by or on behalf of the Crown, shall be brought in any court by any person for recovery of the possession of Maori customary land, or for damages or an injunction in respect of any trespass or injury to any such land.
+
+(3) Where proceedings are brought by or on behalf of the Crown pursuant to subsection (2) of this section, the Crown shall be deemed to be acting in the place of the beneficial owners of the Maori customary land to which the proceedings relate and for the benefit of those owners.
+
+(4) Notwithstanding any of the foregoing provisions of this Part of this Act, proceedings—
+
+- (a) For the recovery from the Crown of the possession of Maori customary land; or
+- (b) For damages from the Crown in respect of any trespass or injury to Maori customary land,—
+
+may be brought in any court by the Maori Trustee on behalf of the beneficial owners of that land and, for the purposes of any such proceedings, the Maori Trustee shall be presumed, in the absence of evidence to the contrary, to be authorised to represent the beneficial owners of that land.
+
+1953, No. 94, s. 159
+
+<a id="DLM291510"></a>
+
+## Part VII Alienation of Maori Land
+
+<a id="DLM291511"></a>
+
+#### 145 Maori customary land inalienable
+
+No person has the capacity to alienate any interest in Maori customary land or to dispose by will of any such interest.
+
+1953, No. 94, s. 160
+
+<a id="DLM291512"></a>
+
+#### 146 Alienation of Maori freehold land
+
+No person has the capacity to alienate any interest in Maori freehold land otherwise than in accordance with this Act.
+
+1953, No. 94, s. 211; 1975, No. 135, s. 16
+
+<a id="DLM291513"></a>
+
+#### 147 Alienation of whole or part of block
+
+(1) Subject to this Act,—
+
+- (a) The sole owner of a block of Maori freehold land has the capacity to alienate the whole or any part of the land; and
+- (b) The joint tenants of a block of Maori freehold land acting together have the capacity to alienate the whole or any part of the land; and
+- (c) The owners in common of a block of Maori freehold land have the capacity to alienate the whole or any part of the land—
+  - (i) By agreement of all the owners; or
+  - (ii) Pursuant to a resolution carried at a meeting of assembled owners held under and in accordance with Part IX of this Act.
+
+(2) Where any Maori freehold land or lease of Maori freehold land is to be alienated by transfer or assignment, the alienating owners shall give the right of first refusal to prospective purchasers or assignees who belong to one or more of the preferred classes of alienee, ahead of those who do not belong to any of those classes.
+
+(3) Nothing in subsection (2) of this section shall apply to any alienation by way of a sale by a mortgagee pursuant to a power expressed or implied in any instrument of mortgage.
+
+<a id="DLM291522"></a>
+
+#### 148 Alienation of undivided interests
+
+(1) An owner of an undivided interest in any Maori freehold land may alienate that interest to any person who belongs to one or more of the preferred classes of alienee.
+
+(2) An owner of an undivided interest in any Maori freehold land may grant a mortgage in respect of that interest to a State Loan Department.
+
+(3) Except as provided in subsections (1) and (2) of this section, no owner of an undivided interest in any Maori freehold land has the capacity to alienate that interest separately.
+
+(4) Without limiting any of the foregoing provisions of this section, no owner of an undivided interest in any 2 or more areas of Maori freehold land pursuant to an aggregation order made under section 308 of this Act has the capacity to alienate that owner’s interest in any of those areas separately; and where any such owner alienates less than the whole of that owner’s interest in those areas, the alienation shall affect that owner’s interests in each of those areas proportionately.
+
+1953, No. 94, s. 215; 1967, No. 124, s. 92; 1973, No. 106, s. 4; 1974, No. 73, s. 28(1)
+
+<a id="DLM291523"></a>
+
+#### 149 Alienation of equitable interests
+
+In the case of any Maori freehold land that is vested in a trustee, every person who is absolutely entitled to any beneficial interest in the land has the same capacity to alienate that interest as that person would have if the legal interest were vested in that person.
+
+1953, No. 94, s. 216; 1967, No. 124, s. 93
+
+<a id="DLM291524"></a>
+
+#### 150 Manner of alienation of undivided interests
+
+(1) No undivided interest in any Maori freehold land may be alienated otherwise than by a vesting order made by the Court under Part VIII of this Act, unless the Court is of the opinion that the arrangement or agreement of the parties should be given effect to by memorandum of transfer, and so orders.
+
+(2) Nothing in subsection (1) of this section applies in relation to the alienation of—
+
+- (a) Shares in a Maori incorporation:
+- (b) Interests in shares in a Maori incorporation:
+- (c) Beneficial interests in land that, by virtue of section 250(2) of this Act, remain vested in the several owners of that land despite the vesting of the legal estate in fee simple in that land in a Maori incorporation.
+
+(3) No other interest in any Maori freehold land may be alienated otherwise than by—
+
+- (a) An instrument of alienation, executed and attested in accordance with the rules of Court, and confirmed by the Court under Part VIII of this Act; or
+- (b) A vesting order made by the Court under that Part.
+
+(4) Nothing in subsection (3) of this section applies in relation to the alienation of any interest in Maori freehold land that—
+
+- (a) Is effected—
+  - (i) By a Maori incorporation; or
+  - (ii) By the trustees of any trust constituted under Part XII of this Act; and
+- (b) Is not an alienation by way of sale or gift.
+
+1953, No. 94, ss. 222, 224(1); 1967, No. 124, ss. 97, 98(1); 1974, No. 73, s. 30
+
+<a id="DLM291539"></a>
+
+## Part VIII Duties and Powers of Court in Relation to Alienations of Maori Freehold Land
+
+### Confirmation
+
+<a id="DLM291541"></a>
+
+#### 151 Application for confirmation
+
+(1) An application to the Court for confirmation of an alienation of any interest in Maori freehold land may be made,—
+
+- (a) In the case of an instrument of alienation, by or on behalf of any party to the instrument; or
+- (b) In the case of a resolution of assembled owners, by or on behalf of any person interested or by the Recording Officer.
+
+(2) The Court may decline to consider an application for confirmation if it is made,—
+
+- (a) In the case of an instrument of alienation, later than 3 months after the date on which the instrument was executed by the alienor or, where the land is situated in the Chatham Islands, later than 4 months after that date; or
+- (b) In the case of a resolution of assembled owners, earlier than 14 days or later than 12 months after the date on which the resolution was passed.
+
+(3) Notwithstanding subsection (2)(a) of this section, where an instrument of alienation by way of transfer is executed at different times by different parties alienating, successive applications for confirmation may be made in respect of the successive executions of the instrument, and the alienation may be confirmed from time to time accordingly.
+
+1953, No. 94, ss. 225(1), 317, 321; 1967, No. 124, s. 99(a); 1976, No. 148, s. 8
+
+<a id="DLM291543"></a>
+
+#### 152 Court not to grant confirmation unless satisfied of certain matters
+
+(1) The Court shall not grant confirmation of an alienation of Maori freehold land unless it is satisfied—
+
+- (a) That,—
+  - (i) In the case of an instrument of alienation, the instrument has been executed and attested in the manner required by the rules of Court; or
+  - (ii) In the case of a resolution of assembled owners, the resolution was duly passed with the degree of support required by this Act at a meeting held in accordance with this Act; and
+- (b) That the alienation is not in breach of any trust to which the land is subject; and
+- (c) That the alienation, if completed, would not result in an undue aggregation of farmland; and
+- (d) That the value of all buildings, all fixtures attached to the land, all things growing on the land, all minerals in the land, and all other assets or funds relating to the land has been properly taken into account in assessing the consideration payable; and
+- (e) That, having regard to the relationship (if any) of the parties and to any other special circumstances of the case, the consideration (if any) is adequate; and
+- (f) That, in the case of—
+  - (i) A sale or transfer of a block of Maori freehold land; or
+  - (ii) An assignment of a lease of Maori freehold land,—
+
+  the alienating owners have given a right of first refusal to prospective purchasers or assignees who belong to one or more of the preferred classes of alienee, ahead of those who do not belong to any of those classes, as required by section 147(2) of this Act; and
+
+- (g) That, in the case of a lease for a term of 42 years or longer, the special circumstances of the case warrant the grant of such a term.
+
+(2) In determining if an alienation would result in the undue aggregation of farmland, the Court shall—
+
+- (a) Have power to determine (in conformity, as far as possible, with the relevant provisions of the Land Settlement Promotion and Land Acquisition Act 1952) whether or not the land affected by the alienation is farmland; and
+- (b) Have regard to the several matters that a Land Valuation Tribunal is required by Part II of that Act to consider in relation to applications for its consent to transactions to which that Part applies.
+
+(3) In considering an application for confirmation of an alienation to a person who is not a New Zealand citizen or is an overseas corporation (within the meaning of Part IIA of the Land Settlement Promotion and Land Acquisition Act 1952) of any land that, if it were General land, could be acquired by that person or corporation only with the consent of the Land Valuation Tribunal under that Part of that Act, the Maori Land Court—
+
+- (a) Shall, as far as possible, act in conformity with the relevant provisions of that Part of that Act; and
+- (b) Shall have regard to the several matters that a Land Valuation Tribunal is required by Part II of that Act to consider in relation to applications made under that Part.
+
+1953, No. 94, ss. 227(1)–(2A), 318(1)–(2A); 1967, No. 124, ss. 100, 116; No. 42, s. 2(4); 1968, No. 152, ss. 2(3), 7(2), (3); 1974, No. 73, s. 40; 1975, No. 135, s. 16
+
+<a id="DLM291551"></a>
+
+#### 153 Court’s general discretion
+
+(1) Subject to section 152 of this Act, on an application for confirmation made under section 151 of this Act, the Court may in its discretion, after taking into consideration the matters specified in section 154 of this Act,—
+
+- (a) In any case, grant or refuse confirmation; or
+- (b) In the case of a resolution of the assembled owners, decline to determine the application and direct the recalling of the meeting of owners at which the resolution was passed.
+
+(2) Where the Court grants confirmation, it may do so on such terms and subject to such conditions as it thinks fit.
+
+(3) Before granting confirmation, the Court may, with the consent of the parties, vary the terms of the instrument of alienation or resolution.
+
+(4) No appeal to the Maori Appellate Court shall lie from a direction for the recall of a meeting given by the Court under subsection (1)(b) of this section.
+
+1953, No. 94, ss. 229, 318A, 319; 1967, No. 124, ss. 102, 116; 1974, No. 73, s. 41
+
+<a id="DLM291553"></a>
+
+#### 154 Grounds on which Court may refuse confirmation
+
+Without limiting the general discretion conferred by section 153 of this Act, the Court may decline an application for confirmation if the Court is satisfied that the alienation would not be consistent with the objects of this Act, having regard to the following matters:
+
+- (a) In all cases:
+  - (i) The historical importance of the land to the alienating owners or any of them, and their historical connection with it:
+  - (ii) The nature of the land, including its location and zoning, and its suitability for utilisation by the owners or any of them:
+  - (iii) The question of whether or not the owners have had an adequate opportunity to give the proposed alienation proper consideration:
+  - (iv) The question of whether or not the owners have demonstrated a proper assessment and understanding of the present value and the future potential value of the land:
+  - (v) The application by the owners of the principles of ahi ka:
+- (b) In the case of an alienation that is opposed by some of the owners:
+  - (i) The respective interests of the supporting and opposing owners:
+  - (ii) The size of the aggregate share of the land owned by the opposing owners compared to the size of the aggregate share owned by the supporting owners:
+  - (iii) The number of opposing owners compared to the number of supporting owners.
+
+<a id="DLM291555"></a>
+
+#### 155 Manner of confirmation
+
+(1) If the Court is satisfied in any case that it should grant confirmation, it shall, on being satisfied that the purchase money (if any) has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees in accordance with section 159 of this Act,—
+
+- (a) In the case of an instrument of alienation, endorse the instrument with an appropriate certificate of alienation; or
+- (b) In the case of a resolution of owners, make an order accordingly.
+
+(2) No such certificate or order shall be questioned or invalidated on the ground of any error or irregularity in the procedure followed in respect of the making or granting of the application for confirmation.
+
+1953\. No. 94, ss. 227(3), (4), 227B; 1968, No. 152, s. 7(4); 1967, No. 124, s. 100
+
+<a id="DLM291558"></a>
+
+#### 156 Effect of confirmation
+
+(1) No instrument of alienation that is required to be confirmed under this Part of this Act shall have any force or effect until it is confirmed by the Court under this Part of this Act.
+
+(2) Subject to subsection (3) of this section, on confirmation being granted, an instrument of alienation shall (if otherwise valid) take effect according to its terms, subject to the requirements (if any) of registration under the Land Transfer Act 1952, as from the date on which it would have taken effect had confirmation not been required.
+
+(3) The confirmation of a resolution of assembled owners shall not—
+
+- (a) Constitute a contract between the owners and any other persons; or
+- (b) Impose any obligations or confer any rights upon the owners, or upon an intending alienee or other person.
+
+(4) For the purposes of the Stamp and Cheque Duties Act 1971, the date of the certificate or of each successive certificate of confirmation shall be deemed to be the date of the execution of the instrument of alienation.
+
+1953, No. 94, ss. 224(1), 226(2), (3), 322; 1967, No. 124, s. 98(1)
+
+<a id="DLM291559"></a>
+
+#### 157 Execution of instrument of alienation to give effect to resolution
+
+(1) On the confirmation of any resolution of assembled owners for the alienation of any interest in Maori freehold land, the Maori Trustee or the Court appointed agent shall become the agent of the owners to execute all instruments and to do on their behalf all such other things as may be necessary to give effect to the resolution.
+
+(2) Where the resolution relates to an alienation by way of lease with a right of renewal, nothing in this section shall authorise or require the Maori Trustee or the Court appointed agent to execute any renewal of the lease otherwise than in accordance with section 196 of this Act.
+
+(3) Every instrument of alienation executed by the Maori Trustee or the Court appointed agent as the agent of the owners shall, without further confirmation under this Part of this Act, have the same force and effect, and may be registered in like manner, as if it had been lawfully executed by all of the owners or their trustees, and as if those owners or trustees had been fully competent to execute it.
+
+(4) The production of any certificate of title issued in respect of the land affected by the instrument of alienation shall not be necessary for the registration of that instrument.
+
+(5) Every instrument of alienation so executed by the Maori Trustee or the Court appointed agent shall contain a statement or recital that the Maori Trustee or agent is duly authorised under this section to execute the instrument as the agent of the owners; and every such statement or recital shall be accepted by the District Land Registrar and by all courts as prima facie evidence of the facts so stated or recited.
+
+(6) The foregoing provisions of this section shall extend and apply with all necessary modifications to any case in which the land to be alienated is vested in the Maori Trustee otherwise than as administrator or executor.
+
+(7) The owners shall not be competent to revoke the authority of the Maori Trustee or the Court appointed agent to act as their agent under this section.
+
+1953, No. 94, s. 323
+
+<a id="DLM291560"></a>
+
+#### 158 Special valuation required except in special cases
+
+(1) Except as may be otherwise provided by the rules of Court or unless the Court otherwise orders, every application for confirmation of an alienation of any interest in Maori freehold land shall be supported by a special valuation of the land or any interest in land to which the application relates.
+
+(2) Every special valuation required for the purposes of this section shall be made by the Valuer-General, and shall be transmitted by the Valuer-General to the Court.
+
+(3) In making a special valuation for the purposes of this section, the Valuer-General shall have regard to any special circumstances relating to the land that the Court may direct shall be taken into account.
+
+(4) For every valuation made by the Valuer-General for the purposes of this section, there shall be paid, by the applicant for confirmation, a fee to be fixed by the Valuer-General.
+
+(5) In determining in any case the adequacy of the consideration for the alienation, the Court shall have regard to the valuation made by the Valuer-General, but shall not be bound to determine the adequacy of the consideration in conformity with that valuation.
+
+1953, No. 94, s. 228; 1967, No. 124, s. 101; 1974, No. 73, s. 32
+
+<a id="DLM291563"></a>
+
+#### 159 Proceeds of alienation to be paid to Maori Trustee, Court appointed agent, or trustees
+
+(1) Subject to the succeeding provisions of this section, all proceeds derived from the alienation of any interest in Maori freehold land shall be paid to the Maori Trustee or the Court appointed agent or to trustees appointed under this Act; and the receipt of the Maori Trustee or the Court appointed agent or the trustees shall be a sufficient discharge for all such proceeds received by the Maori Trustee or the Court appointed agent or the trustees.
+
+(2) Nothing in this section shall apply to the proceeds of any alienation that—
+
+- (a) Is effected by a vesting order under this Part of this Act; or
+- (b) Relates to an equitable interest in Maori land that is vested in the Maori Trustee under the Maori Vested Lands Administration Act 1954 or the Maori Reserved Land Act 1955; or
+- (c) Is effected by the Official Assignee or by any person as the trustee, executor, or administrator of an owner, otherwise than by an instrument separately executed by more than one person in respect of the several interests in the same land of more than one owner in common; or
+- (d) Is effected by a Maori incorporation; or
+- (e) Is effected by the trustees of a trust constituted under Part XII of this Act; or
+- (f) Is an alienation by way of mortgage.
+
+(3) When all money payable in respect of an alienation has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees, the Maori Trustee or Court appointed agent or trustees shall file in the Court a certificate to that effect.
+
+(4) All money received by the Maori Trustee or the Court appointed agent or the trustees under this section shall, after the making of all proper deductions, be distributed by the Maori Trustee or the Court appointed agent or the trustees to the persons entitled to it.
+
+(5) All money payable to the Maori Trustee or the Court appointed agent or the trustees under this section shall, as it becomes due and payable, constitute a debt due to the Maori Trustee or the Court appointed agent or the trustees and shall be recoverable accordingly.
+
+(6) For services rendered by the Maori Trustee in respect of money received under this section, the Maori Trustee shall be entitled to commission at a rate determined in accordance with the provisions of the Maori Trustee Act 1953; and any such commission shall be payable by the alienee and shall be recoverable by the Maori Trustee as a debt due by the alienee.
+
+(7) For services rendered by a Court appointed agent in respect of money received under this section, the agent shall likewise be entitled to commission at the rate payable to the Maori Trustee; and any such commission shall be payable by the alienee and shall be recoverable by the agent as a debt due by the alienee.
+
+1953, No. 94, s. 231; 1967, No. 124, s. 104; 1982, No. 124, s. 7
+
+<a id="DLM291565"></a>
+
+#### 160 Certain instruments require only certificate of confirmation by Registrar
+
+(1) This section applies to the following instruments of alienation of Maori freehold land (being instruments of alienation of Maori freehold land that would otherwise be required to be confirmed under this Part of this Act):
+
+- (a) An instrument of alienation by way of mortgage:
+- (b) An instrument of alienation by way of renewal or assignment of a lease:
+- (c) An instrument of alienation, otherwise than by way of sale, pursuant to a contract previously confirmed by the Court.
+
+(2) Subject to subsection (5) of this section, no instrument of alienation to which this section applies shall require confirmation by the Court under the foregoing provisions of this Part of this Act; but no such instrument (unless confirmed by the Court) shall have any force or effect unless and until a certificate of confirmation—
+
+- (a) Has been issued by the Registrar under this section; and
+- (b) Has been noted by the Registrar in the records of the Court.
+
+(3) On production to the Registrar of any instrument of alienation to which this section applies, the Registrar shall issue and seal a certificate of confirmation in respect of that instrument if the Registrar is satisfied—
+
+- (a) That the instrument is one to which this section applies; and
+- (b) That the instrument is properly executed; and
+- (c) That the alienation to be effected by the instrument—
+  - (i) Does not contravene any of the provisions of this Act; and
+  - (ii) Is not in breach of any trust to which the land is subject; and
+- (d) That, in the case of an instrument of alienation giving effect to a resolution of assembled owners, the resolution was duly passed with the degree of support required by this Act at a meeting held in accordance with this Act.
+
+(4) For the purposes of subsection (3) of this section, the Registrar may require a written certificate as to any of the matters specified in paragraph (c) of that subsection.
+
+(5) If the Registrar is not satisfied of any of the matters referred to in subsection (3) of this section, the Registrar shall refuse to issue a certificate of confirmation.
+
+(6) In any case where the Registrar refuses to issue a certificate of confirmation, the Registrar shall, if requested to do so by the applicant, refer the matter to the Court; and, in such a case, the application shall be dealt with by the Court as if it were an application for confirmation made under section 151 of this Act.
+
+(7) Where the Registrar seals a certificate of confirmation under subsection (3) of this section, any person interested or the Registrar may, within one month after the day on which the certificate was sealed, apply to the Court to review the sealing of that certificate; and, in such a case, the application shall be dealt with by the Court as if it were an application for confirmation made under section 151 of this Act.
+
+(8) Where a certificate is sealed under subsection (3) of this section, that certificate shall not be issued and shall not have effect—
+
+- (a) Before the expiration of the period of one month specified in subsection (7) of this section; and
+- (b) Where an application in relation to the sealing of that certificate is made under subsection (7) of this section during the period specified in that subsection, before the date on which that application is disposed of.
+
+(9) For the purposes of the Stamp and Cheque Duties Act 1971, the date of the certificate of confirmation issued and sealed under this section shall be deemed to be the date of the instrument of alienation.
+
+1953, No. 94, s. 233; 1976, No. 124, s. 106
+
+<a id="DLM291573"></a>
+
+#### 161 Certain instruments require only noting by Registrar
+
+Where the trustees of a trust appointed under section 222 of this Act execute an instrument of alienation in respect of any Maori freehold land or any interest in Maori freehold land (being an instrument of alienation that is not required to be confirmed under this Part of this Act), those trustees shall forward a copy of that instrument to the Registrar for noting and the Registrar shall note the contents of that instrument accordingly.
+
+<a id="DLM291577"></a>
+
+#### 162 Failure to act on resolution
+
+(1) If any resolution of assembled owners is not carried into effect—
+
+- (a) Within 6 months after the date on which it is confirmed under this Part of this Act or, if an appeal is brought against the Court’s decision, within 6 months after the date on which the appeal is determined by the Maori Appellate Court; or
+- (b) Within such further period as the Maori Land Court may allow on application made to it within the period of 6 months commencing with the date of confirmation,—
+
+the Maori Land Court may, without further application, but subject to the giving of such notices (if any) as the Court may direct, by order annul the confirmation, and thereupon the resolution shall be deemed to have been rescinded.
+
+(2) No appeal to the Maori Appellate Court shall lie from any order made under subsection (1) of this section.
+
+1953, No. 94, s. 325; 1974, No. 73, s. 42
+
+<a id="DLM291578"></a>
+
+#### 163 Jurisdiction of High Court to rectify instruments
+
+The High Court shall continue to have jurisdiction to order, in respect of any instrument of alienation that has been duly confirmed (whether by the Court or by a certificate of the Registrar) or noted in the records of the Maori Land Court, the rectification of that instrument in accordance with the true intent of the parties, and, where it does so, no further confirmation shall be required.
+
+1953, No. 94, s. 222A; 1967, No. 124, s. 97
+
+### Vesting Orders
+
+<a id="DLM291580"></a>
+
+#### 164 Transfer of land or undivided interest by Court vesting orders
+
+(1) The Court may, in accordance with this section, make a vesting order for the transfer of any Maori freehold land or any undivided interest in any such land to and in favour of any person or persons to whom that land or interest may be alienated in accordance with the provisions of Part VII of this Act.
+
+(2) An application for a vesting order may be made by—
+
+- (a) A party to a contract or arrangement relating to the proposed transfer; or
+- (b) A donor of the land or interest; or
+- (c) A trustee for a person entitled to the land or interest.
+
+(3) The provisions of sections 152 to 154 and 158 of this Act, so far as they are applicable and with any necessary modifications, shall apply to an application for a vesting order as if it were an application for confirmation of an instrument of alienation.
+
+(4) Every contract or arrangement entered into for the purposes of this section shall be executed and attested, and proven in writing, in accordance with the rules of Court, but shall not be enforceable as a contract.
+
+(5) Where any money is payable by way of consideration for the proposed transfer, the Court shall not sign or seal a vesting order unless and until it is satisfied that the money has been paid to the Maori Trustee or the Court appointed agent or trustees appointed under this Act, or to the alienor.
+
+(6) Where a vesting order is sought to effect a gift of any land or share having a value in excess of $2,000, the Court may decline to make the order without evidence in support of the application from the alienor, either in person or in any other manner authorised by the rules of Court.
+
+(7) Where a vesting order is sought to give effect to a proposed transfer and one of the parties to the transfer has died, the Court may make the order if it is satisfied that proper agreement had been reached before the death of that party.
+
+(8) A person who is entitled to a beneficial interest in the land, or who will be entitled to such an interest if the order is made, shall be entitled to appear and be heard on an application for a vesting order, whether or not that person is a party to any contract or arrangement to which the application relates.
+
+(9) This section shall be read subject to section 165 of this Act, section 4A of the Maori Vested Lands Administration Act 1954, and section 10 of the Maori Reserved Land Act 1955.
+
+1953, No. 94, s. 213; 1974, No. 73, s. 28(1); 1975, No. 135, s. 3
+
+<a id="DLM291582"></a>
+
+#### 165 Vesting of interest held in representative capacity
+
+(1) Subject to subsection (2) of this section, where any Maori freehold land or any undivided interest in any such land is held by any person acting in a representative capacity, the Court may, by order, vest the land or interest in the person or persons beneficially entitled to it, or in some other person acting in a representative capacity for those persons or the person through whom they claim.
+
+(2) Where a vesting order is sought by any person acting in a representative capacity, the Court shall decline to make the order unless it is satisfied that each of the persons who would be beneficially entitled to the land or interest if the order were made, has the capacity under this Act to acquire the land or interest.
+
+(3) Where more than one person is entitled to the land or interest covered by any application under this section, the Court, in making orders, may give effect to any arrangement or agreement whereby the interest of any one person entitled is to be vested in any other person entitled; but no person entitled shall be deprived of an interest without that person’s consent.
+
+1953, No. 94, s. 213A; 1974, No. 73, s. 28(1); 1976, No. 148, s. 20(2)
+
+<a id="DLM291583"></a>
+
+#### 166 Other powers of Court to make vesting orders preserved
+
+Nothing in sections 164 and 165 of this Act shall limit or affect the powers to make vesting orders conferred on the Court by any other provisions of this Act.
+
+<a id="DLM291584"></a>
+
+#### 167 Interests to remain subject to existing charges after vesting
+
+All land and interests in land that are vested in any person by means of a vesting order (whether made under this Part or any other Part of this Act) shall remain subject to the same charges or other encumbrances (if any) as they were subject to in the hands of the previous owner, unless they have been duly discharged.
+
+1953, No. 94, s. 140
+
+<a id="DLM291585"></a>
+
+#### 168 Liability of vesting orders to conveyance duty
+
+(1) On the making of a vesting order under this Part of this Act, the Court shall determine the value of the land or interest comprised in the order, and the value so determined shall, for the purposes of this section, be final and conclusive.
+
+(2) No stamp duty shall be payable in respect of any such vesting order if the value of the land or interest comprised in the order, as determined by the Court does not exceed the sum of $6,000.
+
+(3) A certificate under the hand of the Registrar that any order is exempt from stamp duty by virtue of the provisions of subsection (2) of this section shall be conclusive evidence of the exemption and shall be accepted by the District Land Registrar and all other persons without inquiry.
+
+(4) If the value of the land or interest comprised in the order, as determined by the Court, exceeds $6,000, conveyance duty shall, subject to subsections (5) and (6) of this section, be payable on the vesting order in accordance with the Stamp and Cheque Duties Act 1971.
+
+(5) All duty payable on any such vesting order shall be paid into Court, and the vesting order shall not issue from the Court until that duty has been paid.
+
+(6) When the proper amount of conveyance duty on any such vesting order has been paid into Court, the Registrar shall certify on the order that the stamp duty has been paid, and the vesting order shall be deemed to have been duly stamped for the purposes of the Stamp and Cheque Duties Act 1971.
+
+(7) All duty received under this section shall be disposed of as if it were revenue derived under the Stamp and Cheque Duties Act 1971.
+
+(8) Nothing in this section shall apply to any order whereby any land or interest held by any person in a representative capacity is vested in the person or persons beneficially entitled to it or in some other person acting in a representative capacity for such person or persons or the persons through whom that person or those persons claim.
+
+1953, No. 94, s. 214; 1967, No. 124, s. 91; 1971, No. 51, s. 100
+
+<a id="DLM291587"></a>
+
+## Part IX Powers of Assembled Owners
+
+<a id="DLM291588"></a>
+
+#### 169 Application of this Part
+
+(1) This Part of this Act applies with respect to Maori freehold land, and to General land owned by Maori.
+
+(2) Except so far as may be otherwise expressly provided, this Part of this Act shall extend and apply to land that is vested in a trustee in the same way as it applies to land vested in the beneficial owners.
+
+(3) The provisions of this Part of this Act that prescribe quorum and voting requirements in relation to resolutions authorising the sale or lease of Maori freehold land shall not apply where the land to which the resolution relates is vested in a Maori incorporation within the meaning of section 4 of this Act.
+
+1953, No. 94, s. 304; 1967, No. 124, s. 114; 1975, No. 135, s. 16
+
+<a id="DLM291590"></a>
+
+#### 170 “Owners” and “assembled owners” defined
+
+(1) In this Part of this Act, the term “owners”, in relation to any area of land, means the persons who are beneficially entitled to that land in fee simple as tenants in common, whether legal or equitable or, in the case of any such persons who are deceased, their administrators; and includes, but not to the exclusion of the persons entitled in remainder, the owner of a beneficial freehold interest for life, or any other beneficial freehold interest less than the fee simple, in any land or in any share in land.
+
+(2) In this Part of this Act, the term “assembled owners”, in relation to any land, means the owners of the land assembled together in a meeting called and held in accordance with this Part.
+
+1953, No. 94, s. 305; 1981, No. 112, s. 4(1)
+
+<a id="DLM291593"></a>
+
+#### 171 Sale of timber, etc., to constitute alienation for purposes of this Part
+
+For the purposes of this Part of this Act, a contract of sale of any timber, flax, minerals, or other valuable thing attached to or forming part of any land, or any contract, licence, or grant conferring upon any person (whether by way of agency or otherwise) the right to enter upon any land for the purpose of removing from it any such timber, flax, minerals, or other valuable thing, shall be deemed to be an alienation of that land, unless the thing so sold or agreed to be sold or authorised to be removed has been severed from the land before the contract, licence, or grant is made or granted.
+
+1953, No. 94, s. 305A; 1956, No. 43, s. 3
+
+<a id="DLM291594"></a>
+
+#### 172 Matters that may be dealt with by assembled owners
+
+The assembled owners of any land may consider, and, where appropriate, pass resolutions concerning, any one or more of the following matters:
+
+- (a) A proposal that the owners of the land or of any part of it shall, either by themselves or together with the owners of any other land, become incorporated under Part XIII of this Act:
+- (b) A proposal that any defined land of the owners be included in an existing order of incorporation pursuant to section 251 of this Act:
+- (c) A proposal that the Maori Trustee or some other named person be appointed or reappointed, or appointed to replace any other person previously appointed pursuant to this paragraph, to act as the agent of the owners to investigate, consider, and report to the owners on any suggestion for the utilisation or alienation of the land or any part of it owned by the assembled owners, or to carry into effect any resolution of the owners relating to any such suggestion:
+- (d) A proposal that any money presently held on behalf of the owners, or any money that may in the future be held on behalf of the owners, in respect of the land be applied for any specified purpose:
+- (e) A proposal that the land or any defined part of it be alienated to any named person on such terms and conditions as are specified in the proposal:
+- (f) A proposal that the land or any defined part of it be vested in a nominated tipuna:
+- (g) A proposal that—
+  - (i) The lessee under any lease to which the land is subject be permitted to surrender the lease; or
+  - (ii) Any rent then due and payable under a lease be remitted in whole or in part or payment of it be postponed; or
+  - (iii) The rent under a lease be reduced; or
+  - (iv) The terms and conditions of a lease be varied, with the consent of the lessee, in the manner set out in the proposal:
+- (h) Any other matter of common interest to the owners or any of them, or on which the opinion of the owners is sought by the Court.
+
+1953, No. 94, s. 315(1); 1967, No. 124, s. 115; 1974, No. 73, s. 38
+
+<a id="DLM291595"></a>
+
+#### 173 Calling of meetings
+
+(1) The Court may call, or direct the Registrar to call, a meeting of owners—
+
+- (a) On formal application by any person interested, where it is intended to put one or more specific resolutions to the meeting; or
+- (b) Of its own motion or at the request of any owners, where it is proposed to discuss any matter referred to in section 172(h) of this Act.
+
+(2) Every application made for the purposes of this section shall specify the purpose or the several purposes for which a meeting of owners is sought; and, where appropriate, shall be accompanied by a copy of the resolution or the several resolutions, whether alternative or concurrent, proposed to be submitted to the meeting.
+
+(3) Notwithstanding anything in subsection (1) of this section, in any case to which paragraph (e) or paragraph (g) of section 172 of this Act applies, the application to the Court shall be made by or on behalf of the alienee.
+
+(4) Subject to subsection (5) of this section, every application under this section shall be accompanied by the prescribed fee.
+
+(5) Where a meeting is sought otherwise than to consider a resolution for alienation, the Court may waive the prescribed fee, in whole or in part.
+
+(6) In the course of determining any such application, the Court, subject to any regulations made under this Act, and without further application, and upon such terms as to notice to parties and otherwise as the Court thinks fit, may require the applicant to deposit with the Registrar within a specified time such sum of money by way of security as it thinks reasonable to meet the expenses of owners who may attend the meeting.
+
+(7) In the event of any such meeting failing for want of a quorum, any sum so deposited or any part of the sum may, upon application to the Registrar, be paid by the Registrar to such of the owners or their proxies as, in the Registrar’s opinion, have been put to undue expense or inconvenience in attending such meeting, and any balance shall be refunded to the person who deposited it.
+
+(8) No appeal shall lie against an order made under subsection (6) or subsection (7) of this section.
+
+1953, No. 94, s. 307; 1974, No. 73, s. 35
+
+<a id="DLM291596"></a>
+
+#### 174 Notice of meetings
+
+(1) Every meeting to be called under section 173 of this Act shall be held at such time and place as the Court appoints, and the Court shall summon the owners to the meeting by notice given in the prescribed manner.
+
+(2) Every notice summoning a meeting of the assembled owners shall have incorporated in, or attached to, it a statement of the terms of every proposed resolution that is to be submitted to the meeting.
+
+(3) No meeting duly summoned in the prescribed manner, and no resolution passed at any such meeting, shall be invalidated or otherwise affected merely because any owner has not in fact received notice of the holding of that meeting.
+
+1953, No. 94, ss. 307(7), (8), 308(1); 1974, No. 73, s. 35
+
+<a id="DLM291597"></a>
+
+#### 175 Confirmation required
+
+(1) No resolution passed by the assembled owners under this Part of this Act shall have any force or effect unless and until it is confirmed by the Court in accordance with Part VIII of this Act.
+
+(2) A resolution relating to the appointment of any person under section 172(c) of this Act shall not be submitted to the Court for confirmation unless that person has consented to be appointed.
+
+1953, No. 94, s. 315(1), (2)
+
+<a id="DLM291598"></a>
+
+#### 176 Court may confirm resolution passed at informal family gathering
+
+(1) This section applies where—
+
+- (a) The owners of any land to which this Part of this Act applies are sufficiently interrelated as to be properly considered members of the same family; and
+- (b) The owners take the opportunity afforded by a family gathering (such as a tangi, a wedding, or a reunion) to discuss any matter of mutual interest relating to the land; and
+- (c) As a result of their discussions, the owners pass a resolution of a kind that, having regard to the specified percentage of the beneficial freehold interest in the land that those owners owned or represented and to the provisions of this Act, those owners could have passed at a duly constituted meeting of assembled owners.
+
+(2) In any case to which this section applies, application may be made to the Court for the confirmation of the resolution; and the provisions of Part VIII of this Act, with any necessary modifications, shall apply accordingly as if the resolution had been passed at a duly constituted meeting of assembled owners.
+
+(3) Notwithstanding anything in subsection (2) of this section, the Court may, before considering the application for confirmation, direct that further notice of the application be given to the owners or any of them.
+
+<a id="DLM291599"></a>
+
+#### 177 Security for calling meeting to reconsider rejected proposal
+
+(1) Where a proposed resolution for the alienation of land to any person has been rejected by the assembled owners, no further meeting of the owners to consider a resolution to the same or substantially the same effect shall be summoned within the period of 12 months thereafter, unless there is deposited with the Registrar of the Court such sum as the Registrar thinks reasonable to meet the expenses of owners attending the meeting.
+
+(2) Any sum so deposited or any part of it may be paid by the Registrar to such of the owners or their proxies as, in the Registrar’s opinion, have been put to undue expense or inconvenience in attending the meeting, and any balance shall be refunded to the person who has deposited it.
+
+1953, No. 94, s. 316
+
+<a id="DLM291800"></a>
+
+#### 178 Court may review meeting
+
+(1) The Court may, on the application of any owner or the Recording Officer or the Registrar, review the calling or conduct of any meeting of assembled owners; and, if it is satisfied that the meeting was called or conducted in a manner that was unfair to any owner or group of owners, the Court may set aside any resolution that was passed at the meeting and direct that the meeting be recalled to reconsider the resolution.
+
+(2) Without limiting anything in subsection (1) of this section, the Court may, of its own motion, direct the recall of the meeting if it is satisfied that incorrect information was given at the meeting, or that new information is now available that should be considered by the owners, or if for any other special reason the Court considers that it would be in the best interests of the owners to recall the meeting.
+
+<a id="DLM291801"></a>
+
+#### 179 Regulations
+
+The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) Regulating the manner in which notice of meetings is to be given to owners under this Part of this Act, whether by personal service, post, or publication in a newspaper or otherwise:
+- (b) Providing for the manner in which any voting is to be carried out by any person present at a meeting of owners under this Part of this Act:
+- (c) Providing for the appointment of proxies (who shall not be prospective alienees) for owners who are unable to attend a meeting, and prescribing the circumstances in which such proxies may or may not act at any meeting:
+- (d) Providing for the carrying out of voting by postal vote or other method:
+- (e) Prescribing the procedure for and generally regulating the conduct of meetings of assembled owners, including the circumstances in which any person may be required to withdraw:
+- (f) Prescribing those persons who may attend and vote at a meeting:
+- (g) Prescribing the quorum necessary for a particular resolution:
+- (h) Prescribing the required majority to carry any particular resolution:
+- (i) Providing for the appointment of and prescribing the powers and duties of recording officers:
+- (j) Providing for such other matters as are contemplated by or necessary for the administration of this Part of this Act.
+
+<a id="DLM291803"></a>
+
+## Part X Representation of Owners of Maori Land
+
+<a id="DLM291804"></a>
+
+#### 180 Purpose of this Part
+
+The principal purpose of this Part of this Act is to provide for more effective and direct representation of the owners of Maori land in multiple ownership.
+
+1974, No. 73, s. 70
+
+<a id="DLM291805"></a>
+
+#### 181 Notice to owners of Maori land may be given to Registrar in certain cases
+
+(1) This section applies to Maori freehold land beneficially owned by more than 10 persons and not vested in any trustee or trustees.
+
+(2) Notwithstanding anything in subsection (1) of this section, the Registrar may, on any application made to the Registrar, certify that this section shall apply to any Maori land beneficially owned by not more than 10 persons and not vested in any trustee or trustees where the Registrar is satisfied that, because any owner is dead and that owner’s interests have not been vested in successors, or because the whereabouts of any owner is unknown, the giving of notice to, and the representation of, the owners in the ordinary way is impractical; and where the Registrar gives such a certificate in respect of any land, this section shall apply to that land accordingly.
+
+(3) Where it is required, under any Act, bylaw, or other enactment, that notice be given to the owners of land and no express provision is made in that enactment relating to the manner in which such notice is to be given in the case of Maori land, notice may be given to the owners of any land to which this section applies by serving it on the Registrar of the Maori Land Court for the district in which the land is situated.
+
+(4) Notwithstanding the provisions of the enactment under which notice is so given in any such case, any period fixed by or under the enactment for anything to be done by the owners by way of lodging an objection, a claim, or an appeal shall—
+
+- (a) Not begin to run until the Court has appointed an agent to represent the owners under section 183 of this Act or, where no agent is appointed, until the date of the Court’s decision under that section; and
+- (b) Be extended by 14 days.
+
+1974, No. 73, ss. 71, 76
+
+<a id="DLM291806"></a>
+
+#### 182 Action of Court on receipt of notice
+
+(1) On receiving any notice in accordance with section 181 of this Act, the Registrar shall, as soon as practicable,—
+
+- (a) Notify every owner whose address is known to the Court; and
+- (b) Bring the matter to the attention of the Court, together with such relevant information as to the land concerned and the ownership of the land as is available.
+
+(2) Subject to subsection (3) of this section, the Court, after considering all the circumstances of the case, shall direct the summoning of a meeting of owners to consider the matter to which the notice relates.
+
+(3) The Court shall not direct the summoning of a meeting of owners if it is satisfied—
+
+- (a) That the matter is of such urgency that it must be dealt with and completed before a meeting could be held; or
+- (b) That—
+  - (i) The matter does not involve any possibility of the land or any part of the land, or any interest in or over the land, being alienated, granted, or charged in any way; and
+  - (ii) The matter is of insufficient importance to warrant the expense and inconvenience involved in calling a meeting of owners; and
+  - (iii) The interests of the owners can be protected adequately by an agent or agents appointed under section 183 of this Act.
+
+1974, No. 73, s. 72
+
+<a id="DLM291807"></a>
+
+#### 183 Court may appoint agent of owners for purposes of notices, etc.
+
+(1) This section applies to any land to which section 181 of this Act applies.
+
+(2) Notwithstanding anything in subsection (1) of this section, the Court may, on application made to it, certify that this section shall apply to any Maori land beneficially owned by not more than 10 persons and not vested in any trustee or trustees where it is satisfied that, because any owner is dead and that owner’s interests have not been vested in successors, or because the whereabouts of any owner is unknown, the giving of notice to, and the representation of, the owners in the ordinary way is impractical; and where the Court gives such a certificate in respect of any land, this section shall apply to that land accordingly.
+
+(3) The powers of the Court under this section may be exercised—
+
+- (a) Following the giving of notice to the Registrar under section 181 of this Act; or
+- (b) On the application of the person entitled to give any such notice; or
+- (c) On the application of any of the owners; or
+- (d) Of the Court’s own motion.
+
+(4) The Court may, in respect of any land to which this section applies, appoint an owner, or 2 or more persons of whom at least one is an owner, or the Maori Trustee, or a body corporate constituted by or under any enactment, to be the agent or agents of the owners for one or more of the purposes specified in subsection (6) of this section and subject to such limitations and conditions as are specified in the order.
+
+(5) The Court shall not appoint any individual or body to be an agent of the owners under this section unless it is satisfied—
+
+- (a) That the individual or body has sufficient ability, experience, and knowledge to carry out the duties involved satisfactorily; and
+- (b) That the appointment of that individual or body would be broadly acceptable to the owners; and
+- (c) That the individual or body consents to the appointment.
+
+(6) An agent may be appointed for any one or more of the following purposes:
+
+- (a) To receive notices of a specified nature or concerning a specified matter:
+- (b) To protest, appeal, or make representations, in relation to any entry or proposed entry on the land, or the actual or proposed carrying out of any works on the land, or any proposed acquisition of the land by the Crown or a local authority or any other person or body for any purpose:
+- (c) To negotiate with the Crown or a local authority the terms of entry upon the land, or of the carrying out of works on the land, or the proposed acquisition of the land, and, subject to any conditions or restrictions imposed by the Court, to enter into any agreement thereon:
+- (d) To negotiate for the settlement of compensation for land taken by the Crown or a local authority for a public work and, subject to any conditions or restrictions imposed by the Court, to enter into any agreement thereon:
+- (e) To commence, defend, resist, or take part in proceedings of any nature relating to the land:
+- (f) To engage solicitors, valuers, engineers, or other professional or technical advisers to assist in carrying out any of the purposes for which the agents are appointed:
+- (g) To borrow money for the carrying out of any purposes for which the agents are appointed and give security for the repayment of such loans over the land or any proceeds of the land:
+- (h) To do any other specified thing in relation to the land.
+
+(7) Subject to the terms of the order appointing the agent under this section, no agent shall be personally liable for anything done by the agent in good faith in pursuance of the agent’s functions, duties, and powers under this section.
+
+(8) Without limiting anything in section 182(2) of this Act, in any case where the Court appoints an agent under this section it may direct the summoning of a meeting of owners to consider the matter for which the agent has been appointed.
+
+1974, No. 73, s. 73(1)–(3)
+
+<a id="DLM291808"></a>
+
+#### 184 Provisions applicable where meeting of owners to be summoned
+
+(1) Where the Court directs under section 182(2) or section 183(8) of this Act that a meeting of owners be summoned, the Registrar shall, as soon as practicable, summon such a meeting accordingly, and the provisions of Part IX of this Act shall apply in respect of the meeting.
+
+(2) At that meeting—
+
+- (a) The agent or one of the agents shall report to the owners on the matter in respect of which the agent or agents has or have been appointed, and shall set out the steps that the agent or agents has or have taken to date, together with all such other particulars as may be reasonably necessary to ensure that the owners attending the meeting are fully informed on the matter:
+- (b) The owners present at the meeting may do one or both of the following things:
+  - (i) Consider whether to apply to the Court for the appointment of some other individual or body or individuals or bodies to be their agent or agents, either instead of or in addition to any individual or body already so appointed:
+  - (ii) Give to the agent or agents such directions or advice in relation to the duties of the agent or agents and the manner in which the agent or agents is or are to exercise the agent’s or agents’ powers, as the owners think fit.
+
+(3) Where, in pursuance of subsection (2)(b)(i) of this section, an application is made to the Court for the appointment of any individual or body to be the agent or one of the agents of the owner, the Court shall make the order sought unless it is satisfied that the individual or body to whom the application relates does not have sufficient ability, experience, and knowledge to carry out the duties involved satisfactorily, or that it would not be practicable for that person to act as the agent of the owners in the particular case.
+
+<a id="DLM291810"></a>
+
+#### 185 Appointment of agents for purposes of alienation, etc.
+
+(1) Subject to the succeeding provisions of this section, the Court may, on the application of any owner or group of owners of Maori land, or on the application of the Registrar, appoint any body or person referred to in paragraphs (b) to (f) of section 222(1) of this Act, to be the agent or agents of the owners for one or more of the purposes specified in subsection (2) of this section and subject to such limitations and conditions as are specified in the order.
+
+(2) An agent may be appointed under this section for any one or more of the following purposes:
+
+- (a) To receive the proceeds of any alienation of the land, not being an alienation by way of mortgage:
+- (b) To carry into effect a resolution of the assembled owners:
+- (c) To act on behalf of the owners of the reversion where a lease of the land is granted, and, in particular,—
+  - (i) Where the lease provides for a renewal, to execute a renewal of the lease; and
+  - (ii) Where the lease provides for the appointment of an arbitrator or an umpire or a valuer, to make any such appointment; and
+  - (iii) To accept a surrender of the lease; and
+  - (iv) To consent to an assignment, subletting, mortgage, or other parting with possession of the land; and
+  - (v) To enforce the covenants of the lease and to exercise in the agent’s own name the rights and remedies that the owners of the reversion would be entitled to exercise under the lease.
+
+(3) The Court shall not make any appointment under this section unless it is satisfied—
+
+- (a) That the proposed appointment is necessary or desirable in the interests of the owners; and
+- (b) That the proposed appointee has sufficient ability, experience, and knowledge to carry out satisfactorily the duties involved; and
+- (c) That the appointment of that body or person would be broadly acceptable to the owners; and
+- (d) That the proposed appointee consents to the appointment.
+
+(4) No person other than the Maori Trustee may be appointed under this section in respect of any alienation by way of a lease if the lease contains provision for the payment of compensation for lessee’s improvements.
+
+(5) An agent appointed for any of the purposes specified in subsection (2)(c) of this section shall not be responsible to any alienee in respect of the default of the owners to perform or observe a covenant in the lease.
+
+<a id="DLM291811"></a>
+
+#### 186 Order of appointment
+
+(1) Every order for the appointment of an agent under this Part of this Act shall specify—
+
+- (a) The purpose or purposes for which the agent is appointed:
+- (b) The duties and powers of the agent:
+- (c) The conditions (if any) imposed by the Court on the exercise of those powers.
+
+(2) A copy of every such order shall be served on the Maori Trustee, who shall not be competent to exercise any corresponding powers held by the Maori Trustee in respect of the land while the order remains in force.
+
+<a id="DLM291812"></a>
+
+#### 187 Powers of agents
+
+(1) On the appointment by the Court of any agent under this Part of this Act, the person so appointed shall become the statutory agent of the owners for the purposes specified in the order of appointment and, subject to any conditions or limitations imposed in the order, shall have all the powers necessary to carry out that purpose.
+
+(2) Any notice, application, deed, instrument, or other document executed by an agent so appointed shall recite the appointment and shall have the same effect as if it had been lawfully executed by all of the owners or their trustees and as if those owners or trustees had been fully competent in that behalf.
+
+(3) An agent so appointed shall employ such reasonable means as may be practicable to inform the other owners of the land of the agent’s actions and to ascertain their views, but the Court may at any time direct the summoning of a meeting of all the owners to consider any matters at issue.
+
+1974, No. 73, s. 74
+
+<a id="DLM291814"></a>
+
+#### 188 Service of notice on agents
+
+The service of any notice concerning Maori land on the agents of the owners of the land appointed under this Part of this Act for the purposes of receiving such notices shall be as effective as if notice had been given to all the owners or their trustees.
+
+1974, No. 73, s. 75
+
+<a id="DLM291815"></a>
+
+#### 189 Court may call for account
+
+The Court may at any time, either on the application of a person interested or of its own motion, require any agent appointed under this Part of this Act to report to it on any matter specified by the Court in relation to the duties and powers of the agent.
+
+<a id="DLM291816"></a>
+
+#### 190 Costs of agents
+
+The Court may, on application made to it, make an order in relation to the costs of any agent (other than the Maori Trustee) appointed under section 183(4) or section 185(1) of this Act, as if those costs were incurred in any proceedings of the Court, and the provisions of sections 79 to 82 of this Act shall, with any necessary modifications, apply accordingly.
+
+<a id="DLM291817"></a>
+
+#### 191 Termination of agency
+
+(1) The appointment of an agent under this Part of this Act shall cease in each of the following circumstances:
+
+- (a) Where the purpose for which the agent was appointed has been fulfilled:
+- (b) Where the agent has died, or has become incapable for any other reason of acting:
+- (c) Where the agent applies to the Court to be discharged:
+- (d) Where the Court terminates the appointment, either pursuant to section 184 of this Act, or on the ground that the agent has failed to perform the functions, duties, and powers of the agent satisfactorily.
+
+(2) On the termination of the appointment, an agent or (as the case may require) the agent’s legal representative shall deliver all money, books of account, and records held by the agent as agent of the owners to the Court.
+
+<a id="DLM291819"></a>
+
+## Part XI Leases
+
+<a id="DLM291820"></a>
+
+#### 192 Interpretation
+
+In this Part of this Act, unless the context otherwise requires,—
+
+“Lease”, in relation to any Maori freehold land, includes any sublease, licence, grant, or other alienation conferring upon any person a right at law or in equity to the use or occupation of the land for any purpose, or a right to enter on land for the purpose of removing timber, minerals, flax, or any other valuable thing attached to or forming part of the land, whether that alienation confers a right of exclusive possession or not, and the terms “lessor”, “lessee”, and “rent” shall be construed accordingly:
+
+“Improvements effected by a lessee”, or any expression to the like effect, means improvements made by a lessee during the currency of the lease; and includes improvements purchased or otherwise acquired by the lessee for value and in existence on the land at the commencement of the lease.
+
+1953, No. 94, s. 234
+
+<a id="DLM291828"></a>
+
+#### 193 Application of certain provisions of this Part
+
+(1) Nothing in this Part of this Act relating to the appointment of the Maori Trustee or other agent shall apply in respect of any lease of any land while that land is vested in trustees under Part XII of this Act or in a Maori incorporation (whether the vesting took place before or after the commencement of this Act).
+
+(2) Section 50 of the Maori Trustee Act 1953 shall be read subject to the provisions of this Part of this Act.
+
+<a id="DLM291832"></a>
+
+#### 194 Leases not to contain option to purchase
+
+(1) No lease or agreement to lease any Maori freehold land shall contain a provision conferring on the lessee a right to purchase the freehold of the land.
+
+(2) No such provision contained in any lease or agreement to lease of any Maori freehold land executed at any time on or after the 8th day of November 1974 (being the date of the commencement of Part VII of the Maori Affairs Amendment Act 1974) shall be, or be capable of becoming, of any force or effect.
+
+1953, No. 94, s. 234B; 1974, No. 73, s. 33
+
+<a id="DLM291833"></a>
+
+#### 195 Maori Trustee to exercise certain powers and duties if no other agent appointed
+
+The powers and duties conferred by sections 196 to 199 of this Act shall be exercised or performed by the Maori Trustee if, but only if, the Court has not appointed some other person to be the agent of the owners for the purpose pursuant to section 185 of this Act.
+
+<a id="DLM291834"></a>
+
+#### 196 Execution of renewals
+
+(1) The lessee under any lease of Maori freehold land (whether granted before or after the commencement of this Act) who claims to be entitled to a renewal of the lease may apply—
+
+- (a) To the Maori Trustee, if no other person has been appointed by the Court under section 185 of this Act to represent the owners in such matters; or
+- (b) If some other person has been so appointed, to that other person—
+
+to execute an instrument of renewal in accordance with the terms of the lease.
+
+(2) If satisfied that the lessee is entitled to a renewal, the Maori Trustee or the Court appointed agent shall execute a renewal of the lease on behalf of the owners.
+
+(3) If not satisfied that the lessee is entitled to a renewal of the lease, the Maori Trustee or the Court appointed agent shall apply to the Court for a meeting of assembled owners under Part IX of this Act to consider the matter, and shall comply with the decision of the owners at that meeting.
+
+(4) Nothing in this section shall limit or affect the authority of the High Court to make an order for specific performance, or to grant to a lessee any other relief in respect of the failure of the owners, or the Maori Trustee or the Court appointed agent following a meeting of assembled owners under subsection (3) of this section, to renew any lease.
+
+1953, No. 94, s. 237; 1962, No. 45, s. 21
+
+<a id="DLM291835"></a>
+
+#### 197 Appointment of valuers for purposes of lease
+
+(1) If any lease of Maori freehold land contains provision for the appointment by the lessor of a valuer, an arbitrator, or an umpire for any purpose connected with the lease and the lessor has failed to comply with that provision, the Maori Trustee or the Court appointed agent may, on application by the lessee, appoint any person to be a valuer, an arbitrator, or an umpire on behalf of the lessor; and the person so appointed shall be as competent to act and bind the lessor as if that person has been personally appointed by the lessor.
+
+(2) Before making an appointment under this section, the Maori Trustee or the Court appointed agent may require the lessee to deposit with the Maori Trustee or the Court appointed agent a sum sufficient, in the opinion of the Maori Trustee or the Court appointed agent, to defray the costs and charges of the valuer, arbitrator, or umpire.
+
+1953, No. 94, s. 238; 1962, No. 45, s. 22
+
+<a id="DLM291836"></a>
+
+#### 198 Enforcement of covenants of lease
+
+(1) On application by or on behalf of the owners of any Maori freehold land held under lease, or without requiring any such application in any case where the Maori Trustee or the Court appointed agent thinks fit to do so, the Maori Trustee or the other agent of the owners appointed by the Court for the purposes specified in section 185(2)(c)(v) of this Act may, in his or her own name or in the name of the owners, exercise all rights of action, distress, or re-entry or other rights of the owners in respect of the land as if the Maori Trustee or the Court appointed agent were the owner of it, and may exercise any such rights whether or not the lease has expired or has been otherwise determined.
+
+(2) In the course of exercising his or her rights under this section, the Maori Trustee or the Court appointed agent may, where the lease has not expired or been otherwise determined, agree to the surrender of the lease.
+
+(3) Before exercising any rights under this section or in the course of exercising any such rights, the Maori Trustee or the Court appointed agent may require that any costs, charges, or expenses incurred or likely to be incurred by the Maori Trustee or the Court appointed agent shall be paid by the owners or that payment be satisfactorily secured, and may apply any money received under this section or otherwise held by the Maori Trustee or the Court appointed agent on behalf of the owners or any of them in payment of any costs, charges, or expenses incurred by the Maori Trustee or the Court appointed agent in the exercise of his or her powers under this section.
+
+1953, No. 94, s. 239; 1974, No. 73, s. 34
+
+<a id="DLM291837"></a>
+
+#### 199 Assignment or sublease of lease
+
+(1) The consent of the Maori Trustee or the Court appointed agent shall be required for—
+
+- (a) The assignment of any lease of Maori freehold land executed after the date of the commencement of this Act; or
+- (b) The sublease of any lease to which paragraph (a) of this subsection applies.
+
+(2) Any consent given under subsection (1) of this section may be subject to—
+
+- (a) Such conditions as the Maori Trustee or the Court appointed agent thinks fit; and
+- (b) The payment of such fees as may be prescribed.
+
+(3) No consent shall be given under subsection (1) of this section unless the Maori Trustee or the Court appointed agent is satisfied—
+
+- (a) That the proposed assignee or lessee, or each of the proposed assignees or lessees, belongs to one or more of the preferred classes of alienees described in section 4 of this Act, and that the terms and conditions offered by the proposed assignee or lessee or the proposed assignees or lessees are fair and reasonable; or
+- (b) That the proposed assignee or lessee is a Maori incorporation, that the proposed assignment or sublease is appropriate having regard to the degree of common ownership of the land and the shares in the incorporation or the historical association between the land and the incorporation’s land, and that the terms and conditions offered by the proposed assignee or lessee are fair and reasonable; or
+- (c) That—
+  - (i) No member of any such preferred class, nor any Maori incorporation, is willing to acquire the lessee’s interest under the lease on terms and conditions that are fair and reasonable; and
+  - (ii) The proposed assignee or lessee, or each of the proposed assignees or lessees, is a fit and proper person to acquire that interest; and
+  - (iii) The terms and conditions offered by the proposed assignee or lessee or the proposed assignees or lessees are fair and reasonable.
+
+(4) The Maori Trustee or the Court appointed agent may refuse consent under this section to a proposed assignee or lessee who does not belong to any of the preferred classes of alienees notwithstanding that the proposed assignee or lessee is offering more favourable terms and conditions than a proposed assignee or lessee who does belong to one or more of those classes, if the terms and conditions offered by the latter proposed assignee or lessee are fair and reasonable.
+
+1953, No. 94, s. 239A; 1962, No. 45, s. 23; 1964, No. 46, s. 9
+
+<a id="DLM291839"></a>
+
+#### 200 Execution of instruments
+
+(1) Every instrument executed for the purposes of this Part of this Act by the Maori Trustee or the Court appointed agent shall have the same force and effect, and may be registered in like manner, as if it had been lawfully executed by all the owners or their trustees, and as if those owners or trustees had been fully competent to execute it.
+
+(2) The production of any certificate of title issued in respect of the land affected by the instrument shall not be necessary for the registration of that instrument.
+
+(3) Every instrument so executed by the Maori Trustee or the Court appointed agent shall contain a statement or recital that the Maori Trustee or the Court appointed agent is duly authorised to execute the same as the agent of the owners under this Part of this Act, and every such statement or recital shall be accepted by the District Land Registrar and by all Courts as prima facie evidence of the facts so stated or recited.
+
+1953, No. 94, s. 240
+
+<a id="DLM291840"></a>
+
+#### 201 Valuations for revision of rent
+
+(1) Where any lease of Maori freehold land or of General land owned by Maori contains a provision for the revision of the rent during the term of the lease or for a right of renewal for a further period of years and the basis for the computation of the revised rent or the rent for the renewed period is expressed to be a special Government valuation of the land comprised in the lease, the provisions of this section shall apply to the making of any such valuation.
+
+(2) The Valuer-General shall, at the request of the lessee or the lessor or the Maori Trustee or any person acting on behalf of the lessee or the lessor, and upon payment of the fee prescribed by the Valuer-General, make a special Government valuation for the purposes of this section.
+
+(3) Every person who requests the Valuer-General to make a special Government valuation for the purposes of this section shall supply to the Valuer-General either an original or counterpart copy of the lease, or a copy verified by statutory declaration as being a true copy of the clauses of the lease relating to the revision of the rent, or the renewal of the lease, as the case may require, the area of the land, the term of the lease, the original rent, and any record contained in the lease identifying improvements existing on the land at the commencement of the lease and in respect of which no capital payment has been made by the lessee at the commencement of the lease.
+
+(4) Where the lease provides that improvements effected by the lessee during the term of the lease or any class of any such improvements shall not be taken into account for the purpose of revising the rent or renewing the lease, as the case may require, the value of any such improvements shall be shown separately in the valuation made for the purposes of this section.
+
+(5) Subsections (2) to (7) of section 207 and section 208 of this Act shall, as far as they are applicable and with the necessary modifications, apply to valuations made for the purpose of this section.
+
+(6) Until the revised rent has been determined, the lessee shall remain liable to continue paying rent at the then current rate, with an appropriate adjustment to be made between the parties when the revised rent is determined.
+
+1953, No. 249A; 1959, No. 90, s. 21; 1975, No. 135, s. 4
+
+<a id="DLM291844"></a>
+
+#### 202 New rent payable pending objections
+
+In any case to which section 201 of this Act applies, the following provisions shall also apply:
+
+- (a) The revised rent or the rent for the renewed period shall be computed on the basis of the special Government valuation, and shall be payable by the lessee from the date provided in the lease (in the case of a revised rent) or the day after the date on which the current term expires (in the case of a renewal), whether or not the lessee or any owner files an objection to the valuation:
+- (b) If an objection to the valuation is filed,—
+  - (i) There shall, when that objection has been finally determined, be an accounting between the parties as to any shortfall or excess in the rent already paid; and
+  - (ii) The Maori Trustee or the Court appointed agent may retain so much of the rent paid to the Maori Trustee or the Court appointed agent, without distributing it to the beneficiaries, as the Maori Trustee or the Court appointed agent considers necessary to ensure that the accounting required by subparagraph (i) of this paragraph to take place between the parties can occur on the final determination of the objection.
+
+<a id="DLM291845"></a>
+
+#### 203 Apportionment of rent
+
+Where any Maori freehold land or General land owned by Maori is held under 2 or more separate titles but relates to the same lease, the rent received in respect of that land shall be apportioned to the separate areas in such manner as may be fixed by the lease or, where the proportions are not fixed by the lease, in such manner as the Maori Trustee or the Court appointed agent considers equitable.
+
+<a id="DLM291846"></a>
+
+#### 204 Service of notices
+
+(1) Any notice that may be required to be given to any person for the purposes of this Part of this Act may be given by delivering the same to that person personally, or may be given by sending the same to that person by registered letter addressed to that person at his or her last known place of residence or business in New Zealand.
+
+(2) Notice given by registered letter shall be deemed to have been received when, in the ordinary course of post, it would be delivered.
+
+(3) Where any such notice has been given by the agent of a person required to give that notice, service of any subsequent notice required to be given by the person on whom the original notice was served may be effected by serving the same in accordance with subsection (1) of this section on the agent.
+
+(4) Service of any notice may be effected in accordance with subsection (1) of this section on the personal representative of any deceased person.
+
+1953, No. 94, s. 250
+
+<a id="DLM291847"></a>
+
+#### 205 Special savings provision
+
+(1) Notwithstanding the repeal of section 286 of the Maori Land Act 1931 by section 30 of the Maori Purposes Act 1950, the succeeding provisions of this section shall apply with respect to all leases to which the said section 286 applied, whether or not the right to compensation for improvements had matured before the commencement of Part II of the Maori Purposes Act 1950 on the 1st day of February 1951, or has matured or hereafter matures at any time after that date.
+
+(2) All money payable to a lessee as compensation for improvements under any lease referred to in subsection (1) of this section shall constitute a charge upon the land comprised in the lease, and when the compensation becomes payable in accordance with the provisions of the lease, the charge may be enforced by the Court by the appointment of a receiver.
+
+(3) Every such charge shall cease and determine on the expiration of 6 months after the date when the compensation becomes payable unless the lessee, before the expiration of the said period of 6 months or within such extended time as the Court may allow pursuant to the provisions of subsection (4) of this section, has taken all necessary steps required of the lessee to have the amount of compensation determined in the manner provided by the lease, and has applied to the Court for the appointment of a receiver for the enforcement of the charge.
+
+(4) On an application made by the lessee before the expiration of the said period of 6 months, the Court may, subject to such terms and conditions as it thinks just, extend the said period for a further period not exceeding 6 months.
+
+1953, No. 94, s. 251
+
+<a id="DLM291848"></a>
+
+#### 206 Application of sections 207 to 209
+
+(1) Subject to subsection (2) of this section, the provisions of sections 207 to 209 of this Act shall apply to every lease of Maori freehold land granted pursuant to this Act or any corresponding former Act by which provision is made for or in respect of the payment of compensation for improvements effected by the lessee.
+
+(2) The provisions of sections 207 to 209 of this Act shall not apply to any lease granted—
+
+- (a) Under Part XXV of the Maori Affairs Act 1953 (before the repeal of that Part by section 6 of the Maori Purposes Act 1970); or
+- (b) Under Part II of the Maori Affairs Restructuring Act 1989 or any corresponding former enactment,—
+
+except so far as they are expressly incorporated in or applied by the lease.
+
+1953, No. 94, s. 241
+
+<a id="DLM291849"></a>
+
+#### 207 Compensation to be ascertained by valuation
+
+(1) For the purpose of ascertaining the amount of compensation to which the lessee under any lease to which this section applies is entitled in accordance with the terms of the lease and this Part of this Act, the Valuer-General, at the request of or on behalf of any of the parties to the lease, and on payment of any fee prescribed by the Valuer-General, shall cause to be made, as at the date of the termination of the lease, or at such other time as the lease provides, a special valuation of the land comprised in the lease.
+
+(2) On the completion of a special valuation under this section, the Valuer-General shall cause to be prepared a certificate setting forth the following particulars:
+
+- (a) The name of the lessee:
+- (b) The area of the land comprised in the lease, and the name by which the land is commonly known or other description of the land sufficient to identify it:
+- (c) A list of the improvements and the value of those improvements either separately or in classes:
+- (d) The unimproved value of the land:
+- (e) The capital value of the land.
+
+(3) For the purposes of this section, the expressions “capital value” and “value of improvements” shall have the meanings given to them respectively by the Valuation of Land Act 1951, and, subject to subsections (5) and (6) of this section, every valuation made under this section shall be made in the same manner as if it were a valuation under that Act.
+
+(4) Notwithstanding that the meaning of the expressions “capital value” and “value of improvements” or either of them may be amended during the currency of any lease, those expressions shall, for the purposes of valuations to be made under this section in respect of that lease, continue to have the meanings assigned to them by the Valuation of Land Act 1951 as at the commencement of the lease.
+
+(5) For the purposes of any determination by the Valuer-General under this section, the Valuation of Land Act 1951 shall be read as if, for the definition of the term “improvements” set out in section 2 of that Act, there were substituted the following definition:
+
+“Improvements” means all work done or material used at any time on the land by the expenditure of capital or labour by any owner or occupier of the land so far as the effect of the work done or material used is to increase the value of the land, and the benefit thereof is unexhausted at the time of valuation:
+
+Provided that the reclamation of land from the sea shall not in any case be deemed to be improvements either of the land reclaimed or of any other land:
+
+Provided also that work done or material used on or for the benefit of any land by the expenditure of capital or labour by any owner or occupier of the land in the provision of roads or in the provision of water, drainage, or other amenities in connection with the subdivision of the land for building purposes shall not, after the land has been sold or another person has taken actual occupation of the land (whether by virtue of a tenancy for not less than 6 months or not), be deemed to be improvements on that land.
+
+(6) For the purposes of any determination by the Valuer-General under this section, the term “unimproved value”, in relation to any land, means the sum that the owner’s estate or interest in the land, if unencumbered by any mortgage or other charge, might be expected to realise at the time of valuation if offered for sale on such reasonable terms and conditions as a bona fide seller might be expected to impose, and if no improvements had been made on the land.
+
+(7) Every certificate given by the Valuer-General for the purposes of this section shall have attached to it, or written or printed on it in prominent characters, a notice to the effect that the valuation to which the certificate relates is subject to objection in the manner prescribed by, and within the time limited in accordance with, section 208 of this Act.
+
+1953, No. 94, s. 244; 1967, No. 124, s. 110
+
+<a id="DLM291862"></a>
+
+#### 208 Notice of valuation and right of objection
+
+(1) As soon as practicable after making any special valuation under section 207 of this Act, the Valuer-General shall serve not less than 2 copies of the certificate on the Maori Trustee or the Court appointed agent.
+
+(2) The Maori Trustee or the Court appointed agent shall serve a copy of the certificate on the lessee and on the owner or owners, together in each case with a notice that objections to the valuation to which the certificate relates may be lodged in the manner and within the time specified in the notice.
+
+(3) Every notice given under subsection (2) of this section shall state the date before which objections to the valuation may be made, being in each case a period not less than 2 months after the date of service, and shall specify the office of the District Court in which objections shall be filed.
+
+(4) If the lessee or any owner objects to any of the values as appearing in the certificate, the lessee or owner may, within the time specified in that behalf in the notice given under subsection (2) of this section, file an objection to the valuation in the appropriate office of the District Court.
+
+(5) Every objection shall specify the several items to which the objection relates, and with respect to each item shall specify the grounds of the objection.
+
+(6) On the filing of any such objection, the Registrar of the Court shall forthwith give to the Maori Trustee or the Court appointed agent and to the Valuer-General notice of the filing of the objection and of the terms of it, and, where the objection is filed by or on behalf of the owners, shall give a like notice to the lessee.
+
+(7) For the purposes of the foregoing provisions of this section, the expression “the appropriate office of the District Court” has the same meaning as in section 2 of the Land Valuation Proceedings Act 1948.
+
+(8) All objections made in the manner prescribed by this section shall be heard and determined in the same manner as if they were objections made to valuations under the Valuation of Land Act 1951, and all the provisions of that Act relating to objections and the determination and disposal of objections shall extend and apply accordingly.
+
+(9) If, on the hearing of any objection, any alteration in the valuation is made, the Valuer-General shall amend the certificate of valuation accordingly.
+
+1953, No. 94, s. 245; 1968, No. 42, s. 15; 1977, No. 15, s. 6(6)
+
+<a id="DLM291867"></a>
+
+#### 209 Record of improvements, etc.
+
+(1) Any lease providing for the payment of compensation for improvements effected by the lessee may stipulate that a record of the state and condition of the land and of any improvements existing on it as at the commencement of the lease, and a valuation of the land, shall be made in accordance with this section.
+
+(2) On the request of any party to any such lease made within 2 months after the grant of the lease, the Maori Trustee or the Court appointed agent shall cause to be made, in such manner as he or she thinks fit, the record referred to in subsection (1) of this section, and a valuation under subsection (3) of this section.
+
+(3) The Valuer-General shall, at the request of the Maori Trustee or the Court appointed agent, and on payment to the Valuer-General of any fee prescribed by the Valuer-General, cause to be made, as at the date of the commencement of the lease, a special valuation of the land comprised in the lease, and the provisions of sections 207 and 208 of this Act, shall, as far as they are applicable and with the necessary modifications, apply to any such valuation.
+
+(4) The cost of making any such record and valuation shall be deemed to be an expense properly deductible, by instalments or otherwise, from any rent received from the lease of the land in respect of which the record is made.
+
+(5) Where the lessee under a farm lease makes, or proposes to make, any improvements in respect of which the lessee will be entitled to compensation, the lessee shall be entitled, on application to the Maori Trustee, to have a record made by the Maori Trustee of particulars of the nature of those improvements and of the state and condition of the land before the making of the improvements.
+
+(6) Every such record shall be made at the cost in all things of the lessee.
+
+(7) Every record made under this section shall be retained by the Maori Trustee, and shall at all times be receivable as sufficient evidence of the facts so recorded in all matters and proceedings relating to the value of the improvements effected by the lessee.
+
+1953, No. 94, s. 249; 1967, No. 124, s. 112
+
+<a id="DLM291869"></a>
+
+## Part XII Trusts
+
+<a id="DLM291870"></a>
+
+#### 210 Interpretation
+
+In this Part of this Act, unless the context otherwise requires,—
+
+“Advisory trustee”, in relation to any trust constituted under this Part of this Act, means a trustee—
+
+- (a) Who is appointed to advise the responsible trustee, whether on the administration of the trust generally or on any particular matter or matters relating to the trust; and
+- (b) Who is not responsible for the administration of the trust; and
+- (c) In whom the trust property is not vested:
+
+“Custodian trustee”, in relation to any trust constituted under this Part of this Act, means a trustee—
+
+- (a) In whom the trust property is vested; and
+- (b) Who is not responsible for the administration of the trust:
+
+“Maori community purposes”, in relation to any trust constituted under this Part of this Act, means the purposes specified or authorised by section 218 of this Act:
+
+“Person under disability” means any person (not being a patient within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992)—
+
+- (a) Who is a minor; or
+- (b) Who is mentally disordered within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- (c) Who is detained in a penal institution; or
+- (d) Who by reason of age or of physical or mental disablement, lacks, wholly or partly, in the opinion of the Court, the competence to manage his or her own affairs in relation to his or her property:
+
+“Responsible trustee”, in relation to any trust constituted under this Part of this Act, means a trustee who is responsible for the administration of the trust, whether or not the trust property is vested in that trustee.
+
+### Constitution of Trusts
+
+<a id="DLM291883"></a>
+
+#### 211 Maori Land Court to have exclusive jurisdiction
+
+(1) The Maori Land Court shall have exclusive jurisdiction to constitute putea trusts, whanau trusts, ahu whenua trusts, whenua topu trusts, and kai tiaki trusts in accordance with this Part of this Act.
+
+(2) Nothing in this section prevents any person or body constituting under any other Act or by any instrument any trust of a kind specified in subsection (1) of this section.
+
+<a id="DLM291884"></a>
+
+#### 212 Putea trusts in respect of land interests
+
+(1) The Court may, in accordance with this section, constitute a putea trust in respect of any interests in Maori land or General land owned by Maori or, subject to any minimum share unit fixed in accordance with its constitution, any shares in a Maori incorporation.
+
+(2) A putea trust may be constituted under this section where—
+
+- (a) It is impractical, or otherwise undesirable, because of the minimal value of the interests or share, or because any person beneficially entitled, or the present whereabouts of any such person, is unknown,—
+  - (i) To continue to pay the income derived from the interests to the persons beneficially entitled to that income; or
+  - (ii) To allow further succession to the interests; or
+- (b) All the persons beneficially entitled to the interests or shares agree to the constitution of the trust.
+
+(3) Subject to subsection (4) of this section, an application for the constitution of a putea trust under this section may be made—
+
+- (a) By or on behalf of—
+  - (i) The person or persons beneficially entitled to the interests to which the application relates; or
+  - (ii) Any trustees in whom are vested the interests to which the application relates; or
+  - (iii) Where the application relates in whole or in part to shares in a Maori incorporation, the Secretary of the incorporation; and
+- (b) In respect of any interests in 1 block of land or in any 2 or more blocks of land, or in respect of any shares in 1 incorporation or in 2 or more incorporations, or in respect of any such interest and any such shares.
+
+(4) Where a putea trust has been or is to be constituted under this section in respect of any interests in land that is vested in the trustees of some other trust, or in respect of any shares in a Maori incorporation, the Court may, on application by or on behalf of the trustees or the incorporation, fix a minimum value in respect of the other interests in that land or the other shares in that incorporation, or in respect of the income derived from those other interests or shares, below which the trustees or the incorporation shall be entitled to transfer those interests or shares to the trustees of the putea trust for the purposes of that trust.
+
+(5) The Court shall not grant an application made under this section by or on behalf of the trustees of the land or the incorporation unless it is satisfied—
+
+- (a) That, before proceeding with the application, the applicant or applicants took sufficient steps to inform the owners of the interests to which the application relates of the intention to make the application; and
+- (b) That the owners have had a sufficient opportunity to consider the matter.
+
+(6) The land, money, and other assets of a putea trust constituted under this section shall be held for Maori community purposes, or for such Maori community purposes as the Court may specify either on the constitution of the trust or on application at any time thereafter, and the income derived from those assets shall be applied by the trustees in accordance with section 218 of this Act.
+
+(7) The beneficiaries of a putea trust constituted under this section shall be,—
+
+- (a) Where the trust is constituted in respect of any interests in any block or blocks of land, the persons beneficially entitled to those interests at the time the trust is constituted, and their descendants; or
+- (b) Where a trust is constituted in respect of any shares in a Maori incorporation, the persons entitled to those shares at the time the trust is constituted, and their descendants.
+
+(8) While a putea trust constituted under this section remains in existence, no person shall be entitled to succeed to any interests vested in the trustees for the purposes of the trust.
+
+<a id="DLM291885"></a>
+
+#### 213 Interests of beneficiaries of putea trust
+
+(1) Notwithstanding the constitution of a putea trust under section 212 of this Act, the beneficial interests in the land or the shares in respect of which the putea trust is constituted shall remain vested in the persons entitled to those interests when the putea trust was constituted.
+
+(2) Where a putea trust is constituted in respect of shares in a Maori incorporation,—
+
+- (a) The shareholders and not the trustees of the putea trust shall be entitled to exercise the voting powers conferred by the shareholding; but
+- (b) The Maori incorporation shall give to the trustees of the putea trust and not to the shareholders any notices issued by the Maori incorporation to shareholders.
+
+<a id="DLM291886"></a>
+
+#### 214 Whanau trusts
+
+(1) The Court may, in accordance with this section, constitute a whanau trust in respect of any beneficial interests in Maori land or General land owned by Maori or, subject to any minimum share unit fixed by its constitution, any shares in a Maori incorporation.
+
+(2) An application for the constitution of a whanau trust under this section—
+
+- (a) Shall be made—
+  - (i) By or with the consent of the owner or all of the owners of the interests or shares to which the application relates; or
+  - (ii) By the administrator of an estate to give effect to a testamentary disposition purporting to constitute a whanau trust; or
+  - (iii) By the administrator of an estate acting by and with the consent of the persons entitled to succeed to the interests or shares to which the application relates; and
+- (b) May be made in respect of any interests in 1 block of land, or in any 2 or more blocks of land, or in respect of any shares in 1 incorporation or in 2 or more incorporations, or in respect of any such interests and any such shares; and
+- (c) May be made notwithstanding that the land or any part of it or the shares or any of them is or are already held for the purposes of any other kind of trust constituted under this Part of this Act.
+
+(3) The land, money, and other assets of a whanau trust shall be held, and the income derived from those assets shall be applied, for the purposes of promoting the health, social, cultural and economic welfare, education and vocational training, and general advancement in life of the descendants of any tipuna (whether living or dead) named in the order.
+
+(4) Notwithstanding anything in subsection (3) of this section, the Court may, either on the constitution of a whanau trust or on application at any time thereafter, empower the trustees to apply any part of the trust income that is not required for the purposes of the trust (as described in that subsection), for Maori community purposes generally or for such Maori community purposes as the Court may specify; and, in such a case, the trustees may apply any such part of the trust income in accordance with section 218 of this Act.
+
+(5) In any case to which subsection (4) of this section applies, the beneficiaries shall be,—
+
+- (a) Where the trust is constituted in respect of any interests in any block or blocks of land, the persons beneficially entitled to those interests at the time the trust is constituted, and their descendants; or
+- (b) Where the trust is constituted in respect of any shares in a Maori incorporation, the persons who are for the time being the beneficial owners of those shares, and their descendants.
+
+(6) While a whanau trust constituted under this section remains in existence, no person shall be entitled to succeed to any interests or shares vested in the trustees for the purposes of the trust.
+
+<a id="DLM291887"></a>
+
+#### 215 Ahu whenua trusts
+
+(1) The Court may, in accordance with this section, constitute an ahu whenua trust in respect of any Maori land or General land owned by Maori.
+
+(2) An ahu whenua trust may be constituted where the Court is satisfied that the constitution of the trust would promote and facilitate the use and administration of the land in the interests of the persons beneficially entitled to the land.
+
+(3) An application for the constitution of an ahu whenua trust under this section—
+
+- (a) Shall be made in respect of all the beneficial interests in 1 block or in 2 or more blocks of land; and
+- (b) May be made by or on behalf of any of the owners or the Registrar of the Court.
+
+(4) The Court shall not grant an application made under this section unless it is satisfied—
+
+- (a) That the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
+- (b) That there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
+
+(5) Subject to any determination made under section 243 of this Act, the land, money, and other assets of an ahu whenua trust shall be held in trust for the persons beneficially entitled to the land in proportion to their several interests in the land.
+
+(6) Notwithstanding anything in subsection (5) of this section, the Court may, either on the constitution of an ahu whenua trust or on application at any time thereafter, empower the trustees to apply the whole or any part of any specified portion of the trust income for Maori community purposes or for such Maori community purposes as the Court may specify, and, in such a case, the trustees may apply any part of such specified portion of the trust income in accordance with section 218 of this Act.
+
+(7) In any case to which subsection (6) of this section applies, the beneficiaries shall be the beneficial owners of the block or blocks of land vested or to be vested in the trustees for the purposes of the trust.
+
+(8) The constitution of an ahu whenua trust shall not affect any person’s entitlement to succeed to any beneficial interest in any land vested in the trustees for the purposes of the trust.
+
+<a id="DLM291889"></a>
+
+#### 216 Whenua topu trusts
+
+(1) The Court may, in accordance with this section, constitute a whenua topu trust in respect of any Maori land or General land owned by Maori.
+
+(2) A whenua topu trust may be constituted where the Court is satisfied that the interests in land to which the application relates constitute the whole or a substantial part of the total interests in land owned by the members of any iwi or hapu, and that the constitution of the trust would promote and facilitate the use and administration of the land in the interests of the iwi or hapu.
+
+(3) An application for the constitution of a whenua topu trust under this section—
+
+- (a) Shall be made in respect of all the beneficial interests in 1 block or in 2 or more blocks of land; and
+- (b) May be made by or on behalf of any of the owners or the Registrar of the Court.
+
+(4) The Court shall not grant an application made under this section unless it is satisfied—
+
+- (a) That the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
+- (b) That there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
+
+(5) The land, money, and other assets of a whenua topu trust shall be held for Maori community purposes, or for such Maori community purposes as the Court may specify either on the constitution of the trust or on application at any time thereafter, and shall be applied by the trustees in accordance with section 218 of this Act or as otherwise ordered by the Court for the general benefit of the members of the iwi or hapu named in the order.
+
+(6) Except as provided in subsection (7) of this section, while a whenua topu trust constituted under this section remains in existence, no person shall be entitled to succeed to any interests vested in the trustees for the purposes of the trust.
+
+(7) Notwithstanding anything in subsection (5), but subject to subsection (8), of this section, the Court may, either on the constitution of a whenua topu trust or on application at any time thereafter, order in respect of any specified interests vested in the trustees for the purposes of the trust that the interests shall be deemed to be held for the persons named or described in the order, and the income arising from those interests shall thereafter be paid to those persons and their successors accordingly.
+
+(8) The Court shall not make an order under subsection (7) of this section unless it is satisfied that the order is necessary to protect the interests of any owner of a large interest in the land vested or to be vested in the trustees for the purposes of the trust.
+
+<a id="DLM291891"></a>
+
+#### 217 Kai tiaki trusts
+
+(1) The Court may, in accordance with this section, constitute a kai tiaki trust in respect of any interests in Maori land or General land, or any shares in a Maori incorporation, or any personal property, to which any person under disability is beneficially entitled.
+
+(2) In determining whether or not it should exercise its jurisdiction under this section in relation to any person, the Court may have regard to the degree to which the person is subject, or is liable to be subjected, to undue influence in the management of his or her own affairs in relation to his or her property.
+
+(3) The Court shall not constitute a kai tiaki trust in respect of any interests in Maori land or General land or any shares in a Maori incorporation or any personal property in respect of which a property order is in force under the Protection of Personal and Property Rights Act 1988.
+
+(4) The Court shall not constitute a kai tiaki trust in respect of any interests in General land to which a person under disability is beneficially entitled unless that person is Maori.
+
+(5) A kai tiaki trust may be constituted where the Court is satisfied that the constitution of the trust would best protect and promote the interests of the person under disability.
+
+(6) Every order constituting a kai tiaki trust under this section shall state the nature of the disability for which the trust is constituted.
+
+(7) Where that disability is the minority of the person concerned, the following provisions shall apply:
+
+- (a) The order shall state the date of birth of that person:
+- (b) Subject to paragraph (c) of this subsection, the powers of the trustees shall cease and determine, without any order in that behalf, on the expiry of the day before the date on which that person attains the age of 20 years:
+- (c) If it appears to the Court, on application made to it before that person attains that age, that, on attaining that age, that person will still be under disability (of some other nature), the Court may, by order, continue the trust in existence beyond the date on which that person will attain that age.
+
+(8) The land, money, and other assets of a kai tiaki trust shall be held in trust for the person under disability.
+
+(9) While a kai tiaki trust constituted under this section remains in force, the beneficiary shall not be capable of exercising any powers in respect of the alienation of the trust property, other than an alienation by will if that person has testamentary capacity.
+
+(10) The constitution of a kai tiaki trust shall not affect any person’s entitlement to succeed to any beneficial interest in any land or shares vested in the trustees for the purposes of the trust.
+
+<a id="DLM291892"></a>
+
+#### 218 Maori community purposes
+
+(1) Where any income of a trust constituted under this Part of this Act is to be applied for Maori community purposes, the trustees may provide money for the benefit or advancement of any specified beneficiary, any class or classes of beneficiaries, or the interests of any hapu associated with any land belonging to the trust, and its members, whether directly or indirectly.
+
+(2) Without limiting the generality of subsection (1) of this section, in any such case the trustees may from time to time, subject to the terms of the trust order, apply money towards all or any of the following purposes:
+
+- (a) The promotion of health—
+  - (i) By installing or making grants or loans towards the cost of installing water supplies, sanitation works, and drainage in Maori settlements; or
+  - (ii) By promoting, carrying out, or subsidising housing schemes, or by making grants or loans for any such schemes; or
+  - (iii) By providing, subsidising, or making grants for medical, nursing, or dental services:
+- (b) The promotion of social, cultural, and economic welfare—
+  - (i) By making grants or loans for the relief of poverty or distress; or
+  - (ii) By developing, subsidising, or making grants or loans for farming or other industries; or
+  - (iii) By making grants or loans towards the cost of the construction, establishment, management, maintenance, repair, or improvement of Maori meeting houses, halls, churches and church halls, kohanga reo, villages, maraes, or cemeteries; or
+  - (iv) By establishing, maintaining, and equipping hostels for the purpose of providing either permanent or temporary accommodation; or
+  - (v) By making grants or loans towards the establishment of recreational centres for the common use of any Maori community and for such other uses as the trustees think fit; or
+  - (vi) By promoting, carrying out, or subsidising roading schemes, power schemes, or such other schemes as the trustees think fit, or by making grants or loans for any such schemes; or
+  - (vii) By purchasing, acquiring, holding, selling, disposing of, or otherwise turning to account shares in any body corporate that has as one of its principal objects the economic or social advancement of Maori, or the development of land; or
+  - (viii) By the promotion of schemes to encourage the practice of Maori arts and crafts, the study of Maori lore and history, and the speaking of the Maori language:
+- (c) The promotion of education and vocational training—
+  - (i) By assisting in the establishment, equipping, managing, and conducting of schools and other educational or training institutions, including kohanga reo, by making grants of money, equipment, or material to schools and other educational or training institutions, including kohanga reo; or by making grants to the Maori Education Foundation established by the Maori Education Foundation Act 1961, or to any other funds established or bodies formed for the promotion of the education of Maori or for assisting Maori to obtain training or practical experience necessary or desirable for any trade or occupation; or
+  - (ii) By providing scholarships, exhibitions, bursaries, or other methods of enabling individuals to secure the benefits of education or training, or by making grants to Education Boards or other educational bodies for scholarships, exhibitions, or bursaries; or
+  - (iii) By providing books, clothing, or other equipment for the holders of scholarships or other individuals, or by making grants generally for the purpose of assisting the parents or guardians of children to provide for their education or training for any employment or occupation; or
+  - (iv) By providing, maintaining, or contributing towards the cost of residential accommodation for children in relation to their education or training:
+- (d) Such other or additional purposes as the trustees with the approval of the Court from time to time determine.
+
+(3) Nothing in this section shall prevent the trustees from applying money for the general benefit of a group or class of persons, notwithstanding that the group or class of persons includes persons other than beneficiaries; but no grant or loan shall be made to any individual for that individual’s exclusive benefit unless that individual is a beneficiary or a descendant of a beneficiary.
+
+<a id="DLM291894"></a>
+
+#### 219 Trust order
+
+(1) The Court shall, by order, set out the terms of any trust constituted under this Part of this Act.
+
+(2) Notwithstanding anything in this Act or the Land Transfer Act 1952, no trust order made under this Part of this Act shall be capable of registration under that Act.
+
+<a id="DLM291895"></a>
+
+#### 220 Vesting order
+
+(1) On constituting any trust under this Part of this Act, the Court may, by order, vest the land and other assets in respect of which the trust is constituted in the responsible trustees or a custodian trustee upon and subject to the trusts declared by the Court in a separate trust order.
+
+(2) The vesting order shall take effect according to its terms to vest the land or other assets in the person or persons named in the order, solely or as joint tenants, as the case may require, without any conveyance, transfer, or other instrument of assurance, together with all rights and remedies (if any) to which the owners were entitled in respect of the land immediately before the vesting but subject to any lease, licence, mortgage, charge, or other encumbrance to which the land or assets may be subject at the date of the making of the order, and the fact that the land or other assets is or are held by that person or those persons on trust shall be stated in the vesting order.
+
+(3) When a vesting order is made under this section in respect of any customary land, the land included in the order shall, on the making of the order, become subject to the Land Transfer Act 1952; and thereupon the provisions of section 139 of this Act shall apply as if the vesting order were made under section 132 of this Act.
+
+(4) Where the Court is satisfied, on the application of the person or persons in whom any land or other assets are vested by an order made under subsection (1) of this section, that the whole or part of that land or the whole or part of those assets is to be sold, the Court may, if it thinks fit, by order revoke all or any of the trusts in respect of the land or assets to be sold.
+
+(5) The District Land Registrar shall make all such adjustments to the register or the provisional register as are necessary to give effect to any vesting order or order of revocation made by the Court under this section, and shall mark the appropriate folium with a notation to the effect that the land is vested in the persons named as trustees or to the effect that the trust on which the land was vested in the persons named as trustees has been revoked.
+
+<a id="DLM291898"></a>
+
+#### 221 Power of Court to amalgamate trusts
+
+(1) The Court may from time to time make an order for the amalgamation of any 2 or more trusts (other than kai tiaki trusts) constituted under this Part of this Act, if it is satisfied that it is in the interests of the beneficiaries to amalgamate the trusts.
+
+(2) Where any 2 or more ahu whenua or whenua topu trust are amalgamated, the income shall be held for such purposes as are specified in the order for the amalgamation of the trusts.
+
+### Appointment and Powers of Trustees
+
+<a id="DLM292101"></a>
+
+#### 222 Appointment of trustees
+
+(1) Subject to subsections (2) and (3) of this section, the Court may appoint as trustee of any trust constituted under this Part of this Act—
+
+- (a) An individual; or
+- (b) A Maori Trust Board constituted under the Maori Trust Boards Act 1955 or any other enactment, or any body corporate constituted by or under any enactment; or
+- (c) A Maori incorporation; or
+- (d) The Maori Trustee; or
+- (e) The Public Trustee; or
+- (f) A trustee company within the meaning of the Trustee Companies Act 1967.
+
+(2) The Court, in deciding whether to appoint any individual or body to be a trustee of a trust constituted under this Part of this Act,—
+
+- (a) Shall have regard to the ability, experience, and knowledge of the individual or body; and
+- (b) Shall not appoint an individual or body unless it is satisfied that the appointment of that individual or body would be broadly acceptable to the beneficiaries.
+
+(3) The Court shall not appoint any individual or body to be a trustee of any trust constituted under this Part of this Act unless it is satisfied that the proposed appointee consents to the appointment.
+
+(4) Subject to subsection (5) of this section, the Court may appoint any such individual or body as a responsible trustee, or an advisory trustee, or a custodian trustee.
+
+(5) For every trust constituted under this Part of this Act the Court shall appoint 1 or more responsible trustees, and may appoint 1 or more advisory trustees and 1 or more custodian trustees.
+
+<a id="DLM292103"></a>
+
+#### 223 General functions of responsible trustees
+
+Every person who is appointed as a responsible trustee of a trust constituted under this Part of this Act shall be responsible for—
+
+- (a) Carrying out the terms of the trust:
+- (b) The proper administration and management of the business of the trust:
+- (c) The preservation of the assets of the trust:
+- (d) The collection and distribution of the income of the trust.
+
+<a id="DLM292104"></a>
+
+#### 224 Special provisions where advisory trustee appointed
+
+Where any individual or body is appointed as an advisory trustee of a trust constituted under this Part of this Act, the following provisions shall apply:
+
+- (a) The responsible trustees may consult the advisory trustee on any matter relating to the trust:
+- (b) The advisory trustee may advise the responsible trustees on any matter relating to the trust:
+- (c) Where any advice or direction is tendered or given by the advisory trustee, the responsible trustees may follow that advice or direction and act on it, and they shall not be liable for anything done or omitted by them in reliance on that advice or direction:
+- (d) In any case where the responsible trustees consider that any such advice or direction conflicts with the terms of the trust, or is contrary to law, or exposes them to any liability, or is otherwise objectionable, they may apply to the Court for directions in the matter; and, in such a case,—
+  - (i) The decision and order of the Court shall be final and shall bind the responsible trustees and the advisory trustee; and
+  - (ii) The Court may make such order as to costs as appears proper:
+- (e) Nothing in paragraph (d) of this section shall oblige the responsible trustees to apply to the Court for directions in respect of any matter:
+- (f) Where 2 or more advisory trustees have been appointed in respect of a trust and they are not unanimous in respect of any advice or direction tendered to the responsible trustees, the trustees may similarly apply to the Court for directions:
+- (g) No person dealing with the responsible trustees in relation to any trust property shall be concerned to inquire as to the concurrence or otherwise of the advisory trustee, or be affected by notice of the fact that the advisory trustee has not concurred:
+- (h) Subject to the order creating the trust and to any further order of the Court, in any case where remuneration is payable to the responsible trustees, remuneration or commission may be paid to both the responsible trustees and the advisory trustee, the amount to be determined—
+  - (i) Where one of the responsible trustees is the Maori Trustee or the Public Trustee, by or under regulations made under the Maori Trustee Act 1953 or (as the case may require) the Public Trust Office Act 1957; or
+  - (ii) Where one of the responsible trustees is a trustee company within the meaning of the Trustee Companies Act 1967, in accordance with that company’s scale of charges; or
+  - (iii) In any other case, by the Court.
+
+<a id="DLM292106"></a>
+
+#### 225 Special provisions where custodian trustee appointed
+
+Where any individual or body is appointed as a custodian trustee of a trust constituted under this Part of this Act, the following provisions shall apply:
+
+- (a) The trust property shall be vested in the custodian trustee as if the custodian trustee were sole trustee, and for that purpose vesting orders may, where necessary, be made under this Act:
+- (b) The management of the trust property and the exercise of all powers and discretions exercisable by the trustees under the trust shall remain vested in the responsible trustees as fully and effectively as if there were no custodian trustee:
+- (c) The sole function of the custodian trustee shall be to get in and hold the trust property, invest its funds, and dispose of its assets, as the responsible trustees in writing direct, for which purpose the custodian trustee shall execute all such documents and perform all such acts as the responsible trustees in writing direct:
+- (d) For the purposes of paragraph (c) of this section, a direction given by the majority of the responsible trustees shall be deemed to be given by all the responsible trustees:
+- (e) Subject to paragraph (f) of this section, the custodian trustee shall not be liable for acting on any such direction:
+- (f) If the custodian trustee considers that any such direction conflicts with the terms of the trust, or is contrary to law, or exposes the custodian trustee to any liability, or is otherwise objectionable, the custodian trustee may apply to the Court for directions in the matter, and, in such a case,—
+  - (i) The decision and order of the Court shall be final and shall bind the responsible trustees and the custodian trustee; and
+  - (ii) The Court may make such order as to costs as appears proper:
+- (g) The custodian trustee shall not be liable for any act or default on the part of any of the responsible trustees:
+- (h) All actions and proceedings touching or concerning the trust property shall be brought or defended in the name of the custodian trustee at the written direction of the responsible trustees, and the custodian trustee shall not be liable for the costs of any such action or proceedings apart from the trust property:
+- (i) No person dealing with the custodian trustee shall be concerned to inquire as to the concurrence or otherwise of the responsible trustees, or be affected by notice of the fact that the responsible trustees have not concurred:
+- (j) On the application of the custodian trustee, or of any of the responsible trustees, or of any beneficiary, and on satisfactory proof that it is the general wish of the beneficiaries, or that on other grounds it is expedient, to terminate the custodian trusteeship, the Court may make an order for that purpose, and may also make such vesting orders and give such directions as in the circumstances seem to the Court to be necessary or expedient:
+- (k) Subject to the order creating the trust and to any further order of the Court, in any case where remuneration is payable to the responsible trustees, remuneration or commission may be paid to both the responsible trustees and the custodian trustee, the amount to be determined—
+  - (i) Where the custodian trustee is the Maori Trustee or the Public Trustee, by or under regulations made under the Maori Trustee Act 1953 or (as the case may require) the Public Trust Office Act 1957; or
+  - (ii) Where the custodian trustee is a trustee company within the meaning of the Trustee Companies Act 1967, in accordance with that company’s scale of charges; or
+  - (iii) In any other case, by the Court.
+
+<a id="DLM292108"></a>
+
+#### 226 General powers of trustees
+
+(1) The Court may, in the trust order, confer on the trustees such powers, whether absolute or conditional, as the Court thinks appropriate having regard to the nature and purposes of the trust.
+
+(2) Subject to any express limitations or restrictions imposed by the Court in the trust order, the trustees shall have all such powers and authorities as may be necessary for the effective management of the trust and the achievement of its purposes.
+
+<a id="DLM292109"></a>
+
+#### 227 Trustees may act by majority
+
+(1) Subject to any express provision in the trust order and except as provided in subsections (2) and (3) of this section, in any case where there are 3 or more responsible trustees of a trust constituted under this Part of this Act, a majority of the trustees shall have sufficient authority to exercise any powers conferred on the trustees.
+
+(2) Subject to subsection (3) of this section, every instrument to be registered under the Land Transfer Act 1952 shall be executed by all the trustees.
+
+(3) Where the Court has, under section 237 of this Act, made an order or given directions in relation to the execution of any instrument (including an instrument to be registered under the Land Transfer Act 1952) that instrument shall be executed in accordance with that order or those directions, as the case may require, and the Registrar shall send a copy of every such order and of all such directions to the District Land Registrar or the Registrar of Deeds for registration against the title to that land under the Land Transfer Act 1952 or (as the case may require) the Deeds Registration Act 1908.
+
+(4) The District Land Registrar or the Registrar of Deeds shall register the same accordingly.
+
+(5) Notwithstanding anything in section 99 of the Land Transfer Act 1952, the production of the outstanding instrument of title shall not be necessary for the purposes of any such registration under that Act.
+
+(6) Where any trustee dissents in writing from the majority decision of the trustees before the decision is implemented, that trustee shall be absolved from any personal liability arising out of the implementation of that decision.
+
+<a id="DLM292112"></a>
+
+#### 228 Trustees’ powers of alienation
+
+(1) Notwithstanding anything in the trust order, but subject to subsection (2) of this section, the trustees of a trust constituted under this Part of this Act shall have no power to sell any land vested in them for the purposes of the trust unless the proposal to sell has the consent of—
+
+- (a) At least three-quarters of the owners, where no owner has a defined share in the land; or
+- (b) The persons who together own at least 75 percent of the beneficial freehold interest in the land.
+
+(2) Subsection (1) of this section and section 147(2) of this Act shall not apply in any case where the Court is satisfied that it is necessary for the trustees to sell, for the purpose of effecting minor boundary adjustments, part of the land vested in the trustees for the purposes of the trust.
+
+(3) Every alienation of any land by way of sale, transfer, or gift by the trustees of a trust constituted under this Part of this Act shall be of no force or effect unless and until it is confirmed by the Court under Part VIII of this Act.
+
+### Miscellaneous Provisions Relating to Trusts Constituted Under this Part
+
+<a id="DLM292117"></a>
+
+#### 229 Court may authorise new ventures
+
+(1) Subject to subsection (2) of this section, the Court may approve an extension of the activities of any trust constituted under this Part of this Act, whether by the trustees alone or in concert with any other person or body, and whether or not the proposed activities relate directly to the property of the trust.
+
+(2) The Court shall not exercise its powers under subsection (1) of this section unless it is satisfied that the beneficial owners have had sufficient opportunity to consider the proposal and that there is a sufficient degree of support among the owners.
+
+<a id="DLM292118"></a>
+
+#### 230 Keeping of accounts
+
+The Court shall, in the trust order constituting any trust under this Part of this Act, make such provisions as to the keeping, filing, inspection, and auditing of the accounts of the trust as it considers necessary or desirable.
+
+<a id="DLM292119"></a>
+
+#### 231 Trusts to be reviewed periodically
+
+(1) The trustees for the time being of any trust constituted under this Part of this Act (other than a kai tiaki trust) shall apply to the Court within 20 years after the constitution of the trust or within such shorter period as the Court may specify in the trust order, and thereafter at intervals of 20 years or such shorter intervals as the Court may specify either in the trust order or at any time thereafter, for a review of the trust.
+
+(2) On any such review the Court may, by order, confirm the trust order without variation, or vary the terms of the order in such manner as it thinks fit, or make an order terminating the trust.
+
+<a id="DLM292121"></a>
+
+#### 232 Reports of trustees of kai tiaki trusts
+
+Unless the trust order or any other order of the Court requires the trustees of a kai tiaki trust to file reports at shorter intervals, the trustees for the time being of any kai tiaki trust constituted under this Act shall, within 3 months after the end of the period of 12 months beginning with the date on which the trust was constituted, and within 3 months after each subsequent anniversary of that date, file with the Registrar of the Court, a report on the operations of the trust during the immediately preceding period of 12 months ending with that date or the anniversary of that date, as the case may require.
+
+<a id="DLM292122"></a>
+
+#### 233 Reports required where Maori Trustee trustee of kai tiaki trust
+
+(1) Where the Maori Trustee is the trustee of a kai tiaki trust, the Maori Trustee shall, notwithstanding anything in section 232 of this Act, but subject to subsection (2) of this section,—
+
+- (a) Within 3 months after the end of the period of 12 months beginning with the date on which the Maori Trustee was appointed as the trustee of the kai tiaki trust, file with the Registrar of the Court, a report on the operations of the trust during that period of 12 months; and
+- (b) Within 3 months after the end of each subsequent period of 3 years, file with the Registrar of the Court a report on the operations of the trust during that period of 3 years.
+
+(2) Subsection (1) of this section is subject to any trust order or other order of the Court requiring the Maori Trustee in the Maori Trustee’s capacity as the trustee of a kai tiaki trust, to file reports on the operations of that trust at intervals shorter than those specified in subsection (1) of this section.
+
+<a id="DLM292123"></a>
+
+#### 234 Kai tiaki trusts to be reviewed periodically
+
+(1) The trustees for the time being of any kai tiaki trust constituted under this Act shall apply to the Court within 5 years after the constitution of the trust or within such shorter period as the Court may specify in the trust order, and thereafter at intervals of 5 years or such shorter intervals as the Court may specify either in the trust order or at any time thereafter, for a review of the trust.
+
+(2) On any such review the Court may, by order, confirm the trust order without variation, or vary the terms of the order in such manner as it thinks fit, or make an order terminating the trust.
+
+<a id="DLM292124"></a>
+
+#### 235 Trusts not subject to rule against perpetuities
+
+No trust constituted under this Part of this Act shall be subject to any enactment or rule of law restricting the period for which a trust may run.
+
+### Provisions Relating to Trusts Generally
+
+<a id="DLM292126"></a>
+
+#### 236 Application of sections 237 to 245
+
+(1) Subject to subsection (2) of this section, sections 237 to 245 of this Act shall apply to the following trusts:
+
+- (a) Every trust constituted under this Part of this Act:
+- (b) Every other trust constituted in respect of any Maori land:
+- (c) Every other trust constituted in respect of any General land owned by Maori.
+
+(2) Nothing in sections 237 to 245 of this Act applies to any trust created by section 250(4) of this Act.
+
+<a id="DLM292127"></a>
+
+#### 237 Jurisdiction of Court generally
+
+(1) Subject to the express provisions of this Part of this Act, in respect of any trust to which this section applies, the Maori Land Court shall have and may exercise all the same powers and authorities as the High Court has (whether by statute or by any rule of law or by virtue of its inherent jurisdiction) in respect of trusts generally.
+
+(2) Nothing in subsection (1) of this section shall limit or affect the jurisdiction of the High Court.
+
+<a id="DLM292129"></a>
+
+#### 238 Enforcement of obligations of trust
+
+(1) The Court may at any time require any trustee of a trust to file in the Court a written report, and to appear before the Court for questioning on the report, or on any matter relating to the administration of the trust or the performance of his or her duties as a trustee.
+
+(2) The Court may at any time, in respect of any trustee of a trust to which this section applies, enforce the obligations of his or her trust (whether by way of injunction or otherwise).
+
+<a id="DLM292130"></a>
+
+#### 239 Addition, reduction, and replacement of trustees
+
+The Court may at any time on application, in respect of any trust to which this section applies, add to or reduce the number of trustees, or may replace the trustees or any of them by (where necessary) making a further order vesting the land that is subject to the trust, and any other assets that are subject to the trust, in any person or persons (with the consent of that person or those persons) upon and subject to the terms of the trust, whether or not that person or any of those persons was previously a trustee.
+
+<a id="DLM292133"></a>
+
+#### 240 Removal of trustee
+
+The Court may at any time, in respect of any trustee of a trust to which this section applies, make an order for the removal of the trustee, if it is satisfied—
+
+- (a) That the trustee has failed to carry out the duties of a trustee satisfactorily; or
+- (b) Because of lack of competence or prolonged absence, the trustee is or will be incapable of carrying out those duties satisfactorily.
+
+<a id="DLM292135"></a>
+
+#### 241 Termination of trust
+
+(1) The Court may at any time, in respect of any trust to which this section applies, terminate the trust in respect of—
+
+- (a) The whole or any part of the land; or
+- (b) The whole or any part of any interest in land subject to the trust,—
+
+by making an order vesting that land or that part of that interest in land in the persons entitled to it in their respective shares, whether at law or in equity, or in such other persons as the beneficial owners may direct.
+
+(2) Where a trust terminated under subsection (1) of this section is a whanau trust, the Court shall, notwithstanding anything in subsection (1) of this section, make an order vesting the land or the part of the land or the interest in the land in the persons entitled to it in their respective shares, whether at law or in equity, which persons are—
+
+- (a) The persons who were, at the creation of the trust and are at the date of the order, the beneficial owners of the land or the part of the land or the interest in the land; and
+- (b) Any persons who, at the date of the order, are successors of any of the persons who were, at the creation of the trust, the beneficial owners of the land or the part of the land or the interest in the land.
+
+<a id="DLM292137"></a>
+
+#### 242 Orders for payment of money held in trust
+
+(1) The Court, on the application of any person interested or of its own motion, may order that any money held in trust for any Maori, or any money derived from any Maori land and held in trust, by any trustee, Government department, officer of the Public Service, corporation, solicitor, or accountant be paid to the person or persons beneficially entitled to the money, or to any other person, as the Court may direct, on behalf of the person or persons so entitled.
+
+(2) Notwithstanding anything in subsection (1) of this section, in respect of any money to which that subsection applies, the Court may direct that it be applied wholly or partly in or towards any of the following purposes:
+
+- (a) The maintenance, education, or advancement of any person beneficially entitled to the money:
+- (b) The payment of rates or charges in respect of any land:
+- (c) The payment of any legal costs, survey costs, funeral expenses, tangi expenses, costs of headstones, or other disbursements, or the reimbursement of any person who has already paid any such costs, expenses, or disbursements.
+
+(3) The Court may exercise any powers conferred on it by this section in respect of any money to which subsection (1) of this section will apply when it is received by any person or body specified in that subsection; but no such order shall have effect until that money is so received.
+
+<a id="DLM292138"></a>
+
+#### 243 Acquisition of land by trustees
+
+(1) Where the trustees of a trust to which this section applies acquire any land out of revenues derived from the operations of the trust, they shall determine whether—
+
+- (a) To retain the land as an investment; or
+- (b) To apply to the Court under subsection (2) of this section for an order that the land shall form part of, and follow the destination of, the corpus of the trust.
+
+(2) Where the trustees apply to the Court for an order that the land shall form part of, and follow the destination of, the corpus of the trust, the Court may make an order to that effect if it is satisfied that the land can be properly used and managed as part of the undertaking of the trust and that it is in the best interests of the beneficiaries to make such an order.
+
+(3) Every order under subsection (2) of this section shall constitute, without any transfer or other instrument of assurance, the title to the land included in the order.
+
+(4) On the taking of effect of an order under subsection (2) of this section in respect of any General land, the land shall become and be deemed to be Maori freehold land.
+
+(5) On the taking of effect of an order under subsection (2) of this section, the land shall be held in trust for the beneficiaries in proportion to their interests in the trust’s other land assets.
+
+(6) Any land that becomes part of the corpus of the trust by virtue of an order under subsection (2) of this section shall remain subject to the same charges or other encumbrances (if any) as it was previously subject to, unless they have been duly discharged.
+
+(7) No restrictions on alienation imposed by any of the provisions of this Act shall apply in respect of any land acquired by the trustees and retained by them as an investment.
+
+(8) Where the trustees of a trust constituted under this Part of this Act acquire any land out of the original assets of the trust (whether in substitution or by way of exchange for any other land belonging to the trust or otherwise), that land shall, unless the Court otherwise orders, form part of, and follow the destination of, the corpus of the trust.
+
+<a id="DLM292141"></a>
+
+#### 244 Variation of trust
+
+The Court may at any time, in respect of any trust to which this section applies, vary the terms of the trust by making a new trust order in substitution for the existing trust order.
+
+<a id="DLM292144"></a>
+
+#### 245 Power of Court to approve charitable trust
+
+(1) The trustees of any trust to which this section applies may from time to time apply to the Court for an order that they shall stand possessed of any income derived from any specified part of the trust property upon trust for such charitable purposes as may be specified in the order.
+
+(2) The Court shall not make an order under subsection (1) of this section unless it is satisfied—
+
+- (a) That the beneficiaries of the trust have had sufficient notice of the proposal to apply for the order and sufficient opportunity to discuss and consider it; and
+- (b) That there is a sufficient degree of support for the proposal among the beneficiaries.
+
+<a id="DLM292146"></a>
+
+## Part XIII Maori Incorporations
+
+<a id="DLM292147"></a>
+
+#### 246 Interpretation
+
+In this Part of this Act, unless the context otherwise requires,—
+
+“Equity value”, in relation to a Maori incorporation, means the sum remaining after deducting from the total value of all assets of the incorporation the amount of all liabilities, claims, and debts to which the incorporation is subject or that it owes:
+
+“Shareholder”, in relation to a Maori incorporation, means every person who is registered as the holder of any shares in the incorporation, whether as beneficial owner, trustee, administrator, or otherwise:
+
+“Special resolution”, in relation to a Maori incorporation, means a resolution that has been passed at a general meeting of shareholders of the Maori incorporation, being a general meeting of which not less than 21 clear days’ notice, specifying the intention to propose the resolution as a special resolution, has been duly given.
+
+1967, No. 124, s. 25
+
+### Constitution and Powers
+
+<a id="DLM292155"></a>
+
+#### 247 Owners may be incorporated
+
+(1) In accordance with the succeeding provisions of this Part of this Act, the Court may, if it considers it is in the interests of the owners to do so, make an order incorporating as a Maori incorporation the owners of any one or more areas of Maori freehold land, of which at least 1 area is owned for a legal estate in fee simple by 2 or more owners (whether any such owner is entitled beneficially or as trustee).
+
+(2) The Court shall not make an order incorporating the owners under this section unless—
+
+- (a) The assembled owners of the land have, in accordance with Part IX of this Act, passed a resolution for their incorporation under this Part of this Act; or
+- (b) In any case to which paragraph (a) of this subsection does not apply, the Court is satisfied that the owners of not less than 15 percent of the aggregate shares in each area of land (or their trustees in the case of disability) consent to the making of the order.
+
+(3) An order incorporating any owners under this Part of this Act may be made in respect of the whole area of the land owned in common by the owners or in respect of any defined part of it.
+
+(4) The Court may include in any Maori incorporation to be constituted under this section the owners of any other Maori freehold land (to which the application does not relate) if the Court is satisfied that the owners of that other land have consented to their inclusion in the manner prescribed by paragraph (a) or paragraph (b) of subsection (2) of this section.
+
+(5) Where an application is made for the incorporation of the owners of 2 or more areas of land that are not held in common ownership, the Court may, in order to facilitate the incorporation of the owners, exercise any jurisdiction conferred on it under section 306 or section 307 or section 308 of this Act.
+
+(6) Notwithstanding anything to the contrary in section 42 of this Act, an order of incorporation may be made to take effect on a date specified by the Court, which may be a date later than the date of the minute of the order entered in the records of the Court.
+
+1953, No. 94, s. 269; 1967, No. 124, s. 29; 1976, No. 148, s. 15
+
+<a id="DLM292156"></a>
+
+#### 248 Terms of order
+
+(1) Every order incorporating the owners of any land under this Part of this Act shall specify the following matters:
+
+- (a) The name of the Maori incorporation, with the addition of the word “Incorporation” as the last word in that name:
+- (b) The description of the land or the several areas of land to which the order relates, and the value of each such area:
+- (c) Any other assets, being the property of the owners of the land to which the order relates, that are to be vested in the incorporation, and the value of those assets.
+
+(2) Every such order shall have annexed to it (in addition to the matters referred to in section 268 of this Act) a list of the persons who are the initial shareholders in the incorporation (being the persons who, immediately before the making of the order, were the holders of the legal estate in fee simple in the land specified in the order), together with their addresses (where known), and the extent of their respective shares in the incorporation.
+
+(3) Every such list of initial shareholders shall comply with the following requirements:
+
+- (a) Where any freehold interest in the land specified in the order is held in the name of any person for life or other limited period, with remainder over to named persons, the list shall show the holder for the time being of the shares attributable to the entire interest, and the names of the persons entitled in remainder:
+- (b) Where any freehold interest in the land specified in the order is owned by a minor or by any other person under disability, whether or not a kai tiaki trust has been constituted for that person under section 217 of this Act, the list shall—
+  - (i) Show that person as a shareholder in respect of the appropriate number of shares; and
+  - (ii) Indicate that that person is a person under disability; and
+  - (iii) Record any trustee appointed in respect of any kai tiaki trust constituted under section 217 of this Act; and
+  - (iv) If the person is a minor, show the date on which that person will attain the age of 20 years.
+
+1967, No. 124, ss. 30, 32(1), 38(7), (8)
+
+<a id="DLM292157"></a>
+
+#### 249 Court to fix total number of shares
+
+(1) Upon the making of an order incorporating any owners under this Part of this Act, the Court shall fix the total number of shares in the Maori incorporation, which shall be conveniently related to the total value of the land and other assets, less liabilities (if any), specified in the order.
+
+(2) Subject to subsection (3) of this section, there shall be allocated to each shareholder a number of shares, being that proportion of the total shares that his or her share in the value of any land or other assets of the Maori incorporation bears to the total value of those assets, less liabilities (if any), as disclosed in the order.
+
+(3) In any case where the order incoporating the owners relates to 2 or more areas of land held under separate titles, the Court may allocate the total shares in the incorporation in accordance with any agreement or understanding between the groups of owners of the several areas as to the basis of association of those groups otherwise than as specified in subsection (2) of this section, if it is satisfied that the agreement or understanding is, in all the circumstances, fair and equitable.
+
+1967, No, 124, s. 32(2), (3)
+
+<a id="DLM292158"></a>
+
+#### 250 Effect of order
+
+(1) On the making of an order incorporating the owners of any land under this Part of this Act, the owners shall become a body corporate, with perpetual succession and a common seal, under the name specified in the order, with power to do and suffer all that bodies corporate may lawfully do and suffer, and with all the powers expressly conferred upon it by or under this Act.
+
+(2) On making any such order, the Court shall vest the legal estate in fee simple in the land specified in the order in the Maori incorporation, but no such vesting shall affect the beneficial interests in that land which shall remain vested in the several owners.
+
+(3) The estate of the incorporation shall be subject to all leases, mortgages, charges, or other interests to which the title of the owners or any of them was subject at the date of incorporation, and shall also be subject to the right of any person to procure the confirmation of any alienation under an instrument of alienation executed before the making of the order.
+
+(4) From and after its constitution, every Maori incorporation shall hold the land and other assets vested in it on trust for the incorporated owners in proportion to their several interests in the land.
+
+(5) No Maori incorporation acting in accordance with its powers and in compliance with this Act or any other Act shall be in breach of trust.
+
+(6) Subject to any determination made in accordance with section 256 of this Act, all land vested in an incorporation, whether by virtue of the order of incorporation or otherwise, shall, while so vested, continue to be or be deemed to be Maori freehold land.
+
+(7) The District Land Registrar shall cancel or amend any existing certificate of title that may be necessary to give effect to any order incorporating the owners of any land under this Part of this Act.
+
+1953, No. 94, ss. 275(2), 276(1); 1967, No. 124, s. 31; 1975, No. 135, s. 17(2)
+
+<a id="DLM292160"></a>
+
+#### 251 Inclusion in incorporation of owners of additional Maori land
+
+(1) For the purpose of including in any Maori incorporation the owners of any Maori freehold land who have, in the manner prescribed by section 247(2) of this Act, agreed to such inclusion, the Court may make an order amending the subsisting order of incorporation.
+
+(2) The amending order shall specify the land of which the owners are to be included, and any other property of the owners that is intended to pass to the incorporation, and shall set out the value of the land and other property, and particulars of liabilities (if any), together with the equity value of the incorporation immediately before the amending order.
+
+(3) By the amending order, the Court shall vest in the incorporation the land and other property specified in the order, and the owners of the land shall become new shareholders in the incorporation, and their names and addresses and the numbers of their shares shall be shown in a list annexed to the amending order.
+
+(4) The amending order shall set forth the number of additional shares in the incorporation, to be allocated among the new shareholders, proportionately to their former share of the value of the land and other assets passing to the incorporation.
+
+(5) Subject to subsection (6) of this section, the additional number of shares shall be fixed by the Court and shall bear the same relation to the total shares of the incorporation immediately before the amending order as the value of the land and other assets contributed by the new shareholders, less liabilities (if any), bears to the equity value of the incorporation immediately before the amending order.
+
+(6) The Court, in fixing the additional number of shares, may give effect to any understanding or agreement between the original incorporation and the owners of the additional land to be included as to a basis of inclusion otherwise than as specified in subsection (5) of this section, if it is satisfied that the understanding or agreement is, in all the circumstances, fair and equitable.
+
+(7) Notwithstanding anything to the contrary in section 42 of this Act, an amending order may be made to take effect on a date specified by the Court, which may be a date earlier than the date of the minute of the order entered in the records of the Court.
+
+1967, No. 124, s. 45; 1970, No. 120, s. 9(2); 1975, No. 135, s. 16
+
+<a id="DLM292161"></a>
+
+#### 252 Incorporations may be amalgamated
+
+(1) If 2 or more Maori incorporations consent in writing under their respective seals to their amalgamation under this section, the Court may amalgamate those incorporations by making, in respect of the shareholders of those incorporations, an order of incorporation in substitution for the several orders of incorporation previously made.
+
+(2) Upon an order of incorporation being made under this section, the former incorporations shall be deemed to have been dissolved and the lands owned by them shall vest in the new incorporation thereby established.
+
+(3) All other property and all rights, powers, and privileges appertaining to the former incorporations shall thereupon pass to the new incorporation, which shall also become subject to and liable for all claims and liabilities to which the former incorporations were respectively subject.
+
+(4) Every order of incorporation under this section shall comply with the provisions of section 248 of this Act.
+
+(5) The Court shall, in respect of an incorporation constituted under this section, fix a total number of shares, and the number of shares to be allocated among the shareholders of each former incorporation.
+
+(6) Subject to subsection (7) of this section, the number of shares to be allocated under subsection (5) of this section shall be fixed on the basis of the equity value of the former incorporations.
+
+(7) The Court may, in making any such allocation, give effect to any understanding or agreement between the former incorporations as to a basis of amalgamation, or otherwise than as specified in subsection (6) of this section, if it is satisfied that the understanding or agreement is, in all the circumstances, fair and equitable.
+
+(8) The shareholders of the new incorporation shall consist of all the shareholders of the former incorporations, and each shareholder shall be credited with the number of shares properly apportionable to him or her on the basis of his or her shares in any former incorporation.
+
+(9) On making an order under this section, the Court may appoint an interim committee of management for the new incorporation to act pending elections to the committee, and the several committees of management previously elected in respect of the former incorporations shall be deemed to have been abolished and the members of those committees shall cease to hold office accordingly.
+
+(10) Notwithstanding anything to the contrary in section 42 of this Act, an order of incorporation under this section may be made to take effect on a date specified by the Court, which may be a date earlier than the date of the minute of the order entered in the records of the Court.
+
+1967, No. 124, s. 44; 1970, No. 120, s. 9(1)
+
+<a id="DLM292162"></a>
+
+#### 253 Capacity and powers of incorporation
+
+Subject to this Act, and any other enactment, and the general law, and to any express limitations or restrictions imposed by the Court in the order of incorporation, every Maori incorporation has, both within and outside New Zealand, in addition to the powers expressly conferred on it by this Part of this Act,—
+
+- (a) Full capacity in the discharge of the obligations of the trust in the best interests of the shareholders, to carry on or undertake any business or activity, do any act, or enter into any transaction; and
+- (b) For the purposes of paragraph (a) of this section, full rights, powers, and privileges.
+
+<a id="DLM292166"></a>
+
+#### 254 Incorporation’s powers of alienation
+
+(1) Notwithstanding anything in this Part of this Act, or in the constitution of an incorporation,—
+
+- (a) A Maori incorporation may—
+  - (i) Transfer any Maori freehold land vested in it; or
+  - (ii) Grant, in respect of any Maori freehold land vested in it, a lease or licence for a term of more than 21 years,—
+
+  only pursuant to a special resolution authorising the transfer or the grant of the lease or licence; and
+
+- (b) A Maori incorporation may, subject to subsection (3) of this section, sell or make a gift of any Maori freehold land vested in it only pursuant to a special resolution authorising the sale or gift and voted for by shareholders holding not less than 75 percent of the total shares in the incorporation.
+
+(2) Every alienation of land under subsection (1)(b) of this section shall be of no force or effect unless and until it is confirmed by the Court under Part VIII of this Act.
+
+(3) Notwithstanding anything in subsection (1)(b) of this section, it shall not be necessary for a special resolution authorising a sale to be voted for by shareholders holding not less than 75 percent of the total shares in the incorporation if the Court is satisfied that it is necessary for the incorporation to sell, for the purpose of effecting minor boundary adjustments, the Maori freehold land to which the special resolution relates.
+
+(4) Section 147(2) of this Act shall not apply in relation to a sale of Maori freehold land which is effected by a Maori incorporation and which is necessary for the purpose of effecting minor boundary adjustments.
+
+<a id="DLM292170"></a>
+
+#### 255 Certain instruments require noting by Registrar
+
+Where a Maori incorporation executes an instrument of alienation in respect of any Maori freehold land or any interest in Maori freehold land, being an instrument of alienation—
+
+- (a) Which is not required to be confirmed under this Part of this Act; but
+- (b) Which is an instrument of alienation by which the Maori incorporation grants—
+  - (i) A lease or licence for a term of more than 21 years; or
+  - (ii) A mortgage,—
+
+  the Maori incorporation shall forward a copy of that instrument to the Registrar for noting and the Registrar shall note the contents of that instrument accordingly.
+
+<a id="DLM292175"></a>
+
+#### 256 Acquisition of land by incorporation
+
+(1) Where a Maori incorporation acquires any land, the incorporation shall determine whether—
+
+- (a) To retain the land as an investment; or
+- (b) To apply to the Court for an order declaring that the land shall form part of the corpus of the incorporation.
+
+(2) Where the Maori incorporation applies to the Court for an order that the land shall form part of the corpus of the incorporation, the Court may make an order to that effect.
+
+(3) On the taking of effect of an order under subsection (2) of this section in respect of any General land, the land shall be deemed to be Maori freehold land.
+
+(4) No restrictions on alienation imposed by any of the provisions of this Act shall apply in respect of any land acquired by the incorporation and retained by it as an investment.
+
+(5) Where a Maori incorporation acquires any land out of the original assets of the incorporation (whether in substitution or by way of exchange for any other land belonging to the incorporation or otherwise), the land so acquired shall, unless the Court otherwise orders, form part of the corpus of the incorporation.
+
+<a id="DLM292179"></a>
+
+#### 257 Allocation of land to shareholders
+
+The Court, on making pursuant to subsection (2) or subsection (5) of section 256 of this Act an order that any land shall form part of the corpus of the incorporation, shall make a further order vesting the beneficial interests in that land in the shareholders of the incorporation in proportion to their several interests in the other land forming part of the corpus of the incorporation immediately before the making of the order so vesting those beneficial interests.
+
+<a id="DLM292180"></a>
+
+#### 258 Power to declare charitable trust
+
+Notwithstanding its status as a trustee, a Maori incorporation may, by special resolution, declare that it shall stand possessed of any part of its property or of any income derived from any specified part of its property on trust for such charitable purposes as may be specified in the declaration.
+
+<a id="DLM292181"></a>
+
+#### 259 Application of revenues
+
+(1) The revenues derived from its operations by any Maori incorporation may be applied as follows:
+
+- (a) Generally towards the costs and outgoings involved in doing anything that the incorporation is empowered to do, including any capital works or capital investments, and expenditure of any other kind that would usually be charged in the administration of a trust to capital rather than income:
+- (b) In setting aside reserves for contingencies or for capital expenditure or for expansion in accordance with the objects of the incorporation, or in retaining in an accumulated profit account any portion of the profits that the committee of management thinks it prudent not to distribute to shareholders:
+- (c) In payment, in accordance with subsection (2) of this section, of an amount by way of dividend to the shareholders:
+- (d) As authorised by a resolution of the shareholders for such purposes (not being purposes for which money may otherwise be applied under this subsection) as are specified in the resolution.
+
+(2) No payment made under paragraph (c) or paragraph (d) of subsection (1) of this section shall be made otherwise than from profits (including accumulated profits and realised capital profits), and in accordance with an express resolution or resolutions passed at a general meeting of shareholders.
+
+(3) The payments made under paragraph (c) or paragraph (d) of subsection (1) of this section in any financial year shall not exceed the amount determined by the committee of management as being available in that financial year for the purposes of that paragraph, after prudent and adequate provision has been made for the payment or reservation of other amounts that are properly to be paid or reserved from the revenues of the incorporation, including the reservation of an adequate amount for the meeting of claims established in respect of unclaimed dividends that have become the absolute property of the incorporation under section 267 of this Act.
+
+(4) Upon the passing by a general meeting of shareholders of any lawful resolution authorising the payment of any amount under paragraph (c) or paragraph (d) of subsection (1) of this section, the amount specified in the resolution shall be deemed to be appropriated to the purpose or purposes specified, and shall be deemed to be held by the incorporation in trust to make payments accordingly to the shareholders in their respective shares or to such other persons as may be entitled to receive payment, and the necessary entries shall be made in the incorporation’s books of account.
+
+1967, No. 124, s. 46(1)–(3)
+
+### Shares and Dividends
+
+<a id="DLM292183"></a>
+
+#### 260 Nature of shares in incorporation
+
+The shares in a Maori incorporation shall be deemed for all purposes to be undivided interests in Maori freehold land; and, except as expressly provided, all the provisions of this Act relating to the alienation of or succession to interests in Maori freehold land shall apply to the alienation of or succession to interests in such shares.
+
+1974, No. 124, s. 38(1)
+
+<a id="DLM292184"></a>
+
+#### 261 Equitable interests not to be separately dealt with
+
+(1) The alienation, whether by operation of law or otherwise, of the shares of any shareholder in a Maori incorporation shall, whether so expressed or not in any instrument of alienation or vesting order, be deemed to be an alienation of that shareholder’s equitable interest in the land and other assets for the time being vested in the incorporation.
+
+(2) No shareholder in a Maori incorporation has the capacity to dispose of any such equitable interest otherwise than by means of a disposition of his or her shares.
+
+(3) Nothing in this section shall empower any shareholder in a Maori incorporation to alienate his or her shares otherwise than in accordance with Part VII of this Act.
+
+1953, No. 94, s. 276(2)
+
+<a id="DLM292185"></a>
+
+#### 262 Shareholders not personally liable
+
+No shareholder in a Maori incorporation shall have any personal liability, whether to the incorporation or to any other person, in respect of any debts or liabilities of or claims made upon the incorporation, or in respect of any deficiency in the assets of the incorporation in the event of its being wound up.
+
+1969, No. 124, s. 32(7)
+
+<a id="DLM292186"></a>
+
+#### 263 Incorporation to have share register
+
+(1) Every Maori incorporation shall, forthwith upon its constitution, establish a register (referred to as the share register), which shall constitute the official record of the shareholders, together with the number of shares held by each, and the address of each (where known).
+
+(2) The share register shall be opened with the list of shareholders annexed to the order of incorporation.
+
+(3) Every Maori incorporation having more than 50 shareholders shall, unless the share register is in such form as to constitute in itself an index, keep an accurate index of the names of the shareholders, containing a sufficient indication to enable the location of the entry in the share register relating to each shareholder.
+
+(4) A Maori incorporation may, at the request of any shareholder, issue to that shareholder a certificate under seal in the prescribed form showing the extent of the shares held by that shareholder in the incorporation at the date of issue of the certificate.
+
+(5) Any such certificate shall not be construed as evidence of title otherwise than at the time specified in the certificate, and shall so state on the face of the certificate.
+
+(6) The share register, which shall be maintained by the incorporation, shall, during office hours, be open to public inspection on payment of the fee (if any) prescribed in respect of such inspection.
+
+1967, No. 124, s. 32(4)–(6)
+
+<a id="DLM292187"></a>
+
+#### 264 Method of transfer of shares
+
+(1) Subject to the provisions of this section, the transfer of the property in shares in a Maori incorporation shall be effected only by registration in the share register made on application in accordance with this section.
+
+(2) On application in the prescribed manner, the committee of management of a Maori incorporation shall direct the registration of a transfer of any shares in the incorporation if it is satisfied that—
+
+- (a) The transferor is the registered holder of the shares; and
+- (b) The transferee is a person to whom the shares may be alienated in accordance with Part VII of this Act.
+
+(3) The trustees of a putea trust or a whanau trust to which any shares in a Maori incorporation belong may have their names entered in the share register as the owners of the shares if they satisfy the committee of management that—
+
+- (a) The shares belong to the trust; and
+- (b) They are duly appointed as trustees of the trust.
+
+(4) Where any person holds shares in a representative capacity, that fact shall be recorded beside that person’s name in the share register, but it shall not be necessary for the incorporation or any officer of the incorporation or any other person to go behind that entry in respect of any matter relating to the shares.
+
+1967, No. 124, s. 38(2)
+
+<a id="DLM292189"></a>
+
+#### 265 Special rules relating to share registration in certain cases
+
+(1) Except as required by law, no person shall be recognised by a Maori incorporation as holding any share in the incorporation upon any trust, and, subject to the provisions of subsections (2) and (3) of this section, the incorporation shall not be bound by or be compelled to recognise (even when having notice thereof) any equitable, contingent, future, or partial interest in any share or, except as otherwise provided by law, any other rights in respect of any share except an absolute right as to the entirety of the share in the registered shareholder.
+
+(2) Where any freehold interest in Maori freehold land of which the owners are incorporated under this Part of this Act is held in the name of any person for life or other limited period, with remainder over to named persons, the following provisions shall apply:
+
+- (a) The shares attributable to the entire interest may be transferred by the holder of the limited interest and the persons entitled in remainder acting together:
+- (b) On production to the incorporation of satisfactory evidence of the termination of the limited interest and on written application by the persons entitled in remainder or any of them, the register shall be amended to show those persons as shareholders.
+
+(3) A trustee of a kai tiaki trust constituted under Part XII of this Act for a person under disability in respect of a freehold interest in Maori freehold land shall be deemed to have been appointed and shall, so long as the person remains under disability, be and have all the powers of a trustee for that person in respect of his or her shares in any incorporation in which the Maori freehold land has, by virtue of the provisions of this Part of this Act, become vested.
+
+1967, No. 124, s. 38(6), (7), (9)
+
+<a id="DLM292190"></a>
+
+#### 266 Procedure where Court makes order relating to ownership of shares
+
+(1) Where the Court makes an order for the vesting in any person of any shares in a Maori incorporation, the Registrar of the Court shall send a copy of the order to the secretary of the incorporation.
+
+(2) In any such case, the following provisions shall apply:
+
+- (a) The secretary shall, as soon as practicable, amend the share register in accordance with the terms of the order:
+- (b) The title to the shares, and the right to any dividend, or to attend or vote at any meeting, shall not pass until the share register is so amended:
+- (c) Neither the incorporation nor any officer of the incorporation shall be liable for anything done or omitted to be done in reliance on the share register before receipt of the copy of the order.
+
+<a id="DLM292191"></a>
+
+#### 267 Unclaimed dividends
+
+(1) In this section, unless the context otherwise requires,—
+
+“Dividends” means money payable to any shareholder of a Maori incorporation by way of dividend; and includes any money that is, by this Part of this Act, required to be treated as an amount payable to a shareholder by way of dividend; and also includes any money that, pursuant to section 15A(6) of the Maori Reserved Land Act 1955, has been paid to the incorporation by the Maori Trustee on behalf of an individual beneficial owner to whom it has been allocated:
+
+“Unclaimed dividends” means dividends in the hands of an incorporation that have been held by it or by a preceding incorporation or body corporate (including the Maori Trustee) for at least 10 years without payment to the shareholder or other person entitled.
+
+(2) Every Maori incorporation holding dividends that, at any time after the commencement of this Act, become unclaimed dividends, shall, within 12 months after the dividends have become unclaimed dividends, compile a list of the shareholders to whom those dividends are payable, setting out the amount of unclaimed dividends held for each shareholder, and shall transmit the list to the Registrar of the Maori Land Court District who maintains, under section 279 of this Act, the Register of Maori Incorporations in which particulars of that Maori incorporation are included.
+
+(3) The Registrar of the Maori Land Court District shall include the list transmitted to that Registrar under subsection (2) of this section in the Register of Maori Incorporations in such a manner as to show, in relation to the Maori incorporation by which the list was transmitted, the particulars contained in that list.
+
+(4) Notwithstanding anything in subsection (2) of this section, it shall not be necessary to include in any such list the name of any shareholder that has been included in any previous list of unclaimed dividends.
+
+(5) If, within 12 months after the date of the inclusion in the Register of Maori Incorporations of a list of unclaimed dividends, no claim has been established in respect of the dividends shown in the list as payable to any shareholder, the committee of management may authorise the transfer of those dividends (together with any other dividends held for the same shareholder) to the incorporation absolutely; and, subject to subsection (6) of this section, those dividends shall thereupon become the absolute property of the incorporation, freed of all interests of the shareholder, and may be applied as if they were revenues derived from its operation by the incorporation; and the books of account of the incorporation shall be amended accordingly.
+
+(6) If, at any time after the expiry of the said period of 12 months, a claim in respect of any unclaimed dividends is lawfully established by the shareholder or by any person claiming through the shareholder, the amount of the claim shall be payable by the incorporation as a debt due to the claimant accordingly.
+
+(7) If any unclaimed dividends held for a shareholder have been dealt with in the manner provided by subsection (5) of this section and have become the property of the incorporation, any future dividends payable to that shareholder may be similarly dealt with without the necessity of inclusion in a further list of unclaimed dividends, and the provisions of that subsection shall apply accordingly.
+
+1967, No. 124, s. 47(1), (3), (4), (5); 1977, No. 103, s. 6
+
+### Internal Management
+
+<a id="DLM292197"></a>
+
+#### 268 Maori incorporations to have constitution
+
+(1) Every Maori incorporation shall have a constitution governing its internal management.
+
+(2) The constitution of every Maori incorporation shall be that prescribed by regulations made under this Act.
+
+<a id="DLM292500"></a>
+
+#### 269 Committee of management
+
+(1) Upon the making of an order incorporating the owners of any land under this Part of this Act, the Court shall, having regard to but not being bound by any nominations of members that may be made by or on behalf of the owners who have applied for incorporation, appoint an interim committee of management consisting of not less than 3 nor more than 7 persons; and the persons so appointed shall hold office as members of the committee of management until the first annual general meeting of the incorporation.
+
+(2) At the first annual general meeting of shareholders of a Maori incorporation, the shareholders shall elect a committee of management in accordance with the constitution of the incorporation; and thereafter the members of the committee shall hold office in accordance with the constitution.
+
+(3) Every member of the committee of management of a Maori incorporation shall be responsible for the proper administration and management of the affairs of the incorporation.
+
+(4) Any shareholder may at any time apply to the Court for the removal from office of any member of the committee of management on the ground that—
+
+- (a) The member has failed to carry out his or her duties satisfactorily; or
+- (b) The member has contravened any of the provisions of this Part of this Act or of the constitution of the incorporation, or has otherwise acted in a manner that is incompatible with membership of the committee; or
+- (c) It is otherwise in the best interests of the incorporation that the member be removed from office,—
+
+and the Court, on being satisfied that sufficient cause has been shown, may remove that member from office accordingly.
+
+(5) The Court may appoint any qualified person to be a member of the committee of management of a Maori incorporation, notwithstanding that that person has not been elected as a member pursuant to subsection (2) of this section, in any case where the shareholders have failed to fill a vacancy in the committee.
+
+(6) The Court may, on the application of any shareholder or officer of the incorporation, investigate the conduct of any election of a member or members to the committee of management, and may either—
+
+- (a) Confirm the appointment of the person or persons elected; or
+- (b) Declare the election invalid and order a new election to be held.
+
+(7) Except as may be provided by the incorporation’s constitution, and subject to any conditions that may be imposed on the committee by resolution passed at a general meeting of shareholders, the committee may regulate its procedures as it thinks fit.
+
+1967, No. 124, ss. 52(1), (6)(b), (c), 53(4), 57(4)
+
+<a id="DLM292501"></a>
+
+#### 270 Manner in which powers are to be exercised
+
+(1) Except as provided in this Part of this Act or in its constitution, a Maori incorporation shall act by and through its committee of management.
+
+(2) The powers of the committee of management may be exercised by a majority of the members for the time being in office, but no decision of the committee shall be effective unless at least 3 members concur in it.
+
+(3) The common seal of the incorporation may be affixed to any instrument in the presence of any 2 members of the committee of management.
+
+(4) The 2 members of the committee of management shall sign the instrument to which the seal is affixed.
+
+(5) The provisions of section 42 of the Companies Act 1955 as to the form of contracts shall apply to a Maori incorporation as if the incorporation were a limited liability company duly incorporated under the provisions of that Act.
+
+(6) The committee of management of a Maori incorporation shall comply with the terms and conditions of any resolution relating to the powers and functions of the incorporation passed at a general meeting of the shareholders of the incorporation.
+
+(7) No loan shall be granted by a Maori incorporation to any person who is a member of its committee of management.
+
+1967, No. 124, ss. 57(1), (3), 42(2), (3), 46(5), 48(3)
+
+<a id="DLM292502"></a>
+
+#### 271 Effect of exercise of powers
+
+(1) A Maori incorporation shall be bound by every act of its committee of management, and no person dealing with the incorporation shall be concerned to inquire in relation to any such act whether the committee is authorised or restricted by any resolution of the shareholders, or as to the terms and conditions of any such resolution.
+
+(2) No act of a committee of management of a Maori incorporation, or of any member of the committee, shall be questioned or invalidated on the ground of any error or irregularity in the mode of election of any member of the committee, or on the ground of any vacancy in the membership of the committee.
+
+(3) No person lending money to a Maori incorporation shall be concerned to inquire as to the necessity for the loan or as to the application of the proceeds of it.
+
+(4) Where any instrument of alienation purporting to be executed on behalf of a Maori incorporation is presented for registration under the Land Transfer Act 1952, the Registrar shall not be concerned to inquire whether the alienation has been authorised by a resolution of the shareholders duly passed and confirmed by the Court in accordance with this Act.
+
+1967, No. 124, ss. 48(2), 49(2), 56, 57(2)
+
+<a id="DLM292503"></a>
+
+#### 272 Qualification, disqualification, and removal of members
+
+(1) It shall not be necessary in the case of any person elected or appointed to a committee of management of a Maori incorporation that the person be a shareholder in the incorporation.
+
+(2) Without limiting the powers of the Court under section 269(4) of this Act, no person shall be appointed or elected or shall continue to hold office as a member of a committee of management who is or becomes—
+
+- (a) A person who is, or is deemed to be, subject to a compulsory treatment order made under Part II of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- (b) A bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fufilled; or
+- (c) A person convicted of any offence punishable by imprisonment for a term of 6 months or more, unless that person has served the sentence or otherwise suffered the penalty imposed upon that person.
+
+1967, No. 124, s. 53(1)–(3)
+
+<a id="DLM292505"></a>
+
+#### 273 Election of chairman of committee and appointment of secretary
+
+(1) The committee of management of a newly constituted Maori incorporation shall hold its first meeting within 1 month after the date of its appointment, and the members shall elect 1 of their number to be chairman and shall determine the period for which that person is to hold office.
+
+(2) The committee shall, at the same meeting, appoint some person to be secretary of the incorporation, and shall appoint some place to be the registered office of the incorporation.
+
+(3) The members of the committee shall be jointly and severally responsible to report to the Registrar, not later than 2 weeks after the meeting, for inclusion in the register of Maori incorporations, the following information:
+
+- (a) The name, occupation, and address of the elected chairman and the period for which that person is to hold office:
+- (b) The name, occupation, and address of the appointed secretary:
+- (c) The place appointed as the registered office of the incorporation.
+
+(4) The members of the committee shall be jointly and severally responsible to advise the Registrar from time to time of any change in the particulars mentioned in subsection (3) of this section, within 2 weeks after the date of election or appointment of a new chairman, secretary, or registered office, as the case may be.
+
+1967, No. 124, s. 55
+
+<a id="DLM292506"></a>
+
+#### 274 Expenses and remuneration of members of committee
+
+Members of the committee of management of a Maori incorporation shall be entitled to receive reasonable travelling allowances, at a rate to be fixed at a general meeting of shareholders, or a refund of the expenses actually and reasonably incurred by them in attending or returning from meetings of the committee, and shall, in addition, be entitled to receive such fees (if any) in respect of their services as may be authorised at a general meeting of shareholders.
+
+1967, No. 124, s. 62
+
+<a id="DLM292509"></a>
+
+#### 275 Conduct of meetings of shareholders
+
+(1) General meetings of the shareholders of a Maori incorporation shall from time to time be held as required by this Act or by the constitution of the incorporation.
+
+(2) The Court may at any time by order direct the holding of a special general meeting of shareholders.
+
+(3) All general meetings shall be summoned in the manner prescribed by the constitution of the incorporation.
+
+(4) Subject to the constitution of the incorporation, any shareholder may attend and vote at any meeting of the shareholders either personally or by a proxy appointed by the shareholder in writing.
+
+(5) Unless, on any question submitted at a general meeting to a vote of the shareholders, a poll is demanded by not less than 5 persons present in person at the meeting, or by any person or persons entitled to exercise not less than one-tenth of the total votes of those present in person or by proxy at the meeting, every shareholder present in person or by proxy shall have 1 vote only, and a resolution shall be carried if a majority of the votes is in favour of it.
+
+(6) If, on any question submitted to a vote of the shareholders, a poll is demanded in accordance with subsection (5) of this section, the voting powers of the shareholders shall be determined by the number of shares held by each shareholder.
+
+(7) A person acting as proxy for more than 1 shareholder shall be entitled to vote separately for each person for whom that person so acts.
+
+(8) No person shall be competent to act as the proxy for any shareholder at a meeting of shareholders if that person is either a member of the committee of management or has consented, before or at that meeting, to be nominated for election as a member of the committee of management.
+
+(9) The quorum for a general meeting of shareholders shall be fixed by the constitution of the incorporation.
+
+(10) Unless and until a quorum is so fixed, the quorum for any such meeting shall be 20 shareholders or a number of shareholders equal to two-thirds of the number of shareholders (whichever is the less), and whether in either case the shareholders attend personally or by proxy.
+
+(11) No general meeting shall be deemed to be properly constituted unless at least 3 shareholders are present in person throughout the meeting.
+
+(12) Except as otherwise provided in this section or by the constitution of the incorporation, the shareholders present, either personally or by proxy at a general meeting, may regulate the procedure of that meeting.
+
+1967, No. 124, s. 63
+
+<a id="DLM292510"></a>
+
+#### 276 Accounts and balance sheet
+
+(1) Every Maori incorporation shall cause to be kept proper books of account in which shall be kept full, true, and complete accounts of the affairs and transactions of the incorporaton.
+
+(2) The committee of management of every Maori incorporation shall, within 18 months after the making of the order of incorporation, and subsequently at least once in every calendar year, submit to a general meeting of shareholders a profit and loss account made up to a date not earlier than 6 months before the meeting, together with a balance sheet as at the date to which the profit and loss account is made up.
+
+(3) Every balance sheet of a Maori incorporation shall, when read in conjunction with the statement required by paragraph (c) of subsection (4) of this section, give a true and fair view of the state of affairs of the incorporation as at the end of its financial year, and every profit and loss account of an incorporation shall give a true and fair view of the profit or loss of the incorporation for the financial year.
+
+(4) The profit and loss account shall be annexed to the balance sheet, and there shall also be annexed or attached to the balance sheet—
+
+- (a) The auditor’s report made pursuant to section 277 of this Act; and
+- (b) A report by the committee of management with respect to the state of the incorporation’s affairs and the amount, if any, that it has determined is available for the purposes of section 259(1)(c) of this Act; and
+- (c) With respect to the assets of the incorporation, a statement setting forth the estimated current market value of the assets, together with a statement of the liabilities, if any, of the body corporate charged on or relating particularly to those assets.
+
+(5) Notwithstanding subsection (4)(c) of this section, where the balance sheet is prepared on a basis that includes the information specified in that paragraph, no separate statement need be attached.
+
+(6) Where the assets of the incorporation include any interest in land, the current market value of that interest for the purposes of subsection (4)(c) of this section shall, if it is separately valued in the district valuation roll, be deemed to be the capital value of the interest as appearing on that roll.
+
+(7) A copy of the balance sheet, profit and loss account, and other documents shall be filed in the Court within 14 days after their submission to a general meeting of shareholders, and shall, during office hours, be open to public inspection on payment of the fee (if any) prescribed in respect of such inspection.
+
+1967, No. 124, s. 58
+
+<a id="DLM292515"></a>
+
+#### 277 Appointment and duties of auditor
+
+(1) The shareholders of a Maori incorporation shall, at each annual general meeting, appoint an auditor or auditors to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
+
+(2) At any annual general meeting a retiring auditor, however appointed, shall be reappointed without any resolution being passed unless—
+
+- (a) He or she is not qualified for reappointment; or
+- (b) A resolution has been passed at that meeting appointing somebody instead of him or her, or providing expressly that he or she shall not be reappointed; or
+- (c) He or she has given the incorporation notice in writing of his or her unwillingness to be reappointed.
+
+(3) Notwithstanding subsection (2) of this section, where notice is given of an intended resolution to appoint some person or persons in place of a retiring auditor, and by reason of the death, incapacity, or disqualification of that person or of all those persons, as the case may be, the resolution cannot be proceeded with, the retiring auditor shall not be automatically reappointed.
+
+(4) No person shall be appointed as auditor of a Maori incorporation unless that person is a member of the New Zealand Society of Accountants, or a member, fellow, or associate of an association of accountants constituted in some part of the Commonwealth outside New Zealand and for the time being approved for the purpose of the audit of company accounts by the Minister of Justice by notice published in the *Gazette*.
+
+(5) The appointment of a partnership by the firm name to be the auditors of a Maori incorporation shall be deemed to be the appointment of all the persons who are partners in the firm at the time of the appointment.
+
+(6) The auditor shall make a report to the shareholders on the accounts examined by the auditor, and on every balance sheet and every profit and loss account submitted to the shareholders in a general meeting during the auditor’s tenure of office, and the report shall state—
+
+- (a) Whether or not the auditor has obtained all the information and explanations that the auditor has required; and
+- (b) Whether or not, in the auditor’s opinion, proper books of account have been kept by the incorporation so far as appears from the auditor’s examination of those books; and
+- (c) Whether or not, in the auditor’s opinion, according to the best of the auditor’s information and the explanations given to the auditor, and as shown by the books of the incorporation,—
+  - (i) The balance sheet and any statement required by section 276(4)(c) of this Act are properly drawn up so as to give a true and fair view of the state of the incorporation’s affairs as at the end of its financial year; and
+  - (ii) The profit and loss account is properly drawn up so as to give a true and fair view of the results of the business of the incorporation for its financial year; and
+- (d) Whether or not the share register and index of shareholders required by section 263 of this Act to be kept by the incorporation have been duly and correctly kept.
+
+(7) The auditor’s report shall be read before the general meeting of the shareholders and shall be open to inspection by any shareholder.
+
+(8) Every auditor of a Maori incorporation shall have a right of access at all times to the books and papers of the incorporation, and shall be entitled to require from the officers of the incorporation such information and explanation as the auditor thinks necessary for the performance of the duties of the auditor.
+
+(9) The auditor of a Maori incorporation shall be entitled to attend any general meeting of the shareholders, and to receive all notices of and other communications relating to any general meeting that any shareholder is entitled to receive, and to be heard at any general meeting that the auditor attends on any part of the business of the meeting that concerns him or her as an auditor.
+
+1967, No. 124, s. 59
+
+<a id="DLM292522"></a>
+
+#### 278 Appointment of share valuer
+
+(1) The shareholders of a Maori incorporation shall, at each annual general meeting, appoint a share valuer for the purpose of this section to hold office from the conclusion of that meeting until the conclusion of the next annual general meeting.
+
+(2) No person shall be so appointed who is not qualified to be appointed as auditor of a Maori incorporation under section 277 of this Act.
+
+(3) The same person may be appointed in respect of any incorporation to the offices of auditor and share valuer.
+
+(4) When, by any provision of this Act, the value of any shares in an incorporation is required to be assessed, fixed, or ascertained by the share valuer under this section, the share valuer shall assess the value of the shares in relation to the equity value of the incorporation at the date of the last published balance sheet (as disclosed by the balance sheet and the statement annexed to it of the estimated current market value of assets), with such adjustments (if any) as, in the share valuer’s opinion, are necessary to arrive at a fair and reasonable equity value at the date of the share valuer’s valuation, having regard to—
+
+- (a) Any material change in the current market value of the livestock or other assets of the incorporation since the date of the last published balance sheet; and
+- (b) Any appropriations of money to be paid to the shareholders or otherwise under section 259(1)(c) of this Act, since the date of the last published balance sheet; and
+- (c) The estimated financial results of the operations of the incorporation for the current financial year; and
+- (d) Any other matter or circumstance that, in the opinion of the share valuer, materially affects the equity value of the incorporation.
+
+1967, No. 124, s. 60
+
+### Duties and Powers of Court
+
+<a id="DLM292527"></a>
+
+#### 279 Register of Maori incorporations
+
+(1) The Registrar of every Maori Land Court district shall keep in the office of the Court a register of Maori incorporations existing on the commencement of this Act, or thereafter established under this Part of this Act, in respect of land situated in that district.
+
+(2) The register shall, in respect of every Maori incorporation registered in it, disclose the following particulars:
+
+- (a) The name of the incorporation and the date of the order of incorporation:
+- (b) The name or other description and the area of the land vested in the incorporation:
+- (c) The names, occupations, and addresses of the members for the time being of the committee of management, and of the duly elected chairman, and the appointed secretary of the committee:
+- (d) The location of the office of the incorporation:
+- (e) Particulars of all orders made by the Court in relation to the incorporation (other than orders vesting the shares of any shareholder in any other person or persons):
+- (f) The date of the filing in the Court of the annual statement of accounts of the incorporation:
+- (g) Every list of unclaimed dividends compiled by the incorporation under section 267 of this Act and transmitted to the Registrar for inclusion in the register:
+- (h) Every special resolution.
+
+(3) Where a special resolution is made at a meeting of the shareholders of a Maori incorporation, the Secretary of the incorporation shall, within 21 days after the date of the meeting, transmit to the Registrar of the Maori Land Court district, for inclusion in the register of Maori incorporations, a copy of the special resolution, together with particulars of the date and place of the meeting.
+
+(4) Every register kept pursuant to this section shall, during office hours, be open to public inspection on payment of the fee (if any) prescribed in respect of such inspection.
+
+1967, No. 124, s. 64
+
+<a id="DLM292528"></a>
+
+#### 280 Investigation of incorporation’s affairs
+
+(1) The Court may appoint one or more persons (in this section referred to as “examining officers”) to investigate the affairs of a Maori incorporation and to report to the Court in such manner as the Court directs.
+
+(2) The person or persons so appointed may (with the consent of the Chief Executive) be officers of the Ministry.
+
+(3) The Court’s jurisdiction under subsection (1) of this section may be exercised—
+
+- (a) On the application of shareholders together owning not less than one-tenth of the shares; or
+- (b) Pursuant to a declaration by special resolution passed by a general meeting of shareholders that the affairs of the incorporation should be investigated; or
+- (c) On the Court’s own motion where it appears to the Court that there is sufficient cause to exercise that jurisdiction.
+
+(4) It shall be the duty of the members of the committee of management of the incorporation, and the secretary, and other officers or servants of the incorporation (whether past or present),—
+
+- (a) To produce to the examining officers all books and papers of or relating to the incorporation, and otherwise to give to the examining officers all assistance that they are reasonably able to give; and
+- (b) To furnish any explanation required, pursuant to any direction of the Court, on any matter or question referred to in any report of the examining officers.
+
+(5) If any person fails in any duty imposed on that person by subsection (4) of this section, the Court may inquire into the failure and, after hearing any witnesses who may be produced against or on behalf of the alleged offender, and after hearing any statement that may be offered in defence, punish the offender in like manner as if the offender had been guilty of contempt of Court.
+
+(6) Where, after having considered the reports of the examining officers and any explanation that has been furnished under subsection (5) of this section, the Court is of the opinion that any matter or question affecting the incorporation should be the subject of inquiry at a sitting of the Court, or that a prima facie case for the exercise of any of the powers conferred upon the Court by subsection (7) of this section has been established, the Court may appoint a time and place for a sitting of the Court and give such directions for service of notice of the sitting, and of the matters to be dealt with, as it thinks fit.
+
+(7) Where, as the result of any investigation or examination into the affairs of a Maori incorporation, the Court thinks it necessary to do so, it may, notwithstanding any of the provisions of this Part of this Act, do all or any of the following:
+
+- (a) Remove from office any member or members of the committee of management or the secretary of the incorporation:
+- (b) Appoint, for such period as it thinks fit, some person or persons to hold office as an additional member or additional members of the committee of management:
+- (c) Suspend for such term as it thinks fit the powers of the members of the committee of management, and appoint one or more competent persons to exercise all the powers of the committee:
+- (d) Impose such restrictions, conditions, or exceptions as it thinks fit on the powers of the incorporation:
+- (e) Give such directions as it thinks fit for the conduct of the business of the incorporation:
+- (f) Suspend for such period as the Court thinks fit all or any of the provisions of the constitution of the incorporation:
+- (g) Order the winding up of the incorporation:
+- (h) Refer any matter to the Attorney-General to consider whether any information should be laid or any prosecution commenced against any person or persons.
+
+(8) The Court may, before appointing an examining officer in respect of a Maori incorporation, require security for the cost of the examination, to be given by the applicant; and may, on completion of the investigation or at any stage of it, make such order as it thinks fit for the payment, by the incorporation or by a shareholder or any other person, of a reasonable sum to defray the costs of the examination and of any inquiry before the Court.
+
+(9) The Court may, in respect of any vacancies in the membership of a committee of management of a Maori incorporation created by the exercise of its powers under subsection (7)(a) of this section,—
+
+- (a) Order an election to fill the vacancies; or
+- (b) Fill the vacancies by appointment under section 269(5) of this Act; or
+- (c) Order that the vacancies remain unfilled pending a further order of the Court.
+
+(10) Any additional member appointed to a committee of management pursuant to subsection (7)(b) of this section shall hold office in accordance with the terms of the order notwithstanding anything in the constitution of the incorporation, but for all other purposes shall have all the powers and be subject to all the provisions relating to the members of the committee.
+
+(11) The appointment of any such member may at any time be terminated by the Court, notwithstanding that the period for which the member was appointed has not yet expired.
+
+1967, No. 144, s. 61; 1970, No. 120, s. 10
+
+<a id="DLM292532"></a>
+
+#### 281 Power of Court to require officers to attend to explain non-compliance with statutory requirements
+
+(1) The Court may at any time require any officer of a Maori incorporation to attend before the Court and to explain any act or omission of any of the following kinds:
+
+- (a) Failure to compile a list of unclaimed dividends and to transmit it to the Registrar in accordance with section 267(2) of this Act:
+- (b) Failure to keep accounts as required by section 276(1) of this Act:
+- (c) Failure to submit to a general meeting of shareholders a balance sheet and profit and loss account and such other statements and reports as are required by section 276 of this Act:
+- (d) Failure to file in the Court the balance sheet and other documents as required by section 276(7) of this Act:
+- (e) Failure to appoint an auditor as required by section 277 of this Act:
+- (f) Failure to transmit a copy of a special resolution to the Registrar in accordance with section 279(3) of this Act:
+- (g) Failure to keep, in the prescribed manner, a register of shareholders, and an index of shareholders:
+- (h) Failure to hold, as prescribed, an annual general meeting of the shareholders:
+- (i) The making of any payment from the funds of the incorporation that is not authorised by or pursuant to this Part of this Act.
+
+(2) Where—
+
+- (a) The Court is not satisfied with any explanation given to it under subsection (1) of this section; or
+- (b) Where the officer fails to attend as required by the Court under subsection (1) of this section and either the officer fails to give a reason for the officer’s non-attendance or the Court is not satisfied with the reason given by that officer for the officer’s non-attendance,—
+
+the Court may exercise any of the powers conferred on it by section 280(7) of this Act.
+
+(3) For the purposes of this section, the expression “officer of an incorporation” shall include a member of the committee of management of the incorporation, and the secretary of the incorporation.
+
+1967, No. 124, s. 66(1)–(3)
+
+<a id="DLM292537"></a>
+
+#### 282 Winding up of incorporation
+
+(1) The Court may order the winding up of a Maori incorporation—
+
+- (a) Pursuant to section 280(7)(g) of this Act; or
+- (b) If a general meeting of shareholders has by special resolution resolved that the incorporation be wound up; or
+- (c) If default has been made in the submission to a general meeting of shareholders, or in the filing in the Court, of the balance sheet and other documents required by section 276 of this Act to be so submitted and filed; or
+- (d) If the number of shareholders is reduced below 2; or
+- (e) If the incorporation is unable to pay its debts; or
+- (f) If the Court is of the opinion that it is just and equitable that the incorporation should be wound up.
+
+(2) On making an order winding up a Maori incorporation under this section, the Court shall appoint a suitable person to be the liquidator of the incorporation.
+
+(3) On the appointment of a liquidator under this section, the authority of the committee of management of the incorporation shall cease, and the liquidator shall have power to do all acts and to execute, in the name and on behalf of the incorporation, all deeds, receipts, and other documents, and for the purposes to use, when necessary, the incorporation’s seal.
+
+(4) Subject to any directions of the Court, the liquidator shall sell, realise, or otherwise dispose of the assets of the incorporation (other than its land), and shall hold the proceeds of any such sale, realisation, or disposal (if any) to be dealt with in accordance with orders of the Court.
+
+(5) When a liquidator appointed under this section has completed the winding up of the incorporation, the liquidator shall file in the Court a full statement of account relating to the course and fulfilment of the winding up and, upon the Court being satisfied that the incorporation has been properly wound up, the Court shall make—
+
+- (a) An order under section 283(3) of this Act in respect of any remaining land vested in the incorporation; and
+- (b) An order dissolving the incorporation.
+
+(6) Any liquidator appointed pursuant to this section may from time to time apply to the Court for directions with reference to the winding up.
+
+(7) No liquidator appointed under this section who acts pursuant to the rules of Court or to any directions given by the Court shall incur any liability to the incorporation or to any other person or persons.
+
+(8) The Court may, at any time during the course of the winding up of a Maori incorporation, discharge a liquidator appointed under this section, and may appoint some other person as liquidator in place of the original appointee.
+
+(9) Any liquidator appointed under this section shall be entitled to be paid, out of the income and other assets of the incorporation, such remuneration as the Court may order.
+
+1967, No. 124, s. 65; 1971, No. 151, s. 3; 1975, No. 135, s. 17(3)
+
+<a id="DLM292538"></a>
+
+#### 283 Disposal of land on winding up of incorporation
+
+(1) Subject to any directions of the Court, the liquidator may sell any land retained by the incorporation under section 256(1)(a) of this Act as an investment, and shall hold the proceeds of any such sale to be dealt with in accordance with orders of the Court.
+
+(2) Notwithstanding any restrictions imposed by this Act on the alienation of Maori land, the liquidator may, with the leave of the Court, grant a lease of any Maori freehold land vested in the incorporation, for a term not exceeding 7 years, on such conditions and for such rent or other consideration as the liquidator thinks fit.
+
+(3) Subject to subsections (1) and (2) of this section, the Court may, at any time during the course of the winding up of a Maori incorporation, make an order vesting in the persons beneficially entitled to any or all of the land vested in the incorporation, in accordance with the respective interests of those persons, and the property shall vest in those persons accordingly.
+
+<a id="DLM292540"></a>
+
+#### 284 Regulations
+
+(1) The Governor-General may from time to time, by Order in Council, make regulations prescribing the form of the constitution that is to be the constitution of every Maori incorporation.
+
+(2) Without limiting the generality of subsection (1) of this section, regulations made under that subsection may provide for the following matters:
+
+- (a) The mode of summoning and holding general meetings of shareholders, including the circumstances in which a shareholder may be required to withdraw:
+- (b) The quorum at a general meeting of shareholders:
+- (c) The manner in which voting is to be carried out at a general meeting of shareholders:
+- (d) The appointment of proxies for the purposes of any meeting of shareholders:
+- (e) The circumstances in which proxies may or may not act at any meeting of shareholders:
+- (f) The matters that must be the subject of a special resolution and the quorum necessary for a particular resolution:
+- (g) The required majority to carry any particular special resolution:
+- (h) The carrying out of voting by postal vote or other method:
+- (i) The control of the common seal of the incorporation:
+- (j) The number of members of the committee of management and the manner in which those members are to be elected:
+- (k) The term of office of members of the committee of management:
+- (l) The filling of extraordinary vacancies in the membership of the committee of management:
+- (m) The number of shares that shall be the minimum share unit for the incorporation:
+- (n) The form of share transfer:
+- (o) The amendment of the share register:
+- (p) The suspension of registration of transfers and transmissions of shares:
+- (q) The inspection by shareholders of the books and records of the incorporation:
+- (r) The form of the share certificate:
+- (s) The form of the common seal:
+- (t) Any transitional provisions required in relation to Maori incorporations in existence on the commencement of this Act, which transitional provisions may provide for the continuation in force in relation to such Maori incorporations or any of them of provisions of Part IV of the Maori Affairs Amendment Act 1967 or of any other enactment repealed by this Act:
+- (u) Such other matters as are not inconsistent with this Act or with law.
+
+<a id="DLM292542"></a>
+
+## Part XIV Title Reconstruction and Improvement
+
+<a id="DLM292543"></a>
+
+#### 285 Interpretation
+
+In this Part of this Act the term “land to which this Part of this Act applies” means—
+
+- (a) Maori land; and
+- (b) General land owned by Maori; and
+- (c) Any other land that is for the time being subject to Part II of the Maori Affairs Restructuring Act 1989.
+
+1953, No. 94, ss. 173(2), 186(1)
+
+<a id="DLM292545"></a>
+
+#### 286 Purpose of this Part
+
+(1) The principal purpose of this Part of this Act is to facilitate the use and occupation by the owners of land owned by Maori by rationalising particular landholdings and providing access or additional or improved access to the land.
+
+(2) Where it is satisfied that to do so would achieve the principal purpose of this Part of this Act, the Court may make partition orders, amalgamation orders, and aggregation orders, grant easements, and lay out roadways in accordance with the provisions of this Part of this Act.
+
+<a id="DLM292546"></a>
+
+#### 287 Jurisdiction of Courts
+
+(1) Subject to subsection (3) of this section, the Maori Land Court shall have exclusive jurisdiction to make partition orders, amalgamation orders, aggregation orders, and exchange orders in respect of Maori land, and to grant easements and lay out roadways over Maori land.
+
+(2) The jurisdiction conferred on the Maori Land Court by this Part of this Act shall be discretionary, and, without limiting that discretion, the Court may refuse to exercise that discretion in any case if it is not satisfied that to do so in the manner sought would achieve the principal purpose of this Part of this Act.
+
+(3) Nothing in this section shall apply in respect of any Maori reserve.
+
+(4) Except as provided in subsection (1) of this section, nothing in this Part of this Act shall limit or affect the jurisdiction of the High Court.
+
+1953, No. 94, ss. 173(1), 174, 186(2)
+
+<a id="DLM292547"></a>
+
+#### 288 Matters to be considered
+
+(1) Subject to subsections (2) to (4) of this section, in deciding whether or not to exercise its jurisdiction to make any partition order, amalgamation order, or aggregation order, the Court shall have regard to—
+
+- (a) The opinion of the owners or shareholders as a whole; and
+- (b) The effect of the proposal on the interests of the owners of the land or the shareholders of the incorporation, as the case may be; and
+- (c) The best overall use and development of the land.
+
+(2) The Court shall not make any partition order, amalgamation order, or aggregation order affecting any land, other than land vested in a Maori incorporation, unless it is satisfied—
+
+- (a) That the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
+- (b) That there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter.
+
+(3) The Court shall not make any partition order, amalgamation order, or aggregation order affecting any land vested in a Maori incorporation unless it is satisfied—
+
+- (a) That the shareholders of the incorporation to which the application relates have been given express notice of the application; and
+- (b) That the shareholders have passed a special resolution supporting the application.
+
+(4) The Court shall not make a partition order affecting any land unless it is satisfied that the partition is necessary to facilitate the effective operation, development, and utilisation of the land.
+
+1953, No. 94, ss. 173(1), 174
+
+### Partition
+
+<a id="DLM292551"></a>
+
+#### 289 Partition orders
+
+(1) Where the Court is satisfied that it should partition any Maori freehold land in accordance with this Part of this Act, it shall make a partition order, being—
+
+- (a) An order for the partition of any land into 2 or more defined separate parcels; or
+- (b) An order creating or evidencing the title to any one or more of such defined parcels.
+
+(2) Every partition order shall, upon registration in accordance with section 299 of this Act, constitute the title to the parcel of the several parcels of land included in it, without any transfer or other instrument of assurance being required.
+
+1953, No. 94, s. 176
+
+<a id="DLM292552"></a>
+
+#### 290 Modes of partition
+
+(1) The Court may partition any land under this Part of this Act in any one or more of the following ways:
+
+- (a) Into parcels held by single owners in severalty:
+- (b) Into parcels held by 2 or more owners as joint tenants:
+- (c) Into parcels held by any number of owners as tenants in common together with owners holding as joint tenants:
+- (d) Into parcels held by 2 or more owners as tenants in common.
+
+(2) Nothing in this Part of this Act shall prevent any such owner from retaining any interest in the residue of the land.
+
+1953, No. 94, s. 180; 1961, No. 129, s. 8
+
+<a id="DLM292553"></a>
+
+#### 291 Discretionary powers of Court in making partitions
+
+(1) In partitioning any land under this Part of this Act, the Court may exercise its discretionary powers in accordance with the following provisions of this section:
+
+- (a) It may partition the land among the several owners in accordance, as nearly as may be, with their several shares; or
+- (b) In order to give effect to any agreement or arrangement made by the owners concerned, it may allot the share or any of the shares of any owner to any other owner, subject to such conditions as to payment of compensation or otherwise as may have been agreed to.
+
+(2) Nothing in subsection (1)(a) of this section shall limit the powers conferred on the Court by section 293 of this Act, or to prevent the Court from varying the shares of the several owners with their consent, or otherwise from varying their shares within reasonable limits if, in its opinion, a variation is necessary to enable the Court to make an equitable partition.
+
+(3) The Court shall make vesting orders for the purpose of giving effect to any arrangement made for the purpose of subsection (1)(b) of this section.
+
+(4) When any compensation is made payable by any person under subsection (1)(b) of this section, the Court may, in the partition order or by a separate charging order, constitute the compensation a charge on any land or interest in land owned by the person by whom the compensation is payable.
+
+1953, No. 94, s. 181; 1967, No. 124, s. 126; 1974, No. 73, s. 52(2)
+
+<a id="DLM292554"></a>
+
+#### 292 Allotment of interests on partition
+
+(1) Where, by reason of the smallness of the undivided shares, or for any other reason, the Court is of the opinion that it would be inequitable to partition any area in strict accordance with the respective shares of the owners, the Court may, in partitioning that area, allot to any owner a parcel or interest greater in value than that to which the owner would otherwise be entitled, and may allot to any other owner a parcel or interest proportionately less in value than that to which the owner would otherwise be entitled.
+
+(2) The excess in the value of the parcel or interest allotted by the Court shall be determined by the Court and shall be stated in the partition order, and shall be expressly constituted by that order a charge upon the parcel or interest bearing that excess in value in favour of the person who has received a corresponding deficiency in value, or in favour of a trustee for that person.
+
+1953, No. 94, s. 181a; 1962, No. 45, s. 14
+
+<a id="DLM292555"></a>
+
+#### 293 Power to award additional land as compensation for improvements, etc.
+
+(1) Where, in any proceedings for the partition of any area of Maori freehold land, it is proved to the satisfaction of the Court that any owner of an undivided interest in the land—
+
+- (a) Has paid any survey charge or rates due in respect of the land; or
+- (b) Has effected improvements on the land; or
+- (c) Has expended money for any purpose that, in the opinion of the Court, is for the benefit of all the owners of the land,—
+
+the Court, on partitioning the land, may award to that owner such an area, in addition to the area to which that owner would otherwise be entitled, as in its opinion would be adequate to recompense that owner for the money so paid or expended or the improvements so effected by that owner.
+
+(2) Notwithstanding anything in subsection (1) of this section, instead of awarding additional land to any owner in accordance with that subsection, the Court may, in the partition order or in any subsequent order, make an order for the award of compensation in respect of any such payments made, expenditure incurred, or improvements effected by the owner, and by the order shall determine by whom and the proportions in which any such compensation shall be payable.
+
+(3) When any compensation is awarded under this section, the Court, by the same or any subsequent order, may constitute any such compensation a charge on any land or interest in land owned by the person by whom the compensation is payable.
+
+1953, No. 94, s. 183
+
+<a id="DLM292556"></a>
+
+#### 294 Saving of interests charged on partitioned land
+
+If, on the partition of any land, the share or interest of any person in the land is subject to any right, charge, or interest vested in any other person, that right, charge, or interest shall, subject to any apportionment or adjustment made under section 292 of this Act, attach to and affect the land or interest that is allocated by the partition order to the owner of the first-mentioned share or interest.
+
+1953, No. 94, s. 185
+
+<a id="DLM292557"></a>
+
+#### 295 Court may apportion rights and obligations
+
+(1) When a partition order is made, the Court may, in that order or in any subsequent order made on the application of any person interested, or of its own motion, apportion or adjust, as between the several parcels into which the land has been partitioned, all rights, obligations, or liabilities arising from any lease, licence, mortgage, or charge to which the land is subject at the date of the partition.
+
+(2) Every such order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, convenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the Land Transfer Act 1952 accordingly.
+
+(3) Subject to subsection (4) of this section, the Court may exercise its powers of apportionment or adjustment under this section in such manner as it thinks equitable.
+
+(4) In the exercise of its powers under this section with respect to any mortgage or lease, the Court shall not make any apportionment or adjustment of rights, obligations, or liabilities without the consent of the mortgagee or lessee.
+
+1953, No. 94, s. 179
+
+<a id="DLM292558"></a>
+
+#### 296 Dwelling sites for Maori
+
+(1) Without limiting the generality of the powers and discretions conferred on the Court by the preceding provisions of this Part of this Act, but subject to section 148 of this Act, the Court may partition any Maori freehold land, on the application of any owner, for the purpose of providing that owner with a site for a dwelling.
+
+(2) The Court shall make a vesting order for the purpose of giving effect to any such partition.
+
+(3) An order may be made under this section vesting any land or interest in land in a husband and wife as joint tenants or as tenants in common in equal shares, if the parties or either of the parties to the marriage is a person to whom the land or interest in land may be alienated in accordance with the provisions of Part VII of this Act.
+
+(4) Where the Court has made an order under this section, or under section 440 of the Maori Affairs Act 1953, and after the expiry of 5 years after the date of the order, it is shown to the satisfaction of the Court that the land has not been used as a site for a dwelling, the Court may, with the consent of any mortgagee or other encumbrancer, make an order cancelling the vesting order unless it is shown to the satisfaction of the Court that the failure to use the land as a site for a dwelling was due to circumstances over which the person in whom the land was vested had no control, or that for any other reason that person should not be deprived of the title to that land.
+
+(5) Nothing in subsection (3) of this section shall apply to any vesting order that has been registered under the Land Transfer Act 1952.
+
+(6) On the cancellation of any vesting order under subsection (4) of this section, the Court may make an order vesting the estate or interest in the former owners, or in any other persons whom the Court considers to be justly entitled to it.
+
+1953, No. 94, s. 440; 1959, No. 90, s. 26; 1976, No. 73, s. 6(1)
+
+<a id="DLM292564"></a>
+
+#### 297 Partition orders may be made in respect of land held in trust
+
+(1) Any Maori freehold land may be partitioned by the Court, whether it is owned at law by the beneficial owners of it, or is vested in trust for them or any of them in the Maori Trustee or in any other person; but, where the land is so held in trust, a partition shall affect only the equitable estate of the beneficiaries.
+
+(2) For the purposes of subsection (1) of this section, no land shall be deemed to be held in trust for the owners or any of them merely because any person mimed in the partition order holds an interest as trustee under the terms of a will.
+
+1953, No. 94, s. 177(1), (1a); 1962, No. 45, s. 13(1)
+
+<a id="DLM292565"></a>
+
+#### 298 Partition of combined areas
+
+(1) Subject to subsections (2) and (3) of this section, any area of land owned or partly owned by Maori (whether Maori land or General land), and any other area or areas of land, may, for the purposes of partition, be treated by the Court as a single area of land owned in common by the owners of the several areas, and the Court may make an order or orders of partition in respect of the areas.
+
+(2) No General land, other than General land owned by Maori, shall be dealt with under this section except with the consent in writing of the owner or owners and of every other person having a legal or equitable estate or interest in the land.
+
+(3) No Crown land shall be so dealt with without the consent of the Minister of the Crown having responsibility for the matter.
+
+(4) Where, by a partition order under this section, any General land is acquired by a Maori in severalty or in common with any other person or persons (whether or not Maori), it shall, unless otherwise specified in the order, become Maori freehold land.
+
+(5) For the purpose of giving effect to any order of partition under this section, the Court may cancel or vary any existing partition order or other order, although that order has already been registered or provisionally registered under the Land Transfer Act 1952.
+
+(6) The provisions of section 88 of this Act shall apply with respect to the cancellation or variation of any partition order or other order under this section, and to any consequential amendments required to be made in the register by the District Land Registrar.
+
+1953, No. 94, s. 182; 1967, No. 124, s. 137; 1975, No. 135, s. 16
+
+<a id="DLM292566"></a>
+
+#### 299 Registration of partition orders
+
+(1) When a partition order affects land that is subject to the Land Transfer Act 1952, the following provisions shall apply in respect of the registration of the order under that Act:
+
+- (a) The Registrar of the Court shall forward the order to the District Land Registrar, together with the preliminary plan endorsed with the approval of the territorial authority:
+- (b) If, when the order is received by the District Land Registrar, the title to the land so partitioned is already on the register as finally constituted under that Act, the order shall be registered against the title in accordance with that Act:
+- (c) If, when the order is received by the District Land Registrar, the title to the land partitioned is on the provisional register, the order may either be registered against the title in accordance with that Act or embodied in the provisional register as a separate folio of it; in which latter case—
+  - (i) It shall be numbered accordingly, and when so numbered shall, as provided in section 50 of the Land Transfer Act 1952, be deemed duly registered; and
+  - (ii) The original folium relating to the land partitioned shall thereupon be cancelled so far as it relates to the parcel or any parcel included in the partition order; and
+  - (iii) All entries and memorials affecting the title to any such parcel shall be transferred to the folium so constituted:
+- (d) If, when the order is received by the District Land Registrar, the title to the land partitioned has not been registered either finally or provisionally, the partition order shall be embodied in the provisional register, and shall form a separate folium of it, and shall be numbered accordingly, and when so numbered shall be deemed duly registered:
+- (e) All the provisions of the Land Transfer Act 1952 as to provisional registration shall, subject to this Act and as far as they are applicable, apply to provisional registration under this section:
+- (f) The District Land Registrar may retain on the provisional register any title that has been entered on it under this section, so long as the number of owners exceeds 10.
+
+(2) The provisions of subsection (1) of this section shall, as far as they are applicable and with any necessary modifications, extend and apply to any partition order that affects the legal title to any land that is not subject to the Land Transfer Act 1952.
+
+(3) For the purposes of subsection (1) of this section, a partition order shall be deemed to affect the legal title to land notwithstanding that any other person named in the order is so named as a trustee under the terms of a will.
+
+(4) Notwithstanding anything in subsection (1)(a) of this section, in respect of a partition order made by the Court before the 1st day of April 1979 (being the date of the commencement of the Local Government Amendment Act 1979), it shall be sufficient if the preliminary plan is endorsed as “noted” rather than “approved” by the territorial authority.
+
+1953, No. 94, s. 178; 1962, No. 45, s. 13(2)
+
+<a id="DLM292569"></a>
+
+#### 300 Plan approved by Court prerequisite to partition of Maori land
+
+No partition of Maori land shall be effected (whether by the Court under this Part of this Act or otherwise) except in accordance with a plan approved by the Court.
+
+<a id="DLM292570"></a>
+
+#### 301 Compliance with provisions of Resource Management Act 1991 relating to subdivisions
+
+(1) This section applies to every partition of land by the Court except for a partition into parcels to be held by owners who are members of the same hapu.
+
+(2) Subject to the provisions of this section, the Court shall not partition any land to which this section applies, otherwise than in accordance with the Resource Management Act 1991.
+
+(3) Without limiting subsection (2) of this section,—
+
+- (a) A partition of land shall be deemed to be a subdivision of land within the meaning of section 218 of the Resource Management Act 1991; and
+- (b) Sections 120 and 121 of the Resource Management Act 1991 (relating to appeals to the Planning Tribunal) shall apply to any decision of a territorial authority in relation to any application for a subdivision consent that is required by this section.
+
+1953, No. 94, s. 432(1)–(3); 1991, No. 69, s. 362
+
+<a id="DLM292572"></a>
+
+#### 302 Contributions for reserve purposes
+
+(1) Notwithstanding anything in section 301 of this Act or in the Resource Management Act 1991, where the Court partitions any land to which section 301 of this Act applies, any condition imposed by the Court and requiring a contribution of land for reserve purposes or land in lieu of reserves shall only require any such land to be set aside from that part of the land that is to be alienated.
+
+(2) Notwithstanding anything in section 301 of this Act or in the Resource Management Act 1991, in relation to any partition of land to which section 301 of this Act applies,—
+
+- (a) The territorial authority shall not require, as a condition of a subdivision consent, that a contribution in land (being a contribution for reserve purposes or land in lieu of reserves) be made in respect of any part of the land in respect of which the Court has certified to the territorial authority as being of special historical significance or emotional association with the Maori people or any group or section of the Maori people; and
+- (b) No survey plan relating to the partition shall be required to be deposited by the District Land Registrar or Registrar of Deeds in accordance with Part X of the Resource Management Act 1991.
+
+1953, No. 94, s. 432(4), (5); 1991, No. 69, s. 362
+
+<a id="DLM292577"></a>
+
+#### 303 Subdivision consent and conditions of subdivision consent
+
+(1) Subject to subsection (2) of this section, the Court may make a partition order to which section 301 of this Act applies in respect of any land if a subdivision consent under the Resource Management Act 1991 has been obtained for the partition and the consent has not lapsed.
+
+(2) At the time of making any partition order to which section 301 of this Act applies, the Court shall—
+
+- (a) Make such orders as it considers necessary, having regard to Part X of the Resource Management Act 1991, to ensure that in respect of any conditions of the subdivision consent that have not been complied with, adequate provision is made for such compliance; and
+- (b) Make such orders as may be necessary to—
+  - (i) Vest in the territorial authority any esplanade reserve required to be set aside under section 230 of the Resource Management Act 1991; and
+  - (ii) Vest in the Crown any land to which section 235 of the Resource Management Act 1991 applies,—
+
+and sections 229 to 237 of the Resource Management Act 1991 shall apply with all necessary modifications.
+
+(3) Without limiting subsection (2) of this section, the Court shall make an order—
+
+- (a) Vesting in the territorial authority the land that, in accordance with the subdivision consent, is required for the construction of roads or the making of reserves; and
+- (b) Declaring that the land is dedicated for the construction of roads or (as the case may require) is set apart as reserves for the purposes specified in the subdivision consent subject to the Reserves Act 1977.
+
+(4) Notwithstanding anything in subsections (2) and (3) of this section, the Court may, instead of setting apart any land as a reserve under the Reserves Act 1977 (including any esplanade reserve), recommend that it be set apart as a reservation under section 338 of this Act.
+
+(5) Except as otherwise provided in subsections (2) to (4) of this section, sections 220 to 244 of the Resource Management Act 1991 shall not apply to any partition to which section 301 of this Act applies.
+
+(6) No vesting order shall be made under this section in respect of any land which is subject to any lease, licence, mortgage, charge, or other encumbrance.
+
+(7) Where any land proposed to be dedicated or set apart under this section is subject to any lease, licence, mortgage, charge, or other encumbrance, the Court, with the consent of the person entitled to the benefit of the encumbrance and the vesting order, shall vest the land free from that encumbrance accordingly.
+
+(8) A vesting order made for the purposes of this section in favour of the territorial authority shall have no force or effect until the territorial authority has, under its seal, accepted the dedication and has certified in its acceptance that the relevant conditions of the subdivision consent have been complied with to the satisfaction of the territorial authority.
+
+(9) On the completion of any vesting order made by the Court for the purposes of this section, the Registrar of the Court shall forward the order to the District Land Registrar, together with a certified copy of the acceptance by the territorial authority of the dedication to which the vesting order relates, and the District Land Registrar shall register the order.
+
+1953, No. 94, s. 422(6)–(14); 1991, No. 69, s. 362
+
+<a id="DLM292584"></a>
+
+#### 304 Power to impose restrictions in respect of other partitions
+
+(1) This section applies to every partition by the Court of Maori freehold land where the partition is into parcels to be held by owners who are members of the same hapu.
+
+(2) The Court shall, in respect of every partition to which this section applies, impose a restriction that the land shall not be alienated under this Act otherwise than in accordance with this section.
+
+(3) Where an application to which this section applies is made to the Court to confirm the alienation of Maori land, the Court—
+
+- (a) May, if it considers it appropriate, publicly notify the application and invite submissions from the territorial authority and any other person who is likely to be affected by the application; and
+- (b) May, subject to subsection (4) of this section,—
+  - (i) Refuse to confirm the alienation; or
+  - (ii) Vary the terms of the alienation; or
+  - (iii) Confirm the alienation subject to such conditions as the Court considers fair and reasonable,—
+
+having regard to the provisions of section 106 (subdivisions not to be granted), section 108 (conditions of resource consents), section 220 (conditions as to subdivision), and sections 229 to 237 (which relate to esplanade reserves) of the Resource Management Act 1991 and the fact that the land has previously been partitioned without a subdivision consent being obtained under that Act.
+
+(4) The Court shall not, in confirming an alienation under subsection (3) of this section, require as a condition of such confirmation, a contribution of land for reserve purposes or land in lieu of reserves to be set aside—
+
+- (a) From any part of the land other than from that part of the land which is to be alienated; or
+- (b) Which the Court is satisfied is of special historical significance or spiritual or emotional association with the Maori people or any group or section of Maori people.
+
+(5) The Court may exercise a power under subsection (3)(b) of this section notwithstanding that the alienation is not a subdivision.
+
+(6) Subsection (3)(b) of this section does not limit the powers of the Court under section 156(1) of this Act.
+
+(7) In this section, “alienated” means alienated by way of transfer and “alienation” has a corresponding meaning.
+
+1953, No. 94, s. 432a; 1991, No. 69, s. 362
+
+<a id="DLM292590"></a>
+
+#### 305 Reserves contributions, roads, etc.
+
+(1) Notwithstanding anything in Part X of the Resource Management Act 1991, where the territorial authority is satisfied in respect of any partition or subdivision of Maori land that the partition or subdivision is proposed otherwise than for the purpose of sale and that no person other than a present owner will acquire any interest in the land as a result of the partition or subdivision, the territorial authority may waive in whole or in part any of its requirements relating to reserves or roading.
+
+(2) In any case to which subsection (1) of this section applies, the Court may impose a restriction on the land to the effect that, in the event of sale, the territorial authority’s requirements in respect of reserves and roads shall be met in
+
+<a id="DLM292592"></a>
+
+#### 306 Cancellation of partition orders
+
+(1) Subject to the provisions of this section, the Court may at any time cancel, wholly or in part, any partition order made under this Act or under the corresponding provisions of any former Act, whether or not that order has been registered under the Land Transfer Act 1952.
+
+(2) If the whole of the land comprised in the order has been acquired by the present owner or that owner’s predecessor in title by any alienation, the Court shall not cancel an order under this section without the consent of the present owner.
+
+(3) Where the whole of the land comprised in any partition order is subject to any lease, licence, mortgage, charge, or other encumbrance, the order shall not be cancelled under this section without the consent of the lessee, licensee, mortgagee, or other person entitled to the benefit of the encumbrance, unless the Court is satisfied that the rights and interests of that person would not be detrimentally affected by the cancellation of the order.
+
+(4) Upon the cancellation under this section of any partition order, the land comprised therein shall, to the extent of the cancellation, be held again under the former instrument of title as if no partition had taken place; and all orders of the Court and all alienations affecting interests in the land made or affected since the date of the order cancelled shall be deemed to relate to the former title and the interests under it.
+
+(5) Upon the cancellation under this section of a partition order, the Court shall, unless it considers such a course unnecessary, issue a declaratory order under section 128 of this Act declaring the current ownership of the land; and in such a case all the provisions of that section shall apply to the making of any such order, except that no notice of the order under subsection (3) of that section shall be necessary.
+
+1953, No. 94, s. 184; 1967, No. 124, s. 138
+
+### Amalgamation and Aggregation
+
+<a id="DLM292594"></a>
+
+#### 307 Amalgamation orders
+
+(1) Where the Court is satisfied that any land to which this Part of this Act applies, and that comprises 2 or more areas held under separate titles, can be more conveniently worked or dealt with as if it were held in common ownership under one title, the Court may cancel the several titles under which the land is held and make a consolidation order substituting for those titles one title for the whole of the land.
+
+(2) An amalgamation order shall not be made in respect of any land that is for the time being subject to Part II of the Maori Affairs Restructuring Act 1989 without the consent of the Chief Executive.
+
+(3) Where the whole of the land comprised in any separate title is subject to any lease, licence, mortgage, charge, or other encumbrance, the Court shall not make an amalgamation order without the consent of the lessee, licensee, mortgagee, or other person entitled to the benefit of the encumbrance, unless it is satisfied that the rights and interests of that person would not be detrimentally affected by the making of the order.
+
+(4) Where an order is made in respect of land subject to any lease, licence, mortgage, or other encumbrance, the Court may make such order as it thinks proper for the apportionment or adjustment of the rights and obligations of any person under any such lease, licence, mortgage, or other encumbrance; and every order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the Land Transfer Act 1952 accordingly.
+
+(5) Notwithstanding anything to the contrary in section 41 of this Act, an amalgamation order may be made to take effect on a date specified by the Court, which may be a date earlier or later than the date of the minute of the order entered in the records of the Court.
+
+(6) Subject to subsection (7) of this section, every amalgamation order shall, upon registration under the Land Transfer Act 1952, constitute the title to the land included in it, without any transfer or other instrument of assurance.
+
+(7) Where the land is vested in trust for the owners in the Maori Trustee or any other person, the order shall affect only the equitable estate of the beneficial owners.
+
+(8) An amalgamation order shall state upon its face the status of the land comprised in it as from the making of the order, in accordance with the following provisions:
+
+- (a) If any part of the land was formerly Maori freehold land, the whole of the land comprised in the order shall be Maori freehold land:
+- (b) If no part of the land was Maori freehold land, but part was General land, the whole of the land comprised in the order shall be General land:
+- (c) In any other case, the whole of the land comprised in the order shall be Crown land.
+
+(9) The provisions of section 299 of this Act relating to the registration of partition orders, so far as they are applicable and with any necessary modifications, shall apply to the registration of amalgamation orders made under this section.
+
+1953, No. 94, s. 435(1), (3), (6)–(10); 1967, No. 124, s. 141(1); 1974, No. 73, s. 52(3); 1975, No. 135, s. 16(1)
+
+<a id="DLM292596"></a>
+
+#### 308 Aggregation orders
+
+(1) Where the Court is satisfied that any 2 or more areas of land to which this Part of this Act applies could be more conveniently worked or dealt with if they were held in common ownership, but that there is no reason to cancel the existing titles, it may make an aggregation order vesting the areas of land in the aggregate of the owners of those areas.
+
+(2) Upon registration under the Land Transfer Act 1952, an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
+
+(3) Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
+
+(4) The Court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the Land Transfer Act 1952; and, in every such case,—
+
+- (a) Each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
+- (b) Section 306(5) of this Act shall apply, with any necessary modifications, as if the aggregation order were a partition order.
+
+1953, No. 94, s. 434a; 1974, No. 73, s. 58
+
+<a id="DLM292599"></a>
+
+#### 309 Orders to specify relative interests of owners
+
+(1) Every amalgamation order and every aggregation order shall set forth the relative interests of the several owners of the land, which, subject to subsection (3) of this section, shall be calculated by reference to the relative values of the interests to which they were entitled before the making of the order.
+
+(2) For the purposes of calculating those relative values, the Court may, if it thinks it equitable to do so, adopt values, whether capital or land values, other than those appearing in the district valuation roll for the time being in force under the Valuation of Land Act 1951.
+
+(3) Instead of calculating the relative interests of the owners by reference to the relative values of the interests to which they were entitled before the making of the order, the Court may calculate the relative interests in accordance with any understanding or arrangement between the several groups of owners as to a basis of amalgamation otherwise than as specified in subsection (2) of this section, if it is satisfied that the basis is, in all the circumstances, equitable.
+
+1953, No. 94, s. 435(4), (5); 1967, No. 124, s. 141(1); 1982, No. 124, s. 4(5)
+
+### Exchange Orders
+
+<a id="DLM292802"></a>
+
+#### 310 Court may make exchange orders
+
+(1) For the purpose of giving effect to the exchange of any land to which this Part of this Act applies, or of any interest in any such land, for any other land (whether land to which this Part of this Act applies or not), or for any other interest in land, the Court may make exchange orders in accordance with sections 311 to 314 of this Act.
+
+(2) Nothing in this section or in sections 311 to 314 of this Act shall prevent the alienation of any Maori freehold land by way of exchange in any manner in which such an alienation could be effected otherwise than under this section and those sections.
+
+(3) None of the provisions contained in any other Part of this Act with respect to the alienation of Maori freehold land, except section 148, shall apply to an exchange under this Part of this Act.
+
+1953, No. 94, ss. 187, 188; 1975, No. 135, s. 16(1)
+
+<a id="DLM292803"></a>
+
+#### 311 Land and interests that may be exchanged
+
+(1) Any Maori freehold land, or any interest in any such land, may be exchanged by means of an exchange order for any other Maori freehold land or General land, or for any other interest in any such land.
+
+(2) Any General land owned by Maori, or any interest in any such land, may be exchanged under this Part of this Act for any other General land, or for any other interest in General land, whether or not owned by Maori.
+
+(3) Any Maori freehold land, or any interest in any such land, may be exchanged under this Part of this Act for any Crown land that is subject to Part II of the Maori Affairs Restructuring Act 1989, or for any interest in any such land.
+
+1953, No. 94, s. 189; 1975, No. 135, s. 16(1)
+
+<a id="DLM292804"></a>
+
+#### 312 Conditions precedent to making of exchange orders
+
+(1) The Court shall not make an exchange order unless it is satisfied in respect of the following matters:
+
+- (a) That the exchange is not detrimental to the interests of the Maori owners affected by the exchange:
+- (b) That, if the interests to be exchanged are unequal in value, a sufficient sum of money by way of equality of exchange has been actually paid or sufficient security for its payment has been given:
+- (c) That the Maori owners of the land affected by the exchange have had sufficient notice of the application for an exchange order and sufficient opportunity to discuss and consider it, and that there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter.
+
+(2) Notwithstanding anything in subsection (1)(b) of this section, in any case to which that provision applies the Court may waive the requirement to pay a sum of money by way of equality of exchange if it is satisfied that the exchange is in the nature of a family arrangement and that, apart from the inequality of the exchange, no party to it is adversely affected.
+
+1953, No. 94, s. 190
+
+<a id="DLM292805"></a>
+
+#### 313 Effect of exchange order
+
+(1) An exchange order shall operate according to its tenor to transfer and vest the respective estates and interests expressed to be exchanged in the same manner as if all necessary instruments of assurance had been lawfully executed by and between all persons interested, and as if all those persons has been fully competent to execute the instruments.
+
+(2) When any General land becomes vested in any Maori or in a trustee for any Maori for an estate in fee simple, whether legal or equitable, in exchange for Maori freehold land in accordance with this Part of this Act, the General land so exchanged shall thereupon become Maori freehold land.
+
+1953, No. 94, s. 191; 1975, No. 135, s. 16(1)
+
+<a id="DLM292806"></a>
+
+#### 314 Money payable by way of equality of exchange to be charge on land
+
+(1) When any money is payable by any person by way of equality of exchange in accordance with an exchange order, the Court may, in the exchange order or by a separate charging order, constitute that money a charge upon any interest owned by that person in any land, and the money so charged shall be payable in accordance with the terms of the order.
+
+(2) The Court may allow interest at a rate not exceeding 5 percent per annum on any money so payable by way of equality of exchange and for the time being unpaid.
+
+(3) Where a charging order is made in respect of money payable by way of equality of exchange, that order shall extend to include any money payable by way of interest.
+
+1953, No. 94, s. 192
+
+### Easements and Roadways
+
+<a id="DLM292808"></a>
+
+#### 315 Court may create easements
+
+(1) The Court may—
+
+- (a) Create easements over any land to which this Part of this Act applies for the purpose of being annexed to or used or enjoyed with any other land; or
+- (b) Create easements over any General land for the purpose of being annexed to or used or enjoyed with any land to which this Part of this Act applies; or
+- (c) Create easements in gross over any land to which this Part of this Act applies.
+
+(2) The grant of an easement under this section may be made subject to a condition for the payment of compensation in respect of the grant, or to any other conditions that the Court may impose.
+
+(3) Where an easement is granted under this section for the purpose of providing access to any other land, the grant of the easement shall be made in accordance with the succeeding provisions of this Part of this Act.
+
+1953, No. 94, s. 30(1)(j)(i), (4), (5); 1960, No. 120, s. 5; 1975, No. 135, s. 16(1)
+
+<a id="DLM292811"></a>
+
+#### 316 Court may lay out roadways
+
+(1) For the purpose of providing access, or additional or improved access, the Court may, by order, lay out roadways in accordance with the succeeding provisions of this section and of this Part of this Act.
+
+(2) For the purpose of providing access, or additional or improved access, to any land to which this Part of this Act applies, the Court may lay out roadways over any other land.
+
+(3) For the purpose of providing access, or additional or improved access, to any land other than land to which this Part of this Act applies, the Court may lay out roadways over any land to which this Part of this Act applies.
+
+(4) Any order laying out roadways may be a separate order, or may be incorporated in a partition order or other appropriate order of the Court.
+
+1953, No. 94, s. 415(1), (2), 418–420; 1975, No. 135, s. 16(1)
+
+<a id="DLM292812"></a>
+
+#### 317 Required consents
+
+(1) The Court shall not lay out roadways over any Maori freehold land unless it is satisfied that the owners have had sufficient notice of the application to the Court for an order laying out roadways and sufficient opportunity to discuss and consider it, and that there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter.
+
+(2) The Court shall not lay out roadways over any customary land without the consent of an agent appointed by the Court pursuant to Part X of this Act to represent the interests of those persons who may be entitled to apply for a freehold order in respect of the application for an order laying out roadways.
+
+(3) The Court shall not lay out roadways over any General land without the consent of each owner.
+
+(4) The Court shall not lay out roadways over any Crown land without the consent of the Director-General of Lands.
+
+(5) The Court shall not lay out roadways connecting with any State highway without the consent of Transit New Zealand and the territorial authority for the district in which the connection would be effected.
+
+(6) The Court shall not lay out roadways connecting with any public road without the consent of the territorial authority for the district in which the connection would be effected.
+
+(7) Notwithstanding anything in subsections (5) and (6) of this section, where a roadway is laid off as part of a partition made in accordance with a preliminary plan duly approved by the territorial authority for the district in which the land to be partitioned is situated, a separate consent from that territorial authority to the laying out of the roadway shall not be required.
+
+1953, No. 94, ss. 415(3), 418(2), 419, 420; 1967, No. 124, s. 22; 1972, No. 135, s. 4(1); 1975, No. 135, s. 16(1); 1978, No. 43, s. 3(4)
+
+<a id="DLM292815"></a>
+
+#### 318 Effect of laying out roadway
+
+(1) Subject to the provisions of subsection (2) of this section, the laying out of a roadway over any land shall confer on all persons the same rights of user as if it were a public road.
+
+(2) In any order laying out a roadway or in any subsequent order, the Court may define or limit the persons or classes of persons entitled to use the roadway, and may define or restrict their rights of user in such manner and to such extent as it thinks fit.
+
+(3) In any order laying out a roadway or in any variation of that order, the Court may impose conditions as to the formation or fencing of the roadway or as to any other matter that it thinks fit, and may suspend or limit the right to use the roadway until those conditions have been complied with.
+
+(4) The laying out of a roadway over any land shall not affect the ownership of the land comprised in the roadway, or its description as Maori land, or Crown land, or General land (as the case may be).
+
+(5) Notwithstanding anything in this Part of this Act, no private road or private way shall be laid out within the district of a territorial authority otherwise than in accordance with sections 347 and 348 or the Local Government Act 1974.
+
+1953, No. 94, s. 416; 1975, No. 135, s. 16(1); 1978, No. 43, s. 3(4)
+
+<a id="DLM292816"></a>
+
+#### 319 Compensation in respect of roadway
+
+(1) On laying out a roadway under this Part of this Act, the Court may determine that compensation shall be payable in accordance with the terms of the order laying out the roadway, and subject to such conditions (if any) as may be specified in the order.
+
+(2) An order for the payment of compensation shall specify the amount of compensation to be paid, the person or persons by whom the same shall be payable, and the person or persons to whom or for whose benefit the same shall be paid.
+
+(3) Any such person may waive that person’s entitlement to compensation under the Court’s order.
+
+(4) On the variation or cancellation, pursuant to section 322 of this Act or any other authority, of any order in its relation to a roadway, the Court may make such incidental provisions in relation to compensation or any other matters as it considers equitable between the owners of the land comprised in the roadway and any other persons.
+
+(5) Any compensation payable pursuant to an order of the Court under this section may, in whole or in part, be charged by the Court on any land for the benefit of which the roadway has been laid out.
+
+1953, No. 94, s. 417
+
+<a id="DLM292817"></a>
+
+#### 320 Roadways may be declared roads or streets
+
+(1) The Governor-General may, by Proclamation made in accordance with this section, declare that the land comprised in any roadway laid out by the Court under this Part of this Act or under any corresponding former enactment shall be a road or street.
+
+(2) No roadway shall be declared a road or street pursuant to this section except in accordance with a recommendation made by the Court to the Minister of Transport.
+
+(3) In making a recommendation for the purposes of this section, the Court shall describe the roadway with sufficient particularity to enable its boundaries to be accurately determined.
+
+(4) No roadway shall be declared a road or street pursuant to this section without the consent in writing of—
+
+- (a) Transit New Zealand and the territorial authority for the district in which the land is situated, in the case of a State highway or a proposed State highway; or
+- (b) The territorial authority for the district in which the road or proposed road is situated.
+
+(5) On the date of the publication in the *Gazette* of a Proclamation issued under subsection (1) of this section, or on such later date as may be specified in that Proclamation as the date when it shall have effect, all land to which the Proclamation relates shall vest as a road in the territorial authority within whose district the land is situated, but otherwise free from all reservations, restrictions, trusts, rights, titles, estates, or interests of any kind.
+
+(6) The provisions of section 57 of the Public Works Act 1981 shall, as far as they are applicable and with any necessary modifications, apply to any Proclamation issued under this section.
+
+1953, No. 94, s. 421; 1953, No. 118, ss. 2(1), 43(3); 1954, No. 76, s. 413(6); 1972, No. 132, s. 8(1) 1972, No. 135, s. 10(2); 1978, No. 43, s. 3(4)
+
+<a id="DLM292818"></a>
+
+#### 321 Land that has been used but not set apart as a road may be declared a road or street
+
+(1) Where the Court is satisfied that any Maori freehold land has in fact been used as a roadway though it may not have been declared to be a roadway, it may make a recommendation to the Minister of Transport that the land so used be declared to be a road.
+
+(2) Any such recommendation may be made subject to the condition that compensation by the Crown, or by a territorial authority, or by any person interested, be paid to or on behalf of any person or persons having an estate or interest in the land.
+
+(3) On compliance with the conditions (if any) imposed by the Court, the land to which the recommendation relates may be declared to be a road in accordance with the provisions of section 320 of this Act as if it were a roadway laid out by the Court.
+
+1953, No. 94, s. 422; 1973, No. 44, s. 2(4)(a); 1978, No. 43, s. 3(4)
+
+<a id="DLM292819"></a>
+
+#### 322 Court may cancel roadways
+
+(1) Where any roadway that has been laid off by an order of the Court, whether before or after the commencement of this Act, has not been declared to be a road, the Court may, on application, vary or cancel that order in so far as it relates to the roadway.
+
+(2) Where application for the variation or cancellation of an order under this section is made by any person other than the Chief Surveyor of the district in which is situated the land over which the roadway has been laid off, notice of the variation or cancellation of the order shall be given to the Chief Surveyor by the Registrar.
+
+(3) The Court may vary or cancel any order under this section notwithstanding that, after the order was made, the land over which the roadway was laid out ceased to be land to which this Part of this Act applies.
+
+1953, No. 94, s. 423; 1978, No. 43, s. 3(4)
+
+<a id="DLM292820"></a>
+
+#### 323 Powers of Court on cancellation of roadway
+
+(1) Where, pursuant to section 322 of this Act, the Court cancels an order for the laying out of any roadway for which a separate instrument of title exists, the Court may cancel that instrument of title and may amend any other instrument of title so as to include in it the whole or any part of the land comprised in the roadway; and the land so included in any instrument of title shall thereupon vest in the owner or owners as if it had been originally included in it, and shall become subject to any reservations, trusts, rights, titles, interests, or encumbrances to which the land comprised in that instrument of title is then subject.
+
+(2) Where the land comprised in any roadway is not included in a separate instrument of title, the owners shall thereafter hold the land freed from its reservation as a roadway.
+
+(3) The foregoing provisions of this section as to the cancellation of orders shall, as far as they are applicable and with any necessary modifications, apply to the variation pursuant to section 322 of this Act of an order of the Court as to roadways.
+
+(4) Any order made by the Court under this section shall, upon production, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be; and the District Land Registrar is hereby authorised to make such amendments in any instrument of title as may be necessary to give effect to any order under this section.
+
+1953, No. 94, s. 424
+
+<a id="DLM292821"></a>
+
+#### 324 Unused road or street over Maori land may be stopped by Court
+
+(1) This section applies to roads that have previously been or that may hereafter be constituted over any Maori freehold land, irrespective of the terms or descriptions used or the procedure adopted when they were constituted as roads.
+
+(2) With the consent in writing of the Minister of Transport and of the authority having the control of the road under section 317 of the Local Government Act 1974, the Court may make an order closing the road or any defined portion of it, and every such order shall have effect according to its tenor.
+
+(3) By the same or a subsequent order, the Court, subject to such terms and conditions as it thinks proper with respect to payment or as to any other matter, may vest the land comprised in the road or portion of the road so closed in such person or persons as it may determine, or may amend any existing title to any Maori land so as to include in it the whole or any part of the road or portion of the road that has been closed.
+
+(4) The land so included in any instrument of title shall thereupon vest in the owner or owners as if it had been originally included in it, and shall become subject to any reservations, trusts, rights, titles, interests, or encumbrances to which the land comprised in that instrument of title is then subject.
+
+(5) Any order made under this section shall, upon production, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be, and where necessary the District Land Registrar shall amend any certificate of title so as to conform to the amendments made by the Court under this section in any existing instrument of title.
+
+1953, No. 94, s. 425; 1978, No. 43, s. 3(4)
+
+<a id="DLM292822"></a>
+
+#### 325 Court may make vesting orders for lands comprised in roads or streets stopped otherwise than under foregoing provisions
+
+(1) Where any road or portion of a road has previously been or is hereafter closed pursuant to any authority other than this Act or an Act repealed by this Act, the Court may, on the application of the Minister of Transport, or of the territorial authority having control of the road at the time of closure, make a vesting order vesting the whole or any portion of the land comprised in the road or portion of the road that has been closed in the owner for the time being of any adjoining land that, when the road was constituted, was Maori freehold land or General land owned by Maori.
+
+(2) Any land vested pursuant to this section shall become subject to any reservations, trusts, rights, titles, interests, or encumbrances to which the land with which it is incorporated is then subject.
+
+(3) The provisions of subsection (1) of this section shall extend to apply in any case where the road was laid out over Crown land, and the land adjoining the road or portion of the road that has been closed is Maori freehold land or General land owned by Maori.
+
+(4) By the same or a subsequent order, the Court may amend any existing title to include in it the land comprised in the road or portion of the road that has been closed, and the District Land Registrar is hereby authorised to make all necessary entries or amendments in any certificate of title or register.
+
+(5) Unless the Court otherwise orders, any land that is vested in any Maori pursuant to this section shall thereupon become Maori freehold land.
+
+1953, No. 94, s. 426; 1964, No. 46, s. 11(1); 1975, No. 135, s. 16; 1978, No. 43, s. 3(4)
+
+<a id="DLM292823"></a>
+
+#### 326 Alienation of land to include alienation of interest in roadway giving access to that land
+
+(1) Where any roadway that is comprised in a separate instrument of title has, whether before or after the commencement of this Act, been laid out by the Court over any Maori freehold land, the transfer by sale or otherwise of any land to which the roadway gives access shall, unless the instrument of alienation expressly provides to the contrary, be and be deemed to have been a transfer by the alienor to the alienee of the alienor’s interest (if any) in the roadway.
+
+(2) If any such instrument of title is registered under the Land Transfer Act 1952, the alienee may apply for registration under that Act of any interest to which the alienee has become entitled under this section, and the District Land Registrar may register the same accordingly.
+
+(3) In any case to which subsection (1) of this section does not apply, the alienee of any land to which any roadway gives access (whether or not a separate title exists in respect of the roadway) shall have the same rights of access and be subject to the same obligations as were enjoyed by or imposed on the alienor in respect of the roadway before the transfer.
+
+1953, No. 94, s. 427
+
+<a id="DLM292860"></a>
+
+#### 327 Part XXI of Local Government Act 1974 modified in its application to Maori land
+
+(1) For the purposes of and notwithstanding anything to the contrary in Part XXI of the Local Government Act 1974, the term “sale” shall not include any lease of Maori freehold land nor any disposition of Maori freehold land that is effected by means of an order of the Court.
+
+(2) When the owner of any Maori freehold land has, to the satisfaction of the territorial authority complied with the conditions as to roads, water supply, and drainage imposed by the territorial authority pursuant to any provision of Part XXI or Part XXII of the Local Government Act 1974, the Court, on the receipt of a certificate under the seal of the territorial authority to the effect that those conditions have been complied with to its satisfaction, or that a bond to secure that compliance has been given to the satisfaction of the territorial authority, may make an order vesting in the territorial authority the land required to be dedicated, and declaring the land to be dedicated accordingly.
+
+(3) No vesting order shall be made under this section in respect of any land that is subject to any lease, licence, mortgage, charge, or other encumbrance.
+
+(4) Where any land proposed to be dedicated under this section is subject to any lease, licence, mortgage, or other encumbrance, the Court, with the consent of the person entitled to the benefit of the encumbrance, may release the land from the encumbrance, and the vesting order shall vest the land free from all such encumbrances.
+
+(5) On the completion of a vesting order made by the Court for the purposes of this section, the Registrar of the Court shall forward the order to the District Land Registrar, together with a certified copy of the acceptance by the territorial authority of the dedication of the land to which the vesting order relates, and the District Land Registrar shall thereupon register the order.
+
+1953, No. 94, ss. 429, 431; 1978, No. 43, s. 3(4)
+
+<a id="DLM292862"></a>
+
+## Part XV Occupation Orders
+
+<a id="DLM292863"></a>
+
+#### 328 Occupation orders
+
+(1) The Maori Land Court may, in its discretion, make, in relation to any Maori freehold land or any general land owned by Maori, an order vesting in—
+
+- (a) The owner of any beneficial interest in that land; or
+- (b) Any person who is entitled to succeed to the beneficial interests of any deceased person, in that land,—
+
+exclusive use and occupation of the whole or any part of that land as a site for a house.
+
+(2) Where the land that will be affected by the order is—
+
+- (a) Land in respect of which a trust is constituted under Part XII of this Act; or
+- (b) Land vested in a Maori incorporation,—
+
+the Court shall not make the order without the consent of the trustees or of the management committee of the incorporation, as the case may require.
+
+(3) Notwithstanding any rule of law, an order under subsection (1) of this section shall not be deemed to be a partition, development, or subdivision of the land to which the order relates.
+
+<a id="DLM292866"></a>
+
+#### 329 Matters to be considered
+
+(1) In deciding whether or not to exercise its jurisdiction to make any occupation order, the Maori Land Court shall have regard to—
+
+- (a) The opinions of the owners as a whole; and
+- (b) The effect of the proposal on the interests of the owners of the land; and
+- (c) The best overall use and development of the land.
+
+(2) Notwithstanding subsection (1) of this section, the Maori Land Court shall not make any order, unless it is satisfied—
+
+- (a) That the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
+- (b) That there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter.
+
+<a id="DLM292869"></a>
+
+#### 330 Power to amend or cancel occupation order
+
+The Maori Land Court may at any time, on the application of any person or of its own motion, make an order amending or cancelling any occupation order.
+
+<a id="DLM292872"></a>
+
+#### 331 Regulations
+
+The Governor-General may from time to time, by Order in Council, make such regulations as may be necessary or expedient to give effect to this Part of this Act.
+
+<a id="DLM292873"></a>
+
+## Part XVI Surveys of Maori Land
+
+<a id="DLM292874"></a>
+
+#### 332 Power to require surveys
+
+(1) Where—
+
+- (a) The Court is of the opinion that a survey of any Maori land is necessary or expedient for the completion of any order of the Court or for the exercise of any powers or jurisdiction of the Court in relation to that land; or
+- (b) The Court, on the application of any owner of any Maori land, makes an order requiring a survey of any Maori land to be made for any purpose,—
+
+the Court or the Registrar may transmit to the Chief Surveyor of the district in which the land is situated a requisition for such a survey, together with such particulars as to the nature or purpose of the survey as may be necessary.
+
+(2) The Court shall not make an order under subsection (1)(b) of this section unless it is satisfied that—
+
+- (a) The owners of the land have had sufficient opportunity to discuss and consider the proposal that the survey be made; and
+- (b) There is a sufficient degree of support among the owners for the making of the survey.
+
+(3) In any requisition transmitted under subsection (1) of this section the Court or the Registrar may nominate a duly authorised surveyor to make the required survey.
+
+(4) On the receipt of any such requisition, it shall be the duty of the Chief Surveyor to take all proper steps to procure a survey of the land in accordance with the requisition.
+
+(5) If a surveyor is not nominated by the Court or the Registrar, the Chief Surveyor shall appoint or authorise any surveyor that he or she thinks fit to make the required survey.
+
+(6) Notwithstanding anything in subsections (1) to (4) of this section, the Chief Surveyor shall not appoint or authorise any surveyor to make a survey under this section unless the Chief Surveyor is satisfied that the cost of the proposed survey has been paid or has been sufficiently secured.
+
+1953, No. 94, s. 406; 1967, No. 124, s. 139
+
+<a id="DLM292875"></a>
+
+#### 333 Power of Court to make charging orders on land in respect of costs of survey
+
+(1) The Court, on application by any person acting on behalf of the Crown, may at any time make an order charging the land in respect of which any survey has been made under this Part of this Act with the costs incurred in respect of that survey.
+
+(2) Any charge under subsection (1) of this section may be imposed on the land as a whole or may be apportioned between different parts of the land, as the Court thinks fit, having regard to the relative values of those parts and to the relative benefits derived from the survey.
+
+(3) On or after any partition, exchange, alienation, or other disposition of the land so charged, the Court may in like manner make a further order varying any former order and apportioning the charge in such manner as it thinks just, and any such subsequent order shall supersede all earlier charging orders so far as it is inconsistent with those earlier orders.
+
+(4) Every charging order under this section shall constitute a charge upon the land or upon the several parcels of the land, according to its tenor, and may be registered against the title to the land under the Land Transfer Act 1952.
+
+(5) When any charge has been apportioned under this section, each part of that charge shall be deemed to constitute a separate charge.
+
+1953, No. 94, s. 408
+
+<a id="DLM292876"></a>
+
+#### 334 Interest on survey charges
+
+(1) Except as provided in section 336 of this Act, the amount of any charge under this Part of this Act shall bear simple interest at the rate of 5 percent per annum, computed from the date of the completion of the survey.
+
+(2) A certificate signed by the Chief Surveyor shall be conclusive evidence of the date of the completion of the survey.
+
+1953, No. 94, s. 409
+
+<a id="DLM292877"></a>
+
+#### 335 Power of Minister of Lands to remit survey charges
+
+(1) The Minister of Lands may at any time, if he or she thinks fit, direct the remission and discharge, in whole or in part, of any charge imposed in favour of the Crown, whether before or after the commencement of this Act, in respect of the survey of any Maori land.
+
+(2) A certificate signed by the Chief Surveyor of the district in which the land affected is situated and to the effect that the Minister of Lands has directed the remission or discharge of any money under this section shall for all purposes be accepted as sufficient evidence that the amount specified in the certificate has been duly remitted or discharged.
+
+(3) Any certificate given under subsection (2) of this section shall have the effect of a discharge to the extent mentioned in the certificate and may be registered accordingly.
+
+(4) A certificate given under this section may include any group or class of charging orders.
+
+1953, No. 94, s. 410; 1987, No. 65, s. 65(1)
+
+<a id="DLM292878"></a>
+
+#### 336 Contribution from owners in respect of surveys
+
+(1) Where, after the commencement of this Act, a survey required for the particular purposes of any area of land has involved the survey of any Maori freehold land, the Court, on application by or on behalf of the owner for the time being of the land, may make a charging order against that Maori freehold land, or any part thereof, if in its opinion it is just and equitable in the circumstances of the case that the applicant should be reimbursed to the extent specified in the charging order for the costs incurred in respect of the survey.
+
+(2) No interest shall be payable on any charging order made under this section.
+
+1953, No. 94, s. 411
+
+<a id="DLM292879"></a>
+
+#### 337 Survey notices
+
+(1) For the purpose of providing for payment of the cost of the survey of any Maori land, the Registrar may serve on the Maori Trustee a notice (in this section referred to as a survey notice) setting out the description of the land concerned and the amount or estimated amount of the costs of the survey, and requiring the Maori Trustee to reserve that amount or the appropriate proportion thereof from any money held by the Maori Trustee for the owners of the land or any of them, whether the money so held is derived from the alienation of that land or otherwise.
+
+(2) On receipt of any survey notice under subsection (1) of this section, the Maori Trustee shall, in accordance with the terms of the notice, reserve any money held for the owners of the land specified in the notice and shall, on the request of the Registrar, apply the money so reserved to the costs of survey of that land.
+
+(3) If at the time of service of a survey notice the Maori Trustee does not hold for the owners of the land specified in the notice or any of them sufficient money to meet the amount payable in respect of their several interests in the land, the Maori Trustee shall reserve to the extent necessary any money which may, subsequent to the service of the notice, be paid to the Maori Trustee for those owners until the requisite amount is paid.
+
+1953, No. 94, s. 411a; 1967, No. 124, s. 140
+
+<a id="DLM292897"></a>
+
+## Part XVIII Maori Reservations
+
+<a id="DLM292881"></a>
+
+#### 338 Maori reservations for communal purposes
+
+(1) The Chief Executive may, by notice in the *Gazette* issued on the recommendation of the Court, set apart any Maori freehold land or any General land as a Maori reservation for the purposes of a village site, marae, meeting place, recreation ground, sports ground, bathing place, church site, building site, burial ground, landing place, fishing ground, spring, well, catchment area or other source of water supply, timber reserve, or place of cultural, historical, or scenic interest, or for any other specified purpose.
+
+(2) The Chief Executive may, by notice in the *Gazette* issued on the recommendation of the Court, declare any other Maori freehold land or General land to be included in any Maori reservation, and thereupon the land shall form part of that reservation accordingly.
+
+(3) Except as provided in section 340 of this Act, every Maori reservation under this section shall be held for the common use or benefit of the owners or of Maori of the class or classes specified in the notice.
+
+(4) Land may be so set apart as or included in a Maori reservation although it is vested in an incorporated body of owners or in the Maori Trustee or in any other trustees, and notwithstanding any provisions of this Act or any other Act as to the disposition or administration of that land.
+
+(5) On the recommendation of the Court, the Chief Executive, by notice in the *Gazette*, may, in respect of any Maori reservation made under this section, do any one or more of the following things:
+
+- (a) Exclude from the reservation any part of the land comprised in it:
+- (b) Cancel the reservation:
+- (c) Redefine the purposes for which the reservation is made:
+- (d) Redefine the persons or class of persons for whose use or benefit the reservation is made.
+
+(6) No notice under this section shall affect any lease or licence, but no land shall be set apart as a Maori reservation while it is subject to any mortgage or charge.
+
+(7) The Court may, by order, vest any Maori reservation in any body corporate or in any 2 or more persons in trust to hold and administer it for the benefit of the persons or class of persons for whose benefit the reservation is made, and may from time to time, as and when it thinks fit, appoint a new trustee or new trustees or additional trustees.
+
+(8) The Court may, on the appointment of trustees under subsection (7) of this section, or on application at any time thereafter, set out the terms of the trust, and subject to any such terms, the Maori reservation shall be administered in accordance with any regulations made under subsection (15) of this section.
+
+(9) Upon the exclusion of any land from a reservation under this section or the cancellation of any such reservation, the land excluded or the land formerly comprised in the cancelled reservation shall vest, as of its former estate, in the persons in whom it was vested immediately before it was constituted as or included in the Maori reservation, or in their successors.
+
+(10) In any case to which subsection (9) of this section applies, the Court may make an order vesting the land or any interest in the land in the person or persons found by the Court to be entitled to the land or interest.
+
+(11) Except as provided in subsection (12) of this section, the land comprised within a Maori reservation shall, while the reservation subsists, be inalienable, whether to the Crown or to any other person.
+
+(12) The trustees in whom any Maori reservation is vested may, with the consent of the Court, grant a lease or occupation licence of the reservation or of any part of it for any term not exceeding 14 years, upon and subject to such terms and conditions as the Court thinks fit.
+
+(13) The revenue derived from any such lease or occupation licence shall be expended by the trustees as the Court directs.
+
+(14) Any lease granted pursuant to subsection (12) of this section for the purposes of education or health may, notwithstanding anything in that subsection, be for a term exceeding 7 years and may confer on the lessee or licensee a right of renewal for one or more terms.
+
+(15) The Governor-General may from time to time, by Order in Council, make all such regulations as, in the Governor-General’s opinion, may be necessary or expedient for giving full effect to the provisions of this section.
+
+(16) Any such regulations may apply to any specified Maori reservation or to any specified class of Maori reservations, or to Maori reservations generally.
+
+(17) All Maori reservations set apart under any Act repealed by this Act or the corresponding provisions of any former Act and subsisting at the commencement of this Act shall be deemed to be Maori reservations made under this section.
+
+1953, No. 94, s. 439(1)–(11); 1968, No. 127, s. 5; 1970, No. 120, s. 7; 1972, No. 135, s. 11(1); 1973, No. 106, s. 15; 1975, No. 135, s. 16
+
+<a id="DLM292889"></a>
+
+#### 339 Court may consider proposal for Maori reservation on application of Minister
+
+(1) On the application of the Minister, the Court may consider a proposal that any piece of land (whether Crown land, land or an interest in land to which section 8A or section 8HB of the Treaty of Waitangi Act 1975 applies or Maori land) should, by reason of its historical significance or spiritual or emotional association with the Maori people or any group or section thereof, be set aside as a Maori reservation under section 338 of this Act, and make a recommendation to the Chief Executive or, in the case of land or an interest in land to which section 8A or section 8HB of the Treaty of Waitangi Act 1975 applies, the Minister.
+
+(2) A recommendation of the Court under this section may be to the effect—
+
+- (a) That the land should not be set aside as a reservation; or
+- (b) That the land should be set aside as a reservation; or
+- (c) If the land is not Crown land or Maori land, that it be acquired by the Crown for the purpose of constituting it a reservation; or
+- (d) That some other course be followed.
+
+1953, No. 94, s. 439a; 1974, No. 73, s. 60; 1975, No. 135, s. 16
+
+<a id="DLM292890"></a>
+
+#### 340 Maori reservation may be held for common use and benefit of people of New Zealand
+
+(1) The notice constituting a Maori reservation under section 338 of this Act may, upon the express recommendation of the Court, specify that the reservation shall be held for the common use and benefit of the people of New Zealand, and the reservation shall accordingly be held in that fashion.
+
+(2) Before issuing a recommendation that a Maori reservation be held for the common use and benefit of the people of New Zealand, the Court shall be satisfied that this course is in accordance with the views of the owners, and that the local authority consents to it.
+
+(3) In appointing trustees for any Maori reservation that is held for the common use and benefit of the people of New Zealand, the Court may, on the nomination of the local authority, appoint a person or persons to represent the local authority.
+
+1953, No. 94, s. 439(12)–(14); 1972, No. 135, s. 11(2)
+
+<a id="DLM292895"></a>
+
+#### 341 Further provisions relating to Maori reservation for marae or meeting place
+
+(1) Notwithstanding anything in section 338 of this Act, a Maori reservation for the purposes of a marae or meeting place may, in accordance with that section, be constituted over or extended to include any Crown land or other land leased on a perpetually renewable basis to any person, group of persons, body corporate, or organisation for the purpose of a marae or meeting place.
+
+(2) On the vesting by the Court, in accordance with section 338(7) of this section, in trustees of a Maori reservation created over land leased in the manner referred to in subsection (1) of this section, the lease shall be deemed to have been assigned to the trustees, and thereafter they shall (subject to their fiduciary responsibilities and to the restrictions imposed by section 338 of this Act) have all the rights and privileges and be subject to all the duties and liabilities of the lessees under the lease.
+
+(3) Upon proof of the determination for any reason of the lease in respect of any reservation constituted over land leased in the manner referred to in subsection (1) of this section, the Chief Executive shall, in the manner provided by section 338 of this Act, cancel the reservation or, as the case may be, exclude from the reservation the land comprised in the lease.
+
+1953, No. 94, s. 439(15)–(17); 1973, No. 106, s. 15(2)
+
+<a id="LMS1206540"></a>
+
+## Part XVIII Miscellaneous Provisions
+
+<a id="DLM292898"></a>
+
+#### 342 Protection of Maori land against execution for debt
+
+(1) Except as provided in section 343 of this Act, no interest of any person in Maori customary land, and no beneficial freehold interest in Maori freehold land, shall be capable of being taken in execution or otherwise rendered available by any form of judicial process for payment of the owner’s debts or liabilities, whether in favour of Her Majesty or of any other person.
+
+(2) Nothing in subsection (1) of this section shall limit or affect the operation of any mortgage or charge to which any Maori land is subject, or shall apply to the recovery of rates or taxes payable in respect of Maori land.
+
+(3) Nothing in subsection (1) of this section shall apply to any revenue derived by any person from any interest in land to which that subsection applies; and all such revenue shall be available for the payment of that person’s debts.
+
+(4) For the purposes of this section, the interest of any person in Maori land shall be deemed to include that person’s interest in all timber, flax and other things (other than industrial crops) so attached to the land as to form part of it as between the heir and the executor of a deceased freeholder at common law, and shall also be deemed to include, while the land remains Maori land, that person’s interest in all money being the proceeds of any alienation of that land, except such money as has been actually received by that person or by any trustee for that person.
+
+1953, No. 94, s. 455; 1967, No. 124, s. 146; 1974, No. 73, s. 65(1)
+
+<a id="DLM292899"></a>
+
+#### 343 Maori land available in bankruptcy
+
+(1) On the application of the Official Assignee acting in respect of the estate of any person adjudged bankrupt after the 1st day of April 1968, the Court may make an order vesting in the Official Assignee the beneficial freehold interest of the bankrupt in Maori freehold land owned by the bankrupt in severalty or owned jointly with any other person or persons.
+
+(2) Any application under this section shall be dealt with by the Court without notification or appearance of any person, and, subject to the provisions of this section, the Court shall make the order sought as a matter of course.
+
+(3) Any order made by the Court pursuant to this section shall take effect and may be registered under the Land Transfer Act 1952.
+
+(4) Notwithstanding any provision to the contrary in the Insolvency Act 1967, no beneficial freehold interests in Maori freehold land of a bankrupt shall vest or be deemed to have vested in the Official Assignee otherwise than by an order made pursuant to this section, and the Official Assignee shall have no power to disclaim any interest vested in the Official Assignee by such an order.
+
+(5) Notwithstanding the provisions of the Insolvency Act 1967, the Official Assignee shall not have power to sell any such beneficial freehold interest entered in Maori freehold land to any person other than a person to whom the bankrupt could have alienated it in accordance with the provisions of Part VII of this Act.
+
+1953, No. 94, s. 455a; 1967, No. 124, s. 147; 1974, No. 73, s. 66
+
+<a id="DLM293001"></a>
+
+#### 344 Co-owners of Maori land not bound by Limitation Act 1950
+
+Notwithstanding anything to the contrary in the Limitation Act 1950 or any other Act imposing a limitation on actions, time shall not run or be deemed to have run against a co-owner of Maori land who neglects or has at any time neglected to exercise that co-owner’s right of entering upon and using the common property while it remains in the occupation of another co-owner or someone claiming through or under that co-owner.
+
+1953, No. 94, s. 458
+
+<a id="DLM293002"></a>
+
+#### 345 Presumptions as to Maori freehold land held by 2 or more owners
+
+(1) Subject and without prejudice to any alienation made before the coming into operation of the Native Land Court Act 1894, all Maori land that is held by 2 or more persons beneficially entitled to it for an estate in fee simple shall, unless otherwise expressed in the instrument of title, be deemed to be held by them as tenants in common and not as joint tenants.
+
+(2) Where the relative interests of the several owners in common of any Maori freehold land are not defined in the instrument of title, those interests shall, on application by any of the owners, be defined by the Court; and there shall be no presumption of law that the interests of the several owners are equal.
+
+1953, No. 94, s. 457
+
+<a id="DLM293003"></a>
+
+#### 346 Prevention of waste on Maori land
+
+(1) Every person who, without lawful authority, cuts or removes or attempts to remove from any Maori freehold land any standing timber trees, or any timber or other wood, or any flax, tree ferns, sand, topsoil, metal, minerals, or other substances, whether usually quarried or mined or not, commits an offence, and shall be liable on summary conviction to a fine not exceeding $5,000, and in the case of a continuing offence, a further fine not exceeding $500 for each day on which the offence has continued.
+
+(2) For the purposes of this section, any leave or licence purporting to be granted to any person by one or more but not by all of several tenants in common shall not be deemed to be a lawful authority, except where that leave or licence is granted under an instrument duly confirmed in accordance with the provisions of Part VIII of this Act.
+
+(3) In any proceedings under this section it shall be a good defence to any person who is a tenant in common that any timber trees, timber, or other wood, or any flax, kauri gum, or minerals cut or removed by that person were so cut or removed for that person’s own use and not for the purpose of disposing of the same to any other person, whether by way of sale, gift, exchange or otherwise.
+
+(4) Except as provided in subsection (3) of this section, a tenant in common as such shall not be deemed to have lawful authority to do any of the acts referred to in that subsection.
+
+(5) Notwithstanding the provisions of section 14 of the Summary Proceedings Act 1957, any proceedings for an offence constituted by this section, or for the recovery of any penalty, fine, or forfeiture imposed thereunder, may be commenced at any time within 2 years after the commission of the offence.
+
+1953, No. 94, s. 459; 1955, No. 106, s. 8; 1974, No. 73, s. 67
+
+<a id="DLM293004"></a>
+
+#### 347 Orders in Council and Proclamations affecting title to be registered
+
+Every Order in Council or Proclamation made under the authority of this Act and affecting the title to land that is subject to the Land Transfer Act 1952 shall, on deposit with the District Land Registrar of a copy of the *Gazette* containing the Order in Council or Proclamation, or a copy of the Order in Council or Proclamation certified under the hand of the Chief Executive, be registered by the District Land Registrar without fee against the title to that land.
+
+1953, No. 94, s. 465
+
+### Transitional and Consequential Provisions
+
+<a id="DLM293006"></a>
+
+#### 348 Savings of effect of Land Titles Protection Act 1908
+
+Subject to the provisions of sections 44 to 49 of this Act, no order of the Maori Land Court, Crown grant, or other instrument of title that, at the commencement of the Native Land Act 1909, was within the protection of the Land Titles Protection Act 1908 shall, on any grounds whatever, be called in question in any Court or in any proceedings.
+
+1953, No. 94, s. 468
+
+<a id="DLM293007"></a>
+
+#### 349 Declaratory Judgments Act 1908 not affected
+
+Nothing in this Act shall limit or affect any jurisdiction conferred upon the High Court or the Court of Appeal by the Declaratory Judgments Act 1908.
+
+1953, No. 94, s. 469
+
+<a id="DLM293008"></a>
+
+#### 350 Trustees of persons under disability
+
+Every order made under Part X of the Maori Affairs Act 1953 and in force on the commencement of this Act shall continue to have effect as if it were an order constituting, in respect of the land to which it relates, a kai tiaki trust, and this Act shall, with all necessary modifications, apply in relation to every such order as if it were an order made under section 217 of this Act.
+
+<a id="DLM293009"></a>
+
+#### 351 Periodic review of trusts constituted under section 488 of Maori Affairs Act 1958
+
+(1) The trustees for the time being of any trust constituted under section 438 of the Maori Affairs Act 1953 shall apply to the Court within 3 years after the commencement of this Act, and thereafter at intervals of 20 years or such shorter intervals as the Court may specify on any review of the trust, for a review of the trust.
+
+(2) On any such review the Court may, by order, confirm the trust order without variation, or vary the terms of the order in such manner as it thinks fit, or make an order terminating the trust.
+
+<a id="DLM293010"></a>
+
+#### 352 Representation of owners of Maori land
+
+Where, on the commencement of this Act, any person is, by virtue of an appointment under section 73 of the Maori Affairs Amendment Act 1974, the statutory agent of the owners of any Maori freehold land beneficially owned by more than 10 persons and not vested in any trustee or trustees, that person shall continue in office as the statutory agent of those owners as if that person had been appointed, under section 183 of this Act, as the statutory agent of those owners.
+
+<a id="DLM293011"></a>
+
+#### 353 Existing trusts of Maori land not affected
+
+Except so far as otherwise expressly provided by this Act, nothing in this Act shall affect the powers, rights, or duties of trustees of Maori land under any trust existing at the commencement of this Act, whether created by Act, Crown grant, or other instrument of title, or in any other manner; and those powers, rights, and duties shall continue to exist and to be exercised and performed in the same manner as if this Act had not been passed.
+
+1953, No. 94, s. 470
+
+<a id="DLM293012"></a>
+
+#### 354 Existing trusts to continue as ahu whenua trusts
+
+Notwithstanding section 353 of this Act, any trust constituted under section 438(1) of the Maori Affairs Act 1953 and existing at the commencement of this Act, shall continue to exist after the commencement of this Act as an ahu whenua trust, and the provisions of Part XII of this Act shall apply accordingly.
+
+<a id="DLM293013"></a>
+
+#### 355 Provision for completion of sales and subdivisions
+
+Where, before the commencement of this Act, an unconditional agreement has been entered into for the sale of any Maori freehold land or consent has been obtained to the subdivision of any Maori freehold land, the sale may be completed and the subdivision may take place as if this Act had not been passed and any enactment repealed by this Act shall, notwithstanding its repeal, continue and be in force for the purpose of continuing and perfecting under such repealed enactment the sale or subdivision.
+
+<a id="DLM293014"></a>
+
+#### 356 Part IX not to apply to Maori reserves
+
+Except as provided in subsection (4) of section 10 of the Maori Reserved Land Act 1955, nothing in Part IX of this Act shall apply to any Maori reserve.
+
+1953, No. 94, s. 471; 1970, No. 120, s. 14(2)
+
+<a id="DLM293015"></a>
+
+#### 357 Maori incorporations in existence at commencement of Act
+
+(1) Where a Maori incorporation established under, or continued in existence by, the provisions of Part IV of the Maori Affairs Amendment Act 1967 is in existence at the commencement of this Act, the beneficial interests in all Maori freehold land vested in that Maori incorporation on the commencement of this Act shall, on the commencement of this Act, vest in the persons who would have been entitled to those beneficial interests on the commencement of this Act if the order by which the Maori incorporation was established had been made under this Act.
+
+(2) Notwithstanding anything in subsection (1) of this section,—
+
+- (a) The legal estate in fee simple in all land vested in any such Maori incorporation on the commencement of this Act (including the Maori freehold land) shall, subject to the provisions of this Act, remain vested in the Maori incorporation; and
+- (b) The estate of the incorporation in all land vested in any such Maori incorporation on the commencement of this Act (including the Maori freehold land) shall be subject to all leases, mortgages, charges, or other interests to which the title of the incorporation was subject on the commencement of this Act; and
+- (c) Every Maori incorporation to which subsection (1) of this section applies shall, subject to the provisions of this Act, hold the land and other assets belonging to it in trust for the shareholders in the Maori incorporation in proportion to their several interests in the land.
+
+(3) Subsections (1) and (2) of this section shall, subject to the provisions of this Act, have effect notwithstanding anything in the order by which the Maori incorporation was established or in the Act under which that order was made.
+
+(4) The secretary of every Maori incorporation to which subsection (1) of this section applies shall, as soon as practicable after the commencement of this Act, note the effect of this section on the share register of the Maori incorporation and make such amendments (if any) to that share register as are required to give effect to this section.
+
+(5) The Registrar of the Maori Land Court shall note the effect of this section on the records held in that Court in relation to the incorporation of every Maori incorporation to which subsection (1) of this section applies.
+
+(6) The District Land Registrar is hereby authorised and directed to cancel or amend any existing certificate of title and to issue any new certificate of title that may be necessary to give effect to this section.
+
+<a id="DLM293016"></a>
+
+#### 358 Land acquired by Maori incorporation before commencement of Act
+
+(1) Where a Maori incorporation to which section 357(1) of this Act applies holds, at the commencement of this Act, land that that Maori incorporation acquired after the date on which that Maori incorporation was established, the Court may, on application made by that Maori incorporation at any time before the 1st day of July 1994, make an order—
+
+- (a) Authorising the Maori incorporation to hold the whole or any part of that land as an investment; and
+- (b) Declaring that, notwithstanding section 357 of this Act, any land authorised pursuant to paragraph (a) of this subsection to be held as an investment—
+  - (i) Shall not form part of the corpus of the incorporation; and
+  - (ii) Shall cease to be Maori freehold land; and
+- (c) Declaring that, notwithstanding section 357(1) of this Act, the beneficial interests in any land authorised pursuant to paragraph (a) of this subsection to be held as an investment shall cease to be vested in the persons in whom those beneficial interests were vested by section 357(1) of this Act; and
+- (d) Making such other provision in relation to the change in the status of the whole or any part of that land as the Court thinks just.
+
+(2) No restrictions on alienation imposed by any of the provisions of this Act shall apply in respect of any land held by an incorporation as an investment pursuant to an order made under subsection (1) of this section.
+
+(3) Where a Maori incorporation to which section 357(1) of this Act applies acquired any land before the commencement of this Act out of the original assets of the incorporation (whether in substitution or by way of exchange for any other land belonging to the incorporation or otherwise), the Court shall not order under subsection (1) of this section that the whole or any part of that land shall be held as an investment.
+
+(4) Subsections (1) and (2) of this section shall, subject to the provisions of this Act, have effect notwithstanding anything in the order by which the Maori incorporation was established or in the Act under which that order was made.
+
+(5) The secretary of every Maori incorporation to which subsection (1) of this section applies shall, as soon as practicable after the making of an order under subsection (1) of this section, note the effect of that order on the share register of the Maori incorporation and make such amendments (if any) to that share register as are required to give effect to that order.
+
+(6) The Registrar of the Maori Land Court shall note the effect of every order on the records held in that Court in relation to the incorporation of every Maori incorporation to which the order relates.
+
+(7) The District Land Registrar is hereby authorised and directed to cancel or amend any existing certificate of title and to issue any new certificate of title that may be necessary to give effect to an order made under subsection (1) of this section.
+
+<a id="DLM293022"></a>
+
+#### 359 Provisions of certain enactments not affected by this Act
+
+(1) Except as otherwise expressly provided in this Act, this Act, in its application to any land that is subject to any of the enactments specified in subsection (2) of this section, shall be read subject to that enactment.
+
+(2) The enactments referred to in subsection (1) of this section are the following:
+
+- (a) The Maori Reserved Land Act 1955:
+- (b) The Kapiti Island Public Reserve Act 1897:
+- (c) The Crown Minerals Act 1991:
+- (d) Part IV of the Maori Purposes Act 1931.
+
+1953, No. 94, s. 472
+
+<a id="DLM293023"></a>
+
+#### 360 Application of Limitation Act 1950 to Maori customary land
+
+Section 6 of the Limitation Act 1950 is hereby amended by repealing subsections (1) and (2), and substituting the following subsections:
+
+> (“(1) Subject to subsections (1A) and (2) of this section, nothing in this Act shall apply to any land that is Maori customary land within the meaning of Te Ture Whenua Maori Act 1993.
+>
+> (“(1A) Notwithstanding anything in subsection (1) of this section, but subject to section 7A of this Act,—
+>
+> - (“(a) Where any action to recover land that is Maori customary land within the meaning of Te Ture Whenua Maori Act 1993 is brought against the Crown or any person claiming through the Crown, this Act shall apply to that action; and
+> - (“(b) Where any action for damages or an injunction in respect of any trespass or injury to Maori customary land is brought against the Crown, or any person claiming through the Crown, this Act shall apply to that action.
+>
+> (“(2) This Act shall be subject to the Land Transfer Act 1952, the Land Act 1948, section 344 of Te Ture Whenua Maori Act 1993, and section 51 of the Public Works Act 1981, so far as it is inconsistent with anything contained in those enactments.”
+
+<a id="DLM293024"></a>
+
+#### 361 Limitation of actions in relation to Maori customary land
+
+The Limitation Act 1950 is hereby further amended by inserting, after section 7, the following section:
+
+> #### “7A
+>
+> (“(1) No action to which this Act applies by virtue of subsection (1A)(a) of section 6 of this Act shall be brought after the expiration of 12 years from the date on which the right of action accrued to the person bringing the action or to some other person through whom the person bringing the action claims.
+>
+> (“(2) No action to which this Act applies by virtue of subsection (1A)(b) of section 6 of this Act shall be brought after the expiration of 6 years from the date on which the cause of action accrued.
+>
+> (“(3) For the avoidance of doubt, it is hereby declared that, in relation to an action to which this Act applies by virtue of subsection (1aA) of section 6 of this Act, the date on which the right of action or cause of action accrued shall be the date on which the wrong occurred, whether before or after the commencement of this section, and not the date of the repeal of section 155 of the Maori Affairs Act 1953 or of any other provision of that Act.
+>
+> (“(4) In relation to any action to which this Act applies by virtue of subsection (1A)(a) of section 6 of this Act, subsections (1) and (3) of this section have effect in the place of section 7(2) of this Act.
+>
+> (“(5) In relation to an action to which this Act applies by virtue of subsection (1A)(b) of section 6 of this Act, subsections (2) and (3) of this section have effect in the place of section 4(1)(a) of this Act to the extent that section 4(1)(a) of this Act applies to actions founded on tort.
+>
+> (“(6) Where any provision of Te Ture Whenua Maori Act 1993 or of any other Act confers on the Maori Land Court or the Maori Appellate Court jurisdiction to investigate and ascertain title to Maori customary land or to determine whether any parcel of land has the status of Maori customary land, nothing in section 6(1A) of this Act or in subsections (1) to (5) of this section shall limit or otherwise affect the jurisdiction so conferred.”
+
+<a id="DLM293026"></a>
+
+#### 362 Amendments and repeals
+
+(1) The enactments specified in the first column of the First Schedule to this Act are hereby consequentially amended in the manner indicated in the second column of that Schedule.
+
+(2) The enactments specified in the Second Schedule to this Act are hereby consequentially repealed.
+
+**SCHEDULES**
+
+<a id="LMS1206544"></a>
+
+## FIRST SCHEDULE Enactments Amended
+
+Section 362(1)
+
+| Enactment | Amendment |
+| --- | --- |
+| 1952, No. 51—The Property Law Act 1952 (R.S. Vol. 22, p. 773) | By omitting from section 129B(14) (as inserted by section 12(2) of the Property Law Amendment Act 1979) the expression “section 418 or section 419 of the Maori Affairs Act 1953”, and substituting the expression “section 316 of Te Ture Whenua Maori Act 1993”. |
+| 1968, No. 35—The Estate and Gift Duties Act 1968 (R.S. Vol. 28, p. 341) | By repealing so much of the Fourth Schedule as relates to the Maori Affairs Amendment Act 1967. |
+| 1968, No. 152—The Land Settlement Promotion and Land Acquisition Amendment Act 1968 (R.S. Vol. 3, p. 183) | By repealing section 7. |
+| 1969, No. 18—The Status of Children Act 1969 (R.S. Vol. 4, p. 893) | By repealing so much of the Schedule as relates to the Maori Affairs Amendment Act 1967. |
+| 1970, No. 137—The Age of Majority Act 1970 (R.S. Vol. 21, p. 1) | By repealing so much of the First Schedule as relates to the Maori Affairs Act 1953. |
+| 1971, No. 51—The Stamp and Cheque Duties Act 1971 (R.S. Vol. 23, p. 771) | By repealing so much of the Second Schedule as relates to the Maori Affairs Act 1953. |
+| 1974, No. 19—The Housing Corporation Act 1974 (R.S. Vol. 24, p. 281) | By repealing so much of the First Schedule as relates to the Maori Affairs Act 1953. |
+| 1977, No. 15—The Land Valuation Proceedings Amendment Act 1977 (R.S. Vol. 17, p. 267) | By repealing so much of Part VI of the Schedule as relates to the Maori Affairs Act 1953. |
+| 1980, No. 16—The Historic Places Act 1980 | By repealing subsections (2) and (3) of section 50, and substituting the following subsections:<br>(“(2) If the Trust is satisfied that the place or site is or may be a traditional site, it shall consider the importance of the place or site and the action (if any) that should be taken to protect it, and may—<br>- (“(a) Refer the application to the Minister who shall refer the matter to the Minister of Maori Affairs with the recommendation that the application be considered pursuant to section 339 of Te Ture Whenua Maori Act 1993; or<br>- (“(b) Refer the application to a Maori Association established under the Maori Community Development Act 1962 or to a Maori tribal authority or to any other appropriate Maori authority who shall consider the importance of the place or site and what action, if any, should be taken in regard to the place or site.<br>(“(3) The Minister of Maori Affairs, on receiving an application referred to that Minister under subsection (2)(a) of this section, shall determine whether to make an application to the Maori Land Court under section 339 of Te Ture Whenua Maori Act 1993 to have the Court make a recommendation as to whether or not the place or site should be set aside as a Maori reservation under section 338 of Te Ture Whenua Maori Act 1993.” |
+| 1981, No. 35—The Public Works Act 1981 | By repealing paragraph (a) of section 41, and substituting the following paragraph:<br>- (“(a) Maori freehold land or General land owned by Maori (as those terms are defined in section 4 of Te Ture Whenua Maori Act 1993); and”. |
+| By omitting from paragraph (e) of section 41 the expression “section 436 of the Maori Affairs Act 1953”, and substituting the expression “section 134 of Te Ture Whenua Maori Act 1993”. |  |
+| 1988, No. 27—The Protection of Personal and Property Rights Act 1988 | By inserting in section 31(1), after the words “of this section”, the words “and to sections 31A and 31B of this Act”. |
+| By inserting, after section 31, the following sections:<br>#### “31A Kai tiaki trusts<br>Where a kai tiaki trust is constituted under section 217 of Te Ture Whenua Maori Act 1993 in respect of any interests in Maori land or General land or any shares in a Maori incorporation or any personal property to which any person under disability (within the meaning of Part XII of that Act) is entitled, no property order made under section 31 of this Act and no declaration accepted by a trustee corporation and filed under section 32(3) or section 33(4) of this Act shall apply in respect of any such interests or shares or property.<br>#### “31B Maori land or shares in Maori incorporation<br>(“(1) Where it appears to a Family Court that an application for the exercise of the Court’s jurisdiction under this Part of this Act may result in an order appointing one or more persons to act as the manager of—<br>- (“(a) Beneficial interests in Maori freehold land (as defined in section 4 of Te Ture Whenua Maori Act 1993); or<br>- (“(b) Shares in a Maori incorporation (as defined in section 246 of Te Ture Whenua Maori Act 1993),—<br>the Court shall refer that application to the Maori Land Court.<br>(“(2) Where an application is referred to the Maori Land Court under subsection (1) of this section, the Maori Land Court shall treat that application, to the extent that it relates to beneficial interests in Maori freehold land or shares in a Maori incorporation or both, as if it were an application under section 217 of Te Ture Whenua Maori Act 1993 for the constitution of a kai tiaki trust in respect of those interests or shares or both.<br>(“(3) Where the Maori Land Court constitutes a kai tiaki trust in respect of any beneficial interests in Maori freehold land or shares in a Maori incorporation,—<br>- (“(a) No order shall be made under section 31 of this Act in respect of those interests or shares; and<br>- (“(b) No trustee corporation shall, under section 32(3) or section 33(4) of this Act, accept any application filed under section 33 or section 34 of this Act in respect of those interests or shares.<br>(“(4) Where the Maori Land Court, after considering an application referred to that Court under subsection (1) of this section, declines to constitute a kai tiaki trust in respect of any beneficial interests in Maori freehold land or any shares in a Maori incorporation to which that application relates, a Family Court may—<br>- (“(a) Make a property order under section 31 of this Act in respect of those interests or shares or any of them; or<br>- (“(b) Otherwise exercise its jurisdiction under this Part of this Act in respect of those interests or shares or any of them.” |  |
+| By repealing section 115. |  |
+
+<a id="LMS1206545"></a>
+
+## SECOND SCHEDULE Enactments Repealed
+
+Section 362(2)
+
+1953, No. 94—The Maori Affairs Act 1953. (R.S. Vol. 8, p. 13.)
+
+1955, No. 106—The Maori Purposes Act 1955: Sections 3, 4, and 6 to 8. (R.S. Vol. 8, p. 250.)
+
+1956, No. 43—The Maori Purposes Act 1956: Sections 3 and 4. (R.S. Vol. 8, p. 251.)
+
+1957, No. 81—The Maori Purposes Act 1957: Sections 2, 6, and 7. (R.S. Vol. 8, p. 251.)
+
+1958, No. 41—The Maori Purposes Act 1958: Sections 4 and 8. (R.S. Vol. 8, p. 252.)
+
+1959, No. 90—The Maori Purposes Act 1959: Sections 21, 26, 27, 28, and 30. (R.S. Vol. 8, p. 253.)
+
+1960, No. 120—The Maori Purposes Act 1960: Sections 3, 5, 6, 7, 15, and 16. (R.S. Vol. 8, p. 255.)
+
+1961, No. 129—The Maori Purposes Act 1961: Sections 4, 5, 7, 8, 10, 12, and 13. (R.S. Vol. 8, p. 256.)
+
+1962, No. 45—The Maori Affairs Amendment Act 1962. (R.S. Vol. 8, p. 258.)
+
+1963, No. 123—The Maori Purposes Act 1963: Part I. (R.S. Vol. 8, p. 260.)
+
+1964, No. 46—The Maori Purposes Act 1964: Part I. (R.S. Vol. 8, p. 262.)
+
+1965, No. 121—The Maori Purposes Act 1965: Part I. (R.S. Vol. 8, p. 263.)
+
+1966, No. 106—The Maori Purposes Act 1966: Part I. (R.S. Vol. 8, p. 264.)
+
+1967, No. 124—The Maori Affairs Amendment Act 1967: Parts II, III, IV, V (except section 89(4), (6)), VI, VII (except section 130(2)), sections 132 to 135, 137 to 145, and 147. (R.S. Vol. 8, p. 265.)
+
+1967, No. 145—The Maori Purposes Act 1967: Sections 2 and 4. (R.S. Vol. 8, p. 324.)
+
+1968, No. 127—The Maori Purposes Act 1968: Part I. (R.S. Vol. 8, p. 325.)
+
+1969, No. 127—The Maori Purposes Act 1969: Part I. (R.S. Vol. 8, p. 326.)
+
+1970, No. 120—The Maori Purposes Act 1970: Part I and section 14(2). (R.S. Vol. 8, p. 327.)
+
+1971, No. 151—The Maori Purposes Act 1971: Section 2. (R.S. Vol. 8, p. 328.)
+
+1972, No. 135—The Maori Purposes Act 1972: Part I. (R.S. Vol. 8, p. 329.)
+
+1973, No. 106—The Maori Purposes Act (No. 2) 1973: Part I. (R.S. Vol. 8, p. 331.)
+
+1974, No. 73—The Maori Affairs Amendment Act 1974. (R.S. Vol. 8, p. 332.)
+
+1974, No. 144—The Maori Purposes Act 1974: Part I. (R.S. Vol. 8, p. 350.)
+
+1975, No. 135—The Maori Purposes Act 1975: Part I, and so much of the First Schedule as relates to the Maori Affairs Act 1953, the Rating Act 1967, the Maori Affairs Amendment Act 1967, and the Maori Affairs Amendment Act 1974. (R.S. Vol. 8, p. 351.)
+
+1976, No. 148—The Maori Purposes Act 1976: Part I. (R.S. Vol. 8, p. 353.)
+
+1977, No. 103—The Maori Purposes Act 1977: Part I. (R.S. Vol. 8, p. 356.)
+
+1978, No. 70—The Maori Purposes Act 1978: Section 9. (R.S. Vol. 8, p. 356.)
+
+1979, No. 136—The Maori Purposes Act 1979: Part I. (R.S. Vol. 8, p. 357.)
+
+1980, No. 67—The Maori Purposes Act 1980: Part I. (R.S. Vol. 8, p. 359.)
+
+1981, No. 112—The Maori Purposes Act 1981: Part I. (R.S. Vol. 8, p. 359.)
+
+1982, No. 124—The Maori Purposes Act 1982: Part I.
+
+1983, No. 146—The Maori Purposes Act 1983: Part I.
+
+1985, No. 139—The Maori Affairs Amendment Act (No. 2) 1985.
+
+1987, No. 65—The Conservation Act 1987: So much of the Second Schedule as relates to the Maori Affairs Act 1953.
+
+1987, No. 73—The Maori Affairs Amendment Act 1987.
+
+1987, No. 117—The State-Owned Enterprises Amendment Act 1987: So much of the First Schedule as relates to the Maori Affairs Act 1953.
+
+1988, No. 4—The Protection of Personal and Property Rights Act 1988: Section 115.
+
+1988, No. 73—The Maori Affairs Amendment Act 1988.
+
+1989, No. 44—The Public Finance Act 1989: So much of the First Schedule as relates to the Maori Affairs Act 1953.
+
+1989, No. 68—The Maori Affairs Restructuring Act 1989: Section 9(1).
+
+1989, No. 99—The Crown Forests Assets Act 1989: Section 42.
+
+1991, No. 39—The Maori Affairs Amendment Act 1991.
+
+1991, No. 69—The Resource Management Act 1991: So much of the Eighth Schedule as relates to the Maori Affairs Act 1953.
+
+1991, No. 71—The Legal Services Act 1991: So much of the Second Schedule as relates to the Maori Affairs Act 1953.
+
+1991, No. 145—The Ministry of Maori Development Act 1991: So much of the Schedule as relates to the Maori Affairs Act 1953.
+
+This Act is administered in Te Puni Kokiri.
