@@ -9,254 +9,505 @@ assent: "1951-12-05"
 
 # Christchurch District Drainage Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/1951-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2003
 
 **Assent:** 5 December 1951
 
-An Act to consolidate and amend certain enactments of the General Assembly relating to the drainage and sewerage system of Christchurch and surrounding districts.
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the drainage and sewerage system of Christchurch and surrounding districts
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
+
+</details>
 
 <a id="DLM54093"></a>
 
-#### 1 Short Title and commencement.
+#### 1 Short Title and commencement
 
 (1) This Act may be cited as the Christchurch District Drainage Act 1951.
 
-(2) This Act shall come into force on the first day of January, nineteen hundred and fifty-two.
+(2) This Act shall come into force on 1 January 1952.
 
 <a id="DLM54094"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the Christchurch Drainage Board:
+**Board** means the Christchurch Drainage Board
 
-“Cross sewer” means a sewer or drain in a road or street running from a public sewer or main sewer of the Board to the boundary of any land abutting on such road or street:
+**cross sewer** means a sewer or drain in a road or street running from a public sewer or main sewer of the Board to the boundary of any land abutting on such road or street
 
-“District” means the Christchurch Drainage District as constituted and defined by this Act:
+**District** means the Christchurch Drainage District as constituted and defined by this Act
 
-“Efficient drain” includes such plant, machinery, and appliances used in connection with a drain as are necessary to render it efficient:
+**efficient drain** includes such plant, machinery, and appliances used in connection with a drain as are necessary to render it efficient
 
-“Local authority” means the Council or Board having the administration of the affairs of a city, borough, county, town district, or road district; but does not include the Board:
+**local authority** means a territorial authority within the meaning of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531)
 
-“Noxious matters”, in relation to any effluent discharging into the sea or into any estuary, watercourse, or stream, means any solid, liquid, or gaseous matters, or any combination or mixture of such matters, which is or may become prejudicial to health or affect prejudicially the safety of any person, or may, by odour, colour, or appearance, be offensive or objectionable, or may be toxic to fish:
+**noxious matters**, in relation to any effluent discharging into the sea or into any estuary, watercourse, or stream, means any solid, liquid, or gaseous matters, or any combination or mixture of such matters, which is or may become prejudicial to health or affect prejudicially the safety of any person, or may, by odour, colour, or appearance, be offensive or objectionable, or may be toxic to fish
 
-“Owner” means the owner in fee simple, whether beneficially or as a trustee; and includes a mortgagee acting in exercise of power of sale, the Public Trustee, and any local authority, Board, or other body or authority, howsoever designated, constituted, or appointed, having power to dispose of land by way of sale or lease; and in addition means the person whose name is recorded in the Land Transfer Office at Christchurch as the proprietor of premises, whether in fee simple or for life; and includes the person for the time being who would be entitled to receive the rack rent of the premises in respect of which the word is used if such premises were let to a tenant at a rack rent, and includes the person receiving or so entitled to receive such rack rent, whether he is entitled beneficially or in trust:
+**owner** means the owner in fee simple, whether beneficially or as a trustee; and includes a mortgagee acting in exercise of power of sale, Public Trust, and any local authority, Board, or other body or authority, howsoever designated, constituted, or appointed, having power to dispose of land by way of sale or lease; and in addition means the person whose name is recorded in the Land Transfer Office at Christchurch as the proprietor of premises, whether in fee simple or for life; and includes the person for the time being who would be entitled to receive the rack rent of the premises in respect of which the word is used if such premises were let to a tenant at a rack rent, and includes the person receiving or so entitled to receive such rack rent, whether he is entitled beneficially or in trust
 
-“Premises” includes buildings and parts of buildings and also land:
+**premises** includes buildings and parts of buildings and also land
 
-“Sale” includes any gift, exchange, or other disposition affecting the fee simple, and any lease for any term (including renewals under the lease) of not less than fourteen years:
+**sale** includes any gift, exchange, or other disposition affecting the fee simple, and any lease for any term (including renewals under the lease) of not less than 14 years
 
-“Secretary” means the Secretary for the time being of the Board, and includes any person for the time being appointed by the Board to perform the duties of the Secretary, whether designated Acting Secretary or not:
+**Secretary** means the Secretary for the time being of the Board, and includes any person for the time being appointed by the Board to perform the duties of the Secretary, whether designated Acting Secretary or not
 
-“Watercourse” includes all rivers, streams, drains, sewers, and passages through which water flows:
+**watercourse** includes every river, stream, passage, or channel on or under the ground, whether natural or not, through which water usually flows, whether continuously or intermittently; but does not include—
 
-“Works” includes the providing and doing of all such materials and things as shall be required by the Board or deemed by it necessary in or incidental to the execution of works required or executed by the Board pursuant to this Act or the by-laws of the Board.
+- (a) any channel used primarily for the drainage of a road or street and forming part of the road or street formation; or
+- (b) any artesian or sub-artesian aquifer
 
-### Constitution of District and Board
+**works** includes the providing and doing of all such materials and things as shall be required by the Board or deemed by it necessary in or incidental to the execution of works required or executed by the Board pursuant to this Act or the bylaws of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **local authority**: replaced, on 1 April 1980, by [section 8(3)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2 **owner**: amended, on 1 March 2002, by [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2 **watercourse**: replaced, on 18 July 1969, by section 6 of the Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L)).
+
+</details>
+
+### Constitution of district and Board
 
 <a id="DLM54423"></a>
 
-#### 3 District constituted.
+#### 3 District constituted
 
-(1) The several subdistricts described in the First Schedule to this Act shall, for the purposes of this Act, be deemed to be one district to be known as the Christchurch Drainage District. Wherever in the said Schedule any road, street, or avenue is mentioned as bounding any part of any area therein described, then in every such case, unless the contrary is stated or implied, the middle line of such road, street, or avenue shall be deemed to be the boundary line.
+(1) The area described in [Part A](#DLM55516) of Schedule 1 shall be known as the Christchurch Drainage District. The several areas described in [Part B](#DLM55517) of Schedule 1 shall be known as subdistricts of the said district. Wherever in the said schedule any road, street, or avenue is mentioned as bounding any area therein described, then and in every such case, unless the contrary is stated or implied, the middle line of such road, street, or avenue shall be deemed to be the boundary line.
 
-(2) The said district shall be deemed to be a land drainage district within the meaning of the Land Drainage Act 1908, and, subject to the provisions of this Act, the provisions of that Act shall apply thereto in the same manner as if the said district had been declared a district under that Act.
+(2) The said district shall be deemed to be a land drainage district within the meaning of the [Land Drainage Act 1908](../../public/1908/96-land-drainage-act-1908.md#DLM160976), and, subject to the provisions of this Act, the provisions of that Act shall apply thereto in the same manner as if the said district had been declared a district under that Act and the Board were a Land Drainage Board within the meaning of that Act.
 
 (3) Any area adjacent to the district of the Board may be added to the district in manner provided by this section.
 
-(4) The local authority of the locality in which any such area as aforesaid is situated may of its own motion, and shall on the petition of not less than one tenth of the electors within the area, cause a poll of the electors to be taken on a proposal that the area be added to the district.
+(4) The local authority of the locality in which any such area as aforesaid is situated may of its own motion, and shall on the petition of not less than one-tenth of the electors within the area, cause a poll of the electors to be taken on a proposal that the area be added to the district.
 
-(5) Such poll shall be taken in the manner prescribed by the Local Elections and Polls Act 1925.
+(4A) Every person who signs a petition under subsection (4) shall state against the signature the person's name and address with sufficient particularity to enable the person to be identified as an elector whose address is within the area.
 
-(6) For the purposes of a poll under this section, every person shall be qualified to be enrolled as an elector who, if the area to which the proposal relates were a borough, would be qualified to be enrolled as an elector of the borough.
+(5) Such poll shall be taken in the manner prescribed by the Local Elections and Polls Act 1976.
+
+(6) For the purposes of a poll under this section, every person shall be qualified to be enrolled as an elector who, if the area to which the proposal relates were a borough, would be qualified to be enrolled as an elector of the borough or, if the area to which the proposal relates were a county, would be qualified to be enrolled as an elector of the county.
 
 (7) A proposal under this section shall be deemed to be carried if a majority of the valid votes recorded at the poll is in favour of the proposal.
 
-(8) If a proposal under this section to add any area to the district is carried, the Governor-General may, by Proclamation, declare that such area shall, as from a date to be specified in the Proclamation, form part of the district; and may, by that or a subsequent Proclamation, add that area to an existing subdistrict, or may apportion the area among two or more existing subdistricts, or may declare the area to form one or more new subdistricts, and may make provision for representation on the Board of any such new subdistrict, including if he thinks fit, an alteration in the number of members of the Board.
+(8) If a proposal under this section to add any area to the district is carried, the Governor-General may, by Proclamation, declare that such area shall, as from a date to be specified in the Proclamation, form part of the district; and may, by that or a subsequent Proclamation, add that area to an existing subdistrict, or may apportion the area among 2 or more existing subdistricts, or may declare the area to form 1 or more new subdistricts, and may make provision for representation on the Board of any such new subdistrict, including if he thinks fit, an alteration in the number of members of the Board.
 
 (9) Every Proclamation under this section shall have effect according to its tenor.
 
-(10) If a petition under subsection four of this section, praying that a poll be taken on a proposal that any area adjacent to the district of the Board be added to the district, is signed by all the electors within the area, the proposal shall for the purposes of the said section be deemed to be carried without the necessity of taking a poll.
+(10) If a petition under subsection (4), praying that a poll be taken on a proposal that any area adjacent to the district of the Board be added to the district, is signed by all the electors within the area, the proposal shall for the purposes of the said section be deemed to be carried without the necessity of taking a poll.
 
-(11) Any area, whether adjacent to the district of the Board or not, which may hereafter be included in the borough of the City of Christchurch by the alteration of boundaries or union of boroughs or union with districts in pursuance of the provisions of Part XII of the Municipal Corporations Act 1933, or otherwise, shall be added to the district of the Board, and the provisions of subsections eight and nine of this section shall apply in like manner as if a proposal to add the area to the district had been carried at a poll of electors taken on a proposal that the area be added to the district.
+(11) Any area, whether adjacent to the district of the Board or not, which may hereafter be included in the borough of the City of Christchurch by the alteration of boundaries or union of boroughs or union with districts in pursuance of the provisions of Part 12 of the Municipal Corporations Act 1933, or otherwise, shall be added to the district of the Board, and the provisions of subsections (8) and (9) of this section shall apply in like manner as if a proposal to add the area to the district had been carried at a poll of electors taken on a proposal that the area be added to the district.
+
+(12) When any area is added to the district, the Board shall be at liberty upon a date to be determined by the Board to assume liability for all loans raised prior to such adding by the local authority theretofore responsible therefor for the purposes of drainage and sewerage in and from the said area or from any other area already within the district but within the boundaries of such local authority and to this end all debentures and other securities issued or executed by such local authority shall be deemed to have been issued or executed by the Board and the assets of the Sinking Fund Commissioners of such local authority in respect of such loans shall be transferred to the Sinking Fund Commissioners of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): replaced, on 12 October 1968, by section 2 of the Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L)).
+- Section 3(2): amended (with effect on 1 January 1952), on 26 August 1966, by section 2(1) of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 3(4A): inserted, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 3(5): amended, on 1 April 1977, pursuant to section 124(1) of the Local Elections And Polls Act 1976 (1976 No 144).
+- Section 3(6): amended, on 18 July 1969, by section 7 of the Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L))
+- Section 3(12): inserted, on 26 August 1966, by section 2(2) of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+
+</details>
 
 <a id="DLM54431"></a>
 
-#### 4 Constitution of Board.
+#### 4 Constitution of Board
 
-(1) There shall be for the district a Board, consisting of fourteen persons, to be elected as hereinafter mentioned; and such Board shall be a body corporate under the name of the Christchurch Drainage Board, with perpetual succession and a common seal, having a capacity to acquire and hold land for all or any of the purposes of its constitution under this Act, and also to sell, lease, or otherwise dispose of any land so acquired which in the opinion of the Board may not be required for the purposes of the Board.
+(1) There shall be for the district a Board, consisting of 15 persons, to be elected as hereinafter mentioned; and such Board shall be a body corporate under the name of the Christchurch Drainage Board, with perpetual succession and a common seal, having a capacity to acquire and hold land for all or any of the purposes of its constitution under this Act, and also to sell, lease, or otherwise dispose of any land so acquired which in the opinion of the Board may not be required for the purposes of the Board.
 
-(2) The Board shall be deemed to be a local authority for the purposes of the Public Works Act 1928, the Health Act 1920, the Local Bodies’ Finance Act 1921–22, the Local Bodies’ Loans Act 1926, the Local Government Loans Board Act 1926, and the Local Authorities (Members’ Contracts) Act 1934, and, subject to the provisions of this Act, the provisions of those Acts shall extend and apply to the Board.
+(2) The Board shall be deemed to be a local authority for the purposes of the Public Works Act 1928, the Health Act 1920, the Local Bodies' Finance Act 1921–22, the Local Bodies' Loans Act 1926, the Local Government Loans Board Act 1926, and, subject to the provisions of this Act, the provisions of those Acts shall extend and apply to the Board.
 
-(3) For the purposes of the Soil Conservation and Rivers Control Act 1941, the Board shall be deemed to be a Drainage Board under the Land Drainage Act 1908.
+(3) For the purposes of the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the Board shall be deemed to be a Drainage Board under the [Land Drainage Act 1908](../../public/1908/96-land-drainage-act-1908.md#DLM160976).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 12 October 1968, by section 3 of the Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L)).
+- Section 4(2): amended, on 29 September 1954, by section 7(3) of the Local Authorities (Members' Contracts) Act 1954 (1954 No 49).
+
+</details>
 
 <a id="DLM54437"></a>
 
-#### 5 Property of Board under repealed Acts.
+#### 5 Property of Board under repealed Acts
 
 All property and rights of every nature, kind, or description acquired by the Board as constituted under the Acts hereby repealed, or any of them, shall by virtue of this Act pass to, become vested in, and belong to the Board as constituted under this Act.
 
 <a id="DLM54438"></a>
 
-#### 6 Existing members of Board.
+#### 6 Existing members of Board
 
 Those persons respectively who are members of the Board at the time of the passing of this Act shall continue to be members thereof until the date of the first general election of members to be held after such passing, or until they resign, die, or otherwise cease to be members of the Board:
 
-Provided that the Board in office at the commencement of this Act and elected in pursuance of the provisions of the Christchurch District Drainage Act 1907 shall be deemed to be the Board elected hereunder until the date of the first general election of members to be held after the first day of January, nineteen hundred and fifty-two.
+provided that the Board in office at the commencement of this Act and elected in pursuance of the provisions of the Christchurch District Drainage Act 1907 shall be deemed to be the Board elected hereunder until the date of the first general election of members to be held after 1 January 1952.
 
 <a id="DLM54439"></a>
 
-#### 7 Term of office.
+#### 7 Term of office
 
-Subject to the provisions hereinafter contained relating to persons elected to fill casual vacancies, all persons who may become members of the Board shall hold office for three years, and shall vacate such office on the date of the first general election to be held after they become members.
+<details><summary>Amendment history</summary>
+
+- Section 7: repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM54441"></a>
 
-#### 8 Election of representatives for subdistricts.
+#### 8 Election of representatives for subdistricts
 
-(1) In each of the several subdistricts of the district the electors shall for their subdistrict on the third Saturday in November in the year nineteen hundred and fifty-four, and on the same day in every third year thereafter, elect one person (being an elector) to be a member of the Board.
+(1) In each of the several subdistricts of the district of the Board, the electors shall for their subdistrict elect a person or persons (being an elector of any parliamentary electorate whether within or outside the district who is not disqualified by virtue of section 12(3) of the Local Elections and Polls Act 1976 or [section 8A](#DLM54447) of this Act and not being a person who is disqualified for election by section 112 of the Local Elections and Polls Act 1976) to be a member of the Board. The number of persons to be so elected in respect of the several subdistricts shall be as follows:
 
-(2) Every election shall be held in the manner prescribed by the Local Elections and Polls Act 1925, the provisions of which Act and its amendments shall, subject to this Act, apply accordingly.
+for the City Subdistrict, 9 persons:
 
-(3) Notwithstanding anything to the contrary in section seven of the Local Elections and Polls Act 1925, the Board may, in giving or causing to be given notice of any election of a member or members of the Board, appoint as the day for the nomination of candidates a day not less than seven clear days after the day on which such notice is given and not more than sixty clear days before the day fixed for the election.
+for the Waimairi Subdistrict, 3 persons:
+
+for the Paparua Subdistrict, 1 person:
+
+for the Heathcote Halswell Subdistrict, 1 person:
+
+for the Riccarton Middleton Subdistrict, 1 person.
+
+(2) Notwithstanding the provisions of [section 1](#DLM54093), the Board shall have power from time to time, after the passing of this Act, to appoint an Electoral Commission consisting of 3 commissioners for the purposes of—
+
+- (a) altering the boundaries of all or any of the subdistricts:
+
+  provided that in so altering the boundaries of any subdistrict the Electoral Commission shall ensure that such altered boundaries coincide with the boundaries of a city or borough or county or of a defined riding of a county;
+
+- (b) naming or re-naming any subdistrict; and
+- (c) altering the number of members of the board representing any subdistrict in such manner as to keep the representation of the various subdistricts as nearly as may be proportioned to the population thereof but so that the total number of members of the Board shall not exceed 15.
+
+(3) The report of any such Electoral Commission appointed under subsection (2) shall be published in the *Gazette* within 28 days after the said report shall be communicated to the Board and upon such report being so published the district shall *ipso facto* be divided into the subdistricts named in and with the boundaries specified in such report, and with the right to representation on the Board as is therein set out.
+
+(4) Where 1 or more members of the Board are to be elected by all or some only of the electors of a county or borough (herein referred to as a **constituent district**) the election shall be held in the same manner as the ordinary general election of members of the local authority of that constituent district and all the provisions of the Local Elections and Polls Act 1976 and of all other Acts affecting the mode of election of members of that local authority shall so far as they are applicable and are not inconsistent with this Act and with the necessary modifications apply accordingly and the returning officer of the constituent district shall be the returning officer for the purposes of the election:
+
+provided that where any such election is to be made by electors of 2 or more local authorities forming a constituent district, the Board may select and appoint 1 of those local authorities to be the principal authority for the purposes of such election, in which event the returning officer of such principal authority shall be the returning officer of the constituent district.
+
+(5) The existing roll or rolls of any city, borough, or county shall be used for the purposes of any election hereunder.
+
+(6) The reasonable cost of every election under this Act that is not held simultaneously with the election of members of a local authority shall be paid by the Board. Any dispute as to the amount to be paid to any local authority under this subsection shall be determined by the Auditor-General after such inquiry as it thinks fit, and the decision of the Auditor-General on any such dispute shall be final.
+
+(7) The cost of every election under this Act that is held simultaneously with the election of members of a local authority shall be paid by the Board in accordance with section 118 of the Local Elections and Polls Act 1976.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 12 October 1968, by section 4 of the Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L)).
+- Section 8(1): amended, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 8(1): amended, on 21 October 1982, by section 33 of the Local Elections and Polls Amendment Act 1982 (1982 No 33).
+- Section 8(4): amended, on 1 April 1977, pursuant to section 124(1) of the Local Elections And Polls Act 1976 (1976 No 144).
+- Section 8(6): replaced, on 1 April 1977, by section 124(5) of the Local Elections and Polls Act 1976 (1976 No 144).
+- Section 8(6): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 8(7): inserted, on 1 April 1977, by section 124(5) of the Local Elections and Polls Act 1976 (1976 No 144).
+
+</details>
+
+<a id="DLM54447"></a>
+
+#### 8A Disqualification from election or appointment
+
+The following persons shall not be capable of being elected or appointed as a member of the Board:
+
+- (a) any person who is disqualified from election or appointment by section 112 of the Local Elections and Polls Act 1976:
+- (b) any person who is convicted of any offence punishable by death or imprisonment for a term of 2 years or more, unless (in the case of a person seeking election or appointment) the person has obtained a pardon, or has served the sentence or otherwise suffered the penalty imposed:
+- (c) any person who is detained in a hospital under the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 8A(c): amended, on 1 November 1992, pursuant to [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+
+</details>
 
 <a id="DLM54450"></a>
 
-#### 9 Retiring members eligible for re-election.
+#### 9 Retiring members eligible for re-election
 
 Every member of the Board going out of office shall, unless otherwise ineligible, be eligible for re-election.
 
 <a id="DLM54451"></a>
 
-#### 10 Casual vacancies.
+#### 10 Casual vacancies
 
-Any casual vacancy occurring in the Board for any of the said subdistricts shall be filled by the election of a person, being an elector, upon a day to be appointed by the Board, and in manner herein provided for the triennial election of members; but any person so elected shall retain his office so long only as the vacating member would have retained the same if such vacancy had not occurred.
+<details><summary>Amendment history</summary>
+
+- Section 10: repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM54453"></a>
 
-#### 11 Continuing members to act during vacancies.
+#### 11 Continuing members to act during vacancies
 
 During any vacancy in the Board the continuing members may act, and no act of the Board shall be invalid on account of the vacancy being unfilled.
 
 <a id="DLM54454"></a>
 
-#### 12 Member becoming bankrupt, of unsound mind, or absent without leave ceases to be a member of the Board.
+#### 12 Vacation of office by member
 
-(1) If a member of the Board becomes bankrupt or compounds with his creditors, he shall cease to be a member of the Board, and his office shall thereupon become vacant.
+(1) The office of a member shall become vacant, and the vacancy shall be an extraordinary vacancy, if the member—
 
-(2) If at any time a member of the Board becomes of unsound mind, or is absent without leave of the Board from three consecutive meetings of the Board, he shall be deemed to have vacated his seat on the Board.
+- (a) dies; or
+- (b) resigns the office by writing under the member's hand delivered to the Secretary or Chairman of the Board, or is ousted from office; or
+- (c) is detained in a hospital under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- (d) is convicted of any offence punishable by death or imprisonment for a term of 2 years or more; or
+- (e) is absent without leave from 4 consecutive meetings of the Board.
+
+(2) In any case to which subsection (1)(d) applies—
+
+- (a) the disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
+- (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
+
+(3) If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 12(1)(c): amended, on 1 November 1992, pursuant to [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+
+</details>
 
 <a id="DLM54458"></a>
 
-#### 13 Acting as member without qualification.
+#### 13 Acting as member without qualification
 
-Any person who acts as a member of the Board without being duly qualified or after he has become disqualified is liable to a fine not exceeding fifty pounds; and in any proceeding for the recovery of any such fine the burden of proving qualification shall be upon the person against whom the proceeding is taken.
+Any person who acts as a member of the Board without being duly qualified or after he has become disqualified is liable to a fine not exceeding $100; and in any proceeding for the recovery of any such fine the burden of proving qualification shall be upon the person against whom the proceeding is taken.
 
 <a id="DLM54460"></a>
 
-#### 14 Acts of Board to be valid notwithstanding defect in election, &c.
+#### 14 Acts of Board to be valid notwithstanding defect in election, etc
 
 All acts done at any meeting of the Board or of any committee of the Board, or by any person acting as a member of the Board, shall, notwithstanding it may be afterwards discovered that there was some defect in the election or appointment of the Board, committee, or person acting as aforesaid, or that they were or any of them was disqualified, be as valid as if every such person had been duly elected or appointed and was qualified to be a member.
 
 <a id="DLM54461"></a>
 
-#### 15 Board not dissolved though all seats thereon become vacant.
+#### 15 Board not dissolved though all seats thereon become vacant
 
 If from any cause whatever all the seats on the Board become vacant, the Board shall not thereby be dissolved, but members thereof shall be forthwith elected for the said several subdistricts respectively as aforesaid, at such times and places and in such manner as may be prescribed by the Governor-General in that behalf.
 
 <a id="DLM54462"></a>
 
-#### 16 Qualification of electors.
+#### 16 Qualification of electors
 
-(1) Where an election by the electors of the district or of any part thereof is to be held or taken, every person shall be qualified to be enrolled as an elector who, if the district or part thereof, as the case may be, were a borough, would be qualified to be enrolled as an elector of the borough.
+Every person who is qualified as an elector of any local authority in respect of an address within the district shall be qualified as an elector of the Board.
 
-(2) Except so far as may be otherwise provided in any Act, the Board is hereby empowered to take all steps necessary for the preparation, correction, completion, and authentication of a roll of ratepayers for the purposes of any election under this Act.
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+
+</details>
 
 <a id="DLM54465"></a>
 
-#### 17 Voting powers of electors.
+#### 17 Voting power of electors
 
-Each elector shall have one vote and no more.
+Every elector shall have only 1 vote in any subdistrict and shall not be entitled to vote in more than 1 subdistrict.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+
+</details>
 
 <a id="DLM54468"></a>
 
-#### 18 Meetings.
+#### 18 Meetings
 
 (1) The meetings of the Board shall be held at such time and place and in such manner as the Board thinks fit.
 
-(2) The Board shall meet together for the despatch of business, and shall from time to time make such regulations with respect to the summoning, notice, place, management, and adjournment of such meetings, and generally with respect to the transaction and management of business, as it thinks fit, subject to the following conditions:—
+(1A) The Secretary shall give notice in writing to each of the members of the Board of the time and place appointed from time to time for holding meetings.
 
-- (a) No business shall be transacted at any meeting unless at least eight members are present:
-- (b) No order involving an expenditure of more than five hundred pounds shall be made by the Board unless at least seven days’ previous notice, specifying the work to be undertaken or the other matters to which such order relates, and naming a day on which a meeting of the Board is to be held for considering the matter to be ordered, has been sent by circular to each member of the Board:
-- (c) All questions shall be decided by a majority of the votes of the members present.
+(2) The Board shall meet together for the despatch of business, and shall from time to time make such regulations with respect to the summoning, notice, place, management, and adjournment of such meetings, and generally with respect to the transaction and management of business, as it thinks fit, subject to the following conditions:
+
+- (a) no business shall be transacted at any meeting unless at least 8 members are present:
+- (b) *\[Repealed\]*
+- (c) all questions shall be decided by a majority of the votes of the members present.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1A): inserted, on 22 November 1985, by section 2(1) of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+- Section 18(2)(b): repealed, on 22 November 1985, by section 2(2) of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+
+</details>
 
 <a id="DLM54472"></a>
 
-#### 19 Appointment of Chairman.
+#### 19 Appointment of Chairman, Deputy Chairman, and Chairmen of Standing Committees
 
-The Board shall, at the first meeting in the month of December in each year, appoint one of its number to be Chairman for the year following such appointment.
+(1) Subject to subsection (2), the Board shall, at its first meeting after its election and thereafter in each successive year at its monthly meeting nearest the anniversary of such election, appoint from its members for the year following such appointment, a Chairman, a Deputy Chairman, and Chairmen of Standing Committees.
+
+(2) The number of Chairmen of Standing Committees who may receive allowances or remuneration in that capacity shall not exceed 4. If more than 4 Chairmen of Standing Committees are appointed the Board shall determine which 4 of them shall be entitled to receive allowances or remuneration in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+- Section 19(2): replaced, on 30 March 1985, by [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+
+</details>
+
+<a id="DLM54477"></a>
+
+#### 19A Allowance to Chairman
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: repealed, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM54481"></a>
+
+#### 19B Travelling allowances and expenses and remuneration of Chairman and members
+
+<details><summary>Amendment history</summary>
+
+- Section 19B: repealed, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM54485"></a>
 
-#### 20 Casual vacancy in office of Chairman.
+#### 20 Allowances, expenses, and remuneration of Chairman and members
 
-If any casual vacancy occurs in the office of Chairman, the Board shall, as soon as it conveniently can after the occurrence of the vacancy, appoint some other member to fill the vacancy; and every Chairman so appointed as last aforesaid shall continue in office so long only as the person in whose place he was elected would have been entitled to continue if such vacancy had not occurred.
+(1) The Board is hereby declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../../public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(2) The Board may pay to the Chairman and to the members of the Board or any committee thereof travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../../public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
+
+(3) Where any maximum annual allowance or remuneration is determined under [section 214B](../../public/1974/66-local-government-act-1974.md#DLM419520) or [section 214C](../../public/1974/66-local-government-act-1974.md#DLM419524) of the Local Government Act 1974 in respect of the Chairman, Deputy Chairman, Chairmen of Standing Committees, or members of the Board, there may, subject to the conditions of that determination and [sections 214K](../../public/1974/66-local-government-act-1974.md#DLM419548) and [214L](../../public/1974/66-local-government-act-1974.md#DLM419551) of that Act and [section 19(2)](#DLM54472) of this Act, be paid to each of those persons such annual allowance or remuneration, not exceeding that maximum allowance or remuneration, as the Board determines.
+
+(4) Where any actual annual allowance or remuneration is determined under [section 214B](../../public/1974/66-local-government-act-1974.md#DLM419520) or [section 214C](../../public/1974/66-local-government-act-1974.md#DLM419524) of the Local Government Act 1974 in respect of the Chairman, Deputy Chairman, Chairmen of Standing Committees, or members of the Board, there shall, subject to the conditions of that determination, [sections 214K](../../public/1974/66-local-government-act-1974.md#DLM419548) and [214L](../../public/1974/66-local-government-act-1974.md#DLM419551) of that Act, and [section 19(2)](#DLM54472) of this Act, be paid to each of those persons the annual allowance or remuneration so determined.
+
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+- Section 20(3): replaced, on 30 March 1985, by [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 20(4): replaced, on 30 March 1985, by [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 20(5): repealed, on 30 March 1985, by [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+
+</details>
 
 <a id="DLM54488"></a>
 
-#### 21 Deputy Chairman.
+#### 21 Deputy Chairman
 
-(1) If at any time the Chairman is absent from the district, or if he in writing informs the Board of his intention to be absent from the district, or is ill, or incapacitated, then and in any such case the Board may, if it thinks fit, by resolution appoint one of its members to be Deputy Chairman of the Board; and such Deputy Chairman shall, within the term of office of the Chairman, and during such absence, intended absence, illness, or incapacity, as the case may be, and until the Chairman notifies the Board in writing that he has returned to the district, or abandoned his intention of being absent, or has recovered from his illness or incapacity, do all or any of the acts which the Chairman might do if personally present and acting therein.
+(1) The Deputy Chairman may with the consent of the Chairman or, in the event of the Chairman becoming incapable of acting, without that consent, until the Chairman resumes his duties or a new Chairman comes into office, have all the authority of the Chairman.
 
-(2) A minute of any such resolution as aforesaid appearing in the minute books of the Board’s proceedings shall, as regards all persons having any business with the Board, and acting in good faith, be deemed to be conclusive evidence of the validity of the appointment of any person as Deputy Chairman, and of his continued authority to act as such, and shall relieve all persons having business as aforesaid from the necessity of making any inquiries in the matter.
+(2) A minute appearing in the minute book of the Board's proceedings recording the appointment of the Deputy Chairman shall, as regards all persons having any business with the Board, and acting in good faith, be deemed to be conclusive evidence of the validity of the appointment of any person as Deputy Chairman, and of his continued authority to act as such, and shall relieve all persons having business with the Board from the necessity of making any inquiries in the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
 
 <a id="DLM54490"></a>
 
-#### 22 Absence of Chairman.
+#### 22 Casual vacancy
 
-If at any meeting the Chairman is not present at the time appointed for holding the same, the members present shall choose some one of their number to be chairman of that meeting.
+If any casual vacancy occurs in any of the offices of Chairman, Deputy Chairman, or Chairmen of Standing Committees, and where in the case of the Chairman there is no Deputy Chairman to act in his place, the Board shall, as soon as it conveniently can after the occurrence of the vacancy, appoint some other member to fill the vacancy for so long as the same exists; and every person so appointed shall continue in office so long only as the person in whose place he was elected would have been entitled to continue if such vacancy had not occurred.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
 
 <a id="DLM54492"></a>
 
-#### 23 Chairman to have casting vote.
+#### 23 Committees
 
-In case of an equality of votes at any meeting, the Chairman for the time being of such meeting shall have a second or casting vote.
+(1) The Board may delegate any of its powers to committees, including Standing Committees, consisting of such members as it thinks fit, whether members of the Board or not, but the Board may not delegate to any such committee power to enter into any contract except in accordance with the provisions of [section 4](../../public/1959/98-public-bodies-contracts-act-1959.md#DLM324231) of the Public Bodies Contracts Act 1959.
+
+(2) The Board may at any time, and from time to time, discharge, alter, continue, or reconstitute any committee or discharge any member of a committee, and, if it thinks fit, appoint another member in his stead.
+
+(3) Any committee so formed shall, in the exercise of the powers delegated, conform to any directions that may be given to it by the Board.
+
+(4) A committee other than a Standing Committee may elect one of its members to be the Chairman.
+
+(4A) If, after the exercise by the Board of its powers under subsection (2), there exists a Standing Committee without a Chairman, the Board shall as soon as practicable appoint a Chairman for that committee; and every person so appointed shall continue in office as Chairman for the period he would have been entitled to continue in office had he been appointed under [section 19(1)](#DLM54472).
+
+(5) A committee may meet and adjourn as it thinks proper.
+
+(6) Questions at any committee meeting shall be determined by a majority of the votes of the members present.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+- Section 23(4A): inserted, on 22 November 1985, by section 3 of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+
+</details>
 
 <a id="DLM54495"></a>
 
-#### 24 Delegation of powers to committees.
+#### 24 Chairman of meetings
 
-(1) The Board may delegate any of its powers to committees consisting of such member or members of the Board as it thinks fit.
+(1) At any meeting of the Board the Chairman, or in his absence the Deputy Chairman, shall act as chairman of that meeting.
 
-(2) Any committee so formed shall, in the exercise of the powers delegated, conform to any directions that may be given to it by the Board.
+(2) At any meeting of a Standing Committee the Chairman of that Standing Committee shall act as chairman of that meeting.
+
+(3) At any meeting of committees other than Standing Committees the chairman of that committee shall act as chairman of that meeting.
+
+(4) The Board, in the absence of the Chairman and Deputy Chairman, a Standing Committee, in the absence of the Chairman of that Standing Committee, or any other committee, in the absence of the chairman of that committee, shall choose one of the members present at that meeting to be chairman of such meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
 
 <a id="DLM54498"></a>
 
-#### 25 Chairman of committees.
+#### 25 Chairman of meeting to have casting vote
 
-A committee may elect a chairman of its meetings. If no such chairman is elected, or if he is not present at the time appointed for holding any meeting, the members present shall choose one of their number to be the chairman of that meeting.
+In case of an equality of votes at any meeting the chairman for the time being of such meeting shall have a second or casting vote.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
 
 <a id="DLM54700"></a>
 
-#### 26 Committee meetings.
+#### 26 Insurance of Board members
 
-(1) A committee may meet and adjourn as it thinks proper.
+The Board may from time to time enter into contracts of insurance insuring members of the Board against loss from personal accident arising out of and in the course of the exercise of their powers or duties as members of the Board, and pay the premiums payable in respect of those contracts.
 
-(2) Questions at any committee meeting shall be determined by a majority of the votes of the members present, and in case of an equal division of votes the chairman shall have a second or casting vote.
+<details><summary>Amendment history</summary>
+
+- Section 26: replaced, on 3 August 1979, by section 2(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+
+</details>
 
 <a id="DLM54702"></a>
 
-#### 27 Minutes of meetings.
+#### 27 Minutes of meetings
 
 (1) The Board shall cause minutes to be made, in books provided for the purpose,—
 
-- (a) Of all appointments of officers made by the Board:
-- (b) Of the names of the members present at each meeting of the Board and of committees of the Board:
-- (c) Of all orders made by the Board and committees of the Board:
-- (d) Of all resolutions and proceedings of meetings of the Board and of committees of the Board.
+- (a) of all appointments of officers made by the Board:
+- (b) of the names of the members present at each meeting of the Board and of committees of the Board:
+- (c) of all orders made by the Board and committees of the Board:
+- (d) of all resolutions and proceedings of meetings of the Board and of committees of the Board.
 
 (2) Any such minutes, if signed by any person purporting to be the Chairman of any meeting of the Board or committee of the Board, shall be receivable in evidence without any further proof.
 
@@ -264,347 +515,689 @@ A committee may elect a chairman of its meetings. If no such chairman is elected
 
 <a id="DLM54704"></a>
 
-#### 28 General powers of Board.
+#### 28 General powers of Board
 
-Subject to the provisions, restrictions, and conditions contained in this Act, the Board may, for the purposes of this Act, from time to time, by itself, its surveyors, agents, officers, and workmen, exercise the following powers or any of them, and execute, do, or cause to be executed or done any of the following matters, works, or acts, namely:—
+Subject to the provisions, restrictions, and conditions contained in this Act, the Board may, for the purposes of this Act, from time to time, by itself, its surveyors, agents, officers, and workmen, exercise the following powers or any of them, and execute, do, or cause to be executed or done any of the following matters, works, or acts, namely:
 
-- (a) Cleanse, repair, or otherwise maintain in a due state of efficiency any watercourse or outfall for water, or any bank or defence against water:
-- (b) Deepen, widen, straighten, divert, or otherwise improve any watercourse or outfall for water, or remove obstructions to watercourses or outfalls for water, or raise, widen, or otherwise alter any defence against water:
-- (c) Make any new watercourse or new outfall for water, or erect any new defence against water, erect any machinery, or do any other act not hereinbefore referred to if required for the drainage of the district:
-- (d) Construct any sewers or drains of such construction and in such manner as the Board thinks necessary or proper for carrying the purposes of this Act into execution; and, subject to the provisions of section thirty-four of this Act, break up the soils and pavements of any public or private streets, highways, roads, ways, or footpaths within the district, and excavate and sink trenches for the purpose of laying down, making, and constructing public sewers or drains therein; and may, subject to the provisions of this Act and of any other enactment relating to nuisance or pollution, cause such public sewers or drains to communicate with the sea or any arm thereof, or with any stream or watercourse either within or without the limits of the district; and may also from time to time open, cleanse, and repair such drains or sewers or alter the position thereof; and may do all such acts, matters, and things as the Board deems expedient, necessary, or proper for making, amending, repairing, completing, or improving any watercourse, sewer, or drain, or other works to be made, done, and provided for the purposes of this Act:
-- (e) Purchase and hold any land within or without the district which in the Board’s opinion may be required for the purposes of this Act; and impound, divert, or take any water from any watercourse within the district which in the Board’s opinion is required for the purposes of this Act:
-- (f) Without any previous payment, tender, or deposit, enter upon and use any land within the district for the purpose of taking any earth, stone, or clay therefrom; and enter upon and use any adjacent lands for making temporary roads or approaches to any works connected with any works constructed under this Act:
+- (a) cleanse, repair, or otherwise maintain in a due state of efficiency any watercourse or outfall for water, or any bank or defence against water:
+- (b) deepen, widen, straighten, divert, or otherwise improve any watercourse or outfall for water, or remove obstructions to watercourses or outfalls for water, or raise, widen, or otherwise alter any defence against water:
+- (c) make any new watercourse or new outfall for water, or erect any new defence against water, erect any machinery, or do any other act not hereinbefore referred to if required for the drainage of the district:
+- (d) construct any sewers or drains of such construction and in such manner as the Board thinks necessary or proper for carrying the purposes of this Act into execution; and, subject to the provisions of [section 34](#DLM54724), break up the soils and pavements of any public or private streets, highways, roads, ways, or footpaths within the district, and excavate and sink trenches for the purpose of laying down, making, and constructing public sewers or drains therein; and may, subject to the provisions of this Act and of any other enactment relating to nuisance or pollution, cause such public sewers or drains to communicate with the sea or any arm thereof, or with any stream or watercourse either within or without the limits of the district; and may also from time to time open, cleanse, and repair such drains or sewers or alter the position thereof; and may do all such acts, matters, and things as the Board deems expedient, necessary, or proper for making, amending, repairing, completing, or improving any watercourse, sewer, or drain, or other works to be made, done, and provided for the purposes of this Act:
+- (e) purchase and hold any land within or without the district which in the Board's opinion may be required for the purposes of this Act; and impound, divert, or take any water from any watercourse within the district which in the Board's opinion is required for the purposes of this Act:
+- (f) without any previous payment, tender, or deposit, enter upon and use any land within the district for the purpose of taking any earth, stone, or clay therefrom; and enter upon and use any adjacent lands for making temporary roads or approaches to any works connected with any works constructed under this Act:
 
-  Provided that, in the case of any lands held for any public purpose within the meaning of section two of the Public Reserves, Domains, and National Parks Act 1928, the power conferred by this paragraph shall not be exercised, except in the case of flood or other emergency, without the consent of the controlling authority, which consent shall not be unreasonably or arbitrarily withheld; and, in the case of any other land, the said power shall not be exercised, except in the case of flood or other emergency until at least twenty-four hours’ notice of intention so to do has been given to the occupier:
+  provided that, in the case of any lands held for any public purpose within the meaning of section 2 of the Public Reserves, Domains, and National Parks Act 1928, the power conferred by this paragraph shall not be exercised, except in the case of flood or other emergency, without the consent of the controlling authority, which consent shall not be unreasonably or arbitrarily withheld; and, in the case of any other land, the said power shall not be exercised, except in the case of flood or other emergency until at least 24 hours' notice of intention so to do has been given to the occupier:
 
-- (g) Make, maintain, alter, or discontinue such dams, tunnels, drives, reservoirs, cisterns, waterworks, tanks, aqueducts, drains, cuts, sluices, pipes, culverts, engines, and other works of any kind or description; and erect such buildings and machinery within the district as the Board may think proper for the purposes of this Act:
-- (h) In addition to and without restricting the foregoing powers, expend moneys for the following purposes, that is to say:—
-  - (i) In extending and improving the sewerage system of the Board throughout the whole or any portion or portions of the district:
-  - (ii) In adding to and improving the machinery and plant at the pumping stations of the Board, providing extra pumping stations and machinery where necessary, and preparing and providing electrical power for use at any such pumping station:
-  - (iii) In providing and laying extra main delivery pipes from pumping stations to the Board’s sewage farm at Bromley:
-  - (iv) In the preparation of land at the said sewage farm for treatment of sewage:
-  - (v) For such other purposes connected with the Board’s drainage and sewerage systems as the Board may think desirable:
-- (i) Treat and deal with in such manner as the Board thinks fit all sewage, refuse, and other matter, whether for the purpose of deodorizing, disinfecting, or destroying it, or of converting it into fertilizer or any other marketable product and selling or otherwise dealing in the same; and shall not be liable, except in compensation under section fifty-six of this Act, for any nuisance or injury necessarily created or caused in so doing.
+- (g) make, maintain, alter, or discontinue such dams, tunnels, drives, reservoirs, cisterns, waterworks, tanks, aqueducts, drains, cuts, sluices, pipes, culverts, engines, and other works of any kind or description; and erect such buildings and machinery within or without the district as the Board may think proper for the purposes of this Act:
+- (h) in addition to and without restricting the foregoing powers, expend moneys for the following purposes, that is to say:
+  - (i) in extending and improving the sewerage system of the Board throughout the whole or any portion or portions of the district:
+  - (ii) in adding to and improving the machinery and plant at the pumping stations of the Board, providing extra pumping stations and machinery where necessary, and preparing and providing electrical power for use at any such pumping station:
+  - (iii) in providing and laying extra main delivery pipes from pumping stations to the Board's sewage farm at Bromley:
+  - (iv) in the preparation of land at the said sewage farm for treatment of sewage:
+  - (v) for such other purposes connected with the Board's drainage and sewerage systems as the Board may think desirable:
+- (i) treat and deal with in such manner as the Board thinks fit all sewage, refuse, and other matter, whether for the purpose of deodorising, disinfecting, or destroying it, or of converting it into fertiliser or any other marketable product and selling or otherwise dealing in the same; and shall not be liable, except in compensation under [section 56](#DLM55217), for any nuisance or injury necessarily created or caused in so doing.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(g): amended, on 18 July 1969, by section 8 of the Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L)).
+
+</details>
+
+<a id="DLM54706"></a>
+
+#### 28A Board may construct and repair drains or sewers on private lands
+
+(1) The Board may cause to be constructed, of such dimensions and such materials as it thinks fit, upon or under any private lands or buildings within the district all such drains or sewers as the Board from time to time thinks needful for the efficient drainage or sewerage of the district, subject to the provisions set out in subsection (2).
+
+(2) Before the Board constructs any such drain or sewer as is referred to in subsection (1), the following conditions shall be complied with:
+
+- (a) a plan and description of the drain or sewer, showing how it affects any such lands, shall be deposited for public inspection at the office of the Board or at some place within the district:
+- (b) the Board shall give notice in writing to the occupier of the lands, and also to the owner when known, of the intention to construct the drain or sewer, and shall refer in the notice to the plan and description, and state where the same are on view:
+- (c) if within 1 month after the notice is given the occupier or owner serves on the Board a written objection to the proposed work, the Board shall appoint a day for hearing the objection, and shall give notice of the same to the objector:
+- (d) the Board shall hold a meeting on the day so appointed, and may, after hearing any person making any objection, if present, determine to abandon the work proposed, or to proceed therewith, with or without such alterations as the Board thinks fit:
+- (e) after notices under the provisions of paragraph (b) have been given and all objections disposed of, the Board may cause a certificate over the signature of its Secretary describing such drains or sewers and with a plan defining the line of the same endorsed thereon to be prepared and deposited in the office of the District Land Registrar or the Registrar of Deeds at Christchurch; and where the land referred to in such certificate is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall register against the title to the land a memorial of such certificate, and in every other case the Registrar of Deeds shall cause an entry thereof to be made under the proper head or title in the index book of the Deeds Register Office:
+
+  provided that, if at any time after the issue of a certificate under the provisions of this paragraph it is found that the line of such drain or sewer will not pass through such land or any part thereof or that an error in form or substance exists in or in relation to such certificate, the Board may revoke the certificate wholly or so far as it thinks necessary by the depositing at the office of the District Land Registrar or the Registrar of Deeds at Christchurch of a subsequent certificate, and the former certificate shall thereupon to the extent to which it has been so revoked be void and of no effect as from the date thereof as if it had not been issued or made; and any registration which has been effected by the District Land Registrar and any entry in the index book which has been made by the Registrar of Deeds shall thereupon be cancelled by the Registrar concerned and be deemed to have been of no effect as from the date of the making of the former certificate to the extent to which the said certificate has been so revoked:
+
+  provided also that the District Land Registrar shall be under no obligation to note the registration against the duplicate original copy of any certificate of title affected nor to call in the duplicate for that purpose.
+
+(3) Every such drain or sewer under any building shall, throughout so much of its length as passes under that building, be constructed of brick, concrete, stone, tiles, or cast iron.
+
+(4) Every sewer shall be wholly enclosed and covered in.
+
+(5) The Board may from time to time alter, renew, repair, and cleanse any such drain or sewer constructed on private land.
+
+(6) The Board, its agents, officers, and workmen may enter upon such private land as may be necessary for the performance of any matter or thing authorised by this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: inserted, on 13 September 1957, by section 3 of the Christchurch District Drainage Amendment Act 1957 (1957 No 5 (L)).
+- Section 28A(2)(e): inserted, on 30 September 1960, by section 3 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 28A(6): inserted, on 3 May 1975, by section 2 of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
+
+<a id="DLM54710"></a>
+
+#### 28B Diversion of sewers, etc
+
+(1) If any person proposes to erect any building or to carry out any works in such location and at such levels that the diversion, alteration, or replacement of any of the sewers, drains, or other structures of or under the control of the Board appears to be essential to the construction of any such building or works, that person shall notify the Board of his proposals, and if the Board is satisfied that it is practicable for its sewer, drain, or structure to be diverted, altered, or replaced without material interference with the services for which it is responsible and that it is reasonable that this be done, it may enter into an agreement with that person as to the manner and condition under which the sewer, drain, or structure shall be diverted, altered, or replaced.
+
+(2) The cost of diverting, altering, or replacing the sewer, drain, or other structure of or under the control of the Board, or such part of the cost as the Board shall determine and all other costs which the Board may incur in any wise incidental thereto, shall in such case be paid to the Board by that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: inserted, on 30 September 1960, by section 4 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
+
+<a id="DLM54712"></a>
+
+#### 28C Board may cover in watercourses and drains
+
+(1) The Board may enclose and cover in any watercourse or drain within the district.
+
+(2) [Section 28A(2)](#DLM54706), with the necessary modifications, shall apply in respect of all works proposed to be carried out under subsection (1).
+
+(3) Where the Board incurs any expenditure in enclosing and covering in any watercourse or drain pursuant to subsection (1), each owner of land benefited or likely to be benefited from the enclosing and covering in of the watercourse or drain, shall, if the Board so requires, pay to the Board on account of betterment the amount of the increased value thereby given, or likely to be given, to his land, or such smaller amount as the Board thinks fit.
+
+(4) Subsections (3) to (10) of [section 326](../../public/1974/66-local-government-act-1974.md#DLM420421) of the Local Government Act 1974, as far as they are applicable and with the necessary modifications, shall apply with respect to every claim for betterment under this section as if it were a claim for betterment under the said section 326 and as if the reference in subsection (4) of the said section 326 to the widening of a road or part of a road was a reference to the enclosing and covering in of a watercourse or drain.
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: inserted, on 22 November 1985, by section 4 of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+
+</details>
 
 <a id="DLM54714"></a>
 
-#### 29 Power of Board to enter on lands.
+#### 29 Power of Board to enter on lands
 
 (1) For the purposes of any inspection, survey, or inquiry directed as necessary under any of the provisions of this Act, the Board may, by itself, its agents, officers, and workmen, enter upon any lands or premises in the district within or upon which it is proposed that any works shall be executed under this Act, or any lands and premises adjoining thereto; and, if necessary, dig or bore therein, and also examine any weir, sluice, or floodgate erected in or upon any river or stream which it deems to be necessary to examine; and open or raise any such floodgate or sluice for the purposes of any such inquiry, and make any soundings or bore the bed or channel of any part of any such river or any mill course connected therewith.
 
-(2) The Board, its agents, officers, and workmen may enter upon such lands as aforesaid and do all necessary matters and things authorized by this Act previously to or pending the decision upon any claim for compensation in respect of such matters as aforesaid.
+(2) The Board, its agents, officers, and workmen may enter upon such lands as aforesaid and do all necessary matters and things authorised by this Act previously to or pending the decision upon any claim for compensation in respect of such matters as aforesaid.
 
 <a id="DLM54715"></a>
 
-#### 30 Power to take land.
+#### 30 Power to take land
 
-The Board may take, in the manner provided by the Public Works Act 1928, and hold any lands within the district which in its opinion are required for the purposes authorized by this Act.
+The Board may take, in the manner provided by the Public Works Act 1928, and hold any lands within or without the district which in its opinion are required for the purposes authorised by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 26 August 1966, by section 5 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+
+</details>
 
 <a id="DLM54718"></a>
 
-#### 31 Board may provide offices.
+#### 31 Board may provide offices
 
 (1) The Board may from time to time provide and maintain public offices, within or without the district, with fitting furniture for the same, for holding its meetings and transacting its business and for the use of its officers and for any other purposes, and may take, purchase, or take on lease land or buildings for such purpose, or may cause buildings to be erected on any land belonging to the Board, or may add to, alter, or improve any such building.
 
 (2) The Board may, in addition to the powers hereby conferred or in lieu thereof, as it may determine, enter into such arrangements as it may deem necessary with any local authority for the use on such terms as may be agreed upon of portion of the offices of that local authority and of furniture for the same for the purposes of transacting the business of the Board or holding its meetings.
 
+<a id="DLM54719"></a>
+
+#### 31A Power to acquire land and erect dwellings for employees
+
+(1) The Board may from time to time:
+
+- (a) acquire land and erect dwellings thereon for occupation by persons in the employment of the Board:
+- (b) erect, on any land vested in the Board, not being land held in trust for any special purpose, dwellings for occupation by persons in the employment of the Board:
+- (c) purchase, either within the district or adjacent thereto, lands with dwellings thereon, for occupation by persons in the employment of the Board:
+- (d) purchase dwellings for removal to any land vested in the Board, not being land held in trust for any special purpose, so that they may be made available for occupation by persons in the employment of the Board:
+- (e) convert any building for the purpose of occupation by any person in the employment of the Board:
+- (f) alter, enlarge, repair, and improve any dwelling erected or acquired by the Board from time to time pursuant to this section:
+- (g) advance money to any person in the employment of the Board to enable him to erect a dwelling on any land of which he is the owner or to acquire land with a suitable dwelling already erected thereon, and provide for the repayment of any such advance with interest by instalments.
+
+(2) The Board may dispose of any dwelling and the land appurtenant thereto to any person in the employment of the Board by way of sale or lease, or upon any tenancy.
+
+(3) If any dwelling acquired or erected or converted by the Board for the purposes of this Act is no longer required for such purposes, the Board may sell, let, exchange, or otherwise dispose of it in such manner and on such terms as the Board thinks fit.
+
+(4) The purposes specified in subsection (1) shall be deemed to be purposes for which the Board may borrow money pursuant to [section 63](#DLM55236).
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 13 September 1957, by section 2 of the Christchurch District Drainage Amendment Act 1957 (1957 No 5 (L)).
+
+</details>
+
 <a id="DLM54721"></a>
 
-#### 32 Power to make drains.
+#### 32 Power to make drains
 
 (1) If any land within the district is not, as to the drainage of surface and storm water and water beneath the surface, drained by some efficient drain communicating with some public sewer or public drain used or made under the authority of this Act, the Board may construct, through any land lying between such first mentioned land and the nearest such public sewer or drain, an efficient drain suited for draining therefrom and from the intermediate land such surface and storm water and water beneath the surface as aforesaid, but so that such drain shall not pass through or under any house, building, or other like structure.
 
 (2) The expenses of the construction and maintenance of any such drain shall be borne—
 
-- (a) By the owners of the land through which the said drain is constructed; and
-- (b) By the owners of the land adjoining the land through which the said drain is constructed,—
+- (a) by the owners of the land through which the said drain is constructed; and
+- (b) by the owners of the land adjoining the land through which the said drain is constructed,—
 
 in proportion to the degree of benefit conferred on the separate owners by such drain. The Board shall by resolution apportion to each such separate owner the amount of such expenses payable by him as aforesaid.
 
-(3) The decision of the Board under subsection two of this section as to the apportionment among the owners referred to in the said subsection two of the expenses of the construction and maintenance of any drain constructed by the Board shall be final and binding on each separate owner, and the amount of the expenses so apportioned by the Board to such owner shall be a debt due to the Board from the owner. If the amount is not paid within fourteen days after demand for payment thereof has been made by the Board, it shall be deemed to have been advanced to the owner by the Board.
+(3) The decision of the Board under subsection (2) as to the apportionment among the owners referred to in the said subsection (2) of the expenses of the construction and maintenance of any drain constructed by the Board shall be final and binding on each separate owner, and the amount of the expenses so apportioned by the Board to such owner shall be a debt due to the Board from the owner. If the amount is not paid within 14 days after demand for payment thereof has been made by the Board, it shall be deemed to have been advanced to the owner by the Board.
 
 (4) Any resolution of the Board apportioning the expenses of the construction and maintenance of such drain may be proved for the purposes of any judicial proceedings by the production of a copy of the resolution certified as correct by the Chairman of the Board for the time being.
 
 <a id="DLM54722"></a>
 
-#### 33 Board may give second notice varying first notice as to acquiring land.
+#### 33 Board may give second notice varying first notice as to acquiring land
 
-If after giving notice of its intention to take any land, or if after entering into any contract for the purchase, acquisition, or user of land, or otherwise in respect of land, the Board upon further consideration, or within six months after any such notice or contract was given or entered into, thinks that it will be unnecessary or inexpedient to acquire, take, or injure the whole or any part of any land named or described in such notice or contract, it may cause a notice (in this section referred to as the second notice) to be served upon the person or persons who is or are, or appear by the said notice or contract to be, interested in the land stating that the same or what part (if any) thereof will not be acquired, taken, or injured, as the case may be; and the notice or contract, or such part thereof as is mentioned in the second notice, in so far as the same relates to land not required to be acquired, taken, or injured as aforesaid, shall be void and of no effect; and in case a part only of any such notice or contract becomes void as aforesaid, the Board shall fix and ascertain the portion of the sum mentioned in any such notice or contract which it claims should be deducted on account of the land not required to be taken or injured, and, if necessary, apportion the residue amongst the persons entitled thereto, and the Board shall amend such notice or contract accordingly; and such amended notice or contract shall be deemed to be the original notice or contract, as the case may be, entered into by the Board:
+If after giving notice of its intention to take any land, or if after entering into any contract for the purchase, acquisition, or user of land, or otherwise in respect of land, the Board upon further consideration, or within 6 months after any such notice or contract was given or entered into, thinks that it will be unnecessary or inexpedient to acquire, take, or injure the whole or any part of any land named or described in such notice or contract, it may cause a notice (in this section referred to as the **second notice**) to be served upon the person or persons who is or are, or appear by the said notice or contract to be, interested in the land stating that the same or what part (if any) thereof will not be acquired, taken, or injured, as the case may be; and the notice or contract, or such part thereof as is mentioned in the second notice, in so far as the same relates to land not required to be acquired, taken, or injured as aforesaid, shall be void and of no effect; and in case a part only of any such notice or contract becomes void as aforesaid, the Board shall fix and ascertain the portion of the sum mentioned in any such notice or contract which it claims should be deducted on account of the land not required to be taken or injured, and, if necessary, apportion the residue amongst the persons entitled thereto, and the Board shall amend such notice or contract accordingly; and such amended notice or contract shall be deemed to be the original notice or contract, as the case may be, entered into by the Board:
 
-Provided that in all cases where the Board serves any such second notice, the person or persons interested in the land therein mentioned or affected thereby, and incurring any loss or expense in consequence of the Board having previously required the same, shall be entitled to compensation for such loss and expense; and if the amount thereof cannot be agreed upon, the same shall be ascertained and fixed by any Magistrate or two Justices within the district.
+provided that in all cases where the Board serves any such second notice, the person or persons interested in the land therein mentioned or affected thereby, and incurring any loss or expense in consequence of the Board having previously required the same, shall be entitled to compensation for such loss and expense; and if the amount thereof cannot be agreed upon, the same shall be ascertained and fixed by any District Court Judge or 2 Justices within the district.
+
+<details><summary>Amendment history</summary>
+
+- Section 33 proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM54724"></a>
 
-#### 34 Board may open up drains in streets or roads.
+#### 34 Board may open up drains in streets or roads
 
 The Board may from time to time open the ground for the purpose of making or changing the level of or otherwise amending or enlarging any sewer or drain under any public or private streets or roads within the district, with a view to improving the drainage of the said district:
 
-Provided that before interfering with any such public or private street or road the Board, except in cases of emergency, of which the Board shall be the sole judge, and except so far as concerns the laying and construction of a cross-sewer, shall give one week’s notice in writing to the local authority having control thereof, and shall in any case with all convenient speed reinstate and make good any such street or road that may be broken up or, at the option of the local authority, pay to it the cost of such reinstatement and making good, and shall indemnify such local authority in respect of any action, suit, claim, or demand arising directly or indirectly out of the work of the Board under this section:
+provided that before interfering with any such public or private street or road the Board, except in cases of emergency, of which the Board shall be the sole judge, and except so far as concerns the laying and construction of a cross-sewer, shall give 1 week's notice in writing to the local authority having control thereof, and shall in any case with all convenient speed reinstate and make good any such street or road that may be broken up or, at the option of the local authority, pay to it the cost of such reinstatement and making good, and shall indemnify such local authority in respect of any action, suit, claim, or demand arising directly or indirectly out of the work of the Board under this section:
 
-Provided also that the Board shall not interfere with any main highway within the meaning of the Main Highways Act 1922 without the prior consent of the Main Highways Board, which may be granted subject to such conditions, whether as to reinstatement or payment of any cost of reinstatement or otherwise, as the Main Highways Board thinks fit.
+provided also that the Board shall not interfere with any main highway within the meaning of the Main Highways Act 1922 without the prior consent of the Main Highways Board, which may be granted subject to such conditions, whether as to reinstatement or payment of any cost of reinstatement or otherwise, as the Main Highways Board thinks fit.
 
 <a id="DLM54725"></a>
 
-#### 35 Board may cause all drains to be kept in good repair.
+#### 35 Board may cause all drains to be kept in good repair
 
 The Board shall cause all watercourses, drains, or sewers vested in it or under its management to be constructed and kept so as not to be a nuisance or injurious to health, and to be properly cleared, cleansed, and emptied.
 
 <a id="DLM54726"></a>
 
-#### 36 Watercourses, drains, and sewers to be vested in Board.
+#### 36 Watercourses, drains, and sewers to be vested in Board
 
-All public drains and public sewers now made or hereafter to be made within the district, and all watercourses within the district, shall be and the same are hereby vested in the Board.
+All public drains and public sewers now made or hereafter to be made within the district, and all watercourses within the district, shall be and the same are hereby vested in the Board:
+
+provided that this section shall not operate and shall be deemed never to have operated so as to vest the fee simple of any land in the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 36 proviso: inserted, on 30 September 1960, by section 5 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
 
 <a id="DLM54728"></a>
 
-#### 37 Discharge of noxious matters into sea or watercourse.
+#### 37 Discharge of noxious matters into sea or watercourse
 
 (1) The Board may from time to time, in writing, require any person causing any noxious matters to be discharged, whether within or from within the district, into the sea, or into any estuary, watercourse, or stream, to supply correct information as to the volume, composition, and rate of discharge of such noxious matters, and failure by the person concerned to supply such information shall be an offence within the meaning of this section.
 
 (2) No person shall cause any noxious matters to be discharged, whether within or from within the district, into the sea, or into any estuary, watercourse, or stream, without the consent in writing of the Board and otherwise than in accordance with such conditions as to prior treatment of the effluent or as to maintenance of purity of the water into which such effluent is discharged as the Board may impose:
 
-Provided that where at the commencement of this Act any person is causing the discharge of noxious matters, no offence shall arise under this section until there has been failure for not less than six months to comply with any request or conditions notified in writing by the Board to the person concerned in respect of such discharge.
+provided that where at the commencement of this Act any person is causing the discharge of noxious matters, no offence shall arise under this section until there has been failure for not less than 6 months to comply with any request or conditions notified in writing by the Board to the person concerned in respect of such discharge.
 
-(3) The Board may from time to time, and, if the Minister of Marine so directs, shall, by notice in writing to the person concerned, vary or add to any conditions imposed under this section in respect of the discharge of any effluent:
+(3) The Board may from time to time, and, if the Minister of Works so directs, shall, by notice in writing to the person concerned, vary or add to any conditions imposed under this section in respect of the discharge of any effluent:
 
-Provided that no offence shall arise under this section in respect of any varied or new conditions until there has been failure for not less than six months from the date of notification thereof to comply with such varied or new conditions.
+provided that no offence shall arise under this section in respect of any varied or new conditions until there has been failure for not less than 6 months from the date of notification thereof to comply with such varied or new conditions.
 
-(4) Every person who offends against any provision of this section is liable to a fine not exceeding seventy pounds and, in the case of a continuing offence, to a further fine not exceeding two pounds for every day or part of a day during which the offence is continued.
+(4) Every person who offends against any provision of this section is liable to a fine not exceeding $2,000 and, in the case of a continuing offence, to a further fine not exceeding $100 for every day or part of a day during which the offence is continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 37(4): amended, on 3 May 1975, by section 7(a) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
 
 <a id="DLM54732"></a>
 
-#### 38 Discharge by Board of noxious matters into sea or watercourse.
+#### 38 Discharge by Board of noxious matters into sea or watercourse
 
-(1) The Board shall from time to time supply to the Secretary of Marine, at his written request, correct information as to the location, volume, composition, and rate of discharge of any effluents by which noxious matters are discharged within or from within the district, into the sea or into any estuary, watercourse, or stream.
+(1) The Board shall from time to time supply to the Commissioner of Works, at his written request, correct information as to the location, volume, composition, and rate of discharge of any effluents by which noxious matters are discharged within or from within the district, into the sea or into any estuary, watercourse, or stream.
 
-(2) The Board shall not itself cause any noxious matters to be discharged, whether within or from within the district, into the sea or into any estuary, watercourse, or stream, except with the consent in writing of the Minister of Marine and in accordance with such conditions as to prior treatment of any such effluent or as to maintenance of purity of water into which such effluent is discharged as the Minister may impose:
+(2) The Board shall not itself cause any noxious matters to be discharged, whether within or from within the district, into the sea or into any estuary, watercourse, or stream, except with the consent in writing of the Minister of Works and in accordance with such conditions as to prior treatment of any such effluent or as to maintenance of purity of water into which such effluent is discharged as the Minister may impose:
 
-Provided that where at the commencement of this Act the Board is causing the discharge of noxious matters, no offence by the Board shall arise under this section in respect of any such discharge, until there has been failure for six months to comply with a request or conditions notified in writing by such Minister in respect of such discharge.
+provided that where at the commencement of this Act the Board is causing the discharge of noxious matters, no offence by the Board shall arise under this section in respect of any such discharge, until there has been failure for 6 months to comply with a request or conditions notified in writing by such Minister in respect of such discharge.
 
-(3) The Minister of Marine may from time to time, by notice in writing to the Board, vary or add to any conditions imposed under this section in respect of the discharge by the Board of any effluent:
+(3) The Minister of Works may from time to time, by notice in writing to the Board, vary or add to any conditions imposed under this section in respect of the discharge by the Board of any effluent:
 
-Provided that no offence shall arise under this section in respect of any varied or new conditions until there has been failure by the Board for six months from the date of notification thereof to comply with such varied or new conditions.
+provided that no offence shall arise under this section in respect of any varied or new conditions until there has been failure by the Board for 6 months from the date of notification thereof to comply with such varied or new conditions.
 
-(4) The Minister of Marine may at any time make application to the Supreme Court or a Judge thereof, by summons, for an order requiring compliance with the provisions of this section or any conditions fixed as aforesaid, and the infliction of such penalties as the Court or Judge may deem appropriate for failure to so comply. Without prejudice to or limitation of any other remedy, any such failure shall be an offence within the meaning of this Act.
+(4) The Minister of Works may at any time make application to the High Court or a Judge thereof, by summons, for an order requiring compliance with the provisions of this section or any conditions fixed as aforesaid, and the infliction of such penalties as the court or Judge may deem appropriate for failure to so comply. Without prejudice to or limitation of any other remedy, any such failure shall be an offence within the meaning of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 38(2): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 38(3): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+- Section 38(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 38(4): amended, on 1 September 1972, by section 6(1) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+
+</details>
 
 <a id="DLM54737"></a>
 
-#### 39 Penalty for making drains without consent of Board.
+#### 39 Making drains, etc, without Board's consent an offence
 
-Any person (not being authorized for that purpose by the Board) who, without the consent of the Board, makes any drain into any watercourse, sewer, or drain vested in the Board, or who without such consent stops or obstructs any such watercourse, sewer, or drain, is liable to a fine not exceeding fifty pounds. The Board may cause any drain so made without its consent to be disconnected, or to be remade, in such manner as it thinks fit. All expenses incurred by the Board in disconnecting or remaking the said drain, or otherwise in connection therewith, shall be repaid to the Board by the person making such drain or causing such stoppage or obstruction, and may be recovered by process of law.
+(1) Any person (not being authorised by the Board for that purpose) who, without the written consent of the Board,—
+
+- (a) makes any drain into; or
+- (b) connects any private drain to; or
+- (c) stops or obstructs—
+
+any watercourse, sewer, drain vested in the Board, or private drain commits an offence and is liable on summary conviction to a fine not exceeding $500.
+
+(2) The Board may cause any drain, connection, stoppage, or obstruction made or caused in contravention of subsection (1) to be disconnected, remade, or removed in such manner as it thinks fit.
+
+(3) If any person acts in contravention of subsection (1) then, whether or not that person has been convicted of an offence under that subsection, the amount of all expenditure reasonably incurred by the Board under subsection (2) in relation to that contravention shall constitute a debt payable by that person to the Board and shall be recoverable accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: replaced, on 22 November 1985, by section 5 of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+
+</details>
 
 <a id="DLM54740"></a>
 
-#### 40 Board not liable for damage from overflow of river, &c.
+#### 40 Board not liable for damage from overflow of river, etc
 
 Nothing herein shall be construed to render the Board liable for any consequential damage which may happen to any land or other property through or by the accidental or tidal overflowing of any river, stream, estuary, or watercourse, or by the sudden breaking (not being due to any negligent act on the part of the Board in carrying out any work under this Act) of any bank, dam, sluice, or reservoir whatsoever, which under the provisions of this Act the Board may take upon itself the duty of regulating, maintaining, or making:
 
-Provided that if the owner or occupier of such land has given notice in writing to the Board warning it of the probability of such damage, or of the weakness or deficiency of any such dam, reservoir, bank, or sluice, and requiring the Board to strengthen, amend, or repair the same, and the Board has not within a reasonable time after the delivery of the said notice taken proper precautions to prevent such damage, then and in such case the amount of the consequential damage which shall happen through the neglect of the Board to take precautions shall be made good out of the rates to be levied by the Board under this Act.
+provided that if the owner or occupier of such land has given notice in writing to the Board warning it of the probability of such damage, or of the weakness or deficiency of any such dam, reservoir, bank, or sluice, and requiring the Board to strengthen, amend, or repair the same, and the Board has not within a reasonable time after the delivery of the said notice taken proper precautions to prevent such damage, then and in such case the amount of the consequential damage which shall happen through the neglect of the Board to take precautions shall be made good out of the rate revenue of the Board from rates set and assessed under the [Local Government (Rating) Act 2002](../../public/2002/6-local-government-rating-act-2002.md#DLM131393).
+
+<details><summary>Amendment history</summary>
+
+- Section 40 proviso: amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 40 proviso: amended, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
 
 <a id="DLM54743"></a>
 
-#### 41 Removal of obstructions by owner or occupier of land adjoining drain.
+#### 41 Removal of obstructions by owner or occupier of land adjoining drain
 
-(1) The Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the occupier, or the owner, of any land abutting upon any drain, watercourse, or sewer within the district to do any of the following acts:—
+(1) The Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the occupier, or the owner, of any land abutting upon any drain, watercourse, or sewer within the district to do any of the following acts:
 
-- (a) To remove, lower, or trim to the satisfaction of the Board any tree, hedge, or scrub on that land over-hanging the drain, watercourse, or sewer in cases where in the opinion of the Board such removal, lowering, or trimming is necessary in order to prevent injury being done to any drain, watercourse, or sewer:
-- (b) To cut down or grub up, as the Board directs, and remove all obstructions to the free flow of water or sewage in any drain, watercourse, creek, or sewer arising from the growth of plants or the spreading of roots, or otherwise howsoever on or from that land.
+- (a) to remove, lower, or trim to the satisfaction of the Board any tree, hedge, plant or scrub on that land overhanging the drain, watercourse, or sewer in cases where in the opinion of the Board such removal, lowering, or trimming is necessary in order to prevent injury being done to any drain, watercourse, or sewer or to enable the convenient cleaning, repair, or inspection thereof:
+- (b) to cut down or grub up, as the Board directs, and remove all obstructions to the free flow of water or sewage in any drain, watercourse, creek, or sewer arising from the growth of plants or the spreading of roots, or otherwise howsoever on or from that land.
 
-(2) Within ten days after service of any such order, the occupier or owner may, by complaint under the Justices of the Peace Act 1927, require the Board to appear before a Magistrate to show cause why the order should not be set aside, altered, modified, or amended.
+(2) Within 10 days after service of any such order, the occupier or owner may, by complaint under the Justices of the Peace Act 1927, require the Board to appear before a District Court Judge to show cause why the order should not be set aside, altered, modified, or amended.
 
-(3) On the hearing of the complaint the Magistrate (whose decision shall be final) shall determine whether the order should or should not be set aside, or in what respect it should be altered, modified, or amended.
+(3) On the hearing of the complaint the District Court Judge (whose decision shall be final) shall determine whether the order should or should not be set aside, or in what respect it should be altered, modified, or amended.
 
-(4) In any case where the Magistrate alters, modifies, or amends any such order, the order so altered, modified, or amended shall be and be deemed to be the order originally ordered by the Board.
+(4) In any case where the District Court Judge alters, modifies, or amends any such order, the order so altered, modified, or amended shall be and be deemed to be the order originally ordered by the Board.
 
-(5) If the occupier or owner fails within two months from the service of any order made by the Board or by the Magistrate, as the case may be, to do any act thereby required to be done, the owner or occupier shall be liable to a fine not exceeding one pound for every day thereafter during which such failure continues; and the Board may at any time thereafter enter on the land and carry out the provisions of the order and recover the cost from the owner or occupier. The said cost shall be a charge upon the land, and payment may be recovered and enforced in any manner by which payment of rates may be recovered or enforced under the Rating Act 1925.
+(5) If the occupier or owner fails within 2 months from the service of any order made by the Board or by the District Court Judge, as the case may be, to do any act thereby required to be done, the owner or occupier shall be liable to a fine not exceeding $100 for every day thereafter during which such failure continues; and the Board may at any time thereafter enter on the land and carry out the provisions of the order and recover the cost from the owner or occupier. Payment of the cost is a debt owing to the Board and, if unpaid, may be recovered in a court of competent jurisdiction.
 
-(6) In any case where the Board might make any such order as aforesaid in respect of any land, any ratepayer may by notice in writing request the Board to do so; and if for the space of twenty-eight days after the receipt of such notice the Board fails to comply therewith, the ratepayer may, by complaint under the Justices of the Peace Act 1927, call upon the Board to appear before a Magistrate and show cause why such notice should not be complied with. Upon the hearing of any such complaint the Magistrate shall determine whether and to what extent the notice should be complied with by the Board, and his decision shall be final, and the Board shall make an order in terms of such decision. Any order made by the Board pursuant to the Magistrate’s decision shall be subject to the provisions of subsections two to five of this section.
+(6) In any case where the Board might make any such order as aforesaid in respect of any land, any ratepayer may by notice in writing request the Board to do so; and if for the space of 28 days after the receipt of such notice the Board fails to comply therewith, the ratepayer may, by complaint under the Justices of the Peace Act 1927, call upon the Board to appear before a District Court Judge and show cause why such notice should not be complied with. Upon the hearing of any such complaint the District Court Judge shall determine whether and to what extent the notice should be complied with by the Board, and his decision shall be final, and the Board shall make an order in terms of such decision. Any order made by the Board pursuant to the District Court Judge's decision shall be subject to the provisions of subsections (2) to (5).
 
 (7) For the purposes of this section—
 
-“Cut down” means to cut down and keep cut down the stem and roots of any plants so as to prevent their throwing out any leaf, offshoot, or flower:
+**cut down** means to cut down and keep cut down the stem and roots of any plants so as to prevent their throwing out any leaf, offshoot, or flower
 
-“Plant” means gorse, sweetbrier, blackberry, acacia, broom, or fennel.
+**plant** means gorse, sweetbrier, blackberry, acacia, broom, or fennel.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(a): amended, on 30 September 1960, by section 6(a) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 41(1)(a): amended, on 30 September 1960, by section 6(b) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 41(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 41(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 41(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 41(5): amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 41(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 41(5): amended, on 3 May 1975, by section 7(b) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+- Section 41(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM54756"></a>
 
-#### 42 Additional powers of Board to require owner to carry out works.
+#### 42 Additional powers of Board to require owner to carry out works
 
-(1) The Board may by notice in writing require the owner of any property rateable under the authority of this Act to do all or any of the following things, namely:—
+(1) The Board may by notice in writing require the ratepayer for a rating unit under the [Local Government (Rating) Act 2002](../../public/2002/6-local-government-rating-act-2002.md#DLM131393) to do all or any of the following things, namely:
 
-- (a) Provide, construct, and lay any new private drains or sewers from any part or parts of his premises, and connect such new private drains or sewers with such public drain or sewer as the Board shall direct:
-- (b) Cleanse, repair, maintain, and relay and alter the course and direction and outfall of, or take up and disconnect, any existing private drain or sewer of or belonging to such premises:
-- (c) Connect any existing private drain or sewer with any public drain or sewer other than the public drain or sewer with which the same shall previously have been connected:
-- (d) Provide and affix in or to such existing private drain or sewer or in or to any such new private drain or sewer all such traps, methods of ventilation, and other sanitary appliances whatsoever as the Board shall direct:
-- (e) Connect or disconnect any existing or new private drain or sewer with or from any bath, water closet, urinal, sink, grease trap, or other sanitary appliance:
-- (f) Provide any water closet, urinal, or other sanitary appliance with a proper and sufficient supply of water with which to flush the same:
-- (g) Execute, provide, and do generally any works, materials, and things which in the opinion of the Board shall be necessary or expedient for the effective drainage or sewerage of such premises and every part thereof.
+- (a) provide, construct, and lay any new private drains or sewers from any part or parts of his premises, and connect such new private drains or sewers with such public drain or sewer as the Board shall direct:
+- (b) cleanse, repair, maintain, and relay and alter the course and direction and outfall of, or take up and disconnect, any existing private drain or sewer of or belonging to such premises:
+- (c) connect any existing private drain or sewer with any public drain or sewer other than the public drain or sewer with which the same shall previously have been connected:
+- (d) provide and affix in or to such existing private drain or sewer or in or to any such new private drain or sewer all such traps, methods of ventilation, and other sanitary appliances whatsoever as the Board shall direct:
+- (e) connect or disconnect any existing or new private drain or sewer with or from any bath, water closet, urinal, sink, grease trap, or other sanitary appliance:
+- (f) provide any water closet, urinal, or other sanitary appliance with a proper and sufficient supply of water with which to flush the same:
+- (g) execute, provide, and do generally any works, materials, and things which in the opinion of the Board shall be necessary or expedient for the effective drainage or sewerage of such premises and every part thereof.
+
+(1A) The Board may, in the exercise of the powers conferred upon it by subsection (1), instead of requiring several owners each to provide, construct, and lay a private drain, and to connect that private drain with any public drain or sewer as provided in that subsection, require those owners—
+
+- (a) jointly to provide, construct, and lay a common private drain through such of the separately owned lands as the Board thinks fit, and to connect that private drain with any public drain or sewer as aforesaid; and
+- (b) severally to provide, construct, and lay a private drain from the land or building of which each is the owner, and to connect the same with the common private drain.
+
+(1B) The powers conferred upon the Board by paragraphs (b), (c), (d), (e), and (g) of subsection (1) may also be exercised with respect to private drains provided, constructed, and laid under subsection (1A), whether provided, constructed, and laid before or after the commencement of this subsection.
+
+(1C) Notwithstanding anything contained in subsections (1), (1A), and (1B), no owner shall be required—
+
+- (a) to construct any private drain, other than a common drain, to connect with any public drain or the sea at a point more than 100 feet from his land; or
+- (b) to construct any private drain for the drainage of a building if the nearest part of the building is situated more than 200 feet from the public drain, watercourse, street channel, or sea to which it is required to be connected.
 
 (2) Every such notice as aforesaid shall specify the works, materials, and things to be executed, provided, and done thereunder, and the public drain or sewer with which any private drain or sewer shall be required to be connected, and shall specify a time within which the said works, materials, and things shall be so executed, provided, and done.
 
 (3) Any notice, order, or direction purporting to be given or made by or with the authority of the Board or any officer thereof shall be deemed to be a notice within the meaning of this Act without proof of such authority, and the issue thereof by any officer of the Board shall be conclusive evidence of the authority of the officer to issue it, unless it is proved to have been issued contrary to the directions of the Board.
 
-(4) Any person who fails to comply with the requirements of the Board, as set out in any such notice, in the manner and within the time stipulated in such notice shall be liable to a fine not exceeding fifty pounds.
+(4) Any person who fails to comply with the requirements of the Board, as set out in any such notice, in the manner and within the time stipulated in such notice shall be liable to a fine not exceeding $200.
 
-(5) Whenever under this Act or under any other Act, or under any by-laws of the Board, the owner of any premises in the district is required by the Board or is otherwise liable to execute, provide, or do any works, materials, or things on or in connection with the premises with respect to the drainage, sewerage, or sanitation thereof, and makes default in executing, providing, or doing the works, materials, or things, or any of them, or any part thereof, within the time specified for that purpose by any notice served on such owner by the Board, then the Board may itself execute, provide, or do, or cause to be executed, provided, or done, such works, materials, or things, or such of them or such part thereof as shall not have been executed, provided, or done by the owner; and in connection therewith the following provisions shall apply, namely:—
+(5) Whenever under this Act or under any other Act, or under any bylaws of the Board, the owner of any premises in the district is required by the Board or is otherwise liable to execute, provide, or do any works, materials, or things on or in connection with the premises with respect to the drainage, sewerage, or sanitation thereof, and makes default in executing, providing, or doing the works, materials, or things, or any of them, or any part thereof, within the time specified for that purpose by any notice served on such owner by the Board, then the Board may itself execute, provide, or do, or cause to be executed, provided, or done, such works, materials, or things, or such of them or such part thereof as shall not have been executed, provided, or done by the owner; and in connection therewith the following provisions shall apply, namely:
 
-- (a) The Board’s Engineer shall certify in writing, under his hand, the cost of the works, materials, or things so executed, provided, or done by the Board and the date when they were so executed, provided, or done, and that certificate shall be *prima facie* evidence of such cost and date as aforesaid:
-- (b) The cost of works, materials, and things executed, provided, and done by the Board as aforesaid shall be a debt due to the Board from the owner, and shall until payment thereof be a first charge upon the premises on or in connection with which the works, materials, or things were executed, provided, or done, and, if the debt is not paid within fourteen days after demand has been made by the Board for payment thereof, shall be deemed to be an advance made by the Board under the provisions of section forty-nine of this Act:
-- (c) Any notice, demand, order, requirement, or direction required or authorized by the said Acts or the said by-laws to be given or made by the Board, or by any officer thereof, may be served personally upon the person to or upon whom it is to be given or made or by a registered letter addressed to that person at his usual address or the address last known to the Board, or at the premises to which the notice, demand, order, requirement, or direction relates:
-- (d) In the event of there being any doubt as to who is the owner of any premises, or in the event of the owner of any premises being dead or absent from New Zealand, or if for any reason the Board is unable to serve any notice, demand, order, requirement, or direction on the owner of any premises, then the notice, demand, order, requirement, or direction may be served by registered letter addressed to the person whose name appears in respect of the premises to which the notice, demand, order, requirement, or direction relates in the occupier’s column on the valuation roll for the district:
-- (e) Any notice or other document sent by registered letter as aforesaid shall be deemed to have been served at the time when the registered letter would in the ordinary course of post be delivered:
-- (f) For the purpose of executing, providing, or doing such works, materials, or things as aforesaid the Board may, by its surveyors, engineers, agents, contractors, officers, workmen, or any other persons authorized by the Board, enter upon the premises on or in connection with which they are to be executed, provided, or done:
-- (g) Any owner or occupier of any premises who refuses to permit or allow the Board, or any of its officers, agents, servants, or persons authorized by it so to do, to enter thereon as aforesaid, and every person who obstructs the Board or any of its officers, agents, servants, or authorized persons in the exercise of their powers, shall be guilty of an offence and shall be liable to a fine not exceeding twenty pounds for each offence.
+- (a) the Board's Engineer shall certify in writing, under his hand, the cost of the works, materials, or things so executed, provided, or done by the Board and the date when they were so executed, provided, or done, and that certificate shall be prima facie evidence of such cost and date as aforesaid:
+- (b) the cost of works, materials, and things executed, provided, and done by the Board as aforesaid shall be a debt due to the Board from the owner, and shall until payment thereof be a first charge upon the premises on or in connection with which the works, materials, or things were executed, provided, or done, and, if the debt is not paid within 14 days after demand has been made by the Board for payment thereof, shall be deemed to be an advance made by the Board under the provisions of [section 49](#DLM54788):
+- (c) any notice, demand, order, requirement, or direction required or authorised by the said Acts or the said bylaws to be given or made by the Board, or by any officer thereof, may be served in the manner referred to in [section 71A](#DLM55261):
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) for the purpose of executing, providing, or doing such works, materials, or things as aforesaid the Board may, by its surveyors, engineers, agents, contractors, officers, workmen, or any other persons authorised by the Board, enter upon the premises on or in connection with which they are to be executed, provided, or done:
+- (g) any owner or occupier of any premises who refuses to permit or allow the Board, or any of its officers, agents, servants, or persons authorised by it so to do, to enter thereon as aforesaid, and every person who obstructs the Board or any of its officers, agents, servants, or authorised persons in the exercise of their powers, shall be guilty of an offence and shall be liable to a fine not exceeding $200 for each offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 42(1A): inserted, on 30 September 1960, by section 7(1) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 42(1B): inserted, on 30 September 1960, by section 7(1) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 42(1C): inserted, on 30 September 1960, by section 7(1) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 42(4): amended, on 3 May 1975, by section 7(c) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+- Section 42(5)(c): replaced, on 30 September 1960, by section 7(2) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 42(5)(d): repealed, on 30 September 1960, by section 7(2) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 42(5)(e): repealed, on 30 September 1960, by section 7(2) of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 42(5)(g): amended, on 3 May 1975, by section 7(d) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
+
+<a id="DLM54765"></a>
+
+#### 42A Special provisions as to private drains serving several separately owned premises
+
+(1) Where any private drain, whether provided, constructed, and laid before or after the commencement of this section, passes through or serves several separately owned premises, or any new private drain is required by the Board so to pass through or serve such premises, the Board may, pursuant to a resolution in that behalf of which notice shall be given to the owners of the lands affected, execute, provide, and do all or any of the works, materials, and things which the Board deems necessary in order that the drain shall be efficient and without nuisance.
+
+(2) The Board may impose upon the owners of the several premises all or any part of the cost of the works, materials, or things in such proportions as the Secretary certifies to be reasonable.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 30 September 1960, by section 8 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
 
 <a id="DLM54767"></a>
 
-#### 43 Removal of obstructions by owners of such obstruction, &c.
+#### 43 Removal of obstructions by owners
 
-(1) The Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the immediate removal from any creek, watercourse, or open drain of any obstruction to the free flow of water or sewage, whether by way of refuse, discarded articles, animals, or any other thing whatsoever.
+(1) Subject to the provisions of the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) and of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Board may, by order in writing under the hand of the Chairman or Secretary or Engineer, require the carrying out within a time specified in such order (being not less than 24 hours after the service of the order) of all or any of the following works:
 
-(2) The order may be directed to the owner of the thing causing the obstruction or to the owner or occupier of the land abutting the creek, watercourse, or open drain at the point where the obstruction occurs.
+- (a) the removal from any watercourse of any obstruction to the free flow of water or sewage in the watercourse:
+- (b) the construction, maintenance, renewal, or removal of, or other specified dealing with, any crossings, structures, or things of any kind whatsoever in, over, or under any watercourse, either wholly or in part:
+- (c) the removal or other specified treatment of, or dealing with, plants, weeds, growths, structures, or things of any kind whatsoever within such distance of any watercourse as to obstruct or be likely to obstruct the free flow of water or sewage in the watercourse.
 
-(3) If the person to whom the order is directed fails to comply with it within twenty-four hours after the receipt of the order, he shall be liable to a fine not exceeding ten pounds, and to a further fine not exceeding ten shillings for each day during which such failure continues; and the Board may itself carry out the order and recover the cost of so doing from the person to whom the order is directed.
+(2) Any such order may be directed—
+
+- (a) to the owner or occupier of any land abutting the watercourse at the point at which such obstruction or likely obstruction or structure or thing exists or is required to be constructed; or
+- (b) to the owner of such obstruction or likely obstruction or structure or thing.
+
+(3) If the person to whom such order is directed fails to comply with the same within such time as is specified in the order he shall be liable to a fine not exceeding $100, and to a further fine not exceeding $10 for every day or part of a day during which such failure continues; and the Board may itself carry out the works specified in such order and recover the cost of so doing from the person to whom the order was directed.
+
+<details><summary>Amendment history</summary>
+
+- Section 43: replaced, on 3 August 1979, by section 3(1) of the Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L)).
+- Section 43(1): amended, on 1 October 1991, pursuant to [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
+
+<a id="DLM54775"></a>
+
+#### 43A Tree roots obstructing watercourses
+
+(1) The Board may, by notice in writing under the hand of the Chairman, Secretary, or Engineer, require the occupier or, in the case where there is no occupier, the owner of any land within the district to cut down or remove any tree on that land the roots of which in the opinion of the Board enter or are likely to enter any watercourse under the control of the Board.
+
+(2) Within 28 days after the service of the notice, the occupier or owner, as the case may be, may object in writing to the Board against the requirements of the notice, and the notice shall thereupon be deemed to be suspended pending the determination of the objection or, where application is made to the court to confirm the notice, pending the decision of the court.
+
+(3) Where any such objection is received by the Board, the Board shall forthwith inquire into and dispose of the objection.
+
+(4) Where on inquiry into the objection the Board reaffirms its requirements, it may enter into an agreement with the occupier or owner, as the case may be, for the cutting down or removal of the tree at the expense, in whole or in part, of the Board.
+
+(5) Where the Board reaffirms its requirements and no such agreement has been entered into, the Board shall apply to a District Court for an order confirming the notice.
+
+(6) On the hearing of the application, the court, whose decision shall be final, may—
+
+- (a) confirm the notice; or
+- (b) set aside the notice; or
+- (c) set aside the notice, and make an order authorising the Board, on giving not less than 14 days' notice to the occupier or owner, as the case may be, to enter upon the land and cut down or remove the tree at the expense of the Board.
+
+(7) Where—
+
+- (a) in any case in which no such objection is made, the occupier or owner, as the case may be, fails to do any act in compliance with the notice within 42 days after the service of the notice; or
+- (b) in any case in which objection is made, the notice is confirmed by the court and the occupier or owner, as the case may be, fails to do any act in compliance with the notice within 14 days after the giving of the decision of the court,—
+
+the Board may enter upon the land and do that act and recover the cost from him.
+
+(8) The said cost shall be a charge on the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 43A: inserted, on 26 August 1966, by section 7 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 43A(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM54778"></a>
 
-#### 44 Power to construct cross sewers.
+#### 44 Power to construct cross sewers
 
 (1) Wherever any premises are to be connected with any sewer of the Board, the Board shall construct all cross sewers.
 
 (2) The Board shall construct a cross sewer in any road or street in the district to the boundary of any land abutting on the road or street when requested so to do in writing by the owner of that land.
 
-(3) The cost of such cross sewer as aforesaid shall be fixed by the Board, whose decision in that respect shall be final, and shall be a debt due to the Board from the owner of the land to the boundary of which the cross sewer is made, and, if the debt is not paid within fourteen days after demand has been made by the Board for payment thereof, shall be deemed to be an advance made by the Board under the provisions of section forty-nine of this Act.
+(3) The cost of such cross sewer as aforesaid shall be fixed by the Board, whose decision in that respect shall be final, and shall be a debt due to the Board from the owner of the land to the boundary of which the cross sewer is made, and, if the debt is not paid within 14 days after demand has been made by the Board for payment thereof, shall be deemed to be an advance made by the Board under the provisions of [section 49](#DLM54788).
 
 (4) The Board shall undertake the structural maintenance of all cross sewers in the district.
 
 <a id="DLM54779"></a>
 
-#### 45 Power to construct dams.
+#### 45 Power to construct dams
 
-(1) The Board, without being liable to pay any compensation or damages in respect of so doing, may from time to time at the request and cost of any person or local authority and with the prior consent of the Minister of Marine, make and erect, or cause to be made and erected, dams across and in the bed of the River Avon or any other river within the Board’s district, notwithstanding that they may not be required for the purposes of this Act.
+(1) The Board, without being liable to pay any compensation or damages in respect of so doing, may from time to time at the request and cost of any person or local authority and with the prior consent of the Minister of Transport, make and erect, or cause to be made and erected, dams across and in the bed of the River Avon or any other river within the Board's district, notwithstanding that they may not be required for the purposes of this Act.
 
-(2) The top of any dam constructed in the River Avon under the authority of this section shall not be more than six inches above the level of the river at the site of the dam in the month of June, nineteen hundred and twenty-seven, as determined by a series of levels taken by the Board in that month and duly recorded by the Board.
+(2) The top of any dam constructed in the River Avon under the authority of this section shall not be more than 6 inches above the level of the river at the site of the dam in the month of June 1927 as determined by a series of levels taken by the Board in that month and duly recorded by the Board.
 
 (3) All dams shall be so constructed as to be movable or capable of being opened to allow the free passage of boats or other water craft which owing to their size or weight are not able to pass over the dam, or to allow the free flow of the river, or for other purposes.
 
 (4) The Board shall provide suitable facilities to enable row boats or other small water craft to pass over such dam.
 
+<details><summary>Amendment history</summary>
+
+- Section 45(1): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+
+</details>
+
 <a id="DLM54782"></a>
 
-#### 46 Power to alter or remove dams.
+#### 46 Power to alter or remove dams
 
-The Board may from time to time alter the position of or remove any dam.
+(1) The Board may from time to time alter the position of or remove any dam whether or not the dam was made or erected by the Board in exercise of the powers conferred on it by [section 45](#DLM54779) or otherwise or by any other person.
+
+(2) Without limiting the provisions of [section 56](#DLM55217), it is hereby declared that every person having any estate or interest in any land damaged or injuriously affected by the exercise of the powers given by subsection (1) of this section shall be entitled to full compensation from the Board, and sections 56 and 57 shall apply accordingly with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 46: replaced, on 18 July 1969, by section 9 of the Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L)).
+
+</details>
 
 <a id="DLM54784"></a>
 
-#### 47 Maintenance, repair, and upkeep of dams.
+#### 47 Maintenance, repair, and upkeep of dams
 
 The maintenance, repair, and upkeep of dams shall be borne and paid for by the person or local authority at whose request the dams were erected by the Board.
 
 <a id="DLM54785"></a>
 
-#### 48 Power to charge fees and make by-laws concerning dams.
+#### 48 Power to charge fees and make bylaws concerning dams
 
-The Board is hereby empowered to charge fees for the opening and closing of or haulage over dams, and may, with the prior consent of the Minister of Marine and subject to such conditions and restrictions as he may impose, make by-laws to regulate the use of dams and for fixing the fees to be paid to the Board for the opening and closing of or haulage over dams.
+The Board is hereby empowered to charge fees for the opening and closing of or haulage over dams, and may, with the prior consent of the Minister of Transport and subject to such conditions and restrictions as he may impose, make bylaws to regulate the use of dams and for fixing the fees to be paid to the Board for the opening and closing of or haulage over dams.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
+
+</details>
 
 <a id="DLM54788"></a>
 
-#### 49 Advances to owners.
+#### 49 Advances to owners
 
-The Board may from time to time make advances out of any fund at its disposal, including moneys borrowed for the purpose under the authority of this Act, to the owner of any land rateable under the authority of this Act, for the purpose of enabling that owner—
+(1) The Board may from time to time make advances, out of any fund at its disposal (including money borrowed for the purpose under the authority of this Act), to the owner or tenant of any land rateable under this Act for the purpose of enabling that owner or tenant—
 
-- (a) To pay his share of the expenses of the construction of any drain made by the Board under the powers of this Act; or
-- (b) To connect the land, building, or premises of that owner, or any part thereof, with any efficient drain, public watercourse, or public sewer, or drain, or to pay for the cost of construction of any cross sewer, or to fix, furnish, repair, or alter water closets, urinals, basins, sinks, baths, or other sanitary convenience for use in connection with such buildings or premises,—
+- (a) to pay the owner's or tenant's share of the expenses of the construction of any drain made by the Board pursuant to this Act; or
+- (b) to pay for the cost of the construction of any cross sewer; or
+- (c) to connect the land, building, or premises of the owner or tenant, or any part thereof, with any watercourse, sewer, or drain, or to effect repairs to any such connection; or
+- (d) to fix, furnish, repair, or alter water closets, urinals, basins, sinks, baths, or other sanitary fixtures for use in connection with the building or premises of that owner or tenant; or
+- (e) to install, repair, renew, alter, or enlarge culverts or bridges giving access to or sited on the land of that owner or tenant.
 
-subject to the following conditions, namely:—
+(2) Every advance made under subsection (1) shall be subject to the following conditions:
 
-- (c) Such advances shall bear interest until repayment at a rate not exceeding six pounds ten shillings per cent per annum:
-- (d) Such advances, with interest as aforesaid, shall be repayable by monthly or quarterly instalments, at the option of the Board, within five years from the date of the advances being made:
-- (e) Any sum or sums of money so advanced and unpaid, together with interest as aforesaid, or any instalment thereof, and together with the costs and expenses in connection therewith, including all costs and expenses incurred by the Board in preparing and registering the order or certificate referred to in sections fifty and fifty-one of this Act, may be recovered in the same way and with the like remedies as rates overdue in respect of any premises may be recovered.
+- (a) it shall bear interest until repayment at such rate as may be fixed by the Board on the date of the advance:
+- (b) it shall, together with interest, be repayable by monthly or quarterly instalments, at the option of the Board, within 5 years after the date on which it was made:
+- (c) any money advanced and unpaid, together with interest, and any unpaid instalment, together with the costs and expenses incurred by the Board in connection with the unpaid amount (including the costs and expenses incurred in preparing and registering the order or certificate under [sections 50](#DLM54798) and [51](#DLM54799)) is a debt owing to the Board and may be recovered in a court of competent jurisdiction.
+
+(3) For the purposes of this section the term **tenant** means—
+
+- (a) a purchaser under [section 16](../../public/1955/51-housing-act-1955.md#DLM291099) of the Housing Act 1955, and a licensee under [section 17](../../public/1955/51-housing-act-1955.md#DLM291301) of that Act, where the agreement for sale or the licence, as the case may be, has been registered under [section 18](../../public/1955/51-housing-act-1955.md#DLM291302) of that Act:
+- (b) a lessee under [section 554](../../public/1974/66-local-government-act-1974.md#DLM422110) or [section 572](../../public/1974/66-local-government-act-1974.md#DLM422173) of the Local Government Act 1974:
+- (c) a purchaser under [section 554](../../public/1974/66-local-government-act-1974.md#DLM422110) or [section 572](../../public/1974/66-local-government-act-1974.md#DLM422173) of the Local Government Act 1974 where the agreement for sale has been registered under [section 575](../../public/1974/66-local-government-act-1974.md#DLM422186) of that Act:
+- (d) a lessee under [section 63](../../public/1948/64-land-act-1948.md#DLM251754) or [section 65](../../public/1948/64-land-act-1948.md#DLM251760) of the Land Act 1948.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 22 November 1985, by section 6(1) of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+- Section 49(2)(c): amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+
+</details>
 
 <a id="DLM54798"></a>
 
-#### 50 Order or certificate declaring advances due.
+#### 50 Order or certificate declaring advances due
 
-The Board may, by order or certificate in the form in the Second Schedule to this Act, or as near thereto as conveniently may be, declare the amount due in respect of moneys so advanced or paid.
+The Board may, by order or certificate in the form of [Schedule 2](#DLM55523), or as near thereto as conveniently may be, declare the amount due in respect of moneys so advanced or paid.
 
 <a id="DLM54799"></a>
 
-#### 51 Registration of order or certificate.
+#### 51 Registration of order or certificate
 
-(1) Upon receiving any such order or certificate as aforesaid under the seal of the Board, certifying to the amount due in respect of moneys so advanced under the authority of section forty-nine of this Act, it shall be the duty of the District Land Registrar or the Registrar of Deeds, as the case may require, of the Canterbury District to register the order or certificate against the lands and premises therein described.
+(1) Upon receiving any such order or certificate as aforesaid under the seal of the Board, certifying to the amount due in respect of moneys so advanced under the authority of [section 49](#DLM54788), it shall be the duty of the District Land Registrar or the Registrar of Deeds, as the case may require, of the Canterbury District to register the order or certificate against the lands and premises therein described.
 
 (2) Upon the registration of the order or certificate the amount therein shown to be due to the Board shall become and be a charge upon the lands and premises, and the rights, easements, members, and appurtenances thereto belonging and appertaining; and such charge shall have priority both at law and in equity over all mortgages, encumbrances, liens, and interests then existing or which may thereafter arise or be created in respect of any such land and premises; and payment of any moneys or any instalment shown by such order or certificate to be due, owing, and payable to the Board may be enforced against the said land and any estate or interest therein in the same manner as and by any of the modes in which any person being a mortgagee or encumbrancer of the said land might upon default enforce payment of the amount due under a mortgage or encumbrance duly registered against the said land. If the consent in writing of the appropriate Minister on behalf of the Crown as mortgagee is obtained, the priority given to such charges shall bind the Crown in respect of all instruments to which the Crown is a party.
 
 (3) If any land or other property subject to a charge created by this section is also subject to a charge created by any other Act, then, notwithstanding anything to the contrary in that other Act, the charges shall rank equally with each other unless by virtue of that other Act the charge created thereby would be deferred to the charge created by this section.
 
+<a id="DLM55201"></a>
+
+#### 51A Right of owner to recover advances
+
+(1) Where an advance is made under the provisions of [section 49](#DLM54788) to an owner, at the request in writing (containing a reference to this section) of a tenant under him, the owner may recover from the tenant, in like manner as if the same were rent reserved under the tenancy, each and every sum paid by the owner to the Board.
+
+(2) For the purposes of this section, the term **tenant** includes a purchaser under [section 16](../../public/1955/51-housing-act-1955.md#DLM291099) of the Housing Act 1955, and a licensee under [section 17](../../public/1955/51-housing-act-1955.md#DLM291301) of that Act, where the agreement for sale or licence, as the case may be, has been registered under [section 18](../../public/1955/51-housing-act-1955.md#DLM291302) of that Act; and also includes a lessee or licensee under [section 63](../../public/1948/64-land-act-1948.md#DLM251754) or [section 65](../../public/1948/64-land-act-1948.md#DLM251760) of the Land Act 1948.
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 13 September 1957, by section 5 of the Christchurch District Drainage Amendment Act 1957 (1957 No 5 (L)).
+
+</details>
+
 <a id="DLM55204"></a>
 
-#### 52 Unauthorized expenditure.
+#### 52 Unauthorised expenditure
 
-The Board may in every financial year, out of its general revenue, expend for purposes not authorized by this Act or any other Act or law for the time being in force any sum or sums not amounting in the whole to more than one per cent of the general rate struck for that year by the Board, nor in any case to more than two hundred and fifty pounds.
+The Board may in every financial year, out of its general revenue, expend for purposes not authorised by this Act or any other Act or law for the time being in force any sum or sums not amounting in the whole to more than 1% of the general rate struck for that year by the Board, nor in any case to more than $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: amended, on 22 November 1985, by section 7(1) of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+
+</details>
 
 <a id="DLM55209"></a>
 
-#### 53 Accident fund.
+#### 53 Accident fund
 
-(1) The Board may from time to time set aside, out of its General Account, any moneys to form a fund or funds to meet claims for accidents arising in connection with any undertaking of the Board, but no greater sum shall be set aside in any one year than the amount that at current rates would have been payable for that year in respect of the insurance of workers employed by the Board and in respect of insurances against public risk.
+<details><summary>Amendment history</summary>
 
-(2) The Board may from time to time invest any moneys so set aside and pay the proceeds either into the General Account or into a Special Accident Fund Account.
+- Section 53: repealed, on 22 November 1985, by section 8 of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55211"></a>
 
-#### 54 Power to require drains and sewers in streets or roads in subdivisions.
+#### 54 Power to require drains and sewers in streets or roads in subdivisions
 
-(1) Where the owner of any land within the district sells that land or any part thereof (not having a frontage to an existing road, street, or private street), and in pursuance of the provisions of the Public Works Act 1928, or any other Act provides and dedicates part of the land as a public road or street, he shall, if so required by the Board, provide and lay drains and sewers in that road or street to the satisfaction of the Board.
+(1) Where the owner of any land within the district sells that land or any part thereof (not having a frontage to an existing road, street, or private street), and in pursuance of the provisions of the Public Works Act 1928, or any other Act provides and dedicates part of the land as a public road or street, he shall, if so required by the Board, provide and lay drains and sewers in that road or street to the satisfaction of the Board:
+
+provided however that it shall be a sufficient compliance with the provisions of this section if the owner shall provide and lay the drains and sewers in some part of the land being so subdivided other than in a public road or street to the approval of the Board or shall make provision for the drainage and sewerage of the said land to the satisfaction of the Board whether by way of easement over adjoining lands or otherwise or shall pay to the Board such amount as it shall determine (being the estimated cost of complying with its requirements) in which last event the Board shall itself lay such drains and sewers at such time as is convenient to it.
 
 (2) The District Land Registrar or the Registrar of Deeds, as the case may require, of the Canterbury District shall refuse to register any instrument affecting the said land unless and until he is satisfied that the owner thereof has complied with the requirements of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 54(1) proviso: inserted, on 26 August 1966, by section 10 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+
+</details>
+
 <a id="DLM55214"></a>
 
-#### 55 Renewal funds.
+#### 55 Board may establish special funds
 
-(1) The Board may from time to time set aside out of its general revenue any moneys to form a fund or funds for the purpose of replacing or renewing its sewers, plant, machinery, and other depreciable assets or any part or parts thereof that may from time to time become obsolete or incapable from any other cause of further usefulness in connection with the Board’s undertaking.
+(1) The Board may from time to time, by resolution specifying the purposes of the fund, establish 1 or more funds for the purpose of providing for the cost of any activity or matter which the Board is authorised to undertake.
 
-(2) The Board shall pay all moneys so set aside into a separate bank account or accounts, and may invest any part thereof in manner following:—
+(2) The Board shall, not later than 30 June in every year, pay into a separate bank account or invest all money allocated to any such fund during the financial year that ended with the immediately preceding 31 March:
 
-- (a) In New Zealand Government securities; or
-- (b) On deposit in any bank lawfully carrying on the business of banking in New Zealand or in the Post Office Savings Bank; or
-- (c) In the common fund of the Public Trust Office; or
-- (d) In any other securities that may from time to time be authorized by the Governor-General in Council.
+provided that the amount so payable into the separate bank account may be reduced by the amount of any expenditure actually incurred during the period of 15 months ending with that 30 June and properly chargeable against the fund which has not already been withdrawn from the separate bank account.
 
-(3) Separate accounts shall be kept by the Board of all moneys paid to or received by it in respect of each renewal fund.
+(3) The Board may from time to time invest any money so allocated to any such fund in securities referred to in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 and pay the proceeds of the investment into the fund.
 
-(4) The provisions hereinafter set out concerning the investment of sinking funds shall not apply to moneys set aside as renewal funds.
+(4) The Board may from time to time apply the money in any such fund only to the purposes for which the fund was established.
+
+(5) On the completion of the purposes for which any such fund was established, or when in the opinion of the Board with the concurrence of the Auditor-General the circumstances are such that it is unnecessary to retain the whole of the fund or the whole or any part of the surplus of the fund, the Board may, by resolution, appropriate the fund or, as the case may be, the whole or any part of that surplus to the General Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 55: replaced, on 3 May 1975, by section 5(1) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+- Section 55(5): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 ### Compensation
 
 <a id="DLM55217"></a>
 
-#### 56 Compensation for land or water taken, used, or damaged.
+#### 56 Compensation for land or water taken, used, or damaged
 
 The Board shall make to the owners of, and to all other persons having any less estate or interest in, any land or water taken or used for the purposes of this Act, or which may be damaged or injuriously affected by the construction or maintenance of any work for any purpose of this Act, compensation for such land, water, occupation, damage, or injury. The compensation may be claimed and shall be determined in the manner provided by the Public Works Act 1928.
 
 <a id="DLM55219"></a>
 
-#### 57 Amount of compensation.
+#### 57 Amount of compensation
 
 The amount of any such compensation shall, unless the parties can agree thereon, be ascertained in the manner provided in the Public Works Act 1928, which Act, so far as it is applicable and not inconsistent with the provisions of this Act, is incorporated with and shall be deemed to form part of this Act.
 
-### Rating and Borrowing Powers
+### Rating and borrowing powers
 
 <a id="DLM55222"></a>
 
-#### 58 Rating powers.
+#### 58 Rating powers
 
-The Board is hereby authorized and required, once in every year, for the purposes of this Act, to make and levy, by special order, general rates upon the rateable property within the district:
+The Board shall annually make an estimate of the expenditure incurred or to be incurred for the benefit of the several sewerage and drainage areas constituted by the Board; and for that purpose the rates to be set and assessed under the [Local Government (Rating) Act 2002](../../public/2002/6-local-government-rating-act-2002.md#DLM131393) in respect of each such sewerage and drainage area, respectively, shall be in proportion to and sufficient for the purpose of meeting the several estimates of expenditure.
 
-Provided that before making any such rate the Board shall annually make an estimate of the expenditure incurred or to be incurred for the benefit of the several sewerage and drainage areas constituted by the Board in pursuance of the power in that behalf hereinafter contained, and the rate to be made and levied in respect of each such sewerage and drainage area respectively shall be in proportion to and sufficient for the purpose of meeting the several estimates of expenditure.
+<details><summary>Amendment history</summary>
+
+- Section 58: replaced, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 58: amended, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+
+</details>
 
 <a id="DLM55225"></a>
 
-#### 59 Board may define boundaries of sewerage and drainage areas.
+#### 59 Board may define boundaries of sewerage and drainage areas
 
 (1) The Board may from time to time by resolution define the boundaries of the several sewerage areas and drainage areas respectively.
 
@@ -612,130 +1205,108 @@ Provided that before making any such rate the Board shall annually make an estim
 
 <a id="DLM55226"></a>
 
-#### 60 Classification of drainage area.
+#### 60 Classification of drainage area
 
-(1) When the Board proposes to construct any sewerage or drainage works which will not benefit directly or indirectly the whole of the district, the Board may, if it thinks fit, before entering upon the construction of the works, define and create a special area comprising the lands that would, in the opinion of the Board, be benefited directly or indirectly by the works. When a special area has been created with respect to any works, all rates levied to defray the cost of construction and maintenance of those works, including special rates levied as security for any loan, shall be levied upon that special area in exoneration of the rest of the district.
+<details><summary>Amendment history</summary>
 
-(2) Whenever any sewerage or drainage works proposed to be constructed will confer varying degrees of benefit upon the lands in the district or in any special area, the Board may, if it thinks fit, before entering upon the construction of the works, and, in the case of a special area, if the works are to be constructed out of loan moneys, before depositing the special roll for public inspection as required by paragraph (*d*) of subsection three of section three of the Local Bodies’ Loans Act 1926, divide the district or the special area, as the case may be, into three subdivisions as follows:—
+- Section 60: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
-- (a) Land receiving or likely to receive immediate and direct benefit from the construction of the sewerage or drainage works; and
-- (b) Land receiving or likely to receive less direct benefit therefrom; and
-- (c) Land receiving or likely to receive only an indirect benefit therefrom,—
+</details>
 
-or into two subdivisions as follows:—
-
-- (a) Land receiving or likely to receive direct benefit from the construction of the sewerage or drainage works; and
-- (b) Land receiving or likely to receive only an indirect benefit therefrom,—
-
-and any rates levied to defray the cost of construction and maintenance of the sewerage or drainage works (including special rates levied as security for any loan) may, notwithstanding anything to the contrary in the Local Bodies’ Loans Act 1926, be levied upon the several classes of land as aforesaid in such proportions as the Board in each case appoints.
-
-(3) The definition and creation of a special area, and the division of the district or any special area into subdivisions, shall be by a resolution of the Board; the resolution shall define the boundaries of the special area or of the subdivisions, as the case may be, and shall be published in the *Gazette* and at least twice in a daily newspaper circulating in the district. The said boundaries, and any altered boundaries, shall be marked on a map or maps, which shall be kept at the office of the Board and shall be available for inspection by any elector during the ordinary office hours of the Board.
-
-(4) When a special area is divided into subdivisions in manner hereinbefore provided and a special roll is prepared for the purposes of a proposed loan under paragraph (*b*) of subsection three of section three of the Local Bodies’ Loans Act 1926, any person whose name appears on that roll shall, in addition to the right of objection given by paragraph (*e*) of the said subsection three, have the right to object in the like manner to the inclusion in one subdivision of any land, whether his own or that of some other person, which ought to be in some other subdivision.
-
-(5) No land shall be excluded from a special area for loan or any other purposes merely because the land will be only partially benefited by the expenditure of a proposed loan, anything to the contrary in the Local Bodies’ Loans Act 1926 notwithstanding.
-
-(6) The Board may from time to time, by resolution published in the *Gazette* and at least twice in a daily newspaper circulating in the district, alter the boundaries of any special area or subdivision:
-
-Provided that, after any special rate or rates shall have been appropriated or pledged as security for any loan, no amendment of boundaries shall affect the incidence or amount of the said special rate or rates.
-
-(7) Any person affected by any alteration of boundaries under the last preceding subsection may appeal to a Magistrate against the alteration. Notice of appeal, setting forth the grounds of the appeal, must be given to the Registrar of the Magistrate’s Court at Christchurch, and to the Board, within one month after the first publication in a newspaper, as herein required by that subsection, of the resolution appealed from.
-
-(8) Within three days after the expiration of the time limited for giving notice of appeal as aforesaid, the Magistrate shall give public notice of a day for the hearing of such appeals, and such appeals shall be heard at the time and place named in the notice or at any time and place to which they may be adjourned. The Magistrate may, after hearing such appeals, cause the boundary of any special area or subdivision to be amended in such manner as appears to him to be reasonable; and the determination of the Magistrate shall be final and conclusive. The Magistrate by whom any appeal is heard shall have full power to award to the appellant or the Board the costs incidental to the appeal and the hearing thereof.
-
-(9) Any resolution of the Board creating and defining a special area, or subdividing a district or special area, or amending the boundary of a special area or subdivision, may be proved for the purpose of any judicial proceedings by the production of a copy of the resolution, certified as correct by the Chairman of the Board for the time being.
-
-(10) If any scheme of sewerage or drainage works undertaken by the Board is intended to be carried out in such a way that any portion of the district or of a special area or of a subdivision will not receive benefit until a later date than some other portion thereof, the Board may, at any time and from time to time, by resolution, remit for such period as the Board thinks fit the whole or any part of any rate, special or otherwise, made or levied in connection with the scheme so far as regards any lands the benefit to which will be deferred as aforesaid:
-
-Provided that any remission of a special rate shall take effect subject to the rights of any person to whom the special rate may have been hypothecated or pledged, and if the unremitted portion of a special rate is insufficient to provide the interest, sinking fund, and other charges in respect of any loan secured on that rate the remission shall to that extent fail to take effect.
-
-(11) Every resolution of the Board purporting to alter the boundaries of any special area or subdivision pursuant to subsection six of this section shall, in so far as it applies to any lands in respect of which notice of appeal is not given within the time limited by subsection seven of this section, come into force on such date as may be specified in that behalf in the resolution, being not earlier than the day immediately succeeding the last day on which notice of appeal may be so given; or, if a date is not so specified in the resolution, shall come into force on the day immediately succeeding the last day on which notice of appeal may be given.
-
-(12) Where notice of appeal is given as aforesaid against any resolution purporting to alter the boundaries of any special area or subdivision, the determination of the Magistrate on the appeal, whether confirming the resolution or altering the boundaries of any special area or subdivision, shall come into force on a date to be specified by the Magistrate. In any such case the determination of the Magistrate may be made retrospective, but not so as to come into force on a date earlier than the date on which the resolution of the Board would have come into force if there had been no appeal therefrom.
+*\[Repealed\]*
 
 <a id="DLM55230"></a>
 
-#### 61 Copy of special order directing rate to be levied by consent of local authorities.
+#### 61 Copy of special order directing rate to be levied by consent of local authorities
 
-(1) When and as often as the Board has by special order directed any rate to be levied, and has fixed the amount in the pound of the rate, it shall cause a copy of the special order to be forwarded separately to each local authority within the limits of whose jurisdiction the drainage district or any part or parts thereof is or are situated.
+<details><summary>Amendment history</summary>
 
-(2) Forthwith on the receipt of the said copy each such local authority shall proceed to collect the rate in the part or parts of the drainage district which is or are situate within its jurisdiction in the same manner as nearly as may be, and with the same powers, as the rate would be collected if the limits of the jurisdiction of that local authority were coincident with such part or parts of the drainage district as aforesaid, and the rate were authorized to be levied by that local authority for its own purposes under its powers of rating.
+- Section 61: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
-(3) Each such local authority shall be entitled to retain all reasonable costs and expenses incurred in and about collecting and recovering the rate, and a reasonable remuneration for clerical and other work.
+</details>
 
-(4) If any dispute arises as to the amount so to be retained or otherwise in relation thereto, it shall be decided by the Audit Office.
-
-(5) Any person rated or upon whom any demand or levy for rates is made under the provisions of this Act shall have as against the said local authority, in respect of objections to be rated or to pay such rates, all the appeals, exceptions, rights, powers, and privileges which he would have if the rates were made, demanded, collected, or levied by the Board.
-
-(6) Where any person is liable to be rated in respect of property lying partly in and partly out of the drainage district, the local authority within whose jurisdiction the property is situated shall deduct from the amount of the rates that would be levied on the property if it were wholly within the district such part as it in its discretion thinks fit.
+*\[Repealed\]*
 
 <a id="DLM55233"></a>
 
-#### 62 Each local authority to render monthly accounts of rates collected.
+#### 62 Each local authority to render monthly accounts of rates collected
 
-(1) Every local authority required by the Board under the last preceding section to collect any rate on behalf of the Board shall, once in each month, render an account to the Board showing all rates collected by such local authority on behalf of the Board up to and including the last day of the month then last past, and shall pay over the rates so collected to the Board.
+<details><summary>Amendment history</summary>
 
-**Board may sue for rates.**
+- Section 62: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
 
-(2) When any rate or portion of any rate demanded in respect of any property by any local authority as provided by the last preceding section is more than six months overdue and unpaid, the Board may, at any time within three years from the date on which the rate became due and payable, sue for and recover such rate or portion thereof either in the name of the Board or in the name of the local authority which demanded the rate; and in any action or proceeding to recover the rate the Board shall have and may exercise all the remedies, powers, and authorities which the local authority possesses or may exercise in respect of the recovery of the rate.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55236"></a>
 
-#### 63 General power to borrow for purposes of Act.
+#### 63 General power to borrow for purposes of Act
 
-(1) The Board may from time to time borrow by way of special loan such sums as are necessary for carrying out the purposes of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Special loans may be raised by the Board by special order, without taking the steps prescribed by sections nine to thirteen of the Local Bodies’ Loans Act 1926.
+- Section 63: repealed, on 1 July 2003, by [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
-(3) Under the provisions of this section the Board shall be at liberty to raise a loan for an authorized purpose for the benefit of a defined part or defined parts of the district (whether called by a distinctive name or not), and in any such case every local district within the defined part or parts shall, without limiting the meaning of the expression “*egal* subdivision”, as used in section three of the Local Bodies’ Loans Act 1926, be deemed to be a legal subdivision.
+</details>
 
-(4) Notwithstanding anything to the contrary in the Local Bodies’ Loans Act 1926, a loan may be raised by the Board for the benefit of defined parts of the district, although such parts may not together form one continuous area.
+*\[Repealed\]*
 
-(5) Notwithstanding that any moneys raised by way of special loan under the authority of this Act may be secured by a special rate, it shall be lawful for the Board from time to time as it may think fit to pay the interest, or interest and sinking fund, on such moneys out of the revenue derived from any general rate or rates made and levied by the Board in respect of rateable property comprised within the said defined part or parts; and in such case, and to the extent to which the interest or interest and sinking fund shall be so paid as aforesaid, it shall not be necessary to collect the special rate.
-
-(6) The provisions of section ninety-five of the Trustee Act 1908, or any subsisting statutory modification or re-enactment thereof, shall, both in respect of trusts heretofore and hereafter created, apply to all bonds, debentures, and other securities issued by the Board and forming the whole or any portion of any loan which may be raised by the Board under the authority of this or any other Act.
-
-### Sinking Funds
+### Sinking funds
 
 <a id="DLM55242"></a>
 
-#### 64 Investment of sinking funds.
+#### 64 Investment of sinking funds
 
-Moneys belonging to or held by or in trust for the Board, or for the holders of debentures issued or to be issued by the Board, but not including renewal funds set aside under the provisions of section fifty-five of this Act, may be invested in any of the securities mentioned in the Trustee Act 1908.
+Moneys belonging to or held by or in trust for the Board, or for the holders of debentures issued or to be issued by the Board may be invested in any of the securities mentioned in the Trustee Act 1908.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: amended, on 3 May 1975, by section 6 of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
 
 ### Contracts
 
 <a id="DLM55246"></a>
 
-#### 65 Board may enter into contracts.
+#### 65 Board may enter into contracts
 
-(1) The Board may contract with and employ such engineers, contractors, surveyors, agents, and workmen as it thinks fit, and may enter into contracts with any such persons for the execution of any works directed or authorized by this Act to be done by the Board, or for furnishing materials, or for any other thing necessary for the purposes of this Act.
-
-**How contracts to be made.**
+(1) The Board may contract with and employ such engineers, contractors, surveyors, agents, and workmen as it thinks fit, and may enter into contracts with any such persons for the execution of any works directed or authorised by this Act to be done by the Board, or for furnishing materials, or for any other thing necessary for the purposes of this Act.
 
 (2) Every such contract for the execution of any work shall be in writing, and shall specify the work to be done, the materials to be furnished, the price to be paid for the same, the time or times within which the work is to be completed, and the penalties to be suffered in case of non-performance thereof.
 
-(3) The power hereby granted to the Board to enter into contracts may lawfully be exercised as follows, that is to say:—
+(3) *\[Repealed\]*
 
-- (a) Any contract which, if made between private persons, must be by deed shall, when made by the Board, be in writing under the common seal of the Board:
-- (b) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, when made by the Board, be either in writing under the seal of the Board, or in writing signed by any person acting on behalf of and under the express or implied authority of the Board:
-- (c) Any contract which, if made between private persons, may be made orally may be similarly made by any person acting on behalf of and under the express or implied authority of the Board, but no oral contract shall be made involving the payment by the Board of a sum exceeding twenty pounds.
+(4) *\[Repealed\]*
 
-(4) Notwithstanding anything in the foregoing provisions of this section, no contract made by or on behalf of the Board shall be invalid by reason only that it was not made in manner provided by this section, if it was made pursuant to a resolution of the Board or to give effect to a resolution of the Board.
+<details><summary>Amendment history</summary>
+
+- Section 65(3): repealed, on 23 October 1959, by [section 5(2)](../../public/1959/98-public-bodies-contracts-act-1959.md#DLM324234) of the Public Bodies Contracts Act 1959 (1959 No 98).
+- Section 65(4): repealed, on 23 October 1959, by [section 5(2)](../../public/1959/98-public-bodies-contracts-act-1959.md#DLM324234) of the Public Bodies Contracts Act 1959 (1959 No 98).
+
+</details>
 
 ### Officers
 
 <a id="DLM55249"></a>
 
-#### 66 Appointment of officers.
+#### 66 Appointment of officers
 
-The Board may from time to time appoint and employ a secretary, treasurer, clerks, surveyors, engineers, valuers, collectors, and all such other officers to assist in the execution of this Act as it thinks proper and necessary; and may from time to time remove any such officer, and appoint others in the place of such as are so removed or as may die, resign, or discontinue their office; and may pay such salaries and allowances to the said officers as the Board thinks reasonable. The said officers shall, before they act in the execution of their respective offices, give such security for the due execution thereof as the Board may require.
+(1) The Board may from time to time appoint and employ a secretary, treasurer, clerks, surveyors, engineers, valuers, collectors, and all such other officers to assist in the execution of this Act as it thinks proper and necessary; and may from time to time remove any such officer, and appoint others in the place of such as are so removed or as may die, resign, or discontinue their office; and may pay such salaries and allowances to the said officers as the Board thinks reasonable. The said officers shall, before they act in the execution of their respective offices, give such security for the due execution thereof as the Board may require.
+
+(2) It is hereby declared that for the purposes of subsection (1) the expression **salaries and allowances** shall be deemed to include allowances and travelling expenses in respect of attendances at any conference or meeting or any course of study or training that in the opinion of the Board will render such officers better fitted to carry out their duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): inserted, on 18 July 1969, by section 10 of the Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L)).
+
+</details>
 
 <a id="DLM55252"></a>
 
-#### 67 Superannuation and other benefits for employees.
+#### 67 Superannuation and other benefits for employees
 
-(1) The Board shall be deemed to be a local authority for the purposes of the Local Authorities Superannuation Act 1908, the National Provident Fund Act 1950, and section six of the Finance Act (No. 2) 1941.
+(1) The Board shall be deemed to be a local authority for the purposes of the Local Authorities Superannuation Act 1908, the National Provident Fund Act 1950, and [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md) of the Finance Act (No 2) 1941.
 
 (2) The Board may from time to time pay by way of subsidy such sums as it thinks fit to the funds of any sick, death, or funeral benefit society or other like institution established by its employees, or any section of them, the benefits of which are confined to such employees and their dependants.
 
@@ -743,320 +1314,403 @@ The Board may from time to time appoint and employ a secretary, treasurer, clerk
 
 <a id="DLM55254"></a>
 
-#### 68 Account books to be kept.
+#### 68 Account books to be kept
 
 (1) The Board shall cause books to be provided and kept, and true and regular accounts to be entered therein of all sums of money received and paid for and on account of this Act, and of the several purposes for which such sums of money have been received and paid.
 
 (2) Such books shall at all reasonable times be open to the inspection of any of the members of the Board, or any ratepayer, or any holder of debentures or other creditor of the Board, without fee or reward, and the members and persons aforesaid or any of them may take copies of or extracts from the said books without paying anything therefor.
 
-(3) Every clerk or other person having the custody of the said books who on the reasonable demand of any member, ratepayer, holder of debentures, or creditor as aforesaid does not permit him to inspect the said books or to take such copies or extracts as aforesaid is liable to a fine not exceeding five pounds for every such offence.
+(3) Every clerk or other person having the custody of the said books who on the reasonable demand of any member, ratepayer, holder of debentures, or creditor as aforesaid does not permit him to inspect the said books or to take such copies or extracts as aforesaid is liable to a fine not exceeding $10 for every such offence.
 
 <a id="DLM55256"></a>
 
-#### 69 Yearly balance sheet and statements.
+#### 69 Yearly balance sheet and statements
 
-Before the end of June in each year the Secretary shall prepare and send to the Audit Office a yearly balance sheet, being an abstract of the transactions in each of the accounts of the Board during the preceding financial year ended the thirty-first day of March then last past, together with the statements following:—
+Before the end of June in each year the Secretary shall prepare and send to the Auditor-General a yearly balance sheet, being an abstract of the transactions in each of the accounts of the Board during the preceding financial year ended 31 March then last past, together with the statements following:
 
-- (a) A statement of the whole assets and liabilities of the Board at the end of the year:
-- (b) A statement of the public debt of the Board showing the total debt outstanding under the head of each loan raised, and the sinking fund in the bank or invested to provide for the repayment of each such loan:
-- (c) A statement showing the rates made and levied in respect of the several sewerage areas and drainage areas respectively with the amounts thereof collected and the amounts thereof outstanding at the end of the year.
+- (a) a statement of the whole assets and liabilities of the Board at the end of the year:
+- (b) a statement of the public debt of the Board showing the total debt outstanding under the head of each loan raised, and the sinking fund in the bank or invested to provide for the repayment of each such loan:
+- (c) a statement showing the rates made and levied in respect of the several sewerage areas and drainage areas respectively with the amounts thereof collected and the amounts thereof outstanding at the end of the year.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM55257"></a>
 
-#### 70 All accounts after auditing to be signed by the Chairman.
+#### 70 All accounts after auditing to be signed by the Chairman
 
 The accounts of the Board so balanced as aforesaid and audited, and either allowed or disallowed by the Audit Office, together with the said statement and account, shall be produced at the next meeting of the Board after the audit, at which meeting all such holders of debentures, creditors, and ratepayers, and other persons interested as aforesaid may be present, and the accounts shall be then finally examined and settled by the Board, and if found just and true they shall be allowed by the Board and certified accordingly under the hand of the chairman of the meeting; and after the accounts have been so allowed and signed by the chairman and also by the auditors as hereinbefore provided they shall be final in regard to all persons whomsoever.
 
 <a id="DLM55258"></a>
 
-#### 71 Imprest Account.
+#### 71 Imprest Account
 
 (1) The Board may, pursuant to a resolution in that behalf, establish an Imprest Account, which shall be kept at such bank as the Board from time to time appoints.
 
-(2) The Imprest Account may be held jointly in the names of and be operated on by the Secretary and one other person to be appointed in that behalf by the Board, or may, with the express approval in writing of the Audit Office but not otherwise, be in the sole name of and be operated on by the Secretary or other approved officer of the Board. Where the Imprest Account is held jointly in the names of the Secretary and of one other person as aforesaid, such last mentioned person shall be either a responsible officer of the Board or a member of the Board.
+(2) The Imprest Account may be held jointly in the names of and be operated on by the Secretary and one other person to be appointed in that behalf by the Board, or may, with the express approval in writing of the Auditor-General but not otherwise, be in the sole name of and be operated on by the Secretary or other approved officer of the Board. Where the Imprest Account is held jointly in the names of the Secretary and of one other person as aforesaid, such last mentioned person shall be either a responsible officer of the Board or a member of the Board.
 
-(3) The Board shall from time to time, by resolution, fix the maximum amount that may be held at any time in the Imprest Account, not exceeding one hundred and fifty pounds in any case where the Imprest Account may be operated on by any person acting alone, and not exceeding such amount as the Audit Office may approve in any other case.
+(3) The Board shall from time to time, by resolution, fix the maximum amount that may be held at any time in the Imprest Account, not exceeding $300 in any case where the Imprest Account may be operated on by any person acting alone, and not exceeding such amount as the Auditor-General may approve in any other case.
 
-(4) Moneys in the Imprest Account shall be available only for the payment of wages and of emergency expenditure. A statement of all payments made from the Imprest Account shall be submitted to the Board for approval at its first ordinary meeting thereafter. Payment of moneys out of the Imprest Account for any purpose not hereby authorized shall be deemed to be misappropriation of the funds of the Board.
+(4) Moneys in the Imprest Account shall be available only for the payment of wages and of emergency expenditure. A statement of all payments made from the Imprest Account shall be submitted to the Board for approval at its first ordinary meeting thereafter. Payment of moneys out of the Imprest Account for any purpose not hereby authorised shall be deemed to be misappropriation of the funds of the Board.
 
-### Legal Proceedings
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 71(3): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
+
+### Service of notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 1960, by section 12 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
+
+<a id="DLM55261"></a>
+
+#### 71A Service of notices, etc
+
+(1) Any order, notice, or demand required or authorised by this Act to be given or sent to or served upon any person shall be delivered to that person, and may be delivered to him either personally or by posting it by registered letter addressed to that person at his last known place of abode or business in New Zealand. A notice so posted shall be deemed to have been served at the time when the registered letter would in the ordinary course of post be delivered.
+
+(2) If the person is absent from New Zealand, the notice may be delivered as aforesaid to his agent in New Zealand. If he is deceased, the notice may be delivered as aforesaid to his personal representative.
+
+(3) If that person is not known, or is absent from New Zealand and has no known agent in New Zealand, and the order, notice, or demand relates to any land or building, the order, notice, or demand, addressed to the owner or occupier of the land or building, as the case may require, may be served on the occupier thereof, or left with some inmate of his abode; or, if there is no occupier, may be put up on some conspicuous part of the land or building. It shall not be necessary in any such notice to name the occupier or owner of the land or building.
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 30 September 1960, by section 12 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
+
+### Legal proceedings
 
 <a id="DLM55264"></a>
 
-#### 72 Service of notices.
+#### 72 Service of notices
 
 Any summons or notice of any writ or other legal proceedings to be served on the Board may be served by leaving it at the office of the Board or by delivering it personally to the Chairman or the Secretary.
 
 <a id="DLM55265"></a>
 
-#### 73 Notices, how authenticated.
+#### 73 Notices, how authenticated
 
-Every order, summons, notice, or other document requiring authentication by the Board shall be sufficiently authenticated if signed by two members or by the Secretary of the Board, and need not be under the common seal of the Board.
+Every order, summons, notice, or other document requiring authentication by the Board shall be sufficiently authenticated if signed by 2 members or by the Secretary of the Board, and need not be under the common seal of the Board.
 
 <a id="DLM55266"></a>
 
-#### 74 Board may be represented in bankruptcy.
+#### 74 Board may be represented in bankruptcy
 
 If any person against whom the Board has any claim or demand becomes bankrupt, the Chairman or Secretary of the Board, in all proceedings against the estate of the bankrupt, or under any petition, or any other proceeding respecting or against the bankrupt, may represent the Board and act on its behalf in all respects as if the claim or demand had been the claim or demand of the Chairman or Secretary, and not of the Board.
 
 <a id="DLM55267"></a>
 
-#### 75 How Board may be represented.
+#### 75 How Board may be represented
 
-In all proceedings in any Court, or before any Justice, in which the Board is concerned, the Chairman or Secretary may represent the Board and act on its behalf in all respects as if he and not the Board had been the party concerned.
+In all proceedings in any court, or before any Justice, in which the Board is concerned, the Chairman or Secretary may represent the Board and act on its behalf in all respects as if he and not the Board had been the party concerned.
 
 <a id="DLM55268"></a>
 
-#### 76 Reimbursement of expenses.
+#### 76 Reimbursement of expenses
 
-The Chairman or Secretary shall be reimbursed by the Board all damages, costs, charges, and expenses to which he is put or with which he may become chargeable by reason of anything in either of the last two preceding sections.
+The Chairman or Secretary shall be reimbursed by the Board all damages, costs, charges, and expenses to which he is put or with which he may become chargeable by reason of anything in either of the last 2 preceding sections.
 
 <a id="DLM55269"></a>
 
-#### 77 Notices to be advertised.
+#### 77 Notices to be advertised
 
 In all cases in which any matter or thing is hereby required to be published, advertised, or inserted by the Board in a newspaper generally circulating in the district, the said newspaper shall be such newspaper as the Board from time to time appoints in that behalf, or, if there is no Board at the time when that matter or thing ought to be advertised, the said newspaper shall be such as the Secretary appoints in that behalf.
 
-### Limitation of Actions, &c.
+### Limitation of actions, etc
 
 <a id="DLM55271"></a>
 
-#### 78 Works may be proceeded with notwithstanding action or claim against Board.
+#### 78 Works may be proceeded with notwithstanding action or claim against Board
 
 If any action or claim is commenced or prosecuted touching or concerning the right, title, or interest of any person of or in any land taken or injuriously affected by anything done in pursuance of this Act, or the execution of the powers or authorities herein contained, or as to the amount of compensation to be paid to such person in respect of any such lands, such action or claim shall not impede, delay, or hinder the Board from proceeding in the execution of the powers vested in it by this Act, and the works or the exercise of the powers and authorities may be proceeded with notwithstanding such action or claim.
 
 <a id="DLM55272"></a>
 
-#### 79 No time limit in proceedings for offence against Act or by-laws.
+#### 79 No time limit in proceedings for offence against Act or bylaws
 
-Section fifty of the Justices of the Peace Act 1927 shall not apply in respect of any prosecution or proceeding for an offence against this Act or against any by-law made in pursuance of or remaining operative under this Act.
+Section 50 of the Justices of the Peace Act 1927 shall not apply in respect of any prosecution or proceeding for an offence against this Act or against any bylaw made in pursuance of or remaining operative under this Act.
 
-### By-laws
+### Bylaws
 
 <a id="DLM55274"></a>
 
-#### 80 Board may make by-laws.
+#### 80 Board may make bylaws
 
-In addition to the matters for which Drainage Boards are authorized by the Land Drainage Act 1908, or by any other provision of this Act, to make by-laws, the Board may from time to time make by-laws for all or any of the following purposes, namely:—
+In addition to the matters for which Drainage Boards are authorised by the [Land Drainage Act 1908](../../public/1908/96-land-drainage-act-1908.md#DLM160976), or by any other provision of this Act, to make bylaws, the Board may from time to time make bylaws for all or any of the following purposes, namely:
 
-- (a) To provide for, control, and regulate the construction, maintenance, repair, disconnection, user, disuser, and inspection of lavatories, baths, urinals, water closets, sinks, hydraulic rams, hydraulic engines, sumps, traps, ventilators, siphons, drainpipes, and other works which have already been erected or constructed, or which may at any time hereafter be constructed, or be proposed to be erected or constructed, on private property or otherwise for the purpose of conveying sewage or water or other solid or liquid matter into the drains, sewers, or watercourses under the control of the Board, and also the materials to be employed in any such work:
-- (b) For regulating the examination, licensing, and disqualification of persons wishing to undertake or execute work for other people in connection with the matters referred to in the last preceding paragraph, or any of them, and to prevent unlicensed persons from undertaking or executing any such work or interfering in any way with such drains, sewers, or watercourses:
-- (c) To provide against injury to any drain, sewer, or watercourse under the control of the Board, or the displacement of the ground in which the same or any of them are constructed, built, or laid, and to compel any person causing such injury or displacement to repair or replace the same or pay the cost of so doing:
-- (d) For preventing or permitting rain water, the waste from artesian wells, hydraulic engines, and waterpipes and all surface drainage from entering any of the sewers of the Board, and for determining the terms and conditions on which the same may be allowed to enter any of the said sewers when permission is given by the Board:
-- (e) For fixing the fees to be paid to the Board in respect of any licence, privilege, or authority granted by it.
+- (a) to provide for, control, and regulate the construction, maintenance, repair, disconnection, user, disuser, and inspection of lavatories, baths, urinals, water closets, sinks, hydraulic rams, hydraulic engines, sumps, traps, ventilators, siphons, drainpipes, and other works which have already been erected or constructed, or which may at any time hereafter be constructed, or be proposed to be erected or constructed, on private property or otherwise for the purpose of conveying sewage or water or other solid or liquid matter into the drains, sewers, or watercourses under the control of the Board, and also the materials to be employed in any such work:
+- (b) for regulating the work of those persons wishing to undertake or execute work for other people in connection with any matter referred to in paragraph (a), including requiring such persons to hold public liability insurance of a type and for an amount approved by the Board indemnifying the Board against loss or damage caused by the work of those persons:
+- (c) to provide against injury to any drain, sewer, or watercourse under the control of the Board, or the displacement of the ground in which the same or any of them are constructed, built, or laid, and to compel any person causing such injury or displacement to repair or replace the same or pay the cost of so doing:
+- (d) for preventing or permitting rain water, the waste from artesian wells, hydraulic engines, and waterpipes and all surface drainage from entering any of the sewers of the Board, and for determining the terms and conditions on which the same may be allowed to enter any of the said sewers when permission is given by the Board:
+- (e) for fixing the fees to be paid to the Board in respect of any licence, privilege, or authority granted by it:
+- (f) for providing that no person shall without written authority from the Board, alter the course of any watercourse or interfere with the banks thereof, or sweep, rake, place or throw or discharge any matter or thing into any watercourse controlled by the Board:
+- (g) to determine the conditions on which public or private drains may be connected or continue to be connected with any watercourse under the control of the Board, including in those conditions the payment to the Board of any annual or other charges:
+- (h) to prohibit or regulate the planting of trees, hedges, or other plants or the erection of any structures on or within a specified distance from the banks of any watercourse under the control of the Board where they will obstruct or be likely to obstruct the free passage along the banks of such watercourse, of machinery or apparatus used for the purpose of improving, maintaining, or cleaning such watercourse:
+- (i) to prohibit or regulate the pumping or releasing of water into any watercourse:
+- (j) to prohibit or regulate the erection or construction in, on, or over any open watercourse under the control of the Board of any structure whatsoever:
+- (k) to provide for the payment of reasonable fees for inspections and other services, and to provide that where such inspections and other services in respect of which a fee has been paid have not been made or given the Board may refund any such fee or portion thereof as it may determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(b): replaced, on 22 November 1985, by section 10 of the Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L)).
+- Section 80(f): inserted, on 26 August 1966, by section 9 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 80(g): inserted, on 26 August 1966, by section 9 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 80(h): inserted, on 26 August 1966, by section 9 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 80(i): inserted, on 26 August 1966, by section 9 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 80(j): inserted, on 26 August 1966, by section 9 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
+- Section 80(k): inserted, on 18 July 1969, by section 11 of the Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L)).
+
+</details>
 
 <a id="DLM55278"></a>
 
-#### 81 Fine.
+#### 81 Fine
 
-The Board may by any such by-law provide a penalty for every breach thereof to an amount which shall be in the discretion of the Court inflicting the penalty, and shall in no case exceed the sum of twenty pounds for a single offence or the sum of five pounds a day for a continuing offence.
+The Board may by any such bylaw provide a penalty for every breach thereof to an amount which shall be in the discretion of the court inflicting the penalty, and shall in no case exceed the sum of $100 for a single offence or the sum of $10 a day for a continuing offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: amended, on 3 May 1975, by section 7(f) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
+
+<a id="DLM55281"></a>
+
+#### 81A Operation of bylaws
+
+(1) Any bylaw made by the Board shall, within the district, override any bylaws on the same subject made by any constituent authority.
+
+(2) Any constituent authority may, with the consent of the Board, undertake within its own area the enforcement and administration of any bylaws made by the Board, and in such cases all fines imposed for breaches of the Board's bylaws within the area of such constituent authority shall, subject to the provisions of section 109 of the Public Revenues Act 1953 (as enacted by section 3 of the Public Revenues Amendment Act 1958) be paid to the constituent authority and be dealt with by it as if they were fines imposed in respect of breaches of the bylaws of such constituent authority.
+
+(3) For the purposes of this section the term **constituent authority** means the local authority of any local district the whole or any part of which is for the time being comprised within the district of the Board, and the term **local district** means the district of a city, borough, or county.
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 30 September 1960, by section 14 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
 
 <a id="DLM55285"></a>
 
-#### 82 Manner of making by-laws.
+#### 82 Manner of making bylaws
 
-All by-laws of the Board under this Act shall be made in the manner and subject to the conditions following:—
+All bylaws of the Board under this Act shall be made in the manner and subject to the conditions following:
 
-- (a) They shall be made by special order:
+- (a) they shall be made by special order:
 
-  Provided that in publicly notifying the resolution making the order it shall not be necessary to set forth the whole of the proposed by-law if the object or purport of it is stated, and if a copy of the proposed by-law is deposited in the office of the Board or at some other place within the district specified in the notification and is open to the inspection of the public during office hours for at least seven days immediately preceding the meeting:
+  provided that in publicly notifying the resolution making the order it shall not be necessary to set forth the whole of the proposed bylaw if the object or purport of it is stated, and if a copy of the proposed bylaw is deposited in the office of the Board or at some other place within the district specified in the notification and is open to the inspection of the public during office hours for at least 7 days immediately preceding the meeting:
 
-- (b) They may be amended before confirmation:
-- (c) They shall have the common seal of the Board affixed thereto:
-- (d) They shall be sent to the Minister of Health within seven days after the making of the special order:
-- (e) Subject to the next succeeding paragraph, they shall come into force on a day to be named therein or in the special order making them, being a day not earlier than three months after the making of the special order:
-- (f) They may within three months after the making of the special order, by notice in the *Gazette*, be in whole or in part disallowed or amended by the Minister of Health.
+- (b) they may be amended before confirmation:
+- (c) they shall have the common seal of the Board affixed thereto:
+- (d) they shall be sent to the Minister of Health within 7 days after the making of the special order:
+- (e) subject to the next succeeding paragraph, they shall come into force on a day to be named therein or in the special order making them, being a day not earlier than 3 months after the making of the special order:
+- (f) they may within 3 months after the making of the special order, by notice in the *Gazette*, be in whole or in part disallowed or amended by the Minister of Health.
 
 <a id="DLM55286"></a>
 
-#### 83 Evidence of by-law.
+#### 83 Evidence of bylaw
 
-A copy of any by-law made by the Board, sealed with the common seal of the Board, shall be received as evidence of its having been duly made, unless the contrary is proved.
+A copy of any bylaw made by the Board, sealed with the common seal of the Board, shall be received as evidence of its having been duly made, unless the contrary is proved.
 
 <a id="DLM55287"></a>
 
-#### 84 Copies of by-laws to be kept.
+#### 84 Copies of bylaws to be kept
 
-The Board shall cause printed copies of all by-laws to be kept at the office of the Board, and to be supplied to any person applying for them at a charge to be fixed by the Board.
+The Board shall cause printed copies of all bylaws to be kept at the office of the Board, and to be supplied to any person applying for them at a charge to be fixed by the Board.
 
 <a id="DLM55288"></a>
 
-#### 85 No relief from other liabilities.
+#### 85 No relief from other liabilities
 
-Nothing in this Act or in any by-law made thereunder shall be deemed to relieve any person from any liability to which he would otherwise be subject in respect of anything done by him in breach of any such by-law.
+Nothing in this Act or in any bylaw made thereunder shall be deemed to relieve any person from any liability to which he would otherwise be subject in respect of anything done by him in breach of any such bylaw.
 
 <a id="DLM55289"></a>
 
-#### 86 Special orders.
+#### 86 Special orders
 
-The power given by this or any other Act to the Board to do anything by special order shall be exercised only as follows:—
+The power given by this or any other Act to the Board to do anything by special order shall be exercised only as follows:
 
-- (a) The resolution to do such a thing shall be passed at a special meeting:
-- (b) The resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the twenty-eighth day after the day of that special meeting and not later than the seventieth day after that special meeting:
-- (c) Public notice of the date, time, and place fixed for the subsequent meeting and of the purport of the resolution shall be given twice during the period of twenty-eight days immediately preceding the date of the subsequent meeting, with an interval of not less than fourteen days between the two notifications:
-- (d) Written notice under the hand of the Secretary of the date, time, and place of the subsequent meeting shall be given to each member of the Board three clear days before the subsequent meeting, which notice shall refer to the said resolution:
-- (e) The notice directed to be given by the last preceding paragraph shall suffice, even though the subsequent meeting be a special meeting:
-- (f) A copy of the proposed special order shall be deposited at the office of the Board and, if the Board thinks fit, at some other place or places in the district specified in the notice referred to in paragraph (*c*) of this section, and shall be open to the inspection of the public during office hours for at least twenty-one days immediately preceding the day appointed for the holding of the subsequent meeting.
+- (a) the resolution to do such a thing shall be passed at a special meeting:
+- (b) the resolution shall be confirmed at a subsequent meeting (either ordinary or special) held not sooner than the 28th day after the day of that special meeting and not later than the 70th day after that special meeting:
+- (c) public notice of the date, time, and place fixed for the subsequent meeting and of the purport of the resolution shall be given twice during the period of 28 days immediately preceding the date of the subsequent meeting, with an interval of not less than 14 days between the 2 notifications:
+- (d) written notice under the hand of the Secretary of the date, time, and place of the subsequent meeting shall be given to each member of the Board 3 clear days before the subsequent meeting, which notice shall refer to the said resolution:
+- (e) the notice directed to be given by the last preceding paragraph shall suffice, even though the subsequent meeting be a special meeting:
+- (f) a copy of the proposed special order shall be deposited at the office of the Board and, if the Board thinks fit, at some other place or places in the district specified in the notice referred to in paragraph (c), and shall be open to the inspection of the public during office hours for at least 21 days immediately preceding the day appointed for the holding of the subsequent meeting.
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 September 1960, by section 13 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+
+</details>
+
+<a id="DLM55291"></a>
+
+#### 86A Offences
+
+Any person doing anything contrary to the provisions of this Act or any bylaw made hereunder, or omitting or failing to perform any duty imposed on him by or arising under this Act or any such bylaw, shall be guilty of an offence, and in cases where no other penalty is provided shall be liable to a fine not exceeding $200, and whenever such act or omission is of a continuous nature a further offence shall be deemed to be committed on each day on which it is continued; and whenever power is given by this or any other Act or any bylaw to order anything to be done or omitted, an offence shall be deemed to be committed on each day on which any person disobeys or fails to comply with any such order; and in all cases in which property is damaged, destroyed, or lost, or pecuniary loss is suffered by reason of an offence, the court may add to the fine compensation for any loss the Board may have sustained:
+
+provided that such compensation, unless awarded at the express request of the Board, shall not, excepting as to the amount thereof, relieve such person of any civil liability in respect of his act or omission.
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 30 September 1960, by section 13 of the Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L)).
+- Section 86A: amended, on 3 May 1975, by section 7(g) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
 
 ### Miscellaneous
 
 <a id="DLM55296"></a>
 
-#### 87 Judge, &c., not disqualified by payment of rates.
+#### 87 Judge, etc, not disqualified by payment of rates
 
-The payment of or liability to be rated or to pay rates under this Act shall not disqualify any Judge, Magistrate, or Justice to deal with any prosecution, action, claim, or proceeding instituted under or in pursuance of this Act.
+<details><summary>Amendment history</summary>
+
+- Section 87: repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55298"></a>
 
-#### 88 Penalty for obstruction of Board.
+#### 88 Penalty for obstruction of Board
 
-Every person who at any time obstructs the Board or any person appointed by it in the performance of anything which it or he is empowered or required to do by this Act is liable to a fine not exceeding twenty pounds.
+Every person who at any time obstructs the Board or any person appointed by it in the performance of anything which it or he is empowered or required to do by this Act is liable to a fine not exceeding $200.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 3 May 1975, by section 7(h) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+
+</details>
 
 <a id="DLM55501"></a>
 
-#### 89 How fines recoverable.
+#### 89 How fines recoverable
 
-Every offence hereby made punishable by a fine may be prosecuted, and all fines imposed by this Act shall be recoverable, in a summary way before any two Justices in the manner provided by the Justices of the Peace Act 1927.
+Every offence hereby made punishable by a fine may be prosecuted, and all fines imposed by this Act shall be recoverable, in a summary way before any 2 Justices in the manner provided by the Justices of the Peace Act 1927.
 
 <a id="DLM55502"></a>
 
-#### 90 Provision for disposal of certain lands.
+#### 90 Provision for disposal of certain lands
 
-(1) Such of the lands described in the Third Schedule to this Act as have not already been sold under the powers contained in the Christchurch Drainage Board Reserves Sale and Exchange Act 1887 or the Christchurch District Drainage Act 1907 are hereby declared to be vested in His Majesty the King as Crown land subject to the Land Act 1948, together with all rights, interests, and easements appurtenant thereto, but subject to all leases, liens, encumbrances, and easements affecting the same.
+(1) Such of the lands described in [Schedule 3](#DLM55526) as have not already been sold under the powers contained in the Christchurch Drainage Board Reserves Sale and Exchange Act 1887 or the Christchurch District Drainage Act 1907 are hereby declared to be vested in His Majesty the King as Crown land subject to the [Land Act 1948](../../public/1948/64-land-act-1948.md#DLM250585), together with all rights, interests, and easements appurtenant thereto, but subject to all leases, liens, encumbrances, and easements affecting the same.
 
-(2) The District Land Registrar for the Land Registration District of Canterbury is hereby authorized and directed to do all such things as may be necessary to give effect to the provisions of this section and to make all necessary endorsements on any certificates of title in respect of lands vested in His Majesty by the last preceding subsection; and any such certificate of title shall enure in the name of His Majesty until the expiration, release, or determination of any lease, easement, or other interest registered against the same, and shall then be cancelled by the said District Land Registrar.
+(2) The District Land Registrar for the Land Registration District of Canterbury is hereby authorised and directed to do all such things as may be necessary to give effect to the provisions of this section and to make all necessary endorsements on any certificates of title in respect of lands vested in His Majesty by the last preceding subsection; and any such certificate of title shall enure in the name of His Majesty until the expiration, release, or determination of any lease, easement, or other interest registered against the same, and shall then be cancelled by the said District Land Registrar.
 
-(3) The Land Settlement Board constituted pursuant to the Land Act 1948 may release to the owner of any of the lands described in the Third Schedule to this Act any easement, right, or servitude to which the lands may be subject, at such consideration and on such terms as it thinks fit.
+(3) The Land Settlement Board constituted pursuant to the [Land Act 1948](../../public/1948/64-land-act-1948.md#DLM250585) may release to the owner of any of the lands described in [Schedule 3](#DLM55526) any easement, right, or servitude to which the lands may be subject, at such consideration and on such terms as it thinks fit.
 
 <a id="DLM55503"></a>
 
-#### 91 Government works not to be interfered with.
+#### 91 Government works not to be interfered with
 
 (1) Nothing in this Act shall—
 
-- (a) Authorize the Board to interfere with any public work executed or carried on by or under the control of the Crown without the previous consent and approval of the Minister of Works or, if the work is being executed or carried on under the control of some other Minister, of that other Minister; or
-- (b) Prejudice or affect any power or authority vested in the Crown or in the Governor-General, or in any Minister or other person on behalf of the Crown or the Governor-General, under any Act authorizing the erection, construction, carrying on, or maintenance of any work.
+- (a) authorise the Board to interfere with any public work executed or carried on by or under the control of the Crown without the previous consent and approval of the Minister of the Crown under whose control the work is being executed or carried on; or
+- (b) prejudice or affect any power or authority vested in the Crown or in the Governor-General, or in any Minister or other person on behalf of the Crown or the Governor-General, under any Act authorising the erection, construction, carrying on, or maintenance of any work.
 
-(2) In giving any consent or approval under subsection one of this section, the Minister of Works, or such other Minister as aforesaid, may impose such conditions as he thinks fit.
+(2) In giving any consent or approval under subsection (1), the Minister may impose such conditions as he thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 91(1)(a): amended, on 1 April 1988, by [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) of the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
+- Section 91(2): amended, on 1 April 1988, by [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615) of the Ministry of Works and Development Abolition Act 1988 (1988 No 42).
+
+</details>
 
 <a id="DLM55508"></a>
 
-#### 92 Certain enactments not affected.
+#### 92 Certain enactments not affected
 
-Except as expressly provided in this Act, nothing in this Act shall derogate from any of the provisions of any of the following enactments:—
+Except as expressly provided in this Act, nothing in this Act shall derogate from any of the provisions of any of the following enactments:
 
-- (a) The Fisheries Act 1908:
-- (b) The Health Act 1920:
-- (c) The Soil Conservation and Rivers Control Act 1941:
-- (d) The Harbours Act 1950.
+- (a) the Fisheries Act 1908:
+- (b) the Health Act 1920:
+- (c) the [Soil Conservation and Rivers Control Act 1941](../../public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
+- (d) the Harbours Act 1950.
 
 ### Repeals
 
 <a id="DLM55512"></a>
 
-#### 93 Repeals.
+#### 93 Repeals
 
-The enactments mentioned in the Fourth Schedule to this Act are hereby repealed:
+The enactments mentioned in [Schedule 4](#DLM55527) are hereby repealed:
 
-Provided that such repeal shall not in any way annul or prejudicially or injuriously affect any contract made, anything done or agreed to be done or commenced to be done, any appointment made or office filled, any right or property acquired, any security given or agreed to be given, any valuation or rate made or levied or directed to be made or levied, any by-law enacted, any election held or in process of being held, any resolutions passed, or any order or direction given under the authority of any enactment so repealed, or the right or power of the Board to raise or complete the raising of any authorized loan, or to issue any debenture prepared for issue under the said enactments, or to continue and carry to completion any power, authority, or right vested in the Board in respect of any such loan or any part thereof.
+provided that such repeal shall not in any way annul or prejudicially or injuriously affect any contract made, anything done or agreed to be done or commenced to be done, any appointment made or office filled, any right or property acquired, any security given or agreed to be given, any valuation or rate made or levied or directed to be made or levied, any bylaw enacted, any election held or in process of being held, any resolutions passed, or any order or direction given under the authority of any enactment so repealed, or the right or power of the Board to raise or complete the raising of any authorised loan, or to issue any debenture prepared for issue under the said enactments, or to continue and carry to completion any power, authority, or right vested in the Board in respect of any such loan or any part thereof.
 
-**SCHEDULES**
+<a id="DLM55513"></a>
 
-<a id="LMS1348840"></a>
+## Schedule 1
 
-## FIRST SCHEDULE
+<details><summary>Amendment history</summary>
 
-Section 3
+- Schedule 1: replaced, on 12 October 1968, by section 7 of the Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L)).
 
-<a id="LMS1348822"></a>
+</details>
 
-### North-east Christchurch Subdistrict
+<a id="DLM55516"></a>
 
-Bounded by a line commencing at the intersection of Colombo Street and Bealey Avenue; thence along Bealey Avenue to Whitmore Street, along Whitmore Street to Avalon Street, along Avalon Street to McLeod Street, along McLeod Street to North Avon Road, along North Avon Road to the left bank of the Avon River; thence along the left bank of that river to a point in line with the middle of Fitzgerald Avenue; thence across that river and along Fitzgerald Avenue to Worcester Street; and thence along Worcester Street and Colombo Street respectively to the point of commencement.
+### Part A District
 
-<a id="LMS1348823"></a>
+All that area bounded by a line commencing at the junction of Middle Lincoln Road and Awatea Road; thence along Awatea Road to Wilmers Road; thence along Wilmers Road to a point in line with the south-western boundary of Rural Section 1247; thence to and along the south-western boundaries of Rural Sections 1247 and 1238 to Springs Road; thence across Springs Road to and along the south-western boundary of Rural Section 1239 to Shands Road; thence along Shands Road to a point in line with the north-eastern boundary of Rural Section 2650; thence to and along the north-eastern boundary of that rural section to and along the north-western boundaries of Rural Sections 2650, 2551, and 2785 to Marshs Road, along Marshs Road and Barters Road to and along Waterloo Road to Pound Road, along Pound Road and a closed road being Rural Section 37994, and then continuing along Pound Road to Harewood Road; thence along Harewood Road, Hacks Road, and Johns Road to a point in line with the eastern boundary of Rural Section 1747; thence along that boundary to a point distant 7½ chains from the northern side of Johns Road; thence easterly along a line parallel to and distant 7½ chains from the northern side of Johns Road to a point distant 7½ chains from the north-western side of Main North Road; thence north-easterly along a line parallel to and distant 7½ chains from the north-western side of Main North Road to the south-western boundary of Lot 21, DP 1291; thence along the south-western boundaries of said Lot 21, and Lots 7, 6, and 1, DP 18139, to and along the north-western boundaries of Lot 1, DP 18139 and Lot 1, DP 16949, across the end of Darroch Street, to and along the north-western boundary of Lot 17, DP 1291 to a point in line with the north-eastern boundary of Lot 2, DP 11007; thence south-easterly to and along the north-eastern boundaries of Lots 2 and 1, DP 11007 and Lots 1 and 4, DP 24857 to a point distant 3 chains from the north-western side of Main North Road; thence north-easterly along a line parallel to and distant 3 chains from the north-western side of Main North Road to and along the south-western boundary of Lot 1, DP 7535 to and along the south-eastern boundary of Rural Section 37869 (closed road) to the south-western side of Dickeys Road; thence south-easterly along the south-western side of Dickeys Road to a point in line with the south-eastern boundary of Rural Section 842; thence north-easterly to and along the south-eastern boundary of Rural Section 842, across a road and along the south-eastern boundary of Rural Section 35670 to a point distant 5 chains north-east of the southern corner of Rural Section 35670; thence by a right line north-easterly across Rural Section 31379, across a road, and across Rural Section 9465 to a point on the eastern boundary thereof, such point being distant 15 chains from the southern corner of Rural Section 9465; thence southerly along the eastern boundary of said rural section and its production to the junction of Main North Road and Spencerville Road, and along Spencerville Road to a point in line with the north-western boundary of Rural Section 14167; thence north-easterly to and along the north-western boundary of Rural Section 14167 to Rural Section 10756; thence westerly and northerly along the southern and western boundaries of Rural Section 10756, to and across a road to the boundary of Rural Section 10755; thence westerly and northerly along the southern and western boundaries of Rural Section 10755 to the north-western corner thereof; thence westerly and northerly along the southern and western boundaries of Rural Section 10754 and along the western boundary of Rural Section 11270 to Kainga Road, along Kainga Road, across the Styx River and along Harbour Road to Lower Styx Road, along Lower Styx Road to Heyders Road, along Heyders Road to the mean high-water mark of the sea; thence south-easterly along the mean high-water mark of the sea to and across the mouth of the estuary of the Heathcote and Avon Rivers to the northernmost point of Reserve 2507 (Cave Rock); thence south-easterly generally along the mean high-water mark of the sea to Godley Head; thence westerly generally by the mean high-water mark of Lyttelton Harbour to a point due south of the trigonometrical station MM; thence northerly along a right line through trigonometrical station MM and its production to the old closed road (part of which is now Rural Sections 36825 and 36826); thence generally westerly along the southern side of the old closed road intersecting Rural Sections 33903, 55, 21418 to the Lyttelton-Sumner Road to and across Evans Pass; thence across Rural Section 205 along the southern side of the track which is a continuation of the old closed road (Rural Section 33906x); thence along the southern side of that closed road intersecting Rural Sections 33906 and 27533, then following along the eastern boundary of Rural Section 500; thence along the southern side of the said closed road intersecting Rural Sections 24814 and 24077 to a point bearing 86°11′ from the Mount Pleasant geodetical station; thence westerly along that bearing to the said Mount Pleasant geodetical station and along the northern boundary of Rural Section 34917 to the north-eastern boundary of Reserve 101; thence along the north-eastern and north-western boundaries of that reserve to the old closed road (Rural Section 24815x) which intersects Reserve 3816; thence westerly generally along the southern side of the said old closed road through Reserve 3816, Rural Sections 24815 and 1891, and which forms the northern boundary of Rural Section 23561 to the north-western corner thereof; thence to and south-westerly generally along the summit of the Port Hills to the road forming the south-western boundary of Rural Section 36015; thence along that road to the Summit Road, along the Summit Road to Kennedys Bush Road, along Kennedys Bush Road to a point in line with the western boundary of Rural Section 33747x (closed road); thence to and along the western boundary of Rural Section 33747x (closed road) to a point in prolongation of the southern boundary of former Rural Section 1108 now part Rural Section 37434; thence by a right line across Rural Sections 33747, 6358, and 6357 to the north-eastern corner of former Rural Section 1108; thence along the northern boundary of former Rural Section 1108 to Paterson Avenue, along Paterson Avenue and Halswell Road to a point opposite the southern boundary of Rural Section 210, along the southern boundary of Rural Section 210, along the north-western boundaries of Rural Sections 210 and 225 to a point in line with the northern boundary of Lot 4, DP 2368; thence north-westerly across Rural Section 327x (closed road) and along the northern boundaries of Lots 4 and 5, DP 2368 to Middle Lincoln Road; thence along Middle Lincoln Road to the point of commencement.
 
-### North-west Christchurch Subdistrict
+<a id="DLM55517"></a>
 
-Bounded by a line commencing at a point on the right bank of the Avon River in line with the middle of Deans Avenue; thence along the right bank of that river to a point in line with the middle of Bealey Avenue; thence across the said river and along Bealey Avenue to Colombo Street, along that street to Worcester Street, along Worcester Street and in line in continuation thereof to Deans Avenue; and thence northerly along Deans Avenue to the point of commencement.
+### Part B Subdistricts
 
-<a id="LMS1348824"></a>
+<a id="DLM4838202"></a>
 
-### South-east Christchurch Subdistrict
+###### City subdistrict
 
-Bounded by a line commencing at the intersection of Colombo Street and Worcester Street; thence along Worcester Street to Fitzgerald Avenue, along that Avenue to Moorhouse Avenue, along Moorhouse Avenue to Colombo Street, and along that street to the point of commencement.
+All that area comprising the city of Christchurch as from time to time constituted.
 
-<a id="LMS1348825"></a>
+<a id="DLM4838203"></a>
 
-### South-West Christchurch Subdistrict
+###### Waimairi subdistrict
 
-Bounded by a line commencing at a point in the middle of Deans Avenue in line with the middle of Worcester Street; thence to and along Worcester Street to Colombo Street, along Colombo Street to Moorhouse Avenue, along Moorhouse Avenue to Deans Avenue; and thence along Deans Avenue to the point of commencement.
+All that area being part of the Waimairi county as from time to time constituted as lies within the district but excluding therefrom the Middleton Riding of the said county as from time to time defined.
 
-<a id="LMS1348826"></a>
+<a id="DLM4838204"></a>
 
-### Sydenham Subdistrict
+###### Paparua subdistrict
 
-Bounded by a line commencing at the junction of Wilsons Road and Ferry Road; thence along Ferry Road to Fitzgerald Avenue, along that avenue to Moorhouse Avenue; thence along Moorhouse Avenue to Lincoln Road, along Lincoln Road to Jerrold Street; thence along Jerrold Street to South Crescent Road; thence along South Crescent Road and Strickland Street to Colombo Street, and along Colombo Street to the right bank of the Heathcote River; thence along the right bank of that river to Wilsons Road Bridge, across the said river and along Wilsons Road to Ferry Road, the point of commencement.
+All that area being part of the Paparua county as from time to time constituted as lies within the district.
 
-<a id="LMS1348827"></a>
+<a id="DLM4838205"></a>
 
-### St. Albans Subdistrict
+###### Riccarton Middleton subdistrict
 
-Bounded by a line commencing at the northernmost corner of Rural Section 242; thence to and along Normans Road to Papanui Road, along Papanui Road to Mays Road, along Mays Road to Rutland Street, along Rutland Street to McFaddens Road, along McFaddens Road to Jameson Avenue, along Jameson Avenue to Innes Road, along Innes Road to Rural Section 345a; thence along the south-western boundaries of Rural Sections 345a and 2795 to and along Westminster Street to Aylesford Street, along Aylesford Street to Hills Road, along Hills Road, Avalon Street, and Whitmore Street to Bealey Avenue; thence along Bealey Avenue to and across the Avon River; thence along the right bank of that river to a point opposite the middle of Rossall Street, across the river and along Rossall Street to Fulton Avenue, along Fulton Avenue to and across the Wairarapa Stream; thence along the right bank of that stream and along the north-eastern boundary of Rural Section 242 to its northernmost corner, the point of commencement.
+All that area comprising the borough of Riccarton as from time to time constituted and the Middleton Riding of the Waimairi county as from time to time defined, as lie within the district.
 
-<a id="LMS1348828"></a>
+<a id="DLM4838206"></a>
 
-### Linwood Subdistrict
+###### Heathcote subdistrict
 
-Bounded by a line commencing at a point on the left bank of the Avon River in line with the middle of Fitzgerald Avenue; thence along the left bank of that river to a point in line with the middle of Pages Road; thence across the said river and along Pages Road, Buckleys Road, and Aidwins Road to Ferry Road, along Ferry Road to Ensors Road, along Ensors Road to the southern side of the Christchurch-Lyttelton Railway Reserve, along the southern side of that reserve to Wilsons Road, along Wilsons Road and Ferry Road to Fitzgerald Avenue; thence along that avenue to and across the Avon River to the point of commencement.
+All that area being the county of Heathcote as from time to time constituted as lies within the district.
 
-<a id="LMS1348829"></a>
+<details><summary>Amendment history</summary>
 
-### Avon Subdistrict
+- Schedule 1 Part B: amended, on 13 June 1968, by *Gazette* 1968, p 1021.
 
-Bounded by a line commencing at a point on the left bank of the Avon River in line with the middle of North Avon Road; thence along North Avon Road, McLeod Street, and Avalon Street to Hills Road; thence along Hills Road, Aylesford Street and Westminster Street and the south-western boundaries of Rural Sections 2795 and 345a to Innes Road, along Innes Road to Jameson Avenue, along Jameson Avenue, McFaddens Road, and Rutland Street to Mays Road; thence along the south-western and north-western boundaries of Rural Section 1048 to and across Winters Road to Grimseys Road; thence along Grimseys Road to the Styx River; thence easterly and northerly along the centres of the Styx River and Kaputone Creek to Guthries Road, along Guthries Road to Marshland Road, along Marshland Road to the junction of Nalders Road and the Main North Road, and along Nalders Road to a point in line with the western boundary of Rural Section 14167; thence northerly to and along the western boundary of Rural Section 14167 to Rural Section 10756; thence westerly and northerly along the southern and western boundaries of Rural Section 10756 to and across the road to the boundary of Rural Section 10755; thence westerly and northerly along the southern and western boundaries of Rural Section 10755 to the north-western corner of the said rural section; thence westerly and northerly along the southern and western boundaries of Rural Section 10754, and along the western boundary of Rural Section 11270 to Stewarts Gully Road, along Stewarts Gully Road, across the Styx River and along Harbour Road to Seafield Avenue, along Seafield Avenue to Heyders Road, along Heyders Road to the sea; thence south-easterly and north-westerly along the mean high water mark of the sea and the estuary of the Heathcote and Avon Rivers to and along the left bank of the Avon River to the point of commencement.
+</details>
 
-<a id="LMS1348830"></a>
+<a id="DLM55523"></a>
 
-### Heathcote Subdistrict
+## Schedule 2 Certificate of advances
 
-Bounded by a line commencing at a point on Wilsons Road in line with the southern side of the Christchurch-Lyttelton Railway Reserve, along the southern side of that reserve to Chapmans Road, along Chapmans Road to the right bank of the Heathcote River, along the right bank of the Heathcote River to a point in line with the northern boundary of Rural Section 1161; thence to and along the northern boundary of Rural Section 1161, along the eastern boundaries of Rural Sections 1161 and 1163 to the western corner of Lot 5, Deposited Plan No. 10015, along the southern boundaries of Lot 5, Deposited Plan No. 10015, and Lots 7 and 1, Deposited Plan No. 9478, to the north-west side of Major Hornbrooks Road; thence generally southerly along the western side of Major Hornbrooks Road to the north-east corner of Rural Section 1319; thence southerly along the eastern boundary of that rural section to the northern boundary of Rural Section 1026; thence easterly and southerly along the northern and eastern boundaries of Rural Section 1026 and a line in continuation of the eastern boundary thereof to the southern side of the old closed road in Reserve 3816; thence generally westerly along the southern side of the old closed road which intersects Reserve 3816, Rural Sections 24815 and 1891, and which forms the northern boundary of Rural Section 23561, to the north-west corner of Rural Section 23561; thence to and south-westerly generally along the summit of the Port Hills to the north-eastern side of Worsleys Road; thence passing through Rural Section 493; thence north-westerly and northerly generally along the said Worsleys Road to the right bank of the Cashmere Stream; thence along the right bank of the Cashmere Stream to and along the right bank of the Heathcote River to Wilsons Road Bridge, across the said river, and along Wilsons Road to the southern side of the Christchurch-Lyttelton Railway Reserve, the point of commencement.
-
-<a id="LMS1348831"></a>
-
-### Woolston Subdistrict
-
-Bounded by a line commencing at a point on Ensors Road in line with the southern side of the Christchurch-Lyttelton Railway Reserve, along Ensors Road, Ferry Road, Aidwins Road, Buckleys Road, and Pages Road to the left bank of the Avon River, along the left bank of that river and along the mean high water mark of the estuary of the Heathcote and Avon Rivers to Bridge Street; thence westerly along Bridge Street and across the South Brighton Bridge to the mean high water mark on the western side of the estuary of the Avon and Heathcote Rivers; thence generally southerly along the mean high water mark aforesaid to the Ferry Road Bridge; thence easterly across that bridge to the right bank of the Heathcote River, along the right bank of the Heathcote River to Chapmans Road, along Chapman’s Road to the southern side of the Christchurch-Lyttelton Railway Reserve, and thence along the southern side of the said reserve to the point of commencement.
-
-<a id="LMS1348832"></a>
-
-### Riccarton-Paparua Subdistrict
-
-Bounded by a line commencing at the junction of Sinclairs Road and Harewood Road; thence along Harewood Road and Hacks Road to Russley Road, along Russley Road to Yaldhurst Road, along Yaldhurst Road to Brodie Street, along Brodie Street and its production to the south-west boundary of Rural Section 114, along the south-west boundary of that rural section to Waimairi Road, along Waimairi Road to a point in line with the northern boundary of Lot 57, Deposited Plan No. 2902; thence easterly to and along the northern boundaries of Lot 57, Deposited Plan No. 2902, and Lots 2 and 3, Deposited Plan No. 3307, and the production thereof to Ilam Road; thence along Ilam Road to Kirkwood Avenue, along Kirkwood Avenue to Clyde Road, along Clyde Road to a branch of the Avon River near the north-western corner of Lot 1, Deposited Plan No. 3197; thence north-easterly and easterly generally down the middle of the said branch of the Avon River to the easternmost corner of Lot 321, Deposited Plan No. 6079; thence south-westerly along the south-eastern boundaries of Lots 321, 320, and 319, Deposited Plan No. 6079, and the production of the last named boundary to the north-eastern boundary of Lot 3, Deposited Plan No. 10704, thence easterly and southerly along the northern and eastern boundaries of the said Lot 3, Deposited Plan No. 10704, and southerly generally along the eastern boundaries of Lots 219, 218, 217, 216, 215, and 214, Deposited Plan No. 2681, and Lots 3 and 2, Deposited Plan No. 15595, and Lots 211 and 210, Deposited Plan No. 2781 aforesaid, and Lot 4, Deposited Plan No. 6236 to Hinau Street; thence across Hinau Street to the north-eastern corner of Lot 315, Deposited Plan No. 6079; thence along the eastern boundaries of Lots 315, 314, 313, 312, 311, and 310, Deposited Plan No. 6079; thence across Totara Street to the north-western corner of Lot 309, Deposited Plan No. 6079; thence north-easterly and south-easterly along the north-western and north-eastern boundaries of Lot 309, Deposited Plan No. 6079, to the land (known as Riccarton or Dean’s Bush) shown on Deposited Plan No. 3884; thence along the south-western and south-eastern boundaries of the said Riccarton or Dean’s Bush to Kauri Street; thence northerly along the eastern boundary of the said Riccarton or Dean’s Bush to a point 250 links distant from the northern side of Rata Street; thence easterly along a line parallel to and distant 250 links from the northern side of Rata Street to Straven Road; thence northerly along Straven Road to the Avon River, along the middle of the Avon River to a point in line with the middle of Dean’s Avenue, thence to and along Dean’s Avenue to Moorhouse Avenue, along Moorhouse Avenue to Lincoln Road, along Lincoln Road to Annex Road, along Annex Road to Middle Lincoln Road, along Middle Lincoln Road to Awatea Road, along Awatea Road to Wilmers Road; thence along Wilmers Road to a point in line with the south-western boundary of Rural Section 1247; thence to and along the south-western boundaries of Rural Sections 1247 and 1238 to Springs Road; thence across Springs Road and along the south-western boundary of Rural Section 1239 to Shands Road; thence along Shands Road to a point in line with the north-western boundary of Rural Section 2650, to and along the north-western and northern boundaries of Rural Sections 2650, 2551, and 2785 to Marshes Road, along Marshes Road and Barters Road to the road on the north side of the Dunedin-Christchurch Railway, along the said road to Pound Road, along Pound Road and Sinclairs Road to the point of commencement.
-
-<a id="LMS1348833"></a>
-
-### Spreydon-Halswell Subdistrict
-
-Bounded by a line commencing at the junction of Lincoln Road and Jerrold Street; thence along Jerrold Street to South Crescent Road, along South Crescent Road and Strickland Street to Colombo Street, along Colombo Street to the right bank of the Heathcote River; thence along the right bank of the Heathcote River and along the right bank of the Cashmere Stream to the east side of Worsleys Road; thence southerly and south-easterly generally along Worsleys Road to the summit of the Port Hills in Rural Section 493; thence southerly generally along that summit to the road forming the southern boundary of Rural Section 36015; thence along that road to the Summit Road, along the Summit Road to Kennedys Bush Road, along Kennedys Bush Road to a point in line with the western boundary of Rural Section 33747x (closed road); thence to and along the western boundary of Rural Section 33747x (closed road) to a point in prolongation of the southern boundary of Rural Section 1108; thence by a right line across Rural Sections 33747, 6358, and 6357 to the north-eastern corner of Rural Section 1108; thence along the northern boundary of Rural Section 1108 to Quarry Road, along Quarry Road and Halswell Road to a point opposite the southern boundary of Rural Section 210, along the southern boundary of Rural Section 210, along the western boundaries of Rural Sections 210 and 225 to a point in line with the northern boundary of Lot 4, Deposited Plan No. 2368; thence north-westerly across Rural Section 327x (closed road) and along the northern boundaries of Lots 4 and 5, Deposited Plan No. 2368 to Middle Lincoln Road; thence along Middle Lincoln Road, Annex Road, and Lincoln Road to the point of commencement.
-
-<a id="LMS1348834"></a>
-
-### Sumner Subdistrict
-
-Bounded by a line commencing at a point on the western side of the estuary of the Avon and Heathcote Rivers at the mean high water mark at the Ferry Road Bridge; thence generally northerly along the mean high water mark of the said estuary to Bridge Street; thence easterly across the South Brighton Bridge and along Bridge Street to the mean high water mark on the eastern side of the estuary of the Heathcote and Avon Rivers; thence south-easterly generally along the mean high water mark of that estuary, to and across the mouth of that estuary to the northernmost point of Reserve 2507 (Cave Rock); thence generally south-easterly along the mean high water mark of the sea to Godley Head; thence westerly generally by the mean high water mark of Lyttelton Harbour to a point due south of the trigonometrical station M.M.; thence northerly along the right line through trigonometrical station M.M. to the old closed road (part of which is now Rural Sections 36825 and 36826); thence generally westerly along the southern side of the said old closed road intersecting Rural Sections 33903, 55, and 21418 to the Lyttelton-Sumner Road to and across Evans Pass; thence across Rural Section 205 along the southern side of the track which is a continuation of the old closed road (Rural Section 33906x); thence along the southern side of that closed road intersecting Rural Sections 33906 and 27533, then following along the eastern side of Rural Section 500; thence along the southern side of the said closed road intersecting Rural Sections 24814 and 24077 to a point bearing 86° 11′ from the Mount Pleasant geodetical station; thence west along that bearing to the said Mount Pleasant geodetical station and along the northern boundary of Rural Section 34917 to the north-east boundary of Reserve 101; thence along the north-east and north-west boundaries of that reserve to the old closed road which intersects Reserve 3816; thence along the southern side of the said old closed road through Reserve 3816 to a point in line with the eastern boundary of Rural Section 1026; thence northerly to and along the eastern boundary of Rural Section 1026, along the northern boundary of Rural Section 1026 to the eastern boundary of Rural Section 1319; thence along the eastern boundary of Rural Section 1319 to Major Hornbrooks Road; thence generally northerly along the western side of Major Hornbrooks Road to the southern boundary of Lot 1, Deposited Plan No. 9478; thence along the southern boundaries of Lots 1 and 7, Deposited Plan No. 9478, and Lot 5, Deposited Plan No. 10015, to the eastern boundary of Rural Section 1163, along the eastern boundaries of Rural Sections 1163 and 1161 to the northern boundary of Rural Section 1161, along the northern boundary of Rural Section 1161 and the continuation thereof to the right bank of the Heathcote River, along the right bank of the Heathcote River to the Ferry Road Bridge; thence westerly across that bridge to the point of commencement.
-
-<a id="LMS1348839"></a>
-
-### Waimairi Subdistrict
-
-Bounded by a line commencing at the junction of Hacks Road and Russley Road; thence along Russley Road to Yaldhurst Road, along Yaldhurst Road to Brodie Street, along Brodie Street and its production to the south-west boundary of Rural Section 114, along the south-west boundary of that rural section to Waimairi Road, along Waimairi Road to a point in line with the northern boundary of Lot 57, Deposited Plan No. 2902; thence easterly to and along the northern boundaries of Lot 57, Deposited Plan No. 2902, and Lots 2 and 3, Deposited Plan No. 3307, and the production thereof to Ilam Road; thence along Ilam Road to Kirkwood Avenue, along Kirkwood Avenue to Clyde Road, along Clyde Road to a branch of the Avon River near the north-western corner of Lot 1, Deposited Plan No. 3197; thence north-easterly and easterly generally down the middle of the said branch of the Avon River to the easternmost corner of Lot 321, Deposited Plan No. 6079; thence south-westerly along the south-eastern boundaries of Lots 321, 320, and 319, Deposited Plan No. 6079, and the production of the last named boundary to the north-eastern boundary of Lot 3, Deposited Plan No. 10704; thence easterly and southerly along the northern and eastern boundaries of the said Lot 3, Deposited Plan No. 10704, and southerly generally along the eastern boundaries of Lots 219, 218, 217, 216, 215, and 214, Deposited Plan No. 2681, and Lots 3 and 2, Deposited Plan No. 15595, and Lots 211 and 210, Deposited Plan No. 2681 aforesaid, and Lot 4, Deposited Plan No. 6236, to Hinau Street; thence across Hinau Street to the north-eastern corner of Lot 315, Deposited Plan No. 6079; thence along the eastern boundaries of Lots 315, 314, 313, 312, 311, and 310, Deposited Plan No. 6079; thence across Totara Street to the north-western corner of Lot 309, Deposited Plan No. 6079; thence north-easterly and south-easterly along the north-western and north-eastern boundaries of Lot 309, Deposited Plan No. 6079, to the land (known as Riccarton or Dean’s Bush) shown on Deposited Plan No. 3884; thence along the south-western and south-eastern boundaries of the said Riccarton or Dean’s Bush to Kauri Street; thence northerly along the eastern boundary of the said Riccarton or Dean’s Bush to a point 250 links distant from the northern side of Rata Street; thence easterly along a line parallel to and distant 250 links from the northern side of Rata Street to Straven Road; thence northerly along Straven Road to the Avon River, along the middle of the Avon River to a point in line with the middle of Deans Avenue; thence to and along the right bank of the Avon River to a point opposite the middle of Rossall Street, across the river and along Rossall Street to Fulton Avenue, along Fulton Avenue to and across the Wairarapa Stream; thence along the right bank of that stream and along the north-eastern boundary of Rural Section 242 to Normans Road, along Normans Road to Papanui Road, along Papanui Road to Mays Road, along Mays Road to the south-western boundary of Rural Section 1048; thence along the south-western and north-western boundaries of Rural Section 1048 to and across Winters Road to Grimseys Road; thence along Grimseys Road to the Styx River; thence easterly and northerly along the centres of the Styx River and Kaputone Creek to Guthries Road, along Guthries Road to Marshland Road, along Marshland Road to and across the Main North Road to the southern corner of Rural Section 9465, along the eastern boundary of Rural Section 9465 for a distance of 15 chains; thence by a right line westerly across Rural Section 9465, across a road, across Rural Section 31379, and across a road to a point on the eastern boundary of Rural Section 35670 distant 5 chains north of the southern corner of Rural Section 35670; thence southerly along the eastern boundary of Rural Section 35670, across a road, and along the eastern boundary of Rural Section 842 and its production to the south-western side of Dickeys Road; thence north-westerly along the south-western side of Dickeys Road to the south-eastern side of Rural Section 37869 (closed road); thence south-westerly along the south-east side of the said Rural Section 37869 (closed road) to the western corner of Lot 1, Deposited Plan No. 7535; thence south-easterly along the south-western boundary of Lot 1, Deposited Plan No. 7535, to a point distant 3 chains from the north-west side of the Main North Road; thence south-westerly along a line parallel to and distant 3 chains from the north-western side of the Main North Road to and along the north-eastern boundaries of Lots 12 and 13, Deposited Plan No. 1291, and Lots 1 and 2, Deposited Plan No. 11007, and that line continued to the north-western boundary of Lot 17, Deposited Plan No. 1291; thence south-westerly along that boundary to and across Wilson Street, to and along the north-western boundary of Lot 18, Deposited Plan No. 1291, to and along the south-western boundaries of Lots 18, 19, 20, and 21, Deposited Plan No. 1291, to a point distant ![Image](21-christchurch-district-drainage-act-1951/1951_no_21_christchurch_district_drainage_eqn1.jpg) chains from the north-western side of the Main North Road; thence south-westerly along a line parallel to and distant ![Image](21-christchurch-district-drainage-act-1951/1951_no_21_christchurch_district_drainage_eqn2.jpg) chains from the north-western side of the Main North Road to a point distant ![Image](21-christchurch-district-drainage-act-1951/1951_no_21_christchurch_district_drainage_eqn3.jpg) chains north of the northern side of Johns Road; thence westerly along a line parallel to and distant ![Image](21-christchurch-district-drainage-act-1951/1951_no_21_christchurch_district_drainage_eqn4.jpg) chains from the northern side of Johns Road to the eastern boundary of Rural Section 1747; thence along that boundary to Johns Road, along Johns Road and Waimakariri Road to Hacks Road; thence along Hacks Road to the point of commencement.
-
-<a id="LMS1348841"></a>
-
-## SECOND SCHEDULE Certificate of Advances
-
-Section 50
+[s 50](#DLM54798)
 
 <a id="DLM55524"></a>
 
@@ -1064,122 +1718,263 @@ Section 50
 
 *In the matter of the Christchurch District Drainage Act 1951*
 
-Pursuant to the above mentioned Act, the Christchurch Drainage Board hereby certifies and declares that the sum of £  \_\_\_\_  is due and owing to the Board for moneys advanced and paid under the authority of the said Act in respect of the land and premises described in the Schedule hereto, at the request of the owner thereof for the time being; and the said Board hereby orders that the said sum shall be payable in one sum and immediately *(or* that the said sum shall fall due and be payable by equal  \_\_\_\_  payments of £  \_\_\_\_  each, extending over a period of  \_\_\_\_  years, together with interest thereon calculated from the  \_\_\_\_  day of  \_\_\_\_  19  \_\_\_\_ , at the rate of  \_\_\_\_  per cent per annum, the first of such payments to fall due and be payable on the  \_\_\_\_  day of  \_\_\_\_ , 19); and the said Board requires this certificate to be registered as a charge against the said land and premises pursuant to the said Act.
+Pursuant to the above mentioned Act, the Christchurch Drainage Board hereby certifies and declares that the sum of $\[*amount*\] is due and owing to the Board for moneys advanced and paid under the authority of the said Act in respect of the land and premises described in the Schedule, at the request of the owner thereof for the time being; and the said Board hereby orders that the said sum shall be payable in 1 sum and immediately (*or* that the said sum shall fall due and be payable by equal \[*specify*\] payments of $\[*amount*\] each, extending over a period of \[*number*\] years, together with interest thereon calculated from \[*date*\], at the rate of \[*number*\]% per annum, the first of such payments to fall due and be payable on \[*date*\]); and the said Board requires this certificate to be registered as a charge against the said land and premises pursuant to the said Act.
 
-*Schedule*
+###### Schedule
 
-All that parcel of land as the same is delineated on the plan drawn in the margin hereof and therein coloured green in outline, together with the rights, easements, members, and appurtenances thereto belonging and appertaining.
+All that parcel of land \[*specify*\] as the same is delineated on the plan drawn in the margin and therein coloured green in outline, together with the rights, easements, members, and appurtenances thereto belonging and appertaining.
 
-Given under the seal of the Christchurch Drainage Board, and by authority of the same, this  \_\_\_\_  day of  \_\_\_\_  19.
+Given under the seal of the Christchurch Drainage Board, and by authority of the same, this \[date\].
 
-<a id="LMS1348843"></a>
+Signature:
 
-## THIRD SCHEDULE Lands to Which Section 90 of this Act Applies
+<a id="DLM55526"></a>
 
-Section 90
+## Schedule 3 Lands to which section 90 applies
 
-All that area situated in the City of Christchurch, containing 3 roods 39 perches, more or less, being a strip of land 20 links wide extending from St. David Street (formerly Creyke Street) to Madras Street, the nearest side of which is 190 links distant from and parallel to the north side of Moorhouse Avenue; but not including any part of Montreal, Durham, Colombo, and Manchester Streets.
+[s 90](#DLM55502)
 
-All that area situated in the City of Christchurch, containing 17 perches, more or less, being a strip of land 20 links wide the southern boundary of which commences at a point on the east side of Madras Street 183·5 links north of Moorhouse Avenue, and which extends through Section No. 125 to Section No. 126 on a bearing of 70° 36′ north-east; but not including any part of Fife Street (now closed and formerly Fyffe Street).
+All that area situated in the City of Christchurch, containing 3 roods 39 perches, more or less, being a strip of land 20 links wide extending from St David Street (formerly Creyke Street) to Madras Street, the nearest side of which is 190 links distant from and parallel to the north side of Moorhouse Avenue; but not including any part of Montreal, Durham, Colombo, and Manchester Streets.
 
-All that area situated in the City of Christchurch, containing 1 rood 29 perches, more or less, being a strip of land 20 links wide the south side of which commences at the western boundary of Section No. 126, and 380 links north of Moorhouse Avenue, and runs parallel to the said Moorhouse Avenue for a distance of 555·5 links to Barbadoes Street, and from Barbadoes Street for a distance of 954·6 links; thence north-easterly bearing north 44° 2′ east for 66·8 links; thence bearing north 18° 39′ 26″ east for a distance of 594·2 links to Lower High Street.
+All that area situated in the City of Christchurch, containing 17 perches, more or less, being a strip of land 20 links wide the southern boundary of which commences at a point on the east side of Madras Street 183.5 links north of Moorhouse Avenue, and which extends through Section No 125 to Section No 126 on a bearing of 70°36′ north-east; but not including any part of Fife Street (now closed and formerly Fyffe Street).
 
-All that area situated in the City of Christchurch, containing 38 perches, more or less, being a strip of land 14 links wide from Salisbury Street to Bealey Avenue parallel to and abutting on the west side of Madras Street; but not including any part of Aberdeen Street (formerly Taylor’s Lane) and the street through Section No. 164.
+All that area situated in the City of Christchurch, containing 1 rood 29 perches, more or less, being a strip of land 20 links wide the south side of which commences at the western boundary of Section No 126, and 380 links north of Moorhouse Avenue, and runs parallel to the said Moorhouse Avenue for a distance of 555.5 links to Barbadoes Street, and from Barbadoes Street for a distance of 954.6 links; thence north-easterly bearing north 44°2′ east for 66.8 links; thence bearing north 18°39′26″ east for a distance of 594.2 links to Lower High Street.
+
+All that area situated in the City of Christchurch, containing 38 perches, more or less, being a strip of land 14 links wide from Salisbury Street to Bealey Avenue parallel to and abutting on the west side of Madras Street; but not including any part of Aberdeen Street (formerly Taylor's Lane) and the street through Section No 164.
 
 All that area situated in the City of Christchurch, containing 1 perch, more or less, being a strip of land 10 links wide extending in a westerly direction for a distance of 47 links from the last mentioned strip of land parallel to and abutting on Salisbury Street.
 
-All that area situated in the City of Christchurch, containing 1½ perches, more or less, being a strip of land 10 links wide parallel to and abutting on the north side of Salisbury Street, extending in an easterly direction 93 links from the eastern boundary of Section No. 129.
+All that area situated in the City of Christchurch, containing 1½ perches, more or less, being a strip of land 10 links wide parallel to and abutting on the north side of Salisbury Street, extending in an easterly direction 93 links from the eastern boundary of Section No 129.
 
-All that area situated in the City of Christchurch, containing 23 perches, more or less, being a strip of land 18 links wide parallel to and abutting on the north side of Salisbury Street extending from a point ![Image](21-christchurch-district-drainage-act-1951/1951_no_21_christchurch_district_drainage_eqn5.jpg) links east of Madras Street to the cemetery 200 links west of Barbadoes Street; but not including any part of the lane which intersects Section No. 157.
+All that area situated in the City of Christchurch, containing 23 perches, more or less, being a strip of land 18 links wide parallel to and abutting on the north side of Salisbury Street extending from a point 71⅔ links east of Madras Street to the cemetery 200 links west of Barbadoes Street; but not including any part of the lane which intersects Section No 157.
 
-All that area situated in the City of Christchurch, containing 1 rood 7 perches, more or less, being a strip of land 18 links wide extending from Bealey Avenue to the last mentioned strip of land parallel to and the west side of which is 548 links east of the east side of Madras Street; but not including any part of Otley Street (formerly North Street), Melrose Street (formerly New Street), and Ely Street (formerly the unnamed street) in Section No. 161.
+All that area situated in the City of Christchurch, containing 1 rood 7 perches, more or less, being a strip of land 18 links wide extending from Bealey Avenue to the last mentioned strip of land parallel to and the west side of which is 548 links east of the east side of Madras Street; but not including any part of Otley Street (formerly North Street), Melrose Street (formerly New Street), and Ely Street (formerly the unnamed street) in Section No 161.
 
-As all the said parcels of land are shown and delineated on the Provincial Engineer’s map of the late Province of Canterbury, and reserved for the purposes of drains.
+As all the said parcels of land are shown and delineated on the Provincial Engineer's map of the late Province of Canterbury, and reserved for the purposes of drains.
 
-<a id="LMS1348844"></a>
+<a id="DLM55527"></a>
 
-## FOURTH SCHEDULE Enactments Repealed
+## Schedule 4 Enactments repealed
 
-Section 93
+[s 93](#DLM55512)
 
-1905 (Local), No. 31—
+<a id="DLM4079615"></a>
 
-The Christchurch District Drainage Act 1875 Amendment Act 1905.
+#### Christchurch District Drainage Act 1875 Amendment Act 1905 (1905 No 31 (L))
 
-1907 (Local), No. 29—
+<a id="DLM4079617"></a>
 
-The Christchurch District Drainage Act Amendment Act 1907.
+#### Christchurch District Drainage Act 1907 (1907 No 30 (L))
 
-1907 (Local), No. 30—
+<a id="DLM4079618"></a>
 
-The Christchurch District Drainage Act 1907.
+#### Christchurch District Drainage Act 1908 (1908 No 27 (L))
 
-1908 (Local), No. 27—
+<a id="DLM4079619"></a>
 
-The Christchurch District Drainage Act 1908.
+#### Christchurch District Drainage Act 1909 (1909 No 39 (L))
 
-1909 (Local), No. 39—
+<a id="DLM4079616"></a>
 
-The Christchurch District Drainage Act 1909.
+#### Christchurch District Drainage Act Amendment Act 1907 (1907 No 29 (L))
 
-1911 (Local), No. 22—
+<a id="DLM4079620"></a>
 
-The Christchurch District Drainage Amendment Act 1911.
+#### Christchurch District Drainage Amendment Act 1911 (1911 No 22 (L))
 
-1914 (Local), No. 9—
+<a id="DLM4079621"></a>
 
-The Christchurch District Drainage Amendment Act 1914.
+#### Christchurch District Drainage Amendment Act 1914 (1914 No 9 (L))
 
-1916, No. 14—
+<a id="DLM4079622"></a>
 
-The Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916: Section 79.
+#### Christchurch District Drainage Amendment Act 1920 (1920 No 11 (L))
 
-1920 (Local), No. 11—
+<a id="DLM4079623"></a>
 
-The Christchurch District Drainage Amendment Act 1920.
+#### Christchurch District Drainage Amendment Act 1922 (1922 No 14 (L))
 
-1922 (Local), No. 14—
+<a id="DLM4079624"></a>
 
-The Christchurch District Drainage Amendment Act 1922.
+#### Christchurch District Drainage Amendment Act 1923 (1923 No 4 (L))
 
-1923 (Local), No. 4—
+<a id="DLM4079625"></a>
 
-The Christchurch District Drainage Amendment Act 1923.
+#### Christchurch District Drainage Amendment Act 1924 (1924 No 21 (L))
 
-1924 (Local), No. 21—
+<a id="DLM4079626"></a>
 
-The Christchurch District Drainage Amendment Act 1924.
+#### Christchurch District Drainage Amendment Act 1926 (1926 No 1 (L))
 
-1926 (Local), No. 1—
+<a id="DLM4079627"></a>
 
-The Christchurch District Drainage Amendment Act 1926.
+#### Christchurch District Drainage Amendment Act 1927 (1927 No 9 (L))
 
-1927 (Local), No. 9—
+<a id="DLM4079628"></a>
 
-The Christchurch District Drainage Amendment Act 1927.
+#### Christchurch District Drainage Amendment Act 1928 (1928 No 15 (L))
 
-Section 93
+<a id="DLM4079629"></a>
 
-1928 (Local), No. 15—
+#### Christchurch District Drainage Amendment Act 1931 (1931 No 6 (L))
 
-The Christchurch District Drainage Amendment Act 1928.
+<a id="DLM4079630"></a>
 
-1931 (Local), No. 6—
+#### Christchurch District Drainage Amendment Act 1932–33 (1932–33 No 10 (L))
 
-The Christchurch District Drainage Amendment Act 1931.
+<a id="DLM4079631"></a>
 
-1932–33 (Local), No. 10—
+#### Christchurch District Drainage Amendment Act 1935 (1935 No 9 (L))
 
-The Christchurch District Drainage Amendment Act 1932–33.
+<a id="DLM4079632"></a>
 
-1935 (Local), No. 9—
+#### Christchurch District Drainage Amendment Act 1944 (1944 No 13 (L))
 
-The Christchurch District Drainage Amendment Act 1935.
+<a id="DLM4079633"></a>
 
-1944 (Local), No. 18—
+#### Christchurch District Drainage Amendment Act 1948 (1948 No 2 (L))
 
-The Christchurch District Drainage Amendment Act 1944.
+<a id="DLM4079634"></a>
 
-1948 (Local), No. 2—
+#### Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916 (1916 No 14)
 
-The Christchurch District Drainage Amendment Act 1948.
+*Amendment(s) incorporated in the [Act(s)](../../public/1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM189165)*.
+
+**Christchurch District Drainage Amendment Act 1969**
+
+1969-07-18
+
+18 July 1969
+
+#### 1 Short Title
+
+This Act may be cited as the Christchurch District Drainage Amendment Act 1969, and shall be read together with and deemed part of the Christchurch District Drainage Act 1951 (hereinafter referred to as “the principal Act”).
+
+#### 4 Surface water may be led into watercourses
+
+(1) Subject to the provisions of the Resource Management Act 1991, the Board may lead surface water into any watercourse, whether covered or open, within the district.
+
+(2) Without limiting the provisions of section 56 of the principal Act, it is hereby declared that every person having any estate or interest in any land damaged or injuriously affected by the exercise of the powers given by subsection (1) shall be entitled to full compensation from the Board, and sections 56 and 57 of the principal Act shall apply accordingly with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 October 1991, pursuant to [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM239392) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
+
+**Christchurch District Drainage Amendment Act 1975**
+
+1975-05-03
+
+3 May 1975
+
+#### 1 Short Title
+
+This Act may be cited as the Christchurch District Drainage Amendment Act 1975, and shall be read together with and deemed part of the Christchurch District Drainage Act 1951 (hereinafter referred to as “the principal Act”).
+
+#### 5 Board may establish special funds
+
+(1), (2) *Amendment(s) incorporated in the Act(s)*.
+
+(3) Every renewal fund formed under section 55 of the principal Act and in existence immediately before the commencement of this section shall, on and after the commencement of this section, be deemed to be a special fund established under the said section 55 (as substituted by subsection (1)).
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Christchurch District Drainage Act 1951. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../../public/2002/6-local-government-rating-act-2002.md#DLM133500)
+
+Public Trust Act 2001 (2001 No 100): [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529)
+
+Public Audit Act 2001 (2001 No 10): [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956)
+
+Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250)
+
+Resource Management Act 1991 (1991 No 69): [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM230264)
+
+Rating Powers Act 1988 (1988 No 97): sections 208(1), 209(1)
+
+Ministry of Works and Development Abolition Act 1988 (1988 No 42): [section 8](../../public/1988/42-ministry-of-works-and-development-abolition-act-1988.md#DLM131615)
+
+Constitution Act 1986 (1986 No 114): [section 29(2)](../../public/1986/114-constitution-act-1986.md#DLM94263)
+
+Local Government Amendment Act 1986 (1986 No 21): [section 12](../../public/1986/21-local-government-amendment-act-1986.md#DLM92851)
+
+Local Government Amendment Act 1985 (1985 No 60): [section 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660)
+
+Christchurch District Drainage Amendment Act 1985 (1985 No 6 (L))
+
+Local Elections and Polls Amendment Act 1982 (1982 No 33): section 33
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Local Government Amendment Act 1979 (1979 No 59): [section 8(3)](../../public/1979/59-local-government-amendment-act-1979.md#DLM34672)
+
+Christchurch District Drainage Amendment Act 1979 (1979 No 3 (L))
+
+Local Elections and Polls Act 1976 (1976 No 144): section 124(1), (5)
+
+Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L))
+
+Ministry of Transport Amendment Act 1972 (1972 No 4): section 6(1), (2)(a)
+
+Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L))
+
+*Gazette* 1968, p 1021
+
+Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L))
+
+Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L))
+
+Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L))
+
+Public Bodies Contracts Act 1959 (1959 No 98): [section 5(2)](../../public/1959/98-public-bodies-contracts-act-1959.md#DLM324234)
+
+Christchurch District Drainage Amendment Act 1957 (1957 No 5 (L))
+
+Local Authorities (Members' Contracts) Act 1954 (1954 No 49): section 7(3)
+
+Local Elections and Polls Act 1953 (1953 No 16): section 103(1)
