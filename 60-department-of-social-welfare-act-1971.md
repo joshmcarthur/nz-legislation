@@ -9,13 +9,21 @@ assent: "1971-11-25"
 
 # Department of Social Welfare Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/60-department-of-social-welfare-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/60-department-of-social-welfare-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/60/en/1971-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/60-department-of-social-welfare-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/60-department-of-social-welfare-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/60/en/1999-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 1999
 
 **Assent:** 25 November 1971
 
-An Act to establish a Department of Social Welfare to provide for the development and administration of effective social welfare policies and social welfare services for New Zealand and to promote co-operation in and the co-ordination of social welfare activities
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Social Development.
+
+An Act to establish a Department of Social Welfare to provide for the development and administration of effective social welfare policies and social welfare services for New Zealand and to promote co-operation in and the co-ordination of social welfare activities
 
 <a id="DLM404811"></a>
 
@@ -25,326 +33,503 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, on 1 April 1972, by the Department of Social Welfare Act Commencement Order 1972 (SR 1972/37).
+
+</details>
+
 <a id="DLM404812"></a>
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-“Assistant Director-General” means an Assistant Director-General of Social Welfare appointed in accordance with section 7 of this Act:
+- Section 2: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-“Department” means the Department of Social Welfare established by section 3 of this Act:
+</details>
 
-“Director-General” means the Director-General of Social Welfare appointed in accordance with subsection (1) of section 6 of this Act; and includes, in relation to any powers and duties of or pertaining to the position of the Director-General which any other officer of the Public Service is for the time being directed under subsection (2) of section 6 of this Act to exercise and perform, that other officer:
-
-“Minister” means the Minister of Social Welfare:
-
-“Social Security Commission” means the Social Security Commission established by the Social Security Act 1964:
-
-“Social Worker” means—
-
-- (a) A Social Worker appointed or deemed to be appointed in accordance with section 8 of this Act:
-- (b) An Honorary Social Worker appointed or deemed to be appointed under section 9 of this Act:
-
-“State Services Commission” means the State Services Commission established by the State Services Act 1962.
+*\[Repealed\]*
 
 <a id="DLM404815"></a>
 
-## Part I Department of Social Welfare
+## Part 1 Department of Social Welfare
+
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
 
 <a id="DLM404816"></a>
 
 #### 3 Department of Social Welfare
 
-There is hereby established a Department of State, to be called the Department of Social Welfare.
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404818"></a>
 
-#### 4 Functions of Department
+#### 4 Functions of department
 
-(1) The Department shall be charged with the administration of the following enactments, namely:
+<details><summary>Amendment history</summary>
 
-- (a) This Part of this Act, and the Child Welfare Act 1925, under the control of the Minister:
-- (b) Part I of the Social Security Act 1964, in accordance with section 2 of that Act:
-- (c) The Family Benefits (Home Ownership) Act 1964, in accordance with section 4 of that Act.
+- Section 4: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-(2) The Department shall—
+</details>
 
-- (a) Advise the Minister on the development of social welfare policies for New Zealand:
-- (b) Provide such social welfare services as the Minister may from time to time direct:
-- (c) Provide for the training of such persons as the Minister may direct (whether employed in the service of Her Majesty or by any agencies of the Grown or by any other organisations) to undertake social welfare activities:
-- (d) Maintain close liaison with and encourage co-operation and co-ordination among any organisations and individuals (including Departments of State and other agencies of the Crown) engaged in social welfare activities:
-- (e) Undertake and promote research into aspects of social welfare:
-- (f) Provide such administrative services as the Minister may from time to time direct to such boards, councils, committees, and agencies as he may direct.
-
-(3) The Department shall have such other functions as may from time to time be lawfully conferred on it.
+*\[Repealed\]*
 
 <a id="DLM404820"></a>
 
 #### 5 Powers of Minister
 
-The Minister may, for the purpose of enabling the Department to carry out any of its functions in respect of which it is under his control, give to the Director-General such directions as he thinks fit.
+<details><summary>Amendment history</summary>
+
+- Section 5: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404823"></a>
 
 #### 6 Director-General of Social Welfare
 
-(1) There shall from time to time be appointed under the State Services Act 1962 a Director-General of Social Welfare, who shall be the administrative head of the Department.
+<details><summary>Amendment history</summary>
 
-(2) On the occurrence from any cause of a vacancy in the office of Director-General (whether by reason of death, resignation, or otherwise), and in the case of absence of the Director-General (from whatever cause arising), and from time to time while such vacancy or absence continues, all or any of the powers and duties of the Director-General or pertaining to his position may be exercised and performed by any other officer of the Public Service who is for the time being directed by the State Services Commission to exercise and perform them, whether the direction has been given before the vacancy or absence occurs or while it continues.
+- Section 6: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-(3) No direction given by the State Services Commission under subsection (2) of this section and no acts done by an officer acting pursuant to any such direction shall in any proceedings be questioned on the ground that the occasion for the direction had not arisen or had ceased, or on the ground that such officer had not been appointed to the office of Director-General.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404825"></a>
+
+#### 6A Deputy Directors-General of Social Welfare
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404828"></a>
 
 #### 7 Assistant Directors-General of Social Welfare
 
-There shall from time to time be appointed under the State Services Act 1962 one or more Assistant Directors-General of Social Welfare as may be necessary for the effective and efficient carrying out of the functions of the Department.
+<details><summary>Amendment history</summary>
+
+- Section 7: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404830"></a>
+
+#### 7A Social Welfare Commission
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404833"></a>
+
+#### 7B Term of office of members
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404836"></a>
+
+#### 7C Extraordinary vacancies
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404839"></a>
+
+#### 7D Presiding member
+
+<details><summary>Amendment history</summary>
+
+- Section 7D: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404842"></a>
+
+#### 7E Deputies of members
+
+<details><summary>Amendment history</summary>
+
+- Section 7E: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404845"></a>
+
+#### 7F Meetings of Commission
+
+<details><summary>Amendment history</summary>
+
+- Section 7F: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404848"></a>
+
+#### 7G Administrative services
+
+<details><summary>Amendment history</summary>
+
+- Section 7G: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404851"></a>
+
+#### 7H Fees and travelling allowances
+
+<details><summary>Amendment history</summary>
+
+- Section 7H: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404854"></a>
+
+#### 7I Functions of Commission
+
+<details><summary>Amendment history</summary>
+
+- Section 7I: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404857"></a>
+
+#### 7J Powers of Commission
+
+<details><summary>Amendment history</summary>
+
+- Section 7J: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404860"></a>
+
+#### 7K District Executive Committees and Area Welfare Executive Committees
+
+<details><summary>Amendment history</summary>
+
+- Section 7K: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404863"></a>
+
+#### 7L Functions of District Executive Committees and Area Welfare Executive Committees
+
+<details><summary>Amendment history</summary>
+
+- Section 7L: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404866"></a>
+
+#### 7M Institution management committees
+
+<details><summary>Amendment history</summary>
+
+- Section 7M: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM404869"></a>
+
+#### 7N Functions of institution management committees
+
+<details><summary>Amendment history</summary>
+
+- Section 7N: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404872"></a>
 
-#### 8 Social Workers
+#### 8 Social workers
 
-(1) There shall from time to time be appointed under the State Services Act 1962 such officers and employees of the Department, to be known as Social Workers, as may be necessary for the effective and efficient carrying out of the functions of the Department.
+<details><summary>Amendment history</summary>
 
-(2) Every person who, at the commencement of this Act, is—
+- Section 8: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-- (a) A social worker of the Social Security Department; or
-- (b) A Child Welfare Officer appointed under section 2 of the Child Welfare Act 1925—
+</details>
 
-shall be deemed without further appointment to hold office as a Social Worker in accordance with subsection (1) of this section.
+*\[Repealed\]*
 
 <a id="DLM404874"></a>
 
-#### 9 Honorary Social Workers
+#### 9 Honorary social workers
 
-(1) The Director-General may from time to time, by notice in the *Gazette*, appoint such persons as he thinks fit to be Honorary Social Workers.
+<details><summary>Amendment history</summary>
 
-(2) Every person who, at the commencement of this Act, is an honorary Child Welfare Officer appointed under section 2 of the Child Welfare Act 1925 shall be deemed without further appointment to hold office as an Honorary Social Worker in accordance with subsection (1) of this section.
+- Section 9: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-(3) No person shall, by reason only that he is an Honorary Social Worker, be deemed to be employed in the service of Her Majesty for the purposes of the State Services Act 1962.
+</details>
 
-(4) Every Honorary Social Worker shall, in respect of the exercise and performance by him of the powers, duties, and functions conferred or imposed on him, act in accordance with any directions that the Director-General may give to him.
+*\[Repealed\]*
 
-(5) The Director-General may at any time revoke the appointment of any person as an Honorary Social Worker.
+<a id="DLM404876"></a>
+
+#### 9A Social welfare volunteers
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404879"></a>
 
-#### 10 Other officers and employees of the Department
+#### 10 Other officers and employees of the department
 
-(1) There shall from time to time be appointed under the State Services Act 1962 such other officers and employees of the Department as may be necessary for the effective and efficient carrying out of the functions of the Department.
+<details><summary>Amendment history</summary>
 
-(2) Every person who, at the commencement of this Act, is an officer or employee of—
+- Section 10: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-- (a) The Social Security Department; or
-- (b) The Child Welfare Division of the Department of Education—
+</details>
 
-shall be deemed without further appointment to hold office as an officer or employee, as the case may be, of the Department of Social Welfare under subsection (1) of this section.
+*\[Repealed\]*
 
 <a id="DLM404881"></a>
 
 #### 11 Delegation of powers by Minister
 
-(1) The Minister may from time to time, either generally or particularly, delegate to the Director-General or to the Social Security Commission all or any of the powers conferred on him as Minister by any enactment, including powers delegated to him under any enactment, but not including the power to delegate under this section, or the power to consent to a delegation under section 12 of this Act or section 10 of the Social Security Act 1964.
+<details><summary>Amendment history</summary>
 
-(2) Subject to any general or special directions given or conditions attached by the Minister, the Director-General or the Social Security Commission may exercise any powers delegated to him or to it, as the case may be, under this section in the same manner and with the same effect as if they had been conferred on him or on it directly by this section and not by delegation.
+- Section 11: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-(3) Until any such delegation is revoked, it shall continue in force according to its tenor; and in the event of the Minister by whom any such delegation has been made ceasing to hold office, it shall continue to have effect as if made by the person for the time being holding office as Minister.
+</details>
 
-(4) In the event of the Director-General or any member of the Social Security Commission to whom any such delegation has been made ceasing to hold office, it shall continue to have effect as if made to the person who is for the time being Director-General or, as the case may be, to the members who for the time being constitute the Social Security Commission.
-
-(5) Where the Director-General or the Social Security Commission or any other person purports to act pursuant to any delegation under this section, he or it, as the case may be, shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
-
-(6) Every such delegation shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Minister.
+*\[Repealed\]*
 
 <a id="DLM404883"></a>
 
 #### 12 Delegation of powers by Director-General
 
-(1) The Director-General may from time to time, either generally or particularly, delegate to such officer or officers or employee or employees of the Department as he thinks fit all or any of the powers exercisable by him under any enactment, including any powers delegated to him under any enactment but not including this present power of delegation:
+<details><summary>Amendment history</summary>
 
-Provided that the Director-General shall not delegate any powers delegated to him by the Minister without the written consent of the Minister, or any power delegated to him under the State Services Act 1962 without the written consent of the State Services Commission.
+- Section 12: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-(2) Subject to any general or special directions given or conditions attached by the Director-General, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
+</details>
 
-(3) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
-
-(4) Any delegation under this section may be made to a specified officer or employee or to officers or employees of a specified class, or may be made to the holder or holders for the time being of a specified office or class of offices.
-
-(5) Any delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Director-General.
-
-(6) Any such delegation shall, until revoked, continue in force according to its tenor, notwithstanding that the Director-General by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of that Director-General.
+*\[Repealed\]*
 
 <a id="DLM404885"></a>
 
 #### 13 Committees
 
-(1) The Minister may from time to time appoint such committees as he thinks fit to advise or otherwise assist the Minister or the Director-General on such aspects of social welfare as the Minister may specify.
+<details><summary>Amendment history</summary>
 
-(2) The members of any such committee shall hold office at the pleasure of the Minister.
+- Section 13: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
-(3) Subject to any regulations made under this Act, every such committee may regulate its own procedure.
+</details>
 
-(4) Every such committee is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
-
-(5) There may, if the Minister so directs, be paid to the members of any such committee, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances in accordance with the Fees and Travelling Allowances Act 1951.
-
-(6) There shall be paid to the members of every such committee, out of money appropriated by Parliament for the purpose, travelling allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951 in respect of time spent travelling in the service of such committee.
-
-(7) The Fees and Travelling Allowances Act 1951 shall apply accordingly.
-
-(8) No person shall, by reason only that he is a member of any such committee, be deemed to be employed in the service of Her Majesty for the purposes of the State Services Act 1962 or the Superannuation Act 1956.
+*\[Repealed\]*
 
 <a id="DLM404887"></a>
 
 #### 14 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+<details><summary>Amendment history</summary>
 
-- (a) Providing for the procedures to be followed by any committees appointed by the Minister under section 13 of this Act:
-- (b) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- Section 14: repealed, on 1 April 1990, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404889"></a>
 
-## Part II Amendments to Other Enactments
+## Part 2 Amendments to other enactments
 
-### Social Security
+### Social security
 
 <a id="DLM404891"></a>
 
-#### 15 Administration of Part I of Social Security Act 1964
+#### 15 Administration of Part 1 of Social Security Act 1964
 
-(1) The Social Security Act 1964 is hereby amended by repealing section 2, and substituting the following section:
+(1) *\[Repealed\]*
 
-> #### “2
->
-> Subject to the control and direction of the Minister of Social Welfare, this Part of this Act shall be administered in the Department of Social Welfare by the Social Security Commission.”
+(2) *\[Repealed\]*
 
-(2) Section 3 of the said Act is hereby amended by omitting from the definition of the term “Commission”, in subsection (1), the words “appointed under”, and substituting the words “established by”.
+(3) *\[Repealed\]*
 
-(3) The said section 3 is hereby further amended by repealing the definition of the term “Department” in subsection (1), and substituting the following definition:
+(4) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)*.
 
-> “‘Department’ means the Department of Social Welfare established by the Department of Social Welfare Act 1971:”.
+<details><summary>Amendment history</summary>
 
-(4) Section 4 of the Social Security Act 1964 is hereby repealed.
+- Section 15(1): repealed, on 1 April 1994, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 15(2): repealed, on 23 June 1987, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 15(3): repealed, on 1 April 1990, by [section 34(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+
+</details>
 
 <a id="DLM404895"></a>
 
 #### 16 Social Security Commission
 
-The Social Security Act 1964 is hereby further amended by repealing section 6, and substituting the following section:
+<details><summary>Amendment history</summary>
 
-> #### “6
->
-> (“(1) For the purposes of this Act there shall be a permanent Commission called the Social Security Commission.
->
-> (“(2) The Commission shall, from the commencement of the Department of Social Welfare Act 1971, consist of—
->
-> - (“(a) The Director-General of Social Welfare under that Act, who shall be the Chairman of the Commission:
-> - (“(b) The Assistant Directors-General of Social Welfare under that Act.
->
-> (“(3) One member of the Commission, other than the Chairman, shall be designated as the Deputy Chairman of the Commission by the State Services Commission.
->
-> (“(4) The Chairman shall preside at all meetings of the Commission at which he is present.
->
-> (“(5) In the absence of the Chairman from any meeting, the Deputy Chairman shall preside.
->
-> (“(6) At any meeting of the Commission, the Commissioner who is presiding shall have a deliberative vote, and shall also in the case of an equality of votes have a casting vote.”
+- Section 16: repealed, on 23 June 1987, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404897"></a>
 
 #### 17 Acting Commissioners
 
-(1) Section 7 of the Social Security Act 1964 is hereby amended by inserting in subsection (1), after the word “appointed”, the words “under the State Services Act 1962”
+<details><summary>Amendment history</summary>
 
-(2) Section 8 of the Social Security Act 1964 is hereby repealed.
+- Section 17: repealed, on 23 June 1987, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM404899"></a>
 
 #### 18 Consequential amendments
 
-(1) The Social Security Act 1964 is hereby further amended by omitting from section 5, and also from subsection (1) of section 10, the words “Minister of Social Security”, and substituting in each case the words “Minister of Social Welfare”
+(1) *Amendment(s) incorporated in the Act(s)*.
 
-(2) Section 124 of the said Act is hereby amended by omitting from paragraph (d) of subsection (1), and also from paragraph (dd) of that subsection (as inserted by section 19(1) of the Social Security Amendment Act 1969), the words “Minister of Social Security”, and substituting in each case the words “Minister of Social Welfare”.
+(2) *\[Repealed\]*
 
-(3) The said section 124 is hereby further amended by repealing paragraph (b), and substituting the following paragraph:
+(3), (4) *Amendment(s) incorporated in the Act(s)*.
 
-> - (“(b) All other expenditure incurred in the administration of this Act:”.
+<details><summary>Amendment history</summary>
 
-(4) Section 134 of the Social Security Act 1964 is hereby repealed.
+- Section 18(2): repealed, on 17 September 1997, by [section 24(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 
-### Family Benefits (Home Ownership)
+</details>
+
+### Family benefits (home ownership)
 
 <a id="DLM405003"></a>
 
 #### 19 Amendments to Family Benefits (Home Ownership) Act 1964
 
-(1) Section 2 of the Family Benefits (Home Ownership) Act 1964 is hereby amended by omitting from the definition of the term “Commission”, in subsection (1), the words “appointed under”, and substituting the words “established by”.
+*Amendment(s) incorporated in the Act(s).*
 
-(2) The said section 2 is hereby further amended by repealing the definition of the term “Department” in subsection (1), and substituting the following definition:
+### War pensions
 
-“‘Department’ means the Department of Social Welfare established by the Department of Social Welfare Act 1971:”.
+<details><summary>Amendment history</summary>
 
-(3) The said Act is hereby further amended—
+- Heading: repealed, on 1 October 1998, pursuant to [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
-- (a) By omitting from section 4 the words “Social Security Department”, and substituting the words “Department of Social Welfare”:
-- (b) By omitting from section 4, and also from subsection (1) of section 5, the words “Minister of Social Security”, and substituting in each case the words “Minister of Social Welfare”.
-
-### War Pensions
+</details>
 
 <a id="DLM405007"></a>
 
 #### 20 Amendments to War Pensions Act 1954
 
-Section 2 of the War Pensions Act 1954 is hereby amended by repealing the definition of the term “Department” in subsection (1), and substituting the following definition:
+<details><summary>Amendment history</summary>
 
-> “‘Department’ means the Department of Social Welfare established by the Department of Social Welfare Act 1971:”.
+- Section 20: repealed, on 1 October 1998, by [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
-### Child Welfare
+</details>
+
+*\[Repealed\]*
+
+### Child welfare
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 1975, pursuant to section 109 of the Children and Young Persons Act 1974 (1974 No 72).
+
+</details>
 
 <a id="DLM405010"></a>
 
 #### 21 Amendments to Child Welfare Act 1925
 
-(1) Section 2 of the Child Welfare Act 1925 (as amended by section 12(6) of the Child Welfare Amendment Act 1948) is hereby further amended by repealing the definitions of the terms “Child Welfare Division”, “Child Welfare Officer”, “Department”, “Director”, “Minister”, and “Superintendent”, “Deputy Superintendent” and “Deputy”, and substituting, in their appropriate alphabetical order, the following definitions:
+<details><summary>Amendment history</summary>
 
-> “‘Department’ means the Department of Social Welfare established by the Department of Social Welfare Act 1971:
->
-> “‘Director-General’ means the Director-General of Social Welfare under the Department of Social Welfare Act 1971:
->
-> “‘Minister’ means the Minister of Social Welfare:
->
-> “‘Social Worker’ means a Social Worker under the Department of Social Welfare Act 1971.”
+- Section 21: repealed, on 1 April 1975, by section 109 of the Children and Young Persons Act 1974 (1974 No 72).
 
-(2) The said section 2 is hereby further amended by omitting from the definition of the term “inmate” the word “Superintendent”, in both places where it occurs, and substituting in each case the word “Director-General”.
+</details>
 
-(3) The following enactments are hereby repealed, namely:
-
-- (a) Sections 5 and 6, and paragraph (c) of section 45, of the Child Welfare Act 1925:
-- (b) Section 37 of the Child Welfare Amendment Act 1927:
-- (c) Section 12 of the Child Welfare Amendment Act 1948.
-
-(4) Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Child Welfare Act 1925 and its amendments—
-
-- (a) To the Child Welfare Division shall hereafter be read as a reference to the Department:
-- (b) To the Superintendent of Child Welfare shall hereafter be read as a reference to the Director-General:
-- (c) To a Child Welfare Officer shall hereafter be read as a reference to a Social Worker.
+*\[Repealed\]*
 
 ### Infants
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 19 December 1989, pursuant to [section 2(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/145-infants-act-repeal-act-1989.md) of the Infants Act Repeal Act 1989 (1989 No 145).
+
+</details>
 
 <a id="DLM405013"></a>
 
 #### 22 Amendments to Infants Act 1908
 
-(1) Section 39 of the Infants Act 1908 is hereby amended by repealing the definition of the term “Minister”, and substituting the following definition:
+<details><summary>Amendment history</summary>
 
-> “‘Minister’ means the Minister of Social Welfare:”.
+- Section 22: repealed, on 19 December 1989, by [section 2(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/145-infants-act-repeal-act-1989.md) of the Infants Act Repeal Act 1989 (1989 No 145).
 
-(2) The said section 39 (as amended by section 48(3) of the Child Welfare Act 1925 and section 12(7) of the Child Welfare Amendment Act 1948) is hereby further amended by repealing the definition of the term “Superintendent”, and by inserting, before the definition of the term “foster parent”, the following definition:
+</details>
 
-> “‘Director-General’ means the Director-General of Social Welfare under the Department of Social Welfare Act 1971:”.
-
-(3) Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Infants Act 1908 and its amendments to the Superintendent of Child Welfare shall hereafter be read as a reference to the Director-General.
+*\[Repealed\]*
 
 ### Adoption
 
@@ -352,64 +537,71 @@ Section 2 of the War Pensions Act 1954 is hereby amended by repealing the defini
 
 #### 23 Amendments to Adoption Act 1955
 
-(1) Section 2 of the Adoption Act 1955 is hereby amended by repealing the definition of the term “Child Welfare Officer” (as inserted by section 2(b) of the Adoption Amendment Act 1962), and by inserting, after the definition of the term “relative”, the following definition:
+(1) *Amendment(s) incorporated in the Act(s).*
 
-> “‘Social Worker’—
->
-> - (“(a) In relation to any application or proposed application by a Maori, whether jointly or singly, for an adoption order in respect of a Maori child, means a Welfare Officer appointed under section 4 of the Maori Welfare Act 1962:
-> - (“(b) In relation to any other application or proposed application for an adoption order, means a Social Worker under the Department of Social Welfare Act 1971; and includes, where the Court so directs, a Welfare Officer appointed under section 4 of the Maori Welfare Act 1962.”
+(2) *\[Repealed\]*
 
-(2) Section 2 of the Adoption Act 1955 is hereby further amended by repealing the definition of the term “Superintendent of Child Welfare”, and by inserting, after the definition of the term “Court”, the following definition:
+(3) *Amendment(s) incorporated in the Act(s).*
 
-> “‘Director-General’ means the Director-General of Social Welfare under the Department of Social Welfare Act 1971:”.
+(4) Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) and its amendments—
 
-(3) Section 2 of the Adoption Amendment Act 1962 is hereby consequentially amended by repealing paragraph (b).
+- (a) *\[Repealed\]*
+- (b) to a Child Welfare Officer shall hereafter be read as a reference to a social worker.
 
-(4) Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Adoption Act 1955 and its amendments—
+<details><summary>Amendment history</summary>
 
-- (a) To the Superintendent of Child Welfare shall hereafter be read as a reference to the Director-General:
-- (b) To a Child Welfare Officer shall hereafter be read as a reference to a Social Worker.
+- Section 23(2): repealed, on 1 April 1990, by [section 36(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 23(4)(a): repealed, on 1 October 1999, by [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
-### Maori Welfare
+</details>
+
+### Maori welfare
 
 <a id="DLM405022"></a>
 
 #### 24 Amendment to Maori Welfare Act 1962
 
-Section 34 of the Maori Welfare Act 1962 is hereby amended by repealing paragraph (e) of subsection (2), and substituting the following paragraph:
+*Amendment(s) incorporated in the [Act(s)](../1962/133-maori-welfare-act-1962.md#DLM341152)*.
 
-> - (“(e) A Social Worker under the Department of Social Welfare Act 1971:”.
+### Matrimonial proceedings
 
-### Matrimonial Proceedings
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1981, by [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980 (1980 No 94).
+
+</details>
 
 <a id="DLM405024"></a>
 
 #### 25 Amendments to Matrimonial Proceedings Act 1963
 
-Section 50 of the Matrimonial Proceedings Act 1963 is hereby amended—
+<details><summary>Amendment history</summary>
 
-- (a) By omitting from subsection (1) the words “Child Welfare Officer appointed under the Child Welfare Act 1925”, and substituting the words “Social Worker under the Department of Social Welfare Act 1971”:
-- (b) By omitting from subsection (1) the words “The Officer,” and substituting the words “The Social Worker or Officer”:
-- (c) By inserting in subsection (4), after the words “any such”, the words “Social Worker or”.
+- Section 25: repealed, on 1 October 1981, by [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980 (1980 No 94).
 
-### Domestic Proceedings
+</details>
+
+*\[Repealed\]*
+
+### Domestic proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1981, by [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980 (1980 No 94).
+
+</details>
 
 <a id="DLM405028"></a>
 
 #### 26 Amendments to Domestic Proceedings Act 1968
 
-(1) Section 2 of the Domestic Proceedings Act 1968 is hereby amended by repealing the definition of the term “Child Welfare Officer”, and by adding to the section the following definition:
+<details><summary>Amendment history</summary>
 
-> “‘Social Worker’ means a Social Worker under the Department of Social Welfare Act 1971; and includes a Welfare Officer appointed under the Maori Welfare Act 1962.”
+- Section 26: repealed, on 1 October 1981, by [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213) of the Family Proceedings Act 1980 (1980 No 94).
 
-(2) Section 8 of the Domestic Proceedings Act 1968 is hereby amended by omitting from subsection (2) the words “Social Security Department”, and substituting the words “Department of Social Welfare”.
+</details>
 
-(3) Section 116 of the Domestic Proceedings Act 1968 is hereby amended—
-
-- (a) By omitting from subsection (3) the words “Superintendent of the Child Welfare Division of the Department of Education”, and substituting the words “Director-General of Social Welfare under the Department of Social Welfare Act 1971”:
-- (b) By omitting from that subsection the word “Superintendent”, and substituting the word “Director-General”.
-
-(4) Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Domestic Proceedings Act 1968 to a Child Welfare Officer shall hereafter be read as a reference to a Social Worker.
+*\[Repealed\]*
 
 ### Guardianship
 
@@ -417,56 +609,147 @@ Section 50 of the Matrimonial Proceedings Act 1963 is hereby amended—
 
 #### 27 Amendments to Guardianship Act 1968
 
-(1) Section 2 of the Guardianship Act 1968 is hereby amended by repealing the definition of the term “Child Welfare Officer”, and by inserting, after the definition of the term “prescribed”, the following definition:
+(1) *\[Repealed\]*
 
-> “‘Social Worker’ means a Social Worker under the Department of Social Welfare Act 1971:”.
-
-(2) The said section 2 is hereby further amended by repealing the definition of the term “Superintendent of Child Welfare”, and by inserting, after the definition of the term “Court”, the following definition:
-
-> “‘Director-General’ means the Director-General of Social Welfare under the Department of Social Welfare Act 1971:”.
+(2) *\[Repealed\]*
 
 (3) Subject to the foregoing provisions of this section, and unless the context otherwise requires, every reference in the Guardianship Act—
 
-- (a) To the Superintendent of Child Welfare shall hereafter be read as a reference to the Director-General:
-- (b) To a Child Welfare Officer shall hereafter be read as a reference to a Social Worker.
+- (a) *\[Repealed\]*
+- (b) to a Child Welfare Officer shall hereafter be read as a reference to a social worker.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): repealed, on 1 January 1980, by section 3(2) of the Guardianship Amendment Act 1979 (1979 No 52).
+- Section 27(2): repealed, on 1 January 1980, by section 3(2) of the Guardianship Amendment Act 1979 (1979 No 52).
+- Section 27(3)(a): repealed, on 1 October 1999, by [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+
+</details>
 
 ### Parliamentary Commissioner (Ombudsman)
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 June 1975, pursuant to [section 33(1)](../1975/9-ombudsmen-act-1975.md#DLM431202) of the Ombudsmen Act 1975 (1975 No 9).
+
+</details>
 
 <a id="DLM405035"></a>
 
 #### 28 Amendment to Parliamentary Commissioner (Ombudsman) Act 1962
 
-The Parliamentary Commissioner (Ombudsman) Act 1962 is hereby amended by repealing the item “The Social Security Department” in Part I of the Schedule, and by inserting, after the item “The Department of Scientific and Industrial Research” in that Part, the following item:
+<details><summary>Amendment history</summary>
 
-> “The Department of Social Welfare”.
+- Section 28: repealed, on 26 June 1975, by [section 33(1)](../1975/9-ombudsmen-act-1975.md#DLM431202) of the Ombudsmen Act 1975 (1975 No 9).
 
-### State Services
+</details>
+
+*\[Repealed\]*
+
+### State services
 
 <a id="DLM405038"></a>
 
 #### 29 Amendments to State Services Act 1962
 
-(1) The State Services Act 1962 is hereby amended by repealing the item “Social Security Department” in the Second Schedule, and by inserting after the item “Department of Lands and Survey.” in that Schedule the following item:
+(1) *Amendment(s) incorporated in the Act(s)*.
 
-> “Department of Social Welfare”.
+(2) *\[Repealed\]*
 
-(2) The said Act (as amended by section 134 of the Social Security Act 1964) is hereby further amended by repealing the item relating to the Social Security Department in the Third Schedule, and substituting the following item:
+<details><summary>Amendment history</summary>
 
-> “Social Welfare Director-General of Social Welfare.
->
-> Assistant Director-General of Social Welfare.”
+- Section 29(2): repealed, on 8 August 1973, by section 4(2) of the State Services Amendment Act 1973 (1973 No 15).
 
-### Consequential Amendments
+</details>
+
+### Consequential amendments
 
 <a id="DLM405042"></a>
 
 #### 30 General consequential amendments
 
-Subject to the foregoing provisions of this Part of this Act, and unless in any case the context otherwise requires, every reference in any enactment, regulation, rule, order, agreement, deed, instrument, application, notice, licence, or other document whatsoever in force at the commencement of this Act,—
+Subject to the foregoing provisions of this Part, and unless in any case the context otherwise requires, every reference in any enactment, regulation, rule, order, agreement, deed, instrument, application, notice, licence, or other document whatsoever in force at the commencement of this Act,—
 
-- (a) To the Minister of Social Security shall hereafter be read as a reference to the Minister of Social Welfare:
-- (b) To the Social Security Department or to the Child Welfare Division of the Department of Education shall hereafter be read as a reference to the Department of Social Welfare:
-- (c) To the Superintendent or Deputy Superintendent of Child Welfare shall hereafter be read as a reference to the Director-General of Social Welfare:
-- (d) To a Child Welfare Officer shall hereafter be read as a reference to a Social Worker.
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) to a Child Welfare Officer shall hereafter be read as a reference to a social worker.
 
-This Act is administered in the Department of Social Welfare.
+<details><summary>Amendment history</summary>
+
+- Section 30(a): repealed, on 1 October 1999, by [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 30(b): repealed, on 1 October 1999, by [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 30(c): repealed, on 1 October 1999, by [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Department of Social Welfare Act 1971. The reprint incorporates all the amendments to the Act as at 1 October 1999, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 14(a)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31417)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
+
+Social Security Amendment Act (No 4) 1997 (1997 No 63): [section 24(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md)
+
+Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149): [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md)
+
+Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [sections 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [34(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [36(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+Infants Act Repeal Act 1989 (1989 No 145): [section 2(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/145-infants-act-repeal-act-1989.md)
+
+Social Security Amendment Act 1987 (1987 No 106): [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md)
+
+Family Proceedings Act 1980 (1980 No 94): [section 189(1)](../1980/94-family-proceedings-act-1980.md#DLM42213)
+
+Guardianship Amendment Act 1979 (1979 No 52): section 3(2)
+
+Ombudsmen Act 1975 (1975 No 9): [section 33(1)](../1975/9-ombudsmen-act-1975.md#DLM431202)
+
+Children and Young Persons Act 1974 (1974 No 72): section 109
+
+State Services Amendment Act 1973 (1973 No 15): section 4(2)
+
+Department of Social Welfare Act Commencement Order 1972 (SR 1972/37)
