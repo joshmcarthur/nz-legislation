@@ -9,539 +9,788 @@ assent: "1931-11-11"
 
 # Finance Act 1931 (No 4)
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/44-finance-act-1931-no-4.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/44-finance-act-1931-no-4.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/44-finance-act-1931-no-4.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/44/en/1931-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/44-finance-act-1931-no-4.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/44-finance-act-1931-no-4.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/44-finance-act-1931-no-4.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/44/en/1994-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 1994
 
 **Assent:** 11 November 1931
 
-An Act to make Provision with respect to Public Finance and other Matters.
+**Commencement:** 11 November 1931
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to make provision with respect to public finance and other matters
 
 <a id="DLM212007"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Finance Act, 1931 (No. 4).
+This Act may be cited as the Finance Act 1931 (No 4).
 
 <a id="DLM4676814"></a>
 
-## Part I Public Revenues and Loans
+## Part 1 Public revenues and loans
 
 <a id="DLM212008"></a>
 
-#### 2 Empowering Minister of Finance to borrow £3,000,000 for certain public works.
+#### 2 Empowering Minister of Finance to borrow £3,000,000 for certain public works
 
-(1) The Minister of Finance is hereby empowered to borrow, on the security of and charged upon the public revenues of New Zealand, such sums of money as he thinks fit, not exceeding in the aggregate the sum of three million pounds.
+(1) The Minister of Finance is hereby empowered to borrow, on the security of and charged upon the public revenues of New Zealand, such sums of money as he thinks fit, not exceeding in the aggregate the sum of 3 million pounds.
 
 (2) The sums so borrowed shall bear interest at such rate as the Minister of Finance prescribes.
 
-(3) All moneys borrowed under the authority of this section shall, as and when borrowed, be paid into the Public Account to the credit of the General Purposes Account of the Public Works Fund, and shall from time to time be applied, in such amounts as may be from time to time appropriated by Parliament, for the following purposes, namely:—
+(3) All moneys borrowed under the authority of this section shall, as and when borrowed, be paid into the Public Account to the credit of the General Purposes Account of the Public Works Fund, and shall from time to time be applied, in such amounts as may be from time to time appropriated by Parliament, for the following purposes, namely:
 
-- (a) The construction of railways and additions to open lines:
-- (b) Additional rolling-stock for open lines, and such other works and purposes in connection therewith as may be authorized:
-- (c) Telegraph-extension:.
-- (d) The construction and improvement of roads (including main highways), tracks, and bridges for the purpose of providing and improving means of access to any lands, developing goldfields, and such other works and purposes in connection therewith as may be authorized:
-- (e) The construction of irrigation works:
-- (f) Other public works, including administrative charges in respect of any public works of the classes referred to in this section.
+- (a) the construction of railways and additions to open lines:
+- (b) additional rolling stock for open lines, and such other works and purposes in connection therewith as may be authorised:
+- (c) telegraph extension:
+- (d) the construction and improvement of roads (including main highways), tracks, and bridges for the purpose of providing and improving means of access to any lands, developing goldfields, and such other works and purposes in connection therewith as may be authorised:
+- (e) the construction of irrigation works:
+- (f) other public works, including administrative charges in respect of any public works of the classes referred to in this section.
 
-(4) This section shall be deemed to be an authorizing Act within the meaning of the New Zealand Loans Act, 1908, and the moneys herein authorized to be borrowed shall be borrowed under and subject to the provisions of that Act accordingly.
+(4) This section shall be deemed to be an authorising Act within the meaning of the New Zealand Loans Act 1908 and the moneys herein authorised to be borrowed shall be borrowed under and subject to the provisions of that Act accordingly.
 
 <a id="DLM212009"></a>
 
-#### 3 Section 41 of Public Revenues Act, 1926 (as to borrowing on Treasury Bills), amended.
+#### 3 Section 41 of Public Revenues Act 1926 (as to borrowing on Treasury Bills) amended
 
-Subsection one of section forty-one of the Public Revenues Act, 1926, as amended by section two of the Finance Act, 1931 (No. 2), is hereby further amended by omitting the words “six million pounds” and substituting the words “one-third of the estimated expenditure for the then current financial year”
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 10 March 1933, by section 3(2) of the Finance Act 1932–33 (No 2) (1932–33 No 45).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212011"></a>
 
-#### 4 Realization of Reserve Fund securities.
+#### 4 Realisation of Reserve Fund securities
 
-Whereas by section thirty-nine of the Hawke’s Bay Earthquake Act, 1931, the Minister of Finance was empowered to sell securities held under Part XII of the Public Revenues Act, 1926, for the purpose of providing funds, not exceeding in the aggregate the sum of one million five hundred thousand pounds, for purposes mentioned in that Act: And whereas it is desired to authorize the sale of the balance of the securities held as aforesaid, and to pay the proceeds into the Consolidated Fund: Be it therefore enacted as follows:—
+<details><summary>Amendment history</summary>
 
-(1) The Minister of Finance is hereby empowered, without further appropriation than this section, to transfer from the Reserve Fund Account to the Consolidated Fund such sum or sums as he thinks fit, not exceeding in the aggregate the sum of five hundred and fifty thousand pounds.
+- Section 4: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
 
-(2) For the purpose of making the payments authorized by the foregoing provisions of this section, the Minister of Finance may from time to time sell any securities purchased under the authority of Part XII of the Public Revenues Act, 1926. All moneys received from any such sale shall be paid into the Public Account to the credit of the Reserve Fund Account.
+</details>
 
-(3) All costs, charges, and expenses incurred by the Minister in connection with the sale of any securities under the authority of this section shall, without further appropriation than this section, be paid out of the Reserve Fund Account.
-
-(4) Section one hundred and fourteen of the Public Revenues Act, 1926, is hereby amended by omitting from subsection eight thereof the words “and the authority to borrow money under this section shall be reduced accordingly by the amount so transferred from the Consolidated Fund”.
+*\[Repealed\]*
 
 <a id="DLM212013"></a>
 
-#### 5 Extension of power to hypothecate securities under Part XII of Public Revenues Act.
+#### 5 Extension of power to hypothecate securities under Part 12 of Public Revenues Act
 
-(1) The power conferred on the Minister of Finance by section one hundred and sixteen of the Public Revenues Act, 1926, to pledge or hypothecate any Reserve Fund securities is hereby extended so as to empower the said Minister, for the purposes and within the limits referred to in that section, to pledge or hypothecate any other securities in which public moneys may for the time being be invested, in accordance with Part XI of the said Act, on account of the Treasury or the Post Office.
+<details><summary>Amendment history</summary>
 
-(2) The exercise of the power conferred by this section shall, for the purposes of sections one hundred and sixteen, one hundred and seventeen, and one hundred and eighteen of the said Act, be deemed to be the exercise of power under section one hundred and sixteen thereof.
+- Section 5: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212015"></a>
 
-#### 6 Certain moneys borrowed for State Advances purposes to be part of the public debt.
+#### 6 Certain moneys borrowed for State Advances purposes to be part of the public debt
 
-Notwithstanding anything to the contrary in any Act, all moneys heretofore raised under the Government Advances to Settlers Act, 1908, the New Zealand State-guaranteed Advances Act, 1909, and the New Zealand State-guaranteed Advances Amendment Act, 1910. in respect of the Advances to Settlers, Advances to Workers, or Advances to Local Authorities Branches of the State Advances Office, and outstanding at the first day of April, nineteen hundred and thirty, shall, as from that date, be deemed to be part of the public debt of New Zealand, otherwise than for the purposes of the Repayment of the Public Debt Act, 1925.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 1 January 1954, by section 73(1) of the New Zealand Loans Act 1953 (1953 No 74).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212017"></a>
 
-#### 7 Authorizing transfer to Consolidated Fund of certain moneys from Discharged Soldiers Settlement Account.
+#### 7 Authorising transfer to Consolidated Fund of certain moneys from Discharged Soldiers Settlement Account
 
-(1) There may from time to time without further appropriation than this section be transferred from the Discharged Soldiers Settlement Account to the Consolidated Fund such sum or sums as the Minister of Finance directs of capital moneys standing to the credit of that Account, whether such moneys have been received by way of repayment of moneys advanced or expended pursuant to the provisions of the Discharged Soldiers Settlement Act, 1915, or by way of hypothecation in anticipation of repayments, but so that the aggregate of the amounts so transferred shall not exceed the liability from time to time of the Discharged Soldiers Settlement Account in respect of the moneys referred to in paragraph (6) of subsection one of section eight of the Repayment of the Public Debt Act, 1925.
+<details><summary>Amendment history</summary>
 
-(2) For the purpose of enabling any such transfer to be made, the said Minister may, without further authority than this section, pledge or hypothecate any of the securities in which moneys of the Discharged Soldiers Settlement Account may for the time being be invested.
+- Section 7: repealed, on 1 April 1949, by [section 185(1)](../1948/64-land-act-1948.md#DLM253252) of the Land Act 1948 (1948 No 64).
 
-(3) All moneys transferred to the Consolidated Fund under the authority of this section shall cease to be capital moneys of the Public Debt Redemption Fund.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212019"></a>
 
-#### 8 Abolition of Depreciation Fund established in connection with discharged soldiers settlement loans.
+#### 8 Abolition of Depreciation Fund established in connection with discharged soldiers settlement loans
 
-(1) The Depreciation Fund established under section seven of the Discharged Soldiers Settlement Loans Act, 1920, is hereby abolished, and all moneys which at the passing of this Act are standing to the credit of that Fund shall, without further authority than this section, be transferred to the Consolidated Fund. All moneys which, if this section had not been passed, would hereafter have been payable into the said Depreciation Fund shall be paid into the Consolidated Fund.
+(1) The Depreciation Fund established under section 7 of the Discharged Soldiers Settlement Loans Act 1920 is hereby abolished, and all moneys which at the passing of this Act are standing to the credit of that Fund shall, without further authority than this section, be transferred to the Consolidated Fund. All moneys which, if this section had not been passed, would hereafter have been payable into the said Depreciation Fund shall be paid into the Consolidated Fund.
 
-**Repeal.**
-
-(2) Section seven of the Discharged Soldiers Settlement Loans Act, 1920, is hereby repealed.
+(2) *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM212020"></a>
 
-#### 9 Validating payments out of New Zealand Reparation Estates Account to Samoan Treasury.
+#### 9 Validating payments out of New Zealand Reparation Estates Account to Samoan Treasury
 
 All payments heretofore made without statutory authority out of the New Zealand Reparation Estates Account to the Samoan Treasury shall be deemed to have been lawfully made.
 
 <a id="DLM212021"></a>
 
-#### 10 Section 59 of Public Revenues Act, 1926, amended.
+#### 10 Section 59 of Public Revenues Act 1926 amended
 
-Section fifty-nine of the Public Revenues Act, 1926, is hereby amended by omitting from subsection four all words after the word “session”, and by repealing subsection five thereof.
+<details><summary>Amendment history</summary>
+
+- Section 10: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212023"></a>
 
-#### 11 Section 34 of Finance Act, 1929 (relating to charity stamps), amended.
+#### 11 Section 34 of Finance Act 1929 (relating to charity stamps) amended
 
-Subsection one of section thirty-four of the Finance Act, 1929, is hereby amended as follows:—
+<details><summary>Amendment history</summary>
 
-- (a) By omitting the words “the denomination of twopence” and substituting the words “such denominations as he thinks fit”:
-- (b) By omitting the words “shall be deemed to have a value of one penny only” and substituting the words “each such denomination shall have a value of such amount as the Postmaster-General determines”.
+- Section 11: repealed, on 22 September 1939, by section 9(5) of the Adhesive Stamps Act 1939 (1939 No 10).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212025"></a>
 
-#### 12 Section 26 of Government Life Insurance Act, 1908, amended.
+#### 12 Section 26 of Government Life Insurance Act 1908 amended
 
-Section twenty-six of the Government Life Insurance Act, 1908, is hereby amended as from the nineteenth day of June, nineteen hundred and thirty-one, as follows
+<details><summary>Amendment history</summary>
 
-- (a) By inserting in subsection two, before the words “be kept at”, the words “except as provided in subsection three hereof”; and
-- (b) By adding the following subsection:—
+- Section 12: repealed, on 1 January 1954, by section 41(1) of the Government Life Insurance Act 1953 (1953 No 58).
 
-  > (“(3) Such moneys received in countries beyond New Zealand may be paid into such bank as the Treasury appoints for credit to an imprest account, to be kept at such bank, and such account shall be operated on only by cheque of the Commissioner. Such moneys may be utilized for payments or expenditure pursuant to section thirty-one of this Act.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212027"></a>
 
-#### 13 Amending provisions as to assessment of gold-mining and scheelite-mining companies for income-tax purposes.
+#### 13 Amending provisions as to assessment of gold mining and scheelite mining companies for income tax purposes
 
-Section ninety-seven of the Land and Income Tax Act, 1923, is hereby amended by inserting, after the words “shareholders of the company” in subsection one, the words “if the aggregate amount of the dividends paid since the commencement of business by the company does not exceed twice the amount of the capital paid up in cash, and in every other case shall be deemed to be the total sum paid as dividends during that year”.
+<details><summary>Amendment history</summary>
+
+- Section 13: repealed, on 1 April 1955, by section 246(1) of the Land and Income Tax Act 1954 (1954 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212029"></a>
 
-#### 14 Film-hire tax not payable in respect of sound-picture films made in New Zealand.
+#### 14 Film-hire tax not payable in respect of sound-picture films made in New Zealand
 
-Section forty-two of the Finance Act, 1930, is hereby amended as from the date of the passing thereof by adding to subsection one the following proviso:—
+<details><summary>Amendment history</summary>
 
-> “Provided that nothing in this Part of this Act shall apply with respect to sound-picture films made wholly in New Zealand.”
+- Section 14: repealed, on 1 April 1962, by section 115 of the Cinematograph Films Act 1961 (1961 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212031"></a>
 
-#### 15 Section 136 of Mental Defectives Act, 1911, amended.
+#### 15 Section 136 of Mental Health Act 1911 amended
 
-(1) Section one hundred and thirty-six of the Mental Defectives Act, 1911, is hereby amended as follows:—
+<details><summary>Amendment history</summary>
 
-- (a) By omitting from subsection one the words “(other than a person detained under Part IV of this Act)”:
-- (b) By repealing subsection two and substituting the following subsection:—
+- Section 15: repealed, on 23 November 1950, by section 7(3) of the Mental Health Amendment Act 1950 (1950 No 56).
 
-  > (“(2) The said cost of maintenance shall be such weekly sum, not exceeding eighty-four shillings a week, as the Director-General from time to time determines either generally or in the particular case, and either before or after the cost has been incurred:
-  >
-  > “Provided that under special circumstances arrangements may be made in any particular case for charging and recovering a higher sum.”
+</details>
 
-**Repeal.**
-
-(2) Section thirty-eight of the Appropriation Act, 1918, is hereby consequentially repealed.
+*\[Repealed\]*
 
 <a id="DLM212033"></a>
 
-#### 16 Extending exemptions from annual license fees under Motor-vehicles Act, 1924.
+#### 16 Extending exemptions from annual licence fees under Motor-vehicles Act 1924
 
-For the purposes of Part II of the Schedule to the Motor-vehicles Amendment Act, 1927 (providing for the exemption from annual license fees of motor-vehicles used in the construction or maintenance of roads or streets), the term “local authority” shall include, and be deemed at all times heretofore to have included, the Auckland Transport Board and the Christchurch Tramway Board.
+<details><summary>Amendment history</summary>
+
+- Section 16: repealed, on 5 April 1935, by section 3(3) of the Motor-vehicles Amendment Act 1934–35 (1934–35 No 53).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212035"></a>
 
-#### 17 Sharebrokers Act, 1908, amended.
+#### 17 Sharebrokers Act 1908 amended
 
-(1) The Sharebrokers Act, 1908 (hereinafter in this section referred to as the principal Act), is hereby amended as follows:—
+(1) The Sharebrokers Act 1908 (hereinafter in this section referred to as the **principal Act**), is hereby amended as follows:
 
-- (a) By inserting, after the word “person” in the definition of the term “sharebroker” in section two, the words “and includes a firm and a company (other than a bank selling or purchasing shares for its customers in the ordinary course of its business)”:
-- (b) By adding to subsection one of section three the following words: “No firm shall act as a sharebroker unless every partner is the holder of such a license, and no company shall act as a sharebroker unless every person acting for it in that behalf is the holder of such a license”:
-- (c) By omitting from subsection two of section nine the words “one pound” and substituting the words “ten pounds”:
-- (d) By adding to the proviso to section eleven the words “and, unless forming part of the rules referred to in section nine hereof, they shall not be so approved and gazetted until a fee of five pounds has been paid in respect thereof”.
+- (a) *\[Repealed\]*
+- (b) *Amendment(s) incorporated in the Act(s)*:
+- (c) *Amendment(s) incorporated in the Act(s)*:
+- (d) *Amendment(s) incorporated in the Act(s)*.
 
-(2) The term “shares” as defined in section two of the principal Act is hereby extended to include securities of the Government of New Zealand; bonds, stock, and other securities issued by the State Advances Superintendent under the Rural Advances Act, 1926; debentures issued by the Rural Intermediate Credit Board under the Rural Intermediate Credit Act, 1927; and securities issued by any local authority within the meaning of the Local Government Loans Board Act, 1926.
+(2) The term **shares** as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) of the principal Act is hereby extended to include securities of the Government of New Zealand; bonds, stock, and other securities issued by the State Advances Superintendent under the Rural Advances Act 1926; debentures issued by the Rural Intermediate Credit Board under the [Rural Intermediate Credit Act 1927](../1927/45-rural-intermediate-credit-act-1927.md#DLM203214); and securities issued by any local authority within the meaning of the Local Government Loans Board Act 1926.
 
-(3) The powers, duties, and functions of the Minister under the principal Act, other than those set out in section six thereof, shall here-after be exercised and performed by the Commissioner of Stamp Duties, and the principal Act (except sections two and six thereof) is hereby consequentially amended by omitting therefrom all references to the Minister and in each case substituting a reference to the Commissioner of Stamp Duties.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(a): repealed, on 1 July 1994, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/62-sharebrokers-amendment-act-1994.md) of the Sharebrokers Amendment Act 1994 (1994 No 62).
+- Section 17(3): repealed, on 22 October 1952, by section 2(3) of the Sharebrokers Amendment Act 1952 (1952 No 21).
+
+</details>
 
 <a id="DLM212040"></a>
 
-#### 18 Section 49 of Native Trustee Act, 1930, amended.
+#### 18 Section 49 of Native Trustee Act 1930 amended
 
-Subsection two of section forty-nine of the Native Trustee Act, 1930, is hereby amended by inserting, after the words “nineteen hundred and thirty-six”, the words “or the thirty-first day of March in such financial year prior thereto as the Minister of Finance may determine”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM212042"></a>
 
-#### 19 Subsidy paid under section 54 of Hospitals and Charitable Institutions Act, 1926, during current financial year not to be charged with interest in certain cases.
+#### 19 Subsidy paid under section 54 of Hospitals and Charitable Institutions Act 1926 during current financial year not to be charged with interest in certain cases
 
-Any amount paid to any Hospital Board by the Minister of Finance during the current financial year pursuant to subsection one of section fifty-four of the Hospitals and Charitable Institutions Act, 1926, shall not, if the Minister of Finance so directs, be charged with interest as required by subsection two of that section.
+<details><summary>Amendment history</summary>
+
+- Section 19: repealed, on 1 April 1958, by section 158(1) of the Hospitals Act 1957 (1957 No 40).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212044"></a>
 
-#### 20 Minister of Finance may refund to racing clubs portion of totalizator duty.
+#### 20 Minister of Finance may refund to racing clubs portion of totalisator duty
 
-(1) The Minister of Finance may, without further appropriation than this section, pay to every racing club by way of refund in respect of the totalizator duty received from that club for the year commencing on the first day of August, nineteen hundred and thirty-one, and for each year thereafter, an amount equal to one and one-quarter per centum of the gross takings of the totalizator at race meetings conducted by the club during the year, but not exceeding two hundred and fifty pounds to any club in any year:
+<details><summary>Amendment history</summary>
 
-Provided that the Minister may in respect of any year make a refund as aforesaid to any club of an amount equal to two and one-half per centum of the gross takings of the totalizator as aforesaid if in his opinion the financial position of such club makes it expedient so to do, but no greater amount than five hundred pounds shall be so paid to any club in any year.
+- Section 20: repealed, on 26 October 1935, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/41-finance-act-no-2-1935.md) of the Finance Act (No 2) 1935 (1935 No 41).
 
-(2) The Minister, in making any such payment to any racing club, may specify the purpose or purposes for which the amount so paid shall be applied; and in such case it shall not be lawful for such club to apply such amount for any other purpose or purposes.
+</details>
 
-**Repeals.**
-
-(3) Section eight of the Finance Act, 1925, and section twenty-four of the Finance Act, 1930 (No. 2), are hereby repealed.
+*\[Repealed\]*
 
 <a id="DLM212046"></a>
 
-#### 21 Reducing annual grant to Massey Agricultural College.
+#### 21 Reducing annual grant to Massey Agricultural College
 
-The annual sum to be paid out of the Consolidated Fund pursuant to section twenty-three of the Massey Agricultural College Act, 1926, shall for the current financial year be the sum of twelve thousand six hundred and twenty-five pounds, and for each year thereafter shall be the sum of ten thousand pounds.
+<details><summary>Amendment history</summary>
+
+- Section 21: repealed, on 18 October 1935, by section 10(3) of the Finance Act 1935 (1935 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212048"></a>
 
-#### 22 Section 29 of Finance Act, 1929, amended.
+#### 22 Section 29 of Finance Act 1929 amended
 
-Subsection one of section twenty-nine of the Finance Act, 1929, is hereby amended by inserting after the words “the Government Railways Superannuation Board” the words “the National Provident Fund Board”.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212050"></a>
 
-#### 23 Certain powers, &c., under certain Acts may be exercised by Second Assistant Secretary to the Treasury.
+#### 23 Certain powers, etc, under certain Acts may be exercised by Second Assistant Secretary to the Treasury
 
-Any powers, functions, or duties conferred or imposed on the Assistant Secretary to the Treasury by or under any Act may at any time without further authority than this section be exercised or performed by any person for the time being holding the office of Second Assistant Secretary to the Treasury.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 16 October 1952, by section 5(5) of the Public Revenues Amendment Act 1952 (1952 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212051"></a>
 
-#### 24 Special financial provisions respecting certain reserves for purposes of Post and Telegraph Department.
+#### 24 Special financial provisions respecting certain reserves for purposes of Post and Telegraph Department
 
-(1) Where any public reserve subject to the provisions of the Public Reserves, Domains, and National Parks Act, 1928, heretofore or hereafter set aside for any purpose of the Post and Telegraph Department, or any land heretofore or hereafter taken, purchased, or otherwise acquired for any such purpose, is not required for the purposes of that Department, then and in every such case the Minister of Finance may, in his discretion, without further appropriation than this section, transfer from the Land for Settlements Account out of moneys derived from the sale of Crown lands to the Public Works Fund or other appropriate account such amount as he may determine in respect of the value of such land. Upon any such transfer the capital moneys upon which interest is payable to the Consolidated Fund in pursuance of section thirteen of the Land Laws Amendment Act, 1926, shall be reduced accordingly.
+<details><summary>Amendment history</summary>
 
-(2) Where any public reserve set aside for any purpose of the Post and Telegraph Department, or any other land as aforesaid is temporarily not required for the purposes of that Department, the land comprised in such reserve or such other land, as the case may be, may be leased under the provisions of the Public Reserves, Domains, and National Parks Act, 1928, and the revenues derived therefrom whether before or after the passing of this Act may, after deducting the reasonable expenses of administration, be transferred without further appropriation than this section to the Post Office Account.
+- Section 24: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4676833"></a>
 
-## Part II Amendments of Unemployment Act
+## Part 2 Amendments of Unemployment Act
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
+
+</details>
 
 <a id="DLM212052"></a>
 
-#### 25 This Part to be read with Unemployment Act.
+#### 25 This Part to be read with Unemployment Act
 
-(1) This Part of this Act shall be read together with and deemed part of the Unemployment Act, 1930.
+<details><summary>Amendment history</summary>
 
-(2) In this Part of this Act the expression “the principal Act” means the Unemployment Act, 1930, and the expression “the Amendment Act” means the Unemployment Amendment Act, 1931,
+- Section 25: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212054"></a>
 
-#### 26 Authorizing local authorities, with concurrence of Unemployment Board, to undertake work for benefit of private property.
+#### 26 Authorising local authorities, with concurrence of Unemployment Board, to undertake work for benefit of private property
 
-(1) For the purposes of this section and the two next succeeding sections the term “local authority” has the same meaning as in section twenty-nine of the Amendment Act.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding anything to the contrary in any Act, any local authority may, with the concurrence of the Unemployment Board, undertake and carry out any works in relief of unemployment, whether or not such works are within the ordinary functions of such local authority, and whether carried out on or for the benefit of privately owned property or any other property.
+- Section 26: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
 
-(3) The expenditure incurred by a local authority in respect of any works undertaken pursuant to this section may be paid out of its general fund or account or out of any separate account, but shall not be paid out of a loan account or a special rate account unless the moneys in such account would have been available to meet such expenditure independently of this section.
+</details>
 
-(4) The expenditure by a local authority of money under this section on or for the benefit of property belonging to a member of that local authority shall not constitute a disqualification of such member.
-
-(5) Where any works are undertaken pursuant to this section for the purposes of the Southland Land Drainage Act, 1914, it shall not be necessary to comply with any of the provisions of subsections three to nine of section four of that Act.
-
-(6) This section shall be deemed to have been in force as from the passing of the Amendment Act.
+*\[Repealed\]*
 
 <a id="DLM212056"></a>
 
-#### 27 Cost of works may be recovered as rate from owner or occupier of any lands benefited thereby.
+#### 27 Cost of works may be recovered as rate from owner or occupier of any lands benefited thereby
 
-(1) In respect of any works undertaken by a local authority pursuant to the last preceding section, the local authority may agree with the owner or occupier of any land for the payment by him, in whole or in part, of the cost of such works, either in one sum or by instalments over such period as may be agreed on.
+<details><summary>Amendment history</summary>
 
-(2) Interest at such rate, if any, as may be agreed on, shall be charged on all moneys payable by the owner or occupier of any land as aforesaid, and for the time being unpaid.
+- Section 27: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
 
-(3) The sum payable in any year pursuant to an agreement under this section shall for all purposes be deemed to be a special rate duly made and levied by the local authority over the land affected, and the provisions of the Rating Act, 1925, shall, with any necessary modifications, apply accordingly:
+</details>
 
-Provided that it shall not be necessary in any such case for the local authority to provide a valuation roll or rate-book in respect of any such payment.
+*\[Repealed\]*
 
 <a id="DLM212058"></a>
 
-#### 28 Authorizing Minister of Public Works to carry out works in relief of unemployment.
+#### 28 Authorising Minister of Public Works to carry out works in relief of unemployment
 
-(1) For the purpose of providing works in relief of unemployment, the Minister of Public Works, on the recommendation of the Unemployment Board, may, subject to the concurrence of the Minister of Finance, undertake and carry out any drainage, irrigation, reclamation, or other works of a reproductive character on or for the benefit of privately owned property or any other property.
+<details><summary>Amendment history</summary>
 
-(2) All works undertaken or proposed to be undertaken pursuant to this section shall be deemed to be public works within the meaning of the Public Works Act, 1928, and the provisions of that Act shall apply with respect thereto accordingly, save that it shall not be necessary to give any notices or receive any consents before proceeding to carry out any such works.
+- Section 28: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
 
-(3) The powers conferred on the Minister of Public Works by this section may, with the concurrence of the Unemployment Board, be delegated by the Minister to any local authority, and such local authority may carry out any such works in accordance with the terms of the delegation.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212060"></a>
 
-#### 29 Unemployment-tax on salaries and wages not payable by persons who are not ordinarily resident in New Zealand.
+#### 29 Unemployment tax on salaries and wages not payable by persons who are not ordinarily resident in New Zealand
 
-Section twelve of the Amendment Act is hereby amended as from the passing of that Act by inserting, after the words “Every person” in subsection one, the words “ordinarily resident in New Zealand”
+<details><summary>Amendment history</summary>
+
+- Section 29: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212062"></a>
 
-#### 30 Section 17 of Amendment Act amended.
+#### 30 Section 17 of Amendment Act amended
 
-Section seventeen of the Amendment Act is hereby amended as from the passing of that Act by inserting, after the words “the payment of any emergency unemployment charge” in subsection one, the words “or, in the case of a person absent from New Zealand on the due date of any such payment, who makes default in the payment of such charge for more than one month after his return to New Zealand”.
+<details><summary>Amendment history</summary>
+
+- Section 30: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212064"></a>
 
-#### 31 Income received in but not derived from New Zealand liable for unemployment charge.
+#### 31 Income received in but not derived from New Zealand liable for unemployment charge
 
-Section eighteen of the Amendment Act is hereby amended as from the passing of that Act as follows:—
+<details><summary>Amendment history</summary>
 
-- (a) By inserting, after the words “the classes referred to”, the words “in section eighty-nine and”:
-- (b) By adding thereto the following proviso:—
+- Section 31: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
 
-  > “Provided also that income derived elsewhere than from New Zealand shall be exempt from the emergency unemployment charge if and so far as the Board is satisfied that it is derived from some other country within the British dominions, and that it is chargeable in that country with a special tax levied in respect of unemployment.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212066"></a>
 
-#### 32 Extending powers of Governor-General to make regulations.
+#### 32 Extending powers of Governor-General to make regulations
 
-(1) Section thirty-five of the Amendment Act is hereby amended by adding thereto the following paragraphs:—
+<details><summary>Amendment history</summary>
 
-> - (“(e) Authorizing the refund of any moneys paid in error or in excess of the amount properly payable as unemployment relief-tax under this Act, or as unemployment levy under the principal Act:
-> - (“(f) Authorizing the payment of travelling-allowances and other allowances to members of the Board, and prescribing the rates of such allowances.”
+- Section 32: repealed, on 1 June 1936, by section 48(1) of the Employment Promotion Act 1936 (1936 No 3).
 
-(2) All regulations issued before the passing of this Act and purporting to be made under the authority of the principal Act (including the Amendment Act) authorizing the refund of amounts paid in error as unemployment levy under the principal Act or as unemployment relief-tax, or authorizing the making of adjustments in relation to amounts paid in excess or in error as aforesaid, are hereby declared to be and at all times since the making thereof to have been valid.
+</details>
 
-(3) All payments to members of the Board as travelling-allowances or other allowances made before the issue of regulations authorizing the same (whether so made before or within one month after the passing of this Act) may be validated by such regulations.
+*\[Repealed\]*
 
 <a id="DLM4676843"></a>
 
-## Part III Education Amendment
+## Part 3 Education amendment
+
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)of the Education Act 1964 (1964 No 135).
+
+</details>
 
 <a id="DLM212068"></a>
 
-#### 33 This Part to be Part of Education Act, 1914.
+#### 33 This Part to be Part of Education Act 1914
 
-This Part of this Act shall be read together with and deemed part of the Education Act, 1914 (hereinafter in this Part referred to as the principal Act).
+<details><summary>Amendment history</summary>
+
+- Section 33: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212070"></a>
 
-#### 34 Definition of terms “correspondence school” and “correspondence classes”.
+#### 34 Definition of terms correspondence school and correspondence classes
 
-Section two of the principal Act is hereby amended by inserting, after the definition of the term “Committee”, the following definition:—
+<details><summary>Amendment history</summary>
 
-> “‘Correspondence school’ or ‘correspondence classes’ means any school or any classes established by the Minister to provide instruction by correspondence:”
+- Section 34: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212072"></a>
 
-#### 35 Section 6 of principal Act amended.
+#### 35 Section 6 of principal Act amended
 
-The words inserted by section three of the Education Amendment Act, 1919, in subparagraph (iii) of paragraph (*c*) of subsection one of section six of the principal Act are hereby amended by omitting the words “three shillings and sixpence”, and substituting the words “two shillings and sixpence”.
+<details><summary>Amendment history</summary>
+
+- Section 35: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212074"></a>
 
-#### 36 Section 54 of principal Act amended.
+#### 36 Section 54 of principal Act amended
 
-Subsections four and four B of section fifty-four of the principal Act, as set out in paragraph (a) of subsection one of section thirty-three of the Finance Act, 1931 (No. 2), are hereby amended as follows:—
+<details><summary>Amendment history</summary>
 
-- (a) By inserting in subsection four, after the words “any other school”, the words “or should be enrolled in any correspondence school”:
-- (b) By adding to subsection four b the words “or the Minister may direct that such children shall be enrolled in a correspondence school”
+- Section 36: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212076"></a>
 
-#### 37 Provisions as to enrolment, &o., of children in correspondence schools or classes.
+#### 37 Provisions as to enrolment, etc, of children in correspondence schools or classes
 
-(1) Where pursuant to any lawful authority the Minister has established correspondence schools or correspondence classes, the Director may, by notice in writing, call upon the parent of any child exempted from attendance at school under paragraph (*a*) or paragraph (*d*) of subsection one of section sixty of the principal Act, to have the name of the child enrolled on the register of any such school or classes for the period of the exemption, and to ensure the carrying out by the child of the requirements of the course of instruction.
+<details><summary>Amendment history</summary>
 
-(2) A parent who fails to have the name of his child enrolled as aforesaid, or who having so enrolled the name of his child allows the child to make default in carrying out the requirements of the course of instruction, shall be liable to the same penalty as in the case of failure to enrol the name of a child on a school register or as in the case of non-attendance of a child at school, as the case may be.
+- Section 37: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212078"></a>
 
-#### 38 Section 20 of Education Amendment Act, 1920, amended.
+#### 38 Section 20 of Education Amendment Act 1920 amended
 
-The definition of the term “the net annual income from endowments” set out in section twenty of the Education Amendment Act, 1920, is hereby amended by repealing paragraphs (a) and (6) thereof, and substituting the following paragraphs:—
+<details><summary>Amendment history</summary>
 
-> - (“(a) Such expenditure in relation to endowments or investments as the Minister may approve:
-> - (“(b) Such expenditure on buildings and the maintenance and repair of buildings as the Minister may approve; and”.
+- Section 38: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212080"></a>
 
-#### 39 Conditional authority to terminate employment of married women as teachers.
+#### 39 Conditional authority to terminate employment of married women as teachers
 
-(1) Without limiting the powers of an Education Board to determine the engagement of any teacher pursuant to section eighty-two of the principal Act, and notwithstanding anything in subsection one of section seventy-two of that Act, any such Board, on giving three months’ notice of its intention so to do, may in accordance with this section terminate the engagement of any married woman employed as a teacher in the service of the Board.
+<details><summary>Amendment history</summary>
 
-(2) The Board shall not give any notice under this section unless and until it has received and considered a report from the Senior Inspector, with such recommendations, if any, as in all the circumstances of the case he thinks fit to make.
+- Section 39: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
 
-(3) On any appeal under section one hundred and forty-nine of the principal Act by a teacher who has received notice under this section of the termination of her engagement, the Teachers’ Court of Appeal shall, in addition to any other considerations, take into consideration the financial position and responsibilities of the appellant and the appellant’s husband, and may grant her appeal if, in the circumstances, it is of opinion that the termination of her engagement would constitute a cause of undue hardship.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212082"></a>
 
-#### 40 Exemptions from rating.
+#### 40 Exemptions from rating
 
-(1) No rates shall be levied by any local authority within the meaning of the Rating Act, 1925, on any land held by or on behalf of any education authority and reserved or set apart, or otherwise in any manner acquired, for any purpose of such education authority and held otherwise than as an endowment.
+<details><summary>Amendment history</summary>
 
-(2) For the purpose of this section the term “education authority” means an Education Board, a Secondary School Board, the governing body of a technical school, technical high school or combined secondary and technical school, a constituent college of the University of New Zealand, and any free kindergarten association recognized by the Minister.
+- Section 40: repealed, on 15 October 1965, by [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 (1964 No 135).
 
-**Repeal.**
+</details>
 
-(3) This section is in substitution for section one hundred and fifty-eight of the principal Act, and that section is hereby accordingly repealed.
-
-(4) This section shall be deemed to have come into force on the first day of April, nineteen hundred and thirty-one.
+*\[Repealed\]*
 
 <a id="DLM4676853"></a>
 
-## Part IV Superannuation Funds
+## Part 4 Superannuation funds
 
 <a id="DLM212084"></a>
 
-#### 41 Section 7 of Public Service Superannuation Act, 1927, amended.
+#### 41 Section 7 of Public Service Superannuation Act 1927 amended
 
-(1) Subsection six of section seven of the Public Service Superannuation Act, 1927, is hereby amended as from the first day of November, nineteen hundred and thirty-one, by omitting therefrom all words after the words “such amount as may be” and substituting the words “prescribed by regulations under the next succeeding subsection”.
+(1) *Amendment(s) incorporated in the Act(s)*.
 
-(2) Any regulations for the purposes of the said subsection six as amended by the last preceding subsection may be made to take effect on a date prior to the making thereof, being not earlier in any case than the said first day of November, nineteen hundred and thirty-one.
+(2) Any regulations for the purposes of the said subsection (6) as amended by the last preceding subsection may be made to take effect on a date prior to the making thereof, being not earlier in any case than the said 1 November 1931.
 
 <a id="DLM212086"></a>
 
-#### 42 Extension of section 14 of Finance Act, 1931 (relating to superannuation rights of persons compulsorily retired from Government and other services).
+#### 42 Extension of section 14 of Finance Act 1931 (relating to superannuation rights of persons compulsorily retired from Government and other services)
 
-Section fourteen of the Finance Act, 1931, is hereby amended as from the passing of that Act by omitting from subsection one the words “not later than the thirtieth day of September, nineteen hundred and thirty-one”.
+<details><summary>Amendment history</summary>
+
+- Section 42: repealed, on 1 April 1948, by section 91(1) of the Superannuation Act 1947 (1947 No 57).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212088"></a>
 
-#### 43 Superannuation rights of General Manager of Railways.
+#### 43 Superannuation rights of General Manager of Railways
 
-For the purposes of section fourteen of the Finance Act, 1931, the General Manager of Railways in office on the passing of this Act shall be deemed to have been and to be entitled as of right to retire from the service of the Government Railways Department on or at any time after the fourth day of September, nineteen hundred and thirty-six.
+For the purposes of section 14 of the Finance Act 1931, the General Manager of Railways in office on the passing of this Act shall be deemed to have been and to be entitled as of right to retire from the service of the Government Railways Department on or at any time after 4 September 1936.
 
 <a id="DLM212090"></a>
 
-#### 44 Saving of rights of contributors to superannuation funds under Local Authorities Superannuation Act, 1908.
+#### 44 Savings of rights of contributors to superannuation funds under Local Authorities Superannuation Act 1908
 
-(1) This section applies to every contributor to a superannuation fund established under the Local Authorities Superannuation Act, 1908, whose salary has at any time heretofore but not earlier in any case than the first day of June, nineteen hundred and thirty-one, been reduced or is reduced at any time after the passing of this Act, in either case pursuant to a general reduction of salaries.
+<details><summary>Amendment history</summary>
 
-(2) Every such contributor may, by notice in writing to the local authority concerned, within three months after the date of the passing of this Act, if his salary was reduced as aforesaid before such date, or within three months after any reduction of salary takes effect in any other case, elect to continue to contribute to the superannuation fund as if his salary had not been so reduced; and every person so electing and contributing shall be entitled on retirement to a retiring-allowance (if any) of the same amount as that to which he would have been entitled if his salary had not been so reduced.
+- Section 44: repealed, on 25 October 1956, by [section 8(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/51-finance-act-1956.md)) of the Finance Act 1956 (1956 No 51).
 
-(3) Where any such contributor does not make an election pursuant to this section the amount of contributions deducted (whether before or after the passing of this Act) from his salary in respect of the difference between the rate of his salary as so reduced and any higher rate of salary to which he may have been theretofore entitled, or on the basis of which he had been contributing to the superannuation fund, shall be credited to the contributor in satisfaction to the extent thereof of contributions thereafter becoming payable.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4676856"></a>
 
-## Part V Local Authorities and other Public Bodies
+## Part 5 Local authorities and other public bodies
 
 <a id="DLM212092"></a>
 
-#### 45 Authorizing grant to County Councils and certain Road Boards out of Main Highways Revenue Fund during current financial year.
+#### 45 Authorising grant to County Councils and certain Road Boards out of Main Highways Revenue Fund during current financial year
 
-(1) There shall, without further appropriation than this section, and not later than the thirty-first day of March, nineteen hundred and thirty-two, be paid to every County Council out of the Main Highways Revenue Fund a subsidy at the rate of two shillings and sixpence in the pound on the amount certified by the Government Statistician to be the average annual amount of all rates collected by such Council during the period of three years ended on the thirty-first day of March, nineteen hundred and thirty.
+<details><summary>Amendment history</summary>
 
-(2) Every Council shall, on receiving such subsidy, apply the same for the purpose of granting to each of its ratepayers a refund, or a rebate, as the case may require, of twelve and one-half per centum of the amount payable in respect of rates levied for the financial year ending on the thirty-first day of March, nineteen hundred and thirty-two, and paid by such ratepayer not later than that date. Any balance of such subsidy remaining after making all such refunds or rebates shall be credited to the Council’s General Account for such of the purposes thereof, other than expenditure on Main Highways, as the Minister of Public Works approves:
+- Section 45: repealed, on 25 November 1947, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/45-finance-act-no-2-1947.md) of the Finance Act (No 2) 1947 (1947 No 45).
 
-Provided that if the rates made and levied by any Council in respect of the current financial year are lower than the corresponding rates for the last preceding financial year, the Minister of Public Works may authorize such reduction in the rate of such refund or rebate as he thinks proper.
+</details>
 
-(3) A subsidy shall, be paid pursuant to this section to every Road Board the district of which is situated wholly within a county in which the Counties Act, 1920, is in full force, and the foregoing provisions of this section shall extend and apply accordingly to every such Road Board.
+*\[Repealed\]*
 
 <a id="DLM212094"></a>
 
-#### 46 Section 118 of Local Bodies’ Loans Act, 1926, amended.
+#### 46 Section 118 of Local Bodies' Loans Act 1926 amended
 
-(1) Section one hundred and eighteen of the Local Bodies’ Loans Act, 1926, is hereby amended as from the commencement of that Act by omitting the words “the undertaking has been completed in respect of which”.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of the said section one hundred and eighteen the term “local authority” shall include and be deemed always to have included all local authorities and public bodies which for the time being are local authorities within the meaning of the Local Government Loans Board Act, 1926, whether by virtue of section two of that Act or of any Order in Council thereunder ox by virtue of the provisions of any other Act.
+- Section 46: repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212096"></a>
 
-#### 47 Extension of time within which preparation of town-planning schemes must be completed.
+#### 47 Extension of time within which preparation of town planning schemes must be completed
 
-(1) Section thirteen of the Town-planning Act, 1926, as amended by section three of the Town-planning Amendment Act, 1929, is hereby further amended by omitting from subsection one the words “nineteen hundred and thirty-two”, and substituting the words “nineteen hundred and thirty-seven”.
+<details><summary>Amendment history</summary>
 
-**Repeal.**
+- Section 47: repealed, on 1 February 1954, by section 53(1) of the Town and Country Planning Act 1953 (1953 No 91).
 
-(2) Section three of the Town-planning Amendment Act, 1929, is hereby repealed.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212098"></a>
 
-#### 48 Extending power of local authorities to borrow under Part II of Hawke’s Bay Earthquake Act, 1931.
+#### 48 Extending power of local authorities to borrow under Part 2 of Hawke's Bay Earthquake Act 1931
 
-The power contained in Part II of the Hawke’s Bay Earthquake Act, 1931, for a local authority to borrow and the State Advances Superintendent to lend moneys for the purpose of repairing any damage caused by the earthquake shall be deemed to include and always to have included the power to borrow and to lend respectively for the purpose of erecting temporary buildings for business premises.
+The power contained in Part 2 of the Hawke's Bay Earthquake Act 1931 for a local authority to borrow and the State Advances Superintendent to lend moneys for the purpose of repairing any damage caused by the earthquake shall be deemed to include and always to have included the power to borrow and to lend respectively for the purpose of erecting temporary buildings for business premises.
 
 <a id="DLM212099"></a>
 
-#### 49 Section 40 of Finance Act, 1931 (No. 2), amended.
+#### 49 Section 40 of Finance Act 1931 (No 2) amended
 
-Section forty of the Finance Act, 1931 (No. 2), is hereby amended as from the passing of that Act by inserting, after subsection one thereof, the following subsection:—
+<details><summary>Amendment history</summary>
 
-> (“(1a) For the purposes of this section the term ‘local authority’ includes all local authorities and public bodies which for the time being are local authorities within the meaning of the Local Government Loans Board Act, 1926, whether by virtue of section two of that Act or of any Order in Council thereunder or by virtue of the provisions of any other Act.”
+- Section 49: repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212201"></a>
 
-#### 50 Authorizing New Zealand Dairy-produce Export Control Board to expend money to assist herd-testing.
+#### 50 Authorising New Zealand Dairy-produce Export Control Board to expend money to assist herd testing
 
-In addition to the powers conferred upon it by the Dairy-produce Export Control Act, 1923, the New Zealand Dairy-produce Control Board established under that Act is hereby authorized and empowered to pay out of its funds such amounts as it from time to time thinks fit for the purpose of assisting herd-testing.
+<details><summary>Amendment history</summary>
+
+- Section 50: repealed, on 1 January 1954, by section 26(1) of the Dairy Board Act 1953 (1953 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212203"></a>
 
-#### 51 Adjusting dates of elections of Licensing Committees.
+#### 51 Adjusting dates of elections of Licensing Committees
 
-(1) Notwithstanding anything to the contrary in section forty-four of the Licensing Act, 1908, as amended by section twenty-one of the Finance Act, 1919, the next election of the elective members of Licensing Committees shall be held on the second Tuesday in the month of March following the taking of the next licensing poll under the first-mentioned Act, and subsequent such elections shall be held on the same day in every third year thereafter.
+<details><summary>Amendment history</summary>
 
-**Repeal.**
+- Section 51: repealed, on 16 September 1938, by [section 33(2)](../1938/20-statutes-amendment-act-1938.md#DLM226370) of the Statutes Amendment Act 1938 (1938 No 20).
 
-(2) Section twenty-one of the Finance Act, 1919, is hereby repealed.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212205"></a>
 
-#### 52 Provision with respect to contributions by local authorities to British Empire Cancer Campaign Society.
+#### 52 Provision with respect to contributions by local authorities to British Empire Cancer Campaign Society
 
-(1) It shall be and be deemed to have been lawful for any local authority to expend, out of its general fund or account, not later than the thirty-first day of March, nineteen hundred and thirty-two, any sum or sums of money for the purpose of contributing towards the funds of the New Zealand Branch of the British Empire Cancer Campaign Society (Incorporated).
+(1) It shall be and be deemed to have been lawful for any local authority to expend, out of its general fund or account, not later than 31 March 1932, any sum or sums of money for the purpose of contributing towards the funds of the New Zealand Branch of the British Empire Cancer Campaign Society (Incorporated).
 
-**Repeal.**
+(2) In this section **local authority** means any City or Borough Council, Town Board, County Council, Road Board, Harbour Board, Electric Power Board, or Railway Board.
 
-(2) In this section “local authority” means any City or Borough Council, Town Board, County Council, Road Board, Harbour Board, Electric-power Board, or Railway Board.
-
-(3) Section forty-seven of the Finance Act, 1930 (No, 2), is hereby repealed.
+(3) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1930/40-finance-act-no-2-1930.md)*.
 
 <a id="DLM4676863"></a>
 
-## Part VI Miscellaneous
+## Part 6 Miscellaneous
 
 <a id="DLM212206"></a>
 
-#### 53 Section 17 of Hawke’s Bay Earthquake Act, 1931 (prohibiting certain acts while proceedings pending in Adjustment Court), amended.
+#### 53 Section 17 of Hawke's Bay Earthquake Act 1931 (prohibiting certain acts while proceedings pending in Adjustment Court) amended
 
-(1) Section seventeen of the Hawke’s Bay Earthquake Act, 1931, is hereby amended by repealing paragraphs (*a*), (*b*), and (*c*) of subsection two, and substituting the following paragraphs:—
+(1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md)*.
 
-> - (“(a) To issue any process of execution in pursuance of any judgment, decree, or order of any Court in its civil jurisdiction obtained (whether before or after the passing of this Act) in respect of any liability incurred on or before the third day of February, nineteen hundred and thirty-one, or in pursuance of any order made under the Destitute Persons Act, 1910, on or before the said date:
-> - (“(b) To seize or sell any property by way of distress for rent due on or before the third day of February, nineteen hundred and thirty-one:
-> - (“(c) To exercise any power of sale conferred by any mortgage, bill of sale, debenture, debenture trust deed, or other security given on or before the third day of February, nineteen hundred and thirty-one:”
+(2) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md)*.
 
-**Sections 18 and 19 of that Act repealed.**
-
-(2) Sections eighteen and nineteen of the Hawke’s Bay Earthquake Act, 1931, are hereby repealed.
-
-**Saving.**
-
-(3) The repeal of the said section nineteen shall not affect any application or order heretofore made under the said section, and all matters and proceedings commenced under the said section and pending or in progress at the passing of this Act may be continued, completed, and enforced in the same manner in all respects as if this section had not been passed.
+(3) The repeal of the said section 19 shall not affect any application or order heretofore made under the said section, and all matters and proceedings commenced under the said section and pending or in progress at the passing of this Act may be continued, completed, and enforced in the same manner in all respects as if this section had not been passed.
 
 <a id="DLM212207"></a>
 
-#### 54 Validating donation by Dunedin Savings-bank Trustees to the Dunedin City Mayor’s Relief Fund.
+#### 54 Validating donation by Dunedin Savings-bank trustees to the Dunedin City Mayor's Relief Fund
 
-The payment made during the current financial year by the trustees of the Dunedin Savings-bank constituted under the Savings-banks Act, 1908, of a sum of two hundred and fifty pounds out of the profits of the bank to the fund known as the Dunedin City Mayor’s Relief of Distress Campaign Fund is hereby validated and declared to have been lawfully made.
+The payment made during the current financial year by the trustees of the Dunedin Savings-bank constituted under the Savings-banks Act 1908 of a sum of 250 pounds out of the profits of the bank to the fund known as the Dunedin City Mayor's Relief of Distress Campaign Fund is hereby validated and declared to have been lawfully made.
 
 <a id="DLM212208"></a>
 
-#### 55 Governor-General in Council may grant temporary exemptions from section 50(4) of Friendly Societies Act, 1909.
+#### 55 Governor-General in Council may grant temporary exemptions from section 50(4) of Friendly Societies Act 1909
 
-If the Governor-General is of opinion that compliance with the provisions of subsection four of section fifty of the Friendly Societies Act, 1909, by a registered society or branch in respect of the whole or any part of the period of two years ending on the thirty-first day of December, nineteen hundred and thirty-one, is impossible, or would impose undue hardship on the society or branch, he may by Order in Council grant to the society or branch a complete or partial exemption from the obligations of that subsection in respect of the whole or any part of such period.
+<details><summary>Amendment history</summary>
+
+- Section 55: repealed, on 14 September 1938, by section 40(2) of the Finance Act 1938 (1938 No 13).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM212210"></a>
 
-#### 56 Authorizing Trustees of New Zealand Sheepowners’ Acknowledgment of Debt to British Seamen Society to borrow £20,000.
+#### 56 Authorising trustees of New Zealand Sheepowners' Acknowledgment of Debt to British Seaman Society to borrow £20,000
 
-The Trustees of the New Zealand Sheepowners’ Acknowledgment of Debt to British Seamen Society, being a society incorporated under the War Funds Act, 1915, are hereby empowered to borrow on the security of any land or other assets of the society a sum or sums not exceeding in the whole the sum of twenty thousand pounds to enable the Trustees to continue to carry out the objects of the society.
+The trustees of the New Zealand Sheepowners' Acknowledgment of Debt to British Seamen Society, being a society incorporated under the War Funds Act 1915, are hereby empowered to borrow on the security of any land or other assets of the society a sum or sums not exceeding in the whole the sum of 20,000 pounds to enable the trustees to continue to carry out the objects of the society.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Finance Act 1931 (No 4). The reprint incorporates all the amendments to the Act as at 1 July 1994, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Sharebrokers Amendment Act 1994 (1994 No 62): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/62-sharebrokers-amendment-act-1994.md)
+
+Education Act 1964 (1964 No 135): [section 204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+
+Cinematograph Films Act 1961 (1961 No 59): section 115
+
+Post Office Act 1959 (1959 No 30): section 250(1)
+
+Hospitals Act 1957 (1957 No 40): section 158(1)
+
+Local Authorities Loans Act 1956 (1956 No 63): section 135(1)
+
+Finance Act 1956 (1956 No 51): section 8(1)(f)
+
+Land and Income Tax Act 1954 (1954 No 67): section 246(1)
+
+Town and Country Planning Act 1953 (1953 No 91): section 53(1)
+
+New Zealand Loans Act 1953 (1953 No 74): section 73(1)
+
+Public Revenues Act 1953 (1953 No 73): section 120(1)
+
+Government Life Insurance Act 1953 (1953 No 58): section 41(1)
+
+Dairy Board Act 1953 (1953 No 41): section 26(1)
+
+Public Revenues Amendment Act 1952 (1952 No 26): section 5(5)
+
+Sharebrokers Amendment Act 1952 (1952 No 21): section 2(3)
+
+Mental Health Amendment Act 1950 (1950 No 56): section 7(3)
+
+Land Act 1948 (1948 No 64): [section 185(1)](../1948/64-land-act-1948.md#DLM253252)
+
+Superannuation Act 1947 (1947 No 57): section 91(1)
+
+Finance Act (No 2) 1947 (1947 No 45): section 3(5)
+
+Adhesive Stamps Act 1939 (1939 No 10): section 9(5)
+
+Statutes Amendment Act 1938 (1938 No 20): [section 33(2)](../1938/20-statutes-amendment-act-1938.md#DLM226370)
+
+Finance Act 1938 (1938 No 13): section 40(2)
+
+Employment Promotion Act 1936 (1936 No 3): section 48(1)
+
+Finance Act (No 2) 1935 (1935 No 41): [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1935/41-finance-act-no-2-1935.md)
+
+Finance Act 1935 (1935 No 5): section 10(3)
+
+Motor-vehicles Amendment Act 1934–35 (1934–35 No 53): section 3(3)
+
+Finance Act 1932–33 (No 2) (1932–33 No 45): section 3(2)
