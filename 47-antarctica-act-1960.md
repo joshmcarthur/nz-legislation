@@ -9,13 +9,21 @@ assent: "1960-10-21"
 
 # Antarctica Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/47-antarctica-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/47-antarctica-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/47-antarctica-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/47/en/1960-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/47-antarctica-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/47-antarctica-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/47-antarctica-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/47/en/1998-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 January 1998
 
 **Assent:** 21 October 1960
 
-An Act to confer jurisdiction on the Courts of New Zealand to deal with crimes committed in the Ross Dependency and certain other parts of Antarctica, and to restrict the jurisdiction of the Courts in respect of acts or omissions in Antarctica of certain nationals of other countries
+**Commencement:** see section 1
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
+
+An Act to confer jurisdiction on the courts of New Zealand to deal with crimes committed in the Ross Dependency and certain other parts of Antarctica, and to restrict the jurisdiction of the courts in respect of acts or omissions in Antarctica of certain nationals of other countries
 
 <a id="DLM325098"></a>
 
@@ -23,9 +31,15 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Antarctica Act 1960.
 
-(2) Sections 4 to 6 of this Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Proclamation.
+(2) [Sections 4 to 6](#DLM325217) shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Proclamation.
 
-(3) Except as provided in subsection (2) of this section, this Act shall come into force on its passing.
+(3) Except as provided in subsection (2), this Act shall come into force on its passing.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): sections 4–6 brought into force, on 27 June 1961, by the [Antarctica Act Commencement Order 1961](../../../secondary-legislation/pco-drafted/1961/72-antarctica-act-commencement-order-1961.md#DLM15428) (SR 1961/72).
+
+</details>
 
 <a id="DLM325200"></a>
 
@@ -33,23 +47,31 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Antarctica” means the area south of sixty degrees south latitude, including all ice shelves in that area:
+**Antarctica** means the area south of 60° south latitude, including all ice shelves in that area
 
-“Exchanged scientist” means a person exchanged pursuant to subparagraph (b) of paragraph 1 of Article III of the Treaty (which relates to the exchange of scientific personnel between expeditions and stations in Antarctica):
+**exchanged scientist** means a person exchanged pursuant to subparagraph (b) of paragraph 1 of Article III of the Treaty (which relates to the exchange of scientific personnel between expeditions and stations in Antarctica)
 
-“New Zealand aircraft” means any aircraft that is registered or required to be registered in New Zealand under the Civil Aviation Act 1948; and includes any aircraft for the time being used as an aircraft of any of the armed forces of New Zealand:
+**New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft for the time being used as an aircraft of any of the armed forces of New Zealand
 
-“New Zealand ship” means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand; and includes any ship for the time being used as a ship of any of the armed forces of New Zealand:
+**New Zealand ship** means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand; and includes any ship for the time being used as a ship of any of the armed forces of New Zealand
 
-“Observer” means an observer designated as such under paragraph 1 of Article VII of the Treaty (which relates to the appointment of observers to carry out inspections in Antarctica):
+**observer** means an observer designated as such under Article VII(1) of the Treaty or under Article 14(2) of the Protocol on Environmental Protection to the Treaty, a copy of the English text of which is set out in [Schedule 2](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343630) of the Antarctica (Environmental Protection) Act 1994
 
-“Treaty” means the Antarctic Treaty, signed at Washington on the first day of December, nineteen hundred and fifty-nine, of which a copy is set out in the Schedule to this Act.
+**Treaty** means the Antarctic Treaty, signed at Washington on 1 December 1959, of which a copy is set out in [Schedule 1](#DLM325226).
 
 (2) For the purposes of this Act, a person shall be deemed to be ordinarily resident in New Zealand if—
 
-- (a) His home is in New Zealand; or
-- (b) He is residing in New Zealand with the intention of residing therein indefinitely; or
-- (c) Having resided in New Zealand with the intention of establishing his home therein, or with the intention of residing in New Zealand indefinitely, he is outside New Zealand but has an intention to return to establish his home therein or to reside in New Zealand indefinitely.
+- (a) his home is in New Zealand; or
+- (b) he is residing in New Zealand with the intention of residing therein indefinitely; or
+- (c) having resided in New Zealand with the intention of establishing his home therein, or with the intention of residing in New Zealand indefinitely, he is outside New Zealand but has an intention to return to establish his home therein or to reside in New Zealand indefinitely.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) **observer**: replaced, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
+- Section 2(1) **Treaty**: amended, on 29 October 1970, by section 3(a) of the Antarctica Amendment Act 1970 (1970 No 34).
+
+</details>
 
 <a id="DLM325216"></a>
 
@@ -57,20 +79,20 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This section applies to any act done or omitted—
 
-- (a) In the Ross Dependency, by any person; or
-- (b) In any part of Antarctica, other than the Ross Dependency, that is not within the jurisdiction of any country, by any person who is a New Zealand citizen or a person ordinarily resident in New Zealand.
+- (a) in the Ross Dependency, by any person; or
+- (b) in any part of Antarctica, other than the Ross Dependency, that is not within the jurisdiction of any country, by any person who is a New Zealand citizen or a person ordinarily resident in New Zealand.
 
-(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the passing of this Act, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the Courts of New Zealand shall have jurisdiction accordingly.
+(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the passing of this Act, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the courts of New Zealand shall have jurisdiction accordingly.
 
 (3) Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any person who,—
 
-- (a) Not being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed a crime in the Ross Dependency; or
-- (b) Being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed, in the Ross Dependency, a crime on board any ship or aircraft which is not a New Zealand ship or a New Zealand aircraft; or
-- (c) Being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed a crime in any other part of Antarctica, otherwise than on board a New Zealand ship or a New Zealand aircraft—
+- (a) not being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed a crime in the Ross Dependency; or
+- (b) being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed, in the Ross Dependency, a crime on board any ship or aircraft which is not a New Zealand ship or a New Zealand aircraft; or
+- (c) being a New Zealand citizen or a person ordinarily resident in New Zealand, is charged with having committed a crime in any other part of Antarctica, otherwise than on board a New Zealand ship or a New Zealand aircraft—
 
-shall not, by virtue only of the provisions of this Act, be instituted in any Court except with the consent of the Attorney-General and on his certificate that it is expedient that the proceedings should be instituted:
+shall not, by virtue only of the provisions of this Act, be instituted in any court except with the consent of the Attorney-General and on his certificate that it is expedient that the proceedings should be instituted:
 
-Provided that a person so charged may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of a prosecution for the crime has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
+provided that a person so charged may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the institution of a prosecution for the crime has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
 
 <a id="DLM325217"></a>
 
@@ -78,37 +100,61 @@ Provided that a person so charged may be arrested, or a warrant for his arrest m
 
 (1) This section applies to any act done or omitted in any part of Antarctica, other than the Ross Dependency, that is within the jurisdiction of any country by any New Zealand citizen who is an observer or exchanged scientist or a member of the staff accompanying any observer or exchanged scientist, while he is in that part of Antarctica for the purpose of exercising his functions.
 
-(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the commencement of this section, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the Courts of New Zealand shall have jurisdiction accordingly.
+(2) Subject to the provisions of this Act, where any person does or omits any act to which this section applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the commencement of this section, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the courts of New Zealand shall have jurisdiction accordingly.
 
-(3) The provisions of subsection (3) of section 3 of this Act, so far as they are applicable, shall apply to proceedings for the trial and punishment of any person in respect of any act or omission to which this section applies.
+(3) The provisions of subsection (3) of [section 3](#DLM325216), so far as they are applicable, shall apply to proceedings for the trial and punishment of any person in respect of any act or omission to which this section applies.
 
 <a id="DLM325218"></a>
 
 #### 5 Restriction of jurisdiction over certain nationals of other countries
 
-(1) Notwithstanding anything in section 3 of this Act or in any other enactment (whether passed before or after the commencement of this section) or in any rule of law, but subject to subsection (1) of section 7 of this Act, the Courts of New Zealand shall not have any jurisdiction, whether civil or criminal, in respect of any act done or omitted by any person who is a national of any Contracting Party to the Treaty, other than New Zealand, and who is an observer or exchanged scientist or a member of the staff accompanying any observer or exchanged scientist, while he is in any part of Antarctica, including the Ross Dependency, for the purpose of exercising his functions.
+(1) Notwithstanding anything in [section 3](#DLM325216) or in any other enactment (whether passed before or after the commencement of this section) or in any rule of law, but subject to subsection (1) of [section 7](#DLM325225), the courts of New Zealand shall not have any jurisdiction, whether civil or criminal, in respect of any act done or omitted by any person who is a national of any Contracting Party to the Treaty, other than New Zealand, and who is an observer or exchanged scientist or a member of the staff accompanying any observer or exchanged scientist, while he is in any part of Antarctica, including the Ross Dependency, for the purpose of exercising his functions.
 
-(2) In respect of any act or omission to which this section applies, the Contracting Party of which the person who did or omitted the act is a national may waive any immunity of that person under this section; and thereupon, to the extent of the waiver, the Courts of New Zealand shall have such jurisdiction as they would have had if subsection (1) of this section had not been passed.
+(2) In respect of any act or omission to which this section applies, the Contracting Party of which the person who did or omitted the act is a national may waive any immunity of that person under this section; and thereupon, to the extent of the waiver, the courts of New Zealand shall have such jurisdiction as they would have had if subsection (1) had not been passed.
 
 <a id="DLM325219"></a>
 
-#### 6 Certificate of Minister of External Affairs to be evidence of certain facts
+#### 6 Certificate of Minister of Foreign Affairs and Trade to be evidence of certain facts
 
-If in any proceedings there arises any question whether or not any person is or was at any time an observer or exchanged scientist, or a member of the staff accompanying any observer or exchanged scientist, within the meaning of this Act, or whether or not any immunity has been waived under section 5 of this Act, a certificate issued by the Minister of External Affairs stating any fact relevant to that question shall be conclusive evidence of that fact.
+If in any proceedings there arises any question whether or not any person is or was at any time an observer or exchanged scientist, or a member of the staff accompanying any observer or exchanged scientist, within the meaning of this Act, or whether or not any immunity has been waived under [section 5](#DLM325218), a certificate issued by the Minister of Foreign Affairs and Trade stating any fact relevant to that question shall be conclusive evidence of that fact.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: replaced, on 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+
+</details>
+
+<a id="DLM325222"></a>
+
+#### 6A Regulations for conservation of Antarctic fauna and flora
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: repealed, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM325225"></a>
 
 #### 7 Saving of jurisdiction otherwise than under this Act
 
-(1) Nothing in this Act shall limit, affect, or extend the jurisdiction of any New Zealand Court under any enactment or rule of law in respect of acts done or omitted on the high seas within Antarctica.
+(1) Nothing in this Act shall limit, affect, or extend the jurisdiction of any New Zealand court under any enactment or rule of law in respect of acts done or omitted on the high seas within Antarctica.
 
-(2) Except as provided in subsection (3) of section 3 of this Act, nothing in that section or in section 4 of this Act shall limit or affect the provisions of any enactment or rule of law relating to the liability of persons in respect of acts done or omitted beyond New Zealand.
+(2) Except as provided in subsection (3) of [section 3](#DLM325216), nothing in that section or in [section 4](#DLM325217) shall limit or affect the provisions of any enactment or rule of law relating to the liability of persons in respect of acts done or omitted beyond New Zealand.
 
-<a id="DLM325251"></a>
+<a id="DLM325226"></a>
 
-## Schedule THE ANTARCTIC TREATY
+## Schedule 1 The Antarctic Treaty
 
-Section 2(1)
+[s 2(1)](#DLM325200)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 29 October 1970, by section 3(b) of the Antarctica Amendment Act 1970 (1970 No 34).
+
+</details>
 
 The Governments of Argentina, Australia, Belgium, Chile, the French Republic, Japan, New Zealand, Norway, the Union of South Africa, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America,
 
@@ -122,20 +168,20 @@ Convinced also that a treaty ensuring the use of Antarctica for peaceful purpose
 
 Have agreed as follows:
 
-<a id="LMS1109303"></a>
+<a id="DLM3377705"></a>
 
 ### Article I
 
 - (1.) Antarctica shall be used for peaceful purposes only. There shall be prohibited, *inter alia*, any measures of a military nature, such as the establishment of military bases and fortifications, the carrying out of military maneuvers, as well as the testing of any type of weapons.
 - (2.) The present Treaty shall not prevent the use of military personnel or equipment for scientific research or for any other peaceful purpose.
 
-<a id="LMS1109304"></a>
+<a id="DLM3377706"></a>
 
 ### Article II
 
 Freedom of scientific investigation in Antarctica and cooperation toward that end, as applied during the International Geophysical Year, shall continue, subject to the provisions of the present Treaty.
 
-<a id="LMS1109305"></a>
+<a id="DLM3377707"></a>
 
 ### Article III
 
@@ -143,32 +189,32 @@ Freedom of scientific investigation in Antarctica and cooperation toward that en
   - (a) Information regarding plans for scientific programs in Antarctica shall be exchanged to permit maximum economy and efficiency of operations;
   - (b) Scientific personnel shall be exchanged in Antarctica between expeditions and stations;
   - (c) Scientific observations and results from Antarctica shall be exchanged and made freely available.
-  - (2.) In implementing this Article, every encouragement shall be given to the establishment of cooperative working relations with those Specialised Agencies of the United Nations and other international organisations having a scientific or technical interest in Antarctica.
+- (2.) In implementing this Article, every encouragement shall be given to the establishment of cooperative working relations with those Specialised Agencies of the United Nations and other international organisations having a scientific or technical interest in Antarctica.
 
-<a id="LMS1109306"></a>
+<a id="DLM3377708"></a>
 
 ### Article IV
 
 - (1.) Nothing contained in the present Treaty shall be interpreted as:
   - (a) A renunciation by any Contracting Party of previously asserted rights of or claims to territorial sovereignty in Antarctica;
   - (b) A renunciation or diminution by any Contracting Party of any basis of claim to territorial sovereignty in Antarctica which it may have whether as a result of its activities or those of its nationals in Antarctica, or otherwise;
-  - (c) Prejudicing the position of any Contracting Party as regards its recognition or non-recognition of any other State’s right of or claim or basis of claim to territorial sovereignty in Antarctica.
-  - (2.) No acts or activities taking place while the present Treaty is in force shall constitute a basis for asserting, supporting or denying a claim to territorial sovereignty in Antarctica or create any rights of sovereignty in Antarctica. No new claim, or enlargement of an existing claim, to territorial sovereignty in Antarctica shall be asserted while the present Treaty is in force.
+  - (c) Prejudicing the position of any Contracting Party as regards its recognition or non-recognition of any other State's right of or claim or basis of claim to territorial sovereignty in Antarctica.
+- (2.) No acts or activities taking place while the present Treaty is in force shall constitute a basis for asserting, supporting or denying a claim to territorial sovereignty in Antarctica or create any rights of sovereignty in Antarctica. No new claim, or enlargement of an existing claim, to territorial sovereignty in Antarctica shall be asserted while the present Treaty is in force.
 
-<a id="LMS1109307"></a>
+<a id="DLM3377709"></a>
 
 ### Article V
 
 - (1.) Any nuclear explosions in Antarctica and the disposal there of radioactive waste material shall be prohibited.
 - (2.) In the event of the conclusion of international agreements concerning the use of nuclear energy, including nuclear explosions and the disposal of radioactive waste material, to which all of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX are parties, the rules established under such agreements shall apply in Antarctica.
 
-<a id="LMS1109308"></a>
+<a id="DLM3377710"></a>
 
 ### Article VI
 
 The provisions of the present Treaty shall apply to the area south of 60° South Latitude, including all ice shelves, but nothing in the present Treaty shall prejudice or in any way affect the rights, or the exercise of the rights, of any State under international law with regard to the high seas within that area.
 
-<a id="LMS1109309"></a>
+<a id="DLM3377711"></a>
 
 ### Article VII
 
@@ -181,14 +227,14 @@ The provisions of the present Treaty shall apply to the area south of 60° South
   - (b) All stations in Antarctica occupied by its nationals; and
   - (c) Any military personnel or equipment intended to be introduced by it into Antarctica subject to the conditions prescribed in paragraph 2 of Article I of the present Treaty.
 
-<a id="LMS1109310"></a>
+<a id="DLM3377712"></a>
 
 ### Article VIII
 
 - (1.) In order to facilitate the exercise of their functions under the present Treaty, and without prejudice to the respective positions of the Contracting Parties relating to jurisdiction over all other persons in Antarctica, observers designated under paragraph 1 of Article VII and scientific personnel exchanged under subparagraph 1(b) of Article III of the Treaty, and members of the staffs accompanying any such persons, shall be subject only to the jurisdiction of the Contracting Party of which they are nationals in respect of all acts or omissions occurring while they are in Antarctica for the purpose of exercising their functions.
 - (2.) Without prejudice to the provisions of paragraph 1 of this Article, and pending the adoption of measures in pursuance of subparagraph 1(e) of Article IX, the Contracting Parties concerned in any case of dispute with regard to the exercise of jurisdiction in Antarctica shall immediately consult together with a view to reaching a mutually acceptable solution.
 
-<a id="LMS1109311"></a>
+<a id="DLM3377713"></a>
 
 ### Article IX
 
@@ -204,32 +250,32 @@ The provisions of the present Treaty shall apply to the area south of 60° South
 - (4.) The measures referred to in paragraph 1 of this Article shall become effective when approved by all the Contracting Parties whose representatives were entitled to participate in the meetings held to consider those measures.
 - (5.) Any or all of the rights established in the present Treaty may be exercised as from the date of entry into force of the Treaty whether or not any measures facilitating the exercise of such rights have been proposed, considered or approved as provided in this Article.
 
-<a id="LMS1109312"></a>
+<a id="DLM3377714"></a>
 
 ### Article X
 
 Each of the Contracting Parties undertakes to exert appropriate efforts, consistent with the Charter of the United Nations, to the end that no one engages in any activity in Antarctica contrary to the principles or purposes of the present Treaty.
 
-<a id="LMS1109313"></a>
+<a id="DLM3377715"></a>
 
 ### Article XI
 
 - (1.) If any dispute arises between two or more of the Contracting Parties concerning the interpretation or application of the present Treaty, those Contracting Parties shall consult among themselves with a view to having the dispute resolved by negotiation, inquiry, mediation, conciliation, arbitration, judicial settlement or other peaceful means of their own choice.
 - (2.) Any dispute of this character not so resolved shall, with the consent, in each case, of all parties to the dispute, be referred to the International Court of Justice for settlement; but failure to reach agreement on reference to the International Court shall not absolve parties to the dispute from the responsibility of continuing to seek to resolve it by any of the various peaceful means referred to in paragraph 1 of this Article.
 
-<a id="LMS1109314"></a>
+<a id="DLM3377716"></a>
 
 ### Article XII
 
-- (1.) *\[Blank\]*
-- (a) The present Treaty may be modified or amended at any time by unanimous agreement of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX. Any such modification or amendment shall enter into force when the depositary Government has received notice from all such Contracting Parties that they have ratified it.
-- (b) Such modification or amendment shall thereafter enter into force as to any other Contracting Party when notice of ratification by it has been received by the depositary Government. Any such Contracting Party from which no notice of ratification is received within a period of two years from the date of entry into force of the modification or amendment in accordance with the provisions of subparagraph 1(a) of this Article shall be deemed to have withdrawn from the present Treaty on the date of the expiration of such period.
-- (2.) *\[Blank\]*
-- (a) If after the expiration of thirty years from the date of entry into force of the present Treaty, any of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX so requests by a communication addressed to the depositary Government, a Conference of all the Contracting Parties shall be held as soon as practicable to review the operation of the Treaty.
-- (b) Any modification or amendment to the present Treaty which is approved at such a Conference by a majority of the Contracting Parties there represented, including a majority of those whose representatives are entitled to participate in the meetings provided for under Article IX, shall be communicated by the depositary Government to all the Contracting Parties immediately after the termination of the Conference and shall enter into force in accordance with the provisions of paragraph 1 of the present Article.
-- (c) If any such modification or amendment has not entered into force in accordance with the provisions of subparagraph 1(a) of this Article within a period of two years after the date of its communication to all the Contracting Parties, any Contracting Party may at any time after the expiration of that period give notice to the depositary Government of its withdrawal from the present Treaty; and such withdrawal shall take effect two years after the receipt of the notice by the depositary Government.
+|  |  |
+| --- | --- |
+| 1. | - (a) The present Treaty may be modified or amended at any time by unanimous agreement of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX. Any such modification or amendment shall enter into force when the depositary Government has received notice from all such Contracting Parties that they have ratified it.<br>- (b) Such modification or amendment shall thereafter enter into force as to any other Contracting Party when notice of ratification by it has been received by the depositary Government. Any such Contracting Party from which no notice of ratification is received within a period of two years from the date of entry into force of the modification or amendment in accordance with the provisions of subparagraph 1(a) of this Article shall be deemed to have withdrawn from the present Treaty on the date of the expiration of such period. |
 
-<a id="LMS1109315"></a>
+|  |  |
+| --- | --- |
+| 2. | - (a) If after the expiration of thirty years from the date of entry into force of the present Treaty, any of the Contracting Parties whose representatives are entitled to participate in the meetings provided for under Article IX so requests by a communication addressed to the depositary Government, a Conference of all the Contracting Parties shall be held as soon as practicable to review the operation of the Treaty.<br>- (b) Any modification or amendment to the present Treaty which is approved at such a Conference by a majority of the Contracting Parties there represented, including a majority of those whose representatives are entitled to participate in the meetings provided for under Article IX, shall be communicated by the depositary Government to all the Contracting Parties immediately after the termination of the Conference and shall enter into force in accordance with the provisions of paragraph 1 of the present Article.<br>- (c) If any such modification or amendment has not entered into force in accordance with the provisions of subparagraph 1(a) of this Article within a period of two years after the date of its communication to all the Contracting Parties, any Contracting Party may at any time after the expiration of that period give notice to the depositary Government of its withdrawal from the present Treaty; and such withdrawal shall take effect two years after the receipt of the notice by the depositary Government. |
+
+<a id="DLM3377719"></a>
 
 ### Article XIII
 
@@ -240,7 +286,7 @@ Each of the Contracting Parties undertakes to exert appropriate efforts, consist
 - (5.) Upon the deposit of instruments of ratification by all the signatory States, the present Treaty shall enter into force for those States and for States which have deposited instruments of accession. Thereafter the Treaty shall enter into force for any acceding State upon the deposit of its instrument of accession.
 - (6.) The present Treaty shall be registered by the depositary Government pursuant to Article 102 of the Charter of the United Nations.
 
-<a id="LMS1109316"></a>
+<a id="DLM3377720"></a>
 
 ### Article XIV
 
@@ -250,4 +296,71 @@ In witness whereof, the undersigned Plenipotentiaries, duly authorised, have sig
 
 Done at Washington this first day of December, one thousand nine hundred and fifty-nine.
 
-\[*Here follow the signatures*.\]
+\[*Here follow the signatures.*\]
+
+<a id="DLM325251"></a>
+
+## Schedule 2 Agreed Measures for the Conservation of Antarctic Fauna and Flora
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
+
+</details>
+
+*\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Antarctica Act 1960. The reprint incorporates all the amendments to the Act as at 23 January 1998, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
+
+Foreign Affairs Amendment Act 1993 (1993 No 48): [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
+
+Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+Antarctica Amendment Act 1970 (1970 No 34)
+
+[Antarctica Act Commencement Order 1961](../../../secondary-legislation/pco-drafted/1961/72-antarctica-act-commencement-order-1961.md#DLM15428) (SR 1961/72)
