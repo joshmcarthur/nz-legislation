@@ -9,13 +9,21 @@ assent: "1964-11-11"
 
 # Maori Purposes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/46-maori-purposes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/46-maori-purposes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/46-maori-purposes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/46/en/1964-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/46-maori-purposes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/46-maori-purposes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/46-maori-purposes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/46/en/1993-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 1993
 
 **Assent:** 11 November 1964
 
-An Act to amend the law relating to Maoris and Maori land, and for other purposes
+**Commencement:** 11 November 1964
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Te Puni Kōkiri.
+
+An Act to amend the law relating to Maoris and Maori land, and for other purposes
 
 <a id="DLM353417"></a>
 
@@ -25,166 +33,247 @@ This Act may be cited as the Maori Purposes Act 1964.
 
 <a id="DLM353418"></a>
 
-## Part I Amendments to Maori Affairs Act 1953
+## Part 1 Amendments to Maori Affairs Act 1953
+
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
 
 <a id="DLM353419"></a>
 
 #### 2 This Part to form part of Maori Affairs Act 1953
 
-This Part of this Act shall be read together with and deemed part of the Maori Affairs Act 1953 (in this Part referred to as the principal Act).
+<details><summary>Amendment history</summary>
+
+- Section 2: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353420"></a>
 
 #### 3 Salaries of Judges
 
-(1) Section 21 of the principal Act (as substituted by section 18 of the Maori Purposes Act 1959, and as amended by section 4 of the Maori Purposes Act 1960) is hereby further amended as follows:
+<details><summary>Amendment history</summary>
 
-- (a) By omitting from subsection (1) the words “three thousand pounds”, and substituting the words “three thousand five hundred pounds”:
-- (b) By omitting from subsection (2) the words “two thousand eight hundred pounds”, and substituting the words “three thousand three hundred pounds”.
+- Section 3: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
-(2) Section 4 of the Maori Purposes Act 1960 is hereby repealed.
+</details>
 
-(3) This section shall be deemed to have come into force on the first day of April, nineteen hundred and sixty-four.
+*\[Repealed\]*
 
 <a id="DLM353421"></a>
 
 #### 4 Orders for payment of moneys held in trust
 
-Subsection (1) of section 32 of the principal Act is hereby amended by inserting, after the words “Public Service”, the words “or any body corporate under Part XXII of this Act”.
+<details><summary>Amendment history</summary>
+
+- Section 4: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353422"></a>
 
 #### 5 Discharge of receiver
 
-Section 33 of the principal Act is hereby amended by adding the following subsections:
+<details><summary>Amendment history</summary>
 
-> (“(6) Where a receiver has performed the functions for which he was appointed or where the Court is satisfied for any other reason that the receiver should be discharged, the Court may make an order for his discharge and may, if necessary, appoint some other person to be a receiver in his place.
->
-> (“(7) Where an application for discharge is made by the receiver, he shall file his final accounts therewith and, except where the receiver is the Maori Trustee, shall pay into Court any money held by him in respect of the receivership.”
+- Section 5: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353423"></a>
 
 #### 6 Provision relating to trust funds repealed
 
-Subsection (1) of section 116 of the principal Act is hereby amended by omitting the words “or other than an interest in a trust fund to which section four hundred and fifty-six hereof applies”.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353424"></a>
 
 #### 7 Family protection
 
-Section 118 of the principal Act (as substituted by section 8 of the Maori Affairs Amendment Act 1962) is hereby amended by adding the following subsections:
+<details><summary>Amendment history</summary>
 
-> (“(6) For the purposes of this section the power to appoint an interest in any property of the deceased shall be deemed to include a power to appoint an interest in any real property which has ceased to be part of the real estate of the deceased by reason of the making of an order under section 136 or section 145 of this Act.
->
-> (“(7) In any case to which subsection (6) of this section applies, the Court may, without further application, but with such notice to any person who may be affected as the Court deems necessary, either amend its earlier order or cancel the earlier order and substitute therefor such other order under the appropriate section as may be necessary.
->
-> (“(8) Notwithstanding anything in the Family Protection Act 1955, an appeal shall lie to the Appellate Court in respect of any order made by the Court under this section.”
+- Section 7: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353425"></a>
 
 #### 8 Probate of Maori wills
 
-(1) Section 124 of the principal Act is hereby repealed.
+<details><summary>Amendment history</summary>
 
-(2) Section 125 of the principal Act (as amended by section 6 of the Maori Purposes Act 1961) is hereby further amended by adding the following subsections:
+- Section 8: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
-> (“(5) Where for the first time application is made to the Court for probate of the will or letters of administration with will annexed or administration of the estate of a deceased Maori more than one year after the death of the deceased, the reason for the delay shall be shown by statutory declaration.
->
-> (“(6) Where an order under section 136 of this Act has been made in respect of the interests in land of any deceased Maori on the assumption that he had died intestate and subsequently thereto the existence of a will becomes known to the Court and the Court grants probate of the will or letters of administration with will annexed, the Court may, on such conditions as it thinks fit, cancel or amend the order made under the said section 136 and if necessary make another order in substitution therefor.
->
-> (“(7) No order made under subsection (6) of this section shall affect any alienation or disposition made in good faith after the making of the order under the said section 136 and before the making of the order under subsection (6) of this section, and any such alienation or disposition may be completed as if no such subsequent order had been made.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353426"></a>
 
 #### 9 Maori Trustee may consent to assignment of lease
 
-Section 239a of the principal Act, as inserted by section 23 of the Maori Affairs Amendment Act 1962, is hereby amended as from the commencement thereof by inserting, after the words “any lease”, the words “or to any subletting or other parting with the possession of the land or any part thereof”.
+<details><summary>Amendment history</summary>
+
+- Section 9: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353427"></a>
 
 #### 10 Form, custody, and use of seal of body corporate
 
-Section 274 of the principal Act is hereby amended by repealing subsection (2), and by substituting the following subsections:
+<details><summary>Amendment history</summary>
 
-> (“(2) Subject to the provisions of subsection (3) of this section, the seal may be affixed to any instrument in the presence of a majority of the members of the committee of management and all the members of the committee present when the seal is affixed shall sign the instrument.
->
-> (“(3) Pursuant to a resolution passed by the committee of management in that behalf, given either in specific or general terms, the seal may be affixed to any instrument in the presence of any two members of the committee. In any such case, the two members of the committee shall sign the instrument and there Shall be an endorsement on the instrument stipulating the date and substance of the resolution passed by the committee of management as aforesaid.
->
-> (“(4) Except as provided by this section the seal shall not be affixed to any instrument.”
+- Section 10: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353428"></a>
 
 #### 11 Vesting orders for stopped roads
 
-Subsection (1) of section 426 of the principal Act is hereby amended by inserting, after the words “Minister of Works”, the words “or of the local authority having control of the road or street at the time of closure”.
+<details><summary>Amendment history</summary>
+
+- Section 11: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353429"></a>
 
 #### 12 Amalgamation of titles
 
-Section 435 of the principal Act, as heretofore amended, is hereby further amended by adding the following subsection:
+<details><summary>Amendment history</summary>
 
-> (“(8) With the consent of the Board of Maori Affairs, the Court may exercise the powers conferred on it by this section so as to include in its order any Crown land which is for the time being subject to Part XXIV of this Act.”
+- Section 12: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353430"></a>
 
 #### 13 Provision of finance for roading and other services
 
-Section 447a of the principal Act, as inserted by section 33 of the Maori Affairs Amendment Act 1962, is hereby amended as follows:
+<details><summary>Amendment history</summary>
 
-- (a) By inserting in subsection (6), after the words “Rating Act 1925”, the words “or any other body or person”:
-- (b) By adding thereto the following subsection—
+- Section 13: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
-> (“(8) Where the Court has issued an order under subsection (6) of this section, it may make such orders as it thinks necessary charging the whole or any portion of the money expended, together with interest thereon at such rate as the Court determines, on the land in respect of which the expenditure has been applied. Any such charge may be enforced by the appointment of a receiver under section 33 of this Act and the receiver so appointed may, if he is authorised so to do by the Court, sell the land for the purpose of satisfying the charge.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM353431"></a>
 
 #### 14 Attestation of signatures
 
-The following enactments are hereby repealed:
+<details><summary>Amendment history</summary>
 
-- (a) Sections 223, subsection (5) of section 286, and subsection (11) of section 438 of the principal Act:
-- (b) Paragraph (d) of subsection (3) of section 59 of the Maori Purposes Act 1931:
-- (c) Paragraph (d) of subsection (5) of section 49 of the Maori Purposes Act 1947:
-- (d) Subsection (4) of section 16 of the Maori Purposes Act 1948.
+- Section 14: repealed, on 1 July 1993, by [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+
+</details>
 
 <a id="DLM353432"></a>
 
-## Part II Amendments of Other Acts and Miscellaneous Provisions
+## Part 2 Amendments of other Acts and miscellaneous provisions
 
-<a id="DLM353433"></a>
+<a id="DLM3207009"></a>
 
-#### 15 Subdivision of Opawa Rangitoto No. 2c Block
+#### 15 Subdivision of Opawa Rangitoto No 2C Block
 
-Whereas the land firstly described in subsection (3) of this section is owned by the proprietors of Opawa Rangitoto No. 2c Block (a body incorporated under Part XXII of the Maori Affairs Act 1953); And whereas the said body corporate proposes to purchase the land secondly described in subsection (3) of this section from the Crown: And whereas the body corporate has authorised certain persons to enter into possession of portions of the said lands and dwellinghouses and other structures have been erected on those portions and roadways have been constructed to provide access thereto: And whereas the said body corporate desires to subdivide the said lands and has prepared a scheme of subdivision in substantial conformity with the present occupation thereof: And whereas the scheme of subdivision cannot be approved by the local authority or be otherwise proceeded with as it does not comply with the provision of section 24 of the Counties Amendment Act 1961 as to widths of roads in subdivisions: And whereas it is expedient to make special provision for the laying off of underwidth roads within the said lands as hereinafter provided: Be it therefore enacted as follows:
+Whereas the land firstly described in subsection (3) is owned by the proprietors of Opawa Rangitoto No 2C Block (a body incorporated under Part 22 of the Maori Affairs Act 1953); And whereas the said body corporate proposes to purchase the land secondly described in subsection (3) from the Crown: And whereas the body corporate has authorised certain persons to enter into possession of portions of the said lands and dwellinghouses and other structures have been erected on those portions and roadways have been constructed to provide access thereto: And whereas the said body corporate desires to subdivide the said lands and has prepared a scheme of subdivision in substantial conformity with the present occupation thereof: And whereas the scheme of subdivision cannot be approved by the local authority or be otherwise proceeded with as it does not comply with the provision of [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 as to widths of roads in subdivisions: And whereas it is expedient to make special provision for the laying off of underwidth roads within the said lands as hereinafter provided: Be it therefore enacted as follows:
 
-(1) Notwithstanding the provisions of subsection (4) of section 24 of the Counties Amendment Act 1961 or any other Act, it shall be lawful for the Taupo County Council to approve a scheme plan of subdivision of the lands described in subsection (3) of this section, or any part or parts of those lands, notwithstanding that any new or proposed road shown on the scheme plan is of a width less than sixty-six feet measured at right angles to its course, or does not conform with any other requirement of the said section 24:
+(1) Notwithstanding the provisions of subsection (4) of section 24 of the Counties Amendment Act 1961 or any other Act, it shall be lawful for the Taupo County Council to approve a scheme plan of subdivision of the lands described in subsection (3), or any part or parts of those lands, notwithstanding that any new or proposed road shown on the scheme plan is of a width less than 66 feet measured at right angles to its course, or does not conform with any other requirement of the said [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md):
 
-Provided that no such new or proposed road shall be of a width less than forty feet measured as aforesaid.
+provided that no such new or proposed road shall be of a width less than 40 feet measured as aforesaid.
 
-(2) Any approval given by the Taupo County Council under subsection (1) of this section shall be deemed for all purposes to have been given under the provisions of Part II of the Counties Amendment Act 1961.
+(2) Any approval given by the Taupo County Council under subsection (1) shall be deemed for all purposes to have been given under the provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961.
 
 (3) The lands to which this section relates are particularly described as follows:
 
-Firstly, all that area in the South Auckland Land District containing twenty-nine acres and eleven perches, more or less, being the Opawa Rangitoto No. 2c Block situated in Block I, Waitahanui Survey District, and being all the land comprised and described in provisional register Volume 243, folio 82, South Auckland Registry (S.O. Plan 42783).
+Firstly, all that area in the South Auckland Land District containing 29 acres and 11 perches, more or less, being the Opawa Rangitoto No 2C Block situated in Block I, Waitahanui Survey District, and being all the land comprised and described in provisional register Volume 243, folio 82, South Auckland Registry (SO Plan 42783).
 
-Secondly, all that area in the South Auckland Land District containing one acre three roods five perches, more or less, being part of Opawa Rangitoto No. 1 Block and being part of the land comprised and described in provisional register Volume 185, folio 6, South Auckland Registry (S.O. Plan 42783).
+Secondly, all that area in the South Auckland Land District containing 1 acre 3 roods 5 perches, more or less, being part of Opawa Rangitoto No 1 Block and being part of the land comprised and described in provisional register Volume 185, folio 6, South Auckland Registry (SO Plan 42783).
 
 <a id="DLM353434"></a>
 
 #### 16 Disposition of equitable interests in Palmerston North Maori Reserve
 
-Section 20 of the Maori Purposes Act 1963 is hereby amended by adding the following subsections:
+<details><summary>Amendment history</summary>
 
-> (“(7) Notwithstanding anything in the foregoing provisions of this section, the Maori Trustee may sell any land to the lessee thereof in accordance with the following requirements, that is to say—
->
-> - (“(a) A lessee may give notice to the Maori Trustee that he desires to acquire the freehold of the land comprised in his lease at a price to be stated in the notice, being a sum not less than the amount of the unimproved value of the land as determined by a special valuation to be made for the purposes of this subsection by the Valuer-General, at the expense of the lessee, not earlier than six months before the date of the notice, with the addition of ten per cent thereof:
-> - (“(b) Any such notice shall be deemed to be an offer open for acceptance by the Maori Trustee for a period of one year and shall be accompanied by a deposit equal to ten per cent of the price offered by the lessee; but any such deposit shall be refunded to the lessee if the Maori Trustee is, for any reason, unable to accept his offer:
-> - (“(c) Where any such notice has been given, the Maori Trustee may, out of the Conversion Fund established by Part XIII of the Maori Affairs Act 1953 and in accordance with that Part, purchase from one or more of the beneficial owners in the land shares equivalent to the proportion of the total shares in the land which the unimproved value of the land referred to in the notice, as appearing in the district valuation roll then in force under the Valuation of Land Act 1951, bears to the total of all unimproved values of all the lots comprised in the land as appearing in that roll:
-> - (“(d) The price to be paid to the beneficial owners shall be equal to their proper proportion of the sum offered by the lessee less the Maori Trustee’s commission which shall be fixed by him at not more than five per cent of the price offered by the lessee:
-> - (“(e) If at any time while the lessee’s offer remains open for acceptance, the Maori Trustee is satisfied that he is unable to purchase sufficient interests from the beneficial owners to enable him to sell the freehold to the lessee under this subsection, he may reject the offer made by the lessee:
-> - (“(f) Nothing in this subsection shall apply to any lessee whose lease does not contain a provision under which he is entitled to a perpetual right of renewal.
->
-> (“(8) Upon the purchase by the Maori Trustee of the shares of any beneficial owners in the land, the Maori Trustee shall reduce the total number of shares of the beneficial owners in the land by the number of shares so purchased and shall remove the names of the beneficial owners whose shares have been purchased from the list of beneficial owners. The Registrar shall make corresponding entries in the records of the Court.”
+- Section 16: repealed, on 1 April 1968, by section 157(b) of the Maori Affairs Amendment Act 1967 (1967 No 124).
 
-This Act is administered in the Department of Maori Affairs.
+</details>
+
+*\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Maori Purposes Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 1993, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Maori Affairs Amendment Act 1967 (1967 No 124): section 157(b)
