@@ -10,7 +10,9 @@ gazetted: "1980-12-23"
 
 # Hire Purchase (Specified Sums) Order 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1980/270/en/1981-01-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1980/270-hire-purchase-specified-sums-order-1980.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1980/270/en/2005-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2005
 
 David Beattie, Governor-General
 
@@ -20,7 +22,15 @@ At the Government House at Wellington this 22nd day of December 1980
 
 Present:<br>His Excellency the Governor-General in Council
 
-This order is administered in the Ministry of Justice.
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Hire Purchase (Specified Sums) Order 1980: revoked, on 1 April 2005, pursuant to [section 140(b)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213533) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+
+</details>
 
 Pursuant to the Hire Purchase Act 1971, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -76,6 +86,20 @@ This order increases certain monetary amounts specified in the Hire Purchase Act
 
 *[Clause 5](#DLM71669)*: Under section 23 of the Hire Purchase Act 1971, the purchaser under a hire purchase agreement is entitled, in the circumstances specified in that section, to statutory rebates. The section is excluded where the cash price of the goods comprised in the hire purchase agreement exceeds $5,000. By virtue of this order the section will be excluded where that cash price exceeds the larger sum of $15,000.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 23 December 1980.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Hire Purchase (Specified Sums) Order 1980 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 140(b)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213533)
