@@ -1,0 +1,48 @@
+---
+title: "Wildlife Amendment Act 1968"
+work: "act/public/1968/120"
+number: "1968 No 120"
+assent: "1968-12-13"
+---
+
+<a id="LMS1128591"></a>
+
+# Wildlife Amendment Act 1968
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/120-wildlife-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/120-wildlife-amendment-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/120-wildlife-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/120/en/1968-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 13 December 1968
+
+An Act to amend the Wildlife Act 1953
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+
+<a id="LMS1128595"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the Wildlife Amendment Act 1968, and shall be read together with and deemed part of the Wildlife Act 1953 (hereinafter referred to as the principal Act).
+
+<a id="LMS1128598"></a>
+
+#### 2 Delegation of powers by Secretary
+
+The principal Act is hereby amended by inserting, after section 44, the following heading and section:
+
+> ### “Powers of Secretary
+>
+> #### “44a
+>
+> (“(1) The Secretary may from time to time, either generally or particularly, delegate to such officer or officers or employee or employees of the Department as he thinks fit all or any of the powers exercisable by him under this Act, including the power of delegation conferred by this section, but, except as provided in section 44 of this Act, not including any powers delegated to him under any other provision of this Act.
+>
+> (“(2) Subject to any general or special directions given or conditions attached by the Secretary, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this section and not by delegation.
+>
+> (“(3) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in absence of proof to the contrary.
+>
+> (“(4) Any delegation under this section may be made to a specified officer or employee or to officers or employees of a specified class, or may be made to the holder or holders for the time being of a specified office or class of offices.
+>
+> (“(5) Any delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Secretary.
+>
+> (“(6) Any such delegation shall, until revoked, continue in force according to its tenor, notwithstanding the fact that the Secretary by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of that Secretary.”
+
+This Act is administered in the Department of Internal Affairs.
