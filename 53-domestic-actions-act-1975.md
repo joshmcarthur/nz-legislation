@@ -9,13 +9,27 @@ assent: "1975-10-03"
 
 # Domestic Actions Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/53-domestic-actions-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/53-domestic-actions-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/53-domestic-actions-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/53/en/1975-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/53-domestic-actions-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/53-domestic-actions-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/53-domestic-actions-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/53/en/2002-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 September 2002
 
 **Assent:** 3 October 1975
 
-An Act to abolish the actions for damages for adultery, for harbouring of a spouse or child, and for enticement or seduction of a child, and for breach of promise of marriage, and to provide for the settlement of property disputes arising out of the termination of agreements to marry
+**Commencement:** 3 October 1975
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
+
+An Act to abolish the actions for damages for adultery, for enticement of a spouse, for harbouring of a spouse or child, and for enticement or seduction of a child, and for breach of promise of marriage, and to provide for the settlement of property disputes arising out of the termination of agreements to marry
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 21 January 1981, by [section 190(1)](../1980/94-family-proceedings-act-1980.md#DLM42215) of the Family Proceedings Act 1980 (1980 No 94).
+
+</details>
 
 <a id="DLM434473"></a>
 
@@ -25,33 +39,31 @@ This Act may be cited as the Domestic Actions Act 1975.
 
 <a id="DLM434474"></a>
 
-## Part I Damages for Adultery
+## Part 1 Damages for adultery
 
 <a id="DLM434475"></a>
 
 #### 2 Abolition of right to claim damages for adultery
 
-(1) Part V of the Matrimonial Proceedings Act 1963 is hereby repealed.
+(1) Part 5 of the Matrimonial Proceedings Act 1963 is hereby repealed.
 
 (2) Nothing in this section shall affect any claim for damages made on a petition filed before the commencement of this Act.
 
-### Common Law Actions
+### Common law actions
 
 <a id="DLM434477"></a>
 
-#### 3 Enticement of spouse
+#### 3 Abolition of action for enticement of a spouse
 
-(1) In this section “action for enticement” means the action in tort that lies against a person who has induced the plaintiff’s spouse to leave the plaintiff.
+(1) No person shall be liable in tort to any other person for inducing the spouse of that other person to leave or remain apart from that other person.
 
-(2) In an action for enticement it shall not be necessary to allege or prove that the plaintiff’s spouse was at any time in the service of the plaintiff or that the plaintiff has suffered a loss of services by reason of the defendant’s inducement.
+(2) This section shall have effect in relation to events occurring before as well as after the passing of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) but shall not affect any action commenced before the passing of that Act.
 
-(3) No action for enticement shall succeed unless it is proved that the plaintiff has suffered a loss of consortium by reason of the defendant’s inducement.
+<details><summary>Amendment history</summary>
 
-(4) In an action for enticement damages may be recovered only for loss of consortium and any loss of services resulting from the defendant’s inducement; and in the assessment of damages (if any) which may be awarded all relevant aspects of the relationship between the plaintiff and the plaintiff’s spouse and all the circumstances of the inducement shall be taken into account.
+- Section 3: replaced, on 21 January 1981, by [section 190(2)](../1980/94-family-proceedings-act-1980.md#DLM42215) of the Family Proceedings Act 1980 (1980 No 94).
 
-(5) For the avoidance of doubt it is hereby declared that an action for enticement may be brought by either a husband or a wife.
-
-(6) This section shall have effect in relation to events occurring before as well as after the commencement of this Act but shall not affect any action commenced before the commencement of this Act.
+</details>
 
 <a id="DLM434479"></a>
 
@@ -59,15 +71,15 @@ This Act may be cited as the Domestic Actions Act 1975.
 
 (1) No person shall be liable in tort—
 
-- (a) To a parent for—
-  - (i) Inducing a child of that parent to leave or remain apart from that parent; or
-  - (ii) Seducing the child of that parent; or
-  - (iii) Harbouring the child of that parent; or
-- (b) To any other person for—
-  - (i) Seducing the servant of that other person; or
-  - (ii) Harbouring the wife of that other person.
+- (a) to a parent for—
+  - (i) inducing a child of that parent to leave or remain apart from that parent; or
+  - (ii) seducing the child of that parent; or
+  - (iii) harbouring the child of that parent; or
+- (b) to any other person for—
+  - (i) seducing the servant of that other person; or
+  - (ii) harbouring the wife of that other person.
 
-(2) In this section the expression “parent”, in relation to any child, includes a guardian or person standing in the place of a parent to that child.
+(2) In this section the expression **parent**, in relation to any child, includes a guardian or person standing in the place of a parent to that child.
 
 (3) This section shall have effect in relation to events occurring before as well as after the commencement of this Act but shall not affect any action commenced before the commencement of this Act.
 
@@ -75,112 +87,201 @@ This Act may be cited as the Domestic Actions Act 1975.
 
 #### 5 Action for breach of promise of marriage abolished
 
-(1) No agreement between two persons to marry each other, wherever made, shall be a contract, and the action for breach of promise of marriage is hereby abolished.
+(1) No agreement between 2 persons to marry each other, wherever made, shall be a contract, and the action for breach of promise of marriage is hereby abolished.
 
 (2) This section shall have effect in relation to agreements made before as well as after the commencement of this Act but shall not affect any action commenced before the commencement of this Act.
 
-### Amendments and Repeals
+### Amendments and repeals
 
 <a id="DLM434483"></a>
 
 #### 6 Consequential amendments and repeals
 
-(1) Sections 21 and 22 of the Evidence Act 1908 are hereby repealed.
+(1)–(4) *Amendment(s) incorporated in the Act(s)*.
 
-(2) Section 3(1) of the Law Reform Act 1936 is hereby amended by repealing the proviso, and substituting the following proviso:
+(5) *\[Repealed\]*
 
-> “Provided that this subsection shall not apply to causes of action for defamation or for inducing one spouse to leave or remain apart from the other.”
-
-(3) Section 3(2) of the Law Reform Act 1936 is hereby amended by repealing paragraph (b).
-
-(4) Section 68 of the Matrimonial Proceedings Act 1963 is hereby amended by repealing subsection (2) and the proviso to subsection (1).
-
-(5) Section 15(2) of the Legal Aid Act 1969 is hereby amended by repealing paragraph (d), and substituting the following paragraph:
-
-> - (“(d) Proceedings for the enticement of a spouse:”.
-
-(6) Section 11 of the Minors’ Contracts Act 1969 is hereby repealed.
-
-(7) Section 11(2) of the Illegal Contracts Act 1970 is hereby repealed.
+(6)–(7) *Amendment(s) incorporated in the Act(s)*.
 
 (8) This section shall not affect any action commenced before the commencement of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 6(5): repealed, on 1 February 1992, by section 159(2) of the Legal Services Act 1991 (1991 No 71).
+
+</details>
+
 <a id="DLM434485"></a>
 
-## Part II Property Disputes Arising out of Agreements to Marry
+## Part 2 Property disputes arising out of agreements to marry
 
 <a id="DLM434486"></a>
 
 #### 7 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
-“Agreement to marry” includes an agreement to marry which, immediately before the commencement of this Act, would have been void:
+**agreement to marry** includes an agreement to marry which, immediately before the commencement of this Act, would have been void
 
-“Court” means a Court having jurisdiction by virtue of section 9 of this Act:
+**court** means a court having jurisdiction by virtue of [section 9](#DLM434497)
 
-“Party to the agreement” includes the legal personal representative of such a party:
+**party to the agreement** includes the legal personal representative of such a party
 
-“Property” includes real and personal property and any estate or interest in any property real or personal, and any debt, and any thing in action, and any other right or interest.
+**property** includes real and personal property and any estate or interest in any property real or personal, and any debt, and any thing in action, and any other right or interest.
 
 <a id="DLM434495"></a>
 
 #### 8 Property disputes arising out of agreements to marry
 
-(1) Where the termination of an agreement to marry gives rise to any question between the parties to the agreement, or between one or both of the parties to the agreement and a third party, concerning the title to or possession or disposition of any property, any such party may, in the course of any proceedings or on application made for the purpose, apply to the Court for an order under this section.
+(1) Where the termination of an agreement to marry gives rise to any question between the parties to the agreement, or between 1 or both of the parties to the agreement and a third party, concerning the title to or possession or disposition of any property, any such party may, in the course of any proceedings or on application made for the purpose, apply to the court for an order under this section.
 
-(2) Every application under this section shall be made within 12 months of the date of termination of the agreement or within such longer period as the Court may allow.
+(2) Every application under this section shall be made within 12 months of the date of termination of the agreement or within such longer period as the court may allow.
 
-(3) Subject to subsection (6) of this section, on any such application the Court shall make such orders as it thinks necessary to restore each party to the agreement, and any third party, as closely as practicable to the position that party would have occupied if the agreement had never been made.
+(3) Subject to subsection (6), on any such application the court shall make such orders as it thinks necessary to restore each party to the agreement, and any third party, as closely as practicable to the position that party would have occupied if the agreement had never been made.
 
-(4) In determining the orders to be made on any such application, the Court shall not take into account or attempt to ascertain or apportion responsibility for the termination of the agreement.
+(4) In determining the orders to be made on any such application, the court shall not take into account or attempt to ascertain or apportion responsibility for the termination of the agreement.
 
-(5) In order to give effect to subsection (3) of this section, but without limiting the general power conferred thereby, the Court may, on any such application, notwithstanding that the legal or equitable interests of all parties in any property may be defined, or that a party may have no legal or equitable interest in any property, make orders for—
+(5) In order to give effect to subsection (3), but without limiting the general power conferred thereby, the court may, on any such application, notwithstanding that the legal or equitable interests of all parties in any property may be defined, or that a party may have no legal or equitable interest in any property, make orders for—
 
-- (a) The sale of all or part of the property and the division or settlement of the proceeds in such shares and upon such terms as it thinks fit:
-- (b) The partition or division of the property:
-- (c) The vesting of property owned by one or two parties in two or more parties in common in such shares as it thinks fit:
-- (d) The conversion of joint ownership into ownership in common in such shares as it thinks fit:
-- (e) The payment of sums of money by any party to any other party or parties.
+- (a) the sale of all or part of the property and the division or settlement of the proceeds in such shares and upon such terms as it thinks fit:
+- (b) the partition or division of the property:
+- (c) the vesting of property owned by 1 or 2 parties in 2 or more parties in common in such shares as it thinks fit:
+- (d) the conversion of joint ownership into ownership in common in such shares as it thinks fit:
+- (e) the payment of sums of money by any party to any other party or parties.
 
-(6) Where any property in dispute is a gift from a third party and the Court is satisfied that the third party does not wish the gift to be returned to him, the Court may make such orders with respect to that property as appear just in all the circumstances, but without taking into account or attempting to ascertain or apportion responsibility for the termination of the agreement.
+(6) Where any property in dispute is a gift from a third party and the court is satisfied that the third party does not wish the gift to be returned to him, the court may make such orders with respect to that property as appear just in all the circumstances, but without taking into account or attempting to ascertain or apportion responsibility for the termination of the agreement.
 
-(7) An order made under this section shall be subject to appeal in the same way as an order made by a Magistrate’s Court or the Supreme Court in an action in a Magistrate’s Court or in the Supreme Court, respectively, would be.
+(7) An order made under this section shall be subject to appeal in the same way as an order made by a District Court or the High Court in an action in a District Court or in the High Court, respectively, would be.
 
 (8) Nothing in this section shall limit or affect the right of any person to bring an action for money had and received.
 
+<details><summary>Amendment history</summary>
+
+- Section 8(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(7): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
+
 <a id="DLM434497"></a>
 
-#### 9 Concurrent jurisdiction of Supreme Court and Magistrates’ Courts
+#### 9 Concurrent jurisdiction of High Court and Family Court
 
-(1) The Supreme Court and a Magistrate’s Court shall each have jurisdiction to make orders pursuant to section 8 of this Act:
+(1) The High Court and a Family Court shall each have jurisdiction to make orders pursuant to [section 8](#DLM434495):
 
-Provided that a Magistrate’s Court shall have no jurisdiction to make any such order in respect of any property on an application made while proceedings relating to or affecting the property were pending in the Supreme Court.
+provided that a Family Court shall have no jurisdiction to make any such order in respect of any property on an application made while proceedings relating to or affecting the property were pending in the High Court.
 
-(2) The Supreme Court, upon application by any party to proceedings pending on an application made under section 8 of this Act in a Magistrate’s Court (other than an application made in the course of other proceedings in that Court), shall order the proceedings to be removed into the Supreme Court unless it is satisfied that the proceedings would be more appropriately dealt with in a Magistrate’s Court. Where the proceedings have been so removed they shall be continued in the Supreme Court as if they had been properly and duly commenced in that Court.
+(2) The High Court, upon application by any party to proceedings pending on an application made under [section 8](#DLM434495) in a Family Court (other than an application made in the course of other proceedings in that court), shall order the proceedings to be removed into the High Court unless it is satisfied that the proceedings would be more appropriately dealt with in a Family Court. Where the proceedings have been so removed they shall be continued in the High Court as if they had been properly and duly commenced in that court.
 
-(3) Section 50 of the Magistrates’ Courts Act 1947 is hereby amended by adding the following subsection:
+(3) *Amendment(s) incorporated in the Act(s)*.
 
-> (“(3) Any minor who is or has been married or is above the age of 18 years may make or be a party to an application under section 8 of the Domestic Actions Act 1975 without a next friend or guardian *ad litem*; and orders may be made on the application, and such proceedings may be had and taken to enforce any such order, as if the minor were of full age.”
+<details><summary>Amendment history</summary>
+
+- Section 9 heading: amended, on 1 October 1981, pursuant to [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 9 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 9(1): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 9(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 9(2): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 9(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
+
+<a id="DLM434499"></a>
+
+#### 9A Rules of procedure
+
+Rules regulating the practice and procedure of the courts in proceedings under this Act may be made,—
+
+- (a) in the case of the High Court, under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (b) in the case of Family Courts, under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+
+</details>
 
 <a id="DLM435301"></a>
 
-#### 10 Procedure
+#### 10 Other procedural matters
 
-(1) On any application made under section 8 of this Act, such notice as the Court directs shall be given to every person having or appearing to have an interest in the property in question, and any such person shall be entitled to appear and be heard in the matter as a party to the application.
+(1) On any application made under [section 8](#DLM434495), such notice as the court directs shall be given to every person having or appearing to have an interest in the property in question, and any such person shall be entitled to appear and be heard in the matter as a party to the application.
 
-(2) An order made by the Court pursuant to section 8 of this Act that a sum of money be paid to any person shall take effect as a judgment of the Court in favour of that person for that sum and shall be enforceable accordingly, and a sum of money ordered to be paid in respect of any estate or interest in land shall also constitute a charge against that estate or interest, and may be registered under the provisions of the Statutory Land Charges Registration Act 1928.
+(2) An order made by the court pursuant to [section 8](#DLM434495) that a sum of money be paid to any person shall take effect as a judgment of the court in favour of that person for that sum and shall be enforceable accordingly, and a sum of money ordered to be paid in respect of any estate or interest in land shall also constitute a charge against that estate or interest, and may be registered under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
 
-(3) Where any order made pursuant to section 8 of this Act affects the ownership of any estate or interest in land which is registered in the office of the District Land Registrar or the Registrar of Deeds, a copy of the order sealed with the seal of the Court shall, upon application by any party to the application and upon payment of the prescribed fee (if any), be registered by the District Land Registrar or the Registrar of Deeds, as the case may require, and shall thereupon have effect according to its tenor.
+(3) Where any order made pursuant to [section 8](#DLM434495) affects the ownership of any estate or interest in land which is registered in the office of the  Registrar or the Registrar of Deeds, a copy of the order sealed with the seal of the court shall, upon application by any party to the application and upon payment of the prescribed fee (if any), be registered by the  Registrar or the Registrar of Deeds, as the case may require, and shall thereupon have effect according to its tenor.
 
-(4) Without limiting the provisions of subsection (2) of this section, where under any order made pursuant to section 8 of this Act a person is or may be liable to pay a sum of money to another person, the Court may direct that it be paid either in one sum or in instalments and either with or without security and otherwise in such manner and subject to such conditions as the Court thinks fit.
+(4) Without limiting the provisions of subsection (2), where under any order made pursuant to [section 8](#DLM434495) a person is or may be liable to pay a sum of money to another person, the court may direct that it be paid either in 1 sum or in instalments and either with or without security and otherwise in such manner and subject to such conditions as the court thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 heading: replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 10(3): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+
+</details>
 
 <a id="DLM435303"></a>
 
-#### 11 Rights of mortgagee, etc., not affected
+#### 11 Rights of mortgagee, etc, not affected
 
-The rights conferred on any person by an order made under section 8 of this Act shall be subject to the rights of the person entitled to the benefit of any mortgage, security, charge, or encumbrance affecting the property in respect of which the order is made if it was registered before the order was registered or if the rights of that person arise under an instrument executed before the date of the making of the order:
+The rights conferred on any person by an order made under [section 8](#DLM434495) shall be subject to the rights of the person entitled to the benefit of any mortgage, security, charge, or encumbrance affecting the property in respect of which the order is made if it was registered before the order was registered or if the rights of that person arise under an instrument executed before the date of the making of the order:
 
-Provided that, notwithstanding anything in any enactment or in any instrument, no money payable under any such mortgage, security, charge, or encumbrance shall be called up or become due by reason of the making of any such order not being an order directing the sale of any property.
+provided that, notwithstanding anything in any enactment or in any instrument, no money payable under any such mortgage, security, charge, or encumbrance shall be called up or become due by reason of the making of any such order not being an order directing the sale of any property.
 
-This Act is administered in the Department of Justice.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Domestic Actions Act 1975. The reprint incorporates all the amendments to the Act as at 13 September 2002, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
+
+Family Courts Amendment Act 2000 (2000 No 65): [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831)
+
+Legal Services Act 1991 (1991 No 71): section 159(2)
+
+Family Courts Act 1980 (1980 No 161): [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501)
+
+Family Proceedings Act 1980 (1980 No 94): [section 190](../1980/94-family-proceedings-act-1980.md#DLM42215), (2)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
