@@ -9,15 +9,25 @@ assent: "1976-11-25"
 
 # District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) · [Official version](https://www.legislation.govt.nz/act/private/1976/1/en/1976-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) · [Official version](https://www.legislation.govt.nz/act/private/1976/1/en/1976-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 1976
 
 **Assent:** 25 November 1976
 
+**Commencement:** 25 November 1976
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
 An Act to provide for the holding of certain real and personal property by trustees on behalf of the District Grand Lodge of the District of the North Island New Zealand, under the United Grand Lodge of Antient Free and Accepted Masons of England, the District Grand Lodge of the District of the South Island New Zealand, under the said United Grand Lodge, and the Lodges subject to such District Grand Lodges and on behalf of the District Grand Royal Arch Chapter North Island New Zealand, under the Supreme Grand Chapter of Royal Arch Masons of England, the District Grand Royal Arch Chapter South Island New Zealand, under the said Supreme Grand Chapter and the Chapters subject to such District Grand Royal Arch Chapters
 
-WHEREAS the said District Grand Lodges have recently been formed to replace all District Grand Lodges under the said United Grand Lodge heretofore existing in the Dominion of New Zealand: And whereas it is desirable that certain of the real and personal property that belongs now or may hereafter belong to the said District Grand Lodges, or Lodges subject thereto, should vest in and be managed by trustees and that on any change in the trusteeship becoming necessary the title to such property should devolve without the inconvenience and expense of conveyance or transfer being incurred: And whereas under and by virtue of the District Grand Lodge of English Freemasons of Auckland Trustees Act 1935 provision was made for the real and personal property then or thereafter held by the District Grand Lodge of Auckland or by any person or persons on behalf of such District Grand Lodge, or by any Craft Lodge (as therein defined) that, pursuant to section 4 of that Act, resolved to adopt the provisions of the Act, to vest in and be managed by trustees, and thereafter to devolve on a change in trusteeship without incurring the inconvenience and expense of conveyance or transfer: And whereas under and by virtue of the Masonic Property Trusts Act 1956 provision was made *inter alia* for the real and personal property then and thereafter held by the former District Grand Lodge of Otago and Southland under the said United Grand Lodge or by any person or persons on behalf of such District Lodge, or by any Lodge under the authority of such District Lodge, that pursuant to section 4 of that Act resolved to adopt the provisions of that Act, to vest in and be managed by trustees and thereafter to devolve on a change in trusteeship without incurring the inconvenience and expense of conveyance or transfer: And whereas the said District Grand Royal Arch Chapters North Island and South Island New Zealand, and the Chapters subject to such District Grand Royal Arch Chapters, are desirous of similar provisions being made for them to avoid incurring the inconvenience and expense of conveyance or transfer on a change in trusteeship: And whereas the English Masonic Benevolent Institution (being a Craft Lodge within the meaning of the District Grand Lodge of English Freemasons of Auckland Trustees Act 1935) has now been incorporated under the provisions of the Charitable Trusts Act 1957, and no longer requires to be subject to any private Act of Parliament: And whereas it is desirable that the provisions relating to the vesting and management of certain real and personal property now belonging to or held by or that may hereafter belong to or be held by or on behalf of the said District Grand Lodges, and Lodges subject thereto and the said District Grand Royal Arch Chapters, and Chapters subject thereto should be contained in one Act of Parliament:
+<a id="DLM109067"></a>
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+## Preamble
+
+Whereas the said District Grand Lodges have recently been formed to replace all District Grand Lodges under the said United Grand Lodge heretofore existing in the Dominion of New Zealand: And whereas it is desirable that certain of the real and personal property that belongs now or may hereafter belong to the said District Grand Lodges, or Lodges subject thereto, should vest in and be managed by trustees and that on any change in the trusteeship becoming necessary the title to such property should devolve without the inconvenience and expense of conveyance or transfer being incurred: And whereas under and by virtue of the District Grand Lodge of English Freemasons of Auckland Trustees Act 1935 provision was made for the real and personal property then or thereafter held by the District Grand Lodge of Auckland or by any person or persons on behalf of such District Grand Lodge, or by any Craft Lodge (as therein defined) that, pursuant to section 4 of that Act, resolved to adopt the provisions of the Act, to vest in and be managed by trustees, and thereafter to devolve on a change in trusteeship without incurring the inconvenience and expense of conveyance or transfer: And whereas under and by virtue of the [Masonic Property Trusts Act 1956](../1956/1-masonic-property-trusts-act-1956.md#DLM102367) provision was made inter alia for the real and personal property then and thereafter held by the former District Grand Lodge of Otago and Southland under the said United Grand Lodge or by any person or persons on behalf of such District Lodge, or by any Lodge under the authority of such District Lodge, that pursuant to section 4 of that Act resolved to adopt the provisions of that Act, to vest in and be managed by trustees and thereafter to devolve on a change in trusteeship without incurring the inconvenience and expense of conveyance or transfer: And whereas the said District Grand Royal Arch Chapters North Island and South Island New Zealand, and the Chapters subject to such District Grand Royal Arch Chapters, are desirous of similar provisions being made for them to avoid incurring the inconvenience and expense of conveyance or transfer on a change in trusteeship: And whereas the English Masonic Benevolent Institution (being a Craft Lodge within the meaning of the District Grand Lodge of English Freemasons of Auckland Trustees Act 1935) has now been incorporated under the provisions of the [Charitable Trusts Act 1957](../../public/1957/18-charitable-trusts-act-1957.md#DLM308795), and no longer requires to be subject to any private Act of Parliament: And whereas it is desirable that the provisions relating to the vesting and management of certain real and personal property now belonging to or held by or that may hereafter belong to or be held by or on behalf of the said District Grand Lodges, and Lodges subject thereto and the said District Grand Royal Arch Chapters, and Chapters subject thereto should be contained in one Act of Parliament.
 
 <a id="DLM109070"></a>
 
@@ -31,19 +41,19 @@ This Act may be cited as the District Grand Lodges and District Grand Royal Arch
 
 In this Act, unless the context otherwise requires,—
 
-“Authorised representative”, in relation to a Controlling Authority, means the District Grand Secretary or the District Grand Scribe from time to time for the time being appointed by the District Grand Master or the District Grand Superintendent, as the case may be, of such Controlling Authority; and, where the context so admits, shall include a Deputy Authorised Representative appointed pursuant to section 9 of this Act:
+**Authorised Representative**, in relation to a Controlling Authority, means the District Grand Secretary or the District Grand Scribe from time to time for the time being appointed by the District Grand Master or the District Grand Superintendent, as the case may be, of such Controlling Authority; and, where the context so admits, shall include a Deputy Authorised Representative appointed pursuant to [section 9](#DLM109086)
 
-“Controlling Authority” means the District Grand Lodge of the North Island, New Zealand, under the United Grand Lodge of Antient Free and Accepted Masons of England, or the District Grand Lodge of the South Island, New Zealand, under the said United Grand Lodge, or the District Grand Royal Arch Chapter of the North Island New Zealand, under the Supreme Grand Chapter of Royal Arch Masons of England, or the District Grand Royal Arch Chapter of South Island New Zealand under the said Supreme Grand Chapter, as the case may be:
+**Controlling Authority** means the District Grand Lodge of the North Island, New Zealand, under the United Grand Lodge of Antient Free and Accepted Masons of England, or the District Grand Lodge of the South Island, New Zealand, under the said United Grand Lodge, or the District Grand Royal Arch Chapter of the North Island New Zealand, under the Supreme Grand Chapter of Royal Arch Masons of England, or the District Grand Royal Arch Chapter of South Island New Zealand under the said Supreme Grand Chapter, as the case may be
 
-“Lodge” means any one of the Lodges or Chapters under the authority of a Controlling Authority as hereinbefore defined:
+**Lodge** means any one of the Lodges or Chapters under the authority of a Controlling Authority as hereinbefore defined
 
-“Masonic property” includes all real and personal property or any interest therein (save and except furniture, regalia, and any moneys held in any banking account for the general purposes of a Controlling Authority or a Lodge) that now is held in trust for or on behalf of any Controlling Authority or Lodge, or that at any time and from time to time after the passing of this Act shall be held by trustees whose names shall have been entered in the Register of Trustees to be kept pursuant to section 7 of this Act:
+**Masonic property** includes all real and personal property or any interest therein (save and except furniture, regalia, and any moneys held in any banking account for the general purposes of a Controlling Authority or a Lodge) that now is held in trust for or on behalf of any Controlling Authority or Lodge, or that at any time and from time to time after the passing of this Act shall be held by trustees whose names shall have been entered in the Register of Trustees to be kept pursuant to [section 7](#DLM109084).
 
-The words “legal proceedings” shall include all proceedings whatsoever, whether preliminary, initiatory, interlocutory or final in any Court of Justice or statutory tribunal, or before any District Land Registrar.
+The words **legal proceedings** shall include all proceedings whatsoever, whether preliminary, initiatory, interlocutory or final in any Court of Justice or statutory tribunal, or before any District Land Registrar.
 
 <a id="DLM109080"></a>
 
-#### 3 Vesting Masonic lands and other property of controlling authority in trustees
+#### 3 Vesting Masonic lands and other property of Controlling Authority in trustees
 
 All Masonic property now held by a Controlling Authority or by any person or persons on behalf of a Controlling Authority, and all Masonic property that may at any time or times hereafter be acquired by a Controlling Authority by gift, purchase, devise, bequest, or otherwise, shall, after the passing of this Act, but subject to and without prejudice to any mortgage, charge, encumbrance, lien, or lease affecting the same respectively, become vested in the trustees, who shall be appointed by such Controlling Authority in accordance with the constitution and laws of a Controlling Authority, upon such trusts and for such purposes and subject to such conditions as shall from time to time be defined by such constitution and laws of a Controlling Authority and shall be subject to the provisions of this Act.
 
@@ -65,41 +75,41 @@ So far as persons dealing with such trustees are concerned, such trustees, both 
 
 <a id="DLM109083"></a>
 
-#### 6 Any two trustees may act for all the trustees in connection with transfer or other dealings with land
+#### 6 Any 2 trustees may act for all the trustees in connection with transfer or other dealings with land
 
-(1) Where any sale, mortgage, transfer, assignment, exchange, lease, surrender, release, or other disposition of any Masonic property subject to the provisions of this Act is made the transfer, mortgage, assignment, exchange, lease, surrender, release, or other disposition of such Masonic property shall be as effectual if signed by any two of the trustees for the time being of such Masonic property whose names are entered in the Register of Trustees hereinafter mentioned as if such transfer, mortgage, assignment, exchange, lease, surrender, release, or other disposition had been duly signed by all the trustees or, in the case of any interest in land registered under the Land Transfer Act 1952, by all the registered proprietors thereof.
+(1) Where any sale, mortgage, transfer, assignment, exchange, lease, surrender, release, or other disposition of any Masonic property subject to the provisions of this Act is made the transfer, mortgage, assignment, exchange, lease, surrender, release, or other disposition of such Masonic property shall be as effectual if signed by any 2 of the trustees for the time being of such Masonic property whose names are entered in the Register of Trustees hereinafter mentioned as if such transfer, mortgage, assignment, exchange, lease, surrender, release, or other disposition had been duly signed by all the trustees or, in the case of any interest in land registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), by all the registered proprietors thereof.
 
-(2) Any vesting of Masonic property by virtue of sections 3 and 4 of this Act may be effected upon a Certificate in the form set out in the First Schedule to this Act, being endorsed on or enclosed with a dealing as provided in subsection (1) of this section.
+(2) Any vesting of Masonic property by virtue of [sections 3](#DLM109080) and [4](#DLM109081) may be effected upon a Certificate in the form set out in [Schedule 1](#DLM109091), being endorsed on or enclosed with a dealing as provided in subsection (1).
 
 <a id="DLM109084"></a>
 
-#### 7 Register of trustees
+#### 7 Register of Trustees
 
-The Authorised Representative for the time being of each Controlling Authority shall keep or cause to be kept, in duplicate, a Register of Trustees containing the legal description of any real property or interest therein and the names and addresses of the persons in whose names any Masonic property is for the time being held subject to the provisions of this Act in trust for or on behalf of such Controlling Authority and for or on behalf of each and every Lodge under the authority of such Controlling Authority in New Zealand that has passed a resolution pursuant to section 4 of this Act, and such register shall be called and inscribed as “The District Grand Lodge of the District of the North (or South) Island New Zealand of English Freemasons Register of Trustees” or “The District Grand Royal Arch Chapter North (or South) Island of New Zealand of English Freemasons Register of Trustees”, as the case may be, and shall be in the form or to the effect contained in the Second Schedule to this Act; and such Authorised Representative shall, after the passing of this Act, with all reasonable despatch enter or cause to be entered in such Register of Trustees the names and addresses of the present trustees of all Masonic property so held together with all particulars of land held by them as indicated in the said Second Schedule; and such Authorised Representative shall from time to time upon notification under section 4 of this Act of the appointment of any new or additional trustee or trustees under the constitution and laws of such Controlling Authority or under the bylaws of Lodges under the authority of such Controlling Authority respectively, enter or cause to be entered in such Register of Trustees any transaction in respect of any land or the names and addresses of any new or additional trustee or trustees, and the date of such transaction or of the appointment of the new or additional trustee or trustees and upon notification as aforesaid, enter or cause to be entered the date upon which any trustee shall have ceased to hold office as a trustee or of any other alteration in respect of any trustee whose name is entered in the said Register, and such Authorised Representative shall, in respect of any alteration made by him in the said Register, sign his name in such Register of Trustees in the proper column, in the same line as the name of every trustee (old and new) and the date of such entry in the Register of Trustees to authenticate every entry so made.
+The Authorised Representative for the time being of each Controlling Authority shall keep or cause to be kept, in duplicate, a Register of Trustees containing the legal description of any real property or interest therein and the names and addresses of the persons in whose names any Masonic property is for the time being held subject to the provisions of this Act in trust for or on behalf of such Controlling Authority and for or on behalf of each and every Lodge under the authority of such Controlling Authority in New Zealand that has passed a resolution pursuant to [section 4](#DLM109081), and such register shall be called and inscribed as “The District Grand Lodge of the District of the North (or South) Island New Zealand of English Freemasons Register of Trustees” or “The District Grand Royal Arch Chapter North (or South) Island of New Zealand of English Freemasons Register of Trustees”, as the case may be, and shall be in the form or to the effect contained in [Schedule 2](#DLM109093); and such Authorised Representative shall, after the passing of this Act, with all reasonable despatch enter or cause to be entered in such Register of Trustees the names and addresses of the present trustees of all Masonic property so held together with all particulars of land held by them as indicated in the said [Schedule 2](#DLM109093); and such Authorised Representative shall from time to time upon notification under [section 4](#DLM109081) of the appointment of any new or additional trustee or trustees under the constitution and laws of such Controlling Authority or under the bylaws of Lodges under the authority of such Controlling Authority respectively, enter or cause to be entered in such Register of Trustees any transaction in respect of any land or the names and addresses of any new or additional trustee or trustees, and the date of such transaction or of the appointment of the new or additional trustee or trustees and upon notification as aforesaid, enter or cause to be entered the date upon which any trustee shall have ceased to hold office as a trustee or of any other alteration in respect of any trustee whose name is entered in the said Register, and such Authorised Representative shall, in respect of any alteration made by him in the said Register, sign his name in such Register of Trustees in the proper column, in the same line as the name of every trustee (old and new) and the date of such entry in the Register of Trustees to authenticate every entry so made.
 
 <a id="DLM109085"></a>
 
 #### 8 Provisions as to vesting of lands on appointment of new trustees
 
-On the entry as aforesaid in the said Register of Trustees of the name or names of any new or additional trustee or trustees of any Masonic property held subject to the provisions of this Act, the interest in such Masonic property that was held by the former trustee to trustees immediately before such entry shall forthwith vest in such new or additional trustee or trustees, solely or jointly as the case may be, together with the former or continuing trustee or trustees (if any) and be subject to the same trusts, without any conveyance or assignment whatsoever; and without derogating from the generality of the foregoing, any entry in the Register of Trustees of the name or names of any new or additional trustee or trustees holding any land or any interest therein subject to the provisions of the Land Transfer Act 1952 shall upon the filing of a certificate in the appropriate District Land Registry in the form set out in the First Schedule to this Act operate so that such new or additional trustee or trustees together with the former or continuing trustees (if any) shall be deemed the proprietor or proprietors thereof within the meaning of the said Land Transfer Act as if the name or names of such new or additional trustee or trustees appeared or was or were entered as such proprietor or proprietors in the Register kept under the provisions of that Act, and as if a certificate of title had been duly issued to him or them, solely, or jointly, as the case may be, with the former continuing proprietor or proprietors (if any) for all the same estate and interest as the former proprietor or proprietors had therein, and subject to the same trusts without any transfer being made for the purpose.
+On the entry as aforesaid in the said Register of Trustees of the name or names of any new or additional trustee or trustees of any Masonic property held subject to the provisions of this Act, the interest in such Masonic property that was held by the former trustee to trustees immediately before such entry shall forthwith vest in such new or additional trustee or trustees, solely or jointly as the case may be, together with the former or continuing trustee or trustees (if any) and be subject to the same trusts, without any conveyance or assignment whatsoever; and without derogating from the generality of the foregoing, any entry in the Register of Trustees of the name or names of any new or additional trustee or trustees holding any land or any interest therein subject to the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall upon the filing of a certificate in the appropriate District Land Registry in the form set out in [Schedule 1](#DLM109091) operate so that such new or additional trustee or trustees together with the former or continuing trustees (if any) shall be deemed the proprietor or proprietors thereof within the meaning of the said Land Transfer Act as if the name or names of such new or additional trustee or trustees appeared or was or were entered as such proprietor or proprietors in the Register kept under the provisions of that Act, and as if a certificate of title had been duly issued to him or them, solely, or jointly, as the case may be, with the former continuing proprietor or proprietors (if any) for all the same estate and interest as the former proprietor or proprietors had therein, and subject to the same trusts without any transfer being made for the purpose.
 
 <a id="DLM109086"></a>
 
-#### 9 Provision for appointment of deputy authorised representative
+#### 9 Provision for appointment of Deputy Authorised Representative
 
-The District Grand Master or Grand Superintendent for the time being of any Controlling Authority may at any time and from time to time in addition to appointing the Authorised Representative appoint a Deputy Authorised Representative who shall be designated the Deputy Authorised Representative of the District Grand Lodge of the District of the North (or South) Island New Zealand or of the District Grand Royal Arch Chapter of North (or South) Island New Zealand as the case may be; and such Deputy Authorised Representative during the time for which he shall be so appointed shall have, and may perform and execute all the powers, authorities, and duties of such Authorised Representative, and shall, underneath his signature in the column of the said Register of Trustees, insert the word “Deputy”, and shall, underneath his signature to any extract to be made by him from such Register of Trustees insert the words “Deputy Authorised Representative of the District Grand Ledge of the North (or South) Island New Zealand or of the District Grand Royal Arch Chapter of the North (or South) Island New Zealand”, as the case may be.
+The District Grand Master or Grand Superintendent for the time being of any Controlling Authority may at any time and from time to time in addition to appointing the Authorised Representative appoint a Deputy Authorised Representative who shall be designated the Deputy Authorised Representative of the District Grand Lodge of the District of the North (or South) Island New Zealand or of the District Grand Royal Arch Chapter of North (or South) Island New Zealand as the case may be; and such Deputy Authorised Representative during the time for which he shall be so appointed shall have, and may perform and execute all the powers, authorities, and duties of such Authorised Representative, and shall, underneath his signature in the column of the said Register of Trustees, insert the word “Deputy”, and shall, underneath his signature to any extract to be made by him from such Register of Trustees insert the words “Deputy Authorised Representative of the District Grand Lodge of the North (or South) Island New Zealand or of the District Grand Royal Arch Chapter of the North (or South) Island New Zealand”, as the case may be.
 
-<a id="DLM109088"></a>
+<a id="DLM109087"></a>
 
-#### 11 Register to be evidence of particulars appearing authorised representative to be published
+#### 11 Register to be evidence of particulars appearing Authorised Representative to be published
 
 The District Grand Master or the District Grand Superintendent of each Controlling Authority shall publish or cause to be published from time to time in the *Gazette* the names and addresses of the persons appointed to be its Authorised Representative and its Deputy Authorised Representative respectively or ceasing to hold such office for the purposes of this Act, and a copy of the *Gazette* containing any such publication shall be conclusive evidence of due appointment of or the ceasing to hold office of any such Authorised Representative or any such Deputy Authorised Representative, as the case may be.
 
-<a id="LMS1149720"></a>
+<a id="DLM109088"></a>
 
 #### 11 Register to be evidence of particulars appearing therein
 
-A book purporting to be the Register of Trustees hereinbefore referred to shall, on production thereof by the Authorised Representative for the time being, or the Deputy Authorised Representative for the time being, or by any person appointed for that purpose by either of such persons in writing, be received and taken in all legal proceedings and on all occasions whatsoever as conclusive evidence (except in case of fraud or collusion) for and against not only the immediate parties but for and against third persons, purchasers, and all others whom it may concern as to who are or were the trustees holding Masonic property in trust for the Controlling Authority and each and every Lodge under its authority, and of the appointment of new or additional trustees and of the date of the entry of their names as aforesaid in such Register of Trustees, and of their consent to act, and of all other matters recorded therein in pursuance of section 7 of this Act, and judicial notice shall be taken of such book and of the signatures of the Authorised Representative and the Deputy Authorised Representative therein; and any extract purporting to be an extract from such Register of Trustees, and certified under the hand of either such Authorised Representative or such Deputy Authorised Representative for the time being and bearing what purports to be the seal of such Controlling Authority shall be received and taken in all legal proceedings and in all dealings with Masonic property comprising land before any District Land Registrar, and on all occasions whatsoever, as conclusive evidence of the several extracted matters comprised in such extract so far as the same may relate to any particular Masonic property, without the production of such Register of Trustees, and judicial notice shall be taken of the signature of the Authorised Representative or Deputy Authorised Representative to every such extract and of such seal of such Controlling Authority.
+A book purporting to be the Register of Trustees hereinbefore referred to shall, on production thereof by the Authorised Representative for the time being, or the Deputy Authorised Representative for the time being, or by any person appointed for that purpose by either of such persons in writing, be received and taken in all legal proceedings and on all occasions whatsoever as conclusive evidence (except in case of fraud or collusion) for and against not only the immediate parties but for and against third persons, purchasers, and all others whom it may concern as to who are or were the trustees holding Masonic property in trust for the Controlling Authority and each and every Lodge under its authority, and of the appointment of new or additional trustees and of the date of the entry of their names as aforesaid in such Register of Trustees, and of their consent to act, and of all other matters recorded therein in pursuance of [section 7](#DLM109084), and judicial notice shall be taken of such book and of the signatures of the Authorised Representative and the Deputy Authorised Representative therein; and any extract purporting to be an extract from such Register of Trustees, and certified under the hand of either such Authorised Representative or such Deputy Authorised Representative for the time being and bearing what purports to be the seal of such Controlling Authority shall be received and taken in all legal proceedings and in all dealings with Masonic property comprising land before any District Land Registrar, and on all occasions whatsoever, as conclusive evidence of the several extracted matters comprised in such extract so far as the same may relate to any particular Masonic property, without the production of such Register of Trustees, and judicial notice shall be taken of the signature of the Authorised Representative or Deputy Authorised Representative to every such extract and of such seal of such Controlling Authority.
 
 <a id="DLM109089"></a>
 
@@ -107,19 +117,15 @@ A book purporting to be the Register of Trustees hereinbefore referred to shall,
 
 (1) The District Grand Lodge of English Freemasons of Auckland Trustees Act 1935 is hereby repealed.
 
-(2) The Masonic Property Trusts Act 1956 is hereby amended—
+(2) *Amendment(s) incorporated in the Act(s)*.
 
-- (a) By omitting from the Title the words “the District Grand Lodge of the District of Otago and Southland under the United Grand Lodge of Antient Free and Accepted Masons of England”;
-- (b) By omitting from the definition of the term “Controlling Authority” in section 2 the words “the District Grand Lodge of Otago and Southland under the United Grand Lodge of Antient Free and Accepted Masons of England”;
-- (c) By omitting from section 8 the words “The District Grand Lodge of Otago and Southland (English Constitution) Register of Trustees”.
+(3) The present trustees appointed pursuant to the provisions of section 3 of the District Grand Lodge of English Freemasons of Auckland Trustees Act 1935 (other than the trustees of the English Masonic Benevolent Institution) and now holding real and personal property on behalf of the former District Grand Lodge of Auckland shall notwithstanding anything in that Act, continue to hold the same as trustees for and on behalf of the District Grand Lodge of the District of the North Island New Zealand and shall be deemed to have been appointed as trustees therefor pursuant to [section 3](#DLM109080) and shall be duly entered in the Register of Trustees under this Act.
 
-(3) The present trustees appointed pursuant to the provisions of section 3 of the District Grand Lodge of English Freemasons of Auckland Trustees Act 1935 (other than the trustees of the English Masonic Benevolent Institution) and now holding real and personal property on behalf of the former District Grand Lodge of Auckland shall notwithstanding anything in that Act, continue to hold the same as trustees for and on behalf of the District Grand Lodge of the District of the North Island New Zealand and shall be deemed to have been appointed as trustees therefor pursuant to section 3 of this Act and shall be duly entered in the Register of Trustees under this Act.
+(4) The present trustees appointed pursuant to the provisions of [section 3](../1956/1-masonic-property-trusts-act-1956.md#DLM102389) of the Masonic Property Trusts Act 1956 and holding real and personal property on behalf of the former District Grand Lodge of the District of Otago and Southland shall, notwithstanding anything in that Act, continue to hold the same as trustees for and on behalf of the District Grand Lodge of the District of the South Island New Zealand and shall be deemed to have been appointed as trustees therefor pursuant to [section 3](#DLM109080) and shall be duly entered in the Register of Trustees under this Act.
 
-(4) The present trustees appointed pursuant to the provisions of section 3 of the Masonic Property Trusts Act 1956 and holding real and personal property on behalf of the former District Grand Lodge of the District of Otago and Southland shall, notwithstanding anything in that Act, continue to hold the same as trustees for and on behalf of the District Grand Lodge of the District of the South Island New Zealand and shall be deemed to have been appointed as trustees therefor pursuant to section 3 of this Act and shall be duly entered in the Register of Trustees under this Act.
+(5) Any trustees appointed pursuant to section 4 of the District Grand Lodge of English Freemasons of the District of Auckland Trustees Act 1935 by a Craft Lodge (as therein defined) or appointed pursuant to [section 4](../1956/1-masonic-property-trusts-act-1956.md#DLM102390) of the Masonic Property Trusts Act 1956 by a Lodge, being a Lodge formerly subject to the authority of the District Grand Lodge of the District of Otago and Southland and now holding any real and personal property on behalf of any such Lodge so appointing them shall continue to hold the same as trustees for and on behalf of such Lodge and shall be deemed to have been appointed as trustees therefor pursuant to the provisions of [section 4](#DLM109081) and shall be duly entered in the Register of Trustees under this Act.
 
-(5) Any trustees appointed pursuant to section 4 of the District Grand Lodge of English Freemasons of the District of Auckland Trustees Act 1935 by a Craft Lodge (as therein defined) or appointed pursuant to section 4 of the Masonic Property Trusts Act 1956 by a Lodge, being a Lodge formerly subject to the authority of the District Grand Lodge of the District of Otago and Southland and now holding any real and personal property on behalf of any such Lodge so appointing them shall continue to hold the same as trustees for and on behalf of such Lodge and shall be deemed to have been appointed as trustees therefor pursuant to the provisions of section 4 of this Act and shall be duly entered in the Register of Trustees under this Act.
-
-(6) Without limiting the provisions of the Acts Interpretation Act 1924 it is hereby declared that the repeal of any provision by this Act, shall not affect any document made or any thing whatsoever done under the provision so repealed, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act, and as if that provision had been in force when the document was made or the thing was done.
+(6) Without limiting the provisions of the [Acts Interpretation Act 1924](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md) it is hereby declared that the repeal of any provision by this Act, shall not affect any document made or any thing whatsoever done under the provision so repealed, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act, and as if that provision had been in force when the document was made or the thing was done.
 
 <a id="DLM109090"></a>
 
@@ -127,48 +133,101 @@ A book purporting to be the Register of Trustees hereinbefore referred to shall,
 
 This Act is hereby declared to be a Private Act.
 
-**SCHEDULES**
+<a id="DLM109091"></a>
 
-<a id="LMS1149722"></a>
+## Schedule 1
 
-## FIRST SCHEDULE
+[ss 6(2)](#DLM109083), [8](#DLM109085)
 
-Section 6(2), 8
+<a id="DLM4177201"></a>
 
-<a id="LMS1149721"></a>
+###### Certificate of the Authorised Representation of the District Grand \[*specify*\] of the District of \[*specify*\] Island of English Freemasons.
 
-### Certificate of the Authorised Representation of the District Grand \_\_\_\_ of the District of \_\_\_\_ Island of English Freemasons.
+Whereas I was duly appointed the Authorised Representative of the above-mentioned District Grand \[*specify*\] pursuant to [section 9](#DLM109086) of the District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976 such appointment being notified as provided in [section 10](#DLM109087) of the said Act by publishing the same in the *Gazette* dated \[*date*\] on page \[*page number*\].
 
-Whereas I was duly appointed the Authorised Representative of the above-mentioned District Grand \_\_\_\_  pursuant to section 9 of the District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976 such appointment being notified as provided in Section 10 of the said Act by publishing the same in the *Gazette* dated  \_\_\_\_ day of  \_\_\_\_ 197 \_\_\_\_  on page \_\_\_\_ .
+I hereby certify pursuant to the provisions of [section 11](#DLM109087) of the said Act and in accordance with the Register of Trustees kept by me pursuant to [section 7](#DLM109084) of the said Act, that the land containing \[*specify*\] more or less being \[*specify*\] and being \[*specify*\] of the land in certificate of title, Volume \[*Volume number*\], folio \[*folio number*\], in the \[*specify*\] Registry is now vested in \[*specify*\].
 
-I hereby certify pursuant to the provisions of section 11 of the said Act and in accordance with the Register of Trustees kept by me pursuant to section 7 of the said Act, that the land containing \_\_\_\_  more or less being  \_\_\_\_ and being \_\_\_\_  of the land in certificate of title, Volume \_\_\_\_ , folio \_\_\_\_ , in the \_\_\_\_  Registry is now vested  \_\_\_\_ in.
+Date:
 
-Dated this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
+Signature:
 
-Authorised Representative of District
+Authorised Representative of District Grand \[*specify*\] of the District of \[*specify*\] Island of English Freemasons.
 
-Grand \_\_\_\_  of the District of
+<a id="DLM109093"></a>
 
-\_\_\_\_ Island of English Freemasons.
+## Schedule 2
 
-<a id="LMS1149727"></a>
+[s 7](#DLM109084)
 
-## SECOND SCHEDULE The District Grand \_\_\_\_ of the District of the \_\_\_\_ Island of New Zealand of English Freemasons
+The District Grand \[*specify*\] of the District of the \[*specify*\] Island of New Zealand of English Freemasons
 
-Section 7
+<a id="DLM4177202"></a>
 
-<a id="LMS1149724"></a>
+##### Register of Trustees
 
-### Register of Trustees
+<a id="DLM4179200"></a>
 
-A. Register of Trustees of  \_\_\_\_ Lodge No.
+###### A. Register of Trustees of \[*specify*\] Lodge No \[*Lodge number*\]
 
-| Number of Trustee:<br>Name of Trustee | Address and Occupation of Trustee | Date of Appointment of Trustee | Date of Entry of Name of Trustee Herein | Signature of Authorised Representative | Date When Trustee Ceased to Hold Office | Signature of Authorised Representative | Date of Entry of Cessation of Office |
+Register of Trustees of \[*specify*\] Lodge No \[*Lodge number*\]
+
+Number of trustees:
+
+|  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Name of trustee | Address and occupation of trustee | Date of appointment of trustee | Date of entry of name of trustee herein | Signature of Authorised Representative | Date when trustee ceased to hold office | Signature of Authorised Representative | Date of entry of cessation of office |
 |  |  |  |  |  |  |  |  |
 
-B. Register of Real Property Held by the Trustees of  \_\_\_\_ Lodge No.
+<a id="DLM4179201"></a>
 
-| Legal Description of Real Property (Including Certificate of Title Number) | Land Registry Office | Date of Entry Hours | Signature of Authorised Representative | Description of Any Transaction in Respect Thereof | Date of Transaction | Signature of Authorised Representative |
-| --- | --- | --- | --- | --- | --- | --- |
+###### B. Register of Real Property held by the Trustees of \[*specify*\] Lodge No \[*Lodge number*\]
+
 |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Legal description of real property (including certificate of title number) | Land Registry Office | Date of entry hours | Signature of Authorised Representative | Description of any transaction in respect thereof | Date of transaction | Signature of Authorised Representative |
+|  |  |  |  |  |  |  |
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976. The reprint incorporates all the amendments to the Act as at 26 November 1976, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
