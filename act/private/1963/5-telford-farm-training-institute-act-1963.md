@@ -1,0 +1,325 @@
+---
+title: "Telford Farm Training Institute Act 1963"
+work: "act/private/1963/5"
+number: "1963 No 5"
+assent: "1963-10-25"
+---
+
+<a id="DLM104342"></a>
+
+# Telford Farm Training Institute Act 1963
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1963/5-telford-farm-training-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1963/5-telford-farm-training-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1963/5-telford-farm-training-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/private/1963/5/en/1963-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 25 October 1963
+
+An Act to constitute and incorporate the Telford Farm Training Institute, and to declare the purposes of the said Institute, and to vary the trusts of the wills of the late William Telford and Doris Emmerson Telford both deceased, and to vest certain lands and live and dead stock subject to the trusts of the said wills in the said Telford Farm Training Institute, and to provide for various incidental matters
+
+WHEREAS William Telford, late of Otanomomo, farmer, deceased, died on the eleventh day of July, nineteen hundred and forty-seven, leaving a will dated the sixteenth day of December, nineteen hundred and forty-six, which will was duly proved by Jane Telford, Doris Emmerson Telford, Henry Lawrence Cook, and Norman William Allan, the executors therein named, in the Supreme Court of New Zealand, and probate thereof was granted to them by and out of the said Court at Dunedin in the Otago and Southland District on the twenty-fifth day of July, nineteen hundred and forty-seven: And whereas by his said will the said testator bequeathed certain life interests in his residuary estate to his wife and his sisters the said Jane Telford and Doris Emmerson Telford (*inter alia*), and expressed the wish that on the termination of such prior trusts the portions of the Otanomomo Estate described in the First and Second Schedules to this Act in which the deceased was entitled to an equal undivided one-third share and interest as tenant in common with his sisters the said Jane Telford and Doris Emmerson Telford should be used as a stud farm for the purpose of encouraging and promoting the breeding of pure bred Romney sheep and Hereford cattle, and in order to give effect to his said wishes he empowered and authorised his trustees, but not so as to impose a binding trust upon them and so far only as they could do so while keeping within the scope of charitable objects, to join with the owners of the other shares of the said portion of the Otanomomo Estate hereinbefore referred to in transferring and assigning the same and the live and dead stock thereon at the date of such transfer and assignment to the Government of New Zealand, or to any incorporated society or body of persons in New Zealand, to be held and used by the said Government or by any such society or body of persons for the purposes of a stud farm, and on and subject to such trusts, terms, and conditions as his trustees in their absolute and uncontrolled discretion should think fit to impose in order to give effect to his said wishes, and he declared that if his trustees should make and give any transfer and assignment of the said land and live and dead stock in pursuance of the power and authority and discretion thereby conferred upon and vested in them they should not thereafter be responsible for the trust property so transferred and assigned or to see that the trusts established in respect thereof were duly performed and observed by the transferee and assignee thereof, and he further directed his trustees to hold the ultimate residue of his trust estate, including all his property both real and personal in respect of which the foregoing trusts of his said will should for any reason fail or should not be legally capable of taking effect or should not be carried into effect and the investments for the time being representing the same, upon trust to apply the net annual income which should arise therefrom for both or either as his trustees should think fit of the following purposes that is to say: Firstly for the purpose of encouraging and promoting improvement in sheepbreeding in New Zealand, and secondly for the purpose of promoting and assisting research work which might be carried on by or under the supervision or control of any public hospital or University or University College in New Zealand into the causes and cure of diseases and ailments of the human body, and he further expressed the wish to his trustees that if the said portion of the Otanomomo Estate and the live and dead stock thereon should be transferred and assigned to the Government of New Zealand or to any such society or persons in accordance with the power, authority, and discretion vested in his trustees as aforesaid, and if his trustees should be satisfied that the trusts on which the said property was held were being faithfully performed, then his trustees in distributing the income from the ultimate residue of his estate should regard the continuance and the proper carrying on of the said property as being of primary importance and should give favourable consideration (but not so as to impose any trust or obligation on his trustees) to the making of the annual grants to assist in the carrying on of the said property and in the importing of stud Romney sheep from Kent in England for use on the said property and generally for assisting and promoting the trusts in respect thereof, and he expressed the further wish that, notwithstanding the foregoing trusts and provisions of his will; the dispositions and trusts which his trustees were empowered and authorised to make and establish as aforesaid should be made and established as soon as possible after his death, and he accordingly authorised and empowered his trustees, but with the consent in writing of his said wife so long as she should remain his widow, to join with his said sisters or their personal representatives in making and establishing the said dispositions and trusts at any time after his death whenever they should think fit so to do: Provided always and he declared that, if the said dispositions and trusts should be made and established during the lifetime of his said sisters or either of them the residence and the gardens and adjoining portions of the said Otanomomo Estate at the time of the execution of his said will occupied or used by his said sisters, being the land described in the Second Schedule to this Act should be excluded from any dispositions or trusts so made or established by his trustees, and should be held by his trustees in trust for his said sisters as joint tenants and for their own use and benefit absolutely: And whereas the said Doris Emmerson Telford died on the twelfth day of April, nineteen hundred and fifty-six, leaving a will dated the eighteenth day of August, nineteen hundred and forty-seven, which will was duly proved by the said Jane Telford and Norman William Allan (two of the executors and trustees therein named) in the Supreme Court of New Zealand, and probate thereof was granted to them by and out of the said Court at Dunedin in the Otago and Southland District on the twelfth day of June, nineteen hundred and fifty-six, full power and authority being reserved to the said Court to grant like probate and administration to the said Henry Lawrence Cook, the other executor in the said will named, whenever he should appear before the said Court and sue for the same, but no such application has been made by the said Henry Lawrence Cook to the said Court: And whereas by her said will the said testatrix bequeathed a life interest in her residuary estate to her sister the said Jane Telford, and on the death of her said sister (*inter alia*) she empowered and authorised her trustees, but not so as to impose a binding trust upon them and so far only as they could do so while keeping within the scope of charitable objects, to join with the owners of the other shares of a certain portion of the Otanomomo Estate (being the said lands described in the First and Second Schedules in this Act) in transferring and assigning the same and the live and dead stock thereon at the date of such transfer and assignment to the Government of New Zealand or to any incorporated society or body of persons in New Zealand to be held and used by the said Government or by any such society or body of persons as a stud farm for the purpose of encouraging and promoting the breeding of pure bred Romney sheep and Hereford cattle and on and subject to such trusts, terms, and conditions as her trustees in their absolute and uncontrolled discretion should think fit to impose in order to give effect to the premises, and she declared that if her trustees should make and give any transfer and assignment of the said land and live and dead stock in pursuance of the power and authority and discretion thereby conferred upon and vested in them they should not thereafter be responsible for the trust property so transferred and assigned or to see that the trusts established in respect thereof were duly performed and observed by the transferee and assignee thereof, and she directed her trustees to hold the ultimate residue of her trust estate including all her property both real and personal in respect of which the foregoing trusts of her said will should for any reason fail or should not be legally capable of taking effect or should not be carried into effect and the investments for the time being representing the same upon trust to apply the net annual income which should arise therefrom for both or either as her trustees should think fit of the following purposes that is to say: Firstly for the purpose of encouraging and promoting improvement in sheepbreeding in New Zealand, and secondly for the purpose of promoting and assisting research work which might be carried on by or under the supervision or control of any public hospital or University or University College in New Zealand into the causes and cure of diseases and ailments of the human body, and she expressed the wish to her trustees that if the said portion of the Otanomomo Estate and the live and dead stock thereon should be transferred and assigned to the Government of New Zealand or to any such society or persons in accordance with the said power, authority, and discretion vested in her trustees, and if her trustees were satisfied that the trusts on which the said property was held were faithfully performed, then her trustees, in distributing the income from the ultimate residue of her estate, should regard the continuance and the proper carrying on of the said property as being of primary importance and should give favourable consideration (but not so as to impose any trust or obligation on her trustees) to the making of annual grants to assist in the carrying on of the said property and in the importing of stud Romney sheep from Kent in England for use on the said property and generally for assisting and promoting the trusts in respect thereof, and she further declared that it was her wish that, notwithstanding the foregoing trusts and provisions of her said will, the dispositions and trusts which her trustees were empowered and authorised to make and establish as aforesaid should be made and established as soon as possible after her death, and she accordingly authorised and empowered her trustees to join with her said sister or her personal representatives and the executors of the will of her said brother in making and establishing the said dispositions and trusts at any time after her death when they should think fit so to do, and she declared that, if the said dispositions and trusts should be made or established during the life of her said sister, her share and interest in the said residence and the gardens and adjoining portions of the said Otanomomo Estate at the time of the execution of her said will occupied and used by her said sister and herself (being the land described in the Second Schedule to this Act) should be excluded from any dispositions or trusts so made or established by her trustees, and should be held by her trustees in trust for her said sister for her own use and benefit absolutely: And whereas in the events which happened it has now become impossible to establish a stud farm for the purpose of encouraging and promoting the breeding of pure bred Romney sheep and Hereford cattle on the said portion of the Otanomomo Estate in strict conformity with the wishes expressed by the said William Telford deceased in his said will, and the trustees of the said will have been advised and believe that the establishment of a stud farm on the said property for the purpose of encouraging and promoting the breeding of pure bred Romney sheep and Hereford cattle would not be in the best interests of the farming industry in New Zealand: And whereas the said Jane Telford as the owner of an equal undivided one-third share and interest in the said lands and the said live and dead stock thereon is anxious that a trust should be established on the said lands and with the said live and dead stock thereon which will be of benefit to the farming industry in the Provincial District of Otago and Southland and has represented to the trustees that such purpose could best be achieved by vesting the said land and the live and dead stock thereon in the Telford Farm Training Institute established under this Act: And whereas the trustees and Nettie Irene Telford, the widow of the said William Telford deceased, are of opinion that the aims and objects of the Telford Farm Training Institute established under this Act are desirable in the interests of the farming industry and are in keeping with the spirit of the wishes expressed and authorities contained in the wills of the said William Telford deceased and Doris Emmerson Telford deceased and are desirous that the title to the said land and live and dead stock should be vested in the said Telford Farm Training Institute as provided and on the conditions set out in this Act, and that the terms of the wills of the said William Telford and Doris Emmerson Telford should be varied as in this Act provided:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+
+<a id="DLM104349"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the Telford Farm Training Institute Act 1963.
+
+<a id="DLM104350"></a>
+
+#### 2 Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+“Trust property” means the land described in the First Schedule to this Act and any other property real or personal (including the land described in the Second Schedule to this Act) which may at any time after the passing of this Act be purchased or otherwise acquired by or vested in the Institute by any means whatsoever for the purposes of the trusts and objects hereby declared:
+
+“Institute” means the Telford Farm Training Institute established under this Act:
+
+“Board” means the Board of Management of the Institute appointed in accordance with the provisions of this Act:
+
+“Secretary” means the Secretary to the Board or other the person for the time being carrying out the duties which should properly be performed by the Secretary to the Board:
+
+“Minister” means the Minister of Agriculture.
+
+<a id="DLM104363"></a>
+
+#### 3 Constitution of Institute
+
+There is hereby established a body corporate to be called the Telford Farm Training Institute, which shall have perpetual succession and a common seal, and may hold real and personal property for the purposes of this Act, and sue and be sued, and do and suffer all such acts and things as bodies corporate may do and suffer and which shall have the objects and powers and generally shall conduct its affairs in manner set forth in this Act.
+
+<a id="DLM104364"></a>
+
+#### 4 Objects of Institute
+
+The objects set forth in the first part of the Third Schedule to this Act shall be the objects of the Institute.
+
+<a id="DLM104365"></a>
+
+#### 5 Board of Management
+
+(1) The Institute shall be under the control and management of a Board of Management appointed in accordance with the provisions of this Act.
+
+(2) The Board may, subject only to any restrictions imposed under this Act, exercise all the pwers and authorities conferred on or vested in the Institute under this Act.
+
+(3) The Board may from time to time, if it thinks fit, delegate any of its powers and authorities to a committee of not less than three members of the Board, but no such committee shall have power to use the common seal of the Board or to enter into any agreement for the sale or purchase or leasing or other disposal or acquisition of any land.
+
+<a id="DLM104366"></a>
+
+#### 6 Constitution and rules of the Board
+
+The constitution and rules set forth in the second part of the Third Schedule to this Act, together with such amendments modifications and additions thereto as may be lawfully made in manner set forth therein, shall be the constitution and rules governing the operations and functions of the Board.
+
+<a id="DLM104367"></a>
+
+#### 7 Vesting of property in the Institute
+
+(1) On the thirtieth day of March, nineteen hundred and sixty-four, the land described in the First Schedule hereto with the live and dead stock thereon or used in connection therewith is hereby vested in the Institute, charged so far as the said land is concerned with the payment of the annuities mentioned in section 9 of this Act.
+
+(2) Upon the death of the said Jane Telford the land described in the Second Schedule to this Act is hereby vested in the Institute.
+
+<a id="DLM104368"></a>
+
+#### 8 Registration of title to land
+
+(1) Upon the passing of this Act the District Land Registrar of the Otago Lands Registry and all other persons having charge of any register showing the ownership of any land shall, at any time after the thirtieth day of March, nineteen hundred and sixty-four, on the written application of the Board and on the deposit with him of such plans and documents as he may require, register the Institute as the registered proprietor or owner of the land described in the First Schedule to this Act.
+
+(2) Upon the death of the said Jane Telford the said Registrar and all such other persons shall, on the written application of the Board and on production of proper evidence of death and on the deposit with him of such plans and documents as he may require, register the Institute as the registered proprietor or owner of the land described in the Second Schedule to this Act.
+
+<a id="DLM104369"></a>
+
+#### 9 Annuities issuing out of land
+
+(1) The Institute shall, during the lifetime of the said Nettie Irene Telford and so long as she remains the widow of the said William Telford, deceased, pay to the trustees of the will of the said William Telford deceased as from the thirtieth day of March nineteen hundred and sixty-four, an annuity at the rate of fifteen hundred pounds a year, such annuity to be payable to the said trustees or as they may in writing direct by equal quarterly instalments. The said annuity shall for the purposes of the administration of the estate of the said William Telford deceased be deemed to be income arising from the investment of assets subject to the trusts of the will of the said deceased.
+
+(2) The Institute shall also during the lifetime of the said Jane Telford pay to the trustees of the will of the said Doris Emmerson Telford deceased as from the thirtieth day of March, nineteen hundred and sixty-four, an annuity at the rate of fifteen hundred pounds a year, such annuity to be payable to the said trustees or as they may in writing direct by equal quarterly instalments. The said annuity shall for the purposes of the administration of the estate of the said Doris Emmerson Telford deceased be deemed to be income arising from the investment of assets subject to the trusts of the will of the said deceased.
+
+<a id="DLM104371"></a>
+
+#### 10 Variation of trusts of wills of William Telford deceased and Doris Emmerson Telford deceased
+
+For the purposes of the trusts of the wills of the said William Telford deceased and Doris Emmerson Telford deceased as hereinbefore respectively recited the Institute shall be deemed to be an incorporated society to which the trustees of the said wills are empowered and authorised under the said recited trusts to transfer and assign the land described in the First Schedule to this Act and the live and dead stock thereon; and the trusts of the said wills are hereby accordingly varied so far as any such variation may be necessary to empower and authorise the trustees of the said wills respectively to concur in the vesting of the land described in the First and Second Schedules to this Act in the Institute in accordance with the provisions of this Act; and in distributing the income from the ultimate residue of the estates of the said William Telford deceased and Doris Emmerson Telford deceased, subject always to the rights of any life tenant or life tenants under such wills respectively to give favourable consideration (but without imposing any trust or obligation on them) to the making of annual grants out of such income to assist in the carrying on of the Institute generally for assisting and promoting the trusts in respect thereof.
+
+<a id="DLM104372"></a>
+
+#### 11 Power to hold real and personal property
+
+The Institute may accept, receive, and hold in its corporate name, either by way of gift, devise, bequest, purchase, lease, bailment, or otherwise, any real or personal property either upon its general trusts or for any specific purpose connected therewith.
+
+<a id="DLM104373"></a>
+
+#### 12 Special powers conferred
+
+(1) Subject to any specific trust affecting any particular property, the Institute may, in addition to all other powers it enabling, exercise the following powers and authorities:
+
+- (a) To farm, develop, and manage any estates or interests in land:
+- (b) To subdivide all or any of its land, and dedicate roads thereon, grant or acquire easements, and make and carry out arrangements with local authorities with regard thereto:
+- (c) To lease land in accordance with the Public Bodies’ Leases Act 1908; and for that purpose the Institute shall be deemed a leasing authority duly constituted under that Act:
+- (d) To borrow money with or without security over its real or personal property or any part thereof, and upon and subject to such terms and conditions as it may deem suitable:
+- (e) To sell, exchange, or otherwise deal with any of its real or personal property upon such terms and subject to such conditions as it may determine:
+- (f) To purchase, lease, bail, or otherwise acquire upon such terms and conditions as the Institute may determine any real or personal property for its general purposes or for any specific purpose or by way of investment:
+- (g) To erect, add to, or alter such buildings and other works on any lands of the Institute as may be deemed necessary, expedient, incidental, or conducive to the objects of the Institute:
+- (h) To maintain and keep in good order, condition, and repair all buildings, works, and other improvements forming part of the property of the Institute:
+- (i) To grant pensions or gratuities to any employees or ex-employees of the Institute and to establish or assist in the establishment of an employee pension and provident fund by making contributions thereto from time to time, or to cooperate with or support financially any association, institution, or fund formed for the purpose of providing staff pensions or gratuities:
+- (j) To insure against public liability, loss, or damage by fire or earthquake or such other risks as the Institute may from time to time deem necessary or expedient:
+- (k) To pay the costs and expenses of and incidental to the promotion of this Act:
+- (l) To take and act upon the opinion of any barrister of the Supreme Court of New Zealand whether in relation to the interpretation of this Act or any other Act or document or as to the administration of any trusts declared and authorised by this Act:
+
+  Provided nevertheless that nothing in this paragraph shall prohibit the Institute from applying to the Court if it thinks fit, or prohibit any other person who may claim to be beneficially or otherwise interested from so doing.
+
+(2) Notwithstanding the provisions of subsection (1) of this section, no part of the land described in the First and Second Schedules to this Act shall be sold, exchanged, leased, mortgaged, or otherwise encumbered without the prior consent in writing of, and on terms approved by, the Minister.
+
+(3) Subject as provided in subsection (2) of this section, the provisions of section 42 of the Companies Act 1955 shall apply to contracts entered into by or on behalf of the Institute to all intents and purposes as if the Institute were a company incorporated under the said Act.
+
+<a id="DLM104376"></a>
+
+#### 13 Action of members
+
+No member of the Institute shall be personally liable for any act done or omitted by the Institute or by any member thereof in good faith in the course of the operations of the Institute.
+
+<a id="DLM104377"></a>
+
+#### 14 Discontinuance of trusts
+
+If the Institute ceases for the space of one year to use the land described in the said First Schedule to this Act for the purposes of the objects set forth in the first part of the Third Schedule to this Act, the trustees for the time being of the wills of the said William Telford and Doris Emmerson Telford deceased and the said Jane Telford or the trustees for the time being of her will may either thereupon or at any time thereafter by notice in writing to the Institute elect that the land described in the First and Second Schedules to this Act, or so much thereof as shall have been vested in the Institute and the live and dead stock thereon shall revest in the trustees for the time being of the wills of the said William Telford deceased and Doris Emmerson Telford deceased and in the said Jane Telford or the trustees of her will as tenants in common in equal shares, but subject to all mortgages or other charges affecting the same; and thereupon the Institute shall execute all such transfers and do all things necessary on its part to retransfer the title to the said land and live and dead stock to them.
+
+<a id="DLM104378"></a>
+
+#### 15 Private Act
+
+This Act is hereby declared to be a private Act.
+
+**SCHEDULES**
+
+<a id="LMS1117699"></a>
+
+## FIRST SCHEDULE Otanomomo Estate Farm Lands
+
+- (a) All that piece of land containing 2 roods and 6 poles, more or less, being part of Section 6, Block XXI, Clutha Survey District, and being the whole of the land described in certificate of title, Volume 119, folio 147, Otago Lands Registry.
+- (b) All that piece of land containing 50 acres and 30 poles, more or less, being part of Sections 1 and 2, Block XXII, Clutha Survey District, and being the whole of the land described in certificate of title, Volume 156, folio 135, Otago Lands Registry.
+- (c) All that piece of land containing 1 acre 1 rood and 19 poles, more or less, being part of Section 444R, Clutha Survey District, and being the whole of the land described in certificate of title, Volume 197, folio 208, Otago Lands Registry.
+- (d) All that piece of land containing 18 acres 3 roods and 13.6 poles, more or less, being part of Section 12, Block XVII, Clutha Survey District, and being the balance of the land described in certificate of title, Volume 347, folio 56, Otago Lands Registry.
+- (e) All those pieces of land containing together 4 acres 2 roods and 20.8 poles, more or less, being closed road between Section 11, Block XX, and Section 11 and part Section 12, Block XVI, Section 1, Block XXI, and part Sections 1 and 2, Block XVII, Clutha Survey District, and being the whole of the land described in certificate of title, Volume 383, folio 121, Otago Lands Registry, subject to Order in Council Number 5343 exempting part of the road frontages from section 128 of the Public Works Act 1928 subject to a condition as to building line.
+- (f) All that piece of land containing 20 acres 3 roods and 7 poles, more or less, being Lot 3 on Deposited Plan No. 4785, and being part sections 2 and 4, Block XXI, and part Section 377R, Clutha Survey District, and being the whole of the land described in certificate of title, Volume 400, folio 236, Otago Lands Registry.
+- (g) All that piece of land containing 1,493 acres and 2 roods, more or less, being parts of Sections 2, 4, 6, 8, 10, and 12, Block XII, and part Sections 5, 7, 9, 10, 11, and 12 Block XVI, part of Sections 1, 2, 3, 4, 5, 6, 8, and 10, Block XVII, Section 11 and part of Sections 7, 9, 10, and 12, Block XX, Sections 1, 7, 8, 9, 10, 11, and 12, and part of Sections 3, 5, and 6, Block XXI, Sections 7, 8, 9, and 11, and part of Sections 3, 4, 5, 6, 10, and 12, Block XXVI, part of Section 2, Block XXVII, and part of Sections 5, 7, and 9, Block XXXI, Clutha Survey District, and being the whole of the land described in certificate of title, Volume 383, folio 122, Otago Lands Registry, together with the easements created under outstanding Deed of Grant Licence and Covenant Registered Number 96867, and subject to Orders in Council Numbers 4424 and 5343 exempting roads from the provisions of section 128 of the Public Works Act 1928 subject to condition as to building line but excluding and excepting out of the said certificate of title those portions of the said Sections 3 and 4, Block XVII, Clutha District, described in the Second Schedule to this Act.
+- (h) The equal undivided sixth share of each of them the said Jane Telford and the trustees of the will of the said William Telford deceased and the trustees of the will of the said Doris Emmerson Telford deceased in all that piece of land containing 26 acres and 1 rood, more or less, being part of Section 1, Block XXVII, Clutha Survey District, and being the balance of the land described in certificate of title, Volume 61, folio 94, Otago Lands Registry.
+
+<a id="LMS1117700"></a>
+
+## SECOND SCHEDULE Otanomomo Estate Homestead Block
+
+All that piece of land containing 5 acres 1 rood 20 poles, more or less, being those parts of Sections 3 and 4, Block XVII, Clutha Survey District, bounded towards the north-north-east by the road intersecting the said sections and on the other boundaries by the land delineated in Deposited Plan No. 8380 and being part of the land described in certificate of title, Volume 383, folio 122 (Otago Lands Registry), subject to Order in Council No. 5343 exempting road frontage from the provisions of section 128 of the Public Works Act 1928 and imposing condition as to building line.
+
+<a id="LMS1117708"></a>
+
+## THIRD SCHEDULE Objects of Institute, and Constitution, Proceedings, Powers and Duties of Board
+
+<a id="LMS1117701"></a>
+
+### FIRST PART Objects of the Institute
+
+The objects of the Institute are:
+
+- (a) To provide such students as shall from time to time be selected by the Board with a basic training in the arts and skills of farming:
+- (b) To conduct experiments and research into the breeding, handling, and management of sheep, cattle, and pigs, and into the growing, control, and management of pastures and crops.
+
+<a id="LMS1117703"></a>
+
+### SECOND PART Part One—Constitution of the Board
+
+<a id="LMS1117702"></a>
+
+#### 1
+
+(1) The Board shall consist of—
+
+- (a) One representative to be appointed by the Minister:
+- (b) One representative to be appointed by the Board of Governors of the South Otago High School:
+- (c) One representative to be appointed by the Otago Provincial Council of Federated Fanners Incorporated:
+- (d) One representative to be appointed by the Otago and Southland Ward of the Counties Association:
+- (e) One representative to be appointed by the Board of Governors and Committees of such of the secondary schools (other than the South Otago High School) in Otago and Southland that provide a course of study in the science of agriculture:
+- (f) One representative to be appointed by the Otago and Southland branches of the Young Farmers Club Incorporated:
+- (g) One representative to be appointed by the Otago and Southland branches of the Associated Chambers of Commerce:
+- (h) One representative to be appointed by the Southern District Council of the Royal Agricultural Society:
+- (i) One representative to be appointed by the Clutha Veterinary Association Incorporated:
+- (j) The Member of Parliament for the time being of the electorate in which the said land is situate:
+- (k) One member to be appointed by vote of the majority of the members of the Board.
+
+(2) Where any such appointment is to be made by two or more Committees, Boards, Councils, Associations, or Societies and they fail within such time as the Minister considers reasonable to agree on an appointee the appointment shall be made by the Minister. The first members of the Board to be appointed in terms of this subsection other than as provided in paragraphs (j) and (k) of subclause (1) of this clause shall be appointed within 90 days after the passing of this Act.
+
+(3) If any corporation or body of persons having the right under subclause (1) of this clause to appoint a member to the said Board ceases to exist or for any reason fails to make the appointment within three months after the vacancy occurs the appointment shall be made as if it were an appointment under paragraph (k) of subclause (1) of this clause.
+
+(4) Except as otherwise provided in clause 2 of this part of this Schedule, every member of the Board shall hold office for a term of three years but may from time to time be reappointed.
+
+<a id="DLM104392"></a>
+
+#### 2 Extraordinary vacancies
+
+(1) The office of any member of the Board shall be vacated if the member:
+
+- (a) Is adjudged a bankrupt; or
+- (b) Is convicted of any offence punishable by imprisonment; or
+- (c) Becomes a mentally defective person within the meaning of the Mental Health Act 1911; or
+- (d) Becomes a protected person within the meaning of the Aged and Infirm Persons Protection Act 1912; or
+- (e) Resigns his office by notice in writing to the Board; or
+- (f) Is absent without leave from four consecutive meetings of the Board; or
+- (g) Being a member of the Board by virtue of his being the Member of Parliament for the electorate in which the said land is situate, ceases to be the Member of Parliament for that electorate.
+
+(2) On the occurrence from any cause of a vacancy in the office of a member of the Board, the said vacancy shall be filled by an appointment made in the same manner and by the same person or persons as that of the person whose place on the Board has become vacant.
+
+(3) The Board may act notwithstanding any vacancy in its membership, and the validity of any act of the Board shall not be affected or called in question by reason of any defect or informality in the appointment of any member of the Board.
+
+<a id="LMS1117704"></a>
+
+### Part Two *Proceedings of the Board*
+
+<a id="DLM104397"></a>
+
+#### 1 Meetings of Board
+
+(1) Meetings of the Board shall be held at such times and places as the Board or the Chairman from time to time determines.
+
+(2) At any meeting of the Board five members of the Board shall form a quorum.
+
+(3) All questions before the Board shall be decided by a majority of the valid votes recorded thereon.
+
+(4) Notice in writing of every meeting stating the place, date, and hour of the meeting shall be delivered or sent through the post to each member by the secretary or by some other person acting under the direction of the Board seven days at least before the date of the meeting. No notice of an adjourned meeting shall be necessary except to members of the Board who were not present when the meeting was adjourned.
+
+(5) The accidental failure to give notice of a meeting to any member of the Board shall not invalidate the proceedings at the meeting.
+
+<a id="DLM104398"></a>
+
+#### 2 Chairman of the Board
+
+(1) The Board shall from time to time appoint from among its members a Chairman and a Deputy Chairman of the Board. During any vacancy in the office of Chairman or whenever the Chairman is unable to act, whether by reason of absence or otherwise, the Deputy Chairman may exercise and perform all the powers and duties of the Chairman.
+
+(2) The Chairman shall preside at every meeting of the Board at which he is present. In the absence of the Chairman and the Deputy Chairman from any meeting of the Board the members present shall select one of their number to be the Chairman for the purposes of that meeting.
+
+(3) At any meeting of the Board the Chairman shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
+
+<a id="DLM104399"></a>
+
+#### 3 Board may regulate its procedure
+
+Subject to the provisions of this Act, the Board may regulate its procedure in such manner as it thinks fit.
+
+<a id="DLM104700"></a>
+
+#### 4 Travelling expenses of members
+
+The members of the Board shall be entitled to receive from the funds of the Board a refund of all money reasonably expended by them in respect of their attendance at meetings of the Board or otherwise in transacting the business of the Board.
+
+<a id="LMS1117707"></a>
+
+### Part Three *Powers and Duties of the Board*
+
+<a id="DLM104702"></a>
+
+#### 1 Rules of the Institute
+
+(1) The Board may, with the prior consent of the Minister, by writing under its Seal from time to time make, amend, and rescind rules and regulations not inconsistent with the provisions of this Act, including this Schedule, as to the management and conduct of the affairs of the Institute, and as to the admission to and tuition, control, and discipline of students at the Institute and all incidental matters.
+
+(2) Any such rules or amendments thereof or additions thereto shall, within 14 days after the making thereof, be published in the *Gazette*.
+
+<a id="DLM104703"></a>
+
+#### 2 Banking of money
+
+(1) All money belonging to the Institute shall, within seven days after it comes to the hand of the proper officer of the Board be paid into the account of the Board with such bank or stock and station agency company as the Board from time to time appoints.
+
+(2) No money shall be drawn from any such account except by authority of the Board and by cheque or order signed by any one member of the Board and countersigned by an officer of the Board appointed by the Board for that purpose.
+
+<a id="DLM104704"></a>
+
+#### 3 Accounts of the Board
+
+The Board shall cause proper books of account to be kept for all matters relating to its affairs, and at the end of each financial year the Board shall cause to be prepared a report of the operation of the Board for that year. The report shall contain a statement of the total assets and liabilities as at the end of the year, together with an account of receipts and payments and of the income and expenditure showing financial transactions for that year. A copy of the report with accounts duly audited by an auditor appointed for the purpose by the Board shall be furnished to the Minister. No person shall be qualified for appointment as an auditor of the Board who would not be qualified for appointment as auditor of a company under the Companies Act 1955.
+
+<a id="DLM104705"></a>
+
+#### 4 Secretary
+
+The Board shall appoint a Secretary to the Board.
+
+<a id="LMS1117705"></a>
+
+#### 5 Common Seal
+
+(1) The Board shall provide safe custody for a common seal and may from time to time by resolution change, alter, or adopt any new common seal as it may deem proper.
+
+(2) The common seal shall not be affixed to any documents except by the authority of the Board, and shall be so affixed in the presence of three members or of two members and the Secretary, who shall affix their signatures to every document so sealed.
+
+<a id="DLM104707"></a>
+
+#### 6 Minutes of proceedings of the Board
+
+(1) A minute book shall be provided and kept by the Board, and a record of all proceedings of the Board shall be entered therein.
+
+(2) Any minute of such proceedings, if purporting to be signed by the chairman of the meeting to which such minute relates or by the chairman of the next succeeding meeting, shall be conclusive evidence of the proceedings of the meeting to which the minutes relate until the contrary is proved.
+
+(3) Where such minutes of any proceedings of the Board at any meeting have been made in accordance with the provisions of this rule, then, until the contrary is proved, the meeting shall be deemed to have been duly convened and held and all proceedings had thereat to have been duly had.
+
+<a id="LMS1117706"></a>
+
+#### 7
+
+The second part of this Schedule may be rescinded amended or added to by Order in Council but so that no such rescission, amendment, or addition shall conflict with any of the provisions of this Act.
