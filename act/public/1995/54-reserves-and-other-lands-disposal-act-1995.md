@@ -9,13 +9,21 @@ assent: "1995-10-03"
 
 # Reserves and Other Lands Disposal Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/54/en/1995-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/54/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2001
 
 **Assent:** 3 October 1995
 
-An Act to provide for various matters relating to Crown land and other land held for public or special purposes
+**Commencement:** 3 October 1995
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Land Information New Zealand.
+
+An Act to provide for various matters relating to Crown land and other land held for public or special purposes
 
 <a id="DLM368684"></a>
 
@@ -23,53 +31,53 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 This Act may be cited as the Reserves and Other Lands Disposal Act 1995.
 
-### Hauai Land Claim
+### Hauai land claim
 
 <a id="DLM368686"></a>
 
 #### 2 Oke Bay Scenic Reserve
 
-(1) The reservation of the land described in subsection (5) of this section as a reserve under the Reserves Act 1977 is hereby revoked.
+(1) The reservation of the land described in subsection (5) as a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is hereby revoked.
 
-(2) The land described in subsection (5) of this section is hereby vested in the trustees of the Hauai Trust for an estate in fee simple and, subject to subsection (4) of this section and to section 3 of this Act, shall be held by those trustees on the same trusts as those on which that land was held immediately before the Crown acquired that land from the trustees of the Hauai Trust.
+(2) The land described in subsection (5) is hereby vested in the trustees of the Hauai Trust for an estate in fee simple and, subject to subsection (4) and to [section 3](#DLM368688), shall be held by those trustees on the same trusts as those on which that land was held immediately before the Crown acquired that land from the trustees of the Hauai Trust.
 
-(3) The land described in subsection (5) of this section shall be deemed to be Maori freehold land within the meaning of the Maori Land Act 1993.
+(3) The land described in subsection (5) shall be deemed to be Maori freehold land within the meaning of the [Maori Land Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881).
 
-(4) Nothing in section 24 of the Conservation Act 1987 shall apply to the vesting, by subsection (2) of this section, in the trustees of the Hauai Trust of the land described in subsection (5) of this section, but, subject to section 3 of this Act, a strip of land 20 metres wide extending along the foreshore of the land described in subsection (5) of this section shall be held by the trustees of the Hauai Trust as a Maori reservation within the meaning of the Maori Land Act 1993 for the common use and benefit of the people of New Zealand.
+(4) Nothing in [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987 shall apply to the vesting, by subsection (2) of this section, in the trustees of the Hauai Trust of the land described in subsection (5) of this section, but, subject to [section 3](#DLM368688) of this Act, a strip of land 20 metres wide extending along the foreshore of the land described in subsection (5) of this section shall be held by the trustees of the Hauai Trust as a Maori reservation within the meaning of the [Maori Land Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) for the common use and benefit of the people of New Zealand.
 
 (5) This section relates to all the piece of land comprising 25.1180 hectares, more or less, being Hauai 2D8 Block, situated in Block XV, Bay of Islands Survey District, and being all the land comprised and described in *Gazette* Notice B. 138640.1 (North Auckland Registry) (*New Zealand Gazette*, 1982, page 3627) (M.L. Plan 15060).
 
-(6) For the purpose of this section, “foreshore” means such parts of the bed, shore, or banks of a tidal water as are covered and uncovered by the flow and ebb of the tide at mean high-water mark.
+(6) For the purpose of this section, **foreshore** means such parts of the bed, shore, or banks of a tidal water as are covered and uncovered by the flow and ebb of the tide at mean high-water mark.
 
 <a id="DLM368688"></a>
 
 #### 3 Wahi tapu site
 
-(1) Notwithstanding section 2 of this Act, the piece of land described in subsection (3) of this section, which is a wahi tapu site and which would otherwise be held by the trustees of the Hauai Trust pursuant to that section shall be held by the trustees of the Hauai Trust as a reservation for the protection of wahi tapu.
+(1) Notwithstanding [section 2](#DLM368686), the piece of land described in subsection (3), which is a wahi tapu site and which would otherwise be held by the trustees of the Hauai Trust pursuant to that section shall be held by the trustees of the Hauai Trust as a reservation for the protection of wahi tapu.
 
-(2) Notwithstanding section 2 of this Act, a piece of land 3 metres wide, adjacent to but around the landward side of the wahi tapu site to which this section relates, shall be held by the trustees of the Hauai Trust as a walkway for the general public.
+(2) Notwithstanding [section 2](#DLM368686), a piece of land 3 metres wide, adjacent to but around the landward side of the wahi tapu site to which this section relates, shall be held by the trustees of the Hauai Trust as a walkway for the general public.
 
-(3) The wahi tapu site to which this section relates is all that piece of land containing 6800 square metres, more or less, being part Hauai 2D8 Block, situated in Block XV, Bay of Islands Survey District; as shown marked “A” on S.O. Plan 66958.
+(3) The wahi tapu site to which this section relates is all that piece of land containing 6800 square metres, more or less, being part Hauai 2D8 Block, situated in Block XV, Bay of Islands Survey District; as shown marked “A” on SO Plan 66958.
 
 <a id="DLM368689"></a>
 
 #### 4 Felix Farm
 
-(1) The vesting in the trustees of the Hauai Trust of the land described in subsection (2) of this section is hereby cancelled and that land is hereby vested in the Crown as Crown land subject to the Land Act 1948.
+(1) The vesting in the trustees of the Hauai Trust of the land described in subsection (2) is hereby cancelled and that land is hereby vested in the Crown as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(2) This section relates to all the piece of land comprising 28.2000 hectares, more or less, being Allotment 221, Parish of Whangarei, situated in Block VIII, Purua Survey District, and being the balance of the land comprised and described in Register Book 43B/275 (North Auckland Registry) (S.O. Plan 51857).
+(2) This section relates to all the piece of land comprising 28.2000 hectares, more or less, being Allotment 221, Parish of Whangarei, situated in Block VIII, Purua Survey District, and being the balance of the land comprised and described in Register Book 43B/275 (North Auckland Registry) (SO Plan 51857).
 
 <a id="DLM368690"></a>
 
 #### 5 Revocations
 
-(1) The Proclamation by which the land described in section 2(5) of this Act was declared to be Crown land subject to the Land Act 1948, which Proclamation was published in the *Gazette* of the 7th day of December 1978 at page 3344, is hereby revoked.
+(1) The Proclamation by which the land described in [section 2(5)](#DLM368686) of this Act was declared to be Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), which Proclamation was published in the *Gazette* of 7 December 1978 at page 3344, is hereby revoked.
 
 (2) The following notices, namely,—
 
-- (a) The notice by which the land described in section 2(5) of this Act was set apart, pursuant to the Land Act 1948, as a reserve for recreation purposes, which notice was published in the *Gazette* of the 11th day of April 1979 at page 1095; and
-- (b) The notice by which the Bay of Islands Maritime and Historic Park Board was, under the Reserves Act 1977, appointed to control and manage, as a reserve for recreation purposes, the land described in section 2(5) of this Act, which notice was published in the *Gazette* of the 18th day of October 1979 at page 3021; and
-- (c) The notice by which the land described in section 2(5) of this Act was, under the Reserves Act 1977, declared to be classified as a reserve for scenic purposes and to be thereafter known as the Oke Bay Scenic Reserve, which notice was published in the *Gazette* of the 4th day of November 1982 at page 3627,—
+- (a) the notice by which the land described in [section 2(5)](#DLM368686) of this Act was set apart, pursuant to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), as a reserve for recreation purposes, which notice was published in the *Gazette* of 11 April 1979 at page 1095; and
+- (b) the notice by which the Bay of Islands Maritime and Historic Park Board was, under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), appointed to control and manage, as a reserve for recreation purposes, the land described in [section 2(5)](#DLM368686) of this Act, which notice was published in the *Gazette* of 18 October 1979 at page 3021; and
+- (c) the notice by which the land described in [section 2(5)](#DLM368686) of this Act was, under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), declared to be classified as a reserve for scenic purposes and to be thereafter known as the Oke Bay Scenic Reserve, which notice was published in the *Gazette* of 4 November 1982 at page 3627,—
 
 are hereby revoked.
 
@@ -81,20 +89,20 @@ are hereby revoked.
 
 (1) There is hereby established a board to be called the Ngati Whakaue Education Endowment Trust Board.
 
-(2) The Board shall be a body corporate with perpetual succession and a common seal, and, subject to section 7 of this Act, has, both within and outside New Zealand,—
+(2) The Board shall be a body corporate with perpetual succession and a common seal, and, subject to [section 7](#DLM368693), has, both within and outside New Zealand,—
 
-- (a) Full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
-- (b) For the purposes of paragraph (a) of this subsection, full rights, powers, and privileges.
+- (a) full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
+- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
 
 (3) The board shall consist of the following members:
 
-- (a) Five members appointed by the Trustees of Pukeroa-Oruawhata:
-- (b) One member appointed by the Trustees of Pukeroa-Oruawhata who shall be the Chairperson:
-- (c) One member appointed by the Board of Trustees of Rotorua Boys High School:
-- (d) One member appointed by the Board of Trustees of Rotorua Girls High School:
-- (e) One member appointed by the Board of Trustees of Western Heights High School:
-- (f) One member appointed by the Board of Trustees of Rotorua Lakes High School:
-- (g) One member appointed by the Board of Trustees of John Paul College.
+- (a) 5 members appointed by the Trustees of Pukeroa-Oruawhata:
+- (b) 1 member appointed by the Trustees of Pukeroa-Oruawhata who shall be the Chairperson:
+- (c) 1 member appointed by the Board of Trustees of Rotorua Boys High School:
+- (d) 1 member appointed by the Board of Trustees of Rotorua Girls High School:
+- (e) 1 member appointed by the Board of Trustees of Western Heights High School:
+- (f) 1 member appointed by the Board of Trustees of Rotorua Lakes High School:
+- (g) 1 member appointed by the Board of Trustees of John Paul College.
 
 (4) The members of the Board shall from time to time appoint one of their number to be the Deputy Chairperson.
 
@@ -104,25 +112,25 @@ are hereby revoked.
 
 (1) Notwithstanding anything in section 19 of the School Trustees Act 1989, or in any other Act or rule of law,—
 
-- (a) The land to which this section relates, together with all assets and liabilities associated with that land that were vested in the Public Trustee immediately before the commencement of this section, is hereby vested in the Ngati Whakaue Education Endowment Trust Board in trust and shall hereafter be known as the Ngati Whakaue Education Endowment:
-- (b) The Board has power to lease the land to which this section relates, but shall not sell or otherwise dispose of any part of the land except—
-  - (i) For the purpose of subdividing the land to make it more suitable for leasing; or
-  - (ii) For the purpose of providing access or any other purpose ancillary to a subdivision:
-- (c) The Board shall not exercise any of its rights, powers, and privileges except for the purposes of performing its functions in relation to the land, assets, and liabilities referred to in paragraph (a) of this subsection:
-- (d) The net revenue (after payment of all administration charges) received by the Board from the land to which this section relates shall be applied by the Board for the general purpose of education:
-- (e) The vesting of the land, assets, and liabilities referred to in paragraph (a) of this subsection in the Public Trustee pursuant to the said section 19 is hereby revoked.
+- (a) the land to which this section relates, together with all assets and liabilities associated with that land that were vested in the Public Trustee immediately before the commencement of this section, is hereby vested in the Ngati Whakaue Education Endowment Trust Board in trust and shall hereafter be known as the Ngati Whakaue Education Endowment:
+- (b) the Board has power to lease the land to which this section relates, but shall not sell or otherwise dispose of any part of the land except—
+  - (i) for the purpose of subdividing the land to make it more suitable for leasing; or
+  - (ii) for the purpose of providing access or any other purpose ancillary to a subdivision:
+- (c) the Board shall not exercise any of its rights, powers, and privileges except for the purposes of performing its functions in relation to the land, assets, and liabilities referred to in paragraph (a):
+- (d) the net revenue (after payment of all administration charges) received by the Board from the land to which this section relates shall be applied by the Board for the general purpose of education:
+- (e) the vesting of the land, assets, and liabilities referred to in paragraph (a) of this subsection in the Public Trustee pursuant to the said section 19 is hereby revoked.
 
-(2) This section relates to all that area in the South Auckland Land District, situated in the District of Rotorua, being Blocks XLIII, XLIV, XLV, XLVI, and XLVII, Town of Rotorua, as more particularly described in the Schedule to this Act.
+(2) This section relates to all that area in the South Auckland Land District, situated in the District of Rotorua, being Blocks XLIII, XLIV, XLV, XLVI, and XLVII, Town of Rotorua, as more particularly described in the [Schedule](#DLM368902).
 
 <a id="DLM368694"></a>
 
 #### 8 Term of office of members of Ngati Whakaue Education Endowment Trust Board
 
-(1) Subject to subsection (3) of this section, every member of the Ngati Whakaue Education Endowment Trust Board shall hold office for such term, not exceeding 3 years, as the appointing body shall specify, and may from time to time be reappointed.
+(1) Subject to subsection (3), every member of the Ngati Whakaue Education Endowment Trust Board shall hold office for such term, not exceeding 3 years, as the appointing body shall specify, and may from time to time be reappointed.
 
 (2) Any member of the Board may at any time resign his or her office by writing addressed to the Chairperson or Deputy Chairperson.
 
-(3) Unless a member sooner dies, resigns, or is otherwise unable to continue in office, every member of the Board shall continue in office until that member’s successor comes into office, notwithstanding that the term for which that member was appointed may have expired.
+(3) Unless a member sooner dies, resigns, or is otherwise unable to continue in office, every member of the Board shall continue in office until that member's successor comes into office, notwithstanding that the term for which that member was appointed may have expired.
 
 <a id="DLM368695"></a>
 
@@ -148,32 +156,42 @@ are hereby revoked.
 
 #### 10 Accounts and audit
 
-(1) The Ngati Whakaue Education Endowment Trust Board shall, before the 1st day of July in each year, cause to be prepared a true statement of account, in a form for the time being approved by the Controller and Auditor-General, which shall include—
+(1) The Ngati Whakaue Education Endowment Trust Board shall, before 1 July in each year, cause to be prepared a true statement of account, in a form for the time being approved by the Controller and Auditor-General, which shall include—
 
-- (a) A balance sheet showing the assets and liabilities of the Board at the end of the immediately preceding period of 12 months; and
-- (b) An income and expenditure account showing the financial transactions for that immediately preceding period.
+- (a) a statement of financial position showing the assets and liabilities of the Board at the end of the immediately preceding period of 12 months; and
+- (b) an income and expenditure account showing the financial transactions for that immediately preceding period.
 
-(2) Every such statement shall be audited by the Audit Office which for the purpose shall have and may exercise all the powers which it has under the Public Finance Act 1977 in respect of public money and the audit of local authorities’ accounts.
+(2) Ngāti Whakaue Education Endowment Trust Board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(a): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 10(2): substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM368698"></a>
 
 #### 11 Annual report
 
-(1) As soon as practicable after the 30th day of June in each year, the Ngati Whakaue Education Endowment Trust Board shall furnish to the Minister of Education a report of its operations and proceedings during that year, together with a copy of its statement of account for that year with the report of the Audit Office thereon.
+(1) As soon as practicable after 30 June in each year, the Ngati Whakaue Education Endowment Trust Board shall furnish to the Minister of Education a report of its operations and proceedings during that year, together with a copy of its statement of account for that year with the report of the Auditor-General thereon.
 
-(2) The Minister shall lay before the House of Representatives a copy of the annual report and of the statement of account with the report of the Audit Office thereon, as soon as practicable after their receipt by the Minister.
+(2) The Minister shall lay before the House of Representatives a copy of the annual report and of the statement of account with the report of the Auditor-General thereon, as soon as practicable after their receipt by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 11(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM368699"></a>
 
 #### 12 Repeals
 
-The following enactments are hereby repealed:
+*Amendment(s) incorporated in the Act(s).*
 
-- (a) Section 12 of the Reserves and Other Lands Disposal Act 1960:
-- (b) Section 4 of the Rotorua High Schools Board Empowering Act 1979:
-- (c) Section 7 of the Reserves and Other Lands Disposal Act 1989.
-
-### Entries in Registers
+### Entries in registers
 
 <a id="DLM368901"></a>
 
@@ -185,7 +203,7 @@ District Land Registrars and Registrars of the Maori Land Court are hereby autho
 
 ## Schedule Ngati Whakaue Education Endowment
 
-Section 7(2)
+[s 7(2)](#DLM368693)
 
 All the land containing 1012 square metres, more or less, being Section 1, Block XLIII, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 120 (South Auckland Registry) and subject to leases H. 065073 and H. 048587.
 
@@ -209,7 +227,7 @@ All the land containing 506 square metres, more or less, being Lot 1 of Section 
 
 All the land containing 506 square metres, more or less, being Lot 2 of Section 9, Block XLIII, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 129 (South Auckland Registry) and subject to lease H. 083654.
 
-All the land containing 1012 square metres, more or less, being Section 5, Block XLIII, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 124 (South Auckland Registry) and subject to lease H.233163.
+All the land containing 1012 square metres, more or less, being Section 5, Block XLIII, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 124 (South Auckland Registry) and subject to lease H. 233163.
 
 All the land containing 1012 square metres, more or less, being Section 10, Block XLIII, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 130 (South Auckland Registry) and subject to lease H. 233154.
 
@@ -223,7 +241,7 @@ All the land containing 338 square metres, more or less, being Lot 1, Deposited 
 
 All the land containing 339 square metres, more or less, being Lot 2, Deposited Plan 17284, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 153 (South Auckland Registry) and subject to lease 15D/1119.
 
-All the land containing 339 square metres, more or less, being Lot 3, Deposited Plan 17284, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 154 (South Auckland Registry) and subject to lease H.237303.
+All the land containing 339 square metres, more or less, being Lot 3, Deposited Plan 17284, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 154 (South Auckland Registry) and subject to lease H. 237303.
 
 All the land containing 1012 square metres, more or less, being Section 2, Block XLIV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 134 (South Auckland Registry) and subject to lease H. 309284.1.
 
@@ -233,7 +251,7 @@ All the land containing 506 square metres, more or less, being Lot 2 of Section 
 
 All the land containing 1012 square metres, more or less, being Section 3, Block XLIV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 135 (South Auckland Registry) and subject to lease H. 286130.
 
-All the land containing 506 square metres, more or less, being Lot 1 of Secdon 11, Block XLIV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 143 (South Auckland Registry) and subject to lease H. 233915.
+All the land containing 506 square metres, more or less, being Lot 1 of Section 11, Block XLIV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 143 (South Auckland Registry) and subject to lease H. 233915.
 
 All the land containing 506 square metres, more or less, being Lot 2 of Section 11, Block XLIV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 144 (South Auckland Registry) and subject to lease H. 254860.
 
@@ -277,7 +295,7 @@ All the land containing 455 square metres, more or less, being Lot 1 of Section 
 
 All the land containing 458 square metres, more or less, being Lot 2 of Section 3, Block XLV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 158 (South Auckland Registry) and subject to lease H. 073757.
 
-All the land containing 916 square metres, more or less, being Section 4, Block XLV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 159 (South Auckland Registry) and subject to lease H.283703.
+All the land containing 916 square metres, more or less, being Section 4, Block XLV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 159 (South Auckland Registry) and subject to lease H. 283703.
 
 All the land containing 592 square metres, more or less, being Lot 1 of Section 5, Block XLV, Town of Rotorua, situated in Block I, Tarawera Survey District, and being all the land comprised and described in certificate of title, Volume 453, folio 160 (South Auckland Registry) and subject to lease H. 075537.2.
 
@@ -355,4 +373,51 @@ All the land containing 8235 square metres, more or less, being Lot 1, Deposited
 
 All the land containing 1544 square metres, more or less, being Lots 1, 2, and 3, Deposited Plan 31120, situated in Block I, Tarawera Survey District, and being the balance of the land comprised and described in certificate of title, Volume 645, folio 210 (South Auckland Registry) and subject to leases H. 080586.1, H. 080586.2, and H. 080586.3.
 
-This Act is administered in the Department of Survey and Land Information.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Reserves and Other Lands Disposal Act 1995. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
