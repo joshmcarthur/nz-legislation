@@ -9,29 +9,37 @@ assent: "1999-07-01"
 
 # Veterans' Affairs Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/76-veterans-affairs-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/76-veterans-affairs-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/76-veterans-affairs-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/76/en/1999-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/76-veterans-affairs-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/76-veterans-affairs-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/76-veterans-affairs-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/76/en/2003-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 April 2003
 
 **Assent:** 1 July 1999
 
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Veterans’ Affairs New Zealand.
+
 An Act—
 
-- (a) To enable the integration of the Crown’s functions relating to veterans’ affairs; and
-- (b) To facilitate the transfer to the New Zealand Defence Force of the administration of the War Pensions Act 1954 and of related functions under certain other enactments; and
-- (c) To amend related enactments and to provide for related matters
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- (a) to enable the integration of the Crown's functions relating to veterans' affairs; and
+- (b) to facilitate the transfer to the New Zealand Defence Force of the administration of the War Pensions Act 1954 and of related functions under certain other enactments; and
+- (c) to amend related enactments and to provide for related matters
 
 <a id="DLM30856"></a>
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Veterans’ Affairs Act 1999.
+(1) This Act may be cited as the Veterans' Affairs Act 1999.
 
 (2) This Act comes into force on 1 July 1999.
 
 <a id="DLM30857"></a>
 
-## Part 1 Preliminary Provisions and Provisions Relating to Transfer of Staff
+## Part 1 Preliminary provisions and provisions relating to transfer of staff
 
 <a id="DLM30858"></a>
 
@@ -39,37 +47,43 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Chief of Defence Force” means the Chief of Defence Force appointed under section 8 of the Defence Act 1990:
+**Chief of Defence Force** means the Chief of Defence Force appointed under [section 8](../1990/28-defence-act-1990.md#DLM205885) of the Defence Act 1990
 
-“Defence Force” means the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990):
+**Defence Force** means the New Zealand Defence Force (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990)
 
-“Department” means the Department (as defined in section 2(1) of the War Pensions Act 1954):
+**Department** means the Department (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954)
 
-“Responsible Minister” means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the War Pensions Act 1954:
+**responsible Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
-“Secretary” means the Secretary for War Pensions appointed for the purposes of the War Pensions Act 1954:
+**Secretary** means the Secretary for War Pensions appointed for the purposes of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
-“Transferred employee” means a person who, before or on or after the commencement of this Act, agrees—
+**transferred employee** means a person who, before or on or after the commencement of this Act, agrees—
 
-- (a) To transfer to the Defence Force from a department of the Public Service listed in the First Schedule of the State Sector Act 1988; and
-- (b) To carry out in the Defence Force, on or after the commencement of this Act, duties relating wholly or partly to veterans’ affairs:
+- (a) to transfer to the Defence Force from a department of the Public Service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
+- (b) to carry out in the Defence Force, on or after the commencement of this Act, duties relating wholly or partly to veterans' affairs
 
-“Veterans’ affairs” means—
+**veterans' affairs** means—
 
-- (a) The administration of pensions and allowances under the War Pensions Act 1954 and veterans’ pensions under the Social Welfare (Transitional Provisions) Act 1990:
-- (b) The supply of plaques and headstones for deceased ex-service persons and the maintenance of services’ cemeteries:
-- (c) The issue of medals for ex-service persons by the Defence Force:
-- (d) Functions and duties related or incidental to any of the above matters.
+- (a) the administration of pensions and allowances under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md):
+- (b) the supply of plaques and headstones for deceased ex-service persons and the maintenance of services' cemeteries:
+- (c) the issue of medals for ex-service persons by the Defence Force:
+- (d) functions and duties related or incidental to any of the above matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **veterans affairs** paragraph (a): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
+
+</details>
 
 <a id="DLM30874"></a>
 
 #### 3 Transfer of employees
 
-(1) On taking up his or her duties in the Defence Force, a transferred employee (including the person designated by the Chief of Defence Force as the Secretary for War Pensions) must be treated as being appointed to the Civil Staff of the Defence Force under section 61a of the Defence Act 1990.
+(1) On taking up his or her duties in the Defence Force, a transferred employee (including the person designated by the Chief of Defence Force as the Secretary for War Pensions) must be treated as being appointed to the Civil Staff of the Defence Force under [section 61A](../1990/28-defence-act-1990.md#DLM206425) of the Defence Act 1990.
 
 (2) The transfer of a transferred employee to the Defence Force is subject to any relevant transfer provisions of the employment contract applying to that employee.
 
-(3) This section applies despite section 61a of the State Sector Act 1988.
+(3) This section applies despite [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
 <a id="DLM30875"></a>
 
@@ -79,8 +93,8 @@ In this Act, unless the context otherwise requires,—
 
 (2) Any unexpired collective employment contract that covers a transferred employee continues, as from the date of transfer, to apply on the same terms—
 
-- (a) As if it were a contract that had been made in respect of the Defence Force; and
-- (b) As if it were binding both on that employee and on the Chief of Defence Force.
+- (a) as if it were a contract that had been made in respect of the Defence Force; and
+- (b) as if it were binding both on that employee and on the Chief of Defence Force.
 
 (3) Subsections (1) and (2) cease to apply to a transferred employee if the terms and conditions of employment that apply under the employment contract applying to the employee at the date of the transfer are varied by agreement between the employee and the Chief of Defence Force.
 
@@ -90,16 +104,16 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Employment to be continuous
 
-For the purposes of any provisions of a transferred employee’s employment contract relating to continuity of service, that employee’s transfer to the Defence Force is insufficient by itself to break his or her employment.
+For the purposes of any provisions of a transferred employee's employment contract relating to continuity of service, that employee's transfer to the Defence Force is insufficient by itself to break his or her employment.
 
 <a id="DLM30877"></a>
 
 #### 6 Membership of Government Superannuation Fund
 
-If a transferred employee was a contributor to the Government Superannuation Fund under the Government Superannuation Fund Act 1956 immediately before the date of his or her transfer to the Defence Force,—
+If a transferred employee was a contributor to the Government Superannuation Fund under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) immediately before the date of his or her transfer to the Defence Force,—
 
-- (a) That person must be treated for the purposes of that Act as being employed in the Government service for so long as the person continues to be employed by the Defence Force; and
-- (b) That Act applies to the person in all respects as if the person’s service with the Defence Force is Government service.
+- (a) that person must be treated for the purposes of that Act as being employed in the Government service for so long as the person continues to be employed by the Defence Force; and
+- (b) that Act applies to the person in all respects as if the person's service with the Defence Force is Government service.
 
 <a id="DLM30878"></a>
 
@@ -107,79 +121,129 @@ If a transferred employee was a contributor to the Government Superannuation Fun
 
 No transferred employee is entitled to receive any compensation for redundancy or any severance payment because—
 
-- (a) The position held by that employee immediately before the transfer has ceased to exist; or
-- (b) He or she has ceased by virtue of that transfer to be an employee of a department under the State Sector Act 1988.
+- (a) the position held by that employee immediately before the transfer has ceased to exist; or
+- (b) he or she has ceased by virtue of that transfer to be an employee of a department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 <a id="DLM30879"></a>
 
-## Part 2 Amendments to Other Acts, and Transitional and Savings Provisions
+## Part 2 Amendments to other Acts, and transitional and savings provisions
 
 <a id="DLM30880"></a>
 
 #### 8 Amendments to other Acts
 
-The Acts specified in the Schedule are amended in the manner set out in that schedule.
+The Acts specified in the [Schedule](#DLM30884) are amended in the manner set out in that schedule.
 
 <a id="DLM30881"></a>
 
 #### 9 Continuation of existing proceedings
 
-(1) If, before the commencement of this Act, the Minister in Charge of War Pensions or any other Minister had, in relation to the War Pensions Act 1954 or any other enactment relating to veterans’ affairs, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the person who is for the time being the responsible Minister under that Act.
+(1) If, before the commencement of this Act, the Minister in Charge of War Pensions or any other Minister had, in relation to the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or any other enactment relating to veterans' affairs, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the person who is for the time being the responsible Minister under that Act.
 
-(2) If, before the commencement of this Act, the chief executive of the department responsible for the administration of the War Pensions Act 1954 had, in relation to that Act or any other enactment relating to veterans’ affairs, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the Chief of Defence Force.
+(2) If, before the commencement of this Act, the chief executive of the department responsible for the administration of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) had, in relation to that Act or any other enactment relating to veterans' affairs, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the Chief of Defence Force.
 
-(3) If, before the commencement of this Act, the Secretary for War Pensions had, in relation to the administration of the War Pensions Act 1954 or any other enactment relating to veterans’ affairs, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the officer or employee of the Defence Force who is for the time being the Secretary for War Pensions.
+(3) If, before the commencement of this Act, the Secretary for War Pensions had, in relation to the administration of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or any other enactment relating to veterans' affairs, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the officer or employee of the Defence Force who is for the time being the Secretary for War Pensions.
 
 (4) Nothing in this Act affects any—
 
-- (a) Appeal that was, immediately before the commencement of this Act, pending or in progress before a War Pensions Appeal Board; or
-- (b) Claim that was, immediately before the commencement of this Act, pending or in progress before a War Pensions Claims Panel.
+- (a) appeal that was, immediately before the commencement of this Act, pending or in progress before a War Pensions Appeal Board; or
+- (b) claim that was, immediately before the commencement of this Act, pending or in progress before a War Pensions Claims Panel.
 
 <a id="DLM30882"></a>
 
 #### 10 Saving of appointments
 
-Nothing in this Act affects the appointment of any person under the War Pensions Act 1954 as a member of—
+Nothing in this Act affects the appointment of any person under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) as a member of—
 
-- (a) A War Pensions Appeal Board; or
-- (b) The War Pensions Advisory Board; or
-- (c) A War Pensions Claims Panel.
+- (a) a War Pensions Appeal Board; or
+- (b) the War Pensions Advisory Board; or
+- (c) a War Pensions Claims Panel.
 
 <a id="DLM30883"></a>
 
 #### 11 Amendments to references in documents to Minister in Charge of War Pensions, Secretary for War Pensions, and Department
 
-Unless the context otherwise requires, in any regulation, rule, order, agreement, deed, instrument, application, notice, direction, contract, lease, or other document in force at the commencement of this Act, provisions relating to veterans’ affairs are to be read subject to the following provisions:
+Unless the context otherwise requires, in any regulation, rule, order, agreement, deed, instrument, application, notice, direction, contract, lease, or other document in force at the commencement of this Act, provisions relating to veterans' affairs are to be read subject to the following provisions:
 
-- (a) Every reference to the Minister in Charge of War Pensions is a reference to the responsible Minister:
-- (b) Every reference to the chief executive of the Department is a reference to the Chief of Defence Force:
-- (c) Every reference to the Department is a reference to the Defence Force:
-- (d) Every reference to the Secretary for War Pensions appointed under the State Sector Act 1988 is a reference to the officer or employee of the Defence Force who is for the time being the Secretary for War Pensions:
-- (e) Every reference to the chief executive of the Department of Internal Affairs or to that department is a reference to the Chief of Defence Force.
+- (a) every reference to the Minister in Charge of War Pensions is a reference to the responsible Minister:
+- (b) every reference to the chief executive of the Department is a reference to the Chief of Defence Force:
+- (c) every reference to the Department is a reference to the Defence Force:
+- (d) every reference to the Secretary for War Pensions appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is a reference to the officer or employee of the Defence Force who is for the time being the Secretary for War Pensions:
+- (e) every reference to the chief executive of the Department of Internal Affairs or to that department is a reference to the Chief of Defence Force.
 
 <a id="DLM30884"></a>
 
-## Schedule Enactments Amended
+## Schedule Enactments amended
 
-Section 8
+[s 8](#DLM30880)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1954, No. 54—The War Pensions Act 1954 (R.S. Vol. 15, p. 725) | By repealing the definition of the term “claims panel” in section 2(1), and substituting the following definition:<br>“‘Claims panel’ means a war pensions claims panel maintained by the Secretary under section 15(1):”. |
-| By repealing the definition of the term “Department” in section 2(1), and substituting the following definition:<br>“‘Department’ means, subject to any enactment, the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990):”. |  |
-| By repealing the definition of the term “Minister” in section 2(1), and substituting the following definitions:<br>“‘Minister’ means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:<br>“‘Official or employee of the Department’ includes a member of the New Zealand Defence Force:”. |  |
-| By repealing subsection (1) of section 4, and substituting the following subsection:<br>(“(1) For the purposes of this Act, a person must be appointed under section 61a of the Defence Act 1990 as the Secretary for War Pensions.” |  |
-| By omitting from section 4a(1)(a) the expression “66a,”. |  |
-| By inserting in section 4a, after subsection (1), the following subsection:<br>(“(1a) The Secretary may from time to time, either generally or particularly, delegate in writing to the chief executive of any department of the Public Service listed in the First Schedule of the State Sector Act 1988 such of the Secretary’s powers, functions, and discretions under this Act as the Secretary determines, including the power of delegation conferred by this subsection.” |  |
-| By repealing subsection (1) of section 5, and substituting the following subsection:<br>(“(1) A Deputy Secretary for War Pensions may from time to time be appointed under section 61a of the Defence Act 1990 and, subject to the control of the Secretary, the Deputy Secretary has and may exercise all the powers, duties, and functions of the Secretary.” |  |
-| By omitting from section 5a(3)(b) and section 5e(2) the word “Dominion” wherever it appears, and substituting in each case the word “National”. |  |
-| By repealing subsections (1) and (2) of section 15, and substituting the following subsections:<br>(“(1) The Secretary must maintain a sufficient number of war pensions claims panels.<br>(“(1a) Despite subsection (1), the Secretary may not alter the number of claims panels unless the Secretary has consulted with the National Executive Committee of the New Zealand Returned Services’ Association (Incorporated).<br>(“(2) Each claims panel consists of—<br>- (“(a) A person who—<br>- (“(i) Is an official or employee of the Department and is appointed from time to time by the Secretary; or<br>- (“(ii) Is an official or employee of a department of the public service listed in the First Schedule of the State Sector Act 1988 and is appointed from time to time by the chief executive of that department after consultation with the Secretary; and<br>- (“(b) A person appointed from time to time by the Secretary on the nomination of the National Executive Committee of the New Zealand Returned Services’ Association (Incorporated).<br>(“(2a) A claims panel may, on or after 1 October 1999, allow a person nominated by a claimant to participate as the claimant’s advocate in the consideration of the claim by the panel, if the members of the panel consider that the person nominated is sufficiently qualified, by reason of his or her training and experience, to participate in the consideration of the claim.<br>(“(2b) A person who is allowed under subsection (2a) to participate as the claimant’s advocate in the consideration of a claim is not a member of the claims panel, and is not part of the panel for the purposes of section 15b(2) to (4).” |  |
-| By repealing section 16a(1)(a). |  |
-| By omitting from section 16a(1)(b) the expression “66b, 66d to 66k, 68 to 78c, 81 to 83”, and substituting the expression “76 to 78a, 81, 83”. |  |
-| By repealing section 38. |  |
-| 1990, No. 26—The Social Welfare (Transitional Provisions) Act 1990 (R.S. Vol. 32, p. 883) | By inserting, after section 2, the following sections:<br>#### “2a Administration of veterans’ pensions<br>(“(1) Sections 8 to 13 are administered in the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990).<br>(“(2) In sections 8 to 13, and in the application of any other provision of this Act or the Social Security Act 1964 relating to veterans’ pensions or the payment of veterans’ pensions, references to the ‘chief executive’ and ‘department’ are to be read, respectively, as references to the Secretary and the New Zealand Defence Force.<br>(“(3) Nothing in subsection (2) requires the Secretary to issue a separate code of conduct under section 11B of the Social Security Act 1964 for the purposes of the administration of sections 8 to 13.<br>(“(4) In relation to the making of any requirement under section 11 of the Social Security Act 1964 relating to a veteran’s pension, the code of conduct issued under section 11B of that Act by the chief executive of the department for the time being responsible for administration of that Act applies—<br>- (“(a) To the Secretary as if the Secretary were the chief executive of the department; and<br>- (“(b) To every officer or employee of the New Zealand Defence Force engaged in the administration of veterans’ pensions as if they were officials or employees of the department.<br>#### “2b Delegation of Secretary’s powers<br>(“(1) The Secretary may from time to time, either generally or particularly, delegate to the chief executive of the department for the time being responsible for the administration of this Act any of the Secretary’s powers, functions, and discretions under—<br>- (“(a) Sections 8 to 13; and<br>- (“(b) Any other provision of this Act or the Social Security Act 1964 that relates to the payment of veterans’ pensions.<br>(“(2) The provisions of sections 41 and 42 of the State Sector Act 1988 apply to every delegation made under subsection (1) as if the delegation were made under section 41 of that Act.” |
-| 1990, No. 28—The Defence Act 1990 | By adding to section 25(1)(b)(iii) the expression “; and”. |
-| By adding to section 25(1) the following paragraph:<br>- (“(c) Be responsible to the appropriate Minister for—<br>- (“(i) The carrying out of those functions and duties of the Defence Force (including those imposed by any enactment or by the policies of the Government) that relate to that Minister’s portfolio; and<br>- (“(ii) The tendering of advice to that Minister on any matter relating to that Minister’s portfolio.” |  |
-| 1991, No. 80—The Rehabilitation Act Repeal Act 1991 | By omitting from section 3 the words “Director-General of Social Welfare”, and substituting the words “Secretary for War Pensions”. |
+<a id="DLM2106602"></a>
 
-This Act is administered in the New Zealand Defence Force.
+#### Defence Act 1990 (1990 No 28)
+
+*Amendment(s) incorporated in the [Act(s)](../1990/28-defence-act-1990.md#DLM204972).*
+
+<a id="DLM2106603"></a>
+
+#### Rehabilitation Act Repeal Act 1991 (1991 No 80)
+
+*Amendment(s) incorporated in the [Act(s)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248228).*
+
+<a id="DLM2106601"></a>
+
+#### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) (RS Vol 32, p 883)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).*
+
+<a id="DLM2106600"></a>
+
+#### War Pensions Act 1954 (1954 No 54) (RS Vol 15, p 725)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Veterans' Affairs Act 1999. The reprint incorporates all the amendments to the Act as at 15 April 2003, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+War Pensions Amendment Act 2003 (2003 No 18): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
