@@ -9,111 +9,168 @@ assent: "1935-04-05"
 
 # Maori Purposes Fund Act 1934–35
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/45-maori-purposes-fund-act-193435.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/45-maori-purposes-fund-act-193435.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/45-maori-purposes-fund-act-193435.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/45/en/1935-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/45-maori-purposes-fund-act-193435.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/45-maori-purposes-fund-act-193435.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/45-maori-purposes-fund-act-193435.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/45/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2001
 
 **Assent:** 5 April 1935
 
-An Act to reconstitute the Maori Purposes Fund Control Board, to redefine and extend its Functions, to establish a Fund to be called the Maori Purposes Fund, and to provide for the Administration of the said Fund.
+**Commencement:** 5 April 1935
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Te Puni Kōkiri.
+
+An Act to reconstitute the Maori Purposes Fund Control Board, to redefine and extend its functions, to establish a fund to be called the Maori Purposes Fund, and to provide for the administration of the said Fund
 
 <a id="DLM217925"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Maori Purposes Fund Act, 1934–35.
+This Act may be cited as the Maori Purposes Fund Act 1934–35.
 
 <a id="DLM217926"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the Maori Purposes Fund Board established by this Act:
+**Board** means the Maori Purposes Fund Board established by this Act
 
-“Financial year” means the period of twelve months commencing on the first day of April in any year:
+**financial year** means the period of 12 months commencing on 1 April in any year
 
-“Fund” means the Maori Purposes Fund established by this Act:
+**Fund** means the Maori Purposes Fund established by this Act
 
-“Fund Account” means the Maori Purposes Fund Account established by this Act:
+**Fund Account** means the Maori Purposes Fund Account established by this Act
 
-“Native” means a person belonging to the aboriginal race of New Zealand, and includes any person descended from a Native.
+**Maori** means a person belonging to the aboriginal race of New Zealand, and includes any person descended from a Maori.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **Maori**: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 ### Maori Purposes Fund
 
 <a id="DLM217939"></a>
 
-#### 3 Maori Purposes Fund established.
+#### 3 Maori Purposes Fund established
 
 There is hereby established a fund to be called the Maori Purposes Fund which shall consist of—
 
-- (a) All moneys which at the commencement of this Act are standing in the Native Trustee’s Account to the credit of the Maori Purposes Fund Account originally established by section three of the Native Land Amendment and Native Land Claims Adjustment Act, 1924:
-- (b) All moneys which at the commencement of this Act are standing in the Native Trustee’s Account to the credit of the Maori Ethnological Research Fund originally established by section nine of the Native Land Amendment and Native Land Claims Adjustment Act, 1923:
-- (c) All moneys which at the commencement of this Act are standing to the credit of the account of the Maori Arts and Crafts Board established by section forty-eight of the Native Purposes Act, 1931:
-- (d) All other moneys which at the commencement of this Act are the property of any such fund or account:
-- (e) All future accumulations of all such moneys as aforesaid:
-- (f) All moneys which after the commencement of this Act are contributed to the Fund under the authority of this or any other Act or are otherwise lawfully paid into the Native Trustee’s Account to the credit of the Maori Purposes Fund Account established by this Act.
+- (a) all moneys which at the commencement of this Act are standing in the Māori Trustee's Account to the credit of the Maori Purposes Fund Account originally established by section 3 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1924:
+- (b) all moneys which at the commencement of this Act are standing in the Māori Trustee's Account to the credit of the Maori Ethnological Research Fund originally established by section 9 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1923:
+- (c) all moneys which at the commencement of this Act are standing to the credit of the account of the Maori Arts and Crafts Board established by [section 48](../1931/32-native-purposes-act-1931.md#DLM210604) of the Maori Purposes Act 1931:
+- (d) all other moneys which at the commencement of this Act are the property of any such fund or account:
+- (e) all future accumulations of all such moneys as aforesaid:
+- (f) all moneys which after the commencement of this Act are contributed to the Fund under the authority of this or any other Act or are otherwise lawfully paid into the Māori Trustee's Account to the credit of the Maori Purposes Fund Account established by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(a): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(a): amended, on 27 November 1947, pursuant to [section 9(1)(d)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(b): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(b): amended, on 27 November 1947, pursuant to [section 9(1)(d)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(c): amended, on 27 November 1947, pursuant to [section 9(1)(b)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(f): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM217942"></a>
 
-#### 4 General objects of the Fund.
+#### 4 General objects of the Fund
 
-The general objects for which moneys in the Fund may be applied are the following:—
+The general objects for which moneys in the Fund may be applied are the following:
 
-- (a) The promotion of the health, education, and social and economic welfare of Natives:
-- (b) The encouragement and teaching of Maori arts and crafts:
-- (c) Research into and publication of books and papers on the arts and crafts, language, customs, traditions, and history of the Maori and cognate races of the Pacific Ocean:
-- (d) The preservation of the Maori language:
-- (e) The financial assistance by grant or otherwise of societies or institutions formed to carry out any such object as aforesaid or any like object.
+- (a) the promotion of the health, education, and social and economic welfare of Maori:
+- (b) the encouragement and teaching of Maori arts and crafts:
+- (c) research into and publication of books and papers on the arts and crafts, language, customs, traditions, and history of the Maori and cognate races of the Pacific Ocean:
+- (d) the preservation of the Maori language:
+- (e) the financial assistance by grant or otherwise of societies or institutions formed to carry out any such object as aforesaid or any like object.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(a): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM217944"></a>
 
-#### 5 Maori Purposes Fund Account.
+#### 5 Maori Purposes Fund Account
 
-(1) All moneys belonging to the Fund shall be paid into the Native Trustee’s Account to the credit of a separate account therein to be called the Maori Purposes Fund Account. The account of that name established by section three of the Native Land Amendment and Native Land Claims Adjustment Act, 1924, shall be deemed to be the same account as the account established by this subsection.
+(1) All moneys belonging to the Fund shall be paid into the Māori Trustee's Account to the credit of a separate account therein to be called the Maori Purposes Fund Account. The account of that name established by section 3 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1924 shall be deemed to be the same account as the account established by this subsection.
 
-(2) Moneys shall be paid out of the Fund Account by the Native Trustee only on requisition pursuant to a resolution of the Board in that behalf.
+(2) Moneys shall be paid out of the Fund Account by the Māori Trustee only on requisition pursuant to a resolution of the Board in that behalf.
 
-(3) Proper books of account shall be kept by the Native Trustee in which shall be entered correct records of all moneys received into and paid out of the Fund Account. Such books shall be open at all reasonable times to inspection by any member of the Board or by any authorized officer of the Board.
+(3) Proper books of account shall be kept by the Māori Trustee in which shall be entered correct records of all moneys received into and paid out of the Fund Account. Such books shall be open at all reasonable times to inspection by any member of the Board or by any authorised officer of the Board.
 
 (4) All expenses incurred in respect of the administration of this Act shall be paid out of the Fund Account.
 
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 5(1): amended, on 27 November 1947, pursuant to [section 9(1)(d)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 5(2): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 5(3): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
 <a id="DLM217947"></a>
 
-#### 6 Balance-sheet and audit.
+#### 6 Annual accounts of Maori Purposes Fund
 
-At the close of each financial year the Native Trustee shall cause to be prepared statements showing in respect of the Fund for that year the total receipts and payments and the income and expenditure, together with a balance-sheet showing the assets and liabilities of the Board. Such statements and balance-sheet shall be audited by the Audit Office.
+At the close of each financial year the Māori Trustee shall cause to be prepared in respect of the Fund a revenue account for that year, together with a statement of financial position showing the assets and liabilities of the Board. That account and statement of financial position shall be audited by the Auditor-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: replaced, on 25 October 1956, by [section 5](../1956/43-maori-purposes-act-1956.md#DLM294764) of the Maori Purposes Act 1956 (1956 No 43).
+- Section 6: amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 6: amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
 
 ### Maori Purposes Fund Board
 
 <a id="DLM217951"></a>
 
-#### 7 Maori Purposes Fund Board established.
+#### 7 Maori Purposes Fund Board established
 
 (1) For the purposes of the administration of the Maori Purposes Fund there is hereby established a Board, to be called the Maori Purposes Fund Board, which shall be a body corporate with perpetual succession and a common seal and shall be capable of holding real and personal property and of doing and suffering all such other acts and things as bodies corporate may lawfully do and suffer.
 
 (2) The Board shall consist of—
 
-- (a) The Native Minister (who shall be the Chairman):
-- (b) The Under-Secretary of the Native Department:
-- (c) The Director of Education:
-- (d) The Director-General of Health:
-- (e) The four members of the House of Representatives representing the Maori race:
-- (f) Not more than four other persons (hereinafter called appointed members) to be appointed by the Governor-General in Council.
+- (a) the Minister of Maori Affairs, who shall be the Chairman:
+- (b) the chief executive of the Ministry of Maori Development:
+- (c) the members of Parliament for the Maori electoral districts:
+- (d) 1 person to be appointed by the Governor-General in Council on the nomination of the New Zealand Maori Council constituted by [section 17](../1962/133-maori-welfare-act-1962.md#DLM341119) of the Maori Community Development Act 1962:
+- (e) not more than 6 other persons to be appointed by the Governor-General in Council.
 
-(3) Any member of the Maori Purposes Fund Control Board as heretofore existing pursuant to section forty-six of the Native Purposes Act, 1931, who is in office immediately before the commencement of this Act by virtue of appointment by the Native Minister shall for all purposes be deemed to be a member of the Board established by this Act, and shall continue in office under this Act until a person is appointed to be his successor under paragraph (*f*) of the last preceding subsection. Any such member may be reappointed pursuant to the said paragraph.
+(3) Any member of the Maori Purposes Fund Control Board as heretofore existing pursuant to [section 46](../1931/32-native-purposes-act-1931.md#DLM210600) of the Maori Purposes Act 1931, who is in office immediately before the commencement of this Act by virtue of appointment by the Minister of Maori Affairs shall for all purposes be deemed to be a member of the Board established by this Act, and shall continue in office under this Act until a person is appointed to be his successor under paragraph (f) of the last preceding subsection. Any such member may be reappointed pursuant to the said paragraph.
 
-(4) Every appointed member of the Board shall, save as hereinafter in this section provided, hold office for a term of three years from the date of his appointment, and shall be eligible for reappointment.
+(4) Every appointed member of the Board shall, save as hereinafter in this section provided, hold office for a term of 3 years from the date of his appointment, and shall be eligible for reappointment.
 
-(5) An appointed member may at any time be removed from office by the Governor-General in Council, and in such case, or in case of his death, or of his resignation by writing under his hand delivered to the Native Minister, his office shall become vacant, and such vacancy shall be filled by appointment by the Governor-General of some person to hold office for the residue of the term for which the person vacating office was appointed.
+(5) An appointed member may at any time be removed from office by the Governor-General in Council, and in such case, or in case of his death, or of his resignation by writing under his hand delivered to the Minister of Maori Affairs, his office shall become vacant, and such vacancy shall be filled by appointment by the Governor-General of some person to hold office for the residue of the term for which the person vacating office was appointed.
 
-(6) The members of the Board shall be paid out of the Fund Account such travelling-allowances and travelling-expenses as are prescribed by regulations in that behalf under this Act:
+(6) There shall be paid out of the Fund Account to the members of the Board (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
 
-Provided that no greater sum than one hundred pounds shall be so paid out of the Fund Account in any financial year without the approval of the Native Minister first had and obtained.
+<details><summary>Amendment history</summary>
+
+- Section 7(2): replaced, on 14 December 1979, by [section 15(1)](../1979/136-maori-purposes-act-1979.md#DLM35620) of the Maori Purposes Act 1979 (1979 No 136).
+- Section 7(2)(b): replaced, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 7(2)(c): replaced, on 11 April 2001, by [section 3](../2001/13-maori-purposes-fund-amendment-act-2001.md#DLM90122) of the Maori Purposes Fund Amendment Act 2001 (2001 No 13).
+- Section 7(3): amended, on 27 November 1947, pursuant to [section 3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 7(3): amended, on 27 November 1947, pursuant to [section 9(1)(b)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 7(5): amended, on 27 November 1947, pursuant to [section 3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 7(6): replaced, on 1 April 1952, by [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
+
+</details>
 
 <a id="DLM217956"></a>
 
-#### 8 Contracts of Board.
+#### 8 Contracts of Board
 
 (1) Any contract which, if made between private persons, must be by deed, shall, when made by the Board, be in writing under the common seal of the Board.
 
@@ -125,15 +182,15 @@ Provided that no greater sum than one hundred pounds shall be so paid out of the
 
 <a id="DLM217957"></a>
 
-#### 9 Meetings of the Board.
+#### 9 Meetings of the Board
 
-(1) The Board shall in each year hold an annual meeting in Wellington, in accordance with the next succeeding subsection, and shall from time to time hold ordinary meetings for the transaction of its business at such times and places as the Board itself by resolution or the Chairman from time to time determines, and shall hold special meetings on requisition by not less than two members of the Board stating the nature of the business proposed to be transacted. No decision of the Board shall be given otherwise than by resolution passed at the annual meeting or at an ordinary or special meeting as aforesaid.
+(1) The Board shall in each year hold an annual meeting in Wellington, in accordance with the next succeeding subsection, and shall from time to time hold ordinary meetings for the transaction of its business at such times and places as the Board itself by resolution or the Chairman from time to time determines, and shall hold special meetings on requisition by not less than 2 members of the Board stating the nature of the business proposed to be transacted. No decision of the Board shall be given otherwise than by resolution passed at the annual meeting or at an ordinary or special meeting as aforesaid.
 
-(2) If Parliament is in session in the month of July in any year, the annual meeting shall be held in that month or in the month of August; if Parliament is not in session in the month of July in any year, the annual meeting shall be held within one month after the commencement of the next ensuing session.
+(2) If Parliament is in session in July in any year, the annual meeting shall be held in that month or in August; if Parliament is not in session in July in any year, the annual meeting shall be held within 1 month after the commencement of the next ensuing session.
 
-(3) At all meetings of the Board five members shall constitute a quorum.
+(3) At all meetings of the Board 5 members shall constitute a quorum.
 
-(4) In the absence of the Native Minister from any meeting of the Board, the members present shall appoint one of their number to be the Chairman for that meeting.
+(4) In the absence of the Minister of Maori Affairs from any meeting of the Board, the members present shall appoint one of their number to be the Chairman for that meeting.
 
 (5) The Chairman shall have a deliberative vote and in case of an equality of votes shall also have a casting vote.
 
@@ -141,62 +198,114 @@ Provided that no greater sum than one hundred pounds shall be so paid out of the
 
 (7) No act or proceeding of the Board shall be deemed to be invalid by reason of any vacancy in the membership thereof at the time of such act or proceeding or by reason of the fact that any person may have acted as a member of the Board after the vacation of his office.
 
+(8) Notwithstanding the provisions of subsection (1), a resolution in writing, signed or assented to by letter or telegram by such number of members of the Board as constitutes a quorum thereof, shall be as valid and effectual as if it had been passed at a duly called and constituted meeting:
+
+provided that no such resolution shall have effect unless notice in writing of the proposed resolution has been given to each member of the Board at least 14 days before the resolution is to become effective and that each resolution passed in accordance with this subsection shall be laid before the Board at the annual meeting next following the date of the passing of the resolution.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4): amended, on 27 November 1947, pursuant to [section 3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 9(8): inserted, on 24 October 1957, by [section 8](../1957/81-maori-purposes-act-1957.md#DLM310729) of the Maori Purposes Act 1957 (1957 No 81).
+
+</details>
+
 <a id="DLM217960"></a>
 
-#### 10 Powers of Board with respect to land and chattels.
+#### 10 Powers of Board with respect to land and chattels
 
 (1) In connection with the administration of the Fund the Board may—
 
-- (a) Acquire land or any interest in land or any chattels by way of purchase, gift, or otherwise howsoever:
-- (b) Sell or otherwise dispose of any land or interest in land or any chattels acquired by it:
-- (c) Expend moneys of the Fund on the maintenance and improvement of any land or buildings owned or otherwise held by it, or for the payment of interest or other charges on any land or other property:
-- (d) Agree to any land vested in it being subject to any consolidation or development scheme under the Native Land Act, 1931, or any other Act relating to Native land or other land held or administered for the use or benefit of Natives.
+- (a) acquire land or any interest in land or any chattels by way of purchase, gift, or otherwise howsoever:
+- (b) sell or otherwise dispose of any land or interest in land or any chattels acquired by it:
+- (c) expend moneys of the Fund on the maintenance and improvement of any land or buildings owned or otherwise held by it, or for the payment of interest or other charges on any land or other property:
+- (d) agree to any land vested in it being subject to any consolidation or development scheme under the Maori Land Act 1931 or any other Act relating to Maori land or other land held or administered for the use or benefit of Maori.
 
-(2) All moneys required by the Board for the purpose of exercising any of the powers conferred by the last preceding subsection shall be payable out of moneys belonging to the Fund, and all moneys received by the Board from the exercise of any such powers shall become moneys of the Fund and be paid into the Native Trustee’s Account to the credit of the Fund Account.
+(2) All moneys required by the Board for the purpose of exercising any of the powers conferred by the last preceding subsection shall be payable out of moneys belonging to the Fund, and all moneys received by the Board from the exercise of any such powers shall become moneys of the Fund and be paid into the Māori Trustee's Account to the credit of the Fund Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(d): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 10(1)(d): amended, on 27 November 1947, pursuant to [section 4(1)](../1947/59-maori-purposes-act-1947.md#DLM245847) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 10(2): amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
+<a id="DLM217964"></a>
+
+#### 10A Investment of Maori Purposes Fund
+
+The Board may, from time to time, invest any money of the Fund in any investments for the time being authorised by law for the investment of trust funds.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 24 October 1957, by [section 9](../1957/81-maori-purposes-act-1957.md#DLM310730) of the Maori Purposes Act 1957 (1957 No 81).
+
+</details>
 
 <a id="DLM217966"></a>
 
-#### 11 Expenditure of moneys of the Fund.
+#### 11 Expenditure of moneys of the Fund
 
-(1) In addition to any powers specifically conferred on it by this Act with respect to the Fund the Board may from time to time expend moneys of the Fund for all or any of the following purposes, namely:—
+(1) In addition to any powers specifically conferred on it by this Act with respect to the Fund the Board may from time to time expend moneys of the Fund for all or any of the following purposes, namely:
 
-- (a) For the promotion of the health of Natives—
-  - (i) By installing, or making grants towards the cost of installing, water-supplies, sanitation-works, and drainage in Native settlements:
-  - (ii) By promoting, carrying out, subsidizing, or making grants or loans for the housing of Natives:
-  - (iii) By providing, subsidizing, or making grants for medical, nursing, and dental services:
-  - (iv) By making grants or loans to any associations or bodies of persons formed for promoting or conserving in any way, either alone or in conjunction with other objects, the health and physical well-being of Natives:
-- (b) For the promotion of the social and economic welfare of Natives—
-  - (v) By making grants or loans towards the cost of the construction, establishment, management, maintenance, repair, or improvement of Maori meeting-houses, villages, or maraes:
-  - (vi) By promoting tribal and other meetings and the interchange of visits, and by other means endeavouring to bring about and maintain friendly relations among Natives and between the Maori people and cognate races of the Pacific Ocean:
-  - (vii) By making grants or loans to groups or associations of Natives for tribal purposes:
-  - (viii) By developing or subsidizing or making grants or loans for farming or other industries:
-- (c) For the promotion of the education of Natives in all its aspects—
-  - (ix) By establishing or assisting in the establishment of and equipping, managing, and conducting schools, or by financial assistance or grants of equipment or material to established schools, or other educational institutions, or by grants to funds established or bodies formed for the promotion of the education of Natives:
-  - (x) By founding and maintaining scholarships, exhibitions, bursaries, and other like means of enabling Natives to secure the benefits of education:
-- (d) For the encouragement and teaching of Maori arts and crafts—
-  - (xi) By the establishment of a school or schools of Maori art or other institutions for the study of the arts and crafts as known to and practised by the Maori people:
-  - (xii) By making grants to any school or class established or formed for the purpose of giving instruction in or encouraging the practice of Maori arts and crafts:
-  - (xiii) By acquiring specimens of and books or publications connected with Maori arts and crafts:
-  - (xiv) By printing or reprinting and publishing any books or papers dealing with or containing any reference to Maori arts and crafts:
-  - (xv) By adequately housing and otherwise safeguarding and maintaining all specimens of Maori arts and crafts acquired by it and all Maori antiquities and other things entrusted to its custody by the owners thereof, and any other articles belonging to or in the custody of the Board:
-- (e) For research into the arts and crafts, language, customs, traditions, and history of the Maori and cognate races of the Pacific Ocean, and the preservation of the Maori language—
-  - (xvi) By printing and publishing any book, paper, matter, record, or other document, drawing, sketch, photograph, or other pictorial record:
-  - (xvii) By purchasing books, periodicals, manuscripts, drawings, sketches, paintings, photographs, carvings, and other articles:
-  - (xviii) By securing phonographic and other records of Maori and Polynesian songs and chants, and of their language:
-  - (xix) By financially assisting in such manner as it thinks fit any publication wherever published, or any society or person in New Zealand or elsewhere engaged in any matter to which this paragraph relates:
-  - (xx) By organizing and equipping and conducting, or by assisting in or contributing towards the cost of organizing, equipping, and conducting, any expedition to any part of New Zealand or to any island in the Pacific Ocean for the investigation of the life, customs, history, traditions, arts and crafts, work, and language of the native inhabitants, and the collection of records relating thereto.
+- (a) for the promotion of the health of Maori—
+  - (i) by installing, or making grants towards the cost of installing, water supplies, sanitation works, and drainage in Maori settlements:
+  - (ii) by promoting, carrying out, subsidising, or making grants or loans for the housing of Maori:
+  - (iii) by providing, subsidising, or making grants for medical, nursing, and dental services:
+  - (iv) by making grants or loans to any associations or bodies of persons formed for promoting or conserving in any way, either alone or in conjunction with other objects, the health and physical well-being of Maori:
+- (b) for the promotion of the social and economic welfare of Maori—
+  - (v) by making grants or loans towards the cost of the construction, establishment, management, maintenance, repair, or improvement of Maori meeting houses, villages, or maraes:
+  - (vi) by promoting tribal and other meetings and the interchange of visits, and by other means endeavouring to bring about and maintain friendly relations among Maori and between the Maori people and cognate races of the Pacific Ocean:
+  - (vii) by making grants or loans to groups or associations of Maori for tribal purposes:
+  - (viii) by developing or subsidising or making grants or loans for farming or other industries:
+- (c) for the promotion of the education of Maori in all its aspects—
+  - (ix) by establishing or assisting in the establishment of and equipping, managing, and conducting schools, or by financial assistance or grants of equipment or material to established schools, or other educational institutions, or by grants to funds established or bodies formed for the promotion of the education of Maori:
+  - (x) by founding and maintaining scholarships, exhibitions, bursaries, and other like means of enabling Maori to secure the benefits of education:
+- (d) for the encouragement and teaching of Maori arts and crafts—
+  - (xi) by the establishment of a school or schools of Maori art or other institutions for the study of the arts and crafts as known to and practised by the Maori people:
+  - (xii) by making grants to any school or class established or formed for the purpose of giving instruction in or encouraging the practice of Maori arts and crafts:
+  - (xiii) by acquiring specimens of and books or publications connected with Maori arts and crafts:
+  - (xiv) by printing or reprinting and publishing any books or papers dealing with or containing any reference to Maori arts and crafts:
+  - (xv) by adequately housing and otherwise safeguarding and maintaining all specimens of Maori arts and crafts acquired by it and all Maori antiquities and other things entrusted to its custody by the owners thereof, and any other articles belonging to or in the custody of the Board:
+- (e) for research into the arts and crafts, language, customs, traditions, and history of the Maori and cognate races of the Pacific Ocean, and the preservation of the Maori language—
+  - (xvi) by printing and publishing any book, paper, matter, record, or other document, drawing, sketch, photograph, or other pictorial record:
+  - (xvii) by purchasing books, periodicals, manuscripts, drawings, sketches, paintings, photographs, carvings, and other articles:
+  - (xviii) by securing phonographic and other records of Maori and Polynesian songs and chants, and of their language:
+  - (xix) by financially assisting in such manner as it thinks fit any publication wherever published, or any society or person in New Zealand or elsewhere engaged in any matter to which this paragraph relates:
+  - (xx) by organising and equipping and conducting, or by assisting in or contributing towards the cost of organising, equipping, and conducting, any expedition to any part of New Zealand or to any island in the Pacific Ocean for the investigation of the life, customs, history, traditions, arts and crafts, work, and language of the native inhabitants, and the collection of records relating thereto.
 
 (2) Where the Board establishes or manages or conducts any school or other institution as aforesaid, or carries out any work, it may, for the purposes thereof, from time to time appoint such instructors and other officers and servants as it thinks fit, and may fix fees to be paid for instruction in, and make rules for the conduct and management of, such school or other institution.
 
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(a): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(a)(i): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(a)(ii): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(a)(iv): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(b): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(b)(vi): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(b)(vii): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(c): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(c)(ix): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 11(1)(c)(x): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
 <a id="DLM217968"></a>
 
-#### 12 Local authorities and other public bodies, trustees and other bodies, and persons may make donations, &c., to Board.
+#### 12 Local authorities and other public bodies, trustees and other bodies, and persons may make donations, etc, to Board
 
-Any local authority or other public body, any company or other incorporated body, any unincorporated body of persons, any trustee or trustees (including the Native Trustee), or any other person may, unless expressly prohibited by any Act or instrument of trust affecting it, him, or them, make to the Board, and the Board may accept, donations or gifts of land or any interest in land, money, or chattels for the purpose of aiding the Board in carrying out its functions under this Act, or may place in the custody of the Board any specimens of Maori arts and crafts or any Maori antiquities or any books, papers, or documents, or paintings, sketches, drawings, photographs, carvings, or other pictorial records.
+Any local authority or other public body, any company or other incorporated body, any unincorporated body of persons, any trustee or trustees (including the Māori Trustee), or any other person may, unless expressly prohibited by any Act or instrument of trust affecting it, him, or them, make to the Board, and the Board may accept, donations or gifts of land or any interest in land, money, or chattels for the purpose of aiding the Board in carrying out its functions under this Act, or may place in the custody of the Board any specimens of Maori arts and crafts or any Maori antiquities or any books, papers, or documents, or paintings, sketches, drawings, photographs, carvings, or other pictorial records.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 27 November 1947, pursuant to [section 5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM217970"></a>
 
-#### 13 Board may appoint committees for particular purposes.
+#### 13 Board may appoint committees for particular purposes
 
 (1) The Board may from time to time appoint, discharge, alter, continue, or reconstitute standing or special committees, and may refer to such committees any matters for consideration or inquiry or management or regulation; and, subject to and within the limits prescribed by regulations in that behalf, may delegate to any such committee any of the powers or duties of the Board.
 
@@ -206,38 +315,124 @@ Any local authority or other public body, any company or other incorporated body
 
 <a id="DLM217972"></a>
 
-#### 14 Annual report, &c.
+#### 14 Annual report, etc
 
-(1) The Board shall in each financial year cause to be prepared a report of its operations and commitments during the preceding financial year, together with an estimate of the moneys that will be required by it for expenditure during such first-mentioned year, and such report and estimate and the audited statements and balance-sheet mentioned in section six hereof shall be laid before and considered by the Board at its annual meeting.
+(1) The Board shall in each financial year cause to be prepared a report of its operations and commitments during the preceding financial year, together with an estimate of the moneys that will be required by it for expenditure during such first-mentioned year, and such report and estimate and the audited statements and statement of financial position mentioned in [section 6](#DLM217947) shall be laid before and considered by the Board at its annual meeting.
 
-(2) Within fourteen days after the annual meeting all such documents as aforesaid shall be laid before both Houses of Parliament, if Parliament is then in session, and if not, then within fourteen days after the commencement of the next ensuing session.
+(2) Within 14 days after the annual meeting all such documents as aforesaid shall be laid before the House of Representatives, if Parliament is then in session, and if not, then within 14 days after the commencement of the next ensuing session.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 14(2): amended, on 1 January 1951, pursuant to [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md) of the Legislative Council Abolition Act 1950 (1950 No 3).
+
+</details>
 
 <a id="DLM217975"></a>
 
-#### 15 Regulations.
+#### 15 Regulations
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a) Prescribing the records to be kept by the Board and the form of such records, and regulating the keeping of such records:
-- (b) Regulating the keeping of accounts and other records of moneys received into and paid out of the Fund Account, and generally regulating expenditure by the Board:
-- (c) Fixing the travelling-allowances and travelling-expenses that may be paid to members of the Board:
-- (d) Regulating the procedure of the Board:
-- (e) Regulating the delegation of powers and duties by the Board to committees, and fixing the limits of such delegation:
-- (f) Prescribing the terms and conditions of any loans granted by the Board pursuant to section eleven hereof:
-- (g) Prescribing all such other matters as may be deemed necessary or expedient for the purpose of giving full effect to this Act or for which regulations may be contemplated by this Act.
+- (a) prescribing the records to be kept by the Board and the form of such records, and regulating the keeping of such records:
+- (b) regulating the keeping of accounts and other records of moneys received into and paid out of the Fund Account, and generally regulating expenditure by the Board:
+- (c) fixing the travelling allowances and travelling expenses that may be paid to members of the Board:
+- (d) regulating the procedure of the Board:
+- (e) regulating the delegation of powers and duties by the Board to committees, and fixing the limits of such delegation:
+- (f) prescribing the terms and conditions of any loans granted by the Board pursuant to [section 11](#DLM217966):
+- (g) prescribing all such other matters as may be deemed necessary or expedient for the purpose of giving full effect to this Act or for which regulations may be contemplated by this Act.
 
-(2) All regulations made under the authority of this section shall be published in the *Gazette* and within fourteen days thereafter shall be laid before both Houses of Parliament, if Parliament is then in session, and if not, then within fourteen days after the commencement of the next ensuing session.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
+
+</details>
 
 <a id="DLM217979"></a>
 
-#### 16 Repeals, abolition of Boards, and savings.
+#### 16 Repeals, abolition of boards, and savings
 
-(1) Sections forty-six, forty-seven, and forty-eight of the Native Purposes Act, 1931, are hereby repealed.
+(1) [Sections 46](../1931/32-native-purposes-act-1931.md#DLM210600), [47](../1931/32-native-purposes-act-1931.md#DLM210602), and [48](../1931/32-native-purposes-act-1931.md#DLM210604) of the Maori Purposes Act 1931 are hereby repealed.
 
 (2) The Maori Purposes Fund Control Board, the Board of Maori Ethnological Research, and the Maori Arts and Crafts Board, as respectively constituted under those sections, are hereby dissolved.
 
-(3) All real and personal property of the said Boards (other than moneys thereof declared by section three hereof to form part of the Fund) shall on the commencement of this Act vest in the Board established by this Act without conveyance or assignment for the estate and interest of the said Boards therein, subject to all liabilities, charges, obligations, or trusts affecting that property, and all the contracts, debts, and liabilities of any of those Boards shall become the contracts, debts, and liabilities of the Board.
+(3) All real and personal property of the said boards (other than moneys thereof declared by [section 3](#DLM217939) to form part of the Fund) shall on the commencement of this Act vest in the Board established by this Act without conveyance or assignment for the estate and interest of the said boards therein, subject to all liabilities, charges, obligations, or trusts affecting that property, and all the contracts, debts, and liabilities of any of those boards shall become the contracts, debts, and liabilities of the Board.
 
-(4) All regulations heretofore made under any of the enactments repealed by this section, and all acts done and all payments heretofore made or authorized to be made by any of the said Boards or by any other person in exercise or intended exercise of any power conferred by any such regulations, shall for all purposes be deemed to have been lawfully made or done or authorized, as the case may be, and the Board established by this Act may make any such payment so authorized but not made at the commencement of this Act.
+(4) All regulations heretofore made under any of the enactments repealed by this section, and all acts done and all payments heretofore made or authorised to be made by any of the said boards or by any other person in exercise or intended exercise of any power conferred by any such regulations, shall for all purposes be deemed to have been lawfully made or done or authorised, as the case may be, and the Board established by this Act may make any such payment so authorised but not made at the commencement of this Act.
 
-(5) All moneys required by the Board for the purpose of discharging its obligations under any contract or of meeting any debts or discharging any liabilities transferred to it as aforesaid, or of making any payment authorized by the last preceding subsection, shall be payable out of the Fund Account.
+(5) All moneys required by the Board for the purpose of discharging its obligations under any contract or of meeting any debts or discharging any liabilities transferred to it as aforesaid, or of making any payment authorised by the last preceding subsection, shall be payable out of the Fund Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 27 November 1947, pursuant to [section 9(1)(b)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Maori Purposes Fund Act 1934–35. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Maori Purposes Fund Amendment Act 2001](../2001/13-maori-purposes-fund-amendment-act-2001.md#DLM90116) (2001 No 13)
+
+Public Audit Act 2001 (2001 No 10): [section 52](../2001/10-public-audit-act-2001.md#DLM88956)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Ministry of Maori Development Act 1991 (1991 No 145): [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Maori Purposes Act 1979 (1979 No 136): [section 15(1)](../1979/136-maori-purposes-act-1979.md#DLM35620)
+
+Maori Purposes Act 1957 (1957 No 81): [sections 8](../1957/81-maori-purposes-act-1957.md#DLM310729), [9](../1957/81-maori-purposes-act-1957.md#DLM310730)
+
+Maori Purposes Act 1956 (1956 No 43): [section 5](../1956/43-maori-purposes-act-1956.md#DLM294764)
+
+Fees and Travelling Allowances Act 1951 (1951 No 79): [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982)
+
+Legislative Council Abolition Act 1950 (1950 No 3): [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/3-legislative-council-abolition-act-1950.md)
+
+Maori Purposes Act 1947 (1947 No 59): [sections 2](../1947/59-maori-purposes-act-1947.md#DLM245843), [3(2)](../1947/59-maori-purposes-act-1947.md#DLM245844), [4(1)](../1947/59-maori-purposes-act-1947.md#DLM245847), [5(3)](../1947/59-maori-purposes-act-1947.md#DLM245849), [9(1)(b), (d)](../1947/59-maori-purposes-act-1947.md#DLM245856)
