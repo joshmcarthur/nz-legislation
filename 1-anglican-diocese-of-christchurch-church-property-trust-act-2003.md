@@ -9,11 +9,17 @@ assent: "2003-05-05"
 
 # Anglican (Diocese of Christchurch) Church Property Trust Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/private/2003/1/en/2003-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/private/2003/1/en/2003-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 May 2003
 
 **Assent:** 5 May 2003
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM2274101"></a>
 
@@ -26,12 +32,10 @@ assent: "2003-05-05"
 (3) It is desirable to—
 
 - (a) consolidate and amend the enactments relating to the trustees; and
-- (b) widen the trustees’ powers of investment; and
-- (c) apply the variation of trusts provisions in the Anglican Church Trusts Act 1981 to trusts under this Act:
+- (b) widen the trustees' powers of investment; and
+- (c) apply the variation of trusts provisions in the [Anglican Church Trusts Act 1981](../1981/5-anglican-church-trusts-act-1981.md#DLM110087) to trusts under this Act:
 
-(4) The objects of this Act cannot be achieved without legislation:
-
-The Parliament of New Zealand therefore enacts as follows:
+(4) The objects of this Act cannot be achieved without legislation.
 
 <a id="DLM121658"></a>
 
@@ -55,17 +59,15 @@ This Act comes into force on 1 October 2003.
 
 The purpose of this Act is to—
 
-- (a) consolidate and amend the Church Property Trust Ordinance 1854(C) and the Church Property Trust (Canterbury) Act 1879 and their amendments; and
+- (a) consolidate and amend the Church Property Trust Ordinance 1854 (C) and the Church Property Trust (Canterbury) Act 1879 and their amendments; and
 - (b) widen the investment powers of trustees who hold real and personal property on trusts relating to the Anglican Diocese of Christchurch; and
-- (c) apply the variation of trusts provisions in the Anglican Church Trusts Act 1981 to trusts under this Act.
+- (c) apply the variation of trusts provisions in the [Anglican Church Trusts Act 1981](../1981/5-anglican-church-trusts-act-1981.md#DLM110087) to trusts under this Act.
 
 <a id="DLM121662"></a>
 
 #### 4 Interpretation
 
-In this Act, unless the context otherwise requires, —
-
-**Church** means the Anglican Church of Aotearoa, New Zealand and Polynesia
+In this Act, unless the context otherwise requires,—
 
 **appointed trustees** means trustees appointed by the Synod under a power conferred by an Act or an instrument
 
@@ -77,7 +79,9 @@ In this Act, unless the context otherwise requires, —
 
 **Cathedral** means Christchurch Cathedral in Cathedral Square in Christchurch
 
-**Church Property Trustees** means the Church Property Trustees constituted a body politic and corporate by section 2 of the Church Property Trust Ordinance 1854(C), and continued by section 5(3)
+**Church** means the Anglican Church of Aotearoa, New Zealand and Polynesia
+
+**Church Property Trustees** means the Church Property Trustees constituted a body politic and corporate by section 2 of the Church Property Trust Ordinance 1854 (C), and continued by section 5(3)
 
 **committee** means a committee of, and appointed by, the Church Property Trustees
 
@@ -110,7 +114,7 @@ In this Act, unless the context otherwise requires, —
 **parish**—
 
 - (a) means a parish of the diocese; and
-- (b) in sections 21 to 30 includes a ministry unit and a mission unit
+- (b) in [sections 21 to 30](#DLM121936) includes a ministry unit and a mission unit
 
 **property**—
 
@@ -121,14 +125,14 @@ In this Act, unless the context otherwise requires, —
 
 **sale** includes exchange
 
-**spouse** includes a de facto partner as defined in section 2C of the Property (Relationships) Act 1976
+**spouse** includes a de facto partner as defined in [section 2C](../../public/1976/166-matrimonial-property-act-1976.md#DLM441110) of the Property (Relationships) Act 1976
 
 **standing committee** means the group of persons appointed by the Synod under Part E of the constitution as the standing committee
 
 **Synod**—
 
 - (a) means the Synod of the diocese; and
-- (b) for the purposes of Parts 3, 4, and 5, includes the standing committee if the Synod is not in session
+- (b) for the purposes of [Parts 3](#DLM121925), [4](#DLM121946), and [5](#DLM121954), includes the standing committee if the Synod is not in session
 
 **trust deed**—
 
@@ -152,9 +156,9 @@ In this Act, unless the context otherwise requires, —
 
 (2) The Church Property Trustees continues to be a body corporate with perpetual succession and a common seal.
 
-(3) The Church Property Trustees is the same body of that name existing immediately before the commencement of this Act under the Church Property Trust Ordinance 1854(C).
+(3) The Church Property Trustees is the same body of that name existing immediately before the commencement of this Act under the Church Property Trust Ordinance 1854 (C).
 
-1854(C) No 4 s 2
+1854 No 4 (C) s 2
 
 <a id="DLM121917"></a>
 
@@ -164,17 +168,17 @@ In this Act, unless the context otherwise requires, —
 
 (2) Subsection (1) applies despite anything in any other Act or in any instrument creating or relating to the trusts on which trust property is held.
 
-1854(C) No 4 s 2
+1854 No 4 (C) s 2
 
 <a id="DLM121918"></a>
 
 #### 7 Powers of Church Property Trustees
 
-(1) For the purpose of carrying out its function, the Church Property Trustees may exercise the powers set out in Schedule 1 and in the Trustee Act 1956.
+(1) For the purpose of carrying out its function, the Church Property Trustees may exercise the powers set out in [Schedule 1](#DLM121973) and in the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
 
 (2) The Church Property Trustees must exercise its powers subject to any authorisations that this Act requires to be given by the Synod or other body or person.
 
-1859(C) No 6 s 1
+1859 No 6 (C) s 1
 
 <a id="DLM121919"></a>
 
@@ -197,8 +201,8 @@ In this Act, unless the context otherwise requires, —
 (5) The following persons must not be elected as a trustee—
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is subject to a property order under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988:
-- (c) A person who has been convicted of a criminal offence.
+- (b) a person who is subject to a property order under [section 30](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
+- (c) a person who has been convicted of a criminal offence.
 
 (6) A trustee may resign by writing addressed to the Bishop and delivered to the office of the diocese.
 
@@ -208,7 +212,7 @@ In this Act, unless the context otherwise requires, —
 
 (9) A trustee appointed under subsection (7) holds office only until the next Synod following his or her appointment, but is eligible for re-election.
 
-1867(C) No 12 ss 5, 6, 8
+1867 No 12 (C) ss 5, 6, 8
 
 <a id="DLM121920"></a>
 
@@ -216,7 +220,7 @@ In this Act, unless the context otherwise requires, —
 
 In carrying out its function, the Church Property Trustees must comply with all canon and ecclesiastical laws and regulations that, under the authority of the Synod, apply to the administration of trust property.
 
-1867(C) No 12 s 12
+1867 No 12 (C) s 12
 
 <a id="DLM121921"></a>
 
@@ -237,15 +241,15 @@ In carrying out its function, the Church Property Trustees must comply with all 
 
 (4) The financial statements must be audited by a person appointed for that purpose by the Church Property Trustees.
 
-(5) After the financial statements have been audited, the Church Property Trustees must present the financial statements and the auditor’s report on them to the next annual session of the Synod.
+(5) After the financial statements have been audited, the Church Property Trustees must present the financial statements and the auditor's report on them to the next annual session of the Synod.
 
 (6) The financial statements must be published or made available in accordance with any directions given by the Synod.
 
-1867(C) No 12 s 13
+1867 No 12 (C) s 13
 
 <a id="DLM121922"></a>
 
-#### 11 Members’ liabilities and indemnities
+#### 11 Members' liabilities and indemnities
 
 (1) No member of the Church Property Trustees is personally liable for any act or omission of the Church Property Trustees, or of any officer or employee of the Church Property Trustees, done or omitted in good faith in the course of the operations of the Church Property Trustees.
 
@@ -256,7 +260,7 @@ In carrying out its function, the Church Property Trustees must comply with all 
 - (a) any loss or costs incurred by him or her in any proceedings that relate to liability for any act or omission made in good faith in his or her capacity as a member or employee; or
 - (b) any costs incurred by the member or employee in defending or settling any claim or proceeding relating to such liability, not being—
   - (i) criminal liability; or
-  - (ii) liability, —
+  - (ii) liability,—
     - (A) in the case of a member, in respect of a duty imposed by law; or
     - (B) in the case of an employee, in respect of any fiduciary duty owed to the Church Property Trustees.
 
@@ -268,7 +272,7 @@ In carrying out its function, the Church Property Trustees must comply with all 
 - (b) costs incurred by the member or employee in defending or settling any claim or proceedings relating to any such liability; or
 - (c) costs incurred by the member or employee in defending any criminal proceedings in which he or she is acquitted.
 
-1867(C) No 12 s 7
+1867 No 12 (C) s 7
 
 <a id="DLM121923"></a>
 
@@ -281,15 +285,15 @@ In carrying out its function, the Church Property Trustees must comply with all 
 
 (2) A person entering into a transaction with the Church Property Trustees or the appointed trustees is not required to enquire into whether the Church Property Trustees or the appointed trustees have the power or authority to enter into the transaction.
 
-1879 No 4(P) ss 16, 26
+1879 No 4 (P) ss 16, 26
 
 <a id="DLM121924"></a>
 
 #### 13 Further provisions applying to Church Property Trustees
 
-The provisions set out in Schedule 2 apply in respect of the Church Property Trustees.
+The provisions set out in [Schedule 2](#DLM121993) apply in respect of the Church Property Trustees.
 
-1867(C) No 12 ss 10–13
+1867 No 12 (C) ss 10–13
 
 <a id="DLM121925"></a>
 
@@ -301,13 +305,13 @@ The provisions set out in Schedule 2 apply in respect of the Church Property Tru
 
 #### 14 Church Property Trustees to hold Bishopric estate on trust
 
-(1) The Church Property Trustees hold the Bishopric estate on the primary trusts set out in section 15 and on the secondary trusts set out in section 16.
+(1) The Church Property Trustees hold the Bishopric estate on the primary trusts set out in [section 15](#DLM121928) and on the secondary trusts set out in [section 16](#DLM121929).
 
 (2) If the Church Property Trustees must choose between applying the Bishopric estate to the primary trusts or to the secondary trusts, the Church Property Trustees must apply the Bishopric estate to the primary trusts.
 
 (3) In applying the Bishopric estate to the secondary trusts, the Church Property Trustees must comply with any directions of the Synod about the manner, proportion, and times of applying the Bishopric estate to the secondary trusts.
 
-1879 No 4(P) s 7
+1879 No 4 (P) s 7
 
 <a id="DLM121928"></a>
 
@@ -316,18 +320,18 @@ The provisions set out in Schedule 2 apply in respect of the Church Property Tru
 The primary trusts are—
 
 - (a) to hold the capital and the income of the Bishopric estate on trust—
-  - (i) to provide a suitable residence and furnishings for the Bishop and the Bishop’s family; and
+  - (i) to provide a suitable residence and furnishings for the Bishop and the Bishop's family; and
   - (ii) to pay all rates, taxes, repairs, maintenance, and insurances relating to the residence and the land on which it is situated; but
   - (iii) if the Bishop owns a residence, to pay to the Bishop a reasonable housing allowance as determined by the Church Property Trustees:
 - (b) to apply the income of the Bishopric estate—
   - (i) to pay all proper and necessary charges relating to the management of the Bishopric Estate; and
-  - (ii) to pay the Bishop’s salary as approved by the Church Property Trustees; and
-  - (iii) to pay to the New Zealand Anglican Church Pension Fund the appropriate contribution for the Bishop’s pension; and
+  - (ii) to pay the Bishop's salary as approved by the Church Property Trustees; and
+  - (iii) to pay to the New Zealand Anglican Church Pension Fund the appropriate contribution for the Bishop's pension; and
   - (iv) to provide a suitable car for the Bishop and pay the expenses associated with its maintenance and operation; and
-  - (v) to make provision for the Bishop and the Bishop’s spouse to undertake travel as approved by the Church Property Trustees; and
+  - (v) to make provision for the Bishop and the Bishop's spouse to undertake travel as approved by the Church Property Trustees; and
   - (vi) to pay all other expenses appropriate to the office of a bishop.
 
-1879 No 4(P) ss 7–9
+1879 No 4 (P) ss 7–9
 
 <a id="DLM121929"></a>
 
@@ -337,8 +341,8 @@ The secondary trusts are to hold the capital and the income of the Bishopric est
 
 - (a) to augment the annual income of the Bishop:
 - (b) to maintain a fund to be applied—
-  - (i) towards the building, maintenance, enlargement, or replacement of the Bishop’s residence and its furnishings; or
-  - (ii) to providing the Bishop with a housing allowance as determined under section 15(a)(iii):
+  - (i) towards the building, maintenance, enlargement, or replacement of the Bishop's residence and its furnishings; or
+  - (ii) to providing the Bishop with a housing allowance as determined under [section 15(a)(iii)](#DLM121928):
 - (c) to contribute to the stipend and maintenance of assistant bishops in the diocese, of chaplains for the Bishop or assistant bishops, of diocesan employees, and of other clerical or lay assistants as may from time to time be required by the Bishop:
 - (d) to maintain other bishops that—
   - (i) are appointed by the diocese under the authority of the General Synod; and
@@ -348,12 +352,12 @@ The secondary trusts are to hold the capital and the income of the Bishopric est
   - (i) special training for candidates for holy orders; and
   - (ii) post-ordination training for ministers during the first 3 years of their ordained ministries:
 - (g) to pay the expenses and allowances of the Bishop, assistant bishops, and other bishops in connection with travelling in the course of their duties:
-- (h) to pay the travel and removal expenses of a person (including the person’s spouse and family) after his or her acceptance of nomination as—
+- (h) to pay the travel and removal expenses of a person (including the person's spouse and family) after his or her acceptance of nomination as—
   - (i) the Bishop:
   - (ii) assistant bishop:
   - (iii) the bishop of a diocese arising from the subdivision of the diocese.
 
-1879 No 4(P) s 10
+1879 No 4 (P) s 10
 
 ### Dean and Chapter estate
 
@@ -361,13 +365,13 @@ The secondary trusts are to hold the capital and the income of the Bishopric est
 
 #### 17 Church Property Trustees to hold Dean and Chapter estate on trust
 
-(1) The Church Property Trustees hold the Dean and Chapter estate on the primary trusts set out in section 18 and on the secondary trusts set out in section 19.
+(1) The Church Property Trustees hold the Dean and Chapter estate on the primary trusts set out in [section 18](#DLM121932) and on the secondary trusts set out in [section 19](#DLM121933).
 
 (2) If the Church Property Trustees must choose between applying the Dean and Chapter estate to the primary trusts or to the secondary trusts, the Church Property Trustees must apply the Dean and Chapter estate to the primary trusts.
 
 (3) In applying the Dean and Chapter estate to the secondary trusts, the Church Property Trustees must comply with any directions of the Synod about the manner, proportion, and times of applying the Dean and Chapter estate to the secondary trusts.
 
-1879 No 4(P) s 18
+1879 No 4 (P) s 18
 
 <a id="DLM121932"></a>
 
@@ -376,12 +380,12 @@ The secondary trusts are to hold the capital and the income of the Bishopric est
 The primary trusts are to hold the capital and the income of the Dean and Chapter estate on trust—
 
 - (a) to pay all proper and necessary charges relating to the management of the Dean and Chapter estate:
-- (b) to pay the Dean’s salary, pension contribution, and expenses (including travel and removal expenses for the Dean and his family), as approved by the Church Property Trustees after consulting the Cathedral Chapter:
+- (b) to pay the Dean's salary, pension contribution, and expenses (including travel and removal expenses for the Dean and his family), as approved by the Church Property Trustees after consulting the Cathedral Chapter:
 - (c) to provide for—
-  - (i) the purchase, repair, and insurance of, and payment of all rates on, the Dean’s residence and its associated buildings and fences; or
+  - (i) the purchase, repair, and insurance of, and payment of all rates on, the Dean's residence and its associated buildings and fences; or
   - (ii) if the Dean owns a residence, the payment to the Dean of a reasonable housing allowance as determined by the Church Property Trustees.
 
-1879 No 4(P) ss 19, 20
+1879 No 4 (P) ss 19, 20
 
 <a id="DLM121933"></a>
 
@@ -392,7 +396,7 @@ The secondary trusts are to hold the capital and the income of the Dean and Chap
 - (a) to augment the annual income of the Dean:
 - (b) to maintain a fund to be applied to—
   - (i) building, maintaining, enlarging, or replacing the residence for the Dean; or
-  - (ii) providing the Dean with a housing allowance as determined under section 18(c)(ii):
+  - (ii) providing the Dean with a housing allowance as determined under [section 18(c)(ii)](#DLM121932):
 - (c) to maintain the services in, and activities of, the Cathedral:
 - (d) to employ such persons (including choristers) as are required to assist in the preparation and conduct of services:
 - (e) to keep the Cathedral and its precincts in good repair:
@@ -402,7 +406,7 @@ The secondary trusts are to hold the capital and the income of the Dean and Chap
 - (i) to erect and maintain a chapter house or other buildings for the Cathedral Chapter:
 - (j) to erect and maintain 1 or more schools in connection with the Cathedral.
 
-1879 No 4(P) s 21
+1879 No 4 (P) s 21
 
 ### Local endowments
 
@@ -410,9 +414,9 @@ The secondary trusts are to hold the capital and the income of the Dean and Chap
 
 #### 20 Application
 
-Sections 21 to 30 do not apply to the general trust estate.
+[Sections 21 to 30](#DLM121936) do not apply to the general trust estate.
 
-1879 No 4(P) s 35
+1879 No 4 (P) s 35
 
 <a id="DLM121936"></a>
 
@@ -420,7 +424,7 @@ Sections 21 to 30 do not apply to the general trust estate.
 
 Appointed trustees must, after deducting reasonable and proper charges, administer a local endowment for the benefit of the particular parish concerned.
 
-1879 No 4(P) s 23
+1879 No 4 (P) s 23
 
 <a id="DLM121937"></a>
 
@@ -431,13 +435,13 @@ Appointed trustees must, after deducting reasonable and proper charges, administ
 - (a) first, for the benefit of the vicar and clergy licensed by the Bishop to the parish in which the glebe land is situated; and
 - (b) second, for the benefit of the parish.
 
-1879 No 4(P) s 24
+1879 No 4 (P) s 24
 
 <a id="DLM121938"></a>
 
 #### 23 Meaning of consent
 
-In section 24, **consent** means—
+In [section 24](#DLM121939), **consent** means—
 
 - (a) the written consent of the Synod given by—
   - (i) the president of the Synod; or
@@ -447,15 +451,15 @@ In section 24, **consent** means—
   - (ii) if no such vicar is in office, the Archdeacon of the district in which the parish is situated; and
 - (c) the written consent of—
   - (i) the churchwardens of the parish concerned; or
-  - (ii) the appropriate officers of a Ministry Unit or Mission Unit.
+  - (ii) the appropriate officers of a ministry unit or mission unit.
 
-1879 No 4(P) s 25
+1879 No 4 (P) s 25
 
 <a id="DLM121939"></a>
 
 #### 24 Powers of appointed trustees
 
-(1) Appointed trustees may, with consent, exercise 1 or more of the powers specified in section 7.
+(1) Appointed trustees may, with consent, exercise 1 or more of the powers specified in [section 7](#DLM121918).
 
 (2) The appointed trustees may apply the proceeds arising from exercising the power of sale in relation to a local endowment—
 
@@ -467,9 +471,9 @@ In section 24, **consent** means—
 
 (3) Income from property purchased under subsection (2) may, with the approval of the Synod, be applied to any parochial purpose; and any undistributed income may be accumulated or added to the capital money from which it is derived.
 
-(4) The proceeds of sale of any land originally given or acquired as a site for a church, parsonage, vicarage, or school may be dealt with as a local endowment under section 30, whether or not the property has increased in value to be more than sufficient for the purposes of the Church within the parish concerned.
+(4) The proceeds of sale of any land originally given or acquired as a site for a church, parsonage, vicarage, or school may be dealt with as a local endowment under [section 30](#DLM121945), whether or not the property has increased in value to be more than sufficient for the purposes of the Church within the parish concerned.
 
-1879 No 4(P) ss 25, 28
+1879 No 4 (P) ss 25, 28
 
 <a id="DLM121940"></a>
 
@@ -483,19 +487,19 @@ In section 24, **consent** means—
 
 (4) This section does not apply to the Church Property Trustees acting in their capacity as appointed trustees.
 
-1879 No 4(P) s 56
+1879 No 4 (P) s 56
 
 <a id="DLM121941"></a>
 
 #### 26 Schedule 2 applies to appointed trustees
 
-Schedule 2 applies, with all necessary modifications, to appointed trustees as if a reference in that schedule to “Church Property Trustees” were a reference to “appointed trustees”.
+[Schedule 2](#DLM121993) applies, with all necessary modifications, to appointed trustees as if a reference in that schedule to “Church Property Trustees” were a reference to “appointed trustees”.
 
 <a id="DLM121942"></a>
 
 #### 27 Administration of newly constituted parishes
 
-(1) If the Synod constitutes a new parish that includes part of an existing parish, —
+(1) If the Synod constitutes a new parish that includes part of an existing parish,—
 
 - (a) the Church Property Trustees must, after deducting reasonable costs and charges, administer the local endowments or any part of them situated in the new parish for the benefit of the new parish:
 - (b) the Church Property Trustees must administer any glebe lands that are situated in the new parish—
@@ -505,7 +509,7 @@ Schedule 2 applies, with all necessary modifications, to appointed trustees as i
 
 (2) The proceeds of sale of any property in a local endowment that is situated in the new parish must be held by the Church Property Trustees for the benefit of the new parish.
 
-1879 No 4(P) ss 29, 30
+1879 No 4 (P) ss 29, 30
 
 <a id="DLM121943"></a>
 
@@ -515,19 +519,19 @@ Schedule 2 applies, with all necessary modifications, to appointed trustees as i
 
 (2) Property transferred to the Church Property Trustees under subsection (1) must be held by the Church Property Trustees on the same trusts as the property was held for by the appointed trustees.
 
-(3) The Church Property Trustees may, in relation to property transferred to them under subsection (1), exercise the powers conferred by section 24.
+(3) The Church Property Trustees may, in relation to property transferred to them under subsection (1), exercise the powers conferred by [section 24](#DLM121939).
 
 (4) The transfer of property under subsection (1) does not affect or prejudice any thing lawfully done by the appointed trustees in relation to the property before its transfer.
 
-1879 No 4(P) ss 51, 52, 53
+1879 No 4 (P) ss 51, 52, 53
 
 <a id="DLM121944"></a>
 
 #### 29 Powers not to be exercised if inconsistent with trust deed
 
-Nothing in this Act, including a consent given under section 23, authorises the Synod or appointed trustees to exercise any power in respect of a local endowment in a manner inconsistent with the trust governing the local endowment.
+Nothing in this Act, including a consent given under [section 23](#DLM121938), authorises the Synod or appointed trustees to exercise any power in respect of a local endowment in a manner inconsistent with the trust governing the local endowment.
 
-1879 No 4(P) s 32
+1879 No 4 (P) s 32
 
 <a id="DLM121945"></a>
 
@@ -539,7 +543,7 @@ Nothing in this Act, including a consent given under section 23, authorises the 
 
 (3) Subsection (2) does not apply if the trust deed or other document indicates, expressly or impliedly, that the local endowments were intended to be applied for the exclusive benefit of the particular parish specified in the trust deed, or for some specified purpose within that parish.
 
-1879 No 4(P) s 33
+1879 No 4 (P) s 33
 
 <a id="DLM121946"></a>
 
@@ -560,7 +564,7 @@ Nothing in this Act, including a consent given under section 23, authorises the 
 - (c) property fund:
 - (d) forestry fund.
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121948"></a>
 
@@ -574,13 +578,13 @@ Nothing in this Act, including a consent given under section 23, authorises the 
 
 (4) The rate of interest must be not less than 1% below the average rates of interest from all the investments in the amalgamated fixed interest fund.
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121949"></a>
 
 #### 33 Transfer of trust funds to investment fund
 
-(1) The vicar and churchwardens of a parish or the appropriate officers of a Ministry or Mission Unit may request that any trust funds be amalgamated in an investment fund.
+(1) The vicar and churchwardens of a parish or the appropriate officers of a ministry or mission unit may request that any trust funds be amalgamated in an investment fund.
 
 (2) A request must be in writing and addressed to the Church Property Trustees.
 
@@ -588,20 +592,20 @@ Nothing in this Act, including a consent given under section 23, authorises the 
 
 (4) This section applies subject to any bylaws made by the Synod.
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121950"></a>
 
 #### 34 Church Property Trustees to make annual report on investments
 
-(1) The Church Property Trustees must, in each calendar year, provide to the standing committee a brief report and an audited set of accounts for all the investments under the Church Property Trustees’ control.
+(1) The Church Property Trustees must, in each calendar year, provide to the standing committee a brief report and an audited set of accounts for all the investments under the Church Property Trustees' control.
 
 (2) The Church Property Trustees must deliver a copy of the report and accounts to—
 
 - (a) the Synod; and
-- (b) every parish, Ministry Unit, and trust on whose behalf the Church Property Trustees holds investments.
+- (b) every parish, ministry unit, and trust on whose behalf the Church Property Trustees holds investments.
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121951"></a>
 
@@ -612,7 +616,7 @@ This Act—
 - (a) does not prevent a donor or testator from providing in a gift or trust that the funds or property given or bequeathed must not be included in a specified investment fund:
 - (b) does not override any provision referred to in paragraph (a).
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121952"></a>
 
@@ -624,7 +628,7 @@ This Act—
 
 (3) The Synod may increase the capital of the reserve fund.
 
-(4) The Church Property Trustees must, at the end of each calendar year, transfer from the amalgamated fixed interest fund income account to the reserve fund all the amounts in the amalgamated fixed interest fund income account that have not been distributed to trusts under section 32.
+(4) The Church Property Trustees must, at the end of each calendar year, transfer from the amalgamated fixed interest fund income account to the reserve fund all the amounts in the amalgamated fixed interest fund income account that have not been distributed to trusts under [section 32](#DLM121948).
 
 (5) The net annual income derived from investments in the reserve fund may be applied by the Church Property Trustees, with the agreement of the standing committee, in 1 or more of the following ways:
 
@@ -632,7 +636,7 @@ This Act—
 - (b) to stabilise or increase the income of the amalgamated fixed interest fund:
 - (c) to replace losses of capital in the amalgamated fixed interest fund.
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121953"></a>
 
@@ -640,9 +644,9 @@ This Act—
 
 (1) The Church Property Trustees may exercise their power of investment in relation to money in the reserve fund that is not immediately required for the purposes of the reserve fund.
 
-(2) The Church Property Trustees may, with the approval of the Synod, lend money in the reserve fund that is not immediately required for the purposes of the fund to the general trust estate of the diocese for the purpose of making loans to parishes or Ministry Units.
+(2) The Church Property Trustees may, with the approval of the Synod, lend money in the reserve fund that is not immediately required for the purposes of the fund to the general trust estate of the diocese for the purpose of making loans to parishes or ministry units.
 
-1879 No 4(P) s 57A
+1879 No 4 (P) s 57A
 
 <a id="DLM121954"></a>
 
@@ -654,7 +658,7 @@ This Act—
 
 In this Part, **trustees** means the Church Property Trustees or the appointed trustees, as the case may require.
 
-1879 No 4(P) s 36
+1879 No 4 (P) s 36
 
 <a id="DLM121956"></a>
 
@@ -669,11 +673,11 @@ In this Part, **trustees** means the Church Property Trustees or the appointed t
 
 (3) This section applies subject to the provisions of any other Act about the administration of the reserves or sites.
 
-1879 No 4(P) s 36
+1879 No 4 (P) s 36
 
 <a id="DLM121957"></a>
 
-#### 40 Trustees’ powers in respect of certain closed cemeteries
+#### 40 Trustees' powers in respect of certain closed cemeteries
 
 (1) This section applies to reserves and sites that—
 
@@ -685,13 +689,13 @@ In this Part, **trustees** means the Church Property Trustees or the appointed t
 
 (3) However, the trustees must not exercise any of those powers without first obtaining the consent of the Synod to do so.
 
-1879 No 4(P) s 37
+1879 No 4 (P) s 37
 
 <a id="DLM121958"></a>
 
 #### 41 Application of income from sites and reserves
 
-(1) This section applies to the reserves and sites that sections 39 and 40 apply to.
+(1) This section applies to the reserves and sites that [sections 39](#DLM121956) and [40](#DLM121957) apply to.
 
 (2) The trustees must hold and apply the following for the general purposes of the Church within the diocese in such manner and proportions as the Synod directs:
 
@@ -700,17 +704,17 @@ In this Part, **trustees** means the Church Property Trustees or the appointed t
 - (c) any rent or income derived from the reserves and sites or land substituted for them:
 - (d) any securities, investments, and property in which the proceeds of sale of any reserve or site have been invested.
 
-(3) This section is subject to section 42.
+(3) This section is subject to [section 42](#DLM121959).
 
-1879 No 4(P) s 38
+1879 No 4 (P) s 38
 
 <a id="DLM121959"></a>
 
 #### 42 Power to vary application of income
 
-The Synod may direct the trustees to vary the application of the rent or income specified in section 41(2)(c).
+The Synod may direct the trustees to vary the application of the rent or income specified in [section 41(2)(c)](#DLM121958).
 
-1879 No 4(P) s 39
+1879 No 4 (P) s 39
 
 <a id="DLM121960"></a>
 
@@ -720,17 +724,17 @@ The Synod may direct the trustees to vary the application of the rent or income 
 
 (2) However, the trustees must not exercise the power under subsection (1) without first obtaining the consent of the Synod.
 
-1879 No 4(P) s 39
+1879 No 4 (P) s 39
 
 <a id="DLM121961"></a>
 
-#### 44 Trustees’ powers under this Part exercisable despite trusts
+#### 44 Trustees' powers under this Part exercisable despite trusts
 
 (1) The powers of the trustees under this Part are exercisable even though the reserves and sites are held on trust for the benefit and use of 1 or more particular parishes.
 
 (2) On the exercise by the trustees of a power under this Part, the trusts, objects, intents, and purposes declared by a trust deed or other document transferring or bequeathing the reserves and sites on which they are held come to an end and cease to have any force or effect.
 
-1879 No 4(P) s 41
+1879 No 4 (P) s 41
 
 <a id="DLM121962"></a>
 
@@ -743,11 +747,11 @@ The Synod may direct the trustees to vary the application of the rent or income 
 - (a) has been consecrated; or
 - (b) has been closed under an Act.
 
-1879 No 4(P) s 42
+1879 No 4 (P) s 42
 
 <a id="DLM121963"></a>
 
-#### 46 Trustees’ powers in respect of burial places in unused or closed cemeteries
+#### 46 Trustees' powers in respect of burial places in unused or closed cemeteries
 
 (1) This section applies to reserves or sites that—
 
@@ -757,17 +761,17 @@ The Synod may direct the trustees to vary the application of the rent or income 
 (2) The trustees may exercise the powers under this Part in relation to a burial place or plot set apart or purchased in a reserve or site if—
 
 - (a) the trustees have paid or tendered payment of the money to the persons entitled to it, being the money paid or expended on the burial place or plot; and
-- (b) the Synod agrees to the exercise of the trustees’ powers.
+- (b) the Synod agrees to the exercise of the trustees' powers.
 
-1879 No 4(P) ss 43, 44
+1879 No 4 (P) ss 43, 44
 
 <a id="DLM121964"></a>
 
 #### 47 Discharge of claims in respect of burial places
 
-After payment or tender of payment of money to a person under section 46(2)(a), the trustees are discharged from all claims in respect of the burial place or plot concerned.
+After payment or tender of payment of money to a person under [section 46(2)(a)](#DLM121963), the trustees are discharged from all claims in respect of the burial place or plot concerned.
 
-1879 No 4(P) s 45
+1879 No 4 (P) s 45
 
 <a id="DLM121965"></a>
 
@@ -775,7 +779,7 @@ After payment or tender of payment of money to a person under section 46(2)(a), 
 
 No person dealing with the trustees in the exercise of their powers under this Part is required to inquire or see that the trustees have paid or tendered payment of money in respect of any burial place or plot.
 
-1879 No 4(P) s 46
+1879 No 4 (P) s 46
 
 <a id="DLM121966"></a>
 
@@ -786,15 +790,15 @@ The trustees may, out of money from the exercise of their powers under this Part
 - (a) the reserves and sites that have been closed as cemeteries; and
 - (b) graves, monuments, tombs, burial places, mortuary chapels, and other buildings within the boundaries of those reserves and sites.
 
-1879 No 4(P) s 47
+1879 No 4 (P) s 47
 
 <a id="DLM121967"></a>
 
 #### 50 Provisions of sections 11 and 12 apply to trustees
 
-The provisions of sections 11 and 12 apply to the trustees in relation to the exercise of powers under this Part.
+The provisions of [sections 11](#DLM121922) and [12](#DLM121923) apply to the trustees in relation to the exercise of powers under this Part.
 
-1879 No 4(P) s 40
+1879 No 4 (P) s 40
 
 <a id="DLM121968"></a>
 
@@ -804,13 +808,13 @@ The provisions of sections 11 and 12 apply to the trustees in relation to the ex
 
 #### 51 Power of Church Property Trustees to act together with other persons
 
-The Church Property Trustees continues to be an authorised trust board (as defined in the Anglican Church Trusts Act 1981), and Part I of that Act continues to apply accordingly.
+The Church Property Trustees continues to be an authorised trust board (as defined in the [Anglican Church Trusts Act 1981](../1981/5-anglican-church-trusts-act-1981.md#DLM110087)), and [Part 1](../1981/5-anglican-church-trusts-act-1981.md#DLM110608) of that Act continues to apply accordingly.
 
 <a id="DLM121970"></a>
 
 #### 52 Variation of trusts under Anglican Church Trusts Act 1981
 
-Part III of the Anglican Church Trusts Act 1981 applies to the trust funds and trust property as if the funds and property were trust property as defined in section 11 of that Act.
+[Part 3](../1981/5-anglican-church-trusts-act-1981.md#DLM110617) of the Anglican Church Trusts Act 1981 applies to the trust funds and trust property as if the funds and property were trust property as defined in [section 11](../1981/5-anglican-church-trusts-act-1981.md#DLM110095) of that Act.
 
 <a id="DLM121971"></a>
 
@@ -822,61 +826,43 @@ The costs, charges, disbursements, and expenses of preparing, promoting, and pas
 
 #### 54 Repeals
 
-(1) The enactments specified in Schedule 3 are repealed.
+(1) The enactments specified in [Schedule 3](#DLM122304) are repealed.
 
 (2) A reference in a document to an enactment repealed by this Act is to be treated as a reference to this Act.
 
-(3) This section is in addition to section 22 of the Interpretation Act 1999.
+(3) This section is in addition to [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
 <a id="DLM121973"></a>
 
 ## Schedule 1 Powers of the Church Property Trustees
 
-s 7
+[s 7](#DLM121918)
 
-(1) Power of sale by public auction, tender, or private contract, except where a sale is expressly forbidden by the terms of the trust; but subject to the express terms (if any) of the exercise of a power of sale.
-
-(2) Power of exchange for any other property, whether real or personal, with power to pay or to receive any money for equality of exchange.
-
-(3) Power to lend money with or without security, and without limitation, and in whatever manner the Church Property Trustees thinks fit; including power to lend without limitation, whether by contributory mortgage or not, on freehold or leasehold land or land held under the Unit Titles Act 1972, despite any enactment to the contrary.
-
-(4) Power to lease in such manner and on such terms or conditions as the Church Property Trustees thinks fit for any term of years not exceeding 21 years.
-
-(5) Power to accept, on such terms and conditions as the Church Property Trustees thinks fit, a surrender of any lease, whether with respect to the whole or to any part of the land comprised in the lease; with power if it thinks fit to expend trust funds in the purchase of any improvements of any such land.
-
-(6) Power to invest in any manner authorised under Part II of the Trustee Act 1956.
-
-(7) Power to borrow, with or without security, and without limitation, and in whatever manner the Trustees thinks fit.
-
-(8) Power to combine or intermingle trusts funds, including power to form common funds or unit trusts, despite any rule of law or practice to the contrary.
-
-(9) Power to lend money to the Church Property Trustees on mortgage, in its capacity as trustee of any other trust property.
-
-(10) Power to lease, grant licences over, or let any land vested in the Church Property Trustees to itself in its capacity as trustee of any other trust property.
-
-(11) Power to enter into bailments.
-
-(12) Power to purchase or acquire any real or personal property; including power to take up and hold, subscribe for, or acquire shares in a company either with or without liability for uncalled capital.
-
-(13) Power to join with any other person, company, corporation, or body of persons in purchasing, acquiring, or erecting buildings or other improvements on or developing any real or personal property.
-
-(14) Power to build on or develop any property whatsoever.
-
-(15) Power in the Church Property Trustees’ absolute discretion to receive from any person who is a trustee any money or investment held by that person on trust for any Anglican religious, educational, or other charitable trust.
-
-(16) Power to carry on farming, agriculture, horticulture, or silviculture in all or any of their aspects.
-
-(17) Power to enter into such contracts and do or perform such things as in the opinion of the Church Property Trustees will be for the benefit of any trust administered by it.
-
-(18) Power to act as an advisory trustee in accordance with section 49 of the Trustee Act 1956.
-
-(19) Power to charge fees, including a percentage commission, on all assets administered and on income received.
+- (1) Power of sale by public auction, tender, or private contract, except where a sale is expressly forbidden by the terms of the trust; but subject to the express terms (if any) of the exercise of a power of sale.
+- (2) Power of exchange for any other property, whether real or personal, with power to pay or to receive any money for equality of exchange.
+- (3) Power to lend money with or without security, and without limitation, and in whatever manner the Church Property Trustees thinks fit; including power to lend without limitation, whether by contributory mortgage or not, on freehold or leasehold land or land held under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), despite any enactment to the contrary.
+- (4) Power to lease in such manner and on such terms or conditions as the Church Property Trustees thinks fit for any term of years not exceeding 21 years.
+- (5) Power to accept, on such terms and conditions as the Church Property Trustees thinks fit, a surrender of any lease, whether with respect to the whole or to any part of the land comprised in the lease; with power if it thinks fit to expend trust funds in the purchase of any improvements of any such land.
+- (6) Power to invest in any manner authorised under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+- (7) Power to borrow, with or without security, and without limitation, and in whatever manner the Trustees thinks fit.
+- (8) Power to combine or intermingle trusts funds, including power to form common funds or unit trusts, despite any rule of law or practice to the contrary.
+- (9) Power to lend money to the Church Property Trustees on mortgage, in its capacity as trustee of any other trust property.
+- (10) Power to lease, grant licences over, or let any land vested in the Church Property Trustees to itself in its capacity as trustee of any other trust property.
+- (11) Power to enter into bailments.
+- (12) Power to purchase or acquire any real or personal property; including power to take up and hold, subscribe for, or acquire shares in a company either with or without liability for uncalled capital.
+- (13) Power to join with any other person, company, corporation, or body of persons in purchasing, acquiring, or erecting buildings or other improvements on or developing any real or personal property.
+- (14) Power to build on or develop any property whatsoever.
+- (15) Power in the Church Property Trustees' absolute discretion to receive from any person who is a trustee any money or investment held by that person on trust for any Anglican religious, educational, or other charitable trust.
+- (16) Power to carry on farming, agriculture, horticulture, or silviculture in all or any of their aspects.
+- (17) Power to enter into such contracts and do or perform such things as in the opinion of the Church Property Trustees will be for the benefit of any trust administered by it.
+- (18) Power to act as an advisory trustee in accordance with [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+- (19) Power to charge fees, including a percentage commission, on all assets administered and on income received.
 
 <a id="DLM121993"></a>
 
 ## Schedule 2 Further provisions applying in respect of the Church Property Trustees
 
-s 13
+[s 13](#DLM121924)
 
 <a id="DLM121994"></a>
 
@@ -886,7 +872,7 @@ s 13
 
 (2) The members of the Church Property Trustees must elect one of themselves as a deputy chairperson to chair meetings of the members in the absence of the chairperson.
 
-(3) In the absence of both the chairperson and deputy chairperson from a meeting of members, the members must elect 1 of the members present to act as chairperson for that meeting.
+(3) In the absence of both the chairperson and deputy chairperson from a meeting of members, the members must elect one of the members present to act as chairperson for that meeting.
 
 (4) A quorum for a meeting of the members of the Church Property Trustees is 5 members.
 
@@ -915,7 +901,7 @@ s 13
 - (b) is not to be treated as a member for the purposes of whether a quorum is present at the meeting:
 - (c) must not cast a vote or a casting vote on the matter at the meeting.
 
-(2) Without limiting the matters in which the Bishop has a personal interest, the Bishop has a personal interest in the matters specified in sections 15 and 16(a), (b), (g), (to the extent that it relates to the Bishop), and (h)(i).
+(2) Without limiting the matters in which the Bishop has a personal interest, the Bishop has a personal interest in the matters specified in [sections 15](#DLM121928) and [16(a), (b), (g)](#DLM121929), (to the extent that it relates to the Bishop), and (h)(i).
 
 <a id="DLM121997"></a>
 
@@ -929,7 +915,7 @@ s 13
 
 #### 5 Professional fees and charges
 
-A member of the Church Property Trustees is entitled to be paid all professional, business, or trade charges for work done by the member, or by the member’s employee or business partner, in relation to trust property.
+A member of the Church Property Trustees is entitled to be paid all professional, business, or trade charges for work done by the member, or by the member's employee or business partner, in relation to trust property.
 
 <a id="DLM121999"></a>
 
@@ -969,7 +955,7 @@ A member of the Church Property Trustees is entitled to be paid all professional
 
 (2) A bylaw has effect and applies according to its tenor.
 
-(3) A bylaw has no effect unless, before the meeting of the Church Property Trustees at which the bylaw is made, not less than 2 clear days’ notice in writing is given to each member of the Church Property Trustees of the time, place, and purpose of the meeting.
+(3) A bylaw has no effect unless, before the meeting of the Church Property Trustees at which the bylaw is made, not less than 2 clear days' notice in writing is given to each member of the Church Property Trustees of the time, place, and purpose of the meeting.
 
 (4) A bylaw or a provision of a bylaw has no effect to the extent that it is inconsistent with the provisions of—
 
@@ -997,68 +983,101 @@ A member of the Church Property Trustees is entitled to be paid all professional
 
 ## Schedule 3 Enactments repealed
 
-s 54
+[s 54](#DLM121972)
 
-<a id="LMS1237882"></a>
+<a id="DLM122305"></a>
 
-#### Church Property Trust Ordinance, 1854 Session II, No 3
+###### Church Property Trust Ordinance 1854, Session II, No 3
 
-<a id="LMS1237883"></a>
+<a id="DLM122306"></a>
 
-#### Church Property Trust Amendment Ordinance, 1859 Session XI, No 6
+###### Church Property Trust Amendment Ordinance 1859, Session XI, No 6
 
-<a id="LMS1237884"></a>
+<a id="DLM122307"></a>
 
-#### Church Property Trust Amendment Ordinance, 1867 Session XXVII, No 12
+###### Church Property Trust Amendment Ordinance 1867, Session XXVII, No 12
 
-<a id="LMS1237885"></a>
+<a id="DLM122308"></a>
 
-#### Church Property Trust (Canterbury) Act, 1879 (1879 No 4(P))
+###### Church Property Trust (Canterbury) Act 1879 (1879 No 4 (P))
 
-<a id="LMS1237886"></a>
+<a id="DLM122309"></a>
 
-#### Church Property Trust (Canterbury) Act, 1887 (1887 No 3(P))
+###### Church Property Trust (Canterbury) Act 1887 (1887 No 3 (P))
 
-<a id="LMS1237887"></a>
+<a id="DLM122310"></a>
 
-#### Church Property Trust (Canterbury) Act, 1889 (1889 No 2(P))
+###### Church Property Trust (Canterbury) Act 1889 (1889 No 2 (P))
 
-<a id="LMS1237888"></a>
+<a id="DLM122311"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1906 (1906 No 1(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1906 (1906 No 1 (P))
 
-<a id="LMS1237889"></a>
+<a id="DLM122312"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1915 (1915 No 1(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1915 (1915 No 1 (P))
 
-<a id="LMS1237890"></a>
+<a id="DLM122313"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1927 (1927 No 1(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1927 (1927 No 1 (P))
 
-<a id="LMS1237891"></a>
+<a id="DLM122314"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1934 (1934 No 4(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1934 (1934 No 4 (P))
 
-<a id="LMS1237892"></a>
+<a id="DLM122315"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1962 (1962 No 3(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1962 (1962 No 3 (P))
 
-<a id="LMS1237893"></a>
+<a id="DLM122316"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1964 (1964 No 2(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1964 (1964 No 2 (P))
 
-<a id="LMS1237894"></a>
+<a id="DLM122317"></a>
 
-#### Church Property Trust (Canterbury) 1879 Amendment Act, 1990 (1990 No 1(P))
+###### Church Property Trust (Canterbury) 1879 Amendment Act 1990 (1990 No 1 (P))
 
-**Legislative history**
+**Notes**
 
-1 October 2002 Introduction (Bill 3–1)
+### 1 General
 
-6 November 2002 First reading and referral to Commerce Committee
+This is a reprint of the Anglican (Diocese of Christchurch) Church Property Trust Act 2003. The reprint incorporates all the amendments to the Act as at 6 May 2003, as specified in the list of amendments at the end of these notes.
 
-1 April 2003 Reported from Commerce Committee (Bill 3–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-30 April 2003 Second reading, third reading
+### 2 Status of reprints
 
-5 May 2003 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
