@@ -9,622 +9,642 @@ assent: "1946-10-02"
 
 # Finance Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/16-finance-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/16-finance-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/16/en/1946-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/16-finance-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/16-finance-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/16-finance-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/16/en/1982-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 December 1982
 
 **Assent:** 2 October 1946
 
-An Act to make Provision with, respect to Public Finance and other Matters.
+**Commencement:** 2 October 1946
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to make provision with respect to public finance and other matters
 
 <a id="DLM240522"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Finance Act, 1946.
+This Act may be cited as the Finance Act 1946.
 
 <a id="DLM4514605"></a>
 
-## Part I Public Revenues
+## Part 1 Public revenues
 
 <a id="DLM240523"></a>
 
-#### 2 Appropriation of further contribution by New Zealand to United Nations Relief and Rehabilitation Administration.
+#### 2 Appropriation of further contribution by New Zealand to United Nations Relief and Rehabilitation Administration
 
-**1944, No. 21**
+<details><summary>Amendment history</summary>
 
-Section three of the United Nations Relief and Rehabilitation Act, 1944, is hereby amended by omitting from subsection one the words “two million six hundred thousand pounds”, and substituting the words “five million twohundred thousand pounds”.
+- Section 2: repealed, on 4 December 1982, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/122-finance-act-1982.md) of the Finance Act 1982 (1982 No 122).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240524"></a>
 
-#### 3 British Commonwealth Pacific airlines.
+#### 3 British Commonwealth Pacific airlines
 
-(1) The Minister of Finance may from time totime, on behalf of His Majesty’s Government in New Zealand, enter into agreements with His Majesty’s Governments in the United Kingdom and in the Commonwealth of Australia and with any other persons with a view to the establishment and operation of air transport services between New Zealand and North America and between Australia and North America.
+<details><summary>Amendment history</summary>
 
-(2) The Minister of Finance may from time to time, on behalf of His Majesty’s Government in New Zealand, subscribe for or otherwise acquire shares in any company formed to carry on any such air transport service.
+- Section 3: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
 
-**1941, No. 7**
+</details>
 
-(3) All moneys required to be paid by the Minister of Finance in respect of the subscription for or other acquisition of any shares in any such company shall, without further appropriation than this section, be paid out of the National Development Loans Account. When any such payment is made the authority of the Minister of Finance to borrow moneys undersection three of the National Development Loans Act,1941, shall be deemed to be extended as if the moneys so paid had been duly transferred from the National Development Loans Account to another fund or account as mentioned in that section.
+*\[Repealed\]*
 
 <a id="DLM240525"></a>
 
-#### 4 Validating agreement as to farm products stabilization accounts under Marketing Act, 1936.
+#### 4 Validating agreement as to farm products stabilisation accounts under Marketing Act 1936
 
-The agreement evidenced by the letters of which copies are set out in the First Schedule to this Act is hereby validated and declared to have been lawfully made.
+The agreement evidenced by the letters of which copies are set out in [Schedule 1](#DLM240564) is hereby validated and declared to have been lawfully made.
 
 <a id="DLM240526"></a>
 
-#### 5 Validating excess unauthorized expenditure.
+#### 5 Validating excess unauthorised expenditure
 
-All sums issued under section fifty-eight of the Public Revenues Act, 1926, during the financial year that ended on the thirty-first day of March, nineteen hundred and forty-six, in excess of the limits prescribed by subsection three of that section are hereby declared to have been lawfully issued and paid.
+All sums issued under section 58 of the Public Revenues Act 1926 during the financial year that ended on 31 March 1946 in excess of the limits prescribed by subsection (3) of that section are hereby declared to have been lawfully issued and paid.
 
 <a id="DLM240527"></a>
 
-#### 6 Fees and fines under Electrical Wiremen’s Registration Act, 1925, to be credited to Electric Supply Account.
+#### 6 Fees and fines under Electrical Wiremen's Registration Act 1925 to be credited to Electric Supply Account
 
-(1) Section twenty-six of the Electrical Wiremen’s Registration Act, 1925, is hereby amended by omitting the words “Ordinary Revenue Account of the Consolidated Fund”, and substituting the words “Electric Supply Account”.
+<details><summary>Amendment history</summary>
 
-**Ibid., Vol. III, p. 83**
+- Section 6: repealed, on 1 April 1953, by section 39(1) of the Electricians Act 1952 (1952 No 73).
 
-(2) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-six.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240528"></a>
 
-#### 7 Writing off capital liability of Main Highways Account to Consolidated Fund.
+#### 7 Writing off capital liability of Main Highways Account to Consolidated Fund
 
-(1) Section five of the Finance Act (No. 2), 1943, is hereby repealed.
+<details><summary>Amendment history</summary>
 
-**1943, No. 9**
+- Section 7: repealed (with effect on 1 April 1947), on 25 November 1947, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/45-finance-act-no-2-1947.md) of the Finance Act (No 2) 1947 (1947 No 45).
 
-(2) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-six.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240529"></a>
 
-#### 8 Mileage-tax on certain classes of motor-vehicle.
+#### 8 Mileage tax on certain classes of motor vehicle
 
-(1) This section shall be read together with and deemed part of the Motor-vehicles Act, 1924 (in this section referred to as the principal Act).
+<details><summary>Amendment history</summary>
 
-(2) In this section the term “motor-spirits” means any petroleum distillate or similar hydrocarbon that distills completely at a temperature below two hundred and twenty-five degrees Centigrade, and is suitable for use as fuel in internal-combustion engines: and includes benzol and power alcohol.
+- Section 8: repealed, on 1 November 1949, by section 169(1) of the Transport Act 1949 (1949 No 7).
 
-(3) This section applies to—
+</details>
 
-- (a) Every motor-vehicle (not being a traction-engine) in respect of which an annual license fee is payable under the principal Act, if its motive power is not wholly derived from motor-spirits which have been manufactured in New Zealand or on which Customs duties have been paid under Tariff item numbered 394(7):
-- (b) Every motor-vehicle of a type or class which is exempt from payment of an annual license fee under the principal Act and to which the Governor-General, by Order in Council, applies the provisions of this section.
-
-(4) If any motor-vehicle to which this section applies is converted by mechanical adaptation (whether of a temporary or permanent nature) into any other type of vehicle it shall continue to be subject to the provisions of this section until notice in the prescribed form of the conversion is received by the Registrar.
-
-(5) Not later than the seventh day of everymonth every owner of a motor-vehicle to which thissection applies shall lodge with a Deputy Registrar a declaration in the prescribed form as to the total number of miles of public highway over which the motor-vehicle was used during the month immediately preceding that in which the declaration is required to be lodged, and as to such other matters as may be prescribed. Any declaration made for the purposesof this subsection may relate to any number of motor-vehicles, but particulars with respect to each vehicle to which the declaration relates shall be given separately.
-
-(6) There shall be paid by the owner to the Deputy Registrar by way of tax in respect of the total number of miles stated in every such declaration in respect of any motor-vehicle an amount computed as prescribed by the Second Schedule to this Act. That amount shall become due and payable on the last day of the period within which the declaration is required to be lodged as aforesaid. If default is made by the owner in complying with the foregoing provisions of this section, as to the lodging of any declaration or the payment of any tax, there shall also be paid by him to the Deputy Registrar a penalty computed at the rate of ten per centum Of the amount of the tax if the payment or lodgment is made within seven clear days from the day of termination of the prescribed period, the said penalty being increased by a further five per centum of the amount of the tax for each additional term of seven days or part thereof by which the said period is exceeded, but so that the penalty shall in no case exceed fifty per centum of the amount of the tax.
-
-(7) All moneys payable to a Deputy Registrarunder this section shall constitute a debt due to the Crown, and may be recovered accordingly in any Court of competent jurisdiction.
-
-(8) From every amount paid or recovered under the foregoing provisions of this section there shall be deducted and paid into the Post Office Account for expenses of administration of this section an amount equal to five per centum thereof. The remainder shall be paid into the Public Account, and shall be dealt with as follows:—
-
-- (a) So much thereof as was paid in respect of motor-vehicles using electricity as their main motive power shall be dealt with as provided by section nine of the Motor-spirits Taxation Act, 1927:
-
-**Ibid.**
-
-- (b) So much thereof as was paid in respect of any other motor-vehicles shall be divided into as many equal portions as, at the beginning of the month in which the tax became due and payable, there were full pennies of Customs duty (exclusive of primage duty or surtax) payable on motor-spirits imported into New Zealand. Six of those portions shall be dealt with as provided by section nine of the Motor-spirits Taxation Act, 1927, and the residue shall be credited to the Consolidated Fund.
-
-**1932–33, No. 45 1934–35, No. 53**
-
-(9) Every person who on the passing of this Act is the owner of any motor-vehicle to which this section applies shall (unless he has theretofore given notice of that motor-vehicle in accordance with the provisions of subsection six of section nineteen of the Finance Act, 1932–33 (No. 2), or subsection seven of section four of the Motor-vehicles Amendment Act, 1934–35) notify the Registrar in the prescribed form of his ownership of that vehicle, and every owner or other person who imports such a motor-vehicle into New Zealand or converts any vehicle by mechanical adaptation (whether of a temporary or permanent nature) into such a motor-vehicle shall, within fourteen days after the importation or conversion, make a like notification.
-
-(10) The Governor-General may from time to time, by Order in Council, make such regulations as hedeems necessary for the purpose of giving full effect to this section.
-
-(11) Every person who fails to comply with any of the requirements of this section, or who makes any declaration or furnishes any information required by this section knowing the same to be false in any particular, commits an offence, and shall be liable on summary conviction to a fine not exceeding one hundred pounds. Conviction of any such offence shallnot relieve the offender from payment of any other penalty imposed by this section. The Court before which any person is convicted of any such offence may, if necessary, determine the amount of tax and penalty payable by that person under this section in respect of the matters to which the offence relates, andthe amount so determined, together with any penalty subsequently accruing, shall be due and payable accordingly.
-
-(12) The Governor-General may from time to time, by Order in Council, exempt any type or class of motor-vehicles from the operation of this section.
-
-**Repeals. 1934–35, No. 53 1940, No. 18**
-
-(13) This section is in substitution for section four of the Motor-vehicles Amendment Act, 1934–35, and that section and the Second Schedule to that Act, and section forty-two of the Statutes Amendment Act, 1940, are hereby accordingly repealed.
-
-**Savings.**
-
-(14) All Orders in Council, regulations, declarations, notices, liabilities, and penalties, and generally all acts of authority that originated underthe said section four of the Motor-vehicles Amendment Act, 1934–35, or under any enactment repealed by that section, and are subsisting or in force on the passing of this Act, shall enure for the purposes of this section as if they had originated under this section, and accordingly shall, where necessary, be deemed to have so originated:
-
-Provided that in the case of any such subsisting liability for the whole or any part of any tax and penalty the total amount of the penalty shall be deemed not to exceed fifty per centum of the total amount of the tax.
+*\[Repealed\]*
 
 <a id="DLM240530"></a>
 
-#### 9 Waiving Crown’s right to accrued dividends on certain Bank of New Zealand shares acquired from legal representatives of persons under disability.
+#### 9 Waiving Crown's right to accrued dividends on certain Bank of New Zealand shares acquired from legal representatives of persons under disability
 
-**1945, No. 18**
+<details><summary>Amendment history</summary>
 
-Where any shares in the capital of the Bank of New Zealand registered in the branch registerkept by the Bank in London have been bought on behalf of His Majesty the King under section six of the Bank of New Zealand Act, 1945 (whether before or after the passing of this Act), from the legal representatives of a shareholder to whom clause twenty-sevenof the deed of settlement of the Bank applies, the right conferred on His Majesty by the said clause to receive any dividends on those shares accrued beforethe date of the purchase shall be deemed to have been waived, and all such dividends may accordingly be paid to the legal representatives of the former shareholder or to such other person as may satisfy the Board of Directors of the Bank that he is entitled thereto.
+- Section 9: repealed, on 1 April 1980, by section 36(1) of the Bank of New Zealand Act 1979 (1979 No 34).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240531"></a>
 
-#### 10 Authorizing transfer to New Zealand register of Bank of New Zealand shares acquired by Crown overseas.
+#### 10 Authorising transfer to New Zealand register of Bank of New Zealand shares acquired by Crown overseas
 
-**1945, No. 18**
+<details><summary>Amendment history</summary>
 
-Section ten of the Bank of New Zealand Act, 1945, is hereby amended by adding to subsection four the following proviso:—
+- Section 10: repealed, on 1 April 1980, by section 36(1) of the Bank of New Zealand Act 1979 (1979 No 34).
 
-> “Provided that any such shares that are vested in His Majesty the King may be transferred to the share register kept by the Bank in Wellington.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240532"></a>
 
-#### 11 Government Stores Insurance Fund.
+#### 11 Government Stores Insurance Fund
 
-(1) There is hereby established a fund, to be called the Government Stores Insurance Fund (hereinafter referred to as the Insurance Fund), which shall be held by the Public Trustee, and shall for all purposes be deemed to be the same fund as the Government Stores Marine Insurance Fund established under section one hundred and thirty-four of the Public Revenues Act, 1926.
+<details><summary>Amendment history</summary>
 
-(2) There shall from time to time be payableinto the Insurance Fund in respect of all public stores imported into or exported from New Zealand or carried between places in New Zealand, whether by seaor by air, or in respect of such portions thereof asthe Minister of Finance may direct, insurance premiums assessed at such rate or rates as the Minister mayfrom time to time determine.
+- Section 11: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
 
-(3) The amount so payable as insurance premiums in respect of any stores shall be charged to thevote, fund, or account to which the cost of the stores is chargeable, or to any other vote in which moneys are appropriated by Parliament for the purpose.
+</details>
 
-(4) All moneys belonging to the Insurance Fund shall be invested by the Public Trustee in the Common Fund of the Public Trust Office pending application as hereinafter in this section provided.
-
-(5) Any moneys belonging to the Insurance Fund may, without further appropriation than this section, be applied in such amounts as may from time to time be approved by the Minister of Finance towards the reconditioning or replacing of any stores damaged or lost as the result of any perils against which the stores are insured under this section, or may inlike manner be applied in satisfaction of any chargeagainst which in like circumstances an assured person would ordinarily be indemnified by a contract of insurance. If any question arises as to the application of any moneys in the Insurance Fund for the purposes aforesaid, it shall be determined by the Minister of Finance.
-
-(6) All stores subject to the provisions of this section shall be deemed to be insured against damage or loss from perils consequent on or incidental to the carriage of goods by sea or by air from the time of leaving the consignors’ or manufacturers’ warehouse, as the case may be, or from any earlier time when the risks incidental to carriage commenced, until delivered at the final destination or to the consignee or some person authorized to accept delivery on behalf of the consignee. If any question arises as to the commencement or termination of any risk for the purposes of this section it shall be determined by the Minister of Finance.
-
-(7) In this section the terms “public stores” and “stores”mean all chattels in the possession of or under thecontrol of any Department of State on account of the Government of New Zealand.
-
-**Repeals.**
-
-(8) This section is in substitution for section one hundred and thirty-four of the Public Revenues Act, 1926, as amended by section eighteen of the Finance Act, 1929, and those sections are hereby accordingly repealed.
+*\[Repealed\]*
 
 <a id="DLM240533"></a>
 
-#### 12 Audit of Accounts kept by State Advances Corporation as agent for Government.
+#### 12 Audit of accounts kept by State Advances Corporation as agent for Government
 
-**1936, No. 12**
+<details><summary>Amendment history</summary>
 
-Where two persons appointed under section forty-three of the State Advances Corporation Act,1936, are acting, in lieu of the Audit Office, as auditors for the State Advances Corporation of New Zealand, the Audit Office may from time to time, as it thinks fit, authorize those auditors, in lieu of the Audit Office, to audit any accounts kept by the Corporation, notwithstanding that those accounts may relate wholly or partly to the receipt, custody, or expenditure of public moneys or public stores within the meaning of section twelve of the Public Revenues Act, 1926.
+- Section 12: repealed, on 1 January 1954, by section 120(1) of the Public Revenues Act 1953 (1953 No 73).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240534"></a>
 
-#### 13 Altering method of applying additional revenue from special stamps.
+#### 13 Altering method of applying additional revenue from special stamps
 
-**1939, No. 10**
+<details><summary>Amendment history</summary>
 
-Section nine of the Adhesive Stamps Act,1939, is hereby amended by omitting from paragraph (*a*) of subsectionthree the words “As a credit-in-aid of the vote of the Department of Health”.
+- Section 13: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240535"></a>
 
-#### 14 Power to grant exemptions from taxation to wives and children of diplomatic and other representatives in New Zealand.
+#### 14 Power to grant exemptions from taxation to wives and children of diplomatic and other representatives in New Zealand
 
-**1943, No. 9**
+<details><summary>Amendment history</summary>
 
-Section seven of the Finance Act (No. 2), 1943, is hereby amended by adding to subsection one the following paragraph:—
+- Section 14: repealed, on 11 October 1957, by section 22(1) of the Diplomatic Immunities and Privileges Act 1957 (1957 No 21).
 
-> - (“(h) The wife and any dependent child or children of any person to whom any of the foregoing paragraphs applies.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240536"></a>
 
-#### 15 Composition of stamp duty payable by banks on bills of exchange and receipts.
+#### 15 Composition of stamp duty payable by banks on bills of exchange and receipts
 
-(1) This section shall be read together withand deemed part of the Stamp Duties Act, 1923 (in this section referred to as the principal Act).
+<details><summary>Amendment history</summary>
 
-(2) Provision may be made by regulations under the principal Act for exempting bills of exchangeand promissory notes payable on demand and receipts from the duty imposed by the principal Act in consideration of the payment by banks of sums by way of commutation of that duty.
+- Section 15: repealed, on 1 January 1955, by section 175(1) of the Stamp Duties Act 1954 (1954 No 52).
 
-**Repeal.**
+</details>
 
-(3) This section is in substitution for subsection four of section one hundred and thirty-four of the principal Act, and that subsection is hereby accordingly repealed.
+*\[Repealed\]*
 
 <a id="DLM240537"></a>
 
-#### 16 Exemption from stamp duty of cheques and receipts given by New Zealand Council of Organizations for Relief Service Overseas.
+#### 16 Exemption from stamp duty of cheques and receipts given by New Zealand Council of Organizations for Relief Service Overseas
 
-No stamp duty under the Stamp Duties Act, 1923, shall be payable or be deemed to have been payable on any cheque or receipt issued or given by or on behalf of the New Zealand Council of Organizations for Relief Service Overseas, whether before or after the passing of this Act and whether before or after the incorporation of the said Council.
+<details><summary>Amendment history</summary>
+
+- Section 16: repealed, on 1 January 1955, by section 175(1) of the Stamp Duties Act 1954 (1954 No 52).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240538"></a>
 
-#### 17 Exemption from stamp duty and registration fees in respect of acquisition of land by foreign Governments.
+#### 17 Exemption from stamp duty and registration fees in respect of acquisition of land by foreign Governments
 
-**Ibid., Vol. VII, pp. 402, 1162**
+<details><summary>Amendment history</summary>
 
-(1) No stamp duty under the Stamp Duties Act, 1923, and no fees under the Land Transfer Act, 1915, or any other Act shall be payable in respect of the acquisition of any estate or interest in land by the Government of any foreign State, or in respect of any instrument executed for the purposes of any such transaction.
+- Section 17: repealed, on 11 October 1957, by section 22(1) of the Diplomatic Immunities and Privileges Act 1957 (1957 No 21).
 
-(2) This section shall be deemed to have come into force on the fifteenth day of October, nineteen hundred and forty-five.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240539"></a>
 
-#### 18 Governor-General’s allowances.
+#### 18 Governor-General's allowances
 
-(1) The Second Schedule to the Civil List Act, 1920, is hereby amended by omitting the reference to two thousand pounds and substituting a reference to four thousand five hundred pounds.
+<details><summary>Amendment history</summary>
 
-(2) Section nine of the Civil List Act, 1920, is hereby amended as follows:—
+- Section 18: repealed, on 1 January 1951, by section 29(1) of the Civil List Act 1950 (1950 No 99).
 
-- (a) By omitting from paragraph (*b*) of subsection one the words “not exceeding for gardeners’ wages and all other expenses in and about such gardens and grounds the sum of five hundred pounds annually”:
-- (b) By inserting in subsection one, after paragraph (*c*), the following new paragraph:—
-  > - (“(cc) All expenses in and about Government House for fuel, light, power, telephones, water, cleaning, and cost of laundering shall be provided at the public cost:”:
-- (c) By adding to subsection two the words “and all expenses for fuel, light, power, telephones, water, and cleaning.”
+</details>
 
-(3) This section shall be deemed to have come into force on the seventeenth day of June, nineteen hundred and forty-six.
+*\[Repealed\]*
 
 <a id="DLM240540"></a>
 
-#### 19 Provision for increased salaries to Judges of Supreme Court.
+#### 19 Provision for increased salaries to Judges of Supreme Court
 
-(1) There shall be paid to the Judges of the Supreme Court out of the Consolidated Fund, without further appropriation than this section, salaries atthe following rates, that is to say: To the Chief Justice of New Zealand, at the rate of two thousand five hundred pounds a year, and to each of the other Judges, at the rate of two thousand two hundred and fifty pounds a year.
+<details><summary>Amendment history</summary>
 
-**Repeal. Ibid., Vol. II, p. 95**
+- Section 19: repealed, on 6 December 1951, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1951/78-finance-act-1951.md) of the Finance Act 1951 (1951 No 78).
 
-(2) Section three of the Judicature Amendment Act, 1920, is hereby repealed.
+</details>
 
-(3) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-six.
+*\[Repealed\]*
 
 <a id="DLM240541"></a>
 
-#### 20 Salary of Controller and Auditor-General.
+#### 20 Salary of Controller and Auditor-General
 
-(1) There shall be paid to the Controller and Auditor-General out of the Consolidated Fund, without further appropriation than this section, a salary at the rate of fifteen hundred pounds a year.
+<details><summary>Amendment history</summary>
 
-**Repeals. 1945, No. 45**
+- Section 20: repealed (with effect on 1 April 1949), on 21 October 1949, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/39-finance-act-1949.md) of the Finance Act 1949 (1949 No 39).
 
-(2) This section is in substitution for section six of the Public Revenues Act, 1926, and that section and so much of the Schedule to the Finance Act (No. 2), 1945, as relates to that section are hereby repealed.
+</details>
 
-(3) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-six.
+*\[Repealed\]*
 
 <a id="DLM240542"></a>
 
-#### 21 Power of Reserve Bank to grant overdrafts to Government.
+#### 21 Power of Reserve Bank to grant overdrafts to Government
 
-(1) The Reserve Bank of New Zealand may from time to time grant accommodation by way of overdraft—
+<details><summary>Amendment history</summary>
 
-- (a) To the Government of New Zealand:
-- (b) To any Department of State or statutory authority having power to carry on any business or to borrow moneys on overdraft:
-- (c) To any Board or other authority having statutory powers in relation to the marketing of any New Zealand produce, for the purpose of financing the purchase and marketing of any such produce.
+- Section 21: repealed, on 4 December 1964, by section 54(1) of the Reserve Bank of New Zealand Act 1964 (1964 No 134).
 
-(2) Notwithstanding anything to the contraryin any Act, accommodation under paragraph (*a*) of the last preceding subsection in respect of the Public Account may be granted by the Reserve Bank and received by the Government up to an amount not exceeding the amount of the investments for the time being held by the Treasury under subsection two of section thirty-nine of the Public Revenues Act, 1926.
+</details>
 
-**Repeals. 1933, No. 11 1936, No. 1**
-
-(3) Paragraph (*gg*) of subsection one of section thirteen of the Reserve Bank of New Zealand Act, 1933, as set out in section twelve of the Reserve Bank of New Zealand Amendment Act, 1936, and the said section twelve are hereby repealed.
+*\[Repealed\]*
 
 <a id="DLM240543"></a>
 
-#### 22 Authorizing payments to Government servants in lieu of annual leave not taken during war period.
+#### 22 Authorising payments to Government servants in lieu of annual leave not taken during war period
 
-(1) Notwithstanding anything to the contraryin section nineteen of the Public Service Act, 1912, or in any other enactment, and without limiting any other powers in this behalf, it is hereby declared that there may be paid from moneys appropriated by Parliament for the payment of salaries and of allowances in the nature of salary such amounts as may be due to any person employed in the service of the Crown in respect of any leave of absence for recreation not taken by him, being leave that accrued after the third day of September, nineteen hundred and thirty-nine, and before the first day of December, nineteen hundred and forty-five.
+(1) Notwithstanding anything to the contrary in section 19 of the Public Service Act 1912, or in any other enactment, and without limiting any other powers in this behalf, it is hereby declared that there may be paid from moneys appropriated by Parliament for the payment of salaries and of allowances in the nature of salary such amounts as may be due to any person employed in the service of the Crown in respect of any leave of absence for recreation not taken by him, being leave that accrued after 3 September 1939 and before 1 December 1945.
 
 (2) Any amount due to any such person whose salary is permanently appropriated by any Act may be paid to him without further appropriation than this section.
 
-(3) If any question arises as to the amount payable to any person under this section it shall bedetermined by the Minister of Finance, and his decision shall be final.
+(3) If any question arises as to the amount payable to any person under this section it shall be determined by the Minister of Finance, and his decision shall be final.
 
 <a id="DLM240544"></a>
 
-#### 23 Authorizing Government to construct public works outside New Zealand.
+#### 23 Authorising Government to construct public works outside New Zealand
 
-Notwithstanding anything to the contrary in any Act, it shall be deemed to be lawful and to have always been lawful for the Government of New Zealand to construct and maintain outside New Zealand any work for the benefit of New Zealand that would if constructed and maintained in New Zealand be a public work within the meaning of the Public Works Act, 1928.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 1 February 1982, by [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4514624"></a>
 
-## Part II Local Authorities
+## Part 2 Local authorities
 
 <a id="DLM240546"></a>
 
-#### 24 Authorizing Hospital Boards to pay retrospective increases of remuneration to former employees.
+#### 24 Authorising hospital boards to pay retrospective increases of remuneration to former employees
 
-(1) Where any person employed by a Hospital Board in any position or employment not subject to any award or industrial agreement has ceased to be employed by the Board, and the rate of the remuneration for that position or employment has been lawfully increased after he ceased to be so employed, and the increase applies retrospectively to a period commencing before he ceased to be so employed, the Hospital Board may, on application by the former employee, pay to him remuneration at the increased rate for any part of that period during which he was so employed.
+<details><summary>Amendment history</summary>
 
-(2) All payments made by any Hospital Board before the passing of this Act that would by virtue of this section have been lawful if this section had been in force when they were made shall be deemed to have been validly made under this section.
+- Section 24: repealed, on 1 April 1958, by section 158(1) of the Hospitals Act 1957 (1957 No 40).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240547"></a>
 
-#### 25 Validating expenditure by local authorities in farewelling Their Excellencies Sir Cyril and Lady Newall and welcoming Their Excellencies Sir Bernard and Lady Freyberg.
+#### 25 Validating expenditure by local authorities in farewelling Their Excellencies Sir Cyril and Lady Newall and welcoming Their Excellencies Sir Bernard and Lady Freyberg
 
 (1) It shall be lawful and be deemed to have been lawful for any local authority to expend out of its General Fund any sum or sums of money in connection with public functions of farewell to Their Excellencies Sir Cyril Newall and Lady Newall, and public functions of welcome to Their Excellencies Sir Bernard Freyberg and Lady Freyberg.
 
-(2) For the purposes of this section the term “local authority” means any City or Borough Council, County Council, Road Board, Town Board, Harbour Board, Education Board, Tramway Board, Transport Board, or Hospital Board.
+(2) For the purposes of this section the term **local authority** means any City or Borough Council, County Council, Road Board, Town Board, Harbour Board, Education Board, Tramway Board, Transport Board, or Hospital Board.
 
 <a id="DLM240548"></a>
 
-#### 26 Extended power of borrowing in respect of trading undertakings.
+#### 26 Extended power of borrowing in respect of trading undertakings
 
-(1) A loan in accordance with section thirty-two of the Finance Act, 1927 (No. 2), may be raisedeither under the Local Bodies’ Finance Act, 1921–22, or under the Local Bodies’ Loans Act, 1926.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of any such loan raisedunder the Local Bodies’ Loans Act, 1926—
+- Section 26: repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).
 
-- (a) Sections nine to thirteen of that Act shall not apply:
-- (b) Every Board to which section thirty-two of the Finance Act, 1927 (No. 2), applies shall be deemed to be a local authority within the meaning of the Local Bodies’ Loans Act, 1926.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240549"></a>
 
-#### 27 Authorizing Auckland Electric-power Board to raise additional loans for reticulation purposes without poll of ratepayers.
+#### 27 Authorising Auckland Electric-power Board to raise additional loans for reticulation purposes without poll of ratepayers
 
-**1921–22 (Local), No. 17**
+<details><summary>Amendment history</summary>
 
-(1) Where the Auckland Electric-power Board constituted under the Auckland Electric-power Board Act, 1921–22, has heretofore raised or hereafter raises a loan for the purpose of the reticulation of its district or any defined portion thereof, and as security for that loan has made and levied a special rate over the whole or any part of its district (in this section referred to as the rating area), the Board may by special order, and without taking the steps prescribed by sections nine to thirteen of the Local Bodies’ Loans Act, 1926, raise a further special loan to provide additional moneys for the further reticulation of the rating area:
+- Section 27: repealed, on 1 December 1951, by section 6(9) of the Local Bodies' Loans Amendment Act 1951 (1951 No 56).
 
-**1921–22 (Local), No. 17**
+</details>
 
-Provided that no moneys shall be borrowed by special order under this section if, before the date fixed pursuant to section thirty-one of the Auckland Electric-power Board Act, 1921–22, for the confirmation of the resolution to raise the loan by special order, not less than five per centum of the ratepayers whose names are inscribed on the ratepayers’ roll of the rating area, by writing under their hands delivered or sent by post to the Board, demand that a poll be taken on the proposal.
-
-(2) Every public notice of a resolution to which this section applies, given pursuant to paragraph (*c*) of subsection one of section thirty-one of the Auckland Electric-power Board Act, 1921–22, shall, in addition to any other particulars required to be given therein, contain a statement to the effect that a poll of theratepayers is required to be taken if five per centum of the ratepayers of the rating area so demand, bywriting under their hands delivered or sent by post to the Board.
-
-(3) In any case to which this section applies the notice required to be given to the Minister of Finance under section ten of the Local Government Loans Board Act, 1926, shall not be given until after the confirmation of the resolution to raise the loan by special order.
-
-1936, No. 36, s. 15
+*\[Repealed\]*
 
 <a id="DLM240550"></a>
 
-#### 28 Empowering local authorities to expend moneys in connection with centennial celebrations of the Provincial District of Otago.
+#### 28 Empowering local authorities to expend moneys in connection with centennial celebrations of the Provincial District of Otago
 
-It shall be lawful, and be deemed to have always been lawful, for any local authority or public body whose district lies wholly or partly withinthe boundaries of the Provincial District of Otago to expend moneys out of its general revenues towards celebrating and commemorating in the year nineteen hundred and forty-eight the hundredth anniversary of the settlement of that province and the foundation of the City of Dunedin, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Otago Centennial Association, Incorporated, for any such purpose.
+It shall be lawful, and be deemed to have always been lawful, for any local authority or public body whose district lies wholly or partly within the boundaries of the Provincial District of Otago to expend moneys out of its general revenues towards celebrating and commemorating in the year 1948 the 100th anniversary of the settlement of that province and the foundation of the City of Dunedin, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Otago Centennial Association, Incorporated, for any such purpose.
 
 <a id="DLM4514628"></a>
 
-## Part III Miscellaneous
+## Part 3 Miscellaneous
 
 <a id="DLM240551"></a>
 
-#### 29 Leave of absence for member of Parliament attending National Farmers’ Conference in England.
+#### 29 Leave of absence for member of Parliament attending National Farmers' Conference in England
 
-**Ibid., Vol. I, p. 1025**
-
-In computing any period of absence for the purposes of section eighteen of the Civil List Act, 1920, there shall not be taken into account the absence during the present session of Parliament of Keith Jacka Holyoake, Esquire, Member of Parliament, on any sitting-day before his return to New Zealand after attending a National Farmers’ Conference in England and a Conference of the Empire Parliamentary Association in Bermuda.
+In computing any period of absence for the purposes of section 18 of the Civil List Act 1920 there shall not be taken into account the absence during the present session of Parliament of Keith Jacka Holyoake, Esquire, Member of Parliament, on any sitting day before his return to New Zealand after attending a National Farmers' Conference in England and a Conference of the Empire Parliamentary Association in Bermuda.
 
 <a id="DLM240552"></a>
 
-#### 30 Preserving superannuation rights of Judge of the Court of Arbitration.
+#### 30 Preserving superannuation rights of Judge of the Court of Arbitration
 
-**1940, No. 6**
-
-Section thirty-four of the Finance Act. 1940, is hereby amended by omitting from subsection two the words “six years ending on the eighth day of March, nineteen hundred and forty-six”, and substituting the words “twelve years ending on the eighth day of March, nineteen hundred and fifty-two”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM240553"></a>
 
-#### 31 Superannuation rights of certain persons who elected to cease contributing to Government Superannuation Funds.
+#### 31 Superannuation rights of certain persons who elected to cease contributing to Government Superannuation Funds
 
-**Serial numbers 1940/313 and 1943/82**
+(1) Where any person has elected pursuant to regulation 3 of the Superannuation Emergency Regulations 1940 to cease contributing to any Superannuation Fund he shall not be entitled to contribute to that Fund in respect of any period after the date of the taking effect of that election, and the amount of the retiring allowance to which he may afterwards be entitled on his actual retirement shall be computed as if he had retired on the date of the taking effect of that election and as if his service had terminated accordingly on that date.
 
-(1) Where any person has elected pursuant to Regulation three of the Superannuation Emergency Regulations 1940 to cease contributing to any Superannuation Fund he shall not be entitled to contribute tothat Fund in respect of any period after the date ofthe taking effect of that election, and the amount of the retiring-allowance to which he may afterwards be entitled on his actual retirement shall be computed as if he had retired on the date of the taking effect of that election and as if his service had terminated accordingly on that date.
-
-**Serial number 1946/120**
-
-(2) This section shall be deemed to have come into force on the twenty-fourth day of July, nineteen hundred and forty-six, being the date on which the Superannuation Emergency Regulations 1940 were revoked by the Emergency Regulations Revocation Order No. 4.
+(2) This section shall be deemed to have come into force on 24 July 1946, being the date on which the Superannuation Emergency Regulations 1940 were revoked by the Emergency Regulations Revocation Order No 4.
 
 <a id="DLM240554"></a>
 
-#### 32 Defining power of Public Service Commissioner to make appointments to Cook Islands and Samoan Public Services, and validating appointments already made.
+#### 32 Defining power of Public Service Commissioner to make appointments to Cook Islands and Samoan Public Services, and validating appointments already made
 
-(1) Section nineteen of the Finance Act, 1931 (No. 2) is hereby amended as follows:—
+<details><summary>Amendment history</summary>
 
-- (a) By inserting, after subsection one, the following subsection:—
+- Section 32: repealed, on 1 September 1958, by [section 96(1)](../1957/103-cook-islands-amendment-act-1957.md#DLM317308) of the Cook Islands Amendment Act 1957 (1957 No 103).
 
-  > **Ibid., Vol. VII, p. 522**
-  >
-  > - (“(1a) The Public Service Commissioner shall also, in relation to the appointment, promotion, transfer, retirement, removal, and dismissal of officers of the Cook Islands Public Service and of the Samoan Public Service, have the powers and authorities and exercise the duties and functions vested in or imposed on him by the Public Service Act, 1912, with respect to the New Zealand Public Service or vested in or imposed on the Governor-General or the Minister of Island Territories by the Cook Islands Act, 1915, or the Samoa Act, 1921, or any other enactment”:
-- (b) By adding the following subsection:—
-  > - (“(4) Nothing in this section shall apply withrespect to judicial members of the Cook Islands Public Service or of the Samoan Public Service—that is to say, to Judges or Commissioners of the High Courtof the Cook Islands or of the High Court of Samoa, orto Judges, Commissioners, or Assessors of any other Court that has been or may be established in the Cook Islands or in Samoa.”
+</details>
 
-(2) Every appointment to the Cook Islands Public Service or to the Samoan Public Service (whether judicial or otherwise) that has been made in accordance with the provisions of the Public Service Act,1912, before the passing of this Act is hereby validated and declared to have been lawfully made and to have taken effect on the date specified in that behalf in the instrument of appointment (whether before or after the date of that instrument).
+*\[Repealed\]*
 
 <a id="DLM240555"></a>
 
-#### 33 Power to make appointment in Public Service before office is relinquished by former appointee.
+#### 33 Power to make appointment in Public Service before office is relinquished by former appointee
 
-(1) Notwithstanding anything to the contraryin any enactment other than this section, the power conferred by the Public Service Act, 1912, or by anyother enactment, to appoint any person to any officein the Public Service shall be deemed to include a power to appoint that person as from a date to be specified in the instrument of appointment, being not earlier than the date on which he actually enters on or has entered on the duties of that office, notwithstanding that any other person previously appointed to that position may at that first-mentioned date and for any time thereafter continue to hold that office though (by reason of leave of absence duly granted or other lawful circumstances) not actually performing the duties thereof.
+<details><summary>Amendment history</summary>
 
-(2) Every person shall be entitled to receive the salary attached to any such office as from the date of his appointment thereto, and no person who has been duly appointed to any such office shall cease to be entitled to receive the salary attached thereto by reason only of the appointment of any other person to the office.
+- Section 33: repealed, on 1 January 1963, by section 77(1) of the State Services Act 1962 (1962 No 132).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240556"></a>
 
-#### 34 Power to make appointment in Post and Telegraph Department before office is relinquished by former appointee.
+#### 34 Power to make appointment in Post and Telegraph Department before office is relinquished by former appointee
 
-(1) Notwithstanding anything to the contraryin any enactment other than this section, the power conferred by the Post and Telegraph Act, 1928, or byany other enactment, to appoint any person to any office in the Post and Telegraph Department shall be deemed to include power to appoint that person as from a date to be specified in the instrument of appointment, being not earlier than the date on which he actually enters or has entered on the duties of that office, notwithstanding that any other person previously appointed to that position may at that first-mentioned date and for any time thereafter continue to hold that office though (by reason of leave of absence duly granted or other lawful circumstances) not actually performing the duties thereof.
+<details><summary>Amendment history</summary>
 
-(2) Every person shall be entitled to receive the salary attached to any such office as from thedate of his appointment thereto, and no person who has been duly appointed to any such office shall cease to be entitled to receive the salary attached thereto by reason only of the appointment of any other person to the office.
+- Section 34: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240557"></a>
 
-#### 35 Miscellaneous amendments of Division III of Post and Telegraph Act, 1928 (as to Post and Telegraph Department).
+#### 35 Miscellaneous amendments of Division III of Post and Telegraph Act 1928 (as to Post and Telegraph Department)
 
-**Ibid., p. 936**
+<details><summary>Amendment history</summary>
 
-(1) This section shall be read together withthe Post and Telegraph Act, 1928 (in this section referred to as the principal Act), and shall be deemedto be part of Division III of that Act.
+- Section 35: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
 
-(2) Section two hundred and twenty-one of the principal Act is hereby amended by repealing the definition of the term “officer”, and substituting the following definition:—
+</details>
 
-> “‘Officer’ means a person employed permanently in the service of His Majesty in the Department, but does not include any such person serving on probation.”
-
-**1933, No. 23**
-
-(3) Section seventeen of the Post and Telegraph Amendment Act, 1933, is hereby amended by repealing paragraph (*b*) of subsection one, and substituting the following paragraph:—
-
-> - (“(b) All other officers appointed to such positions as may from time to time be declared by the Governor-General, by Warrant under his hand, to be administrative positions.”
-
-(4) All persons who on the passing of this Act hold offices in the Post and Telegraph Department to which they have been appointed by the Governor-General shall be deemed to have been appointed under the said section seventeen as amended by this section, and shall continue to hold office accordingly.
-
-**1933, No. 23**
-
-(5) Section eighteen of the Post and Telegraph Amendment Act, 1933, is hereby amended by repealing subsection one, and substituting the following subsection:—
-
-> (“(1) For the purpose of classification of officers of the Department (other than those appointed by the Governor-General) there are hereby established two divisions of the Department—namely, the First Division and the Second Division. There may in each division be established such subdivisions or separate groups under such descriptions or titles as may be prescribed for the First Division by regulations made under section two hundred and thirty of the principal Act and for the Second Division by the Director-General.”
-
-**1933, No. 23**
-
-(6) Section two hundred and thirty of the principal Act is hereby amended by repealing paragraph(*a*), as set out in section twenty of the Post and Telegraph Amendment Act, 1933, and substituting the following paragraphs:—
-
-> - (“(a) For the establishment of subdivisions and separate groups (under whatever descriptions or titles) of the First Division of the Department;
-> - (“(aa) For the assignment from time to time of officers of the Department (other than those appointed by the Governor-General) to the First Division and the Second Division and their respective subdivisions and other groups;”.
-
-(7) Section two hundred and thirty of the principal Act is hereby further amended by repealing paragraph (*l*), and substituting the following paragraph:—
-
-> - (“(l) Providing for the employment of persons in the Department otherwise than as officers or as persons permanently employed on probation, and determining the conditions of such employment:”.
-
-(8) Section two hundred and thirty-two of the principal Act is hereby amended by omitting the words “officers of”, and substituting the words “persons employed in”.
+*\[Repealed\]*
 
 <a id="DLM240558"></a>
 
-#### 36 Power to apply moneys in Suspense Account for welfare of employees of Post and Telegraph Department.
+#### 36 Power to apply moneys in Suspense Account for welfare of employees of Post and Telegraph Department
 
-(1) There shall be paid out of the Post Office Account, without further appropriation than this Act, such amounts standing to the credit of the account known as the Suspense Account in the books of the Post and Telegraph Department as the Postmaster-General from time to time approves.
+<details><summary>Amendment history</summary>
 
-(2) All amounts so paid out of the Post-office Account shall be deemed to be vested in the Postmaster-General for the time being, with power to invest the same or any part thereof in such manner as hethinks fit, and to hold the accumulated balance of the said amounts and the interest from time to time accruing from any investment thereof in trust for such charitable purposes for the benefit of the personswho are or have been employed in the Department, or their dependants, as the Postmaster-General from time to time determines.
+- Section 36: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM240559"></a>
 
-#### 37 Power to appoint weekly balancing day for Reserve Bank, and date for monthly returns by tradingbanks.
+#### 37 Power to appoint weekly balancing day for Reserve Bank, and date for monthly returns by trading banks
 
-**1933, No. 11**
+<details><summary>Amendment history</summary>
 
-(1) The Governor of the Reserve Bank may from time to time, with the approval of the Minister of Finance, appoint such day of the week as he thinks fit to be the weekly balancing day for the purposes of section thirty-seven of the Reserve Bank of New Zealand Act, 1933, and for the purposes of that Act the expression “weekly balancing day” shall be deemed to mean the day of the week for the time being so appointed.
+- Section 37: repealed, on 4 December 1964, by section 54(1) of the Reserve Bank of New Zealand Act 1964 (1964 No 134).
 
-(2) Section thirty-seven of the Reserve Bank of New Zealand Act, 1933, is hereby amended by omitting the word “Monday”, and substituting the words “the weekly balancing day”.
+</details>
 
-(3) Section forty-six of the Reserve Bank of New Zealand Act, 1933 (which relates to monthly retrns by banks other than the Reserve Bank), is hereby amended by omitting from subsection one the word “Monday”, and substituting the words“weekly balancing day”.
+*\[Repealed\]*
 
 <a id="DLM240560"></a>
 
-#### 38 Alteration of electoral boundaries mot to affect Invercargill Licensing District.
+#### 38 Alteration of electoral boundaries not to affect Invercargill Licensing District
 
-**1944, No. 4**
+<details><summary>Amendment history</summary>
 
-(1) This section shall be read together wit and deemed part of the Invercargill Licensing Trust Act, 1944 (in this section referred to as the principal Act).
+- Section 38: repealed, on 6 October 1950, by section 48(1)(c) of the Invercargill Licensing Trust Act 1950 (1950 No 33).
 
-(2) Notwithstanding any changes in electoraldistricts made at any time after the commencement ofthe principal Act, the Invercargill Licensing District shall continue for the purposes of the Licensing Act, 1908, and the principal Act to be a licensing district with the same name and boundaries as at the commencement of the principal Act.
+</details>
 
-(3) The boundaries of any licensing districtadjoining the Invercargill Licensing District shall be adjusted as far as may be necessary to give effect to the last preceding subsection.
-
-**1945, No. 10**
-
-(4) The provisions of subsections three, four, and five of section ten of the Electoral Amendment Act, 1945, are hereby extended to apply as if the Invercargill Licensing District were a no-license district.
-
-(5) For the purposes of that section the boundaries of the Invercargill Licensing District shallbe deemed to have been declared in the first report of the Representation Commission which takes effect after the passing of this Act and the boundaries of the Wallace Licensing District shall be deemed to have been adjusted accordingly.
-
-(6) Section two of the principal Act is hereby amended by omitting from the definition of the terms “Invercargill Licensing District” and “district”the words “for the time being constituted under the Licensing Act, 1908”, and substituting the words “asconstituted under the Licensing Act, 1908, on the commencement of this Act”.
+*\[Repealed\]*
 
 <a id="DLM240561"></a>
 
-#### 39 Authorizing Hokitika Savings-bank to invest £3,700 in securities of Westland Hospital Board.
+#### 39 Authorising Hokitika Savings-bank to invest £3,700 in securities of Westland Hospital Board
 
-(1) Subject to the provisions of this section and notwithstanding that the Westland Hospital Board has no power to borrow money on the security of ageneral or special rate and is not a local body within the meaning of section thirty-four of the Savings-banks Act, 1908, the trustees of the Hokitika Savings-bank may make investments under the said section thirty-four in debentures issued by the said Board in respect of the Building and Equipment Loan, 1945.
+(1) Subject to the provisions of this section and notwithstanding that the Westland Hospital Board has no power to borrow money on the security of a general or special rate and is not a local body within the meaning of section 34 of the Savings-banks Act 1908, the trustees of the Hokitika Savings-bank may make investments under the said section 34 in debentures issued by the said Board in respect of the Building and Equipment Loan 1945.
 
-(2) Nothing in this section shall be construed to authorize the investment in securities of the Board of any moneys exceeding in the aggregate the sum of three thousand seven hundred pounds, or to increase the total amount that may be invested by the trustees under the said section thirty-four.
+(2) Nothing in this section shall be construed to authorise the investment in securities of the Board of any moneys exceeding in the aggregate the sum of 3,700 pounds, or to increase the total amount that may be invested by the trustees under the said section 34.
 
-(3) This section shall be deemed to have come into force on the eighth day of January, nineteen hundred and forty-six.
+(3) This section shall be deemed to have come into force on 8 January 1946.
 
 <a id="DLM240562"></a>
 
-#### 40 Authorizing Dunedin Savings bank to invest £400,000 in securities of Otago Hospital Board.
+#### 40 Authorising Dunedin Savings-bank to invest £400,000 in securities of Otago Hospital Board
 
-(1) Subject to the provisions of this section and notwithstanding that the Otago Hospital Board has no power to borrow money on the security of a general or special rate and is not a local body withinthe meaning of section thirty-four of the Savings-banks Act, 1908, the trustees of the Dunedin Savings-bank may make investments under the said section thirty-four in debentures issued by the said Board in respect of the Hospital No. 2 Loan, 1945, or in respect of the Hospital No. 3 Loan, 1946.
+(1) Subject to the provisions of this section and notwithstanding that the Otago Hospital Board has no power to borrow money on the security of a general or special rate and is not a local body within the meaning of section 34 of the Savings-banks Act 1908, the trustees of the Dunedin Savings-bank may make investments under the said section 34 in debentures issued by the said Board in respect of the Hospital No 2 Loan, 1945 or in respect of the Hospital No 3 Loan, 1946.
 
-(2) Nothing in this section shall be construed to authorize the investment in securities issued in respect of the Hospital No. 2 Loan, 1945, of any moneys exceeding in the aggregate the sum of two hundred and fifty thousand pounds or in securities issued in respect of the Hospital No. 3 Loan, 1946, of any moneys exceeding in the aggregate the sum of one hundred and fifty thousand pounds, or to increase the total amount that may be invested by the trustees under the said section thirty-four.
+(2) Nothing in this section shall be construed to authorise the investment in securities issued in respect of the Hospital No 2 Loan, 1945 of any moneys exceeding in the aggregate the sum of 250,000 pounds or in securities issued in respect of the Hospital No 3 Loan, 1946 of any moneys exceeding in the aggregate the sum of 150,000 pounds, or to increase the total amount that may be invested by the trustees under the said section 34.
 
-(3) This section shall be deemed to have come into force on the twenty-seventh day of March, nineteen hundred and forty-six.
+(3) This section shall be deemed to have come into force on 27 March 1946.
 
 <a id="DLM240563"></a>
 
-#### 41 Authorizing Invercargill Savings-bank to invest £57,800 in securities of Southland Hospital Board.
+#### 41 Authorising Invercargill Savings-bank to invest £57,800 in securities of Southland Hospital Board
 
-**Ibid.**
+(1) Subject to the provisions of this section and notwithstanding that the Southland Hospital Board has no power to borrow money on the security of a general or special rate and is not a local body within the meaning of section 34 of the Savings-banks Act 1908, the trustees of the Invercargill Savings-bank may make investments under the said section 34 in debentures issued by the said Board in respect of the Nurses' Home Additions, Southland Hospital, Loan, 1943 or in respect of the Winton Maternity Hospital and Laundry Machinery Loan, 1946.
 
-(1) Subject to the provisions of this section and notwithstanding that the Southland Hospital Board has no power to borrow money on the security of a general or special rate and is not a local body within the meaning of section thirty-four of the Savings-banks Act, 1908, the trustees of the Invercargill Savings-bank may make investments under the said section thirty-four in debentures issued by the said Board in respect of the Nurses’ Home Additions, Southland Hospital, Loan, 1943, or in respect of the Winton Maternity Hospital and Laundry Machinery Loan, 1946.
+(2) Nothing in this section shall be construed to authorise the investment in securities issued in respect of the Nurses' Home Additions, Southland Hospital, Loan, 1943 of any moneys exceeding in the aggregate the sum of 37,800 pounds, or in securities issued in respect of the Winton Maternity Hospital and Laundry Machinery Loan, 1946 of any moneys exceeding in the aggregate the sum of 20,000 pounds, or to increase the total amount that may be invested by the trustees under the said section 34.
 
-(2) Nothing in this section shall be construed to authorize the investment in securities issued in respect of the Nurses’ Home Additions, Southland Hospital, Loan, 1943, of any moneys exceeding in the aggregate the sum of thirty-seven thousand eight hundred pounds, or in securities issued in respect of the Winton Maternity Hospital and Laundry Machinery Loan, 1946, of any moneys exceeding in the aggregate the sum of twenty thousand pounds, or to increase the total amount that may be invested by the trustees under the said section thirty-four.
+(3) This section shall be deemed to have come into force on 8 January 1946.
 
-(3) This section shall be deemed to have come into force on the eighth day of January, nineteen hundred and forty-six.
+<a id="DLM240564"></a>
 
-**SCHEDULES**
+## Schedule 1 Copies of letters
 
-<a id="LMS1043172"></a>
+[s 4](#DLM240525)
 
-## FIRST SCHEDULE Copies or Letters
-
-Section 4
-
-The Secretary,
-
-The Farmers’ Federation,
-
-P.O. Box 715,
-
-Wellington C. 1.
-
-18th June, 1943.
+|  |  |
+| --- | --- |
+| The Secretary<br>The Farmers' Federation<br>PO Box 715<br>Wellington C 1 | 18 June 1943 |
 
 Dear Sir,—
 
-###### *Farm Products Stabilization Accounts*
+<a id="DLM5041200"></a>
 
-Referring to your letter of the 31st Mayand to discussions that have taken place between representatives of your Federation and of the Stabilization organization, I understand that agreement has been reached on the points involved subject to my approval. The form in which the arrangement now stands is as follows:—
+##### *Farm Products Stabilisation Accounts*
 
-- (1.) A separate account will be kept in respect of each product or group of products as may be determined by the Government after consultation with the industry.
-- (2.) Stabilization accounts will be kept in the Marketing Accounts with the Reserve Bank, but will be recorded separately from existing pool and other accounts.
-- (3.) Into the stabilization account for any product will be paid any increase in price received from sales overseas for that product after the determined date unless the increase, although related to aspecific product or products has been paid for a general national purpose, in which case it will be applied as provided in clause 5 below.
-- (4.) If any increase in price is paid to meetincreased costs in respect of more than one product the increase will, after consultation with the particular organizations dealing with the products involved, be allocated among the respective stabilization accounts in proportions related to the cost increases.
-- (5.) If any increase paid from overseas on any product is paid for any general national purpose such as to maintain sterling balances to offset general import price increases or Government expenditure in holding costs that increase will be applied as follows:
-  - (i) if it includes compensation for any costincrease held by subsidy which is charged against a stabilization account, a credit equivalent to the amount of the subsidy will be made to the appropriate stabilization account.
+Referring to your letter of the 31st May and to discussions that have taken place between representatives of your Federation and of the Stabilisation organisation, I understand that agreement has been reached on the points involved subject to my approval. The form in which the arrangement now stands is as follows:
+
+- (1) A separate account will be kept in respect of each product or group of products as may be determined by the Government after consultation with the industry.
+- (2) Stabilisation accounts will be kept in the Marketing Accounts with the Reserve Bank, but will be recorded separately from existing pool and other accounts.
+- (3) Into the stabilisation account for any product will be paid any increase in price received from sales overseas for that product after the determined date unless the increase, although related to a specific product or products has been paid for a general national purpose, in which case it will be applied as provided in clause 5 below.
+- (4) If any increase in price is paid to meet increased costs in respect of more than one product the increase will, after consultation with the particular organisations dealing with the products involved, be allocated among the respective stabilisation accounts in proportions related to the cost increases.
+- (5) If any increase paid from overseas on any product is paid for any general national purpose such as to maintain sterling balances to offset general import price increases or Government expenditure in holding costs that increase will be applied as follows:
+  - (i) if it includes compensation for any cost increase held by subsidy which is charged against a stabilisation account, a credit equivalent to the amount of the subsidy will be made to the appropriate stabilisation account.
   - (ii) the balance of the payment will be credited as the Government determine.
-- (6.) Where a subsidy is required to keep costs of production of any product down to the level existing on the determined date, the amount of that subsidy, excluding the continuation at the level on thedetermined date of any subsidy paid or payable priorto that date, will be debited to the appropriate stabilization account subject to the provisions in 7.
-- (7.) If any increase credited to a stabilization account is paid specifically to cover increases in costs including increase in costs held by subsidy paid or payable before the determined date, the account will also be debited with any part of that earlier subsidy which relates to increases specifically covered.
-- (8.) Any debit still remaining in a stabilization account on the closing of the account will be transferred to War Expenses Account.
-- (9.) Any credit still remaining in a stabilization account on the closing of the account will be used for the benefit of the appropriate industry after consultation with representatives of that industry and no payment will be paid out of the account pursuantto this clause except with the consent of the producers’ organization dealing with any products concerned;it being understood (i) that this shall not be construed as an undertaking that credits will be used at the time the scheme of stabilization ends; and (ii) that such credits will not be paid out in respect of produce sold during the period when the scheme of economic stabilization was in operation; (iii) that agreement will be reached within twelve months of the closing of the account.
-- (10.) Reasonable information concerning stabilization accounts will be made available to the producers’ organization dealing with the particular product. Reasonable information concerning the basis on which any increases under clause 5 have been arranged will be furnished from time to time to the Farmers’ Federation.
-- (11.) The “determined date” will be 15th December, 1942, unless by agreement between the producers’ organizations and the Government a different date is fixed to meet particular circumstances.
-- (12.) While this stabilization policy contines, prices for farm products be not allowed to fall below the level of prices ruling at the date that stabilization became effective (15th December, 1942) irrespective of the effect of internal or external markets.
+- (6) Where a subsidy is required to keep costs of production of any product down to the level existing on the determined date, the amount of that subsidy, excluding the continuation at the level on the determined date of any subsidy paid or payable prior to that date, will be debited to the appropriate stabilisation account subject to the provisions in 7.
+- (7) If any increase credited to a stabilisation account is paid specifically to cover increases in costs including increase in costs held by subsidy paid or payable before the determined date, the account will also be debited with any part of that earlier subsidy which relates to increases specifically covered.
+- (8) Any debit still remaining in a stabilisation account on the closing of the account will be transferred to War Expenses Account.
+- (9) Any credit still remaining in a stabilisation account on the closing of the account will be used for the benefit of the appropriate industry after consultation with representatives of that industry and no payment will be paid out of the account pursuant to this clause except with the consent of the producers' organisation dealing with any products concerned; it being understood (i) that this shall not be construed as an undertaking that credits will be used at the time the scheme of stabilisation ends; and (ii) that such credits will not be paid out in respect of produce sold during the period when the scheme of economic stabilisation was in operation; (iii) that agreement will be reached within twelve months of the closing of the account.
+- (10) Reasonable information concerning stabilisation accounts will be made available to the producers' organisation dealing with the particular product. Reasonable information concerning the basis on which any increases under clause 5 have been arranged will be furnished from time to time to the Farmers' Federation.
+- (11) The “determined date” will be 15th December 1942, unless by agreement between the producers' organisations and the Government a different date is fixed to meet particular circumstances.
+- (12) While this stabilisation policy continues, prices for farm products be not allowed to fall below the level of prices ruling at the date that stabilisation became effective (15th December 1942) irrespective of the effect of internal or external markets.
 
 I am pleased that agreement has been reached in these terms which I formally approve, and I would be grateful to have your confirmation as early as possible.
 
 Yours faithfully,
 
-(Sgd.) D. G. Sullivan,
+<a id="DLM4933211"></a>
+
+###### (Sgd) D G Sullivan,
 
 Minister of Industries and Commerce.
 
-Farmers’ Federation,
+<a id="DLM4933212"></a>
 
-P.O. Box 715,
+###### Farmers' Federation,
 
-Wellington, 18th June, 1943.
+PO Box 715
 
-The Hon. Minister in Charge of Stabilization, Wellington.
+Wellington, 18 June 1943
 
-Sir,—
+The Hon Minister in Charge of Stabilisation,
 
-I acknowledge receipt of your memorandum of the 18th June *re* Farm Products Stabilization Accounts and I have to say that I have discussed the proposals contained therein with members of my Federation and am now in a position to agree to all of them as now set out.
+Wellington.
 
-Would you please accept this letter as confirmation of the acceptance by the Farmers’ Federation of the terms, which I observe you have formally approved.
+<a id="DLM4151411"></a>
+
+###### Sir,—
+
+I acknowledge receipt of your memorandum of the 18th June re Farm Products Stabilisation Accounts and I have to say that I have discussed the proposals contained therein with members of my Federation and am now in a position to agree to all of them as now set out.
+
+Would you please accept this letter as confirmation of the acceptance by the Farmers' Federation of the terms, which I observe you have formally approved.
 
 I am pleased, with you, that this agreement has been satisfactorily arrived at.
 
-I have the honour to be,
+I have the honour to be, Sir, Your obedient servant,
 
-Sir,
+<a id="DLM4151412"></a>
 
-Your obedient servant,
-
-(Sgd.) W. W. Mulholland,
+###### (Sgd) W W Mulholland,
 
 Chairman.
 
-<a id="LMS1043174"></a>
+<a id="DLM240565"></a>
 
-## SECOND SCHEDULE Mileage-tax
+## Schedule 2 Mileage tax
 
-Section 8
+<details><summary>Amendment history</summary>
 
-| Type of Vehicle used. | For every Complete 100 Miles of Public Highway over which the Vehicle has been used during the Month covered by the Declaration. |  |  |  |
-| --- | --- | --- | --- | --- |
-| - (1.) Heavy motor-vehicles as defined under the Heavy Motor-vehicle Regulations 1940 (Serial number 1940/78)— |  |  |  |  |
-|  | £ | s. | d. |  |
-| Class A under the Regulations | 0 | 0 | 5 | Plus an additional 10 per cent of the prescribed rate for every 10 miles or fraction thereof by which the total distance exceeds 100 miles or a multiple of 100 miles. |
-| Class B under the Regulations | 0 | 5 | 3 |  |
-| Class C under the Regulations | 0 | 6 | 0 |  |
-| Class D under the Regulations | 0 | 6 | 9 |  |
-| Class E under the Regulations | 0 | 7 | 3 |  |
-| Class F under the Regulations | 0 | 7 | 6 |  |
-| Class G under the Regulations | 0 | 8 | 3 |  |
-| Class H under the Regulations | 0 | 9 | 0 |  |
-| Class I under the Regulations | 0 | 9 | 6 |  |
-| Class J under the Regulations | 0 | 9 | 6 |  |
-| Class K under the Regulations | 0 | 10 | 3 |  |
-| Class L under the Regulations | 0 | 10 | 9 |  |
-| Class M under the Regulations | 0 | 11 | 6 |  |
-| Class N under the Regulations | 0 | 12 | 0 |  |
-| Class O under the Regulations | 0 | 12 | 9 |  |
-| Classes P and Q under the Regulations | 0 | 13 | 6 |  |
-| - (2.) Other motor-vehicles | 0 | 4 | 9 |  |
-| - (3.) Where in any month any such vehicle is used over a total of less than 100 miles the tax payable shall, for each complete mile over which the vehicle is used, be at the rate of one-hundredth part of the appropriate amount for a complete hundred miles. |  |  |  |  |
-| - (4.) Notwithstanding anything in the foregoing provisions of this Schedule, the tax payable in the case of motor-vehicles of any type or class specified bythe Governor-General by Order in Council in that behalf shall be at the rate specified in that Order in Council. Any such Order in Council may prescribe different rates of tax in respect of the same type or class of motor-vehicle in different circumstances. |  |  |  |  |
-| - (5.) The amount of tax ascertained as aforesaid shall—<br>- (a) Be reduced by 75 per cent. if the motor-vehicle uses electricity as its main motive power; and<br>- (b) Be reduced or increased as the case mayrequire proportionately to every increase or decrease of the Customs duty (exclusive of primage duty or surtax) imposed on motor-spirits at the date of the passing of \[the Motor-vehicles Amendment Act, 1934–35.\] |  |  |  |  |
+- Schedule 2: repealed, on 1 November 1949, by section 169(1) of the Transport Act 1949 (1949 No 7).
 
-\[**Note.—The words in square brackets at the end of the above Schedule were substituted for the words “this Act”, as from the passing of this Act, by section 13 of the Finance Act (No. 2), 1946**.\]
+</details>
+
+*\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Finance Act 1946. The reprint incorporates all the amendments to the Act as at 4 December 1982, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Finance Act 1982 (1982 No 122): [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/122-finance-act-1982.md)
+
+Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
+
+Bank of New Zealand Act 1979 (1979 No 34): section 36(1)
+
+Public Finance Act 1977 (1977 No 65): section 163(1)
+
+Reserve Bank of New Zealand Act 1964 (1964 No 134): section 54(1)
+
+State Services Act 1962 (1962 No 132): section 77(1)
+
+Post Office Act 1959 (1959 No 30): section 250(1)
+
+Cook Islands Amendment Act 1957 (1957 No 103): [section 96(1)](../1957/103-cook-islands-amendment-act-1957.md#DLM317308)
+
+Hospitals Act 1957 (1957 No 40): section 158(1)
+
+Diplomatic Immunities and Privileges Act 1957 (1957 No 21): section 22(1)
+
+Local Authorities Loans Act 1956 (1956 No 63): section 135(1)
+
+Stamp Duties Act 1954 (1954 No 52): section 175(1)
+
+Public Revenues Act 1953 (1953 No 73): section 120(1)
+
+Electricians Act 1952 (1952 No 73): section 39(1)
+
+Finance Act 1951 (1951 No 78): [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1951/78-finance-act-1951.md)
+
+Local Bodies' Loans Amendment Act 1951 (1951 No 56): section 6(9)
+
+Civil List Act 1950 (1950 No 99): section 29(1)
+
+Invercargill Licensing Trust Act 1950 (1950 No 33): section 48(1)(c)
+
+Finance Act 1949 (1949 No 39): [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/39-finance-act-1949.md)
+
+Transport Act 1949 (1949 No 7): section 169(1)
+
+Finance Act (No 2) 1947 (1947 No 45): [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/45-finance-act-no-2-1947.md)
