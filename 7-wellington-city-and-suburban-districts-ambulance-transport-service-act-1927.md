@@ -9,30 +9,35 @@ assent: "1927-09-21"
 
 # Wellington City and Suburban Districts Ambulance Transport Service Act 1927
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/7/en/1927-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1927/7-wellington-city-and-suburban-districts-ambulance-transport-service-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/7/en/1927-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 September 1927
 
 **Assent:** 21 September 1927
 
-An Act to enable the Wellington City Council and other Local Authorities in and around Wellington, the Wellington Harbour Board, and the Wellington Hospital Board to make Contributions to the Ambulance Transport Service established for the Wellington Hospital District.
+**Commencement:** 21 September 1921
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+An Act to enable the Wellington City Council and other local authorities in and around Wellington, the Wellington Harbour Board, and the Wellington Hospital Board to make contributions to the Ambulance Transport Service established for the Wellington Hospital District
 
 <a id="DLM45261"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Wellington City and Suburban Districts Ambulance Transport Service Act, 1927.
+This Act may be cited as the Wellington City and Suburban Districts Ambulance Transport Service Act 1927.
 
 <a id="DLM45262"></a>
 
-#### 2 Contributions by local authorities in and around Wellington City to the New Zealand Free Ambulance Transport Service (Wellington Branch) Incorporated.
+#### 2 Contributions by local authorities in and around Wellington City to the New Zealand Free Ambulance Transport Service (Wellington Branch) Incorporated
 
-(1) The local authorities and other Boards mentioned here under are hereby authorized and empowered to pay to the New Zealand Free Ambulance Transport Service (Wellington Branch), Incorporated (hereinafter termed “the Ambulance Service”), on or before the thirty-first day of March, nineteen hundred and twenty-eight, the sums set opposite their respective titles herein:—
+(1) The local authorities and other Boards mentioned hereunder are hereby authorised and empowered to pay to the New Zealand Free Ambulance Transport Service (Wellington Branch), Incorporated (hereinafter termed the **Ambulance Service**), on or before 31 March 1928, the sums set opposite their respective titles herein:
 
-|  |  |
+|  | **£** |
 | --- | --- |
-|  | £ |
-| Wellington City Council | £ 1,500 |
+| Wellington City Council | 1,500 |
 | Lower Hutt Borough Council | 200 |
 | Petone Borough Council | 210 |
 | Upper Hutt Borough Council | 100 |
@@ -43,14 +48,30 @@ This Act may be cited as the Wellington City and Suburban Districts Ambulance Tr
 | Wellington Harbour Board | 250 |
 | Wellington Hospital Board | 500 |
 
-(2) Any payments made to the Ambulance Service before the passing of this Act by any of the before-mentioned local authorities or Boards are hereby validated, and shall be deemed to have been made in full or part satisfaction of the sums hereinbefore authorized to be paid by any such local authority or Board.
+(2) Any payments made to the Ambulance Service before the passing of this Act by any of the before-mentioned local authorities or Boards are hereby validated, and shall be deemed to have been made in full or part satisfaction of the sums hereinbefore authorised to be paid by any such local authority or Board.
 
-(3) The Wellington Harbour Board is hereby authorized to transfer to the Ambulance Service, either absolutely or for such term and on such conditions as the Board in its absolute discretion thinks fit, its motor-ambulance and plant.
+(3) The Wellington Harbour Board is hereby authorised to transfer to the Ambulance Service, either absolutely or for such term and on such conditions as the Board in its absolute discretion thinks fit, its motor-ambulance and plant.
 
-(4) The Wellington Hospital Board is hereby authorized to transfer to the Ambulance Service its motor-ambulance and plant by way of bailment or loan, on such conditions and for such term as it thinks fit, and particularly subject to this condition that the whole of the Wellington Hospital District is served by the Ambulance Service.
+(4) The Wellington Hospital Board is hereby authorised to transfer to the Ambulance Service its motor-ambulance and plant by way of bailment or loan, on such conditions and for such term as it thinks fit, and particularly subject to this condition that the whole of the Wellington Hospital District is served by the Ambulance Service.
 
 <a id="DLM45265"></a>
 
-#### 3 Power to Wellington City to consent to transfer of lease from Wellington Navals Boating Society to the Ambulance Service free from certain restrictions.
+#### 3 Power to Wellington City to consent to transfer of lease from Wellington Navals Boating Society to the Ambulance Service free from certain restrictions
 
-The Mayor, Councillors, and Citizens of the City of Wellington are hereby authorized to consent to the assignment of lease contained in memorandum of lease, registered Number 9626, Wellington Registry, of that piece of land situated in the City of Wellington, containing ten and fifty-six hundredths perches, being Lot 4 on a plan deposited in the Lands Registry Office at Wellington as Number 2428, part of Reserve K, and being part of the land comprised in certificate of title, Volume 193, folio 193, from the Wellington Navals Boating Society to the Ambulance Service; and, notwithstanding anything contained in the said lease, to permit the Ambulance Service to hold and use the said land for the balance of the term created by the said lease for the purposes of an ambulance station and freed from the restrictions as to user contained in the said lease.
+The Mayor, councillors, and citizens of the City of Wellington are hereby authorised to consent to the assignment of lease contained in memorandum of lease, registered Number 9626, Wellington Registry, of that piece of land situated in the City of Wellington, containing 10.56 perches, being Lot 4 on a plan deposited in the Lands Registry Office at Wellington as Number 2428, part of Reserve K, and being part of the land comprised in certificate of title, Volume 193, folio 193, from the Wellington Navals Boating Society to the Ambulance Service; and, notwithstanding anything contained in the said lease, to permit the Ambulance Service to hold and use the said land for the balance of the term created by the said lease for the purposes of an ambulance station and freed from the restrictions as to user contained in the said lease.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Wellington City and Suburban Districts Ambulance Transport Service Act 1927 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
