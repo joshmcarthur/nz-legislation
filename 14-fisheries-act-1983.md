@@ -9,13 +9,21 @@ assent: "1983-09-23"
 
 # Fisheries Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/14-fisheries-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/14-fisheries-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/14/en/1983-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/14-fisheries-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/14-fisheries-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/14/en/2005-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2005
 
 **Assent:** 23 September 1983
 
-An Act to consolidate and reform the law relating to the management and conservation of fisheries and fishery resources within New Zealand and New Zealand fisheries waters
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Agriculture and Forestry.
+
+An Act to consolidate and reform the law relating to the management and conservation of fisheries and fishery resources within New Zealand and New Zealand fisheries waters
 
 <a id="DLM66586"></a>
 
@@ -23,7 +31,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Fisheries Act 1983.
 
-(2) Subject to section 108(6) of this Act, this Act shall come into force on the 1st day of October 1983.
+(2) Subject to [section 108(6)](#DLM70539), this Act shall come into force on 1 October 1983.
 
 <a id="DLM66587"></a>
 
@@ -31,122 +39,254 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Acclimatised fish” means every species of fish which the Governor-General may declare, by Order in Council, to be acclimatised fish for the purposes of this Act:
+**annual allowable catch**, in relation to scallops in the Southern Scallop Fishery, means the annual allowable catch specified in [Part 3](#DLM70565) of Schedule 1D
 
-“Acclimatisation district” means the district administered by an acclimatisation society or, where there is no acclimatisation society, a district administered by the Department of Internal Affairs:
+**approved**,—
 
-“Acclimatisation society” means an acclimatisation society registered under the Wildlife Act 1953 and, in relation to an acclimatisation district where there is for the time being no acclimatisation society, means the Department of Internal Affairs:
+- (a) in relation to [Part 3](#DLM69129), means approved by the Authority; and
+- (b) in all other cases, means approved by the Director-General
 
-“Approved”,—
+**aquatic life**, in relation to New Zealand fisheries waters, means any species of plant or animal life (except birds) which, at any time of the life history of the species, must inhabit water; and includes any part of such plant or animal
 
-- (a) In relation to Part III of this Act, means approved by the Authority; and
-- (b) In all other cases, means approved by the Director-General:
+**area within the jurisdiction of the local Fish and Game Council** means the district administered by a Fish and Game Council or, where there is no Fish and Game Council, a district administered by the Department of Conservation
 
-“Aquatic life”, in relation to New Zealand fisheries waters, means any species of plant or animal life (except birds) which, at any time of the life history of the species, must inhabit water; and includes any part of such plant or animal:
+**Authority** means the Fisheries Authority established under [section 13(1)](#DLM67674)
 
-“Authority” means the Fisheries Authority established under section 13(1) of this Act:
+**beach cast seaweed** means seaweed of any species that is unattached and cast ashore
 
-“Boat authority” means a licence, approved by the Authority, which sets out those particulars of a controlled fishery licence that apply to a particular fishing vessel used by the person holding the licence:
+**boat authority** means a licence, approved by the Authority, which sets out those particulars of a controlled fishery licence that apply to a particular fishing vessel used by the person holding the licence
 
-“Commercial fisherman” means—
+**commercial fisherman** means any person who has a fishing permit issued under [section 63](#DLM69472) entitling the person to take any species or class of fish, aquatic life, or seaweed
 
-- (a) In the case of an individual, a person who is engaged or intending to engage in fishing for sale throughout the year, or a specified part of the season of each year, and who can satisfy the Director-General that during such time as he engages in fishing for sale he relies wholly or substantially on his fishing activities for his income; or
-- (b) In the case of a company or other body of persons, that it has an appreciable investment in the fishing industry or intends to make one; or
-- (c) In the case of an individual fishing solely for eels on a commercial basis, a person who can satisfy the Director-General as to his legitimate involvement in the fishery (even if that person does not otherwise comply with the provisions of this definition); or
-- (d) In the case of an individual taking seaweed for commercial purposes, a person who can satisfy the Director-General as to his legitimate involvement in the seaweed-taking business (even if that person does not otherwise comply with the provisions of this definition):
+**commercial fishing** means taking fish for sale within New Zealand or New Zealand fisheries waters
 
-“Commercial fishing” means taking fish for sale within New Zealand or New Zealand fisheries waters:
+**Commission** means the Treaty of Waitangi Fisheries Commission established by section 4 of the Maori Fisheries Act 1989
 
-“Controlled fish” means any fish in respect of which a fishery has been declared to be a controlled fishery under this Act:
+**controlled fish** means any fish in respect of which a fishery has been declared to be a controlled fishery under this Act
 
-“Controlled fishery” means a fishery which the Governor-General, by Order in Council, has declared to be a controlled fishery; and includes all persons and vessels engaged in fishing a controlled fishery:
+**controlled fishery** means a fishery which the Governor-General, by Order in Council, has declared to be a controlled fishery; and includes all persons and vessels engaged in fishing a controlled fishery
 
-“Director-General” means the Director-General of Agriculture and Fisheries:
+**Director-General** means the responsible chief executive
 
-“District Anglers Notice” means a notice published in the *Gazette* by an acclimatisation society under section 71 of this Act:
+**dredge oyster** means the mollusc known as *Tiostrea chilensis*
 
-“Exclusive Economic Zone” means the exclusive economic zone of New Zealand as defined by section 9 of the Territorial Sea and Exclusive Economic Zone Act 1977:
+**Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-“Fish” includes all species of finfish of the Classes Agnatha, Chondrichthyes, and Osteichthyes, and all shellfish, at all stages of the life history of such finfish and shellfish; and includes any part thereof:
+**exclusive economic zone** means the exclusive economic zone of New Zealand as defined by [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-“Fishery” means one or more stocks or parts of stocks or one or more species of fish, aquatic life, or seaweed that can be treated as a unit for the purposes of conservation or management:
+**fish** includes all species of finfish of the classes Agnatha, Chondrichthyes, and Osteichthyes, and all shellfish, at all stages of the life history of such finfish and shellfish; and includes any part thereof
 
-“Fishery management area” means any area so declared pursuant to section 5 of this Act:
+**Fish and Game Council** means a Fish and Game Council established under [section 26P](../1987/65-conservation-act-1987.md#DLM105723) of the Conservation Act 1987
 
-“Fishery Officer” means any officer specified as such in section 76 of this Act:
+**fishery** means 1 or more stocks or parts of stocks or 1 or more species of fish, aquatic life, or seaweed that can be treated as a unit for the purposes of conservation or management
 
-“Fishery resource” means any fishery, or any stock, species, habitat, or location of fish, aquatic life, or seaweed:
+**fishery management area** means any area so declared pursuant to [section 5](#DLM67632)
 
-“Fishing” means the catching, taking, or harvesting of fish, aquatic life, or seaweed; and includes any other activity which may reasonably be expected to result in the catching, taking, or harvesting of fish, aquatic life, or seaweed; and also includes any operation in support of or in preparation for any activities described in this definition:
+**fishery officer** means any officer specified as such in [section 76](#DLM69821)
 
-“Fishing Industry Board” means the New Zealand Fishing Industry Board established under the Fishing Industry Board Act 1963:
+**fishery resource** means any fishery, or any stock, species, habitat, or location of fish, aquatic life, or seaweed
 
-“Fishing permit” means a permit issued pursuant to section 64 of this Act:
+**fishing** means the catching, taking, or harvesting of fish, aquatic life, or seaweed; and includes any other activity which may reasonably be expected to result in the catching, taking, or harvesting of fish, aquatic life, or seaweed; and also includes any operation in support of or in preparation for any activities described in this definition
 
-“Fishing unit”, in relation to a controlled fishery licence, means the vessel or vessels used by the licence holder in carrying out the business of fishing together with all gear and equipment used in association with that business; and includes any employee of the licence holder engaged in that business:
+**Fishing Industry Board** means the New Zealand Fishing Industry Board established under the Fishing Industry Board Act 1963
 
-“Fishing vessel” includes every description of vessel, aircraft, hovercraft, or other thing, of whatever size, that is capable of being used in fishing:
+**fishing permit** means a permit issued pursuant to [section 63](#DLM69472)
 
-“Foreign fishing craft” means any fishing vessel that is not a New Zealand fishing vessel:
+**fishing unit**, in relation to a controlled fishery licence, means the vessel or vessels used by the licence holder in carrying out the business of fishing together with all gear and equipment used in association with that business; and includes any employee of the licence holder engaged in that business
 
-“Internal waters” means all internal waters of New Zealand as defined by section 4 of the Territorial Sea and Exclusive Economic Zone Act 1977:
+**fishing vessel** includes every description of vessel, aircraft, hovercraft, or other thing, of whatever size, that is capable of being used in fishing
 
-“Licence”, in relation to Part III of this Act, means a controlled fishery licence issued under that Part:
+**fishing year** means,—
 
-“Management plan” means a fishery management plan prepared under section 6 of this Act:
+- (a) in relation to rock lobster and southern blue whiting, and in relation to scallops in the Southern Scallop Fishery and in the Northland scallop fishery (as defined in the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)), a period of 12 months commencing on each 1 April; and
+- (b) in relation to any other species of fish, a period of 12 months commencing on each 1 October
 
-“Master”, in relation to any vessel (whether a fishing vessel or not), means any person for the time being having command or charge of the vessel:
+**foreign fishing craft** means any fishing vessel that is not a New Zealand fishing vessel
 
-“Minister” means the Minister of Fisheries:
+**foreign owned New Zealand fishing vessel** means a New Zealand fishing vessel that cannot be registered without the consent of the Director-General under [section 57(8)](#DLM69445)
 
-“Ministry” means the Ministry of Agriculture and Fisheries:
+**Foveaux Strait dredge oyster** means any dredge oyster found in the Foveaux Strait dredge oyster fishery
 
-“New Zealand fisheries waters” means—
+**Foveaux Strait dredge oyster fishery** means the Foveaux Strait dredge oyster fishery defined in [regulation 2](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111068) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-- (a) All waters in the exclusive economic zone of New Zealand:
-- (b) All waters of the territorial sea of New Zealand:
-- (c) All internal waters of New Zealand:
-- (d) All other fresh or estuarine waters where fish indigenous to or acclimatised in New Zealand are found:
+**freshwater eel** means the species *Anguilla australis, Anguilla dieffenbachii,* and *Anguilla reinhardtii*, in all areas in New Zealand fisheries waters
 
-“New Zealand fishing vessel” means any fishing vessel registered under section 57 of this Act:
+**internal waters** means all internal waters of New Zealand as defined by [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-“Optimum”, in relation to the maximum sustainable yield from a fishery, means the maximum sustainable yield from that fishery modified, for the purposes of a management plan, by any relevant economic, social, recreational, or ecological factor:
+**lease**, in relation to any individual transferable quota or transferable term quota, includes a sublease
 
-“Owner”, in relation to any fishing vessel, includes any body of persons, whether incorporated or not, by which the vessel is owned and, in relation to any vessel registered under this Act, includes any charterer, sub-charterer, lessee, or sub-lessee of the vessel:
+**licence**, in relation to [Part 3](#DLM69129), means a controlled fishery licence issued under that Part
 
-“Plan” means a fishery management plan made pursuant to Part I of this Act:
+**management plan** means a fishery management plan prepared under [section 6](#DLM67634)
 
-“Planning Tribunal” means the Planning Tribunal established under section 128 of the Town and Country Planning Act 1977:
+**marine farming** means the activity of breeding, hatching, cultivating, rearing, or ongrowing of fish, aquatic life, or seaweed for harvest; but does not include—
 
-“Possession” means possession of or control over any fish, or possession of or control over any vessel, vehicle, container, package, thing, or place in or on which the fish are found, either jointly or on ones’ own account:
+- (a) any such activity undertaken pursuant to regulations made under [section 91](#DLM70122); or
+- (b) any such activity where fish, aquatic life, or seaweed are not within the exclusive and continuous possession or control of the holder of a marine farming permit; or
+- (c) any such activity where the fish, aquatic life, or seaweed being farmed cannot be distinguished, or be kept separate, from naturally occurring fish, aquatic life, or seaweed—
 
-“Port” has the same meaning as in section 2(1) of the Harbours Act 1950:
+and **to farm** has a corresponding meaning which includes any operation in support of, or in preparation for, any marine farming
 
-“Premises” means any land or building; and includes any vessel, aircraft, or hovercraft, or any vehicle or conveyance of any kind whatever:
+**marine farming permit** means a permit issued under [section 67J](#DLM69750)
 
-“Processing” includes cutting, shelling, and the use of all methods of manufacture and preservation:
+**master**, in relation to any vessel (whether a fishing vessel or not), means any person for the time being having command or charge of the vessel
 
-“Public authority” includes every local authority and every department or instrument of the executive Government of New Zealand or local authority; and includes the New Zealand Maori Council and the National Parks and Reserves Authority established under section 17 of the National Parks Act 1980:
+**meatweight**, in relation to scallops, means the weight of scallops remaining when the shell, skirt, and gut have been removed and discarded
 
-“Registrar” means a Registrar of the Ministry appointed under section 60 of this Act:
+**Minister** means the Minister of Fisheries
 
-“Sale” includes every method of disposition for valuable consideration, including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and also includes disposal by way of raffle, lottery, or other game of chance; and “sell” and “sold” have corresponding meanings:
+**Ministry** means the responsible Ministry
 
-“Seaweed” includes all kinds of algae and sea-grasses that grow in New Zealand fisheries waters below low water, or on tidal lands:
+**New Zealand fisheries waters** means—
 
-“Shellfish” includes all species of the phylum Echinodermata and phylum Mollusca and all species of the Class Crustacea at all stages of the life history of all such fish:
+- (a) all waters in the exclusive economic zone of New Zealand:
+- (b) all waters of the territorial sea of New Zealand:
+- (c) all internal waters of New Zealand:
+- (d) all other fresh or estuarine waters where fish indigenous to or acclimatised in New Zealand are found
 
-“Taking” means fishing; and “to take” has a corresponding meaning:
+**New Zealand fishing vessel** means any fishing vessel registered under [section 57](#DLM69445)
 
-“Territorial sea” means all waters of the territorial sea of New Zealand as defined by section 3 of the Territorial Sea and Exclusive Economic Zone Act 1977:
+**optimum**, in relation to the maximum sustainable yield from a fishery, means the maximum sustainable yield from that fishery modified, for the purposes of a management plan, by any relevant economic, social, recreational, or ecological factor
 
-“Tidal lands” means such areas of land as are covered and uncovered by the effect of ordinary spring tides:
+**owner**, in relation to any fishing vessel, includes any body of persons, whether incorporated or not, by which the vessel is owned and except as provided in [section 57(9)(c)](#DLM69445), includes any charterer, sub-charterer, lessee, or sub-lessee of the vessel
 
-“Tidal water” means such part of the sea or of a river or creek as is within the effect of ordinary spring tides:
+**PAU 5A** or **Quota management area PAU 5A—Fiordland**, **PAU 5B** or **Quota management area PAU 5B—Stewart Island**, or **PAU 5D** or **Quota management area PAU 5D—Southland and Otago** means the area having that name and reference number and described in [Part 3](../1996/88-fisheries-act-1996.md#DLM401418)  of Schedule 1 of the Fisheries Act 1996
 
-“Total allowable catch”, with respect to the yield from a fishery, means the amount of fish, aquatic life, or seaweed that will produce from that fishery the maximum sustainable yield, as qualified by any relevant economic or environmental factors, fishing patterns, the interdependence of stocks of fish, and any generally recommended sub regional or regional or global standards.
+**paua** means a fish of the species *Haliotis iris* or *Haliotis australis*; but does not include a fish of the species *Haliotis virginea*
 
-(2) For the purposes of this Act and any regulations made under it, unless the context otherwise requires, the term “sale” does not include the disposal by public auction of fish taken by amateur fishermen during the course of a fishing competition, if the competition and the auction are carried out in accordance with any conditions imposed by the Director-General, either generally or specifically, and the proceeds from the auction, less only the auctioneer’s commission (if any) and similar related expenses, are applied to purposes which are cultural, benevolent, philanthropic, or charitable.
+**plan** means a fishery management plan made pursuant to [Part 1](#DLM67628)
+
+**port** has the same meaning as in section 2(1) of the Harbours Act 1950
+
+**possession** means possession of or control over any fish, or possession of or control over any vessel, vehicle, container, package, thing, or place in or on which the fish are found, either jointly or on one's own account
+
+**premises** means any land or building; and includes any vessel, aircraft, or hovercraft, or any vehicle or conveyance of any kind whatever
+
+**processing** includes cutting, shelling, and the use of all methods of manufacture and preservation
+
+**public authority** includes every local authority and every department or instrument of the Executive Government of New Zealand or local authority; and includes the New Zealand Maori Council and the National Parks and Reserves Authority established under [section 17](../1980/66-national-parks-act-1980.md#DLM37929) of the National Parks Act 1980
+
+**Quota Appeal Authority** means the Quota Appeal Authority established under [section 28A](#DLM67910)
+
+**quota management area** means any fishery management area or quota management area described in [Schedule 1](../1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
+
+**quota management system** means a quota management system established under [Part 2A](#DLM67912) or [Part 2B](#DLM68812)
+
+**Registrar** means a Registrar of the Ministry appointed under [section 56](#DLM69440)
+
+**rock lobster** means—
+
+- (a) the spiny rock lobster (*Jasus edwardsii*); and
+- (b) the packhorse rock lobster (*Jasus verreauxi*)
+
+**sale** includes every method of disposition for valuable consideration, including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and also includes disposal by way of raffle, lottery, or other game of chance; and **sell** and **sold** have corresponding meanings
+
+**scallop** means the mollusc *Pecten novaezelandiae*; but does not include scallop spat
+
+**scallop spat**—
+
+- (a) means the pelagic larval stage of the mollusc *Pecten novaezelandiae*; and
+- (b) includes any shelled animal of that species that has been retained by fishing gear on which it settled while in the larval stage
+
+**seaweed** includes all kinds of algae and sea-grasses that grow in New Zealand fisheries waters below low water, or on tidal lands
+
+**shellfish** includes all species of the phylum Echinodermata and phylum Mollusca and all species of the class Crustacea at all stages of the life history of all such fish
+
+**Southern Scallop Fishery** has the same meaning as it has in the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
+
+**Southern Scallop Fishery Advisory Committee** means the advisory committee established under [section 28ZZD](#DLM69105)
+
+**southern scallop season** means the season for the time being determined by the Minister under [section 28ZM(3)](#DLM68836); and includes any extension of the season under that provision
+
+**spat** means any lifecycle stage or size-range of any fish, aquatic life, or seaweed that is declared by the Director-General by notice in the *Gazette* to be spat for the purposes of this Act
+
+**spat catching permit** means a permit to take spat issued under [section 67Q](#DLM69778)
+
+**sports fish** has the same meaning as in the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
+
+**taking** means fishing; and **to take** has a corresponding meaning
+
+**territorial sea** means all waters of the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
+
+**tidal lands** means such areas of land as are covered and uncovered by the effect of ordinary spring tides
+
+**tidal water** means such part of the sea or of a river or creek as is within the effect of ordinary spring tides
+
+**total allowable catch**, with respect to the yield from a fishery, means the amount of fish, aquatic life, or seaweed that will produce from that fishery the maximum sustainable yield, as qualified by any relevant economic or environmental factors, fishing patterns, the interdependence of stocks of fish, and any generally recommended sub-regional or regional or global standards
+
+**total allowable commercial catch** means, in relation to a fishery subject to a quota management system under [Part 2A](#DLM67912), the total allowable commercial catch for that fishery specified pursuant to [section 28C(1)](#DLM67943) or [section 28CA](#DLM67949) or [section 28OB](#DLM68162) or [section 28OC](#DLM68166)
+
+**transferable term quota** means quota that confers on the holder the right to take rock lobster at any time in the period of 25 years beginning on 1 April 1990 (being quota that may be transferred as if it were individual transferable quota allocated under [Part 2A](#DLM67912)).
+
+(2) For the purposes of this Act and any regulations made under it, unless the context otherwise requires, the term **sale** does not include the disposal by public auction of fish taken by amateur fishermen during the course of a fishing competition, if the competition and the auction are carried out in accordance with any conditions imposed by the Director-General, either generally or specifically, and the proceeds from the auction, less only the auctioneer's commission (if any) and similar related expenses, are applied to purposes which are cultural, benevolent, philanthropic, or charitable.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **acclimatisation district**: repealed, on 10 April 1990, pursuant to [section 3(4)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **acclimatisation society**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **acclimatised fish**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **annual allowable catch**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1) **area within the jurisdiction of the local Fish and Game Council**: inserted, on 10 April 1990, pursuant to [section 3(3)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **area within the jurisdiction of the local Fish and Game Council**: amended, on 10 April 1990, pursuant to [section 3(4)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **beach cast seaweed**: inserted, on 9 September 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) of the Fisheries Act 1983 Amendment Act 1999 (1999 No 102).
+- Section 2(1) **commercial fisherman**: substituted, on 1 August 1986, by section 2(1) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1)  **Commission**: inserted, on 23 December 1992, by [section 22](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281486) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121).
+- Section 2(1)  **Director General**: amended, on 1 July 1995, pursuant to [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 2(1)  **district anglers notice**: repealed, on 10 April 1990, by [section 129(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1)  **dredge oyster**: inserted, on 1 April 1988, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1)  **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1)  **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) **Fish and Game Council**: inserted, on 10 April 1990, by [section 129(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1)  **fishing permit**: amended, on 1 August 1986, by section 13(2)(a) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1) **fishing year**: substituted, on 20 December 1989, by section 48(1) of the Maori Fisheries Act 1989 (1989 No 159).
+- Section 2(1)  **fishing year** paragraph (a): amended, on 23 June 1998, by [section 35(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427272) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1) **fishing year** paragraph (a): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) **fishing year** paragraph (a): amended, on 1 October 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1) **foreign owned New Zealand fishing vessel**: inserted, on 1 August 1986, by section 2(3) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1)  **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **freshwater eel**: inserted, on 9 September 1999, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/105-fisheries-act-1983-amendment-act-no-2-1999.md) of the Fisheries Act 1993 Amendment Act (No 2) 1999 (1999 No 105).
+- Section 2(1)  **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1)  **lease**: substituted, on 1 April 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
+- Section 2(1)  **marine farming**: inserted, on 7 July 1993, by section 2(1) of the Fisheries Amendment Act 1993 (1993 No 67).
+- Section 2(1)  **marine farming permit**: inserted, on 7 July 1993, by section 2(1) of the Fisheries Amendment Act 1993 (1993 No 67).
+- Section 2(1)  **meatweight**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1) **Ministry**: amended, on 1 July 1995, pursuant to [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 2(1)  **owner**: amended, on 1 August 1986, by section 2(5) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1)  **PAU 5A**: substituted, on 23 June 1998, by [section 35(2)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427272) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1)  **paua**: inserted, on 1 October 1995, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+- Section 2(1) **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1)  **Quota Appeal Authority**: inserted, on 1 August 1986, by section 2(6) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1) **quota management area**: substituted, on 23 June 1998, by [section 35(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427272) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 2(1)  **quota management system**: inserted, on 1 August 1986, by section 2(6) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1) **quota management system**: amended, on 1 October 1992, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1)  **Registrar**: amended, on 1 August 1986, by section 13(2)(b) of the Fisheries Amendment Act 1986 (1986 No 34).
+- Section 2(1)  **rock lobster**: inserted, on 20 December 1989, by section 48(3) of the Maori Fisheries Act 1989 (1989 No 159).
+- Section 2(1) **scallop**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1)  **scallop spat**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1)  **Southern Scallop Fishery**: substituted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1)  **Southern Scallop Fishery Advisory Committee**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1)  **southern scallop season**: inserted, on 1 October 1992, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992 (1992 No 90).
+- Section 2(1)  **spat**: inserted, on 7 July 1993, by section 2(2) of the Fisheries Amendment Act 1993 (1993 No 67).
+- Section 2(1)  **spat catching permit**: inserted, on 7 July 1993, by section 2(2) of the Fisheries Amendment Act 1993 (1993 No 67).
+- Section 2(1)  **sports fish**: inserted, on 10 April 1990, by [section 129(3)](../1990/31-conservation-law-reform-act-1990.md#DLM209426) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1)  **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1)  **total allowable commercial catch**: inserted, on 1 April 1990, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
+- Section 2(1)  **transferable term quota**: inserted, on 20 December 1989, by section 48(4) of the Maori Fisheries Act 1989 (1989 No 159).
+
+</details>
+
+<a id="DLM67619"></a>
+
+#### 2A Act to bind Crown
+
+This Act shall bind the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 August 1986, by section 3 of the Fisheries Amendment Act 1986 (1986 No 34).
+
+</details>
 
 <a id="DLM67621"></a>
 
@@ -154,1832 +294,3963 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) Nothing in this Act shall be construed—
 
-- (a) To require the licensing or registration or obtaining of a permit or of any consent by a foreign fishing craft for the purpose of fishing within the exclusive economic zone of New Zealand; or
-- (b) To authorise the making of any regulations in derogation of the provisions of the Territorial Sea and Exclusive Economic Zone Act 1977, or of any regulations made under that Act, relating to fishing within the exclusive economic zone; or
-- (c) To authorise the boarding, search, seizure, taking of possession, detention, or forfeiture under this Act of any such foreign fishing craft, or of any equipment or fish on board the craft, or the arrest of any crew member of such craft, in respect of any offence relating to fishing within the exclusive economic zone; or
-- (d) To authorise the imposition of a term of imprisonment on any crew member of any such foreign fishing craft in respect of any such offence.
+- (a) to require the licensing or registration or obtaining of a permit or of any consent by a foreign fishing craft for the purpose of fishing within the exclusive economic zone of New Zealand; or
+- (b) to authorise the making of any regulations in derogation of the provisions of the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578), or of any regulations made under that Act, relating to fishing within the exclusive economic zone; or
+- (c) to authorise the boarding, search, seizure, taking of possession, detention, or forfeiture under this Act of any such foreign fishing craft, or of any equipment or fish on board the craft, or the arrest of any crew member of such craft, in respect of any offence relating to fishing within the exclusive economic zone; or
+- (d) to authorise the imposition of a term of imprisonment on any crew member of any such foreign fishing craft in respect of any such offence.
 
-(2) Nothing in Part III or section 62 of this Act shall apply to fishing by foreign fishing craft within the exclusive economic zone.
+(2) Nothing in [Part 3](#DLM69129) or [section 60](#DLM69454) shall apply to fishing by foreign fishing craft within the exclusive economic zone.
 
-(3) Where, but for the provisions of subsection (1) of this section, a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on summary conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
+(3) Where, but for the provisions of subsection (1), a person would be liable to suffer imprisonment for the commission of any offence, he shall instead of such imprisonment be liable on summary conviction to a fine not exceeding in the case of any licensee, owner, or master of the foreign fishing craft $10,000, and not exceeding in the case of any other crew member of the foreign fishing craft $1,000.
 
 (4) Any offence against this Act that is committed within the exclusive economic zone of New Zealand shall be deemed to have been committed in New Zealand.
 
+<details><summary>Amendment history</summary>
+
+- Section 3(1)(b): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 3(2): amended, on 1 August 1986, by section 13(3) of the Fisheries Amendment Act 1986 (1986 No 34).
+
+</details>
+
+<a id="DLM67623"></a>
+
+#### 3A Conversion factors
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: repealed, on 1 October 2001, by [section 314(1)(d)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM67628"></a>
 
-## Part I Fishery Management Plans
+## Part 1 Fishery management plans
+
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
 
 <a id="DLM67630"></a>
 
 #### 4 Purposes of fishery management plans
 
-The purpose of any fishery management plan under this Part of this Act is to conserve, enhance, protect, allocate, and manage the fishery resources within New Zealand fisheries waters having regard to the need for—
+<details><summary>Amendment history</summary>
 
-- (a) Planning, managing, controlling, and implementing such measures as may be necessary to achieve those purposes:
-- (b) Promoting and developing commercial and recreational fishing:
-- (c) Providing for optimum yields from any fishery and maintaining the quality of the yield without detrimentally affecting the fishery habitat and environment.
+- Section 4: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67632"></a>
 
 #### 5 Declaration of fishery management area
 
-The Minister, for the purposes specified in section 4 of this Act, may from time to time by notice in the *Gazette*, declare any area of New Zealand fisheries waters to be a fishery management area for the management of such species of aquatic life as are specified in the notice.
+<details><summary>Amendment history</summary>
+
+- Section 5: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67634"></a>
 
 #### 6 Fishery management plan
 
-Where any fishery management area has been declared, the Director-General shall, as soon as practicable after the declaration, consult and have regard to the views and responsibilities of appropriate public authorities, acclimatisation societies, the Fishing Industry Board, and such organisations and persons representing commercial, recreational, Maori, traditional, and other interests in fisheries as he considers appropriate, and prepare a proposed plan for the whole or any part of that fishery management area for the purposes specified in section 4 of this Act, and the need for the co-ordination of interrelated fisheries.
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67641"></a>
 
 #### 7 Fishery management advisory committees
 
-(1) For the purposes of preparing proposed plans and giving advice in relation to operative plans, the Minister may, as he thinks fit, from time to time appoint advisory committees for each management area or part thereof.
+<details><summary>Amendment history</summary>
 
-(2) Each such committee shall have as chairman an officer of the Ministry nominated by the Director-General, and may include members representing commercial, processing, wholesaling, retailing, recreational, Maori, and consumer interests in the area relating to fish and fishing.
+- Section 7: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-(3) If the Minister so directs, there may be paid out of money appropriated by Parliament for the purpose to the members of any such committee remuneration by way of expenses and travelling allowances in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the committee were a statutory Board within the meaning of that Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67644"></a>
 
 #### 8 Procedure in relation to plans
 
-(1) The proposed plan shall contain a description of the management area and such of the particulars for management specified in the First Schedule to this Act as the Director-General considers applicable to the management area concerned.
+<details><summary>Amendment history</summary>
 
-(2) Every proposed plan prepared in accordance with the provisions of this section shall be submitted to the Minister, and if he agrees in principle with the proposed plan he shall authorise the Director-General to advise all those consulted pursuant to section 6 of this Act of the availability of the proposed plan and to publish notice of the proposed plan in the *Gazette*, and the proposed plan shall then be available for public inspection for a period of not less than 2 months from the date of notification in the *Gazette*.
+- Section 8: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-(3) Notice of every such proposed plan shall also be published at least twice, with an interval of not less than 7 days between each notification of the plan, in the metropolitan newspapers and in a newspaper circulating in the locality of the fishery management area concerned; and a copy of the plan shall be deposited in the office of the Ministry nearest to the locality of the fishery management area and in the Ministry’s Head Office.
+</details>
 
-(4) After consideration and amendment (if any) pursuant to section 9 of this Act, the proposed plan together with any changes shall be referred back to the Minister for approval.
-
-(5) Before approving any plan that affects the statutory responsibilities of any acclimatisation society, the Minister shall consult the appropriate society or societies; but shall not, without the consent of the appropriate society or societies, approve a plan affecting those matters which could otherwise be dealt with by a District Anglers Notice.
-
-(6) Notice of the approved plan shall be published in the *Gazette*, and shall become operative as from a date specified therein, and every provision of such an operative plan shall have the force and effect of a regulation in force under this Act.
-
-(7) Any operative plan approved pursuant to this section may at any time be amended, suspended, or revoked, either in whole or in part, and any such amendments shall be made in accordance with the provisions of this section and of section 6 of this Act:
-
-Provided that the Minister may approve amendments to already operative plans without recourse to the procedures outlined in this section if the amendment relates to fishing quotas and fixes a quota which is neither more than nor less than 20 percent of any quota or range of quotas fixed in the plan, and at least 21 days’ notice of the amendment is given in the *Gazette*.
+*\[Repealed\]*
 
 <a id="DLM67648"></a>
 
 #### 9 Objections to, and submissions on, proposed plan
 
-(1) Any person or public authority, local authority, or any body specifically constituted by or under any Act, and any Minister of the Crown, which or who has any function, power, or duty which relates to, or which or who is or could be affected by, any aspect of the proposed fishery management plan may lodge an objection, or submissions in respect of the plan, to the Director-General within 2 months of notification in the *Gazette* of the proposed plan.
+<details><summary>Amendment history</summary>
 
-(2) Every objection shall identify the provisions of the plan objected to, the grounds and the relief sought, and shall be supplemented by such particulars and information as the Director-General notifies the applicant he considers necessary to sufficiently identify the grounds of objection.
+- Section 9: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-(3) The Director-General shall consider the objections and all submissions received by him, or, if he thinks fit, refer it to the Authority, which shall have power to consider and hear the objections and submissions thereon and to make recommendations to the Minister in respect of them.
+</details>
 
-(4) If the Authority holds a hearing, it shall give not less than 28 days’ written notice of the time and place of the hearing to the objector, any local authority whose region or district is affected by the objection, and every body or person which or who has made submissions in respect of the plan shall have the right to be present and be heard by the Authority, may be represented by counsel or duly authorised representative, and may call evidence in support of its or his contentions, before the Authority makes a decision on a recommendation in respect of the objections or submissions:
-
-Provided that where the Authority holds a hearing, the Director-General shall have the right to be heard.
-
-(5) Where the Authority holds a hearing, it may request the Director-General to supply it with such information relating to the proposed plan or any objections or submissions made in respect of it as the Authority considers necessary to assist it; and the Director-General shall, as far as may be practicable, provide such information.
-
-(6) The reasonable expenses and costs of the hearing of the objection and any parties to the proceedings shall be borne as the Authority may direct, or may be left where they fall.
-
-(7) Upon considering any recommendation of the Director-General or the Authority under this section, the Minister shall advise each objector or person who made submissions of that recommendation, and of his decision on all or any part of the recommendation, and shall also give public notice of those matters.
+*\[Repealed\]*
 
 <a id="DLM67650"></a>
 
 #### 10 Inquiry by Planning Tribunal
 
-(1) Within 28 days after the date of notification of the approved plan pursuant to section 8(6) of this Act, the appellant and every body and person which or who made submissions on or objected to the proposed plan under section 9 of this Act, or the Director-General, may make submissions on or object to the operative plan or any part of it to the Planning Tribunal, or object to the Tribunal against the recommendation, as the case may be.
+<details><summary>Amendment history</summary>
 
-(2) The Planning Tribunal shall consider all submissions and objections received by it under subsection (1) of this section, and for that purpose shall conduct a public inquiry at such times and places as it may appoint.
+- Section 10: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-(3) For the purposes of conducting a public inquiry under this section, the Tribunal shall have all the powers, privileges, and immunities conferred on it by Part VIII of the Town and Country Planning Act 1977.
+</details>
 
-(4) The appellant, the Minister, or any regional or united council or local authority whose region or district is affected by the operative plan, and every body and person which or who made submissions on or objected to the proposed plan under section 9 of this Act, shall have the right to be present and be heard at every inquiry conducted by the Planning Tribunal under this section, and may be represented by counsel or duly authorised representative.
+*\[Repealed\]*
 
-(5) The Planning Tribunal may, if it considers it to be expedient, conduct any 2 or more inquiries together notwithstanding that they relate to different areas or different parts of any area.
+<a id="DLM67656"></a>
 
-(6) On completion of the inquiry, the Planning Tribunal shall, having regard to the purposes of fishery management plans as set out in section 4 of this Act,—
+#### 10A Regulations to bring plan into effect
 
-- (a) Make a report and recommendation to the Minister on the appeal and any necessary amendments to the operative plan; or
-- (b) Recommend to the Minister that the appeal be declined.
+<details><summary>Amendment history</summary>
 
-(7) The Minister may, after taking into account the report and recommendations of the Planning Tribunal,—
+- Section 10A: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-- (a) Amend the operative plan; or
-- (b) Decline the appeal—
+</details>
 
-and shall give public notice of the report and recommendations and of his decision.
+*\[Repealed\]*
 
-(8) Subject to subsection (9) of this section, no appeal shall lie from any report or recommendation of the Planning Tribunal under this section.
+<a id="DLM67660"></a>
 
-(9) Where any party to any proceedings under this section before the Planning Tribunal is dissatisfied with the report or any recommendation of the Planning Tribunal as being erroneous in point of law, he may appeal to the High Court by way of case stated for the opinion of the Court on a question of law only, and the provisions of subsections (2) to (11) of section 162 and of section 162a of the Town and Country Planning Act 1977 shall, with any necessary modifications, apply in respect of the report or recommendation in the same manner as they apply in respect of a determination of the Planning Tribunal under the Town and Country Planning Act 1977.
+#### 10B Amendments to fisheries management plans
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67663"></a>
 
-#### 11 Minister may make emergency amendments to plan
+#### 11 Emergency amendments to plan
 
-(1) If at any time an emergency occurs that, in the opinion of the Minister, after consultation with the New Zealand Fishing Industry Board or appropriate acclimatisation society, endangers or may endanger stocks of fish, or aquatic life, or any species or class of fish or aquatic life in any fishery in respect of which a fishery management plan has been approved, then, notwithstanding any provision to the contrary in section 6 or section 8 of this Act, the Minister may by notice in the *Gazette* amend such plan to the extent required by the emergency.
+<details><summary>Amendment history</summary>
 
-(2) Any amendment made pursuant to subsection (1) of this section shall take effect from a date to be specified in the notice, and may remain in effect for not more than 90 days from the date so specified.
+- Section 11: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-(3) Any period specified under subsection (2) of this section may be extended for one further period not exceeding 90 days by a subsequent notice given before the expiry of the original notice.
+</details>
 
-(4) Any amendment made pursuant to subsection (1) of this section shall be deemed to be revoked with effect from the expiry of the period specified in the notice issued pursuant to subsection (1) of this section or any subsequent notice issued pursuant to subsection (3) of this section, or it may be revoked by the Minister at any time within the period specified in the notice.
+*\[Repealed\]*
 
 <a id="DLM67667"></a>
 
 #### 12 Minister may impose emergency restrictions before introduction of plan
 
-(1) If at any time an emergency occurs that, in the opinion of the Minister, endangers or may endanger stocks of fish, or aquatic life, or any species or class of fish or aquatic life in any fishery or part of a fishery where there is no fishery management plan or any proposed plan has not yet been approved by the Minister, the Minister may, by notice in the *Gazette* after consultation with the Fishing Industry Board or appropriate acclimatisation society,—
+<details><summary>Amendment history</summary>
 
-- (a) Halt all or any fishing in that fishery or any specified part of the fishery:
-- (b) Restrict the number of fishing vessels fishing in the fishery:
-- (c) Restrict the amount of fish or aquatic life which may be taken from that fishery.
+- Section 12: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
 
-(2) Any such notice shall shortly state the reasons for the restrictions, and shall be given for a period of not more than 28 days but may from time to time be amended, revoked, or renewed by the Minister by a subsequent notice.
+</details>
 
-(3) The particulars of any notice given under this section shall be advertised twice in at least 1 newspaper generally circulated in the area concerned.
-
-(4) Every notice given under this section shall come into force on a day to be specified, being a day no sooner than the date on which the notice is advertised under subsection (3) of this section for the second time.
-
-(5) During the period of any such emergency, the Director-General may authorise, in the case of a freshwater emergency, any acclimatisation society concerned to take adult salmon from any of the waters specified in the notice and to dispose of such fish in such manner as the Director-General shall direct.
+*\[Repealed\]*
 
 <a id="DLM67673"></a>
 
-## Part II Fisheries Authority
+## Part 2 Fisheries Authority
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 1 October 2001, pursuant to [section 314(1)(f)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM67674"></a>
 
 #### 13 Establishment of Fisheries Authority
 
-(1) There is hereby established the Fisheries Authority.
+<details><summary>Amendment history</summary>
 
-(2) The Authority shall consist of 5 members appointed by the Minister, being—
+- Section 13: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Three members, one of whom shall be appointed as Chairman and one as deputy to the Chairman:
-- (b) One member, after consultation with the Fishing Industry Board:
-- (c) One member, after consultation with the New Zealand Maori Council.
+</details>
 
-(3) Subject to this section and to section 14 of this Act, each member of the Authority shall hold office for a term of 3 years, and may from time to time be reappointed:
-
-Provided that—
-
-- (a) Of the first members appointed under subsection (2)(a) of this section, the person appointed as Chairman shall retire 3 years after the commencement of this Act, the person appointed as deputy to the Chairman after 2 years, and the other after 1 year:
-- (b) The first person appointed under subsection (2)(b) of this section shall retire 3 years after the commencement of this Act:
-- (c) The first person appointed under subsection (2)(c) of this section shall retire 2 years after the commencement of this Act.
-
-(4) Any member of the Authority may resign his office at any time by written notice given to the Minister.
-
-(5) Any member of the Authority may be removed from office at any time by the Minister for disability, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
-
-(6) If any member of the Authority dies, resigns, or his office becomes vacant, or he is removed from office, the vacancy shall be filled in the same manner as the appointment of the vacating member. Every person so appointed shall hold office for the residue of the term for which his predecessor was appointed.
-
-(7) Notwithstanding subsection (3) of this section, every member, unless he sooner vacates his office or is removed from office under this section, shall continue in office until his successor is appointed.
-
-(8) Those members of the Fisheries Licensing Authority appointed pursuant to section 101 of the Fisheries Act 1908 in office as at the commencement of this Act, shall go out of office on such commencement, but shall be eligible for appointment to the Authority.
+*\[Repealed\]*
 
 <a id="DLM67676"></a>
 
 #### 14 Chairman not to be financially interested in fishing industry
 
-(1) No person shall be qualified for appointment as Chairman of the Authority if he is financially interested in the fishing industry.
+<details><summary>Amendment history</summary>
 
-(2) If any person appointed Chairman of the Authority becomes financially interested in the fishing industry his office shall thereupon become vacant.
+- Section 14: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) For the purposes of this section, a person shall be deemed to be financially interested in the fishing industry if that person—
+</details>
 
-- (a) Is the owner of a fishing vessel or of any share in a fishing vessel for the time being registered under this Act; or
-- (b) Is engaged in fishing for the purposes of catching fish for sale; or
-- (c) Is engaged in the business of selling fish, whether by wholesale or retail; or
-- (d) Is in partnership with any person specified in paragraph (a) or paragraph (b) of this subsection; or
-- (e) Is a member or director or employee of any company carrying on the business of fishing or of selling fish, whether by wholesale or retail; or
-- (f) Is the wife or husband or employee of any person disqualified under the foregoing provisions of this subsection.
+*\[Repealed\]*
 
 <a id="DLM67678"></a>
 
 #### 15 Deputies of members
 
-(1) The Minister may, either concurrently with the appointment of a member to the Authority, or at any time thereafter, appoint a deputy for the member; and such deputy may act in place of the member to whom he is appointed deputy while that member is prevented by illness, absence, or other sufficient cause from performing the duties of his office; but any such appointment as deputy may at any time be revoked by the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Every deputy appointed under this section to act for the member whose appointment was made in accordance with section 13(2)(b) or (c) of this Act shall be appointed by the Minister after consultation with the Fishing Industry Board or, as the case may require, the New Zealand Maori Council.
+- Section 15: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Any deputy appointed under this section shall, while he acts as such, be deemed to be a member of the Authority.
+</details>
 
-(4) No appointment of a deputy and no acts done by him as such, and no act done by the Authority while any deputy is acting as such, shall in any proceedings be questioned on the grounds that the occasion for his appointment or for his or it so acting had not arisen or had ceased.
+*\[Repealed\]*
 
 <a id="DLM67680"></a>
 
 #### 16 Co-opted members
 
-(1) The Authority may co-opt any person or persons, by reason of any particular expert knowledge or skill, to be a member or members to assist it for a specified time or purpose.
+<details><summary>Amendment history</summary>
 
-(2) A person co-opted under this section shall be deemed to be a member of the Authority during the period for which he is co-opted, but shall not be entitled to vote on any question before the Authority.
+- Section 16: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67682"></a>
 
 #### 17 Meetings of Authority
 
-(1) Meetings of the Authority shall be held at such times and places as the Chairman may from time to time appoint.
+<details><summary>Amendment history</summary>
 
-(2) The Chairman shall preside at all meetings he attends, and in his absence the deputy Chairman shall preside and shall have all the powers of the Chairman.
+- Section 17: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) At any meeting the quorum necessary for the transaction of business shall be the Chairman or, in his absence, the deputy Chairman, and 2 other members or their deputies.
+</details>
 
-(4) Subject to this Act, the Authority may regulate its own procedure.
+*\[Repealed\]*
 
 <a id="DLM67684"></a>
 
-#### 18 Meetings to be held in public except in certain circumstances
+#### 18 Procedure before Authority
 
-(1) Except as provided by subsections (2) to (4) of this section, every hearing of the Authority shall be in public.
+<details><summary>Amendment history</summary>
 
-(2) The Authority may deliberate in private as to its decision in any matter or as to any question arising in the course of any proceedings before it.
+- Section 18: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Where the Authority is satisfied that it is desirable to do so by reason of the confidential nature of any evidence or matter (including details of the private financial circumstances of any person), or that the interests of any party to the hearing in having the whole or any part of the proceedings conducted in private outweigh the public interest in having the hearing conducted in public, the Authority may, on the application of any party to the proceedings, order that the whole or any part of the hearing shall be in private.
+</details>
 
-(4) Subject to section 22 of this Act, every application for a licence under this section shall be heard in private, but the parties to the application and the Director-General shall be entitled to be present and to make submissions.
-
-(5) In any case where a hearing of the Authority is held in private, the Authority may allow any particular person to attend the private hearing if it is satisfied that the person has a proper interest in the matter to be heard.
+*\[Repealed\]*
 
 <a id="DLM67687"></a>
 
 #### 19 Fees and travelling allowances
 
-(1) The Authority is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+<details><summary>Amendment history</summary>
 
-(2) There shall be paid to the members of the Authority, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- Section 19: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67689"></a>
 
 #### 20 Administration of Authority
 
-(1) The Director-General shall designate an officer of his Ministry to be Secretary to the Authority, and shall also provide from his Ministry such secretarial, recording, accounting, and clerical services as may be necessary to enable the Authority to discharge its functions.
+<details><summary>Amendment history</summary>
 
-(2) All expenses incurred in respect of the administration of the Authority shall be paid out of money from time to time appropriated by Parliament for the purpose.
+- Section 20: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67691"></a>
 
 #### 21 Money received by Authority and refunds
 
-(1) All fees and other money received by the Authority shall be dealt with as if they were a receipt of the Ministry of Agriculture and Fisheries, and shall be paid into the Public Account to the credit of the Consolidated Account.
+<details><summary>Amendment history</summary>
 
-(2) If the Authority is satisfied that any fee or other money received by it has been paid in error or in excess of the amount properly payable it may on its own volition or on application made to it any time within 3 years after the payment of that fee or other money direct the Director-General to refund the fee or other money or the amount of the excess, as the case may require, to the person by whom it was paid.
+- Section 21: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) All money payable by way of refund under subsection (2) of this section shall be paid out of the Consolidated Account without further appropriation than this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67695"></a>
 
 #### 22 Representation of parties
 
-Subject to any provision to the contrary in this Act, every person making an application to the Authority, or who is the subject of an inquiry under section 45 of this Act, shall be entitled to appear and be heard by the Authority in respect of the application or inquiry either in person or by his counsel or agent, and shall have the right to produce evidence.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67698"></a>
 
 #### 23 Evidence before Authority
 
-(1) The Authority may receive in evidence any statement, document, information, or matter that may, in its opinion, assist it to deal effectively with the matter before it, whether or not the same would otherwise be admissible in a Court of law.
+<details><summary>Amendment history</summary>
 
-(2) The Authority may, if it thinks fit in respect of any application before it, examine, on oath or otherwise, the applicant or any other party to the application or any person whose evidence has been received by the Authority under subsection (1) of this section, or require any person to verify by statutory declaration any statement made by him with respect to the application.
+- Section 23: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67900"></a>
 
 #### 24 Reasons for decision of Authority may be obtained
 
-(1) The Authority shall, if requested to do so by any person who under section 50 of this Act may exercise a right of appeal against a decision of the Authority, supply to that person a statement of its reasons for that decision.
+<details><summary>Amendment history</summary>
 
-(2) Every request under subsection (1) of this section shall be made within the period specified in section 49(1) of this Act.
+- Section 24: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67902"></a>
 
 #### 25 Functions and powers of Authority
 
-(1) The functions of the Authority shall be to sit as a body to consider—
+<details><summary>Amendment history</summary>
 
-- (a) Applications for licences to fish in a controlled fishery, and to grant, renew, revoke, or amend such licences:
-- (b) Objections to and submissions in respect of fishery management plans under section 9 of this Act.
+- Section 25: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) The Authority shall also have such other functions as are conferred on it by or under this Act or any other enactment.
+</details>
 
-(3) The Authority shall have all the powers necessary to carry out its functions.
+*\[Repealed\]*
 
 <a id="DLM67904"></a>
 
 #### 26 Authority to implement policy of Government
 
-(1) In the exercise of its functions and powers under this Act, the Authority shall give effect to the policy of the Government in relation to those functions and powers, as communicated to it from time to time in writing by the Minister.
+<details><summary>Amendment history</summary>
 
-(2) A copy of every communication under subsection (1) of this section to the Authority in any financial year of the Authority shall—
+- Section 26: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Be notified in the *Gazette* as soon as practicable after its receipt by the Authority; and
-- (b) Be included in the annual report laid before Parliament under section 28 of this Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67906"></a>
 
 #### 27 Financial year
 
-The financial year of the Authority shall end with the 31st day of March or with such other date as the Authority, with the approval of the Minister, may determine.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM67908"></a>
 
 #### 28 Annual report
 
-(1) As soon as reasonably practicable after the end of each financial year, the Authority shall deliver a general report of its operations during the year to the Minister.
+<details><summary>Amendment history</summary>
 
-(2) A copy of the general report shall be laid before Parliament as soon as practicable after its receipt by the Minister.
+- Section 28: repealed, on 1 October 2001, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67910"></a>
+
+#### 28A Quota Appeal Authority
+
+<details><summary>Amendment history</summary>
+
+- Section 28A: repealed, on 1 October 2001, by [section 314(1)(f)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67912"></a>
+
+## Part 2A Commercial fishing on quota management system
+
+<details><summary>Amendment history</summary>
+
+- Part 2A: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM67915"></a>
+
+#### 28AB Part 2A not to apply to Southern Scallop Fishery
+
+<details><summary>Amendment history</summary>
+
+- Section 28AB: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67918"></a>
+
+#### 28B Declaration that species or class of fish subject to quota fishing
+
+<details><summary>Amendment history</summary>
+
+- Section 28B: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67926"></a>
+
+#### 28BA Declaration that rock lobster subject to quota fishing
+
+<details><summary>Amendment history</summary>
+
+- Section 28BA: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67931"></a>
+
+#### 28BB Subdivision of quota management area known as PAU 5
+
+<details><summary>Amendment history</summary>
+
+- Section 28BB: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67935"></a>
+
+#### 28BC Total allowable commercial catch for paua
+
+<details><summary>Amendment history</summary>
+
+- Section 28BC: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67939"></a>
+
+#### 28BD Allocation of total allowable commercial catch for paua
+
+<details><summary>Amendment history</summary>
+
+- Section 28BD: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67943"></a>
+
+#### 28C Total allowable commercial catch for species other than rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28C: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67949"></a>
+
+#### 28CA Total allowable commercial catch for rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28CA: repealed, on 1 October 2001, by [section 314(1)(g)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67955"></a>
+
+#### 28D Matters to be taken into account in determining or varying any total allowable commercial catch
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67964"></a>
+
+#### 28E Criteria for granting provisional maximum individual transferable quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28E: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67967"></a>
+
+#### 28EA Special provisions in relation to provisional maximum transferable term quotas in respect of rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28EA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67973"></a>
+
+#### 28F Guaranteed minimum individual transferable quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28F: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67977"></a>
+
+#### 28FA Guaranteed minimum transferable term quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28FA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67981"></a>
+
+#### 28G Notice of quota allocations to be given
+
+<details><summary>Amendment history</summary>
+
+- Section 28G: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67985"></a>
+
+#### 28GA Notice of quota allocations for rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28GA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67989"></a>
+
+#### 28H Appeal against allocation or failure to allocate provisional maximum individual transferable quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28H: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM67998"></a>
+
+#### 28HA Appeal against allocation or failure to allocate provisional maximum transferable term quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28HA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68107"></a>
+
+#### 28I Decisions of Quota Appeal Authority
+
+<details><summary>Amendment history</summary>
+
+- Section 28I: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68112"></a>
+
+#### 28J Effect of increase in provisional maximum individual transferable quota by Quota Appeal Authority
+
+<details><summary>Amendment history</summary>
+
+- Section 28J: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68118"></a>
+
+#### 28JA Effect of increase in provisional maximum transferable term quota by Quota Appeal Authority
+
+<details><summary>Amendment history</summary>
+
+- Section 28JA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68124"></a>
+
+#### 28K Effect of allocation of guaranteed minimum individual transferable quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28K: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68128"></a>
+
+#### 28KA Effect of allocation of guaranteed minimum transferable term quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28KA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68131"></a>
+
+#### 28L Agreements to surrender provisional maximum individual transferable quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28L: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68134"></a>
+
+#### 28M Minister may abandon quota management scheme
+
+<details><summary>Amendment history</summary>
+
+- Section 28M: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68137"></a>
+
+#### 28N Reduction of provisional maximum individual transferable quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28N: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68142"></a>
+
+#### 28NA Reduction of provisional maximum transferable term quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28NA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68148"></a>
+
+#### 28O Allocation of individual transferable quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28O: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68157"></a>
+
+#### 28OA Allocation of transferable term quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28OA: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Variation in total allowable commercial catch and consequent reduction or increase in quota
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68162"></a>
+
+#### 28OB Variation in total allowable commercial catch for species other than rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28OB: repealed, on 1 October 2001, by[section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68166"></a>
+
+#### 28OC Variation of total allowable commercial catch for rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28OC: repealed, on 1 October 1996, by [section 314(1)(i)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68169"></a>
+
+#### 28OD Reduction of total allowable commercial catch
+
+<details><summary>Amendment history</summary>
+
+- Section 28OD: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68173"></a>
+
+#### 28OE Increase in total allowable commercial catch
+
+<details><summary>Amendment history</summary>
+
+- Section 28OB: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Compensation for reductions in quota over transitional period
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68178"></a>
+
+#### 28OF Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Section 28OF: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68192"></a>
+
+#### 28OG Compensation for reductions in individual transferable quota for species other than rock lobster during transitional compensation period
+
+<details><summary>Amendment history</summary>
+
+- Section 28OG: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68198"></a>
+
+#### 28OH Compensation in respect of initial allocation of transferable term quota for rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28OH: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68502"></a>
+
+#### 28OI Compensation for reduction in transferable term quota for rock lobster
+
+<details><summary>Amendment history</summary>
+
+- Section 28OI: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68508"></a>
+
+#### 28OJ Limit on total compensation payable
+
+<details><summary>Amendment history</summary>
+
+- Section 28OJ: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68521"></a>
+
+#### 28OK Determination of preliminary percentage of compensation payable before end of transitional compensation period
+
+<details><summary>Amendment history</summary>
+
+- Section 28OK: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68526"></a>
+
+#### 28OL Manner and timing of payment of compensation
+
+<details><summary>Amendment history</summary>
+
+- Section 28OL: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68534"></a>
+
+#### 28OM Power to withhold compensation where amounts owing to Crown
+
+<details><summary>Amendment history</summary>
+
+- Section 28OM: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68537"></a>
+
+#### 28ON Additional amounts payable by Crown in respect of goods and services tax
+
+<details><summary>Amendment history</summary>
+
+- Section 28ON: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68542"></a>
+
+#### 28OO Compensation payable without further appropriation than this Act
+
+<details><summary>Amendment history</summary>
+
+- Section 28OO: repealed, on 1 October 2001, by [section 314(1)(j)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Dealings in quota
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68547"></a>
+
+#### 28P Registers and forms of leases
+
+<details><summary>Amendment history</summary>
+
+- Section 28P: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68556"></a>
+
+#### 28Q Transfers and leases of individual transferable quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28Q: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68569"></a>
+
+#### 28R Form of transfers and leases of individual transferable quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28R: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68578"></a>
+
+#### 28S Minimum holdings of quota and interests in quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28S: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68594"></a>
+
+#### 28T Distribution of total allowable catch where increased or not initially allocated as quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28T: repealed, on 1 April 1990, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68597"></a>
+
+#### 28TA Distribution of total allowable catch for rock lobster where increased or not initially allocated as quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28TA: repealed, on 1 April 1990, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68601"></a>
+
+#### 28U Power of Crown to acquire, hold, transfer, lease, or cancel quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28U: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68609"></a>
+
+#### 28V Taking of fish in excess of quota, and carrying forward of unused quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28V: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68626"></a>
+
+#### 28W Restriction on amount of quota that may be held by any one person
+
+<details><summary>Amendment history</summary>
+
+- Section 28W: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68643"></a>
+
+#### 28X Quota not to be allocated to owners of licensed foreign fishing craft
+
+<details><summary>Amendment history</summary>
+
+- Section 28X: repealed, on 1 October 1996, by [section 314(1)(h)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68648"></a>
+
+#### 28Y Quota not to be sold to or held in respect of licensed foreign fishing craft or leased to them other than by Crown
+
+<details><summary>Amendment history</summary>
+
+- Section 28Y: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68652"></a>
+
+#### 28Z Quota not to be allocated to overseas individuals or companies with overseas control
+
+<details><summary>Amendment history</summary>
+
+- Section 28Z: repealed, on 1 October 1999, by [section 31(1)](../2000/20-fisheries-amendment-act-2000.md#DLM56955) of the Fisheries Amendment Act 2000 (2000 No 20).
+
+</details>
+
+*\[Repealed\]*
+
+### General
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68660"></a>
+
+#### 28ZA Fish subject to quota fishing cannot be taken for sale other than under quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZA: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68671"></a>
+
+#### 28ZAA Rock lobster subject to quota fishing cannot be taken for sale other than under quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZAA: repealed, on 1 April 1990, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68674"></a>
+
+#### 28ZB Prohibitions and requirements relating to dumping or retention of quota management system fish
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZB: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68680"></a>
+
+#### 28ZC Resource rental payable in respect of quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZC: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68685"></a>
+
+#### 28ZCA Special provision in relation to quota balances
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZCA: repealed, on 1 October 2001, by [section 314(1)(k)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68689"></a>
+
+#### 28ZD Commercial fishermen may be required to pay deemed value of excess or unauthorised quota fish
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZD: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68693"></a>
+
+#### 28ZE Assessment of deemed value of fish
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZE: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68698"></a>
+
+#### 28ZF Amount of deemed value to be returned to fisherman where quota subsequently obtained
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZF: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68802"></a>
+
+#### 28ZG Fisherman may offer lease of quota in lieu of paying deemed value
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZG: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68809"></a>
+
+#### 28ZGA Limitations on powers of Quota Appeal Authority and courts in certain cases
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZGA: repealed, on 1 October 2001, by [section 314(1)(l)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68812"></a>
+
+## Part 2B Quota management system for scallops in Southern Scallop Fishery
+
+<details><summary>Amendment history</summary>
+
+- Part 2B: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+### Establishment of system
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68816"></a>
+
+#### 28ZH Application of this Part
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZH: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68820"></a>
+
+#### 28ZI Scallops subject to quota fishing
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZI: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68824"></a>
+
+#### 28ZJ Annual allowable catch for scallops
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZJ: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68828"></a>
+
+#### 28ZK Allocation of annual allowable catch
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZK: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68832"></a>
+
+#### 28ZL Variation of annual allowable catch
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZL: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68836"></a>
+
+#### 28ZM Prohibition on taking scallops for sale outside scallop season
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZM: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68843"></a>
+
+#### 28ZN Effect of increase or reduction in annual allowable catch until 31 March 1997
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZN: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68847"></a>
+
+#### 28ZO Crown to transfer quota to iwi after 31 March 1997
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZO: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68851"></a>
+
+#### 28ZP Effect of increase or reduction in annual allowable catch after 31 March 1997
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZP: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68856"></a>
+
+#### 28ZQ No compensation for effect of reduction in annual allowable catch
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZQ: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+### Dealings in quota
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68861"></a>
+
+#### 28ZR Register to be maintained
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZR: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68864"></a>
+
+#### 28ZS Transfers and leases of individual transferable quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZS: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68867"></a>
+
+#### 28ZT Form of leases of individual transferable quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZT: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68870"></a>
+
+#### 28ZU Minimum holdings of quota and interest in quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZU: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68874"></a>
+
+#### 28ZV Power of Crown to acquire, hold, transfer, lease, or cancel quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZV: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68878"></a>
+
+#### 28ZW Restriction on amount of quota that may be held by any one person
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZW: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68883"></a>
+
+#### 28ZX Quota not to be sold to or held in respect of licensed foreign fishing craft or leased to them other than by Crown
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZX: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68886"></a>
+
+#### 28ZY Quota not to be allocated to overseas individuals or companies with overseas control
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZY: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+### General
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM68890"></a>
+
+#### 28ZZ Scallops subject to quota fishing cannot be taken for sale other than under quota
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZ: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68893"></a>
+
+#### 28ZZA Prohibitions and requirements relating to dumping or retention of scallops
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZA: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM68896"></a>
+
+#### 28ZZB Resource rental payable in respect of quotas
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZB: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69100"></a>
+
+#### 28ZZC Scallop spat
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZC: repealed, on 1 October 1995, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
+
+### Enhancement
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM69105"></a>
+
+#### 28ZZD Southern Scallop Fishery Advisory Committee
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZD: repealed, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69112"></a>
+
+#### 28ZZE Minister to determine enhancement programme
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZE: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69118"></a>
+
+#### 28ZZF Closure of Southern Scallop Fishery
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZF: repealed, on 1 October 1996, by [section 314(1)(o)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69124"></a>
+
+#### 28ZZG Levies
+
+<details><summary>Amendment history</summary>
+
+- Section 28ZZG: repealed, on 15 August 1996, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) of the Fisheries Amendment Act 1995 (1995 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69129"></a>
 
-## Part III Controlled Fisheries
+## Part 3 Controlled fisheries
 
-### Register of Controlled Fishery Licences
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+### Register of controlled fishery licences
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM69132"></a>
 
-#### 29 Register of Controlled Fishery Licences
+#### 29 Register of controlled fishery licences
 
-(1) For the purposes of this Part of this Act, the Secretary to the Authority shall set up and maintain a Register of Controlled Fishery Licences.
+<details><summary>Amendment history</summary>
 
-(2) The Register shall be open to inspection by the public during ordinary office hours on payment of the prescribed fee (if any).
+- Section 29: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) On payment to him of the prescribed fee (if any), the Secretary shall send to any person requesting the same in writing a copy of any specified entry in the Register.
+</details>
 
-(4) Whenever a licence is granted, renewed, amended, or revoked by the Authority under this Act, the Secretary shall make an appropriate entry in the Register, showing—
+*\[Repealed\]*
 
-- (a) In the case of the issue of a licence, the name and address of the licensee, any conditions which the Authority may attach to a licence or directions given in respect of it, and the date on which the application was granted:
-- (b) In the case of the renewal of a licence, the date on which the application was granted:
-- (c) In the case of the revocation of a licence, the date and the grounds on which the revocation was made.
+### Controlled fisheries licensing
 
-(5) The Secretary shall also, in respect of any entry, record such other particulars as may from time to time be prescribed, and such further conditions, amendments, or directions as the Authority may from time to time attach, make, or give in respect of any licence.
+<details><summary>Amendment history</summary>
 
-(6) Notwithstanding the provisions of this section, no details of the private financial circumstances of any licensee or applicant for a licence shall be entered in the Register.
+- Heading: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-### Controlled Fisheries Licensing
+</details>
 
 <a id="DLM69135"></a>
 
 #### 30 Declaration of controlled fisheries
 
-(1) On the recommendation of the Minister, after consultation with the New Zealand Fishing Industry Board, the Governor-General may from time to time, by Order in Council, constitute and declare any part of New Zealand fisheries waters (including any fishery management area or part thereof) to be a controlled fishery under this Act for the purposes of the management or conservation of the fishery in that part or the economic stability of the fishing industry.
+<details><summary>Amendment history</summary>
 
-(2) The Minister may, following the declaration of a controlled fishery, by notice in the *Gazette*,—
+- Section 30: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Define the controlled fishery by reference to such matters as he thinks fit, including the species or class of fish, aquatic life, or seaweed that may be taken from the fishery, the areas that may be fished, and the persons who may be engaged in the fishery; and
-- (b) After having regard to the provisions of any plan in respect of a fishery and to the recommendations of the Fishing Industry Board, fix the maximum number of licences and boat authorities that may be granted in respect of the controlled fishery.
+</details>
 
-(3) Any notice under this section may at any time in like manner be varied, amended, or revoked.
-
-(4) Notwithstanding the provisions of this section, no fishery shall be declared to be a controlled fishery in any leased or licensed area as defined in the Marine Farming Act 1971.
-
-(5) Every fishery which, as at the commencement of this Act, is a controlled fishery pursuant to section 118 of the Fisheries Act 1908 shall be deemed to be a controlled fishery under this Act; and every controlled fishery licence granted by the Fisheries Licensing Authority under that Act and in force as at the commencement of this Act shall be deemed to be a controlled fishery licence granted by the Fisheries Authority under this Act.
+*\[Repealed\]*
 
 <a id="DLM69141"></a>
 
 #### 31 Offence to fish controlled fishery without licence
 
-(1) Where a controlled fishery is constituted and declared pursuant to section 30 of this Act, every person—
+<details><summary>Amendment history</summary>
 
-- (a) Who is not a licence holder in respect of that controlled fishery, fishes for, or has in possession, or has on board any vessel, any controlled fish, aquatic life, or seaweed in a controlled fishery; or
-- (b) Who is engaged in any aspect of the fishing industry and who has control or possession of any controlled fish, aquatic life, or seaweed not taken under a licence—
+- Section 31: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+</details>
 
-(2) It shall be a defence to an action under this section if the defendant can satisfy the Court—
-
-- (a) That within prescribed limits—
-  - (i) The taking of controlled fish, aquatic life, or seaweed from a controlled fishery was for a purpose other than sale; or
-  - (ii) He had possession of controlled fish, aquatic life, or seaweed in a controlled fishery for a purpose other than sale; or
-  - (iii) The fishing for or possession of the controlled fish, aquatic life, or seaweed was due to an incidental by-catch; or
-- (b) That he was on innocent passage through the area of the controlled fishery, having taken the fish, aquatic life, or seaweed elsewhere.
-
-(3) Every person who fails to cease fishing in a controlled fishery forthwith upon being lawfully ordered by a Fishery Officer to do so commits an offence and is liable on summary conviction to a fine not exceeding $1,000.
+*\[Repealed\]*
 
 <a id="DLM69143"></a>
 
 #### 32 Application for licence
 
-(1) Every commercial fisherman who desires to obtain a controlled fisheries fishing licence shall make application to the Authority on a form provided by the Authority for the purpose, accompanied by the prescribed fee (if any).
+<details><summary>Amendment history</summary>
 
-(2) Where the Minister has, under section 30 of this Act, fixed the maximum number of licences that may be granted in respect of a controlled fishery the Authority may specify a closing date for the receipt by it of applications for a licence in respect of that controlled fishery and, unless in the special circumstances of the case it considers it equitable to do so, shall not consider any application received by it after that date.
+- Section 32: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Every closing date specified under subsection (2) of this section shall be publicised by publishing a notice in the *Gazette* and in at least one newspaper generally circulated in the area concerned.
+</details>
 
-(4) Every application—
-
-- (a) Shall specify the class of licence applied for, being of a class described in section 35 of this Act:
-- (b) Shall state the place or intended place of business of the applicant:
-- (c) Shall specify the nature and size of any vessel intended to be used, and give details of all gear and equipment intended to be used in fishing from that vessel or otherwise:
-- (d) Shall, if the applicant will not be personally fishing within the controlled fishery or is a company, give the names and qualifications of the master or masters who will have command or charge of the vessel or vessels intended to be used:
-- (e) Shall specify whether or not the applicant has, within the preceding 5 years, been convicted for any offence punishable by imprisonment or for any offence against this Act or any other enactment relating to fishing.
-
-(5) Every application shall be accompanied by a statement in writing setting forth the grounds on which the application is made and supported by such documents relating to the character of the applicant, his qualifications, and his financial standing, as the applicant considers will assist the Authority in its consideration of the application, and shall also produce evidence that any levies owing to the Fishing Industry Board have been paid.
-
-(6) The Authority shall refer every application under this section to the Director-General who may investigate the application and may request the applicant to provide such further information as the Director-General thinks necessary to assist the Authority. On completing any such investigation the Director-General shall furnish the Authority and the applicant with a report on the nature and extent of his investigations and any conclusions he may have drawn as a result of the investigation, and shall return the application and supporting documents to the Authority.
+*\[Repealed\]*
 
 <a id="DLM69145"></a>
 
 #### 33 Authority may grant licence
 
-(1) As soon as practicable after receiving any application for a licence and any report from the Director-General pursuant to section 32(6) of this Act, the Authority shall consider the application and, if it is fully satisfied that having regard to the applicant’s character, financial position, and qualifications, and to the matters specified in section 34 of this Act, the applicant is a fit and proper person to hold a licence, the Authority shall grant the licence which shall be issued to the applicant on an approved form on payment of the prescribed fee (if any). If the Authority is not so satisfied, it shall appoint a convenient time and place for hearing the application, and shall give at least 14 days’ notice thereof to the applicant and to the Director-General who shall both be entitled to be present and to be heard.
+<details><summary>Amendment history</summary>
 
-(2) If, after hearing any application under subsection (1) of this section, the Authority is satisfied that, having regard to the matters specified in that subsection, the applicant is a fit and proper person to hold a licence, it shall grant the licence which shall be issued to the applicant on an approved form on payment of the prescribed fee (if any). If the Authority is not so satisfied, it shall not grant a licence to the applicant unless ordered to do so by the Court.
+- Section 33: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Subject to this Act and to any terms and conditions imposed by the Authority, a licence shall authorise the licensee to carry on the business of fishing for controlled fish, aquatic life, or seaweed and shall specify the controlled fishery to which the licence relates during the period for which it was granted, and may from time to time be renewed.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69147"></a>
 
 #### 34 Matters to be considered in determining application for licence
 
-(1) In considering any application for a licence, the Authority shall generally have regard to—
+<details><summary>Amendment history</summary>
 
-- (a) The extent to which the grant of a licence is necessary or desirable in the controlled fishery, and in the areas of that fishery in which it is proposed to operate the licence:
-- (b) Any policy approved by the Minister for the conservation of any species of fish, aquatic life, or seaweed or controlled fish, aquatic life, or seaweed, the proper management of any controlled fishery, or for any other matter relevant to fishing or the fishing industry within the controlled fishery:
-- (c) The desirability of providing and maintaining a reasonable standard of living for commercial fishermen within the controlled fishery:
-- (d) The desirability of giving preference to commercial fishermen—
-  - (i) Already engaged in the fishing industry:
-  - (ii) From a community within the area of the controlled fishery.
+- Section 34: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) After having regard to the matters mentioned in subsection (1) of this section, the Authority, in respect of any particular application, shall take into account—
+</details>
 
-- (a) The financial ability of the applicant to fish in the manner proposed in the application:
-- (b) The vessels and fishing devices proposed to be used:
-- (c) The likelihood of the applicant carrying on the proposed fishing satisfactorily and, in the case of a current licensee or a person who has previously held a licence of the kind to which the application relates, the manner in which the licensee has previously operated under a licence:
-- (d) Whether a licensee who is now deceased or who has surrendered his licence pursuant to section 43 of this Act had expressed a wish for the applicant to take over his licence in any case where the applicant is connected by blood relationship, marriage, or adoption:
-- (e) Such other matters as may be prescribed by regulations made under this Act:
-- (f) Any other matters that the Authority considers relevant to the application.
-
-(3) For the purposes of subsection (2)(d) of this section—
-
-- (a) Persons are connected by blood relationship if within the fourth degree of relationship:
-- (b) Persons are connected by marriage if one is married to the other or to a person who is connected by blood relationship to the other:
-- (c) Persons are connected by adoption if one has been adopted as the child of the other or as a child of a person who is within the third degree of relationship to the other.
+*\[Repealed\]*
 
 <a id="DLM69149"></a>
 
 #### 35 Classification and duration of licences
 
-(1) Every controlled fishery licence shall be—
+<details><summary>Amendment history</summary>
 
-- (a) A continuous licence, being a licence which authorises fishing in a controlled fishery throughout the year; or
-- (b) A seasonal licence, being a licence which authorises fishing in a controlled fishery during the regular periods specified in the licence.
+- Section 35: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) A continuous licence and every renewal of such licence shall be for such period of years as may be specified on the licence by the Authority:
+</details>
 
-Provided that all continuous licences granted in respect of a particular controlled fishery shall expire with the same day.
-
-(3) A seasonal licence and every renewal of such licence shall be for such period as may be specified on the licence by the Authority, being a period expiring not later than one year from the date of granting.
+*\[Repealed\]*
 
 <a id="DLM69151"></a>
 
 #### 36 Terms and conditions of licence
 
-(1) Subject to such terms and conditions as may be prescribed, the Authority may, when granting any licence, specify—
+<details><summary>Amendment history</summary>
 
-- (a) The class of licence and the period for which it is granted:
-- (b) A date by which the licensee shall commence fishing: Provided that the date may be extended by the Authority upon application to it in that behalf:
-- (c) The controlled fishery or any particular waters within the controlled fishery to which the licence applies:
-- (d) The vessel or vessels to be used:
-- (e) The port or ports at which any vessel or vessels are to be based:
-- (f) The quantity, quality, or size of controlled fish, aquatic life, or seaweed that may be taken from the controlled fishery:
-- (g) The records that are to be kept in relation to the controlled fishery, and any information which is to be supplied by the licence holder to either the Authority or the Director-General:
-- (h) The names of the master or masters who may have command or charge of the vessel or vessels within the controlled fishery:
-- (i) Such other terms or conditions as the Authority thinks necessary in a particular case.
+- Section 36: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Where the Authority thinks it desirable for the effective management of a controlled fishery, it may attach conditions to a licence requiring the licensee—
+</details>
 
-- (a) To land controlled fish, aquatic life, or seaweed taken from a controlled fishery only at such port or ports as the Authority may specify:
-- (b) To provide facilities approved by the Director-General for keeping or preserving controlled fish, aquatic life, or seaweed taken from a controlled fishery on board a fishing vessel.
-
-(3) The Authority shall attempt to ensure that, as far as practicable, all licences granted in respect of fishing units of similar size and capacity are granted subject to similar terms and conditions.
+*\[Repealed\]*
 
 <a id="DLM69153"></a>
 
 #### 37 Renewal of licence
 
-(1) An application for the renewal of a licence shall be made to the Authority on a form provided by the Authority for the purpose accompanied by the prescribed fee (if any) not earlier than 2 months and not later than 1 month preceding the date of the expiry of the licence.
+<details><summary>Amendment history</summary>
 
-(2) An application for the renewal of a licence may be heard and determined by the Authority, notwithstanding that the application is not made by the date specified in subsection (1) of this section, if the application is made before the date of the expiry of the licence.
+- Section 37: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) If the Authority is satisfied, upon consideration of an application for the renewal of a continuous licence, that the applicant has complied with the terms and conditions of his licence and that the maximum number of licences fixed in respect of the controlled fishery has not been reduced under section 30 of this Act, the Authority may renew the licence upon payment of the prescribed fee (if any) without holding a hearing pursuant to section 33 of this Act.
+</details>
 
-(4) Every renewal of a licence shall be granted on the same terms and conditions as apply to the original licence, unless such terms and conditions are amended pursuant to section 46 or section 47 of this Act.
-
-(5) Where an application for the renewal of a licence has been made to the Authority but not determined before the date on which the licence would otherwise expire, the licence shall continue in force until the application is determined.
+*\[Repealed\]*
 
 <a id="DLM69157"></a>
 
 #### 38 Temporary licence
 
-(1) Any person who,—
+<details><summary>Amendment history</summary>
 
-- (a) In the case of a licensee who is a protected patient within the meaning of the Mental Health Act 1969, is the manager of his estate; or
-- (b) In the case of a licensee in respect of whom a protection order is in force under the Aged and Infirm Persons Protection Act 1912, is the manager of his estate; or
-- (c) In the case of a licensee who has been adjudicated bankrupt, is his assignee in bankruptcy; or
-- (d) In the case of a licensee company that is in liquidation or receivership, is the liquidator or receiver of that company, as the case may be; or
-- (e) In the case of a licensee who is sick, indisposed, or absent, or is otherwise temporarily prevented from fishing, is his agent—
+- Section 38: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-may, not later than 14 days after so becoming the manager, personal representative, assignee in bankruptcy, liquidator or receiver, or agent, as the case may be, apply to the Registrar nearest to a port authorised under the licence for use by the vessel or vessels of the licensee for a temporary licence to carry on the licensee’s business as a fisherman in a controlled fishery.
+</details>
 
-(2) The Registrar shall grant a temporary licence for such period not exceeding one month as he thinks appropriate.
-
-(3) While any person so authorised carries on any such business he shall, for the purposes of this Part of this Act, be deemed to be the holder of the licence, and the licence, any boat authority, and the Register of Controlled Fishery Licences shall be endorsed accordingly.
-
-(4) An application for the renewal of a temporary licence may be made, before the date of the temporary licence’s expiry, to the Authority which may renew the temporary licence for such period as it thinks appropriate in the circumstances of the case; but any such renewal shall expire with the date on which the licence would otherwise expire.
+*\[Repealed\]*
 
 <a id="DLM69161"></a>
 
 #### 39 Temporary master may be appointed
 
-(1) A licensee may apply to the Registrar nearest to a port authorised under the licence for use by the vessel or vessels of the licensee for a temporary variation in the conditions applying to his licence to allow a master, other than that specified in the licence pursuant to section (36)(1)(h) of this Act, to have command or charge of a boat within the controlled fishery.
+<details><summary>Amendment history</summary>
 
-(2) The making of such an application shall of itself authorise the licensee to act as if the application had been granted until such time as the Registrar specifies, or until the Registrar advises the licensee that the application has not been granted.
+- Section 39: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69163"></a>
 
 #### 40 Boat authorities
 
-(1) Every licence holder shall keep on board every vessel approved by the Authority and specified in the licence a boat authority issued by the Authority in an approved form.
+<details><summary>Amendment history</summary>
 
-(2) Each boat authority shall take effect according to its tenor to authorise the licence holder, but no other person, to use the vessel in fishing a controlled fishery, and shall specify the master or masters of the vessel.
+- Section 40: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Every boat authority shall be available for inspection by a fishery officer when so requested.
+</details>
 
-(4) It shall be a condition of every boat authority—
-
-- (a) That all fishing gear and equipment on the vessel shall be maintained in a fit and proper condition:
-- (b) That all authorities and certificates required in respect of the vessel pursuant to the Shipping and Seamen Act 1952 will be maintained.
+*\[Repealed\]*
 
 <a id="DLM69165"></a>
 
 #### 41 Licence not transferable
 
-(1) No licence granted or boat authority issued under this Part of this Act shall be transferable to any other person or vessel.
+<details><summary>Amendment history</summary>
 
-(2) No goodwill shall attach to any licence or boat authority or, in respect of such licence or authority, form part of the purchase price—
+- Section 41: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Of any vessel which is or has been issued with a boat authority; or
-- (b) Of any shares or stock in a licensee company (other than shares or stock officially listed on stock exchanges affiliated to the Stock Exchange Association of New Zealand).
+</details>
 
-(3) No applicant for a licence and no licence holder who, in each case, is purchasing or intending to purchase a vessel in respect of which a boat authority is in force or has been in force within the previous 12-month period shall have issued any boat authority in respect of that vessel unless the purchase price of that vessel is approved by the Authority as not contravening subsection (2) of this section.
-
-(4) In considering any such purchase price, the Authority may obtain the opinion of 2 assessors, of whom one shall be nominated and paid by the seller and the other nominated and paid by the purchaser and, in the event of a dispute, may also obtain the opinion of the Director-General.
-
-(5) No person shall enter into any transaction or make any contract or arrangement, whether orally or in writing, for the purpose of or having the effect of, in any way, whether directly or indirectly, defeating, evading, avoiding, or preventing the operation of subsection (2) of this section, and any such transaction, contract, or arrangement shall be void and shall not be subject to the provisions of the Illegal Contracts Act 1970:
-
-Provided that all money paid and the value of any other consideration provided by the purchaser in respect of any such transaction, contract, or arrangement shall be recoverable as a debt to him from the vendor or, as the case may be, bailor.
-
-(6) Notwithstanding section 49 of this Act, the decision of the Authority as to whether the purchase price for a vessel or for any shares or stock contravenes subsection (2) of this section shall be final.
+*\[Repealed\]*
 
 <a id="DLM69167"></a>
 
 #### 42 Fishing not to be suspended
 
-(1) Except pursuant to the approval of the Authority under subsection (2) of this section or the voluntary surrender of a licence under section 43 of this Act, no holder of a continuous licence shall voluntarily cease or significantly reduce the fishing effort authorised by the licence.
+<details><summary>Amendment history</summary>
 
-(2) The Authority may, on application by the licensee, authorise the licensee to suspend or reduce the fishing effort authorised by the licence for such period and subject to such conditions as the Authority may specify.
+- Section 42: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) If the licensee is authorised to suspend or reduce fishing, he shall not be entitled to recommence fishing at the rate authorised by the licence until—
+</details>
 
-- (a) The period specified by the Authority has expired; or
-- (b) The Authority has authorised him to do so on application made in that behalf by the licensee or the Director-General.
+*\[Repealed\]*
 
 <a id="DLM69169"></a>
 
 #### 43 Voluntary surrender of licence
 
-(1) A licensee may at any time surrender his licence by forwarding a written notice to that effect, together with the licence, to the Secretary to the Authority.
+<details><summary>Amendment history</summary>
 
-(2) The Secretary shall endorse on the notice and the Register the date on which he receives the notice, and the licence shall, as from that date, cease to have effect.
+- Section 43: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) The surrender of a licence under this section shall not affect the licensee’s liability—
+</details>
 
-- (a) To pay any fees or other money payable or to be payable in accordance with this Act on or before the date on which the licence would, but for its surrender, expire:
-- (b) To perform any obligation required to be performed by him by or under this Act on or before that date:
-- (c) For any act done or default made before the date on which the licence ceased to have effect.
+*\[Repealed\]*
 
 <a id="DLM69171"></a>
 
 #### 44 Lost licences, boat authorities, and temporary licences
 
-Where the Secretary to the Authority is satisfied that any licence, boat authority, or temporary licence has been lost he may, on payment of the prescribed fee (if any), issue to the holder of the licence, boat authority, or temporary licence a substitute licence, boat authority, or temporary licence.
+<details><summary>Amendment history</summary>
+
+- Section 44: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69173"></a>
 
 #### 45 Revocation and suspension of licence
 
-(1) The Authority may at any time, or if so directed by the Minister shall, hold an inquiry as to whether or not any fishing authorised by a licence under this Part of this Act is being carried out in conformity with the licence and of this Part of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Not less than 28 clear days’ notice of the time, day, and place fixed for any such inquiry shall be given in writing to the licensee together with particulars of the matters proposed to be inquired into:
+- Section 45: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-Provided that the Authority may on application by the licensee fix another time, day, or place for the inquiry.
+</details>
 
-(3) The Authority shall give notice in writing to all persons whom it thinks may be affected by the inquiry or have a special interest in the inquiry.
-
-(4) The Authority shall for the purposes of an inquiry under this section be deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908 and, subject to this Act, the provisions of that Act shall apply accordingly.
-
-(5) If as a result of any such inquiry the Authority is satisfied that the licensee is not fishing in conformity with the licence or of this Act it may revoke the licence.
-
-(6) Instead of revoking the licence the Authority may suspend the licence either completely or in respect of any specified place or waters of the controlled fishery, for such period as it thinks fit, and it may amend the terms and conditions of the licence or add new terms or conditions.
+*\[Repealed\]*
 
 <a id="DLM69175"></a>
 
 #### 46 Review of licences
 
-(1) If the Authority thinks at any time that the conditions in a controlled fishery have materially changed since any licence in respect of that fishery was granted, or if the Minister so requests, the Authority shall give notice in writing to every licensee of that controlled fishery that it intends to review the licences.
+<details><summary>Amendment history</summary>
 
-(2) Not less than 28 clear days after the notice has been given to each licensee, the Authority shall review the licences by taking into account the conditions in the controlled fishery at the time of the review and by applying section 34 of this Act, with any necessary modifications, as if each licensee were an applicant for a new licence.
+- Section 46: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971)of the Fisheries Act 1996 (1996 No 88).
 
-(3) If as a result of any such review the Authority considers it necessary to protect the controlled fishery it may revoke all the licences, or suspend all the licences for such period as it thinks fit, or amend the terms or conditions of the licences, or add new terms or conditions.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69177"></a>
 
 #### 47 Restrictions on licences in certain cases
 
-(1) The Minister may by notice in the *Gazette*, upon being satisfied that fishing in a particular controlled fishery should immediately be restricted and after informing the Authority, impose such restrictions on all licences granted in respect of that controlled fishery as may be recommended by the Director-General (after consultation with the Fishing Industry Board if practicable), being restrictions relating to the suspension or reduction of fishing in the places or waters described in the notice, or to the quantity, quality, or size of controlled fish, aquatic life, or seaweed that may be taken.
+<details><summary>Amendment history</summary>
 
-(2) Any such notice shall shortly state the reasons for the restrictions.
+- Section 47: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Any restrictions imposed pursuant to subsection (1) of this section shall take effect from a date to be specified in the notice, and may remain in effect for not more than 90 days from the date so specified.
+</details>
 
-(4) Any period specified under subsection (3) of this section may be extended for one further period not exceeding 90 days by a subsequent notice given before the expiry of the original notice.
-
-(5) Any restrictions imposed pursuant to subsection (1) of this section shall be deemed to be revoked with effect from the expiry of the period specified in the notice issued pursuant to subsection (1) of this section or any subsequent notice issued pursuant to subsection (4) of this section, or it may be revoked by the Minister at any time within the period specified in the notice.
+*\[Repealed\]*
 
 <a id="DLM69180"></a>
 
 #### 48 Keeping of accounts and records
 
-Every licence holder shall keep such accounts and records and make such returns as may be prescribed.
+<details><summary>Amendment history</summary>
+
+- Section 48: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 ### Appeals
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM69183"></a>
 
 #### 49 Appeal against decision of Authority
 
-(1) Subject to section 50 of this Act and subsection (2) of this section there shall be a right of appeal, within 28 days after the date on which written notification of the decision appealed against has been given to the applicant or to the subject of an inquiry, to the High Court against the whole or any part of any decision of the Authority where the Authority—
+<details><summary>Amendment history</summary>
 
-- (a) Refuses to grant an application for a licence; or
-- (b) Refuses to grant an application for the renewal of a licence; or
-- (c) Revokes any licence; or
-- (d) Grants a licence; or
-- (e) Suspends any licence under section 45 or section 46 of this Act; or
-- (f) Amends the terms or conditions of a licence or adds new terms or conditions to a licence which, in either case, appear to unduly restrict the business of the licence holder.
+- Section 49: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) No appeal shall lie against a decision of the Authority to refuse to issue or renew a licence in respect of a controlled fishery where the Authority states that its grounds for doing so are that the licences already issued and currently being operated are the number which the Minister has fixed pursuant to section 30 of this Act as being the maximum number of licences that may be granted in respect of that fishery.
+</details>
 
-(3) Every appeal under this section shall be heard and determined by the Administrative Division of the High Court (hereinafter referred to as the Court).
-
-(4) Subject to this Act, the procedure in respect of any appeal to the Court shall be in accordance with the rules of the Court.
+*\[Repealed\]*
 
 <a id="DLM69186"></a>
 
 #### 50 Persons entitled to appeal
 
-The following persons and no others may exercise the aforesaid right of appeal:
+<details><summary>Amendment history</summary>
 
-- (a) The person in respect of whose application the decision of the Authority was given:
-- (b) The holder of a licence in respect of which the decision of the Authority was given:
-- (c) The Director-General:
-- (d) Any other licensee or applicant affected by the decision:
-- (e) Any incorporated body which has as its principal object the protection of the interests of licensees.
+- Section 50: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69188"></a>
 
 #### 51 Rights of licensee pending disposal of appeal in certain cases
 
-(1) Where a decision of the Authority is to revoke any licence or refuse an application for the renewal of any licence, that decision shall be of no effect until—
+<details><summary>Amendment history</summary>
 
-- (a) Where notice of an appeal against that decision has been given within the period specified in section 49(1) of this Act, the appeal is determined:
-- (b) Where no notice of an appeal against that decision has been given within that period, that period expires.
+- Section 51: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Nothing in subsection (1) of this section shall apply in respect of any licence suspended under section 105(3) of this Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69191"></a>
 
 #### 52 Hearing and determination of appeal
 
-(1) The Court may receive in evidence any statement, document, information, or matter that may in its opinion assist it to deal effectively with the matters before it, whether or not that evidence would be otherwise admissible in a Court of law.
+<details><summary>Amendment history</summary>
 
-(2) The Court may, if it considers it is in the public interest, order that the hearing or any part of it shall be held in private.
+- Section 52: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) The Court may make an order prohibiting the publication of any report or description of the proceedings or of any part of the proceedings in any appeal before it (whether heard in public or in private); but no order shall be made prohibiting the publication of the names and descriptions of the parties to the appeal, or particulars of any licence affected by the appeal, or of any decision of the Court.
+</details>
 
-(4) In its determination of any appeal the Court may confirm, modify, or reverse the decision appealed against, or any part of that decision, and, subject to section 53 of this Act, the decision of the Court shall be final and conclusive.
+*\[Repealed\]*
 
 <a id="DLM69193"></a>
 
 #### 53 Court may refer appeals back to Authority
 
-(1) Notwithstanding section 52 of this Act the Court may, in any case, instead of determining any appeal under that section, direct the Authority to reconsider, either generally or in respect of any specified matters, the whole or any specified part of the matter to which the appeal relates.
+<details><summary>Amendment history</summary>
 
-(2) In giving any direction under this section the Court shall—
+- Section 53: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Advise the Authority of its reasons for doing so:
-- (b) Give to the Authority such directions as it thinks fit as to the reconsideration or otherwise of the whole or any part of the matter that is referred back for reconsideration.
+</details>
 
-(3) The Authority shall, in reconsidering any matter so referred back to it, have regard to the Court’s reasons for giving a direction under subsection (1) of this section and to the Court’s directions under subsection (2) of this section.
+*\[Repealed\]*
 
 <a id="DLM69195"></a>
 
 #### 54 Appeals to Court of Appeal on questions of law
 
-The provisions of section 144 of the Summary Proceedings Act 1957 shall apply in respect of any determination of the High Court under section 52 of this Act as if the determination were made under section 107 of the Summary Proceedings Act 1957.
+<details><summary>Amendment history</summary>
+
+- Section 54: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69197"></a>
+
+## Part 3A Taiapure-local fisheries
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM69400"></a>
+
+#### 54A Object
+
+<details><summary>Amendment history</summary>
+
+- Section 54A: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69403"></a>
+
+#### 54B Declaration of taiapure-local fisheries
+
+<details><summary>Amendment history</summary>
+
+- Section 54B: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69406"></a>
+
+#### 54C Proposal for establishment of taiapure-local fishery
+
+<details><summary>Amendment history</summary>
+
+- Section 54C: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69409"></a>
+
+#### 54D Initial consideration of proposal
+
+<details><summary>Amendment history</summary>
+
+- Section 54D: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69412"></a>
+
+#### 54E Notice of proposal
+
+<details><summary>Amendment history</summary>
+
+- Section 54E: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69415"></a>
+
+#### 54F Objections to, and submissions on, proposal
+
+<details><summary>Amendment history</summary>
+
+- Section 54F: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69418"></a>
+
+#### 54G Inquiry by tribunal
+
+<details><summary>Amendment history</summary>
+
+- Section 54G: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69421"></a>
+
+#### 54H Appeal on question of law
+
+<details><summary>Amendment history</summary>
+
+- Section 54H: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69426"></a>
+
+#### 54I Power of Minister to recommend declaration of taiapure-local fishery
+
+<details><summary>Amendment history</summary>
+
+- Section 54I: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69429"></a>
+
+#### 54J Management of taiapure-local fishery
+
+<details><summary>Amendment history</summary>
+
+- Section 54J: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69432"></a>
+
+#### 54K Power to recommend making of regulations
+
+<details><summary>Amendment history</summary>
+
+- Section 54K: repealed, on 1 October 1996, by [section 314(1)(p)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69435"></a>
 
-## Part IV Fishing Vessels and Methods of Fishing
+## Part 4 Fishing vessels and methods of fishing
+
+<details><summary>Amendment history</summary>
+
+- Part 4: repealed, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM69437"></a>
 
 #### 55 Provisions of this Part to apply
 
-The provisions of this Part of this Act shall continue to apply, notwithstanding anything in Part I of this Act or any operative plan made pursuant to that Part.
+<details><summary>Amendment history</summary>
+
+- Section 55: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69440"></a>
 
-#### 56 Fishing year
+#### 56 Registration offices and Registrars
 
-For the purposes of this Part and of Part V of this Act, the term “fishing year” means a period of 12 months ending with the 30th day of September, or such other date as the Director-General may determine and notify in the *Gazette*.
+<details><summary>Amendment history</summary>
+
+- Section 56: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69445"></a>
 
 #### 57 Fishing vessels to be registered
 
-(1) It shall not be lawful for any vessel to be used for commercial fishing unless—
+<details><summary>Amendment history</summary>
 
-- (a) The vessel is registered under the provisions of this Act; and
-- (b) The owner of the vessel holds a fishing permit in terms of section 64 of this Act.
+- Section 57: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Where an owner intends to use a vessel for commercial fishing he shall apply to the Registrar at the nearest registration office appointed under section 60 of this Act for registration of the vessel.
+</details>
 
-(3) The application shall be on a form approved by the Director-General, and shall be accompanied by the prescribed fee (if any).
-
-(4) The Registrar shall enter in a register of fishing vessels the name of the vessel and such other particulars as may be specified by the Director-General and shall issue to the owner a certificate of registry on an approved form.
-
-(5) Every certificate of registry shall be valid for the period specified on it, being a period of between 1 and 5 years.
-
-(6) No vessel may be registered under this Act, and the registration of any registered vessel shall be revoked by the Director-General, unless—
-
-- (a) In circumstances where the provisions of the Shipping and Seamen Act 1952 require the vessel to be issued with a certificate of survey, an appropriate certificate has been issued:
-- (b) The Master and crew of the vessel can prove to the satisfaction of the Registrar that they have the appropriate qualifications required under the Shipping and Seamen Act 1952, and the complement of the vessel is in accordance with the manning scales specified by that Act:
-- (c) The vessel carries all the equipment necessary to comply with the requirements of the Shipping and Seamen Act 1952, for the vessel, and is so constructed and equipped to comply with such requirements in respect of the handling, processing, and storage of fish, aquatic life, or seaweed as may be prescribed by regulations under this Act:
-- (d) The owner of the vessel is a commercial fisherman.
-
-(7) Any registration revoked by the Director-General for failure to comply with subsection (6) of this section shall be restored upon him being satisfied that the failure has been remedied.
-
-(8) Except with the prior consent of the Director-General, who may refuse his consent, or grant it unconditionally, or on such conditions as he thinks fit to impose, no vessel shall be registered under this Act unless the owner—
-
-- (a) Being an individual, is a person who is ordinarily resident in New Zealand; or
-- (b) In the case of an incorporated company, the company is registered in New Zealand and is controlled by one or more persons who or all of whom are ordinarily resident in New Zealand.
-
-(9) For the purposes of subsection (8) of this section—
-
-- (a) A person shall be deemed to be ordinarily resident in New Zealand on any date if he is a New Zealand citizen who does not hold any legal or equitable interest in a foreign fishing craft or in any business outside New Zealand fisheries waters that relates to the taking, processing, or dealing in fish, aquatic life, or seaweed, or, if not—
-  - (i) He has resided in New Zealand for not less than two and a half years during the period of 3 years immediately preceding that date; and
-  - (ii) The Director-General is satisfied he is likely to continue to reside permanently in New Zealand:
-- (b) A company shall be deemed to be controlled by one or more persons if in the opinion of the Director-General all the voting power at meetings of the company may be exercised by that person or, as the case may be, by those persons:
-
-  Provided that in the exercise of his discretion, the Director-General may disregard a small amount of paid up capital or a small number of allotted shares held by a person in any company.
-
-(10) Nothing in this section shall apply to any foreign fishing craft licensed under the Territorial Sea and Exclusive Economic Zone Act 1977 to engage in fishing within the exclusive economic zone.
+*\[Repealed\]*
 
 <a id="DLM69448"></a>
 
 #### 58 Application of this Part to tenders
 
-(1) Except as provided in subsection (2) of this section, every vessel and tender that is carried by or attached to a fishing vessel and is used or intended to be used for the purposes of commercial fishing, either separately or in conjunction with the fishing vessel shall be deemed to be a separate fishing vessel for the purposes of this Part of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Every vessel or tender that is carried by or attached to a fishing vessel shall be deemed for the purposes of this Part of this Act to form part of that fishing vessel if—
+- Section 58: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) The vessel or tender is used or is intended to be used solely for purposes other than the taking of fish, aquatic life, or seaweed; or
-- (b) In any case where the fishing vessel is engaged in net fishing (other than the taking of rock lobsters), the vessel or tender is used or is intended to be used solely for the purpose of transporting, setting, clearing, and lifting nets that form part of the gear of the fishing vessel and the fishing vessel is close at hand when the vessel or tender is being so used, except where, by reason of mechanical mishap, stress of weather, or circumstances beyond the control of the master, it is not practicable for the fishing vessel to remain close at hand.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69451"></a>
 
 #### 59 Cancellation of registration of fishing vessel
 
-The registration of a fishing vessel shall be deemed to be cancelled where—
+<details><summary>Amendment history</summary>
 
-- (a) The Director-General at the port at which the vessel is registered receives a request in writing from the owner that the registration be cancelled; or
-- (b) Any owner, being an individual, dies, or, being an incorporated company, is dissolved:
+- Section 59: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-  Provided that where any owner of a fishing vessel has died the Director-General at the port or place at which the vessel is registered may from time to time extend the registration of the fishing vessel for such period as he thinks fit; or
+</details>
 
-- (c) The vessel is transferred to or becomes vested in some person other than the sole owner at the time of registration; or
-- (d) Any share in the vessel is transferred to or becomes vested in any person who did not own a share at the time of registration; or
-- (e) The provisions of section 57(8) of this Act are no longer complied with; or
-- (f) The vessel is lost or destroyed.
+*\[Repealed\]*
 
 <a id="DLM69454"></a>
 
-#### 60 Registration offices and Registrars
+#### 60 Taking of fish, etc, by other than New Zealand ships
 
-The Director-General may from time to time by notice published in the *Gazette*, establish and declare registration offices at which fishing vessels may be registered under the provisions of this Act, and appoint officers of the Ministry to be Registrars for each registration office so established.
+<details><summary>Amendment history</summary>
+
+- Section 60: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69458"></a>
 
-#### 61 Taking fish, etc., commercially without permit prohibited
+#### 61 Possession of fish, etc, by vessels that are not New Zealand ships
 
-(1) It shall not be lawful for any person to take any fish, aquatic life, or seaweed by any method unless he is a commercial fisherman who holds a current fishing permit that authorises the taking of fish, aquatic life, or seaweed by that method.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in this section shall apply to—
+- Section 61: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Subject to any regulations made under this Act, the taking of whitebait:
-- (b) The taking of fish, aquatic life, or seaweed by any person for subsistence or personal use only (and not for the purposes of sale), within such limits (if any) relating to numbers, quantity, or weight as may be prescribed for any such fish, aquatic life, or seaweed:
-- (c) The taking of any seaweed while it is floating free and unattached or after it has been cast ashore that belongs to the Class Rhodophyceae (being of a class of seaweed used in making agar):
-- (d) Any person fishing pursuant to an Order in Council made under the Marine Reserves Act 1971.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69461"></a>
 
-#### 62 Taking of fish, etc., by other than New Zealand ships
+#### 62 Taking fish, etc, commercially without permit prohibited
 
-(1) No vessel that is not a New Zealand ship within the meaning of the Shipping and Seamen Act 1952 shall be used in fishing in the territorial sea or internal waters of New Zealand except for fisheries research or experimental or sports or recreational fishing purposes, and then in each case only with the consent of the Minister and subject to such terms and conditions as he may impose.
+<details><summary>Amendment history</summary>
 
-(2) Every Fishery Officer may, for the enforcement of the provisions of this section, at any time stop, board, and search any vessel other than a New Zealand ship in New Zealand fisheries waters and inspect any fish, aquatic life, or seaweed on board the craft; and where he has reasonable cause to believe that any offence against this Act relating to fishing within the territorial sea has been committed he may—
+- Section 62: repealed, on 1 October 2001, by [section 314(1)(r)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Seize and detain all fish, aquatic life, or seaweed on board the vessel:
-- (b) Apprehend any person whom he has reasonable cause to believe has committed an offence specified in this section:
-- (c) If he has reasonable cause to believe that any such offence has been committed by the master, charterer, or owner of the craft, seize and detain the vessel.
+</details>
 
-(3) Nothing in this section shall be construed to empower any Fishery Officer to board or search any foreign fishing craft, or to seize, take possession of, or detain any such craft or any fish, aquatic life, seaweed, or equipment found on board the craft in respect of any offence which he believes is being or has been committed relating to fishing within the exclusive economic zone.
-
-(4) In proceedings for an offence against this section, proof that any vessel was used for fisheries research or experimental or sports or recreational fishing purposes with the consent of the Minister shall lie on the defendant.
-
-(5) Where any tender or similar vessel that is carried by or attached to or operated in conjunction with any other vessel is used in fishing, whether that other vessel is within the territorial sea or internal waters of New Zealand or not, then, for the purposes of this section, that other vessel shall also be deemed to be used in fishing at the time and place where that tender or similar vessel is so used.
-
-(6) If any vessel is used in fishing in breach of the provisions of this section, the owner, the charterer if any, and the master of the vessel and every member of its crew each commits an offence, and is liable—
-
-- (a) In the case of an offence committed by the owner, charterer, or master, to a fine not exceeding $100,000:
-- (b) In the case of an offence committed by any member of the crew, to a fine not exceeding $5,000.
-
-(7) Any vessel or fish, aquatic life, or seaweed seized or detained pursuant to this section may be dealt with in accordance with the provisions of section 80 of this Act.
+*\[Repealed\]*
 
 <a id="DLM69472"></a>
 
-#### 63 Possession of fish, etc., by vessels that are not New Zealand ships
+#### 63 Fishing permits
 
-(1) Notwithstanding anything to the contrary in this Act, no offence of being in possession of fish, aquatic life, or seaweed in contravention of this Act shall be deemed to be committed by the master or any crew member of any ship that is not a New Zealand ship (within the meaning of the Shipping and Seamen Act 1952) if the fish, aquatic life, or seaweed were taken beyond the territorial sea or internal waters of New Zealand and either remain on board the vessel, or with the prior consent of the Minister, are landed in New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Any fish, aquatic life, or seaweed landed in New Zealand with the prior consent of the Minister may, with the prior consent of the Minister, be sold; and, notwithstanding anything in this Act, no offence of buying or selling or being in possession of any fish, aquatic life, or seaweed shall be deemed to have been committed in respect of any fish, aquatic life, or seaweed sold pursuant to that consent and in compliance with any conditions imposed by the Minister in granting that consent.
+- Section 63: repealed, on 1 October 2001, by [section 314(1)(r)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69481"></a>
+
+#### 63A Transfer of permit to estate of deceased fishing permit holder
+
+<details><summary>Amendment history</summary>
+
+- Section 63A: repealed, on 1 October 2001, by [section 314(1)(r)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69484"></a>
+
+#### 63B Expiry of section 63A
+
+<details><summary>Amendment history</summary>
+
+- Section 63B: repealed, on 1 October 2001, by [section 314(1)(r)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69487"></a>
 
-#### 64 Fishing permits
+#### 64 Special permits
 
-(1) Subject to this Act, every commercial fisherman being the owner of a fishing vessel registered under section 57 of this Act shall apply to the Registrar, at the registration office where the vessel is registered, for a fishing permit on an approved form accompanied by the prescribed fee (if any).
+<details><summary>Amendment history</summary>
 
-(2) Such a fishing permit may be issued for a period of between 1 and 5 years, and may be subject to such conditions relating to areas, species, quantities, methods, types of fishing gear, and periods of time as the Director-General thinks fit to impose.
+- Section 64: repealed, on 1 October 2001, by [section 314(1)(r)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Any person being a commercial fisherman intending taking fish, aquatic life, or seaweed otherwise than from a vessel for the purpose of sale shall make application on an approved form for a fishing permit to the Registrar at the registration office nearest to the area where the applicant wishes to take such fish, aquatic life, or seaweed.
+</details>
 
-(4) The Director-General may, from time to time, either on application by the permit holder or otherwise, amend the conditions of a permit or add new conditions.
-
-(5) Where the registration of a fishing vessel has been revoked pursuant to section 57 of this Act, any fishing permit issued in respect of that vessel shall be cancelled, but shall be reissued if the registration of the vessel is reinstated.
-
-(6) Before issuing a permit, the Director-General may require an evaluation to be undertaken to determine the desirability of certain fishing methods at specific locations.
+*\[Repealed\]*
 
 <a id="DLM69491"></a>
 
 #### 65 Minister may restrict fishing
 
-(1) The Minister may, if he considers it necessary or desirable for the conservation or management of a fishery, as a preliminary to the declaration of a controlled fishery, or for other purposes, from time to time, by notice in the *Gazette*, declare that as from a day to be specified in the notice and during such period as may be specified, it shall be a condition of every fishing permit, or fishing licence issued by an acclimatisation society, issued or renewed during that period, that the holder of such permit or licence shall be prohibited from fishing in any fishery specified in the notice.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding subsection (1) of this section, the Minister may, after a notice has been given under that subsection, authorise the holder or holders of any fishing permit or licence excluded by the notice from fishing in the fishery specified in the notice, to fish in that fishery if he considers it fair and reasonable to do so in the circumstances of any particular case, and any such authorisation shall be endorsed on the permit or licence.
+- Section 65: repealed, on 1 October 1996, by [section 314(1)(s)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Any notice under this section may, in like manner, be amended or revoked.
+</details>
 
-(4) For the purposes of subsection (2) of this section, the Minister may, either generally or specifically in relation to any case or class of cases, delegate to the Authority any of his powers under the said subsection (2).
+*\[Repealed\]*
+
+### Records, returns, and restrictions on disposal of fish, etc, by commercial fishermen and others
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM69497"></a>
 
-#### 66 Special permits
+#### 66 Records and returns
 
-(1) Notwithstanding anything to the contrary in this Act, the Director-General may, on application being made to him in writing, grant to any person named in the application a special permit, subject to such conditions as the Director-General may from time to time impose, to take fish, aquatic life, or seaweed from any waters (including waters where fishing may for the time being be lawfully prohibited or restricted) using such fishing gear as may be specified in the permit (whether or not the use of the fishing gear is otherwise lawfully prohibited or restricted)—
+<details><summary>Amendment history</summary>
 
-- (a) For the purposes of education, investigative research, or the carrying out of trials and experiments with fishing vessels or fishing gear or any other apparatus or technique which is capable of being used in connection with the taking of fish, aquatic life, or seaweed:
-- (b) For the purposes of sport or recreation in the case of any disabled person within the meaning of the Disabled Persons Employment Promotion Act 1960 who, in the opinion of the Director-General, would otherwise be unable, by reason of his disability, to fish by the methods permitted by this Act:
-- (c) For any purpose approved by the Minister.
+- Section 66: repealed, on 1 October 2001, by [section 314(1)(t)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) All fish, aquatic life, or seaweed taken pursuant to this section shall be disposed of as the Director-General directs, or as may be specified in the permit.
+</details>
 
-(3) The Director-General may at any time withdraw any permit given under subsection (1) of this section by notice in writing to the holder of the permit.
+*\[Repealed\]*
 
 <a id="DLM69705"></a>
 
-#### 67 Permit holders to keep records and furnish returns
+#### 67 Disposal of fish by commercial fishers
 
-(1) Every person holding a permit, authority, or approval issued pursuant to the provisions of this Act to take fish, aquatic life, or seaweed by any method for the purpose of sale or otherwise, and every master of any vessel registered pursuant to this Act, and every owner or person in charge of any premises where fish, aquatic life, or seaweed are received, bought, processed, stored, sold by wholesale or retail, or are otherwise disposed of, shall keep records and shall furnish, on an approved form or schedule such returns and information as may be required to assist the management and conservation of any fishery resource.
+<details><summary>Amendment history</summary>
 
-(2) Every holder of a licence issued by the Authority shall keep such accounts and records as may be prescribed, and shall furnish on such form or schedule as the Authority shall provide such returns and information as may assist in the management and control of any controlled fishery.
+- Section 67: repealed, on 1 October 2001, by [section 314(1)(u)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Except in respect of a prosecution under this Act, or where the Court so directs, no return or information made pursuant to this Act shall be disclosed or used in any proceedings whatever, and no returns or information shall be released to any person, or published in any form unless summarised so that specific identities or businesses are not revealed except by written permission of the person furnishing the return or information.
+</details>
 
-(4) Nothing in subsection (3) of this section shall prohibit the Director-General or any officer authorised by him in that behalf from communicating to—
+*\[Repealed\]*
 
-- (a) Any officer of the Department of Statistics any information which that officer is authorised by that Department to receive and which the Director-General considers is not undesirable to disclose and is reasonably necessary to enable that officer to carry out any official duty lawfully imposed on him by the Statistics Act 1975:
-- (b) The Commissioner of Inland Revenue any information which the Director-General is lawfully bound to disclose.
+<a id="DLM69710"></a>
+
+#### 67A Restrictions on purchase or acquisition of fish by certain persons
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: repealed, on 1 October 2001, by [section 314(1)(u)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69720"></a>
+
+#### 67B Examiners
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Scientific observer scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM69726"></a>
+
+#### 67C Scientific observer scheme established
+
+<details><summary>Amendment history</summary>
+
+- Section 67C: repealed, on 1 October 2000, by [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69729"></a>
+
+#### 67D Appointment of scientific observers
+
+<details><summary>Amendment history</summary>
+
+- Section 67D: repealed, on 1 October 2000, by [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69733"></a>
+
+#### 67E Director-General to give notice of intention to place scientific observer on vessel
+
+<details><summary>Amendment history</summary>
+
+- Section 67E: repealed, on 1 October 2000, by [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69736"></a>
+
+#### 67F Powers of scientific observers
+
+<details><summary>Amendment history</summary>
+
+- Section 67F: repealed, on 1 October 2000, by [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69739"></a>
+
+#### 67G Food and accommodation to be provided for scientific observers
+
+<details><summary>Amendment history</summary>
+
+- Section 67G: repealed, on 1 October 2000, by [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69742"></a>
+
+#### 67H Supervision by scientific observers of transhipments, dumping of fish, and operation of greenweight conversion factors
+
+<details><summary>Amendment history</summary>
+
+- Section 67H: repealed, on 1 October 2000, by [section 314(1)(w)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69745"></a>
+
+## Part 4A Marine farming
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 7 July 1993, by section 6 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM69747"></a>
+
+#### 67I Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Section 67I: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69750"></a>
+
+#### 67J Marine farming permits
+
+<details><summary>Amendment history</summary>
+
+- Section 67J: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69753"></a>
+
+#### 67K Change or cancellation of conditions of marine farming permits
+
+<details><summary>Amendment history</summary>
+
+- Section 67K: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69756"></a>
+
+#### 67L Effect of marine farming permit
+
+<details><summary>Amendment history</summary>
+
+- Section 67L: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69759"></a>
+
+#### 67M Transfer of permits
+
+<details><summary>Amendment history</summary>
+
+- Section 67M: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69762"></a>
+
+#### 67N Duration of permit
+
+<details><summary>Amendment history</summary>
+
+- Section 67N: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69765"></a>
+
+#### 67O Lapse, cancellation, and surrender of permit
+
+<details><summary>Amendment history</summary>
+
+- Section 67O: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69770"></a>
+
+#### 67OA Effect of moratorium on coastal permits on marine farming permits
+
+<details><summary>Amendment history</summary>
+
+- Section 67OA: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69773"></a>
+
+#### 67P Review of marine farming permit conditions
+
+<details><summary>Amendment history</summary>
+
+- Section 67P: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69778"></a>
+
+#### 67Q Authority to catch spat
+
+<details><summary>Amendment history</summary>
+
+- Section 67Q: repealed, on 1 January 2005, by [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69783"></a>
+
+#### 67R Effect of spat catching permit
+
+(1) Notwithstanding anything to the contrary in this Act, a spat catching permit authorises the holder of that permit—
+
+- (a) to take and possess spat of fish, aquatic life, or seaweed; and
+- (b) to sell, transfer, or dispose of spat of the fish, aquatic life, or seaweed—
+
+specified in the permit.
+
+(2) Spat shall only be sold, transferred, or disposed of—
+
+- (a) to the Crown; or
+- (b) to a person who holds a marine farming permit; or
+- (c) to a person who holds a marine farming lease or licence; or
+- (d) to a person who holds a licence issued under the [Freshwater Fish Farming Regulations 1983](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755); or
+- (e) to any other approved person.
+
+<details><summary>Amendment history</summary>
+
+- Section 67R: inserted, on 7 July 1993, by section 6 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM69785"></a>
+
+#### 67S Duration of spat catching permit
+
+(1) The period for which any spat catching permit is issued is such period, not exceeding 5 years, as is specified in the permit, and if no such period is specified, is 5 years from the date the permit was issued.
+
+(2) [Sections 67K](#DLM69753), [67O](#DLM69765), and [67OA](#DLM69770) apply, with all necessary modifications, in respect of a spat catching permit, as if every reference in those sections to a marine farming permit were a reference to a spat catching permit.
+
+(3) A spat catching permit shall not be transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 67S: inserted, on 7 July 1993, by section 6 of the Fisheries Amendment Act 1993 (1993 No 67).
+- Section 67S(2): amended, on 26 March 2002, by [section 15](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131388) of the Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
+
+</details>
 
 <a id="DLM69788"></a>
 
-## Part V Freshwater Fisheries
+## Part 5 Freshwater fisheries
+
+<details><summary>Amendment history</summary>
+
+- Part 5: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+</details>
 
 <a id="DLM69790"></a>
 
-#### 68 Taking acclimatised fish without licence prohibited
+#### 68 Taking of acclimatised fish within licensed fish farm permitted
 
-(1) Subject to this Act, every person commits an offence who takes an acclimatised fish from any waters of an acclimatisation district at any time unless he is the holder of a licence issued pursuant to regulations made under this Act authorising him to take such fish from such waters at such time.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in subsection (1) of this section shall apply to—
+- Section 68: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-- (a) The taking of any acclimatised fish bred or reared in a fish farm licensed pursuant to regulations made under this Act:
-- (b) The taking of acclimatised fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority.
+</details>
 
-(3) No person shall establish, manage, or operate any fish hatchery or fish farm for acclimatised fish except pursuant to regulations made under this Act; but nothing in this subsection shall apply in relation to any hatchery or fish farm for acclimatised fish established or being established as at the commencement of this Act.
+*\[Repealed\]*
 
-(4) No person shall establish, manage, or operate a fish farm for trout.
+<a id="DLM69793"></a>
+
+#### 68A Offences relating to spawning acclimatised fish
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69796"></a>
 
-#### 69 Buying, selling, or possessing acclimatised fish prohibited
+#### 69 Sales of acclimatised fish to and from acclimatisation societies and Crown
 
-(1) Subject to this section, every person commits an offence who buys, sells, or has in his possession for the purpose of sale, any acclimatised fish.
+<details><summary>Amendment history</summary>
 
-(2) Nothing in subsection (1) of this section shall apply—
+- Section 69: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-- (a) To the sale or other disposal of any acclimatised fish bred or reared in a fish farm licensed pursuant to regulations made under this Act:
-- (b) If there are for the time being regulations in that behalf made under this Act, to the sale of any salmon taken by a commercial fisherman—
-  - (i) Elsewhere than in the district of an acclimatisation society; and
-  - (ii) In accordance with those regulations.
+</details>
 
-(3) For the purpose of this section, fish shall be deemed to be sold if it forms part of a meal for which payment for that meal or any part of the meal is made, or which is supplied to any person (whether in accordance with the terms of a contract of service or otherwise) who is employed by the person by whom the meal is supplied:
+*\[Repealed\]*
 
-Provided that nothing in this subsection shall apply to acclimatised fish taken legally pursuant to a current licence and served to the angler who took the fish and his immediate guests.
+<a id="DLM69799"></a>
+
+#### 69A Fishing competitions relating to acclimatised fish
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69802"></a>
 
 #### 70 Restrictions on fishing
 
-(1) The Director-General, by notice in the *Gazette*, for such period as may be specified in the notice, may, notwithstanding that it is otherwise lawful under this Act,—
+<details><summary>Amendment history</summary>
 
-- (a) Declare any specified waters to be spawning grounds for fish, and prohibit or impose restrictions and conditions on entry into any such waters or on to any land within a specified distance of any such waters:
-- (b) Prohibit or impose restrictions and conditions on entry into any waters within a specified distance of any device erected in those waters for the purpose of preventing or controlling the movement of fish upstream or downstream or on entry to any land within a specified distance of any such device:
-- (c) Prohibit or impose restrictions or conditions on fishing in any waters or in any specified part or parts thereof, or on the taking of any species of fish therein, or on the methods of fishing in such waters:
-- (d) In the case of fish (other than acclimatised fish) exempt communities either wholly, partially, or conditionally, or in respect of any specified waters, from the operation of any such prohibition, restriction, or other condition in the notice.
+- Section 70: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-(2) Notwithstanding subsection (1) of this section, the Director-General shall not impose any prohibition, restriction, or other condition which relates to the taking of acclimatised fish from any waters in the district of any acclimatisation society without prior consultation with that society, nor restrict entry to any area without prior consultation with the appropriate Catchment Authority (being any public body established for the purpose of soil conservation and water management under any enactment) or any Government agency which has statutory control over the land involved.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69804"></a>
 
 #### 71 Acclimatisation society responsibilities
 
-(1) Acclimatisation societies shall, *inter alia*, be responsible for the protection, management, and enhancement of all acclimatised fish species and their habitats, and the conservation of all indigenous freshwater fish species and their habitats, as may occur within their districts of administration.
+<details><summary>Amendment history</summary>
 
-(2) In the performance of their responsibilities, acclimatisation societies shall abide by the requirements of this Act and any regulations made under it.
+- Section 71: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-(3) In respect of subsections (1) and (2) of this section, acclimatisation societies shall not, within their districts, engage in any activity that has as its predominant purpose the making of a commercial gain from that activity.
+</details>
 
-(4) Subject to this Act and to any regulations made under it and to the prior approval of the Director-General, each acclimatisation society shall, from time to time, prepare and publish by notice in the *Gazette* and have available for sale to the public, District Anglers Notices applying within its district.
-
-(5) A District Anglers Notice shall set out the conditions under which a current licence holder may fish for acclimatised fish in the acclimatisation district to which the notice relates, being conditions relating to—
-
-- (a) The size and limit bag for any species of acclimatised fish:
-- (b) Any open or closed season in any specified waters in the district, and the acclimatised fish in respect of which they are open or closed:
-- (c) Any requirements, restrictions, or prohibitions on fishing tackle, methods, or the use of any gear, equipment, or device:
-- (d) The hours of fishing:
-- (e) The handling, treatment, or disposal of any acclimatised fish.
-
-(6) A District Anglers Notice may also declare any waters within the district of the Acclimatisation Society to be fisheries experimental waters, and to make such provision for the protection of fish in those waters as in the opinion of the Director-General are necessary or desirable for fish research purposes.
+*\[Repealed\]*
 
 <a id="DLM69806"></a>
 
 #### 72 Acclimatisation societies may grant special permits
 
-(1) Subject to this Act and to any conditions to the contrary specified in relation to indigenous fish in any National Park or reserve (within the meaning of the Reserves Act 1977) by the administering authority of that park or reserve, any acclimatisation society may, on application being made to it in writing, grant to any person named in the application a special permit, subject to such conditions as the society may impose, to take fish from any waters, or any specified part of the waters, of that society’s district (including waters where fishing may for the time being be lawfully prohibited or restricted)—
+<details><summary>Amendment history</summary>
 
-- (a) For the purposes of education, investigative research, or the carrying out of trials and experiments with vessels or fishing gear or any other apparatus or technique which is capable of being used in connection with the taking of fish:
-- (b) For the purposes of sport or recreation in the case of any disabled person within the meaning of the Disabled Persons Employment Promotion Act 1960 who, in the opinion of the acclimatisation society, would otherwise be unable, by reason of his disability, to fish by the methods permitted by this Act:
-- (c) For any purpose approved by the Minister.
+- Section 72: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-(2) All fish taken pursuant to this section shall be disposed of as the acclimatisation society directs, or as may be specified in the permit.
+</details>
 
-(3) The acclimatisation society may at any time withdraw any permit given under subsection (1) of this section by notice in writing to the holder of the permit.
+*\[Repealed\]*
 
 <a id="DLM69808"></a>
 
 #### 73 Fishing rights not to be sold or let
 
-(1) Every person commits an offence against this Act who sells or lets the right to fish in any waters.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) of this section shall not apply to the selling or letting of fishing rights on any licensed fish farm to the general public.
+- Section 73: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69810"></a>
 
 #### 74 Occupier may fish without licence
 
-Subject to this Act, any person who is the lawful occupier of any land may fish on such land or waters within such land without a licence or payment of fee, within the period and upon such terms and conditions, as may be specified in any notice issued pursuant to section 70 of this Act, or in any District Anglers Notice applying, or in any regulations made under section 89 of this Act, without being liable to any penalty for doing so.
+<details><summary>Amendment history</summary>
+
+- Section 74: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69813"></a>
 
 #### 75 Pollution of fresh waters and estuaries
 
-(1) It shall be unlawful to disturb, injure, poison, kill, or detrimentally affect any fish, fish spawning ground, or food of fish in any river, stream, lake, or any other water, by casting, discharging, or allowing to fall, flow, or percolate into such waters, any sawdust or sawmill refuse, sheep dip, flax mill refuse, oil, milk or milk product, chlorinated hydrocarbon, pesticide, toxic or any other substance (including heavy metal or solid debris), or other material or rubbish which could lie on the bed of such waters.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this section, a person shall be deemed to discharge water into natural water if he places or discharges or causes or permits to be placed or discharged, any waste or natural water containing waste in a position where that waste or any other waste emanating as a result of a natural process from that waste, is liable to fall or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any natural water.
+- Section 75: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-(3) Every person who commits a breach of subsection (1) or subsection (2) of this section commits an offence, and commits a further offence if he neglects or refuses to remove as much as may be practicable of the material in respect of which the breach arose immediately upon having been ordered to do so by a Fishery Officer.
+</details>
 
-(4) Where any person is convicted of an offence under this section he shall be liable to a fine not exceeding $10,000, and to a further fine of $500 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the effluent discharged was in terms of the conditions of a current water right granted or otherwise authorised pursuant to the Water and Soil Conservation Act 1967 or any other Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the Regional Water Board in the area of which the right was purported to be granted or otherwise authorised.
+*\[Repealed\]*
 
-(5) This section shall apply in respect of all fresh and estuarine waters in New Zealand, which shall include the mouth of every river or stream; and every river and stream shall be deemed to include every outlet thereof and the seashore between those outlets and the waters of the sea or of any harbour lying within a distance of 500m from any place where at low tide the waters of a river or stream meet the waters of the sea or of any harbour.
+<a id="DLM69815"></a>
+
+#### 75A Part 5 administered in Department of Conservation
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: repealed, on 10 April 1990, by [section 136](../1990/31-conservation-law-reform-act-1990.md#DLM209440) of the Conservation Law Reform Act 1990 (1990 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69819"></a>
 
-## Part VI Appointment and Powers of Fishery Officers
+## Part 6 Appointment and powers of fishery officers
+
+<details><summary>Amendment history</summary>
+
+- Part 6: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM69821"></a>
 
-#### 76 Appointment of Fishery Officers
+#### 76 Appointment of fishery officers
 
-(1) There may from time to time be appointed under the State Services Act 1962 such Fishery Officers and other officers as may be required for the purposes of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Every officer in command of any vessel or aircraft of the New Zealand Armed Forces, and every constable, shall be deemed to be a Fishery Officer for the purposes of this Act.
+- Section 76: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Where any officer or constable described in subsection (2) of this section has, from time to time, ordered any person under his command to carry out, for such period as he thinks necessary, such of the duties of a Fishery Officer as he may specify, the person so ordered shall, for the purpose of carrying out those duties, have all the powers of a Fishery Officer.
+</details>
 
-(4) Every Inspector of Sea Fishing under the Fisheries Act 1908 shall be deemed to have been appointed a Fishery Officer under this Act.
+*\[Repealed\]*
 
 <a id="DLM69824"></a>
 
-#### 77 Appointment of Honorary Fishery Officers
+#### 77 Appointment of honorary fishery officers
 
-(1) The Director-General may, from time to time, appoint suitable persons as Honorary Fishery Officers for a specified area, or areas, and every person so appointed shall be deemed to be a Fishery Officer for the purposes of this Act having the powers of such as specified in the warrant issued to him under section 78 of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Every person appointed as an Honorary Fishery Officer under this section—
+- Section 77: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Shall be appointed for such term, not exceeding 3 years, as the Director-General thinks fit, and may be reappointed:
-- (b) May, at any time, be removed from office by the Director-General for incapacity, neglect of office, or misconduct, or may at any time resign his office by writing addressed to the Director-General.
+</details>
 
-(3) There may be paid to any Honorary Fishery Officer out of money appropriated by Parliament for the purpose an honorarium not exceeding $1,000 in any one year.
-
-(4) No person appointed as an Honorary Fishery Officer under this section shall, by virtue of any honorarium paid to him under subsection (3) of this section, be deemed to be employed by the Crown for the purposes of the State Services Act 1962 or the Government Superannuation Fund Act 1956.
-
-(5) Every person who, at the commencement of this Act, holds an appointment as an Honorary Fishery Officer under section 9 of the Fisheries Amendment Act 1959 shall continue to hold office as if he had been appointed under this section, and the provisions of this section shall apply as if he had been so appointed.
-
-(6) There may be paid to any Honorary Fishery Officer out of money appropriated by Parliament for the purpose, reimbursement of actual and reasonable expenses incurred in the course of carrying out his powers and duties, where prior authorisation has been given by the Director-General and where the expenses have been subsequently approved by the Director-General.
+*\[Repealed\]*
 
 <a id="DLM69828"></a>
 
 #### 78 Issue of warrants
 
-(1) The Director-General may, from time to time, issue—
+<details><summary>Amendment history</summary>
 
-- (a) To any Fishery Officer appointed or deemed to be appointed under this Act, a warrant authorising him to exercise the powers conferred on Fishery Officers under this Act:
-- (b) To any Honorary Fishery Officer appointed under this Act, a warrant specifying such of the powers conferred on Fishery Officers under this Act as he may exercise.
+- Section 78: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Any warrant issued to any person appointed as an Honorary Fishery Officer may relate to all or any particular species or type of fish, aquatic life, or seaweed in any particular area or waters or generally throughout New Zealand or New Zealand fisheries waters, and may limit the powers which the Honorary Fishery Officer may exercise; and, if the appointment is in respect of a particular species or type of fish, aquatic life, or seaweed or any particular area or waters, or limits the powers that the officer may exercise, the warrant shall so specify.
+</details>
 
-(3) The Director-General may, from time to time, issue a warrant to such officers of the Ministry or acclimatisation societies as may be required to carry out any research or investigatory work for the purposes of this Act; and any such officer is accordingly empowered, at any time, to enter upon and pass along the banks and borders of any river, stream, lake, or other waters, whether natural or artificial, and enter upon and pass along, with boats or otherwise, such river, stream, lake, or other waters; and any such warrant shall be deemed to be and have the effect of a special permit granted under section 66 of this Act.
-
-(4) On the termination of any appointment made under section 76 or section 77 of this Act, the person whose appointment has been terminated shall surrender to the Director-General any warrant issued to him.
-
-(5) Any person to whom a warrant is issued under subsection (3) of this section shall surrender that warrant to the Director-General when the reasons for it being issued no longer apply.
+*\[Repealed\]*
 
 <a id="DLM69832"></a>
 
-#### 79 Powers of Fishery Officer
+#### 79 Powers of fishery officers
 
-(1) Every person holding a warrant designating that person as a Fishery Officer, and every other person who by this Act is deemed to be a Fishery Officer, may, for the purpose of the enforcement of the provisions of this Act and any regulations made under it, at all reasonable times,—
+<details><summary>Amendment history</summary>
 
-- (a) Enter, or pass across any land and enter, examine, and search, by stopping or by opening where necessary, any vessel, conveyance of any kind, premises, or place (except a private dwelling place), parcel, package, or thing where that Fishery Officer believes, on reasonable grounds, that any offence is being or has been committed against this Act or regulations made under it, and any fish, aquatic life, or seaweed taken or thing used in contravention of this Act or those regulations is being concealed or is located:
-- (b) Stop, enter, or pass across any land and enter, and examine any vessel or vehicle, or enter and examine any place (except a private dwelling place), or examine any record, document, article, and any gear, apparatus, device, or contents of any kind therein in the course of the enforcement and administration of this Act and any regulations made under it:
-- (c) Question any person and require the master of any vessel, or any other person, to give any explanation or information concerning that vessel, or any place or thing, or any fish, aquatic life, seaweed, fishing method, gear, apparatus, record, document, article, device, or thing, and require such persons to produce any permit, authority, licence, or certificate issued in respect of that vessel, person, or thing where that Fishery Officer has reasonable cause to believe that such person is or has been engaged in taking fish, aquatic life, or seaweed:
-- (d) Where he finds any person offending against this Act or any regulation made under it or where he believes on reasonable grounds that any person may have committed an offence against this Act or that regulation, order that person forthwith to desist from that offence, and, if that person after being so required, refuses upon request by the officer to provide his real first name or given name, surname, date of birth, actual place of residence and occupation or continues the offence, arrest the offender and cause him to be brought before a District Court Judge to be dealt with by law as soon as practicable:
-- (e) Where he believes that a vessel is being or has been used in fishing in contravention of the provisions of this Act or the conditions of any certificate or registration, permit, approval, or licence issued in respect of the vessel, require the master forthwith to discontinue fishing and to take the vessel back to the port or place to which it belongs, or to such nearer port or place nominated by the master and agreed to by the Fishery Officer:
-- (f) Do all such acts and things and give such directives as are necessary for the purpose of this Act.
+- Section 79: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Nothing in subsection (1) of this section shall be construed to empower any Fishery Officer to enter a private dwelling place, or the enclosed garden or curtilage of any private dwelling place, or upon any Maori reservation constituted under or pursuant to the Maori Affairs Act 1953, unless he is authorised in writing by a District Court Judge or Justice, who shall not grant such authority unless he is satisfied that the Fishery Officer has reasonable grounds for requiring entry into the private dwelling place or the enclosed garden or curtilage of such private dwelling place, or the Maori reservation.
+</details>
 
-(3) Nothing in subsection (1) of this section shall be construed so as to require any person to answer any question tending to incriminate himself.
-
-(4) Any Fishery Officer lawfully exercising his powers under this section may make or take copies of any record or document, and for this purpose may take possession of and remove from the place where they are kept, for such period of time as is reasonable in the circumstances, any such record or document.
-
-(5) Every Fishery Officer exercising any power conferred by this section shall identify himself and produce evidence that he is a Fishery Officer to any person on or in the land, vehicle, vessel, premises, or place or claiming an interest in the things on or in or in respect of which the power is exercised, who questions the right of the Fishery Officer to exercise that power.
-
-(6) The production by any Fishery Officer of any warrant issued to him under section 78 of this Act shall, until the contrary is proved, be sufficient authority for any such officer to do any thing which he is authorised by this Act, or any regulations made under it, to do.
+*\[Repealed\]*
 
 <a id="DLM69843"></a>
 
 #### 80 Powers of seizure
 
-(1) A Fishery Officer may seize—
+<details><summary>Amendment history</summary>
 
-- (a) Any vessel, vehicle or other conveyance, fishing gear, implement, appliance, material, container, goods, or equipment which he believes on reasonable grounds is being or has been used or is intended to be used in the commission of an offence against this Act or any regulations made under it:
-- (b) Any fish, aquatic life, or seaweed which he believes on reasonable grounds are being or have been taken, killed, transported, bought, sold, or found in the possession of any person, in contravention of this Act or any regulations made under it; or any fish with which such fish, aquatic life, or seaweed have been intermixed.
+- Section 80: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Any vessel, vehicle or other conveyance, fish, aquatic life, seaweed, or other article seized pursuant to subsection (1) of this section shall be delivered into the custody of the Director-General.
+</details>
 
-(3) Notwithstanding subsection (2) of this section, any vessel, vehicle or other conveyance, fish, aquatic life, seaweed, or other article seized pursuant to subsection (1) of this section may, on application by the person from whom such vessel, vehicle or other conveyance, fish, aquatic life, seaweed, or article was seized, be released to such person, under such sureties and conditions as the Director-General shall specify.
+*\[Repealed\]*
 
-(4) Where, in the opinion of the Director-General, any fish, aquatic life, or seaweed or other article seized pursuant to subsection (1) of this section may rot, spoil, or otherwise perish, he may arrange for the sale of such fish or other article in such manner and for such price as he may determine.
+<a id="DLM69852"></a>
 
-(5) Where the ownership of any vessel, vehicle or other conveyance, fishing gear, implement, appliance, material container, goods, equipment, fish, aquatic life, or seaweed cannot, at the time of seizure, be ascertained the property seized shall be forfeit to the Crown and be disposed of as directed by the Director-General after 90 days from the date of seizure if, within that time, it has not been possible to establish the ownership of the property.
+#### 80A Director-General may direct that transfer or lease of quota not to be registered pending laying of information for quota management offence
 
-(6) All property seized pursuant to subsection (1) of this section and the proceeds from the sale of any such property pursuant to subsection (4) of this section, except where such property or proceeds have been forfeited to the Crown pursuant to subsection (5) of this section, shall be held in the custody of the Crown until—
+<details><summary>Amendment history</summary>
 
-- (a) A decision is made not to lay any information or charge in respect of the alleged offence for which the property was seized; or
-- (b) Where such a charge or information is laid, upon the completion of proceedings in respect of the alleged offence for which the property was seized, or such sooner time as the Court may determine.
+- Section 80A: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(7) The decision whether or not to lay any information or charge in respect of an alleged offence for which any property is seized under subsection (1) of this section shall be made as soon as reasonably practicable after the property is seized, taken possession of, or detained.
+</details>
 
-(8) The Crown shall not be liable to any person for any spoilage or deterioration in the quality of any fish, aquatic life, or seaweed seized under subsection (1) of this section.
-
-(9) Subject to subsection (8) of this section, but notwithstanding any other provisions of this section, where any property has been seized under subsection (1) of this section, then—
-
-- (a) On a decision being made not to lay an information or charge; or
-- (b) On the acquittal of any person charged with an offence for which the property is subject to forfeiture—
-
-such property, or the proceeds from the sale of such property, shall forthwith be released from the custody of the Crown.
-
-(10) Notwithstanding any other provisions in this section, a Fishery Officer who at the time of seizure returns to the water any fish or aquatic life seized pursuant to subsection (1) of this section that he believes to be alive, shall not be under any civil or criminal liability to the person from whom the fish or aquatic life was seized in the event of a decision being made not to lay an information or charge in respect of the fish or aquatic life, or of the person being acquitted of the charge.
-
-(11) Where a Fishery Officer exercises his powers under this section for or on behalf of an acclimatisation society, the references in this section to the Director-General shall be construed as references to the acclimatisation society for or on behalf of which the Fishery Officer was exercising his powers.
+*\[Repealed\]*
 
 <a id="DLM69856"></a>
 
-#### 81 Persons to assist Fishery Officer
+#### 81 Persons to assist fishery officer
 
-(1) Any Fishery Officer exercising any of the powers conferred on him by this Act may do so with the aid of such assistants as he considers necessary for the purpose.
+<details><summary>Amendment history</summary>
 
-(2) All persons if called upon to assist any Fishery Officer in the exercise of any of the powers conferred on him by this Act, are hereby authorised and required to render such assistance.
+- Section 81: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69858"></a>
 
 #### 82 Fish unfit for human consumption to be condemned and vessel prohibited
 
-(1) If a Fishery Officer is of the opinion on reasonable grounds that any fishing vessel, or any equipment on that vessel, used for the taking, storing, or processing of fish, is by reason of its insanitary, defective, or other condition unsuitable for the taking, storing, or processing of fish for human consumption he may, by writing addressed to the master of the vessel, prohibit the use of the vessel or equipment for the aforesaid purposes either absolutely, or until the insanitary, defective, or other condition has been remedied to his satisfaction. Any prohibition under this subsection may be expressed to take effect as from a date to be stated by the Fishery Officer.
+<details><summary>Amendment history</summary>
 
-(2) A Fishery Officer shall, by writing addressed to the master of the vessel, condemn any fish intended for human consumption found on that vessel where he is satisfied that the fish, by reason of any defect in the taking, handling, or processing, or any insanitary condition of the vessel or equipment, is unfit for human consumption, and the fish so condemned shall be disposed of in such manner as the Fishery Officer may direct.
+- Section 82: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69860"></a>
 
-#### 83 Protection of Fishery Officer from liability
+#### 83 Protection of fishery officer from liability
 
-(1) Any Fishery Officer who—
+<details><summary>Amendment history</summary>
 
-- (a) Examines or renders ineffective any net, line, pot, gear, tackle, or device which the officer has reasonable cause to believe has been set for the purpose of taking fish, aquatic life, or seaweed in contravention of this Act or any regulations made under it, or of any conditions of any permit, authority, or licence issued in respect of the fishing; or
-- (b) Does any act in pursuance of this Act, or any regulations made under it, or omits to do any act required by this Act or by any regulations made under it—
+- Section 83: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-shall not be under any civil or criminal liability as a result of that act or omission on the ground of want of jurisdiction or mistake of law or fact, or any other ground, unless he has acted or omitted to act in bad faith, or without reasonable cause.
+</details>
 
-(2) Neither the Crown nor any acclimatisation society shall be held directly or indirectly liable for any such act or omission of any such officer, unless the officer himself would incur liability for the act or omission.
+*\[Repealed\]*
 
 <a id="DLM69863"></a>
 
-## Part VII Miscellaneous Provisions
+## Part 7 Miscellaneous provisions
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM69865"></a>
 
 #### 84 Pollution of marine waters
 
-(1) In this section, the term “New Zealand fisheries waters” does not include the fresh and estuarine waters to which section 75 of this Act applies, nor the waters in the exclusive economic zone of New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) It shall be unlawful to injure, poison, kill, or detrimentally affect any fish, aquatic life, or seaweed in New Zealand fisheries waters by casting, discharging, or allowing to fall, flow, or percolate into such waters any chlorinated hydrocarbons, biocides, pesticides, or toxic or other substances.
+- Section 84: repealed, on 1 October 1996, by [section 314(1)(s)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) For the purposes of this section, a person shall be deemed to discharge water into natural water if he places or discharges or causes or permits to be placed or discharged, any waste or natural water containing waste in a position where that waste or any other waste emanating as a result of a natural process from that waste, is liable to fall or descend into, or to be washed or percolate into, or to be carried by wind, tide, or current into, any natural water.
+</details>
 
-(4) Every person who commits a breach of subsection (2) of this section or who is deemed to discharge water into natural water under subsection (3) of this section, commits an offence.
-
-(5) Where any person is convicted of an offence under this section he shall be liable to a fine not exceeding $10,000, and to a further fine of $500 per day if the offence is a continuing one; but it shall be a defence to the charge if the defendant can show that the effluent discharged was in terms of the conditions of a current water right granted or otherwise authorised pursuant to the Water and Soil Conservation Act 1967 or any other Act, and for this purpose it shall be a sufficient defence to produce a certificate to that effect from the Regional Water Board in the area of which the right was purported to be granted or otherwise authorised.
+*\[Repealed\]*
 
 <a id="DLM69869"></a>
 
 #### 85 Determination of closed seasons for fishing
 
-(1) In respect of any species of fish (other than acclimatised fish), aquatic life, or seaweed the Director-General may, from time to time by notice in the *Gazette*, determine a closed season for the whole or any part of New Zealand fisheries waters—
+<details><summary>Amendment history</summary>
 
-- (a) Over any term not exceeding 3 years; or
-- (b) In any year, month, week, or day.
+- Section 85: repealed, on 1 October 1996, by [section 314(1)(s)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) In respect of any acclimatised fish, the Director-General may, with the consent of the appropriate acclimatisation society and subject to any District Angling Notice, from time to time by notice in the *Gazette*, determine a closed season for the whole or any part or parts of an acclimatisation district for such period or periods in any year, month, week, or day that may be most suitable.
+</details>
 
-(3) The particulars of any notice given under this section shall be advertised in at least one newspaper generally circulated in the area affected by the notice or, in the case of a notice affecting the whole or a substantial part of New Zealand fisheries waters, in the metropolitan newspapers.
-
-(4) The Director-General may, in like manner, extend or vary any closed season so determined or vary any closed season so extended.
-
-(5) During the period of any closed season determined, varied, or extended pursuant to this section for any species of fish, aquatic life, or seaweed it shall be unlawful for any person to knowingly take or have in possession any such fish, aquatic life, or seaweed, or in any way injure or disturb any such fish, aquatic life, or seaweed, and every person so doing commits an offence against this Act.
-
-(6) Every person who commits an offence under this section is liable to a fine not exceeding $5,000, and to a further fine not exceeding $20 in respect of every fish in relation to which the offence was committed, and, if the offence is a continuing one, to a further fine not exceeding $500 for every day after the first day on which the offence has continued.
-
-(7) Any person who, during any closed season, is found in possession of any fresh fish shall be deemed to have taken or obtained that fish during such closed season until the contrary is proved.
+*\[Repealed\]*
 
 <a id="DLM69874"></a>
 
 #### 86 Closed season in exclusive economic zone
 
-The Director-General shall not determine any closed season which relates to the taking of fish (other than acclimatised fish), aquatic life, or seaweed from any waters in the exclusive economic zone, or the territorial waters or internal waters of New Zealand, without prior consultation with the Fishing Industry Board.
+<details><summary>Amendment history</summary>
+
+- Section 86: repealed, on 1 October 1996, by [section 314(1)(s)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69878"></a>
 
 #### 87 Research and development of fisheries
 
-The Minister may from time to time enter into agreements or arrangements with any person for the purposes of joint research and development work on fishery resources; and any such agreement or arrangement may include the use of facilities owned by that person.
+<details><summary>Amendment history</summary>
+
+- Section 87: repealed, on 1 October 1996, by [section 314(1)(s)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM69881"></a>
 
 #### 88 Limitation of Act
 
-(1) Nothing in this Act shall apply to—
+<details><summary>Amendment history</summary>
 
-- (a) Any person using a landing net to secure fish lawfully taken with a rod and line; or
-- (b) Any person who, having unintentionally taken any fish or aquatic life contrary to the provisions of this Act or any regulations made under it, immediately returns the fish or aquatic life with as little injury as possible, to the water.
+- Section 88: repealed, on 1 October 2001, by [section 314(1)(y)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Nothing in this Act shall affect any Maori fishing rights.
+</details>
 
-(3) This Act is subject to section 49 of the Marine Farming Act 1971.
+*\[Repealed\]*
+
+<a id="DLM69885"></a>
+
+#### 88A Giving of notices, etc
+
+<details><summary>Amendment history</summary>
+
+- Section 88A: repealed, on 1 October 2001, by [section 314(1)(z)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM69890"></a>
+
+#### 88B Electronic transmission
+
+(1) For the purpose of this Act, the chief executive may approve the transmission of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents provided for under this Act by means of electronic transmission.
+
+(2) An approval under subsection (1)—
+
+- (a) may relate to any person or any 1 or more classes of person:
+- (b) may relate to any 1 or more classes of accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents:
+- (c) may specify the person or organisation to whom the accounts, records, returns, transactions, information, notices, objections, requests, applications, or other documents must be transmitted:
+- (d) may specify the method of transmission that may be used:
+- (e) is subject to such conditions and other provisions (if any)—
+  - (i) as may be set out for the purposes of this section in regulations made under [section 89](#DLM69893); or
+  - (ii) determined by the chief executive.
+
+(3) The chief executive may alter or revoke any approval given under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 88B: inserted, on 9 September 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/102-fisheries-act-1983-amendment-act-1999.md) of the Fisheries Act 1983 Amendment Act 1999 (1999 No 102).
+
+</details>
 
 ### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(za)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM69893"></a>
 
 #### 89 Regulations
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+<details><summary>Amendment history</summary>
 
-- (a) Generally regulating fishing in New Zealand and New Zealand fisheries waters:
-- (b) Providing for the Minister or Director-General to issue notices for publication in the *Gazette* or elsewhere to provide for details, where necessary, of fishery management plans, controlled fisheries, and the registration of fishing vessels and the issue of fishing permits and of such other matters as may be prescribed:
-- (c) Providing for the protection of shellfish and shellfish beds, including the regulation of places where shellfish may be opened, and for the marking out of boundaries of shellfish beds:
-- (d) Prohibiting or regulating the taking, buying, selling, exposing for sale, consigning for sale, transporting, processing, preparing or offering for consumption in any public eating-house, acquiring, receiving, or having in possession any fish or any part or particular state or condition of any fish:
-- (e) Regulating the construction or provision and maintenance of facilities on vessels, vehicles or other conveyances, or in premises, for the handling, transportation, preservation, or storage of fish, or for the preservation alive of Mollusca, Crustacea, and Echinodermata in storage or in transit to any establishment where such fish are processed; and prescribing measures to protect from sun, weather, or contamination any fish being handled or transported:
-- (f) Regulating the quantity of fish that may at any one time be on board any vehicle or vessel or be kept or conveyed on any vehicle or vessel or animal, or kept in any container, package, or place, or in the possession of any person or of any prescribed number of persons:
-- (g) Prescribing a quota or total allowable catch for any fish, or in respect of any fishery or method of fishing, in any part of New Zealand fisheries waters; and authorising the Minister to allocate any such quota or total allowable catch to such commercial fisherman or fishermen as he may specify by notice in the *Gazette*:
-- (h) Authorising, notwithstanding the provisions of the Harbours Act 1950 or of any other Act, the erection (whether in, on, over, through, or across tidal lands or tidal waters or elsewhere) and the removal of temporary stands, jetties, and similar structures for the purpose of fishing in any specified rivers or streams or other waters, and providing for the registration, management, and control of the sites of such stands, jetties, and structures:
-- (i) Prescribing fees or levies which are payable under this Act; and prescribing the method of assessing such levies or fees, the amounts payable, and the person liable for payment thereof; and the circumstances in which the Minister, the Authority, or the Director-General may remit the whole or any part of such fees or levies:
-- (j) Defining the vessels or classes or types of vessels to which any regulations are to apply, and providing for the exemption of any vessels or classes or types of vessels from any such regulations:
-- (k) Prescribing the method or methods of identifying fishing vessels, specifying identification marks or symbols or distinguishing flags to be carried by such vessels and by tenders and similar vessels carried by or attached to or used in conjunction with registered fishing vessels, and the identification marks on sails, nets or seines, and other gear used in fishing for sale, by vessels or otherwise:
-- (l) Prescribing offences in respect of contravention of or non-compliance with any regulations made under this Act or any notice, requirement, or direction, given pursuant to any such regulations; and prescribing penalties not exceeding $5,000 in respect of any offence and, in the case of continuing offences, prescribing further penalties not exceeding $50 for each day during which the offence has continued:
-- (m) Specifying any offences or class of offences as infringement offences, prescribing the scale of infringement fees payable in respect of such offences, and prescribing the form of and the procedure for serving infringement notices in respect of such offences:
-- (n) Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+- Section 89: repealed, on 1 October 2001, by [section 314(1)(za)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Regulations under subsection (1) of this section may be made with respect to aquatic life and seaweed as regulations may be made under that subsection with respect to fish.
+</details>
 
-(3) Regulations made pursuant to this section—
-
-- (a) May apply generally throughout New Zealand or New Zealand fisheries waters or be made to apply only within such area or areas as may be defined in that behalf; but no regulation shall be made under this Act in derogation of any provisions of the Territorial Sea and Exclusive Economic Zone Act 1977 or of any regulations made under that Act relating to fishing by a foreign fishing craft within the exclusive economic zone:
-- (b) May apply special conditions or confer special rights in relation to fishing by specified communities.
-
-(4) Any regulation under this section conferring on the Minister or the Director-General power to issue, in such manner as may be prescribed, instructions, orders, requirements, permits, authorities, notices, or circulars, shall have effect according to its tenor, and shall be complied with by all persons affected thereby.
-
-(5) For the purpose of giving effect to any international agreement, the Governor-General may make regulations under this section, and may declare any such regulation to apply beyond the outer limits of New Zealand fisheries waters in respect of any New Zealand citizen or any New Zealand vessel.
-
-(6) In subsection (5) of this section, the term “international agreement” means any bilateral or multilateral treaty, convention, or agreement, to which New Zealand is a party, and any understanding concluded by the Government of New Zealand and the government of any other country.
+*\[Repealed\]*
 
 <a id="DLM70120"></a>
 
-#### 90 Special regulations relating to freshwater fisheries
+#### 90 Licences to fish for acclimatised fish
 
-(1) Regulations may be made under section 89 of this Act—
+<details><summary>Amendment history</summary>
 
-- (a) Providing, under conditions prescribed in the regulations, for the issue—
-  - (i) By acclimatisation societies of licences to fish for trout or other acclimatised fish:
-  - (ii) By the Tourist and Publicity Department of special licences authorising bona fide overseas tourists to fish for trout or other acclimatised fish,—
+- Section 90: repealed, on 10 April 1990, by [section 142](../1990/31-conservation-law-reform-act-1990.md#DLM209452) of the Conservation Law Reform Act 1990 (1990 No 31).
 
-    and for the payment to the Tourist and Publicity Department and to acclimatisation societies of the prescribed fee payable in respect of those licences, and requiring those societies or that Department to pay into the Consolidated Account, at such times and in such manner as may be prescribed, a proportion of the aggregate fees charged for licences issued by them:
+</details>
 
-    Provided that any regulation made under this paragraph may impose a surcharge on any licence fee or fees, not exceeding a prescribed portion of each combined fee and surcharge; and shall provide that the revenue from any such surcharge shall not be taken into account by acclimatisation societies or the Tourist and Publicity Department in determining their contribution to the Consolidated Account pursuant to any regulation made under this paragraph:
-
-- (b) Providing for the payment to an acclimatisation society of any fines or licence fees for the purpose of the distribution, rearing, cultivation, or protection of fish in the district of that society, or, with the approval of the Minister given upon or subject to such conditions as he thinks fit, for the purpose of applying the same or any part thereof either alone or jointly with any other society for any such purpose in the district of any society, or for any other freshwater fishery purpose approved by the Minister:
-- (c) Providing for the payment by any acclimatisation society in the North Island to the Council of North Island Acclimatisation Societies, and by any acclimatisation society in the South Island to the Council of South Island Acclimatisation Societies, of a prescribed portion of the aggregate fees and surcharges (if any) charged for licences issued by them:
-- (d) Authorising the Director-General, subject to such conditions as may be prescribed in the regulations, to regulate the use of electric fishing devices for the taking of fish:
-- (e) Regulating, restricting, or imposing conditions on the canning, smoking, freezing, or other preserving of trout or other specified acclimatised fish and the possession thereof when canned, smoked, frozen, or otherwise preserved; and providing for the inspection of canneries, smokehouses, freezing chambers, refrigerating works, and any premises (not being a dwellinghouse) where fish are canned, smoked, frozen, preserved, treated, dressed, or stored:
-- (f) Requiring and authorising the provision of devices and facilities to permit or control the passage of fish through or around any dam or other structure impeding the natural movement of fish upstream or downstream:
-- (g) Authorising the establishment of fish hatcheries by acclimatisation societies, the Ministry of Agriculture and Fisheries, or the Department of Internal Affairs, and regulating the management and operation of such establishments:
-- (h) To prohibit or impose conditions and restrictions on the possession, or the retention in captivity, or the transfer to or release into any waters, of any live fish, or any form of aquatic life.
-
-(2) For the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)(a) of this section, any person authorised in that behalf by the Controller and Auditor-General may enter upon the premises of any acclimatisation society and there inspect any books or papers belonging to or in the possession of the society.
-
-(3) All money paid into the Consolidated Account pursuant to regulations made under subsection (1)(a) of this section shall be applied in defraying expenses incurred by the Director-General for research or management in relation to freshwater fisheries, and expenditure incidental to that research or management.
-
-(4) Where any application has been made pursuant to regulations made under subsection (1)(h) of this section to permit the transfer of any aquatic life or release of any such aquatic life into any waters, the Minister may require the applicant to advertise the intent (to so transfer or release the aquatic life) in at least one general newspaper circulated in the area for at least 2 consecutive Saturdays; and any such advertisement shall state that submissions will be received by the Director-General. The Director-General may, with the agreement of the Commissioner for the Environment, require that any such applicant prepare an environmental impact report for audit by the Commissioner for the Environment, and consideration of the application may be deferred until the audit has been completed.
+*\[Repealed\]*
 
 <a id="DLM70122"></a>
 
 #### 91 Special regulations relating to freshwater fish farming
 
-Regulations may be made under section 89 of this Act—
+<details><summary>Amendment history</summary>
 
-- (a) Authorising persons, to be registered for the purpose, to construct and maintain ponds as fish farms for breeding and rearing fish (except trout) for sale subject to such conditions as are specified in the regulations:
-- (b) Regulating the operation of fish farms subject to such conditions as may be specified in the regulations, and prohibiting the operation of any such fish farm, and the sale, disposal, transport, or export of any fish from such a fish farm without a licence:
-- (c) Providing for the registration of persons who may hold licences to operate fish farms and for the qualifications those persons shall be required to hold and the conditions with which they shall be required to comply before being granted registration and in order to remain registered:
-- (d) Providing for the appointment of officers, including any class of officers with specialist qualifications, to inspect such fish farms and ensure that any regulations made under this section are enforced and for the inspection of any such fish farm for facilities for processing or storing any fish reared on the farm:
-- (e) Providing for the issue, renewal, and transfer of licences in respect of any such operation and the form and contents of any such licence, and prescribing the fee, not exceeding $300 per annum, payable in advance in respect of any such licence:
-- (f) Specifying the species, sub-species, varieties, or hybrids of fish that may be bred or reared in any such farm, and regulating the types and quantities of food that may be fed to any such fish, and the methods of feeding:
-- (g) Regulating or prohibiting the canning of any such fish, their sale or other disposal, or possession:
-- (h) Providing for the keeping by the licensee of any fish farm of records of fish acquired, kept, and disposed of, and for the keeping of records relating to those fish by any other licensee or other person:
-- (i) Prescribing the measures to be taken to avoid the outbreak or on an outbreak of any disease among the fish, and authorising or requiring the taking of any specimen, the testing of any thing, or the sampling of any substance present on any fish farm and authorising or requiring the removal of any specimen or sample, or the destruction of diseased fish, whether with or without payment of compensation.
+- Section 91: repealed, on 1 October 2001, by [section 314(1)(za)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70127"></a>
 
 #### 92 Regulations may provide for the issuing of circulars
 
-(1) Regulations under this Act may provide for the promulgation from time to time by the Director-General of circulars setting out general criteria for the drawing up, accomplishment, demonstration, carrying on, or provision for any act, plan, proposal, matter, system, process, or thing.
+<details><summary>Amendment history</summary>
 
-(2) Where, pursuant to regulations made under this Act, any act, plan, proposal, matter, system, process, or thing must be—
+- Section 92: repealed, on 1 October 2001, by [section 314(1)(za)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-- (a) Approved by the Director-General or a Fishery Officer, it shall be deemed so to have been approved if it is in conformity with general criteria relating to it set out in a circular or circulars promulgated pursuant to subsection (1) of this section and for the time being in force:
-- (b) Accomplished, demonstrated, carried on, or provided for to the satisfaction of the Director-General or a Fishery Officer, it shall be deemed so to have been accomplished, demonstrated, carried on or provided for if it has been accomplished, demonstrated, carried on, or provided for in conformity with general criteria relating to it set out in a circular or circulars promulgated pursuant to the said subsection and for the time being in force:
-- (c) Accomplished, demonstrated, carried on, or provided for to an extent that, in the opinion of the Director-General or a Fishery Officer, meets or tends to meet some particular standard, or achieves or tends to achieve some particular result, it shall be deemed so to have been accomplished, demonstrated, carried on, or provided for if it has been accomplished, demonstrated, carried on, or provided for in conformity with general criteria relating to it set out in a circular or circulars promulgated pursuant to the said subsection and for the time being in force.
+</details>
 
-(3) The powers of the Director-General or a Fishery Officer to approve or be satisfied of, or to take any action (a prerequisite to the taking of which is that he have a particular opinion about), any act, plan, proposal, matter, system, processing, or thing shall not be limited or affected by any matter contained in a circular promulgated pursuant to subsection (1) of this section.
+*\[Repealed\]*
 
-### Offences and Penalties
+<a id="DLM70129"></a>
+
+#### 92A Certain notices to have status of regulations
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: repealed, on 1 October 2001, by [section 314(1)(za)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Offences and penalties
 
 <a id="DLM70135"></a>
 
-#### 93 Offences
+#### 93 General offences
 
-(1) Subject to this Act, every person commits an offence who knowingly or negligently acts in contravention of or fails to comply in any respect with any provision of this Act, or any notice, direction, restriction, requirement, or condition given, made, or imposed under this Act.
+<details><summary>Amendment history</summary>
 
-(2) If any vessel is used in contravention of this section, the owner and the master shall each be deemed to have committed an offence.
+- Section 93: repealed, on 1 October 2001, by [section 314(1)(zb)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70138"></a>
 
-#### 94 Obstructing Fishery Officers
+#### 94 Liability of directors and managers
 
-(1) Every person commits an offence who—
+<details><summary>Amendment history</summary>
 
-- (a) Assaults, resists, or obstructs any Fishery Officer in the execution of the powers or duties conferred on him by this Act or by any regulations made under it, or any person lawfully acting under the Officer’s orders or in his aid; or
-- (b) Incites or encourages any other person to assault, resist, or obstruct any Fishery Officer, while in the execution of his powers or duties, or any person lawfully acting under the Officer’s orders or in his aid; or
-- (c) Uses threatening language or behaves in a threatening or insulting manner or uses abusive language or insulting gestures towards any Fishery Officer, while in the execution of his powers or duties, or any person lawfully acting under the Officer’s orders or in his aid; or
-- (d) Fails to comply with the lawful requirements of any Fishery Officer; or
-- (e) Furnishes to any Fishery Officer any particulars which, to his knowledge, are false or misleading in any material respect; or
-- (f) Personates or falsely represents himself to be a Fishery Officer, or who falsely represents himself to be a person lawfully acting under a Fishery Officer’s orders or in his aid.
+- Section 94: repealed, on 1 April 1990, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990 (1990 No 29).
 
-(2) For the purpose of subsection (1) of this section, any person who refuses to allow any Fishery Officer, or any person acting under his order or in his aid, to exercise any of the powers conferred on a Fishery Officer by this Act shall be deemed to be obstructing that Officer or person.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70141"></a>
 
-#### 95 Neglect or refusal to supply particulars, and improper divulging of information
+#### 95 Obstructing fishery officers
 
-Every person commits an offence who—
+<details><summary>Amendment history</summary>
 
-- (a) Fails to provide any accounts or records or who neglects or refuses to furnish any records, return, or information when lawfully requested to do so pursuant to this Act:
-- (b) Knowingly makes any false or misleading statement or any material omission in any communication or application or return for the purposes of this Act:
-- (c) Knowingly fails to keep secret the contents of any return or information furnished for the purpose of this Act.
+- Section 95: repealed, on 1 October 2001, by [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70144"></a>
 
-#### 96 Buying, selling, or possessing fish, etc., contrary to Act
+#### 96 Neglect or refusal to supply particulars, and improper divulging of information
 
-(1) Every person commits an offence who buys, sells, or has in his possession—
+<details><summary>Amendment history</summary>
 
-- (a) Any fish, aquatic life, or seaweed taken in New Zealand fisheries waters in contravention of this Act; or
-- (b) Any fish, aquatic life, or seaweed taken beyond New Zealand fisheries waters, if the taking of such fish, aquatic life, or seaweed within New Zealand fisheries waters would be in contravention of this Act.
+- Section 96: repealed, on 1 October 2001, by [section 314(1)(t)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) Every person who commits an offence against this section is liable to a fine not exceeding $5,000.
+</details>
 
-(3) For the purpose of this section, fish, aquatic life, or seaweed shall be deemed to be sold if it forms part of a meal for which payment for that meal or any part of the meal is made or which is supplied to any person (whether in accordance with the terms of a contract of service or otherwise) who is employed by the person by whom the meal is supplied.
+*\[Repealed\]*
 
 <a id="DLM70148"></a>
 
-#### 97 Only fishing gear specified in permit to be carried
+#### 97 Buying, selling, or possessing fish, etc, contrary to Act
 
-(1) It shall be unlawful for any registered fishing vessel to carry any fishing gear of a kind not specified in the fishing permit for the time being in force in respect of that vessel.
+<details><summary>Amendment history</summary>
 
-(2) If any fishing gear is carried on any fishing vessel in contravention of this section, the owner and the master of the vessel shall each be deemed to have committed an offence:
+- Section 97: repealed, on 1 October 2001, by [section 314(1)(u)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-Provided that in any proceedings under this subsection against the owner of any fishing vessel it shall be a good defence for the defendant to prove that the contravention occurred without his knowledge and that he had taken all reasonable steps to ensure that the provisions of subsection (1) of this section were not contravened.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70151"></a>
 
-#### 98 Fish, etc., not to be transferred to another vessel
+#### 98 Using hazardous substances to catch or destroy fish
 
-(1) It shall be unlawful for any fish, aquatic life, or seaweed to be transferred from any registered fishing vessel to another vessel (whether a fishing vessel or not) at any place outside the port or place to which the fishing vessel belongs, as specified in the certificate of registry of the fishing vessel, except with the consent of the Director-General or a Fishery Officer, which may be given by such means as he thinks fit:
+<details><summary>Amendment history</summary>
 
-Provided that nothing in this subsection shall apply with respect to the transfer of any fish, aquatic life, or seaweed to a registered fishing vessel from another registered fishing vessel carried by and used in conjunction with the first-mentioned fishing vessel for the purpose of taking the fish, aquatic life, or seaweed.
+- Section 98: repealed, on 1 October 2001, by [section 314(1)(zc)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(2) If any fish, aquatic life, or seaweed are transferred from any fishing vessel to another vessel in breach of the provisions of subsection (1) of this section, the master of the fishing vessel and the master or person in charge of the other vessel shall each be deemed to have committed an offence.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70155"></a>
+
+#### 98A Knowingly permitting premises to be used for offence against Act
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: repealed, on 1 October 2001, by [section 314(1)(zd)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70158"></a>
 
-#### 99 Using explosives, etc., to catch or destroy fish
+#### 99 Ownership and possession of fish
 
-(1) Where any person uses in any water any explosive or toxic gas, or toxic, poisonous, or narcotic substance, or any electric fishing device for the taking or destroying of any fish, he shall, on summary conviction, be liable to a fine not exceeding $5,000, or imprisonment for a term not exceeding 2 months, or both.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) of this section shall not apply to actions taken by a Fishery Officer, or any person authorised in writing by the Director-General.
+- Section 99: repealed, on 1 October 1996, by [section 314(1)(ze)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) In this section, the term “explosive” has the same meaning as in the Explosives Act 1957.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70164"></a>
 
-#### 100 Ownership and possession of fish
+#### 100 Fish on registered vessel deemed to have been caught in New Zealand
 
-(1) Subject to the provisions of any agreement in writing to the contrary signed by the owner of the vessel, all fish (except acclimatised fish), aquatic life, or seaweed taken by any means from a vessel shall, for the purposes of this Act, be deemed to be owned by the owner of the vessel.
+<details><summary>Amendment history</summary>
 
-(2) For the purpose of this section, fish shall be deemed to be taken from a vessel when taken with any line, or in any net, pot, trap, or other contrivance used or set from the vessel or from any tender or similar vessel carried by or attached to the vessel.
+- Section 100: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) For the purpose of this section, the term “owner”, in relation to a vessel, includes any operator under any charter or lease or agreement of the vessel.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70167"></a>
 
-#### 101 Proceedings for offences
+#### 101 Fish taken in New Zealand fisheries waters must be landed in New Zealand
 
-(1) Any offence against this Act that is committed within New Zealand fisheries waters shall be deemed to have been committed in New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding section 14 of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+- Section 101: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) All proceedings in respect of offences against this Act or regulations made under it shall be under the Summary Proceedings Act 1957.
+</details>
 
-(4) In any proceedings for an offence relating to taking, buying, selling, or possessing any fish, aquatic life, or seaweed in contravention of the provisions of this Act, it shall be a defence if the defendant satisfies the Court that—
+*\[Repealed\]*
 
-- (a) He did not know, and could not with the exercise of reasonable diligence have ascertained, that the fish to which the alleged offence relates were taken or were in his possession; or
-- (b) Although he did know the fish to which the alleged offence relates were taken or were in his possession he did not know, and could not with reasonable diligence have ascertained, that the taking or possession of the fish would constitute the offence charged against him.
+<a id="DLM70171"></a>
 
-(5) In any proceedings for an offence against section 96(1) of this Act, it shall also be a defence if the defendant satisfies the Court that the fish to which the offence relates, other than trout, were preserved in containers or, except for salmon, cured in some country other than New Zealand.
+#### 101A Injury or damage to marine farm or spat catching area
 
-(6) All prosecutions and proceedings in respect of offences under this Act or regulations made under it may be commenced and taken in the name of the Minister or the Director-General, or of any Fishery Officer or acclimatisation society in any district wherein an offence has been committed or an offender is found.
+(1) Every person (unless authorised under this Act) commits an offence, and is liable to a fine not exceeding $5,000, who takes, removes, disturbs, or interferes with any fish, aquatic life, or seaweed being farmed in an area in respect of which a marine farming permit has been issued under [section 67J](#DLM69750).
+
+(2) Every person (unless authorised under this Act) commits an offence, and is liable to a fine not exceeding $5,000, who takes, removes, disturbs, or interferes with the spat of any fish, aquatic life, or seaweed specified in a spat catching permit issued under [section 67Q](#DLM69778), and which is in the exclusive and continuous possession or control of the holder of the permit within the area to which the permit relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 101A: inserted, on 7 July 1993, by section 8 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM70173"></a>
+
+#### 101B Obstructing holder of marine farming or spat catching permit
+
+(1) Every person commits an offence, and is liable to a fine not exceeding $5,000, who obstructs, hinders, or prevents any person—
+
+- (a) who holds a marine farming permit issued under [section 67J](#DLM69750); or
+- (b) who is employed by or acting under the authority of a person who holds a marine farming permit issued under [section 67J](#DLM69750)—
+
+from farming or lawfully taking farmed fish, aquatic life, or seaweed from the area to which the permit relates.
+
+(2) Every person commits an offence, and is liable to a fine not exceeding $5,000, who obstructs, hinders, or prevents any person—
+
+- (a) who holds a spat catching permit issued under [section 67Q](#DLM69778); or
+- (b) who is employed by or acting under the authority of a person who holds a spat catching permit issued under [section 67Q](#DLM69778)—
+
+from catching or holding spat of the species catching permit from the area to which the permit relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 101B: inserted, on 7 July 1993, by section 8 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
 
 <a id="DLM70175"></a>
 
-#### 102 Evidence in proceedings
+#### 102 Fish on registered vessel deemed to have been taken for the purposes of sale
 
-(1) In any proceedings in respect of an offence under this Act or any regulations made under it—
+<details><summary>Amendment history</summary>
 
-- (a) A certificate purporting to be signed by the Director-General or any officer authorised by him for that purpose to the effect that, on a date specified in the certificate,—
-  - (i) A vessel specified in the certificate was not registered under this Act; or
-  - (ii) No fishing permit or approval was in force authorising the taking of fish from a vessel specified in the certificate; or
-  - (iii) The defendant or any other named person was not the holder of a fishing permit; or
-- (b) A certificate signed by the Secretary to the Authority that, on a date specified in the certificate,—
-  - (i) A vessel specified in the certificate was not the subject of a boat authority; or
-  - (ii) The defendant or any other named person was not the holder of a licence or a temporary licence,—
+- Section 102: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-shall, in the absence of proof to the contrary, be sufficient evidence of the matter stated in the certificate.
+</details>
 
-(2) In any proceedings in respect of an offence against this Act or regulations made under it, a certificate purporting to be signed by the Registrar of Ships appointed pursuant to the Shipping and Seamen Act 1952 that on a date specified in the certificate a vessel specified in the certificate was not a New Zealand ship within the meaning of the Shipping and Seamen Act 1952, shall, in the absence of proof to the contrary, be sufficient evidence of the matters stated in the certificate.
+*\[Repealed\]*
 
-(3) A copy of any licence, boat authority, or other document granted or issued under this Act which is certified correct by the Secretary to the Authority, or the Director-General or any officer of the Ministry duly authorised by him in that behalf, shall be sufficient, in the absence of proof to the contrary, to prove that licence, boat authority, or other document.
+<a id="DLM70178"></a>
 
-(4) A copy of any certificate of registry granted or issued under the Shipping and Seamen Act 1952 which is certified correct by the Registrar of Ships appointed pursuant to that Act, or any officer duly authorised by him in that behalf, shall be sufficient, in the absence of proof to the contrary, to prove that certificate.
+#### 102A Controlled fish and gear deemed to be taken or used in controlled fishery
 
-(5) If, in the opinion of a Fishery Officer, any controlled fish was taken from a controlled fishery or any gear or equipment was used in a controlled fishery, being controlled fish, gear, or equipment found on board a fishing vessel by the Fishery Officer, then, in the absence of proof to the contrary, that controlled fish, gear, or equipment, as the case may be, shall be deemed to have been so taken or used.
+<details><summary>Amendment history</summary>
 
-(6) The production of any certificate or copy of any document for the purposes of this section purporting to be signed by any person authorised under this section to sign it shall be prima facie evidence of the certificate or copy without proof of the signature of the person appearing to have signed it.
+- Section 102A: repealed, on 11 July 2002, by [section 314(1)(e)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70181"></a>
 
-#### 103 Penalties
+#### 103 Fish on licensed premises or premises where food sold deemed to have been taken for purposes of sale
 
-Every person who commits an offence against any provisions of this Act for which no other penalty is prescribed shall on conviction be liable to a fine not exceeding $5,000, and, if the offence is a continuing one, to a further fine not exceeding $250 for every day after the first day on which the offence has continued.
+<details><summary>Amendment history</summary>
+
+- Section 103: repealed, on 1 October 2001, by [section 314(1)(zf)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70184"></a>
+
+#### 103A Fish in excess of certain quantities deemed to have been acquired or possessed for purposes of sale
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: repealed, on 1 October 2001, by [section 314(1)(zf)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70189"></a>
 
-#### 104 Provision for payment of fees
+#### 104 Proceedings for offences
 
-(1) Where any person is convicted of an offence against paragraph (a) of section 57(1) of this Act, then, whether or not the Court imposes any penalty in respect of the offence, there shall be payable to the Crown by the owner of the fishing vessel an amount equal to the amount of the prescribed registration fee payable in respect of the vessel.
+<details><summary>Amendment history</summary>
 
-(2) Where any person is convicted of an offence against section 68(1) of this Act, then, whether or not the Court imposes any penalty in respect of the offence, there shall be payable to the Crown by the defendant an amount equivalent to the amount prescribed as being payable for a whole season licence.
+- Section 104: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Any amount payable to the Crown under subsection (1) or subsection (2) of this section shall be assessed by the Court, and shall be recoverable as if it were a fine.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70194"></a>
+
+#### 104A Informations relating to certain offences may be heard together
+
+<details><summary>Amendment history</summary>
+
+- Section 104A: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM70197"></a>
 
-#### 105 Forfeiture of licence
+#### 105 Strict liability
 
-(1) Every person who is convicted of an offence against this Act or against any regulations made under it and within 7 years from the date of that conviction is convicted on another occasion of an offence against the said Act or regulations shall, in addition to any other penalty, forfeit any licence, approval, permission, or fishing permit obtained pursuant to the said Act and shall be incapable, for a period of 3 years from the date of conviction, of holding any such licence, approval, permission, or fishing permit, or engaging in any activity associated with the taking of fish, aquatic life, or seaweed or deriving any beneficial income from activities associated with the taking of fish, aquatic life, or seaweed.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding subsection (1) of this section, the Minister may in the circumstances of any particular case and upon application being made to him by the person concerned within 30 days from the date of conviction or such extended period as the Minister may allow direct that the provisions of that subsection are not to apply to any particular licence, approval, permission, or fishing permit otherwise forfeit, or that the provision prohibiting him from engaging in any activity associated with the taking of fish, aquatic life, or seaweed shall not apply.
+- Section 105; repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Every holder of a licence issued by the Authority under this Act who is convicted of an offence under this Act, and whose licence is not forfeited pursuant to subsection (1) of this section shall be the subject of an inquiry by the Authority under section 45 of this Act unless the Minister exercises his discretion under subsection (2) of this section, and the licence of every such holder shall be suspended until the inquiry has been held and any appeal arising from the decision of the Authority in relation to the inquiry has been determined.
+</details>
 
-(4) For the purpose of this section, every conviction in respect of an offence against the Fisheries Act 1908 or any regulation made under that Act shall be deemed to be a conviction in respect of an offence against this Act or any regulation made under this Act.
+*\[Repealed\]*
+
+<a id="DLM70200"></a>
+
+#### 105A Defences available to commercial fishermen taking unauthorised fish
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: repealed, on 1 October 2001, by [section 314(1)(y)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70205"></a>
+
+#### 105AA Defence available to person injuring or damaging marine farm or spat catching area
+
+It shall be a defence in any proceedings against a person for an offence under [section 101A](#DLM70171), if the defendant proves that the offence occurred as an inevitable consequence of saving human life or saving any ship or boat.
+
+<details><summary>Amendment history</summary>
+
+- Section 105AA: inserted, on 7 July 1993, by section 9 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM70207"></a>
+
+#### 105AB Defences available to person operating marine farm
+
+[Section 105A(1)](#DLM70200) applies, with all necessary modifications, to a person who is the holder of a marine farming permit as if every reference in that subsection to a commercial fisherman were a reference to a person who is the holder of a marine farming permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 105AB: inserted, on 7 July 1993, by section 9 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM70209"></a>
+
+#### 105B Liability of principal for actions of agent in relation to records and returns
+
+<details><summary>Amendment history</summary>
+
+- Section 105B: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70212"></a>
+
+#### 105C Liability of companies and persons for actions of officers and employees
+
+<details><summary>Amendment history</summary>
+
+- Section 105C: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70215"></a>
+
+#### 105D Liability of directors and managers
+
+<details><summary>Amendment history</summary>
+
+- Section 105D: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70218"></a>
+
+#### 105E Presumption as to authority
+
+<details><summary>Amendment history</summary>
+
+- Section 105E: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Evidence in proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM70222"></a>
 
-#### 106 Forfeiture of property on conviction
+#### 106 Certificates and official documents
 
-(1) On the conviction of any person for any offence under this Act or any regulations made under it, any vessel, vehicle or other conveyance, fishing gear, implement, appliance, material, container, goods, or equipment used in respect of the commission of the offence, and any fish, aquatic life, or seaweed in respect of which the offence has been committed, whether or not they have been seized, taken possession of, or detained under section 80 of this Act, and any proceeds from the sale of such property pursuant to section 80(4) of this Act, shall be forfeit to the Crown, and disposed of as the Minister thinks fit.
+<details><summary>Amendment history</summary>
 
-(2) Any person whose property has been forfeit to the Crown under subsection (1) of this section or any person having a legal or equitable interest in such property may apply to the Minister within 30 days of conviction for the release of the property so forfeited; and the Minister may order the release of such property on payment to the Crown of such amount as he thinks appropriate, being an amount not exceeding the amount the items otherwise forfeited are estimated by the Director-General to realise if sold by public auction in New Zealand.
+- Section 106: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) Any forfeiture directed or redemption payment imposed pursuant to this section shall be in addition to, and not in substitution for, any other penalty that may be imposed by the Court or by this Act.
+</details>
 
-(4) Notwithstanding subsection (2) of this section, where the prosecution was commenced on the information of an officer of an acclimatisation society, the forfeited property shall be disposed of by the Minister to that acclimatisation society for the purposes of sale and may be sold by that society, and the proceeds of sale shall be paid into its funds and applied for the purposes of the society.
+*\[Repealed\]*
 
-(5) Subject to the provisions of section 103(2) of the Public Finance Act 1977, all fines imposed and recovered in proceedings taken by an acclimatisation society for any breach of this Act shall be paid to the acclimatisation society in the district of which the fines were received, for the purpose of the distribution, rearing, cultivation, and protection of fish in the district of that society.
+<a id="DLM70231"></a>
+
+#### 106A Copies of accounts, records, returns, and other documents
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70236"></a>
+
+#### 106B Presumption as to master of fishing vessel
+
+<details><summary>Amendment history</summary>
+
+- Section 106B: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70239"></a>
+
+#### 106C Presumptions to apply whether or not separate or further evidence adduced in support
+
+<details><summary>Amendment history</summary>
+
+- Section 106C: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Penalties
 
 <a id="DLM70243"></a>
 
-#### 107 Rewards to informers
+#### 107 Penalties
 
-(1) The Director-General may make such payments as he thinks fit to any person or persons who have supplied information that has led to the conviction for an offence against this Act or regulations made under it or who procured or assisted in procuring such conviction.
+<details><summary>Amendment history</summary>
 
-(2) All payments under subsection (1) of this section shall be made from money from time to time appropriated by Parliament for the purpose.
+- Section 107: repealed, on 1 October 2001, by [section 314(1)(zb)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-### Repeals, Revocations, and Amendments
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70248"></a>
+
+#### 107A Provision for payment of fees
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: repealed, on 1 October 2001, by [section 314(1)(q)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70251"></a>
+
+#### 107AA Provision for payment of compensation
+
+(1) Where any person is convicted of an offence against [section 101A](#DLM70171), then, whether or not the court imposes any penalty in respect of the offence, the court shall order the defendant to pay to the holder of the marine farming permit such sum as it thinks fit by way of compensation for any loss of property suffered by that person as a consequence of the offence.
+
+(2) Any order made under subsection (1) shall be recoverable as if it were a fine and shall not affect the right of any person to recover any sum, in excess of the amount ordered, in civil proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 107AA: inserted, on 7 July 1993, by section 10 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM70253"></a>
+
+#### 107B Forfeiture of property and quota on conviction
+
+<details><summary>Amendment history</summary>
+
+- Section 107B: repealed, on 1 October 2001, by [section 314(1)(zh)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70259"></a>
+
+#### 107C Provisions relating to forfeited property and quota
+
+<details><summary>Amendment history</summary>
+
+- Section 107C: repealed, on 1 October 2001, by [section 314(1)(zi)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70263"></a>
+
+#### 107D Forfeiture of licence, approval, permission, or permit, and banning from industry on second conviction
+
+<details><summary>Amendment history</summary>
+
+- Section 107D: repealed, on 1 October 2001, by [section 314(1)(zi)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70269"></a>
+
+#### 107DA Disqualification from holding marine farming or spat catching permit
+
+On the conviction of any person for an offence against this Act or any regulations made under this Act in relation to a marine farming permit or a spat catching permit, in addition to any other penalty which may be imposed, the court may order the defendant to be disqualified from holding or applying for a marine farming permit or a spat catching permit for such period and on such conditions as the court thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 107DA: inserted, on 7 July 1993, by section 11 of the Fisheries Amendment Act 1993 (1993 No 67).
+
+</details>
+
+<a id="DLM70271"></a>
+
+#### 107E Rewards to informers
+
+<details><summary>Amendment history</summary>
+
+- Section 107E: repealed, on 1 October 2001, by [section 314(1)(zg)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Cost recovery
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM70276"></a>
+
+#### 107EA Levies
+
+<details><summary>Amendment history</summary>
+
+- Section 107EA: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70279"></a>
+
+#### 107EB Certain costs to be borne by the Crown
+
+<details><summary>Amendment history</summary>
+
+- Section 107EB: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70283"></a>
+
+#### 107EC Consultation required before levy order (other than amending order) made
+
+<details><summary>Amendment history</summary>
+
+- Section 107EC: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70286"></a>
+
+#### 107ED Consultation required before amending levy order made
+
+<details><summary>Amendment history</summary>
+
+- Section 107ED: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70289"></a>
+
+#### 107EE Levy orders may be amended during fishing season
+
+<details><summary>Amendment history</summary>
+
+- Section 107EE: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70292"></a>
+
+#### 107EF Payment of levies
+
+<details><summary>Amendment history</summary>
+
+- Section 107EF: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70295"></a>
+
+#### 107EG Levies to be separately accounted for
+
+<details><summary>Amendment history</summary>
+
+- Section 107EG: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Commodity levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1996, pursuant to [section 314(1)(zk)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM70500"></a>
+
+#### 107EH Application of Commodity Levies Act 1990
+
+<details><summary>Amendment history</summary>
+
+- Section 107EH: repealed, on 1 October 1996, by [section 314(1)(zk)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Resource rentals
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1994, pursuant to [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
+
+</details>
+
+<a id="DLM70506"></a>
+
+#### 107F Resource rentals payable in respect of certain fish
+
+<details><summary>Amendment history</summary>
+
+- Section 107F: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70510"></a>
+
+#### 107G Variation of resource rentals by Order in Council
+
+<details><summary>Amendment history</summary>
+
+- Section 107G: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70519"></a>
+
+#### 107H Resource rentals to be paid to Fisheries Fund
+
+<details><summary>Amendment history</summary>
+
+- Section 107H: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
+
+</details>
+
+*\[Repealed\]*
+
+### Provisions relating to debts
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM70525"></a>
+
+#### 107I Amounts payable under Act recoverable as statutory debts
+
+<details><summary>Amendment history</summary>
+
+- Section 107I: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70529"></a>
+
+#### 107J Caveats on quota
+
+<details><summary>Amendment history</summary>
+
+- Section 107J: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70532"></a>
+
+#### 107K Priority of debts
+
+<details><summary>Amendment history</summary>
+
+- Section 107K: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM70535"></a>
+
+#### 107L Suspension of permit or fish receiver's licence where levies unpaid
+
+<details><summary>Amendment history</summary>
+
+- Section 107L: repealed, on 1 October 2001, by [section 314(1)(zj)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+*\[Repealed\]*
+
+### Repeals, revocations, and amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 2001, pursuant to [section 314(1)(zl)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
 
 <a id="DLM70539"></a>
 
 #### 108 Repeals, revocations, and amendments
 
-(1) The enactments specified in Part I of the Second Schedule to this Act are hereby repealed.
+<details><summary>Amendment history</summary>
 
-(2) The regulations specified in Part II of the said Second Schedule are hereby revoked.
+- Section 108: repealed, on 1 October 2001, by [section 314(1)(zl)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-(3) The Orders in Council specified in Part III of the said Second Schedule are hereby revoked.
+</details>
 
-(4) The notices specified in Part IV of the said Second Schedule are hereby revoked.
+*\[Repealed\]*
 
-(5) The enactments specified in the Third Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+<a id="DLM70541"></a>
 
-(6) Subsections (2), (3), and (4) of this section shall come into force on the 1st day of January 1984.
+#### 109 Saving
 
-**SCHEDULES**
+<details><summary>Amendment history</summary>
 
-<a id="LMS1174417"></a>
+- Section 109: repealed, on 1 October 2001, by [section 314(1)(zl)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-## FIRST SCHEDULE Factors to be Taken into Account When Preparing a Proposed Fishery Management Plan
+</details>
 
-Section 8(1)
+*\[Repealed\]*
 
-- (1.) Any fishery management plan shall—
-  - (a) Contain a description of the fishery, including but not limited to—
-    - (i) The number and type of fishing vessels engaged:
-    - (ii) The methods employed and fishing gear used:
-    - (iii) The species of aquatic life and their distribution:
-    - (iv) Commercial, recreational, traditional, and other interests in the fishery:
-    - (v) An assessment of the present yield and possible optimum yield from the fishery:
-    - (vi) Any other factor which could affect the fishery resource:
-  - (b) Contain any other measures considered necessary or desirable for the conservation or management of the fishery.
-- (2.) Any fishery management plan may also, subject to the provisions of this Act or any regulations or notice declaring a controlled fishery that prohibit or limit fishing generally or relate to fishing vessels or methods of fishing,—
-  - (a) Designate areas, within the fishery management area where, and the periods when, fishing for certain species of fish shall be prohibited or restricted, or permitted only by specified types of vessels or by specified methods, or with specified types or quantities of fishing gear, or subject to such other conditions as may be specified:
-  - (b) Determine a total allowable catch for the fishery or for any designated areas within the fishery for all fish, aquatic life, or seaweed within the fishery or such areas, or for any designated species or type of fish, aquatic life, or seaweed:
-  - (c) Establish specified limits as to the size, number, weight, sex, or any other factors, on the catch of any fish, aquatic life, or seaweed or any species or class of fish, aquatic life, or seaweed from any specified area which are considered necessary or desirable for the conservation and the management of the fishery:
-  - (d) Establish a system for limiting access to the fishery to persons who can satisfy the Director-General of their eligibility having regard to the following criteria or such of these as may be specified in the plan:
-    - (i) Present participation in the fishery:
-    - (ii) Historical fishing patterns and dependence on the fishery:
-    - (iii) The economics of the fishery:
-    - (iv) The capability of fishing vessels being used, or intended to be used in the fishery, to operate in other fisheries:
-    - (v) Any other relevant considerations.
+<a id="DLM70544"></a>
 
-<a id="LMS1174425"></a>
+## Schedule 1 Fishery management plans
 
-## SECOND SCHEDULE
+[s 8(1)](#DLM67644)
 
-Section 108(1)—(4)
+<details><summary>Amendment history</summary>
 
-<a id="LMS1174418"></a>
+- Schedule 1: repealed, on 1 October 1996, by [section 314(1)(zm)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-### Part I Enactments Repealed
+</details>
 
-1908, No. 65—The Fisheries Act 1908 (Reprinted 1976, Vol. 5, p. 3705).
+<a id="DLM70548"></a>
 
-1908, No. 254—The Fisheries Amendment Act 1908 (Reprinted 1976, Vol. 5, p. 3791).
+## Schedule 1A Species or classes of fish in respect of which any person may hold or take on lease 35% of total individual transferable quotas for New Zealand fisheries waters
 
-1923, No. 10—The Fisheries Amendment Act 1923 (Reprinted 1976, Vol. 5, p. 3791).
+[s 28W(1)(a), (9)](#DLM68626)
 
-1948, No. 11—The Fisheries Amendment Act 1948 (Reprinted 1976, Vol. 5, p. 3793).
+<details><summary>Amendment history</summary>
 
-1953, No. 38—The Fisheries Amendment Act 1953 (Reprinted 1976, Vol. 5, p. 3795).
+- Schedule 1A: repealed, on 1 October 2001, by [section 314(1)(m)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-1959, No. 8—The Fisheries Amendment Act 1959 (Reprinted 1976, Vol. 5, p. 3796).
+</details>
 
-1962, No. 68—The Fisheries Amendment Act 1962 (Reprinted 1976, Vol. 5, p. 3806).
+<a id="DLM70551"></a>
 
-1963, No. 69—The Fisheries Amendment Act 1963 (Reprinted 1976, Vol. 5, p. 3806).
+## Schedule 1B Resource rentals under quota management system
 
-1964, No. 35—The Fisheries Amendment Act 1964 (Reprinted 1976, Vol. 5, p. 3829).
+[ss 28ZC](#DLM68680), [107G](#DLM70510)
 
-1965, No. 132—The Fisheries Amendment Act 1965 (Reprinted 1976, Vol. 5, p. 3829).
+<details><summary>Amendment history</summary>
 
-1967, No. 49—The Fisheries Amendment Act 1967 (Reprinted 1976, Vol. 5, p. 3836).
+- Schedule 1B: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
 
-1968, No. 27—The Fisheries Amendment Act 1968 (Reprinted 1976, Vol. 5, p. 3837).
+</details>
 
-1969, No. 6—The Fisheries Amendment Act 1969 (Reprinted 1976, Vol. 5, p. 3839).
+<a id="DLM70558"></a>
 
-1969, No. 57—The Fisheries Amendment Act (No. 2) 1969 (Reprinted 1976, Vol. 5, p. 3840).
+## Schedule 1C Resource rentals where no quota management system
 
-1970, No. 42—The Fisheries Amendment Act 1970 (Reprinted 1976, Vol. 5, p. 3841).
+[ss 107F](#DLM70506), [107G](#DLM70510)
 
-1971, No. 72—The Fisheries Amendment Act 1971 (Reprinted 1976, Vol. 5, p. 3842).
+<details><summary>Amendment history</summary>
 
-1971, No. 148—The Fisheries Amendment Act (No. 2) 1971 (Reprinted 1976, Vol. 5, p. 3843).
+- Schedule 1C: repealed, on 1 October 1994, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994 (1994 No 87).
 
-1972, No. 59—The Fisheries Amendment Act 1972 (Reprinted 1976, Vol. 5, p. 3843).
+</details>
 
-1974, No. 86—The Fisheries Amendment Act 1974 (Reprinted 1976, Vol. 5, p. 3844).
+<a id="DLM70565"></a>
 
-1977, No. 7—The Fisheries Amendment Act 1977 (Reprinted 1976, Vol. 5, p. 3844).
+## Schedule 1D Southern Scallop Fishery
 
-1977, No. 131—The Fisheries Amendment Act (No. 2) 1977.
+[ss 2(1)](#DLM66587), [28ZJ](#DLM68824), [28ZK](#DLM68828), [28ZL](#DLM68832), [107G](#DLM70510)
 
-1979, No. 35—The Fisheries Amendment Act 1979.
+<details><summary>Amendment history</summary>
 
-1980, No. 111—The Fisheries Amendment Act 1980.
+- Schedule 1D: repealed, on 1 October 2001, by [section 314(1)(zn)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-1981, No. 67—The Fisheries Amendment Act 1981.
+</details>
 
-1982, No. 72—The Fisheries Amendment Act 1982.
+<a id="DLM70572"></a>
 
-<a id="LMS1174420"></a>
+## Schedule 1DA Paua quota management areas and related total allowable commercial catches
 
-### Part II Regulations Revoked
+[ss 28BB(1)](#DLM67931), [28BC(1)](#DLM67935)
 
-| Title | Statutory Regulations Reference |
-| --- | --- |
-| The Oyster Fishing Regulations 1946 | 1946/108 (Reprinted with Amendments Nos. 1 to 8) 1976/142 |
-| The Oyster Fishing Regulations 1946, Amendment No. 2 | 1969/12 |
-| The Oyster Fishing Regulations 1946, Amendment No. 6 | 1971/8 |
-| The Oyster Fishing Regulations 1946, Amendment No. 8 | 1975/191 |
-| The Oyster Fishing Regulations 1946, Amendment No. 9 | 1982/154 |
-| The Fish Pass Regulations 1947 | 1947/52 |
-| The Fish Pass Regulations 1947, Amendment No. 1 | 1975/121 |
-| The Fisheries (General) Regulations 1950 | 1950/147 (Reprinted with Amendments Nos. 1 to 35) 1981/241 |
-| The Fisheries (General) Regulations 1950, Amendment No. 1 | 1952/210 |
-| The Fisheries (General) Regulations 1950, Amendment No. 2 | 1954/75 |
-| The Fisheries (General) Regulations 1950, Amendment No. 4 | 1955/205 |
-| The Fisheries (General) Regulations 1950, Amendment No. 5 | 1959/186 |
-| The Fisheries (General) Regulations 1950, Amendment No. 7 | 1963/198 |
-| The Fisheries (General) Regulations 1950, Amendment No. 9 | 1967/112 |
-| The Fisheries (General) Regulations 1950, Amendment No. 10 | 1968/104 |
-| The Fisheries (General) Regulations 1950, Amendment No. 12 | 1969/98 |
-| The Fisheries (General) Regulations 1950, Amendment No. 13 | 1970/62 |
-| The Fisheries (General) Regulations 1950, Amendment No. 14 | 1970/160 |
-| The Fisheries (General) Regulations 1950, Amendment No. 15 | 1971/71 |
-| The Fisheries (General) Regulations 1950, Amendment No. 16 | 1971/156 |
-| The Fisheries (General) Regulations 1950, Amendment No. 17 | 1971/282 |
-| The Fisheries (General) Regulations 1950, Amendment No. 18 | 1972/104 |
-| The Fisheries (General) Regulations 1950, Amendment No. 19 | 1972/198 |
-| The Fisheries (General) Regulations 1950, Amendment No. 20 | 1973/11 |
-| The Fisheries (General) Regulations 1950, Amendment No. 21 | 1973/252 |
-| The Fisheries (General) Regulations 1950, Amendment No. 22 | 1975/181 |
-| The Fisheries (General) Regulations 1950, Amendment No. 23 | 1975/259 |
-| The Fisheries (General) Regulations 1950, Amendment No. 26 | 1977/226 |
-| The Fisheries (General) Regulations 1950, Amendment No. 28 | 1977/292 |
-| The Fisheries (General) Regulations 1950, Amendment No. 29 | 1978/75 |
-| The Fisheries (General) Regulations 1950, Amendment No. 31 | 1979/131 |
-| The Fisheries (General) Regulations 1950, Amendment No. 33 | 1980/133 |
-| The Fisheries (General) Regulations 1950, Amendment No. 34 | 1980/245 |
-| The Fisheries (General) Regulations 1950, Amendment No. 35 | 1981/184 |
-| The Fisheries (General) Regulations 1950, Amendment No. 36 | 1981/299 |
-| The Fisheries (General) Regulations 1950, Amendment No. 37 | 1982/178 |
-| The Fisheries (General) Regulations 1950, Amendment No. 38 | 1983/71 |
-| The Fisheries (General) Regulations 1950, Amendment No. 39 | 1983/138 |
-| The Freshwater Fisheries Regulations 1951 | 1951/15 (Reprinted with Amendments Nos. 1 to 13) 1976/191 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 1 | 1951/200 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 2 | 1952/185 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 3 | 1955/177 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 4 | 1957/178 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 5 | 1960/142 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 6 | 1962/152 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 7 | 1963/179 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 8 | 1964/136 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 9 | 1965/170 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 10 | 1966/208 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 11 | 1970/101 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 13 | 1975/152 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 15 | 1977/268 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 16 | 1980/110 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 17 | 1980/197 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 18 | 1981/244 |
-| The Freshwater Fisheries Regulations 1951, Amendment No. 19 | 1982/197 |
-| The Toheroa Regulations 1955 | 1955/206 (Reprinted with Amendments Nos. 1 to 13) 1974/259 |
-| The Toheroa Regulations 1955, Amendment No. 1 | 1962/131 |
-| The Toheroa Regulations 1955, Amendment No. 2 | 1965/111 |
-| The Toheroa Regulations 1955, Amendment No. 9 | 1971/168 |
-| The Toheroa Regulations 1955, Amendment No. 10 | 1972/135 |
-| The Toheroa Regulations 1955, Amendment No. 13 | 1974/236 |
-| The Toheroa Regulations 1955, Amendment No. 14 | 1975/223 |
-| The Toheroa Regulations 1955, Amendment No. 16 | 1977/234 |
-| The Toheroa Regulations 1955, Amendment No. 18 | 1979/174 |
-| The Toheroa Regulations 1955, Amendment No. 19 | 1980/184 |
-| The Toheroa Regulations 1955, Amendment No. 20 | 1981/230 |
-| The Quinnat Salmon Regulations 1963 | 1963/143 |
-| The Quinnat Salmon Regulations 1963, Amendment No. 1 | 1975/123 |
-| The Commercial Fishing Regulations 1963 | 1963/196 (Reprinted with Amendments Nos. 1 and 2) 1968/66 |
-| The Commercial Fishing Regulations 1963, Amendment No. 1 | 1967/6 |
-| The Commercial Fishing Regulations 1963, Amendment No. 2 | 1967/119 |
-| The Commercial Fishing Regulations 1963, Amendment No. 3 | 1969/83 |
-| The Commercial Fishing Regulations 1963, Amendment No. 4 | 1975/216 |
-| The Commercial Fishing Regulations 1963, Amendment No. 5 | 1977/7 1 |
-| The Rock Lobster Regulations 1969 | 1969/250 (Reprinted with Amendments Nos. 1 to 5) 1974/195 |
-| The Rock Lobster Regulations 1969, Amendment No. 1 | 1971/86 |
-| The Rock Lobster Regulations 1969, Amendment No. 3 | 1972/125 |
-| The Rock Lobster Regulations 1969, Amendment No. 5 | 1974/150 |
-| The Rock Lobster Regulations 1969, Amendment No. 7 | 1976/149 |
-| The Rock Lobster Regulations 1969, Amendment No. 8 | 1976/293 |
-| The Rock Lobster Regulations 1969, Amendment No. 9 | 1977/150 |
-| The Rock Lobster Regulations 1969, Amendment No. 10 | 1977/270 |
-| The Rock Lobster Regulations 1969, Amendment No. 11 | 1981/26 |
-| The Electric Fishing Machine Regulations 1971 | 1971/31 |
-| The Southern Lakes Fishing Regulations 1971 | 1971/65 |
-| The Southern Lakes Fishing Regulations 1971, Amendment No. 1 | 1973/20 |
-| The Southern Lakes Fishing Regulations 1971, Amendment No. 2 | 1974/5 |
-| The Southern Lakes Fishing Regulations 1971, Amendment No. 3 | 1976/220 |
-| The Southern Lakes Fishing Regulations 1971, Amendment No. 4 | 1979/232 |
-| The Southern Lakes Fishing Regulations 1971, Amendment No. 5 | 1980/198 |
-| The Freshwater Fish Farming Regulations 1972 | 1972/229 |
-| The Freshwater Fish Farming Regulations 1972, Amendment No. 1 | 1973/147 |
-| The Freshwater Fish Farming Regulations 1972, Amendment No. 2 | 1982/256 |
-| The Fisheries Experimental Waters (Grey, Buller, Karamea, and Mokihinui Rivers) Regulations 1975 | 1975/151 |
-| The Controlled Fisheries Fees Regulations 1978 | 1978/145 |
-| The Controlled Fisheries Fees Regulations 1978, Amendment No. 1 | 1978/240 |
-| The Controlled Fisheries Fees Regulations 1978, Amendment No. 2 | 1981/1 |
-| The Controlled Fisheries Fees Regulations 1978, Amendment No. 3 | 1982/153 |
-| The Rotorua and Taupo Trout Fishing Regulations 1980 | 1980/149 |
-| The Rotorua and Taupo Trout Fishing Regulations 1980, Amendment No. 1 | 1981/149 |
-| The Whitebait Fishing Regulations 1981 | 1981/102 |
-| The Whitebait Fishing Regulations 1981, Amendment No. 1 | 1981/221 |
-| The Fisheries Experimental Waters (Waitaki River Demonstration Channels) Regulations 1982 | 1982/219 |
+<details><summary>Amendment history</summary>
 
-<a id="LMS1174422"></a>
+- Schedule 1DA: repealed, on 1 October 2001, by [section 314(1)(zn)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-### Part III Orders in Council Revoked
+</details>
 
-| Title | Statutory Regulations Reference |
-| --- | --- |
-| The Fisheries Amendment Act Commencement Order 1969 | 1969/246 |
-| The Fisheries Amendment Act Commencement Order 1979 | 1979/245 |
-| The Controlled Fisheries Extension Order 1978 | 1978/154 |
-| The Controlled Fisheries Extension Order 1980 | 1980/193 |
-| The Controlled Fisheries Extension Order 1981 | 1981/250 |
-| The Controlled Fisheries Extension Order 1982 | 1982/45 |
+<a id="DLM70575"></a>
 
-<a id="LMS1174424"></a>
+## Schedule 1E Fisheries related costs to be borne by Crown
 
-### Part IV Notices Revoked
+[s 107EB](#DLM70279)
 
-| Title | Statutory Regulations Reference |
-| --- | --- |
-| Freshwater Fisheries Regulations Modification Notices District: |  |
-| Ashburton | 1978/131 |
-| Amendment No. 1 | 1979/136 |
-| Amendment No. 2 | 1981/251 |
-| Auckland | 1976/246 |
-| Bay of Islands, Hobson, Mangonui-Whangaroa, and Whangarei | 1979/137 |
-| Hawera, Stratford, and Taranaki | 1975/156 |
-| Amendment No. 1 | 1982/224 |
-| Hawke’s Bay | 1982/223 |
-| Marlborough and Nelson | 1981/253 |
-| North Canterbury | 1978/133 |
-| Amendment No. 1 | 1979/238 |
-| Amendment No. 2 | 1981/252 |
-| Otago | 1981/254 |
-| South Canterbury and Waitaki Valley | 1982/225 |
-| Southland | 1981/255 |
-| Tauranga | 1979/142 |
-| Wanganui | 1979/155 |
-| Wellington | 1982/226 |
-| West Coast and Westland | 1982/109 |
-| Lake Rotopounamu Faunistic Reserve Notice 1966 | 1966/43 |
-| Controlled Fisheries Notices Fishery: |  |
-| Lake Ellesmere Eel Fishery | 1978/289 |
-| Foveaux Strait Dredge Oyster Fishery | 1979/249 |
-| Bay of Plenty Rock Lobster Fishery | 1980/183 |
-| Amendment No. 1 | 1981/135 |
-| Canterbury and Marlborough Rock Lobster Fishery | 1980/152 |
-| Amendment No. 2 | 1982/204 |
-| Chatham Islands Rock Lobster Fishery | 1981/112 |
-| Amendment No. 1 | 1983/108 |
-| Gisborne Rock Lobster Fishery | 1980/23 |
-| Amendment No. 3 | 1983/109 |
-| Northland Rock Lobster Fishery | 1980/213 |
-| Amendment No. 1 | 1981/128 |
-| Otago Rock Lobster Fishery | 1980/59 |
-| Amendment No. 1 | 1981/137 |
-| Amendment No. 2 | 1982/183 |
-| Southern Rock Lobster Fishery | 1980/103 |
-| Amendment No. 1 | 1981/138 |
-| Amendment No. 2 | 1982/210 |
-| Taranaki Rock Lobster Fishery | 1981/23 |
-| Amendment No. 2 | 1983/110 |
-| Wellington and Hawke’s Bay Rock Lobster Fishery | 1980/129 |
-| Amendment No. 1 | 1981/140 |
-| Westland Rock Lobster Fishery | 1981/88 |
-| Amendment No. 1 | 1983/111 |
-| Coromandel Scallop Fishery | 1978/227 |
-| Southern Scallop Fishery | 1978/136 |
-| Whangarei Scallop Fishery | 1981/249 |
-| Hauraki Gulf Wetfish Fishery | 1982/201 |
-| Amendment No. 1 | 1982/251 |
-| The Fisheries (Hauraki Gulf Wetfish Fishery) Moratorium Notice 1980 | 1980/201 |
-| The Fisheries (Wetfish, Shellfish, and Eel Fisheries) Moratorium Notice 1982 | 1982/59 |
-| The Fisheries (Scallop Season Variation) Notice 1982 | 1982/171 |
-| The Fisheries (Scallop Season Variation) Notice 1983 | 1983/124 |
+<details><summary>Amendment history</summary>
 
-<a id="LMS1174429"></a>
+- Schedule 1E: repealed, on 1 December 1999, by [section 314(1)(zo)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 
-## THIRD SCHEDULE Enactments Amended
+</details>
 
-Section 108(5)
+<a id="DLM70579"></a>
 
-| Enactment Amended | Amendment |
-| --- | --- |
-| 1959, No. 90—The Maori Purposes Act 1959 | By repealing section 14 (as amended by section 9(4) of the Maori Purposes Act 1977), and substituting the following:<br>#### “14 Modification of provisions of Fisheries Act 1983<br>(1) The operation of the Fisheries Act 1983, in its application to the Lake, is hereby modified as follows:<br>- (“(a) Section 74 of that Act shall not apply:<br>- (“(b) Section (71)(5)(b) of that Act shall apply as if the Trustees were an acclimatisation society, and the words ‘the district’ in that paragraph were the words ‘the Lake’.” |
-| 1971, No. 29—The Marine Farming Act 1971 | By inserting in section 7 (as amended by section 4 of the Marine Farming Amendment Act 1975 and section 4 of the Marine Farming Amendment Act 1976), after subsection (1), the following subsections:<br>(“(1a) The controlling authority shall not grant a lease or licence under section 8 of this Act until the Director-General, in any case where the Minister is the controlling authority, or the controlling authority in any other case, has considered any objections made in accordance with section 6 of this Act, and, if he or it thinks fit, refers the application and objection to the Fisheries Authority established under the Fisheries Act 1983.<br>(“(1b) In any case where objections are referred to the Fisheries Authority, the provisions of sections 9 and 10 of the Fisheries Act 1983 shall apply (including the right of further appeal to the Planning Tribunal) as if the application for a lease or licence under this Act were a plan applied for under the Fisheries Act 1983.” |
-| By repealing sections 14a, 14b, 14c, and section 14d (as inserted by section 5 of the Marine Farming Amendment Act 1975), and substituting the following section:<br>#### “14a Special permits<br>(“(1) Notwithstanding anything to the contrary in this Act, the Director-General may, on application being made to him in writing, grant to any person named in the application a special permit, subject to such conditions as the Director-General may from time to time impose, for the purpose of carrying out in the area specified in the permit research into the requirements and habits of any specified species of fish or marine vegetation suitable for cultivation or to enable any specified species of fish or marine vegetation to be cultivated.<br>(“(2) The Director-General may at any time withdraw any permit given under subsection (1) of this section by notice in writing to the holder of the permit.” |  |
-| By omitting from section 14e(3) (as inserted by section 6 of the Marine Farming Amendment Act 1975) the words “including a licensee under a research licence granted pursuant to section 14a of this Act or under a pilot commercial scheme licence granted pursuant to section 14b of this Act”. |  |
-| By adding to section 41 the following subsection:<br>(“(4) Any person exercising a power of entry or inspection conferred on him by this section shall observe the provisions of subsections (2) and (5) of section 79 of the Fisheries Act 1983 (which relate to entry into private dwelling places and certain other places and to the production of warrants of appointment or other evidence of identity) in the same manner as if that person were a Fishery Officer under that Act.” |  |
-| By inserting in section 49, after the word “fish” wherever it occurs, the words “or seaweed”. |  |
-| 1975, No. 51—The Marine Farming Amendment Act 1975 | By repealing section 5. |
-| 1977, No. 103—The Maori Purposes Act 1977 | By omitting from the Schedule so much as relates to section 14 of the Maori Purposes Act 1959. |
+## Schedule 2
 
-This Act is administered in the Ministry of Agriculture and Fisheries.
+[s 108(1)–(4)](#DLM70539)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 1 October 2001, by [section 314(1)(zl)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+<a id="DLM70587"></a>
+
+## Schedule 3 Enactments amended
+
+[s 108(5)](#DLM70539)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: repealed, on 1 October 2001, by [section 314(1)(zl)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+**Fisheries Act 1996**
+
+1996-08-13
+
+see section 1(2)–(3)
+
+<a id="DLM3935313"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Fisheries Act 1996.
+
+(2) Subject to subsection (3), this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be so appointed by 1 or more Orders in Council for different provisions and different purposes.
+
+(2A) Despite subsection (2), [sections 56](../1996/88-fisheries-act-1996.md#DLM396068), [57](../1996/88-fisheries-act-1996.md#DLM396074), [58](../1996/88-fisheries-act-1996.md#DLM396325), [62](../1996/88-fisheries-act-1996.md#DLM396352), and [358](../1996/88-fisheries-act-1996.md#DLM400499) come into force on 1 October 1999.
+
+(3) [Sections 332](../1996/88-fisheries-act-1996.md#DLM399995) and [333](../1996/88-fisheries-act-1996.md#DLM400401) shall come into force on 1 March 1997.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): section 314(1)(e) brought into force for all purposes, on 11 July 2002, by the [Fisheries Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md#DLM130973) (SR 2002/167).
+- Section 1(2): sections 17, 20–24, 42, 43, 50, 59–61, 66, 67, 68, 72, 74, 76, 80–89, 91–93, 94, 96–98, 102–108, 110–113, 124, 127–130, 132–138, 139, 140, 141–152, 153–166, 168–173, 191, 192, 193–198, 199–217, 219–222, 229–239, 241, 244, 245, 247–254, 256–260, 314(1)(d), (f), (g), (j)–(n), (q), (r), (t)–(v), (y)–(zd), (zf)–(zj), (zl), (zn), (2), (4), 319–321,323, 325, 326, 328, 331(1)–(3), 336, 339, 344, 345, 347, 348–352, 357, 359, Schedules 5, 6, and 7, and Parts 4–6 and 8 of Schedule 12 brought into force, on 1 October 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
+- Section 1(2): section 337 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
+- Section 1(2): section 343 brought into force, on 30 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
+- Section 1(2): section 342 brought into force, on 1 September 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
+- Section 1(2): sections 77 and 77A brought into force, on 1 August 2001, by the [Fisheries Act Commencement Order (No 2) 2001](../../../secondary-legislation/pco-drafted/2001/179-fisheries-act-commencement-order-no-2-2001.md#DLM60513) (SR 2001/179).
+- Section 1(2): sections 18, 19, 75, 75A, 75B, 113A, Part 6A, sections 299A, 362, and Schedules 1A and 11 brought into force on 1 May 2001, by the [Fisheries Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/38-fisheries-act-commencement-order-2001.md#DLM23106) (SR 2001/38).
+- Section 1(2): section 67B, Part 12, sections 228, 314(1)(w), 341, and Schedule 4 brought into force, on 1 October 2000, by the [Fisheries Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/182-fisheries-act-commencement-order-2000.md#DLM7921) (SR 2000/182).
+- Section 1(2): section 314(1)(zo) and (3) brought into force, on 1 December 1999, by the [Fisheries Act 1996 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md#DLM302381) (SR 1999/380).
+- Section 1(2): sections 312 and 313 brought into force, on 1 October 1998, by the [Fisheries Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/251-fisheries-act-commencement-order-1998.md#DLM258036) (SR 1998/251).
+- Section 1(2): sections 30–41, 44–49, 51–55, Part 7, sections 283–293, 356, 363, 364, and Part 9 of Schedule 12 brought into force, on 1 October 1997, by the [Fisheries Act Commencement Order (No 2) 1997](../../../secondary-legislation/pco-drafted/1997/171-fisheries-act-commencement-order-no-2-1997.md#DLM238091) (SR 1997/171).
+- Section 1(2): section 369 and Part 4 of Schedule 9 brought into force, on 1 April 1997, by the [Fisheries Act Commencement Order 1997](../../../secondary-legislation/pco-drafted/1997/40-fisheries-act-commencement-order-1997.md#DLM228400) (SR 1997/40).
+- Section 1(2): Parts 1, 2, 3, and 9, sections 187–190, Part 14, sections 276–282, 294–311, 314(1)(h), (i), (o), (p), (s), (ze), (zk), (zm), 316–318, 322, 324, 327, 329, 330, 334, 335, 353, 360, 361, 365–368, 370, Schedules 1, 2, and 3, Parts 1–3 of Schedule 9, Schedule 10, and Parts 1–3 and 7 of Schedule 12 brought into force, on 1 October 1996, by the [Fisheries Act Commencement Order (No 2) 1996](../../../secondary-legislation/pco-drafted/1996/255-fisheries-act-commencement-order-no-2-1996.md#DLM224022) (SR 1996/255).
+- Section 1(2): sections 354 and 355 brought into force, on 23 August 1996, by the [Fisheries Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/235-fisheries-act-commencement-order-1996.md#DLM223364) (SR 1996/235).
+- Section 1(2A): inserted, on 9 September 1999, by [section 1(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39253) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+</details>
+
+## Part 17 Repeals, amendments, validations, savings, and transitional provisions
+
+### Repeals and amendments
+
+<a id="DLM3935352"></a>
+
+#### 314 Repeals of provisions of Fisheries Act 1983
+
+(1) The following provisions of the [Fisheries Act 1983](#DLM66581) are hereby repealed:
+
+- (a) [section 2](#DLM66587) (the interpretation section):
+- (b) [section 2A](#DLM67619) (as inserted by section 3 of the Fisheries Amendment Act 1986) (which provides that the Act binds the Crown):
+- (c) [section 3](#DLM67621) (which relates to the application of the Act to the exclusive economic zone):
+- (d)–(zo) *Amendment(s) incorporated in the [Act(s)](#DLM66581)*.
+
+(2) The following enactments are hereby consequentially repealed:
+
+- (a) *Amendment(s) incorporated in the Act(s)*:
+- (b) the Territorial Sea and Exclusive Economic Zone Amendment Act 1980:
+- (c) the Territorial Sea and Exclusive Economic Zone Amendment Act 1985:
+- (d) *Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM107215)*:
+- (e) the Fisheries Amendment Act 1986:
+- (f) *Amendment(s) incorporated in the Act(s)*:
+- (g) *Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163182)*:
+- (h) *Amendment(s) incorporated in the Act(s)*:
+- (i) *Amendment(s) incorporated in the Act(s)*:
+- (j) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)*:
+- (k) *Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM209422)*:
+- (l) the [Fisheries Amendment Act (No 2) 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/85-fisheries-amendment-act-no-2-1990.md):
+- (m) *Amendment(s) incorporated in the [Act(s)](../1991/69-resource-management-act-1991.md#DLM242024)*:
+- (n) the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md):
+- (o) the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md):
+- (p) *Amendment(s) incorporated in the [Act(s)](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281484)*:
+- (q) the [Fisheries Amendment Act (No 3) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/137-fisheries-amendment-act-no-3-1992.md):
+- (r) the Fisheries Amendment Act 1993:
+- (s) the [Fisheries Amendment Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md):
+- (t) *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM339555)*:
+- (u) the [Fisheries Amendment Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/141-fisheries-amendment-act-no-2-1994.md):
+- (v) *Amendment(s) incorporated in the [Act(s)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366848)*:
+- (w) the [Fisheries Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md).
+
+(3) The Fisheries (Crown Contribution) Order 1995 (SR 1995/205) is hereby consequentially revoked.
+
+(4) Without limiting anything in the Interpretation Act 1999, the repeal of any enactment by this section does not affect any amendment made to any enactment by any of the following enactments:
+
+- (a) [section 108(5)](#DLM70539) of the Fisheries Act 1983:
+- (b) section 30 of the Fisheries Amendment Act 1986:
+- (c) [sections 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md) of the Fisheries Amendment Act 1990:
+- (d) [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the Fisheries Amendment Act 1991:
+- (e) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992:
+- (f) [section 37](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281816) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Section 314(1)(a), (b), (c): not yet in force.
+- Section 314(1)(x): repealed (without coming into force), on 1 January 2005, by [section 19(2)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+- Section 314(4): amended, on 1 November 1999, pursuant to [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (1999 No 85).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Fisheries Act 1983. The reprint incorporates all the amendments to the Act as at 1 January 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109): [section 19(1)](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324771)
+
+Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5): [section 15](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131388)
+
+Fisheries Amendment Act 2000 (2000 No 20): [section 31(1)](../2000/20-fisheries-amendment-act-2000.md#DLM56955)
+
+Fisheries Act 1993 Amendment Act (No 2) 1999 (1999 No 105)
+
+Fisheries Act 1983 Amendment Act 1999 (1999 No 102)
+
+Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67): [section 35(1)–(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427272)
+
+Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6): [section 16](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424431)
+
+Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
+
+Fisheries Act 1996 (1996 No 88): [sections 314(1)(d)–(w)](../1996/88-fisheries-act-1996.md#DLM399971), (y)–(zo), [316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
+
+Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+
+Fisheries Amendment Act 1995 (1995 No 51)
+
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [sections 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836), [6(1)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
+
+Fisheries Amendment Act 1994 (1994 No 87)
+
+Fisheries Amendment Act 1993 (1993 No 67)
+
+Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121): [section 22](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281486)
+
+Fisheries Amendment Act (No 2) 1992 (1992 No 90)
+
+Conservation Law Reform Act 1990 (1990 No 31): [sections 3(3)](../1990/31-conservation-law-reform-act-1990.md#DLM207919), (4), [129](../1990/31-conservation-law-reform-act-1990.md#DLM209426), [136](../1990/31-conservation-law-reform-act-1990.md#DLM209440), [142](../1990/31-conservation-law-reform-act-1990.md#DLM209452)
+
+Fisheries Amendment Act 1990 (1990 No 29)
+
+Maori Fisheries Act 1989 (1989 No 159): section 48(1), (3), (4)
+
+Fisheries Amendment Act 1986 (1986 No 34)
