@@ -9,21 +9,37 @@ assent: "1971-09-27"
 
 # Bank of New Zealand Officers' Provident Association Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1971/3-bank-of-new-zealand-officers-provident-association-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1971/3-bank-of-new-zealand-officers-provident-association-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1971/3-bank-of-new-zealand-officers-provident-association-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/private/1971/3/en/1971-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1971/3-bank-of-new-zealand-officers-provident-association-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1971/3-bank-of-new-zealand-officers-provident-association-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1971/3-bank-of-new-zealand-officers-provident-association-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/private/1971/3/en/1971-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 1971
 
 **Assent:** 27 September 1971
 
-An Act to consolidate and amend the Bank of New Zealand Officers’ Provident Association Act 1900 and its amendment
+**Commencement:** 27 September 1971
 
-WHEREAS the Bank of New Zealand Officers’ Provident Association (hereinafter referred to as the Association) was incorporated under its original name of The Bank of New Zealand Officers’ Guarantee and Provident Association by the Bank of New Zealand Officers’ Provident Association Act 1900 (hereinafter referred to as the principal Act) for the purpose, *inter alia*, of providing pensions and allowances for officers of the Bank of New Zealand and for other cognate purposes: And whereas by the Bank of New Zealand Officers’ Provident Association Amendment Act 1957 the change of the Association’s name to its present name was declared to have been validly made and an amendment was made to section 6 of the principal Act relating to the mode of executing certain contracts: And whereas it is desirable, having regard to modern commercial conditions, to extend the powers of the Association to enable it to utilise its funds to better advantage for the benefit of its members and their dependants: And whereas it is expedient that the principal Act and its amendment be consolidated:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to consolidate and amend the Bank of New Zealand Officers' Provident Association Act 1900 and its amendment
+
+<a id="DLM107015"></a>
+
+## Preamble
+
+Whereas the Bank of New Zealand Officers' Provident Association (hereinafter referred to as the **Association**) was incorporated under its original name of The Bank of New Zealand Officers' Guarantee and Provident Association by the Bank of New Zealand Officers' Provident Association Act 1900 (hereinafter referred to as the **principal Act**) for the purpose, *inter alia*, of providing pensions and allowances for officers of the Bank of New Zealand and for other cognate purposes:
+
+And whereas by the Bank of New Zealand Officers' Provident Association Amendment Act 1957 the change of the Association's name to its present name was declared to have been validly made and an amendment was made to section 6 of the principal Act relating to the mode of executing certain contracts:
+
+And whereas it is desirable, having regard to modern commercial conditions, to extend the powers of the Association to enable it to utilise its funds to better advantage for the benefit of its members and their dependants:
+
+And whereas it is expedient that the principal Act and its amendment be consolidated.
 
 <a id="DLM107018"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Bank of New Zealand Officers’ Provident Association Act 1971.
+This Act may be cited as the Bank of New Zealand Officers' Provident Association Act 1971.
 
 <a id="DLM107019"></a>
 
@@ -31,21 +47,21 @@ This Act may be cited as the Bank of New Zealand Officers’ Provident Associati
 
 In this Act, unless the context otherwise requires,—
 
-“Association” means The Bank of New Zealand Officers’ Provident Association constituted under this Act:
+**Association** means The Bank of New Zealand Officers' Provident Association constituted under this Act
 
-“Rules” means the rules of the Association for the time being in force under this Act:
+**Board** means the Board of Management of the Association elected or appointed under the rules
 
-“Board” means the Board of Management of the Association elected or appointed under the rules:
+**land** includes any estate or interest in land
 
-“Land” includes any estate or interest in land:
+**property** includes real and personal property and any estate or interest in any real or personal property, and any debt, and any thing in action, and any licence or authority, and any other right or interest whatsoever
 
-“Property” includes real and personal property and any estate or interest in any real or personal property, and any debt, and any thing in action, and any licence or authority, and any other right or interest whatsoever.
+**rules** means the rules of the Association for the time being in force under this Act.
 
 <a id="DLM107030"></a>
 
-#### 3 Incorporation of The Bank of New Zealand Officers’ Provident Association
+#### 3 Incorporation of the Bank of New Zealand Officers' Provident Association
 
-(1) There shall continue to be an association to be known as The Bank of New Zealand Officers’ Provident Association, which shall be the same association as that constituted by the Bank of New Zealand Officers’ Provident Association Act 1900 and existing under the same name at the passing of this Act.
+(1) There shall continue to be an association to be known as The Bank of New Zealand Officers' Provident Association, which shall be the same association as that constituted by the Bank of New Zealand Officers' Provident Association Act 1900 and existing under the same name at the passing of this Act.
 
 (2) The Association shall be a body corporate with perpetual succession and a common seal and shall be capable of acquiring, holding, and disposing of real and personal property, of suing and being sued, and of doing all such other acts and things as bodies corporate may lawfully do or suffer.
 
@@ -63,7 +79,7 @@ In this Act, unless the context otherwise requires,—
 
 (4) The Board may from time to time appoint a Secretary and such other officers, employees, attorneys, and agents as it thinks necessary for the efficient exercise and performance of its powers and functions, and, subject to any contract of service, may at any time remove any person so appointed from his position.
 
-(5) Any person appointed under subsection (4) of this section may be paid such salary, allowances, or other remuneration as the Board considers reasonable.
+(5) Any person appointed under subsection (4) may be paid such salary, allowances, or other remuneration as the Board considers reasonable.
 
 (6) Subject to the provisions of this Act and of the rules, the Board may regulate its own procedure.
 
@@ -73,20 +89,20 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Association shall have all such powers, rights, and authorities as may reasonably be necessary or expedient for the purpose of carrying out its objects and functions.
 
-(2) Without limiting the generality of subsection (1) of this section, the Board shall have power to—
+(2) Without limiting the generality of subsection (1), the Board shall have power to—
 
-- (a) Hold, enjoy, develop, manage, extend, equip, furnish, repair, and maintain any property vested in the Association:
-- (b) Subdivide any of its land, and dedicate roads thereon, grant or acquire easements, and make and carry out contracts and arrangements of all kinds with local authorities, developers, builders, architects, tenants, and others in relation thereto:
-- (c) Receive money on deposit or loan, and to borrow or raise money, either with or without security, upon such terms as to repayment and in general as the Board thinks fit, and to secure the repayment of any money borrowed, raised, or owing by the Association by the issue of debentures or debenture stock, or by mortgage, charge, or lien, with or without power of sale and other usual powers, upon all or any of the property of the Association both present and future, or by bonds, obligations, assignments, lease-back arrangements or any other modes of security whatsoever:
-- (d) Purchase, lease, bail, or otherwise acquire, any real or personal property upon such terms and conditions as the Board may determine and either alone or in conjunction with any other person for the general purposes of the Association, or for any specific purpose, or by way of investment:
-- (e) Erect, add to, demolish, reconstruct, or alter such buildings on any land of the Association as may be deemed necessary, expedient, incidental, or conducive to the objects of the Association:
-- (f) Maintain and keep in good order, condition, and repair all buildings, works, and other improvements forming part of the property of the Association:
-- (g) Sell, exchange, partition, transfer, assign, lease, dispose of, turn to account, or otherwise deal with any property vested in the Association:
-- (h) Enter into partnership or into any arrangement for joint venture, sharing of profits, union of interest, reciprocal concessions, or co-operation with any person, firm, or corporation; to promote or join in promoting any company, syndicate, consortium, or partnership for the purpose of acquiring, developing, or otherwise turning to account any property which may be capable of being developed or turned to account so as directly or indirectly to benefit the members of the Association; to guarantee or otherwise assist any such person, firm, or corporation; to take, subscribe for, or otherwise acquire, any shares or securities in any such corporation and to sell, hold, or otherwise deal with the same; and to give or join in giving any mortgage, charge, or security over any property in which the Association is or may become interested by virtue of any such arrangement:
-- (i) Accept appointment and act as trustee, nominee, attorney, treasurer, manager, registrar, or agent in respect of any provident, benefit, sickness or retirement fund or trust, either gratuitously or otherwise, and either alone or in conjunction with any other person:
-- (j) With the prior approval in each case of the Board of Directors of the Bank of New Zealand, underwrite and sub-underwrite debenture issues, note and share placements, stock issues, and other securities of any company, corporation, Government, State, Dominion, or local authority or public body, in New Zealand, Australia, or the United Kingdom:
-- (k) Invest and deal with the moneys of the Association in the manner authorised by the rules:
-- (l) Exercise and perform such functions, powers, and duties as are imposed on the Association under this Act, or the rules, or otherwise.
+- (a) hold, enjoy, develop, manage, extend, equip, furnish, repair, and maintain any property vested in the Association:
+- (b) subdivide any of its land, and dedicate roads thereon, grant or acquire easements, and make and carry out contracts and arrangements of all kinds with local authorities, developers, builders, architects, tenants, and others in relation thereto:
+- (c) receive money on deposit or loan, and to borrow or raise money, either with or without security, upon such terms as to repayment and in general as the Board thinks fit, and to secure the repayment of any money borrowed, raised, or owing by the Association by the issue of debentures or debenture stock, or by mortgage, charge, or lien, with or without power of sale and other usual powers, upon all or any of the property of the Association both present and future, or by bonds, obligations, assignments, lease-back arrangements or any other modes of security whatsoever:
+- (d) purchase, lease, bail, or otherwise acquire, any real or personal property upon such terms and conditions as the Board may determine and either alone or in conjunction with any other person for the general purposes of the Association, or for any specific purpose, or by way of investment:
+- (e) erect, add to, demolish, reconstruct, or alter such buildings on any land of the Association as may be deemed necessary, expedient, incidental, or conducive to the objects of the Association:
+- (f) maintain and keep in good order, condition, and repair all buildings, works, and other improvements forming part of the property of the Association:
+- (g) sell, exchange, partition, transfer, assign, lease, dispose of, turn to account, or otherwise deal with any property vested in the Association:
+- (h) enter into partnership or into any arrangement for joint venture, sharing of profits, union of interest, reciprocal concessions, or co-operation with any person, firm, or corporation; to promote or join in promoting any company, syndicate, consortium, or partnership for the purpose of acquiring, developing, or otherwise turning to account any property which may be capable of being developed or turned to account so as directly or indirectly to benefit the members of the Association; to guarantee or otherwise assist any such person, firm, or corporation; to take, subscribe for, or otherwise acquire, any shares or securities in any such corporation and to sell, hold, or otherwise deal with the same; and to give or join in giving any mortgage, charge, or security over any property in which the Association is or may become interested by virtue of any such arrangement:
+- (i) accept appointment and act as trustee, nominee, attorney, treasurer, manager, registrar, or agent in respect of any provident, benefit, sickness or retirement fund or trust, either gratuitously or otherwise, and either alone or in conjunction with any other person:
+- (j) with the prior approval in each case of the Board of Directors of the Bank of New Zealand, underwrite and sub-underwrite debenture issues, note and share placements, stock issues, and other securities of any company, corporation, Government, State, Dominion, or local authority or public body, in New Zealand, Australia, or the United Kingdom:
+- (k) invest and deal with the moneys of the Association in the manner authorised by the rules:
+- (l) exercise and perform such functions, powers, and duties as are imposed on the Association under this Act, or the rules, or otherwise.
 
 <a id="DLM107033"></a>
 
@@ -94,9 +110,9 @@ In this Act, unless the context otherwise requires,—
 
 Contracts on behalf of the Association may be made, varied, or discharged as follows:
 
-- (a) Any contract which, if made between private persons, would be by law required to be by deed may be made, varied, or discharged in the name and on behalf of the Association in writing under the seal of the Association, attested by two members of the Board, and countersigned by the Secretary or the Assistant Secretary or the Acting Secretary for the time being of the Association, or by some other person appointed by the Board for the purpose; and any writing purporting to be so executed shall, in the absence of proof to the contrary, be binding on the Association:
-- (b) Any contract which, if made between private persons, would be by law required to be in writing, and signed by the party to be charged therewith, may be made, varied, or discharged in the name and on behalf of the Association in writing, signed by any person acting under the express or implied authority of the Association:
-- (c) Any contract which, if made between private persons, would by law be valid although made by parol only, and not reduced to writing, may be made, varied, or discharged by parol in the name and on behalf of the Association by any person for the time being acting under its authority.
+- (a) any contract which, if made between private persons, would be by law required to be by deed may be made, varied, or discharged in the name and on behalf of the Association in writing under the seal of the Association, attested by 2 members of the Board, and countersigned by the Secretary or the Assistant Secretary or the Acting Secretary for the time being of the Association, or by some other person appointed by the Board for the purpose; and any writing purporting to be so executed shall, in the absence of proof to the contrary, be binding on the Association:
+- (b) any contract which, if made between private persons, would be by law required to be in writing, and signed by the party to be charged therewith, may be made, varied, or discharged in the name and on behalf of the Association in writing, signed by any person acting under the express or implied authority of the Association:
+- (c) any contract which, if made between private persons, would by law be valid although made by parol only, and not reduced to writing, may be made, varied, or discharged by parol in the name and on behalf of the Association by any person for the time being acting under its authority.
 
 <a id="DLM107034"></a>
 
@@ -122,12 +138,57 @@ If it becomes necessary or expedient, the Association may be wound up in the man
 
 #### 10 Repeals and savings
 
-(1) The Bank of New Zealand Officers’ Provident Association Act 1900, and the Bank of New Zealand Officers’ Provident Association Amendment Act 1957, are hereby repealed.
+(1) The Bank of New Zealand Officers' Provident Association Act 1900, and the Bank of New Zealand Officers' Provident Association Amendment Act 1957, are hereby repealed.
 
-(2) Notwithstanding the provisions of subsection (1) of this section, the provisions of subsection (2) of section 3, and of section 5 of the Bank of New Zealand Officers’ Provident Association Amendment Act 1957 shall continue to have effect as if they were still in force.
+(2) Notwithstanding the provisions of subsection (1), the provisions of subsection (2) of section 3, and of section 5 of the Bank of New Zealand Officers' Provident Association Amendment Act 1957 shall continue to have effect as if they were still in force.
 
 <a id="DLM107038"></a>
 
 #### 11 Private Act
 
 This Act is hereby declared to be a private Act.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Bank of New Zealand Officers' Provident Association Act 1971. The reprint incorporates all the amendments to the Act as at 28 September 1971, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
