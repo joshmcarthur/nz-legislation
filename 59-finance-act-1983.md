@@ -9,13 +9,21 @@ assent: "1983-12-07"
 
 # Finance Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/59-finance-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/59-finance-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/59-finance-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/59/en/1983-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/59-finance-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/59-finance-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/59-finance-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/59/en/1987-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 1987
 
 **Assent:** 7 December 1983
 
-An Act to make provision with respect to public finances and other matters
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to make provision with respect to public finances and other matters
 
 <a id="DLM74076"></a>
 
@@ -23,120 +31,69 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Finance Act 1983.
 
-(2) Except as provided in section 2(2) of this Act, this Act shall come into force on the 1st day of July 1984.
+(2) Except as provided in [section 2(2)](#DLM74078), this Act shall come into force on 1 July 1984.
 
 <a id="DLM74077"></a>
 
-## Part I Economic Stabilisation
+## Part 1 Economic stabilisation
+
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 1 July 1987, by [section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
+
+</details>
 
 <a id="DLM74078"></a>
 
 #### 2 This Part to be read with Economic Stabilisation Act 1948
 
-(1) This Part of this Act shall be read together with and deemed part of the Economic Stabilisation Act 1948 (in this Part referred to as the principal Act).
+<details><summary>Amendment history</summary>
 
-(2) This Part of this Act shall come into force on the day on which this Act receives the Governor-General’s assent.
+- Section 2: repealed, on 1 July 1987, by [section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM74080"></a>
 
 #### 3 Interpretation
 
-(1) In this Part of this Act, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-“Finance rate” has the meaning given to it by section 6 of the Credit Contracts Act 1981:
+- Section 3: repealed, on 1 July 1987, by [section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
 
-“Financial institution” has the meaning given to it by section 2 of the Reserve Bank of New Zealand Act 1964:
+</details>
 
-“Interest”, in relation to any loan, includes—
-
-- (a) All money or money’s worth that, in accordance with the terms of the loan, the borrower has paid or provided or is or may become liable to pay or provide in excess of the amount of the loan; and
-- (b) All money or money’s worth paid or provided, in accordance with the terms of the loan, to or for the benefit of the lender in excess of the amount of the loan:
-
-“Mortgage loan” means any loan which is secured, in whole or in part, or is to be secured, in whole or in part, by way of a mortgage over property:
-
-“Property” means—
-
-- (a) Any estate or interest in land; and
-- (b) Any estate or interest in any shares in, or licence granted by, a flat or office owning company as defined in Part I of the Companies Amendment Act 1964.
-
-(2) Notwithstanding the definition of the term “interest” in subsection (1) of this section, any stabilisation regulations may prescribe kinds of amounts that, in relation to mortgage loans or any class or classes of mortgage loans, are not to be included within the term “interest” for the purposes of those regulations or of any provision of those regulations.
-
-(3) Notwithstanding the definition of the term “mortgage loan” in subsection (1) of this section, any stabilisation regulations may provide that a lender who—
-
-- (a) Extends or renews or agrees to extend or renew the term of any mortgage loan (other than pursuant to an obligation imposed by or pursuant to the terms of the mortgage loan); or
-- (b) Agrees to allow a mortgage loan to run on for a period of 6 months or more beyond the expiry of its term,—
-
-shall be deemed to make a mortgage loan.
+*\[Repealed\]*
 
 <a id="DLM74082"></a>
 
 #### 4 Stabilisation regulations in respect of mortgage loans
 
-(1) Without limiting the generality of section 11 of the principal Act, it is hereby declared that stabilisation regulations that regulate, control, or adjust, or provide for the regulation, control, or adjustment of,—
+<details><summary>Amendment history</summary>
 
-- (a) The rates of interest payable in respect of mortgage loans or any class or classes of mortgage loans; or
-- (b) The finance rates of any mortgage loans or any class or classes of mortgage loans; or
-- (c) Both,—
+- Section 4: repealed, on 1 July 1987, by [section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
 
-may reduce, or require that a reduction be made in, all or any of those rates.
+</details>
 
-(2) Notwithstanding anything in section 11 of the principal Act or in subsection (1) of this section, the only circumstances in which any provision of any such stabilisation regulations may, in the case of mortgage loans in existence when the provision comes into force, reduce, or require that a reduction be made in, all or any of the rates mentioned in subsection (1) of this section shall be those circumstances set out in subsections (3) and (4) of this section.
-
-(3) Any such provision of any such stabilisation regulations may, in relation to a mortgage loan in existence when the provision comes into force, reduce, or require that a reduction be made in, all or any of the rates mentioned in subsection (1) of this section where—
-
-- (a) The terms of the mortgage loan expressly provide that the rate of interest or the finance rate or both may be altered as a result of a discretionary review that is required by the terms of the mortgage to be undertaken—
-  - (i) At a specified time; or
-  - (ii) Upon the happening of a specified event or events or class of events; and
-- (b) That time arrives or that event occurs or those events occur or that class of events occurs.
-
-(4) Any such provision of any such stabilisation regulations may, in relation to a mortgage loan in existence when the provision comes into force, reduce, or require that a reduction be made in, all or any of the rates mentioned in subsection (1) of this section where—
-
-- (a) The terms of a mortgage loan expressly provide that the rate of interest or the finance rate or both may be altered as a result of a discretionary review that may be undertaken—
-  - (i) At the option of the borrower or the lender or both; or
-  - (ii) At the option of one party with the agreement of the other; and
-- (b) That option is duly exercised.
-
-(5) Notwithstanding anything in section 11 of the principal Act or in subsections (1) to (4) of this section, no such provision of any such stabilisation regulations may, in relation to a mortgage loan in existence when the provision comes into force, reduce, or require that a reduction be made in, all or any of the rates mentioned in subsection (1) of this section—
-
-- (a) Where the terms of the mortgage loan do not provide for a decrease in the rate of interest or the finance rate or both as a result of a discretionary review; or
-- (b) As a result of a review which is provided for in the terms of the mortgage loan and which is held, in accordance with those terms,—
-  - (i) Only in extraordinary or emergency situations; or
-  - (ii) Only because (for reasons outside the reasonable control of the lender and the borrower) it has become impossible or impracticable to ascertain or set a rate of interest for the mortgage loan in accordance with those terms.
-
-(6) Notwithstanding anything in the Reserve Bank of New Zealand Act 1964 (including, in particular, sections 3aa(3) and 48), stabilisation regulations may have effect in respect of mortgage loans or any class or classes of mortgage loans made by financial institutions.
-
-(7) Notwithstanding anything in section 11 of the principal Act or in subsections (1) to (6) of this section, where the terms of any mortgage loan expressly limit by reference to a stated percentage or a stated amount the extent to which the rate of interest or the finance rate or both may be reduced during the currency of the loan, nothing in any such stabilisation regulations shall require that rate of interest or finance rate or both to be reduced to a greater extent.
-
-(8) Stabilisation regulations—
-
-- (a) Which are made after the commencement of this Act and before the 8th day of December 1983; and
-- (b) Which regulate, control, or adjust, or provide for the regulation, control, or adjustment of,—
-  - (i) The rates of interest payable in respect of mortgage loans or any class or classes of mortgage loans; or
-  - (ii) The finance rates of any mortgage loans or any class or classes of mortgage loans; or
-  - (iii) Both,—
-
-may come into force on or after the 10th day of November 1983, and may revoke any of the provisions of the Financial Services Regulations (No. 2) 1983 that relate to private mortgage loans and the whole of the Financial Institutions (Mortgage Loans) Regulations (No. 2) 1983 (which were made under the Reserve Bank of New Zealand Act 1964).
-
-(9) Stabilisation regulations may exempt, or provide for the exemption of, any mortgage loan or any class or classes of mortgage loans from the regulations or any provision of the regulations.
+*\[Repealed\]*
 
 <a id="DLM74084"></a>
 
 #### 5 Transitional provisions
 
-(1) Where, before the 10th day of November 1983, any person (in this subsection referred to as “the lender”)—
+<details><summary>Amendment history</summary>
 
-- (a) Has made an offer to make a mortgage loan to any person; or
-- (b) Has entered into a contract to make a mortgage loan to any person,—
+- Section 5: repealed, on 1 July 1987, by [section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
 
-any mortgage loan made by the lender to that person on or after the 10th day of November 1983 pursuant to that offer or contract or in terms of that offer or contract shall, for the purposes of any regulations to which section 4(8) of this Act applies, be deemed to be a mortgage loan in existence when those regulations come into force.
+</details>
 
-(2) Where, before the 10th day of November 1983, the lender has, in accordance with the terms of a mortgage loan, notified the borrower that the rate of interest payable in respect of the mortgage loan is to be altered on or after that date, nothing in any stabilisation regulations shall prevent the alteration to which the notice relates taking place in accordance with the terms of the mortgage loan.
-
-(3) Where, at any time in the period beginning on the 10th day of November 1983 and ending with the close of the 17th day of November 1983, the lender under any mortgage loan notifies the borrower that the rate of interest payable in respect of the mortgage loan is to be reduced on or after the date on which the notice is given, nothing in any stabilisation regulations shall prevent the reduction to which the notice relates taking place.
+*\[Repealed\]*
 
 <a id="DLM74086"></a>
 
-## Part II Repeals
+## Part 2 Repeals
 
 <a id="DLM74087"></a>
 
@@ -144,17 +101,17 @@ any mortgage loan made by the lender to that person on or after the 10th day of 
 
 (1) The following enactments are hereby repealed:
 
-- (a) The National Savings Act 1940 (hereafter in this section referred to as the principal Act):
-- (b) The Finance Act (No. 3) 1944:
-- (c) Section 3 of the Finance Act 1956:
-- (d) The National Savings Amendment Act 1959:
-- (e) The National Savings Amendment Act 1960.
+- (a) the National Savings Act 1940 (hereafter in this section referred to as the principal Act):
+- (b) the Finance Act (No 3) 1944:
+- (c) [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/51-finance-act-1956.md) of the Finance Act 1956:
+- (d) the National Savings Amendment Act 1959:
+- (e) the National Savings Amendment Act 1960.
 
 (2) Every notice under section 4 or section 5 of the principal Act is hereby revoked.
 
-(3) Except as provided in subsection (4) of this section, neither the repeal by subsection (1) of this section of the enactments specified in that subsection nor the revocation by subsection (2) of this section of the notices referred to in that subsection shall affect the rights of any person in relation to any investment made at any time before the commencement of this Act under the principal Act.
+(3) Except as provided in subsection (4), neither the repeal by subsection (1) of the enactments specified in that subsection nor the revocation by subsection (2) of the notices referred to in that subsection shall affect the rights of any person in relation to any investment made at any time before the commencement of this Act under the principal Act.
 
-(4) Where any money invested in a National Savings Investment Account under the principal Act has not before the 1st day of July 1985 been withdrawn by the person entitled to it, the bank concerned shall continue to hold that money until it is withdrawn, and upon its withdrawal shall pay to the person withdrawing it interest at the rate of 31/2 percent per year, compounded annually.
+(4) Where any money invested in a National Savings Investment Account under the principal Act has not before 1 July 1985 been withdrawn by the person entitled to it, the bank concerned shall continue to hold that money until it is withdrawn, and upon its withdrawal shall pay to the person withdrawing it interest at the rate of 3.5% per year, compounded annually.
 
 (5) All money paid by the Postmaster-General in respect of investments made under the principal Act shall be paid out of the Post Office Account referred to in section 169 of the Post Office Act 1959.
 
@@ -162,32 +119,71 @@ any mortgage loan made by the lender to that person on or after the 10th day of 
 
 #### 7 Repeals and savings
 
-(1) The enactments specified in the Schedule to this Act are hereby repealed.
+<details><summary>Amendment history</summary>
 
-(2) The repeal by subsection (1) of this section of subsection (2) of section 2 of the Finance Act 1982 shall not affect the validity of anything validated and deemed to have been lawful by that subsection.
+- Section 7: repealed, on 28 December 1984, by section 10(1) of the Finance Act 1984 (1984 No 21).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM74090"></a>
 
-## Schedule Enactments Repealed
+## Schedule Enactments repealed
 
-Section 7(1)
+[s 7(1)](#DLM74088)
 
-1961, No. 10—The Motor Spirits Duty Act 1961: The Sixth Schedule.
+<details><summary>Amendment history</summary>
 
-1974, No. 4—The Customs Acts Amendment Act 1974: Part IV.
+- Schedule: repealed, on 28 December 1984, by section 10(1) of the Finance Act 1984 (1984, No 21).
 
-1975, No. 3—The Customs Acts Amendment Act 1975: The First and Second Schedules.
+</details>
 
-1976, No. 5—The Customs Acts Amendment Act 1976: The First Schedule.
+**Notes**
 
-1976, No. 142—The Customs Acts Amendment Act (No. 2) 1976: Section 33.
+### 1 General
 
-1978, No. 2—The Customs Acts Amendment Act 1978: Part II.
+This is a reprint of the Finance Act 1983. The reprint incorporates all the amendments to the Act as at 1 July 1987, as specified in the list of amendments at the end of these notes.
 
-1978, No. 60—The Customs Acts Amendment Act (No. 2) 1978: Part III.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-1981, No. 6—The Customs Acts Amendment Act (No. 2) 1981: Part IV.
+### 2 Status of reprints
 
-1982, No. 122—The Finance Act 1982: Sections 2(2) and 3 and the Schedule.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Part I of this Act is administered in the Department of Trade and Industry. The balance of the Act is administered in the Treasury.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Economic Stabilisation Act Repeal Act 1987 (1987 No 126): [section 2(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md)
+
+Finance Act 1984 (1984 No 21): section 10(1)
