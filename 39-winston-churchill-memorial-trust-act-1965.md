@@ -9,13 +9,21 @@ assent: "1965-10-06"
 
 # Winston Churchill Memorial Trust Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/1965-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2003
 
 **Assent:** 6 October 1965
 
-An Act to establish the Winston Churchill Memorial Trust Fund, to constitute a Board to administer the Fund, and to make provision with respect to the Fund
+**Commencement:** 6 October 1965
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
+
+An Act to establish the Winston Churchill Memorial Trust Fund, to constitute a Board to administer the Fund, and to make provision with respect to the Fund
 
 <a id="DLM373165"></a>
 
@@ -29,11 +37,11 @@ This Act may be cited as the Winston Churchill Memorial Trust Act 1965.
 
 In this Act, unless the context otherwise requires—
 
-“Board” means the Winston Churchill Memorial Trust Board established by this Act:
+**Board** means the Winston Churchill Memorial Trust Board established by this Act
 
-“Fund” means the Winston Churchill Memorial Trust Fund established by this Act:
+**Fund** means the Winston Churchill Memorial Trust Fund established by this Act
 
-“Minister” means the Minister of Internal Affairs.
+**Minister** means the Minister of Internal Affairs.
 
 ### The Winston Churchill Memorial Trust Board
 
@@ -49,29 +57,36 @@ In this Act, unless the context otherwise requires—
 
 #### 4 Membership of Board
 
-(1) The Board shall consist of nine persons appointed by the Governor-General on the recommendation of the Minister:
+(1) The Board shall consist of 9 persons appointed by the Governor-General on the recommendation of the Minister:
 
-Provided that the Minister, after the first members are appointed, shall consult with the Board before recommending the appointment or reappointment of any person as a member.
+provided that the Minister, after the first members are appointed, shall consult with the Board before recommending the appointment or reappointment of any person as a member.
 
-(2) No person, by reason only of his being a member of the Board or of any committee appointed by the Board, shall be deemed to be employed in the State services for the purposes of the State Services Act 1962, or in the Government service for the purposes of the Superannuation Act 1956.
+(2) No person, by reason only of his being a member of the Board or of any committee appointed by the Board, shall be deemed to be employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 4(2): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+
+</details>
 
 <a id="DLM373178"></a>
 
 #### 5 Terms of office of members
 
-(1) Except as otherwise provided by this Act, the members of the Board shall be appointed for a term of six years.
+(1) Except as otherwise provided by this Act, the members of the Board shall be appointed for a term of 6 years.
 
-(2) Four of the first members shall be appointed for a term expiring with the thirty-first day of March, nineteen hundred and sixty-nine and the remaining five (including the Chairman) shall be appointed for a term expiring with the thirty-first day of March, nineteen hundred and seventy-two.
+(2) Four of the first members shall be appointed for a term expiring with 31 March 1969 and the remaining 5 (including the Chairman) shall be appointed for a term expiring with 31 March 1972.
 
-(3) Any member whose term of office expires with the thirty-first day of March, nineteen hundred and sixty-nine, and any member appointed under section 6 of this Act to fill an extraordinary vacancy for a term of less than three years may be reappointed to the Board for a term of six years, but otherwise no member of the Board shall be reappointed.
+(3) Any member whose term of office expires with 31 March 1969, and any member appointed under [section 6](#DLM373179) to fill an extraordinary vacancy for a term of less than 3 years may be reappointed to the Board for a term of 6 years, but otherwise no member of the Board shall be reappointed.
 
-(4) Notwithstanding anything to the contrary in this Act, every member of the Board, unless he sooner vacates his office under section 6 of this Act, shall continue in office until his successor comes into office.
+(4) Notwithstanding anything to the contrary in this Act, every member of the Board, unless he sooner vacates his office under [section 6](#DLM373179), shall continue in office until his successor comes into office.
 
 <a id="DLM373179"></a>
 
 #### 6 Extraordinary vacancies
 
-(1) Any member of the Board may at any time be removed from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign his office by written notice to the Minister.
+(1) Any member of the Board may at any time be removed from office by the Governor-General for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign his office by written notice to the Minister.
 
 (2) If any member dies or resigns, or is removed from office, his office shall become vacant and the vacancy shall be deemed to be an extraordinary vacancy.
 
@@ -79,19 +94,25 @@ Provided that the Minister, after the first members are appointed, shall consult
 
 (4) Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
 
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
 <a id="DLM373181"></a>
 
 #### 7 Chairman of the Board
 
 (1) One member of the Board shall be appointed as Chairman of the Board by the Governor-General on the recommendation of the Minister.
 
-(2) Unless he sooner resigns his office as chairman, any member appointed as Chairman shall hold office as such during the period he remains a member of the Board.
+(2) Unless he sooner resigns his office as Chairman, any member appointed as Chairman shall hold office as such during the period he remains a member of the Board.
 
 <a id="DLM373182"></a>
 
 #### 8 Deputy Chairman of the Board
 
-(1) At the first meeting of the Board and thereafter at the first meeting of the Board held after the first day of April each year, and also at the first meeting of the Board held after the occurrence of a vacancy in the office of the Deputy Chairman, the Board shall elect one of its members to be the Deputy Chairman. Any person so elected shall hold office, while he continues to be a member of the Board, until the appointment of his successor in accordance with this section, and may be reappointed.
+(1) At the first meeting of the Board and thereafter at the first meeting of the Board held after 1 April each year, and also at the first meeting of the Board held after the occurrence of a vacancy in the office of the Deputy Chairman, the Board shall elect one of its members to be the Deputy Chairman. Any person so elected shall hold office, while he continues to be a member of the Board, until the appointment of his successor in accordance with this section, and may be reappointed.
 
 (2) Subject to the provisions of this Act, the Deputy Chairman shall have and may exercise all the powers and duties of the Chairman during the absence or incapacity of the Chairman or while there is a vacancy in the office of Chairman.
 
@@ -109,19 +130,19 @@ Provided that the Minister, after the first members are appointed, shall consult
 
 (4) Subsequent meetings of the Board shall be held at such times and places as the Board determines.
 
-(5) A special meeting of the Board may at any time be called by the Chairman, and the Chairman shall call a special meeting whenever he is requested to do so in writing by two members of the Board:
+(5) A special meeting of the Board may at any time be called by the Chairman, and the Chairman shall call a special meeting whenever he is requested to do so in writing by 2 members of the Board:
 
-Provided that not less than seven clear days’ notice of every special meeting and of the business to be transacted thereat shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at any such special meeting.
+provided that not less than 7 clear days' notice of every special meeting and of the business to be transacted thereat shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at any such special meeting.
 
-(6) At all meetings of the Board the quorum necessary for the transaction of business shall be five members.
+(6) At all meetings of the Board the quorum necessary for the transaction of business shall be 5 members.
 
 (7) Every question before the Board shall be determined by a majority of the valid votes of the members present recorded thereon:
 
-Provided that a resolution signed or assented to by letter or telegram by a majority of the members of the Board for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the Board.
+provided that a resolution signed or assented to by letter or telegram by a majority of the members of the Board for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the Board.
 
 (8) The Chairman at any meeting shall have a deliberative vote and, in the case of an equality of votes, a casting vote.
 
-(9) There shall be not less than one meeting of the Board in each financial year.
+(9) There shall be not less than 1 meeting of the Board in each financial year.
 
 (10) Subject to the provisions of this Act and to the rules of the Board, the Board may regulate its own proceedings in such manner as it thinks fit.
 
@@ -131,8 +152,8 @@ Provided that a resolution signed or assented to by letter or telegram by a majo
 
 (1) The Board may from time to time, by resolution, appoint, discharge, alter, continue, or reconstitute—
 
-- (a) An executive committee of not less than three members:
-- (b) Special committees for particular purposes.
+- (a) an executive committee of not less than 3 members:
+- (b) special committees for particular purposes.
 
 (2) Every member of the executive committee shall be a member of the Board, but any person may be appointed to a special committee notwithstanding that he is not a member of the Board.
 
@@ -154,12 +175,12 @@ Provided that a resolution signed or assented to by letter or telegram by a majo
 
 (1) The Board may, by resolution, make rules not inconsistent with this Act for all or any of the following purposes, namely:
 
-- (a) Regulating the proceedings of the Board and of any committee of the Board and the conduct of meetings of the Board or any such committee:
-- (b) Providing for the custody of the property of the Board and the custody and use of the common seal of the Board:
-- (c) Prescribing the manner in which applications for grants, awards, or fellowships under this Act shall be made:
-- (d) Providing for such matters as may be deemed necessary or expedient for duly carrying out the work of the Board.
+- (a) regulating the proceedings of the Board and of any committee of the Board and the conduct of meetings of the Board or any such committee:
+- (b) providing for the custody of the property of the Board and the custody and use of the common seal of the Board:
+- (c) prescribing the manner in which applications for grants, awards, or fellowships under this Act shall be made:
+- (d) providing for such matters as may be deemed necessary or expedient for duly carrying out the work of the Board.
 
-(2) Notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Board for the time being in New Zealand not less than seven clear days before the day fixed for the meeting.
+(2) Notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Board for the time being in New Zealand not less than 7 clear days before the day fixed for the meeting.
 
 <a id="DLM373186"></a>
 
@@ -173,13 +194,13 @@ No act or proceedings of the Board, or of any committee thereof, or of any perso
 
 (1) The general functions of the Board shall be—
 
-- (a) To administer the Winston Churchill Memorial Trust Fund in accordance with this Act:
-- (b) To consider applications for payments from the Fund and to determine those persons to whom grants, awards, or fellowships are to be made under this Act:
-- (c) To exercise such functions as may be lawfully conferred on it by or under this or any other Act or otherwise howsoever.
+- (a) to administer the Winston Churchill Memorial Trust Fund in accordance with this Act:
+- (b) to consider applications for payments from the Fund and to determine those persons to whom grants, awards, or fellowships are to be made under this Act:
+- (c) to exercise such functions as may be lawfully conferred on it by or under this or any other Act or otherwise howsoever.
 
 (2) The Board shall have all such powers, rights, and authorities as may be necessary or expedient to enable it to carry out its functions.
 
-### Establishment of Fund and Financial Provisions
+### Establishment of Fund and financial provisions
 
 <a id="DLM373189"></a>
 
@@ -191,7 +212,13 @@ There is hereby established a fund to be known as the Winston Churchill Memorial
 
 #### 15 Donations to Board
 
-Any local authority within the meaning of the Local Authorities Loans Act 1956 or other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, or any other person may, unless expressly prohibited by any Act or instrument of trust affecting the donor, make to the Board donations or gifts and the Board may accept any such donations or gifts.
+Any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, or any other person may, unless expressly prohibited by any Act or instrument of trust affecting the donor, make to the Board donations or gifts and the Board may accept any such donations or gifts.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM373192"></a>
 
@@ -199,32 +226,38 @@ Any local authority within the meaning of the Local Authorities Loans Act 1956 o
 
 (1) The capital of the Fund shall consist of:
 
-- (a) All money vested in the Board pursuant to section 31 of this Act:
-- (b) All money paid to the Board by way of grants, donations, or gifts under section 15 of this Act or otherwise except—
-  - (i) The income arising from any shares, debentures, or other like securities held on behalf of the Board and being the subject of a gift to the Board:
-  - (ii) Any money paid to the Board in the form of an annuity or with an express direction by the donor that it is to be applied as income:
-- (c) All property held by or on behalf of the Board under this Act:
-- (d) All money derived from the sale of any property held by or on behalf of the Board under this Act:
-- (e) All income transferred to capital under subsection (3) of this section.
+- (a) all money vested in the Board pursuant to [section 31](#DLM373416):
+- (b) all money paid to the Board by way of grants, donations, or gifts under [section 15](#DLM373190) or otherwise except—
+  - (i) the income arising from any shares, debentures, or other like securities held on behalf of the Board and being the subject of a gift to the Board:
+  - (ii) any money paid to the Board in the form of an annuity or with an express direction by the donor that it is to be applied as income:
+- (c) all property held by or on behalf of the Board under this Act:
+- (d) all money derived from the sale of any property held by or on behalf of the Board under this Act:
+- (e) all income transferred to capital under subsection (3).
 
 (2) The income of the Fund shall consist of:
 
-- (a) All income derived from the investment of money by or on behalf of the Board under this Act:
-- (b) All income derived from the administration of property held by or on behalf of the Board:
-- (c) All money derived from the leasing of land or resulting from any agreement entered into by the Board under section 30 of this Act:
-- (d) All other money not forming part of the capital of the fund.
+- (a) all income derived from the investment of money by or on behalf of the Board under this Act:
+- (b) all income derived from the administration of property held by or on behalf of the Board:
+- (c) all money derived from the leasing of land or resulting from any agreement entered into by the Board under [section 30](#DLM373415):
+- (d) all other money not forming part of the capital of the Fund.
 
-(3) Any income of the Fund not for the time being required for expenditure under section 18 of this Act may, at the discretion of the Board, be transferred to the capital of the Fund, whether or not the income has been invested under subsection (2) of section 17 of this Act.
+(3) Any income of the Fund not for the time being required for expenditure under [section 18](#DLM373195) may, at the discretion of the Board, be transferred to the capital of the Fund, whether or not the income has been invested under subsection (2) of [section 17](#DLM373193).
 
 <a id="DLM373193"></a>
 
 #### 17 Powers of investment
 
-(1) Any money, being capital of the fund within the meaning of section 16 of this Act, held by or on behalf of the Board shall from time to time be invested in any securities in which trust funds may be invested by trustees in accordance with the Trustee Act 1956 or in accordance with any other statutory authority or in such other manner as the Board, with the approval of the Minister, may determine:
+(1) Any money, being capital of the Fund within the meaning of [section 16](#DLM373192), held by or on behalf of the Board shall from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds:
 
-Provided that, notwithstanding any rule of law or equity to the contrary, the Board shall not be obliged to convert any securities which are the subject to a gift to the Board and which are not securities in which the Board may invest money pursuant to this subsection.
+provided that, notwithstanding any rule of law or equity to the contrary, the Board shall not be obliged to convert any property which is the subject of a gift to the Board and which is not property in which the Board may properly invest money pursuant to this subsection.
 
-(2) Any money, being income of the Board within the meaning of section 16 of this Act, may, at the discretion of the Board, from time to time be invested in any manner authorised for the investment of capital under subsection (1) of this section.
+(2) Any money, being income of the Fund within the meaning of [section 16](#DLM373192), may, at the discretion of the Board, from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+
+</details>
 
 <a id="DLM373195"></a>
 
@@ -232,13 +265,20 @@ Provided that, notwithstanding any rule of law or equity to the contrary, the Bo
 
 (1) Subject to the provisions of this Act, the Board may apply the income of the fund in such manner beneficial to the community as the Board thinks fit for all or any of the following purposes:
 
-- (a) The making of grants or awards or the provision of fellowships to qualified persons who will, in the opinion of the Board, contribute to the general advancement of any occupation, calling, trade, business, or profession carried on or intended to be carried on in New Zealand, or to the benefit in general of New Zealand, or to the maintenance or advancement of the Commonwealth as a beneficial influence in world affairs:
-- (b) The payment of the costs of administration of the affairs of the Board, including its committees and agencies and the provision of office accommodation.
+- (a) the making of grants or awards or the provision of fellowships to qualified persons who will, in the opinion of the Board, contribute to the general advancement of any occupation, calling, trade, business, or profession carried on or intended to be carried on in New Zealand, or to the benefit in general of New Zealand, or to the maintenance or advancement of the Commonwealth as a beneficial influence in world affairs:
+- (b) the payment of the costs of administration of the affairs of the Board, including its committees and agencies and the provision of office accommodation.
 
-(2) No person shall be qualified to receive any benefit under paragraph (a) of subsection (1) of this section unless he is—
+(2) No person shall be qualified to receive any benefit under paragraph (a) of subsection (1) unless he is—
 
-- (a) A New Zealand citizen; or
-- (b) A person resident outside New Zealand who will, in the opinion of the Board, fulfil the purpose for which the benefit is granted by means of a visit or the extension of a visit to New Zealand.
+- (a) a New Zealand citizen; or
+- (ab) a person who is ordinarily resident in New Zealand; or
+- (b) a person resident outside New Zealand who will, in the opinion of the Board, fulfil the purpose for which the benefit is granted by means of a visit or the extension of a visit to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(ab): inserted, on 16 December 1988, by section 2 of the Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220).
+
+</details>
 
 <a id="DLM373197"></a>
 
@@ -262,13 +302,43 @@ Provided that, notwithstanding any rule of law or equity to the contrary, the Bo
 
 (5) A statement of all payments made from the imprest account shall be submitted to the Board for approval at its first ordinary meeting thereafter.
 
+<a id="DLM373199"></a>
+
+#### 20A Overdrafts
+
+(1) Subject to this section, the Board may from time to time, in anticipation of income, borrow money by way of overdraft.
+
+(2) The aggregate amount of all sums borrowed by way of overdraft by the Board under subsection (1) shall not exceed—
+
+- (a) 20% of the income of the Board for the preceding financial year; or
+- (b) such greater amount as may be authorised by the Minister.
+
+(3) All amounts borrowed by way of overdraft by the Board shall be repaid within 30 days of the date of the advance or within such longer period as may be authorised by the Minister.
+
+(4) Any authorisation given by the Minister under subsection (2)(b) or subsection (3) may be subject to such conditions as the Minister thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 8 March 1985, by section 2 of the Winston Churchill Memorial Trust Amendment Act 1985 (1985 No 7).
+
+</details>
+
 <a id="DLM373401"></a>
 
 #### 21 Accounts
 
-(1) The Board shall keep full and correct accounts of all money received and expended by it, and the accounts shall be audited by the Audit Office, which for that purpose shall have and may exercise all such powers as it has under the Public Revenues Act 1953 in respect of public money and the audit of local authorities’ accounts.
+(1) The Board must keep full and correct accounts of all money received and expended by it.
 
-(2) The Board shall, as soon as possible after the end of every financial year ending with the thirty-first day of March, cause the accounts of the Board for that financial year to be balanced and prepare a statement of the assets and liabilities of the Board as at the end of that financial year, together with an account of income and expenditure showing the financial transactions for that year.
+(2) The Board shall, as soon as possible after the end of every financial year ending with 31 March, cause the accounts of the Board for that financial year to be balanced and prepare a statement of the assets and liabilities of the Board as at the end of that financial year, together with an account of income and expenditure showing the financial transactions for that year.
+
+(3) The Board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 21(3): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM373403"></a>
 
@@ -280,25 +350,31 @@ The Board shall be exempt from the payment of land tax and income tax.
 
 #### 23 Annual report
 
-(1) The Board shall, not later than the thirtieth day of June in every year, furnish to the Minister a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year certified by the Audit Office.
+(1) The Board shall, not later than 30 June in every year, furnish to the Minister a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year certified by the Auditor-General.
 
-(2) A copy of the report and of the accounts so certified shall be laid before Parliament if then sitting and, if not, within twenty-eight days after the commencement of the next ensuing session.
+(2) A copy of the report and of the accounts so certified shall be laid before Parliament if then sitting and, if not, within 28 days after the commencement of the next ensuing session.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM373405"></a>
 
 #### 24 Travelling allowances
 
-(1) The Board is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The Board is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There may be paid to the members of the Board and of any committee appointed by the Board out of the funds of the Board, travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951.
+(2) There may be paid to the members of the Board and of any committee appointed by the Board out of the funds of the Board, travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 <a id="DLM373406"></a>
 
 #### 25 Unauthorised expenditure
 
-The Board may, in any financial year, expend out of its funds for purposes not authorised by this or any other Act any sum or sums not amounting in the whole to more than one hundred pounds.
+The Board may, in any financial year, expend out of its funds for purposes not authorised by this or any other Act any sum or sums not amounting in the whole to more than 100 pounds.
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM373409"></a>
 
@@ -312,9 +388,15 @@ The Board shall establish and maintain a place or office at which notices and ot
 
 (1) The Board may from time to time appoint a secretary and such other officers and servants as are considered necessary for the exercise and performance of the functions and powers of the Board.
 
-(2) The Board may pay to its officers and servants from the Board’s income such salaries and allowances as it thinks fit.
+(2) The Board may pay to its officers and servants from the Board's income such salaries and allowances as it thinks fit.
 
-(3) The Board may make payments to or subsidise the National Provident Fund or any fund or scheme established with the approval of the Minister of Finance for the purpose of providing superannuation or retiring allowances for its officers.
+(3) For the purpose of providing superannuation or retiring allowances for its officers, the Board may make payments to or subsidise any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 27(3): replaced, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+
+</details>
 
 <a id="DLM373412"></a>
 
@@ -326,17 +408,15 @@ No member, officer, or servant of the Board shall be personally liable for any a
 
 #### 29 Contracts of Board and members
 
-(1) Part II of the First Schedule to the Public Bodies Contracts Act 1959 is hereby amended by inserting, in its appropriate alphabetical order, the following item:
+(1) *Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324218).*
 
-> |  |  |
-> | --- | --- |
-> | “The Winston Churchill Memorial Trust Board | 1965, No. 39—The Winston Churchill Memorial Trust Act 1965.” |
+(2) *\[Repealed\]*
 
-(2) Part II of the First Schedule to the Local Authorities (Members’ Contracts) Act 1954 is hereby amended by inserting in its appropriate alphabetical order the following item:
+<details><summary>Amendment history</summary>
 
-> |  |  |
-> | --- | --- |
-> | “The Winston Churchill Memorial Trust Board | 1965, No. 39—The Winston Churchill Memorial Trust Act 1965.” |
+- Section 29(2): repealed, on 18 December 1968, by [section 9(1)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390059) of the Local Authorities (Members' Interests) Act 1968 (1968 No 147).
+
+</details>
 
 <a id="DLM373415"></a>
 
@@ -358,4 +438,67 @@ The Board may from time to time enter into agreements with any local authority, 
 
 (5) Notwithstanding the provisions of any enactment or rule of law, all donations and gifts of any description made by any local authority, body, or person before the commencement of this Act and held by or on behalf of the said Organising Committee or the said Interim Board of Trustees are hereby validated and declared to have been lawful.
 
-This Act is administered in the Department of Internal Affairs.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Winston Churchill Memorial Trust Act 1965. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+National Provident Fund Restructuring Act 1990 (1990 No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
+
+Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220)
+
+Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Winston Churchill Memorial Trust Amendment Act 1985 (1985 No 47)
+
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001)
+
+Local Authorities (Members' Interests) Act 1968 (1968 No 147): [section 9(1)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390059)
