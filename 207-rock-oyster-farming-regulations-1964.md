@@ -2,17 +2,17 @@
 title: "Rock Oyster Farming Regulations 1964"
 work: "secondary-legislation/pco-drafted/1964/207"
 number: "SR 1964/207"
-made: "1964-12-16"
-gazetted: "1964-12-17"
+made: "1964-12-15"
+gazetted: "1964-12-16"
 ---
 
 <a id="DLM20752"></a>
 
 # Rock Oyster Farming Regulations 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1964/207/en/1975-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1964/207/en/2005-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 1975
+**Version as at:** 1 January 2005
 
 Bernard Fergusson, Governor-General
 
@@ -22,11 +22,17 @@ At the Government House at Wellington this 16th day of December 1964
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Rock Oyster Farming Regulations 1964: revoked, on 1 January 2005, pursuant to [section 7](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324755) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
 
 Pursuant to the Rock Oyster Farming Act 1964, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -949,13 +955,19 @@ Pursuant to the Rock Oyster Farming Act 1964, His Excellency the Governor-Genera
 
 **Regulations**
 
+<a id="LMS994039"></a>
+
 #### 1 Title and commencement
 
 (1) These regulations may be cited as the [Rock Oyster Farming Regulations 1964, Amendment No 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md), and shall be read together with and deemed part of the Rock Oyster Farming Regulations 1964 (SR 1964/207) (hereinafter referred to as the “principal regulations”).
 
 (2) These regulations shall come into force on the day after the date of their notification in the *Gazette*.
 
+<a id="LMS994068"></a>
+
 ## Part 1 Licences to pick rock oysters
+
+<a id="LMS994042"></a>
 
 #### 2 Interpretation
 
@@ -981,13 +993,19 @@ In this Part and in any licence, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS994043"></a>
+
 #### 3 Application of this Part
 
 The provisions of this Part shall apply to every licence, except in so far as they are expressly negatived or modified by or are inconsistent with the express conditions of a licence.
 
+<a id="LMS994044"></a>
+
 #### 4 Licences not to derogate from other Acts or regulations
 
 Nothing in any licence shall derogate from the provisions of the Act, the Fisheries Act 1908, or any regulations thereunder (except in so far as authorised thereby), and in any case where an ambiguity or inconsistency arises the provisions of the enactment or regulation, as the case may be, shall prevail over the provisions of the licence.
+
+<a id="LMS994045"></a>
 
 #### 5 Limitations on taking or receiving rock oysters
 
@@ -995,6 +1013,8 @@ Subject to any other enactment or regulation to the contrary, every person, whet
 
 - (a) picks any rock oyster; or
 - (b) receives into his possession any rock oyster which he knows has been unlawfully picked or removed as aforesaid.
+
+<a id="LMS994046"></a>
 
 #### 6 Applications for licences
 
@@ -1012,11 +1032,15 @@ provided that a lessee may not apply for an employee’s licence if the employee
 
 (3) The Secretary may require an applicant to give such additional relevant information as may be necessary to determine the application, and, until that information has been supplied, the Secretary shall be under no obligation to proceed with the determination.
 
+<a id="LMS994048"></a>
+
 #### 7 False representation
 
 (1) Every person commits an offence against this Part who, by means of any false pretence, induces or attempts to induce the Secretary to issue a licence to him or to an employee.
 
 (2) For the purposes of this regulation, the term **false pretence** shall have the same meaning as defined in section 245 of the Crimes Act 1961.
+
+<a id="LMS994049"></a>
 
 #### 8 Fees
 
@@ -1028,6 +1052,8 @@ The fee payable on application for a licence shall be in accordance with the fol
 | (b) | an employee’s licence— |  |  |  |
 |  | for each licence | 1 | 0 | 0 |
 | (c) | for any duplicate licence issued in lieu of a licence lost, destroyed, or defaced | 0 | 10 | 0 |
+
+<a id="LMS994050"></a>
 
 #### 9 Form of licence
 
@@ -1048,6 +1074,8 @@ The fee payable on application for a licence shall be in accordance with the fol
 
 (2) Every licence shall have endorsed thereon such terms and conditions additional to those expressed or implied in these regulations as the Secretary may determine as applicable in any particular case.
 
+<a id="LMS994051"></a>
+
 #### 10 Grant of licences
 
 (1) The Secretary may grant, or refuse to grant a licence, or grant a licence on such conditions as may be authorised by these regulations, and, on granting a licence, shall designate the area or areas from which rock oysters may be picked.
@@ -1057,6 +1085,8 @@ The fee payable on application for a licence shall be in accordance with the fol
 (3) No licence authorising the picking of less than 100 lots during the period for which it is issued may be granted.
 
 (4) Any person whose application for a licence has been declined may appeal to the Minister, who shall forthwith determine the appeal after consideration of the issues. The appellant shall submit his case in writing to the Minister. The decision of the Minister shall be final.
+
+<a id="LMS994052"></a>
 
 #### 11 Conditions of licences
 
@@ -1086,6 +1116,8 @@ provided that the Secretary may authorise, under such conditions as he may deter
 
 (6) The provisions of this regulation shall not in any way be limited by anything in regulation 30 of the principal regulations.
 
+<a id="LMS994053"></a>
+
 #### 12 Validity of licences
 
 (1) No lessee’s permit shall become valid until the lessee to whom it has been issued has signed his name, written in his usual handwriting in the place provided for that purpose.
@@ -1102,9 +1134,13 @@ provided that the Secretary may authorise, under such conditions as he may deter
 
 (7) It shall be the responsibility of a lessee, on whose application a licence has been issued, to surrender forthwith that licence to the Secretary, or to the supervising fishery officer named therein, as soon as it has expired or has been lawfully cancelled, whichever first occurs.
 
+<a id="LMS994054"></a>
+
 #### 13 Offence to use expired or cancelled licences
 
 Every lessee or lessee’s employee commits an offence against these regulations if, with intent to deceive, he uses or attempts to use as valid any licence which has expired, or has been cancelled, or is otherwise invalid.
+
+<a id="LMS994055"></a>
 
 #### 14 Obligations of lessees to notify the Secretary, etc, of employee ceasing to be employed by him
 
@@ -1114,13 +1150,19 @@ Every lessee or lessee’s employee commits an offence against these regulations
 
 (3) An employee’s licence shall be deemed to be cancelled as soon as the employee named therein ceases to be employed by the lessee.
 
+<a id="LMS994056"></a>
+
 #### 15 Licence not to confer right of entry
 
 A licence shall not be deemed to confer a right of entry on any land without the consent of the lawful occupier thereof.
 
+<a id="LMS994057"></a>
+
 #### 16 Defacing of licences
 
 Every person who, with intent to deceive, alters or obliterates any particulars endorsed on any licence, or who defaces a licence, commits an offence against these regulations.
+
+<a id="LMS994058"></a>
 
 #### 17 Licences not transferable
 
@@ -1133,6 +1175,8 @@ Every person who, with intent to deceive, alters or obliterates any particulars 
   - (i) he transfers any licence to any other person; or
   - (ii) he permits any other person to pick oysters pursuant to his licence; or
   - (iii) he facilitates or connives at the unlawful picking of oysters by giving his licence to another person.
+
+<a id="LMS994059"></a>
 
 #### 18 Licence to be produced
 
@@ -1153,6 +1197,8 @@ provided that no person shall be deemed to have committed an offence against par
 - (b) gives a false name or address; or
 - (c) gives a description of his place of residence that is illusory for the purpose of discovery.
 
+<a id="LMS994060"></a>
+
 #### 19 Modification of licences
 
 (1) The Secretary may at any time, for the purpose of preserving a bed or ensuring that a bed is not unduly depleted, amend, modify, extend, or cancel any of the conditions specified in a licence (not being any conditions expressed or implied by these regulations).
@@ -1160,6 +1206,8 @@ provided that no person shall be deemed to have committed an offence against par
 (2) No compensation shall be payable to a lessee by reason of the exercise of the powers of the Secretary under this regulation, provided the powers are exercised reasonably, having regard to all the circumstances of the case.
 
 (3) The Secretary shall notify the lessee in writing of the amendment to, or modification, extension, or cancellation of, any conditions of a licence and that amendment, modification, extension, or cancellation as the case may be shall be deemed to be incorporated in the licence as from the date of notification, or the date when the notification would be received in the ordinary course of post.
+
+<a id="LMS994061"></a>
 
 #### 20 Cancellation of licences
 
@@ -1174,6 +1222,8 @@ provided that no person shall be deemed to have committed an offence against par
 (3) No licence holder whose licence has been cancelled by virtue of paragraph (b) of subclause (1) shall be eligible for a further licence until the expiry of 1 year from the date of conviction:
 
 provided that in no such case shall a new licence be granted unless the approval of the Minister has been first obtained.
+
+<a id="LMS994062"></a>
 
 #### 21 Duties of licence holders
 
@@ -1190,6 +1240,8 @@ provided that in no such case shall a new licence be granted unless the approval
 
 (3) Every licence holder commits an offence if he knowingly picks or receives any rock oyster into his possession in contravention of subclause (2).
 
+<a id="LMS994063"></a>
+
 #### 22 Rock oysters not to be removed except under supervision
 
 (1) No licence holder, and no person acting under the direction of the lessee, shall remove any rock oysters from the vicinity of the area from which they were picked until he has been authorised to do so by the supervising fishery officer.
@@ -1200,9 +1252,13 @@ provided that in no such case shall a new licence be granted unless the approval
 
 (4) The Secretary may from time to time appoint a person other than the fishery officer named in the licence to supervise the removal of rock oysters as aforesaid and the provisions of this regulation shall apply as if that person were a supervising fishery officer.
 
+<a id="LMS994064"></a>
+
 #### 23 Ownership of rock oysters
 
 All rock oysters picked pursuant to a licence shall be deemed to be the property of, and in the possession of, the lessee in respect of whose lease the licence has been granted.
+
+<a id="LMS994065"></a>
 
 #### 24 Seizure of rock oysters
 
@@ -1217,11 +1273,15 @@ provided that, if it is proved that the rock oysters were lawfully picked, he sh
 - (a) on conviction of the person for any such offence the property shall be deemed to be forfeited to Her Majesty the Queen to be disposed of in such manner as the Minister directs:
 - (b) if in any such proceedings the charge is dismissed, or if no such proceedings are commenced within 6 months after the seizure, the property shall be returned to the person last in possession thereof.
 
+<a id="LMS994066"></a>
+
 #### 25 Offences and penalty
 
 (1) Every person commits an offence who does any act in contravention of or fails to comply with any provision of this Part.
 
 (2) Every person who commits an offence against these regulations is liable on summary conviction to a fine not exceeding £250, which shall be in addition and without prejudice to any other liability by way of cancellation of his licence under regulation 20 and forfeiture of any property under regulation 24.
+
+<a id="LMS994067"></a>
 
 #### 26 Service of notices
 
@@ -1239,46 +1299,21 @@ Date of notification in *Gazette*: 18 August 1966.
 
 ### 1 General
 
-This is a reprint of the Rock Oyster Farming Regulations 1964. The reprint incorporates all the amendments to the Act as at 25 July 1975, as specified in the list of amendments at the end of these notes.
+This is a consolidation of the Rock Oyster Farming Regulations 1964 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+### 3 Editorial and format changes
 
-### 3 How reprints are prepared
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+### 4 Amendments incorporated in this consolidation
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109): [section 7](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324755)
 
 Rock Oyster Farming Regulations 1964, Amendment No 2 (SR 1975/192)
 
