@@ -9,7 +9,7 @@ assent: "1998-06-03"
 
 # Naval and Victualling Stores Act Repeal Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/55/en/1998-06-03A/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/55/en/1998-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 June 1998
 
@@ -29,6 +29,6 @@ This Act may be cited as the Naval and Victualling Stores Act Repeal Act 1998.
 
 (1) The Naval and Victualling Stores Act 1908 is repealed.
 
-(2) The First Schedule of the Defence Act 1990 is consequentially amended by repealing the item relating to section 10 of the Naval and Victualling Stores Act 1908.
+(2) [Schedule 1](../1990/28-defence-act-1990.md#DLM206947) of the Defence Act 1990 is consequentially amended by repealing the item relating to section 10 of the Naval and Victualling Stores Act 1908.
 
-This Act is administered in the New Zealand Defence Force.
+This Act is administered by the New Zealand Defence Force.
