@@ -10,9 +10,9 @@ gazetted: "1987-07-28"
 
 # Labour Relations Regulations 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/226/en/1990-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/226/en/1991-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 October 1990
+**Version as at:** 15 May 1991
 
 Paul Reeves, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Labour Relations Regulations 1987: revoked, on 15 May 1991, pursuant to section 174 of the Employment Contracts Act 1991 (1991 No 22).
+
+</details>
 
 Pursuant to the Labour Relations Act 1987, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -1757,7 +1763,7 @@ Date of notification in *Gazette*: 28 July 1987.
 
 ### 1 General
 
-This is a reprint of the Labour Relations Regulations 1987. The reprint incorporates all the amendments to the regulations as at 19 October 1990, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Labour Relations Regulations 1987. The reprint incorporates all the amendments to the regulations as at 15 May 1991, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1797,6 +1803,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Employment Contracts Act 1991 (1991 No 22): [section 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/22-employment-contracts-act-1991.md)
 
 Labour Relations Regulations 1987, Amendment No 1 (SR 1990/294)
 
