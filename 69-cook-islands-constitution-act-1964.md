@@ -2,20 +2,28 @@
 title: "Cook Islands Constitution Act 1964"
 work: "act/public/1964/69"
 number: "1964 No 69"
-assent: "1964-11-17"
+assent: "1964-11-16"
 ---
 
 <a id="DLM354068"></a>
 
 # Cook Islands Constitution Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/69-cook-islands-constitution-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/69-cook-islands-constitution-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/69-cook-islands-constitution-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/69/en/1964-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/69-cook-islands-constitution-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/69-cook-islands-constitution-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/69-cook-islands-constitution-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/69/en/1965-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 August 1965
 
 **Assent:** 17 November 1964
 
-An Act to make provision for self government by the people of the Cook Islands (other than Niue) and to provide a constitution for those islands
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
+
+An Act to make provision for self government by the people of the Cook Islands (other than Niue) and to provide a constitution for those islands
 
 <a id="DLM354073"></a>
 
@@ -23,7 +31,14 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Cook Islands Constitution Act 1964.
 
-(2) Subject to the provisions of Article 79 of the Constitution, this Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General, by Proclamation, being a date later than the date on which the first meeting of the Legislative Assembly of the Cook Islands is held after the first general election of the Assembly held after the passing of this Act.
+(2) This Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General, by Proclamation, being a date later than the date on which the first meeting of the Legislative Assembly of the Cook Islands is held after the first general election of the Assembly held after the passing of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, at 10.30 pm on 4 August 1965, by the Cook Islands Constitution Act Commencement Order 1965 (SR 1965/128).
+- Section 1(2): amended, on 4 August 1965, by section 2(2) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354075"></a>
 
@@ -31,9 +46,9 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act—
 
-“The Constitution” means the Constitution of the Cook Islands, as set out in the Schedule to this Act:
+**the Constitution** means the Constitution of the Cook Islands, as set out in the [Schedule](#DLM354084)
 
-“The Cook Islands” has the same meaning as in the Constitution.
+**the Cook Islands** has the same meaning as in the Constitution.
 
 (2) This Act shall be in force in the Cook Islands and, unless the context otherwise requires, shall apply to the Cook Islands only and not to New Zealand.
 
@@ -47,7 +62,7 @@ The Cook Islands shall be self-governing.
 
 #### 4 Constitution of the Cook Islands
 
-The Constitution set out in the Schedule to this Act shall be the Constitution of the Cook Islands, and shall be the supreme law of the Cook Islands.
+The Constitution set out in the [Schedule](#DLM354084) shall be the Constitution of the Cook Islands, and shall be the supreme law of the Cook Islands.
 
 <a id="DLM354082"></a>
 
@@ -81,8 +96,6 @@ Nothing in this Act or in the Constitution shall affect the status of any person
 
 “The Cook Islands” means all islands in the South Pacific Ocean lying between the 8th and 23rd degrees of south latitude and the 156th and 167th degrees of longitude west of Greenwich; and each island of the Cook Islands shall be deemed to include all smaller islands lying within ten miles of the coasts thereof:
 
-“Council of State” means the Council of State of the Cook Islands:
-
 “Enactment” means any Act of the Legislative Assembly of the Cook Islands, any Ordinance, any Act of Parliament of New Zealand in force in the Cook Islands, and any Proclamation, order, regulation, or rule, or any Island Council Ordinance or bylaw:
 
 “Executive Council” means the Executive Council of the Cook Islands established under this Constitution:
@@ -103,7 +116,9 @@ Nothing in this Act or in the Constitution shall affect the status of any person
 
 “Minister” means a Minister of the Government of the Cook Islands; and includes the Premier:
 
-“New Zealand” means New Zealand exclusive of the Cook Islands: “Ordinance” means an Ordinance of the Legislative Assembly of the Cook Islands made before Constitution Day and continuing in force on and after Constitution Day:
+“New Zealand” means New Zealand exclusive of the Cook Islands:
+
+“Ordinance” means an Ordinance of the Legislative Assembly of the Cook Islands made before Constitution Day and continuing in force on and after Constitution Day:
 
 “Premier” means the Premier of the Cook Islands.
 
@@ -111,9 +126,15 @@ Nothing in this Act or in the Constitution shall affect the status of any person
 
 (3) Where in this Constitution reference is made to the functions of any office, that reference shall, unless the context otherwise requires, be construed as a reference to the functions of that office and to any powers and authorities that may lawfully be exercised by, and any duties that may be required to be performed by, the holder of that office.
 
-<a id="LMS1120653"></a>
+<details><summary>Amendment history</summary>
 
-## Part I The Government of the Cook Islands
+- Schedule Article 1(1) **Council of State**: repealed, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354226"></a>
+
+### Part I The Government of the Cook Islands
 
 <a id="DLM354227"></a>
 
@@ -121,113 +142,228 @@ Nothing in this Act or in the Constitution shall affect the status of any person
 
 Her Majesty the Queen in right of New Zealand shall be the Head of State of the Cook Islands.
 
+<a id="DLM4215187"></a>
+
+##### *The High Commissioner of the Cook Islands*
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
 <a id="DLM354229"></a>
 
 #### 3 High Commissioner of the Cook Islands
 
-(1) There shall be a High Commissioner of the Cook Islands, who shall be a member of the Council of State, and shall also be the representative of the Government of New Zealand in the Cook Islands.
+(1) There shall be a High Commissioner of the Cook Islands, who shall be the representative of Her Majesty the Queen in the Cook Islands, and shall also be the representative of the Government of New Zealand in the Cook Islands.
 
 (2) The High Commissioner shall be appointed by the Governor-General on the recommendation of the Minister of the Government of New Zealand who is responsible for matters relating to the Cook Islands, made after consultation by that Minister with the Premier of the Cook Islands.
 
-<a id="LMS1120645"></a>
+<details><summary>Amendment history</summary>
 
-#### 4 Council of State of the Cook Islands
+- Schedule Article 3: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-(1) There shall be a Council of State of the Cook Islands.
+</details>
 
-(2) The Council of State shall comprise—
+<a id="DLM354230"></a>
 
-- (a) The High Commissioner:
-- (b) One Ariki from the Island of Rarotonga:
-- (c) One Ariki from the Cook Islands other than Rarotonga.
+#### 4 Oath of office
 
-(3) The members of the Council of State shall jointly be the representatives of Her Majesty the Queen in the Cook Islands.
+The High Commissioner shall, before assuming the functions of his office, take and subscribe before the Chief Judge of the High Court the following oath:
 
-(4) The Council of State shall have such functions as are conferred on it by law.
+I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[*or* His\] Majesty \[*Specify the name of the reigning Sovereign, as thus*: Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs and successors, according to law, and that I will uphold the dignity of the office of High Commissioner of the Cook Islands, and will justly and faithfully carry out my duties in the administration of the Cook Islands in accordance with the Constitution and the law. So help me God.
 
-(5) The Ariki members of the Council of State shall be appointed by the Governor-General on the recommendation of the Minister of the Government of New Zealand who is responsible for matters relating to the Cook Islands, made on the nomination of the Arikis of the Cook Islands as follows:
+<details><summary>Amendment history</summary>
 
-- (a) The Minister shall recommend for appointment as a member of the Council of State the Ariki from the Island of Rarotonga who is nominated for appointment by a majority of the Arikis for the time being of the Island of Rarotonga:
-- (b) The Minister shall recommend for appointment as a member of the Council of State the Ariki from the Cook Islands other than Rarotonga who is nominated for appointment by a majority of the Arikis for the time being of the Cook Islands other than Rarotonga.
+- Schedule Article 4: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-(6) The Ariki members of the Council of State, unless they sooner vacate office pursuant to the provisions of any law for the time being in force, shall hold office for a period of four years, and shall be eligible for reappointment.
+</details>
 
-(7) No Ariki shall be eligible for appointment as a member of the Council of State unless he is eligible for election as a member of the Legislative Assembly of the Cook Islands, and no Ariki shall take part in any nomination of any Ariki for appointment as a member of the Council of State unless he is entitled to vote at an election of the Assembly.
+<a id="DLM354231"></a>
 
-(8) Subject to the provisions of this Article, the manner in which Arikis are to be nominated for appointment as members of the Council of State, the conditions on which they hold office, and their salaries shall be as prescribed by enactment.
+#### 5 High Commissioner to act on advice
 
-(9) The salaries of the Ariki members of the Council of State shall be charged on the Cook Islands Government Account, and shall not be diminished during their term of office except as part of a general reduction of salaries applied proportionately to all persons whose salaries are determined by enactment.
+(1) Except as otherwise provided in this Constitution, the High Commissioner in the performance of his functions as the representative of Her Majesty the Queen shall act on the advice of Cabinet, the Premier, or the appropriate Minister, as the case may be.
 
-(10) If any vacancy occurs in the office of an Ariki member of the Council of State, the vacancy shall be filled in the same manner as an appointment to that office, and the appointee shall hold office for the unexpired portion of the term of office of his predecessor.
+(2) If the Cabinet, the Premier, or an appropriate Minister tenders advice to the High Commissioner as to the performance of any function as the representative of Her Majesty the Queen, and if the High Commissioner does not, within fourteen days after the date on which the tendering of that advice comes to his notice, accept that advice or take some other action in relation thereto which he is entitled to take under the provisions of this Constitution or of any other law, the High Commissioner shall be deemed to have accepted that advice; and an instrument under the hand of the Secretary to the Cabinet, acting on the instruction of the Premier, to that effect shall operate as to the performance of the function concerned in accordance with that advice.
 
-<a id="LMS1120646"></a>
+<details><summary>Amendment history</summary>
 
-#### 5 Procedure of Council of State
+- Schedule Article 5: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-(1) Any decision of the Council of State shall be taken at a meeting of the Council of State summoned by any member of the Council of State.
+</details>
 
-(2) No decision shall be taken at any meeting of the Council of State, and no act shall be done by or before the Council of State, unless the High Commissioner and at least one other member are present.
+<a id="DLM354232"></a>
 
-(3) The High Commissioner shall preside at all meetings of the Council of State.
-
-(4) Decisions taken at any meeting of the Council of State shall require the affirmative vote of at least two members of the Council of State, one of whom shall be the High Commissioner, and shall be authenticated by an instrument under the hand of the High Commissioner and at least one other member of the Council of State.
-
-(5) Subject to the provisions of this Article, the Council of State shall determine its own procedure.
-
-<a id="LMS1120647"></a>
-
-#### 6 Oath of office
-
-The members of the Council of State, before assuming the functions of their office, shall take and subscribe before the Chief Judge of the High Court the following oath:
-
-- I, \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[*or* His\] Majesty \[*Specify the name of the reigning Sovereign, as thus:* Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs and successors, according to law, and that I will uphold the dignity of the office of member of the Council of State of the Cook Islands *(Add in the case of the High Commissioner* and of High Commissioner of the Cook Islands), and will justly and faithfully carry out my duties in the administration of the Cook Islands in accordance with the Constitution and the law. So help me God.
-
-<a id="LMS1120648"></a>
-
-#### 7 Council of State to act on advice
-
-(1) Except as otherwise provided in this Constitution, the Council of State shall act on the advice of Cabinet, the Premier, or the appropriate Minister, as the case may be.
-
-(2) If the Cabinet, the Premier, or an appropriate Minister tenders advice to the Council of State, and if the Council of State does not, within fourteen days after the date on which the tendering of that advice comes to the notice of the Council of State, accept that advice or take some other action in relation thereto which the Council of State is entitled to take under the provisions of this Constitution or of any other law, the Council of State shall be deemed to have accepted that advice; and an instrument under the hand of the Secretary to the Cabinet, acting on the instruction of the Premier, to that effect shall operate as to the performance of the function concerned in accordance with that advice.
-
-(3) For the purposes of this Article, advice tendered to the Council of State shall be deemed to have come to the notice of the Council of State on the date on which notice in writing of that advice is given to the Secretary to the Council of State.
-
-<a id="LMS1120649"></a>
-
-#### 8 Information to Council of State
+#### 6 Information to High Commissioner
 
 It shall be the duty of the Premier—
 
-- (a) To arrange for the circulation to the Council of State of copies of the agenda and minutes of Cabinet and of all other papers laid before Cabinet at the time when they are circulated to Ministers; and
-- (b) To furnish such information relating to the affairs of the Cook Islands and proposals for legislation as the Council of State may call for.
+- (a) To arrange for the circulation to the High Commissioner of copies of the agenda and minutes of Cabinet and of all other papers laid before Cabinet at the time when they are circulated to Ministers; and
+- (b) To furnish such information relating to the affairs of the Cook Islands and proposals for legislation as the High Commissioner may call for.
 
-<a id="LMS1120650"></a>
+<details><summary>Amendment history</summary>
 
-#### 9 Deputy of the High Commissioner
+- Schedule Article 6: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354233"></a>
+
+#### 7 Deputy of the High Commissioner
 
 (1) A Deputy of the High Commissioner may from time to time be appointed by the Governor-General on the recommendation of the Minister of the Government of New Zealand who is responsible for matters relating to the Cook Islands, made after consultation by that Minister with the Premier of the Cook Islands.
 
-(2) Whenever the office of the High Commissioner is vacant or the holder of that office is absent from the Cook Islands or is for any reason unable to perform any functions conferred on him by law, those functions shall be performed by the Deputy of the High Commissioner or, if no person is for the time being appointed as the Deputy of the High Commissioner or if the person so appointed is for any reason unable to act, those functions shall be performed by the Chief Judge of the High Court, or, if the Chief Judge is also for any reason unable to act, those functions shall be performed by such person as the High Commissioner appoints from time to time.
+(2) Whenever the office of the High Commissioner is vacant or the holder of that office is absent from the Cook Islands or is for any reason unable to perform any functions conferred on him by law, those functions shall be performed by the Deputy of the High Commissioner, or, if no person is for the time being appointed as the Deputy of the High Commissioner or if the person so appointed is for any reason unable to act, those functions shall be performed by the Chief Judge of the High Court, or, if the Chief Judge is also for any reason unable to act, those functions shall be performed by such person as the High Commissioner appoints from time to time.
 
-(3) No act done by the Deputy of the High Commissioner or by the Chief Judge of the High Court or by any person appointed as aforesaid in the performance of any function of the High Commissioner shall be questioned or invalidated on the ground that the occasion therefor had not arisen or had ceased.
+(3) Nothing in this Article shall preclude the High Commissioner from performing at any time when he is absent from the Cook Islands any of the functions conferred on him by law.
 
-<a id="LMS1120651"></a>
+(4) No act done by the Deputy of the High Commissioner or by the Chief Judge of the High Court or by any person appointed as aforesaid in the performance of any function of the High Commissioner shall be questioned or invalidated on the ground that the occasion therefor has not arisen or had ceased.
 
-#### 10 Deputy of Ariki member of Council of State
+<details><summary>Amendment history</summary>
 
-(1) Whenever by reason of death or incapacity or absence from Rarotonga no Ariki member of the Council of State is available to act as such in Rarotonga, the High Commissioner, acting on the recommendation of a majority for the time being of the Arikis of Rarotonga, may appoint one of those Arikis to act as a member of the Council of State until an Ariki member appointed pursuant to Article 4 hereof is available to act as such in Rarotonga.
+- Schedule Article 7: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-(2) No act done by any Ariki appointed under the provisions of this Article in the performance of any function as a member of the Council of State shall be questioned or invalidated on the ground that the occasion therefor had not arisen or had ceased.
+</details>
 
-<a id="LMS1120652"></a>
+<a id="DLM4215188"></a>
 
-#### 11 Secretary to the Council of State
+##### *The House of Arikis of the Cook Islands*
 
-There shall be a Secretary to the Council of State.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1120657"></a>
+- Heading: inserted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-## Part II The Executive Government of the Cook Islands
+</details>
+
+<a id="DLM354235"></a>
+
+#### 8 The House of Arikis of the Cook Islands
+
+(1) There shall be a House of Arikis of the Cook Islands (hereinafter referred to as the House of Arikis).
+
+(2) The House of Arikis shall comprise the following members:
+
+- (a) One Ariki representing the Island of Aitutaki and the Island of Manuae:
+- (b) One Ariki representing the Island of Atiu:
+- (c) One Ariki representing the Island of Mangaia:
+- (d) One Ariki representing the Island of Manihiki and the Island of Rakahanga:
+
+  Provided that provision may be made by law for the appointment of one Ariki representing the Island of Manihiki and one Ariki representing the Island of Rakahanga:
+
+- (e) One Ariki representing the Island of Mauke:
+- (f) One Ariki representing the Island of Mitiaro:
+- (g) One Ariki representing the Island of Penrhyn:
+- (h) One Ariki representing the Island of Pukapuka and the Island of Nassau:
+- (i) Such number of Arikis representing the Island of Rarotonga and the Island of Palmerston, being not more than six, as is prescribed by law.
+
+(3) Subject to the provisions of this Article, the members of the House of Arikis shall be appointed by the High Commissioner.
+
+(4) If there is for the time being only one Ariki for any of the islands or groups of islands specified in paragraphs (a) to (h) of subclause (2) of this Article, that Ariki shall be appointed to be a member of the House of Arikis as representing that island or group; but, if there are two or more Arikis for any such island or group, the High Commissioner shall appoint the Ariki for that island or group who is nominated for appointment in the manner prescribed by law.
+
+(5) If there are for the time being not more than the number of Arikis prescribed by law to be appointed as representing the group of islands comprising the Islands of Rarotonga and Palmerston, those Arikis shall be appointed to be members of the House of Arikis as representing that group; but, if there are more than the number so prescribed, the High Commissioner shall appoint the Arikis for that group who are nominated for appointment in the manner prescribed by law.
+
+(6) Subject to the provisions of this Article, the qualifications of Arikis, the qualifications and disqualification of members of the House of Arikis, and the terms and conditions of their membership shall be as prescribed by law.
+
+(7) If any vacancy occurs in the office of a member of the House of Arikis, the vacancy shall be filled in the same manner as an appointment to that office, and the appointee shall hold office for the unexpired portion of the term of office of his predecessor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 8: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354236"></a>
+
+#### 9 Functions of House of Arikis
+
+The House of Arikis shall have the following functions:
+
+- (a) It shall consider such matters relative to the welfare of the people of the Cook Islands as may be submitted to it by the Legislative Assembly for its consideration, and it shall express its opinion and make recommendations thereon to the Legislative Assembly; and
+- (b) It shall have such other functions as may be prescribed by law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 9: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354237"></a>
+
+#### 10 Members to take Oath of Allegiance
+
+Except for the purpose of enabling this Article to be complied with, no member of the House of Arikis shall be permitted to sit or vote therein until he has taken and subscribed the following oath before the High Commissioner, namely:
+
+I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[*or* His\] Majesty \[*Specify the name of the reigning Sovereign, as thus*: Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs and successors, according to law, and that I will justly and faithfully carry out my duties as a member of the House of Arikis of the Cook Islands. So help me God.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 10: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354238"></a>
+
+#### 11 Attendance of Premier and other persons at House of Arikis
+
+(1) The Premier may, at any time, attend and address the House of Arikis.
+
+(2) A Minister or a person appointed in that behalf by a Minister may attend the proceedings of the House of Arikis when any matter for which the Minister is responsible is under consideration by the House.
+
+(3) The presiding member of the House of Arikis, when in his opinion any matter before the House makes it desirable, may invite any member of the Legislative Assembly to attend meetings of the House relating to that matter.
+
+(4) A person attending the proceedings of the House of Arikis by virtue of the provisions of subclause (2) or subclause (3) of this Article shall be entitled to take part in the proceedings of the House relating to the matter for which the Minister has responsibility or in respect of which he was invited to attend, as the case may be, is if he were a member of the House:
+
+Provided that he shall not be entitled to vote in the House or any of its committees.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 11: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354239"></a>
+
+#### 11A Procedure
+
+(1) The House of Arikis shall be presided over by one of its members, who shall be elected by the members of the House in the manner prescribed by law and shall hold office for such period and subject to such conditions as may be prescribed by law.
+
+(2) The House of Arikis shall meet in Rarotonga at such times as may be prescribed by law:
+
+Provided that the House of Arikis shall meet at least once in every period of twelve months.
+
+(3) Meetings of the House of Arikis shall be summoned by the High Commissioner, acting on the advice of the Premier.
+
+(4) No business shall be transacted at any meeting of the House of Arikis if the number of members present is less than eight.
+
+(5) Subject to the provisions of this Constitution and to the provisions of any law, the House of Arikis may from time to time make, amend, and repeal Standing Orders for the regulation and orderly conduct of its proceedings and the despatch of business.
+
+(6) Subject to the provisions of this Article and to the provisions of any law, the House of Arikis shall determine its own procedure.
+
+(7) The House of Arikis shall not be disqualified for the transaction of business by reason of any vacancy among its members, and any proceedings therein shall be valid notwithstanding that some person who was not entitled to do so sat or voted in the House or otherwise took part in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 11A: inserted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354240"></a>
+
+#### 11B Privileges of House of Arikis and its members
+
+Provision may be made by law for the application to the House of Arikis, its members and officers, persons entitled to speak therein, and persons publishing by or under the authority of the House any report, paper, vote, or proceeding of any of the provisions of any law for the time being in force relating to the privileges and immunities of the Legislative Assembly, its members and officers, persons entitled to speak therein, and persons publishing by or under the authority of the Assembly any report, paper, vote, or proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 11B: inserted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354241"></a>
+
+### Part II The Executive Government of the Cook Islands
 
 <a id="DLM354242"></a>
 
@@ -235,27 +371,36 @@ There shall be a Secretary to the Council of State.
 
 (1) The executive authority of the Cook Islands shall be vested in Her Majesty the Queen in right of New Zealand.
 
-(2) Subject to the provisions of this Constitution, the executive authority of the Cook Islands may be exercised on behalf of Her Majesty by the Council of State, either directly or through officers subordinate to the Council of State.
+(2) Subject to the provisions of this Constitution, the executive authority of the Cook Islands may be exercised on behalf of Her Majesty by the High Commissioner, either directly or through officers subordinate to him.
 
-(3) Nothing in this Article shall prevent the Legislative Assembly from conferring functions on persons or authorities other than the Council of State.
+(3) Nothing in this Article shall prevent the Legislative Assembly from conferring functions on persons or authorities other than the High Commissioner.
 
-### Cabinet
+<details><summary>Amendment history</summary>
+
+- Schedule Article 12(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 12(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM4215189"></a>
+
+##### *Cabinet*
 
 <a id="DLM354244"></a>
 
 #### 13 Cabinet
 
-(1) There shall be a Cabinet of Ministers, comprising the Premier of the Cook Islands (who shall preside over Cabinet) and four other Ministers, which shall have the general direction and control of the executive government of the Cook Islands, and shall be collectively responsible therefor to the Legislative Assembly.
+(1) There shall be a Cabinet of Ministers, comprising the Premier of the Cook Islands (who shall preside over Cabinet) and not fewer than three nor more than five other Ministers, which shall have the general direction and control of the executive government of the Cook Islands, and shall be collectively responsible therefor to the Legislative Assembly.
 
 (2) The Premier shall be appointed as follows:
 
-- (a) If the appointment is to be made while the Legislative Assembly is in session, the Council of State shall appoint as Premier a member of the Assembly who commands the confidence of a majority of the members of the Assembly:
-- (b) If the appointment is to be made while the Legislative Assembly is not in session, the Council of State shall appoint as Premier a member of the Assembly who in the opinion of the Council of State, acting in its discretion, is likely to command the confidence of a majority of the members of the Assembly:
-- (c) If the appointment is to be made after a dissolution of the Legislative Assembly and before the holding of the general election of the Assembly following that dissolution, the Council of State shall appoint as Premier a person who was a member of the Assembly immediately before that dissolution and who in the opinion of the Council of State, acting in its discretion, is likely to command the confidence of a majority of the persons who were members of the Assembly immediately before that dissolution:
+- (a) If the appointment is to be made while the Legislative Assembly is in session, the High Commissioner shall appoint as Premier a member of the Assembly who commands the confidence of a majority of the members of the Assembly:
+- (b) If the appointment is to be made while the Legislative Assembly is not in session, the High Commissioner shall appoint as Premier a member of the Assembly who in the opinion of the High Commissioner, acting in his discretion, is likely to command the confidence of a majority of the members of the Assembly:
+- (c) If the appointment is to be made after a dissolution of the Legislative Assembly and before the holding of the general election of the Assembly following that dissolution, the High Commissioner shall appoint as Premier a person who was a member of the Assembly immediately before that dissolution and who in the opinion of the High Commissioner, acting in his discretion, is likely to command the confidence of a majority of the persons who were members of the Assembly immediately before that dissolution:
 
-  Provided that where the Legislative Assembly has been dissolved pursuant to subclause (2) of Article 37 hereof, the Council of State shall appoint as Premier a person who was a member of the Assembly immediately before that dissolution and who in the opinion of the Council of State, acting in its discretion, is capable of performing the functions of the Premier.
+  Provided that where the Legislative Assembly has been dissolved pursuant to subclause (2) of Article 37 hereof, the High Commissioner shall appoint as Premier a person who was a member of the Assembly immediately before that dissolution and who in the opinion of the High Commissioner, acting in his discretion, is capable of performing the functions of the Premier.
 
-(3) The Ministers other than the Premier shall be appointed by the Council of State on the advice of the Premier. No person shall be so appointed unless—
+(3) The Ministers other than the Premier shall be appointed by the High Commissioner on the advice of the Premier. No person shall be so appointed unless—
 
 - (a) He is a member of the Legislative Assembly; or
 - (b) If the appointment is to be made after a dissolution of the Legislative Assembly and before the holding of the general election of the Assembly following that dissolution, he was a member of the Assembly immediately before that dissolution; or
@@ -265,49 +410,83 @@ There shall be a Secretary to the Council of State.
 
 (5) If any employee of the Cook Islands Public Service is appointed to be a Minister, he shall forthwith be deemed to have vacated his office as an employee of that Service.
 
+<details><summary>Amendment history</summary>
+
+- Schedule Article 13(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 13(2)(a): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 13(2)(b): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 13(2)(c): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 13(2)(c) proviso: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 13(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
 <a id="DLM354245"></a>
 
 #### 14 Duration of office of members of Cabinet
 
-(1) The appointment of the Premier who is in office immediately before the date of the holding of a general election of the Legislative Assembly may be terminated by the Council of State, acting in its discretion, after the date of the holding of that election and before the date of the commencement of the first session of the Assembly following that election.
+(1) The appointment of the Premier who is in office immediately before the date of the holding of a general election of the Legislative Assembly may be terminated by the High Commissioner, acting in his discretion, after the date of the holding of that election and before the date of the commencement of the first session of the Assembly following that election.
 
-(2) The appointment of the Premier who is in office at the commencement of the first session of the Legislative Assembly following a general election thereof shall be terminated by the Council of State on the seventh day of that session if the Premier has not sooner resigned.
+(2) The appointment of the Premier who is in office at the commencement of the first session of the Legislative Assembly following a general election thereof shall be terminated by the High Commissioner on the seventh day of that session if the Premier has not sooner resigned.
 
-(3) The appointment of the Premier shall also be terminated by the Council of State—
+(3) The appointment of the Premier shall also be terminated by the High Commissioner—
 
 - (a) If the Premier ceases to be a member of the Legislative Assembly for any reason other than the dissolution of the Assembly; or
 - (b) If the Legislative Assembly passes a motion in express words of no confidence in Cabinet or if Cabinet is defeated on any question or issue which the Premier has declared to be a question or issue of confidence:
 
-  Provided that, if after the passing of such a motion or after that defeat the Premier so requests, the Council of State, acting in its discretion, may dissolve the Legislative Assembly instead of terminating the appointment of the Premier; or
+  Provided that, if after the passing of such a motion or after that defeat the Premier so requests, the High Commissioner, acting in his discretion, may dissolve the Legislative Assembly instead of terminating the appointment of the Premier; or
 
-- (c) If the Premier resigns his office by writing under his hand addressed to the Council of State and delivered to the High Commissioner; or
-- (d) If the Premier is absent from the Cook Islands, otherwise than on official business, for a period of more than three months without written authority given by the Council of State, acting in its discretion.
+- (c) If the Premier resigns his office by writing under his hand delivered to the High Commissioner; or
+- (d) If the Premier is absent from the Cook Islands, otherwise than on official business, for a period of more than three months without written authority given by the High Commissioner, acting in his discretion.
 
 (4) The office of any other Minister shall become vacant—
 
 - (a) If the appointment of the Premier has been terminated under the provisions of subclause (1) or subclause (2) or subclause (3) of this Article; or
-- (b) If the appointment of the Minister to that office is revoked by the Council of State, acting on the advice of the Premier, by instrument under the Seal of the Cook Islands; or
+- (b) If the appointment of the Minister to that office is revoked by the High Commissioner, acting on the advice of the Premier, by instrument under the Seal of the Cook Islands; or
 - (c) If the Minister ceases to be a member of the Legislative Assembly for any reason other than the dissolution of the Assembly; or
-- (d) If the Minister resigns his office by writing under his hand addressed to the Council of State and delivered to the High Commissioner.
+- (d) If the Minister resigns his office by writing under his hand delivered to the High Commissioner.
 
-(5) Whenever, by reason of illness or of absence from the Cook Islands, the Premier is temporarily prevented from performing, in the Cook Islands, the functions of his office, the Council of State may, by instrument under the Seal of the Cook Islands, appoint another Minister to perform those functions until such time as the Premier is capable of again performing them or has vacated his office.
+(5) Whenever, by reason of illness or of absence from the Cook Islands, the Premier is temporarily prevented from performing, in the Cook Islands, the functions of his office, the High Commissioner may, by instrument under the Seal of the Cook Islands, appoint another Minister to perform those functions until such time as the Premier is capable of again performing them or has vacated his office.
 
-(6) The power conferred on the Council of State under the provisions of subclause (5) of this Article shall be exercised by the Council of State, acting in its discretion, if in its opinion it is impracticable to obtain the advice of the Premier by reason of the illness or absence of the Premier, and, in any other case, shall be exercised by the Council of State, acting on the advice of the Premier.
+(6) The power conferred on the High Commissioner under the provisions of subclause (5) of this Article shall be exercised by the High Commissioner, acting in his discretion, if in his opinion it is impracticable to obtain the advice of the Premier by reason of the illness or absence of the Premier, and, in any other case, shall be exercised by the High Commissioner, acting on the advice of the Premier.
 
-(7) The Council of State, acting on the advice of the Premier, may, by instrument under the Seal of the Cook Islands,—
+(7) The High Commissioner, acting on the advice of the Premier, may, by instrument under the Seal of the Cook Islands,—
 
 - (a) Declare a Minister to be by reason of illness temporarily incapable of performing his functions as a Minister; or
 - (b) Suspend a Minister during the period of any investigation or inquiry into the conduct of that Minister.
 
-(8) Any Minister in respect of whom action has been taken under the provisions of subclause (7) of this Article shall not perform any of the functions of his office or sit in or otherwise take part in the proceedings of Cabinet or of the Executive Council until the Council of State, acting on the advice of the Premier, has revoked the aforesaid instrument under the Seal of the Cook Islands.
+(8) Any Minister in respect of whom action has been taken under the provisions of subclause (7) of this Article shall not perform any of the functions of his office or sit in or otherwise take part in the proceedings of Cabinet or of the Executive Council until the High Commissioner, acting on the advice of the Premier, has revoked the aforesaid instrument under the Seal of the Cook Islands.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 14(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(3)(b) proviso: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(3)(c): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(3)(d): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(4)(b): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(4)(d): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(5): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(6): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(7): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 14(8): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354246"></a>
 
 #### 15 Official oath
 
-Every Minister shall, before assuming the functions of his office, take and subscribe before the Council of State, the following oath:
+Every Minister shall, before assuming the functions of his office, take and subscribe before the High Commissioner, the following oath:
 
-- I,  \_\_\_\_ , being chosen and accepted as Premier *(or* a, Minister) and member of Cabinet, swear by Almighty God that I will to the best of my judgment, at all times when thereto required, freely give my counsel and advice to the Council of State of the Cook Islands for the good management of the affairs of the Cook Islands, and that I will not directly or indirectly reveal such matters as shall be debated in Cabinet and committee and in Executive Council and committed to my secrecy, but that I will in all such things be a true and faithful Premier *(or* Minister). So help me God.
+I,  \_\_\_\_ , being chosen and accepted as Premier (*or* a Minister) and member of Cabinet, swear by Almighty God that I will to the best of my judgment, at all times when thereto required, freely give my counsel and advice to the High Commissioner of the Cook Islands for the good management of the affairs of the Cook Islands, and that I will not directly or indirectly reveal such matters as shall be debated in Cabinet and committee and in Executive Council and committed to my secrecy, but that I will in all such things be a true and faithful Premier (*or* Minister). So help me God.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 15: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354247"></a>
 
@@ -334,11 +513,18 @@ Cabinet shall be summoned only by the Premier or, in his absence, by such Minist
 
 (2) Cabinet shall not be disqualified for the transaction of business by reason of any vacancy in the number of its members, and any proceedings of Cabinet shall be valid notwithstanding that some person who was not entitled to do so sat or voted in Cabinet or otherwise took part in the proceedings.
 
-(3) It shall be the duty of the Premier, if the Council of State, acting in its discretion, so requires, to submit for the consideration of Cabinet any matter on which a decision has been taken by a Minister (including the Premier) but which has not been considered by Cabinet.
+(3) It shall be the duty of the Premier, if the High Commissioner, acting in his discretion, so requires, to submit for the consideration of Cabinet any matter on which a decision has been taken by a Minister (including the Premier) but which has not been considered by Cabinet.
 
-(4) A decision of Cabinet shall be recorded in minutes, which shall, under the hand of the Secretary to the Cabinet, be communicated to the Secretary to the Council of State within forty-eight hours of the making of the decision or, if the decision is one to which paragraph (c) of subclause (1) of Article 19 hereof applies, within twenty-four hours of the making of the decision.
+(4) A decision of Cabinet shall be recorded in minutes, which shall, under the hand of the Secretary to the Cabinet, be communicated to the High Commissioner within forty-eight hours of the making of the decision or, if the decision is one to which paragraph (c) of subclause (1) of Article 19 hereof applies, within twenty-four hours of the making of the decision.
 
 (5) A decision of Cabinet shall not take effect except under the provisions of Article 19 hereof.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 18(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 18(4): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354250"></a>
 
@@ -346,20 +532,27 @@ Cabinet shall be summoned only by the Premier or, in his absence, by such Minist
 
 (1) A decision of Cabinet shall take effect—
 
-- (a) On its approval by the Council of State, acting in its discretion; or
+- (a) On its approval by the High Commissioner, acting in his discretion; or
 - (b) On the expiry of four days after the date of the decision, unless a meeting of the Executive Council is sooner held under the provisions of Article 25 hereof; or
 - (c) If the issue involved in the decision is, in the opinion of Cabinet, of extreme urgency, on the expiry of two days after the date of the decision, unless a meeting of the Executive Council is sooner held under the provisions of Article 25 hereof; or
 - (d) Under the provisions of Article 25 hereof.
 
-(2) For the purposes of paragraphs (b) and (c) of subclause (1) of this Article, the date of a decision of Cabinet shall be the date on which the minutes in which the decision is recorded are communicated to the Secretary to the Council of State under the provisions of subclause (4) of Article 18 hereof.
+(2) For the purposes of paragraphs (b) and (c) of subclause (1) of this Article, the date of a decision of Cabinet shall be the date on which the minutes in which the decision is recorded are communicated to the High Commissioner under the provisions of subclause (4) of Article 18 hereof.
 
 (3) An instrument under the hand of the Secretary to the Cabinet certifying that a decision of Cabinet has taken effect shall be conclusive evidence that that decision has taken effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 19(1)(a): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 19(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354251"></a>
 
 #### 20 Secretary to the Cabinet
 
-The person for the time being holding office as the Secretary of the Premier’s Department shall also be the Secretary to the Cabinet.
+The person for the time being holding office as the Secretary of the Premier's Department shall also be the Secretary to the Cabinet.
 
 <a id="DLM354252"></a>
 
@@ -367,7 +560,9 @@ The person for the time being holding office as the Secretary of the Premier’s
 
 In this Constitution and in every enactment, unless the context otherwise requires, words directing or empowering any Minister to do any act or thing, or otherwise applying to him by his title of office, include any other Minister acting for, or, if the office is vacant, in the place of that first-mentioned Minister, and also his successors in that office.
 
-### The Executive Council
+<a id="DLM4215190"></a>
+
+##### *The Executive Council*
 
 <a id="DLM354254"></a>
 
@@ -375,12 +570,19 @@ In this Constitution and in every enactment, unless the context otherwise requir
 
 (1) There shall be an Executive Council of the Cook Islands, which shall consist of—
 
-- (a) The members of the Council of State; and
+- (a) The High Commissioner; and
 - (b) The members of Cabinet.
 
-(2) No business shall be transacted at any meeting of the Executive Council unless there are present the High Commissioner and at least one Ariki member of the Council of State and at least three members of Cabinet.
+(2) No business shall be transacted at any meeting of the Executive Council unless there are present the High Commissioner and at least three members of Cabinet or, if there are for the time being only four members of Cabinet, unless there are present the High Commissioner and at least two members of Cabinet.
 
 (3) Subject to the provisions of this Constitution, the Executive Council may regulate its procedure in such manner as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 22(1)(a): substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 22(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354255"></a>
 
@@ -392,7 +594,13 @@ The Secretary to the Cabinet shall also be the Clerk of the Executive Council.
 
 #### 24 Meetings of Executive Council
 
-The Executive Council shall be summoned only by a member of the Council of State, or by the Premier.
+The Executive Council shall be summoned only by the High Commissioner, acting in his discretion, or by the Premier.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 24: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354257"></a>
 
@@ -400,15 +608,26 @@ The Executive Council shall be summoned only by a member of the Council of State
 
 (1) A meeting of the Executive Council may be summoned to consider any decision recorded in the minutes of a Cabinet meeting.
 
-(2) If at a meeting of the Executive Council thus summoned two members of the Council of State one of whom shall be the High Commissioner concur in the decision concerned, that decision shall take effect as a decision of Cabinet.
+(2) If at a meeting of the Executive Council thus summoned the High Commissioner, acting in his discretion, concurs in the decision concerned, that decision shall take effect as a decision of Cabinet.
 
-(3) If at a meeting of the Executive Council thus summoned the High Commissioner or any two members of the Council of State do not concur in the decision concerned or request any amendment thereto, Cabinet shall thereupon be summoned under the provisions of Article 17 hereof and requested to reconsider that decision.
+(3) If at a meeting of the Executive Council thus summoned the High Commissioner does not concur in the decision concerned or requests any amendment thereto, Cabinet shall thereupon be summoned under the provisions of Article 17 hereof and requested to reconsider that decision.
 
-(4) If Cabinet after that reconsideration reaffirms its original decision or accepts the amendment requested by members of the Council of State under subclause (3) of this Article, the original decision or the decision as so amended, as the case may be, shall forthwith take effect as a decision of Cabinet.
+(4) If Cabinet after that reconsideration reaffirms its original decision or accepts the amendment requested by the High Commissioner, the original decision or the decision as so amended, as the case may be, shall forthwith take effect as a decision of Cabinet.
 
-(5) If Cabinet after that reconsideration adopts a decision which incorporates an amendment to its original decision, other than an amendment requested by members of the Council of State under subclause (3) of this Article, the decision as so amended shall operate as a new decision of Cabinet to which the provisions of subclauses (4) and (5) of Article 18 hereof shall apply.
+(5) If Cabinet after that reconsideration adopts a decision which incorporates an amendment to its original decision, other than an amendment requested by the High Commissioner, the decision as so amended shall operate as a new decision of Cabinet to which the provisions of subclauses (4) and (5) of Article 18 hereof shall apply.
 
-### The Seal of the Cook Islands
+<details><summary>Amendment history</summary>
+
+- Schedule Article 25(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 25(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 25(4): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 25(5): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM4215191"></a>
+
+##### *The Seal of the Cook Islands*
 
 <a id="DLM354259"></a>
 
@@ -416,17 +635,26 @@ The Executive Council shall be summoned only by a member of the Council of State
 
 (1) There shall be a Public Seal of the Cook Islands (in this Constitution referred to as the Seal of the Cook Islands), to be in such form or forms as the Executive Council from time to time approves.
 
-(2) The Seal shall be in the custody of the Council of State.
+(2) The Seal shall be in the custody of the High Commissioner.
 
-(3) The Seal may be used by the Council of State for the authentication of any public document in relation to the government of the Cook Islands or for the execution of any document required by law to be executed under the Seal of the Cook Islands.
+(3) The Seal may be used by the High Commissioner for the authentication of any public document in relation to the government of the Cook Islands or for the execution of any document required by law to be executed under the Seal of the Cook Islands.
 
 (4) Judicial notice shall be taken of the Seal in all Courts in the Cook Islands and in New Zealand (including Niue and the Tokelau Islands).
 
-<a id="LMS1120661"></a>
+<details><summary>Amendment history</summary>
 
-## Part III The Legislative Government of the Cook Islands
+- Schedule Article 26(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 26(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-### The Legislative Assembly
+</details>
+
+<a id="DLM354260"></a>
+
+### Part III The Legislative Government of the Cook Islands
+
+<a id="DLM4215192"></a>
+
+##### *The Legislative Assembly*
 
 <a id="DLM354262"></a>
 
@@ -446,7 +674,7 @@ The Executive Council shall be summoned only by a member of the Council of State
 - (h) The Island of Pukapuka and the Island of Nassau, one member:
 - (i) The Island of Rakahanga, one member:
 - (j) The Island of Rarotonga and the Island of Palmerston, nine members, to be elected as follows:
-  - (i) Four members, to be elected by the electors of the Teau-o-tonga Constituency, being the area comprised in the Avarua Survey District and the Island of Palmerston:
+  - (i) Four members, to be elected by the electors of the Te-au-o-tonga Constituency, being the area comprised in the Avarua Survey District and the Island of Palmerston:
   - (ii) Three members, to be elected by the electors of the Takitumu Constituency, being the area comprised in the Takitumu, Ngatangiia, and Matavera Survey Districts:
   - (iii) Two members, to be elected by the electors of the Puaikura Constituency, being the area comprised in the Arorangi Survey District.
 
@@ -459,8 +687,8 @@ The Executive Council shall be summoned only by a member of the Council of State
 (1) Without limiting the provisions of any law prescribing any additional qualifications, a person shall be qualified to be an elector for the election of members of the Legislative Assembly or to be a candidate at any such election, if, and only if—
 
 - (a) He is a British subject; and
-- (b) In the case of an elector, he has been ordinarily resident in the Cook Islands throughout the period of twelve months immediately preceding his application for enrolment; and
-- (c) In the case of a candidate, he has been ordinarily resident in the Cook Islands throughout the period of three years immediately preceding his nomination as a candidate.
+- (b) He has been ordinarily resident in the Cook Islands throughout the period of three months immediately preceding his application for enrolment as an elector or, as the case may be, his nomination as a candidate, and has at some period resided continuously in the Cook Islands for not less than twelve months.
+- (c) *\[Repealed\]*
 
 (2) For the purposes of this Article a person shall be deemed to be ordinarily resident in the Cook Islands if, and only if,—
 
@@ -469,13 +697,26 @@ The Executive Council shall be summoned only by a member of the Council of State
 
   Provided that any person who has been outside the Cook Islands continuously for any period of more than three years, otherwise than for the purpose of undergoing a course of education or of technical training or instruction during the whole or substantially the whole of that period, shall be deemed not to have been actually resident in the Cook Islands during that period with the intention of residing therein indefinitely.
 
+<details><summary>Amendment history</summary>
+
+- Schedule Article 28(1)(b): substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 28(1)(c): repealed, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
 <a id="DLM354264"></a>
 
 #### 29 Meetings of Legislative Assembly
 
-The Legislative Assembly shall meet at such places and at such times as the Council of State from time to time appoints in that behalf:
+The Legislative Assembly shall meet at such places and at such times as the High Commissioner from time to time appoints in that behalf:
 
 Provided that the Assembly shall meet not later than ninety days after the holding of a general election and at least once in every year thereafter, so that a period of twelve months shall not intervene between the last sitting of the Assembly in one session and the first sitting thereof in the next session.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 29: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354265"></a>
 
@@ -483,7 +724,7 @@ Provided that the Assembly shall meet not later than ninety days after the holdi
 
 Except for the purpose of enabling this Article to be complied with and for the election of a Speaker, no member of the Legislative Assembly shall be permitted to sit or vote therein until he has taken and subscribed the following oath before the Speaker of the Assembly, namely:
 
-- I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[or His\] Majesty \[*Specify the name of the reigning Sovereign, as thus:* Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs and successors, according to law, and that I will justly and faithfully carry out my duties as a member of the Legislative Assembly of the Cook Islands. So help me God.
+I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[*or* His\] Majesty \[*Specify the name of the reigning Sovereign, as thus*: Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs and successors, according to law, and that I will justly and faithfully carry out my duties as a member of the Legislative Assembly of the Cook Islands. So help me God.
 
 <a id="DLM354266"></a>
 
@@ -495,11 +736,17 @@ Except for the purpose of enabling this Article to be complied with and for the 
 
 Provided that a person who is not a member of the Assembly shall not be elected Speaker unless he is qualified for election as a member of the Assembly.
 
-(3) Before a person who has been elected Speaker enters upon the duties of his office, he shall, unless he has already done so in accordance with Article 30 hereof, take and prescribe before the Council of State the Oath of Allegiance prescribed in that Article, substituting the word “Speaker” for the words “a member” where they appear in that oath.
+(3) Before a person who has been elected Speaker enters upon the duties of his office, he shall, unless he has already done so in accordance with Article 30 hereof, take and prescribe before the High Commissioner the Oath of Allegiance prescribed in that Article, substituting the word “Speaker” for the words “a member” where they appear in that oath.
 
 (4) The salary of the Speaker shall be determined by enactment, and shall be charged on the Cook Islands Government Account:
 
 Provided that such salary shall not be diminished during his period of office, unless as part of a general reduction of salaries applied proportionately to all persons whose salaries are determined by enactment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 31(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354268"></a>
 
@@ -535,7 +782,7 @@ The Speaker may at any time resign his office by writing under his hand addresse
 
 (2) Subject to the provisions of Article 41 hereof and of subclause (3) of this Article, every question before the Legislative Assembly shall be decided by a majority of the votes of the members present.
 
-(3) The person presiding over any sitting of the Assembly shall not have a deliberative vote, but, in case of an equality of votes, he shall have a casting vote.
+(3) The person presiding over any sitting of the Assembly shall not have a deliberative vote, but in case of an equality of votes, he shall have a casting vote.
 
 (4) No business shall be transacted at any sitting of the Assembly if the number of members present (excluding the Speaker if he is a member) is less than twelve.
 
@@ -577,15 +824,21 @@ Provided that no such privilege of the Assembly or of any committee thereof may 
 
 #### 37 Prorogation and dissolution of Legislative Assembly
 
-(1) The Council of State may at any time, by notice published in the *Cook Islands Gazette*, prorogue the Legislative Assembly.
+(1) The High Commissioner may at any time, by notice published in the *Cook Islands Gazette*, prorogue the Legislative Assembly.
 
-(2) If at any time the office of Premier is vacant, the Council of State Shall, by notice published in the *Cook Islands Gazette*, dissolve the Legislative Assembly as soon as the Council of State is satisfied, acting in its discretion, that a reasonable period has elapsed since that office was last vacated and that there is no member of the Assembly who commands the confidence of a majority of the members.
+(2) If at any time the office of Premier is vacant, the High Commissioner shall, by notice published in the *Cook Islands Gazette*, dissolve the Legislative Assembly as soon as he is satisfied, acting in his discretion, that a reasonable period has elapsed since that office was last vacated and that there is no member of the Assembly who commands the confidence of a majority of the members.
 
-(3) The Council of State may at any time, by notice published in the *Cook Islands Gazette*, dissolve the Legislative Assembly if the Council of State is advised by the Premier to do so, but shall not be obliged to act in this respect in accordance with the advice of the Premier unless the Council of State is satisfied, acting in its discretion, that in tendering that advice the Premier commands the confidence of a majority of the members of the Assembly.
+(3) The High Commissioner may at any time, by notice published in the *Cook Islands Gazette*, dissolve the Legislative Assembly if he is advised by the Premier to do so, but shall not be obliged to act in this respect in accordance with the advice of the Premier unless the High Commissioner is satisfied, acting in his discretion, that in tendering that advice the Premier commands the confidence of a majority of the members of the Assembly.
 
-(4) The Council of State shall dissolve the Legislative Assembly at the expiration of three years from the date of the last preceding general election, if it has not been sooner dissolved.
+(4) The High Commissioner shall dissolve the Legislative Assembly at the expiration of three years from the date of the last preceding general election, if it has not been sooner dissolved.
 
-(5) There shall be a general election of the members of the Legislative Assembly at such time within three months after every dissolution of the Assembly as the Council of State appoints by notice published in the *Cook Islands Gazette*.
+(5) There shall be a general election of the members of the Legislative Assembly at such time within three months after every dissolution of the Assembly as the High Commissioner appoints by notice published in the *Cook Islands Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 37: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354274"></a>
 
@@ -593,7 +846,13 @@ Provided that no such privilege of the Assembly or of any committee thereof may 
 
 (1) There shall be a Clerk of the Legislative Assembly.
 
-(2) The Clerk shall keep a record of the proceedings of the Legislative Assembly, and shall transmit a copy of those records to the Secretary to the Council of State as soon as practicable.
+(2) The Clerk shall keep a record of the proceedings of the Legislative Assembly, and shall transmit a copy of those records to the High Commissioner as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 38(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354275"></a>
 
@@ -640,18 +899,25 @@ Provided that no such privilege of the Assembly or of any committee thereof may 
 - (a) At both the final vote thereon and the vote preceding that final vote it receives the affirmative votes of not less than two-thirds of the total membership (including vacancies) of the Legislative Assembly; and
 - (b) There is an interval of not less than ninety days between the date on which that final vote was taken and the date on which the preceding vote was taken;—
 
-  and no such Bill shall be presented to the Council of State for assent unless it is accompanied by a certificate under the hand of the Speaker to that effect.
+and no such Bill shall be presented to the High Commissioner for assent unless it is accompanied by a certificate under the hand of the Speaker to that effect.
 
-(2) No Bill repealing or amending or modifying or extending any of the provisions of sections 2 to 6 of the Cook Islands Constitution Act 1964 or Article 2 of this Constitution or this Article or making any provision inconsistent with any of those provisions shall be submitted to the Council of State for its assent, unless—
+(2) No Bill repealing or amending or modifying or extending any of the provisions of sections 2 to 6 of the Cook Islands Constitution Act 1964 or Article 2 of this Constitution or this Article or making any provision inconsistent with any of those provisions shall be submitted to the High Commissioner for its assent, unless—
 
 - (a) It has been passed by the Legislative Assembly in accordance with the provisions of subclause (1) of this Article; and
 - (b) It has been submitted to a poll, conducted in a manner prescribed by law, of the persons who are entitled to vote as electors at a general election of members of the Legislative Assembly; and
 - (c) It has been supported by not less than two-thirds of the valid votes cast in such a poll; and
 - (d) It is accompanied by a certificate under the hand of the Speaker to that effect.
 
-<a id="LMS1120659"></a>
+<details><summary>Amendment history</summary>
 
-#### 42 Introduction of Bills, etc., into Legislative Assembly
+- Schedule Article 41(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 41(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354278"></a>
+
+#### 42 Introduction of Bills, etc, into Legislative Assembly
 
 Subject to the provisions of this Constitution and of the Standing Orders of the Legislative Assembly, any member of the Assembly may introduce any Bill or propose any motion for debate in or present any petition to the Assembly, and the same shall be considered and disposed of in accordance with the Standing Orders.
 
@@ -659,40 +925,52 @@ Subject to the provisions of this Constitution and of the Standing Orders of the
 
 #### 43 Restrictions with regard to financial measures
 
-Except upon the recommendation of the Council of State, the Legislative Assembly shall not—
+Except upon the recommendation of the High Commissioner, the Legislative Assembly shall not—
 
 - (a) Proceed upon any Bill (including an amendment to a Bill) that, in the opinion of the person presiding, makes provision for any of the following purposes:
-- (i) For the imposition or alteration of taxation; or
-- (ii) For the imposition of any charge upon the Cook Islands Government Account or any other public fund or account or for the alteration of any such charge otherwise than by way of reduction; or
-- (iii) For the payment, issue, or withdrawal from the Cook Islands Government Account or from any other public fund or account of any money not charged thereon or any increase in the amount of such a payment, issue, or withdrawal; or
-- (iv) For the composition or remission of any debt due to the Crown:
+  - (i) For the imposition or alteration of taxation; or
+  - (ii) For the imposition of any charge upon the Cook Islands Government Account or any other public fund or account or for the alteration of any such charge otherwise than by way of reduction; or
+  - (iii) For the payment, issue, or withdrawal from the Cook Islands Government Account or from any other public fund or account of any money not charged thereon or any increase in the amount of such a payment, issue, or withdrawal; or
+  - (iv) For the composition or remission of any debt due to the Crown:
 - (b) Proceed upon any motion (including any amendment to a motion) the effect of which, in the opinion of the person presiding, would be to make provision for any of those purposes:
 - (c) Receive any petition that, in the opinion of the person presiding, requests that provision be made for any of those purposes.
 
-<a id="LMS1120660"></a>
+<details><summary>Amendment history</summary>
 
-#### 44 Assent to Bills by Council of State
+- Schedule Article 43: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-(1) No Bill shall become law until it has been passed by the Legislative Assembly and has been assented to by the Council of State.
+</details>
 
-(2) Whenever any Bill which has been passed by the Legislative Assembly is presented to the Council of State for its assent, the Council of State shall, acting on the advice of the Premier, declare that it assents to the Bill or that it refuses its assent to the Bill:
+<a id="DLM354280"></a>
 
-Provided that a member of the Council of State may summon a meeting of the Executive Council, to be held within fourteen days after the Bill is presented to the Council of State for its assent, to consider amendments to the Bill proposed by that member or to consider whether the Council of State should refuse its assent to the Bill.
+#### 44 Assent to Bills by High Commissioner
 
-(3) If at a meeting of the Executive Council thus summoned the Executive Council decides that the Bill should be returned to the Legislative Assembly for consideration of the amendments proposed or, as the case may be, that the Council of State should refuse its assent to the Bill, the Council of State shall, by Message,—
+(1) No Bill shall become law until it has been passed by the Legislative Assembly and has been assented to by the High Commissioner.
+
+(2) Whenever any Bill which has been passed by the Legislative Assembly is presented to the High Commissioner for his assent, the High Commissioner shall, acting on the advice of the Premier, declare that he assents to the Bill or that he refuses his assent to the Bill:
+
+Provided that the High Commissioner, acting in his discretion, may summon a meeting of the Executive Council, to be held within fourteen days after the Bill is presented to him for his assent, to consider amendments to the Bill proposed by him or to consider whether he should refuse his assent to the Bill.
+
+(3) If at a meeting of the Executive Council thus summoned the Executive Council decides that the Bill should be returned to the Legislative Assembly for consideration of the amendments proposed or, as the case may be, that the High Commissioner should refuse his assent to the Bill, the High Commissioner shall, by Message,—
 
 - (a) Return the Bill with the amendments proposed to the Legislative Assembly for consideration by the Assembly; or, as the case may be,
 - (b) Return the Bill to the Legislative Assembly for reconsideration by the Assembly.
 
-(4) If at a meeting of the Executive Council thus summoned the Executive Council decides that the Bill Should not be returned to the Legislative Assembly for consideration of the amendments proposed or, as the case may be, that the Council of State should not refuse its assent to the Bill, the Council of State shall declare that it assents to the Bill.
+(4) If at a meeting of the Executive Council thus summoned the Executive Council decides that the Bill should not be returned to the Legislative Assembly for consideration of the amendments proposed or, as the case may be, that the High Commissioner should not refuse his assent to the Bill, he shall declare that he assents to the Bill.
 
-(5) Where any Bill is returned to the Legislative Assembly under the provisions of paragraph (a) of subclause (3) of this Article, and the Bill is again passed by the Assembly with the amendments proposed, but with no other amendments, or in the form in which it was originally presented to the Council of State for its assent, then, when the Bill is again presented to the Council of State for its assent, the Council of State shall declare that it assents to the Bill.
+(5) Where any Bill is returned to the Legislative Assembly under the provisions of paragraph (a) of subclause (3) of this Article, and the Bill is again passed by the Assembly with the amendments proposed, but with no other amendments, or in the form in which it was originally presented to the High Commissioner for his assent, then, when the Bill is again presented to the High Commissioner for his assent, he shall declare that he assents to the Bill.
 
-(6) Where any Bill is returned to the Legislative Assembly under the provisions of paragraph (b) of subclause (3) of this Article, and the Bill is again passed by the Assembly in the form in which it was originally presented to the Council of State for its assent, then, when the Bill is again presented to the Council of State for its assent, the Council of State shall declare that it assents to the Bill.
+(6) Where any Bill is returned to the Legislative Assembly under the provisions of paragraph (b) of subclause (3) of this Article, and the Bill is again passed by the Assembly in the form in which it was originally presented to the High Commissioner for his assent, then, when the Bill is again presented to the High Commissioner for his assent, he shall declare that he assents to the Bill.
 
-(7) Where any Bill is returned to the Legislative Assembly under the provisions of this Article and the Bill is again passed by the Assembly with any amendments other than amendments proposed under the provisions of this Article, then, when the Bill is again presented to the Council of State for its assent, the foregoing provisions of this Article shall apply with respect to the Bill as if it had not previously been presented to the Council of State for its assent.
+(7) Where any Bill is returned to the Legislative Assembly under the provisions of this Article and the Bill is again passed by the Assembly with any amendments other than amendments proposed under the provisions of this Article, then, when the Bill is again presented to the High Commissioner for his assent, the foregoing provisions of this Article shall apply with respect to the Bill as if it had not previously been presented to the High Commissioner for his assent.
 
-(8) A Bill assented to by the Council of State as herein provided shall be known as an Act of the Legislative Assembly.
+(8) A Bill assented to by the High Commissioner as herein provided shall be known as an Act of the Legislative Assembly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 44: substituted, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354281"></a>
 
@@ -709,13 +987,21 @@ Every Act shall come into operation either on the day on which the Bill is assen
 - (a) The passing of that Act or the making of that provision, so far as it extends to the Cook Islands, has been requested and consented to by the Government of the Cook Islands; and
 - (b) It is expressly declared in that Act that the Government of the Cook Islands has requested and consented to the enactment of that Act or of that provision.
 
-(2) Every such request and consent shall be made and given by resolution of the Legislative Assembly or, if the Assembly is not sitting at the time when the request and consent are made and given, by the Council of State, acting on the advice of Cabinet.
+(2) Every such request and consent shall be made and given by resolution of the Legislative Assembly or, if the Assembly is not sitting at the time when the request and consent are made and given, by the High Commissioner, acting on the advice of Cabinet.
 
-<a id="LMS1120670"></a>
+<details><summary>Amendment history</summary>
 
-## Part IV The Judiciary
+- Schedule Article 46(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-### The High Court of the Cook Islands
+</details>
+
+<a id="DLM354283"></a>
+
+### Part IV The Judiciary
+
+<a id="DLM4215193"></a>
+
+##### *The High Court of the Cook Islands*
 
 <a id="DLM354285"></a>
 
@@ -733,44 +1019,71 @@ Every Act shall come into operation either on the day on which the Bill is assen
 
 (2) If only one Judge is so appointed, he shall be deemed to be Chief Judge of the High Court, but, if more than one Judge is appointed, one shall be appointed Chief Judge of that Court.
 
-(3) A person shall not be qualified for appointment as a Judge or Commissioner of the High Court unless he possesses such qualifications as the Council of State, acting on the advice of the Judicial Service Commission, prescribes.
+(3) A person shall not be qualified for appointment as a Judge or Commissioner of the High Court unless he possesses such qualifications as the High Commissioner, acting on the advice of the Judicial Service Commission, prescribes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 48(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354287"></a>
 
 #### 49 Commissioners of the High Court
 
-(1) A Commissioner of the High Court shall possess and may exercise such of the functions of a Judge of the High Court (whether judicial or administrative, but excluding those vested exclusively in the Chief Judge of that Court) as the Council of State, acting on the advice of the Judicial Service Commission, from time to time determines, either generally or with respect to any particular Commissioner or Commissioners of that Court, and all references in any enactment to a Judge of the High Court shall be construed as applying to a Commissioner of the High Court within the limits of the jurisdiction so conferred on him.
+(1) A Commissioner of the High Court shall possess and may exercise such of the functions of a Judge of the High Court (whether judicial or administrative, but excluding those vested exclusively in the Chief Judge of that Court) as the High Commissioner, acting on the advice of the Judicial Service Commission, from time to time determines, either generally or with respect to any particular Commissioner or Commissioners of that Court, and all references in any enactment to a Judge of the High Court shall be construed as applying to a Commissioner of the High Court within the limits of the jurisdiction so conferred on him.
 
-(2) The office of Commissioner of the High Court may, with the approval of the Secretary of the Premier’s Department, be held concurrently with the office of a Registrar of that Court or with any other position in the Cook Islands Public Service, or may be held concurrently with any other position, but a Commissioner of the High Court in the exercise of his functions as such shall not be under the control of the Secretary of the Premier’s Department.
+(2) The office of Commissioner of the High Court may, with the approval of the Secretary of the Premier's Department, be held concurrently with the office of a Registrar of that Court or with any other position in the Cook Islands Public Service, or may be held concurrently with any other position, but a Commissioner of the High Court in the exercise of his functions as such shall not be under the control of the Secretary of the Premier's Department.
 
 (3) Provision may be made by law for appeals from a Commissioner of the High Court to a Judge of that Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 49(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354288"></a>
 
 #### 50 Acting Chief Judge of the High Court
 
-Where any vacancy exists in the office of Chief Judge of the High Court or the Chief Judge of the High Court is absent from the Cook Islands or is, by reason of illness or any cause other than absence from the Cook Islands, unable to perform the office or exercise any function of Chief Judge of the High Court, the Council of State, acting on the advice of the Premier, may authorise the senior other Judge of the High Court for the time being in the Cook Islands, or, if there is no other Judge of the High Court in the Cook Islands, the Chief Judge of the Land Court, to perform that office or exercise that function until a Chief Judge of the High Court is appointed or, as the case may be, the Chief Judge of the High Court resumes that office or exercises that function.
+Where any vacancy exists in the office of Chief Judge of the High Court or the Chief Judge of the High Court is absent from the Cook Islands or is, by reason of illness or any cause other than absence from the Cook Islands, unable to perform the office or exercise any function of Chief Judge of the High Court, the High Commissioner, acting on the advice of the Premier, may authorise the senior other Judge of the High Court for the time being in the Cook Islands, or, if there is no other Judge of the High Court in the Cook Islands, the Chief Judge of the Land Court, to perform that office or exercise that function until a Chief Judge of the High Court is appointed or, as the case may be, the Chief Judge of the High Court resumes that office or exercises that function.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 50: amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354289"></a>
 
 #### 51 Acting Judge of the High Court
 
-(1) The Council of State, acting on the advice of the Premier, may authorise any Judge of the Land Court or, acting on the advice of the Judicial Service Commission, may authorise any other person who is qualified to be appointed as a Judge of the High Court, to act as a Judge of the High Court, if—
+(1) The High Commissioner, acting on the advice of the Premier, may authorise any Judge of the Land Court or, acting on the advice of the Judicial Service Commission, may authorise any other person who is qualified to be appointed as a Judge of the High Court, to act as a Judge of the High Court, if—
 
 - (a) There is no Judge of the High Court for the time being in the Cook Islands or, by reason of illness or other cause, there is no Judge of the High Court available to act; or
 - (b) The Judge of the Land Court or that other person is present on any island of the Cook Islands where civil or criminal proceedings are pending, and—
   - (i) No Judge of the High Court can be present on that island within a reasonable time to act; or
   - (ii) Such proceedings are within the jurisdiction of a Commissioner of the High Court and there is no Judge of the High Court and no such Commissioner present on that island.
 
-(2) Any authority granted under this Article may be revoked at any time by the Council of State, acting on the advice of the Premier or, as the case may be, the Judicial Service Commission.
+(2) Any authority granted under this Article may be revoked at any time by the High Commissioner, acting on the advice of the Premier or, as the case may be, the Judicial Service Commission.
 
-### The Land Court of the Cook Islands
+<details><summary>Amendment history</summary>
+
+- Schedule Article 51(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 51(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM4215194"></a>
+
+##### *The Land Court of the Cook Islands*
 
 <a id="DLM354291"></a>
 
 #### 52 Land Court established
 
-There Shall be a Court of record, to be called the Land Court of the Cook Islands, which shall have the jurisdiction and powers conferred upon it by law.
+There shall be a Court of record, to be called the Land Court of the Cook Islands, which shall have the jurisdiction and powers conferred upon it by law.
 
 <a id="DLM354292"></a>
 
@@ -778,21 +1091,35 @@ There Shall be a Court of record, to be called the Land Court of the Cook Island
 
 (1) The Land Court shall consist of such Judges and Commissioners of that Court as are from time to time appointed under the provisions of this Constitution.
 
-(2) If only one Judge is so appointed, he shall be deemed to be the Chief Judge of the Land Court, but, if more than one Judge is so appointed, one' shall be appointed Chief Judge of that Court.
+(2) If only one Judge is so appointed, he shall be deemed to be the Chief Judge of the Land Court, but, if more than one Judge is so appointed, one shall be appointed Chief Judge of that Court.
 
-(3) A person shall not be qualified for appointment as a Judge or Commissioner of the Land Court unless he possesses such qualifications as the Council of State, acting on the advice of the Judicial Service Commission, prescribes.
+(3) A person shall not be qualified for appointment as a Judge or Commissioner of the Land Court unless he possesses such qualifications as the High Commissioner, acting on the advice of the Judicial Service Commission, prescribes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 53(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354293"></a>
 
 #### 54 Commissioners of the Land Court
 
-(1) A Commissioner of the Land Court shall possess and may exercise such of the functions of a Judge of the Land Court (whether judicial or administrative, but excluding those vested exclusively in the Chief Judge of that Court) as the Council of State, acting on the advice of the Judicial Service Commission, from time to time determines, either generally or with respect to any particular Commissioner or Commissioners of that Court, and all references in any enactment to a Judge of the Land Court Shall be construed as applying to a Commissioner of the Land Court within the limits of the jurisdiction conferred upon him.
+(1) A Commissioner of the Land Court shall possess and may exercise such of the functions of a Judge of the Land Court (whether judicial or administrative, but excluding those vested exclusively in the Chief Judge of that Court) as the High Commissioner, acting on the advice of the Judicial Service Commission, from time to time determines, either generally or with respect to any particular Commissioner or Commissioners of that Court, and all references in any enactment to a Judge of the Land Court shall be construed as applying to a Commissioner of the Land Court within the limits of the jurisdiction conferred upon him.
 
-(2) The office of Commissioner of the Land Court may, with the approval of the Secretary of the Premier’s Department, be held concurrently with the office of a Registrar of that Court or with any other office in the Cook Islands Public Service, or may be held concurrently with any other position, but a Commissioner of the Land Court in the exercise of his functions as such shall not be under the control of the Secretary of the Premier’s Department.
+(2) The office of Commissioner of the Land Court may, with the approval of the Secretary of the Premier's Department, be held concurrently with the office of a Registrar of that Court or with any other office in the Cook Islands Public Service, or may be held concurrently with any other position, but a Commissioner of the Land Court in the exercise of his functions as such shall not be under the control of the Secretary of the Premier's Department.
 
 (3) Provision may be made by law for appeals from a Commissioner of the Land Court to a Judge of that Court.
 
-### The Land Appellate Court of the Cook Islands
+<details><summary>Amendment history</summary>
+
+- Schedule Article 54(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM4215195"></a>
+
+##### *The Land Appellate Court of the Cook Islands*
 
 <a id="DLM354295"></a>
 
@@ -814,7 +1141,9 @@ Provided that two Judges at least shall concur in every decision of that Court.
 
 (4) The Chief Judge of the Land Court of the Cook Islands shall preside at any sitting of the Land Appellate Court at which he is present. In his absence the Chief Judge of the Maori Land Court of New Zealand, if present, shall preside, and in the absence of both of those Judges the senior Judge present shall preside.
 
-### Appointment, Tenure of Office, and Salaries of Judges and Commissioners
+<a id="DLM4215196"></a>
+
+##### *Appointment, tenure of office, and salaries of Judges and Commissioners*
 
 <a id="DLM354298"></a>
 
@@ -822,8 +1151,15 @@ Provided that two Judges at least shall concur in every decision of that Court.
 
 The Judges and Commissioners of the High Court or of the Land Court shall be appointed as follows:
 
-- (a) The Chief Judge of the High Court and the Chief Judge of the Land Court shall be appointed by the Council of State, acting on the advice of the Premier:
-- (b) The Judges of the High Court or of the Land Court (other than the Chief Judge) and the Commissioners of the High Court or of the Land Court shall be appointed by the Council of State, acting on the advice of the Judicial Service Commission.
+- (a) The Chief Judge of the High Court and the Chief Judge of the Land Court shall be appointed by the High Commissioner, acting on the advice of the Premier:
+- (b) The Judges of the High Court or of the Land Court (other than the Chief Judge) and the Commissioners of the High Court or of the Land Court shall be appointed by the High Commissioner, acting on the advice of the Judicial Service Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 57(a): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 57(b): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354299"></a>
 
@@ -835,34 +1171,53 @@ The Judges and Commissioners of the High Court or of the Land Court shall be app
 
 (3) Nothing done by a Judge of the High Court or of the Land Court in the performance of his functions shall be deemed to be invalid by reason only that he has reached the age at which he is required by this Article to retire or that his term of office has expired, as the case may be.
 
-(4) A Judge or Commissioner of the High Court or of the Land Court may resign his office by writing under his hand addressed to the Council of State.
+(4) A Judge or Commissioner of the High Court or of the Land Court may resign his office by writing under his hand addressed to the High Commissioner.
 
-(5) A Commissioner of the High Court or of the Land Court shall not be removed from office as such except by the Council of State, acting on the advice of the Judicial Service Commission.
+(5) A Commissioner of the High Court or of the Land Court shall not be removed from office as such except by the High Commissioner, acting on the advice of the Judicial Service Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 58(4): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 58(5): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354500"></a>
 
 #### 59 Removal of Judges from office
 
-(1) A Judge of the High Court, other than a Judge appointed under the provisions of Article 51 hereof, or a Judge of the Land Court may be removed from office by the Council of State only for inability to discharge the functions of his office (whether arising from infirmity of body or mind or from any other cause) or for misbehaviour, and shall not be so removed unless the question of the removal of that Judge from office has been referred to a tribunal appointed under subclause (2) of this Article and that tribunal has recommended that the Judge be removed from office for inability as aforesaid or misbehaviour.
+(1) A Judge of the High Court, other than a Judge appointed under the provisions of Article 51 hereof, or a Judge of the Land Court may be removed from office by the High Commissioner only for inability to discharge the functions of his office (whether arising from infirmity of body or mind or from any other cause) or for misbehaviour, and shall not be so removed unless the question of the removal of that Judge from office has been referred to a tribunal appointed under subclause (2) of this Article and that tribunal has recommended that the Judge be removed from office for inability as aforesaid or misbehaviour.
 
-(2) If the Premier advises the Council of State that the question of removing from office a Judge of the High Court or of the Land Court for inability as aforesaid or misbehaviour ought to be investigated, then,—
+(2) If the Premier advises the High Commissioner that the question of removing from office a Judge of the High Court or of the Land Court for inability as aforesaid or misbehaviour ought to be investigated, then,—
 
-- (a) The Council of State shall appoint a tribunal consisting of a chairman and two other members; and
-- (b) The tribunal shall inquire into the matter and report on the facts thereof to the Council of State and recommend to the Council of State whether or not that Judge should be removed from office; and
-- (c) If the tribunal recommends that the Judge be so removed, the Council of State shall, by warrant, revoke the appointment of that Judge.
+- (a) The High Commissioner shall appoint a tribunal consisting of a chairman and two other members; and
+- (b) The tribunal shall inquire into the matter and report on the facts thereof to the High Commissioner and recommend to the High Commissioner whether or not that Judge should be removed from office; and
+- (c) If the tribunal recommends that the Judge be so removed, the High Commissioner shall, by warrant, revoke the appointment of that Judge.
 
 (3) No person shall be qualified for appointment as a member of a tribunal under this Article, unless—
 
 - (a) He holds or has held office as a Judge of the Supreme Court of New Zealand or of the Court of Appeal of New Zealand or an equivalent office in any other part of the Commonwealth or in an approved country; or
 - (b) He has been in practice as a barrister in New Zealand or in any other part of the Commonwealth or in an approved country, or partly in New Zealand and partly in any other part of the Commonwealth or in an approved country, for a period of, or periods amounting in the aggregate to, not less than seven years.
 
-(4) For the purposes of this Article, the Council of State, acting in its discretion, may designate as an approved country any country which in its opinion has a legal system similar to that existing in New Zealand.
+(4) For the purposes of this Article, the High Commissioner, acting in his discretion, may designate as an approved country any country which in his opinion has a legal system similar to that existing in New Zealand.
 
 (5) No business shall be transacted by a tribunal appointed under this Article unless all three members are present, and all questions proposed for decision by the tribunal shall be decided by the votes of a majority of those members.
 
 (6) Subject to this Article, the tribunal shall determine its own procedure.
 
-(7) If the question of removing from office a Judge of the High Court or of the Land Court has been referred to a tribunal under subclause (2) of this Article, the Council of State, acting on the advice of the Premier, may suspend the Judge from performing the functions of his office, and any such suspension may at any time be revoked by the Council of State, acting on the advice of the Premier, and shall in any case cease to have effect if the tribunal does not recommend to the Council of State that the Judge be removed from office.
+(7) If the question of removing from office a Judge of the High Court or of the Land Court has been referred to a tribunal under subclause (2) of this Article, the High Commissioner, acting on the advice of the Premier, may suspend the Judge from performing the functions of his office, and any such suspension may at any time be revoked by the High Commissioner, acting on the advice of the Premier, and shall in any case cease to have effect if the tribunal does not recommend to the High Commissioner that the Judge be removed from office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 59(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 59(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 59(2)(a): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 59(2)(b): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 59(2)(c): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 59(4): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 59(7): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354502"></a>
 
@@ -872,7 +1227,9 @@ The Judges and Commissioners of the High Court or of the Land Court shall be app
 
 (2) The salaries of those Judges shall not be diminished during their period of office, unless as part of a general reduction of salaries applied proportionately to all persons whose salaries are determined by enactment.
 
-### Appeals from High Court
+<a id="DLM4215197"></a>
+
+##### *Appeals from High Court*
 
 <a id="DLM354504"></a>
 
@@ -899,29 +1256,40 @@ The determination of the Supreme Court of New Zealand on any appeal from the Hig
 
 There shall be no appeal to the Court of Appeal of New Zealand from any decision of the Supreme Court of New Zealand on an appeal from the High Court under Article 61 hereof.
 
-### Justices of the Peace
+<a id="DLM4215198"></a>
+
+##### *Justices of the Peace*
 
 <a id="DLM354511"></a>
 
 #### 64 Justices of the Peace
 
-(1) The Council of State, acting on the advice of the Judicial Service Commission, may appoint Justices of the Peace for the Cook Islands, who shall hold office for such time as may be prescribed in their warrants of appointment and may be paid such remuneration as may be prescribed by enactment.
+(1) The High Commissioner, acting on the advice of the Judicial Service Commission, may appoint Justices of the Peace for the Cook Islands, who shall hold office for such time as may be prescribed in their warrants of appointment and may be paid such remuneration as may be prescribed by enactment.
 
-(2) Any two or more Justices of the Peace for the Cook Islands acting together may exercise in the Cook Islands the jurisdiction of a Commissioner of the High Court, and Article 49 hereof, with the necessary modifications, shall apply as if references therein to a Commissioner of the High Court were references to two or more Justices of the Peace for the Cook Islands.
+(2) Any two or more Justices of the Peace for the Cook Islands acting together may exercise in the Cook Islands the jurisdiction of a Commissioner of the High Court, and [Article 49](#DLM354287) hereof, with the necessary modifications, shall apply as if references therein to a Commissioner of the High Court were references to two or more Justices of the Peace for the Cook Islands.
 
-(3) A Justice of the Peace for the Cook Islands shall not be removed from office as such, except by the Council of State, acting on the advice of the Judicial Service Commission.
+(3) A Justice of the Peace for the Cook Islands shall not be removed from office as such, except by the High Commissioner, acting on the advice of the Judicial Service Commission.
 
-### Oath of Allegiance and Judicial Oath
+<details><summary>Amendment history</summary>
+
+- Schedule Article 64(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 64(3): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM4215199"></a>
+
+##### *Oath of Allegiance and Judicial Oath*
 
 <a id="DLM354513"></a>
 
 #### 65 Oath of Allegiance and Judicial Oath
 
-(1) Every Judge or Commissioner of the High Court or of the Land Court, every Judge of the Land Appellate Court who is not also a Judge of the Land Court, and every Justice of the Peace for the Cook Islands (being persons appointed to those offices on or after Constitution Day) shall, as soon as may be after his acceptance of office, take and subscribe before the Council of State the following oaths:
+(1) Every Judge or Commissioner of the High Court or of the Land Court, every Judge of the Land Appellate Court who is not also a Judge of the Land Court, and every Justice of the Peace for the Cook Islands (being persons appointed to those offices on or after Constitution Day) shall, as soon as may be after his acceptance of office, take and subscribe before the High Commissioner the following oaths:
 
 - (a) An Oath of Allegiance in the following form—
 
-  I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[or His\] Majesty \[*Specify the name of the reigning Sovereign as thus:* Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs, and successors, in accordance with the Constitution and the law. So help me God.:
+  I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her \[*or* His\] Majesty \[*Specify the name of the reigning Sovereign as thus*: Queen Elizabeth the Second\] as the Head of State of the Cook Islands, Her \[*or* His\] heirs, and successors, in accordance with the Constitution and the law. So help me God.:
 
 - (b) The Judicial Oath in the following form—
 
@@ -931,7 +1299,15 @@ There shall be no appeal to the Court of Appeal of New Zealand from any decision
 
 Provided that no proceedings before any such person may be questioned in any Court solely on the ground that that person has failed to take the oaths prescribed by this Article.
 
-### The Judicial Service Commission
+<details><summary>Amendment history</summary>
+
+- Schedule Article 65(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM4215200"></a>
+
+##### *The Judicial Service Commission*
 
 <a id="DLM354515"></a>
 
@@ -947,9 +1323,9 @@ Provided that no proceedings before any such person may be questioned in any Cou
 
 (3) Subject to this Article, the Judicial Service Commission shall determine its own procedure.
 
-<a id="LMS1120671"></a>
+<a id="DLM354516"></a>
 
-## Part V The Public Revenues of the Cook Islands
+### Part V The public revenues of the Cook Islands
 
 <a id="DLM354517"></a>
 
@@ -999,9 +1375,9 @@ All taxes and other revenues and money raised or received by the Government of t
 
 (2) The Audit Office shall, at least once annually, forward to the Speaker of the Legislative Assembly for presentation to the Assembly a report containing such information as is required to be submitted by any enactment, together with such other information relating to the Cook Islands Government Account or other funds or accounts which under this Constitution or under any other enactment are required to be audited by the Audit Office as that Office considers desirable.
 
-<a id="LMS1120674"></a>
+<a id="DLM354522"></a>
 
-## Part VI The Cook Islands Public Service
+### Part VI The Cook Islands Public Service
 
 <a id="DLM354523"></a>
 
@@ -1009,37 +1385,50 @@ All taxes and other revenues and money raised or received by the Government of t
 
 There shall be a Cook Islands Public Service, which shall comprise such persons in the service of the Government of the Cook Islands as may from time to time be prescribed by law.
 
-<a id="LMS1120672"></a>
+<a id="DLM354524"></a>
 
-#### 73 Secretary of the Premier’s Department
+#### 73 Secretary of the Premier's Department
 
-(1) There shall be a Secretary of the Premier’s Department, who shall be the permanent head of that Department and the principal administrative officer of the Government of the Cook Islands.
+(1) There shall be a Secretary of the Premier's Department, who shall be the permanent head of that Department and the principal administrative officer of the Government of the Cook Islands.
 
-(2) The Secretary of the Premier’s Department shall be appointed by the Council of State, acting on the advice of Cabinet.
+(2) The Secretary of the Premier's Department shall be appointed by the High Commissioner, acting on the advice of Cabinet.
 
-(3) The Secretary of the Premier’s Department shall be deemed not to be an employee of the Cook Islands Public Service:
+(3) The Secretary of the Premier's Department shall be deemed not to be an employee of the Cook Islands Public Service:
 
-Provided that the provisions of any law for the time being in force relating to the tenure of office of employees of that Service, the grounds on which such employees may be dismissed or suspended, and the rights of such employees to appeal against dismissal or suspension shall apply with respect to the Secretary of the Premier’s Department as if he were an employee of that Service.
+Provided that the provisions of any law for the time being in force relating to the tenure of office of employees of that Service, the grounds on which such employees may be dismissed or suspended, and the rights of such employees to appeal against dismissal or suspension shall apply with respect to the Secretary of the Premier's Department as if he were an employee of that Service.
 
-(4) The salary of the Secretary of the Premier’s Department shall be determined by enactment, and shall be charged on the Cook Islands Government Account:
+(4) The salary of the Secretary of the Premier's Department shall be determined by enactment, and shall be charged on the Cook Islands Government Account:
 
 Provided that such salary shall not be diminished during his period of office, unless as part of a general reduction of salaries applied proportionately to all persons whose salaries are determined by enactment.
 
-<a id="LMS1120673"></a>
+<details><summary>Amendment history</summary>
 
-#### 74 Cook Islands Public Service to be under the control of Secretary of the Premier’s Department
+- Schedule Article 73(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
 
-(1) The Secretary of the Premier’s Department shall be responsible for the appointment, promotion, transfer, termination of appointment, dismissal, and disciplinary control of the Cook Islands Public Service, and shall have such other functions as may be prescribed by law.
+</details>
 
-(2) In the performance of his functions under this Article, the Secretary of the Premier’s Department shall have regard to the general policy of Cabinet relating to the Cook Islands Public Service, and shall give effect to any decision of Cabinet defining that policy conveyed to him in writing by the Premier.
+<a id="DLM354525"></a>
+
+#### 74 Cook Islands Public Service to be under the control of Secretary of the Premier's Department
+
+(1) The Secretary of the Premier's Department shall be responsible for the appointment, promotion, transfer, termination of appointment, dismissal, and disciplinary control of the Cook Islands Public Service, and shall have such other functions as may be prescribed by law.
+
+(2) In the performance of his functions under this Article, the Secretary of the Premier's Department shall have regard to the general policy of Cabinet relating to the Cook Islands Public Service, and shall give effect to any decision of Cabinet defining that policy conveyed to him in writing by the Premier.
 
 <a id="DLM354526"></a>
 
 #### 75 Staff of Council of State
 
-(1) Except as provided in subclause (2) of this Article, the appointment, terms of service, disciplinary control, termination of appointment, and dismissal of the staff of the Council of State shall be matters for the Council of State, acting in its discretion.
+(1) Except as provided in subclause (2) of this Article, the appointment, terms of service, disciplinary control, termination of appointment, and dismissal of the staff of the High Commissioner shall be matters for the High Commissioner, acting in his discretion.
 
-(2) The Council of State, if it so desires, may appoint to its staff such employees of the Cook Islands Public Service as it may select, acting in its discretion but after consultation with the Premier, from a list submitted by the Secretary of the Premier’s Department; and the provisions of subclause (1) of this Article (except so far as they relate to appointment) shall apply in relation to a person so appointed in respect of his service on the staff of the Council of State but not in respect of his service as an employee of the Cook Islands Public Service.
+(2) The High Commissioner, if he so desires, may appoint to his staff such employees of the Cook Islands Public Service as he may select, acting in his discretion but after consultation with the Premier, from a list submitted by the Secretary of the Premier's Department; and the provisions of subclause (1) of this Article (except so far as they relate to appointment) shall apply in relation to a person so appointed in respect of his service on the staff of the High Commissioner but not in respect of his service as an employee of the Cook Islands Public Service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 75(1): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+- Schedule Article 75(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354527"></a>
 
@@ -1048,7 +1437,7 @@ Provided that such salary shall not be diminished during his period of office, u
 (1) There shall be a Cook Islands Public Service Board of Appeal, which shall consist of—
 
 - (a) The Chief Judge of the High Court:
-- (b) One person, being an employee or former employee of the Cook Islands Public Service, to be appointed by, and hold office at the pleasure of, the Council of State, acting on the advice of the Premier:
+- (b) One person, being an employee or former employee of the Cook Islands Public Service, to be appointed by, and hold office at the pleasure of, the High Commissioner, acting on the advice of the Premier:
 - (c) One person, being an employee or former employee of the Cook Islands Public Service, to be elected by the employees of that Service or nominated by an organisation of those employees, and to hold office for a period of three years.
 
 (2) The Chief Judge shall be Chairman of the Board of Appeal.
@@ -1057,16 +1446,22 @@ Provided that such salary shall not be diminished during his period of office, u
 
 - (a) Shall prescribe whether or not the person to be appointed under the provisions of paragraph (c) of subclause (1) of this Article is to be elected or nominated and the manner of that election or nomination:
 - (b) May provide for the appointment of deputies to act for members of the Board of Appeal appointed under the provisions of paragraph (b) or paragraph (c) of subclause (1) of this Article:
-- (c) Shall prescribe the jurisdiction of the Board of Appeal to hear and determine appeals from the decisions of the Secretary of the Premier’s Department in relation to the Cook Islands Public Service:
+- (c) Shall prescribe the jurisdiction of the Board of Appeal to hear and determine appeals from the decisions of the Secretary of the Premier's Department in relation to the Cook Islands Public Service:
 - (d) Shall prescribe the procedure of the Board of Appeal.
 
 (4) Subject to the provisions of any Act, the Board of Appeal shall determine its own procedure.
 
 (5) In this Article the term “employee” does not include a temporary or probationary employee.
 
-<a id="LMS1120676"></a>
+<details><summary>Amendment history</summary>
 
-## Part VII Transitional Provisions
+- Schedule Article 76(1)(b): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+<a id="DLM354529"></a>
+
+### Part VII Transitional provisions
 
 <a id="DLM354530"></a>
 
@@ -1087,9 +1482,13 @@ The person holding office immediately before Constitution Day as the Resident Co
 
 #### 79 Appointment of first Ariki members of Council of State
 
-(1) The Ariki members of the Council of State may be appointed to the Council of State at any time before Constitution Day, but they shall not come into office until Constitution Day.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subclause (8) of Article 4 hereof, the Legislative Assembly of the Cook Islands established under the Cook Islands Amendment Act 1957 may prescribe by Ordinance the manner in which Arikis are to be nominated for appointment as members of the Council of State, the conditions on which they hold office, and their salaries.
+- Schedule Article 79: repealed, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM354533"></a>
 
@@ -1147,7 +1546,13 @@ The person holding office immediately before Constitution Day as the Resident Co
 
 (1) Every person holding office immediately before Constitution Day as a Justice of the Peace for the Cook Islands other than Niue shall continue in office as a Justice of the Peace for the Cook Islands, as if he had been appointed to that office pursuant to Article 64 hereof.
 
-(2) Subject to the provisions of subclause (3) of Article 64 hereof, every such person shall continue to hold office during the pleasure of the Council of State.
+(2) Subject to the provisions of subclause (3) of Article 64 hereof, every such person shall continue to hold office during the pleasure of the High Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Article 85(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
 
 <a id="DLM354539"></a>
 
@@ -1155,19 +1560,19 @@ The person holding office immediately before Constitution Day as the Resident Co
 
 The Cook Islands Government Account established by Article 67 hereof is hereby declared to be the same account as the Cook Islands Assembly Account established by section 15 of the Cook Islands Amendment Act 1957; and all money in the last-mentioned account immediately before Constitution Day shall on and after Constitution Day be deemed to form part of the Cook Islands Government Account.
 
-<a id="LMS1120675"></a>
+<a id="DLM354540"></a>
 
-#### 87 Secretary of the Premier’s Department
+#### 87 Secretary of the Premier's Department
 
-The person holding office immediately before Constitution Day as the Secretary to the Government of the Cook Islands shall, without further appointment, hold the office of Secretary of the Premier’s Department until an appointment has been made under the provisions of subclause (2) of Article 73 hereof, which appointment shall be made within six months after Constitution Day.
+The person holding office immediately before Constitution Day as the Secretary to the Government of the Cook Islands shall, without further appointment, hold the office of Secretary of the Premier's Department until an appointment has been made under the provisions of subclause (2) of Article 73 hereof, which appointment shall be made within six months after Constitution Day.
 
 <a id="DLM354541"></a>
 
 #### 88 Power of Governor-General to make regulations
 
-(1) The Governor-General may from time to time, by Order in Council made at the request and with the consent of the Government of the Cook Islands, make regulations, not inconsistent with any provision of this Constitution, for the peace, order, and good government of the Cook Islands.
+(1) The Governor-General may from time to time, by Order in Council made at the request and with the consent of the Government of the Cook Islands, make regulations, not inconsistent with any provisions of this Constitution, for the peace, order, and good government of the Cook Islands.
 
-(2) Every such request and consent by the Government of the Cook Islands shall be made and given by resolution of the Legislative Assembly or, if the Assembly is not sitting at the time when the request and consent are made and given, by the Council of State, acting on the advice of Cabinet.
+(2) Every such request and consent by the Government of the Cook Islands shall be made and given by resolution of the Legislative Assembly or, if the Assembly is not sitting at the time when the request and consent are made and given, by the High Commissioner, acting on the advice of Cabinet.
 
 (3) Regulations made pursuant to this section shall expressly declare that the Government of the Cook Islands has requested and consented to the making thereof.
 
@@ -1178,4 +1583,57 @@ The person holding office immediately before Constitution Day as the Secretary t
 
 (5) Regulations made under the provisions of this Article may be made applicable either to all of the islands of the Cook Islands or to one or more thereof exclusively.
 
-This Act is administered in the Department of Island Territories.
+<details><summary>Amendment history</summary>
+
+- Schedule Article 88(2): amended, on 4 August 1965, by section 2(1) of the Cook Islands Constitution Amendment Act 1965 (1965 No 2).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Cook Islands Constitution Act 1964. The reprint incorporates all the amendments to the Act as at 4 August 1965, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Cook Islands Constitution Amendment Act 1965 (1965 No 2)
+
+[Cook Islands Constitution Act Commencement Order 1965](../../../secondary-legislation/pco-drafted/1965/128-cook-islands-constitution-act-commencement-order-1965.md#DLM21937) (SR 1965/128)
