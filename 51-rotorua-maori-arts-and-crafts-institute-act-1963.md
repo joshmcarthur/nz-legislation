@@ -1,5 +1,5 @@
 ---
-title: "Rotorua Maori Arts and Crafts Institute Act 1963"
+title: "New Zealand Maori Arts and Crafts Institute Act 1963"
 work: "act/public/1963/51"
 number: "1963 No 51"
 assent: "1963-10-22"
@@ -7,23 +7,51 @@ assent: "1963-10-22"
 
 <a id="DLM348782"></a>
 
-# Rotorua Maori Arts and Crafts Institute Act 1963
+# New Zealand Maori Arts and Crafts Institute Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/1963-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/51/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2003
+
+**Former title:** Rotorua Maori Arts and Crafts Institute Act 1963
 
 **Assent:** 22 October 1963
 
-An Act to establish the Rotorua Maori Arts and Crafts Institute and to prescribe its functions and powers
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Act name: replaced, on 23 November 1967, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+
+</details>
+
+An Act to establish the New Zealand Maori Arts and Crafts Institute and to prescribe its functions and powers
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+
+</details>
 
 <a id="DLM348788"></a>
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Rotorua Maori Arts and Crafts Institute Act 1963.
+(1) This Act may be cited as the New Zealand Maori Arts and Crafts Institute Act 1963.
 
-(2) This Act shall come into force on the first day of December, nineteen hundred and sixty-three.
+(2) This Act shall come into force on 1 December 1963.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(1): amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+
+</details>
 
 <a id="DLM348790"></a>
 
@@ -31,122 +59,170 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 In this Act, unless the context otherwise requires,—
 
-“Appointed member” means a member of the Institute appointed under paragraph (c) of subsection (1) of section 5 of this Act:
+**financial year** means a period of 12 months ending with the last day of March
 
-“Financial year” means a period of twelve months ending with the last day of March:
+**Institute** means the New Zealand Maori Arts and Crafts Institute
 
-“Institute” means the Rotorua Maori Arts and Crafts Institute:
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“Minister” means the Minister in Charge of Tourist and Health Resorts.
+**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **appointed member**: repealed, on 15 December 1994, by section 2(2)(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 2 **Institute**: amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+- Section 2 **Minister**: replaced, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+- Section 2 **Secretary**: inserted, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+
+</details>
 
 <a id="DLM349406"></a>
 
 #### 3 Administration of Act
 
-This Act shall be administered in the Tourist and Publicity Department under the control of the Minister.
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM349408"></a>
 
 #### 4 Institute established
 
-(1) There is hereby established an Institute to be called the Rotorua Maori Arts and Crafts Institute.
+(1) There is hereby established an Institute to be called the New Zealand Maori Arts and Crafts Institute.
 
 (2) The Institute shall be a body corporate with perpetual succession and a common seal and shall be capable of acquiring, holding, and disposing of real and personal property, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may do and suffer.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+
+</details>
 
 <a id="DLM349410"></a>
 
 #### 5 Membership of Institute
 
-(1) The Institute shall consist of—
+(1) The Institute shall comprise not fewer than 5 and not more than 7 members, appointed by the Governor-General on the recommendation of the Minister.
 
-- (a) The General Manager of the Tourist and Publicity Department:
-- (b) The Secretary for Maori Affairs:
-- (c) Three persons appointed by the Governor-General on the recommendation of the Minister of whom—
-  - (i) One shall be nominated by the Whakarewarewa Maori Committee established under the Maori Welfare Act 1962;
-  - (ii) One shall be nominated by the New Zealand Maori Council established under the Maori Welfare Act 1962; and
-  - (iii) One shall be nominated by the Rotorua City Council.
+(2) No person, by reason only of his being a member of the Institute, shall be deemed to be employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(2) No person, by reason only of his being a member of the Institute, shall be deemed to be employed in the State services for the purposes of the State Services Act 1962 or in the Government service for the purposes of the Superannuation Act 1956.
+<details><summary>Amendment history</summary>
+
+- Section 5(1): replaced, on 15 December 1994, by section 2(1) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 5(2): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 5(2): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+
+</details>
 
 <a id="DLM349418"></a>
 
 #### 6 Terms of office of members
 
-(1) Except as otherwise provided by this Act, the appointed members of the Institute shall be appointed for a term of three years, but may from time to time be reappointed.
+(1) Except as otherwise provided by this Act, the members of the Institute shall be appointed for a term of 3 years, but may from time to time be reappointed.
 
-(2) Notwithstanding anything to the contrary in this Act, every appointed member of the Institute, unless he sooner vacates his office under section 7 of this Act, shall continue in office until his successor comes into office.
+(2) Notwithstanding anything to the contrary in this Act, every member of the Institute, unless he sooner vacates his office under [section 7](#DLM349420), shall continue in office until his successor comes into office.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 15 December 1994, by section 2(2)(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 6(2): amended, on 15 December 1994, by section 2(2)(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+
+</details>
 
 <a id="DLM349420"></a>
 
 #### 7 Extraordinary vacancies
 
-(1) Any appointed member may at any time be removed from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign his office by written notice to the Minister.
+(1) Any member may at any time be removed from office by the Governor-General for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign his office by written notice to the Minister.
 
-(2) If any appointed member dies or resigns, or is removed from office, his office shall become vacant and the vacancy shall be deemed an extraordinary vacancy.
+(2) If any member dies or resigns, or is removed from office, his office shall become vacant and the vacancy shall be deemed an extraordinary vacancy.
 
 (3) An extraordinary vacancy shall be filled in the manner in which the appointment to the vacant office was originally made.
 
 (4) Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
 
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 7(1): amended, on 15 December 1994, by section 2(2)(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 7(2): amended, on 15 December 1994, by section 2(2)(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+
+</details>
+
 <a id="DLM349423"></a>
 
 #### 8 Chairman of Institute
 
-(1) One member of the Institute shall be appointed as Chairman of the Institute by the Governor-General on the recommendation of the Minister.
+(1) One member of the Institute shall be appointed as chairman of the Institute by the Governor-General on the recommendation of the Minister.
 
-(2) Except as otherwise provided in this Act, the Chairman shall be appointed as such for a term of three years but may from time to time be reappointed to that office:
+(2) Except as otherwise provided in this Act, the chairman shall be appointed as such for a term of 3 years but may from time to time be reappointed to that office:
 
-Provided that if the Chairman is an appointed member, he shall hold office as Chairman only for such period as he remains a member of the Institute.
+provided that he shall hold office as chairman only for such period as he remains a member of the Institute.
 
-(3) The Chairman, during the intervals between meetings of the Institute, shall have power to act on all matters on behalf of the Institute:
+(3) The chairman, during the intervals between meetings of the Institute, shall have power to act on all matters on behalf of the Institute:
 
-Provided that when the Chairman acts on behalf of the Institute in a matter which by this Act requires a decision of the Institute, he shall first consult at least one other member of the Institute and shall report at the next meeting of the Institute the action that has been taken and the Institute may confirm, reverse, or modify the decision of the Chairman or other officer.
+provided that when the chairman acts on behalf of the Institute in a matter which by this Act requires a decision of the Institute, he shall first consult at least 1 other member of the Institute and shall report at the next meeting of the Institute the action that has been taken and the Institute may confirm, reverse, or modify the decision of the chairman or other officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2) proviso: amended, on 15 December 1994, by section 2(2)(c) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+
+</details>
 
 <a id="DLM349425"></a>
 
-#### 9 Deputy Chairman of Institute
+#### 9 Deputy chairman of Institute
 
-(1) At the first meeting of the Institute and thereafter at the first meeting of the Institute held after the first day of January in each year, and also at the first meeting of the Institute held after the occurrence of a vacancy in the office of the Deputy Chairman, the Institute shall elect one of its members to be the Deputy Chairman. Any person so elected shall hold office, while he continues to be a member of the Council, until the appointment of his successor in accordance with this section, and may be reappointed.
+(1) At the first meeting of the Institute and thereafter at the first meeting of the Institute held after 1 January in each year, and also at the first meeting of the Institute held after the occurrence of a vacancy in the office of the deputy chairman, the Institute shall elect one of its members to be the deputy chairman. Any person so elected shall hold office, while he continues to be a member of the Council, until the appointment of his successor in accordance with this section, and may be reappointed.
 
-(2) Subject to the provisions of this Act, the Deputy Chairman shall have and may exercise all the powers and duties of the Chairman during the absence or incapacity of the Chairman or while there is a vacancy in the office of Chairman.
+(2) Subject to the provisions of this Act, the deputy chairman shall have and may exercise all the powers and duties of the chairman during the absence or incapacity of the chairman or while there is a vacancy in the office of chairman.
 
-(3) No acts done by the Deputy Chairman acting as the Chairman shall in any proceedings be questioned on the grounds that the occasion for his so acting had not arisen or had ceased.
+(3) No acts done by the deputy chairman acting as the chairman shall in any proceedings be questioned on the grounds that the occasion for his so acting had not arisen or had ceased.
 
 <a id="DLM349426"></a>
 
 #### 10 Deputies of members
 
-(1) In the absence from any meeting of the Institute of any member who is not an appointed member, he may authorise any officer of his Department to attend the meeting in his stead, and any such officer, while so attending, shall be deemed to be a member of the Institute:
+(1) *\[Repealed\]*
 
-Provided that no such deputy shall act as Chairman or Deputy Chairman of the Institute.
+(2) In any case in which the Minister is satisfied that any member is incapacitated by illness, absence, or other sufficient cause from performing the duties of his office, the Minister may appoint a deputy to act for that member during his incapacity.
 
-(2) In any case in which the Minister is satisfied that any appointed member is incapacitated by illness, absence, or other sufficient cause from performing the duties of his office, the Minister may appoint a deputy to act for that member during his incapacity.
-
-(3) Any deputy appointed under subsection (2) of this section shall, while he acts as such, be deemed to be a member of the Institute.
+(3) Any deputy appointed under subsection (2) shall, while he acts as such, be deemed to be a member of the Institute.
 
 (4) No appointment of a deputy, and no acts done by a deputy as such, and no acts done by the Institute while any deputy is acting as such, shall in any proceedings be questioned on the ground that the occasion for his appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): repealed, on 15 December 1994, by section 2(3)(a) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+- Section 10(2): amended, on 15 December 1994, by section 2(2)(b) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155).
+
+</details>
 
 <a id="DLM349429"></a>
 
 #### 11 Meetings of Institute
 
-(1) The Chairman shall preside at all meetings of the Institute at which he is present.
+(1) The chairman shall preside at all meetings of the Institute at which he is present.
 
-(2) The Deputy Chairman shall preside at all meetings of the Institute at which the Chairman is not present. In the absence of both the Chairman and the Deputy Chairman from any meeting, the members present shall appoint one of their number to be the chairman of that meeting.
+(2) The deputy chairman shall preside at all meetings of the Institute at which the chairman is not present. In the absence of both the chairman and the deputy chairman from any meeting, the members present shall appoint one of their number to be the chairman of that meeting.
 
 (3) The first meeting of the Institute shall be held on a day to be appointed in that behalf by the Minister.
 
 (4) Subsequent meetings of the Institute shall be held at such times and places as the Institute determines.
 
-(5) A special meeting of the Institute may at any time be called by the Chairman, and the Chairman shall call a special meeting whenever requested to do so in writing by two members of the Institute:
+(5) A special meeting of the Institute may at any time be called by the chairman, and the chairman shall call a special meeting whenever requested to do so in writing by 2 members of the Institute:
 
-Provided that not less than seven clear days’ notice of every special meeting and of the business to be transacted thereat shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at any such meeting.
+provided that not less than 7 clear days' notice of every special meeting and of the business to be transacted thereat shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at any such meeting.
 
-(6) At all meetings of the Institute the quorum necessary for the transaction of business shall be three members.
+(6) At all meetings of the Institute the quorum necessary for the transaction of business shall be 3 members.
 
 (7) Every question before the Institute shall be determined by a majority of the valid votes of the members present recorded thereon:
 
-Provided that a resolution signed or assented to by letter or telegram by a majority of the members of the Institute for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the Institute.
+provided that a resolution signed or assented to by letter or telegram by a majority of the members of the Institute for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the Institute.
 
 (8) The chairman at any meeting shall have a deliberative vote, and, in case of an equality of votes, shall also have a casting vote.
 
@@ -184,13 +260,19 @@ No act or proceeding of the Institute, or of any committee thereof, or of any pe
 
 The general functions of the Institute shall be—
 
-- (a) To encourage, foster, and promote all types of Maori culture and the practice and appreciation of Maori arts and crafts:
-- (b) To train Maoris in the practice of Maori arts and crafts:
-- (c) To provide in Rotorua or in the vicinity of Rotorua demonstrations or exhibitions of Maori arts and crafts and suitable premises for any such demonstrations or exhibitions:
-- (d) To arrange and conduct exhibitions of Maori arts and crafts and of tours of performers demonstrating Maori arts and aspects of Maori culture:
-- (e) Develop and maintain areas in the Rotorua district or elsewhere as scenic or tourist attractions:
-- (f) To foster and maintain public interest in Maori culture and Maori arts and crafts:
-- (g) To assist in the preservation of Maori culture and Maori arts and crafts.
+- (a) to encourage, foster, and promote all types of Maori culture and the practice and appreciation of Maori arts and crafts:
+- (b) to train Maoris in the practice of Maori arts and crafts:
+- (c) to provide demonstrations or exhibitions of Maori arts and crafts and suitable premises for any such demonstrations or exhibitions:
+- (d) to arrange and conduct exhibitions of Maori arts and crafts and of tours of performers demonstrating Maori arts and aspects of Maori culture:
+- (e) develop and maintain areas in the Rotorua district or elsewhere as scenic or tourist attractions:
+- (f) to foster and maintain public interest in Maori culture and Maori arts and crafts:
+- (g) to assist in the preservation of Maori culture and Maori arts and crafts.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(c): amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+
+</details>
 
 <a id="DLM349434"></a>
 
@@ -198,38 +280,34 @@ The general functions of the Institute shall be—
 
 The Institute shall have all such powers, rights and authorities as may reasonably be necessary, desirable, or expedient to enable it to carry out its functions, and in particular it may from time to time—
 
-- (a) Formulate and implement policies in respect of the furtherance and assistance to Maori culture and Maori arts and crafts:
-- (b) Make grants to any person to enable him to study, train, or gain experience in respect of the creation of Maori arts and crafts or in respect of any matter approved by the Institute:
-- (c) Commission the creation or execution of any work of Maori art:
-- (d) Arrange for and undertake the exhibition of Maori arts and crafts or of any performance relating to Maori culture:
-- (e) Advise and assist any bodies or organisations which are engaged in activities relating to Maori culture or Maori arts and crafts:
-- (f) Acquire by purchase, lease, bailment, or otherwise any land, buildings, or personal property for the purposes of this Act:
-- (g) Acquire by agreement with parties concerned rights over or in respect of land not under the control of the Institute for the purposes of exercising functions and powers under this Act:
-- (h) Dispose of by sale, lease, bailment, or otherwise any land, buildings, or personal property of the Institute:
-- (i) Charge such fees for admission to lands and buildings vested in it or under its control or in respect of any exhibition or performance promoted, arranged, or controlled by it as the Institute thinks fit:
-- (j) Provide for the licensing of guides or other persons having the function of demonstrating or describing any exhibition, scenic or tourist attractions, land, or premises under the control of the Institute or in respect of which agreements have been entered into by the Institute:
-- (k) Confer diplomas on or give certificates to any person having special training or qualifications in respect of Maori arts or crafts or Maori culture generally:
-- (l) Engage in the business of creating, buying, or selling articles having a special significance in respect of Maori arts or crafts or relating to Maori life or culture:
-- (m) Provide for the establishment, maintenance, management, or operation of services or facilities in connection with the operation of land or premises under the control of the Institute:
-- (n) Lay out, establish, maintain, improve, or operate any land or premises under the control of the Institute as scenic or tourist attractions:
-- (o) Act in combination or association with any person or persons for the purposes of this Act:
-- (p) Erect, alter, maintain, repair, improve, or reconstruct any building or premises for the purposes of this Act.
+- (a) formulate and implement policies in respect of the furtherance and assistance to Maori culture and Maori arts and crafts:
+- (b) make grants to any person to enable him to study, train, or gain experience in respect of the creation of Maori arts and crafts or in respect of any matter approved by the Institute:
+- (c) commission the creation or execution of any work of Maori art:
+- (d) arrange for and undertake the exhibition of Maori arts and crafts or of any performance relating to Maori culture:
+- (e) advise and assist any bodies or organisations which are engaged in activities relating to Maori culture or Maori arts and crafts:
+- (f) acquire by purchase, lease, bailment, or otherwise any land, buildings, or personal property for the purposes of this Act:
+- (g) acquire by agreement with parties concerned rights over or in respect of land not under the control of the Institute for the purposes of exercising functions and powers under this Act:
+- (h) dispose of by sale, lease, bailment, or otherwise any land, buildings, or personal property of the Institute:
+- (i) charge such fees for admission to lands and buildings vested in it or under its control or in respect of any exhibition or performance promoted, arranged, or controlled by it as the Institute thinks fit:
+- (j) provide for the licensing of guides or other persons having the function of demonstrating or describing any exhibition, scenic or tourist attractions, land, or premises under the control of the Institute or in respect of which agreements have been entered into by the Institute:
+- (k) confer diplomas on or give certificates to any person having special training or qualifications in respect of Maori arts or crafts or Maori culture generally:
+- (l) engage in the business of creating, buying, or selling articles having a special significance in respect of Maori arts or crafts or relating to Maori life or culture:
+- (m) provide for the establishment, maintenance, management, or operation of services or facilities in connection with the operation of land or premises under the control of the Institute:
+- (n) lay out, establish, maintain, improve, or operate any land or premises under the control of the Institute as scenic or tourist attractions:
+- (o) act in combination or association with any person or persons for the purposes of this Act:
+- (p) erect, alter, maintain, repair, improve, or reconstruct any building or premises for the purposes of this Act.
 
 <a id="DLM349435"></a>
 
 #### 16 Contracts of Institute and members
 
-(1) Part II of the First Schedule to the Public Bodies Contracts Act 1959 is hereby amended by inserting in its appropriate alphabetical order the following item:
+<details><summary>Amendment history</summary>
 
-> “The Rotorua Maori Arts and Crafts Institute.
->
-> 1963, No. 51—The Rotorua Maori Arts and Crafts Institute Act 1963.”
+- Section 16: repealed, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
 
-(2) Part II of the First Schedule to the Local Authorities (Members’ Contracts) Act 1954 is hereby amended by inserting in its appropriate alphabetical order the following item:
+</details>
 
-> “The Rotorua Maori Arts and Crafts Institute
->
-> 1963, No. 51—The Rotorua Maori Arts and Crafts Institute Act 1963.”
+*\[Repealed\]*
 
 <a id="DLM349437"></a>
 
@@ -237,13 +315,13 @@ The Institute shall have all such powers, rights and authorities as may reasonab
 
 (1) The Institute may, by resolution, make rules not inconsistent with this Act for all or any of the following purposes, namely:
 
-- (a) Regulating the procedure of the Institute and of any committee of the Institute and the conduct of meetings of the Institute or of any such committee:
-- (b) Providing for the custody of the property of the Institute and the custody and use of the common seal of the Institute:
-- (c) Prescribing rules for the conduct of guides or persons employed by the Institute in the conduct of its affairs:
-- (d) Prescribing fees or charges payable in respect of the conduct of the affairs of the Institute:
-- (e) Providing for such matters as may be deemed necessary or expedient for duly carrying out the work of the Institute.
+- (a) regulating the procedure of the Institute and of any committee of the Institute and the conduct of meetings of the Institute or of any such committee:
+- (b) providing for the custody of the property of the Institute and the custody and use of the common seal of the Institute:
+- (c) prescribing rules for the conduct of guides or persons employed by the Institute in the conduct of its affairs:
+- (d) prescribing fees or charges payable in respect of the conduct of the affairs of the Institute:
+- (e) providing for such matters as may be deemed necessary or expedient for duly carrying out the work of the Institute.
 
-(2) Notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Institute for the time being in New Zealand not less than seven clear days before the day fixed for the meeting.
+(2) Notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Institute for the time being in New Zealand not less than 7 clear days before the day fixed for the meeting.
 
 <a id="DLM349438"></a>
 
@@ -253,35 +331,53 @@ The Institute shall have all such powers, rights and authorities as may reasonab
 
 (2) The Institute may pay to its officers and servants such salaries and allowances as it thinks fit.
 
-(3) The Institute may make payments to or subsidise the National Provident Fund or any fund or scheme established with the approval of the Minister of Finance for the purpose of providing superannuation or retiring allowances for its officers or servants.
+(3) For the purpose of providing superannuation or retiring allowances for its officers or servants, the Institute may make payments to or subsidise any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): replaced, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+
+</details>
 
 <a id="DLM349440"></a>
 
 #### 19 Grants to Institute
 
-(1) Any local authority within the meaning of the Local Authorities Loans Act 1956, or other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, or any other person may, unless expressly prohibited by any Act or instrument of trust affecting the donor, make to the Institute donations, gifts, or loans and the Institute may accept any such donations, gifts, or loans.
+(1) Any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), or other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, or any other person may, unless expressly prohibited by any Act or instrument of trust affecting the donor, make to the Institute donations, gifts, or loans and the Institute may accept any such donations, gifts, or loans.
 
-(2) Without limiting the powers conferred by subsection (1) of this section or by any other enactment, the Rotorua City Council may make grants of money or advances to the Institute upon such terms or conditions as it thinks fit and may give to the Institute such guarantee, indemnity, or security as it thinks fit to any person in respect of advances made by that person to the Institute.
+(2) Without limiting the power conferred by subsection (1) or by any other enactment, the Rotorua City Council may make grants of money or advances to the Institute upon such terms or conditions as it thinks fit and may give to the Institute such guarantee, indemnity, or security as it thinks fit to any person in respect of advances made by that person to the Institute.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM349442"></a>
 
 #### 20 Unauthorised expenditure
 
-The Institute may, in any financial year, expend out of its funds for purposes not authorised by this or any other Act any sum or sums not amounting in the whole to more than one hundred pounds.
+The Institute may, in any financial year, expend out of its funds for purposes not authorised by this or any other Act any sum or sums not amounting in the whole to more than 100 pounds.
 
 <a id="DLM349444"></a>
 
 #### 21 Investment of funds
 
-Subject to the terms of any trust or endowment, any money belonging to the Institute that is not immediately required for expenditure by the Institute may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+Subject to the terms of any trust or endowment, any money belonging to the Institute that is not immediately required for expenditure by the Institute may be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
 
 <a id="DLM349445"></a>
 
 #### 22 Money to be banked
 
-(1) All money belonging to the Institute shall as soon as practicable after it has come into the hands of the Treasurer or other proper officer of the Institute be paid into such bank as the Institute from time to time appoints to an account to be called the Rotorua Maori Arts and Crafts Institute Trust Account.
+(1) All money belonging to the Institute shall as soon as practicable after it has come into the hands of the treasurer or other proper officer of the Institute be paid into such bank as the Institute from time to time appoints to an account to be called the New Zealand Maori Arts and Crafts Institute Trust Account.
 
-(2) No money shall be withdrawn from any such account except by authority of the Institute and any cheque or other withdrawal notice shall be signed by the Treasurer or other officer of the Institute appointed for the purpose.
+(2) No money shall be withdrawn from any such account except by authority of the Institute and any cheque or other withdrawal notice shall be signed by the treasurer or other officer of the Institute appointed for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 23 November 1967, by [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) of the New Zealand Maori Arts and Crafts Institute Amendment Act 1967 (1967 No 104).
+
+</details>
 
 <a id="DLM349447"></a>
 
@@ -291,33 +387,48 @@ Subject to the terms of any trust or endowment, any money belonging to the Insti
 
 (2) The Institute may give as security for any money borrowed under this section:
 
-- (a) A mortgage of or charge on any land, or any interest in land, owned by the Institute:
-- (b) A mortgage of or charge on any personal property owned by the Institute:
-- (c) A floating charge on the property of the Institute.
+- (a) a mortgage of or charge on any land, or any interest in land, owned by the Institute:
+- (b) a mortgage of or charge on any personal property owned by the Institute:
+- (c) a floating charge on the property of the Institute.
 
 <a id="DLM349448"></a>
 
 #### 24 Accounts
 
-(1) The Institute shall keep full and correct accounts of all money received and expended by it, and the accounts shall be audited by the Audit Office, which for that purpose shall have and may exercise all such powers as it has under the Public Revenues Act 1953 in respect of public money and the audit of local authorities’ accounts.
+(1) The Institute must keep full and correct accounts of all money received and expended by it.
 
 (2) The Institute shall, as soon as possible after the end of every financial year, cause the accounts of the Institute for that financial year to be balanced and prepare a statement of the assets and liabilities of the Institute as at the end of that financial year, together with an account of income and expenditure showing the financial transactions for that year.
+
+(3) The Institute is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 24(3): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM349450"></a>
 
 #### 25 Annual report
 
-(1) The Institute shall, not later than the first day of June in every year, furnish to the Minister a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year certified by the Audit Office.
+(1) The Institute shall, not later than 1 June in every year, furnish to the Minister a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year certified by the Auditor-General.
 
-(2) A copy of the report and of the accounts so certified shall be laid before Parliament if then sitting, and, if not, within twenty-eight days after the commencement of the next ensuing session.
+(2) A copy of the report and of the accounts so certified shall be laid before Parliament if then sitting, and, if not, within 28 days after the commencement of the next ensuing session.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM349451"></a>
 
 #### 26 Fees and travelling allowances
 
-(1) The Institute is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The Institute is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There may be paid to the members of the Institute and of any committee appointed by the Institute, out of the funds of the Institute, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+(2) There may be paid to the members of the Institute and of any committee appointed by the Institute, out of the funds of the Institute, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
 
 <a id="DLM349452"></a>
 
@@ -325,4 +436,65 @@ Subject to the terms of any trust or endowment, any money belonging to the Insti
 
 No member of the Institute shall be personally liable for any act or default done or made by the Institute or by any member thereof in good faith in the course of operations of the Institute.
 
-This Act is administered in the Tourist and Publicity Department.
+**Notes**
+
+### 1 General
+
+This is a reprint of the New Zealand Maori Arts and Crafts Institute Act 1963. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+New Zealand Maori Arts and Crafts Institute Amendment Act 1994 (1994 No 155)
+
+New Zealand Tourism Board Act 1991 (1991 No 110): [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395)
+
+National Provident Fund Restructuring Act 1990 (1990 No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
+
+State Sector Act 1988 (1988 No 20): [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001)
+
+[New Zealand Maori Arts and Crafts Institute Amendment Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) (1967 No 104)
