@@ -9,13 +9,21 @@ assent: "1974-08-29"
 
 # Niue Constitution Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/42-niue-constitution-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/42-niue-constitution-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/42-niue-constitution-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/42/en/1974-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/42-niue-constitution-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/42-niue-constitution-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/42-niue-constitution-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/42/en/1988-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 1988
 
 **Assent:** 29 August 1974
 
-An Act to make provision for self government by the people of Niue, and to provide a constitution for Niue
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
+
+An Act to make provision for self-government by the people of Niue, and to provide a constitution for Niue
 
 <a id="DLM412782"></a>
 
@@ -24,6 +32,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 (1) This Act may be cited as the Niue Constitution Act 1974.
 
 (2) This Act shall come into force on a date to be appointed for the commencement thereof by the Governor-General, by Proclamation.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): this Act brought into force, at 11 pm on 19 October 1974, by the Niue Constitution Act Commencement Order 1974 (SR 1974/286).
+
+</details>
 
 <a id="DLM412783"></a>
 
@@ -41,9 +55,9 @@ Niue shall be self-governing.
 
 #### 4 Constitution of Niue
 
-(1) The Constitution set out in its Niuean language version in the First Schedule to this Act and in its English language version in the Second Schedule to this Act shall be the Constitution of Niue (in this Act called the Constitution), and shall be the supreme law of Niue.
+(1) The Constitution set out in its Niuean language version in [Schedule 1](#DLM412792) and in its English language version in [Schedule 2](#DLM412793) shall be the Constitution of Niue (in this Act called the **Constitution**), and shall be the supreme law of Niue.
 
-(2) Where the Constitution provides that any New Zealand Court or Department of Government or statutory authority shall perform any function or exercise any power in relation to Niue, that Court, or, as the case may be, the officers of that Department or the members and staff of that authority are by this Act authorised and required to perform that function or exercise that power in accordance with the Constitution.
+(2) Where the Constitution provides that any New Zealand court or department of government or statutory authority shall perform any function or exercise any power in relation to Niue, that court, or, as the case may be, the officers of that department or the members and staff of that authority are by this Act authorised and required to perform that function or exercise that power in accordance with the Constitution.
 
 <a id="DLM412786"></a>
 
@@ -67,25 +81,29 @@ It shall be a continuing responsibility of the Government of New Zealand to prov
 
 #### 8 Co-operation between New Zealand and Niue
 
-Effect shall be given to the provisions of sections 6 and 7 of this Act, and to any other aspect of the relationship between New Zealand and Niue which may from time to time call for positive co-operation between New Zealand and Niue, after consultation between the Prime Minister of New Zealand and the Premier of Niue, and in accordance with the policies of their respective Governments; and, if it appears desirable that any provision be made in the law of Niue to carry out these policies, that provision may be made in the manner prescribed in the Constitution, but not otherwise.
+Effect shall be given to the provisions of [sections 6](#DLM412787) and [7](#DLM412788), and to any other aspect of the relationship between New Zealand and Niue which may from time to time call for positive co-operation between New Zealand and Niue, after consultation between the Prime Minister of New Zealand and the Premier of Niue, and in accordance with the policies of their respective governments; and, if it appears desirable that any provision be made in the law of Niue to carry out these policies, that provision may be made in the manner prescribed in the Constitution, but not otherwise.
 
 <a id="DLM412790"></a>
 
-#### 9 New Zealand Representative
+#### 9 New Zealand representative
 
-(1) There shall be appointed under the State Services Act 1962 a New Zealand Representative in Niue.
+(1) There shall be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a New Zealand representative in Niue.
 
-(2) The New Zealand Representative shall be stationed in Niue, and shall be the representative of the Government of New Zealand in Niue.
+(2) The New Zealand representative shall be stationed in Niue, and shall be the representative of the Government of New Zealand in Niue.
 
-**SCHEDULES**
+<details><summary>Amendment history</summary>
 
-<a id="LMS1145588"></a>
+- Section 9: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
-## FIRST SCHEDULE The Constitution of Niue (Niuean Language Version) Ko e Fakatufono-Tohi Fakavē a Niue (Kua Tohia Ke He Vagahau Faka-Niue) veheveheaga
+</details>
 
-<a id="LMS1145540"></a>
+<a id="DLM412792"></a>
 
-## VALA I KO E FAKATUFONO PULE FAKATONU A NIUE
+## Schedule 1 The Constitution of Niue (Niuean language version) Ko e Fakatufono-Tohi Fakavē a Niue (Kua Tohia Ke He Vagahau Faka-Niue)
+
+<a id="DLM4156808"></a>
+
+### Vala I Ko e Fakatufono Pule Fakatonu a Niue
 
 <a id="DLM4156809"></a>
 
@@ -93,7 +111,9 @@ Effect shall be given to the provisions of sections 6 and 7 of this Act, and to 
 
 Ko e pule malōlō faka-fakatufono a Niue kua fakavē ke he Patuiki Fifine Lilifu ke he tonuhia a Niu Silani, ti ko e Kovana Lahi a Niu Silani ko ia kua talahau ai ko e hukui he Patuiki Fifine Lilifu ke lata ai mo Niue.
 
-### Ko e Fono He Tau Ikipule
+<a id="DLM4156810"></a>
+
+##### Ko e Fono He Tau Ikipule
 
 <a id="DLM4156811"></a>
 
@@ -138,18 +158,18 @@ Ko e pule malōlō faka-fakatufono a Niue kua fakavē ke he Patuiki Fifine Lilif
 
 #### 6 Viliaga falanaki ke he Fono He Tau Ikipule
 
-(1) He ha Fonoaga he Fono Ekepule Niue
+(1) He ha Fonoaga he Fono Ekepule Niue—
 
 - (a) Ko e Palemia po ke taha Ikipule kua eke mo hukui he Palemia, kua maeke ia ia, ke taute taha fakailoaaga hagaao ke he haana a manatu ke pulega e taha viliaga falanaki ke he Fono He Tau Ikipule ke taute pauaki po ke taha mena taute kua pulega ki ai e Fono He Tau Ikipule ke talia ki ai e Fono Ekepule.
 - (b) Ko e toko 4 po ke tokologa atu foki e tau ekepule he Fono Ekepule, ko lautolu nakai ko e tau Ikipule, kua maeke ia lautolu ke taute taha fakailoaaga he ha lautolu a manatu ke pulega e taha viliaga kua faka-hagaao ko e nakai fai falanakiaga e Fono Ekepule ke he Fono He Tau Ikipule.
 
-(2) Ko e ba kupu pulega ne fai fakailoaaga kua eke ai i lalo he vala kupu (1) he Matakupu nai kua poaki ia ke vili ki ai i loto he taha fonoaga he Fono Ekepule Niue ne kua fono ai he vahā loto he nakai tote hifo e 5 e tau aho po ke lakafia e 10 e tau aho he mole, ka e nakai lafi ki ai e aho ne eke ai e fakailoaaga.
+(2) Ko e ha kupu pulega ne fai fakailoaaga kua eke ai i lalo he vala kupu (1) he Matakupu nai kua poaki ia ke vili ki ai i loto he taha fonoaga he Fono Ekepule Niue ne kua fono ai he vahā loto he nakai tote hifo e 5 e tau aho po ke lakafia e 10 e tau aho he mole, ka e nakai lafi ki ai e aho ne eke ai e fakailoaaga.
 
-(3) Kaeke kua kaumahala e kupu pulega kua fai falanakiaga, po ke tuga ni he pulega ki ai kua kautu tuai e kupu pulega nakai fai falanakiaga, ti ko ia e Palemia kuantalahau pehē ai kua fakaoti tuai e ia haana a kotofaaga he mole e 5 e tau aho, ka e nakai lafi ki ai e aho ne fono ai e Fono Ekepule Niue, a to kehe ka nakai la katoa e tau aho na ti ko ia e Palemia kua ole atu ke he Fakatonu Fono ke tuku e Fono Ekepule ka e taute e viliaga lahi.
+(3) Kaeke kua kaumahala e kupu pulega kua fai falanakiaga, po ke tuga ni he pulega ki ai kua kautu tuai e kupu pulega nakai fai falanakiaga, ti ko ia e Palemia kua talahau pehē ai kua fakaoti tuai e ia haana a kotofaaga he mole e 5 e tau aho, ka e nakai lafi ki ai e aho ne fono ai e Fono Ekepule Niue, a to kehe ka nakai la katoa e tau aho na ti ko ia e Palemia kua ole atu ke he Fakatonu Fono ke tuku e Fono Ekepule ka e taute e viliaga lahi.
 
-<a id="LMS1145538"></a>
+<a id="DLM4156816"></a>
 
-#### 7 Fakaotiaga be tau kotofaaga he tau Ikipule
+#### 7 Fakaotiaga he tau kotofaaga he tau Ikipule
 
 (1) Ko e taha he tau Ikipule, ka e nakai ko e Palemia, kua poaki nai kia ia ke toka haana a gahua kaeke—
 
@@ -185,7 +205,7 @@ Ko e pule malōlō faka-fakatufono a Niue kua fakavē ke he Patuiki Fifine Lilif
 
 Ko e tau Ikipule takitokotaha oti, fakamua to eke ai e tau gahua kotofa he haana a kotofaaga, to taute ai e ia e omonuo nai ki mua he Fakatonu Fono:
 
-Ko au ko,  \_\_\_\_  kua fifili tuai au mo e talia ai ke eke mo Palemia a Niue (po ke Ikipule) kua omonuo nai au ke he Atua Malōlō oti kana to eke e au ke he haaku a fifiliaga tonu kua mua ue atu, ke he tau magaaho oti kua lata ke pihia ai, to foaki mo e fakamakai e au haaku a tau fakatonuaga oti ke moua mai e levekiaga mitaki he tau gahua he motu ko Niue, mo e to nakai fakakite fakatonu e au po ke ha puhala kehe e tau mena kua lata ke tutala galo ki ai i loto he Fono He Tau Ikipule po ke taha Komiti he Fono He Tau Ikipule mo e tuku mai ai ke he haaku a mahani galo, to eke au ke he tau mena oti pehenā mo Palemia mitaki mo e fakamooli ha Niue (po ke Ikipule). Ko e mena ia kia lagomatai mai au, ma Atua na e.
+Ko au ko, ......................................... kua fifili tuai au mo e talia ai ke eke mo Palemia a Niue (po ke Ikipule) kua omonuo nai au ke he Atua Malōlō oti kana to eke e au ke he haaku a fifiliaga tonu kua mua ue atu, ke he tau magaaho oti kua lata ke pihia ai, to foaki mo e fakamakai e au haaku a tau fakatonuaga oti ke moua mai e levekiaga mitaki he tau gahua he motu ko Niue, mo e to nakai fakakite fakatonu e au po ke ha puhala kehe e tau mena kua lata ke tutala galo ki ai i loto he Fono He Tau Ikipule po ke taha Komiti he Fono He Tau Ikipule mo e tuku mai ai ke he haaku a mahani galo, to eke au ke he tau mena oti pehenā mo Palemia mitaki mo e fakamooli ha Niue (po ke Ikipule). Ko e mena ia kia lagomatai mai au, ma Atua na e.
 
 <a id="DLM4156820"></a>
 
@@ -223,7 +243,9 @@ Ko e ha poakiaga po ke ha tauteaga faka fakatufono-tohi kua eke ai he Fono He Ta
 
 Kua poaki ai nei ke ha ha i ai e taha tagata gahua he Kau Gahua Fakatufono Niue ke fakahigoa ai ko e Fakamau Kupu he Fono He Tau Ikipule, ko ia ke lago ki ai e gahua ke fakatokatoka e tau mena taute, mo e fakamau e tau kupu tutala he tau fonoaga he Fono He Tau Ikipule mo e fakafano e tau fifiliaga fakamau he Fono He Tau Ikipule ke he tau tagata kua lata ke fakafano ki ai po ke tau kotofaaga faka fakatufono, mo e maeke foki ke taute mo e mahani lilifu atu ke he Fono He Tau Ikipule e tau gahua faka-fakamau kupu mo e falu foki he tau gahua kua lata ke taute ai.
 
-### Fakamailoga a Niue
+<a id="DLM4156824"></a>
+
+##### Fakamailoga a Niue
 
 <a id="DLM4156825"></a>
 
@@ -237,11 +259,13 @@ Kua poaki ai nei ke ha ha i ai e taha tagata gahua he Kau Gahua Fakatufono Niue 
 
 (4) Ki a mailoga ai faka-Fakafiliaga e Fakamailoga a Niue i loto he tau Fakafiliaga oti.
 
-<a id="LMS1145547"></a>
+<a id="DLM4156826"></a>
 
-## VALA II KO E FONO TAUTE FAKATUFONO-TOHI A NIUE
+### Vala II Ko e Fono Taute Fakatufono-tohi a Niue
 
-### Ko e Fono Ekepule Niue
+<a id="DLM4156827"></a>
+
+##### Ko e Fono Ekepule Niue
 
 <a id="DLM4156828"></a>
 
@@ -251,7 +275,7 @@ Kua poaki ai nei ke ha ha i ai e taha tagata gahua he Kau Gahua Fakatufono Niue 
 
 (2) Kua poaki ai nei ke ha ha he Fono Ekepule Niue—
 
-- (a) Ke e Fakatonu Kupu; mo e
+- (a) Ko e Fakatonu Kupu; mo e
 - (b) Toko uafulu e tau ekepule ke fifili ai he taha vili galo i lalo he puhala viliaga fakalalolagi katoa ke he puhala nai:
   - (i) Toko hogofulu-ma-fa e tau ekepule, takitaha a lautolu ke eke mo hukui he tau maaga, ti fifili ni he tau tagata vili he maaga a lautolu takitaha ia:
   - (ii) Toko ono e tau ekepule ke fifili he tau tagata oti he motu ko Niue kua tonuhia ke vili, ti eke ai ke lata mo e fifiliaga ia lautolu e tau ekepule ia, to vili he tau tagata ne tohia ki loto he tau pepa fakamau higoa tagata vili he tau maaga oti a lautolu na.
@@ -266,9 +290,9 @@ Ka e to eke ai pehē—
 
 (4) A to kehe ai ni kaeke kua hagaao kehe e kakano kupu, ko e tau talahauaga takitaha he Fakatufono-tohi Fakavē nai hagaao ke he taha ekepule he Fono Ekepule Niue ko e haana kakano ko e fakahagaao ke he taha ekepule ne fifili ke lata mo e vala kupu (2)(b) he Matakupu nai, ti kaeke ko e talahauaga hagaao ke he taha tagata he Fono Ekepule fakamua he nofo ia ti tuku e Fono Ekepule ka e fakahoko e vili, kua hagaao pihia foki e kupu nei.
 
-<a id="LMS1145542"></a>
+<a id="DLM4156829"></a>
 
-#### 17 Higoa he Motu mo e talahauaga he tau nonofoaga he tau tagata vili mo e tau tagata fakatu ke vili ki ai
+#### 17 Higoa he Motu mo e talahauaga he tau nonofoaga he tau tagata vili mo e tau tagata fakatu ke vili ke ai
 
 (1) Mo e nakai fai fakakaupaaga e tau talahauaga he ha fakatufono-tohi kua fakakite mai ai e tau tonuhia lafi ki luga, ko e taha tagata to maeke ke tonuhia a ia ke eke mo tagata vili he viliaga he tau ekepule he Fono Ekepule Niue, po ke eke mo tagata fakatu vili ki ai he ha viliaga pehenā, kaeke, mo e kaeke hokoia ni—
 
@@ -290,9 +314,9 @@ Ka e kaeke kua ha ha i ai e ha tagata kua nofo kehe mai i Niue ke he ha magahala
 
 (2) Kaeke ko e ha tagata gahua pehenā kua fifili ai mo ekepule he Fono Ekepule, to maeke ai a ia, ha kua fifili tuai, ke talahau kua foaki atu tuai ki a ia e magahala ke fano kehe ai mai he haana a gahua mo e nakai fai palepale ke moua e ia mai he haana a fekafekauaga i loto he Kau Gahua Fakatufono Niue he magahala kua nofo higoa ekepule ai a ia.
 
-<a id="LMS1145543"></a>
+<a id="DLM4156831"></a>
 
-#### 19 Tau Ekepule kua nakai talia ki ai ke eke mo tau tagata gahua he Fakatufono po ke fia manako ke he falu a gahua faka Fakatufono
+#### 19 Tau Ekepule kua nakai talia ki ai ke eke mo tau tagata gahua he Fakatufono po ke fia manako ke he falu a gahua faka-Fakatufono
 
 Ko e nofoa he ha ekepule he Fono Ekepule Niue kua poaki nai ke tokanoa ai—
 
@@ -309,9 +333,9 @@ Ko e nofoa he ha ekepule he Fono Ekepule Niue kua poaki nai ke tokanoa ai—
 
 (3) Kaeke ko e ha tagata kua fifili ai mo Fakatonu Fono, he magaaho ne taute ai e viliaga na, ko e ekepule a ia he Fono Ekepule Niue, ti ko e poaki nai ke toka e ia e haana a kotofa ko e ekepule, he mogo ke hu atu ai a ia ke he tau gahua kua toka ai ke he kotofaaga he Fakatonu Fono.
 
-(4) Ko e fifiliaga he Fakatonu Fono kua poaki ai nai ke taute ai fakamua to taute ai e ha gahua kehe be fonoaga fakamua be Fono Ekepule he mole e tau viliaga lahi oti, mo e, be taha fonoaga he ha Fono Ekepule kua ui pauaki ma e fekau na he mogo ia ni kua tokanoa ai e kotofaaga Fakatonu Fono.
+(4) Ko e fifiliaga he Fakatonu Fono kua poaki ai nai ke taute ai fakamua to taute ai e ha gahua kehe he fonoaga fakamua he Fono Ekepule he mole e tau viliaga lahi oti, mo e, he taha fonoaga he ha Fono Ekepule kua ui pauaki ma e fekau na he mogo ia ni kua tokanoa ai e kotofaaga Fakatonu Fono.
 
-(5) Ko e tagata kua fifili ai ke eke mo Fakatonu Fono, ko e fakamua to kamata gahua ai a ia he haana a tau gahua kotofa, ko e poakiaga ki a ia ke taute mo e eke ai e ia i mua he Fakamau Kupu he Fono Ekepule Niue i loto he taha fonoaga he Fono Ekepule Niue e Omonuo be Mahani Fakamooli ne fakakite mai he Matakupu 21 be Fakatufono-tohi Fakavē nai, mo e, tau talahauaga ha ha he Matakupu na to lata ia foki fakalataha mo e tau fakahuihuiaga ke tuga mo e mena ko e tau talahauaga ha ha i ai kua hagaao ia ke he taha ekepule, ka ko e hagaao foki ke he Fakatonu Fono.
+(5) Ko e tagata kua fifili ai ke eke mo Fakatonu Fono, ko e fakamua to kamata gahua ai a ia he haana a tau gahua kotofa, ko e poakiaga ki a ia ke taute mo e eke ai e ia i mua he Fakamau Kupu he Fono Ekepule Niue i loto he taha fonoaga he Fono Ekepule Niue e Omonuo he Mahani Fakamooli ne fakakite mai he Matakupu 21 he Fakatufono-tohi Fakavē nai, mo e, tau talahauaga ha ha he Matakupu na to lata ia foki fakalataha mo e tau fakahuihuiaga ke tuga mo e mena ko e tau talahauaga ha ha i ai kua hagaao ia ke he taha ekepule, ka ko e hagaao foki ke he Fakatonu Fono.
 
 (6) To maeke he Fakatonu Fono he ha magaaho ni ke fakaoti e haana a gahua ke he taha tohi he matalima haana mo e tuku atu ke he Fakamau Kupu he Fono Ekepule Niue, ti ki a toka e ia haana a kotofa—
 
@@ -336,7 +360,7 @@ Ko e nofoa he ha ekepule he Fono Ekepule Niue kua poaki nai ke tokanoa ai—
 
 A to kehe ni ke lata mo e gahua ke maeke ai e Matakupu nai ke fakatatai mo e fifiliaga he Fakatonu Fono, to nakai fai ekepule he Fono Ekepule Niue kua maeke ke fakaatā ke nofo po ke vili ai i loto he Fono Ekepule a to taute fakamua e ia e omonuo na i lalo ki mua he Fakatonu Fono pehē:
 
-Ko au ko,  \_\_\_\_  kua omonuo nai au ke he Higoa he Atua Malōlō Ue Atu pehē, to mahani fakamooli au mo e fua e mahani pipiki mau mooli ke he Patuiki Fifine (po ke Taane) Lilifu \[talahau e higoa he Patuiki kua pule ai: tuga he pehē Patuiki Fifine ko Elisapeta ke Uaaki\] mo e Haana a tau hukui mo e tau ohi, ke lata mo e fakatufono-tohi, mo e to taute e au haaku a tau gahua kotofa ko e taha Ekepule he Fono Ekepule Niue mo e mahani tonu mo e fakamooli. Ko e mena ia ki a lagomatai mai au, ma Atua na e.
+Ko au ko, .................................... kua omonuo nai au ke he Higoa he Atua Malōlō Ue Atu pehē, to mahani fakamooli au mo e fua e mahani pipiki mau mooli ke he Patuiki Fifine (po ke Taane) Lilifu *\[*talahau e higoa he Patuiki kua pule ai: tuga he pehē Patuiki Fifine ko Elisapeta ke Uaaki*\]* mo e Haana a tau hukui mo e tau ohi, ke lata mo e fakatufono-tohi, mo e to taute e au haaku a tau gahua kotofa ko e taha Ekepule he Fono Ekepule Niue mo e mahani tonu mo e fakamooli. Ko e mena ia ki a lagomatai mai au, ma Atua na e.
 
 <a id="DLM4156834"></a>
 
@@ -362,7 +386,7 @@ Ka e kaeke kua mole atu e 6 e tau faahi tapu mai he fonoaga fakahiku he Fono Eke
 
 (9) Ko e ha Fakatufono Fakalatalata po ke ha fekau ne kua ha ha i mua he Fono Ekepule he magaaho ka tuku ai e Fono Ekepule ke lata mo e fakahokoaga he taha viliaga lahi kua pehē ke fakaoti noa mo e tiaki ai.
 
-(10) Mo e muitua atu ke he Fakatufono-tohi Fakavē nai, ko e Fono Ekepule to maeke ai mai he taha magahala ke he taha magahala ke taute e taha Tohi He Tau Poakiaga Fakaholoaga Fono ke lata mo e fakatokatokaaga mo e fakahako-hakoaga mitaki he tau fakaholoaga he tau gahua po ke tau fono.
+(10) Mo e muitua atu ke he Fakatufono-tohi Fakavē nai, ko e Fono Ekepule to maeke ai mai he taha magahala ke he taha magahala ke taute e taha Tohi He Tau Poakiaga Fakaholoaga Fono ke lata mo e fakatokatokaaga mo e fakahakohakoaga mitaki he tau fakaholoaga he tau gahua po ke tau fono.
 
 <a id="DLM4156835"></a>
 
@@ -415,7 +439,7 @@ Ka e, kaeke kua pehē, he ha mena kua kitia tonu ai e nakai fetataiaki he vahā 
 
 #### 26 Tukuaga he Fono Ekepule Niue
 
-(1) Ko e Fakatonu Fono kua poaki nai ki a ia, ke he taha fakailoaaga i loto he Kasete Niue, ke tuku e Fono Ekepule Niue ka e fakahoko taha viliaga lahi kaeke
+(1) Ko e Fakatonu Fono kua poaki nai ki a ia, ke he taha fakailoaaga i loto he Kasete Niue, ke tuku e Fono Ekepule Niue ka e fakahoko taha viliaga lahi kaeke—
 
 - (a) Kua katoa ai e 3 e tau tau mai he aho ne taute ai e viliaga lahi, kaeke kua nakai la tuku ai fakamua to hoko ke he 3 e tau tau ia;
 - (b) He ha magaaho ke katoa ai he 2 e tau tau mo e 9 e tau mahina mai he aho ne hoko ai e viliaga lahi kua mole ki tua, kaeke kua manako pihia ki ai e Palemia;
@@ -435,7 +459,9 @@ Ka e, kaeke kua pehē, he ha mena kua kitia tonu ai e nakai fetataiaki he vahā 
 
 (2) Ko e Fakamau Kupu he Fono Ekepule Niue kua poaki nai ki a ia ke eke mo e mahani kua tonu ki mua he Fakatonu Fono mo e ke he tau ekepule he Fono Ekepule e tau gahua fakamau mena oti mo e falu a gahua ke tuga ka manako ki ai.
 
-### Ko e Talagaaga he Tau Fakatufono-tohi
+<a id="DLM4156840"></a>
+
+##### Ko e Talagaaga he Tau Fakatufono-tohi
 
 <a id="DLM4156841"></a>
 
@@ -445,7 +471,7 @@ Ka e, kaeke kua pehē, he ha mena kua kitia tonu ai e nakai fetataiaki he vahā 
 
 (2) Ko e malolō kotofa he Fono Ekepule Niue kua maeke ke hokotia ia foki ke fakaholo atu e taute fakatufono-tohi ke lata mo e falu a mena i fafo ha Niue; pehē e mena ia, ko e tau fakatufono-tohi ke lauia po ke hagaao atu ke he ha tagata po ke ha mena i fafo ha Niue po ke ha mena kua taute i fafo ha Niue.
 
-(3) Mo e nakai fakakaupa e tau malolō kotofa katoa ne toka i loto he Matakupu nei, ko e tau malolō kotofa ia to hokotia atu foki ke he malolō ke moumou po ke utakehe, po ke fakahui po ke fakafoou po ke lalafi ki luga, ke lata mo Niue, e ha Fakatufono-tohi ha ne fakagahua ai i Niue po kua hagaao tonu ki Niue.
+(3) Mo e nakai fakakaupa e tau malolō kotofa katoa ne toka i loto he Matakupu nei, ko e tau malolō kotofa ia to hokotia atu foki ke he malolō ke moumou po ke utakene, po ke fakahui po ke fakafoou po ke lalafi ki luga, ke lata mo Niue, e ha Fakatufono-tohi ha ne fakagahua ai i Niue po kua hagaao tonu ki Niue.
 
 (4) A to kehe ai ni kaeke ko e nakai muitua ke he taha mena he Fakatufono-tohi Fakavē nai, nakai maeke e ha Fakatufono-tohi ke pehē kua nakai aoga ha ko e nakai o tatai mo e tau fakatufono-tohi ne fakagahua i Niue.
 
@@ -470,7 +496,7 @@ A to kehe ai ni kaeke ko e moua mai ha ko e pulega po ke taliaaga he Palemia, po
 - (a) Ko e fakaveaga po ke malolō faka fifiliaga he ha Fakafiliaga, ka e nakai ko e Fakafiliaga Fonua mo e Fakafiliaga Fonua Tokoluga; po ke
 - (b) Ko e fakamaamaaga he ha holifono kua talahau ko e vahega holifono kelea; po ke
 - (c) Ko e fakahala kua lago ke he ha tagata kua agahala ha ko e taha holifono kelea; po ke
-- (d) Ko e tapakiaga faka-leoleo po ke fakatokaaga he taha kua tapaki ke be mahani aaki tupe mai he fale puipui; po ke
+- (d) Ko e tapakiaga faka-leoleo po ke fakatokaaga he taha kua tapaki ke he mahani aaki tupe mai he fale puipui; po ke
 - (e) Ko e puhala ke muitua ki ai e fakafiliaga ke lata mo e ha tagata kua hokotaki ha kua pehē kua fai holifono kelea; po ke
 - (f) Ko e fakatufono hagaao ke he mahani he mouaga he tau fakamooliaga ke lata mo e mahani he fakafiliaga ke moua e tonuhia; po ke
 - (g) Ko e utakeheaga he ha tagata agahala po ke liuakimaiaga he ha tagata hola kehe mai i Niue po ke ki Niue; po ke
@@ -494,7 +520,7 @@ a to ui atu fakamua ke he Iki Fakafili Lahi ke fai talahauaga hagaao ke he tonuh
 (1) To nakai maeke he Fono Ekepule Niue ke fakatutala e ha Fakatufono Fakalatalata po ke ha fakahuiaga fakalatalata ke he ha Fakatufono Fakalatalata he mole e tukuatuaga fakamua ke he Fono kaeke, ke he manatu he Fakatonu Fono, ko e Fakatufono Fakalatalata na po ke fakahuiaga na, kua fai fakatokaaga ke lauia ai e tau mena nai—
 
 - (a) Tau totogi, tau tupe lafi ki luga, tau hatakiaga, tau puhala ke takitaki aki, po ke tau puhala ke lata mo e fakaholoaga he gahua he Kau Gahua Fakatufono Niue; po ke
-- (b) Tau kotofaaga, fakaholo hake he tau kotofaaga, hikihikiaga he tau kotofaaga, faka okioki mo e gahua, utakehe e gahua, fakaoti fakaku e gahua, mo e fakaotiaga he kotofaaga ba lautolu mai he Kau Gahua Fakatufono Niue, lafi ki ai e liu kikite, po ke tau ole liu fifili, hagaao ia ke he ha mena kua lauia ai—
+- (b) Tau kotofaaga, fakaholo hake he tau kotofaaga, hikihikiaga he tau kotofaaga, faka okioki mo e gahua, utakehe e gahua, fakaoti fakaku e gahua, mo e fakaotiaga he kotofaaga ha lautolu mai he Kau Gahua Fakatufono Niue, lafi ki ai e liu kikite, po ke tau ole liu fifili, hagaao ia ke he ha mena kua lauia ai—
 
 a to moua ki mua he Fono Ekepule e taha fakailoaaga talahauaga, mai he Kau Pule Gahua Fakatufono Niue ha ko e muitua ke he Matakupu nei, hagaao ke he tonuhia he mahani faka-fakatufono, tonuhia he mahani faka-fakatufono-tohi fakavē po ke ha fakatokaaga faka fakatufono kua lauia ai he Fakatufono Fakalatalata, po ke ha fakahuiaga fakalatalata.
 
@@ -506,9 +532,9 @@ a to moua ki mua he Fono Ekepule e taha fakailoaaga talahauaga, mai he Kau Pule 
 
 #### 33 Tau tauteaga fifili pauaki ma e tau tauteaga kua lauia ai e tau vala kelekele Niue
 
-(1) Ko e Fono Ekepule Niue to nakai maeke ke fakatutala e ha Fakatufono Fakalatalata, po ke ha fakahuiaga fakalatalata ke he ha Fakatufono Fakalatalata ka mole e tukuaga fakamua ke he Fono kaeke kua manatu e Fakatonu Fono pehē ko e Fakatufono Fakalatalata po ke fakahuiaga fakalatalata kua lauia ai e tau fakatokatokaaga ke he tau mena nai—
+(1) Ko e Fono Ekepule Niue to nakai maeke ke fakatutala e ha Fakatufono Fakalatalata, po ke ha fakahuiaga fakalatalata ke he ha Fakatufono Fakalatalata ka mole e tukuaga fakamua ke he Fono kaeke kua manatu e Fakatonu Fono pehē ko e Fakatufono Fakalatalata, po ke fakahuiaga fakalatalata kua lauia ai e tau fakatokatokaaga ke he tau mena nai—
 
-- (a) Ko e fakavraga he tonuhia ke he ha kelekele Niue; po ke
+- (a) Ko e fakaveaga he tonuhia ke he ha kelekele Niue; po ke
 - (b) Ko e foakiaga kua kehe he ha kelekele Niue; po ke
 - (c) Ko e fakatauaga, uta, po ke ha puhala kehe foki ke moua ai ha kelekele Niue ke lata mo e ha fakaaogaaga ma e tau tagata oti; po ke
 - (d) Ko e fakavēaga, po ke tonuhia faka fakafiliaga he Fakafiliaga Fonua po ke Fakafiliaga Fonua Tokoluga—
@@ -519,8 +545,8 @@ a to moua ki mua he Fono Ekepule e ha fakailoaaga ne taute ai he taha Kau Kumiku
 
 (3) Ko e ha magaaho kua fai talahauaga fakamau ai e Fono Ekepule ke lata mo e ha Fakatufono Fakalatalata po ke ha fakahuiaga fakalatalata, ha ko e muitua ke he Matakupu nei, kua lata ke pulega po ke kua pehē e hagaaoaga ke kumikumi ki ai e taha Kau Kumikumi ke lata mo e Matakupu nei—
 
-- (a) To maeke ke he fifiliaga he Fono He Tau Ikipule ke fakatu e taha Kau Kumikumi mo e tuku atu ke he Kau ia e tau talahauaga fakavē ke lata mo e gahua, po ke taute e falu a hikihikiaga kua tonuhia ki ai ke he tau fakaveaga ke lata mo e gahua he Kau Kumikumi kaeke ko e mena fai Kau Kumikumi ne fakatu tuai ke lata mo e kumikumiaga ke he mena kua lauia ai e ha fakaveaga he tau kelekele Niuej; ti ko e poakiaga nai kua lago ke he Palemia ke fakailoa atu mafiti ke he Fono Ekepule e ha fakatokatokaaga ne taute he Fono He Tau Ikipule ke fakatautonu aki e tau talahauaga fakamau ke he fifiliaga he Fono Ekepule; mo e
-- (b) Ka moua mai e talahauaga ia mai he Fono He Tau Ikipule, ko e poaki nai kua Iago ke he Fakatonu Fono ke fakafano ke he Kau Kumikumi ne fakatu he Fono He Tau Ikipule ke lata mo e gahua kua poaki ki ai ke maeke ke moua mai e taha talahauaga ke he Fakatufono Fakalatalata po ke he fakahuiaga fakalatalata hagaao ke he talahauaga fakamau he Fono Ekepule, e taha lagaki he talahauaga fakamau he Fono Ekepule, lafi ki ai e taha lagaki he Fakatufono Fakalatalata po ke ha lagaki he fakahuiaga fakalatalata ke he Fakatufono Fakalatalata kua lauia ai, ti ko e Kau Kumikumi, ke lata mo e Matakupu nei, ne kua poaki nai ke taute e fakailoaaga mo e tuku atu ai ke he Fono Ekepule.
+- (a) To maeke ke he fifiliaga he Fono He Tau Ikipule ke fakatu e taha Kau Kumikumi mo e tuku atu ke he Kau ia e tau talahauaga fakavē ke lata mo e gahua, po ke taute e falu a hikihikiaga kua tonuhia ki ai ke he tau fakavēaga ke lata mo e gahua he Kau Kumikumi kaeke ko e mena fai Kau Kumikumi ne fakatu tuai ke lata mo e kumikumiaga ke he mena kua lauia ai e ha fakavēaga he tau kelekele Niue; ti ko e poakiaga nai kua lago ke he Palemia ke fakailoa atu mafiti ke he Fono Ekepule e ha fakatokatokaaga ne taute he Fono He Tau Ikipule ke fakatautonu aki e tau talahauaga fakamau ke he fifiliaga he Fono Ekepule; mo e
+- (b) Ka moua mai e talahauaga ia mai he Fono He Tau Ikipule, ko e poaki nai kua lago ke he Fakatonu Fono ke fakafano ke he Kau Kumikumi ne fakatu he Fono He Tau Ikipule ke lata mo e gahua kua poaki ki ai ke maeke ke moua mai e taha talahauaga ke he Fakatufono Fakalatalata po ke he fakahuiaga fakalatalata hagaao ke he talahauaga fakamau he Fono Ekepule, e taha lagaki he talahauaga fakamau he Fono Ekepule, lafi ki ai e taha lagaki he Fakatufono Fakalatalata po ke ha lagaki he fakahuiaga fakalatalata ke he Fakatufono Fakalatalata kua lauia ai, ti ko e Kau Kumikumi, ke lata mo e Matakupu nei, ne kua poaki nai ke taute e fakailoaaga mo e tuku atu ai ke he Fono Ekepule.
 
 (4) Kaeke, ha ko e muitua ke he Matakupu nei, kua moua ai he Fono Ekepule e fakailoaaga mai he Kau Kumikumi hagaao ke he ha Fakatufono Fakalatalata po ke ha fakahuiaga fakalatalata ke he ha Fakatufono Fakalatalata ti pehē kua moua mai ai e taha fakafoouaga po ke ha fakahuiaga fakafoou, ti pehē ai kua nakai lauia ke he kupu poaki ne pehē ke moua mai taha talahauaga he Kau Kumikumi, a to kehe ni ka manatu e Fakatonu Fono kua lauia ai e ha talahauaga kua tonuhia ke he mahani hako faka-fakatufono, tonuhia ke he mahani hako faka fakatufono-tohi fakavē po ke ha fakatokaaga faka fakatufono, ka kaeke kua nakai hokotia e talahauaga fakamua he fakailoaaga mai he Kau Kumikumi ke he mena ia ne manatu e Fakatonu Fono ki ai.
 
@@ -582,13 +608,15 @@ a to moua ki mua he Fono Ekepule e ha fakailoaaga ne taute ai he taha Kau Kumiku
 
 (3) Ko e ha Fakatufono-tohi he Fono Ekepule (Palemene) Niu Silani kua fakaaoga ki Niue ha ko e tauteaga he Matakupu nei to tatai e fakagahuaaga mo e haana a aoga ke tuga ni ko e fakatufono-tohi he Fono Ekepule Niue.
 
-(4) Ha ha he Matakupu nei e Kupu, “fakatufono lafi”, ko e kakano pehē ko e ha Poakiaga he Kanesila, Faka-puloaaga, tau poakiaga-tohi, tau la fono-tohi mo e falu a fakatufono lafi.
+(4) Ha ha he Matakupu nei e Kupu, “fakatufono lafi”, ko e kakano pehē ko e ha Poakiaga he Kanesila, Fakapuloaaga, tau poakiaga-tohi, tau la fono-tohi mo e falu a fakatufono lafi.
 
-<a id="LMS1145556"></a>
+<a id="DLM4156853"></a>
 
-## VALA III KO E FAAHI GAHUA FAKAFILIAGA
+### Vala III Ko e Faahi Gahua Fakafiliaga
 
-### Ko e Fakafiliaga Lahi a Niue
+<a id="DLM4156854"></a>
+
+##### Ko e Fakafiliaga Lahi a Niue
 
 <a id="DLM4156855"></a>
 
@@ -596,9 +624,9 @@ a to moua ki mua he Fono Ekepule e ha fakailoaaga ne taute ai he taha Kau Kumiku
 
 (1) To ha ha i ai e Fakafiliaga fakamauaga ke fakahigoa ai ko e Fakafiliaga Lahi a Niue, ke gahuahua ai ma e mafola mo e tonuhia ke he mahani he tau fakatufono-tohi i Niue.
 
-(2) Kua toka ai ke he Fakafiliaga Lahi e tau tonuhia katoatoa (he tau holifono kehekehe mo e tau fekau faka-tagata) ke taute e fakafiliaga tonu ke lata ia mo e tau fakatufono-tohi kua fakagahua po ke ne gahuahua ai i Niue.
+(2) Kua toka ai ke he Fakafiliaga Lahi e tau tonuhia katoatoa (he tau holifono kehekehe mo e tau fekau fakatagata) ke taute e fakafiliaga tonu ke lata ia mo e tau fakatufono-tohi kua fakagahua po ke ne gahuahua ai i Niue.
 
-(3) Nakai fai fakavēaga, a to kehe ai ni ka ha ha i ai he ha fakatufono-tohi kua fakagahua, ke maeke ke faka-kaupa (fafati po ke katoatoa) e tonuhia he faahi fakafiliaga po ke tau malolo kotofa he Fakafiliaga Lahi, po ke ke tuku ai e ha tonuhia katoatoa ke he mahani he fifiliaga ke he ha Fakafiliaga po ke ha matakau fifili fekau a to ha i ai e talahauaga ke eke pihia i loto he Fakatufono-tohi Fakavē nei po ke i loto he ha Fakatufono-tohi.
+(3) Nakai fai fakavēaga, a to kehe ai ni ka ha ha i ai he ha fakatufono-tohi kua fakagahua, ke maeke ke fakakaupa (fafati po ke katoatoa) e tonuhia he faahi fakafiliaga po ke tau malolo kotofa he Fakafiliaga Lahi, po ke ke tuku ai e ha tonuhia katoatoa ke he mahani he fifiliaga ke he ha Fakafiliaga po ke ha matakau fifili fekau a to ha i ai e talahauaga ke eke pihia i loto he Fakatufono-tohi Fakavē nei po ke i loto he ha Fakatufono-tohi.
 
 <a id="DLM4156856"></a>
 
@@ -612,13 +640,15 @@ a to moua ki mua he Fono Ekepule e ha fakailoaaga ne taute ai he taha Kau Kumiku
 
 #### 39 Tau Malōlō Fakafili ha ha he tau Komisina Fakafili he Fakafiliaga Lahi
 
-(1) To ha ha he Komisina Fakafili he Fakafiliaga Lahi e malōlō, mo e ataina ke fakagahua e tau malōlō ia hagaao ke he tau puhala he Fakafili he Fakafiliaga Lahi (po ke fifiliaga fakafili po ke faka-gahuahuaaga gahua fakafili, ka e nakai hokotia atu ke he tau gahua kua kotofa pauaki ma e Iki Fakafili Lahi) tuga ne tohia ai he tau fakatufono-tohi ke lata ia mo e kotofaaga Komisina Fakafili po ke tau Komisina Fakafili he Fakafiliaga na, ti ko e tau mena oti he ha fakatufono-tohi po ke la fono-tohi kua totou ke he higoa Fakafili he Fakafiliaga Lahi ka e gata mai ni e malōlō fakafili he Komisina mo e tau fafatiaga kua foaki age ki a ia.
+(1) To ha ha he Komisina Fakafili he Fakafiliaga Lahi e malōlō, mo e ataina ke fakagahua e tau malōlō ia hagaao ke he tau puhala he Fakafili he Fakafiliaga Lahi (po ke fifiliaga fakafili po ke fakagahuahuaaga gahua fakafili, ka e nakai hokotia atu ke he tau gahua kua kotofa pauaki ma e Iki Fakafili Lahi) tuga ne tohia ai he tau fakatufono-tohi ke lata ia mo e kotofaaga Komisina Fakafili po ke tau Komisina Fakafili he Fakafiliaga na, ti ko e tau mena oti he ha fakatufono-tohi po ke la fono-tohi kua totou ke he higoa Fakafili he Fakafiliaga Lahi ka e gata mai ni e malōlō fakafili he Komisina mo e tau fafatiaga kua foaki age ki a ia.
 
 (2) Maeke ke ha kotofaaga he Komisina Fakafili he Fakafiliaga Lahi, kaeke ko e taliaaga he Kau Pule Gahua Fakatufono Niue, ke gahua fakalataha ni mo e kotofaaga he Letisitala he Fakafiliaga ia po ke ha kotofa ni he Kau Gahua Fakatufono Niue po ke ha gahua ni kua fekafekau e tagata ki ai, ti ko e Komisina Fakafili ka kotofa pihia ma e Fakafiliaga Lahi to gahua ni a ia mo e nakai fai lauiaga puipui gahua ki lalo he Kau Gahua Fakatufono Niue.
 
 (3) Maeke ke fai fakatokaaga i lalo he ha fakatufono-tohi ke fifili he Fakafili he Fakafiliaga Lahi e ha mena ne fakafili he Komisina he Fakafiliaga Lahi ti moua e ole ke liu fifili ki ai.
 
-### Ko e Fakafiliaga Fonua ha Niue
+<a id="DLM4156858"></a>
+
+##### Ko e Fakafiliaga Fonua ha Niue
 
 <a id="DLM4156859"></a>
 
@@ -644,13 +674,15 @@ To ha ha i ai e taha Fakafiliaga fakamauaga kua fakahigoa ai ko e Fakafiliaga Fo
 
 (3) Maeke ke fai fakatokaaga i lalo he taha fakatufono-tohi ke ole atu ke he Fakafili he Fakafiliaga Fonua ke liu fakafili e ha mena kua fifili he Komisina he Fakafiliaga na.
 
-### Ko e Fakafiliaga Fonua Tokoluga a Niue
+<a id="DLM4156862"></a>
+
+##### Ko e Fakafiliaga Fonua Tokoluga a Niue
 
 <a id="DLM4156863"></a>
 
 #### 43 Fakafiliaga Fonua Tokoluga a Niue
 
-To ha ha i ai e Fakafiliaga fakamauaga, ke fakahigoa ai ko e Fakafiliaga Fonua Tokoluga a Niue, mo e kua ha ha i ai e malōlō faka-fakafiliaga mo e tau malolo kotofa kua tuku atu ki ai he fakatufono-tohi ha ne fa e fakagahua ai po ke Fakatufono-tohi Fakavē nai po ke ha Fakatufono-tohi taute pauaki ma e mena ia.
+To ha ha i ai e Fakafiliaga fakamauaga, ke fakahigoa ai ko e Fakafiliaga Fonua Tokoluga a Niue, mo e kua ha ha i ai e malolō faka-fakafiliaga mo e tau malōlō kotofa kua tuku atu ki ai he fakatufono-tohi ha ne fa e fakagahua ai po ke Fakatufono-tohi Fakavē nai po ke ha Fakatufono-tohi taute pauaki ma e mena ia.
 
 <a id="DLM4156864"></a>
 
@@ -662,7 +694,9 @@ To ha ha i ai e Fakafiliaga fakamauaga, ke fakahigoa ai ko e Fakafiliaga Fonua T
 
 (3) Ko e Iki Fakafili Lahi he Fakafiliaga Fonua a Niue ke eke mo Fakafili takitaki he ha Fakafiliaga Fonua Tokoluga kua ha ha i ai a ia. Ka nakai nofo ai a ia ko e Iki Fakafili Lahi he Fakafiliaga Fonua Maori a Niu Silani, kaeke kua ha ha i ai a ia, ke eke mo Fakafili takitaki, ka e kaeke kua nakai ha ha i ai a laua tokoua e tau Iki Fakafili Lalahi na, ti ko ia mai he falu a Fakafili kua fakamua haana kotofaaga ke taute ai e ia e takitakiaga he fakafiliaga ia.
 
-### Kotofaaga, Magahala he Kotofaaga mo e tau Palepale he tau Fakafili mo e tau Komisina Fakafili
+<a id="DLM4156865"></a>
+
+##### Kotofaaga, Magahala he Kotofaaga mo e tau Palepale he tau Fakafili mo e tau Komisina Fakafili
 
 <a id="DLM4156866"></a>
 
@@ -672,7 +706,7 @@ To ha ha i ai e Fakafiliaga fakamauaga, ke fakahigoa ai ko e Fakafiliaga Fonua T
 
 (2) Ko e Iki Fakafili Lahi mo e falu a Fakafili he Fakafiliaga Fonua mo e tau Komisina Fakafili he Fakafiliaga Lahi po ke Fakafiliaga Fonua to kotofa ni he Fono He Tau Ikipule.
 
-(3) Maeke e tagata ke kotofa mo Fakafili po ke Komisina Fakafili he Fakafiliaga Lahi po ke Fakafiliaga Fonua, pete ni e ha ha ia ia e ha kotofaaga gahua faka-fakafili i Niue po ke falu motu foki.
+(3) Maeke e tagata ke kotofa mo Fakafili po ke Komisina Fakafili he Fakafiliaga Lahi po ke Fakafiliaga Fonua, pete ni e ha ha ia ia e ha kotofaaga gahua fakafakafili i Niue po ke falu motu foki.
 
 <a id="DLM4156867"></a>
 
@@ -720,7 +754,9 @@ Ko e Fono He Tau Ikipule kua maeke ia he tau magahala takitaha po ke tau magahal
 
 (3) Ko e tau magaaho he kotofaaga he ha Fakafili po ke Komisina Fakafili, to maeke e haana palepale ke lagaki ki luga, po ke eke ai ha ko e lagakiaga katoa he tau palepale po ke ha kakano kehe, ka ko e haana a palepale he magaaho he haana a kotofaaga to nakai maeke ke tuku hifo, a to maeke ni ke taute pihia ka eke kua tuku hifo oti e tau palepale he tau tagata gahua, tuga ka talahau ai he ha la fono-tohi po ke fakatufono-tohi.
 
-### Tau Ole ke Liu Fifili mai he Fakafiliaga Lahi
+<a id="DLM4156872"></a>
+
+##### Tau Ole ke Liu Fifili mai he Fakafiliaga Lahi
 
 <a id="DLM4156873"></a>
 
@@ -739,9 +775,11 @@ Ko e Fono He Tau Ikipule kua maeke ia he tau magahala takitaha po ke tau magahal
 
 #### 52 Fakailoaaga he Poakiaga he Fakafiliaga Ole ke Liu Fakafili he ole ke liu fakafili
 
-Ko e fakamauaga he Fakafiliaga Ole ke Liu Fakafili ha Niu Silani he ha ole ke liu fakafili mai he Fakafiliaga Lahi i lalo he Matakupu 51 he Fakatufono-tohi Fakavē nei to fakailoa he Letisitala he Fakafiliaga Ole ke Liu Fakafili ke he Letisitala he Fakafiliaga Lahi i lalo he Fakamailoga he Fakafiliaga Ole ke Liu Fakafili, ti ko e fifiliaga to taute ai he Fakafiliaga Lahi mai he muituaatuaga ke he fakamauaga na po ke ha fakatokaaga ke he ha fakafiliaga foou po ke muitua atu ni ke he fakamauaga fakatoka i loto he Fakafiliaga Lahi.
+Ko e fakamauaga he Fakafiliaga Ole ke Liu Fakafili ha Niu Silani he ha ole ke liu fakafili mai he Fakafiliaga Lahi i lalo he Matakupu 51 he Fakatufono-tohi Fakavē nei to fakailoa he Letisitala he Fakafiliaga Ole ke Liu Fakafili ke he Letisitala he Fakafiliaga Lahi i lalo he Fakamailoga he Fakafiliaga Ole ke Liu Fakafili, ti ko e fifiliaga to taute ai he Fakafiliaga Lahi mai he muituaatuaga ke he faamauaga na po ke ha fakatokaaga ke he ha fakafiliaga foou po ke muitua atu ni ke he fakamauaga fakatoka i loto he Fakafiliaga Lahi.
 
-### Tau Lagomatai Fakafili
+<a id="DLM4156875"></a>
+
+##### Tau Lagomatai Fakafili
 
 <a id="DLM4156876"></a>
 
@@ -755,7 +793,9 @@ Ko e fakamauaga he Fakafiliaga Ole ke Liu Fakafili ha Niu Silani he ha ole ke li
 
 (4) To maeke he tau Lagomatai Fakafili ma Niue ke moua, ke lata ma e ha gahua kua eke e lautolu, e tau palepale kua lata mai he taha magahala ke he taha magahala tuga ne toka ai i loto he taha la fono-tohi po ke fakatufono-tohi.
 
-### Omonuo ke he Mahani Fakamooli mo e Omonuo faka-Fakafiliaga
+<a id="DLM4156877"></a>
+
+##### Omonuo ke he Mahani Fakamooli mo e Omonuo faka-Fakafiliaga
 
 <a id="DLM4156878"></a>
 
@@ -773,11 +813,13 @@ Ko au ko,  \_\_\_\_  kua omonuo ke he Atua Malōlō oti kana to fekafekau au mo 
 
 (3) Ko e Omonuo Faka-Fakafiliaga hanai—
 
-Ko au ko,  \_\_\_\_  kua omonuo ke he Atua Malōlō oti kana to fekafekau au mo e loto fakamooli ki a Ia e Lilifu ko (talahau tuga i luga) haana a tau ohi mo e tau hukui, ke lata mo e Fakatufono-tohi Fakavē mo e tau fakatufono-tohi ke eke mo  \_\_\_\_ ; to fekafekau au mo e tonu ke he tau tagata kehekehe oti kana, mo e nakai matakutaku po ke kau ke he taha, manako po ke manatu kelea. Kia lagomatai mai au, Atua na e.
+Ko au ko,  \_\_\_\_ kua omonuo ke he Atua Malōlō oti kana to fekafekau au mo e loto fakamooli ki a Ia e Lilifu ko (talahau tuga i luga) haana a tau ohi mo e tau hukui, ke lata mo e Fakatufono-tohi Fakavē mo e tau fakatufono-tohi ke eke mo  \_\_\_\_ ; to fekafekau au mo e tonu ke he tau tagata kehekehe oti kana, mo e nakai matakutaku po ke kau ke he taha, manako po ke manatu kelea. Kia lagomatai mai au, Atua na e.
 
-(4) Nakai maeke e ha talahauaga hagaao ke he ha tagata po ke tau tagata gahua faka-fakafiliaga kua hagaao ki ai e Matakupu nei ke fai hūhū ki ai i loto he ha Fakafiliaga, ha kua pehē kua taha po ke tokologa e tagata gahua faka-fakafiliaga kua nakai taute e ia ke lata mo e tau talahauaga he Matakupu nei.
+(4) Nakai maeke e ha talahauaga hagaao ke he ha tagata po ke tau tagata gahua faka-fakafiliaga kua hagaao ki ai e Matakupu nei ke fai hūhū ki ai i loto he ha Fakafiliaga, ha kua pehē kua taha po ke tokologa e tagata gahua faka-fakafiliagakua nakai taute e ia ke lata mo e tau talahauaga he Matakupu nei.
 
-### Talahauaga mai he Iki Fakafili Lahi ke lata mo e falu a Fakatufono-tohi Fakalatalata
+<a id="DLM4156879"></a>
+
+##### Talahauaga mai he Iki Fakafili Lahi ke lata mo e falu a Fakatufono-toni Fakalatalata
 
 <a id="DLM4156880"></a>
 
@@ -785,9 +827,9 @@ Ko au ko,  \_\_\_\_  kua omonuo ke he Atua Malōlō oti kana to fekafekau au mo 
 
 Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fakafili Lahi ke fai talahauaga hagaao ke he ha tonuhia faka fakatufono-tohi, ha fakavēaga faka-fakatufono-tohi, mo e ha fakatokaaga faka fakatufono he Fakatufono Fakalatalata po ke ha fakahuiaga to maeke fakamafiti ia ia i loto he taha e mahina mai he aho ne moua ai e tau pepa hagaao ke he Fakatufono Fakalatalata po ke fakahuiaga kua lata mo e uiaga atu na, ke tuku atu ke he Fakatonu Fono, pehē kua nakai fai talahauaga kua lata kua manatu a ia kua lata ke taute, po ke kua manatu a ia ke fai magaaho foki ke tuku age po ke ha fakailoaaga foki fakamua to maeke ia ia ke talahau haana manatu fakahiku, ke fakailoa ke he Fakatonu Fono.
 
-<a id="LMS1145557"></a>
+<a id="DLM4156881"></a>
 
-## VALA IV TAU TUPE MOUA HA NIUE
+### Vala IV Tau Tupe Moua Ha Niue
 
 <a id="DLM4156882"></a>
 
@@ -813,17 +855,17 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (1) A to kehe ai ni kaeke kua ha ha he Matakupu 59(4)(b) he Fakatufono-tohi Fakavē nei po ke kua fakaatā mai ai i loto he taha la fono fakatufono-tohi po ke he ha Fakatufono-tohi ka taute pauaki, ko e tau tupe fakamole oti mai he Fakaputuaga Tupe he Fakatufono Niue to muitua ni tuga ke he tau fakatokaaga ne talahau ai he Fakatufono-tohi Fakalatalata Tupe ma e tau ia.
 
-(2) Ko e Fakatufono-tohi Fakalatalata Tupe to fakagahua ni ke lata mo e taha e tau, mo e fakaoti ni haana a aoga he tau na.
+(2) Ke Fakatufono-tohi Fakalatalata Tupe to fakagahua ni ke lata mo e taha e tau, mo e fakaoti ni haana a aoga he tau na.
 
 <a id="DLM4156885"></a>
 
 #### 59 Ko e Fono He Tau Ikipule ke kitekite e fakamoleaga he tau tupe
 
-(1) Ko e Fono He Tau Ikipule kua lago ki ai e poakiaga ke tuku ke he Fono Ekepule e tau fakalatalata-aga fakakaupa he tau tupe moua he kautu mo e tau tupe fakamole he kautu he tau taha, a to pihia ai foki ke he falu a fekau hagaao ke he tupe. Ko e Palemia po ke taha Ikipule ke tuku ki mua po ke fakailoa ke he Fono Ekepule e ha Fakatufono-tohi Fakalatalata hagaao atu ia ke he ha fekau hagaao ke he tupe mo e ha fakalatalata tupe kua amanaki ke fakamole ke lata ma e tau taha.
+(1) Ko e Fono He Tau Ikipule kua lago ki ai e poakiaga ke tuku ke he Fono Ekepule e tau fakalatalataaga fakakaupa he tau tupe moua he kautu mo e tau tupe fakamole he kautu he tau taha, a to pihia ai foki ke he falu a fekau hagaao ke he tupe. Ko e Palemia po ke taha Ikipule ke tuku ki mua po ke fakailoa ke he Fono Ekepule e ha Fakatufono-tohi Fakalatalata hagaao atu ia ke he ha fekau hagaao ke he tupe mo e ha fakalatalata tupe kua amanaki ke fakamole ke lata ma e tau taha.
 
 (2) Ko e Fono He Tau Ikipule kua lago ki ai gahua mo e falanaki atu ki lalo he Fono Ekepule hagaao ke he tau fakamauaga tonu he tau tupe fakamole ke fakatatai atu ke he tau fatifatiaga ne taute ai he Fono Ekepule ke lata mo e Matakupu 58 he Fakatufono-tohi Fakavē nei, po ke ha fakaataaga ke fakamooli e tau tupe fakamole ke lata mo e vala kupu (4) he Matakupu nei, mo e ko e tau fakamauaga tupe ke ma e tau taha to tuku ai ke he Fono Ekepule.
 
-(3) Ko e ha fakaataaga malōlō pule foaki mai he Fono He Tau Ikipule, ko e tokotaha po ke tokologa ha lautolu e ha malōlō ke fakamooli e ha tupe fakamole ke lata mo e ha fakatufono-tohi ne fakagahua ai he mogo ia mo e taute ai ke lata mo e Fakatufono-tohi ka e nakai ha ha i ai ha kehekeheaga mai he gahua mo e falanakiaga auloa he Fono He Tau Ikipule ke he gahuaaga tumau i lalo he Matakupu nei.
+(3) Ko e ha fakaataaga malōlō pule foaki mai he Fono He Tau Ikipule, ko e tokotaha po ke tokologa ha lautolu e ha malōlō ke fakamooli e ha tu pe fakamole ke lata mo e ha fakatufono-tohi ne fakagahua ai he mogo ia mo e taute ai ke lata mo e Fakatufono-tohi ka e nakai ha ha i ai ha kehekeheaga mai he gahua mo e falanakiaga auloa he Fono He Tau Ikipule ke he gahuaaga tumau i lalo he Matakupu nei.
 
 (4) Ke lata mo e tau fakakaupaaga tuku hifo he tau magahala takitaha tuga ne toka ai he ha fakatufono-tohi po ke la fono-tohi ko e Fono He Tau Ikipule ke fakamooli e fakamoleaga he tau tupe kua manatu kua lata—
 
@@ -842,13 +884,13 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (2) To lagataha he tau e taute e fakailoaaga mo e fakailoa atu he Faahi Gahua Sivi Tupe ke he Fakatonu Fono he Fono Ekepule Niue ke tuku ke he Fono Ekepule e fakailoaaga ne toka ai ha talahauaga tuga ne poaki ai he ha fakatufono-tohi lafi ki ai foki mo e falu a fakailoaaga hagaao ia ke he tau Fakaputuaga Tupe he Fakatufono po ke falu he tau vahega tupe kua tohia ai i lalo he Fakatufono-tohi Fakavē nei po ke i lalo he ha fakatufono-tohi kua lata ke sivi ai he Faahi Gahua Sivi Tupe kaeke kua kitia kua lata ke taute pihia.
 
-<a id="LMS1145559"></a>
+<a id="DLM4156887"></a>
 
-## VALA V FAAHI GAHUA MALŌLŌ TINO, GAHUA FAKAAKO MO E FAAHI FIAFIA MOUI TINO
+### Vala V Faahi Gahua Malōlō Tino, Gahua Fakaako mo e Faahi Fiafia Moui Tino
 
-<a id="LMS1145558"></a>
+<a id="DLM4156888"></a>
 
-#### 61 Faahi Gahua Malōlō Tino, Faahi Gahua Fakaako mo e Faahi Fakafiafia he Moui Tino
+#### 61 Faahi Gahua Malōlō Tino, Faahi Gahua Fakaako mo e Faahi Fakiafiafia he Moui Tino
 
 (1) To ha ha he Fono He Tau Ikipule e lauiaaga malōlō ke fakatu mo e fakatumau i Niue e levekiaga he tau fale gagao mo e falu matakau mo e foaki atu e falu a fekafekauaga ke lata ma e tau malōlō tino he tau tagata.
 
@@ -858,21 +900,21 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (4) Nakai fai mena he Matakupu nai kua maeke ke fakakaupa aki e tau malōlō ha he Fono He Tau Ikipule ne toka he Matakupu 2 he Fakatufono-tohi Fakavē nei, ke fakagahua ma e higoa haana e Patuiki Fifine, kua pule fakatonu i Niue.
 
-<a id="LMS1145563"></a>
+<a id="DLM4156889"></a>
 
-## VALA VI KO E KAU GAHUA FAKATUFONO NIUE
+### Vala VI Ko e Kau Gahua Fakatufono Niue
 
 <a id="DLM4156890"></a>
 
 #### 62 Kau Gahua Fakatufono Niue
 
-(1) To ba ha i ai e Kau Gahua Fakatufono Niue kua ha ha i ai e tau tagata gahua ke maeke ke lagomatai e Fono He Tau Ikipule ke gahua e tau gahua kotofa i Niue mo e taute ai e falu a gahua mo e falu a malōlō pule fakatonu, ne moua ha ko e fakatokaaga he ha fakatufono-tohi.
+(1) To ha ha i ai e Kau Gahua Fakatufono Niue kua ha ha i ai e tau tagata gahua ke maeke ke lagomatai e Fono He Tau Ikipule ke gahua e tau gahua kotofa i Niue mo e taute ai e falu a gahua mo e falu a malōlō pule fakatonu, ne moua ha ko e fakatokaaga he ha fakatufono-tohi.
 
 (2) A to kehe ni kaeke ke toka i loto he vala kupu (4) he Matakupu nei, to nakai maeke ha tagata ke gahua ma e Fakatufono Niue a to pehē ko ia ko e tagata gahua he Kau Gahua Fakatufono Niue.
 
 (3) A to kehe ai ni kaeke kua fai talahauaga kehe he taha Fakatufono-tohi ko e gahua ma e taha matakau, po ke ha matakau fakatu faka-fakatufono, po ke ha matakau kua fakatu ai i lalo he taha fakatufono-tohi a Niue, ke lata mo e Matakupu nei, kua talahau pehē kua gahua he gahua he Fakatufono Niue.
 
-(4) Nakai hagaao e vala kupu (2) be Matakupu nei ke lauia ai ha gahua kua totogi faka-konotuleke mai he tau tupe totogi palepale, po ke ha gahua taute noa, po ke ha gahua he—
+(4) Nakai hagaao e vala kupu (2) he Matakupu nei ke lauia ai ha gahua kua totogi faka-konotuleke mai he tau tupe totogi palepale, po ke ha gahua taute noa, po ke ha gahua he—
 
 - (a) Fakafili po ke Komisina Fakafili he Fakafiliaga Lahi, po ke Fakafiliaga Fonua, ha Fakafili he Fakafiliaga Fonua Tokoluga, ha Lagomatai Fakafili ma Niue, po ke ha tagata gahua faka-fakafiliaga ne kotofa po ke ke lata mo e taha la fono-tohi ne fakagahua po ke taha Fakatufono-tohi; po ke
 - (b) Ha Ikipule po ke taha Ekepule, po ke Fakatonu Fono he Fono Ekepule; po ke
@@ -886,11 +928,13 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (2) Ke lalafi atu ke he falu he haana a tau gahua mo e tau malōlō kotofa ne talahau mai he ha fakatufono-tohi, ko e Tohi Kupu he Fakatufono to gahua a ia mo e falanaki atu ke he Fono He Tau Ikipule ke lata ma e tau fakatonutonuaga he tau gahua he tau faahi gahua oti mo e tau ofisa he Fakatufono pule fakatonu. Ko e tau ulu he tau Faahi Gahua po ke ofisa kua lago ki ai e fakaholoaga mitaki mo e tonu he tau gahua he Faahi Gahua ia po ke ofisa ia, mo e falanaki atu ki lalo he Tohi Kupu he Fakatufono, a to pihia atu foki e falanakiaga ia ki lalo he Ikipule he Faahi Gahua ia, po ke ofisa, po ke ha fekau i lalo he haana levekiaga.
 
-(3) Nakai fai talahauaga he Matakupu 69(2) he Fakatufono-tohi Fakavē nei ke tauhele atu ke he tonuhia he Kau Pule Gahua Niue, ke kumi atu mo e fakatonu atu ke he Palemia ke maeke ke moua mai e taliaaga be Fono He Tau Ikipule, to maeke ke kotofa e ha tagata ke eke mo Tohi Kupu he Fakatufono.
+(3) Nakai fai talahauaga he Matakupu 69(2) he Fakatufono-tohi Fakavē nei ke tauhele atu ke he tonuhia he Kau Pule Gahua Niue, ke kumi atu mo e fakatonu atu ke he Palemia ke maeke ke moua mai e taliaaga he Fono He Tau Ikipule, to maeke ke kotofa e ha tagata ke eke mo Tohi Kupu he Fakatufono.
 
-(4) Nakai fai fakatufono-tohi po ke la fono-tohi ke maeke ai e ha ole liu fifili he ha tagata gahua be Kau Gahua Fakatufono Niue ke tuku hagaao atu ia ke he ha faka-holo ki luga po ke kotofaaga he ba tagata kua fifili ke he kotofaaga be Tohi Kupu he Fakatufono.
+(4) Nakai fai fakatufono-tohi po ke la fono-tohi ke maeke ai e ha ole liu fifili he ha tagata gahua he Kau Gahua Fakatufono Niue ke tuku hagaao atu ia ke he ha fakaholo ki luga po ke kotofaaga he ha tagata kua fifili ke he kotofaaga he Tohi Kupu he Fakatufono.
 
-### Kau Pule Gahua Niue
+<a id="DLM4156892"></a>
+
+##### Kau Pule Gahua Niue
 
 <a id="DLM4156893"></a>
 
@@ -904,7 +948,7 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (2) Ko e fakailoaaga he ha kotofaaga ke he Kau Pule Gahua Niue to fakapuloa ai i loto he Kasete Niue.
 
-(3) Ha nei i lalo e tau fakatokatokaaga ke lata mo ia ne kotofa mai ke eke mo taha he Kau Pule Gahua Niue tuga ne toka ai he vala kupu (1)(c) he Matakupu nei
+(3) Ha nei i lalo e tau fakatokatokaaga ke lata mo ia ne kotofa mai ke eke mo taha he Kau Pule Gahua Niue tuga ne toka ai he vala kupu (1)(c) he Matakupu nei—
 
 - (a) Ko ia to totogi ni a ia ke he totogi po ke palepale ka fakamau ai he Fono He Tau Ikipule he tau magahala takitaha mai he fakailoaaga pulega he Kau Pule Gahua Fakatufono Niu Silani.
 - (b) To maeke a ia ke fakaoti e gahua haana ka tohi e tohi fakailoa fakaoti gahua ke he Kau Pule Gahua Fakatufono Niu Silani, po ke utakehe he Kau Pule Gahua ia e kotofaaga ha ha ia ia mai he taliaaga he Fono He Tau Ikipule, ha kua kitia kua nakai lata a ia mo e kotofaaga ke taute e haana a tau gahua (ha kua nakai malōlō e tino po ke manamanatuaga po ke ha lekua kehe).
@@ -931,25 +975,27 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (3) Ki a tokoua e tagata he Kau ka tatai e tau manatu pulega he Kau to maeke he ha fifiliaga ke fai kakano po ke aoga.
 
-(4) Ko e ha mena ka pulega ki ai e Kau he ha fonoaga, po ke ha fifiliaga foki kua taute ke he tau kupu fakamau be Kau ti fakamooli matalima tohi ai e lautolu oti i loto he Kau, to pehē ai kua aoga e tau tauteaga ia.
+(4) Ko e ha mena ka pulega ki ai e Kau he ha fonoaga, po ke ha fifiliaga foki kua taute ke he tau kupu fakamau he Kau ti fakamooli matalima tohi ai e lautolu oti i loto he Kau, to pehē ai kua aoga e tau tauteaga ia.
 
 (5) Ke lafi atu ke he tau fakatokaaga he Fakatufono-tohi Fakavē nei to fakatoka ni he Kau haana a tau puhala taute gahua.
 
-<a id="LMS1145561"></a>
+<a id="DLM4156896"></a>
 
-#### 67 Ko e Foakiaga be tau Malōlō Kotofa
+#### 67 Ko e Foakiaga he tau Malōlō Kotofa
 
 (1) Mo e nakai tauhele atu ke he poakiaga ma e fakaholoaga tumau he gahua he Kau Gahua Fakatufono Niue, ko e Kau Pule Gahua Niue, mai he taha magahala ke he taha magahala, kua maeke ke foaki e falu he haana a tau malōlō kotofa ke lata ma e Kau Gahua Fakatufono Niue (lafi atu ki ai e malōlō kotofa nei) ke he taha he Kau po ke taha tagata kehe kua fenoga mai ki Niue he haana a kotofaaga, po ke ke he Tohi Kupu he Fakatufono.
 
 (2) Ke lata mo e ha fakatonuaga ne tuku mai he Kau ko e ha tagata kua foaki ki ai e malōlō kotofa to gahua ni a ia ki ai, ke pehē kua taute e haana a gahua ke tuga ni ko e tohia ai pauaki he ha fakatufono-tohi po ke ha la fono-tohi pauaki ki a ia, ka e nakai ko e malōlō kotofa ne foaki ki a ia.
 
-(3) Ko e ha tagata ne kua talahau kua gahua a ia ke lata mo e malōlō kotofa ne foaki age ki a ia i lalo he Matakupu nei, to pehē ai kua gahua ni a ia ke tuga mo e talahauaga ia, mo e nakai fai talahauaga kua kehe a to kehe ni ka fai faka-kiteaga fakamooli ne talahau ai ko e kehe.
+(3) Ko e ha tagata ne kua talahau kua gahua a ia ke lata mo e malōlō kotofa ne foaki age ki a ia i lalo he Matakupu nei, to pehē ai kua gahua ni a ia ke tuga mo e talahauaga ia, mo e nakai fai talahauaga kua kehe a to kehe ni ka fai fakakiteaga fakamooli ne talahau ai ko e kehe.
 
 (4) Ko e foakiaga he ha malōlō kotofa i lalo he vala kupu nei to taute ni e ia, po ko lautolu, po ke ha vahega kua fakakite tonu ke taute e gahua ia, po ke pihia foki kia taha kua fakakite tonu e kotofaaga.
 
 (5) Ko e foakiaga he ha malōlō kotofa i lalo he vala kupu nei to nakai maeke ke tauhele atu ke he tonuhia ha i ai he taha, po ke Kau, ne foaki e malōlō kotofa ia, ke taute e gahua kua tonuhia ki ai.
 
-### Gahuahuaaga mo e Levekiaga be Kau Gahua Fakatufono Niue
+<a id="DLM4156897"></a>
+
+##### Gahuahuaaga mo e Levekiaga he Kau Gahua Fakatufono Niue
 
 <a id="DLM4156898"></a>
 
@@ -963,23 +1009,23 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (4) A to kehe ni kaeke ko e muitua ke he Matakupu 69(2) he Fakatufono Fakavē nei, to gahua e Kau mo e falanaki atu ke he Fono He Tau Ikipule ke lata ia mo e tauteaga ke he haana tau gahua mo e fakaaogaaga he tau malōlō kotofa ha i ai, ti ko e Kau kua poaki ai nai ke fakailoa atu po ke fakatonu atu ke he Fono He Tau Ikipule, kaeke kua lata, e ha mena kua lauia ai e Kau Gahua Fakatufono Niue.
 
-(5) Ko e Kau ka mole e aho 31 ia Mati he tau tau oti, kua poaki nei ki ai ke tuku atu fakamafiti ke be Fono He Tau Ikipule e fakailoaaga hagaao ke he holo mitaki he gahua he Kau Gahua Fakatufono Niue ke lata mo e tau taha ne fakaoti ai he aho ia. Ko e lagaki he fakailoaaga ia ki a tuku atu foki ke he Fono Ekepule Niue.
+(5) Ko e Kau ka mole e aho 31 ia Mati he tau tau oti, kua poaki nei ki ai ke tuku atu fakamafiti ke he Fono He Tau Ikipule e fakailoaaga hagaao ke he holo mitaki he gahua he Kau Gahua Fakatufono Niue ke lata mo e tau taha ne fakaoti ai he aho ia. Ko e lagaki he fakailoaaga ia ki a tuku atu foki ke he Fono Ekepule Niue.
 
 <a id="DLM4156899"></a>
 
 #### 69 Tau Kotofaaga ke he Kau Gahua Fakatufono Niue
 
-(1) Ko e tau tagata gahua oti he Kau Gahua Fakatufono Niue to kotofa ni he Kau Pule Gahua Niue, ka e muitua atu ke he Fakatufono-tohi Fakavē nei mo e ha la fono-tohi po ke fakatufono-tohi, to gahua ni a lautolu ke he tau faka-tonuaga mo e tau fakatokatokaaga kua taute he Kau.
+(1) Ko e tau tagata gahua oti he Kau Gahua Fakatufono Niue to kotofa ni he Kau Pule Gahua Niue, ka e muitua atu ke he Fakatufono-tohi Fakavē nei mo e ha la fono-tohi po ke fakatufono-tohi, to gahua ni a lautolu ke he tau fakatonuaga mo e tau fakatokatokaaga kua taute he Kau.
 
 (2) Ko e tau mena oti po ke tau talahauaga hagaao ke he tau tagata gahua takitaha (hagaao ke he kotofaaga, holo ki luga e kotofa, tuku hifo e kotofa, hiki e kotofa, hatakiaga, fakaoti kotofa, po ke taha mena kehe) to nakai falanaki e Kau ke he ha fakatonu pule mai he Fono He Tau Ikipule, ka e to gahua ni e Kau ke taute e tau mena ia kua fakamau ki ai mo e tu ke he tuaga tu-tokotaha.
 
-(3) Ko e ha fakatuaga mo e liu fakafoouaga he tau faka-tokatokaaga gahua po ke fanoaga he tau palepale he Kau Gahua Fakatufono Niue, ko e tau mena ke fifili ki ai, ki a lafi ki ai e tau mena nei—
+(3) Ko e ha fakatuaga mo e liu fakafoouaga he tau fakatokatokaaga gahua po ke fanoaga he tau palepale he Kau Gahua Fakatufono Niue, ko e tau mena ke fifili ki ai, ki a lafi ki ai e tau mena nei—
 
 - (a) Ke lata mo e tonuhia he Kau Gahua Fakatufono Niue ke fakatumau e gahuaaga mitaki ke he tau gahua, kua lata ke kitia ko e holo tatai e puke tagata gahua mo e tau gahua ke taute, ti mua atu e aoga ke kikite makutu atu ke kitia ko e tau vahega gahua kehekehe kua loga ke lata mo e tau Niue iloilo mo e makaka he gahua.
-- (b) Ko e manako ke fakaata e tau pu gahua ke maeke ke fakagahua aki e tau tagata Niue ha ko lautolu ko e tau tagata Niue, ti kua lata ke muitua e tauteaga ia mo e onoono fakatatai atu faka-makutu ke he loga he tau gahua i Niu Silani pihia mo e tau fafatiaga totogi.
-- (c) Ko e manako ke gahua mo e falanaki fakatatai atu ke he tau hagaaoaga he fakatupuaga ki mua he moui mitaki mo e monuina he motu ne fakatoka he Fakatufono mo e manatu ko e tau fakatoka-tokaaga gahua he Kau Gahua Fakatufono Niue ko e mena ke mitaki ai ni a Niue.
+- (b) Ko e manako ke fakaata e tau pu gahua ke maeke ke fakagahua aki e tau tagata Niue ha ko lautolu ko e tau tagata Niue, ti kua lata ke muitua e tauteaga ia mo e onoono fakatatai atu fakamakutu ke he 1oga he tau gahua i Niu Silani pihia mo e tau fafatiaga totogi.
+- (c) Ko e manako ke gahua mo e falanaki fakatatai atu ke he tau hagaaoaga he fakatupuaga ki mua he moui mitaki mo e monuina he motu ne fakatoka he Fakatufono mo e manatu ko e tau fakatokatokaaga gahua he Kau Gahua Fakatufono Niue ko e mena ke mitaki ai ni a Niue.
 
-(4) Ko e tau totogi mo e tau tupe lafi ki luga he tau tagata gahua he Kau Gahua Fakatufono Niue to totogi mai ni he Fakaputuaga Tupe he Fakatufono Niue, ko e tau tupe ne fakaata mai he Fono Ekepule ke fakamole.
+(4) Ko e tau totogi mo e tau tupe lafi ki luga he tau tagata gahua he Kau Gahua Fakatufono Niue to totogi mai ni he Fakaputuaga Tupe he Fakatufono Niue, ko e tau tupe ne fakaatā mai he Fono Ekepule ke fakamole.
 
 <a id="DLM4157000"></a>
 
@@ -989,17 +1035,17 @@ Ke lata mo e Matakupu 31 he Fakatufono-tohi Fakavē nei, kua ui atu ke he Iki Fa
 
 (2) Ko e Kau Pule Gahua kua poaki nai ki ai ke tuku atu ke he Fakatonu Fono e ha fakailoaaga po ke ha pulega tuga ne toka ai he vala kupu (1) he Matakupu nei.
 
-(3) Ka e kaeke, ke lata mo e Matakupu 32 he Fakatufono-tohi fakavē nei, kua lata e Kau Pule Gahua Niue ke tuku e ha fakailoaaga hagaao ke he tonuhia faka-fakatufono, po ke faka fakatufono-tohi Fakavē, po ke ha fakatokaaga faka fakatufono ne talahau mai he Fakatufono Fakalatalata po ke fakahuiaga fakalatalata he vahāloto he magaaho kua fafati nei ke kaupa mai he taha e mahina mai he aho ne tuku ai e ole ke moua mai e fakailoaaga ke he Fakatonu Fono, po ke ka manako ki ai, ke moua mai e falu a fakailoaaga lafi a to fakailoa ke he Fakatonu Fono e fakailoaaga fakahiku.
+(3) Ka e kaeke, ke lata mo e Matakupu 32 he Fakatufono-tohi Fakavē nei, kua lata e Kau Pule Gahua Niue ke tuku e ha fakailoaaga hagaao ke he tonuhia faka-fakatufono, po ke faka fakatufono-tohi fakavē, po ke ha fakatokaaga faka fakatufono ne talahau mai he Fakatufono Fakalatalata po ke fakahuiaga fakalatalata he vahāloto he magaaho kua fafati nei ke kaupa mai he taha e mahina mai he aho ne tuku ai e ole ke moua mai e fakailoaaga ke he Fakatonu Fono, po ke ka manako ki ai, ke moua mai e falu a fakailoaaga lafi a to fakailoa ke he Fakatonu Fono e fakailoaaga fakahiku.
 
-<a id="LMS1145564"></a>
+<a id="DLM4157001"></a>
 
-## VALA VII TAU FAKATOKATOKAAGA MA E MATUTAKIAGA HE FAKATUFONO
+### Vala VII Tau Fakatokatokaaga ma e Matutakiaga he Fakatufono
 
 <a id="DLM4157002"></a>
 
 #### 71 Fakatumau e tau fakatufono-tohi tuai ke lata mo e Fakatufono-tohi Fakavē
 
-Mo e muitua ai ke he Fakatufono-tohi Fakavē nei—
+Mo e muitua ai ke be Fakatufono-tohi Fakavē nei—
 
 - (a) Ko e tau fakatufono-tohi he mogonei to fakatumau ni ke fakaaoga ka hoko po ke molea e Aho Fakakatoatoaaga he Pule Fakamotu a to utakehe po ke fakahui ai.
 - (b) Ko e tau tonuhia, tau mena mo e tau fekau lata ke taute po ke tau kaitalofa, i lalo he tau fakatufono-tohi he mogonei to tumau ni ka hoko po ke molea e Aho Fakakatoatoaaga he Pule Fakamotu, to tumau ni ke mailoga mo e fakagahua ni pihia.
@@ -1016,7 +1062,7 @@ Mo e muitua ai ke he Fakatufono-tohi Fakavē nei—
 
 #### 73 Fono Ekepule Niue
 
-(1) Ko e tau Ekepule fifili he Fono Ekepule he motu ko Niue ka hoko po ke mole e Aho Fakakatoatoaaga he Pule Fakamotu kua talahau ai ko lautolu kua tigahau he omonuo i lalo he Fakatufono-tohi Fakavē nei, ko e tau Ekepule he Fono Ekepule Niue, ka e ke nakai lauia ai ke he Matakupu 16 he Fakatufoho-tohi Fakavē nei, to ha ha he Fono Ekepule ke kamata mai he Aho Fakakatoatoaaga he Pule Fakamotu mo e fakaoti mai he aho ka tuku ai e Fono Ekepule he magahala fafati ke vili, mo e Fakatonu Fono mo e tau Ekepule ke eke mo Fono Ekepule.
+(1) Ko e tau EkepuIe fifili he Fono Ekepule he motu ko Niue ka hoko po ke mole e Aho Fakakatoatoaaga he Pule Fakamotu kua talahau ai ko lautolu kua tigahau he omonuo i lalo he Fakatufono-tohi Fakavē nei, ko e tau Ekepule he Fono Ekepule Niue, ka e ke nakai lauia ai ke he Matakupu 16 he Fakatufoho-tohi Fakavē nei, to ha ha he Fono Ekepule ke kamata mai he Aho Fakakatoatoaaga he Pule Fakamotu mo e fakaoti mai he aho ka tuku ai e Fono Ekepule he magahala fafati ke vili, mo e Fakatonu Fono mo e tau Ekepule ke eke mo Fono Ekepule.
 
 (2) A to kehe ai ni ka hiki e talahauaga ha ko e taha fakatufono-tohi ko e ha nofoa he Ekepule he Fono Ekepule ke lata mo e Matakupu 19(b) he Fakatufono-tohi Fakavē nai to nakai pehē kua tokanoa ka pehē kua—
 
@@ -1059,7 +1105,7 @@ Ka kaeke ko e ha Fakatufono Fakalatalata po ke ha Fakahuiaga ke he Fakatufono Fa
 
 (2) Ko e Fakafiliaga Fonua kua fakapuloa foki nei ko e Fakafiliaga taha ia ni ne tatai mo e ha Fakafiliaga ne fakahigoa ai he fakatufono mogonei mo e fakahigoa ai foki ko e Fakafiliaga Fonua ha Niue ne fakatu he Matakupu 335 ne talahau mai nei.
 
-(3) Ko e tau fifiliaga, fakailoaaga, tau fakamauaga tohi mo e gahuahuaaga he Fakafiliaga Fonua Niue ne fakatu he Matakupu 335 he Matapatu Fakatufono-tohi Niue 1966 to tatai ni mo e ha Fakafiliaga ne lauia ai e vala kupu (2) to fakatumau ni ke fakaaoga mo e malōlō katoa ka mole e Aho Fakakatoatoaaga he Pule Fakamotu ke eke mo tau fifiliaga, fakailoaaga, fakamauaga tohi mo e tau gahua he Fakafiliaga Fonua ne fakatu ai he Fakatufono-tohi Fakavē nei, mo e ko e tau fakaholoaga oti he tau fekau fakatagata mo e tau holifono kehekehe ne nakai la fakafili to hoko e Aho Fakakatoatoaaga he Pule Fakamotu to maeke ni ke tutaki atu ke fakafili e tau mena ia ka mole e Aho Fakakatoatoaaga he Pule Fakamotu ne fakatu ai ki lalo he Fakatufono-tohi Fakavē nei.
+(3) Ko e tau fifiliaga, fakailoaaga, tau fakamauaga tohi mo e gahuahuaaga he Fakafiliaga Fonua Niue ne fakatu he Matakupu 335 he Matapatu Fakatufono-tohi Niue 1966 to tatai ni mo e ha Fakafiliaga ne lauia ai e vala kupu (2) to fakatumau ni ke fakaaoga mo e malōlō katoa ka mole e Aho Fakakatoatoaaga he Pule Fakamotu ke eke me tau fifiliaga, fakailoaaga, fakamauaga tohi mo e tau gahua he Fakafiliaga Fonua ne fakatu ai he Fakatufono-tohi Fakavē nei, mo e ko e tau fakaholoaga oti he tau fekau fakatagata mo e tau holifono kehekehe ne nakai la fakafili to hoko e Aho Fakakatoatoaaga he Pule Fakamotu to maeke ni ke tutaki atu ke fakafili e tau mena ia ka mole e Aho Fakakatoatoaaga he Pule Fakamotu ne fakatu ai ki lalo he Fakatufono-tohi Fakavē nei.
 
 (4) Ko e tau Fakafili mo e tau Komisina Fakafili he Fakafiliaga Fonua Niue, (ka e nakai ko e Komisina Nofomau) ne kotofa to hoko e Aho Fakakatoatoaaga he Pule Fakamotu, to fakatumau ni e tau kotofaaga ia i lalo he Fakatufono-tohi Fakavē nei ti ko e tau Fakafili mo e tau Komisina Fakafili to moua ni e tau palepale mo e tau tupe lafi ki luga tuga ni e mahani ki ai to hoko e Aho Fakakatoatoaaga he Pule Fakamotu, tuga ni e pehē ko e mena tohia he fakamauaga ia e taha la fono-tohi ke lata mo e Matakupu 50 he Fakatufono-tohi Fakavē nei.
 
@@ -1093,7 +1139,7 @@ Ka kaeke ko e ha Fakatufono Fakalatalata po ke ha Fakahuiaga ke he Fakatufono Fa
 
 #### 79 Tau Tupe moua he Fakatufono Niue
 
-(1) Ko e Fakaputuaga Tupe he Fakatufono ne fakatu ai i lalo he Matakupu 56 he Fakatufono-tohi Fakavē nei to fakapuloa ai mo e fakahigoa ai ke tatai ni mo e Fakaputuaga Tupe he Fono Ekepule Niue ne fakatu ai i lalo he Matakupu 15 he Matapatu Fakatufono-tohi 1966; ti ko e tau tupe oti ia ne talahau ai to hoko ke he Aho Fakakatoatoaaga he Pule Fakamotu po ke mole e aho ia, to eke ia mo tau tupe he Fakaputuaga Tupe he Fakatufono Niue.
+(1) Ko e Fakaputuaga Tupe he Fakatufono ne fakatu ai i lalo he Matakupu 56 he Fakatufono-tohi Fakavē nei to fakapuloa ai mo e fakahigoa ai ke tatai ni mo e Fakaputuaga Tupe he Fono Ekepule Niue ne fakatu ai i lalo he Matakupu I5 he Matapatu Fakatufono-tohi 1966; ti ko e tau tupe oti ia ne talahau ai to hoko ke he Aho Fakakatoatoaaga he Pule Fakamotu po ke mole e aho ia, to eke ia mo tau tupe he Fakaputuaga Tupe he Fakatufono Niue.
 
 (2) He fakatatai atu mo e Matakupu 59(4) he Fakatufono-tohi Fakavē nei, ke lata mo e Fakatufono-tohi Fakalatalata Tupe ma e tau kua mole atu, to lalafi atu mo e totou pehē kua pihia ni e fakalatalataaga ma e tau ia, tuga ne toka ai he Fakatufono Fakalatalata Tupe he Fono Ekepule he Motu ko Niue ma e tau ia.
 
@@ -1115,9 +1161,9 @@ Ka kaeke ko e ha Fakatufono Fakalatalata po ke ha Fakahuiaga ke he Fakatufono Fa
 
 A to talia la he Fono He Tau Ikipule ke talaga po ke taute taha Fakamailoga foou, ko e Fakamailoga a Niue ne talahau mai he Matakupu 15 he Fakatufono-tohi Fakavē nei, ko e talaga ia kua talia ki ai e Fono Komiti Fakatufono ke eke mo fakamailoga a Niue ne fakatu ai he Matakupu 7 he Matapatu Fakatufono-tohi Niue 1966 (mo e ha ne toka ai he Matakupu 3 he Matapatu Fakatufono-tohi Fakahui ha Niue 1971).
 
-<a id="LMS1145587"></a>
+<a id="DLM4157013"></a>
 
-## VALA VIII FAKAMAAMAAGA
+### Vala VIII Fakamaamaaga
 
 <a id="DLM4157014"></a>
 
@@ -1135,14 +1181,14 @@ A to talia la he Fono He Tau Ikipule ke talaga po ke taute taha Fakamailoga foou
 
 “Fakamau Kupu he Fono Ekepule”, kakano ko e Fakamau Kupu he Fono Ekepule Niue ne kotofa ai i lalo he Matakupu 27 he Fakatufono-tohi Fakavē nei.
 
-“Fakatufono-tohi Fakavē”, kakano ko e Fakatufono-tohi Fakavē nei, lafi ki ai e Matapatu Fakatufono-tohi he Fono Ekepule (Palemene) Niu Silani ne fakahigoa ko e Matapatu Fakatufono-tohi Fakavē ha Niue 1974; lafi ki ai e ha fakahuiaga faka-fakatufono-tohi Fakavē, tuga ne fakaaoga ai he Matakupu 35 he Fakatufono-tohi Fakavē nei, he magaaho ka fakamooli e ha fakahuiaga ia mo e fakagahua ai.
+“Fakatufono-tohi Fakavē”, kakano ko e Fakatufono-tohi Fakavē nei, lafi ki ai e Matapatu Fakatufono-tohi he Fono Ekepule (Palemene) Niu Silani ne fakahigoa ko e Matapatu Fakatufono-tohi Fakavē ha Niue 1974; lafi ki ai e ha fakahuiaga faka-fakatufono-tohi fakavē, tuga ne fakaaoga ai he Matakupu 35 he Fakatufono-tohi Fakavē nei, he magaaho ka fakamooli e ha fakahuiaga ia mo e fakagahua ai.
 
 “Aho Fakakatoatoaaga he Pule Fakamotu”, kakano ko e aho ne kamata fakagahua ai e Fakatufono-tohi Fakavē nei.
 
 “Fakatufono-tohi”, po ke “La Fakatufono-tohi”—
 
 - (a) Kakano ko e ha Fakatufono-tohi he Fono Ekepule mo e ha la fakatufono-tohi; ha poakiaga, la fono po ke ha mena ni kua taute ai i lalo he ha Fakatufono-tohi po ke ha la fakatufono-tohi.
-- (b) Ko e ha Matapatu Fakatufono-tohi he Fono Ekepule (Palemene) Niu Silani kua hokotia foki e fakagahua ki Niue ke eke mo taha vala he tau fakatufono-tohi a Niue po ke ha Poakiaga mai he Kanesila, Faka-puloaaga, poakiaga, la fakatufono-tohi, tohi kotofa faka-Ikipule, la fono po ke ha mena pihia tuga ne taute ha ko e muitua ke he ha Fakatufono-tohi tuga ne talahau he palatafa nai, kaeke ko e tau mena oti ia kua pehe kua fakagahua ko e taha vala he tau Fakatufono-tohi a Niue.
+- (b) Ko e ha Matapatu Fakatufono-tohi he Fono Ekepule (Palemene) Niu Silani kua hokotia foki e fakagahua ki Niue ke eke mo taha vala he tau fakatufono-tohi a Niue po ke ha Poakiaga mai he Kanesila, Fakapuloaaga, poakiaga, la fakatufono-tohi, tohi kotofa faka-Ikipule, la fono po ke ha mena pihia tuga ne taute ha ko e muitua ke he ha Fakatufono-tohi tuga ne talahau he palatafa nai, kaeke ko e tau mena oti ia kua pehe kua fakagahua ko e taha vala he tau Fakatufono-tohi a Niue.
 
 “Tau Fakatufono Mogonei”, kakano ko e tau Fakatufono-tohi oti ne fakagahua ai i Niue to hoko e Aho Fakakatoatoaaga he Pule Fakamotu; lafi ki ai e ha fakatufono-tohi ne fakamooli po ke eke mo e fakagahua ai fakamua po ke mole e Aho Fakakatoatoaaga he Pule Fakamotu.
 
@@ -1154,13 +1200,13 @@ A to talia la he Fono He Tau Ikipule ke talaga po ke taute taha Fakamailoga foou
 
 “Fakafiliaga Fonua”, kakano ko e Fakafiliaga Fonua a Niue ne fakatu he Matakupu 40 he Fakatufono-tohi Fakavē nei.
 
-“Fakatufono-tohi" - kakano ko e ha fakatufono-tohi ni ne fakagahua ai i Niue lafi ki ai e Fakatufono-tohi Fakavē nei mo e ha la fakatufono-tohi.
+“Fakatufono-tohi” - kakano ko e ha fakatufono-tohi ni ne fakagahua ai i Niue lafi ki ai e Fakatufono-tohi Fakavē nei mo e ha la fakatufono-tohi.
 
-“Ekepule he Fono Ekepule" po ke “Ekepule”, kua fakaaoga ia ke lata mo e Fono Ekepule Niue, kakano ko e ha tagata kua fifili ke eke mo Ekepule he Fono Ekepule ke lata mo e Matakupu 16 he Fakatufono-tohi Fakavē nei; ka e nakai ko e Fakatonu Fono; mo e ka pehē kua tuku e Fono Ekepule to fakahoko atu ia ke lata mo e kakano he vala kupu (4) he Matakupu ia.
+“Ekepule he Fono Ekepule” po ke “Ekepule”, kua fakaaoga ia ke lata mo e Fono Ekepule Niue, kakano ko e ha tagata kua fifili ke eke mo Ekepule he Fono Ekepule ke lata mo e Matakupu 16 he Fakatufono-tohi Fakavē nei; ka e nakai ko e Fakatonu Fono; mo e ka pehē kua tuku e Fono Ekepule to fakahoko atu ia ke lata mo e kakano he vala kupu (4) he Matakupu ia.
 
 “Ikipule”, ko e kakano ko e ha Ikipule he Fono He Tau Ikipule; lafi ki ai e Palemia; lafi ki ai ha Ekepule he Fono Ekepule ne kotofa mo Ikipule Hukui leveki ke lata mo e Matakupu 8 he Fakatufono-tohi Fakavē nei:
 
-“Fono Ekepule Niue" po ke “Fono”, ko e Fono Ekepule a Niue ne fakatu ai he Matakupu 16 he Fakatufono-tohi Fakavē nei.
+“Fono Ekepule Niue” po ke “Fono”, ko e Fono Ekepule a Niue ne fakatu ai he Matakupu 16 he Fakatufono-tohi Fakavē nei.
 
 “Kau Gahua Fakatufono Niue”, ko e Kau Gahua Fakatufono Niue ne fakatu ai i lalo he Matakupu 62 he Fakatufono-tohi Fakavē nei.
 
@@ -1178,13 +1224,13 @@ A to talia la he Fono He Tau Ikipule ke talaga po ke taute taha Fakamailoga foou
 
 (3) I loto he Fakatufono-tohi Fakavē nei ko e ha tagata kua ha ha i ai e kotofa i loto he Kau Gahua Fakatufono Niue, ko e ha talahauaga ki a ia ne toka ai e kotofaaga ia, ki a taute ni e ia e kotofaaga ia lafi ki ai e malōlō kotofa ke taute e tau gahua oti he kotofaaga ia.
 
-<a id="LMS1145640"></a>
+<a id="DLM412793"></a>
 
-## SECOND SCHEDULE The Constitution of Niue (English Language Version)
+## Schedule 2 The Constitution of Niue (English language version)
 
-<a id="LMS1145591"></a>
+<a id="DLM412796"></a>
 
-## Part I The Executive Government of Niue
+### Part I The Executive Government of Niue
 
 <a id="DLM412797"></a>
 
@@ -1192,7 +1238,9 @@ A to talia la he Fono He Tau Ikipule ke talaga po ke taute taha Fakamailoga foou
 
 The executive authority of Niue is vested in Her Majesty the Queen in right of New Zealand, and the Governor-General of New Zealand is accordingly the representative of Her Majesty the Queen in relation to Niue.
 
-### The Cabinet
+<a id="DLM3045400"></a>
+
+##### The Cabinet
 
 <a id="DLM412799"></a>
 
@@ -1208,7 +1256,7 @@ The executive authority of Niue is vested in Her Majesty the Queen in right of N
 
 (1) The members of the Cabinet (hereinafter referred to as Ministers) shall be collectively responsible to the Niue Assembly.
 
-(2) Subject to Article 7 of this Constitution, the Ministers shall continue in office until their successors are appointed pursuant to Article 5(2) of this Constitution.
+(2) Subject to [Article 7](#DLM413404) of this Constitution, the Ministers shall continue in office until their successors are appointed pursuant to [Article 5(2)](#DLM413402) of this Constitution.
 
 <a id="DLM413401"></a>
 
@@ -1219,7 +1267,7 @@ The executive authority of Niue is vested in Her Majesty the Queen in right of N
 (2) The Niue Assembly shall proceed to elect the Premier at the first meeting of the Assembly after a general election, and also in each of the following circumstances:
 
 - (a) If the Premier ceases to be a member of the Assembly for any reason other than the dissolution thereof; or
-- (b) If the Premier tenders his resignation by writing under his hand addressed to the Speaker or is deemed to have tendered his resignation pursuant to Article 6(3) or Article 7(3) of this Constitution.
+- (b) If the Premier tenders his resignation by writing under his hand addressed to the Speaker or is deemed to have tendered his resignation pursuant to [Article 6(3)](#DLM413403) or [Article 7(3)](#DLM413404) of this Constitution.
 
 <a id="DLM413402"></a>
 
@@ -1231,7 +1279,7 @@ The executive authority of Niue is vested in Her Majesty the Queen in right of N
 
 (3) Appointments under subclause (2) of this Article shall be made by the Speaker by instrument under the Seal of Niue.
 
-(4) If the Premier elect has not within 7 days after but excluding the date of his election to that office submitted to the Speaker his nominations for appointments to the Cabinet pursuant to this Article, his election to that office shall have no effect, and, subject to Article 26(1)(d) of this Constitution, a meeting of the Niue Assembly shall be held as soon as practicable for the purpose of again electing a Premier.
+(4) If the Premier elect has not within 7 days after but excluding the date of his election to that office submitted to the Speaker his nominations for appointments to the Cabinet pursuant to this Article, his election to that office shall have no effect, and, subject to [Article 26(1)(d)](#DLM413426) of this Constitution, a meeting of the Niue Assembly shall be held as soon as practicable for the purpose of again electing a Premier.
 
 <a id="DLM413403"></a>
 
@@ -1266,9 +1314,9 @@ The executive authority of Niue is vested in Her Majesty the Queen in right of N
 
 (1) Whenever it appears to the Premier that any Minister will, by reason of illness or absence from Niue, be unable to discharge his functions in Niue for a period of 7 days or longer, the Premier shall nominate to the Speaker, with the consent of the member, a member of the Niue Assembly for appointment as a temporary Minister, and the Speaker shall, by instrument under the Seal of Niue, appoint that member accordingly.
 
-(2) Every such temporary Minister shall be appointed in place of the Minister who is unable to discharge his functions in Niue, and, subject to subclause (3) of this Article, shall hold office, as if he had been appointed under Article 5 of this Constitution.
+(2) Every such temporary Minister shall be appointed in place of the Minister who is unable to discharge his functions in Niue, and, subject to subclause (3) of this Article, shall hold office, as if he had been appointed under [Article 5](#DLM413402) of this Constitution.
 
-(3) Every such temporary Minister, unless he sooner vacates his office pursuant to Article 7 of this Constitution, shall remain in office until the Minister in whose place he is appointed is again able to discharge his functions in Niue.
+(3) Every such temporary Minister, unless he sooner vacates his office pursuant to [Article 7](#DLM413404) of this Constitution, shall remain in office until the Minister in whose place he is appointed is again able to discharge his functions in Niue.
 
 <a id="DLM413406"></a>
 
@@ -1284,7 +1332,7 @@ The executive authority of Niue is vested in Her Majesty the Queen in right of N
 
 Every Minister shall, before assuming the functions of his office, take and subscribe before the Speaker the following oath:
 
-I, \_\_\_\_ , being chosen and accepted as Premier of Niue (or a Minister), swear by Almighty God that I will to the best of my judgment, at all times when thereto required, freely give my counsel and advice for the good management of the affairs of Niue, and that I will not directly or indirectly reveal such matters as may be debated in the Cabinet or any committee of the Cabinet and committed to my secrecy, but that I will in all such things be a true and faithful Premier of Niue (or Minister). So help me God.
+I,  \_\_\_\_ , being chosen and accepted as Premier of Niue (*or* a Minister), swear by Almighty God that I will to the best of my judgment, at all times when thereto required, freely give my counsel and advice for the good management of the affairs of Niue, and that I will not directly or indirectly reveal such matters as may be debated in the Cabinet or any committee of the Cabinet and committed to my secrecy, but that I will in all such things be a true and faithful Premier of Niue (*or* Minister). So help me God.
 
 <a id="DLM413408"></a>
 
@@ -1300,7 +1348,7 @@ I, \_\_\_\_ , being chosen and accepted as Premier of Niue (or a Minister), swea
 
 (1) No business shall be transacted at any meeting of the Cabinet unless at least 3 Ministers are present.
 
-(2) The Cabinet shall not be disqualified for the transaction of business by reason only that there is a vacancy among its members, or that, in any case where Article 8 of this Constitution applies, no appointment has been made pursuant to that Article. No proceedings of the Cabinet shall be questioned on the ground that some person who acted as a Minister in relation to those proceedings was not qualified so to act.
+(2) The Cabinet shall not be disqualified for the transaction of business by reason only that there is a vacancy among its members, or that, in any case where [Article 8](#DLM413405) of this Constitution applies, no appointment has been made pursuant to that Article. No proceedings of the Cabinet shall be questioned on the ground that some person who acted as a Minister in relation to those proceedings was not qualified so to act.
 
 (3) Notice of every meeting of the Cabinet and a copy of every paper to be considered at that meeting shall be given to each Minister, and to the Secretary to the Government.
 
@@ -1322,7 +1370,9 @@ Any rule or other enactment of the Cabinet shall have effect, and any other deci
 
 There shall be an officer of the Niue Public Service to be called the Clerk of the Cabinet, who shall be responsible for arranging the business for, and keeping the minutes of, meetings of the Cabinet, and for conveying decisions of the Cabinet to the appropriate person or authority, and shall perform with respect to the Cabinet such secretarial and other functions as may be required.
 
-### The Seal of Niue
+<a id="DLM413412"></a>
+
+##### The Seal of Niue
 
 <a id="DLM413413"></a>
 
@@ -1336,11 +1386,13 @@ There shall be an officer of the Niue Public Service to be called the Clerk of t
 
 (4) Judicial notice shall be taken of the Seal of Niue in all Courts.
 
-<a id="LMS1145598"></a>
+<a id="DLM413414"></a>
 
-## Part II The Legislative Government of Niue
+### Part II The Legislative Government of Niue
 
-### The Niue Assembly
+<a id="DLM3045401"></a>
+
+##### The Niue Assembly
 
 <a id="DLM413416"></a>
 
@@ -1355,7 +1407,7 @@ There shall be an officer of the Niue Public Service to be called the Clerk of t
   - (i) Fourteen members, each of whom shall represent a village constituency, shall be elected by the electors of that constituency:
   - (ii) Six members shall be elected by the persons qualified to be electors of Niue voting on a common roll, which, for the purpose of electing those members, shall comprise the rolls of the several village constituencies.
 
-(3) Subject to this Article and to Articles 17, 18, 19, 24, and 25 of this Constitution, the boundaries of village constituencies, the qualifications and disqualification of electors and of candidates, the mode of electing members of the Niue Assembly, and the terms and conditions of their membership shall be as prescribed by law:
+(3) Subject to this Article and to [Articles 17](#DLM413417), [18](#DLM413418), [19](#DLM413419), [24](#DLM413424), and [25](#DLM413425) of this Constitution, the boundaries of village constituencies, the qualifications and disqualification of electors and of candidates, the mode of electing members of the Niue Assembly, and the terms and conditions of their membership shall be as prescribed by law:
 
 Provided that—
 
@@ -1378,8 +1430,7 @@ Provided that—
 
 - (a) He is actually residing in Niue; or
 - (b) Having been actually resident in Niue with the intention of residing there indefinitely, he is outside Niue but has, and has had ever since he left Niue, an intention to return and reside there indefinitely:
-
-  Provided that any person who has been outside Niue continuously for any period of more than 3 years shall be deemed not to have such an intention, unless during the whole or substantially the whole period of that absence he was undergoing a course of education or of technical training or instruction, or was in the service of the Government of Niue.
+- Provided that any person who has been outside Niue continuously for any period of more than 3 years shall be deemed not to have such an intention, unless during the whole or substantially the whole period of that absence he was undergoing a course of education or of technical training or instruction, or was in the service of the Government of Niue.
 
 <a id="DLM413418"></a>
 
@@ -1408,9 +1459,9 @@ The seat of any member of the Niue Assembly shall become vacant—
 
 (3) If any person elected as Speaker is, at the time of that election, a member of the Niue Assembly, he shall vacate his office as a member when he enters upon the duties of the office of Speaker.
 
-(4) The election of the Speaker shall take place, before the despatch of any other business, at the first meeting of the Assembly after each general election, and, at a meeting of the Assembly called for that purpose, as soon as possible after any vacancy in the office of Speaker has occurred.
+(4) The election of the Speaker shall take place, before the dispatch of any other business, at the first meeting of the Assembly after each general election, and, at a meeting of the Assembly called for that purpose, as soon as possible after any vacancy in the office of Speaker has occurred.
 
-(5) Before a person who has been elected Speaker enters upon the duties of his office, he shall take and subscribe before the Clerk of the Niue Assembly at a meeting of the Assembly the Oath of Allegiance prescribed in Article 21 of this Constitution, and the provisions of that Article shall apply with the necessary modifications as if the references therein to a member were a reference to the Speaker.
+(5) Before a person who has been elected Speaker enters upon the duties of his office, he shall take and subscribe before the Clerk of the Niue Assembly at a meeting of the Assembly the Oath of Allegiance prescribed in [Article 21](#DLM413421) of this Constitution, and the provisions of that Article shall apply with the necessary modifications as if the references therein to a member were a reference to the Speaker.
 
 (6) The Speaker may resign his office by writing under his hand addressed and delivered to the Clerk of the Niue Assembly, and shall vacate his office—
 
@@ -1424,7 +1475,7 @@ The seat of any member of the Niue Assembly shall become vacant—
 
 (9) If it appears that no person is, for the time being, qualified and available to perform the functions of the Speaker,—
 
-- (a) A meeting of the Assembly shall be called as soon as possible, and the Clerk of the Niue Assembly shall perform such of the functions of the Speaker as are required to be performed for the purpose of enabling that meeting to be held, and the provisions of Article 22(6) of this Constitution shall not apply to that meeting; or
+- (a) A meeting of the Assembly shall be called as soon as possible, and the Clerk of the Niue Assembly shall perform such of the functions of the Speaker as are required to be performed for the purpose of enabling that meeting to be held, and the provisions of [Article 22(6)](#DLM413422) of this Constitution shall not apply to that meeting; or
 - (b) In any case where the Assembly has been dissolved and the ensuing general election has not taken place, a meeting of those persons who were members of the Assembly immediately before its dissolution shall be called as soon as possible for the purpose of electing one of their number to perform the functions of the Speaker until the Speaker is again able to perform his functions, or, as the case may be, the new Assembly first meets; and the Clerk of the Niue Assembly shall do everything necessary to ensure that the meeting is called and to certify to the result of the election. The person elected shall, for the purpose of subclauses (7) and (8) of this Article, be deemed to be a person who has presided over a meeting of the Assembly.
 
 (10) Every document, including the certificate on any Bill, signed by the Speaker in the performance of his functions shall be countersigned by the Clerk of the Niue Assembly, and, where, pursuant to this Article, any such document or certificate is signed by a member performing the functions of the Speaker, it shall be so stated on the document or in that certificate.
@@ -1435,7 +1486,7 @@ The seat of any member of the Niue Assembly shall become vacant—
 
 Except for the purpose of enabling this Article to be complied with and for the election of a Speaker, no member of the Niue Assembly shall be permitted to sit or vote therein until he has taken and subscribed the following oath before the Speaker, namely:
 
-I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her (*or* His) Majesty \[*Specify the name of the reigning Sovereign, as thus: Queen Elizabeth the Second*\], Her (or His) heirs and successors, according to law, and that I will justly and faithfully carry out my duties as a member of the Niue Assembly. So help me God.
+I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true allegiance to Her (*or* His) Majesty \[*Specify the name of the reigning Sovereign, as thus: Queen Elizabeth the Second*\], Her (*or* His) heirs and successors, according to law, and that I will justly and faithfully carry out my duties as a member of the Niue Assembly. So help me God.
 
 <a id="DLM413422"></a>
 
@@ -1453,7 +1504,7 @@ Provided that, if more than 6 weeks has elapsed since the time of the last meeti
 
 (5) The Speaker or other presiding officer shall not have a casting vote and the Speaker shall not have a deliberative vote, but a member presiding in place of the Speaker shall have a deliberative vote.
 
-(6) Subject to Article 20(9)(a) of this Constitution, no business shall be transacted at any meeting of the Niue Assembly if the number of members then present, including any member presiding in place of the Speaker, is less than 10.
+(6) Subject to [Article 20(9)(a)](#DLM413420) of this Constitution, no business shall be transacted at any meeting of the Niue Assembly if the number of members then present, including any member presiding in place of the Speaker, is less than 10.
 
 (7) The powers of the Niue Assembly shall not be affected by any vacancy in its membership.
 
@@ -1487,7 +1538,7 @@ Provided that if in any case there is any apparent discrepancy between any provi
 
 #### 24 Privileges of Niue Assembly and its members
 
-(1) The validity of any proceedings in the Niue Assembly or in any Committee thereof, and the validity of any certificate duly given by the Speaker under Article 34 or Article 35 of this Constitution shall not be questioned in any Court.
+(1) The validity of any proceedings in the Niue Assembly or in any Committee thereof, and the validity of any certificate duly given by the Speaker under [Article 34](#DLM413441) or [Article 35](#DLM413442) of this Constitution shall not be questioned in any Court.
 
 (2) Neither the Speaker nor any member or officer of the Niue Assembly in whom powers are vested for the regulation of procedure or the conduct of business or the maintenance of order shall in relation to the exercise by him of any of those powers be subject to the jurisdiction of any Court.
 
@@ -1495,7 +1546,7 @@ Provided that if in any case there is any apparent discrepancy between any provi
 
 (4) No person shall be liable to any proceedings in any Court in respect of the publication by or under the authority of the Niue Assembly of any report, paper, vote, or proceeding.
 
-(5) Subject to this Article, the privileges of the Niue Assembly and of the Committees thereof and the privileges of members and the Speaker of the Assembly and of the persons entitled to speak therein may be determined by Act; and any such Act may, subject to Article 31 of this Constitution, define offences relating to breach of privilege or contempt of the Assembly, and may make provision for the trial and punishment of such offences by the High Court, but not otherwise.
+(5) Subject to this Article, the privileges of the Niue Assembly and of the Committees thereof and the privileges of members and the Speaker of the Assembly and of the persons entitled to speak therein may be determined by Act; and any such Act may, subject to [Article 31](#DLM413432) of this Constitution, define offences relating to breach of privilege or contempt of the Assembly, and may make provision for the trial and punishment of such offences by the High Court, but not otherwise.
 
 <a id="DLM413425"></a>
 
@@ -1508,7 +1559,7 @@ Provided that if in any case there is any apparent discrepancy between any provi
 (3) If, in the opinion of the Speaker, any Bill, or any amendment to any Bill, deals with a matter to which this Article relates, that Bill or that amendment may not be introduced unless—
 
 - (a) There is before the Assembly a report and recommendations made by the Niue Public Service Commission pursuant to this Article; and
-- (b) The issues raised by that Bill or by that amendment are, in the opinion of the Speaker, substantially similar to those considered in the Commission’s report and recommendations.
+- (b) The issues raised by that Bill or by that amendment are, in the opinion of the Speaker, substantially similar to those considered in the Commission's report and recommendations.
 
 <a id="DLM413426"></a>
 
@@ -1518,8 +1569,8 @@ Provided that if in any case there is any apparent discrepancy between any provi
 
 - (a) At the expiration of 3 years from the date of the last preceding general election, if it has not been sooner dissolved:
 - (b) At any time after the expiration of 2 years and 9 months from the date of the last preceding general election, if the Premier so requests:
-- (c) If, pursuant to Article 6(3) of this Constitution, the Premier requests him to dissolve the Assembly:
-- (d) If a new election of Premier has been held pursuant to Article 5(4) of this Constitution and that new election has become of no effect pursuant to that subclause.
+- (c) If, pursuant to [Article 6(3)](#DLM413403) of this Constitution, the Premier requests him to dissolve the Assembly:
+- (d) If a new election of Premier has been held pursuant to [Article 5(4)](#DLM413402) of this Constitution and that new election has become of no effect pursuant to that subclause.
 
 (2) There shall be a general election of the members of the Niue Assembly at such time, being not less than 4 weeks nor more than 6 weeks after the date of every dissolution of the Assembly, as the Speaker shall, at the request of the Premier, appoint, or, if the Premier makes no such request within 7 days of any dissolution, as the Speaker, acting in his own discretion, shall appoint, by notice in the *Niue Gazette*.
 
@@ -1534,7 +1585,9 @@ Provided that if in any case there is any apparent discrepancy between any provi
 
 (2) The Clerk of the Niue Assembly shall perform with respect to the Speaker and to the members of the Assembly such secretarial and other functions as may be required.
 
-### The Making of Laws
+<a id="DLM413428"></a>
+
+##### The Making of Laws
 
 <a id="DLM413429"></a>
 
@@ -1548,9 +1601,9 @@ Provided that if in any case there is any apparent discrepancy between any provi
 
 (4) Except to the extent to which it is inconsistent with this Constitution, no Act and no provision of any Act shall be deemed to be invalid solely on the ground that it is inconsistent with any law in force in Niue.
 
-<a id="LMS1145594"></a>
+<a id="DLM413430"></a>
 
-#### 29 Introduction of Bills, etc., into Niue Assembly
+#### 29 Introduction of Bills, etc, into Niue Assembly
 
 Subject to this Constitution and to the Standing Orders of the Niue Assembly, any member of the Assembly may introduce any Bill or propose any motion for debate in or present any petition to the Assembly, and the same shall be considered and disposed of in accordance with the Standing Orders.
 
@@ -1580,7 +1633,7 @@ Except with the recommendation or consent of the Premier or another Minister act
 
 unless the Chief Justice has been invited to comment on the legal, constitutional, and policy issues raised by that Bill or by that amendment, and there is before the Assembly the response of the Chief Justice to that invitation.
 
-(2) If, pursuant to this Article, the Assembly by resolution decides to invite the Chief Justice to comment in relation to a Bill or to an amendment, the Speaker shall cause to be sent to the Chief Justice a copy of that resolution and an account of the Assembly’s discussions thereon, together with a copy of that Bill or, as the case may be, of that amendment and of the Bill to which it relates; but if the Assembly takes a contrary decision, the Bill or the amendment to which that decision relates shall lapse.
+(2) If, pursuant to this Article, the Assembly by resolution decides to invite the Chief Justice to comment in relation to a Bill or to an amendment, the Speaker shall cause to be sent to the Chief Justice a copy of that resolution and an account of the Assembly's discussions thereon, together with a copy of that Bill or, as the case may be, of that amendment and of the Bill to which it relates; but if the Assembly takes a contrary decision, the Bill or the amendment to which that decision relates shall lapse.
 
 (3) Whenever, pursuant to this Article, the Chief Justice is invited to comment in relation to a Bill or to an amendment, he shall, in responding to that invitation, either furnish comments or state that there are no comments which he considers should be made.
 
@@ -1597,7 +1650,7 @@ unless the Chief Justice has been invited to comment on the legal, constitutiona
 
 unless the Assembly has before it a report, made by the Niue Public Service Commission pursuant to this Article, on the legal, constitutional, and policy issues raised by that Bill or by that amendment.
 
-(2) If, pursuant to this Article, the Assembly by resolution decides to request the Niue Public Service Commission to report in relation to a Bill or to an amendment, the Speaker shall cause to be sent to the Niue Public Service Commission a copy of that resolution, and an account of the Assembly’s discussions thereon, together with a copy of that Bill or, as the case may be, of that amendment and of the Bill to which it relates; but, if the Assembly takes a contrary decision, the Bill or the amendment to which that decision relates shall lapse.
+(2) If, pursuant to this Article, the Assembly by resolution decides to request the Niue Public Service Commission to report in relation to a Bill or to an amendment, the Speaker shall cause to be sent to the Niue Public Service Commission a copy of that resolution, and an account of the Assembly's discussions thereon, together with a copy of that Bill or, as the case may be, of that amendment and of the Bill to which it relates; but, if the Assembly takes a contrary decision, the Bill or the amendment to which that decision relates shall lapse.
 
 (3) When, pursuant to this Article, the Assembly has received the report of the Niue Public Service Commission in relation to a Bill or an amendment to a Bill, and a new or revised amendment is thereafter introduced, the requirements of this Article shall not apply in relation to that new or revised amendment, unless, in the opinion of the Speaker, it raises legal, constitutional, or policy issues which were not raised by the previous request to that Commission or by its report.
 
@@ -1614,12 +1667,12 @@ unless the Assembly has before it a report, made by the Niue Public Service Comm
 
 unless the Assembly has before it a report, made by a Commission of Inquiry, having such powers and authority to summon witnesses and to receive evidence as are conferred on a Commission of Inquiry by law, on the legal, constitutional, and policy issues raised by the Bill or by that amendment.
 
-(2) If the Assembly by resolution decides that any Bill or amendment to which this Article applies is worthy of consideration by a Commission of Inquiry pursuant to this Article, the Cabinet shall as soon as possible consider whether and in what manner it should act to enable effect to be given to the Assembly’s decision; but, if the Assembly takes a contrary decision in relation to any such Bill or amendment, that Bill or that amendment shall lapse.
+(2) If the Assembly by resolution decides that any Bill or amendment to which this Article applies is worthy of consideration by a Commission of Inquiry pursuant to this Article, the Cabinet shall as soon as possible consider whether and in what manner it should act to enable effect to be given to the Assembly's decision; but, if the Assembly takes a contrary decision in relation to any such Bill or amendment, that Bill or that amendment shall lapse.
 
 (3) Whenever the Assembly has by resolution decided that any Bill or amendment to which this Article applies is worthy of consideration by a Commission of Inquiry pursuant to this Article,—
 
-- (a) The Cabinet may establish a Commission of Inquiry with appropriate terms of reference, or may make any necessary alteration in the terms of reference of a Commission of Inquiry already established to inquire into any matter affecting Niuean land; and the Premier shall as soon as possible inform the Assembly of any arrangement that has been made by the Cabinet to enable effect to be given to the Assembly’s decision; and
-- (b) Whenever it appears that such an arrangement has been made by the Cabinet, the Speaker shall cause to be sent to the Commission of Inquiry designated by the Cabinet for the purpose of considering the Bill or the amendment to which the Assembly’s resolution relates a copy of that resolution and an account of the Assembly’s discussions thereon, together with a copy of the Bill or, as the case may be, a copy of the amendment and of the Bill to which it relates, and the Commission of Inquiry shall, pursuant to this Article, in due course make its report to the Assembly.
+- (a) The Cabinet may establish a Commission of Inquiry with appropriate terms of reference, or may make any necessary alteration in the terms of reference of a Commission of Inquiry already established to inquire into any matter affecting Niuean land; and the Premier shall as soon as possible inform the Assembly of any arrangement that has been made by the Cabinet to enable effect to be given to the Assembly's decision; and
+- (b) Whenever it appears that such an arrangement has been made by the Cabinet, the Speaker shall cause to be sent to the Commission of Inquiry designated by the Cabinet for the purpose of considering the Bill or the amendment to which the Assembly's resolution relates a copy of that resolution and an account of the Assembly's discussions thereon, together with a copy of the Bill or, as the case may be, a copy of the amendment and of the Bill to which it relates, and the Commission of Inquiry shall, pursuant to this Article, in due course make its report to the Assembly.
 
 (4) When, pursuant to this Article, the Assembly has received the report of a Commission of Inquiry in relation to a Bill or to an amendment to a Bill and a new or revised amendment is thereafter introduced, the requirements of this Article shall not apply in relation to that new or revised amendment, unless, in the opinion of the Speaker, it raises legal, constitutional, or policy issues which were not raised by the previous report of that Commission of Inquiry.
 
@@ -1635,7 +1688,7 @@ unless the Assembly has before it a report, made by a Commission of Inquiry, hav
 
 #### 34 When Bills become law
 
-(1) Subject to the requirements of Article 35 of this Constitution in those cases to which that Article applies, a Bill shall become law if, and only if—
+(1) Subject to the requirements of [Article 35](#DLM413442) of this Constitution in those cases to which that Article applies, a Bill shall become law if, and only if—
 
 - (a) It has been passed by the Niue Assembly; and
 - (b) The Speaker, being satisfied that it has been passed in accordance with this Constitution and with the Standing Orders of the Assembly, has endorsed on a copy of the Bill a certificate of compliance with the requirements of this Article, and has, in the presence of the Clerk of the Niue Assembly, signed that certificate and sealed that copy with the Seal of Niue, and inscribed thereon the date of that signing and sealing; and
@@ -1649,13 +1702,13 @@ unless the Assembly has before it a report, made by a Commission of Inquiry, hav
 
 #### 35 Power of the Niue Assembly to repeal or amend this Constitution
 
-(1) A Bill repealing or amending or modifying or extending any of the provisions of the Niue Constitution Act 1974 or of this Constitution or making any provision inconsistent with any of those provisions shall become law, if, and only if—
+(1) A Bill repealing or amending or modifying or extending any of the provisions of the Niue Constitution Act 1974 or of this Constitution or making any provision inconsistent with any of those provisions shall become law if, and only if—
 
 - (a) It has been passed by the Niue Assembly in compliance with the following requirements:
-  - (i) On both the final reading, and on the reading which preceded it, the Bill receives the affirmative votes of not less than two-thirds of the total membership of the Assembly, as provided in Article 16(2)(b) of this Constitution; and
+  - (i) On both the final reading, and on the reading which preceded it, the Bill receives the affirmative votes of not less than two-thirds of the total membership of the Assembly, as provided in [Article 16(2)(b)](#DLM413416) of this Constitution; and
   - (ii) The vote on the final reading takes place at least 13 weeks after but excluding the day of the vote on the reading which preceded it; and
 - (b) It has thereafter been submitted to a poll, conducted in a manner prescribed by law, of the persons who at the time of that poll were entitled to vote as electors at a general election of members of the Niue Assembly, and has at that poll received the support—
-  - (i) In the case of any Bill repealing or amending or modifying or extending any of the provisions of sections 2 to 9 of the Niue Constitution Act 1974 or of Articles 1 and 69 of this Constitution or of this Article, by two-thirds of the votes validly cast; and
+  - (i) In the case of any Bill repealing or amending or modifying or extending any of the provisions of [sections 2 to 9](#DLM412783) of the Niue Constitution Act 1974 or of [Articles 1](#DLM412797) and [69](#DLM413491) of this Constitution or of this Article, by two-thirds of the votes validly cast; and
   - (ii) In any other case, of a majority of the votes validly cast; and
 - (c) The Speaker, being satisfied that it has been passed in accordance with this Constitution and with the Standing Orders of the Assembly, has endorsed on a copy of the Bill a certificate of compliance with the requirements of this Article, and has, in the presence of the Clerk of the Niue Assembly, signed that certificate and sealed that copy with the Seal of Niue, and inscribed thereon the date of that signing and sealing; and
 - (d) The Clerk of the Niue Assembly has, in the presence of the Speaker, countersigned the certificate on that copy of the Bill.
@@ -1668,7 +1721,7 @@ unless the Assembly has before it a report, made by a Commission of Inquiry, hav
 
 #### 36 New Zealand Parliament not to legislate for Niue, and New Zealand subordinate legislation not to apply to Niue, except with consent
 
-(1) No Act, and no provision of any Act, of the Parliament of New Zealand passed on or after Constitution Day shall extend to Niue as part of the law of Niue, unless—-
+(1) No Act, and no provision of any Act, of the Parliament of New Zealand passed on or after Constitution Day shall extend to Niue as part of the law of Niue, unless—
 
 - (a) The passing of that Act or the making of that provision, so far as it extends to Niue, has been requested and consented to by resolution of the Niue Assembly; and
 - (b) It is expressly declared in that Act that the Niue Assembly has requested and consented to the enactment of that Act or of that provision.
@@ -1683,11 +1736,13 @@ unless the Assembly has before it a report, made by a Commission of Inquiry, hav
 
 (4) In this Article the term “subordinate legislation” means any Order in Council, Proclamation, regulations, rules, or other subordinate legislation.
 
-<a id="LMS1145608"></a>
+<a id="DLM413445"></a>
 
-## Part III The Judiciary
+### Part III The Judiciary
 
-### The High Court of Niue
+<a id="DLM413446"></a>
+
+##### The High Court of Niue
 
 <a id="DLM413447"></a>
 
@@ -1717,7 +1772,9 @@ unless the Assembly has before it a report, made by a Commission of Inquiry, hav
 
 (3) Provision may be made by law for appeals from a Commissioner of the High Court to a Judge of that Court.
 
-### The Land Court of Niue
+<a id="DLM413450"></a>
+
+##### The Land Court of Niue
 
 <a id="DLM413451"></a>
 
@@ -1743,7 +1800,9 @@ There shall be a Court of record, to be called the Land Court of Niue, which sha
 
 (3) Provision may be made by law for appeals from a Commissioner of the Land Court to a Judge of that Court.
 
-### The Land Appellate Court of Niue
+<a id="DLM413454"></a>
+
+##### The Land Appellate Court of Niue
 
 <a id="DLM413455"></a>
 
@@ -1761,11 +1820,13 @@ There shall be a Court of record, to be called the Land Appellate Court of Niue,
 
 (3) The Chief Judge of the Land Court of Niue shall preside at any sitting of the Land Appellate Court at which he is present. In his absence the Chief Judge of the Maori Land Court of New Zealand, if present, shall preside, and in the absence of both of those Judges the Judge who is senior in terms of the date of his appointment to his present judicial office shall preside.
 
-### Appointment, Tenure of Office, and Salaries of Judges and Commissioners
+<a id="DLM413457"></a>
 
-<a id="LMS1145603"></a>
+##### Appointment, Tenure of Office, and Salaries of Judges and Commissioners
 
-#### 45 Appointment of Judges and Commmissioners
+<a id="DLM413458"></a>
+
+#### 45 Appointment of Judges and Commissioners
 
 (1) The Chief Justice and the other Judges of the High Court shall be appointed by the Governor-General on the advice of the Cabinet.
 
@@ -1777,9 +1838,9 @@ There shall be a Court of record, to be called the Land Appellate Court of Niue,
 
 #### 46 Tenure of office of Judges and Commissioners
 
-(1) Except in the case of an appointment made under Article 47 of this Constitution, no person who has attained the age of 68 years shall be appointed to or continue to hold office as a Judge or a Commissioner of the High Court or of the Land Court.
+(1) Except in the case of an appointment made under [Article 47](#DLM413460) of this Constitution, no person who has attained the age of 68 years shall be appointed to or continue to hold office as a Judge or a Commissioner of the High Court or of the Land Court.
 
-(2) Nothing done by a Judge or Commissioner of the High Court or of the Land Court in the performance of his functions shall be deemed to be invalid by reason only that he has reached the age at which he is required by this Article to retire, or, in the case of a Judge or Commissioner appointed under Article 47 of this Constitution, that his term of office has expired.
+(2) Nothing done by a Judge or Commissioner of the High Court or of the Land Court in the performance of his functions shall be deemed to be invalid by reason only that he has reached the age at which he is required by this Article to retire, or, in the case of a Judge or Commissioner appointed under [Article 47](#DLM413460) of this Constitution, that his term of office has expired.
 
 (3) A Judge or Commissioner of the High Court or of the Land Court may resign his office by writing under his hand addressed to the Premier.
 
@@ -1819,7 +1880,9 @@ The Cabinet may at any time appoint any person of any age who is otherwise quali
 
 (3) During the term of office of any Judge or Commissioner, his salary may be increased, whether to take account of any increase in general levels of remuneration or for any other reason, but his salary shall not during the term of his office be reduced, unless as part of a general reduction of salaries applied proportionately to all persons whose salaries are determined by enactment.
 
-### Appeals From the High Court
+<a id="DLM413464"></a>
+
+##### Appeals From the High Court
 
 <a id="DLM413465"></a>
 
@@ -1838,9 +1901,11 @@ The Cabinet may at any time appoint any person of any age who is otherwise quali
 
 #### 52 Transmission of order of Court of Appeal on appeal
 
-The determination of the Court of Appeal of New Zealand on any appeal from the High Court under Article 51 of this Constitution shall be transmitted to the Registrar of the High Court by the Registrar of the Court of Appeal under the Seal of the Court of Appeal, and judgment shall thereupon be entered by the High Court in conformity with that determination, or such other proceedings by way of new trial or otherwise shall be taken in the High Court as are required by that determination.
+The determination of the Court of Appeal of New Zealand on any appeal from the High Court under [Article 51](#DLM413465) of this Constitution shall be transmitted to the Registrar of the High Court by the Registrar of the Court of Appeal under the Seal of the Court of Appeal, and judgment shall thereupon be entered by the High Court in conformity with that determination, or such other proceedings by way of new trial or otherwise shall be taken in the High Court as are required by that determination.
 
-### Justices of the Peace
+<a id="DLM413467"></a>
+
+##### Justices of the Peace
 
 <a id="DLM413468"></a>
 
@@ -1848,13 +1913,15 @@ The determination of the Court of Appeal of New Zealand on any appeal from the H
 
 (1) The Cabinet may appoint Justices of the Peace for Niue, who shall hold office for such time as may be prescribed in their warrants of appointment.
 
-(2) Any 2 Justices of the Peace for Niue, acting together, shall possess and may exercise in Niue any of the functions that are by law conferred generally on Commissioners of the High Court; and Article 39 of this Constitution, with the necessary modifications, shall apply as if references therein to a Commissioner of the High Court were references to any 2 Justices of the Peace for Niue; but this subclause shall not apply in the case of any Justice of the Peace who is a member of the Niue Assembly or has attained the age of 68 years.
+(2) Any 2 Justices of the Peace for Niue, acting together, shall possess and may exercise in Niue any of the functions that are by law conferred generally on Commissioners of the High Court; and [Article 39](#DLM413449) of this Constitution, with the necessary modifications, shall apply as if references therein to a Commissioner of the High Court were references to any 2 Justices of the Peace for Niue; but this subclause shall not apply in the case of any Justice of the Peace who is a member of the Niue Assembly or has attained the age of 68 years.
 
 (3) A Justice of the Peace for Niue shall not be removed from office except by the Cabinet acting in accordance with a recommendation of the Chief Justice.
 
 (4) Justices of the Peace for Niue shall receive, in respect of any duties they perform, such remuneration as may from time to time be prescribed by enactment.
 
-### Oath of Allegiance and Judicial Oath
+<a id="DLM413469"></a>
+
+##### Oath of Allegiance and Judicial Oath
 
 <a id="DLM413470"></a>
 
@@ -1872,21 +1939,23 @@ I,  \_\_\_\_ , swear by Almighty God that I will be faithful and bear true alleg
 
 (3) The Judicial Oath shall be in the following form—
 
-I, , swear by Almighty God that I will well and truly serve Her (*or* His) Majesty \[*Specify as above*\] Her (*or* His) heirs and successors, in accordance with the Constitution and the law, in the office of  \_\_\_\_  ; and I will do right to all manner of people, without fear or favour, affection or ill will. So help me God.
+I,  \_\_\_\_ , swear by Almighty God that I will well and truly serve Her (*or* His) Majesty \[*Specify as above*\] Her (*or* His) heirs and successors, in accordance with the Constitution and the law, in the office of  \_\_\_\_ ; and I will do right to all manner of people, without fear or favour, affection or ill will. So help me God.
 
 (4) No proceedings before any judicial officer or officers to whom this Article applies shall be questioned in any Court solely on the ground that any one or more of those judicial officers have failed to comply with a requirement of this Article.
 
-### Comment by Chief Justice on Certain Bills
+<a id="DLM413471"></a>
+
+##### Comment by Chief Justice on Certain Bills
 
 <a id="DLM413472"></a>
 
 #### 55 Chief Justice to comment on certain Bills
 
-Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invited to comment on the legal, constitutional, and policy issues raised by any Bill or amendment, he shall as soon as possible, and in any case within one month after receiving the papers relating to the Bill or amendment, respond to that invitation, either by furnishing his comments to the Speaker, or by informing the Speaker that there are no comments which he considers should be made, or, if he requires further time or information before forming a final opinion, by making that known to the Speaker.
+Whenever, pursuant to [Article 31](#DLM413432) of this Constitution, the Chief Justice is invited to comment on the legal, constitutional, and policy issues raised by any Bill or amendment, he shall as soon as possible, and in any case within one month after receiving the papers relating to the Bill or amendment, respond to that invitation, either by furnishing his comments to the Speaker, or by informing the Speaker that there are no comments which he considers should be made, or, if he requires further time or information before forming a final opinion, by making that known to the Speaker.
 
-<a id="LMS1145609"></a>
+<a id="DLM413473"></a>
 
-## Part IV The Public Revenues of Niue
+### Part IV The Public Revenues of Niue
 
 <a id="DLM413474"></a>
 
@@ -1910,7 +1979,7 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 #### 58 Annual estimates and appropriations
 
-(1) Except as provided in Article 59(4)(b) of this Constitution or where authorised by a specific appropriation contained in any existing law or in any Act, all expenditure of public money in any financial year shall be charged to votes specified in the Appropriation Act and in accordance with the estimates for that year.
+(1) Except as provided in [Article 59(4)(b)](#DLM413477) of this Constitution or where authorised by a specific appropriation contained in any existing law or in any Act, all expenditure of public money in any financial year shall be charged to votes specified in the Appropriation Act and in accordance with the estimates for that year.
 
 (2) Each Appropriation Act shall relate to one financial year, and shall lapse at the end of that year.
 
@@ -1920,14 +1989,14 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (1) It shall be the responsibility of the Cabinet to make proposals to the Assembly as to the projected levels of public revenue and of public expenditure in each financial year, and as to all other budgetary matters. In particular, the Premier or another Minister shall introduce or take responsibility in the Assembly for all Bills relating to financial measures, and for the submission of a detailed statement of estimated expenditure in respect of each financial year.
 
-(2) The Cabinet shall also be accountable to the Assembly for all public expenditure, and for relating such expenditure to the appropriations made by the Assembly pursuant to Article 58 of this Constitution, or to any discretion to approve expenditure pursuant to subclause (4) of this Article, and shall lay the accounts for each financial year before the Assembly.
+(2) The Cabinet shall also be accountable to the Assembly for all public expenditure, and for relating such expenditure to the appropriations made by the Assembly pursuant to [Article 58](#DLM413476) of this Constitution, or to any discretion to approve expenditure pursuant to subclause (4) of this Article, and shall lay the accounts for each financial year before the Assembly.
 
-(3) Any delegation by the Cabinet, whether or not to one or more of its own members, of the power to approve public expenditure shall, subject to existing law, be made by or pursuant to Act, and shall be without prejudice to the generality of the Cabinet’s continuing responsibilities under this Article.
+(3) Any delegation by the Cabinet, whether or not to one or more of its own members, of the power to approve public expenditure shall, subject to existing law, be made by or pursuant to Act, and shall be without prejudice to the generality of the Cabinet's continuing responsibilities under this Article.
 
 (4) Subject to such lower limits and such restrictions as may from time to time be prescribed by any enactment, the Cabinet may approve the expenditure of such sums as it considers necessary—
 
 - (a) In anticipation of provision to be made in the Appropriation Act for any financial year; but the total amount issued and paid under this paragraph in relation to any vote in any financial year shall not exceed the unexpended balance of the corresponding vote in the Appropriation Act for the preceding financial year, together with an amount equal to one-fourth of that vote, and all money so spent shall be included in the estimates for that year; or
-- (b) Where, during the period between the passing of the Appropriation Act for any financial year and the end of that financial year, it is desirable that money should be expended in excess of or without the appropriation of the Niue Assembly, but the total amount of all sums issued and paid under this paragraph in any financial year shall not exceed 1⅟₂ percent of the total amount of all sums appropriated by the Appropriation Act for that financial year.
+- (b) Where, during the period between the passing of the Appropriation Act for any financial year and the end of that financial year, it is desirable that money should be expended in excess of or without the appropriation of the Niue Assembly, but the total amount of all sums issued and paid under this paragraph in any financial year shall not exceed 1½ percent of the total amount of all sums appropriated by the Appropriation Act for that financial year.
 
 (5) All expenditure made under subclause (4)(b) of this Article shall be charged as unauthorised expenditure to the appropriate fund or account.
 
@@ -1941,9 +2010,9 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (2) The Audit Office shall, at least once annually, prepare and forward to the Speaker of the Niue Assembly for presentation to the Assembly a report containing such information as is required to be submitted by any enactment, together with such other information relating to the Niue Government Account, or to such other funds or accounts which under this Constitution or under any enactment are required to be audited by the Audit Office, as that office considers desirable.
 
-<a id="LMS1145610"></a>
+<a id="DLM413479"></a>
 
-## Part V Health, Education, and Other Social Services
+### Part V Health, Education, and Other Social Services
 
 <a id="DLM413480"></a>
 
@@ -1955,11 +2024,11 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (3) The Cabinet shall be responsible for establishing and maintaining such other institutions and services and for making such other provision as it considers necessary to provide a reasonable standard of living for the people of Niue and to secure their economic, social, and cultural welfare.
 
-(4) Nothing in this Article shall be construed as limiting the powers conferred on the Cabinet by Article 2 of this Constitution to exercise on behalf of Her Majesty the executive authority of Niue.
+(4) Nothing in this Article shall be construed as limiting the powers conferred on the Cabinet by [Article 2](#DLM412799) of this Constitution to exercise on behalf of Her Majesty the executive authority of Niue.
 
-<a id="LMS1145614"></a>
+<a id="DLM413481"></a>
 
-## Part VI The Niue Public Service
+### Part VI The Niue Public Service
 
 <a id="DLM413482"></a>
 
@@ -1985,11 +2054,13 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (2) In addition to the other functions and powers conferred upon him by law, the Secretary to the Government shall be responsible to the Cabinet for the general direction of the work of all departments and offices of the executive government. The head of each Department or office shall account for the work of that Department or office to the Secretary to the Government, as well as to the Minister primarily responsible for that Department or office or, as the case may be, for the function performed by that Department or office.
 
-(3) Notwithstanding anything in Article 69(2) of this Constitution, the Niue Public Service Commission shall consult the Premier and shall obtain the concurrence of the Cabinet before it appoints any person to be Secretary to the Government.
+(3) Notwithstanding anything in [Article 69(2)](#DLM413491) of this Constitution, the Niue Public Service Commission shall consult the Premier and shall obtain the concurrence of the Cabinet before it appoints any person to be Secretary to the Government.
 
 (4) Notwithstanding anything in any enactment, no appeal by any employee of the Niue Public Service shall lie against the promotion or appointment of any person to the office of Secretary to the Government.
 
-### Niue Public Service Commission
+<a id="DLM413484"></a>
+
+##### Niue Public Service Commission
 
 <a id="DLM413485"></a>
 
@@ -2016,7 +2087,7 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (2) In the event of the incapacity, by reason of illness or absence or any other cause, of the other member of the New Zealand State Services Commission who is a member of the Niue Public Service Commission, the New Zealand State Services Commission may appoint another of its members to act for that member during that incapacity.
 
-(3) In the event of the incapacity, by reason of illness or absence or any other cause, of the member of the Niue Public Service Commission appointed under Article 64(1)(c) of this Constitution, or if the office of that member is vacant, the New Zealand State Services Commission, with the concurrence of the Cabinet may appoint a person to act in place of that member during that incapacity or vacancy.
+(3) In the event of the incapacity, by reason of illness or absence or any other cause, of the member of the Niue Public Service Commission appointed under [Article 64(1)(c)](#DLM413485) of this Constitution, or if the office of that member is vacant, the New Zealand State Services Commission, with the concurrence of the Cabinet may appoint a person to act in place of that member during that incapacity or vacancy.
 
 (4) Any person acting in place of a member of the Niue Public Service Commission pursuant to this Article shall be deemed for all purposes to be a member of the Commission, and no appointment of any such person, and no act done by him in his capacity as a member of the Commission, shall in any proceedings be questioned on the ground that the occasion for his appointment had not arisen or had ceased.
 
@@ -2038,7 +2109,7 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 #### 67 Delegation of powers
 
-(1) Without prejudice to its continuing responsibility for the organisation and management of the Niue Public Service, the Commission may from time to time, either generally or particularly, delegate any of its powers in relation to the Niue Public Service (including this power of delegation) to any of its members or any other person who, in either case, is visiting Niue on the Commission’s business or to the Secretary to the Government.
+(1) Without prejudice to its continuing responsibility for the organisation and management of the Niue Public Service, the Commission may from time to time, either generally or particularly, delegate any of its powers in relation to the Niue Public Service (including this power of delegation) to any of its members or any other person who, in either case, is visiting Niue on the Commission's business or to the Secretary to the Government.
 
 (2) Subject to any general or special directions given by the Commission, a person to whom any powers are so delegated may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by enactment and not by delegation.
 
@@ -2048,7 +2119,9 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (5) The delegation of any powers under this section shall not prevent the exercise of those powers by the Commission or by any person making the delegation.
 
-### Management of Niue Public Service
+<a id="DLM413489"></a>
+
+##### Management of Niue Public Service
 
 <a id="DLM413490"></a>
 
@@ -2060,7 +2133,7 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (3) In the performance or exercise of its functions, powers, and duties in relation to the Niue Public Service, the Commission may conduct such inquiries and investigations as it considers necessary, and, for the purpose of conducting any such inquiry or investigation, the Commission shall have such powers and authority to summon witnesses and to receive evidence as are conferred on a Commission of Inquiry by law.
 
-(4) Except as provided in Article 69(2) of this Constitution, the Commission shall be responsible to the Cabinet for the carrying out of its duties and the performance and exercise of its functions and powers, and the Commission shall, as necessary, inform and advise the Cabinet in relation to any matter affecting the Niue Public Service.
+(4) Except as provided in [Article 69(2)](#DLM413491) of this Constitution, the Commission shall be responsible to the Cabinet for the carrying out of its duties and the performance and exercise of its functions and powers, and the Commission shall, as necessary, inform and advise the Cabinet in relation to any matter affecting the Niue Public Service.
 
 (5) The Commission shall as soon as practicable after the 31st day of March in each year furnish to the Cabinet a report on the state of the efficiency and economy of the Niue Public Service and on the work of the Commission for the year ending with that date. A copy of that report shall be laid before the Niue Assembly.
 
@@ -2080,21 +2153,23 @@ Whenever, pursuant to Article 31 of this Constitution, the Chief Justice is invi
 
 (4) The pay and allowances of employees of the Niue Public Service shall be paid from the Niue Government Account out of money appropriated by the Niue Assembly.
 
-### Reports and Recommendations to Assembly
+<a id="DLM413492"></a>
+
+##### Reports and Recommendations to Assembly
 
 <a id="DLM413493"></a>
 
 #### 70 Commission to make certain reports and recommendations to Assembly
 
-(1) Pursuant to Article 25 of this Constitution, the Niue Public Service Commission shall from time to time consider whether circumstances require the making of a report and recommendations to the Assembly as to the levels of remuneration and other entitlements of the Premier, the other Ministers, the members of the Assembly who are not Ministers, and the Speaker, and the Commission shall make such a report and recommendations, whenever there is a general alteration of the levels of remuneration of employees of the Niue Public Service.
+(1) Pursuant to [Article 25](#DLM413425) of this Constitution, the Niue Public Service Commission shall from time to time consider whether circumstances require the making of a report and recommendations to the Assembly as to the levels of remuneration and other entitlements of the Premier, the other Ministers, the members of the Assembly who are not Ministers, and the Speaker, and the Commission shall make such a report and recommendations, whenever there is a general alteration of the levels of remuneration of employees of the Niue Public Service.
 
 (2) The Commission shall send to the Speaker any report and recommendations made under subclause (1) of this Article.
 
-(3) Whenever, pursuant to Article 32 of this Constitution, the Niue Public Service Commission is requested to report on the legal, constitutional, and policy issues raised by any Bill or amendment, it shall as soon as possible, and in any case within one month after receiving the papers relating to the Bill or amendment, respond to that request, either by furnishing its report to the Speaker, or, if it requires further time or information before forming a final opinion, by making that known to the Speaker.
+(3) Whenever, pursuant to [Article 32](#DLM413433) of this Constitution, the Niue Public Service Commission is requested to report on the legal, constitutional, and policy issues raised by any Bill or amendment, it shall as soon as possible, and in any case within one month after receiving the papers relating to the Bill or amendment, respond to that request, either by furnishing its report to the Speaker, or, if it requires further time or information before forming a final opinion, by making that known to the Speaker.
 
-<a id="LMS1145615"></a>
+<a id="DLM413494"></a>
 
-## Part VII Transitional Provisions
+### Part VII Transitional Provisions
 
 <a id="DLM413495"></a>
 
@@ -2109,104 +2184,104 @@ Subject to this Constitution,—
 
 #### 72 Premier and Cabinet
 
-(1) The Leader of Government holding office pursuant to section 9 of the Niue Act 1966 (as substituted by section 3 of the Niue Amendment Act 1971) immediately before Constitution Day shall be deemed to have been duly elected under this Constitution as the Premier of Niue and appointed and sworn in as a Minister under this Constitution.
+(1) The Leader of Government holding office pursuant to [section 9](../1966/38-niue-act-1966.md#DLM375320) of the Niue Act 1966 (as substituted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/143-niue-amendment-act-1971.md) of the Niue Amendment Act 1971) immediately before Constitution Day shall be deemed to have been duly elected under this Constitution as the Premier of Niue and appointed and sworn in as a Minister under this Constitution.
 
-(2) The other appointed members of the Executive Committee of Niue holding office pursuant to section 10 of the Niue Act 1966 (as substituted by section 3 of the Niue Amendment Act 1971) immediately before Constitution Day shall be deemed to have been duly appointed and sworn in under this Constitution as Ministers.
+(2) The other appointed members of the Executive Committee of Niue holding office pursuant to [section 10](../1966/38-niue-act-1966.md#DLM375322) of the Niue Act 1966 (as substituted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/143-niue-amendment-act-1971.md) of the Niue Amendment Act 1971) immediately before Constitution Day shall be deemed to have been duly appointed and sworn in under this Constitution as Ministers.
 
 <a id="DLM413497"></a>
 
 #### 73 Niue Assembly
 
-(1) The elected members of the Niue Island Assembly immediately before Constitution Day shall be deemed to have been duly elected and sworn in under this Constitution as members of the Niue Assembly, and, notwithstanding anything in Article 16 of this Constitution, the Niue Assembly shall consist, during the period commencing on Constitution Day and ending at the time of the first dissolution of the Assembly thereafter, of the Speaker and those members.
+(1) The elected members of the Niue Island Assembly immediately before Constitution Day shall be deemed to have been duly elected and sworn in under this Constitution as members of the Niue Assembly, and, notwithstanding anything in [Article 16](#DLM413416) of this Constitution, the Niue Assembly shall consist, during the period commencing on Constitution Day and ending at the time of the first dissolution of the Assembly thereafter, of the Speaker and those members.
 
-(2) Until provision is otherwise made by law, the seat of any member of the Niue Assembly to whom Article 19(b) of this Constitution applies shall not become vacant if—
+(2) Until provision is otherwise made by law, the seat of any member of the Niue Assembly to whom [Article 19(b)](#DLM413419) of this Constitution applies shall not become vacant if—
 
 - (a) His interest in the execution or enjoyment of any contract under which any public money is payable is as a member of the general public or of any section or class of the general public; or
 - (b) On any occasion when he is present at a meeting of the Niue Assembly, any matter concerning a contract in whose execution or enjoyment he is interested comes before the Assembly, he discloses his interest to the Assembly and refrains from otherwise speaking and from voting on that matter.
 
 (3) The Speaker of the Niue Island Assembly who is in office immediately before Constitution Day shall be deemed to have been duly elected and sworn in as Speaker of the Niue Assembly under this Constitution.
 
-(4) Any person becoming a member of the Niue Assembly pursuant to subclause (1) of this Article who has, in the absence of the Speaker of the Niue Island Assembly, presided over any sitting of that Assembly shall, for the purposes of Article 20 of this Constitution, be deemed to be a member of the Niue Assembly who has presided over a meeting of the Assembly.
+(4) Any person becoming a member of the Niue Assembly pursuant to subclause (1) of this Article who has, in the absence of the Speaker of the Niue Island Assembly, presided over any sitting of that Assembly shall, for the purposes of [Article 20](#DLM413420) of this Constitution, be deemed to be a member of the Niue Assembly who has presided over a meeting of the Assembly.
 
-(5) Notwithstanding anything in Article 22(6) of this Constitution, business may be transacted at any meeting of the Niue Assembly during the period referred to in subclause (1) of this Article if, but only if, the number of members present is not less than 7.
+(5) Notwithstanding anything in [Article 22(6)](#DLM413422) of this Constitution, business may be transacted at any meeting of the Niue Assembly during the period referred to in subclause (1) of this Article if, but only if, the number of members present is not less than 7.
 
 (6) Any Bill or other business before the Niue Island Assembly immediately before Constitution Day shall not lapse, but shall become a Bill or other business before the Niue Assembly:
 
-Provided that, where any Bill or amendment to a Bill before the Niue Island Assembly pursuant to this subclause has proceeded beyond its introduction and is one to which any one or more of Articles 25, 30, 31, 32, and 33 of this Constitution applies, the Niue Assembly shall not proceed further upon that Bill or amendment unless the requirements of the applicable Article or Articles have first been met.
+Provided that, where any Bill or amendment to a Bill before the Niue Island Assembly pursuant to this subclause has proceeded beyond its introduction and is one to which any one or more of [Articles 25](#DLM413425), [30](#DLM413431), [31](#DLM413432), [32](#DLM413433), and [33](#DLM413434) of this Constitution applies, the Niue Assembly shall not proceed further upon that Bill or amendment unless the requirements of the applicable Article or Articles have first been met.
 
-(7) Subject to this Constitution, the Standing Orders of the Niue Island Assembly in force immediately before Constitution Day shall be the Standing Orders of the Niue Assembly, and they may be amended, repealed, or added to under Article 22(10) of this Constitution.
+(7) Subject to this Constitution, the Standing Orders of the Niue Island Assembly in force immediately before Constitution Day shall be the Standing Orders of the Niue Assembly, and they may be amended, repealed, or added to under [Article 22(10)](#DLM413422) of this Constitution.
 
-(8) Until an Act first passed pursuant to Article 25 of this Constitution comes into force, the Niue Civil List Regulations 1972 shall continue in full force and effect and shall be deemed to be repealed on the date on which that Act comes into force.
+(8) Until an Act first passed pursuant to [Article 25](#DLM413425) of this Constitution comes into force, the [Niue Civil List Regulations 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1972/218-niue-civil-list-regulations-1972.md) shall continue in full force and effect and shall be deemed to be repealed on the date on which that Act comes into force.
 
-(9) For the purposes of Article 26(1) of this Constitution, the date of the last preceding general election shall be the date of the last preceding general election of the Niue Island Assembly in being on Constitution Day.
+(9) For the purposes of [Article 26(1)](#DLM413426) of this Constitution, the date of the last preceding general election shall be the date of the last preceding general election of the Niue Island Assembly in being on Constitution Day.
 
 <a id="DLM413498"></a>
 
 #### 74 The High Court
 
-(1) The High Court of Niue established by Article 37 of this Constitution is hereby declared to be the same Court as the High Court of Niue established by section 53 of the Niue Act 1966.
+(1) The High Court of Niue established by [Article 37](#DLM413447) of this Constitution is hereby declared to be the same Court as the High Court of Niue established by [section 53](../1966/38-niue-act-1966.md#DLM375530) of the Niue Act 1966.
 
-(2) The High Court is hereby declared also to be the same Court as every other Court which, under existing law, was deemed to be the same Court as the High Court of Niue established by section 53 of the Niue Act 1966.
+(2) The High Court is hereby declared also to be the same Court as every other Court which, under existing law, was deemed to be the same Court as the High Court of Niue established by [section 53](../1966/38-niue-act-1966.md#DLM375530) of the Niue Act 1966.
 
-(3) All judgments, decrees, records, and acts of the High Court of Niue as established by the said section 53 and of every other Court to which subclause (2) of this Article applies shall continue to have full force and effect on and after Constitution Day as judgments, decrees, records, and acts of the High Court established by this Constitution; and all proceedings, civil or criminal, pending in the High Court of Niue immediately before Constitution Day may be continued on and after Constitution Day in the High Court established by this Constitution.
+(3) All judgments, decrees, records, and acts of the High Court of Niue as established by the said [section 53](../1966/38-niue-act-1966.md#DLM375530) and of every other Court to which subclause (2) of this Article applies shall continue to have full force and effect on and after Constitution Day as judgments, decrees, records, and acts of the High Court established by this Constitution; and all proceedings, civil or criminal, pending in the High Court of Niue immediately before Constitution Day may be continued on and after Constitution Day in the High Court established by this Constitution.
 
-(4) The Judges and Commissioners of the High Court of Niue in office immediately before Constitution Day (other than the Resident Commissioner of Niue) shall continue to hold office on and after Constitution Day as Judges or Commissioners of the High Court established by this Constitution, as if they had been appointed under this Constitution, and those Judges and Commissioners shall receive the salaries and allowances to which they were entitled immediately before Constitution Day as if those salaries and allowances had been prescribed by enactment pursuant to Article 50 of this Constitution.
+(4) The Judges and Commissioners of the High Court of Niue in office immediately before Constitution Day (other than the Resident Commissioner of Niue) shall continue to hold office on and after Constitution Day as Judges or Commissioners of the High Court established by this Constitution, as if they had been appointed under this Constitution, and those Judges and Commissioners shall receive the salaries and allowances to which they were entitled immediately before Constitution Day as if those salaries and allowances had been prescribed by enactment pursuant to [Article 50](#DLM413463) of this Constitution.
 
 <a id="DLM413499"></a>
 
 #### 75 The Land Court
 
-(1) The Land Court of Niue established by Article 40 of this Constitution is hereby declared to be the same Court as the Land Court of Niue established by section 335 of the Niue Act 1966.
+(1) The Land Court of Niue established by [Article 40](#DLM413451) of this Constitution is hereby declared to be the same Court as the Land Court of Niue established by [section 335](../1966/38-niue-act-1966.md#DLM376401) of the Niue Act 1966.
 
-(2) The Land Court is hereby declared also to be the same Court as every other Court which, under existing law, was deemed to be the same Court as the Land Court of Niue established by the said section 335.
+(2) The Land Court is hereby declared also to be the same Court as every other Court which, under existing law, was deemed to be the same Court as the Land Court of Niue established by the said [section 335](../1966/38-niue-act-1966.md#DLM376401).
 
-(3) All judgments, decrees, records, and acts of the Land Court of Niue as established by the said section 335 and of every other Court to which subclause (2) of this Article applies shall continue to have full force and effect on and after Constitution Day as judgments, decrees, records, and acts of the Land Court established by this Constitution; and all proceedings pending in the Land Court of Niue established by the said section 335 immediately before Constitution Day may be continued on and after Constitution Day in the Land Court established by this Constitution.
+(3) All judgments, decrees, records, and acts of the Land Court of Niue as established by the said [section 335](../1966/38-niue-act-1966.md#DLM376401) and of every other Court to which subclause (2) of this Article applies shall continue to have full force and effect on and after Constitution Day as judgments, decrees, records, and acts of the Land Court established by this Constitution; and all proceedings pending in the Land Court of Niue established by the said section 335 immediately before Constitution Day may be continued on and after Constitution Day in the Land Court established by this Constitution.
 
-(4) The Judges and Commissioners of the Land Court of Niue (other than the Resident Commissioner) in office immediately before Constitution Day shall hold office on and after Constitution Day as Judges or Commissioners of the Land Court established by this Constitution, as if they had been appointed under this Constitution, and those Judges and Commissioners shall receive the salaries and allowances to which they were entitled immediately before Constitution Day as if those salaries and allowances had been prescribed by enactment pursuant to Article 50 of this Constitution.
+(4) The Judges and Commissioners of the Land Court of Niue (other than the Resident Commissioner) in office immediately before Constitution Day shall hold office on and after Constitution Day as Judges or Commissioners of the Land Court established by this Constitution, as if they had been appointed under this Constitution, and those Judges and Commissioners shall receive the salaries and allowances to which they were entitled immediately before Constitution Day as if those salaries and allowances had been prescribed by enactment pursuant to [Article 50](#DLM413463) of this Constitution.
 
 <a id="DLM413700"></a>
 
 #### 76 The Land Appellate Court
 
-(1) The Land Appellate Court of Niue established by Article 43 of this Constitution is hereby declared to be the same Court as the Land Appellate Court of Niue established by section 386 of the Niue Act 1966.
+(1) The Land Appellate Court of Niue established by [Article 43](#DLM413455) of this Constitution is hereby declared to be the same Court as the Land Appellate Court of Niue established by [section 386](../1966/38-niue-act-1966.md#DLM376504) of the Niue Act 1966.
 
-(2) The Land Appellate Court is hereby declared also to be the same Court as every other Court which, under existing law, was deemed to be the same Court as the Land Appellate Court of Niue established by the said section 386.
+(2) The Land Appellate Court is hereby declared also to be the same Court as every other Court which, under existing law, was deemed to be the same Court as the Land Appellate Court of Niue established by the said [section 386](../1966/38-niue-act-1966.md#DLM376504).
 
-(3) All judgments, decrees, records, and acts of the Land Appellate Court of Niue as established by the said section 386 and of every other Court to which subclause (2) of this Article applies shall continue in full force and effect on and after Constitution Day as judgments, decrees, records, and acts of the Land Appellate Court established by this Constitution; and all proceedings pending in the Land Appellate Court of Niue established by the said section 386 immediately before Constitution Day may be continued on and after Constitution Day in the Land Appellate Court established by this Constitution.
+(3) All judgments, decrees, records, and acts of the Land Appellate Court of Niue as established by the said [section 386](../1966/38-niue-act-1966.md#DLM376504) and of every other Court to which subclause (2) of this Article applies shall continue in full force and effect on and after Constitution Day as judgments, decrees, records, and acts of the Land Appellate Court established by this Constitution; and all proceedings pending in the Land Appellate Court of Niue established by the said section 386 immediately before Constitution Day may be continued on and after Constitution Day in the Land Appellate Court established by this Constitution.
 
 <a id="DLM413701"></a>
 
 #### 77 Appeals from High Court
 
-(1) In any case in which, immediately before Constitution Day, an appeal to the Supreme Court of New Zealand from any final judgment of the High Court of Niue established by section 53 of the Niue Act 1966 was pending, that appeal may be continued on and after Constitution Day and shall otherwise in all respects be heard and disposed of in accordance with the existing law; and the determination of the Supreme Court on any appeal continued pursuant to this subclause shall be transmitted to the Registrar of the High Court by the Registrar of the Supreme Court under the seal of the Supreme Court, and the High Court shall act in respect thereof as if it were a determination of the Court of Appeal of New Zealand transmitted under Article 52 of this Constitution.
+(1) In any case in which, immediately before Constitution Day, an appeal to the Supreme Court of New Zealand from any final judgment of the High Court of Niue established by [section 53](../1966/38-niue-act-1966.md#DLM375530) of the Niue Act 1966 was pending, that appeal may be continued on and after Constitution Day and shall otherwise in all respects be heard and disposed of in accordance with the existing law; and the determination of the Supreme Court on any appeal continued pursuant to this subclause shall be transmitted to the Registrar of the High Court by the Registrar of the Supreme Court under the seal of the Supreme Court, and the High Court shall act in respect thereof as if it were a determination of the Court of Appeal of New Zealand transmitted under [Article 52](#DLM413466) of this Constitution.
 
-(2) In any other case where any final judgment of the High Court of Niue established by the said section 53 has been given before Constitution Day, the right of appeal from that final judgment shall be governed by the provisions of this Constitution as if that final judgment had been a final judgment of the High Court of Niue established by Article 37 of this Constitution.
+(2) In any other case where any final judgment of the High Court of Niue established by the said [section 53](../1966/38-niue-act-1966.md#DLM375530) has been given before Constitution Day, the right of appeal from that final judgment shall be governed by the provisions of this Constitution as if that final judgment had been a final judgment of the High Court of Niue established by [Article 37](#DLM413447) of this Constitution.
 
 <a id="DLM413703"></a>
 
 #### 78 Justices of the Peace
 
-(1) Every person holding office immediately before Constitution Day as a Justice of the Peace for Niue shall continue in office as if he had been appointed to that office pursuant to Article 53 of this Constitution.
+(1) Every person holding office immediately before Constitution Day as a Justice of the Peace for Niue shall continue in office as if he had been appointed to that office pursuant to [Article 53](#DLM413468) of this Constitution.
 
-(2) Subject to Article 53(3) of this Constitution, every such person shall continue to hold office during the pleasure of the Cabinet, and shall be paid the remuneration to which he was entitled immediately before Constitution Day as if that remuneration had been prescribed by enactment pursuant to Article 53(4) of this Constitution.
+(2) Subject to [Article 53(3)](#DLM413468) of this Constitution, every such person shall continue to hold office during the pleasure of the Cabinet, and shall be paid the remuneration to which he was entitled immediately before Constitution Day as if that remuneration had been prescribed by enactment pursuant to Article 53(4) of this Constitution.
 
 <a id="DLM413704"></a>
 
 #### 79 Public revenues
 
-(1) The Niue Government Account established by Article 56 of this Constitution is hereby declared to be the same account as the Niue Assembly Account established by section 15 of the Niue Act 1966; and all money in the last-mentioned account immediately before Constitution Day shall on and after Constitution Day be deemed to form part of the Niue Government Account.
+(1) The Niue Government Account established by [Article 56](#DLM413474) of this Constitution is hereby declared to be the same account as the Niue Assembly Account established by [section 15](../1966/38-niue-act-1966.md#DLM375333) of the Niue Act 1966; and all money in the last-mentioned account immediately before Constitution Day shall on and after Constitution Day be deemed to form part of the Niue Government Account.
 
-(2) The reference in Article 59(4) of this Constitution to the Appropriation Act for the preceding financial year shall be read as if it included a reference to the Appropriation Ordinance of the Niue Island Assembly for the preceding financial year.
+(2) The reference in [Article 59(4)](#DLM413477) of this Constitution to the Appropriation Act for the preceding financial year shall be read as if it included a reference to the Appropriation Ordinance of the Niue Island Assembly for the preceding financial year.
 
 <a id="DLM413705"></a>
 
 #### 80 The Niue Public Service
 
-(1) The Niue Public Service established by Article 62 of this Constitution is hereby declared to be the same Service as the Niue Public Service constituted by Part XXXI of the Niue Act 1966.
+(1) The Niue Public Service established by [Article 62](#DLM413482) of this Constitution is hereby declared to be the same Service as the Niue Public Service constituted by [Part XXXI](../1966/38-niue-act-1966.md#DLM377631) of the Niue Act 1966.
 
-(2) Every person who was an employee of the Niue Public Service immediately before Constitution Day shall continue to hold office as an employee of the Niue Public Service as if he had been appointed to that position by the Niue Public Service Commission pursuant to Article 69 of this Constitution.
+(2) Every person who was an employee of the Niue Public Service immediately before Constitution Day shall continue to hold office as an employee of the Niue Public Service as if he had been appointed to that position by the Niue Public Service Commission pursuant to [Article 69](#DLM413491) of this Constitution.
 
-(3) Where any public corporation or other statutory authority or public body has been constituted before Constitution Day under the law of Niue, nothing in Article 62(3) of this Constitution shall, in the case of any appointment made before Constitution Day of any person as an employee of that public corporation or other statutory authority or public body, be construed as affecting the validity of that appointment, or, in the case of any such appointment made after Constitution Day, be construed as requiring that appointment to be made by the Niue Public Service Commission, except to the extent that, under existing law that appointment was required to be made by the New Zealand State Services Commission.
+(3) Where any public corporation or other statutory authority or public body has been constituted before Constitution Day under the law of Niue, nothing in [Article 62(3)](#DLM413482) of this Constitution shall, in the case of any appointment made before Constitution Day of any person as an employee of that public corporation or other statutory authority or public body, be construed as affecting the validity of that appointment, or, in the case of any such appointment made after Constitution Day, be construed as requiring that appointment to be made by the Niue Public Service Commission, except to the extent that, under existing law that appointment was required to be made by the New Zealand State Services Commission.
 
 (4) Where under this Constitution the holder of any office is required to be an employee of the Niue Public Service, any employee of the Niue Public Service holding the corresponding office immediately before Constitution Day shall be deemed to be the holder of that office; but this provision shall be without prejudice to the powers and discretions of the Niue Public Service Commission as the employing authority.
 
@@ -2214,11 +2289,11 @@ Provided that, where any Bill or amendment to a Bill before the Niue Island Asse
 
 #### 81 Seal of Niue
 
-Until the Cabinet approves a different form or forms, the Seal of Niue established by Article 15 of this Constitution shall be in the form or forms approved by the Executive Committee for the Seal of Niue established by section 7 of the Niue Act 1966 (as substituted by section 3 of the Niue Amendment Act 1971).
+Until the Cabinet approves a different form or forms, the Seal of Niue established by [Article 15](#DLM413413) of this Constitution shall be in the form or forms approved by the Executive Committee for the Seal of Niue established by [section 7](../1966/38-niue-act-1966.md#DLM375316) of the Niue Act 1966 (as substituted by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/143-niue-amendment-act-1971.md) of the Niue Amendment Act 1971).
 
-<a id="LMS1145639"></a>
+<a id="DLM413707"></a>
 
-## Part VIII Interpretation
+### Part VIII Interpretation
 
 <a id="DLM413708"></a>
 
@@ -2226,57 +2301,104 @@ Until the Cabinet approves a different form or forms, the Seal of Niue establish
 
 (1) In this Constitution, unless the context otherwise requires,—
 
-“Act” means an Act of the Niue Assembly, as that term is used in Article 34 of this Constitution:
+“Act” means an Act of the Niue Assembly, as that term is used in [Article 34](#DLM413441) of this Constitution:
 
-“Cabinet” means the Cabinet of Ministers of Niue established by Article 2 of this Constitution:
+“Cabinet” means the Cabinet of Ministers of Niue established by [Article 2](#DLM412799) of this Constitution:
 
-“Chief Justice” means the Chief Justice of the High Court of Niue appointed under Article 45 of this Constitution; and includes any other Judge of the High Court authorised under Article 48 of this Constitution to perform the office or exercise any function of the Chief Justice:
+“Chief Justice” means the Chief Justice of the High Court of Niue appointed under [Article 45](#DLM413458) of this Constitution; and includes any other Judge of the High Court authorised under [Article 48](#DLM413461) of this Constitution to perform the office or exercise any function of the Chief Justice:
 
-“Clerk of the Cabinet” means the Clerk of the Cabinet appointed pursuant to Article 14 of this Constitution:
+“Clerk of the Cabinet” means the Clerk of the Cabinet appointed pursuant to [Article 14](#DLM413411) of this Constitution:
 
-“Clerk of the Niue Assembly” means the Clerk of the Niue Assembly appointed pursuant to Article 27 of this Constitution:
+“Clerk of the Niue Assembly” means the Clerk of the Niue Assembly appointed pursuant to [Article 27](#DLM413427) of this Constitution:
 
-“Constitution” means this Constitution; and includes the Act of the Parliament of New Zealand intituled the Niue Constitution Act 1974; and also includes any constitutional amendment, as that term is used in Article 35 of this Constitution, when that constitutional amendment has come into force:
+“Constitution” means this Constitution; and includes the Act of the Parliament of New Zealand intituled the Niue Constitution Act 1974; and also includes any constitutional amendment, as that term is used in [Article 35](#DLM413442) of this Constitution, when that constitutional amendment has come into force:
 
 “Constitution Day” means the date on which this Constitution comes into force:
 
 “Enactment” means—
 
-- (a) Any Act of the Niue Assembly and any Ordinance; and any regulation, rule, bylaw, or other instrument of a like nature made pursuant to any such Act or Ordinance:
-- (b) Any Act of the Parliament of New Zealand which extends to Niue as part of the law of Niue; and any Order in Council, Proclamation, regulation, rule, ministerial warrant, bylaw, or instrument of a like nature, made pursuant to any Act to which this paragraph applies, if that Order in Council, Proclamation, regulation, rule, ministerial warrant, bylaw, or other instrument extends to Niue as part of the law of Niue:
+- (a) any Act of the Niue Assembly and any Ordinance; and any regulation, rule, bylaw, or other instrument of a like nature made pursuant to any such Act or Ordinance:
+- (b) any Act of the Parliament of New Zealand which extends to Niue as part of the law of Niue; and any Order in Council, Proclamation, regulation, rule, ministerial warrant, bylaw, or instrument of a like nature, made pursuant to any Act to which this paragraph applies, if that Order in Council, Proclamation, regulation, rule, ministerial warrant, bylaw, or other instrument extends to Niue as part of the law of Niue:
 
 “Existing law” means any law in force in Niue immediately before Constitution Day; and includes any enactment passed or made before Constitution Day and coming into force on or after Constitution Day:
 
-“High Court” means the High Court of Niue established by Article 37 of this Constitution:
+“High Court” means the High Court of Niue established by [Article 37](#DLM413447) of this Constitution:
 
 “Judge”, in relation to the High Court, means any Judge of that Court including the Chief Justice, and, in relation to the Land Court, means any Judge of that Court including the Chief Judge of that Court:
 
-“Land Appellate Court” means the Land Appellate Court of Niue established by Article 43 of this Constitution:
+“Land Appellate Court” means the Land Appellate Court of Niue established by [Article 43](#DLM413455) of this Constitution:
 
-“Land Court” means the Land Court of Niue established by Article 40 of this Constitution:
+“Land Court” means the Land Court of Niue established by [Article 40](#DLM413451) of this Constitution:
 
 “Law” means any law for the time being in force in Niue; and includes this Constitution and any enactment:
 
-“Member of the Niue Assembly”, or “Member” used in relation to the Niue Assembly, means any person elected as a member of the Assembly pursuant to Article 16 of this Constitution; but does not include the Speaker; and, in any case where the Assembly has been dissolved, shall have the extended meaning given to that term by subclause (4) of that Article:
+“Member of the Niue Assembly”, or “Member” used in relation to the Niue Assembly, means any person elected as a member of the Assembly pursuant to [Article 16](#DLM413416) of this Constitution; but does not include the Speaker; and, in any case where the Assembly has been dissolved, shall have the extended meaning given to that term by subclause (4) of that Article:
 
-“Minister” means a member of the Cabinet; and includes the Premier; and also includes any member of the Niue Assembly appointed as a temporary Minister pursuant to Article 8 of this Constitution:
+“Minister” means a member of the Cabinet; and includes the Premier; and also includes any member of the Niue Assembly appointed as a temporary Minister pursuant to [Article 8](#DLM413405) of this Constitution:
 
-“Niue Assembly” or “Assembly” means the Niue Assembly established by Article 16 of this Constitution;
+“Niue Assembly” or “Assembly” means the Niue Assembly established by [Article 16](#DLM413416) of this Constitution:
 
-“Niue Public Service” means the Niue Public Service established by Article 62 of this Constitution:
+“Niue Public Service” means the Niue Public Service established by [Article 62](#DLM413482) of this Constitution:
 
-“Niue Public Service Commission” or “Commission” means the Niue Public Service Commission established by Article 64 of this Constitution:
+“Niue Public Service Commission” or “Commission” means the Niue Public Service Commission established by [Article 64](#DLM413485) of this Constitution:
 
 “Ordinance” means an Ordinance of the Niue Island Assembly or of the Island Council of Niue:
 
-“Premier” means the member of the Niue Assembly elected as Premier pursuant to Article 4 of this Constitution after he has been appointed as a Minister pursuant to Article 5 of this Constitution; and includes the Minister discharging the functions of Premier pursuant to subclause (1) or subclause (2) of Article 9 of this Constitution:
+“Premier” means the member of the Niue Assembly elected as Premier pursuant to [Article 4](#DLM413401) of this Constitution after he has been appointed as a Minister pursuant to [Article 5](#DLM413402) of this Constitution; and includes the Minister discharging the functions of Premier pursuant to subclause (1) or subclause (2) of Article 9 of this Constitution:
 
-“Secretary to the Government” means the Secretary to the Government of Niue appointed pursuant to Article 63 of this Constitution:
+“Secretary to the Government” means the Secretary to the Government of Niue appointed pursuant to [Article 63](#DLM413483) of this Constitution:
 
-“Speaker” means the Speaker of the Niue Assembly elected pursuant to Article 20 of this Constitution; and includes any member of the Niue Assembly performing the functions of Speaker pursuant to that Article.
+“Speaker” means the Speaker of the Niue Assembly elected pursuant to [Article 20](#DLM413420) of this Constitution; and includes any member of the Niue Assembly performing the functions of Speaker pursuant to that Article.
 
 (2) Where in this Constitution any person is required to subscribe an oath, he shall be permitted, if he so desires, to comply with that requirement by making and subscribing an affirmation, and the form of oath prescribed by this Constitution shall be appropriately modified accordingly.
 
 (3) Where under this Constitution the holder of any office is an employee of the Niue Public Service, any reference to the holder of that office shall be construed as including, to the extent of his authority, a reference to any other employee of the Niue Public Service for the time being authorised to exercise or perform all or any of the powers, duties, and functions of that office.
 
-This Act is administered in the Department of Maori and Island Affairs.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Niue Constitution Act 1974. The reprint incorporates all the amendments to the Act as at 1 April 1988, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Niue Constitution Act Commencement Order 1974 (SR 1974/286)
