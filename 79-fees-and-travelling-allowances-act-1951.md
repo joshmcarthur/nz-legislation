@@ -9,601 +9,1430 @@ assent: "1951-12-06"
 
 # Fees and Travelling Allowances Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1951/79-fees-and-travelling-allowances-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/79-fees-and-travelling-allowances-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1951/79-fees-and-travelling-allowances-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/79/en/1951-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1951/79-fees-and-travelling-allowances-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/79-fees-and-travelling-allowances-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1951/79-fees-and-travelling-allowances-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/79/en/2005-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 March 2005
 
 **Assent:** 6 December 1951
 
-An Act to make provision with respect to the payment of remuneration and travelling allowances and expenses to members of statutory Boards and of travelling allowances and expenses to members of local authorities.
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the State Services Commission.
+
+An Act to make provision with respect to the payment of remuneration and travelling allowances and expenses to members of statutory Boards and of travelling allowances and expenses to members of local authorities
 
 <a id="DLM264957"></a>
 
-#### 1 Short Title and commencement.
+#### 1 Short Title and commencement
 
 (1) This Act may be cited as the Fees and Travelling Allowances Act 1951.
 
-(2) This Act shall come into force on the first day of April, nineteen hundred and fifty-two.
+(2) This Act shall come into force on 1 April 1952.
 
 <a id="DLM264958"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-“Local authority” means a Borough Council, a Catchment Board, a County Council, an Education Board, a Harbour Board, a Hospital Board, a Town Board, or an Urban Fire Authority; and includes any body that is declared by any enactment to be a local authority within the meaning of this Act:
+**local authority** means a territorial authority or regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and includes any body that is declared by any enactment to be a local authority within the meaning of this Act
 
-“Member” includes a director of a corporation:
+**member** includes a director of a corporation
 
-“Minister” means the Minister of Finance:
+**Minister** means the Minister of State Services
 
-“Statutory Board” means a body referred to in the First Schedule to this Act; and includes any body that is declared by any enactment to be a statutory Board within the meaning of this Act.
+**statutory Board** means a body referred to in [Schedule 1](#DLM264983); and includes any body that is declared by any enactment to be a statutory Board within the meaning of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **Minister**: replaced, on 10 July 1987, by section 2 of the Fees and Travelling Allowances Amendment Act 1987 (1987 No 139).
+
+</details>
 
 <a id="DLM264972"></a>
 
-#### 3 Remuneration of members of statutory Boards.
+#### 3 Remuneration of members of statutory Boards
 
-Where, under any enactment, any member of a statutory Board is entitled to receive any remuneration by way of salary, fees, or otherwise for his services as a member of the Board, the remuneration shall be paid at such rate as the Minister from time to time approves in that behalf.
+Where, under any enactment, any member of a statutory Board is entitled to receive any remuneration by way of salary, fees, or otherwise for his services as a member of the Board, the remuneration shall, subject to any determination of the Remuneration Authority, be paid at such rate as the Minister from time to time approves in that behalf.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 3: amended, on 14 February 1978, by [section 33(1)](../1977/110-higher-salaries-commission-act-1977.md#DLM16424) of the Remuneration Authority Act 1977 (1977 No 110).
+
+</details>
 
 <a id="DLM264975"></a>
 
-#### 4 Travelling allowances payable to members of statutory Boards.
+#### 4 Travelling allowances payable to members of statutory Boards
 
 (1) This section applies to any member of a statutory Board who, under any enactment, is entitled to receive payment of travelling allowances or travelling expenses in respect of time spent in travelling in the service of the Board.
 
-(2) Where any such member, for the purpose of attending a meeting of the statutory Board or, pursuant to a resolution of the Board, of transacting any business of the Board, is required to be absent from his usual place of residence, there shall be paid to him, in accordance with regulations made under this Act, an allowance (in this Act referred to as a subsistence allowance) at such rate as the Minister from time to time approves in that behalf.
+(2) Where any such member, for the purpose of attending a meeting of the statutory Board or, pursuant to a resolution of the Board, of transacting any business of the Board, is required to be absent from his usual place of residence, there shall be paid to him, in accordance with regulations made under this Act, an allowance (in this Act referred to as a **subsistence allowance**) at such rate as the Minister from time to time approves in that behalf.
 
 (3) Where the member, for any such purpose, is required to make any journey and he travels by public conveyance there shall be paid to him, in accordance with regulations made under this Act, all fares and other expenses of locomotion incurred by him in making the journey.
 
-(4) Where a private means of conveyance is used for any such journey, there shall be paid to the member, in accordance with regulations made under this Act, an allowance (in this Act referred to as a mileage allowance) at such rate as the Minister from time to time approves in that behalf.
+(4) Where a private means of conveyance is used for any such journey, there shall be paid to the member, in accordance with regulations made under this Act, an allowance (in this Act referred to as a **mileage allowance**) at such rate as the Minister from time to time approves in that behalf.
 
 <a id="DLM264976"></a>
 
-#### 5 Members of subcommittees.
+#### 5 Members of subcommittees
 
 The provisions of this Act, as far as they are applicable and with the necessary modifications, shall apply to any member of a committee or a subcommittee of a statutory Board in any case where that member is entitled, under any enactment, to receive payment of any remuneration in respect of his services to the Board or to receive payment of travelling allowances or travelling expenses in respect of time spent in travelling in the service of the Board.
 
 <a id="DLM264977"></a>
 
-#### 6 Members of local authorities.
+#### 6 Members of local authorities
 
 Where, under any enactment, a member of a local authority is entitled to receive payment of travelling allowances or travelling expenses, the provisions of this Act, as far as they are applicable and with the necessary modifications, shall apply to that member as if the local authority were a statutory Board.
 
 <a id="DLM264978"></a>
 
-#### 7 Approvals.
+#### 7 Approvals
 
 Any approval given by the Minister under this Act may be general in its application or may relate to individual members or classes of members of statutory Boards or to any particular statutory Board or to any class or classes of statutory Boards.
 
 <a id="DLM264979"></a>
 
-#### 8 Validation of payments of remuneration or travelling allowances.
+#### 8 Validation of payments of remuneration or travelling allowances
 
 Every payment of remuneration, travelling allowances, or travelling expenses made before the commencement of this Act to any member of any Board, Council, Committee, or other body established under any enactment at a rate approved by the Minister in that behalf shall, if otherwise valid, be deemed to have been lawfully made notwithstanding that a different rate may have been prescribed by any regulations.
 
 <a id="DLM264980"></a>
 
-#### 9 Regulations.
+#### 9 Regulations
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations for any purpose for which regulations are contemplated by this Act, and may make all such other regulations as may in his opinion be necessary or expedient for giving effect to the pro visions of this Act and for the due administration thereof.
+(1) The Governor-General may from time to time, by Order in Council, make regulations for any purpose for which regulations are contemplated by this Act, and may make all such other regulations as may in his opinion be necessary or expedient for giving effect to the provisions of this Act and for the due administration thereof.
 
-(2) Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:—
+(2) Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:
 
-- (a) Prescribing conditions subject to which subsistence allowances or mileage allowances shall be payable:
-- (b) Prescribing conditions in respect of disbursements repayable to members of statutory Boards:
-- (c) Prescribing matters to be taken into account when assessing subsistence allowances or mileage allowances:
-- (d) Prescribing conditions to be observed before payments of remuneration or travelling allowances or travelling expenses are made to members of statutory Boards.
+- (a) prescribing conditions subject to which subsistence allowances or mileage allowances shall be payable:
+- (b) prescribing conditions in respect of disbursements repayable to members of statutory Boards:
+- (c) prescribing matters to be taken into account when assessing subsistence allowances or mileage allowances:
+- (d) prescribing conditions to be observed before payments of remuneration or travelling allowances or travelling expenses are made to members of statutory Boards.
 
-(3) All regulations made under this Act shall be laid before Parliament within twenty-eight days after the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the commencement of the next ensuing session.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
+
+</details>
 
 <a id="DLM264982"></a>
 
-#### 10 Consequential amendments.
+#### 10 Consequential amendments
 
-(1) The Acts specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The Acts specified in [Schedule 2](#DLM265254) are hereby amended in the manner indicated in that schedule.
 
-(2) The regulations specified in the Third Schedule to this Act are hereby revoked to the extent indicated in that Schedule.
+(2) The regulations specified in [Schedule 3](#DLM265524) are hereby revoked to the extent indicated in that schedule.
 
-**SCHEDULES**
+<a id="DLM264983"></a>
 
-<a id="LMS1088240"></a>
+## Schedule 1 Statutory boards
 
-## FIRST SCHEDULE STATUTORY BOARDS
+[s 2](#DLM264958)
 
-Section 2
-
-| **Title of Statutory Board.** | **Enactment by Which Established.** |
+| **Title of statutory Board** | **Enactment by which established** |
 | --- | --- |
-|  | 1951, No. 25— |
-| The Air Services Licensing Authority | The Air Services Licensing Act 1951. |
-|  | 1948, No. 53— |
-| The Apple and Pear Marketing Board | The Apple and Pear Marketing Act 1948. |
-|  | 1920, No. 45— |
-| The Board of Health | The Health Act 1920. (Reprint of Statutes, Vol. VI, p. 1061.) |
-|  | 1934, No. 44— |
-| The Board of Maori Affairs | The Board of Maori Affairs Act 1934–35. |
-|  | 1950, No. 85— |
-| The Board of Trade | The Board of Trade Act 1950. |
-|  | 1936, No. 40— |
-| The Bureau of Industry | The Industrial Efficiency Act 1936. |
-|  | 1947, No. 63— |
-| The Canteen Fund Board | The Patriotic and Canteen Funds Act 1947. |
-|  | 1944, No. 30— |
-| The Central Milk Council | The Milk Act 1944. |
-|  | 1944, No. 16— |
-| The Clerks of Works Registration Board | The Clerks of Works Act 1944. |
-|  | 1950, No. 37— |
-| The Coal Mining Districts Amenities Council | The Coal Mines Amendment Act 1950. |
-|  | 1949, No. 23— |
-| The Conscientious Objection Committee | The Military Training Act 1949. |
-|  | 1926, No. 28— |
-| The Council of Scientific and Industrial Research | The Scientific and Industrial Research Act 1926. (Reprint of Statutes, Vol. VIII, p. 174.) |
-|  | 1936, No. 57— |
-| The Dental Council of New Zealand | The Dentists Act 1936. |
-|  | 1950, No. 44— |
-| The Dietitians Board | The Dietitians Act 1950. |
-|  | 1944, No. 15— |
-| The Earthquake and War Damage Commission | The Earthquake and War Damage Act 1944. |
-|  | 1925, No. 23— |
-| The Electrical Wiremen’s Registration Board | The Electrical Wiremen’s Registration Act 1925. (Reprint of Statutes, Vol. III, p. 73.) |
-|  | 1924, No. 16— |
-| The Engineers Registration Board | The Engineers Registration Act 1924. (Reprint of Statutes, Vol. I, p. 381.) |
-|  | 1947, No. 34-— |
-| The Fires Appeal Tribunal | The Forest and Rural Fires Act 1947. |
-|  | 1949, No. 18— |
-| The Fire Services Council | The Fire Services Act 1949. |
-|  | 1908, No. 73— |
-| The Government Insurance Investment Board | The Government Life Insurance Act 1908. (Reprint of Statutes, Vol. IV, p. 56.) |
-|  | 1949, No. 40— |
-| The Government Railways Appeal Board | The Government Railways Act 1949. |
-|  | 1949, No. 40— |
-| The Government Railways Industrial Tribunal | The Government Railways Act 1949. |
-|  | 1948, No. 80— |
-| The Government Service Tribunal | The Government Service Tribunal Act 1948. |
-|  | 1944, No. 7 (Local)— |
-| The Hawke’s Bay Crematorium Board | The Hawke’s Bay Crematorium Act 1944. |
-|  | 1921, No. 12— |
-| The Hunter Soldiers Assistance Trust Board | The Hunter Gift for the Settlement of Discharged Soldiers Act 1921. (Reprint of Statutes, Vol. IV, p. 1000.) |
-|  | 1950, No. 33— |
-| The Invercargill Licensing Trust | The Invercargill Licensing Trust Act 1950. |
-|  | 1938, No. 11— |
-| The King George the Fifth Memorial Fund Board | The King George the Fifth Memorial Fund Act 1938. |
-|  | 1948, No. 64— |
-| The Land Settlement Board | The Land Act 1948. |
-|  | 1948, No. 74— |
-| The Licensing Control Commission | The Licensing Amendment Act 1948. |
-|  | 1945, No. 46— |
-| The Linen Flax Corporation of New Zealand | The Linen Flax Corporation Act 1945. |
-|  | 1946, No. 28— |
-| The Local Government Commission | The Local Government Commission Act 1946. |
-|  | 1926, No. 60— |
-| The Local Government Loans Board | The Local Government Loans Board Act 1926. (Reprint of Statutes, Vol. V, p. 415.) |
-|  | 1922, No. 47— |
-| The Main Highways Board | The Main Highways Act 1922. (Reprint of Statutes, Vol. III, p. 693.) |
-|  | 1934, No. 45— |
-| The Maori Purposes Fund Board | The Maori Purposes Fund Act 1934–35. |
-|  | 1950, No. 76— |
-| The Marginal Lands Board | The Marginal Lands Act 1950. |
-|  | 1946, No. 2— |
-| The Marlborough Nassella Tussock Board | The Nassella Tussock Act 1946. |
-|  | 1947, No. 35— |
-| The Masterton Licensing Trust | The Masterton Licensing Trust Act 1947. |
-|  | 1942, No. 11— |
-| The Medical Advertisements Board | The Medical Advertisements Act 1942. |
-|  | 1949, No. 23— |
-| The Medical Committee | The Military Training Act 1949. |
-|  | 1950, No. 50— |
-| The Medical Council | The Medical Practitioners Act 1950. |
-|  | 1950, No. 20— |
-| The Medical Research Council | The Medical Research Council Act 1950. |
-|  | 1947, No. 43— |
-| The National Council of Adult Education | The Adult Education Act 1947. |
-|  | 1937, No. 14— |
-| The National Council of Physical Welfare and Recreation | The Physical Welfare and Recreation Act 1937. |
-|  | 1950, No. 55— |
-| The National Provident Fund Board | The National Provident Fund Act 1950. |
-|  | 1941, No. 25— |
-| The National Rehabilitation Council | The Rehabilitation Act 1941. |
-|  | 1945, No. 26— |
-| The New Zealand Council for Educational Research | The New Zealand Council for Educational Research Act 1945. |
-|  | 1946, No. 3— |
-| The New Zealand Geographic Board | The New Zealand Geographic Board Act 1946. |
-|  | 1947, No. 63— |
-| The New Zealand Patriotic Fund Board | The Patriotic and Canteen Funds Act 1947. |
-|  | 1933, No. 20— |
-| The New Zealand Poultry Board | The Poultry Runs Registration Act 1933. |
-|  | 1948, No. 21— |
-| The New Zealand Trades Certification Board | The Trades Certification Act 1948. |
-|  | 1944, No. 27— |
-| The New Zealand Wool Board | The Wool Industry Act 1944. |
-|  | 1945, No. 33— |
-| The Ngarimu V.C. and 28th (Maori) Battalion Memorial Fund Board | The Ngarimu V.C. and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945. |
-|  | 1946, No. 2— |
-| The North Canterbury Nassella Tussock Board | The Nassella Tussock Act 1946. |
-|  | 1945, No. 7— |
-| The Nurses and Midwives Board | The Nurses and Midwives Act 1945. |
-|  | 1949, No. 9— |
-| The Occupational Therapy Board | The Occupational Therapy Act 1949. |
-|  | 1928, No. 40— |
-| The Opticians Board | The Opticians Act 1928. (Reprint of Statutes, Vol. V, p. 701.) |
-|  | 1949, No. 8— |
-| The Physiotherapy Board | The Physiotherapy Act 1949. |
-|  | 1912, No. 43— |
-| The Plumbers’ Board of New Zealand | The Plumbers Registration Act 1912. (Reprint of Statutes, Vol. VI, p. 1118.) |
-|  | 1928, No. 12— |
-| The Post and Telegraph Appeal Board | The Post and Telegraph Act 1928. (Reprint of Statutes, Vol. VI, p. 854.) |
-|  | 1944, No. 14— |
-| The Post and Telegraph Staff Tribunal | The Post and Telegraph Amendment Act 1944. |
-|  | 1950, No. 4— |
-| The Potato Board | The Potato Growing Industry Act 1950. |
-|  | 1947, No. 51— |
-| The Price Tribunal | The Control of Prices Act 1947. |
-|  | 1910, No. 15— |
-| The Prisons Board | The Crimes Amendment Act 1910. (Reprint of Statutes, Vol. II, p. 335.) |
-|  | 1947, No. 47— |
-| The Rabbit Destruction Council | The Rabbit Nuisance Amendment Act 1947. |
-|  | 1949, No. 42— |
-| The Radiological Advisory Council | The Radioactive Substances Act 1949. |
-|  | 1941, No. 25— |
-| The Rehabilitation Board | The Rehabilitation Act 1941. |
-|  | 1945, No. 10— |
-| The Representation Commission | The Electoral Amendment Act 1945. |
-|  | 1945, No. 36— |
-| The Rural Electrical Reticulation Council | The Electricity Act 1945. |
-|  | 1941, No. 12— |
-| The Soil Conservation and Rivers Control Council | The Soil Conservation and Rivers Control Act 1941. |
-|  | 1941, No. 13— |
-| The Standards Council | The Standards Act 1941. |
-|  | 1934, No. 5— |
-| The Stock Remedies Registration Board | The Stock Remedies Act 1934. |
-|  | 1938, No. 4— |
-| The Survey Board | The Surveyors Act 1938. |
-|  | 1935, No. 38— |
-| The Tobacco Board | The Tobacco Growing Industry Act 1935. |
-|  | 1926, No. 52— |
-| The Town Planning Board | The Town Planning Act 1926. (Reprint of Statutes, Vol. V, p. 488.) |
-|  | 1948, No. 63— |
-| The Valuers Registration Board | The Valuers Act 1948. |
-|  | 1946, No. 26— |
-| The Veterinary Services Council | The Veterinary Services Act 1946. |
-|  | 1926, No. 50— |
-| The Veterinary Surgeons Board | The Veterinary Surgeons Act 1926. (Reprint of Statutes, Vol. V, p. 736.) |
-|  | 1950, No. 84— |
-| The Workers’ Compensation Board | The Workers’ Compensation Amendment Act 1950. |
+| The Air Services Licensing Authority | Air Services Licensing Act 1951 (1951 No 25) |
+| The Board of Health | Health Act 1920 (1920 No 45) (Reprint of Statutes, Vol VI, p 1061) |
+| The Canteen Fund Board | [Patriotic and Canteen Funds Act 1947](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644) (1947 No 63) |
+| The Clerks of Works Registration Board | Clerks of Works Act 1944 (1944 No 16) |
+| The Fire Services Council | Fire Services Act 1949 (1949 No 18) |
+| The Government Railways Appeal Board | Government Railways Act 1949 (1949 No 40) |
+| The Government Railways Industrial Tribunal | Government Railways Act 1949 (1949 No 40) |
+| The Hawke's Bay Crematorium Board | [Hawke's Bay Crematorium Act 1944](../../local/1944/7-hawkes-bay-crematorium-act-1944.md#DLM51481) (1944 No 7 (L)) |
+| The Hunter Soldiers Assistance Trust Board | [Hunter Gift for the Settlement of Discharged Soldiers Act 1921](../1921/12-hunter-gift-for-the-settlement-of-discharged-soldiers-act-1921.md#DLM193447) (1921 No 12) (Reprint of Statutes, Vol IV, p 1000) |
+| The Invercargill Licensing Trust | Invercargill Licensing Trust Act 1950 (1950 No 33) |
+| Joint Management Committee | [Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760) (2005 No 28) |
+| The Land Settlement Board | [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (1948 No 64) |
+| The Licensing Control Commission | Licensing Amendment Act 1948 (1948 No 74) |
+| The Linen Flax Corporation of New Zealand | Linen Flax Corporation Act 1945 (1945 No 46) |
+| The Maori Purposes Fund Board | [Maori Purposes Fund Act 1934–35](../1934/45-maori-purposes-fund-act-193435.md#DLM217920) (1934 No 45) |
+| The Masterton Licensing Trust | Masterton Licensing Trust Act 1947 (1947 No 35) |
+| The National Council of Physical Welfare and Recreation | Physical Welfare and Recreation Act 1937 (1937 No 14) |
+| The New Zealand Council for Educational Research | New Zealand Council for Educational Research Act 1945 (1945 No 26) |
+| The New Zealand Geographic Board | [New Zealand Geographic Board Act 1946](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) (1946 No 3) |
+| The New Zealand Patriotic Fund Board | [Patriotic and Canteen Funds Act 1947](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644) (1947 No 63) |
+| The New Zealand Wool Board | Wool Industry Act 1944 (1944 No 27) |
+| The Ngarimu VC and 28th (Maori) Battalion Memorial Fund Board | [Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945](../1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md#DLM238748) (1945 No 33) |
+| The Ngati Whatua o Orakei Reserves Board | [Orakei Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) (1991 No 122) |
+| The Price Tribunal | Control of Prices Act 1947 (1947 No 51) |
+| The Valuers Registration Board | [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941) (1948 No 63) |
+| The Workers' Compensation Board | Workers Compensation Amendment Act 1950 (1950 No 84) |
 
-<a id="LMS1088347"></a>
+<details><summary>Amendment history</summary>
 
-## SECOND SCHEDULE AMENDMENTS TO ACTS
+- Schedule 1 The Apple and Pear Marketing Board: repealed, on 16 October 1971, by section 48(1) of the Apple and Pear Marketing Act 1971 (1971 No 33).
+- Schedule 1 The Board of Maori Affairs: repealed, on 1 April 1954, by section 473(1) of the Maori Affairs Act 1953 (1953 No 94).
+- Schedule 1 The Board of Trade: repealed, on 1 January 1962, by section 15(b) of the Industries Development Commission Act 1961 (1961 No 123).
+- Schedule 1 The Bureau of Industry: repealed, on 1 April 1957, by section 21(1) of the Industries and Commerce Act 1956 (1956 No 50).
+- Schedule 1 The Central Milk Council: repealed, on 26 November 1953, pursuant to section 2(2) of the Milk Amendment Act 1953 (1953 No 78).
+- Schedule 1 The Coal Mining Districts Amenities Council: repealed, on 26 November 1953, by section 26(1) of the Coal Mines Amendment Act 1953 (1953 No 105).
+- Schedule 1 The Conscientious Objection Committee: repealed, on 1 April 1959, by section 27(1) of the National Service Registration Act 1958 (1958 No 32).
+- Schedule 1 The Council of Scientific and Industrial Research: repealed, on 1 January 1964, by section 13(3) of the National Research Advisory Council Act 1963 (1963 No 25).
+- Schedule 1 The Dental Council of New Zealand: repealed, on 18 September 2004, by [section 175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 1 The Dietitians Board: repealed, on 21 October 1999, by section 17(a) of the Dieticians Amendment Act 1999 (1999 No 130).
+- Schedule 1 The Earthquake and War Damage Commission: repealed, on 1 January 1994, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (1993 No 84).
+- Schedule 1 The Electrical Wiremen's Registration Board: repealed, on 1 April 1953, by section 39(1) of the Electricians Act 1952 (1952 No 73).
+- Schedule 1 The Engineers Registration Board: repealed, on 1 January 2004, by [section 75(3)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145125) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Schedule 1 The Fires Appeal Tribunal: repealed, on 20 October 1955, by section 62(1) of the Forest and Rural Fires Act 1955 (1955 No 44).
+- Schedule 1 The Government Insurance Investment Board: repealed, on 1 January 1954, by section 41(1) of the Government Life Insurance Act 1953 (1953 No 58).
+- Schedule 1 The Government Service Tribunal: repealed, on 22 October 1965, by section 19(1) of the Government Service Tribunal Act 1965 (1965 No 69).
+- Schedule 1 Joint Management Committee: inserted, on 25 March 2005, by [section 81](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339797) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Schedule 1 The King George the Fifth Memorial Fund Board: repealed, on 1 April 1954, by section 34(1)(c) of the King George the Fifth Memorial Children's Health Camps Act 1953 (1953 No 51).
+- Schedule 1 The Local Authorities Loans Board: repealed, on 1 July 1998, by [section 16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Schedule 1 The Local Government Commission: repealed, on 1 March 1954, by section 43(1) of the Local Government Commission Act 1953 (1953 No 110).
+- Schedule 1 The Local Government Loans Board: repealed, on 1 April 1957, pursuant to section 135(5) of the Local Authorities Loans Act 1956 (1956 No 63).
+- Schedule 1 The Main Highways Board: repealed, on 1 April 1954, by section 43(1) of the National Roads Act 1953 (1953 No 118).
+- Schedule 1 The Marginal Lands Board: repealed, on 21 October 1982, by section 3(5) of the Rural Banking and Finance Corporation Amendment Act 1982 (1982 No 28).
+- Schedule 1 The Marlborough Nassella Tussock Board: repealed, on 1 April 1979, by section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
+- Schedule 1 The Medical Advertisements Board: repealed, on 1 April 1970, by section 48 of the Food and Drug Act 1969 (1969 No 7).
+- Schedule 1 The Medical Committee: repealed, on 1 April 1959, by section 27(1) of the National Service Registration Act 1958 (1958 No 32).
+- Schedule 1 The Medical Council: repealed, on 1 April 1963, by section 6(b) of the Medical Practitioners Amendment Act 1962 (1962 No 18).
+- Schedule 1 The Medical Research Council: repealed, on 1 October 1990, by [section 59](../1990/68-health-research-council-act-1990.md#DLM213350) of the Health Research Council Act 1990 (1990 No 68).
+- Schedule 1 The National Council of Adult Education: repealed, on 1 January 1964, by section 30 of the Adult Education Act 1963 (1963 No 16).
+- Schedule 1 The National Provident Fund Board: repealed, on 1 April 1991, by [section 81(1)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226617) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Schedule 1 The National Rehabilitation Council: repealed, on 1 August 1991, by [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+- Schedule 1 The New Zealand Milk Board: repealed, on 16 October 2001, by [section 165(4)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM110110) of the Dairy Industry Restructuring Act 2001 (2001 No 51).
+- Schedule 1 The New Zealand Poultry Board: repealed, on 1 January 1981, by section 26(1) of the Poultry Board Act 1980 (1980 No 50).
+- Schedule 1 The New Zealand Trades Certification Board: repealed, on 2 September 1966, by section 22(b) of the Trades Certification Act 1966 (1966 No 6).
+- Schedule 1 The Ngati Whatua o Orakei Reserves Board: inserted, on 9 December 1991, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md) of the Orakei Act 1991 (1991 No 122).
+- Schedule 1 The North Canterbury Nassella Tussock Board: repealed, on 1 April 1979, by section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
+- Schedule 1 The Nurses and Midwives Board: repealed, on 1 April 1972, by section 60(1) of the Nurses Act 1971 (1971 No 78).
+- Schedule 1 The Occupational Therapy Board: repealed, on 18 September 2004, by [section 175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 1 The Opticians Board: repealed, on 1 April 1977, by section 55(1) of the Optometrists and Dispensing Opticians Act 1976 (1976 No 61).
+- Schedule 1 The Physiotherapy Board: repealed, on 18 September 2004, by [section 175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 1 The Plumbers' Board of New Zealand: repealed, on 1 April 1965, by section 44(2) of the Plumbers and Gasfitters Registration Act 1964 (1964 No 132).
+- Schedule 1 The Post and Telegraph Appeal Board: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+- Schedule 1 The Post and Telegraph Staff Tribunal: repealed, on 1 January 1960, by section 250(1) of the Post Office Act 1959 (1959 No 30).
+- Schedule 1 The Potato Board: repealed, on 9 February 1978, by section 39(1) of the Potato Industry Act 1977 (1977 No 77).
+- Schedule 1 The Prisons Board: repealed, on 1 January 1955, by section 56(1) of the Criminal Justice Act 1954 (1954 No 50).
+- Schedule 1 The Rabbit Destruction Council: repealed, on 1 April 1968, by section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Schedule 1 The Radiological Advisory Council: repealed, on 1 April 1973, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Radiation Protection Act 1965 (1965 No 23).
+- Schedule 1 The Rehabilitation Board: repealed, on 1 August 1991, by [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234) of the Rehabilitation Act Repeal Act 1991 (1991 No 80).
+- Schedule 1 The Representation Commission: repealed, on 1 January 1957, by section 190(1) of the Electoral Act 1956 (1956 No 107).
+- Schedule 1 The Rural Electrical Reticulation Council: repealed, on 17 December 1968, by section 56 of the Electricity Act 1968 (1968 No 125).
+- Schedule 1 The Soil Conservation and Rivers Control Council: repealed, on 1 April 1984, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Schedule 1 The Standards Council: repealed, on 1 April 1966, by section 47(1)(c) of the Standards Act 1965 (1965 No 59).
+- Schedule 1 The Stock Remedies Registration Board: repealed, on 1 January 1968, by section 68(1) of the Animal Remedies Act 1967 (1967 No 51).
+- Schedule 1 The Survey Board: repealed, on 2 September 1966, by section 42(1)(d) of the Surveyors Act 1966 (1966 No 15).
+- Schedule 1 The Tobacco Board: repealed, on 31 August 1974, by section 53 of the Tobacco Growing Industry Act 1974 (1974 No 50).
+- Schedule 1 The Town Planning Board: repealed, on 1 February 1954, by section 53(1) of the Town and Country Planning Act 1953 (1953 No 91).
+- Schedule 1 The Veterinary Services Council: repealed, on 1 January 1995, by section 75(3) of the Veterinarians Act 1994 (1994 No 107).
+- Schedule 1 The Veterinary Surgeons Board: repealed, on 1 March 1957, by section 35(1) of the Veterinary Surgeons Act 1956 (1956 No 22).
 
-Section 10(1)
+</details>
 
-| **Title of Act.** | **Nature of Amendment.** |
-| --- | --- |
-| 1951, No. 25— |  |
-| The Air Services Licensing Act 1951 | By repealing section 9, and substituting the following section:—<br>#### “9<br>There shall be paid to the Chairman and to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1947, No. 43— |  |
-| The Adult Education Act 1947 | By repealing section 20, and substituting the following section:—<br>#### “20<br>The Council may pay to its members such amounts as it thinks fit by way of compensation for loss of earnings while engaged in the business of the Council and shall pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1948, No. 53— |  |
-| The Apple and Pear Marketing Act 1948 | By repealing section 29, and substituting the following section:—<br>#### “29<br>The Board shall pay to its members and to the members of any Advisory or Technical Committee appointed by the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1948, No. 22— |  |
-| The Apprentices Act 1948 | By repealing section 12, and substituting the following section:—<br>#### “12<br>There shall be paid out of moneys appropriated by Parliament for the purpose to each member of a New Zealand Committee or of a local Committee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Committee were a statutory Board within the meaning of that Act.” |
-| 1934, No. 44— |  |
-| The Board of Maori Affairs Act 1934–35 | By inserting, after section 7, the following section:—<br>#### “7A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board of Maori Affairs (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1950, No. 85— |  |
-| The Board of Trade Act 1950 | By repealing section 12, and substituting the following section:—<br>#### “12<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1944, No. 16— |  |
-| The Clerks of Works Act 1944 | (a) By repealing section 7, and substituting the following section:—<br>#### “7<br>The Board shall pay to its members and to any assessors appointed under section forty-one of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the pro visions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.”: |
-| (b) By omitting from paragraph (*g*) of subsection (2) of section 47, the words “and prescribing the fees that may be paid to assessors”. |  |
-| 1925, No. 39— |  |
-| The Coal Mines Act 1925 (Reprint of Statutes, Vol. V, p. 843) | (a) By inserting, after section 43, the following section:—<br>#### “43A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board and to examiners appointed under section fifty-one of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such member or examiner were a member of *a* statutory Board within the meaning of that Act.”: |
-| (b) By repealing paragraph (*d*) of subsection (1) of section 192. |  |
-| 1950, No. 37— |  |
-| The Coal Mines Amendment Act 1950 | By adding to section 16 the following subsection:—<br>#### “(9)<br>There shall be paid to the members of the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1947, No. 51— |  |
-| The Control of Prices Act 1947 | By repealing section 9, and substituting the following section:—<br>#### “9<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Tribunal remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1927, No. 22— |  |
-| The Counties Amendment Act 1927 (Reprint of Statutes, Vol. V, p. 274) | By repealing section 6, and substituting the following section:—<br>#### “6<br>The Council may pay to the Chairman and to each member travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the pro visions of that Act shall apply accordingly.” |
-| 1910, No. 15— |  |
-| The Crimes Amendment Act 1910 (Reprint of Statutes, Vol. II, p. 335) | By inserting, after section 9, the following section:—<br>#### “9A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board (other than the President) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1933, No. 51— |  |
-| The Dairy Industry Amendment Act 1933 | (a) By inserting, after section 2, the following section:—<br>#### “2A<br>There shall be paid to the members of the Registration Board appointed pursuant to paragraph (*d*) of section two hereof remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Board were a statutory Board within the meaning of that Act.”: |
-| (b) By repealing paragraph (*h*) of section 2: |  |
-| (c) By adding to section 5 the following subsection:—<br>#### “(3)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to any assessor appointed under this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessor were a member of a statutory Board within the meaning of that Act.” |  |
-| 1936, No. 57— |  |
-| The Dentists Act 1936 | By repealing section 4, and substituting the following section:—<br>#### “4<br>There shall be paid to the members of the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1950, No. 44— |  |
-| The Dietitians Act 1950 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid to the members of the Board and to any assessors appointed under section twenty-six of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1944, No. 15— |  |
-| The Earthquake and War Damage Act 1944 | (a) By repealing subsection (6) of section 4, and substituting the following subsection:—<br>#### “(6)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Commission (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |
-| (b) By repealing paragraph (*k*) of subsection (2) of section 26. |  |
-| 1914, No. 56— |  |
-| The Education Act 1914 (Reprint of Statutes, Vol. II, p. 1007) | (a) By repealing section 31, and substituting the following section:—<br>#### “31<br>A Board may pay out of its General Fund to the Chairman and to each member travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |
-| (b) By repealing section 93, and substituting the following section:—<br>#### “93<br>The Board of any secondary school may pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Board were a statutory Board within the meaning of that Act.” |  |
-| 1920, No. 64— |  |
-| The Education Amendment Act 1920 (Reprint of Statutes, Vol. II, p. 1092) | By repealing section 3. |
-| 1926, No. 53— |  |
-| The Education Amendment Act 1926 (Reprint of Statutes, Vol. II, p. 1108) | By repealing section 14. |
-| 1932, No. 49— |  |
-| The Education Amendment Act 1932–33 | By repealing section 5, and substituting the following section:—<br>#### “5<br>The Board of Managers of every technical school may pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Board were a statutory Board within the meaning of that Act.” |
-| 1945, No. 10— |  |
-| The Electoral Amendment Act 1945 | By repealing subsection (4) of section 2, and substituting the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the unofficial members of the Commission remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1925, No. 23— |  |
-| The Electrical Wiremen’s Registration Act 1925 (Reprint of Statutes, Vol. III, p. 73) | By repealing section 4, and substituting the following section:—<br>#### “4<br>There shall be paid to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1945, No. 36— |  |
-| The Electricity Act 1945 | By repealing section 8, and substituting the following section:—<br>#### “8<br>There shall be paid to the members of the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1945, No. 9— |  |
-| The Employment Act 1945 | By repealing subsection (4) of section 6, and substituting the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of any Advisory Council or Advisory Committee appointed under this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Council or Committee were a statutory Board within the meaning of that Act.” |
-| 1924, No. 16— |  |
-| The Engineers Registration Act 1924 (Reprint of Statutes, Vol. I, p. 381) | By inserting, after section 15, the following section:—<br>#### “15A<br>There shall be paid to the members of the Board and to each assessor appointed under section twelve of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1946, No. 41— |  |
-| The Finance Act (No. 2) 1946. | By adding to section 18, as subsection (2), the following sub section:—<br>#### “(2)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of any Committee or advisory body appointed by the Minister pursuant to this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Committee or body were a statutory Board within the meaning of that Act.” |
-| 1949, No. 52— |  |
-| The Finance Act (No. 2) 1949 | By repealing sections 7 and 11(5)(c). |
-| 1951, No. 78— |  |
-| The Finance Act 1951 | By repealing section 11. |
-| 1949, No. 18— |  |
-| The Fire Services Act 1949. | (a) By repealing section 14, and substituting the following section:—<br>#### “14<br>The Council shall pay to its members, and to the members of any advisory or executive committee set up by it, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| (b) By repealing section 36, and substituting the following section:—<br>#### “36<br>Any Urban Fire Authority may pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |  |
-| (c) By omitting from subsection (3) of section 40 the words “regulations under this Act”, and substituting the words “the Minister of Finance”. |  |
-| 1947, No. 34— |  |
-| The Forest and Rural Fires Act 1947 | By repealing subsection (4) of section 41, and substituting the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to each member of the Tribunal remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1949, No. 19— |  |
-| The Forests Act 1949 | (a) By adding to section 72 the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of any committee appointed pursuant to paragraph (*q*) of sub section one of this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such committee were a statutory Board within the meaning of that Act.”: |
-| (b) By omitting from paragraph (*q*) of subsection (1) of section 72, the words “and the fees and allowances payable to the members thereof”. |  |
-| 1908, No. 73— |  |
-| The Government Life Insurance Act 1908 (Reprint of Statutes, Vol. IV, p. 56) | By repealing subsection (4) of section 32 (as enacted by section 5 of the Government Life Insurance Amendment Act 1951), and substituting the following section:—<br>#### “(4)<br>There shall be paid to the members of the Board (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1949, No. 40— |  |
-| The Government Railways Act 1949 | (a) By repealing subsection (8) of section 68, and substituting the following subsection:—<br>#### “(8)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to any person or persons appointed to hold any inquiry under this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shah apply accordingly as if any such person were a member of a statutory Board within the meaning of that Act.” |
-| (b) By repealing subsection (8) of section 91, and substituting the following subsection:—<br>#### “(8)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Appeal Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |  |
-| (c) By repealing section 119, and substituting the following section:—<br>#### “119<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Tribunal and to assessors appointed under this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Tribunal) were members of a statutory Board within the meaning of that Act.” |  |
-| 1948, No. 80— |  |
-| The Government Service Tribunal Act 1948 | By repealing section 23, and substituting the following section:—<br>#### “23<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Tribunal (other than the Chairman) and to assessors and Conciliators appointed under this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the assessors and Conciliators (as well as the members of the Tribunal) were members of a statutory Board within the meaning of that Act.” |
-| 1949, No. 45— |  |
-| The Government Service Tribunal Amendment Act 1949 | By repealing subsection (2) of section 6. |
-| 1950, No. 34— |  |
-| The Harbours Act 1950 | By repealing subsection (2) of section 51, and substituting the following subsection:—<br>#### “(2)<br>A Board may pay to the Chairman and to each of its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1944, No. 7 (Local) — |  |
-| The Hawke’s Bay Crematorium Act 1944 | By repealing section 21, and substituting the following section:—<br>#### “21<br>The Board shall pay to the Chairman and to each of its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1920, No. 45— |  |
-| The Health Act 1920 (Reprint of Statutes, Vol. VI, p. 1061) | By repealing section 8, and substituting the following section:—<br>#### “8<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board (other than the Minister) and to any assessors appointed under sections twenty-three, fifty-four, or fifty-five of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1926, No. 18— |  |
-| The Hospitals Act 1926 (Reprint of Statutes, Vol. III, p. 725) | By repealing section 35, and substituting the following section:—<br>#### “35<br>The Board may pay to the Chairman and to each of its members and to the members of any committee of the Board travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1921, No. 12— |  |
-| The Hunter Gift for the Settlement of Discharged Soldiers Act 1921 (Reprint of Statutes, Vol. IV, p. 1000) | By adding to section 7 the following subsection:—<br>#### “(7)<br>There shall be paid to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1925, No. 24— |  |
-| The Industrial Conciliation and Arbitration Act 1925 (Reprint of Statutes, Vol. III, p. 939) | (a) By repealing subsection (4) of section 40, and substituting the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to every Commissioner appointed under this section (including additional or Acting Commissioners) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Commissioner were a member of a statutory Board within the meaning of that Act.”: |
-| (b) By omitting from subsection (4a) of section 40 (as inserted by section 2 of the Industrial Conciliation and Arbitration Amendment Act 1932, and as amended by section 12 of the Industrial Conciliation and Arbitration Amendment Act 1936) the words “who shall receive such fees or other remuneration as may be appropriated by Parliament for the purpose.”: |  |
-| (c) By omitting from subsection (8) of section 40 the words “and any Commissioner so appointed shall be paid such fees as may be fixed by regulation.”: |  |
-| (d) By repealing subsection (2) of section 44, and substituting the following subsection:—<br>#### “(2)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the assessors remuneration by way of fees or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessor were a member of a statutory Board within the meaning of that Act.”: |  |
-| (e) By repealing section 73, and substituting the following section:—<br>#### “73<br>There shall be paid out of moneys appropriated by Parliament for the purpose to each nominated member of the Court (including an acting or temporary nominated member appointed under section sixty-seven of this Act) remuneration by way of salary, fees, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the pro visions of that Act shall apply accordingly as if any such member were a member of a statutory Board within the meaning of that Act.” |  |
-| 1936, No. 6— |  |
-| The Industrial Conciliation and Arbitration Amendment Act 1936 | By repealing section 12. |
-| 1936, No. 40— |  |
-| The Industrial Efficiency Act 1936 | By inserting, after section 8, the following section:—<br>#### “8A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Bureau and to the members of any Industrial Committee appointed under section ten of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the members of any such Committee (as well as the members of the Bureau) were members of a statutory Board within the meaning of that Act.” |
-| 1949, No. 6— |  |
-| The Industrial Relations Act 1949 | By repealing section 6, and substituting the following section:—<br>#### “6<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Industrial Advisory Council or of every other Advisory Council appointed under this Act and to any person called on to attend a compulsory conference under section eight of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if all such members and persons were members of a statutory Board within the meaning of that Act.” |
-| 1950, No. 33— |  |
-| The Invercargill Licensing Trust Act 1950 | By repealing section 9, and substituting the following section:—<br>#### “9<br>The Trust shall pay to its members remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1938, No. 11— |  |
-| The King George the Fifth Memorial Fund Act 1938 | By repealing section 16, and substituting the following section:—<br>#### “16<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board (other than the Minister) or of any Advisory Committee appointed under section ten of this Act travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1948, No. 64— |  |
-| The Land Act 1948 | (a) By repealing subsection (12) of section 12, and substituting the following subsection:—<br>#### “(12)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board appointed under paragraph (*j*) *or* paragraph (*k*) of this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |
-| (b) By repealing subsection (7) of section 14, and substituting the following subsection:—<br>#### “(7)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of any Committee, other than the Commissioner or his deputy, and to every associate member appointed under subsection eight hereof remuneration by way of fees, salary, or allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Committee were a statutory Board within the meaning of that Act.” |  |
-| 1948, No. 50— |  |
-| The Land Valuation Court Act 1948 | (a) By repealing subsection (4) of section 7, and substituting the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Court (other than the Judge) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Court were a statutory Board within the meaning of that Act.”: |
-| (b) By repealing subsection (3) of section 19, and substituting the following subsection:—<br>#### “(3)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of any Land Valuation Committee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Committee were a statutory Board within the meaning of that Act.” |  |
-| 1948, No. 74— |  |
-| The Licensing Amendment Act 1948 | By repealing section 8, and substituting the following section:—<br>#### “8<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Commission remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1949, No. 43— |  |
-| The Licensing Trusts Act 1949 | By repealing section 8, and substituting the following section:—<br>#### “8<br>The Trust shall pay to its members remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the Trust were a statutory Board within the meaning of that Act.” |
-| 1945, No. 46— |  |
-| The Linen Flax Corporation Act 1945 | By repealing section 22, and substituting the following section:—<br>#### “22<br>The Corporation shall pay to the directors remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1946, No. 28— |  |
-| The Local Government Commission Act 1946 | By repealing section 25, and substituting the following section:—<br>#### “25<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Commission (other than the Chairman) and to persons investigating any matters under section eleven of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if all such persons (as well as the members of the Commission) were members of a statutory Board within the meaning of that Act.” |
-| 1926, No. 60— |  |
-| The Local Government Loans Board Act 1926 (Reprint of Statutes, Vol. V, p. 415) | (a) By inserting, after section 4, the following section:—<br>#### “4A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the pro visions of that Act shall apply accordingly.”: |
-| (b) By repealing paragraph (a) of section 15. |  |
-| 1922, No. 47— |  |
-| The Main Highways Act 1922 (Reprint of Statutes, Vol. III, p. 693) | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board remuneration by way of fees, salary, or allowances and travel ling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1936, No. 53— |  |
-| The Maori Land Amendment Act 1936 | By repealing section 51. |
-| 1934, No. 45— |  |
-| The Maori Purposes Fund Act 1934–35 | By repealing subsection (6) of section 7, and substituting the following subsection:—<br>#### “(6)<br>There shall be paid out of the Fund Account to the members of the Board (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1950, No. 76— |  |
-| The Marginal Lands Act 1950 | By repealing section 9, and substituting the following section:—<br>#### “9<br>There shall be paid to the members of the Board (other than the Minister) or of any Committee or Marginal Lands Panel remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the members of any such Committee or Panel (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1948, No. 54— |  |
-| The Marketing Amendment Act 1948 | By repealing section 8, and substituting the following section:—<br>#### “8<br>There shall be paid out of the Marketing Account, in accordance with the appropriation of Parliament, to the members of any Advisory Committee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Committee were a statutory Board within the meaning of that Act.” |
-| 1947, No. 35— |  |
-| The Masterton Licensing Trust Act 1947 | By repealing section 9, and substituting the following section:—<br>#### “9<br>The Trust shall pay to its members remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1942, No. 11— |  |
-| The Medical Advertisements Act 1942 | By repealing section 5, and substituting the following section:—<br>#### “5<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1950, No. 50— |  |
-| The Medical Practitioners Act 1950 | By inserting, after section 7, the following section:—<br>#### “7A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1950, No. 20— |  |
-| The Medical Research Council Act 1950 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid out of the Medical Research Endowment Fund to the members of the Council or of any committee of the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1949, No. 23— |  |
-| The Military Training Act 1949 | By repealing section 44, and substituting the following section:—<br>#### “44<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Medical Committee or Objection Committee and of every Medical Board or Postponement Committee and to every Regional Medical Officer remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if all such persons (as well as the members of the Medical Committee or Objection Committee) were members of a statutory Board within the meaning of that Act.” |
-| 1951, No. 41— |  |
-| The Milk Amendment Act 1951 | By repealing section 27, and substituting the following section:—<br>#### “27<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Council or of any committee thereof remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1926, No. 15— |  |
-| The Mining Act 1926 (Reprint of Statutes, Vol. V, p. 943) | By inserting, after section 241, the following section:—<br>#### “241A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to each member of the Board and to any examiner appointed by the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such member or examiner were a member of a statutory Board within the meaning of that Act.” |
-| 1933, No. 30— |  |
-| The Municipal Corporations Act 1933 | By repealing section 103, and substituting the following section:—<br>#### “103<br>The Council may pay to the Mayor and to each Councillor travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1946, No. 2— |  |
-| The Nassella Tussock Act 1946 | By repealing section 47, and substituting the following section:—<br>#### “47<br>The Board shall pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1950, No. 55— |  |
-| The National Provident Fund Act 1950 | By adding to section 9 the following subsection:—<br>#### “(4)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1945, No. 26— |  |
-| The New Zealand Council for Educational Research Act 1945 | By repealing section 22, and substituting the following section:—<br>#### “22<br>The Council shall pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1946, No. 3— |  |
-| The New Zealand Geographic Board Act 1946 | By repealing section 6, and substituting the following section:—<br>#### “6<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1945, No. 33— |  |
-| The Ngarimu V.C. and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 | By repealing section 12, and substituting the following section:—<br>#### “12<br>The Board shall pay out of the Fund to its members (other than the Minister and the Maori Members of Parliament) travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1945, No. 7— |  |
-| The Nurses and Midwives Act 1945 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board and to any assessors appointed under section thirty-four of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1949, No. 9— |  |
-| The Occupational Therapy Act 1949 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid to the members of the Board and to any assessors appointed under section twenty-six of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1928, No. 40— |  |
-| The Opticians Act 1928 (Reprint of Statutes, Vol. V, p. 701) | By repealing subsection (5) of section 3, and substituting the following subsection:—<br>#### “(5)<br>There shall be paid to the members of the Board and to any assessors appointed under section twelve of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1940, No. 20— |  |
-| The Orchard and Garden Diseases Amendment Act 1940 | (a) By adding to section 3 the following subsection:—<br>#### “(3)<br>There shall be paid to the members of any advisory committee appointed pursuant to paragraph (*e*) of subsection two of this section remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the members of any such committee were members of a statutory Board within the meaning of that Act.”: |
-| (b) By omitting from paragraph (*e*) of subsection (2) of section 3 the words “and for the payment of fees and allowances to the members of such committees”. |  |
-| 1927, No. 25— |  |
-| The Orchard Tax Act 1927 (Reprint of Statutes, Vol. I, p. 146) | (a) By adding to section 8 the following subsection:—<br>#### “(3)<br>There shall be paid to the members of any such committee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the committee were a statutory Board within the meaning of that Act.”: |
-| (b) By repealing the proviso to subsection (2) of section 8 (as set out in subsection (1) of section 3 of the Orchard Tax Amendment Act 1933): |  |
-| (c) By omitting from paragraph (*c*) of section 9 (as amended by subsection (2) of section 3 of the Orchard Tax Amendment Act 1933) the words “and prescribing the maximum rates of fees or allowances that may be paid to the members of any such committee in respect of their services as such.” |  |
-| 1933, No. 16— |  |
-| The Orchard Tax Amendment Act 1933 | By repealing section 3. |
-| 1947, No. 63— The Patriotic and Canteen Funds Act 1947 | By repealing section 39, and substituting the following section:—<br>#### “39<br>There shall be paid out of the New Zealand Fund or the Canteen Fund, as the case may require, to the members of each Board and out of the appropriate Provincial Fund to the members of each Council travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if the members of each Council (as well as the members of each Board) were members of a statutory Board within the meaning of that Act.” |
-| 1950, No. 64— |  |
-| The Patriotic and Canteen Funds Amendment Act 1950 | By repealing subsection (3) of section 2 and section 5. |
-| 1937, No. 14— |  |
-| The Physical Welfare and Recreation Act 1937 | By repealing section 4, and substituting the following section:—<br>#### “4<br>There shall be paid to the members of the Council (other than the Minister) or of any committee appointed by the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1949, No. 8— |  |
-| The Physiotherapy Act 1949 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid to the members of the Board and to any assessors appointed under section twenty-five of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1912, No. 43 — |  |
-| The Plumbers Registration Act 1912 (Reprint of Statutes, Vol. VI, p. 1118) | By inserting, after section 14, the following section:—<br>#### “14A<br>There shall be paid to the members of the Board and to any assessors appointed under section fourteen of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1928, No. 12— |  |
-| The Post and Telegraph Act 1928 (Reprint of Statutes, Vol. VI, p. 854) | By repealing subsection (5) of section 236, and substituting the following subsection:—<br>#### “(5)<br>There shall be paid to the appointed members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowance Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1944, No. 14— |  |
-| The Post and Telegraph Amendment Act 1944 | By repealing section 10, and substituting the following section:—<br>#### “10<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Tribunal and to assessors appointed under this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Tribunal) were members of a statutory Board within the meaning of that Act.” |
-| 1960, No. 4— |  |
-| The Potato Growing Industry Act 1950 | By repealing section 13, and substituting the following section:—<br>#### “13<br>The Board shall pay to its members and to the members of any advisory or technical subcommittee appointed by the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1933, No. 20— |  |
-| The Poultry Runs Registration Act 1933 | (a) By inserting, after section 13, the following section:—<br>#### “13A<br>The Board shall pay to its members remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |
-| (b) By repealing paragraph (*c*) of section 15. |  |
-| 1947, No. 47— |  |
-| The Rabbit Nuisance Amendment Act 1947 | By repealing subsections (1) and (2) of section 8, and substituting the following subsection:—<br>#### “(1)<br>There shall be paid to the members of the Council or of any committee appointed by the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1949, No. 42— |  |
-| The Radioactive Substances Act 1949 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid to the members of the Council or of any advisory or technical committee of the Council remuneration by way of fees, salary, or allowances and travelling allowances or expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1941, No. 25— |  |
-| The Rehabilitation Act 1941 | By repealing section 7, and substituting the following section:—<br>#### “7<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Council or of the Board (other than the Minister) and to the members of any body corporate or agency to which the Board has delegated its powers under section thirteen of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if all such members (as well as the members of the Council and of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1944, No. 24— |  |
-| The Rehabilitation Amendment Act 1944 | By repealing section 8. |
-| 1926, No. 28— |  |
-| The Scientific and Industrial Research Act 1926 (Reprint of Statutes, Vol. VIII, p. 174) | By repealing section 9, and substituting the following section:—<br>#### “9<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Council or of any committee appointed by the Council remuneration by way of fees, salary, or allowances and travelling allowances or expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1938, No. 7— |  |
-| The Social Security Act 1938. | By adding to section 83 the following subsection:—<br>#### “(5)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of any Committee or advisory body appointed under this section and to the members of any special tribunal appointed for the purposes of section eighty-four of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Committee, body, or tribunal were a statutory Board within the meaning of that Act.” |
-| 1941, No. 12— |  |
-| The Soil Conservation and Rivers Control Act 1941 | (a) By repealing section 8, and substituting the following section:—<br>#### “8<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Council or of any Advisory or Technical Committee appointed under section eleven of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |
-| (b) By repealing subsection (1) of section 114, and substituting the following subsection:—<br>#### “(1)<br>Any Board may pay to its members travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |  |
-| 1948, No. 40— |  |
-| The Soil Conservation and Rivers Control Amendment Act 1948 | By repealing subsection (2) of section 5. |
-| 1941, No. 13— |  |
-| The Standards Act 1941 | (a) By inserting, after section 6, the following section:—<br>#### “6A<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Council or of any committee appointed under section six of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.”: |
-| (b) By repealing paragraph (*b*) of subsection (2) of section 18. |  |
-| 1934, No. 5— |  |
-| The Stock Remedies Act 1934 | By repealing subsection (5) of section 3, and substituting the following subsection:—<br>#### “(5)<br>There shall be paid to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1938, No. 4— |  |
-| The Surveyors Act 1938 | By repealing subsection (1) of section 5, and substituting the following subsection:—<br>#### “(1)<br>The Board shall pay to its members remuneration by way of fees, salary, or allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1935, No. 38— |  |
-| The Tobacco Growing Industry Act 1935 | (a) By inserting, after section 4, the following section:—<br>#### “4A<br>There shall be paid to the members of the Board remuneration by way of fees, salary, or allowances and travelling allowances or expenses in accordance with the Pees and Travelling Allowances Act 1951, and the pro visions of that Act shall apply accordingly.”: |
-| (b) By repealing paragraph (e) of subsection (1) of section 26. |  |
-| 1908, No. 195— |  |
-| The Town Boards Act 1908 (Reprint of Statutes, Vol. V, p. 333) | By inserting, after section 30, the following section:—<br>#### “30A<br>The Board may pay to the Chairman and to each member travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1926, No. 52— |  |
-| The Town Planning Act 1926 (Reprint of Statutes, Vol. V, p. 488) | By repealing subsections (1) and (2) of section 7, and substituting the following subsection:—<br>#### “(1)<br>There shall be paid out of moneys appropriated by Parliament for the purpose to the members of the Board (other than the Minister) remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1948, No. 21— |  |
-| The Trades Certification Act 1948 | By repealing subsection (1) of section 7, and substituting the following subsection:—<br>#### “(1)<br>There shall be paid to the members of the Board or of any committee appointed by the Board and to any person co-opted to advise the Board remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any persons so co-opted to advise the Board (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1949, No. 7— |  |
-| The Transport Act 1949 | By repealing section 89, and substituting the following section:—<br>#### “89<br>There shall be paid to all Licensing Authorities and all members of Licensing Authorities remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Authority were a statutory Board within the meaning of that Act.” |
-| 1948, No. 63— |  |
-| The Valuers Act 1948 | By repealing subsection (1) of section 7, and substituting the following subsection:—<br>#### “(1)<br>The Board shall pay to its members and to any assessors appointed under section thirty-four of this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of *a* statutory Board within the meaning of that Act.” |
-| 1946, No. 26— |  |
-| The Veterinary Services Act 1946 | By repealing section 28, and substituting the following section:—<br>#### “28<br>The Council shall pay to its members and to the members of any committee appointed by the Council remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
-| 1926, No. 50— |  |
-| The Veterinary Surgeons Act 1926 (Reprint of Statutes, Vol. V, p. 736) | By repealing subsection (5) of section 3, and substituting the following subsection:—<br>#### “(5)<br>There shall be paid to the members of the Board, and to any assessors appointed under section eleven of this Act, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such assessors (as well as the members of the Board) were members of a statutory Board within the meaning of that Act.” |
-| 1943, No. 22— |  |
-| The War Pensions Act 1943. | By inserting, after section 10, the following section:—<br>#### “10A<br>There shall be paid to the members of any War Pensions Board or of any War Pensions Appeal Board remuneration by way of fees, salary, or allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if any such Board were a statutory Board within the meaning of that Act.” |
-| 1950, No. 84— |  |
-| The Workers’ Compensation Amendment Act 1950 | By repealing subsection (6) of section 24, and substituting the following subsection:—<br>#### “(6)<br>The Board shall pay to its members remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.” |
+<a id="DLM265254"></a>
 
-<a id="LMS1088348"></a>
+## Schedule 2 Amendments to Acts
 
-## THIRD SCHEDULE REGULATIONS REVOKED
+[s 10(1)](#DLM264982)
 
-Section 10(2)
+<a id="DLM4782401"></a>
 
-| **Title of Regulations.** | *Gazette* Reference or Statutory Regulations Serial Number. |
-| --- | --- |
-| The Apple and Pear Marketing Regulations 1949: Regulations 13 and 14 | 1949/159 |
-| The Apprentices Regulations 1949: Regulations 23, 24, and 25 | 1949/180 |
-| The Central Milk Council (Fees and Travelling Allowances) Regulations 1950 | 1950/47 |
-| The Citrus Canker Regulations 1945: Regulations 6(10), 6(11), and 6(12) | 1945/177 |
-| The Clerks of Works Regulations 1945: Part III | 1945/154 |
-| The Coal Mines Regulations 1939: Regulation 3 | 1939/94 |
-| The Counties (Travelling Allowance) Regulations 1951 | 1951/52 |
-| The Dairy Factory Managers Regulations 1941: Regulations 10: 13 and 12: 1 to 12:4 | 1941/71 |
-| The Dairy Factory Managers Regulations 1941, Amendment No. 3 | 1950/46 |
-| The Earthquake and War Damage Regulations 1944: Regulation 14 | 1944/173 |
-| The Earthquake and War Damage Regulations 1944, Amendment No. 3: Regulation 5 | 1950/9 |
-| The Education Amending Regulations 1945 (No. 2): Regulation 3 | 1945/161 |
-| The Education Boards (Travelling Expenses) Regulations 1944 | 1944/167 |
-| The Electrical Wiremen’s Registration Regulations 1940: Regulations 6(9) and 11 | 1940/260 |
-| The Electrical Wiremen’s Registration Regulations 1940, Amendment No. 2 | 1950/45 |
-| The Engineers Registration Regulations 1951: Part II and regulation 74 | 1951/137 |
-| The Fireblight Committee Regulations, 1928: Paragraph (c) of clause (2) of regulation 5, and regulation 6 | *Gazette*, 1928, Vol, III, p. 2924. |
-| The Fireblight Committee Regulations 1928, Amendment No. 1 | *Gazette*, 1935, Vol. I, p. 660. |
-| The Fire Services (Fees and Travelling Allowance) Regulations 1950 | 1950/145 |
-| The Government Railways Industrial Tribunal (Fees and Travelling Allowances) Regulations 1946 | 1946/146 |
-| The Government Railways Industrial Tribunal (Fees and Travelling Allowances) Regulations 1946, Amendment No. 1 | 1950/44 |
-| The Government Service Tribunal Regulations (No. 2) 1949: Regulations 5, 6, and 7) | 1949/186 |
-| The Harbour Boards (Travelling Allowance) Regulations 1950 | 1950/43 |
-| The Hawke’s Bay Crematorium (Travelling Allowance) Regulations 1945 | 1945/23 |
-| The Hospital Boards Employees (Conditions of Employment) Regulations 1947: Regulation 10 | 1947/69 |
-| The Hospital Boards (Travelling Allowance) Regulations 1951 | 1951/108 |
-| The Hospital Employment (Engineers) Regulations 1951: Regulation 5(11) | 1951/70 |
-| The Hospital Employment Regulations 1948: Regulations 91(10) (as set out in regulation 11 of the Hospital Employment Regulations 1948, Amendment No. 11) and 100(11) (as set out in regulation 6 of the Hospital Employment Regulations 1948, Amendment No. 17) | 1948/62, 1950/87, 1950/221 |
-| Regulations under the Hunter Gift for the Settlement of Discharged Soldiers Act 1921: Regulation 4 | *Gazette*, 1928, Vol. II, p. 2230. |
-| The Industrial Conciliation and Arbitration Regulations 1927: Regulations 65, 67, and 68 | *Gazette*, 1927, Vol. I, p. 9. |
-| The Industrial Conciliation and Arbitration Amending Regulations 1932: Regulation 7 | *Gazette*, 1932, Vol. II, p. 1249. |
-| The Industrial Conciliation and Arbitration Amendment Regulations 1936: Regulation 9 | *Gazette*, 1936, Vol. II, p. 1390. |
-| The Industrial Conciliation and Arbitration Amendment Regulations 1937: Regulation 2 | 1937/286 |
-| The Industrial Conciliation and Arbitration Amendment Regulations 1947 | 1947/205 |
-| The Industrial Conciliation and Arbitration Amendment Regulations 1950 | 1950/75 |
-| The Invercargill Licensing Trust (Travelling Allowance) Regulations 1950 | 1950/41 |
-| The Licensing Control Commission (Travelling Allowance) Regulations 1950 | 1950/100 |
-| The Licensing Trusts (Travelling Allowance) Regulations 1950 | 1950/131 |
-| The Linen Flax Corporation (Travelling Allowance) Regulations 1950 | 1950/40 |
-| The Local Government Commission (Travelling Allowance) Regulations 1950 | 1950/39 |
-| The Local Government Loans Board (Travelling Allowance and Fees) Regulations 1950 | 1950/71 |
-| The Main Highways Board (Travelling Allowance) Regulations 1950 | 1950/113 |
-| The Maori Purposes Fund Regulations 1937: Regulation 7 | 1937/241 |
-| The Maori Purposes Fund Regulations 1937, Amendment No. 1. | 1950/38 |
-| The Masterton Licensing Trust (Travelling Allowance) Regulations 1950 | 1950/37 |
-| The Medical Advertisements Regulations 1943: Regulation 9 | 1943/63 |
-| The Medical Advertisements Regulations 1943, Amendment No. 2: Regulation 2 | 1950/96 |
-| Regulations under the Mining Act 1926: Paragraphs (*b*), (*c*), (*d*), and (*e*) of regulation 122 and regulation 123(3) (as set out in regulation 15 of the | *Gazette*, 1926, Vol. III, p. 3173. |
-| Mining Regulations 1926, Amendment No. 10) | 1945/107 |
-| Regulations under the Municipal Corporations Act 1920: Regulation 41 | *Gazette*, 1921, Vol. III, p. 2243. |
-| Regulations under the Municipal Corporations Act 1920 | *Gazette*, 1924, Vol. II, p. 1986. |
-| The Nassella Tussock Boards (Travelling Allowance) Regulations 1950 | 1950/36 |
-| The New Zealand Geographic Board (Remuneration and Travelling Allowance) Regulations 1950 | 1950/35 |
-| The Nurses and Midwives Regulations 1947: Regulations 11 and 12 | 1947/60 |
-| The Nurses and Midwives Regulations 1947, Amendment No. 1: Regulation 2 | 1950/151 |
-| The Poultry Board Regulations 1949: Regulation 5 | 1949/3 |
-| The Poultry Board Regulations 1949, Amendment No. 1 | 1950/34 |
-| The Poultry Board Regulations 1949, Amendment No. 2. | 1951/64 |
-| The Rabbit Destruction Council (Travelling Allowance) Regulations 1950 | 1950/33 |
-| The Rehabilitation (Travelling Allowance) Regulations 1947 | 1947/178 |
-| The Rehabilitation (Travelling Allowance) Regulations 1947, Amendment No *2* | 1950/99 |
-| The Rural Electrical Reticulation Council (Travelling Allowance) Regulations 1946 | 1946/144 |
-| The Scientific and Industrial Reserach (Allowances) Regulations 1950 | 1950/72 |
-| The Sirex Advisory Committee Regulations 1950: Regulations 13 and 14 | 1950/25 |
-| The Soil Conservation and Rivers Control (Fees and Allowances) Regulations 1950 | 1950/31 |
-| The Standards Regulations 1947, Amendment No. 1 | 1950/73 |
-| The Stock Remedies Registration Board (Allowances) Regulations 1935 | *Gazette*, 1935, Vol. II, p. 1485. |
-| The Timber Production Advisory Committee Regulations 1949: Regulations13 and 14 | 1949/46 |
-| The Timber Production Advisory Committee Regulations 1949, Amendment No 1 | 1950/30 |
-| The Tobacco Growing Industry Regulations 1945: Regulations 24, 25, and 26 | 1945/70 |
-| The Tobacco Growing Industry Regulations 1945, Amendment No. 2: Regulation 3(1) | 1947/209 |
-| The Tobacco Growing Industry Regulations 1945, Amendment No. 4: Regulation 4 | 1949/175 |
-| The Trades Certification (Fees and Travelling Allowance) Regulations 1950. | 1950/122 |
-| The Transport (Allowances) Regulations 1949 | 1949/183 |
-| The Transport (Allowances) Regulations 1949, Amendment No. 2 | 1951/159 |
-| The Valuers Regulations 1949: Regulations 11 and 58 | 1949/25 |
-| The Valuers Regulations 1949, Amendment No. 1 | 1950/76 |
-| The Veterinary Services Council (Travelling Allowance) Regulations 1947 | 1947/71 |
-| The Veterinary Services Council (Travelling Allowance) Regulations 1947, Amendment No. 1 | 1950/64 |
-| The Veterinary Surgeons Appeal Regulations 1944: Regulations 18 and 19 | 1944/62 |
-| The Veterinary Surgeons Registration Regulations 1927: Regulation 3 | *Gazette*, 1927, Vol. I, p. 666. |
+#### Adult Education Act 1947 (1947 No 43)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782400"></a>
+
+#### Air Services Licensing Act 1951 (1951 No 25)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782402"></a>
+
+#### Apple and Pear Marketing Act 1948 (1948 No 53)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782403"></a>
+
+#### Apprentices Act 1948 (1948 No 22)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782404"></a>
+
+#### Board of Maori Affairs Act 1934–35 (1934 No 44)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782405"></a>
+
+#### Board of Trade Act 1950 (1950 No 85)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782406"></a>
+
+#### Clerks of Works Act 1944 (1944 No 16)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782407"></a>
+
+#### Coal Mines Act 1925 (1925 No 39) (Reprint of Statutes, Vol V, p 843)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782408"></a>
+
+#### Coal Mines Amendment Act 1950 (1950 No 37)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782409"></a>
+
+#### Control of Prices Act 1947 (1947 No 51)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782410"></a>
+
+#### Counties Amendment Act 1927 (1927 No 22) (Reprint of Statutes, Vol V, p 274)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782411"></a>
+
+#### Crimes Amendment Act 1910 (1910 No 15) (Reprint of Statutes, Vol II, p 335)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782412"></a>
+
+#### Dairy Industry Amendment Act 1933 (1933 No 51)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782413"></a>
+
+#### Dentists Act 1936 (1936 No 57)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782414"></a>
+
+#### Dietitians Act 1950 (1950 No 44)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782415"></a>
+
+#### Earthquake and War Damage Act 1944 (1944 No 15)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782416"></a>
+
+#### Education Act 1914 (1914 No 56) (Reprint of Statutes, Vol II, p 1007)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782417"></a>
+
+#### Education Amendment Act 1920 (1920 No 64) (Reprint of Statutes, Vol II, p 1092)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782418"></a>
+
+#### Education Amendment Act 1926 (1926 No 53) (Reprint of Statutes, Vol II, p 1108)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782419"></a>
+
+#### Education Amendment Act 1932–33 (1932 No 49)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782420"></a>
+
+#### Electoral Amendment Act 1945 (1945 No 10)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782421"></a>
+
+#### Electrical Wiremen's Registration Act 1925 (1925 No 23) (Reprint of Statutes, Vol III, p 73)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782422"></a>
+
+#### Electricity Act 1945 (1945 No 36)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782423"></a>
+
+#### Employment Act 1945 (1945 No 9)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782424"></a>
+
+#### Engineers Registration Act 1924 (1924 No 16) (Reprint of Statutes, Vol I, p 381)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782425"></a>
+
+#### Finance Act (No 2) 1946 (1946 No 41)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782426"></a>
+
+#### Finance Act (No 2) 1949 (1949 No 52)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782427"></a>
+
+#### Finance Act 1951 (1951 No 78)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782428"></a>
+
+#### Fire Services Act 1949 (1949 No 18)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782429"></a>
+
+#### Forest and Rural Fires Act 1947 (1947 No 34)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782430"></a>
+
+#### Forests Act 1949 (1949 No 19)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782431"></a>
+
+#### Government Life Insurance Act 1908 (1908 No 73) (Reprint of Statutes, Vol IV, p 56)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782432"></a>
+
+#### Government Railways Act 1949 (1949 No 40)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782433"></a>
+
+#### Government Service Tribunal Act 1948 (1948 No 80)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782434"></a>
+
+#### Government Service Tribunal Amendment Act 1949 (1949 No 45)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782435"></a>
+
+#### Harbours Act 1950 (1950 No 34)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4077904"></a>
+
+#### Hawke's Bay Crematorium Act 1944 (1944 No 7 (L))
+
+*Amendment(s) incorporated in the [Act(s)](../../local/1944/7-hawkes-bay-crematorium-act-1944.md#DLM51835)*.
+
+<a id="DLM4782436"></a>
+
+#### Health Act 1920 (1920 No 45) (Reprint of Statutes, Vol VI, p 1061)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782437"></a>
+
+#### Hospitals Act 1926 (1926 No 18) (Reprint of Statutes, Vol III, p 725)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4077905"></a>
+
+#### Hunter Gift for the Settlement of Discharged Soldiers Act 1921 (1921 No 12) (Reprint of Statutes, Vol IV, p 1000)
+
+*Amendment(s) incorporated in the [Act(s)](../1921/12-hunter-gift-for-the-settlement-of-discharged-soldiers-act-1921.md#DLM193466)*.
+
+<a id="DLM4782438"></a>
+
+#### Industrial Conciliation and Arbitration Act 1925 (1925 No 24) (Reprint of Statutes, Vol III, p 939)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782439"></a>
+
+#### Industrial Conciliation and Arbitration Amendment Act 1936 (1936 No 6)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782440"></a>
+
+#### Industrial Efficiency Act 1936 (1936 No 40)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782441"></a>
+
+#### Industrial Relations Act 1949 (1949 No 6)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782442"></a>
+
+#### Invercargill Licensing Trust Act 1950 (1950 No 33)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782443"></a>
+
+#### King George the Fifth Memorial Fund Act 1938 (1938 No 11)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782444"></a>
+
+#### Land Act 1948 (1948 No 64)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782445"></a>
+
+#### Land Valuation Court Act 1948 (1948 No 50)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782446"></a>
+
+#### Licensing Amendment Act 1948 (1948 No 74)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782447"></a>
+
+#### Licensing Trusts Act 1949 (1949 No 43)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782448"></a>
+
+#### Linen Flax Corporation Act 1945 (1945 No 46)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782449"></a>
+
+#### Local Government Commission Act 1946 (1946 No 28)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782450"></a>
+
+#### Local Government Loans Board Act 1926 (1926 No 60) (Reprint of Statutes, Vol V, p 415)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782451"></a>
+
+#### Main Highways Act 1922 (1922 No 47) (Reprint of Statutes, Vol III, p 693)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782452"></a>
+
+#### Maori Land Amendment Act 1936 (1936 No 53)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782453"></a>
+
+#### Maori Purposes Fund Act 1934–35 (1934 No 45)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782454"></a>
+
+#### Marginal Lands Act 1950 (1950 No 76)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782455"></a>
+
+#### Marketing Amendment Act 1948 (1948 No 54)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782456"></a>
+
+#### Masterton Licensing Trust Act 1947 (1947 No 35)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782457"></a>
+
+#### Medical Advertisements Act 1942 (1942 No 11)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782458"></a>
+
+#### Medical Practitioners Act 1950 (1950 No 50)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782459"></a>
+
+#### Medical Research Council Act 1950 (1950 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782460"></a>
+
+#### Military Training Act 1949 (1949 No 23)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782461"></a>
+
+#### Milk Amendment Act 1951 (1951 No 41)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782462"></a>
+
+#### Mining Act 1926 (1926 No 15) (Reprint of Statutes, Vol V, p 943)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782463"></a>
+
+#### Municipal Corporations Act 1933 (1933 No 30)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782464"></a>
+
+#### Nassella Tussock Act 1946 (1946 No 2)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782465"></a>
+
+#### National Provident Fund Act 1950 (1950 No 55)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782466"></a>
+
+#### New Zealand Council for Educational Research Act 1945 (1945 No 26)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782467"></a>
+
+#### New Zealand Geographic Board Act 1946 (1946 No 3)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4077906"></a>
+
+#### Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 (1945 No 33)
+
+*Amendment(s) incorporated in the [Act(s)](../1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md#DLM238748)*.
+
+<a id="DLM4782468"></a>
+
+#### Nurses and Midwives Act 1945 (1945 No 7)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782469"></a>
+
+#### Occupational Therapy Act 1949 (1949 No 9)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782470"></a>
+
+#### Opticians Act 1928 (1928 No 40) (Reprint of Statutes, Vol V, p 701)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782471"></a>
+
+#### Orchard and Garden Diseases Amendment Act 1940 (1940 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782472"></a>
+
+#### Orchard Tax Act 1927 (1927 No 25) (Reprint of Statutes, Vol I, p 146)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782473"></a>
+
+#### Orchard Tax Amendment Act 1933 (1933 No 16)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782474"></a>
+
+#### Patriotic and Canteen Funds Act 1947 (1947 No 63)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782475"></a>
+
+#### Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782476"></a>
+
+#### Physical Welfare and Recreation Act 1937 (1937 No 14)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782477"></a>
+
+#### Physiotherapy Act 1949 (1949 No 8)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782478"></a>
+
+#### Plumbers Registration Act 1912 (1912 No 43) (Reprint of Statutes, Vol VI, p 1118)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782479"></a>
+
+#### Post and Telegraph Act 1928 (1928 No 12) (Reprint of Statutes, Vol VI, p 854)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782480"></a>
+
+#### Post and Telegraph Amendment Act 1944 (1944 No 14)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782481"></a>
+
+#### Potato Growing Industry Act 1950 (1950 No 4)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782482"></a>
+
+#### Poultry Runs Registration Act 1933 (1933 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782483"></a>
+
+#### Rabbit Nuisance Amendment Act 1947 (1947 No 47)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782484"></a>
+
+#### Radioactive Substances Act 1949 (1949 No 42)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782485"></a>
+
+#### Rehabilitation Act 1941 (1941 No 25)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782486"></a>
+
+#### Rehabilitation Amendment Act 1944 (1944 No 24)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782487"></a>
+
+#### Scientific and Industrial Research Act 1926 (1926 No 28) (Reprint of Statutes, Vol VIII, p 174)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782488"></a>
+
+#### Social Security Act 1938 (1938 No 7)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782489"></a>
+
+#### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782490"></a>
+
+#### Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782491"></a>
+
+#### Standards Act 1941 (1941 No 13)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782492"></a>
+
+#### Stock Remedies Act 1934 (1934 No 5)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782493"></a>
+
+#### Surveyors Act 1938 (1938 No 4)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782494"></a>
+
+#### Tobacco Growing Industry Act 1935 (1935 No 38)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782495"></a>
+
+#### Town Boards Act 1908 (1908 No 195) (Reprint of Statutes, Vol V, p 333)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782496"></a>
+
+#### Town Planning Act 1926 (1926 No 52) (Reprint of Statutes, Vol V, p 488)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782497"></a>
+
+#### Trades Certification Act 1948 (1948 No 21)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782498"></a>
+
+#### Transport Act 1949 (1949 No 7)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782499"></a>
+
+#### Valuers Act 1948 (1948 No 63)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782500"></a>
+
+#### Veterinary Services Act 1946 (1946 No 26)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782501"></a>
+
+#### Veterinary Surgeons Act 1926 (1926 No 50) (Reprint of Statutes, Vol V, p 736)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782502"></a>
+
+#### War Pensions Act 1943 (1943 No 22)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM4782503"></a>
+
+#### Workers' Compensation Amendment Act 1950 (1950 No 84)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM265524"></a>
+
+## Schedule 3 Regulations revoked
+
+[s 10(2)](#DLM264982)
+
+<a id="DLM4077908"></a>
+
+#### Apple and Pear Marketing Regulations 1949 (SR 1949/159)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077909"></a>
+
+#### Apprentices Regulations 1949 (SR 1949/180)
+
+*Amendment(s) incorporated in the regulations.*
+
+<a id="DLM4077910"></a>
+
+#### Central Milk Council (Fees and Travelling Allowances) Regulations 1950 (SR 1950/47)
+
+<a id="DLM4077911"></a>
+
+#### Citrus Canker Regulations 1945 (SR 1945/177)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077912"></a>
+
+#### Clerks of Works Regulations 1945 (SR 1945/154)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077913"></a>
+
+#### Coal Mines Regulations 1939 (SR 1939/94)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077914"></a>
+
+#### Counties (Travelling Allowance) Regulations 1951 (SR 1951/52)
+
+<a id="DLM4077915"></a>
+
+#### Dairy Factory Managers Regulations 1941 (SR 1941/71)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077916"></a>
+
+#### Dairy Factory Managers Regulations 1941, Amendment No 3 (SR 1950/46)
+
+<a id="DLM4077917"></a>
+
+#### Earthquake and War Damage Regulations 1944 (SR 1944/173)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077918"></a>
+
+#### Earthquake and War Damage Regulations 1944, Amendment No 3 (SR 1950/9)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077919"></a>
+
+#### Education Amending Regulations (No 2) 1945 (SR 1945/161)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077920"></a>
+
+#### Education Boards (Travelling Expenses) Regulations 1944 (SR 1944/167)
+
+<a id="DLM4077921"></a>
+
+#### Electrical Wiremen's Registration Regulations 1940 (SR 1940/260)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077922"></a>
+
+#### Electrical Wiremen's Registration Regulations 1940, Amendment No 2 (SR 1950/45)
+
+<a id="DLM4077923"></a>
+
+#### Engineers Registration Regulations 1951 (SR 1951/137)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077924"></a>
+
+#### Fireblight Committee Regulations 1928 (*Gazette* 1928, Vol III, p 2924)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077925"></a>
+
+#### Fireblight Committee Regulations 1928, Amendment No 1 (*Gazette* 1935, Vol I, p 660)
+
+<a id="DLM4077926"></a>
+
+#### Fire Services (Fees and Travelling Allowance) Regulations 1950 (SR 1950/145)
+
+<a id="DLM4077927"></a>
+
+#### Government Railways Industrial Tribunal (Fees and Travelling Allowances) Regulations 1946 (SR 1946/146)
+
+<a id="DLM4077928"></a>
+
+#### Government Railways Industrial Tribunal (Fees and Travelling Allowances) Regulations 1946, Amendment No 1 (SR 1950/44)
+
+<a id="DLM4077929"></a>
+
+#### Government Service Tribunal Regulations (No 2) 1949 (SR 1949/186)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077930"></a>
+
+#### Harbour Boards (Travelling Allowance) Regulations 1950 (SR 1950/43)
+
+<a id="DLM4077931"></a>
+
+#### Hawke's Bay Crematorium (Travelling Allowance) Regulations 1945 (SR 1945/23)
+
+<a id="DLM4077932"></a>
+
+#### Hospital Boards Employees (Conditions of Employment) Regulations 1947 (SR 1947/69)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077933"></a>
+
+#### Hospital Boards (Travelling Allowance) Regulations 1951 (SR 1951/108)
+
+<a id="DLM4077934"></a>
+
+#### Hospital Employment (Engineers) Regulations 1951 (SR 1951/70)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077935"></a>
+
+#### Hospital Employment Regulations 1948 (SR 1948/62)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077937"></a>
+
+#### Industrial Conciliation and Arbitration Regulations 1927 (*Gazette* 1927, Vol I, p 9)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077938"></a>
+
+#### Industrial Conciliation and Arbitration Amending Regulations 1932 (*Gazette* 1932, Vol II, p 1249)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077939"></a>
+
+#### Industrial Conciliation and Arbitration Amendment Regulations 1936 (*Gazette* 1936, Vol II, p 1390)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077940"></a>
+
+#### Industrial Conciliation and Arbitration Amendment Regulations 1937 (SR 1937/286)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077941"></a>
+
+#### Industrial Conciliation and Arbitration Amendment Regulations 1947 (SR 1947/205)
+
+<a id="DLM4077942"></a>
+
+#### Industrial Conciliation and Arbitration Amendment Regulations 1950 (SR 1950/75)
+
+<a id="DLM4077943"></a>
+
+#### Invercargill Licensing Trust (Travelling Allowance) Regulations 1950 (SR 1950/41)
+
+<a id="DLM4077944"></a>
+
+#### Licensing Control Commission (Travelling Allowance) Regulations 1950 (SR 1950/100)
+
+<a id="DLM4077945"></a>
+
+#### Licensing Trusts (Travelling Allowance) Regulations 1950 (SR 1950/131)
+
+<a id="DLM4077946"></a>
+
+#### Linen Flax Corporation (Travelling Allowance) Regulations 1950 (SR 1950/40)
+
+<a id="DLM4077947"></a>
+
+#### Local Government Commission (Travelling Allowance) Regulations 1950 (SR 1950/39)
+
+<a id="DLM4077948"></a>
+
+#### Local Government Loans Board (Travelling Allowance and Fees) Regulations 1950 (SR 1950/71)
+
+<a id="DLM4077949"></a>
+
+#### Main Highways Board (Travelling Allowance) Regulations 1950 (SR 1950/113)
+
+<a id="DLM4077950"></a>
+
+#### Maori Purposes Fund Regulations 1937 (SR 1937/241)
+
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1937/241-maori-purposes-fund-regulations-1937.md#DLM2084)*.
+
+<a id="DLM4077951"></a>
+
+#### Maori Purposes Fund Regulations 1937, Amendment No 1 (SR 1950/38)
+
+<a id="DLM4077952"></a>
+
+#### Masterton Licensing Trust (Travelling Allowance) Regulations 1950 (SR 1950/37)
+
+<a id="DLM4077953"></a>
+
+#### Medical Advertisements Regulations 1943 (SR 1943/63)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077954"></a>
+
+#### Medical Advertisements Regulations 1943, Amendment No 2 (SR 1950/96)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077958"></a>
+
+#### Nassella Tussock Boards (Travelling Allowance) Regulations 1950 (SR 1950/36)
+
+<a id="DLM4077959"></a>
+
+#### New Zealand Geographic Board (Remuneration and Travelling Allowance) Regulations 1950 (SR 1950/35)
+
+<a id="DLM4077960"></a>
+
+#### Nurses and Midwives Regulations 1947 (SR 1947/60)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077961"></a>
+
+#### Nurses and Midwives Regulations 1947, Amendment No 1 (SR 1950/151)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077962"></a>
+
+#### Poultry Board Regulations 1949 (SR 1949/3)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077963"></a>
+
+#### Poultry Board Regulations 1949, Amendment No 1 (SR 1950/34)
+
+<a id="DLM4077964"></a>
+
+#### Poultry Board Regulations 1949, Amendment No 2 (SR 1951/64)
+
+<a id="DLM4077965"></a>
+
+#### Rabbit Destruction Council (Travelling Allowance) Regulations 1950 (SR 1950/33)
+
+<a id="DLM4077936"></a>
+
+#### Regulations under the Hunter Gift for the Settlement of Discharged Soldiers Act 1921 (*Gazette* 1928, Vol II, p 2230)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077955"></a>
+
+#### Regulations under the Mining Act 1926 (*Gazette* 1926, Vol III, p 3173)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077956"></a>
+
+#### Regulations under the Municipal Corporations Act 1920 (*Gazette* 1921, Vol III, p 2243)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077957"></a>
+
+#### Regulations under the Municipal Corporations Act 1920 (*Gazette* 1924, Vol II, p 1986)
+
+<a id="DLM4077966"></a>
+
+#### Rehabilitation (Travelling Allowance) Regulations 1947 (SR 1947/178)
+
+<a id="DLM4077967"></a>
+
+#### Rehabilitation (Travelling Allowance) Regulations 1947, Amendment No 2 (SR 1950/99)
+
+<a id="DLM4077968"></a>
+
+#### Rural Electrical Reticulation Council (Travelling Allowance) Regulations 1946 (SR 1946/144)
+
+<a id="DLM4077969"></a>
+
+#### Scientific and Industrial Reserach (Allowances) Regulations 1950 (SR 1950/72)
+
+<a id="DLM4077970"></a>
+
+#### Sirex Advisory Committee Regulations 1950 (SR 1950/25)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077971"></a>
+
+#### Soil Conservation and Rivers Control (Fees and Allowances) Regulations 1950 (SR 1950/31)
+
+<a id="DLM4077972"></a>
+
+#### Standards Regulations 1947, Amendment No 1 (SR 1950/73)
+
+<a id="DLM4077973"></a>
+
+#### Stock Remedies Registration Board (Allowances) Regulations 1935 (*Gazette* 1935, Vol II, p 1485)
+
+<a id="DLM4077974"></a>
+
+#### Timber Production Advisory Committee Regulations 1949 (SR 1949/46)
+
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1967/64-timber-production-advisory-committee-regulations-1949-reprint.md)*.
+
+<a id="DLM4077975"></a>
+
+#### Timber Production Advisory Committee Regulations 1949, Amendment No 1 (SR 1950/30)
+
+<a id="DLM4077976"></a>
+
+#### Tobacco Growing Industry Regulations 1945 (SR 1945/70)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077977"></a>
+
+#### Tobacco Growing Industry Regulations 1945, Amendment No 2 (SR 1947/209)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077978"></a>
+
+#### Tobacco Growing Industry Regulations 1945, Amendment No 4 (SR 1949/175)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077979"></a>
+
+#### Trades Certification (Fees and Travelling Allowance) Regulations 1950 (SR 1950/122)
+
+<a id="DLM4077980"></a>
+
+#### Transport (Allowances) Regulations 1949 (SR 1949/183)
+
+<a id="DLM4077981"></a>
+
+#### Transport (Allowances) Regulations 1949, Amendment No 2 (SR 1951/159)
+
+<a id="DLM4077982"></a>
+
+#### Valuers Regulations 1949 (SR 1949/25)
+
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md#DLM3902)*.
+
+<a id="DLM4077983"></a>
+
+#### Valuers Regulations 1949, Amendment No 1 (SR 1950/76)
+
+<a id="DLM4077984"></a>
+
+#### Veterinary Services Council (Travelling Allowance) Regulations 1947 (SR 1947/71)
+
+<a id="DLM4077985"></a>
+
+#### Veterinary Services Council (Travelling Allowance) Regulations 1947, Amendment No 1 (SR 1950/64)
+
+<a id="DLM4077986"></a>
+
+#### Veterinary Surgeons Appeal Regulations 1944 (SR 1944/62)
+
+*Amendment(s) incorporated in the regulations*.
+
+<a id="DLM4077987"></a>
+
+#### Veterinary Surgeons Registration Regulations 1927 (*Gazette* 1927, Vol I, p 666)
+
+*Amendment(s) incorporated in the regulations*.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Fees and Travelling Allowances Act 1951. The reprint incorporates all the amendments to the Act as at 25 March 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Ngāti Awa Claims Settlement Act 2005 (2005 No 28): [section 81](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339797)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
+
+Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 75(3)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145125)
+
+Dairy Industry Restructuring Act 2001 (2001 No 51): [section 165(4)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM110110)
+
+Dietitians Amendment Act 1999 (1999 No 130): section 17(a)
+
+Local Government Amendment Act (No 3) 1996 (1996 No 83): [section 16(1)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394152)
+
+Veterinarians Act 1994 (1994 No 107): section 75(3)
+
+Earthquake Commission Act 1993 (1993 No 84): [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md)
+
+Orakei Act 1991 (1991 No 122): [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md)
+
+Rehabilitation Act Repeal Act 1991 (1991 No 80): [section 2(1)](../1991/80-rehabilitation-act-repeal-act-1991.md#DLM248234)
+
+National Provident Fund Restructuring Act 1990 (1990 No 126): [section 81(1)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226617)
+
+Health Research Council Act 1990 (1990 No 68): [section 59](../1990/68-health-research-council-act-1990.md#DLM213350)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Fees and Travelling Allowances Amendment Act 1987 (1987 No 139)
+
+Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152): section 2(2)
+
+Rural Banking and Finance Corporation Amendment Act 1982 (1982 No 28): section 3(5)
+
+Poultry Board Act 1980 (1980 No 50): section 26(1)
+
+Noxious Plants Act 1978 (1978 No 15): section 119(1)
+
+Remuneration Authority Act 1977 (1977 No 110): [section 33(1)](../1977/110-higher-salaries-commission-act-1977.md#DLM16424)
+
+Potato Industry Act 1977 (1977 No 77): section 39(1)
+
+Optometrists and Dispensing Opticians Act 1976 (1976 No 61): section 55(1)
+
+Tobacco Growing Industry Act 1974 (1974 No 50): section 53
+
+Nurses Act 1971 (1971 No 78): section 60(1)
+
+Apple and Pear Marketing Act 1971 (1971 No 33): section 48(1)
+
+Food and Drug Act 1969 (1969 No 7): section 48
+
+Electricity Act 1968 (1968 No 125): section 56
+
+Agricultural Pests Destruction Act 1967 (1967 No 147): section 126(1)
+
+Animal Remedies Act 1967 (1967 No 51): section 68(1)
+
+Surveyors Act 1966 (1966 No 15): section 42(1)(d)
+
+Trades Certification Act 1966 (1966 No 6): section 22(b)
+
+Government Service Tribunal Act 1965 (1965 No 69): section 19(1)
+
+Standards Act 1965 (1965 No 59): section 47(1)(c)
+
+Radiation Protection Act 1965 (1965 No 23): [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
+
+Plumbers and Gasfitters Registration Act 1964 (1964 No 132): section 44(2)
+
+National Research Advisory Council Act 1963 (1963 No 25): section 13(3)
+
+Adult Education Act 1963 (1963 No 16): section 30
+
+Medical Practitioners Amendment Act 1962 (1962 No 18): section 6(b)
+
+Industries Development Commission Act 1961 (1961 No 123): section 15(b)
+
+Post Office Act 1959 (1959 No 30): section 250(1)
+
+National Service Registration Act 1958 (1958 No 32): section 27(1)
+
+Electoral Act 1956 (1956 No 107): section 190(1)
+
+Local Authorities Loans Act 1956 (1956 No 63): section 135(5)
+
+Industries and Commerce Act 1956 (1956 No 50): section 21(1)
+
+Veterinary Surgeons Act 1956 (1956 No 22): section 35(1)
+
+Forest and Rural Fires Act 1955 (1955 No 44): section 62(1)
+
+Criminal Justice Act 1954 (1954 No 50): section 56(1)
+
+National Roads Act 1953 (1953 No 118): section 43(1)
+
+Local Government Commission Act 1953 (1953 No 110): section 43(1)
+
+Coal Mines Amendment Act 1953 (1953 No 105): section 26(1)
+
+Maori Affairs Act 1953 (1953 No 94): section 473(1)
+
+Town and Country Planning Act 1953 (1953 No 91): section 53(1)
+
+Milk Amendment Act 1953 (1953 No 78): section 2(2)
+
+Government Life Insurance Act 1953 (1953 No 58): section 41(1)
+
+King George the Fifth Memorial Children's Health Camps Act 1953 (1953 No 51): section 34(1)(c)
+
+Electricians Act 1952 (1952 No 73): section 39(1)
