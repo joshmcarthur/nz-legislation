@@ -10,7 +10,9 @@ gazetted: "1966-08-18"
 
 # Rock Oyster Farming Regulations 1964, Amendment No 1
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1966/142/en/1975-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1966/142/en/2005-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2005
 
 Bernard Fergusson, Governor-General
 
@@ -19,6 +21,16 @@ Bernard Fergusson, Governor-General
 At the Government House at Wellington this 17th day of August 1966
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry of Agriculture and Forestry.
+
+<details><summary>Amendment history</summary>
+
+- Rock Oyster Farming Regulations 1964, Amendment No 1: revoked, on 1 January 2005, pursuant to [section 7](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324755) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+
+</details>
 
 Pursuant to the Rock Oyster Farming Act 1964, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -372,13 +384,9 @@ Provided that, if it is proved that the rock oysters were lawfully picked, he sh
 
 > **rock oyster** includes the kinds of oyster known as *Ostrea purpurea*, *Saxostrea glomerata*, *Crassostrea glomerata*, *Ostrea glomerata*, *Ostrea mordax*, shore oyster, drift oyster, mangrove oyster, or any oyster of a like kind by whatever name it may locally be known or wherever it may occur
 
-.
-
 (2) [Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) of the principal regulations is hereby further amended by inserting, after the definition of the term **disease**, the following definition:
 
 > **fishery officer** means a fishery officer under section 4 of the Fisheries Act 1908 or an honorary fishery officer under subsection (1) of section 9 of the Fisheries Amendment Act 1959
-
-.
 
 <a id="DLM24492"></a>
 
@@ -410,12 +418,24 @@ T J Sherrard,<br>Clerk of the Executive Council.
 
 *This note is not part of the regulations, but is intended to indicate their general effect.*
 
-*[Part 1](#DLM24444)* of the regulations provides for the granting of licences to lessees of rock oyster farms and their employees to enable them to pick rock oysters which are growing naturally and to cultivate them on trays and similar material set out in the lessee’s farm. *Part 1* also includes provisions relating to applications for licences, conditions on which licences may be issued, fees, validity, modification, and cancellation of licences, the controlling, regulating, and supervising of rock oyster picking, ownership and seizure of rock oysters, and various machinery matters.
+Part 1 of the regulations provides for the granting of licences to lessees of rock oyster farms and their employees to enable them to pick rock oysters which are growing naturally and to cultivate them on trays and similar material set out in the lessee’s farm. *Part 1* also includes provisions relating to applications for licences, conditions on which licences may be issued, fees, validity, modification, and cancellation of licences, the controlling, regulating, and supervising of rock oyster picking, ownership and seizure of rock oysters, and various machinery matters.
 
-*[Part 2](#DLM24486)* makes various minor miscellaneous amendments to the principal regulations. *[Regulation 28](#DLM24492)* provides that any aerial photograph of the proposed farm may be attached to the application for a lease; it need no longer be supplied by the Department of Lands and Survey.
+Part 2 makes various minor miscellaneous amendments to the principal regulations. [Regulation 28](#DLM24492) provides that any aerial photograph of the proposed farm may be attached to the application for a lease; it need no longer be supplied by the Department of Lands and Survey.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 August 1966.
 
-These regulations are administered by the Marine Department.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Rock Oyster Farming Regulations 1964, Amendment No 1 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Aquaculture Reform Act 2004 (2004 No 109): [section 7](../../../act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324755)
