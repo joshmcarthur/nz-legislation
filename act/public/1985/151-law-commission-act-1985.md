@@ -9,13 +9,21 @@ assent: "1985-12-09"
 
 # Law Commission Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/151-law-commission-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/151-law-commission-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/151-law-commission-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/151/en/1985-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/151-law-commission-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/151-law-commission-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/151-law-commission-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/151/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 January 2005
 
 **Assent:** 9 December 1985
 
-An Act to establish a Law Commission as a central advisory body for the review, reform, and development of the law of New Zealand
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
+
+An Act to establish a Law Commission as a central advisory body for the review, reform, and development of the law of New Zealand
 
 <a id="DLM85586"></a>
 
@@ -23,13 +31,13 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Law Commission Act 1985.
 
-(2) This Act shall come into force on the 1st day of February 1986.
+(2) This Act shall come into force on 1 February 1986.
 
 <a id="DLM85587"></a>
 
 #### 2 Act to bind the Crown
 
-This Act binds the Crown
+This Act binds the Crown.
 
 <a id="DLM85588"></a>
 
@@ -37,13 +45,44 @@ This Act binds the Crown
 
 The purpose of this Act is to promote the systematic review, reform, and development of the law of New Zealand.
 
+<a id="DLM85589"></a>
+
+#### 3A Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+**Commissioner** means a member of the Commission
+
+**organisation** means—
+
+- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975:
+- (b) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982:
+- (c) the Auditor-General
+
+**responsible Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM85598"></a>
 
 #### 4 Establishment
 
 (1) For the purpose of this Act, there is hereby established a commission to be called the Law Commission.
 
-(2) The Commission shall be a body corporate with perpetual succession and a common seal, and shall be capable of acquiring, holding, and disposing of real and personal property, of entering into contracts, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may do and suffer.
+(2) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87301"></a>
 
@@ -51,90 +90,134 @@ The purpose of this Act is to promote the systematic review, reform, and develop
 
 (1) The principal functions of the Commission are—
 
-- (a) To take and keep under review in a systematic way the law of New Zealand:
-- (b) To make recommendations for the reform and development of the law of New Zealand:
-- (c) To advise on the review of any aspect of the law of New Zealand conducted by any Government department or organisation (as defined in section 8(2) of this Act) and on proposals made as a result of the review:
-- (d) To advise the Minister of Justice on ways in which the law of New Zealand can be made as understandable and accessible as is practicable.
+- (a) to take and keep under review in a systematic way the law of New Zealand:
+- (b) to make recommendations for the reform and development of the law of New Zealand:
+- (c) to advise on the review of any aspect of the law of New Zealand conducted by any government department or organisation (as defined in section 3A) and on proposals made as a result of the review:
+- (d) to advise the Minister of Justice and the responsible Minister on ways in which the law of New Zealand can be made as understandable and accessible as is practicable.
 
 (2) In making its recommendations, the Commission—
 
-- (a) Shall take into account te ao Maori (the Maori dimension) and shall also give consideration to the multicultural character of New Zealand society; and
-- (b) Shall have regard to the desirability of simplifying the expression and content of the law, as far as that is practicable.
+- (a) shall take into account te ao Maori (the Maori dimension) and shall also give consideration to the multicultural character of New Zealand society; and
+- (b) shall have regard to the desirability of simplifying the expression and content of the law, as far as that is practicable.
+
+(3) Except as expressly provided otherwise in this or any other Act, the Commission must act independently in performing its statutory functions and duties, and exercising its statutory powers under—
+
+- (a) this Act; and
+- (b) any other Act that expressly provides for the functions, powers, or duties of the Commission (other than the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(c): amended, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1)(d): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 5(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87304"></a>
 
 #### 6 Powers
 
-(1) The Commission shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+(1) *\[Repealed\]*
 
-(2) Without limiting the generality of subsection (1) of this section, the Commission shall have the power—
+(2) The Commission shall have the power—
 
-- (a) To initiate proposals for the review, reform, or development of any aspect of the law of New Zealand and to receive and consider any such proposals made or referred to it by any person:
-- (b) To initiate, sponsor, and carry out such studies and research as it thinks expedient for the proper discharge of its functions:
-- (c) To publicise such parts of its work in such manner as it thinks expedient, to conduct public hearings, to seek comments from the public on its proposals, and to consult with any persons or classes of persons:
-- (d) To provide advice and assistance to, and to request information from, any Government department or organisation (as defined in section 8(2) of this Act) considering the review, reform, or development of any aspect of the law of New Zealand.
+- (a) to initiate proposals for the review, reform, or development of any aspect of the law of New Zealand and to receive and consider any such proposals made or referred to it by any person:
+- (b) to initiate, sponsor, and carry out such studies and research as it thinks expedient for the proper discharge of its functions:
+- (c) to publicise such parts of its work in such manner as it thinks expedient, to conduct public hearings, to seek comments from the public on its proposals, and to consult with any persons or classes of persons:
+- (d) to provide advice and assistance to, and to request information from, any government department or organisation considering the review, reform, or development of any aspect of the law of New Zealand.
+
+(3) Subsection (2) does not limit [section 16](../2004/115-crown-entities-act-2004.md#DLM329930) or [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2)(d): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87309"></a>
 
 #### 7 Responsibilities
 
-(1) The Commission shall prepare and submit to the Minister of Justice, at least once a year, programmes for the review of appropriate aspects of the law of New Zealand with a view to their reform or development.
+(1) The Commission shall prepare and submit to the responsible Minister, at least once a year, programmes for the review of appropriate aspects of the law of New Zealand with a view to their reform or development.
 
-(2) The Minister of Justice may, at any time, request the Commission to examine any aspect of the law of New Zealand, and the Commission shall review that aspect accordingly, and report to the Minister of Justice thereon with its recommendations.
+(2) The responsible Minister may, at any time, request the Commission to examine any aspect of the law of New Zealand, and the Commission shall review that aspect accordingly, and report to the responsible Minister thereon with its recommendations.
 
-(3) The Minister of Justice may request the Commission to give priority to the examination of any aspect of the law of New Zealand (whether or not included in a programme), and the Commission shall give that matter appropriate priority.
+(3) The responsible Minister may request the Commission to give priority to the examination of any aspect of the law of New Zealand (whether or not included in a programme), and the Commission shall give that matter appropriate priority.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 7(2): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 7(3): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+
+</details>
 
 <a id="DLM87311"></a>
 
 #### 8 Assistance by departments
 
-(1) The Commission may consult with any Government department or organisation concerning any review of any aspect of the law of New Zealand administered by that department or organisation and may receive from the department or organisation such information relating to that review as is appropriate.
+(1) The Commission may consult with any government department or organisation concerning any review of any aspect of the law of New Zealand administered by that department or organisation and may receive from the department or organisation such information relating to that review as is appropriate.
 
-(2) In this section “organisation” means—
+(2) *\[Repealed\]*
 
-- (a) An organisation named in Part II of the First Schedule to the Ombudsmen Act 1975:
-- (b) An organisation named in the First Schedule to the Official Information Act 1982:
-- (c) The Audit Office (as defined in section 14 of the Public Finance Act 1977).
+<details><summary>Amendment history</summary>
+
+- Section 8(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87314"></a>
 
-#### 9 Membership
+#### 9 Membership of Commission
 
-(1) The Law Commission shall consist of no fewer than 3 nor more than 6 Commissioners to be appointed from time to time by the Governor-General on the recommendation of the Minister of Justice.
+(1) The Law Commission must have no less than 3, and no more than 6, members.
 
-(2) One Commissioner, who shall be a Judge or retired Judge of the Court of Appeal or the High Court, or a barrister or solicitor of the High Court of not less than 7 years’ practice, shall be appointed as the president of the Commission.
+(2) Members of the Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(3) The Governor-General must, on the recommendation of the responsible Minister, appoint 1 member of the Commission, who must be a Judge or retired Judge of the Court of Appeal or the High Court, or a barrister or solicitor of the High Court of not less than 7 years' practice, as the president of the Commission.
+
+(4) The president holds office as chairperson of the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) for the same term as he or she is president.
+
+(5) [Clauses 1 to 4](../2004/115-crown-entities-act-2004.md#DLM331133) of Schedule 5 of the Crown Entities Act 2004 do not apply to the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87317"></a>
 
-#### 10 Appointment of Judge as member not to affect tenure, etc.
+#### 10 Appointment of Judge as member not to affect tenure, etc
 
-The appointment of a Judge as a member of the Commission, or service by a Judge as a member of the Commission, does not affect the Judge’s tenure of the judicial office or the Judge’s rank, title, status, precedence, salary, annual or other allowances or other rights or privileges as a Judge (including those in relation to superannuation) and, for all purposes, the Judge’s service as a member shall be taken to be service as a Judge.
+The appointment of a Judge as a member of the Commission, or service by a Judge as a member of the Commission, does not affect the Judge's tenure of the judicial office or the Judge's rank, title, status, precedence, salary, annual or other allowances or other rights or privileges as a Judge (including those in relation to superannuation) and, for all purposes, the Judge's service as a member shall be taken to be service as a Judge.
 
 <a id="DLM87318"></a>
 
 #### 11 Term of office
 
-(1) Except as otherwise provided in section 12 of this Act, every Commissioner shall hold office for such term not exceeding 5 years as the Governor-General on the recommendation of the Minister of Justice shall specify in the instrument appointing that Commissioner.
+<details><summary>Amendment history</summary>
 
-(2) Every Commissioner shall be eligible for reappointment from time to time.
+- Section 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Where the term for which a Commissioner has been appointed expires, that Commissioner, unless sooner vacating or removed from office under section 12 of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+</details>
 
-- (a) That Commissioner is reappointed; or
-- (b) A successor to that Commissioner is appointed; or
-- (c) That Commissioner is informed in writing by the Minister of Justice that that Commissioner is not to be reappointed and that a successor to that Commissioner is not to be appointed.
+*\[Repealed\]*
 
 <a id="DLM87321"></a>
 
 #### 12 Vacation of office
 
-(1) Subject to subsection (2) of this section, any Commissioner may at any time be removed from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+<details><summary>Amendment history</summary>
 
-(2) If at any time any Commissioner holds judicial office, that Commissioner shall not be removed from the office of Commissioner unless that Commissioner is removed or suspended from the Commissioner’s judicial office.
+- Section 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Any Commissioner may at any time resign the office of Commissioner by notice in writing addressed to the Minister of Justice.
+</details>
 
-(4) The powers of the Commission shall not be affected by any vacancy in its membership.
+*\[Repealed\]*
 
 <a id="DLM87325"></a>
 
@@ -142,23 +225,40 @@ The appointment of a Judge as a member of the Commission, or service by a Judge 
 
 (1) The president of the Commission shall be its chief executive and shall supervise and direct the work of the Commission.
 
+(1A) Despite subsection (1), [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004 does not apply to the president.
+
 (2) The president of the Commission may from time to time appoint another member of the Commission as the deputy of the president of the Commission.
+
+(2A) The deputy president holds office as deputy chairperson of the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) for the same term as he or she is deputy president.
 
 (3) In any case in which the president of the Commission becomes incapable of acting by reason of illness, absence, or other sufficient cause or during any vacancy in the office of president, the deputy of the president of the Commission shall have and may exercise all the powers, functions, and duties of the president.
 
-(4) No acts done by a person holding office as the deputy of the president of the Commission in that person’s capacity as such deputy, and no act done by the Commission while a deputy of the president of the Commission is acting as such deputy, shall in any proceedings be questioned on the ground that the occasion for the deputy’s so acting had not arisen or had ceased.
+(4) No acts done by a person holding office as the deputy of the president of the Commission in that person's capacity as such deputy, and no act done by the Commission while a deputy of the president of the Commission is acting as such deputy, shall in any proceedings be questioned on the ground that the occasion for the deputy's so acting had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87328"></a>
 
 #### 14 Procedure
 
-Subject to the provisions of this Act, the Commission may regulate its procedure in such manner as it thinks fit.
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87330"></a>
 
 #### 15 Proceedings of Commission
 
-The provisions of the First Schedule to this Act shall have effect in relation to the Commission and its proceedings.
+The provisions of [Schedule 1](#DLM87339)  shall have effect in relation to the Commission and its proceedings.
 
 <a id="DLM87331"></a>
 
@@ -166,149 +266,195 @@ The provisions of the First Schedule to this Act shall have effect in relation t
 
 (1) The Commission—
 
-- (a) Shall submit to the Minister of Justice every report prepared by it on any aspect of the law of New Zealand; and
-- (b) Shall publish every report submitted to the Minister of Justice pursuant to paragraph (a) of this subsection.
+- (a) shall submit to the responsible Minister, and any relevant portfolio Minister, every report prepared by it on any aspect of the law of New Zealand; and
+- (b) shall publish every report submitted to the responsible Minister, and any relevant portfolio Minister, pursuant to paragraph (a) of this subsection.
 
-(2) Where the Commission furnishes to the Minister of Justice a report prepared by it on any aspect of the law of New Zealand, the Minister of Justice shall lay a copy of that report before Parliament as soon as practicable after the receipt of that report by the Minister.
+(2) Where the Commission furnishes to the responsible Minister a report prepared by it on any aspect of the law of New Zealand, the responsible Minister shall lay a copy of that report before Parliament as soon as practicable after the receipt of that report by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(a): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 16(1)(b): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+- Section 16(2): amended, on 19 December 2002, by [section 4](../2002/69-law-commission-amendment-act-2002.md#DLM169040) of the Law Commission Amendment Act 2002 (2002 No 69).
+
+</details>
 
 <a id="DLM87334"></a>
 
 #### 17 Annual report
 
-(1) As soon as practicable after the end of each year ending with the 31st day of March, the Commission shall furnish to the Minister of Justice a report of its operations during that year.
+<details><summary>Amendment history</summary>
 
-(2) A copy of the report shall be laid before Parliament as soon as practicable after its receipt by the Minister of Justice.
+- Section 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87338"></a>
 
 #### 18 Consequential amendments to other enactments
 
-The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 2](#DLM87381) are hereby amended in the manner indicated in that schedule.
 
-**SCHEDULES**
+<a id="DLM87339"></a>
 
-<a id="LMS1178373"></a>
+## Schedule 1 Provisions relating to Law Commission
 
-## FIRST SCHEDULE Provisions Relating to Law Commission
-
-Section 15
+[s 15](#DLM87330)
 
 <a id="DLM87340"></a>
 
 #### 1 Remuneration, allowances, and expenses of members of Commission
 
-(1) There shall be paid to the members of the Commission such remuneration by way of fees, salary, wages, or allowances as may from time to time be fixed, either generally or in respect of any particular member or members of the Commission, by the Higher Salaries Commission.
+<details><summary>Amendment history</summary>
 
-(2) Any decision under subclause (1) of this clause shall take effect on such date (whether the date thereof or any earlier or later date) as may be specified therein. If no such date is specified, the decision shall take effect on the date thereof.
+- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The Commission is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+</details>
 
-(4) There shall be paid to the members of the Commission travelling allowances and travelling expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+*\[Repealed\]*
 
 <a id="DLM87344"></a>
 
 #### 2 Employees of Commission
 
-(1) Subject to the provisions of this clause, the president may, on behalf of the Commission, from time to time appoint such officers and employees, including acting or temporary or casual officers and employees, as the president thinks necessary for the efficient carrying out of the Commission’s functions, powers, and duties under this Act or any other enactment.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the Commission’s terms and conditions of employment, the President may, on behalf of the Commission, at any time terminate or suspend the employment of any of the Commission’s officers or employees.
+- Schedule 1 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The number of officers and employees who may be appointed under subclause (1) of this clause, whether generally or in respect of any specified duties, shall from time to time be determined by the Minister of Justice.
+</details>
 
-(4) Officers and employees appointed under subclause (1) of this clause shall be employed on such terms and conditions of employment and shall be paid such salaries and allowances as the president, on behalf of the Commission, from time to time determines in agreement with the State Services Commission, or as the Minister of Justice from time to time determines in any case where the president and the State Services Commission fail to agree.
-
-(5) Any determination under subclause (4) of this clause shall take effect on such date (whether the date thereof or any earlier or later date) as may be specified therein. If no date is so specified, the determination shall take effect on the date thereof.
+*\[Repealed\]*
 
 <a id="DLM87349"></a>
 
 #### 3 Committees and consultants
 
-(1) To assist the Commission in the exercise of its functions, the president may, on behalf of the Commission, from time to time,—
+<details><summary>Amendment history</summary>
 
-- (a) Establish committees and appoint members thereof; and
-- (b) Engage such consultants as the president thinks fit.
+- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) The Commission shall pay persons appointed or engaged under subclause (1) of this clause, for services rendered by them, fees and commission or either at such rates as the president thinks fit, and may separately reimburse them for expenses reasonably incurred in rendering services for the Commission.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87351"></a>
 
 #### 4 Application of certain Acts to members and staff of Commission
 
-No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Services Act 1962 or the Government Superannuation Fund Act 1956 by reason of that person’s appointment as a member of the Commission, or an officer or employee of the Commission, or a person appointed by the president under clause 3 of this Schedule.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87354"></a>
 
 #### 5 Superannuation or retiring allowances
 
-(1) For the purpose of providing a superannuation fund or retiring allowance for any of the officers or employees of the Commission or for any full-time members of the Commission, sums by way of subsidy may from time to time be paid into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme approved by the Minister of Finance for the purposes of this clause.
+(1) The Commission may, for the purpose of providing retirement benefits to its members, contribute to any superannuation scheme that complies with the requirements of [section 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-(2) If the question whether or not any member of the Commission is a full-time member for the purposes of subclause (1) of this clause arises, that question shall be determined by the Minister of Justice, whose decision shall be final.
+(2) Subclause (1) does not limit the powers of the Commission under [sections 84 to 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in relation to its employees and officers.
 
-(3) Notwithstanding anything in this Act, any person who immediately before becoming an officer or employee of the Commission or member of the Commission is a contributor to the Government Superannuation Fund under Part II or Part IIa of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to be an officer or employee of the Commission or to hold office as a member of the Commission; and that Act shall apply to that person in all respects as if that person’s service as such an officer or employee or as such a member were Government service.
+(3) Notwithstanding anything in this Act, any person who immediately before becoming an officer or employee of the Commission or member of the Commission is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to be an officer or employee of the Commission or to hold office as a member of the Commission; and that Act shall apply to that person in all respects as if that person's service as such an officer or employee or as such a member were Government service.
 
-(4) Subject to the Government Superannuation Fund Act 1956, nothing in subclause (3) of this clause shall entitle any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(4) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (3) shall entitle any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(5) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (3) of this clause, to a person who is in the service of the Commission, whether as an officer or employee or as a member, and is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person who is in the service of the Commission, means the Commission.
+(5) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (3), to a person who is in the service of the Commission, whether as an officer or employee or as a member, and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person who is in the service of the Commission, means the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 5(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM87359"></a>
 
 #### 6 Crown may provide services for Commission
 
-The Crown, acting through any Government department, may from time to time, at the request of the Commission, execute any work or enter into arrangements for the execution or provision by the Government department for the Commission of any work or service, or for the supply to the Commission of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87361"></a>
 
 #### 7 Money to be appropriated by Parliament for purposes of this Act
 
-All fees, salaries, allowances, and other expenditure payable or incurred under or in the administration of this Act shall be payable out of money to be appropriated by Parliament for the purpose.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87363"></a>
 
 #### 8 Funds of Commission
 
-The funds of the Commission shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) Any money appropriated by Parliament for the purposes of the Commission and paid to the Commission for the purposes of the Commission:
-- (b) All other money lawfully received by the Commission for the purposes of the Commission:
-- (c) All accumulations of income derived from any such money.
+- Schedule 1 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87365"></a>
 
 #### 9 Bank accounts
 
-(1) The Commission shall open at any bank or banks such accounts as are necessary for the exercise of its functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) All money received by the Commission, or by any employee of the Commission shall, as soon as practicable after it has been received, be paid into such bank accounts of the Commission as the Commission from time to time determines.
+- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The withdrawal or payment of money from any such account shall be authorised in such manner as the Commission thinks fit.
+</details>
 
-(4) The withdrawal or payment of money from any such accounts shall be by cheque signed by such person or persons as the Commission may from time to time authorise.
+*\[Repealed\]*
 
 <a id="DLM87367"></a>
 
 #### 10 Investment of money
 
-Any money which belongs to the Commission and which is not immediately required for expenditure by the Commission may be invested in the same manner in which money in the Public Account may be invested pursuant to section 50 of the Public Finance Act 1977.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1178372"></a>
+- Schedule 1 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-#### 11 Accounts and audit
+</details>
 
-(1) The Commission shall keep full and correct accounts of all its financial transactions, assets, liabilities, and funds; and its accounts shall be audited by the Audit Office which for that purpose shall have and may exercise all such powers as it has under the Public Finance Act 1977 in respect of public money and stores.
+*\[Repealed\]*
 
-(2) The financial year of the Commission shall end on the 31st day of March or on such other date as may from time to time be directed by the Minister of Justice.
+<a id="DLM87370"></a>
 
-(3) At the end of each financial year, the Commission shall prepare an income and expenditure account showing its financial transactions for that year, together with a balance sheet as at the last day of the financial year.
+#### 11 Crown entity
 
-(4) As soon as practicable after the end of its financial year, the Commission shall submit its income and expenditure account and balance sheet to the Audit Office for audit.
+<details><summary>Amendment history</summary>
 
-(5) A copy of the audited accounts of the Commission together with the Audit Office report thereon shall be laid before Parliament no later than 6 months after the end of the financial year and may be incorporated in the annual report of the Commission prepared under section 17 of this Act.
+- Schedule 1 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87374"></a>
 
 #### 12 Seal
 
-The Commission’s seal shall be judicially noticed in all Courts and for all purposes.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM87376"></a>
 
@@ -320,25 +466,86 @@ The income of the Commission shall be exempt from income tax.
 
 #### 14 Proceedings privileged
 
-(1) No proceedings, civil or criminal, shall lie against the Commission for anything it may do or fail to do in the course of the exercise or intended exercise of its functions, unless it is shown that it acted in bad faith.
+(1) *\[Repealed\]*
 
-(2) No proceedings, civil or criminal, shall lie against any member of the Commission for anything the member may do or say or fail to do or say in the course of the operation of the Commission, unless it is shown that the member acted in bad faith.
+(2) *\[Repealed\]*
 
-(3) No member of the Commission, or officer or employee thereof, or person appointed or engaged under clause 3 of this Schedule, shall be required to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to the knowledge of the member, officer, employee, or person in the course of the operations of the Commission.
+(3) No member of the Commission, or officer or employee thereof, or any other person appointed or engaged by the Commission to assist it in the performance of its functions, shall be required to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to the knowledge of the member, officer, employee, or person in the course of the operations of the Commission.
 
-(4) Anything said or any information supplied or any document produced by any person in the course of any proceedings before the Commission shall be privileged in the same manner as if the proceedings were proceedings in a Court.
+(4) Anything said or any information supplied or any document produced by any person in the course of any proceedings before the Commission shall be privileged in the same manner as if the proceedings were proceedings in a court.
 
-(5) For the purposes of clause 5 of the First Schedule to the Defamation Act 1954, any report made by the Commission in the course of the exercise or intended exercise of its functions shall be deemed to be an official report made by a person holding an inquiry under the authority of the legislature of New Zealand.
+(5) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by the Commission in the course of the exercise or intended exercise of its functions shall be deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
 
-<a id="LMS1178375"></a>
+<details><summary>Amendment history</summary>
 
-## SECOND SCHEDULE Enactments Amended
+- Schedule 1 clause 14(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 14(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 14(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 14(5): substituted, on 1 February 1993, by [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277) of the Defamation Act 1992 (1992 No 105).
 
-Section 18
+</details>
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1977, No. 110—The Higher Salaries Commission Act 1977 | By inserting in the Fourth Schedule (as substituted by section 3 of the Higher Salaries Commission Amendment Act 1980), after the item “The members of the Information Authority” (as inserted by section 50 of the Official Information Act 1982), the item “The members of the Law Commission”. |
-| 1982, No. 156—The Official Information Act 1982 | By inserting in the First Schedule, after the item relating to the Information Authority, the following item:<br>“Law Commission”. |
+<a id="DLM87381"></a>
 
-This Act is administered in the Department of Justice.
+## Schedule 2 Enactments amended
+
+[s 18](#DLM87338)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 1 April 1988, by section 15(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Law Commission Act 1985. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Law Commission Amendment Act 2002 (2002 No 69)
+
+Defamation Act 1992 (1992 No 105): [section 56(1)](../1992/105-defamation-act-1992.md#DLM281277)
+
+Higher Salaries Commission Amendment Act 1988 (1988 No 24): section 15(1)
