@@ -9,49 +9,55 @@ assent: "1940-12-06"
 
 # Waitara Harbour Act 1940
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1940/6-waitara-harbour-act-1940.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1940/6-waitara-harbour-act-1940.md) · [Official version](https://www.legislation.govt.nz/act/local/1940/6/en/1940-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1940/6-waitara-harbour-act-1940.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1940/6-waitara-harbour-act-1940.md) · [Official version](https://www.legislation.govt.nz/act/local/1940/6/en/1955-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 October 1955
 
 **Assent:** 6 December 1940
 
-An Act to provide for the Dissolution of the Waitara Harbour Board and to make certain Incidental Provisions.
+**Commencement:** see section 1
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to provide for the dissolution of the Waitara Harbour Board and to make certain incidental provisions
 
 <a id="DLM50974"></a>
 
-#### 1 Short Title and commencement.
+#### 1 Short Title and commencement
 
-This Act may be cited as the Waitara Harbour Act, 1940, and shall come into force on the first day of April, nineteen hundred and forty-one.
+This Act may be cited as the Waitara Harbour Act 1940 and shall come into force on 1 April 1941.
 
 <a id="DLM50975"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the Waitara Harbour Board constituted under the Harbours Act, 1923:
+**Board** means the Waitara Harbour Board constituted under the Harbours Act 1923
 
-“Corporation” means the corporation of the Borough of Waitara:
+**Corporation** means the Corporation of the Borough of Waitara
 
-“Council” means the Waitara Borough Council.
+**Council** means the Waitara Borough Council.
 
 <a id="DLM50983"></a>
 
-#### 3 Special Act.
+#### 3 Special Act
 
-This Act shall be deemed to be a special Act within the meaning of the Harbours Act, 1923.
+This Act shall be deemed to be a special Act within the meaning of the Harbours Act 1923.
 
 <a id="DLM50986"></a>
 
-#### 4 Dissolution of Waitara Harbour Board.
+#### 4 Dissolution of Waitara Harbour Board
 
 The Waitara Harbour Board is hereby dissolved.
 
 <a id="DLM50987"></a>
 
-#### 5 Assets and liabilities of Board transferred to Waitara Borough.
+#### 5 Assets and liabilities of Board transferred to Waitara Borough
 
-(1) With the exception of the lands described in the First Schedule hereto, all property, real and personal, belonging to the Board is hereby vested in the Corporation for municipal purposes subject to the provisions of section nine hereof.
+(1) With the exception of the lands described in [Schedule 1](#DLM51404), all property, real and personal, belonging to the Board is hereby vested in the Corporation for municipal purposes subject to the provisions of [section 9](#DLM50995).
 
 (2) All rents, dues, and other moneys whatsoever payable to the Board shall become payable to the Council.
 
@@ -61,109 +67,204 @@ The Waitara Harbour Board is hereby dissolved.
 
 <a id="DLM50988"></a>
 
-#### 6 Waitara Borough Council to maintain harbour lights.
+#### 6 Waitara Borough Council to maintain harbour lights
 
-(1) The Council shall in respect of the Waitara Harbour and the approaches thereto, as and when required by the Minister of Marine, erect lights, lay down buoys and beacons, and replace, remove, or discontinue any harbour light, signal, buoy, beacon, or other sea-mark, or make any variation in the character of the same or in the mode of exhibiting the same.
+(1) The Council shall in respect of the Waitara Harbour and the approaches thereto, as and when required by the Minister of Marine, erect lights, lay down buoys and beacons, and replace, remove, or discontinue any harbour light, signal, buoy, beacon, or other sea mark, or make any variation in the character of the same or in the mode of exhibiting the same.
 
 (2) If the Council fails or neglects to comply with such requisition within a reasonable period after receiving the same, the Minister of Marine may take all such steps and do all such acts as may be necessary to give effect to such requisition, and the cost and charges of so doing shall be a debt due from the Council to the Crown, and may be recovered accordingly.
 
 <a id="DLM50990"></a>
 
-#### 7 Foreshore endowments vested in New Plymouth Harbour Board.
+#### 7 Foreshore endowments vested in New Plymouth Harbour Board
 
-The lands described in the First Schedule hereto are hereby vested in the New Plymouth Harbour Board in fee-simple as a foreshore endowment in trust for harbour purposes:
+<details><summary>Amendment history</summary>
 
-Provided that the Council shall be entitled at all times to enter upon the said lands and to take and remove stone, shingle, and gravel therefrom for the purposes of the Council without payment for any material taken or liability for compensation for any injury done.
+- Section 7: repealed, on 24 October 1952, by [section 36(1)](../../public/1952/68-local-legislation-act-1952.md#DLM274845) of the Local Legislation Act 1952 (1952 No 68).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM50992"></a>
 
-#### 8 Registration of title.
+#### 8 Registration of title
 
-In respect of any real property vested in the Corporation and the New Plymouth Harbour Board respectively pursuant to sections five and seven hereof the following provisions shall apply:—
+In respect of any real property vested in the Corporation and the New Plymouth Harbour Board respectively pursuant to [sections 5](#DLM50987) and [7](#DLM50990) the following provisions shall apply:
 
-- (a) It shall be the duty of the District Land Registrar or the Registrar of Deeds, as the case may be, on application by the Council or the New Plymouth Harbour Board, and without payment of any fee, to register the Corporation or the New Plymouth Harbour Board, as the case may be, as the proprietor thereof:
-- (b) No stamp duty under the Stamp Duties Act, 1923, shall be payable in respect of the vesting of such real property in the Corporation or the New Plymouth Harbour Board.
+- (a) it shall be the duty of the District Land Registrar or the Registrar of Deeds, as the case may be, on application by the Council or the New Plymouth Harbour Board, and without payment of any fee, to register the Corporation or the New Plymouth Harbour Board, as the case may be, as the proprietor thereof:
+- (b) no stamp duty under the Stamp Duties Act 1923 shall be payable in respect of the vesting of such real property in the Corporation or the New Plymouth Harbour Board.
 
 <a id="DLM50995"></a>
 
-#### 9 Application of revenue from endowments.
+#### 9 Application of revenue from endowments
 
-(1) All moneys received by the Council in respect of any lands hereby vested in the Corporation shall be placed to the credit of a separate account and, after payment thereout of the costs and expenses of collecting, receiving, and administering the same and any costs incurred in connection with the promotion and passing of this Act, and the maintenance and improvement of such lands, shall be applied in and towards the following purposes:—
+(1) All moneys received by the Council in respect of any lands hereby vested in the Corporation shall be placed to the credit of a separate account and, after payment thereout of the costs and expenses of collecting, receiving, and administering the same and any costs incurred in connection with the promotion and passing of this Act, and the maintenance and improvement of such lands, shall be applied in and towards the following purposes:
 
-- (a) The prevention of erosion by the Waitara River within the Borough of Waitara, with power to construct and maintain works within and outside the said borough for such purpose:
-- (b) The maintenance and reconstruction of any bridge over the Waitara River within the said borough:
-- (c) The payment of interest and principal on the loans heretofore raised in connection with any such bridge:
-- (d) The payment of the costs and charges incurred by the Council in complying with the provisions of section six of this Act:
-- (e) The payment of a retiring-allowance of one hundred pounds per annum to the Secretary and Harbourmaster of the Board for a term of four years.
+- (a) the prevention of erosion by the Waitara River within the Borough of Waitara, with power to construct and maintain works within and outside the said borough for such purpose:
+- (b) the maintenance and reconstruction of any bridge over the Waitara River within the said borough:
+- (c) the payment of interest and principal on the loans heretofore raised in connection with any such bridge:
+- (d) the payment of the costs and charges incurred by the Council in complying with the provisions of [section 6](#DLM50988):
+- (e) the payment of a retiring allowance of 100 pounds per annum to the Secretary and Harbourmaster of the Board for a term of 4 years.
 
-(2) The Governor-General in Council may at any time after the first day of April, nineteen hundred and sixty-one, and from time to time thereafter, if it appears that there are surplus moneys in the separate account which may not be required by the Council for the purposes set out in the last preceding subsection, appoint any person or persons to be a Commission under the Commissions of Inquiry Act, 1908, to determine whether the whole or any part of those moneys is required by the Council for the purposes set out in the last preceding subsection. If the Commission determines that the whole or any part of the surplus moneys is not so required by the Council, the surplus moneys, or so much thereof as the Commission shall determine, shall be paid by the Council out of the separate account to the New Plymouth Harbour Board for general harbour purposes.
+(2) The Governor-General in Council may at any time after 1 April 1961, and from time to time thereafter, if it appears that there are surplus moneys in the separate account which may not be required by the Council for the purposes set out in the last preceding subsection, appoint any person or persons to be a Commission under the [Commissions of Inquiry Act 1908](../../public/1908/25-commissions-of-inquiry-act-1908.md#DLM139130) to determine whether the whole or any part of those moneys is required by the Council for the purposes set out in the last preceding subsection. If the Commission determines that the whole or any part of the surplus moneys is not so required by the Council, the surplus moneys, or so much thereof as the Commission shall determine, shall be paid by the Council out of the separate account to the New Plymouth Harbour Board for general harbour purposes.
 
 (3) The costs of any such inquiry, or such part thereof as may be fixed by the Commission, may be paid out of the separate account.
 
-(4) The Council and the New Plymouth Harbour Board may from time to time after the first day of April, nineteen hundred and sixty-one, agree upon the amount of any surplus moneys which may be available and not required by the Council for the purposes set out in subsection one of this section, and the Council may with the consent of the Governor-General in Council pay such amount to the New Plymouth Harbour Board for general harbour purposes.
+(4) The Council and the New Plymouth Harbour Board may from time to time after 1 April 1961 agree upon the amount of any surplus moneys which may be available and not required by the Council for the purposes set out in subsection (1), and the Council may with the consent of the Governor-General in Council pay such amount to the New Plymouth Harbour Board for general harbour purposes.
 
 <a id="DLM50997"></a>
 
-#### 10 Abolition of harbour district.
+#### 10 Abolition of harbour district
 
-The Waitara Harbour District is hereby abolished. From and after the commencement of this Act the said district as defined in the Waitara Harbour District and Empowering Act, 1907, shall constitute part of the New Plymouth Harbour District as defined in the First Schedule to the New Plymouth Harbour Board Empowering Act, 1924, and the said First Schedule is amended accordingly.
+<details><summary>Amendment history</summary>
+
+- Section 10: repealed, on 21 October 1955, by [section 10(1)](../1955/7-taranaki-harbour-board-empowering-act-1955.md#DLM57303) of the Taranaki Harbours Board Empowering Act 1955 (1955 No 7 (L)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM50999"></a>
 
-#### 11 Rating areas of New Plymouth Harbour Board amended.
+#### 11 Rating areas of New Plymouth Harbour Board amended
 
-(1) For the purpose of providing additional security for the repayment of moneys already borrowed or which may hereafter be borrowed by the New Plymouth Harbour Board in exercise of the borrowing-powers conferred on that Board by statute, and interest thereon, that portion of the Waitara Harbour District hereby abolished described in the Second Schedule hereto shall be incorporated in and form part of the rating area described in the Third Schedule to the New Plymouth Harbour Board Empowering Act, 1908, and the Third Schedule to the New Plymouth Harbour Board Empowering Act, 1924, and the remaining portion of the said harbour district shall be incorporated in and form part of the rating area described in the Fourth Schedule to the New Plymouth Harbour Board Empowering Act, 1908, the First Schedule to the New Plymouth Harbour Board Empowering Act, 1918, and the Fourth Schedule to the New Plymouth Harbour Board Empowering Act, 1924.
+<details><summary>Amendment history</summary>
 
-(2) All special rates heretofore made and levied by the New Plymouth Harbour Board on the rateable properties comprised in the said several rating areas shall be deemed to extend and apply to the rateable properties comprised in the lands hereby incorporated in such rating areas as if the special rates had been made and levied on the date of the commencement of this Act.
+- Section 11: repealed, on 21 October 1955, by [section 10(1)](../1955/7-taranaki-harbour-board-empowering-act-1955.md#DLM57303) of the Taranaki Harbours Board Empowering Act 1955 (1955 No 7 (L)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM51401"></a>
 
-#### 12 Amendment of constitution of New Plymouth Harbour Board.
+#### 12 Amendment of constitution of New Plymouth Harbour Board
 
-(1) From and after the commencement of this Act the New Plymouth Harbour Board shall consist of eleven members instead of nine. One of the additional members shall be elected by the electors of the Borough of Waitara and one by the electors of the Clifton County, and that portion of the First Schedule to the Harbours Act, 1923, relating to the New Plymouth Harbour Board is amended accordingly.
+<details><summary>Amendment history</summary>
 
-(2) The first election for the additional members of the New Plymouth Harbour Board shall be held in accordance with the Harbours Act, 1923, on the date when the next general election, after the commencement of this Act, of members of the Waitara Borough Council and of the Clifton County Council is held.
+- Section 12: repealed, on 22 October 1948, by section 2(5) of the Harbours Amendment Act 1948 (1948 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM51403"></a>
 
-#### 13 Repeals.
+#### 13 Repeals
 
-The enactments mentioned in the Third Schedule hereto are hereby repealed.
+The enactments mentioned in [Schedule 3](#DLM51407) are hereby repealed.
 
-**SCHEDULES**
+<a id="DLM51404"></a>
 
-<a id="LMS1294266"></a>
+## Schedule 1
 
-## FIRST SCHEDULE
-
-Firstly, all that area in the Taranaki Land District containing approximately twenty-nine (29) acres, known as A 2 of Part A, Waitara West District, Block I, Paritutu Survey District, being part of the land included in certificate of title, Volume 110, folio 148, bounded towards the west by A 1 Part A, towards the north generally by the low-water mark of the sea to the Waitara River; towards the north-east by the said river to the training-wall on the left bank of the Waitara River; thence by the said training-wall to high-water mark; thence towards the south generally by the high-water mark of the sea to the point of commencement.
+Firstly, all that area in the Taranaki Land District containing approximately twenty-nine (29) acres, known as A 2 of Part A, Waitara West District, Block I, Paritutu Survey District, being part of the land included in certificate of title, Volume 110, folio 148, bounded towards the west by A 1 Part A, towards the north generally by the low-water mark of the sea to the Waitara River; towards the north-east by the said river to the training wall on the left bank of the Waitara River; thence by the said training wall to high-water mark; thence towards the south generally by the high-water mark of the sea to the point of commencement.
 
 Secondly, all that piece of land in the Waitara East District, Block I, Waitara Survey District, situated between high-water mark and low-water mark and extending from the east bank of the Waitara River to the Waihi Stream.
 
-<a id="LMS1294267"></a>
+<a id="DLM51405"></a>
 
-## SECOND SCHEDULE
+## Schedule 2
 
-The Borough of Waitara and portions of the Taranaki and Clifton Counties bounded as follows: Commencing at the mouth of Waiongona River; thence generally towards the north and north-west by the Tasman Sea to the mouth of Onaero River; thence towards the east by Onaero River to the south-eastern corner of Section 99, Block VII, Waitara Survey District; thence generally towards the south by the north side of Ohanga Road to its junction with Waiau Road; thence towards the south by the southern boundaries of Sections known as 8b and 8d, Block VI, Waitara Survey District; thence generally towards the south-east by the northern boundary of Tikorangi Road to the point where it crosses Waitara River; thence generally towards the east and south by Waitara River to its junction with Manganui Stream; thence towards the east by Manganui Stream to the south-eastern corner of Section 182, Huirangi District; thence generally towards the south-south-west and west by the southern boundary of the said Section 182 to Everett Road, by the east side of Everett Road to its intersection with Roddy Road, by the north side of Roddy Road to its junction with York Road, by the east side of York Road to its junction with Thorpe Road, by the north side of Thorpe Road to its junction with Kelly Road, by the east side of Kelly Road to its junction with Cross Road, by the north side of Cross Road to its junction with Richmond Road, by the east side of Richmond Road to the southern boundary of Lepperton Township, by the southern and western boundaries of Lepperton Township to Manutahi Road, by the north side of Manutahi Road to its junction with Lepper Road, by the east side of Lepper Road to its junction with Devon Road, by the southern side of Devon Road to its junction with Mahoetahi Road, by the east side of Mahoetahi and Brown Roads to Waiongona River, by the east side of Waiongona River to its mouth, the point of commencement.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1294268"></a>
+- Schedule 2: repealed, on 21 October 1955, by [section 10(1)](../1955/7-taranaki-harbour-board-empowering-act-1955.md#DLM57303) of the Taranaki Harbour Board Empowering Act 1955 (1955 No 7 (L)).
 
-## THIRD SCHEDULE
+</details>
 
-1879, No. 12 (Local).—The Waitara Harbour Board Land and Borrowing Act, 1879.
+*\[Repealed\]*
 
-1881, No. 7 (Local).—The Waitara Harbour Board Loan Act, 1881.
+<a id="DLM51407"></a>
 
-1883, No. 13 (Local).—The Waitara Harbour Board Loan Act, 1883.
+## Schedule 3
 
-1904, No. 15 (Local).—The Waitara Harbour Board Foreshore Endowment Act, 1904.
+<a id="DLM4177500"></a>
 
-1907, No. 17 (Local).—The Waitara Harbour District and Empowering Act, 1907.
+#### Reserves and other Lands Disposal and Public Bodies Empowering Act 1915 (1915 No 68)
 
-1910, No. 18 (Local).—The Waitara Harbour Board and Borough Empowering Act, 1910.
+*Amendment(s) incorporated in the [Act(s)](../../public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM188401).*
 
-1914, No. 17 (Local).—The Waitara Harbour Board Empowering Act, 1914.
+<a id="DLM4177501"></a>
 
-1915, No. 68.—The Reserves and other Lands Disposal and Public Bodies Empowering Act, 1915: Section 46.
+#### Waitara Harbour Board and Borough Empowering Act 1910 (1910 No 18 (L))
 
-1923, No. 40.—The Harbours Act, 1923: So much of the First Schedule as relates to the Waitara Harbour Board.
+<a id="DLM4177502"></a>
+
+#### Waitara Harbour Board Empowering Act 1914 (1914 No 17 (L))
+
+<a id="DLM4177503"></a>
+
+#### Waitara Harbour Board Foreshore Endowment Act 1904 (1904 No 15 (L))
+
+<a id="DLM4177504"></a>
+
+#### Waitara Harbour Board Land and Borrowing Act 1879 (1879 No 12 (L))
+
+<a id="DLM4177505"></a>
+
+#### Waitara Harbour Board Loan Act 1881 (1881 No 7 (L))
+
+<a id="DLM4177506"></a>
+
+#### Waitara Harbour Board Loan Act 1883 (1883 No 13 (L))
+
+<a id="DLM4177507"></a>
+
+#### Waitara Harbour District and Empowering Act 1907 (1907 No 17 (L))
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 **Harbours Act 1923**: item repealed, on 22 October 1948, by section 2(5) of the Harbours Amendment Act 1948 (1948 No 18).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Waitara Harbour Act 1940. The reprint incorporates all the amendments to the Act as at 21 October 1955, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taranaki Harbours Board Empowering Act 1955 (1955 No 7 (L)): [section 10(1)](../1955/7-taranaki-harbour-board-empowering-act-1955.md#DLM57303)
+
+Local Legislation Act 1952 (1952 No 68): [section 36(1)](../../public/1952/68-local-legislation-act-1952.md#DLM274845)
+
+Harbours Amendment Act 1948 (1948 No 18): section 2(5)
