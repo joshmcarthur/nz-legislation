@@ -9,13 +9,21 @@ assent: "1961-12-01"
 
 # Finance Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/120-finance-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/120-finance-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/120-finance-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/120/en/1961-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/120-finance-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/120-finance-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/120-finance-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/120/en/2002-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2002
 
 **Assent:** 1 December 1961
 
-An Act to make provision with respect to public finance and other matters
+**Commencement:** 1 December 1961
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to make provision with respect to public finance and other matters
 
 <a id="DLM337560"></a>
 
@@ -27,121 +35,141 @@ This Act may be cited as the Finance Act 1961.
 
 #### 2 Development Bonds
 
-(1) Section 3 of the Finance Act 1960 is hereby amended by inserting in subsection (1), after the words “money borrowed under”, the words “Part I or”.
+<details><summary>Amendment history</summary>
 
-(2) Section 3 of the Finance Act 1960 is hereby further amended by adding the following subsections:
+- Section 2: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
 
-> (“(3) Subject to the terms of any issue of Development Bonds, the provisions of Part III of the New Zealand Loans Act 1953, as far as they are applicable and with the necessary modifications, shall apply with respect to Development Bonds issued under this section as if references in that Part to stock were references to Development Bonds.
->
-> (“(4) The fact that it appears from any document or other information submitted to the Reserve Bank of New Zealand that in any transaction affecting Development Bonds any person is acting in the execution of a trust shall not be deemed for any purpose to have affected the Bank with any express, implied, or constructive notice of any trust.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337563"></a>
 
 #### 3 Advance subscriptions to loans
 
-Section 3 of the New Zealand Loans Act 1953 is hereby amended by adding the following subsection:
+<details><summary>Amendment history</summary>
 
-> (“(3) The authority to borrow any money shall be deemed to include authority to accept subscriptions in advance of the raising of any loan on such terms as the Minister thinks fit.”
+- Section 3: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337565"></a>
 
 #### 4 Certain securities not to form part of the public debt
 
-Section 50 of the New Zealand Loans Act 1953 is hereby amended by adding to the definition of the term “public debt” the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (“(c) Securities, notes, or obligations issued under section 7 of the International Finance Agreements Act 1961.”
+- Section 4: repealed, on 16 September 1966, by [section 6(3)](../1966/25-international-finance-agreements-amendment-act-1966.md#DLM374550) of the International Finance Agreements Amendment Act 1966 (1966 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337567"></a>
 
 #### 5 Acquisition of shares in Tasman Empire Airways Limited
 
-Section 2 of the Finance Act (No. 2) 1939 is hereby amended by repealing subsections (3) and (4), and substituting the following subsections:
+<details><summary>Amendment history</summary>
 
-> (“(3) All money required to be paid by the Minister of Finance under this section shall, without further appropriation than this section, be paid out of the National Development Loans Account.
->
-> (“(4) Where any money is required to be paid under this section, the authority of the Minister of Finance to borrow money under section 11 of the New Zealand Loans Act 1953 shall be deemed to be extended as if the money so paid had been authorised to be transferred from the National Development Loans Account to another fund or account as mentioned in that section.”
+- Section 5: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337569"></a>
 
 #### 6 Authorising purchase of shares in Whitehaven Limited
 
-(1) In this section-
+<details><summary>Amendment history</summary>
 
-“The company” means Whitehaven Limited:
+- Section 6: repealed, on 1 April 1978, by section 163(1) of the Public Finance Act 1977 (1977 No 65).
 
-“The Minister” means the Minister of Works.
+</details>
 
-(2) The Minister is hereby authorised and shall be deemed always to have been authorised on behalf of Her Majesty the Queen from time to time to purchase shares in the capital of the company.
-
-(3) All money required to be paid by the Minister in respect of the purchase and holding of shares in the capital of the company shall be paid out of money appropriated by Parliament for the purpose.
-
-(4) The Minister may from time to time exercise on behalf of Her Majesty the Queen all Her Majesty’s rights and powers as the holder of any such shares.
+*\[Repealed\]*
 
 <a id="DLM337571"></a>
 
-#### 7 Timber workers’ housing
+#### 7 Timber workers' housing
 
-Section 9 of the Finance Act 1957 is hereby amended by adding the following subsection:
-
-> (“(4) Where a certificate under subsection (4) of section 21 of the Finance Act (No. 2) 1946 has been issued to a sawmiller (whether before or after the commencement of this subsection), any dwelling referred to in the certificate may at any time be removed by the sawmiller without liability for payment of compensation to the owner of the land whereon the dwelling is situated or to any other person, notwithstanding that the dwelling may have been so attached to the land as to form part thereof.”
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/106-finance-act-1957.md)*.
 
 <a id="DLM337572"></a>
 
-#### 8 Deposits from Standard Insurance Company Limited under Insurance Companies’ Deposits Act 1953
+#### 8 Deposits from Standard Insurance Company Limited under Insurance Companies' Deposits Act 1953
 
-Whereas the Public Trustee is the holder of certain deposits made under the Insurance Companies’ Deposits Act 1953 by the Standard Insurance Company Limited now in liquidation (in this section referred to as the Standard Company) in respect of the fire insurance and employers’ liability insurance business of the company, and those deposits are held by the Public Trustee in trust as security for policyholders and claimants in respect of policies or other contracts issued, granted, or entered into in New Zealand by the Standard Company in respect of insurance business of those classes: And whereas the National Insurance Company of New Zealand Limited (in this section referred to as the National Company) has purchased the goodwill of the Standard Company and has undertaken to settle and pay all claims in respect of policies and contracts of insurance relating to those classes of business issued, granted, or entered into in New Zealand by the Standard Company and arising out of events occurring after the hour of four o’clock in the afternoon of the thirty-first day of March, nineteen hundred and sixty-one: And whereas by a deed dated the twentieth day of July, nineteen hundred and sixty-one, between the Public Trustee, the National Company, and the Standard Company it was agreed (*inter alia*) that the National Company would settle and pay claims in respect of policies or other contracts relating to the classes of business aforesaid issued, granted, or entered into in New Zealand by the Standard Company and arising out of events that occurred before the hour of four o’clock in the afternoon of the thirty-first day of March, nineteen hundred and sixty-one, and that, subject to his being indemnified by the Crown in respect of any loss suffered by him resulting from the release of the said deposits, the Public Trustee would make certain payments to the National Company out of the deposits aforesaid and otherwise deal with each deposit as provided for in the said deed: And whereas it is expedient that the Public Trustee should be indemnified accordingly by the Crown against any loss incurred by him resulting from his executing the deed and acting in accordance with its provisions: Be it therefore enacted as follows:
+<details><summary>Amendment history</summary>
 
-(1) The Public Trustee is hereby indemnified and shall be kept indemnified by the Minister of Finance on behalf of the Crown in respect of all claims, actions, losses, costs, expenses, damages, or liabilities which may be made or brought against the Public Trustee or which the Public Trustee may suffer, incur, or became liable for as a result of his executing the said deed or acting in accordance with its provisions.
+- Section 8: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
-(2) All money payable to the Public Trustee pursuant to the indemnity given by subsection (1) of this section may be paid out of the Consolidated Fund without further appropriation than this section.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337575"></a>
 
-#### 9 Persons employed in New Zealand Government Serviceand Western Samoan Public Service
+#### 9 Persons employed in New Zealand Government Service and Western Samoan Public Service
 
 (1) In this section—
 
-“New Zealand controlling authority” means—
+**New Zealand controlling authority** means—
 
-- (a) In respect of a person employed in any branch of the New Zealand Government Service to which the Public Service Act 1912 applies or in the Cook Islands Public Service, the New Zealand Public Service Commission:
-- (b) In relation to a person employed in the education service as defined in the Superannuation Act 1956, the Director of Education:
-- (c) In respect of a person employed in any other branch of the New Zealand Government Service, the Permanent Head of the Department concerned:
+- (a) in respect of a person employed in any branch of the New Zealand Government Service to which the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) applies or in the Cook Islands Public Service, the New Zealand State Services Commission:
+- (b) in relation to a person employed in the education service as defined in the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the Secretary of Education:
+- (c) in respect of a person employed in any other branch of the New Zealand Government Service, the permanent head of the department concerned
 
-“New Zealand Government Service” or “New Zealand Service” means the service of Her Majesty in respect of the Government of New Zealand, not being honorary service; and includes the Cook Islands Public Service and service which is education service within the meaning of the Superannuation Act 1956:
+**New Zealand Government Service** or **New Zealand Service** means the service of Her Majesty in respect of the Government of New Zealand, not being honorary service; and includes the Cook Islands Public Service and service which is education service within the meaning of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000)
 
-“Western Samoan Public Service” or “Samoan Service” means service in any capacity of the Government of Western Samoa; and includes service in respect of the Western Samoa Trust Estates Corporation; but does not include—
+**Western Samoan Public Service** or **Samoan Service** means service in any capacity of the Government of Western Samoa; and includes service in respect of the Western Samoa Trust Estates Corporation; but does not include—
 
-- (a) Service remunerated by way of fees or commission only; or
-- (b) Honorary service; or
-- (c) Service in any of the capacities specified in paragraphs (a) to (e) of Article 83 of the Constitution of the Independent State of Western Samoa; or
-- (d) Service as a member of the Public Service Commission of Western Samoa.
+- (a) service remunerated by way of fees or commission only; or
+- (b) honorary service; or
+- (c) service in any of the capacities specified in paragraphs (a) to (e) of Article 83 of the Constitution of the Independent State of Western Samoa; or
+- (d) service as a member of the Public Service Commission of Western Samoa.
 
 (2) Where any person permanently employed in the New Zealand Government Service is appointed to a position in the Western Samoan Public Service (whether before or after the date on which Western Samoa becomes an independent State)—
 
-- (a) He may hold his position in the New Zealand Service concurrently with his position in the Samoan Service; and
-- (b) His status, rights, and liabilities in the New Zealand Service shall be unaffected by the fact that he holds a position in the Samoan Service; and
-- (c) He shall in respect of his position in the New Zealand Service be subject to the laws governing the New Zealand Service notwithstanding his tenure of a position in the Samoan Service; and
-- (d) He shall, in respect of the New Zealand Service, be qualified for promotion, increase of salary, and appointment to any other position as if he held no position in the Samoan Service.
+- (a) he may hold his position in the New Zealand Service concurrently with his position in the Samoan Service; and
+- (b) his status, rights, and liabilities in the New Zealand Service shall be unaffected by the fact that he holds a position in the Samoan Service; and
+- (c) he shall in respect of his position in the New Zealand Service be subject to the laws governing the New Zealand Service notwithstanding his tenure of a position in the Samoan Service; and
+- (d) he shall, in respect of the New Zealand Service, be qualified for promotion, increase of salary, and appointment to any other position as if he held no position in the Samoan Service.
 
 (3) So long as any person so holds positions concurrently in both services, he shall be deemed to be absent on leave without pay from the New Zealand Government Service unless the New Zealand controlling authority otherwise directs.
 
-(4) When any person permanently employed in the New Zealand Government Service is appointed to a position in the Western Samoan Public Service (whether before or after the date on which Western Samoa becomes an independent State), and then or thereafter ceases to hold a position in the New Zealand Service, he shall not be deemed for that reason to have retired from the New Zealand Service, but shall become a supernumerary employee of that service, and, unless he sooner resigns from the New Zealand Service, shall so remain until he ceases to be employed in the Samoan Service and for such further period, not exceeding six months, as the New Zealand controlling authority may from time to time in any case allow. A supernumerary employee shall receive no pay in respect of the New Zealand Service, but shall for all other purposes be deemed to remain an employee of that service.
+(4) When any person permanently employed in the New Zealand Government Service is appointed to a position in the Western Samoan Public Service (whether before or after the date on which Western Samoa becomes an independent State), and then or thereafter ceases to hold a position in the New Zealand Service, he shall not be deemed for that reason to have retired from the New Zealand Service, but shall become a supernumerary employee of that service, and, unless he sooner resigns from the New Zealand Service, shall so remain until he ceases to be employed in the Samoan Service and for such further period, not exceeding 6 months, as the New Zealand controlling authority may from time to time in any case allow. A supernumerary employee shall receive no pay in respect of the New Zealand Service, but shall for all other purposes be deemed to remain an employee of that service.
 
-(5) While any person so holds positions concurrently in both services, or is a supernumerary employee of the New Zealand Government Service in accordance with the provisions of subsection (4) of this section, and is a contributor to the Government Superannuation Fund, the salary together with increments, if any, that in the opinion of the New Zealand controlling authority he would have been entitled to receive in respect of his employment in the New Zealand Service had he not been appointed to the Samoan Service shall be deemed to be his salary for the purposes of the Superannuation Act 1956:
+(5) While any person so holds positions concurrently in both services, or is a supernumerary employee of the New Zealand Government Service in accordance with the provisions of subsection (4), and is a contributor to the Government Superannuation Fund, the salary together with increments, if any, that in the opinion of the New Zealand controlling authority he would have been entitled to receive in respect of his employment in the New Zealand Service had he not been appointed to the Samoan Service shall be deemed to be his salary for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000):
 
-Provided that, when any such person has held a position in the Samoan Service for a continuous period of six years, he may, at any time after the expiration of that period while he still holds a position in the Samoan Service, or within one year after returning to employment in the New Zealand Service, elect to contribute on the salary received by him in respect of his employment in the Samoan Service (exclusive of any special allowance received by him in respect of his residence in Western Samoa) with effect from the date of his appointment to the Samoan Service, and upon any such election there shall be payable by him to the Fund, within such time and in such manner as the Government Superannuation Board may allow in that behalf, such sum as the Board may fix in respect of the excess of his salary during that period as an employee of the Samoan Service over the amount deemed to be his salary during that period under the foregoing provisions of this subsection.
+provided that, when any such person has held a position in the Samoan Service for a continuous period of 6 years, he may, at any time after the expiration of that period while he still holds a position in the Samoan Service, or within 1 year after returning to employment in the New Zealand Service, elect to contribute on the salary received by him in respect of his employment in the Samoan Service (exclusive of any special allowance received by him in respect of his residence in Western Samoa) with effect from the date of his appointment to the Samoan Service, and upon any such election there shall be payable by him to the Fund, within such time and in such manner as the Government Superannuation Fund Authority may allow in that behalf, such sum as that Authority may fix in respect of the excess of his salary during that period as an employee of the Samoan Service over the amount deemed to be his salary during that period under the foregoing provisions of this subsection.
 
 (6) Notwithstanding anything in section 36 of the Public Service Act 1912, any person who is employed in the Western Samoan Public Service shall be eligible for appointment to any position in the New Zealand Government Service in all respects as if he were permanently employed therein, and may hold any such position to which he is appointed concurrently with any position retained by him in the Samoan Service; but, until he is appointed to a position in the New Zealand Service, no such person shall have any right of appeal against any determination in relation to any employment, promotion, or transfer in the New Zealand Service. For the purposes of this subsection the seniority of any such person shall be determined with reference to his grading (if any) in the New Zealand Service.
 
-(7) While any person holds positions concurrently in both services under subsection (6) of this section, and is a contributor to the Government Superannuation Fund, the salary together with increments, if any, that in the opinion of the Public Service Commission of Western Samoa he would have been entitled to receive in respect of his employment in the Samoan Service had he not been appointed to a position in the New Zealand Service shall be deemed to be his salary for the purposes of the Superannuation Act 1956.
+(7) While any person holds positions concurrently in both services under subsection (6), and is a contributor to the Government Superannuation Fund, the salary together with increments, if any, that in the opinion of the Public Service Commission of Western Samoa he would have been entitled to receive in respect of his employment in the Samoan Service had he not been appointed to a position in the New Zealand Service shall be deemed to be his salary for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(8) This section shall come into force on the first day of January, nineteen hundred and sixty-two.
+(8) This section shall come into force on 1 January 1962.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1) **New Zealand controlling authority** paragraph (a): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 9(1) **New Zealand controlling authority** paragraph (a): amended, on 1 April 1988, pursuant to section 110(1) of the State Sector Act 1988 (1988 No 20).
+- Section 9(1) **New Zealand controlling authority** paragraph (b): amended, on 1 October 1989, pursuant to [section 144(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 9(1) **New Zealand controlling authority** paragraph (b): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 9(1) **New Zealand Government Service** or **New Zealand Service**: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 9(5): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 9(5) proviso: amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 9(5) proviso: amended, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 9(7): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+
+</details>
 
 <a id="DLM337591"></a>
 
 #### 10 Empowering certain local authorities to expend money in connection with Nelson centennial celebrations
 
-It shall be lawful and be deemed always to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of the Provincial District of Nelson to expend money out of its general funds towards celebrating and commemorating the hundredth anniversary of the constitution of the Province of Nelson, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Nelson Provincial Centennial Association for any such purpose.
+It shall be lawful and be deemed always to have been lawful for any local authority or public body whose district lies wholly or partly within the boundaries of the Provincial District of Nelson to expend money out of its general funds towards celebrating and commemorating the 100th anniversary of the constitution of the Province of Nelson, and in connection with the establishment of a centennial memorial or centennial memorials, and to make grants to the body known as the Nelson Provincial Centennial Association for any such purpose.
 
 <a id="DLM337592"></a>
 
@@ -149,18 +177,77 @@ It shall be lawful and be deemed always to have been lawful for any local author
 
 (1) The Colonial Light Dues Act 1935 is hereby repealed.
 
-(2) Section 381 of the Shipping and Seamen Act 1952 is hereby consequentially repealed.
+(2) *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM337593"></a>
 
-#### 12 Validating certain payments by the Nelson Lakes National Park Board
+#### 12 Validating certain payments by the Nelson lakes National Park Board
 
-Notwithstanding anything to the contrary in the National Parks Act 1952 or in any other Act or rule of law, the payment by the Nelson Lakes National Park Board to George Richmond Lyon of one thousand and five pounds one shilling and threepence on account of his services as park ranger for the period which commenced on the first day of May, nineteen hundred and fifty-nine, and ended on the fifth day of July, nineteen hundred and sixty, during which period he was a member of the Board, is hereby validated and declared to have been lawfully made.
+Notwithstanding anything to the contrary in the National Parks Act 1952 or in any other Act or rule of law, the payment by the Nelson Lakes National Park Board to George Richmond Lyon of 1,005 pounds 1 shilling and 3 pence on account of his services as park ranger for the period which commenced on 1 May 1959 and ended on 5 July 1960 during which period he was a member of the Board, is hereby validated and declared to have been lawfully made.
 
 <a id="DLM337594"></a>
 
 #### 13 Saving of member of Parliament from disqualification
 
-The provisions of the Electoral Act 1956 as to the disqualification of members of Parliament or of candidates for election as members of Parliament shall not apply and shall be deemed not to have applied with respect to any payment that has been received out of public money by William Henry Brown, Esquire, Member of Parliament, during the financial year ended the thirty-first day of March, nineteen hundred and sixty-one, by way of honorarium as Chairman of the Wanganui Education Board or as Chairman of the Palmerston North Hospital Board or by way of remuneration as a member of the National Roads Board or of the Review Committee established under the Education Boards’ Employment Regulations 1958.
+The provisions of the Electoral Act 1956 as to the disqualification of members of Parliament or of candidates for election as members of Parliament shall not apply and shall be deemed not to have applied with respect to any payment that has been received out of public money by William Henry Brown, Esquire, Member of Parliament, during the financial year ended 31 March 1961 by way of honorarium as chairman of the Wanganui Education Board or as chairman of the Palmerston North Hospital Board or by way of remuneration as a member of the National Roads Board or of the Review Committee established under the Education Boards' Employment Regulations 1958.
 
-This Act is administered in the Treasury.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Finance Act 1961. The reprint incorporates all the amendments to the Act as at 1 March 2002, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003)
+
+Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271)
+
+Education Act 1989 (1989 No 80): [section 144(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+State Sector Act 1988 (1988 No 20): [sections 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [110(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Public Finance Act 1977 (1977 No 65): section 163(1)
+
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001)
+
+International Finance Agreements Amendment Act 1966 (1966 No 25): [section 6(3)](../1966/25-international-finance-agreements-amendment-act-1966.md#DLM374531)
