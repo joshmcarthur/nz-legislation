@@ -9,76 +9,110 @@ assent: "1913-10-03"
 
 # Methodist Union Act 1913
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1913/3-methodist-union-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1913/3-methodist-union-act-1913.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1913/3-methodist-union-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/private/1913/3/en/1913-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1913/3-methodist-union-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1913/3-methodist-union-act-1913.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1913/3-methodist-union-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/private/1913/3/en/1913-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 October 1913
 
 **Assent:** 3 October 1913
 
-An Act to confirm the Union of the Methodist Church of New Zealand with the Primitive Methodist Connexion (commonly known as the Primitive Methodist Church) in New Zealand, and to vest in the Methodist Church of New Zealand and assimilate the Trusts of all Lands and Property in New Zealand belonging to or held in Trust for the said Churches or either of them, and for other Collateral Purposes.
+**Commencement:** 3 October 1913
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+An Act to confirm the union of the Methodist Church of New Zealand with the Primitive Methodist Connexion (commonly known as the Primitive Methodist Church) in New Zealand, and to vest in the Methodist Church of New Zealand and assimilate the trusts of all lands and property in New Zealand belonging to or held in trust for the said churches or either of them, and for other collateral purposes
 
 <a id="DLM92593"></a>
 
-## Preamble.
+## Preamble
 
-WHEREAS an agreement having been made between the Methodist Church of New Zealand and the Primitive Methodist Connexion (commonly known as the Primitive Methodist Church), in New Zealand, to unite as one Church as and from the sixth day of February, nineteen hundred and thirteen, to be called the Methodist Church of New Zealand, under the constitution, terms, and conditions set forth in or incorporated with a basis of union prepared by representatives of the said Churches and accepted by the annual conferences thereof, which basis of union was published in the printed minutes of the annual conference of the Methodist Church of Australasia in New Zealand, held in the City of Auckland, in New Zealand, in the months of February and March, nineteen hundred and twelve: And whereas, pursuant to such agreement, the members of the annual conferences of the said uniting Churches duly appointed therefor did meet as a united conference in the City of Wellington, in New Zealand, in the month of February, nineteen hundred and thirteen, and transacted and dealt with business and matters, and exercised powers vested in, reserved for, or exercisable by the respective conferences of the said Churches: And whereas all Church lands belonging to the Methodist Church of New Zealand are held upon the trusts and subject to the provisions of the Methodist Church of New Zealand Act, 1911, and the various Acts incorporated therewith, or therein referred to, and of the Model Deed therein referred to (hereinafter called the Model Deed): And whereas the Church lands of the Primitive Methodist Church or Connexion, in New Zealand, are held upon the trusts and subject to the provisions of the Primitive Methodist Temporal Affairs Act, 1879, and (where not inconsistent with the provisions of that Act) upon the trusts and subject to the provisions of the Deed Poll and Model Chapel Trust Deed of the Primitive Methodist Connexion, dated the fifth day of February, eighteen hundred and thirty, and executed by Hugh Bourne, James Bourne, and William Clowes, therein described and enrolled in the High Court of Chancery in England: And whereas it is desirable that all Church lands and property in New Zealand belonging to or held in trust for the said uniting Churches, or either or any one of them, should be vested in the Methodist Church of New Zealand, and the trusts upon which the same are now held assimilated:
+Whereas an agreement having been made between the Methodist Church of New Zealand and the Primitive Methodist Connexion (commonly known as the Primitive Methodist Church), in New Zealand, to unite as one church as and from 6 February 1913, to be called the Methodist Church of New Zealand, under the constitution, terms, and conditions set forth in or incorporated with a basis of union prepared by representatives of the said churches and accepted by the annual conferences thereof, which basis of union was published in the printed minutes of the annual conference of the Methodist Church of Australasia in New Zealand, held in the City of Auckland, in New Zealand, in the months of February and March 1912:
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows :—
+And whereas, pursuant to such agreement, the members of the annual conferences of the said uniting Churches duly appointed therefor did meet as a united conference in the City of Wellington, in New Zealand, in the month of February 1913, and transacted and dealt with business and matters, and exercised powers vested in, reserved for, or exercisable by the respective conferences of the said churches:
+
+And whereas all church lands belonging to the Methodist Church of New Zealand are held upon the trusts and subject to the provisions of the [Methodist Church of New Zealand Act 1911](../../local/1911/21-methodist-church-of-new-zealand-act-1911.md#DLM37173), and the various Acts incorporated therewith, or therein referred to, and of the Model Deed therein referred to (hereinafter called the Model Deed):
+
+And whereas the church lands of the Primitive Methodist Church or Connexion, in New Zealand, are held upon the trusts and subject to the provisions of the [Primitive Methodist Temporal Affairs Act 1879](../1879/2-primitive-methodist-temporal-affairs-act-1879.md#DLM90072), and (where not inconsistent with the provisions of that Act) upon the trusts and subject to the provisions of the Deed Poll and Model Chapel Trust Deed of the Primitive Methodist Connexion, dated 5 February 1830, and executed by Hugh Bourne, James Bourne, and William Clowes, therein described and enrolled in the High Court of Chancery in England:
+
+And whereas it is desirable that all church lands and property in New Zealand belonging to or held in trust for the said uniting Churches, or either or any one of them, should be vested in the Methodist Church of New Zealand, and the trusts upon which the same are now held assimilated.
 
 <a id="DLM92596"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Methodist Union Act, 1913.
+This Act may be cited as the Methodist Union Act 1913.
 
 <a id="DLM92597"></a>
 
-#### 2 Construction of Act.
+#### 2 Construction of Act
 
-This Act shall be read, construed, and incorporated with the Methodist Church of New Zealand Act, 1911, and the various Acts therein referred to, and the Primitive Methodist Temporal Affairs Act, 1879.
+This Act shall be read, construed, and incorporated with the [Methodist Church of New Zealand Act 1911](../../local/1911/21-methodist-church-of-new-zealand-act-1911.md#DLM37173), and the various Acts therein referred to, and the [Primitive Methodist Temporal Affairs Act 1879](../1879/2-primitive-methodist-temporal-affairs-act-1879.md#DLM90072).
 
 <a id="DLM92598"></a>
 
-#### 3 Interpretation.
+#### 3 Interpretation
 
-In the interpretation of this Act the following terms shall have the meanings hereinafter assigned to them respectively, unless the meaning be inconsistent with the context :—
+In the interpretation of this Act the following terms shall have the meanings hereinafter assigned to them respectively, unless the meaning be inconsistent with the context,—
 
-- “The Model Deed” means “The Wesleyan Methodist Model Deed of New Zealand, 1887,” referred to and cited in the Wesleyan Methodist Church Property Act, 1887, and its amendments :
-- “Primitive Methodist Connexion” means the denomination, church, or connexion commonly described by that name established in Great Britain in the year eighteen hundred and ten by the late Hugh Bourne and James Bourne :
-- “Church lands” includes (when applied to property of the Primitive Methodist Connexion) all lands and premises in New Zealand of whatever tenure and chattels real which now are or which may at any time hereafter be held in trust for or on behalf of the Primitive Methodist Connexion, together with all churches or chapels, dwelling-houses, schools, and all other buildings and erections thereon, and also all fittings, fixtures, rights, easements, and appurtenances whatever relating thereto respectively, or therewith usually held and enjoyed :
-- “Basis of union” means the basis of union prepared by the joint committee of the Methodist Church of Australasia in New Zealand and the Primitive Methodist Connexion in New Zealand sitting in the City of Wellington, in New Zealand, in the month of June, nineteen hundred and eleven, which said basis of union was adopted by the conferences of the said uniting Churches, and was published in the printed minutes of the annual conference of the Methodist Church of Australasia in New Zealand, held in the City of Auckland, in New Zealand, in the months of February and March, nineteen hundred and twelve :
-- “Uniting Churches” means the Methodist Church of New Zealand and the Primitive Methodist Connexion, commonly known as the Primitive Methodist Church in New Zealand.
+**basis of union** means the basis of union prepared by the joint committee of the Methodist Church of Australasia in New Zealand and the Primitive Methodist Connexion in New Zealand sitting in the City of Wellington, in New Zealand, in the month of June 1911, which said basis of union was adopted by the conferences of the said uniting Churches, and was published in the printed minutes of the annual conference of the Methodist Church of Australasia in New Zealand, held in the City of Auckland, in New Zealand, in the months of February and March 1912
+
+**church lands** includes (when applied to property of the Primitive Methodist Connexion) all lands and premises in New Zealand of whatever tenure and chattels real which now are or which may at any time hereafter be held in trust for or on behalf of the Primitive Methodist Connexion, together with all churches or chapels, dwelling-houses, schools, and all other buildings and erections thereon, and also all fittings, fixtures, rights, easements, and appurtenances whatever relating thereto respectively, or therewith usually held and enjoyed
+
+**Model Deed** means the Wesleyan Methodist Model Deed of New Zealand 1887, referred to and cited in the [Wesleyan Methodist Church Property Act 1887](../1887/4-wesleyan-methodist-church-property-trust-act-1887.md#DLM91550), and its amendments
+
+**Primitive Methodist Connexion** means the denomination, church, or connexion commonly described by that name established in Great Britain in the year 1810 by the late Hugh Bourne and James Bourne
+
+**uniting Churches** means the Methodist Church of New Zealand and the Primitive Methodist Connexion, commonly known as the Primitive Methodist Church in New Zealand.
 
 <a id="DLM92909"></a>
 
-#### 4 Confirmation of union of Methodist and Primitive Methodist Churches.
+#### 4 Confirmation of union of Methodist and Primitive Methodist Churches
 
-The union of the Methodist Church of New Zealand and the Primitive Methodist Connexion, commonly known as the Primitive Methodist Church in New Zealand, in accordance with and upon and subject to the basis of union hereinbefore referred to, is hereby sanctioned, ratified, and confirmed, and shall be deemed to have taken place on the sixth day of February, nineteen hundred and thirteen.
+The union of the Methodist Church of New Zealand and the Primitive Methodist Connexion, commonly known as the Primitive Methodist Church in New Zealand, in accordance with and upon and subject to the basis of union hereinbefore referred to, is hereby sanctioned, ratified, and confirmed, and shall be deemed to have taken place on 6 February 1913.
 
 <a id="DLM92910"></a>
 
-#### 5 Validation of resolutions, &c., of united conference of said Churches.
+#### 5 Validation of resolutions, etc, of united conference of said Churches
 
-All appointments and admissions made, all acts done, resolutions passed, and orders given by or under the authority of the members of the annual conferences of the said uniting churches, which met as a united conference in Wellington, in New Zealand, in the month of February, nineteen hundred and thirteen, shall be and the same are hereby validated and confirmed.
+All appointments and admissions made, all acts done, resolutions passed, and orders given by or under the authority of the members of the annual conferences of the said uniting Churches, which met as a united conference in Wellington, in New Zealand, in the month of February 1913, shall be and the same are hereby validated and confirmed.
 
 <a id="DLM92911"></a>
 
-#### 6 Disposition of property.
+#### 6 Disposition of property
 
-All lands and property in New Zealand which on the sixth day of February, nineteen hundred and thirteen, belonged to or were held in trust for or on behalf of the uniting denominations—namely, the Methodist Church of New Zealand and the Primitive Methodist Connexion or Church in New Zealand—or either of them, shall, as from the said date (but subject and without prejudice to any mortgage, charge, incumbrance, lien, lease, agreement, or other transaction affecting the same respectively), be and be deemed to have been and shall be held upon trust for the Methodist Church of New Zealand upon the trusts and subject to the provisions of the Model Deed and any alterations and modifications thereof duly authorized, and to the provisions of the Methodist Church of New Zealand Act, 1911, and the Acts therein referred to or incorporated therewith, and upon and subject to no other trusts or provisions whatever; and such lands and property shall be included in the expression “Church lands” wherever used in the said Acts.
+All lands and property in New Zealand which on 6 February 1913, belonged to or were held in trust for or on behalf of the uniting denominations—namely, the Methodist Church of New Zealand and the Primitive Methodist Connexion or Church in New Zealand—or either of them, shall, as from the said date (but subject and without prejudice to any mortgage, charge, incumbrance, lien, lease, agreement, or other transaction affecting the same respectively), be and be deemed to have been and shall be held upon trust for the Methodist Church of New Zealand upon the trusts and subject to the provisions of the Model Deed and any alterations and modifications thereof duly authorised, and to the provisions of the [Methodist Church of New Zealand Act 1911](../../local/1911/21-methodist-church-of-new-zealand-act-1911.md#DLM37173), and the Acts therein referred to or incorporated therewith, and upon and subject to no other trusts or provisions whatever; and such lands and property shall be included in the expression **church lands** wherever used in the said Acts.
 
 <a id="DLM92912"></a>
 
-#### 7 Property conveyed or bequeathed, &c., to either of the said Churches deemed to be conveyed or bequeathed, &c., to the Methodist Church of New Zealand.
+#### 7 Property conveyed or bequeathed, etc, to either of the said churches deemed to be conveyed or bequeathed, etc, to the Methodist Church of New Zealand
 
 Whenever by any deed, transfer, will, or other instrument any real or personal property has been or shall be conveyed, transferred, devised, bequeathed, or given to or in trust for or for the benefit of the Methodist Church of New Zealand or the Primitive Methodist Connexion (either generally or in some locality), or to or in trust for or for the benefit of the members, ministers, or adherents of (or any conference, or assembly, or meeting, or fund, institution, or society in connection with) either of the said denominations or uniting Churches, or is or shall be receivable by or payable to either of the said denominations or uniting Churches, or any minister or officer thereof, every such conveyance, transfer, devise, bequest, or gift shall be construed or take effect as if the Methodist Church of New Zealand had been the Church or denomination referred to in the conveyance, transfer, devise, bequest, or gift; and the release or receipt of the president for the time being of the Methodist Church of New Zealand for any such conveyance, transfer, or devise, bequest, or gift, shall be a sufficient discharge to the person delivering, conveying, transferring, or paying the same; and all property so conveyed, devised, bequeathed, or given shall (subject to any directions to the contrary in the said deed, transfer, will, or other instrument contained) be under the control of the said conference.
 
 <a id="DLM92913"></a>
 
-#### 8 President of conference to represent Church as plaintiff or defendant in legal proceedings.
+#### 8 President of conference to represent Church as plaintiff or defendant in legal proceedings
 
 In any action or proceeding affecting the rights or interests of the Methodist Church of New Zealand in respect of any property (real or personal) in New Zealand, the president for the time being of the conference thereof shall, if the Church or its members ought to be a party or parties as distinct from the trustee or trustees, represent the said Church or the members thereof as plaintiff or defendant as the case may require.
 
 <a id="DLM92914"></a>
 
-#### 9 Saving of rights of trustees to indemnity in respect of obligations arising out of trust property.
+#### 9 Saving of rights of trustees to indemnity in respect of obligations arising out of trust property
 
-Nothing in this Act contained shall deprive any trustee of Church land or Church property of any rights which but for this Act he would have to be indemnified out of the property the subject-matter of the trust in respect of any mortgage, charge, lien, incumbrance, or obligation.
+Nothing in this Act contained shall deprive any trustee of church land or church property of any rights which but for this Act he or she would have to be indemnified out of the property the subject matter of the trust in respect of any mortgage, charge, lien, incumbrance, or obligation.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Methodist Union Act 1913 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
