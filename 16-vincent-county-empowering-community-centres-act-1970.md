@@ -9,15 +9,35 @@ assent: "1970-10-29"
 
 # Vincent County Empowering (Community Centres) Act 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1970/16-vincent-county-empowering-community-centres-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1970/16-vincent-county-empowering-community-centres-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1970/16-vincent-county-empowering-community-centres-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/local/1970/16/en/1970-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1970/16-vincent-county-empowering-community-centres-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1970/16-vincent-county-empowering-community-centres-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1970/16-vincent-county-empowering-community-centres-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/local/1970/16/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2001
 
 **Assent:** 29 October 1970
 
+**Commencement:** 29 October 1970
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
 An Act to empower the Vincent County Council to establish and maintain community centres within the County of Vincent, to raise and expend loans for such purpose, and to strike a rate or levy to cover the costs incidental to such establishment and maintenance and to strike a rate or levy to enable the Vincent County Council to contribute towards the cost of establishing and maintaining community centres outside the County of Vincent from which residents of the County of Vincent are likely to derive benefit
 
-WHEREAS there are vested in the Vincent County Council certain community centres which have been provided for the social, cultural, recreational, and educational needs of residents of the county: And whereas, to meet the requirements of other residents of the county, it may be necessary to provide additional facilities of the above nature: And whereas it is expedient that the Vincent County Council should be empowered to take steps towards the maintenance of such existing facilities, and towards the provision and maintenance of any such additional facilities, as Council may think necessary to that end: And whereas some residents of the County of Vincent are likely to derive benefit from community centres to be established by adjoining local authorities in the future: And whereas it is expedient that the Vincent County Council should be empowered to contribute towards the cost of establishing and maintaining such community centres: And whereas, under existing legislation, it is not possible for the Council to provide and maintain such facilities as aforesaid within the County of Vincent, or to contribute towards the cost of establishing and maintaining such facilities to be established by adjoining local authorities from which residents of the County of Vincent are likely to derive benefit, without disproportionate financial obligation being imposed on certain of the ratepayers in the county:
+<a id="DLM66984"></a>
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+## Preamble
+
+Whereas there are vested in the Vincent County Council certain community centres which have been provided for the social, cultural, recreational, and educational needs of residents of the county:
+
+And whereas, to meet the requirements of other residents of the county, it may be necessary to provide additional facilities of the above nature:
+
+And whereas it is expedient that the Vincent County Council should be empowered to take steps towards the maintenance of such existing facilities, and towards the provision and maintenance of any such additional facilities, as Council may think necessary to that end:
+
+And whereas some residents of the County of Vincent are likely to derive benefit from community centres to be established by adjoining local authorities in the future:
+
+And whereas it is expedient that the Vincent County Council should be empowered to contribute towards the cost of establishing and maintaining such community centres:
+
+And whereas, under existing legislation, it is not possible for the Council to provide and maintain such facilities as aforesaid within the County of Vincent, or to contribute towards the cost of establishing and maintaining such facilities to be established by adjoining local authorities from which residents of the County of Vincent are likely to derive benefit, without disproportionate financial obligation being imposed on certain of the ratepayers in the county.
 
 <a id="DLM66987"></a>
 
@@ -31,15 +51,15 @@ This Act may be cited as the Vincent County Empowering (Community Centres) Act 1
 
 In this Act, unless the context otherwise requires,—
 
-“Community centre” means any facility or group of facilities for social, recreational, cultural, or educational purposes, or for the physical or intellectual well-being and enjoyment of the residents of the County of Vincent or of any group or section of than, whether alone or together with other persons:
+**community centre** means any facility or group of facilities for social, recreational, cultural, or educational purposes, or for the physical or intellectual well-being and enjoyment of the residents of the County of Vincent or of any group or section of them, whether alone or together with other persons
 
-“Council” means the Vincent County Council; and includes the Corporation of the County of Vincent:
+**Council** means the Vincent County Council; and includes the Corporation of the County of Vincent
 
-“District” means a part of the County of Vincent declared by the Council pursuant to this Act to be a community centre district for the purposes of this Act:
+**district** means a part of the County of Vincent declared by the Council pursuant to this Act to be a community centre district for the purposes of this Act
 
-“Dwelling unit” means any building or part of a building which is designed, built, rented, leased, let, or hired to be occupied, or which is occupied, as a residence for a single family (including one person, or two or more persons as an individual group) with or without a common right to the use of entrances, passages, stairways, or open spaces; and, where necessary, includes a combination of parts of a building or of two or more buildings or the parts thereof:
+**dwelling unit** means any building or part of a building which is designed, built, rented, leased, let, or hired to be occupied, or which is occupied, as a residence for a single family (including 1 person, or 2 or more persons as an individual group) with or without a common right to the use of entrances, passages, stairways, or open spaces; and, where necessary, includes a combination of parts of a building or of 2 or more buildings or the parts thereof
 
-“Voluntary organisation” means a voluntary organisation within the meaning of the Physical Welfare and Recreation Act 1937; and also includes any body of persons, whether incorporated or not, whose objects or one of whose principal objects is to promote, encourage, or control interest and participation in any branch of social, cultural, recreational, or educational activities.
+**voluntary organisation** means a voluntary organisation within the meaning of the Physical Welfare and Recreation Act 1937; and also includes any body of persons, whether incorporated or not, whose objects or one of whose principal objects is to promote, encourage, or control interest and participation in any branch of social, cultural, recreational, or educational activities.
 
 <a id="DLM66999"></a>
 
@@ -47,12 +67,12 @@ In this Act, unless the context otherwise requires,—
 
 (1) In addition to the powers conferred upon the Council by the Counties Act 1956 and by the Physical Welfare and Recreation Act 1937, the Council may make such provision for community centres within the County of Vincent as the Council may from time to time determine, and for that purpose may—
 
-- (a) Purchase, take on lease, or otherwise acquire any land of any estate; and
-- (b) Erect, purchase, hire, lease, or otherwise acquire or obtain the use of buildings; and
-- (c) Provide, install, and maintain equipment, apparatus, and facilities; and
-- (d) Maintain, operate, improve, enlarge, or develop any community centre or any such building, land, equipment, apparatus, or facilities.
+- (a) purchase, take on lease, or otherwise acquire any land of any estate; and
+- (b) erect, purchase, hire, lease, or otherwise acquire or obtain the use of buildings; and
+- (c) provide, install, and maintain equipment, apparatus, and facilities; and
+- (d) maintain, operate, improve, enlarge, or develop any community centre or any such building, land, equipment, apparatus, or facilities.
 
-(2) Where, in the opinion of the Council, residents of the County of Vincent are using or deriving benefit from or are likely to use or derive benefit from a community centre established or to be established outside the County of Vincent by an adjoining local authority then and in such case, and in addition to the powers conferred upon it by the Counties Act 1956 and the Physical Welfare and Recreation Act 1937, the Council may make such contribution or contributions as it may from time to time determine towards the cost of the exercise by that local authority in respect of that community centre of any of the powers mentioned in paragraphs (a) to (d) of subsection (1) of this section.
+(2) Where, in the opinion of the Council, residents of the County of Vincent are using or deriving benefit from or are likely to use or derive benefit from a community centre established or to be established outside the County of Vincent by an adjoining local authority then and in such case, and in addition to the powers conferred upon it by the Counties Act 1956 and the Physical Welfare and Recreation Act 1937, the Council may make such contribution or contributions as it may from time to time determine towards the cost of the exercise by that local authority in respect of that community centre of any of the powers mentioned in paragraphs (a) to (d) of subsection (1).
 
 <a id="DLM67301"></a>
 
@@ -62,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) Such special order shall state with reasonable particularity the boundaries of a district by reference to survey lines or descriptions, roads or streets, or by such other method as the Council may deem adequate, and shall refer to a plan of the district, which shall be exhibited in the offices of the Council for the period between the special meeting called to pass the special order and the meeting called to confirm the same. A copy of the plan shall also be exhibited for the same period in an office or other suitable place situated in the proposed district and open to the public for a reasonable time on each day on which the offices of the Council are open to the public.
 
-(3) The Council may at any time and from time to time, by special order, abolish any district so created, or extend, reduce, alter, amend, or modify the boundaries of any district, or amalgamate two or more districts, and the provisions of subsections (1) and (2) of this section shall apply with the necessary modifications.
+(3) The Council may at any time and from time to time, by special order, abolish any district so created, or extend, reduce, alter, amend, or modify the boundaries of any district, or amalgamate 2 or more districts, and the provisions of subsections (1) and (2) shall apply with the necessary modifications.
 
 <a id="DLM67302"></a>
 
@@ -70,9 +90,9 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Council may in its discretion place the control and management of any community centre in a committee.
 
-(2) Any such committee shall be comprised of the councillor for the riding of the county in which the community centre is situated, together with not more than six members who may or may not be councillors:
+(2) Any such committee shall be comprised of the councillor for the riding of the county in which the community centre is situated, together with not more than 6 members who may or may not be councillors:
 
-Provided that the Council may in its discretion, in lieu of appointing a committee as above, appoint a county town committee to have control and management of a community centre in or adjacent to the county town.
+provided that the Council may in its discretion, in lieu of appointing a committee as above, appoint a county town committee to have control and management of a community centre in or adjacent to the county town.
 
 (3) The Council, and any committee with the approval of the Council, may form a district committee for each community centre for the purpose of assisting in an advisory and supervisory capacity in the conduct and administration of the community centre. Any such district committee shall have no power to bind the committee or the Council in respect of the control and administration of the community centre, but shall be subject in all things to the jurisdiction and direction of the committee or the Council.
 
@@ -88,7 +108,7 @@ Provided that the Council may in its discretion, in lieu of appointing a committ
 
 #### 6 Management of community centres outside the County of Vincent
 
-(1) It shall not be lawful for the Council to contribute towards the establishment and maintenance of a community centre outside the County of Vincent in pursuance of the provisions of subsection (2) of section 3 of this Act unless the Council is represented by not less than one Council member or nominee on any body set up either by the relevant adjoining local authority or otherwise to control and manage that community centre.
+(1) It shall not be lawful for the Council to contribute towards the establishment and maintenance of a community centre outside the County of Vincent in pursuance of the provisions of subsection (2) of [section 3](#DLM66999) unless the Council is represented by not less than 1 Council member or nominee on any body set up either by the relevant adjoining local authority or otherwise to control and manage that community centre.
 
 (2) Any such nominee shall be a resident of the County of Vincent who uses or derives benefit from, or is likely to use or derive benefit from, the community centre.
 
@@ -100,7 +120,13 @@ Provided that the Council may in its discretion, in lieu of appointing a committ
 
 (2) Section 319 of the Counties Act 1956, shall, with the necessary modifications, apply to a community centre established under this Act.
 
-(3) The provision of a community centre, including the acquisition of land of any estate for such purpose, shall be deemed a public work within the meaning of the Public Works Act 1928.
+(3) The provision of a community centre, including the acquisition of land of any estate for such purpose, shall be deemed a public work within the meaning of the Public Works Act 1981.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 February 1982, pursuant to [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+
+</details>
 
 <a id="DLM67305"></a>
 
@@ -118,30 +144,43 @@ The Council may from time to time, out of its ordinary funds, make such contribu
 
 (3) The power conferred by this section to make and levy a uniform annual fee may be exercised by the Council upon a petition signed by a majority of the occupiers, as defined by the Counties Act 1956, of the dwelling units in the district in which the annual fee is to be levied, or, in the discretion of the Council, may be exercised without any such petition:
 
-Provided that, where the Council proposes to exercise that power without any petition, a poll of occupiers, as defined by the Counties Act 1956, of the dwelling units in the district shall be taken on the proposal to make and levy the annual fee where—
+provided that, where the Council proposes to exercise that power without any petition, a poll of occupiers, as defined by the Counties Act 1956, of the dwelling units in the district shall be taken on the proposal to make and levy the annual fee where—
 
-- (a) Not less than 5 percent of the said occupiers by writing under their hands delivered or sent by post to the Council and received at the offices of the Council not later than the day before the date fixed for the confirmation of the resolution to make and levy the annual fee, demand that a poll of the aforesaid occupiers of the district be taken on the proposal; or
-- (b) The Council so resolves—
+- (a) not less than 5% of the said occupiers by writing under their hands delivered or sent by post to the Council and received at the offices of the Council not later than the day before the date fixed for the confirmation of the resolution to make and levy the annual fee, demand that a poll of the aforesaid occupiers of the district be taken on the proposal; or
+- (b) the Council so resolves—
 
-and the annual fee shall not be made and levied unless a majority of the valid votes recorded at the poll are in favour of the proposal. Every such poll shall be held and taken by the Council in the manner provided by the Local Elections and Polls Act 1966, and the provisions of that Act, shall, as far as they are applicable, apply in respect of every such poll.
+and the annual fee shall not be made and levied unless a majority of the valid votes recorded at the poll are in favour of the proposal. Every such poll shall be held and taken by the Council in the manner provided by the Local Elections and Polls Act 1976, and the provisions of that Act, shall, as far as they are applicable, apply in respect of every such poll.
 
-(4) Notice of the right to demand a poll pursuant to paragraph (a) of the proviso to subsection (3) of this section shall be included in the public notice required to be given by paragraph (c) of section 87 of the Counties Act 1956.
+(4) Notice of the right to demand a poll pursuant to paragraph (a) of the proviso to subsection (3) shall be included in the public notice required to be given by paragraph (c) of section 87 of the Counties Act 1956.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3) proviso: amended, on 1 April 1977, pursuant to section 124(1) of the Local Elections and Polls Act 1976 (1976 No 144).
+
+</details>
 
 <a id="DLM67308"></a>
 
 #### 10 Annual charge on certain rateable property
 
-Notwithstanding anything in section 9 of this Act, in any case where a uniform annual fee may be levied pursuant to that section to be paid by the occupier, as defined by the Counties Act 1956, of any dwelling unit erected on land which is rateable property, the Council may, instead of levying that uniform annual fee, levy upon such rateable property an annual charge which shall consist of a uniform annual charge in respect of each dwelling unit situated on that rateable property, and which shall for all purposes be deemed to be a separate rate:
+Notwithstanding anything in [section 9](#DLM67306), in any case where a uniform annual fee may be levied pursuant to that section to be paid by the occupier, as defined by the Counties Act 1956, of any dwelling unit erected on land which is rateable property, the Council may, instead of levying that uniform annual fee, levy upon such rateable property an annual charge which shall consist of a uniform annual charge in respect of each dwelling unit situated on that rateable property, and which shall for all purposes be deemed to be a separate rate:
 
-Provided that nothing in this section shall permit in any year of the uniform annual charge assessed in respect of each dwelling unit situated on any rateable property exceeding the uniform annual fee which is or may be levied in that year on any dwelling unit pursuant to the said section 9.
+provided that nothing in this section shall permit in any year of the uniform annual charge assessed in respect of each dwelling unit situated on any rateable property exceeding the uniform annual fee which is or may be levied in that year on any dwelling unit pursuant to the said [section 9](#DLM67306).
 
 <a id="DLM67309"></a>
 
 #### 11 Payment of annual fee or annual charge in respect of dwelling units owned by Her Majesty the Queen
 
-(1) In the case of any dwelling unit owned by Her Majesty the Queen for the purposes of the Housing Act 1955 or for any other purpose, the State Advances Corporation of New Zealand or other Department of State administering the dwelling unit may, without further authority than this section, out of money received by the said Corporation under subsection (1) of section 32 of the Housing Act 1955, or, as the case may require, out of the appropriate account, pay to the Council the amount of the annual fee in respect of that dwelling unit or the amount of any annual charge that would be payable under section 10 of this Act in respect of that dwelling unit if it were erected on land which is rateable property.
+(1) In the case of any dwelling unit owned by Her Majesty the Queen for the purposes of the [Housing Act 1955](../../public/1955/51-housing-act-1955.md#DLM291039) or for any other purpose, the Housing New Zealand Corporation or other department of State administering the dwelling unit may, without further authority than this section, out of money received by the said Corporation under subsection (1) of [section 32](../../public/1955/51-housing-act-1955.md#DLM291330) of the Housing Act 1955, or, as the case may require, out of the appropriate account, pay to the Council the amount of the annual fee in respect of that dwelling unit or the amount of any annual charge that would be payable under [section 10](#DLM67308) in respect of that dwelling unit if it were erected on land which is rateable property.
 
-(2) In any such case as aforesaid the said Corporation or Department may, notwithstanding anything contained in the Tenancy Act 1955, from time to time, on giving not less than 14 days’ notice in writing to the tenant, increase the rent payable in respect of the dwelling unit by an amount equal to the annual fee or annual charge so payable, and on the expiry of the period of the notice the contract or agreement for the tenancy of the premises shall be deemed to be varied accordingly.
+(2) In any such case as aforesaid the said Corporation or department may, notwithstanding anything contained in the [Residential Tenancies Act 1986](../../public/1986/120-residential-tenancies-act-1986.md#DLM94277), from time to time, on giving not less than 14 days' notice in writing to the tenant, increase the rent payable in respect of the dwelling unit by an amount equal to the annual fee or annual charge so payable, and on the expiry of the period of the notice the contract or agreement for the tenancy of the premises shall be deemed to be varied accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 July 2001, pursuant to [section 49A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 11(2): amended, on 1 February 1987, pursuant to [section 144(1)](../../public/1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
+
+</details>
 
 <a id="DLM67312"></a>
 
@@ -149,13 +188,66 @@ Provided that nothing in this section shall permit in any year of the uniform an
 
 In addition to the powers conferred upon the Council by section 401 of the Counties Act 1956, the Council may make such bylaws as it thinks fit for all or any of the following purposes in respect of a community centre:
 
-- (a) Regulating any of the subject-matters of this Act:
-- (b) Protecting from damage, injury, or misappropriation any property, whether real or personal, belonging to the Council or any voluntary organisation participating in the conduct of a community centre:
-- (c) Regulating the use of community centres and the charges to be made in respect thereof:
-- (d) The more effectual carrying out of the objects of this Act.
+- (a) regulating any of the subject matters of this Act:
+- (b) protecting from damage, injury, or misappropriation any property, whether real or personal, belonging to the Council or any voluntary organisation participating in the conduct of a community centre:
+- (c) regulating the use of community centres and the charges to be made in respect thereof:
+- (d) the more effectual carrying out of the objects of this Act.
 
 <a id="DLM67313"></a>
 
 #### 13 Community centre district deemed to be a defined part of the County
 
 A district shall, for the purposes of the Local Authorities Loans Act 1956, be deemed to be a defined part of the County of Vincent.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Vincent County Empowering (Community Centres) Act 1970. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Residential Tenancies Act 1986 (1986 No 120): [section 144(1)](../../public/1986/120-residential-tenancies-act-1986.md#DLM96427)
+
+Public Works Act 1981 (1981 No 35): [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604)
+
+Local Elections and Polls Act 1976 (1976 No 144): section 124(1)
+
+Housing Corporation Act 1974 (1974 No 19): [section 49A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
