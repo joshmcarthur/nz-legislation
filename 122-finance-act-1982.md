@@ -9,13 +9,21 @@ assent: "1982-12-04"
 
 # Finance Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/122-finance-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/122-finance-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/122-finance-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/122/en/1982-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/122-finance-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/122-finance-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/122-finance-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/122/en/1989-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 1989
 
 **Assent:** 4 December 1982
 
-An Act to make provision with respect to public finances and other matters
+**Commencement:** 4 December 1982
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to make provision with respect to public finances and other matters
 
 <a id="DLM62307"></a>
 
@@ -29,80 +37,96 @@ This Act may be cited as the Finance Act 1982.
 
 (1) In this section,—
 
-“Minister” means the Minister of Finance:
+**Minister** means the Minister of Finance
 
-“Petrocorp” means Petroleum Corporation of New Zealand Limited.
+**Petrocorp** means Petroleum Corporation of New Zealand Limited.
 
-(2) The following actions of the Minister, undertaken on behalf of Her Majesty the Queen, are hereby validated and deemed to have been lawful:
+(2) *\[Repealed\]*
 
-- (a) The subscription for 5,500,000 $1 shares in Petrocorp on the 22nd day of March 1978, and the payment of $5,500,000 to Petrocorp for those shares on the 30th day of that month:
-- (b) The subscription for a further 3,000,000 $1 shares in Petrocorp, and the payment of $3,000,000 to Petrocorp for those shares, on the 23rd day of April 1979:
-- (c) The subscription for a further 1,370,000 $1 shares in Petrocorp on the 18th day of December 1979, and the payment of $1,370,000 to Petrocorp for those shares on the 21st day of that month:
-- (d) The subscription for a further 310,000 shares in Petrocorp on the 15th day of March 1981, and the payment of $310,000 to Petrocorp for those shares on the 31st day of that month:
-- (e) The subscription for one $1 share in New Zealand Liquid Fuels Investment Limited on the 10th day of February 1982:
-- (f) The subscription for a further 1,586,320 $1 shares in Petrocorp, and the payment of $1,586,320 to Petrocorp for those shares, on the 30th day of March 1982:
-- (g) The subscription for a further 600,000 $1 shares in Petrocorp, and the payment of $600,000 to Petrocorp for those shares, on the 15th day of July 1982.
+(3) Subject to subsection (4), the Minister may from time to time—
 
-(3) Subject to subsection (4) of this section, the Minister may from time to time—
+- (a) on behalf of Her Majesty the Queen, subscribe for or otherwise acquire further shares in Petrocorp:
+- (b) from a Crown Bank  Account, out of money appropriated by Parliament for the purpose, pay for any such shares so acquired, and for the share referred to in subsection (2)(e):
+- (c) on behalf of Her Majesty the Queen, exercise all or any of Her Majesty's rights and powers as the holder of any shares in Petrocorp or New Zealand Liquid Fuels Investment Limited.
 
-- (a) On behalf of Her Majesty the Queen, subscribe for or otherwise acquire further shares in Petrocorp:
-- (b) From the Consolidated Account or the Loans Account, out of money appropriated by Parliament for the purpose, pay for any such shares so acquired, and for the share referred to in subsection (2)(e) of this section:
-- (c) On behalf of Her Majesty the Queen, exercise all or any of Her Majesty’s rights and powers as the holder of any shares in Petrocorp or New Zealand Liquid Fuels Investment Limited.
+(4) The Minister shall not acquire any shares whose acquisition increases his total holdings on behalf of Her Majesty the Queen in Petrocorp to more than 10% of its issued capital.
 
-(4) The Minister shall not acquire any shares whose acquisition increases his total holdings on behalf of Her Majesty the Queen in Petrocorp to more than 10 percent of its issued capital.
+<details><summary>Amendment history</summary>
+
+- Section 2(2): repealed, on 1 July 1984, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/59-finance-act-1983.md) of the Finance Act 1983 (1983 No 59).
+- Section 2(3)(b): amended, on 1 July 1989, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM62315"></a>
 
 #### 3 Repeals and savings
 
-(1) The enactments specified in the Schedule to this Act are hereby repealed.
+<details><summary>Amendment history</summary>
 
-(2) The repeal of the Life Insurance Amendment Act 1958 by subsection (1) of this section shall not affect the validity of any approval given by the Public Trustee, or of any surrender, discharge, disposition, or other dealing effected in respect of any policy of life insurance.
+- Section 3: repealed, on 1 July 1984, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/59-finance-act-1983.md) of the Finance Act 1983 (1983 No 59).
 
-(3) The repeal of section 9 of the Finance Act (No. 2) 1981 by subsection (1) of this section shall not affect the validity of any action of the New Zealand Apple and Pear Marketing Board.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM62317"></a>
 
-## Schedule Enactments Repealed
+## Schedule Enactments repealed
 
-Section 3
+[s 3](#DLM62315)
 
-1936, No. 36—The Finance Act (No. 2) 1936 (R.S. Vol. 2, p. 482).
+<details><summary>Amendment history</summary>
 
-1938, No. 13—The Finance Act 1938 (R.S. Vol. 2, p. 483).
+- Schedule: repealed, on 1 July 1984, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/59-finance-act-1983.md) of the Finance Act 1983 (1983 No 59).
 
-1944, No. 21—The United Nations Relief and Rehabilitation Administration Act 1944.
+</details>
 
-1946, No. 16—The Finance Act 1946: Section 2.
+**Notes**
 
-1947, No. 8—The Matrimonial Causes (War Marriages) Act 1947.
+### 1 General
 
-1951, No. 20—The Union Funds Distribution Act 1951.
+This is a reprint of the Finance Act 1982. The reprint incorporates all the amendments to the Act as at 1 July 1989, as specified in the list of amendments at the end of these notes.
 
-1958, No. 77—The Life Insurance Amendment Act 1958 (R.S. Vol. 6, p. 837).
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-1960, No. 11—The Stamp Duties Amendment Act 1960.
+### 2 Status of reprints
 
-1962, No. 100—The Sea Carriage of Goods Amendment Act 1962. 1965, No. 44—The Extradition Act 1965: Section 21(2).
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-1965, No. 105—The Police Offences Amendment Act (No. 2) 1965 (Reprinted 1973, Vol. 2, p. 1642).
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-1965, No. 114—The Union Funds Distribution Amendment Act 1965. 1967, No. 9—The Sale of Liquor Poll Act 1967.
+### 3 How reprints are prepared
 
-1967, No. 10—The Electoral Poll Act 1967.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-1967, No. 74—The Electricity Amendment Act 1967.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-1967, No. 75—The Extradition Amendment Act 1967.
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-1974, No. 143—The Petroleum Amendment Act 1974 (Reprinted 1976, Vol. 5, p. 4315).
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-1974, No. 144—The Maori Purposes Act 1974: Section 13.
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-1976, No. 134—The Judicature Amendment Act 1976.
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-1979, No. 143—The Juries Amendment Act 1979.
+### 5 List of amendments incorporated in this reprint (most recent first)
 
-1981, No. 110—The Finance Act (No. 2) 1981: Part II and the Schedule.
+Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
-This Act is administered in the Treasury.
+Finance Act 1983 (1983 No 59): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/59-finance-act-1983.md)
