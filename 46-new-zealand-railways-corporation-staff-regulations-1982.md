@@ -10,9 +10,9 @@ gazetted: "1982-03-17"
 
 # New Zealand Railways Corporation (Staff) Regulations 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/46/en/1984-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/46/en/1987-11-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 1984
+**Version as at:** 10 November 1987
 
 David Beattie, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Railways Corporation (Staff) Regulations 1982: revoked, on 10 November 1987, pursuant to section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+</details>
 
 Pursuant to the [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -1946,5 +1952,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+State Services Conditions of Employment Amendment Act 1987 (1987 No 17): section 20(3)(c)
 
 New Zealand Railways Corporation Amendment Act 1983 (1983 No 110): section 5
