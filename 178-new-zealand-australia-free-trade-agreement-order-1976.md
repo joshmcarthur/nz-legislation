@@ -10,9 +10,19 @@ gazetted: "1976-06-24"
 
 # New Zealand-Australia Free Trade Agreement Order 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/178/en/1976-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/178/en/1983-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Department of Trade and Industry.
+**Version as at:** 1 January 1983
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand-Australia Free Trade Agreement Order 1976: revoked, on 1 January 1983, pursuant to section 3(1) of the Customs Amendment Act 1982 (1982 No 126).
+
+</details>
 
 PURSUANT to section 3 of the New Zealand-Australia Free Trade Agreement Act 1965, and for the purpose of giving effect to the Agreement defined in that Act, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council hereby makes the following order.
 
@@ -74,6 +84,20 @@ Clerk of the Executive Council.
 
 This order is made for the purpose of giving effect to the New Zealand-Australia Free Trade Agreement signed on 31 August 1965. The order reduces, from 1 July 1976, the rates of Customs duty on certain goods which were added to Schedule A of the New Zealand-Australia Free Trade Agreement on 1 July 1970 and 1 July 1972.
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 24 June 1976.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the New Zealand-Australia Free Trade Agreement Order 1976 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Customs Amendment Act 1982 (1982 No 126): section 3(1)
