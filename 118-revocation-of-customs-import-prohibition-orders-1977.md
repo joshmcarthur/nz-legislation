@@ -10,9 +10,19 @@ gazetted: "1977-05-12"
 
 # Revocation of Customs Import Prohibition Orders 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/118/en/1977-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/118-revocation-of-customs-import-prohibition-orders-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/118/en/1996-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This revocation is administered in the Customs Department.
+**Version as at:** 1 October 1996
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This revocation is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Revocation of Customs Import Prohibition Orders 1977: revoked, on 1 October 1996, pursuant to [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+
+</details>
 
 PURSUANT to the Customs Act 1966, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby revokes the Orders in Council set out in the Schedule hereto.
 
@@ -34,6 +44,20 @@ P G MILLEN,
 
 Clerk of the Executive Council
 
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 May 1977.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Revocation of Customs Import Prohibition Orders 1977 that incorporates all the amendments to that revocation as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Customs and Excise Act 1996 (1996 No 27): [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
