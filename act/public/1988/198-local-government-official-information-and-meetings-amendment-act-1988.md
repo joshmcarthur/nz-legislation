@@ -1,0 +1,34 @@
+---
+title: "Local Government Official Information and Meetings Amendment Act 1988"
+work: "act/public/1988/198"
+number: "1988 No 198"
+assent: "1988-12-16"
+---
+
+<a id="LMS1188896"></a>
+
+# Local Government Official Information and Meetings Amendment Act 1988
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/198-local-government-official-information-and-meetings-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/198-local-government-official-information-and-meetings-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/198-local-government-official-information-and-meetings-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/198/en/1988-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 16 December 1988
+
+An Act to amend the Local Government Official Information and Meetings Act 1987
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
+
+<a id="LMS1188900"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the Local Government Official Information and Meetings Amendment Act 1988, and shall be read together with and deemed part of the Local Government Official Information and Meetings Act 1987 (hereinafter referred to as the principal Act).
+
+<a id="LMS1188901"></a>
+
+#### 2 First Schedule amended
+
+Part II of the First Schedule to the principal Act is hereby amended by omitting the item relating to the Auckland Institute and Museum Trust Board, and substituting the following item:
+
+> “The Council of the Auckland Institute and Museum.”
+
+This Act is administered in the Department of Internal Affairs.
