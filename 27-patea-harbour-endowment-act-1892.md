@@ -1,0 +1,60 @@
+---
+title: "Patea Harbour Endowment Act 1892"
+work: "act/local/1892/27"
+number: "1892 No 27"
+assent: "1892-10-11"
+---
+
+<a id="DLM23858"></a>
+
+# Patea Harbour Endowment Act 1892
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1892/27-patea-harbour-endowment-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1892/27-patea-harbour-endowment-act-1892.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1892/27-patea-harbour-endowment-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/local/1892/27/en/1892-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 11 October 1892
+
+An act to vest certain Land in the Patea Harbour Board.
+
+<a id="DLM23862"></a>
+
+## Preamble.
+
+WHEREAS the land described in the Schedule hereto was, on or about the first day of July, one thousand eight hundred and seventy-five, set aside as a reserve for a pilot-station and purposes connected therewith, and the same was intended and has been used for purposes connected with and as an endowment for the Patea Harbour, and it is expedient to vest the same in the Patea Harbour Board:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+
+<a id="DLM23865"></a>
+
+#### 1 Short Title.
+
+The Short Title of this Act is “The Patea Harbour Endowment Act, 1892.”
+
+<a id="DLM23866"></a>
+
+#### 2 Land set aside as endowment.
+
+The lands described in the Schedule to this Act are hereby vested in the Patea Harbour Board as an endowment for the Patea Harbour.
+
+<a id="DLM23867"></a>
+
+#### 3 Power to lease.
+
+It shall be lawful for the Patea Harbour Board to lease any portion or portions of the said land not required for a pilot-station in manner prescribed by “The Harbours Act, 1878.”
+
+<a id="DLM23868"></a>
+
+#### 4 Confirmation of existing leases.
+
+All leases of the said land, or any portion thereof, heretofore granted by the Governor or the Minister of Marine are hereby declared to be good leases.
+
+<a id="DLM23869"></a>
+
+#### 5 Power to extend existing or to grant new leases.
+
+If any person having a lease of any portion of the said land from the Governor or the Minister aforesaid, or from an intermediate lessee, shall be desirous of erecting or extending any buildings or improvements upon any part thereof, and the term of his present lease shall not in the opinion of the Board be such as to justify him in carrying out his intended buildings or improvements, the Board may, with the consent of the Governor, agree with such lessee upon condition that he shall forthwith effect such extension for an extended lease of the whole or a part of the land held by him for any term not exceeding twenty-one years; and such extended lease may contain a provision for the payment to the lessee upon the determination by effluxion of time of his lease by the Board or the incoming lessee of the value of improvements, erected during the term of such extended lease. The annual rent to be received for any such renewal lease shall not be less than five pounds per centum upon the capital value of the land without the buildings or improvements belonging to the lessee; and such lease shall contain such covenants, conditions, and agreements as may be approved between the Board and such lessee.
+
+<a id="DLM23871"></a>
+
+## Schedule
+
+ALL that parcel of land in the Taranaki Land District, containing by admeasurement 40 acres 2 roods and 14 perches, more or less, situate in Block VII., Carlyle Survey District, being Section No. 109. Bounded towards the north by Section No. 108, 3134 links; towards the south-east by a road-line, 2026 links; towards the south by a road-line to the Railway Reserve; towards the south-west by the Railway Reserve to high-water mark on the bank of the Patea River; towards the west by high-water mark on the bank of the Patea River to a road-line; and thence by the said roadline to Section No. 108 aforesaid.
