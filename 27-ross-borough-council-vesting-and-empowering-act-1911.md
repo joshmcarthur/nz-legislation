@@ -1,0 +1,68 @@
+---
+title: "Ross Borough Council Vesting and Empowering Act 1911"
+work: "act/local/1911/27"
+number: "1911 No 27"
+assent: "1911-10-28"
+---
+
+<a id="DLM37630"></a>
+
+# Ross Borough Council Vesting and Empowering Act 1911
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/27-ross-borough-council-vesting-and-empowering-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/27-ross-borough-council-vesting-and-empowering-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/27-ross-borough-council-vesting-and-empowering-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/27/en/1911-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 28 October 1911
+
+An Act to vest certain Crown Land situate in Blocks I and II of the Totara Survey District in the Mayor, Councillors, and Burgesses of the Borough of Ross.
+
+<a id="DLM37634"></a>
+
+## Preamble.
+
+WHEREAS the land described in the Schedule hereunder written is held by the Mayor, Councillors, and Burgesses of the Borough of Ross and by certain other persons under the Land Act, 1908, and the Mining Act, 1908: And whereas the Mayor, Councillors, and Burgesses of the Borough of Ross are desirous of having the whole of the said land, with the exception of the lands hereinafter mentioned, vested in them: And whereas in respect of all titles held under the Mining Act, 1908, it is expedient that the Warden shall continue to exercise jurisdiction as hereinafter set forth: And whereas it is expedient to vest the said land in the said Mayor, Councillors, and Burgesses of the Borough of Ross:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:-
+
+<a id="DLM37637"></a>
+
+#### 1 Short Title.
+
+This Act may be cited as the Ross Borough Council Vesting and Empowering Act, 1911.
+
+<a id="DLM37638"></a>
+
+#### 2 Interpretation.
+
+In this Act “the Corporation” means the Mayor, Councillors, and Burgesses of the Borough of Ross.
+
+<a id="DLM37640"></a>
+
+#### 3 Vesting lands in Mayor, Councillors, and Burgesses of the Borough of Ross.
+
+All that parcel of land (hereinafter called the said parcel of land) described in the Schedule hereunder written is hereby vested in the Corporation as an endowment.
+
+<a id="DLM37641"></a>
+
+#### 4 Saving of Warden's jurisdiction.
+
+Notwithstanding the vesting of the said parcel of land in the Corporation, the Warden for the time being of the Westland Mining District shall continue to have and exercise all the powers conferred upon him by the Mining Act, 1908, and its amendments; and all the provisions of the Mining Act, 1908, and its amendments, shall apply to and may be exercised over the same:
+
+Provided also that the vesting of the said parcel of land as aforesaid shall be subject to all legal rights and mining privileges existing at the commencement of this Act.
+
+<a id="DLM37642"></a>
+
+#### 5 Revenue to belong to District Fund.
+
+All revenue to be derived from the said parcel of land shall be payable into the District Fund of the Ross Borough Council.
+
+<a id="DLM37643"></a>
+
+#### 6 Issue of certificate of title.
+
+The deposit in the office of the District Land Registrar at Hokitika of a plan of the said parcel of land made and certified by a duly authorized surveyor, as required by the Land Transfer Act, 1908, together with a copy of this Act, shall be sufficient authority to the said District Land Registrar for the issue of a certificate of title to the said parcel of land in the name of the Corporation, subject to all exceptions hereinbefore mentioned.
+
+<a id="DLM37644"></a>
+
+## Schedule
+
+All that area of land within the Borough of Ross bounded as follows: Commencing at tube xiv on the south-western boundary of the Ross Borough near the Mikonui Lagoon; thence along the south-western boundary of the said Ross Borough at a bearing of 142° 50', a distance of 2893 links; thence at a bearing of 60° 22', a distance of 5335.5 links; thence at a bearing of 112° 35', a distance of 4758 links: thence at a bearing of 89° 50', a distance of 2262 7 links; thence at a bearing of 60° 58', a distance of 537.2 links; thence at a bearing of 323° 57', a distance of 2694.2 links; thence at a bearing of 54°, a distance of 1100 links; thence at a bearing of 324°, a distance of 4627.5 links; thence at a bearing of 234°, a distance of 1000 links; thence at a bearing of 324°, a distance of 105 links; thence at a bearing of 234°, a distance of 250 links; thence at a bearing of 324°, a distance of 1201.8 links; thence along the south-eastern boundary of Railway Reserve No. 9, a distance of 9420 links; thence at a bearing of 322° 7', a distance of 582 links; thence at a bearing of 232° 58', a distance of 714 links, to the commencing-point: excepting thereout all freehold and leasehold lands owned or held by any person other than the Corporation, and excepting also the railway reserve. Area of endowment, 350 acres 2 roods 12 perches, more or less, inclusive of road reserves.
