@@ -10,9 +10,19 @@ gazetted: "1999-08-12"
 
 # Motor Vehicle Dealers Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/261/en/1999-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/261/en/2003-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Justice.
+**Version as at:** 15 December 2003
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Motor Vehicle Dealers Amendment Regulations 1999: revoked, on 15 December 2003, pursuant to [section 146](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188946) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+
+</details>
 
 PURSUANT to section 148 of the Motor Vehicle Dealers Act 1975, Her Excellency the Administrator of the Government, acting by and with the advice and consent of The Executive Council, makes the following regulations.
 
@@ -207,6 +217,20 @@ That Act—
 - (a) Allows a licensee to conduct new motor vehicle business at *any* place, while continuing to require the licensee to have at least one licensed place of business; and
 - (b) Removes the requirement of *personal* supervision of the conduct of a licensee's new motor vehicle business.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 12 August 1999.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Motor Vehicle Dealers Amendment Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Motor Vehicle Sales Act 2003 (2003 No 12): [section 146](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188946)
