@@ -9,13 +9,21 @@ assent: "1981-10-23"
 
 # Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/116/en/1981-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/116/en/1981-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 October 1981
 
 **Assent:** 23 October 1981
 
-An Act to validate and confirm regulations made under the Petroleum Demand Restraint Act 1981 and to revoke certain regulations continued in force by that Act
+**Commencement:** 23 October 1981
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
+
+An Act to validate and confirm regulations made under the Petroleum Demand Restraint Act 1981 and to revoke certain regulations continued in force by that Act
 
 <a id="DLM53778"></a>
 
@@ -27,86 +35,111 @@ This Act may be cited as the Petroleum Demand Restraint (Regulations Validation 
 
 #### 2 Confirmation
 
-The regulations specified in the First Schedule to this Act are hereby validated and confirmed, subject to the modification made by section 3 of this Act.
+The regulations specified in [Schedule 1](#DLM53785) are hereby validated and confirmed, subject to the modification made by [section 3](#DLM53780).
 
 <a id="DLM53780"></a>
 
 #### 3 Modification of regulations
 
-(1) The Petroleum Demand Restraint (Motor Spirits) Regulations 1981 are hereby modified by inserting, after regulation 4, the following regulation:
+(1) *Amendment(s) incorporated in the regulations*.
 
-> #### “4a General restrictions on retail sale of motor spirits
->
-> (“(1) No person shall sell any motor spirits at retail to any other person, or purchase any motor spirits at retail from any other person, unless—
->
-> - (“(a) At the time of the transaction the motor spirits are deposited—
->   - (“(i) By the seller or by an employee of the seller; or
->   - (“(ii) By the customer under the supervision of the seller or of an employee of the seller—
->
->     directly into the fuel tank of a motor vehicle or ship, being a motor vehicle or ship brought by the customer to the place of business of the seller and present at that place at the time of the deposit; or
->
-> - (“(b) The quantity of motor spirits so sold or purchased does not exceed 5 litres and is delivered—
->   - (“(i) By the seller or by an employee of the seller; or
->   - (“(ii) By the customer under the supervision of the seller or of an employee of the seller.
->
-> (“(2) Every person who contravenes subclause (1) of this regulation commits an offence against these regulations.
->
-> (“(3) This regulation shall not apply—
->
-> - (“(a) In New Zealand, if regulation 4 of these regulations is in force in New Zealand generally; or
-> - (“(b) In any part of New Zealand, if regulation 4 is in force in New Zealand generally or in that part of New Zealand.
->
-> (“(4) This regulation is subject to regulations 8, 13, 14, 17, and 18 of these regulations.”
-
-(2) The regulation 4a inserted into the Petroleum Demand Restraint (Motor Spirits) Regulations 1981 by subsection (1) of this section shall, subject to subclause (3) of that regulation and to section 9(1) of the Petroleum Demand Restraint Act 1981, come into force on a date to be appointed by Order in Council for the commencement of regulation 4a of those regulations.
+(2) The regulation 4A inserted into the Petroleum Demand Restraint (Motor Spirits) Regulations 1981 by subsection (1) shall, subject to subclause (3) of that regulation and to [section 9(1)](12-petroleum-demand-restraint-act-1981.md#DLM44042) of the Petroleum Demand Restraint Act 1981, come into force on a date to be appointed by Order in Council for the commencement of regulation 4A of those regulations.
 
 <a id="DLM53782"></a>
 
 #### 4 Revocations
 
-The regulations specified in the Second Schedule to this Act are hereby revoked.
+The regulations specified in [Schedule 2](#DLM53787) are hereby revoked.
 
 <a id="DLM53783"></a>
 
 #### 5 Consequential amendments
 
-The Petroleum Demand Restraint Act 1981 is hereby consequentially amended—
-
-- (a) By omitting from the definition of the term “petroleum demand restraint regulations” in section 2 the words “; and includes the regulations specified in the Schedule to this Act”:
-- (b) By repealing section 11:
-- (c) By omitting from section 26 the words “Except as provided in section 11 of this Act,”:
-- (d) By repealing the Schedule.
+*Amendment(s) incorporated in the [Act(s)](12-petroleum-demand-restraint-act-1981.md#DLM43598)*.
 
 <a id="DLM53784"></a>
 
 #### 6 Saving
 
-Nothing in this Act affects the power to amend, suspend, or revoke, under the Petroleum Demand Restraint Act 1981, the regulations specified in the First Schedule to this Act (including the regulation inserted by section 3 of this Act).
+Nothing in this Act affects the power to amend, suspend, or revoke, under the [Petroleum Demand Restraint Act 1981](12-petroleum-demand-restraint-act-1981.md#DLM43598), the regulations specified in [Schedule 1](#DLM53785) (including the regulation inserted by [section 3](#DLM53780)).
 
-**SCHEDULES**
+<a id="DLM53785"></a>
 
-<a id="LMS1167816"></a>
+## Schedule 1 Regulations validated and confirmed
 
-## FIRST SCHEDULE Regulations Validated and Confirmed
+[s 2](#DLM53779)
 
-Section 2
+<a id="DLM4059200"></a>
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Petroleum Demand Restraint (Motor Spirits) Regulations 1981 | 1981/235 |
-| The Petroleum Demand Restraint (Motor Spirits) Regulations 1981, Amendment No. 1 | 1981/242 |
+#### Petroleum Demand Restraint (Motor Spirits) Regulations 1981 (SR 1981/235)
 
-<a id="LMS1167817"></a>
+<a id="DLM4059201"></a>
 
-## SECOND SCHEDULE Regulations Revoked
+#### Petroleum Demand Restraint (Motor Spirits) Regulations 1981, Amendment No 1 (SR 1981/242)
 
-Section 4
+<a id="DLM53787"></a>
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979 | 1979/153 |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979, Amendment No. 1 | 1979/229 |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979, Amendment No. 4 | 1980/137 |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979, Amendment No. 5 | 1980/181 |
+## Schedule 2 Regulations revoked
 
-This Act is administered in the Ministry of Energy.
+[s 4](#DLM53782)
+
+<a id="DLM2926900"></a>
+
+#### Economic Stabilisation (Conservation of Petroleum) Regulations (No 3) 1979 (SR 1979/153)
+
+<a id="DLM2926901"></a>
+
+#### Economic Stabilisation (Conservation of Petroleum) Regulations (No 3) 1979, Amendment No 1 (SR 1979/229)
+
+<a id="DLM2926902"></a>
+
+#### Economic Stabilisation (Conservation of Petroleum) Regulations (No 3) 1979, Amendment No 4 (SR 1980/137)
+
+<a id="DLM2926903"></a>
+
+#### Economic Stabilisation (Conservation of Petroleum) Regulations (No 3) 1979, Amendment No 5 (SR 1980/181)
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981. The reprint incorporates all the amendments to the Act as at 24 October 1981, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
