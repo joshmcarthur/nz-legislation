@@ -1,0 +1,41 @@
+---
+title: "Fisheries Amendment Act (No 2) 1990"
+work: "act/public/1990/85"
+number: "1990 No 85"
+assent: "1990-08-01"
+---
+
+<a id="DLM214653"></a>
+
+# Fisheries Amendment Act (No 2) 1990
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/85-fisheries-amendment-act-no-2-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/85-fisheries-amendment-act-no-2-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/85-fisheries-amendment-act-no-2-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/85/en/1990-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 1 August 1990
+
+An Act to amend the Fisheries Act 1983
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
+
+<a id="DLM214658"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the Fisheries Amendment Act (No. 2) 1990, and shall be read together with and deemed part of the Fisheries Act 1983 (hereinafter referred to as the principal Act).
+
+<a id="DLM214659"></a>
+
+#### 2 Special regulations may relate to freshwater fish farming
+
+(1) Section 91(e) of the principal Act (as amended by section 25 of the Fisheries Amendment Act 1986) is hereby further amended by omitting the words“, not exceeding $300 per annum,”.
+
+(2) Until fees for the issue, revocation, renewal, and transfer of licences in respect of the operation of fish farms are in fact prescribed under section 91 of the principal Act, there shall be deemed to be prescribed—
+
+- (a) For the issue, revocation, renewal, or transfer of a licence to process or deal in the produce of a fish farm, a fee of $112.50; and
+- (b) For the issue, revocation, renewal, or transfer of any other licence in respect of the operation of a fish farm, a fee of $225;—
+
+inclusive, in each case, of goods and services tax under the Goods and Services Tax Act 1985.
+
+(3) The notice fixing fish farm licence fees (Notice No. 3171; Ag. 9/2/0/2) made on the 21st day of December 1983, and published in the *Gazette* on the 19th day of January 1984 at page 105, is hereby consequentially revoked.
+
+This Act is administered in the Ministry of Agriculture and Fisheries.
