@@ -9,13 +9,21 @@ assent: "1977-12-21"
 
 # Queen Elizabeth the Second National Trust Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/1977-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 January 2005
 
 **Assent:** 21 December 1977
 
-An Act to commemorate the Silver Jubilee of Her Majesty Queen Elizabeth the Second by establishing a national trust to encourage and promote the provision, protection, and enhancement of open space for the benefit and enjoyment of the people of New Zealand
+**Commencement:** 21 December 1977
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Conservation.
+
+An Act to commemorate the Silver Jubilee of Her Majesty Queen Elizabeth the Second by establishing a national trust to encourage and promote the provision, protection, and enhancement of open space for the benefit and enjoyment of the people of New Zealand
 
 <a id="DLM8805"></a>
 
@@ -29,41 +37,53 @@ This Act may be cited as the Queen Elizabeth the Second National Trust Act 1977.
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the board of directors:
+**board** means the board of directors
 
-“Chairman” means the Chairman of the Board:
+**chairperson** means the chairperson of the board
 
-“Committee” means a committee appointed under section 10 of this Act:
+**committee** means a committee appointed under [section 10](#DLM8876)
 
-“Crown lease” means a lease or licence granted under the Land Act 1948 or under any former Land Act; and “lessee” has a corresponding meaning:
+**covenantor**, in relation to an open space covenant, means the owner or lessee for the time being of the area to which the covenant applies
 
-“Deputy Chairman” means the Deputy Chairman of the Board:
+**Crown lease** means a lease or licence granted under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or under any former Land Act; and **lessee** has a corresponding meaning
 
-“Director” means a director of the Trust appointed under section 4 of this Act:
+**director** means a director of the Trust appointed under [section 4](#DLM8849)
 
-“Maori land” has the same meaning as it has in section 2(1) of the Maori Affairs Act 1953:
+**Maori land** has the same meaning as it has in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
-“Member” means a member of the Trust under section 5 of this Act:
+**member** means a member of the Trust under [section 5](#DLM8852)
 
-“Minister” means the Minister of Lands:
+**Minister** means the Minister of Conservation
 
-“Open space” means any area of land or body of water that serves to preserve or to facilitate the preservation of any landscape of aesthetic, cultural, recreational, scenic, scientific, or social interest or value:
+**open space** means any area of land or body of water that serves to preserve or to facilitate the preservation of any landscape of aesthetic, cultural, recreational, scenic, scientific, or social interest or value
 
-“Owner”, in relation to any private land, includes any person having any interest in that land:
+**owner**, in relation to any private land, includes any person having any interest in that land
 
-“Private land” means any land that is for the time being held in fee simple by any person other than Her Majesty the Queen; and also means Maori land:
+**private land** means any land that is for the time being held in fee simple by any person other than Her Majesty the Queen; and also means Maori land
 
-“Reserve” means a public reserve as defined in section 2(1) of the Reserves and Domains Act 1953:
+**reserve** means a public reserve as defined in [section 2(1)](66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977
 
-“Trust” means the Queen Elizabeth the Second National Trust established by section 3 of this Act:
+**Trust** means the Queen Elizabeth the Second National Trust established by [section 3](#DLM8848)
 
-“Trust Fund” means the National Trust Fund established by section 23 of this Act:
+**Trust Fund** means the National Trust Fund established by [section 23](#DLM9013)
 
-“Trust land” means any land, or interest in land, of the Trust; but does not mean land that is subject to an open space covenant.
+**Trust land** means any land, or interest in land, of the Trust; but does not mean land that is subject to an open space covenant.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **chairperson**: inserted, on 12 June 1991, by [section 2(1)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229582) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 2 **chairman**: repealed, on 12 June 1991, by [section 2(1)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229582) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 2 **covenantor**: inserted, on 12 June 1991, by [section 2(2)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229582) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 2 **deputy chairman**: repealed, on 12 June 1991, by [section 2(3)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229582) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 2 **Maori land**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2 **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2 **reserve**: amended, on 1 April 1978, pursuant to [section 125(1)](66-reserves-act-1977.md#DLM445092) of the Reserves Act 1977 (1977 No 66).
+
+</details>
 
 <a id="DLM8847"></a>
 
-## Part I The Queen Elizabeth the Second National Trust
+## Part 1 The Queen Elizabeth the Second National Trust
 
 <a id="DLM8848"></a>
 
@@ -81,17 +101,31 @@ In this Act, unless the context otherwise requires,—
 
 (1) There shall be a board of the directors of the Trust consisting of the following persons:
 
-- (a) A Chairman, who shall be appointed by the Minister:
-- (b) Two other directors appointed by the Minister:
-- (c) One director appointed by the Minister, after consultation with the New Zealand Maori Council, to represent the Maori people of New Zealand:
-- (d) Two directors appointed by the Minister, after consultation with the Federated Farmers of New Zealand (Incorporated):
-- (e) One director appointed by the Minister, after consultation with the New Zealand Counties Association (Incorporated):
-- (f) One director appointed by the Minister, after consultation with the Municipal Association of New Zealand (Incorporated):
-- (g) Two directors elected by the members of the Trust in accordance with its rules.
+- (a) a chairperson and 3 directors, who shall each be appointed by the Minister in accordance with subsections (2) and (3):
+- (b) 2 directors elected by the members of the Trust in accordance with its rules.
 
-(2) The Board shall have the executive control and management of the affairs of the Trust, and shall exercise and perform the functions, powers, and duties of the Trust in its behalf, and shall be responsible for its effective and efficient administration.
+(2) Subject to subsection (3), the appointments to be made by the Minister under subsection (1)(a) shall be made—
 
-(3) The powers of the Board shall not be affected by any vacancy in its membership.
+- (a) following a public invitation that calls for nominations from interested agencies and organisations; and
+- (b) having due regard to—
+  - (i) environmental and conservation values; and
+  - (ii) the interests of rural land owners; and
+  - (iii) the interests of the Maori community.
+
+(3) Before making any appointment under subsection (1)(a), the Minister—
+
+- (a) shall consult the Minister of Agriculture and Federated Farmers of New Zealand (Incorporated) on the interests referred to in subsection (2)(b)(ii); and
+- (b) shall consult the Minister of Maori Affairs on the interests referred to in subsection (2)(b)(iii).
+
+(4) The board shall have the executive control and management of the affairs of the Trust, and shall exercise and perform the functions, powers, and duties of the Trust in its behalf, and shall be responsible for its effective and efficient administration.
+
+(5) The powers of the board shall not be affected by any vacancy in its membership.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: substituted, on 12 June 1991, by [section 3(1)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229583) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8852"></a>
 
@@ -99,232 +133,268 @@ In this Act, unless the context otherwise requires,—
 
 (1) There shall be the following classes of membership of the Trust:
 
-- (a) Ordinary subscribing members, being persons who subscribe annually to the Trust Fund the subscription for ordinary subscribing members:
-- (b) Junior members, being persons under an age for the time being specified by the Board (not being more than 18 years), who subscribe annually to the Trust Fund the subscription for junior members:
-- (c) Corporate members, being bodies corporate or being other associations or bodies for the time being approved for the purpose by the Board, who subscribe annually to the Trust Fund the corporate subscription:
-- (d) Life members, being persons who have subscribed to the Trust Fund the life subscription:
-- (e) Benefactors, being persons who have given to the Trust money or property of such amount or value as the Board by resolution determines to be sufficient to entitle those persons to be distinguished as benefactors:
-- (f) Such other classes of membership as may be established under subsection (2) of this section.
+- (a) ordinary subscribing members, being persons who subscribe annually to the Trust Fund the subscription for ordinary subscribing members:
+- (b) junior members, being persons under an age for the time being specified by the board (not being more than 18 years), who subscribe annually to the Trust Fund the subscription for junior members:
+- (ba) family members, being 2 or more persons whom the board regards as living at the same address as a family, and who subscribe annually to the Trust Fund the subscription for family membership:
+- (c) corporate members, being bodies corporate or being other associations or bodies for the time being approved for the purpose by the board, who subscribe annually to the Trust Fund the corporate subscription:
+- (d) life members, being persons who have subscribed to the Trust Fund the life subscription:
+- (e) benefactors, being persons who have given to the Trust money or property of such amount or value as the board by resolution determines to be sufficient to entitle those persons to be distinguished as benefactors:
+- (ea) honorary life members, being persons who have given to the Trust such service as the board by resolution determines to be sufficient to entitle those persons to be distinguished as honorary life members:
+- (eb) covenant life members, being owners, lessees, or lessors of land who have executed in favour of the Trust an open space covenant under [section 22](#DLM9005), and whom the board determines by resolution to be entitled to be distinguished as covenant life members:
+- (f) such other classes of membership as may be established under subsection (2).
 
-(2) The Governor-General may from time to time, by Order in Council, establish other classes of membership of the Trust, on such conditions as he may specify in the order.
+(2) The Minister may from time to time, on the recommendation of the board, by notice in the *Gazette*, establish other classes of membership of the Trust on such conditions as may be specified in the notice.
 
-(3) The Board may from time to time, by notice published in the *Gazette*, determine the amount of any subscription payable by members of any class (other than benefactors).
+(3) The board may from time to time, by notice published in the *Gazette*, determine the amount of any subscription payable by members of any class (other than benefactors, honorary life members, and covenant life members).
 
-(4) A notice under subsection (3) of this section may, in the case of the subscriptions payable by corporate members, specify different subscriptions for different categories of corporate members.
+(4) A notice under subsection (3) may, in the case of the subscriptions payable by corporate members, specify different subscriptions for different categories of corporate members.
 
 (5) A person who—
 
-- (a) Pays to the Trust the appropriate subscription for any class of membership, and otherwise meets the requirements of the Board in relation to that class; or
-- (b) Meets the requirements of the Board in relation to benefactors—
+- (a) pays to the Trust the appropriate subscription for any class of membership, and otherwise meets the requirements of the board in relation to that class; or
+- (b) meets the requirements of the board in relation to benefactors, honorary life members, or covenant life members—
 
 shall on doing so become a member of the appropriate class of the Trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(ba): inserted, on 30 March 1987, by section 2(1) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(1)(ea): inserted, on 30 March 1987, by section 2(2) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(1)(eb): inserted, on 30 March 1987, by section 2(2) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(2): substituted, on 30 March 1987, by section 2(3) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(3): amended, on 30 March 1987, by section 2(4) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 5(5)(b): amended, on 30 March 1987, by section 2(5) of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+
+</details>
 
 <a id="DLM8858"></a>
 
 #### 6 Terms of office of directors
 
-(1) The Chairman shall be appointed for a term of 3 years.
+(1) The directors appointed under [section 4(1)(a)](#DLM8849) shall hold office for a term of 3 years or such lesser term as the Minister shall specify in the notice of appointment, and, subject to subsection (4) of this section, may from time to time be reappointed.
 
-(2) On the 31st day of March, in the year 1979 and in every succeeding year, 3 directors (other than the Chairman) shall retire from office.
+(2) The directors elected under [section 4(1)(b)](#DLM8849) shall hold office for a term of 3 years and, subject to subsection (4) of this section and to any rules of the Trust, may from time to time be re-elected.
 
-(3) The directors to retire in any year shall be the 3 who at that date have held office for the longest period since their appointments or (if they have been reappointed) since their last reappointments.
+(3) Subject in the case of any director elected under [section 4(1)(b)](#DLM8849) to any rules of the Trust, every director holding office at the commencement of this section is hereby deemed to have been appointed for a term of 3 years commencing on the date of his appointment or election.
 
-(4) If more than 3 directors have held office for the longest period, the 3 who are to retire shall be determined by lot in such manner as the Board shall decide.
+(4) No person, whether appointed or elected as a director, shall be eligible to be a director for more than 9 years in total, and any director who holds office for 9 years shall be deemed to have resigned his office on the day on which the ninth year of service is completed.
 
-(5) Notwithstanding any other provision in this section, every director (including the Chairman) unless he sooner vacates his office under section 7 of this Act, shall continue in office until his successor comes into office.
+(5) For the purposes of subsection (4), any time spent as a director before the commencement of this section shall be counted in calculating the total period for which any director has held office.
 
-(6) Any director (including the Chairman) may from time to time be reappointed.
+(6) Unless he sooner dies or vacates his office under [section 7](#DLM8863), every director shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed has expired or his eligibility to remain a director has ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: substituted, on 12 December 1983, by section 2 of the Queen Elizabeth the Second National Trust Amendment Act 1983 (1983 No 90).
+- Section 6(1): amended, on 12 June 1991, by [section 4(a)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229584) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 6(2): amended, on 12 June 1991, by [section 4(b)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229584) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 6(3): amended, on 12 June 1991, by [section 4(c)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229584) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8863"></a>
 
 #### 7 Extraordinary vacancies
 
-(1) A director may at any time resign his office by delivering a notice in writing to that effect to the Board.
+(1) A director may at any time resign his office by delivering a notice in writing to that effect to the board.
 
-(2) A director may at any time be removed from office by the Governor-General for disability, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+(2) A director may at any time be removed from office by the Governor-General for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 (3) Where a director dies, resigns, or is removed from office, the vacancy occurring shall be called an extraordinary vacancy.
 
-(4) On the occurrence of an extraordinary vacancy, the Board shall forthwith notify the person or body by whom the director vacating office was appointed or elected of the vacancy.
+(4) On the occurrence of an extraordinary vacancy, the board shall forthwith notify the person or body by whom the director vacating office was appointed or elected of the vacancy.
 
 (5) An extraordinary vacancy shall be filled in the same manner as the appointment or election of the director vacating office.
 
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
 <a id="DLM8865"></a>
 
-#### 8 Deputy Chairman
+#### 8 Deputy chairman
 
-(1) At the first meeting of the Board, and thereafter at the first meeting of the Board held after the 31st day of March in each year, and also at the first meeting of the Board held after any occurrence of a vacancy in the office of the Deputy Chairman, the Board shall elect a director to be the Deputy Chairman. Any person so elected shall hold office, while he continues to be a director, until an appointment of his successor is made in accordance with this section.
+<details><summary>Amendment history</summary>
 
-(2) A director may from time to time be reappointed as the Deputy Chairman.
+- Section 8: repealed, on 12 June 1991, by [section 5](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229585) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
 
-(3) Subject to the provisions of this Act, the Deputy Chairman shall have all the functions, powers, and duties of the Chairman during the absence or incapacity of the Chairman or while there is a vacancy in the office of Chairman.
+</details>
 
-(4) No act done by the Deputy Chairman acting as Chairman, and no act done by the Board while the Deputy Chairman is acting as Chairman, shall in any proceedings be questioned on the ground that the occasion for his so acting had not arisen or had ceased.
+*\[Repealed\]*
 
 <a id="DLM8867"></a>
 
-#### 9 Meetings of Board
+#### 9 Meetings of board
 
-(1) The first meeting of the Board shall be held at a time and place to be determined by the Minister.
+(1) The first meeting of the board shall be held at a time and place to be determined by the Minister.
 
-(2) Subsequent meetings of the Board shall be held at such times and places as it determines.
+(2) Subsequent meetings of the board shall be held at such times and places as it determines.
 
-(3) Notwithstanding subsection (2) of this section, the Chairman may at any time and shall, whenever required in writing to do so by any 3 directors, call a special meeting of the Board.
+(3) Notwithstanding subsection (2), the chairperson may at any time and shall, whenever required in writing to do so by any 3 directors, call a special meeting of the board.
 
-(4) The Executive Officer of the Trust shall give to every director, and to the persons specified in paragraphs (a) to (f) of subsection (5) of this section, not less than 7 days’ notice in writing of every meeting of the Board and of the business to be transacted at the meeting, but an inadvertent failure to comply with this subsection shall not invalidate the proceedings of the meeting.
+(4) The chief executive officer of the Trust shall give to every director, and to the Director-General of Conservation, not less than 7 days' notice in writing of every meeting of the board and of the business to be transacted at the meeting, but an inadvertent failure to comply with this subsection shall not invalidate the proceedings of the meeting.
 
-(5) Any of the following officers, namely—
+(5) The Director-General of Conservation or a senior officer of the Department of Conservation authorised by the Director-General to represent him or her for the purpose may attend any meeting of the board and speak on any question before the meeting, but may not vote on any question before the meeting.
 
-- (a) The Director-General of Lands;
-- (b) The Director-General of Forests;
-- (c) The Commissioner for the Environment;
-- (d) The Secretary for Internal Affairs;
-- (e) The Secretary for Maori Affairs; and
-- (f) The Commissioner of Works—
+(6) No business may be transacted at a special meeting of the board unless it is specified in the notice required under subsection (4) or all the directors for the time being in New Zealand agree to its transaction at that meeting.
 
-or a senior officer of his department authorised by him to represent him for the purpose, may attend any meeting of the Board and speak on any question before the meeting, but may not vote on any question before the meeting.
+(7) At every meeting of the board, 4 directors shall be a quorum.
 
-(6) No business may be transacted at a special meeting of the Board unless it is specified in the notice required under subsection (4) of this section or all the directors for the time being in New Zealand agree to its transaction at that meeting.
+(8) The chairperson shall preside at every meeting of the board.
 
-(7) At every meeting of the Board, 5 directors shall be a quorum.
+(9) Where for any reason the chairperson is unable to preside at any meeting of the board, the directors present shall elect one of their number to preside at that meeting.
 
-(8) The Chairman shall preside at every meeting of the Board.
-
-(9) Where for any reason the Chairman is unable to preside at any meeting of the Board—
-
-- (a) The Deputy Chairman shall preside if he is able to do so; and
-- (b) If the Deputy Chairman is unable to preside, the directors present shall elect one of their number to preside.
-
-(10) Every question before a meeting of the Board shall be decided by a majority of the votes of the directors present at the meeting.
+(10) Every question before a meeting of the board shall be decided by a majority of the votes of the directors present at the meeting.
 
 (11) On every question before a meeting, the person presiding shall have a deliberative vote, and in the case of an equality of votes he shall also have a casting vote.
 
-(12) A resolution signed or assented to by letter or telegram by every director for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the Board.
+(12) A resolution signed or assented to by letter or telegram by every director for the time being in New Zealand shall have the same effect as a resolution duly passed at a meeting of the board.
 
-(13) Subject to the other provisions of this Act, the Board may regulate its own procedure as it thinks fit.
+(13) Subject to the other provisions of this Act, the board may regulate its own procedure as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): amended, on 12 June 1991, by [section 6(1)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229586) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(4): amended, on 22 October 2003, by [section 3](../2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md#DLM218812) of the Queen Elizabeth the Second National Trust Amendment Act 2003 (2003 No 96).
+- Section 9(4): amended, on 12 June 1991, by [section 6(2)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229586) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(5): substituted, on 12 June 1991, by [section 6(3)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229586) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(7): amended, on 12 June 1991, by [section 6(4)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229586) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(8): amended, on 12 June 1991, by [section 6(5)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229586) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 9(9): substituted, on 12 June 1991, by [section 6(6)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229586) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8876"></a>
 
-#### 10 Committees
+#### 10 Special committees
 
-(1) There shall be an executive committee of the Board, consisting of—
+The board may from time to time appoint special committees (including advisory and technical committees) for particular purposes, and such committees may consist of persons who are not directors or members of the Trust.
 
-- (a) The Chairman;
-- (b) The 2 directors specified in section 4(1)(d) of this Act; and
-- (c) Not less than 2 other directors who shall from time to time be elected by the Board to be members of the executive committee.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the other provisions of this Act, and to any general or special directions given to it by the Board, the executive committee shall be responsible to the Board for the administration of Trust land and the negotiation of open space covenants on behalf of the Trust, and shall have such other powers as may from time to time be conferred on it by the Board under section 11 of this Act.
+- Section 10: substituted, on 12 June 1991, by [section 7](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229587) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
 
-(3) The Board may from time to time appoint special committees (including advisory and technical committees) for particular purposes, consisting of any persons whether or not they are directors or members of the Trust.
+</details>
 
 <a id="DLM8879"></a>
 
 #### 11 Delegation of powers
 
-(1) The Board may from time to time, in respect of any particular matter or class of matters, or in respect of any particular area within New Zealand, in writing delegate to—
+(1) The board may from time to time, in respect of any particular matter or class of matters, or in respect of any particular area within New Zealand, in writing delegate to—
 
-- (a) Any director or member or committee, or any other officer of the Trust; or
-- (b) The holder for the time being of any specified office or class of office of the Trust; or
-- (c) Any officer of a Government department or of a local authority—
+- (a) any director or member or committee, or any other officer of the Trust; or
+- (b) the holder for the time being of any specified office or class of office of the Trust; or
+- (c) any officer of a government department or of a local authority—
 
-any of the powers of the Board under this Act except this power of delegation.
+any of the powers of the board under this Act except this power of delegation.
 
-(2) Subject to any general or special directions given to him or to it by the Board, the person or committee to whom any powers are so delegated may exercise those powers in the same manner and with the same effect as if they had been conferred on him or it directly by this Act and not by delegation.
+(2) Subject to any general or special directions given to him or to it by the board, the person or committee to whom any powers are so delegated may exercise those powers in the same manner and with the same effect as if they had been conferred on him or it directly by this Act and not by delegation.
 
 (3) Every person or committee purporting to act pursuant to a delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
-(4) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Board.
+(4) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the board.
 
 <a id="DLM8880"></a>
 
 #### 12 Protection of directors, members, and committees
 
-No director, or member of the Trust, or member of any committee, shall be personally liable for any act or omission of the Trust, or of the Board, or of any such committee, or of any director, or officer or member of the Trust, if the act or omission is made in good faith in the course of operations of the Trust, or of the Board, or of the committee.
+No director, or member of the Trust, or member of any committee, shall be personally liable for any act or omission of the Trust, or of the board, or of any such committee, or of any director, or officer or member of the Trust, if the act or omission is made in good faith in the course of operations of the Trust, or of the board, or of the committee.
 
 <a id="DLM8881"></a>
 
 #### 13 Remuneration of directors and committees
 
-(1) The Board and every committee are hereby declared to be statutory Boards within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The board and every committee are hereby declared to be statutory boards within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 (2) There may, if the Minister so directs, be paid out of the Trust Fund to—
 
-- (a) The Chairman;
-- (b) The Deputy Chairman;
-- (c) The directors; and
-- (d) The members of the committees (not being employees of the Trust)—
+- (a) the chairperson; and
+- (b) *\[Repealed\]*
+- (c) the directors; and
+- (d) the members of the committees (not being employees of the Trust)—
 
-remuneration by way of fees and salary in accordance with the Fees and Travelling Allowances Act 1951.
+remuneration by way of fees and salary in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(3) There shall be paid out of the Trust Fund to every person specified in any of paragraphs (a) to (d) of subsection (2) of this section travelling allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951 in respect of time spent by him travelling in the service of the Trust.
+(3) There shall be paid out of the Trust Fund to every person specified in any of paragraphs (a) to (d) of subsection (2) travelling allowances and travelling expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) in respect of time spent by him travelling in the service of the Trust.
 
-(4) The Fees and Travelling Allowances Act 1951 shall apply accordingly.
+(4) The [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) shall apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2)(a): substituted, on 12 June 1991, by [section 8](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229588) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 13(2)(b): repealed, on 12 June 1991, by [section 8](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229588) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8884"></a>
 
 #### 14 Disclosure of interests
 
-(1) The Board shall be a local authority within the meaning of section 2(1) of the Local Authorities (Members’ Interests) Act 1968, and the directors shall be deemed to be the members of the Board for the purposes of that Act.
+(1) The board shall be a local authority within the meaning of [section 2(1)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390008) of the Local Authorities (Members' Interests) Act 1968, and the directors shall be deemed to be the members of the board for the purposes of that Act.
 
-(2) The First Schedule to the Local Authorities (Members’ Interests) Act 1968 is accordingly amended by inserting in Part II, in its appropriate alphabetical order, the following item:
-
-> “The board of directors of the Queen Elizabeth the Second National Trust
->
-> 1977, No. 102—The Queen Elizabeth the Second National Trust Act 1977.”
+(2) *Amendment(s) incorporated in the [Act(s)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390061)*.
 
 <a id="DLM8886"></a>
 
 #### 15 Contracts of Trust
 
-(1) The Trust is hereby declared to be a public body for the purposes of the Public Bodies Contracts Act 1959.
+(1) The Trust is hereby declared to be a public body for the purposes of the [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218).
 
-(2) The First Schedule to the Public Bodies Contracts Act 1959 is accordingly amended by inserting in Part II, in its appropriate alphabetical order, the following item:
-
-> “The Queen Elizabeth the Second National Trust
->
-> 1977, No. 102—The Queen Elizabeth the Second National Trust Act 1977.”
+(2) *Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324235)*.
 
 <a id="DLM8888"></a>
 
 #### 16 Rules of Trust
 
-(1) The Board may from time to time make rules of the Trust, not inconsistent with this Act, for all or any of the following purposes:
+(1) The board may from time to time make rules of the Trust, not inconsistent with this Act, for all or any of the following purposes:
 
-- (a) Regulating the proceedings of the Board and of committees:
-- (b) Providing for the custody of the property of the Trust, and the custody and use of the common seal of the Trust:
-- (c) Regulating the terms and conditions of employment of persons under section 18(4) of this Act:
-- (d) Prescribing the conditions on which the Trust will make grants under this Act, and the manner in which applications for grants shall be made:
-- (e) Regulating the manner in which the Trust Fund shall be dealt with:
-- (f) Subject to subsections (4) and (5) of this section, prescribing the method of election of the directors specified in section 4(1)(g) of this Act, and the form and manner of keeping an electoral roll of members for that purpose, and providing for matters incidental thereto:
-- (g) Providing for such other matters as may be necessary or expedient for the carrying out of the functions of the Trust.
+- (a) regulating the proceedings of the board and of committees:
+- (b) providing for the custody of the property of the Trust, and the custody and use of the common seal of the Trust:
+- (c) regulating the terms and conditions of employment of persons under [section 18(6)](#DLM8895):
+- (d) prescribing the conditions on which the Trust will make grants under this Act, and the manner in which applications for grants shall be made:
+- (e) regulating the manner in which the Trust Fund shall be dealt with:
+- (f) subject to subsections (4) and (5), prescribing the method of election of the directors specified in [section 4(1)(b)](#DLM8849), and the form and manner of keeping an electoral roll of members for that purpose, and providing for matters incidental thereto:
+- (g) providing for such other matters as may be necessary or expedient for the carrying out of the functions of the Trust.
 
-(2) Rules made for any purpose specified in subsection (1)(f) of this section may limit the right of junior members to vote in any election.
+(2) Rules made for any purpose specified in subsection (1)(f) may limit the right of junior members, or of family members who are under the age for the time being specified by the board in respect of junior membership, to vote in any election.
 
 (3) Notice in writing of every proposed resolution to make rules under this section or for the amendment or revocation of any rule so made, (including a copy of the proposed rules, amendment, or revocation) shall be given to every director for the time being in New Zealand, not less than 21 days before the meeting at which the proposal is to be moved, but an inadvertent failure to comply with this subsection shall not invalidate the making, amendment, or revocation of any rule at that meeting.
 
-(4) Notwithstanding that subsection (1) of this section confers a discretionary power on the Board to make rules, the following provisions shall apply in respect of the election of the directors specified in section 4(1)(g) of this Act:
+(4) Notwithstanding that subsection (1) confers a discretionary power on the board to make rules, the following provisions shall apply in respect of the election of the directors specified in [section 4(1)(b)](#DLM8849):
 
-- (a) The Board may not make rules under this section for the election of such directors before the expiration of the period of 1 year following the commencement of this Act, but shall make such rules as soon as practicable after the expiration of that period:
-- (b) No rules made for the election of such directors shall come into force unless they have been approved by the Minister.
+- (a) the board may not make rules under this section for the election of such directors before the expiration of the period of 1 year following the commencement of this Act, but shall make such rules as soon as practicable after the expiration of that period:
+- (b) no rules made for the election of such directors shall come into force unless they have been approved by the Minister.
 
-(5) No person shall be capable of being elected as a director specified in section 4(1)(g) of this Act unless he is—
+(5) No person shall be capable of being elected as a director specified in [section 4(1)(b)](#DLM8849) unless he is—
 
-- (a) A member of the Trust; or
-- (b) An officer of a corporate member of the Trust.
+- (a) a member of the Trust; or
+- (b) an officer of a corporate member of the Trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(c): amended, on 12 June 1991, by [section 9(a)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229589) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 16(1)(f): amended, on 12 June 1991, by [section 9(b)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229589) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 16(2): amended, on 30 March 1987, by section 3 of the Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51).
+- Section 16(4): amended, on 12 June 1991, by [section 9(b)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229589) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 16(5): amended, on 12 June 1991, by [section 9(b)](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229589) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8893"></a>
 
 #### 17 Bylaws
 
-(1) The Board may from time to time make bylaws, not inconsistent with this Act or with any other enactment, for all or any of the following purposes:
+(1) The board may from time to time make bylaws, not inconsistent with this Act or with any other enactment, for all or any of the following purposes:
 
-- (a) Providing for the protection, preservation, management, and use of Trust land:
-- (b) Controlling, restricting, or prohibiting the entry of animals, or specified classes of animals, on Trust land:
-- (c) Controlling, restricting, or prohibiting the admission of persons to Trust land, and prescribing charges that shall be payable to the Trust for such admission:
-- (d) Controlling, restricting, or prohibiting the entry of vehicles, vessels, and aircraft on Trust land:
-- (e) Regulating the conduct of persons on Trust land:
-- (f) Providing that any breach of a bylaw shall be an offence, and imposing fines not exceeding $200 for such offences:
-- (g) Generally regulating the use of Trust land, and providing for the preservation of order and the prevention of fires and nuisances on Trust land, and the safety of persons using Trust land.
+- (a) providing for the protection, preservation, management, and use of Trust land:
+- (b) controlling, restricting, or prohibiting the entry of animals, or specified classes of animals, on Trust land:
+- (c) controlling, restricting, or prohibiting the admission of persons to Trust land, and prescribing charges that shall be payable to the Trust for such admission:
+- (d) controlling, restricting, or prohibiting the entry of vehicles, vessels, and aircraft on Trust land:
+- (e) regulating the conduct of persons on Trust land:
+- (f) providing that any breach of a bylaw shall be an offence, and imposing fines not exceeding $2,000 for such offences:
+- (g) generally regulating the use of Trust land, and providing for the preservation of order and the prevention of fires and nuisances on Trust land, and the safety of persons using Trust land.
 
 (2) No bylaw may be made under this section in derogation of the rights of any person having any legal or equitable interest in any Trust land to which the bylaw relates.
 
@@ -334,34 +404,74 @@ remuneration by way of fees and salary in accordance with the Fees and Travellin
 
 (5) No bylaws made under this section shall come into effect unless—
 
-- (a) They have been approved by the Minister; and
-- (b) The bylaws, as approved by the Minister, have been published by the Board in the *Gazette*.
+- (a) they have been approved by the Minister; and
+- (b) the bylaws, as approved by the Minister, have been published by the board in the *Gazette*.
 
 (6) All bylaws made under this section shall, after they have been approved by the Minister, be notified by an advertisement as to their nature in at least 2 newspapers circulating in every locality in which any Trust land to which they relate is situated.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(f): amended, on 12 June 1991, by [section 10](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229590) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8895"></a>
 
 #### 18 Appointment of employees
 
-(1) There shall from time to time be appointed, under the State Services Act 1962, an Executive Officer and such other officers and employees of the Trust as may be necessary for the administration of its affairs.
+(1) The board shall from time to time appoint—
 
-(2) The Executive Officer shall be the chief administrative officer of the Trust and, subject to the other provisions of this Act, shall be responsible to the Board for the efficient and economical administration of the affairs of the Trust.
+- (a) a chief executive officer, who shall have such designation as the board may from time to time determine; and
+- (b) such other officers and employees of the Trust as may be necessary for the administration of its affairs.
 
-(3) Any office held by a person appointed under subsection (1) of this section may be held either separately or in conjunction with any other office in the Public Service.
+(2) The chief executive officer shall be the chief administrative officer of the Trust and, subject to the other provisions of this Act, shall be responsible to the board for the efficient and economical administration of the affairs of the Trust.
 
-(4) Subject to the rules of the Trust, the Board may from time to time enter into contracts with persons, on such terms and conditions as it thinks fit, to provide such services or perform such work for the Trust as the Board may require.
+(3) Any office held by any person appointed under subsection (1) may be held in conjunction with any office held in the Public Service.
 
-(5) Subject to the rules of the Trust, there shall be paid to every person engaged on contract under subsection (4) of this section such remuneration as the Board may determine.
+(4) Any person appointed under subsection (1)(a) shall be employed on such terms and conditions of employment as the board from time to time determines in agreement with the State Services Commission.
+
+(5) The persons appointed under subsection (1)(b) shall be employed on such terms and conditions of employment as the board from time to time determines after consultation with the State Services Commission.
+
+(6) Subject to the rules of the Trust, the board may from time to time enter into contracts with persons, on such terms and conditions as it thinks fit, to provide such services or perform such work for the Trust as the board may require.
+
+(7) Subject to the rules of the Trust, the persons engaged on contract under subsection (6) shall be paid such remuneration as the board may determine.
+
+(8) Except as otherwise provided in this Act, nothing in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) shall apply in relation to any officer or employee of the board, or to any person engaged on contract under subsection (6).
+
+<details><summary>Amendment history</summary>
+
+- Section 18: substituted, on 12 June 1991, by [section 11](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229591) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
+
+<a id="DLM8897"></a>
+
+#### 18A Employment principles
+
+The board shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if the board were the chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 12 June 1991, by [section 11](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229591) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
 
 <a id="DLM8899"></a>
 
 #### 19 Status of directors, members, committees, and persons engaged on contract
 
-No person, by reason only of his being a director, or a member of the Trust, or a member of a committee, or a person engaged on contract under section 18(4) of this Act, shall be deemed to be employed in the State services for the purpose of the State Services Act 1962, or in the Government service for the purpose of the Government Superannuation Fund Act 1956.
+No person, by reason only of his being a director, or a member of the Trust, or a member of a committee, or a person engaged on contract under [section 18(6)](#DLM8895), shall be deemed to be employed in the State services for the purpose of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or in the Government service for the purpose of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 12 June 1991, by [section 12](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229592) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 19: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+
+</details>
 
 <a id="DLM9002"></a>
 
-## Part II Functions and Powers of Trust
+## Part 2 Functions and powers of Trust
 
 <a id="DLM9003"></a>
 
@@ -369,18 +479,18 @@ No person, by reason only of his being a director, or a member of the Trust, or 
 
 (1) The general functions of the Trust shall be to encourage and promote, for the benefit and enjoyment of the present and future generations of the people of New Zealand, the provision, protection, preservation, and enhancement of open space.
 
-(2) In particular, but without limiting the general functions described in subsection (1) of this section, the Trust shall—
+(2) In particular, but without limiting the general functions described in subsection (1), the Trust shall—
 
-- (a) Advise the Minister on the provision, protection, preservation, enhancement, and use of open space;
-- (b) Formulate, investigate, and appraise policies and specific proposals for the provision, protection, preservation, restoration, enhancement, and use of open space;
-- (c) Undertake on its own account a continuing review of the adequacy and accessibility of all forms of open space;
-- (d) Undertake the identification and classification of potential reserves and recreation areas as being of national, regional, local, or special significance;
-- (e) Make recommendations as to the matters specified in paragraphs (b) to (d) of this subsection to appropriate Ministers, Government departments, and other persons and bodies, including recommendations to appropriate Ministers as to areas of special significance that should be given special protection and the methods of such protection;
-- (f) Undertake, and encourage and promote the undertaking by other interested persons and bodies, of research and studies into matters relating to open space;
-- (g) Disseminate knowledge and information and give advice, relating to open space, to all interested persons and bodies, and encourage and promote such activities by other interested persons and bodies;
-- (h) Encourage and promote the co-ordination of the activities of all interested Government departments, persons, and bodies in matters relating to open space;
-- (i) Negotiate the execution of open space covenants and the acquisition in its own name of any open space; and
-- (j) Distribute from the Trust Fund such grants as it thinks fit to encourage, promote, and assist the undertaking by suitable persons and bodies of any research, studies, or other activities relating to open space, and the acquisition or establishment of any open space.
+- (a) advise the Minister on the provision, protection, preservation, enhancement, and use of open space;
+- (b) formulate, investigate, and appraise policies and specific proposals for the provision, protection, preservation, restoration, enhancement, and use of open space;
+- (c) undertake on its own account a continuing review of the adequacy and accessibility of all forms of open space;
+- (d) undertake the identification and classification of potential reserves and recreation areas as being of national, regional, local, or special significance;
+- (e) make recommendations as to the matters specified in paragraphs (b) to (d) to appropriate Ministers, government departments, and other persons and bodies, including recommendations to appropriate Ministers as to areas of special significance that should be given special protection and the methods of such protection;
+- (f) undertake, and encourage and promote the undertaking by other interested persons and bodies, of research and studies into matters relating to open space;
+- (g) disseminate knowledge and information and give advice, relating to open space, to all interested persons and bodies, and encourage and promote such activities by other interested persons and bodies;
+- (h) encourage and promote the co-ordination of the activities of all interested government departments, persons, and bodies in matters relating to open space;
+- (i) negotiate the execution of open space covenants and the acquisition in its own name of any open space; and
+- (j) distribute from the Trust Fund such grants as it thinks fit to encourage, promote, and assist the undertaking by suitable persons and bodies of any research, studies, or other activities relating to open space, and the acquisition or establishment of any open space.
 
 <a id="DLM9004"></a>
 
@@ -388,42 +498,81 @@ No person, by reason only of his being a director, or a member of the Trust, or 
 
 (1) The Trust shall have all the powers that are reasonably necessary or expedient to enable it to carry out its functions under this Act.
 
-(2) In particular, but without limiting the generality of its powers under subsection (1) of this section, the Trust may from time to time do all or any of the following things:
+(2) In particular, but without limiting the generality of its powers under subsection (1), the Trust may from time to time do all or any of the following things:
 
-- (a) Acquire by purchase, lease, exchange, bailment, gift, or otherwise, any interest in land or any other form of property:
-- (b) Dispose of any of its property by sale, lease, exchange, or bailment:
-- (c) Engage any person or body to undertake the management, alteration, development, improvement, repair, or maintenance of any of its property;
-- (d) Impose charges, by resolution or by bylaws, for admission to any Trust land to which it has power to control admission:
-- (e) Pay wholly or partly the rates for any owner of land who has executed an open space covenant in favour of the Trust or has allowed the Trust the use of his land:
-- (f) Publish reports, recommendations, and other information relating to any functions of the Trust.
+- (a) acquire by purchase, lease, exchange, bailment, gift, or otherwise, any interest in land or any other form of property:
+- (b) dispose of any of its property by sale, lease, exchange, or bailment:
+- (c) engage any person or body to undertake the management, alteration, development, improvement, repair, or maintenance of any of its property:
+- (d) impose charges, by resolution or by bylaws, for admission to any Trust land to which it has power to control admission:
+- (e) pay wholly or partly the rates for any owner of land who has executed an open space covenant in favour of the Trust or has allowed the Trust the use of his land:
+- (f) publish reports, recommendations, and other information relating to any functions of the Trust.
 
-(3) Notwithstanding paragraph (b) of subsection (2) of this section, where any land has been transferred to the Trust by way of gift, the Board shall not dispose of that land by way of sale or exchange unless it has first offered the land, on such terms and conditions as the Board thinks fit, to the donor or (in the case of a gift of Maori land) to the descendants of the donor.
+(3) Notwithstanding paragraph (b) of subsection (2), where any land has been transferred to the Trust by way of gift, the board shall not dispose of that land by way of sale or exchange unless it has first offered the land, on such terms and conditions as the board thinks fit, to the donor or (in the case of a gift of Maori land) to the descendants of the donor.
 
-(4) For the purposes of subsection (3) of this section, the descendants of a donor of Maori land shall be determined by order of the Maori Land Court.
+(4) For the purposes of subsection (3), the descendants of a donor of Maori land shall be determined by order of the Maori Land Court.
 
 <a id="DLM9005"></a>
 
 #### 22 Open space covenants
 
-(1) Where the Board is satisfied that any private land, or land held under Crown lease, ought to be established or maintained as open space, and that such purpose can be achieved without the Trust acquiring the ownership of the land or, as the case may be, the lessee’s interest in the land, the Board may treat and agree with the owner or lessee of the land for the execution by the owner or lessee in favour of the Trust of an open space covenant on such terms and conditions as the Board and the owner or lessee may agree.
+(1) Where the board is satisfied that any private land, or land held under Crown lease, ought to be established or maintained as open space, and that such purpose can be achieved without the Trust acquiring the ownership of the land or, as the case may be, the lessee's interest in the land, the board may treat and agree with the owner or lessee of the land for the execution by the owner or lessee in favour of the Trust of an open space covenant on such terms and conditions as the board and the owner or lessee may agree.
 
-(2) In the case of any private land, where the person with whom the Board is treating is an owner by virtue of being a lessee of the land, the consent of the lessor (and, if the land is Maori land, of the Registrar of the Maori Land Court) shall be required to the execution of the covenant, and any such consent may be given subject to the inclusion in the open space covenant of any conditions that the person giving his consent thinks necessary.
+(2) In the case of any private land, where the person with whom the board is treating is an owner by virtue of being a lessee of the land, the consent of the lessor (and, if the land is Maori land, of the Registrar of the Maori Land Court) shall be required to the execution of the covenant, and any such consent may be given subject to the inclusion in the open space covenant of any conditions that the person giving his consent thinks necessary.
 
-(3) In the case of a Crown lease, the consent of the Land Settlement Board shall be required to the execution of the covenant, and that Board may give its consent subject to the inclusion in the open space covenant of any conditions that it thinks necessary, and may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears to that Board to be fair and equitable to do so.
+(3) In the case of a Crown lease, the consent of the person or authority charged with the administration of the land shall be required to the execution of the covenant; and that person or authority may consent subject to the inclusion of any conditions in the open space covenant, and may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears fair and equitable to do so.
 
 (4) The effect of an open space covenant shall be to require the land to which it applies to be maintained as open space in accordance with the terms of the covenant and, subject always to those terms, in accordance with the other provisions of this Act relating to land to which open space covenants apply.
 
 (5) An open space covenant may be executed to have effect in perpetuity or for a specified term, according to the nature of the interest in land to which it applies and the terms and conditions of the agreement between the Trust and the owner.
 
-(6) Notwithstanding any rule of law or equity to the contrary, every open space covenant shall run with and bind the land that is subject to the burden of the covenant, and shall be deemed to be an interest in the land for the purposes of the Land Transfer Act 1952.
+(6) Notwithstanding any rule of law or equity to the contrary, every open space covenant shall run with and bind the land that is subject to the burden of the covenant, and shall be deemed to be an interest in the land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-(7) The District Land Registrar for the land registration district in which the land is situated shall on the application of the Board enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification of the covenant.
+(7) The District Land Registrar for the land registration district in which the land is situated shall on the application of the board enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification of the covenant.
 
-(8) Where the burden of the covenant applies to land comprising part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with section 167 of the Land Transfer Act 1952.
+(8) Where the burden of the covenant applies to land comprising part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or, in lieu of such a plan, the District Land Registrar may accept a document incorporating the covenant, so long as the document is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the covenant is adequately described and properly defined—
+
+- (a) for the nature of the covenant; and
+- (b) in relation to existing surveys made in accordance with regulations for the time being in force for the purpose; and
+- (c) in accordance with standards agreed from time to time by the board and either the Surveyor-General or the Chief Surveyor, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): substituted, on 12 June 1991, by [section 13](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229593) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 22(8): substituted, on 13 March 1996, by section 2 of the Queen Elizabeth the Second National Trust Amendment Act 1996 (1996 No 5).
+
+</details>
+
+<a id="DLM9009"></a>
+
+#### 22A Variation of open space covenants
+
+(1) Subject to subsections (2) and (3), the board and the covenantor may, by a memorandum of variation executed by them both,—
+
+- (a) make to any of the terms and conditions of an open space covenant executed under [section 22](#DLM9005) any variation that is not contrary to the purposes and objectives of the covenant; and
+- (b) correct any error of description in the covenant (whether with respect to the boundaries of an area of land or otherwise).
+
+(2) Notwithstanding [section 9(10)](#DLM8867), the board shall not enter into any memorandum of variation under this section unless all of the members of the board agree to the proposed variation.
+
+(3) Any consent required by [section 22](#DLM9005) to the execution of an open space covenant shall also be required in the case of any variation of that covenant under this section.
+
+(4) On application by the board, the District Land Registrar for the land registration district concerned shall enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification of a memorandum of variation executed under this section.
+
+(5) Where the variation of a covenant alters the area of the land to which the covenant relates and that land comprises part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or, in lieu of such a plan the District Land Registrar may accept a document incorporating the variation, so long as the document is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the variation is adequately described and properly defined—
+
+- (a) for the nature of the covenant; and
+- (b) in relation to existing surveys made in accordance with regulations for the time being in force for the purpose; and
+- (c) in accordance with standards agreed from time to time by the board and either the Surveyor-General or the Chief Surveyor, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 12 June 1991, by [section 14](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229594) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 22A(5): substituted, on 13 March 1996, by section 3 of the Queen Elizabeth the Second National Trust Amendment Act 1996 (1996 No 5).
+
+</details>
 
 <a id="DLM9012"></a>
 
-## Part III Financial Provisions
+## Part 3 Financial provisions
 
 <a id="DLM9013"></a>
 
@@ -433,45 +582,51 @@ No person, by reason only of his being a director, or a member of the Trust, or 
 
 (2) The capital of the Trust Fund shall consist of the following money:
 
-- (a) All money received by the Trust out of money appropriated by Parliament as capital grants for the purposes of the Trust:
-- (b) All money lawfully contributed, donated, or bequeathed to the Trust except—
-  - (i) The income arising from any shares, debentures, or other similar securities that are held on behalf of the Trust and are the subject of a gift to the Trust; and
-  - (ii) Any money paid to the Trust in the form of an annuity or with an express direction by the donor that it is to be applied as income:
-- (c) All money derived from the sale of any Trust land:
-- (d) All income transferred to capital under subsection (4) of this section.
+- (a) all money received by the Trust out of money appropriated by Parliament as capital grants for the purposes of the Trust:
+- (b) all money lawfully contributed, donated, or bequeathed to the Trust except—
+  - (i) the income arising from any shares, debentures, or other similar securities that are held on behalf of the Trust and are the subject of a gift to the Trust; and
+  - (ii) any money paid to the Trust in the form of an annuity or with an express direction by the donor that it is to be applied as income:
+- (c) all money derived from the sale of any Trust land:
+- (d) all income transferred to capital under subsection (4).
 
 (3) The income of the Trust Fund shall consist of:
 
-- (a) All money received by the Trust out of money appropriated by Parliament as income grants for the purposes of the Trust:
-- (b) All income derived from the investment of money by or on behalf of the Trust under this Act:
-- (c) All income derived from the administration of property held by or on behalf of the Trust:
-- (d) All money derived from the leasing of land or resulting from any agreement entered into by the Trust under this Act:
-- (e) All money derived from subscriptions by members of the Trust:
-- (f) All other money not forming part of the capital of the Trust Fund.
+- (a) all money received by the Trust out of money appropriated by Parliament as income grants for the purposes of the Trust:
+- (b) all income derived from the investment of money by or on behalf of the Trust under this Act:
+- (c) all income derived from the administration of property held by or on behalf of the Trust:
+- (d) all money derived from the leasing of land or resulting from any agreement entered into by the Trust under this Act:
+- (e) all money derived from subscriptions by members of the Trust:
+- (f) all other money not forming part of the capital of the Trust Fund.
 
-(4) Any income of the Trust Fund not for the time being required for expenditure under this Act may, at the discretion of the Trust, be transferred to the capital of the Trust Fund, whether or not the income has been invested under section 25(3) of this Act.
+(4) Any income of the Trust Fund not for the time being required for expenditure under this Act may, at the discretion of the Trust, be transferred to the capital of the Trust Fund, whether or not the income has been invested under [section 25(3)](#DLM9015).
 
 <a id="DLM9014"></a>
 
 #### 24 National Trust Fund Account
 
-(1) The Board shall open and maintain, at such bank as it from time to time determines, an account to be called the National Trust Fund Account.
+(1) The board shall open and maintain, at such bank as it from time to time determines, an account to be called the National Trust Fund Account.
 
 (2) All money forming part of the Trust Fund shall, as soon as practicable after it is received by any proper officer of the Trust, be paid into the National Trust Fund Account.
 
-(3) No money shall be paid out of the National Trust Fund Account except with the authority, and in accordance with any general or special directions, of the Board.
+(3) No money shall be paid out of the National Trust Fund Account except with the authority, and in accordance with any general or special directions, of the board.
 
-(4) The National Trust Fund Account may only be operated on by cheque or other negotiable instrument (not being a promissory note or bill) signed by a director or other officer of the Trust who is authorised by the Board to sign cheques drawn on the account, and countersigned by any other director or officer of the Trust who is authorised by the Board to sign such cheques.
+(4) The National Trust Fund Account may only be operated on by cheque or other negotiable instrument (not being a promissory note or bill) signed by a director or other officer of the Trust who is authorised by the board to sign cheques drawn on the account, and countersigned by any other director or officer of the Trust who is authorised by the board to sign such cheques.
 
 <a id="DLM9015"></a>
 
 #### 25 Powers of investment
 
-(1) Any money, being capital of the Trust Fund within the meaning of section 23 of this Act, held by or on behalf of the Trust, and not required for any other purpose, may from time to time be invested in any securities in which trust funds may be invested by trustees in accordance with the Trustee Act 1956 or in accordance with any other statutory authority or in such other manner as the Board, with the prior consent in writing of the Minister of Finance, may from time to time determine.
+(1) Any money, being capital of the Trust Fund within the meaning of [section 23](#DLM9013), held by or on behalf of the Trust, and not required for any other purpose, may from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
 
-(2) Notwithstanding any rule of law or equity to the contrary, the Trust shall not be obliged to convert any securities that are the subject of a gift to the Trust and are not securities in which the Trust may invest money pursuant to subsection (1) of this section.
+(2) Notwithstanding any rule of law or equity to the contrary, the Trust shall not be obliged to convert any property which is the subject of a gift to the Trust and which is not property in which the Trust may properly invest money pursuant to subsection (1).
 
-(3) Any money, being income of the Trust within the meaning of section 23 of this Act, may, at the discretion of the Board, from time to time be invested in any manner authorised for the investment of capital under subsection (1) of this section.
+(3) Any money, being income of the Trust within the meaning of [section 23](#DLM9013), may, at the discretion of the board, from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+
+</details>
 
 <a id="DLM9017"></a>
 
@@ -483,101 +638,225 @@ The Trust may in any financial year expend out of its funds, for purposes not au
 
 #### 27 Borrowing powers
 
-With the prior consent in writing of the Minister of Finance, the Trust may borrow money from the Crown or from any bank, corporation, or person or body; and for the purpose of securing any money so borrowed, it may mortgage, charge, or pledge any right, title, estate, or interest in any of its property.
+The Trust may borrow money from the Crown or from any bank, corporation, or person or body; and for the purpose of securing any money so borrowed, it may mortgage, charge, or pledge any right, title, estate, or interest in any of its property.
+
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
+
+</details>
+
+<a id="DLM9020"></a>
+
+#### 27A Liability for debts of Trust
+
+The Crown shall not be liable to contribute towards the payment of any debts or liabilities of the Trust other than any sum the Crown is liable to contribute pursuant to any guarantee or indemnity given by the Minister of Finance pursuant to [section 65ZD](../1989/44-public-finance-act-1989.md#DLM162971) of the Public Finance Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
+- Section 27A: amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
 
 <a id="DLM9023"></a>
 
 #### 28 Financial year
 
-The financial year of the Trust shall end with the 31st day of March in every year, or with such other date in any year as the Board, with the prior consent in writing of the Minister of Finance, may from time to time determine.
+The financial year of the Trust shall end with 30 June in every year, or with such other date as the board may from time to time determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 28: substituted, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
+
+</details>
 
 <a id="DLM9025"></a>
 
 #### 29 Donations to Trust
 
-Any local authority within the meaning of the Local Authorities Loans Act 1956, any other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, and any other person or body may, unless expressly prohibited by any Act or instrument of trust affecting the donor, make to the Trust donations or gifts and the Trust may accept any such donations or gifts.
+Any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), any other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, and any other person or body may, unless expressly prohibited by any Act or instrument of trust affecting the donor, make to the Trust donations or gifts and the Trust may accept any such donations or gifts.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM9027"></a>
 
 #### 30 Exemptions from duties and taxes
 
-(1) Section 13 of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting in subsection (1), after paragraph (cb) (as inserted by section 34(1) of the Recreation and Sport Act 1973), the following paragraph:
+(1) *\[Repealed\]*
 
-> - (“(cc) The Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977; or”.
+(2) *\[Repealed\]*
 
-(2) Section 14 of the Stamp and Cheque Duties Act 1971 is hereby amended by inserting in subsection (1), after paragraph (ha), (as inserted by section 34(2) of the Recreation and Sport Act 1973) the following paragraph:
+(3) *\[Repealed\]*
 
-> - (“(hb) The Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977; or”.
+(4) *Amendment(s) incorporated in the [Act(s)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387126)*.
 
-(3) Section 33 of the Estate and Gift Duties Act 1968 is hereby amended by adding, as subsection (2), the following subsection:
-
-> (“(2) Where the whole of the estate or interest of the deceased in any land becomes on or before his death indefeasibly vested in possession in the Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977 free of any trust for the benefit of any person, that estate or interest shall not be included in his dutiable estate.”
-
-(4) Section 73 of the Estate and Gift Duties Act 1968 is hereby amended by adding to subsection (2) (as amended by section 34(3) of the Recreation and Sport Act 1973) the following paragraph:
-
-> - (“(j) Any gift to the Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977.”
-
-(5) All land owned by the Trust shall be exempt from land tax.
+(5) *\[Repealed\]*
 
 (6) The income of the Trust shall be exempt from income tax.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): repealed, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 30(2): repealed, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 30(3): repealed, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 30(5): repealed, on 31 July 1989 (applying with respect to the land tax for the year of assessment commencing on 1 April 1990 and for every subsequent year), by section 10 of the Land Tax Amendment Act 1989 (1989 No 50).
+
+</details>
 
 <a id="DLM9032"></a>
 
 #### 31 Accounts
 
-(1) The Board shall keep full and correct accounts of all money received and expended by the Trust.
+(1) The board shall keep full and correct accounts of all money received and expended by the Trust.
 
-(2) The Board shall, as soon as possible after the end of every financial year, cause the accounts of the Trust for that financial year to be balanced, and cause to be prepared a statement of the assets and liabilities of the Trust as at the end of that financial year, together with an account of income and expenditure showing the financial transactions of the Trust for that year.
+(2) [Sections 153 to 156](../2004/115-crown-entities-act-2004.md#DLM330555) of the Crown Entities Act 2004 apply to the Trust as if it were a Crown entity within the meaning of that Act.
 
-(3) The balance sheet, statement, and other accounts of the Trust shall be submitted to and audited by the Audit Office, which for that purpose shall have the same powers as it has under the Public Revenues Act 1953 in respect of public money and stores and the audit of local authorities’ accounts.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 31(3): repealed, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
+
+</details>
 
 <a id="DLM9037"></a>
 
 #### 32 Annual report
 
-(1) As soon as practicable after the 30th day of June in every year, the Board shall furnish to the Minister a report of the proceedings and operations of the Trust for the preceding financial year, together with a copy of its audited accounts for that year.
+As soon as practicable after the end of every financial year, the board shall send to the Minister and to every member a report of the proceedings and operations of the Trust for the preceding financial year, together with a copy of its audited financial statements for that year.
 
-(2) Copies of the report and of the audited accounts shall be laid before Parliament as soon as practicable after they have been received by the Minister.
+<details><summary>Amendment history</summary>
 
-(3) A copy of the report and of the audited accounts shall also be sent by the Board to every member as soon as practicable after the Board has complied with subsection (1) of this section.
+- Section 32: substituted, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
+
+</details>
 
 <a id="DLM9039"></a>
 
-## Part IV Miscellaneous Provisions
+## Part 4 Miscellaneous provisions
 
 <a id="DLM9040"></a>
 
 #### 33 Public access
 
-Subject to any bylaws made under this Act, and to such other conditions as the Board considers necessary or (in the case of land subject to an open space covenant) as may be provided for or limited by the covenant, the public shall have freedom of entry and access to all Trust land and to all land subject to an open space covenant.
+Subject to any bylaws made under this Act, and to such other conditions as the board considers necessary or (in the case of land subject to an open space covenant) as may be provided for or limited by the covenant, the public shall have freedom of entry and access to all Trust land and to all land subject to an open space covenant.
 
 <a id="DLM9041"></a>
 
 #### 34 Offences
 
-(1) Every person commits an offence against this Act who, without the authority of the Board or of any person or body authorised by the Board in that behalf—
+(1) Every person commits an offence against this Act who, without the authority of the board or of any person or body authorised by the board in that behalf—
 
-- (a) Lights on any Trust land any fire otherwise than in accordance with any bylaw made by the Trust in respect of such land; or
-- (b) Wilfully damages or causes to be damaged any property or thing vested in or under the control of the Trust; or
-- (c) Wilfully alters, obliterates, defaces, pulls up, removes, or destroys any boundary mark, mark, sign, or poster on any Trust land; or
-- (d) Wilfully takes or removes, or causes to be taken or removed, from any Trust land, any property or thing vested in or under the control of the Trust; or
-- (e) Receives any property or thing vested in or under the control of the Trust knowing the same to have been removed unlawfully from any Trust land.
+- (a) lights on any Trust land any fire otherwise than in accordance with any bylaw made by the Trust in respect of such land; or
+- (b) wilfully damages or causes to be damaged any property or thing vested in or under the control of the Trust; or
+- (c) wilfully alters, obliterates, defaces, pulls up, removes, or destroys any boundary mark, mark, sign, or poster on any Trust land; or
+- (d) wilfully takes or removes, or causes to be taken or removed, from any Trust land, any property or thing vested in or under the control of the Trust; or
+- (e) receives any property or thing vested in or under the control of the Trust knowing the same to have been removed unlawfully from any Trust land.
 
-(2) Every member of the public who has obtained entry or access under section 33 of this Act to any land subject to an open space covenant and who in the course or in consequence of that entry or access—
+(2) Every member of the public who has obtained entry or access under [section 33](#DLM9040) to any land subject to an open space covenant and who in the course or in consequence of that entry or access—
 
-- (a) Lights any fire on that land; or
-- (b) Wilfully damages or causes to be damaged any property or thing vested in or under the control of the owner of that land; or
-- (c) Wilfully alters, obliterates, defaces, pulls up, removes, or destroys any boundary mark, mark, or sign on that land,—
+- (a) lights any fire on that land; or
+- (b) wilfully damages or causes to be damaged any property or thing vested in or under the control of the owner of that land; or
+- (c) wilfully alters, obliterates, defaces, pulls up, removes, or destroys any boundary mark, mark, or sign on that land,—
 
 without the consent of the owner of that land, commits an offence against this Act.
 
 (3) Every person commits an offence against this Act who—
 
-- (a) Wilfully lights or causes or permits to be lit on any land, other than Trust land, a fire which he knows or ought to have known to be likely to spread into, and which spreads into and damages or destroys, any property or thing vested in or under the control of the Trust; or
-- (b) Without the consent of the owner of the land and of the Board, alters, obliterates, defaces, pulls up, removes, or destroys any plaque or sign supplied and erected by the Board on any land other than Trust land.
+- (a) wilfully lights or causes or permits to be lit on any land, other than Trust land, a fire which he knows or ought to have known to be likely to spread into, and which spreads into and damages or destroys, any property or thing vested in or under the control of the Trust; or
+- (b) without the consent of the owner of the land and of the board, alters, obliterates, defaces, pulls up, removes, or destroys any plaque or sign supplied and erected by the board on any land other than Trust land.
 
-(4) Any person convicted of an offence under this section may, if the Court thinks fit, be ordered to pay, in addition to any penalty for which he is liable for the offence, a sum not exceeding the full market value of any property or thing removed from the land, or the cost of the damage done to the property or thing damaged, as assessed by the Court. The full market value shall be deemed to be the amount which the Trust or the owner of the property, or thing, as the case requires, would have received by way of purchase price for the property or thing removed if the same had been offered for sale by the Trust or the owner on reasonable conditions in the condition in which it was before its severance and removal from the land.
+(4) Any person convicted of an offence under this section may, if the court thinks fit, be ordered to pay, in addition to any penalty for which he is liable for the offence, a sum not exceeding the full market value of any property or thing removed from the land, or the cost of the damage done to the property or thing damaged, as assessed by the court. The full market value shall be deemed to be the amount which the Trust or the owner of the property, or thing, as the case requires, would have received by way of purchase price for the property or thing removed if the same had been offered for sale by the Trust or the owner on reasonable conditions in the condition in which it was before its severance and removal from the land.
 
-(5) Any person who commits an offence against this Act for which no other penalty is provided is liable on summary conviction to a fine not exceeding $500.
+(5) Any person who commits an offence against this Act for which no other penalty is provided is liable on summary conviction to a fine not exceeding $3,000.
 
-This Act is administered in the Department of Lands and Survey.
+<details><summary>Amendment history</summary>
+
+- Section 34(5): amended, on 12 June 1991, by [section 15](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229595) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Queen Elizabeth the Second National Trust Act 1977. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
+
+[Queen Elizabeth the Second National Trust Amendment Act 2003](../2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md#DLM218806) (2003 No 96)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Estate Duty Repeal Act 1999 (1999 No 64): [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504)
+
+Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
+
+Queen Elizabeth the Second National Trust Amendment Act 1996 (1996 No 5)
+
+Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
+
+Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849)
+
+[Queen Elizabeth the Second National Trust Amendment Act 1991](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229576) (1991 No 37)
+
+Land Tax Amendment Act 1989 (1989 No 50): section 10
+
+Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
+
+Queen Elizabeth the Second National Trust Amendment Act 1987 (1987 No 51)
+
+Queen Elizabeth the Second National Trust Amendment Act 1983 (1983 No 90)
+
+Reserves Act 1977 (1977 No 66): [section 125(1)](66-reserves-act-1977.md#DLM445092)
