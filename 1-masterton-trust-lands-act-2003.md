@@ -9,11 +9,17 @@ assent: "2003-05-05"
 
 # Masterton Trust Lands Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2003-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2003-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 May 2003
 
 **Assent:** 5 May 2003
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM2258932"></a>
 
@@ -26,16 +32,14 @@ assent: "2003-05-05"
 
 (2) The responsibilities of those trustees, in relation to the parts of that land that were in the Township of Masterton, have devolved to the body corporate known as the Masterton Trust Lands Trust (which was constituted under the name of the Masterton Trust Lands Trustees by the Masterton Trust Lands Act 1889); and
 
-(3) Under section 23 of the Masterton Trust Lands Act 1966, the Masterton Trust Lands Trust holds, and is deemed always to have held, the land referred to in that Act as the **general trust lands** and the land referred to in that Act as the **scholarship lands** for the purposes specified in that section; and
+(3) Under section 23 of the Masterton Trust Lands Act 1966, the Masterton Trust Lands Trust holds, and is deemed always to have held, the land referred to in that Act as the general trust lands and the land referred to in that Act as the scholarship lands for the purposes specified in that section; and
 
 (4) It is desired—
 
 - (a) to abolish the distinction between general trust lands and scholarship lands; and
 - (b) to vary the provisions relating to the election of the members of the Masterton Trust Lands Trust; and
 - (c) to extend the powers of the Masterton Trust Lands Trust in relation to the assets vested in it; and
-- (d) to consolidate and amend the Masterton Trust Lands Act 1966:
-
-The Parliament of New Zealand therefore enacts as follows:
+- (d) to consolidate and amend the Masterton Trust Lands Act 1966.
 
 <a id="DLM86637"></a>
 
@@ -64,7 +68,7 @@ The purposes of the Act are—
 
 In this Act, unless the context otherwise requires,—
 
-**elector** means any person who, in accordance with section 23, is qualified to vote at any election of members under this Act
+**elector** means any person who, in accordance with [section 23](#DLM86688), is qualified to vote at any election of members under this Act
 
 **financial year** means the period of 12 months ending on 31 March in each year
 
@@ -75,37 +79,37 @@ In this Act, unless the context otherwise requires,—
 
 **member** means a member of the Trust
 
-**property** has the meaning given to it by section 2 of the Property Law Act 1952
+**property** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the Property Law Act 1952
 
-**public notice** has the meaning given to it by section 5
+**public notice** has the meaning given to it by [section 5](#DLM86663)
 
-**special meeting**, in relation to the Trust, means a meeting held in accordance with clause 2 of Schedule 2
+**special meeting**, in relation to the Trust, means a meeting held in accordance with [clause 2](#DLM87719) of Schedule 2
 
-**special resolution** means a resolution passed at a meeting of the Trust in accordance with clause 3 of Schedule 2
+**special resolution** means a resolution passed at a meeting of the Trust in accordance with [clause 3](#DLM87720) of Schedule 2
 
-**Trust** means the Masterton Trust Lands Trust continued by section 6(1)
+**Trust** means the Masterton Trust Lands Trust continued by [section 6(1)](#DLM86665)
 
 **Trust lands**—
 
 - (a) means, subject to paragraph (b),—
-  - (i) the pieces of land described in Schedule 1; and
-  - (ii) any piece of land acquired in substitution for any of the pieces of land described in Schedule 1; and
+  - (i) the pieces of land described in [Schedule 1](#DLM87715); and
+  - (ii) any piece of land acquired in substitution for any of the pieces of land described in [Schedule 1](#DLM87715); and
   - (iii) any piece of land acquired in addition to the pieces of land referred to in subparagraphs (i) and (ii); but
 - (b) does not include any land described in paragraph (a) that is disposed of by the Trust
 
 **Trust district** means all that area of land within the district of the former Borough of Masterton as that district was constituted on 31 March 1989 and all that area of land for the time being within the Masterton Small Farm Settlement; as the same is more particularly delineated on the plan numbered SO 38307, lodged in the office of the Chief Surveyor at Wellington, and thereon edged black.
 
-1966 No 27(L) s 2; 1991 No 49 s 32
+1966 No 27 (L) s 2; 1991 No 49 [s 32](../../public/1991/49-local-government-amendment-act-1991.md#DLM230202)
 
 <a id="DLM86663"></a>
 
 #### 5 Public notice defined
 
-(1) Public notice means a notice published in a newspaper circulating generally in the Trust district; and **published** and **publicly notified** have corresponding meanings.
+(1) **Public notice** means a notice published in a newspaper circulating generally in the Trust district; and **published** and **publicly notified** have corresponding meanings.
 
 (2) A public notice setting forth the object, purport, or general effect of a document is in any case sufficient notice of that document.
 
-1966 No 27(L) s 2
+1966 No 27 (L) s 2
 
 ### Masterton Trust Lands Trust
 
@@ -117,7 +121,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Masterton Trust Lands Trust is a body corporate with perpetual succession and a common seal and, subject to this Act and to any other Act or rule of law, has and may exercise, within the scope of its functions, all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
 
-1966 No 27(L) s 4
+1966 No 27 (L) s 4
 
 ### Trusts
 
@@ -145,9 +149,9 @@ In this Act, unless the context otherwise requires,—
   - (ii) the promotion, advancement, encouragement, or imparting of knowledge, proficiency, or skill in education, science, literature, art, and other cultural purposes, and physical welfare:
 - (e) for the purposes of undertaking or commissioning research into areas related to the other purposes for which the trust lands are held by the Trust.
 
-(4) For the purposes of this section, **assisting** is deemed to include **establishing**.
+(4) For the purposes of this section, **assisting** is deemed to include establishing.
 
-1966 No 27(L) s 23
+1966 No 27 (L) s 23
 
 <a id="DLM86668"></a>
 
@@ -170,20 +174,20 @@ In this Act, unless the context otherwise requires,—
 (1) The Trust may, in every financial year, apply its income from the Trust lands, in such manner as the Trust from time to time decides, to all or any of the following purposes:
 
 - (a) paying and satisfying all the costs and expenses of the conduct and management of the business and affairs of the Trust:
-- (b) paying to the members of the Trust the remuneration and travelling allowances and travelling expenses that they are entitled to be paid under section 22:
+- (b) paying to the members of the Trust the remuneration and travelling allowances and travelling expenses that they are entitled to be paid under [section 22](#DLM86686):
 - (c) paying and satisfying the costs and expenses of conducting elections and polls under this Act:
 - (d) paying and satisfying the general costs and expenses of the execution of the trusts and powers of this Act:
-- (e) for any or all of the purposes mentioned in section 7:
+- (e) for any or all of the purposes mentioned in [section 7](#DLM86667):
 - (f) for the purpose of founding and endowing scholarships and bursaries tenable at educational establishments in the Trust district, irrespective of the ordinary places of residence of the students to whom such scholarships or bursaries are awarded, or tenable beyond the Trust district by students who are, or have at some time been, resident within the Trust district:
 - (g) for the purpose of making to students who are, or at some time have been, resident within the Trust district such grants as the Trust thinks fit for the purpose of assisting them in their education, whether at primary, secondary, tertiary, or post-graduate level, or in the study within or beyond the Trust district, and in New Zealand or elsewhere, in arts, literature, sciences, and technical subjects:
-- (h) for the purpose of erecting or assisting in erecting on land within the Trust district (whether owned by the Trust or not) and on land elsewhere owned by the Trust, buildings and other erections designed for any of the purposes mentioned in section 7, or designed for use in connection with or incidental to any such purposes:
-- (i) for the purpose of improving, maintaining, and keeping in proper order and condition any property of the Trust, and any property in the Trust district (whether or not the property of the Trust) used, or designed for use, for or in connection with any of the purposes mentioned in section 7:
-- (j) for the purpose of maintaining and improving the earning capacity, or the use for any of the purposes mentioned in section 7, of any property of the Trust, or rendering any such property more suitable for the purpose of producing revenue, and, in particular, by the erection of buildings for residential or commercial, industrial, or other business purposes, and the addition of improvements and amenities:
+- (h) for the purpose of erecting or assisting in erecting on land within the Trust district (whether owned by the Trust or not) and on land elsewhere owned by the Trust, buildings and other erections designed for any of the purposes mentioned in [section 7](#DLM86667), or designed for use in connection with or incidental to any such purposes:
+- (i) for the purpose of improving, maintaining, and keeping in proper order and condition any property of the Trust, and any property in the Trust district (whether or not the property of the Trust) used, or designed for use, for or in connection with any of the purposes mentioned in [section 7](#DLM86667):
+- (j) for the purpose of maintaining and improving the earning capacity, or the use for any of the purposes mentioned in [section 7](#DLM86667), of any property of the Trust, or rendering any such property more suitable for the purpose of producing revenue, and, in particular, by the erection of buildings for residential or commercial, industrial, or other business purposes, and the addition of improvements and amenities:
 - (k) for the purpose of acquiring any land, building, or property, whether within the Trust district or not, for the purpose of maintaining and improving the revenues of the Trust or for the purposes of strengthening or diversifying the asset base owned by the Trust.
 
 (2) Despite subsection (1), the Trust may retain profits in any financial year and carry the profits so retained or any part of them forward into subsequent financial years, and use the profits so retained or any part of them to or towards the repayment of any debts or obligations that the Trust may have or use the same or any part of them for the establishment of reserve accounts in the books of the Trust, either by way of capital or by way of income.
 
-1966 No 27(L) ss 24, 47; 1985 No 60 s 39(2)
+1966 No 27 (L) ss 24, 47; 1985 No 60 [s 39(2)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75660)
 
 ### Powers
 
@@ -195,9 +199,9 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Trust has power to negotiate and enter into such leases, tenancies, licences, and occupation rights for such terms and renewals of terms and upon such conditions as the Trust may determine, and for such purposes the Trust may obtain valuation reports or rental assessments and consult with and obtain advice from property consultants or advisers.
 
-(3) The Trust ceases, as from the commencement of this Act, to be a leasing authority for the purposes of the Public Bodies Leases Act 1969.
+(3) The Trust ceases, as from the commencement of this Act, to be a leasing authority for the purposes of the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841).
 
-1966 No 27(L) s 26
+1966 No 27 (L) s 26
 
 <a id="DLM86672"></a>
 
@@ -205,7 +209,7 @@ In this Act, unless the context otherwise requires,—
 
 The Trust has power to acquire from time to time, by purchase, by the acceptance of gifts or devises, or otherwise, additional property.
 
-1966 No 27(L) s 29
+1966 No 27 (L) s 29
 
 <a id="DLM86673"></a>
 
@@ -213,7 +217,7 @@ The Trust has power to acquire from time to time, by purchase, by the acceptance
 
 The Trust is at liberty to accept from time to time trusteeships for trusts and purposes not inconsistent with the general purposes of this Act and, for such purposes, to permit to be or become vested in the Trust any property to be held by the Trust upon and subject to the trusts imposed in respect of that property.
 
-1966 No 27(L) s 30
+1966 No 27 (L) s 30
 
 <a id="DLM86674"></a>
 
@@ -231,7 +235,7 @@ The Trust is at liberty to accept from time to time trusteeships for trusts and 
   - (i) that is designed to educate and instruct the public within the Trust district concerning the administration, activities, and affairs of the Trust district and the district surrounding the Trust district; or
   - (ii) that has for its object the advancement or development of the Trust district.
 
-1966 No 27(L) s 31
+1966 No 27 (L) s 31
 
 ### Investment and borrowing
 
@@ -246,7 +250,7 @@ The Trust may from time to time out of the income from the Trust property create
 - (c) the repair, renewal, replacement, or improvement of any buildings or other property of the Trust affixed to or situated on the Trust lands or appertaining to the Trust lands; or
 - (d) the purpose of purchasing, acquiring, erecting, or constructing additional property for the purposes of the Trust.
 
-1966 No 27(L) s 33
+1966 No 27 (L) s 33
 
 <a id="DLM86677"></a>
 
@@ -254,24 +258,24 @@ The Trust may from time to time out of the income from the Trust property create
 
 (1) The Trust may from time to time invest—
 
-- (a) any fund established under section 14, or any part or parts of any such fund; and
+- (a) any fund established under [section 14](#DLM86676), or any part or parts of any such fund; and
 - (b) all money representing income of the Trust, from time to time remaining unapplied, pending the application of that money.
 
-(2) The Trust, in exercising the power of investment conferred by this section, must, in accordance with section 13B of the Trustee Act 1956, exercise the care, diligence, and skill that a prudent person of business would exercise in managing the affairs of others.
+(2) The Trust, in exercising the power of investment conferred by this section, must, in accordance with [section 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, exercise the care, diligence, and skill that a prudent person of business would exercise in managing the affairs of others.
 
-1966 No 27(L) s 34
+1966 No 27 (L) s 34
 
 <a id="DLM86678"></a>
 
 #### 16 Power to borrow
 
-(1) The Trust may from time to time borrow money for the purposes of the Trust, as defined in sections 7 and 9, either with or without security.
+(1) The Trust may from time to time borrow money for the purposes of the Trust, as defined in [sections 7](#DLM86667) and [9](#DLM86669), either with or without security.
 
 (2) For the purpose of securing the repayment of money so borrowed, and the interest thereon, the Trust may appropriate and pledge as security its revenues or any part thereof, or mortgage or charge any of its property.
 
 (3) The power to borrow conferred by this section is to be exercised so that the borrowing of the Trust is at all times maintained within prudent levels.
 
-1966 No 27(L) ss 40, 41
+1966 No 27 (L) ss 40, 41
 
 <a id="DLM86679"></a>
 
@@ -293,7 +297,7 @@ The Trust may from time to time out of the income from the Trust property create
 
 (2) The sale or alienation of land or buildings may be exercised only by or in pursuance of a special resolution.
 
-1966 No 27(L) ss 35–39
+1966 No 27 (L) ss 35–39
 
 ### Membership of Trust
 
@@ -305,7 +309,7 @@ The Trust may from time to time out of the income from the Trust property create
 
 (2) The powers of the Trust are not affected by any vacancy in its membership.
 
-1966 No 27(L) s 5
+1966 No 27 (L) s 5
 
 <a id="DLM86684"></a>
 
@@ -318,16 +322,16 @@ The Trust may from time to time out of the income from the Trust property create
 
 (2) Every person who is appointed to fill an extraordinary vacancy comes into office on the day after the day on which that person is appointed.
 
-(3) Except as otherwise provided in this Act, every member who is elected, and every person who is appointed to fill an extraordinary vacancy to which section 21(2) applies, holds office for a term—
+(3) Except as otherwise provided in this Act, every member who is elected, and every person who is appointed to fill an extraordinary vacancy to which [section 21(2)](#DLM86685) applies, holds office for a term—
 
 - (a) commencing with the day on which he or she comes into office; and
 - (b) expiring with the close of polling day of the second triennial general election of members of local authorities held after the member comes into office.
 
 (4) Every member whose term of office expires with the close of polling day for a triennial general election of members of local authorities is eligible for re-election.
 
-(5) Every member, unless he or she sooner vacates office under section 26, continues in office until his or her successor comes into office, notwithstanding that the term of office of that member may have expired.
+(5) Every member, unless he or she sooner vacates office under [section 26](#DLM86692), continues in office until his or her successor comes into office, notwithstanding that the term of office of that member may have expired.
 
-1966 No 27(L) s 6
+1966 No 27 (L) s 6
 
 <a id="DLM86685"></a>
 
@@ -335,7 +339,7 @@ The Trust may from time to time out of the income from the Trust property create
 
 (1) At each triennial general election of members of local authorities, 4 members of the Trust must be elected to provide successors to the members whose term of office expires with the close of polling day for that election.
 
-(2) If no person is nominated for election or the number of persons nominated is less than 4, any vacancy remaining unfilled is deemed to be an extraordinary vacancy occurring on polling day; notwithstanding that any member or members continue in office pursuant to section 20(5).
+(2) If no person is nominated for election or the number of persons nominated is less than 4, any vacancy remaining unfilled is deemed to be an extraordinary vacancy occurring on polling day; notwithstanding that any member or members continue in office pursuant to [section 20(5)](#DLM86684).
 
 <a id="DLM86686"></a>
 
@@ -343,11 +347,11 @@ The Trust may from time to time out of the income from the Trust property create
 
 (1) The members of the Trust are entitled to be paid such remuneration as is from time to time determined, either generally or in respect of any particular member or members of the Trust, by the Remuneration Authority.
 
-(2) Subject to the Remuneration Authority Act 1977, any determination made under subsection (1) takes effect on such date (whether the date of the determination or any earlier or later date) as may be specified in the determination. If no such date is specified, the determination takes effect on the date on which it is made.
+(2) Subject to the [Remuneration Authority Act 1977](../../public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), any determination made under subsection (1) takes effect on such date (whether the date of the determination or any earlier or later date) as may be specified in the determination. If no such date is specified, the determination takes effect on the date on which it is made.
 
-(3) The Trust is declared to be a statutory board within the meaning of the Fees and Travelling Allowances Act 1951.
+(3) The Trust is declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../../public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(4) The members of the Trust are entitled to be paid travelling allowances and travelling expenses in accordance with the provisions of the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly.
+(4) The members of the Trust are entitled to be paid travelling allowances and travelling expenses in accordance with the provisions of the [Fees and Travelling Allowances Act 1951](../../public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly.
 
 ### Electors and elections
 
@@ -355,9 +359,9 @@ The Trust may from time to time out of the income from the Trust property create
 
 #### 23 Qualifications of electors
 
-Every person who is qualified as a residential elector of any territorial authority in respect of an address within the trust district is qualified to be an elector of the Trust.
+Every person who is qualified as a residential elector of any territorial authority in respect of an address within the Trust district is qualified to be an elector of the Trust.
 
-1966 No 27(L) s 8; 1986 No 21 s 12; 1991 No 49 s 33
+1966 No 27 (L) s 8; 1986 No 21 [s 12](../../public/1986/21-local-government-amendment-act-1986.md#DLM92851); 1991 No 49 [s 33](../../public/1991/49-local-government-amendment-act-1991.md#DLM230204)
 
 <a id="DLM86689"></a>
 
@@ -365,7 +369,7 @@ Every person who is qualified as a residential elector of any territorial author
 
 Every person who is a parliamentary elector in respect of any electorate (whether within or outside the Trust district) and who is a New Zealand citizen is qualified for election or appointment as a member of the Trust.
 
-1966 No 27(L) s 8A; 1986 No 21 s 12; 2002 No 85 s 52
+1966 No 27 (L) s 8A; 1986 No 21 [s 12](../../public/1986/21-local-government-amendment-act-1986.md#DLM92851); 2002 No 85 [s 52](../../public/2002/85-local-electoral-amendment-act-2002.md#DLM181939)
 
 <a id="DLM86690"></a>
 
@@ -373,7 +377,7 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (1) An election of 4 members must be held on the second Saturday in October in the year 2004.
 
-(2) After that date, an election of 4 members must be held on the day appointed by the Local Electoral Act 2001 for the holding of successive triennial general elections of members of local authorities.
+(2) After that date, an election of 4 members must be held on the day appointed by the [Local Electoral Act 2001](../../public/2001/35-local-electoral-act-2001.md#DLM93300) for the holding of successive triennial general elections of members of local authorities.
 
 (3) At every election held under this Act, the electoral officer of the Masterton District is the electoral officer of the Trust district.
 
@@ -383,9 +387,9 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (6) If the district of a local authority is situated wholly or partly within the Trust district, every election under this Act must be conducted within the district of the local authority by the electoral officer of the local authority on behalf of the electoral officer for the Trust district. After counting the votes recorded in his or her district for each candidate, the electoral officer of the local authority must, as soon as practicable, send particulars of the count to the electoral officer of the Trust district, who must declare the result of the election.
 
-(7) Subject to the provisions of this Act, the provisions of the Local Electoral Act 2001 and of any regulations made under that Act apply to every election under this Act.
+(7) Subject to the provisions of this Act, the provisions of the [Local Electoral Act 2001](../../public/2001/35-local-electoral-act-2001.md#DLM93300) and of any regulations made under that Act apply to every election under this Act.
 
-1966 No 27(L) s 9(1)–(6), (8); 1991 No 49 s 34; 2002 No 85 s 52
+1966 No 27 (L) s 9(1)–(6), (8); 1991 No 49 [s 34](../../public/1991/49-local-government-amendment-act-1991.md#DLM230207); 2002 No 85 [s 52](../../public/2002/85-local-electoral-amendment-act-2002.md#DLM181939)
 
 ### Disqualification and extraordinary vacancies
 
@@ -397,9 +401,9 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 - (a) dies; or
 - (b) resigns the office by writing under the member’s hand delivered to the Secretary-Manager or Chairperson of the Trust, or is ousted from office; or
-- (c) becomes subject to a compulsory treatment order made under Part II of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
-- (d) becomes a special patient or a restricted patient within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
-- (e) ceases to be an elector or becomes disqualified for registration as an elector under the Electoral Act 1993; or
+- (c) becomes subject to a compulsory treatment order made under [Part 2](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- (d) becomes a special patient or a restricted patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (e) ceases to be an elector or becomes disqualified for registration as an elector under the [Electoral Act 1993](../../public/1993/87-electoral-act-1993.md#DLM307518); or
 - (f) is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (g) is absent without leave from 4 consecutive meetings of the Trust.
 
@@ -410,23 +414,23 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (3) If any person does any act as a member after the person’s office has become vacant under this section (other than under subsection (1)(c) or subsection (1)(d)) or while on leave of absence under subsection (2), the person commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-1966 No 27(L) s 11; 1986 No 21 s 12
+1966 No 27 (L) s 11; 1986 No 21 [s 12](../../public/1986/21-local-government-amendment-act-1986.md#DLM92851)
 
 <a id="DLM86693"></a>
 
 #### 27 Filling of extraordinary vacancies
 
-(1) In the event of an extraordinary vacancy in the office of a member occurring not less than 6 months before the date of the election at which a successor to that member is due to be elected under section 21(1), the Trust must, by resolution, appoint a person qualified to be elected a member to fill the vacancy.
+(1) In the event of an extraordinary vacancy in the office of a member occurring not less than 6 months before the date of the election at which a successor to that member is due to be elected under [section 21(1)](#DLM86685), the Trust must, by resolution, appoint a person qualified to be elected a member to fill the vacancy.
 
-(2) In the event of an extraordinary vacancy in the office of a member occurring less than 6 months before the date of the election at which a successor to that member is due to be elected under section 21(1), the Trust may, by resolution, either appoint a person qualified to be elected a member to fill the vacancy, or determine that the vacancy not be filled by an appointment under this section.
+(2) In the event of an extraordinary vacancy in the office of a member occurring less than 6 months before the date of the election at which a successor to that member is due to be elected under [section 21(1)](#DLM86685), the Trust may, by resolution, either appoint a person qualified to be elected a member to fill the vacancy, or determine that the vacancy not be filled by an appointment under this section.
 
 (3) Subject to subsection (4), every person appointed by the Trust under this section is for all purposes deemed to have been elected to fill the vacancy.
 
-(4) Any person appointed to fill an extraordinary vacancy (other than an extraordinary vacancy to which section 21(2) applies) holds office only for the unexpired portion of the term of office of the member’s predecessor.
+(4) Any person appointed to fill an extraordinary vacancy (other than an extraordinary vacancy to which [section 21(2)](#DLM86685) applies) holds office only for the unexpired portion of the term of office of the member’s predecessor.
 
-(5) Despite anything to the contrary in the Local Electoral Act 2001, every resolution of the Trust under this section has effect according to its tenor.
+(5) Despite anything to the contrary in the [Local Electoral Act 2001](../../public/2001/35-local-electoral-act-2001.md#DLM93300), every resolution of the Trust under this section has effect according to its tenor.
 
-1966 No 27(L) s 12
+1966 No 27 (L) s 12
 
 ### Ouster of office
 
@@ -436,9 +440,9 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (1) Upon proof by affidavit that a member is, or has become, or was at the date of appointment or election, incapable of holding his or her office under this Act, the District Court in the Trust district, may call upon the person holding the office of member to show cause why he or she should not be adjudged to be ousted of the office.
 
-(2) If it appears to the Court that the person is or was incapable of holding office, the Court may adjudge that person to be ousted of office, and that person is ousted of office accordingly.
+(2) If it appears to the court that the person is or was incapable of holding office, the court may adjudge that person to be ousted of office, and that person is ousted of office accordingly.
 
-(3) In any such proceedings the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases; and the procedure of the Court is, so far as applicable, to apply generally to the proceedings.
+(3) In any such proceedings the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases; and the procedure of the court is, so far as applicable, to apply generally to the proceedings.
 
 (4) No matter in relation to a disputed appointment or election may be heard by a District Court under this section.
 
@@ -449,7 +453,7 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (6) If any person does any act as a member while on leave of absence pursuant to subsection (5), that person commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-1966 No 27(L) s 13(1)–(4)
+1966 No 27 (L) s 13(1)–(4)
 
 ### Chairperson and Deputy Chairperson
 
@@ -457,7 +461,7 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 #### 29 Chairperson
 
-(1) At its first meeting after every triennial election of members, the Trust must elect 1 of its members to be the Chairperson of the Trust.
+(1) At its first meeting after every triennial election of members, the Trust must elect one of its members to be the Chairperson of the Trust.
 
 (2) During the election of a Chairperson, the Secretary-Manager of the Trust is to preside at the meeting of the Trust. In the case of an equality of votes at any election of a Chairperson, the Secretary-Manager must determine the election by lot in such manner as the Trust directs.
 
@@ -465,7 +469,7 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (4) The Chairperson may resign the office of Chairperson by writing under the Chairperson’s hand delivered to the Secretary-Manager of the Trust; and in such case, or in the case of a Chairperson ceasing from any cause to be a member of the Trust, that office becomes vacant and the Secretary-Manager must forthwith convene a meeting of the Trust for the election of another Chairperson.
 
-1966 No 27(L) s 14
+1966 No 27 (L) s 14
 
 <a id="DLM86698"></a>
 
@@ -477,7 +481,7 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (3) The fact that the Deputy Chairperson exercises any power, duty, or function of the Chairperson is sufficient evidence of the Deputy Chairperson’s authority to do so; and no person is to be concerned to inquire whether any occasion has arisen requiring or authorising the Deputy Chairperson so to do, or be affected by notice that no such occasion has arisen.
 
-1966 No 27(L) s 15
+1966 No 27 (L) s 15
 
 ### Proceedings of Trust
 
@@ -485,9 +489,9 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 #### 31 Proceedings of Trust
 
-The provisions of Schedule 2 have effect in relation to the Trust and its proceedings.
+The provisions of [Schedule 2](#DLM87717) have effect in relation to the Trust and its proceedings.
 
-1966 No 27(L) ss 16–21
+1966 No 27 (L) s 16–21
 
 ### Auditor of Trust
 
@@ -495,9 +499,9 @@ The provisions of Schedule 2 have effect in relation to the Trust and its procee
 
 #### 32 Auditor-General to be auditor of Trust
 
-The Trust is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+The Trust is a public entity as defined in [section 4](../../public/2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
-1966 No 27(L) s 44(2)
+1966 No 27 (L) s 44(2)
 
 ### Transitional provisions
 
@@ -505,11 +509,11 @@ The Trust is a public entity as defined in section 4 of the Public Audit Act 200
 
 #### 33 Transitional provision in relation to members
 
-(1) Every person who, immediately before the coming into operation of this Act, holds office as a member of the body corporate constituted by the Masterton Trust Lands Act 1966 is, unless that member sooner vacates office under section 26, to continue to hold office as a member of the body corporate constituted by this Act.
+(1) Every person who, immediately before the coming into operation of this Act, holds office as a member of the body corporate constituted by the Masterton Trust Lands Act 1966 is, unless that member sooner vacates office under [section 26](#DLM86692), to continue to hold office as a member of the body corporate constituted by this Act.
 
-(2) The term of office of every member continued in office by subsection (1) expires, unless that member sooner vacates office under section 26, at the time at which it would have expired under this Act had that member been elected or appointed under this Act.
+(2) The term of office of every member continued in office by subsection (1) expires, unless that member sooner vacates office under [section 26](#DLM86692), at the time at which it would have expired under this Act had that member been elected or appointed under this Act.
 
-1966 No 27(L) s 7
+1966 No 27 (L) s 7
 
 <a id="DLM87705"></a>
 
@@ -529,17 +533,13 @@ Every person who, immediately before the coming into operation of this Act, is a
 
 #### 36 Amendment to Local Authorities (Members’ Interests) Act 1968
 
-Part II of the First Schedule of the Local Authorities (Members’ Interests) Act 1968 is amended by omitting the item relating to the Masterton Trust Lands Trust, and substituting the following item:
-
-> “The Masterton Trust Lands Trust
->
-> 2003, No 1 (Local)—The Masterton Trust Lands Act 2003”.
+*Amendment(s) incorporated in the [Act(s)](../../public/1968/147-local-authorities-members-interests-act-1968.md#DLM390522).*
 
 <a id="DLM87710"></a>
 
 #### 37 Amendment to Local Government Act 2002
 
-Schedule 18 of the Local Government Act 2002 is amended by omitting from the item that relates to the Local Government Amendment Act 1985 the words “So much of Part II of the Third Schedule as relates to the Masterton Trust Lands Act 1966”.
+*Amendment(s) incorporated in the [Act(s)](../../public/1985/60-local-government-amendment-act-1985.md#DLM75199).*
 
 ### Repeals and savings
 
@@ -550,12 +550,7 @@ Schedule 18 of the Local Government Act 2002 is amended by omitting from the ite
 The following enactments are repealed:
 
 - (a) the Masterton Trust Lands Act 1966:
-- (b) so much of Part II of the Third Schedule of the Local Government Amendment Act 1985 as relates to the Masterton Trust Lands Act 1966:
-- (c) so much of the First Schedule of the Local Government Amendment Act 1986 as relates to the Masterton Trust Lands Act 1966:
-- (d) sections 32 to 34 of the Local Government Amendment Act 1991:
-- (e) so much of Schedule 16 of the Local Government Act 2002 as relates to the Masterton Trust Lands Act 1966:
-- (f) so much of Part 1 of Schedule 2 of the Local Electoral Amendment Act 2002 as relates to the Masterton Trust Lands Act 1966:
-- (g) so much of Part 2 of Schedule 4 of the Public Audit Act 2001 as relates to the Masterton Trust Lands Act 1966.
+- (b)–(g) *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM87713"></a>
 
@@ -563,10 +558,10 @@ The following enactments are repealed:
 
 (1) All Proclamations, Orders in Council, regulations, offices, appointments, resolutions, agreements, leases, licences, lists, rolls, records, documents, and generally all acts of authority that originated under the Masterton Trust Lands Act 1966 and are subsisting or in force at the coming into operation of this Act enure for the purposes of this Act and accordingly are, where necessary, deemed to have originated under this Act.
 
-(2) Nothing in this Act limits the application of the Public Bodies Leases Act 1969 (as modified by the Masterton Trust Lands Act 1966) with respect to—
+(2) Nothing in this Act limits the application of the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841) (as modified by the Masterton Trust Lands Act 1966) with respect to—
 
 - (a) any lease or tenancy granted by the Trust before the commencement of this Act and current at the commencement of this Act; or
-- (b) any lease or tenancy granted after the commencement of this Act in renewal of a lease or tenancy to which the Public Bodies Leases Act 1969 applies.
+- (b) any lease or tenancy granted after the commencement of this Act in renewal of a lease or tenancy to which the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841) applies.
 
 (3) All matters and proceedings commenced under the Masterton Trust Lands Act 1966, and pending or in progress at the coming into operation of this Act, may be continued, completed, and enforced under this Act and, in particular, all rights of borrowing accrued under the Masterton Trust Lands Act 1966 and not fully exhausted continue and may be exercised as though that Act had not been repealed.
 
@@ -576,27 +571,27 @@ The following enactments are repealed:
 
 #### 40 Savings and validation in respect of remuneration, allowances, and expenses of members of Trust
 
-(1) Every determination, resolution, or other document which was in force under Part IVC of the Local Government Act 1974 in relation to the chairman and members of the Trust immediately before the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001—
+(1) Every determination, resolution, or other document which was in force under [Part 4C](../../public/1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 in relation to the Chairman and members of the Trust immediately before the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001—
 
 - (a) is deemed to have continued in force until the commencement of this section; and
 - (b) is to continue in force after the commencement of this section until it is superseded or revoked by a determination made by the Remuneration Authority under this Act.
 
-(2) In relation to the period beginning with the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001 and ending with the commencement of this section, the provisions of Part IVC of the Local Government Act 1974 are, in relation to the chairman and members of the Trust, deemed to have had effect as if that section had not been enacted.
+(2) In relation to the period beginning with the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001 and ending with the commencement of this section, the provisions of [Part 4C](../../public/1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 are, in relation to the Chairman and members of the Trust, deemed to have had effect as if that section had not been enacted.
 
-(3) The provisions of Part IVC of the Local Government Act 1974 (in the form of which they were immediately before the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001) continue to have effect in relation to any determination, resolution, or other document to which subsection (1) of this section applies until the determination, resolution, or document is superseded or revoked by a determination made by the Remuneration Authority under this Act.
+(3) The provisions of [Part 4C](../../public/1974/66-local-government-act-1974.md#DLM417969) of the Local Government Act 1974 (in the form of which they were immediately before the commencement of section 4 of the Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001) continue to have effect in relation to any determination, resolution, or other document to which subsection (1) of this section applies until the determination, resolution, or document is superseded or revoked by a determination made by the Remuneration Authority under this Act.
 
-(4) A determination made by the Remuneration Authority under this Act may revoke any determination, resolution, or other document to which subsection (1) of this section applies.
+(4) A determination made by the Remuneration Authority under this Act may revoke any determination, resolution, or other document to which subsection (1) applies.
 
 <a id="DLM87715"></a>
 
 ## Schedule 1 Trust lands
 
-s 4
+[s 4](#DLM86640)
 
-| **Area**<br>**Volume** | **Reference to Certificate of Title, Wellington Registry**<br>**Folio** |  | **Description** |
+| **Area** | **Reference to Certificate of Title, Wellington Registry**<br>**Volume** | **Folio** | **Description** |
 | --- | --- | --- | --- |
 | 3888 square metres | 16B | 498 | 3888 square metres, more or less, situate in the Masterton District, being Lot 4, Deeds Plan 137. |
-| 10.8699 hectares | 40D | 900 | 10. 8699 hectares, more or less, situate in the Masterton District, being Lots 5, 6, 7, and 8, Deposited Plan 7702, part Lot 1, Deposited Plan 25355, and part Lot 1, Deposited Plan 10482. |
+| 10.8699 hectares | 40D | 900 | 10.8699 hectares, more or less, situate in the Masterton District, being Lots 5, 6, 7, and 8, Deposited Plan 7702, part Lot 1, Deposited Plan 25355, and part Lot 1, Deposited Plan 10482. |
 | 3762 square metres | 346 | 114Ltd | 3762 square metres, more or less, situate in the Masterton District, being part of Lots 2 and 3 on Deeds Plan 96. |
 | 6012 square metres | 442 | 29 | 6012 square metres, more or less, situate in the Masterton District, being part Lot 1, Deposited Plan No. 9945, and closed street. |
 | 3132 square metres | 10B | 983 | 3132 square metres, more or less, situate in the Masterton District, being Lots 1, 2, 3, 6, 7, 8, and 9, Deposited Plan 10490. |
@@ -673,7 +668,7 @@ s 4
 
 ## Schedule 2 Proceedings relating to Trust
 
-s 31
+[s 31](#DLM87700)
 
 <a id="DLM87718"></a>
 
@@ -685,7 +680,7 @@ s 31
 
 (3) All questions arising at any meeting of the Trust must be decided by a majority of the votes cast by the members present at the meeting.
 
-(4) The Chairperson of the Trust is to preside at all meetings of the Trust at which the Chairperson is present. If the Chairperson and the Deputy Chairperson are absent, the members present must appoint 1 of their number to be chairperson of that meeting.
+(4) The Chairperson of the Trust is to preside at all meetings of the Trust at which the Chairperson is present. If the Chairperson and the Deputy Chairperson are absent, the members present must appoint one of their number to be Chairperson of that meeting.
 
 (5) At any meeting of the Trust the Chairperson or other person presiding has a deliberative vote but, in the case of an equality of votes, does not have a casting vote.
 
@@ -703,7 +698,7 @@ the resolution is as valid and effectual as if it had been passed at a meeting o
 
 (9) Except as provided in this Act, the Trust may regulate its procedure at meetings in such manner as it thinks fit.
 
-1966 No 27(L) s 16
+1966 No 27 (L) s 16
 
 <a id="DLM87719"></a>
 
@@ -761,7 +756,7 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 (10) Notwithstanding anything in subclauses (1) to (9), a confirming resolution may modify the resolution being confirmed to such extent as the Trust considers necessary by reason of any representations made to it before the date of the meeting at which the resolution being confirmed is confirmed.
 
-1966 No 27(L) s 17
+1966 No 27 (L) s 17
 
 <a id="DLM87721"></a>
 
@@ -771,7 +766,7 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 (2) The Trust may from time to time add to, amend, and revoke any regulations made under subclause (1) or any of them, and may from time to time make additional or substituted regulations for the purposes set out in that subclause.
 
-1966 No 27(L) s 18
+1966 No 27 (L) s 18
 
 <a id="DLM87722"></a>
 
@@ -779,11 +774,9 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 (1) The Trust may appoint such committees, subcommittees, and other subordinate decision-making bodies as it considers appropriate.
 
-(2) Subclauses (2) to (7) of clause 30 of Part 1 of Schedule 7 of the Local Government Act 2002 and clause 31 of Part 1 of Schedule 7 of that Act apply, with all necessary modifications, in respect of every such committee, subcommittee, or other subordinate decision-making body, as if the Trust were a local authority within the meaning of that Act.
+(2) Subclauses (2) to (7) of [clause 30](../../public/2002/84-local-government-act-2002.md#DLM175699) of Part 1 of Schedule 7 of the Local Government Act 2002 and [clause 31](../../public/2002/84-local-government-act-2002.md#DLM176002) of Part 1 of Schedule 7 of that Act apply, with all necessary modifications, in respect of every such committee, subcommittee, or other subordinate decision-making body, as if the Trust were a local authority within the meaning of that Act.
 
-<a id="LMS1237906"></a>
-
-#### Employees
+### Employees
 
 <a id="DLM87724"></a>
 
@@ -801,17 +794,17 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 (2) Subject to the terms and conditions of employment, the Secretary-Manager may at any time terminate or suspend the employment of any of the Trust’s employees.
 
-1966 No 27(L) s 20
+1966 No 27 (L) s 20
 
 <a id="DLM87726"></a>
 
 #### 8 Superannuation and retirement gratuities
 
-(1) For the purpose of providing superannuation or retiring allowances for its employees, the Trust may, out of its funds, make payments to or subsidise any superannuation scheme which is registered under the Superannuation Schemes Act 1989.
+(1) For the purpose of providing superannuation or retiring allowances for its employees, the Trust may, out of its funds, make payments to or subsidise any superannuation scheme which is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-(2) The Trust is deemed to be a local authority for the purposes of section 6 of the Finance Act (No 2) 1941.
+(2) The Trust is deemed to be a local authority for the purposes of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/27-finance-act-no-2-1941.md) of the Finance Act (No 2) 1941.
 
-1966 No 27(L) s 21
+1966 No 27 (L) s 21
 
 <a id="DLM87727"></a>
 
@@ -826,21 +819,19 @@ must be given twice before the date of the subsequent meeting, the first such no
 - (e) the power to appoint a Secretary-Manager; or
 - (f) the power to adopt policies required to be adopted under this Act.
 
-(2) Subclauses (2), (3), (4), (7), and (8) of clause 32 of Part 1 of Schedule 7 of the Local Government Act 2002 have effect in relation to the Trust, with all necessary modifications and as if the Trust were a local authority within the meaning of that Act and as if each employee of the Trust were an officer of such a local authority.
+(2) Subclauses (2), (3), (4), (7), and (8) of [clause 32](../../public/2002/84-local-government-act-2002.md#DLM176007) of Part 1 of Schedule 7 of the Local Government Act 2002 have effect in relation to the Trust, with all necessary modifications and as if the Trust were a local authority within the meaning of that Act and as if each employee of the Trust were an officer of such a local authority.
 
-<a id="LMS1237907"></a>
-
-#### General provisions
+### General provisions
 
 <a id="DLM87729"></a>
 
 #### 10 Money to be paid into bank
 
-(1) All money belonging to the Trust must, within 7 days after it has been received by the proper officer of the Trust, be paid into the account of the Trust at such registered bank within the meaning of the Reserve Bank of New Zealand Act 1989 as the Trust from time to time appoints.
+(1) All money belonging to the Trust must, within 7 days after it has been received by the proper officer of the Trust, be paid into the account of the Trust at such registered bank within the meaning of the [Reserve Bank of New Zealand Act 1989](../../public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) as the Trust from time to time appoints.
 
 (2) No money may be withdrawn from the bank except by authority of the Trust and in such manner as the Trust from time to time directs.
 
-1966 No 27(L) s 42
+1966 No 27 (L) s 42
 
 <a id="DLM87730"></a>
 
@@ -848,13 +839,13 @@ must be given twice before the date of the subsequent meeting, the first such no
 
 The Trust must keep at all times proper financial records recording the financial affairs and transactions of the Trust.
 
-1966 No 27(L) s 43(1)
+1966 No 27 (L) s 43(1)
 
 <a id="DLM87731"></a>
 
 #### 12 Annual accounts
 
-(1) As soon as practicable after the end of every financial year, the Trust must cause to be prepared financial statements giving a true and fair view of the financial affairs of the Trust for the financial year, and such statements must be presented in accordance with generally accepted accounting practice (within the meaning of section 3 of the Financial Reporting Act 1993).
+(1) As soon as practicable after the end of every financial year, the Trust must cause to be prepared financial statements giving a true and fair view of the financial affairs of the Trust for the financial year, and such statements must be presented in accordance with generally accepted accounting practice (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993).
 
 (2) In each year the financial statements of the Trust must be audited by the Auditor-General, who is the auditor of the Trust.
 
@@ -870,7 +861,7 @@ The Trust must keep at all times proper financial records recording the financia
 
 (8) Public notice must be given that the financial statements and the auditor’s report have been ordered and printed and are available as aforesaid.
 
-1966 No 27(L) s 44
+1966 No 27 (L) s 44
 
 <a id="DLM87732"></a>
 
@@ -884,7 +875,7 @@ The Trust must keep at all times proper financial records recording the financia
 
 (4) At the annual meeting the annual report and financial statements for the preceding financial year and the auditor’s report on those financial statements must be submitted.
 
-1966 No 27(L) s 45
+1966 No 27 (L) s 45
 
 <a id="DLM87733"></a>
 
@@ -892,7 +883,7 @@ The Trust must keep at all times proper financial records recording the financia
 
 The Trust may, in every financial year, expend out of the income of the Trust for purposes not authorised by any other provision of this Act or by any other Act, any sum or sums not exceeding in the aggregate 2% of the gross rentals derived during that financial year from the Trust lands.
 
-1966 No 27(L) s 46
+1966 No 27 (L) s 46
 
 <a id="DLM87734"></a>
 
@@ -907,7 +898,7 @@ No member—
 
 unless the same happens through the wilful neglect or default of the member.
 
-1966 No 27(L) s 48
+1966 No 27 (L) s 48
 
 <a id="DLM87735"></a>
 
@@ -915,7 +906,7 @@ unless the same happens through the wilful neglect or default of the member.
 
 No act or proceeding of the Trust, or of any person acting as a member of the Trust, is invalidated in consequence of there being a vacancy in the membership of the Trust at the time of the act or proceeding, or of the subsequent discovery that there was some defect with regard to the election of any member of the Trust or of any person so acting or that he or she was or had become disqualified.
 
-1966 No 27(L) s 19
+1966 No 27 (L) s 19
 
 <a id="DLM87736"></a>
 
@@ -928,14 +919,47 @@ No act or proceeding of the Trust, or of any person acting as a member of the Tr
 - (a) by 2 members of the Trust; or
 - (b) by the Secretary-Manager of the Trust and 1 member of the Trust.
 
-**Legislative history**
+**Notes**
 
-24 April 2002 Introduction (Bill 210–1)
+### 1 General
 
-15 May 2002 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Masterton Trust Lands Act 2003. The reprint incorporates all the amendments to the Act as at 6 May 2003, as specified in the list of amendments at the end of these notes.
 
-21 March 2003 Reported from Local Government and Environment Committee (Bill 210–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-30 April 2003 Second reading, third reading
+### 2 Status of reprints
 
-5 May 2003 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
