@@ -9,7 +9,7 @@ assent: "1879-12-18"
 
 # Wangaloa Athenaeums Reserves Act 1879
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1879/34-kaitangata-and-wangaloa-athenaeums-reserves-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/34-kaitangata-and-wangaloa-athenaeums-reserves-act-1879.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1879/34-kaitangata-and-wangaloa-athenaeums-reserves-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/34/en/1970-11-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1879/34-kaitangata-and-wangaloa-athenaeums-reserves-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/34-kaitangata-and-wangaloa-athenaeums-reserves-act-1879.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1879/34-kaitangata-and-wangaloa-athenaeums-reserves-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/34/en/1978-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Former title:** Kaitangata and Wangaloa Athenaeums Reserves Act 1879
 
@@ -59,7 +59,7 @@ Provided that no money shall be so borrowed except with the consent of a majorit
 
 #### 5 Power to lease
 
-The Board of Trustees is hereby empowered to lease or let the aforesaid lands or any part thereof or any buildings thereon, and also any other real or personal property which the body corporate may from time to time hereafter acquire either by gift, purchase, or otherwise, for any term not exceeding 21 years, to take effect in possession and not in reversion, at the rents and under and subject to the powers, provisoes, covenants, and conditions as the body corporate may determine.
+The Board of Trustees is hereby empowered to lease or let the aforesaid lands or any part thereof or any buildings thereon, and also any other real or personal property which the body corporate may from time to time hereafter acquire either by gift, purchase, or otherwise, for any term not exceeding 99 years, to take effect in possession and not in reversion, at the rents and under and subject to the powers, provisoes, covenants, and conditions as the body corporate may determine.
 
 <a id="DLM15105"></a>
 
