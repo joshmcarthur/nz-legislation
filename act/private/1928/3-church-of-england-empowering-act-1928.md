@@ -1,5 +1,5 @@
 ---
-title: "Church of England Empowering Act 1928"
+title: "Church Of England Empowering Act 1928"
 work: "act/private/1928/3"
 number: "1928 No 3"
 assent: "1928-10-06"
@@ -7,260 +7,403 @@ assent: "1928-10-06"
 
 <a id="DLM94466"></a>
 
-# Church of England Empowering Act 1928
+# Church Of England Empowering Act 1928
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1928/3-church-of-england-empowering-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1928/3-church-of-england-empowering-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1928/3-church-of-england-empowering-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/private/1928/3/en/1928-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1928/3-church-of-england-empowering-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1928/3-church-of-england-empowering-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1928/3-church-of-england-empowering-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/private/1928/3/en/1966-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 September 1966
 
 **Assent:** 6 October 1928
 
-An Act to declare and define the Powers of the General Synod of the Church of the Province of New Zealand, commonly called the Church of England, to alter the Formularies of the said Church and the Authorized Version of the Bible.
+**Commencement:** 6 October 1928
+
+Changes authorised by [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+An Act to declare and define the powers of the General Synod of the Church of the Province of New Zealand, commonly called the Church of England, to alter the Formularies of the said church and the authorised version of the Bible
 
 <a id="DLM94470"></a>
 
-## Preamble.
+## Preamble
 
-WHEREAS the Constitution of the Church of the Province of New Zealand, commonly called the Church of England, and hereinafter called “the Church,” contains certain fundamental provisions relating to the doctrine, Formularies, and government of the Church, which fundamental provisions are set forth in the First Schedule to this Act: And whereas the framers of the said Constitution drafted the same upon certain assumptions concerning the legal relationship of the Church with the United Church of England and Ireland, the correctness of which assumptions was subsequently questioned: And whereas the Union of the Churches of England and Ireland was dissolved and the Church of Ireland was disestablished by the Act of the Imperial Parliament intituled the Irish Church Act, 1869: And whereas by reason of the matters mentioned in the two last preceding recitals doubts have arisen as to the powers of the Church to make alterations in the Formularies and in the Authorized Version of the Bible, as both are hereinafter defined, and it is expedient, for the removal of such doubts, to declare and define the powers of the Church in that behalf:
+Whereas the Constitution of the Church of the Province of New Zealand, commonly called the Church of England, and hereinafter called **the Church,** contains certain fundamental provisions relating to the doctrine, Formularies, and government of the Church, which fundamental provisions are set forth in [Schedule 1](#DLM94903):
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+And whereas the framers of the said Constitution drafted the same upon certain assumptions concerning the legal relationship of the Church with the United Church of England and Ireland, the correctness of which assumptions was subsequently questioned:
+
+And whereas the Union of the Churches of England and Ireland was dissolved and the Church of Ireland was disestablished by the Act of the Imperial Parliament intituled the Irish Church Act 1869:
+
+And whereas by reason of the matters mentioned in the 2 last preceding recitals doubts have arisen as to the powers of the Church to make alterations in the Formularies and in the Authorised Version of the Bible, as both are hereinafter defined, and it is expedient, for the removal of such doubts, to declare and define the powers of the Church in that behalf.
 
 <a id="DLM94473"></a>
 
-#### 1 Short Title
+#### 1 Short title
 
-This Act may be cited as the Church of England Empowering Act, 1928.
+This Act may be cited as the Church of England Empowering Act 1928.
 
 <a id="DLM94474"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
-Throughout this Act the following terms shall be interpreted as hereinafter mentioned, that is to say,—
+Throughout this Act the following terms shall be interpreted as hereinafter mentioned, that is to say,
 
-“The Church” shall extend to, mean, and include the Church of the Province of New Zealand, commonly called the Church of England, which in the Constitution of such Church is described as “The \[*or* This, *or* A\] Branch of the United Church of England and Ireland in New Zealand,” and as “this Branch of the Church of England”:
+the **Authorised Version of the Bible** shall extend to, mean, and include the version of the Holy Bible first published in England in the year 1611, and also referred to in clause 1 of the Constitution of the Church.
 
-“The Constitution of the Church” and “The Constitution” shall extend to, mean, and include the Constitution adopted at a General Conference of the Bishops, Clergy, and Laity held at Auckland on the thirteenth day of June, eighteen hundred and fifty-seven, and revised at the General Synod held at Christchurch in the year eighteen hundred and sixty-five, as published under the authority of the General Synod at Wellington in the year nineteen hundred and twenty-eight:
+the **Church** shall extend to, mean, and include the Church of the Province of New Zealand, commonly called the Church of England, which in the Constitution of such Church is described as “The \[*or* This, *or* A\] Branch of the United Church of England and Ireland in New Zealand,” and as “this Branch of the Church of England”
 
-“General Synod” shall extend to, mean, and include the representative governing body established under and by virtue of clause five of the Constitution of the Church:
+the **Constitution of the Church** and **the Constitution** shall extend to, mean, and include the Constitution adopted at a General Conference of the Bishops, Clergy, and Laity held at Auckland on 13 June 1857, and revised at the General Synod held at Christchurch in the year 1865, as published under the authority of the General Synod at Wellington in the year 1928
 
-“Property” shall extend to, mean, and include real and personal property of every description, whether situated in the Dominion of New Zealand or elsewhere:
+the **Formularies** shall extend to, mean, and include the Book of Common Prayer, the Form and Manner of Making, Ordaining, and Consecrating of Bishops, Priests, and Deacons, and the 39 Articles of Religion, all referred to in clause 1 of the Constitution of the Church
 
-“The Formularies” shall extend to, mean, and include the Book of Common Prayer, the Form and Manner of Making, Ordaining, and Consecrating of Bishops, Priests, and Deacons, and the Thirty-nine Articles of Religion, all referred to in clause one of the Constitution of the Church:
+**General Synod** shall, except where inconsistent with the context hereof, mean the representative governing body of the Church, including the representatives of the Missionary Dioceses from time to time declared by Canon or Statute of the General Synod to be associated with the General Synod
 
-“The Authorized Version of the Bible” shall extend to, mean, and include the version of the Holy Bible first published in England in the year sixteen hundred and eleven, and also referred to in clause one of the Constitution of the Church.
+**property** shall extend to, mean, and include real and personal property of every description, whether situated in New Zealand or elsewhere.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **General Synod**: replaced, on 28 September 1966, by section 2 of the Church of England Empowering Amendment Act 1966 (1966 No 1 (P)).
+- Section 2 **property**: editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(c)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM94489"></a>
 
-#### 3 Formularies and Authorized Vesion of the Bible may be altered.
+#### 3 Power to alter Formularies for use in any part of the Province
 
-It shall be lawful for the Bishops, Clergy, and Laity of the Church, in General Synod assembled, from time to time, in such way and to such extent as may to them seem expedient, but subject to the provisions in this Act contained, to alter, add to, or diminish the Formularies, or any one or more of them, or any part or parts thereof, or to frame or adopt for use in the Church new Formularies in lieu thereof, or of any part or parts thereof, and to order or permit the use in public worship of a version other than the Authorized Version of the Bible, or of any part or parts thereof:
+It shall be lawful for the Bishops, Clergy and Laity of the Church, in General Synod assembled, from time to time in such way and to such extent as may to them seem expedient, but subject to the provisions in this Act contained, to alter, add to, or diminish the Formularies, or any one or more of them, or any part or parts thereof, or to frame or to adopt for use in the Church or in any part of the Province or in any Associated Missionary Diocese new Formularies in lieu thereof or as alternative thereto or of or to any part or parts thereof and to order or permit the use in public worship of a version or versions other than the Authorised Version of the Bible or of any part or parts thereof:
 
-Provided that the provisions of this section shall not empower or be deemed to empower the General Synod to depart from the Doctrine and Sacraments of Christ as defined in clause one of the Constitution.
+provided that the provisions of this section shall not empower or be deemed to empower the General Synod to depart from the Doctrine and Sacraments of Christ as defined in clause 1 of the Constitution.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: replaced, on 28 September 1966, by section 3 of the Church of England Empowering Amendment Act 1966 (1966 No 1 (P)).
+
+</details>
 
 <a id="DLM94491"></a>
 
-#### 4 Procedure to effect alterations.
+#### 4 Procedure to effect alterations
 
-Such alteration, addition, diminution, framing, adoption, ordering, or permitting shall be deemed to be duly and validly made and to be authorized by section three of this Act only if—
+Such alteration, addition, diminution, framing, adoption, ordering, or permitting shall be deemed to be duly and validly made and to be authorised by [section 3](#DLM94489) only if—
 
-- (a) The General Synod shall at any session have adopted a specific proposal for such alteration, addition, diminution, framing, adoption, ordering, or permitting with a view to making the same known to the several Diocesan Synods; and thereafter
-- (b) A majority of the Diocesan Synods in New Zealand shall have assented to the proposal so made known to them; and thereafter
-- (c) The General Synod, at a session after there shall have been a fresh general election of its members subsequent to such proposal having been assented to by a majority of the Diocesan Synods in New Zealand, shall have confirmed the same by a majority of two-thirds of the members in each order:
+- (a) the General Synod shall at any session have adopted a specific proposal for such alteration, addition, diminution, framing, adoption, ordering, or permitting with a view to making the same known to the several Diocesan Synods; and thereafter
+- (b) a majority of the Diocesan Synods in New Zealand shall have assented to the proposal so made known to them; and thereafter
+- (c) the General Synod, at a session after there shall have been a fresh General Election of its members subsequent to such proposal having been adopted, shall have confirmed the same by a majority of two-thirds of the members of each order:
 
-  Provided that not less than two years nor more than six years shall have elapsed between the first adoption of the proposal in the General Synod and its final confirmation therein; and
+  provided that not less than 1 year nor more than 5 years shall have elapsed between the first adoption of the proposal in the General Synod and its final confirmation therein; and
 
-- (d) Such of the provisions of Title C, Canon I, of the Canons of the General Synod now in force (or any provisions hereafter made by the General Synod in amendment thereof or in substitution therefor) as are applicable to the circumstances, *mutatis mutandis*, shall have been observed; and
-- (e) Either—
-  - (i) A period of one year (from the day on which the General Synod shall under paragraph (*c*) of this section have confirmed the proposal) shall have elapsed without an appeal from the said proposal having been made in accordance with the provisions of section five of this Act to the Tribunal referred to in that section upon the ground that the proposal involves a departure from the Doctrine and Sacraments of Christ as defined in clause one of the Constitution; or
-  - (ii) If such an appeal shall have been made within such period, the same shall have been dismissed.
+- (d) such of the provisions of Title C, Canon I, of the Canons of the General Synod now in force (or any provisions hereafter made by the General Synod in amendment thereof or in substitution therefor) as are applicable to the circumstances, *mutatis mutandis*, shall have been observed; and
+- (e) either—
+  - (i) a period of 1 year (from the day on which the General Synod shall under paragraph (c) have confirmed the proposal) shall have elapsed without an appeal from the said proposal having been made in accordance with the provisions of [section 5](#DLM94493) to the Tribunal referred to in that section upon the ground that the proposal involves a departure from the Doctrine and Sacraments of Christ as defined in clause 1 of the Constitution; or
+  - (ii) if such an appeal shall have been made within such period, the same shall have been dismissed.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(c): replaced, on 28 September 1966, by section 4 of the Church of England Empowering Amendment Act 1966 (1966 No 1 (P)).
+
+</details>
+
+<a id="DLM4682704"></a>
+
+#### 4A Power to permit experimental use of new or amended form of service
+
+Where a proposal to add or alter the Formularies has been approved by the General Synod with a view to its being made known to the several Diocesan Synods, the General Synod may by resolution determine that, after the proposal has received the assent of the majority of the Diocesan Synods, the experimental use of the new or amended form of service be permitted under such conditions and for such period (terminating not later than the last day of the next ensuing ordinary session of the General Synod) as the General Synod shall determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 28 September 1966, by section 5(1) of the Church of England Empowering Amendment Act 1966 (1966 No 1 (P)).
+
+</details>
 
 <a id="DLM94493"></a>
 
-#### 5 Constitution of Tribunal.
+#### 5 Constitution of Tribunal
 
-(1) The Tribunal referred to in paragraph (*e*) of section four of this Act shall consist of—
+(1) The Tribunal referred to in paragraph (e) of section 4 shall consist of—
 
-- (a) The bishops of the several dioceses in New Zealand for the time being:
-- (b) Persons in priests’ orders equal in number to the number of such dioceses:
-- (c) Laymen being communicants of the Church (duly qualified as parishioners under Title B, Canon V, of the Canons of the General Synod, or any canon amending the same or in substitution therefor) equal in number to the number of such dioceses.
+- (a) the bishops of the several dioceses in New Zealand for the time being:
+- (b) persons in priests' orders equal in number to the number of such dioceses:
+- (c) lay persons being communicants of the Church (duly qualified as parishioners under Title B, Canon V, of the Canons of the General Synod, or any canon amending the same or in substitution therefor) equal in number to the number of such dioceses.
 
-(2) The priests and laymen shall be elected by General Synod, the priests being elected by the clerical members other than the bishops, and the laymen by the lay members. The first election shall take place at the first session of General Synod after the passing of this Act; and thereafter at the first session of General Synod following after each general election of synodsmen two priests and two laymen shall retire, their places being filled by priests and laymen elected by General Synod in manner aforesaid (the retiring members being eligible for re-election), the order of retirement of those first elected being determined by lot, and of those subsequently elected by the length of their tenure of office since their last election, or by lot where the number who have held office for the greatest length of time exceeds the number of those required to retire. The General Synod shall at its session when it shall create any new diocese elect the necessary additional priests and laymen as members of the Tribunal, but the bishop who has been newly appointed by reason of the creation of such new diocese shall not, nor shall the additional members of the Tribunal appointed in consequence of the creation of such new diocese, take part as such in any appeal already commenced at the date of his or their consecration or election (as the case may be). If any casual vacancy shall occur by the death or resignation in writing of any priest or layman or other cause, such vacancy shall be filled by a member elected by General Synod or by the Standing Committee of General Synod, whichever shall next meet (in either case the priests being elected by the clerical members other than the bishops, and the laymen by the lay members), and such member shall retire at the time when his predecessor in office would have retired.
+(2) The priests and lay persons shall be elected by General Synod, the priests being elected by the clerical members other than the bishops, and the lay persons by the lay members. The first election shall take place at the first session of General Synod after the passing of this Act; and thereafter at the first session of General Synod following after each general election of synodsmen 2 priests and 2 lay persons shall retire, their places being filled by priests and lay persons elected by General Synod in manner aforesaid (the retiring members being eligible for re-election), the order of retirement of those first elected being determined by lot, and of those subsequently elected by the length of their tenure of office since their last election, or by lot where the number who have held office for the greatest length of time exceeds the number of those required to retire. The General Synod shall at its session when it shall create any new diocese elect the necessary additional priests and lay persons as members of the Tribunal, but the bishop who has been newly appointed by reason of the creation of such new diocese shall not, nor shall the additional members of the Tribunal appointed in consequence of the creation of such new diocese, take part as such in any appeal already commenced at the date of the bishop’s or additional members’ consecration or election (as the case may be). If any causal vacancy shall occur by the death or resignation in writing of any priest or lay person or other cause, such vacancy shall be filled by a member elected by General Synod or by the Standing Committee of General Synod, whichever shall next meet (in either case the priests being elected by the clerical members other than the bishops, and the lay persons by the lay members), and such member shall retire at the time when that member’s predecessor in office would have retired.
 
 (3) The elected members of the Tribunal holding office at the commencement of an appeal shall continue to hold office for the purposes of such appeal until the same has been disposed of.
 
-(4) No person shall sit as a member of the said Tribunal when it is hearing and determining an appeal in which he is one of the appellants.
+(4) No person shall sit as a member of the said Tribunal when it is hearing and determining an appeal in which that person is one of the appellants.
 
 (5) A quorum of the said Tribunal shall be a majority of the members entitled to sit of each order.
 
 (6) No appeal to the said Tribunal shall be dismissed except with the concurrence in writing of at least two-thirds of the persons hearing the appeal.
 
-(7) No member of the said Tribunal shall take part in the decision on any appeal unless he has been present throughout the hearing thereof.
+(7) No member of the said Tribunal shall take part in the decision on any appeal unless that member has been present throughout the hearing thereof.
 
-(8) No appeal to the said Tribunal shall be made except by at least five persons, each of whom must be either a bishop of a diocese of the Church in New Zealand, or a clergyman holding the license of a bishop of such a diocese, or a communicant lay member of the Church duly qualified as a parishioner under Title B, Canon V, of the Canons of the General Synod (or any canon amending the same or in substitution therefor).
+(8) No appeal to the said Tribunal shall be made except by at least 5 persons, each of whom must be either a bishop of a diocese of the Church in New Zealand, or clergy holding the license of a bishop of such a diocese, or a communicant lay member of the Church duly qualified as a parishioner under Title B, Canon V, of the Canons of the General Synod (or any canon amending the same or in substitution therefor).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(c): editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 5(2): editorial changes made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 5(4): editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 5(7): editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+- Section 5(8): editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 <a id="DLM94495"></a>
 
-#### 6 Tribunal not bound by its previous decisions.
+#### 6 Tribunal not bound by its previous decisions
 
 In any appeal the Tribunal may follow, but shall not be bound to follow, any judgment of the Tribunal in any prior appeal.
 
 <a id="DLM94496"></a>
 
-#### 7 Inherent jurisdiction of the Civil Court not excluded.
+#### 7 Inherent jurisdiction of the Civil Court not excluded
 
-Nothing in this Act contained shall annul, limit, or abridge the inherent power of the Supreme Court to prohibit anything purporting to be done under this Act on the ground that it is not a *bona fide* exercise of the powers conferred by this Act.
+Nothing in this Act contained shall annul, limit, or abridge the inherent power of the High Court to prohibit anything purporting to be done under this Act on the ground that it is not a bona fide exercise of the powers conferred by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58) and [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
 
 <a id="DLM94498"></a>
 
-#### 8 Rules of Court of Appeal to apply in certain matters.
+#### 8 Rules of Court of Appeal to apply in certain matters
 
 In matters not provided for in this Act, or in the regulations hereunder, the Rules of the Court of Appeal of New Zealand for the time being shall, so far as applicable and where not inconsistent with any provision of this Act or of any regulation hereunder for the time being in force, apply to proceedings in appeals under this Act.
 
 <a id="DLM94499"></a>
 
-#### 9 Power to make regulations.
+#### 9 Power to make regulations
 
-The General Synod shall have full power to make such regulations as it shall think fit (not being inconsistent with the provisions of this Act) for the conduct of the proceedings of such Tribunal, and in and by such regulations may provide for payment by or to appellants of costs and expenses, and require appellants to give security for any costs and expenses they may be ordered to pay. The regulations set out in the Second Schedule to this Act shall, until the General Synod shall otherwise order, govern the proceedings of such Tribunal.
+The General Synod shall have full power to make such regulations as it shall think fit (not being inconsistent with the provisions of this Act) for the conduct of the proceedings of such Tribunal, and in and by such regulations may provide for payment by or to appellants of costs and expenses, and require appellants to give security for any costs and expenses they may be ordered to pay. The regulations set out in [Schedule 2](#DLM94910) shall, until the General Synod shall otherwise order, govern the proceedings of such Tribunal.
 
 <a id="DLM94900"></a>
 
-#### 10 Validation of Canon and of authorization of Table of Lessons.
+#### 10 Validation of Canon and of authorization of Table of Lessons
 
-Title G, Canon I, of the Canons of the General Synod as set forth in the Third Schedule to this Act shall be deemed to be in all respects as valid and effectual as if the provisions thereof had been duly made and enacted under the authority of this Act, and the Table of Lessons adopted by the Church of England in the year eighteen hundred and seventy-one shall hereafter be, and shall be deemed ever since the year eighteen hundred and seventy-four to have been, lawfully authorized for use in the Church.
+Title G, Canon I, of the Canons of the General Synod as set forth in [Schedule 3](#DLM94926) shall be deemed to be in all respects as valid and effectual as if the provisions thereof had been duly made and enacted under the authority of this Act, and the Table of Lessons adopted by the Church of England in the year 1871 shall hereafter be, and shall be deemed ever since the year 1874 to have been, lawfully authorised for use in the Church.
 
 <a id="DLM94901"></a>
 
-#### 11 Identity of Church secured and title to property not to be affected.
+#### 11 Identity of Church secured and title to property not to be affected
 
-None of the alterations, revocations, additions, diminutions, orderings, or permittings referred to in section ten of this Act, nor any alteration, addition, diminution, framing, adoption, ordering, or permitting duly made and completed under the authority of this Act, shall affect or impair, or be deemed to have affected or impaired, the identity of the Church, or affect, jeopardize, or impair, or be deemed to have affected, jeopardized, or impaired, the title of any property from time to time held by or in trust for the Church, or by or in trust for the General Synod or any Diocesan Synod thereof, or by or in trust for any parish, parochial mission, or cathedral district, or other local organization thereof, or by or in trust for any missionary diocese associated or connected with the Church, or by or in trust for any purpose whatsoever, general, local, or particular, connected with the Church or any organization thereof.
+None of the alterations, revocations, additions, diminutions, orderings, or permittings referred to in [section 10](#DLM94900), nor any alteration, addition, diminution, framing, adoption, ordering, or permitting duly made and completed under the authority of this Act, shall affect or impair, or be deemed to have affected or impaired, the identity of the Church, or affect, jeopardise, or impair, or be deemed to have affected, jeopardised, or impaired, the title of any property from time to time held by or in trust for the Church, or by or in trust for the General Synod or any Diocesan Synod thereof, or by or in trust for any parish, parochial mission, or cathedral district, or other local organization thereof, or by or in trust for any missionary diocese associated or connected with the Church, or by or in trust for any purpose whatsoever, general, local, or particular, connected with the Church or any organization thereof.
 
 <a id="DLM94902"></a>
 
-#### 12 Substitution of powers conferred by this Act for powers in certain clauses of the Constitution of the Church.
+#### 12 Substitution of powers conferred by this Act for powers in certain clauses of the Constitution of the Church
 
-The powers conferred by this Act shall be in substitution for the powers purporting to be conferred by clauses two, three, and four of the Constitution.
+The powers conferred by this Act shall be in substitution for the powers purporting to be conferred by clauses 2, 3, and 4 of the Constitution.
 
-**SCHEDULES.**
+<a id="DLM94903"></a>
 
-<a id="LMS1062494"></a>
+## Schedule 1 The fundamental provisions of the Constitution of the Church
 
-## FIRST SCHEDULE. The Fundamental Provisions of the Constitution of the Church.
+- (1) This Branch of the United Church of England and Ireland in New Zealand doth hold and maintain the Doctrine and Sacraments of Christ as the Lord hath commanded in His Holy Word, and as the United Church of England and Ireland hath received and explained the same in the Book of Common Prayer, in the Form and Manner of Making, Ordaining, and Consecrating of Bishops, Priests, and Deacons, and in the 39 Articles of Religion. And the General Synod hereinafter constituted for the government of this Branch of the said Church shall also hold and maintain the said Doctrine and Sacraments of Christ, and shall have no power to make any alteration in the authorised version of the Holy Scriptures, or in the above-named Formularies of the Church.
+- (2) Provided that nothing herein contained shall prevent the General Synod from accepting any alteration of the above-mentioned Formularies and Version of the Bible as may from time to time be adopted by the United Church of England and Ireland, with the consent of the Crown and Convocation.
+- (3) Provided also that in case a license be granted by the Crown to this Branch of the Church of England to frame new and modify existing rules (not affecting doctrine) with the view of meeting the peculiar circumstances of this colony and native people, it shall be lawful for this Branch of the said Church to avail itself of that liberty.
+- (4) And whereas opinions have been expressed by eminent legal authorities in England that the property of the Church in New Zealand might be placed in jeopardy unless provision were made for the contingency of a separation of New Zealand from the Mother country, and for that of an alteration in the existing relations between Church and State: It is hereby further declared that, in the event of a separation of the Colony of New Zealand from the Mother country, or of a separation of the Church from the State in England and Ireland, the General Synod shall have full power to make such alterations in the articles, services, and ceremonies of this Branch of the United Church of England and Ireland in New Zealand as its altered circumstances may require, or to make such alterations as it may think fit in the Authorised Version of the Bible.
+- (5) There shall be a representative governing body for the management of the affairs of the Church, to be called the General Synod of the Branch of the United Church of England and Ireland in the Colony of New Zealand, which shall consist of 3 distinct orders— viz, the Bishops, the Clergy, and the Laity, the consent of all of which orders shall be necessary to all acts binding upon the Synod, and upon all persons recognizing its authority.
+- (6) The above provisions shall be deemed fundamental, and it shall not be within the power of the General Synod, or of any Diocesan Synod, to alter, revoke, add to, or diminish any of the same.
 
-- (1.) This Branch of the United Church of England and Ireland in New Zealand doth hold and maintain the Doctrine and Sacraments of Christ as the Lord hath commanded in His Holy Word, and as the United Church of England and Ireland hath received and explained the same in the Book of Common Prayer, in the Form and Manner of Making, Ordaining, and Consecrating of Bishops, Priests, and Deacons, and in the Thirty-nine Articles of Religion. And the General Synod hereinafter constituted for the government of this Branch of the said Church shall also hold and maintain the said Doctrine and Sacraments of Christ, and shall have no power to make any alteration in the authorized version of the Holy Scriptures, or in the above-named Formularies of the Church.
-- (2.) Provided that nothing herein contained shall prevent the General Synod from accepting any alteration of the above-mentioned Formularies and Version of the Bible as may from time to time be adopted by the United Church of England and Ireland, with the consent of the Crown and Convocation.
-- (3.) Provided also that in case a license be granted by the Crown to this Branch of the Church of England to frame new and modify existing rules (not affecting doctrine) with the view of meeting the peculiar circumstances of this colony and native people, it shall be lawful for this Branch of the said Church to avail itself of that liberty.
-- (4.) And whereas opinions have been expressed by eminent legal authorities in England that the property of the Church in New Zealand might be placed in jeopardy unless provision were made for the contingency of a separation of New Zealand from the Mother-country, and for that of an alteration in the existing relations between Church and State: It is hereby further declared that, in the event of a separation of the Colony of New Zealand from the Mother-country, or of a separation of the Church from the State in England and Ireland, the General Synod shall have full power to make such alterations in the articles, services, and ceremonies of this Branch of the United Church of England and Ireland in New Zealand as its altered circumstances may require, or to make such alterations as it may think fit in the Authorized Version of the Bible.
-- (5.) There shall be a representative governing body for the management of the affairs of the Church, to be called the General Synod of the Branch of the United Church of England and Ireland in the Colony of New Zealand, which shall consist of three distinct orders—viz., the Bishops, the Clergy, and the Laity, the consent of all of which orders shall be necessary to all acts binding upon the Synod, and upon all persons recognizing its authority.
-- (6.) The above provisions shall be deemed fundamental, and it shall not be within the power of the General Synod, or of any Diocesan Synod, to alter, revoke, add to, or diminish any of the same.
+<a id="DLM94910"></a>
 
-<a id="LMS1062509"></a>
+## Schedule 2 Regulations for the conduct of the proceedings of the Tribunal constituted under section 5
 
-## SECOND SCHEDULE. Regulations for the Conduct of the Proceedings of the Tribunal constituted under Section 5 of this Act.
-
-<a id="LMS1062495"></a>
+<a id="DLM94911"></a>
 
 #### 1
 
-Every appeal under this Act shall be instituted by a notice of appeal, which shall be signed by each of the appellants, and shall set forth the following matters:—
+Every appeal under this Act shall be instituted by a notice of appeal, which shall be signed by each of the appellants, and shall set forth the following matters:
 
 (1) The full name, address, and occupation of each of the appellants:
 
-(2) The qualification of each appellant under subsection (8) of section five of this Act, including, in the case of a licensed clergyman, a statement as to the office to which he is licensed, and, in the case of a lay member of the Church, a statement as to the parish or parochial district in which his name is registered in the Churchwardens’ Book, and of the church or churches in which he is a communicant:
+(2) The qualification of each appellant under subsection (8) of section 5, including, in the case of licensed clergy, a statement as to the office to which that appellant is licensed, and, in the case of a lay member of the Church, a statement as to the parish or parochial district in which that lay member’s name is registered in the Churchwardens' Book, and of the church or churches in which that lay member is a communicant:
 
-(3) An address, within two miles of the office of the Provincial Secretary, at which notices intended for the appellants in connection with their appeal may be delivered:
+(3) An address, within 2 miles of the office of the Provincial Secretary, at which notices intended for the appellants in connection with their appeal may be delivered:
 
-(4) The names, addresses, and occupations of the persons (if any), not being more than three, appointed by the appellants to represent them in all proceedings connected with their appeal; no such person need be one of the appellants or have any qualifications under subsection (8) of section five of this Act:
+(4) The names, addresses, and occupations of the persons (if any), not being more than 3, appointed by the appellants to represent them in all proceedings connected with their appeal; no such person need be one of the appellants or have any qualifications under subsection (8) of section 5:
 
-(5) A concise statement as to the part or parts of the alteration of, addition to, or diminution of the Formularies, or of the new Formularies, or of the Version of the Bible (as the case may be) which the appellants allege to involve a departure from the Doctrine and Sacraments referred to in subparagraph (i) of paragraph (*e*) of section four of this Act, and as to the nature of the said alleged departure.
+(5) A concise statement as to the part or parts of the alteration of, addition to, or diminution of the Formularies, or of the new Formularies, or of the Version of the Bible (as the case may be) which the appellants allege to involve a departure from the Doctrine and Sacraments referred to in subparagraph (i) of paragraph (e) of section 4, and as to the nature of the said alleged departure.
 
-<a id="LMS1062496"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(2): editorial changes made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94912"></a>
 
 #### 2
 
-Such notice of appeal shall be delivered at the office of the Provincial Secretary within the time prescribed by this Act for making the appeal, and he shall forthwith send a copy thereof to each member of the committee appointed under subclause (1) of clause three hereof.
+Such notice of appeal shall be delivered at the office of the Provincial Secretary within the time prescribed by this Act for making the appeal, and the Provincial Secretary shall forthwith send a copy thereof to each member of the committee appointed under subclause (1) of clause 3.
 
-<a id="LMS1062497"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94913"></a>
 
 #### 3
 
-(1) At the session referred to in paragraph (*c*) of section four of this Act the General Synod shall appoint three members of that Synod, one being a bishop, the second a clergyman, and the third a layman (each member being elected by the members of his own order), to form a committee to be charged with the duty of presenting to the Tribunal the case in support of the alteration to, addition to, or diminution of, the said Formularies, or of the new Formularies, or of the Version of the Bible, as the case may be, in the event of an appeal being made under this Act. The said committee may appoint three persons to represent it in all proceedings connected with the appeal and to advocate its case before the said Tribunal. No such person need be a member of the said committee or of the General Synod, or have a qualification under subsection (8) of section five of this Act. If any member of the said committee shall die, or become incapable of acting or unwilling to act, or be absent from New Zealand at the time of the giving of a notice of appeal, his place on the said committee shall become vacant, and shall be filled by another member of his own order to be elected by the members of that order in the General Synod if it shall be in session when the vacancy occurs, or by the members of that order in the Standing Committee of the General Synod if the General Synod shall not then be in session: Provided that the said committee may act notwithstanding any casual vacancy in their number.
+(1) At the session referred to in paragraph (c) of section 4 the General Synod shall appoint 3 members of that Synod, 1 being a bishop, the second a member of the clergy, and the third a lay member (each member being elected by the members of that member’s own order), to form a committee to be charged with the duty of presenting to the Tribunal the case in support of the alteration to, addition to, or diminution of, the said Formularies, or of the new Formularies, or of the Version of the Bible, as the case may be, in the event of an appeal being made under this Act. The said committee may appoint 3 persons to represent it in all proceedings connected with the appeal and to advocate its case before the said Tribunal. No such person need be a member of the said committee or of the General Synod, or have a qualification under subsection (8) of section 5. If any member of the said committee shall die, or become incapable of acting or unwilling to act, or be absent from New Zealand at the time of the giving of a notice of appeal, that member’s place on the said committee shall become vacant, and shall be filled by another member of that member’s own order to be elected by the members of that order in the General Synod if it shall be in session when the vacancy occurs, or by the members of that order in the Standing Committee of the General Synod if the General Synod shall not then be in session:
+
+provided that the said committee may act notwithstanding any casual vacancy in their number.
 
 (2) All notices and other documents in connection with the appeal may be served upon the said committee by being delivered at the office of the Provincial Secretary, who shall immediately forward a copy of the same to each member of such committee.
 
-<a id="LMS1062498"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(1): editorial changes made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94914"></a>
 
 #### 4
 
-Within a period of two calendar months after service of a notice of appeal, the said committee shall cause to be served upon the appellants at their address for service a concise statement of their case in reply to the allegations contained in the notice of appeal, and shall deliver a copy of such statement at the office of the Provincial Secretary.
+Within a period of 2 calendar months after service of a notice of appeal, the said committee shall cause to be served upon the appellants at their address for service a concise statement of their case in reply to the allegations contained in the notice of appeal, and shall deliver a copy of such statement at the office of the Provincial Secretary.
 
-<a id="LMS1062499"></a>
+<a id="DLM94915"></a>
 
 #### 5
 
-The Chancellor of the Diocese of which the Primate is Bishop may, upon application in that behalf made by the said committee within one calendar month after the service of the statement referred to in clause four hereof, and after giving the appellants an opportunity of being heard, order the appellants to give security to his satisfaction, within two calendar months after the making of such order, in a sum not exceeding £250 for the payment of such costs and expenses of the appeal as the Tribunal may order the appellants to pay to the said committee in the event of the appeal being dismissed. Until such order for security shall have been complied with, all proceedings by the appellants upon the said appeal shall be deemed to be stayed, and if such security shall not be given within three calendar months after the making of such order, or such extended time (if any) as the said Chancellor may grant in that behalf, the said appeal shall stand dismissed, and the Chancellor may order the appellants to pay to the said committee such sum as he shall think fit for the costs and expenses of the appeal.
+The Chancellor of the Diocese of which the Primate is Bishop may, upon application in that behalf made by the said committee within 1 calendar month after the service of the statement referred to in clause 4, and after giving the appellants an opportunity of being heard, order the appellants to give security to the Chancellor’s satisfaction, within 2 calendar months after the making of such order, in a sum not exceeding £250 for the payment of such costs and expenses of the appeal as the Tribunal may order the appellants to pay to the said committee in the event of the appeal being dismissed. Until such order for security shall have been complied with, all proceedings by the appellants upon the said appeal shall be deemed to be stayed, and if such security shall not be given within 3 calendar months after the making of such order, or such extended time (if any) as the said Chancellor may grant in that behalf, the said appeal shall stand dismissed, and the Chancellor may order the appellants to pay to the said committee such sum as the Chancellor shall think fit for the costs and expenses of the appeal.
 
-<a id="LMS1062500"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: editorial changes made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94917"></a>
 
 #### 6
 
 The Provincial Secretary shall, as soon as conveniently may be after the delivery of the statement by the said committee of its case, forward to each member of the Tribunal a copy of the notice of appeal and of the said statement.
 
-<a id="LMS1062501"></a>
+<a id="DLM94918"></a>
 
 #### 7
 
-The Primate shall then fix such time and place as he shall think to be convenient for the hearing of the appeal, and the Provincial Secretary shall forthwith give notice thereof to every member of the Tribunal and to each of the appellants and to each member of the said committee. The time fixed for the hearing of the appeal shall be not less than two or more than four calendar months after the delivery by the said committee of its statement of its case.
+The Primate shall then fix such time and place as the Primate shall think to be convenient for the hearing of the appeal, and the Provincial Secretary shall forthwith give notice thereof to every member of the Tribunal and to each of the appellants and to each member of the said committee. The time fixed for the hearing of the appeal shall be not less than 2 or more than 4 calendar months after the delivery by the said committee of its statement of its case.
 
-<a id="LMS1062502"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7: editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94919"></a>
 
 #### 8
 
-If at the time and place fixed for the hearing of the appeal a quorum of the said Tribunal shall not be present, the hearing shall be adjourned for a period of not less than fourteen days or more than two calendar months, and so on from time to time, until the appeal can be heard.
+If at the time and place fixed for the hearing of the appeal a quorum of the said Tribunal shall not be present, the hearing shall be adjourned for a period of not less than 14 days or more than 2 calendar months, and so on from time to time, until the appeal can be heard.
 
-<a id="LMS1062503"></a>
+<a id="DLM94920"></a>
 
 #### 9
 
-The Tribunal may inquire into the qualification of all or any of the appellants under subsection (8) of section five of this Act, and if any appellant shall, after being given an opportunity of being heard in support of his qualification, be found by the Tribunal not to be so qualified, his name shall be struck out from the appeal. If as the result of such striking out less than five appellants shall remain, the remaining appellants shall be given an opportunity of adding sufficient qualified persons to make up at least five appellants within one calendar month after the number of appellants shall have been reduced below five, and if they shall fail to do so the appeal shall stand dismissed. If the appeal shall be dismissed under this clause, the Chancellor may order the appellants to pay to the said committee a sum for the costs and expenses of the appeal in the same manner as if the appeal had been dismissed after hearing under clause ten hereof.
+The Tribunal may inquire into the qualification of all or any of the appellants under subsection (8) of section 5, and if any appellant shall, after being given an opportunity of being heard in support of that appellant’s qualification, be found by the Tribunal not to be so qualified, that appellant’s name shall be struck out from the appeal. If as the result of such striking out less than 5 appellants shall remain, the remaining appellants shall be given an opportunity of adding sufficient qualified persons to make up at least 5 appellants within 1 calendar month after the number of appellants shall have been reduced below 5, and if they shall fail to do so the appeal shall stand dismissed. If the appeal shall be dismissed under this clause, the Chancellor may order the appellants to pay to the said committee a sum for the costs and expenses of the appeal in the same manner as if the appeal had been dismissed after hearing under clause 10.
 
-<a id="LMS1062504"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: editorial changes made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94921"></a>
 
 #### 10
 
-Upon the hearing of the appeal the Primate shall preside, and the Tribunal shall hear first the case presented by or on behalf of the appellants, then the case presented by or on behalf of the said committee, and then the reply of the appellants. The Tribunal may thereupon deliver its judgment, or it may adjourn to consider the appeal. If there shall be more than one appeal, the Primate may, at his discretion, direct that any two or more appeals be heard together.
+Upon the hearing of the appeal the Primate shall preside, and the Tribunal shall hear first the case presented by or on behalf of the appellants, then the case presented by or on behalf of the said committee, and then the reply of the appellants. The Tribunal may thereupon deliver its judgment, or it may adjourn to consider the appeal. If there shall be more than 1 appeal, the Primate may, at the Primate’s discretion, direct that any 2 or more appeals be heard together.
 
-<a id="LMS1062505"></a>
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: editorial change made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
+
+<a id="DLM94922"></a>
 
 #### 11
 
-At the hearing of the appeal the case on either side may be presented by any one or more of the appellants or of the said committee, or of the persons appointed to represent the appellants or the committee. If there shall be no appearance either by or on behalf of the appellants or by or on behalf of the committee, or no appearance on each side, the Tribunal may decide the appeal notwithstanding any such non-appearance.
+At the hearing of the appeal the case on either side may be presented by any 1 or more of the appellants or of the said committee, or of the persons appointed to represent the appellants or the committee. If there shall be no appearance either by or on behalf of the appellants or by or on behalf of the committee, or no appearance on each side, the Tribunal may decide the appeal notwithstanding any such non-appearance.
 
-<a id="LMS1062506"></a>
+<a id="DLM94923"></a>
 
 #### 12
 
 If the appeal shall be allowed, the Tribunal shall specify in its judgment the matters in respect of which it finds that the alteration of, addition to, or diminution of the Formularies, or the new Formularies, or the Version of the Bible, involves a departure from the said Doctrine and Sacraments.
 
-<a id="LMS1062507"></a>
+<a id="DLM94924"></a>
 
 #### 13
 
 The Tribunal may award to the successful party such sum as it shall think fit towards its costs and expenses of the appeal, and if the appeal be dismissed such sum shall constitute a debt due by the appellants jointly and severally to the said committee; or if the appeal be allowed, the General Synod, or, if it be not in session, the Standing Committee thereof, shall make provision for the payment of such sum out of any funds under its control available for the general purposes of the Church in the Province.
 
-<a id="LMS1062508"></a>
+<a id="DLM94925"></a>
 
 #### 14
 
-If the Primate shall himself be an appellant, or from any cause be absent or be unable to act, every reference to the Primate, or to the Chancellor of the Diocese of which he is Bishop, in these regulations shall be deemed to be a reference to the senior bishop who is not an appellant, and who is present and able to act, or to the Chancellor of the diocese of such bishop.
+If the Primate shall be an appellant, or from any cause be absent or be unable to act, every reference to the Primate, or to the Chancellor of the Diocese of which the Primate is Bishop, in these regulations shall be deemed to be a reference to the senior bishop who is not an appellant, and who is present and able to act, or to the Chancellor of the diocese of such bishop.
 
-<a id="LMS1062511"></a>
+<details><summary>Amendment history</summary>
 
-## THIRD SCHEDULE. Title G—Canon I.
+- Schedule 2 clause 14: editorial changes made by the PCO, on 17 June 2025, under [sections 86(1)](../../public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 
-<a id="LMS1062510"></a>
+</details>
 
-##### *Of certain Necessary Alterations.*
+<a id="DLM94926"></a>
 
-- (1.) Those parts of the Service for the Consecration of Bishops which relate to the King’s Mandate shall be omitted and discontinued.
-- (2.) Those parts of the Services for the Consecration of Bishops and for the Ordering of Priests and Deacons which refer specially to the parent Church and State may be omitted and changed so as to adapt them to the circumstances of the colony.
-- (3.) The following explanatory words shall be appended to the twenty-first of the Thirty-nine Articles, viz.: “It is not to be inferred from this article that the Church in the colony is hindered from meeting in council without the authority of the Civil power.”
-- (4.) The following explanatory words shall be appended to the thirty-seventh of the Thirty-nine Articles, viz.: “It is not to be inferred from this article that the Civil power has authority in this colony to determine purely spiritual questions, or to hinder the Church in the colony from finally determining such questions by its own authority, or by tribunals constituted under its authority.”
-- (5.) In future, in all cases in which it may be necessary to refer to the Church in the colony (which is in the Constitution designated as a branch of the United Church of England and Ireland), it shall be sufficient if it be referred to or designated as the Church of the Province of New Zealand, commonly called the Church of England.
+## Schedule 3 Title G—Canon I
+
+<a id="DLM94927"></a>
+
+###### Of certain necessary alterations
+
+<a id="DLM94928"></a>
+
+#### 1
+
+Those parts of the Service for the Consecration of Bishops which relate to the King's Mandate shall be omitted and discontinued.
+
+<a id="DLM94929"></a>
+
+#### 2
+
+Those parts of the Services for the Consecration of Bishops and for the Ordering of Priests and Deacons which refer specially to the parent Church and State may be omitted and changed so as to adapt them to the circumstances of the colony.
+
+<a id="DLM94930"></a>
+
+#### 3
+
+The following explanatory words shall be appended to the 21st of the 39 Articles, viz: “It is not to be inferred from this article that the Church in the colony is hindered from meeting in council without the authority of the Civil power.”
+
+<a id="DLM94931"></a>
+
+#### 4
+
+The following explanatory words shall be appended to the 37th of the 39 Articles, viz: “It is not to be inferred from this article that the Civil power has authority in this colony to determine purely spiritual questions, or to hinder the Church in the colony from finally determining such questions by its own authority, or by tribunals constituted under its authority.”
+
+<a id="DLM94932"></a>
+
+#### 5
+
+In future, in all cases in which it may be necessary to refer to the Church in the colony (which is in the Constitution designated as a branch of the United Church of England and Ireland), it shall be sufficient if it be referred to or designated as the Church of the Province of New Zealand, commonly called the Church of England.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Church Of England Empowering Act 1928 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Church of England Empowering Amendment Act 1966 (1966 No 1 (P))
