@@ -9,13 +9,21 @@ assent: "1968-12-17"
 
 # Local Legislation Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/131-local-legislation-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/131-local-legislation-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/131-local-legislation-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/131/en/1968-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/131-local-legislation-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/131-local-legislation-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/131-local-legislation-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/131/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2003
 
 **Assent:** 17 December 1968
 
-An Act to confer certain powers on certain public bodies and to authorise and validate certain transactions and other matters
+**Commencement:** 17 December 1968
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
+
+An Act to confer certain powers on certain public bodies and to authorise and validate certain transactions and other matters
 
 <a id="DLM388762"></a>
 
@@ -29,11 +37,17 @@ This Act may be cited as the Local Legislation Act 1968.
 
 #### 2 Changing purpose of, and authorising sale or lease of, certain land vested in Corporation of Borough of Otahuhu
 
-Whereas the land described in subsection (3) of this section is vested in the Mayor, Councillors, and Citizens of the Borough of Otahuhu (in this section referred to as the Corporation) under the Public Works Act 1928 for a town hall: And whereas the said land is not required for the purpose of a town hall: And whereas the Corporation has erected a Senior Citizens’ Centre on Lot 2, Deposited Plan 58902 and wishes to sell the other part of the land: Be it therefore enacted as follows:
+Whereas the land described in subsection (3) is vested in the Mayor, Councillors, and Citizens of the Borough of Otahuhu (in this section referred to as the **Corporation**) under the Public Works Act 1928 for a town hall:
 
-(1) The reservation for a town hall over the land described in subsection (3) of this section is hereby cancelled and the land shall be vested in the Corporation for municipal purposes in respect of Lot 1, Deposited Plan 58902, and for the purposes of a Senior Citizens’ Centre in respect of Lot 2 on that plan; and the Corporation may sell, exchange, or lease Lot 1, Deposited Plan 58902 or any part of it and any building or buildings now or hereafter erected on it in accordance with Part XIII of the Municipal Corporations Act 1954.
+And whereas the said land is not required for the purpose of a town hall:
 
-(2) The erection on Lot 2, Deposited Plan 58902 of a building used as a Senior Citizens’ Centre and the use of the building for that purpose are hereby validated and declared to have been lawful.
+And whereas the Corporation has erected a senior citizens' centre on Lot 2, Deposited Plan 58902 and wishes to sell the other part of the land:
+
+Be it therefore enacted as follows:
+
+(1) The reservation for a town hall over the land described in subsection (3) is hereby cancelled and the land shall be vested in the Corporation for municipal purposes in respect of Lot 1, Deposited Plan 58902, and for the purposes of a senior citizens' centre in respect of Lot 2 on that plan; and the Corporation may sell, exchange, or lease Lot 1, Deposited Plan 58902 or any part of it and any building or buildings now or hereafter erected on it in accordance with Part 13 of the Municipal Corporations Act 1954.
+
+(2) The erection on Lot 2, Deposited Plan 58902 of a building used as a senior citizens' centre and the use of the building for that purpose are hereby validated and declared to have been lawful.
 
 (3) The land to which this section relates is described as follows:
 
@@ -43,7 +57,13 @@ All that piece of land containing 1 rood 33.9 perches, more or less, situated in
 
 #### 3 Validating refund by Waiuku Borough Council to District Fund Account from loan money
 
-Whereas before the Waiuku Borough Council (in this section referred to as the Council) obtained authority to raise a loan of $7,000 to be known as the Water Supply Improvement (Colombo Road) Loan 1965 (in this section referred to as the loan), the Council expended out of its District Fund Account for certain purposes for which the loan was to be raised the sum of $6,156.60: And whereas when that authority had been obtained and the loan raised the Council refunded to its District Fund Account out of the proceeds of the loan the sum of $6,156.60 but had no authority to do so: And whereas it is desirable to validate the refund: Be it therefore enacted as follows:
+Whereas before the Waiuku Borough Council (in this section referred to as the **Council**) obtained authority to raise a loan of $7,000 to be known as the Water Supply Improvement (Colombo Road) Loan 1965 (in this section referred to as the **loan**), the Council expended out of its District Fund Account for certain purposes for which the loan was to be raised the sum of $6,156.60:
+
+And whereas when that authority had been obtained and the loan raised the Council refunded to its District Fund Account out of the proceeds of the loan the sum of $6,156.60 but had no authority to do so:
+
+And whereas it is desirable to validate the refund:
+
+Be it therefore enacted as follows:
 
 The action of the Council in refunding the sum of $6,156.60 to its District Fund Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
 
@@ -51,7 +71,17 @@ The action of the Council in refunding the sum of $6,156.60 to its District Fund
 
 #### 4 Validating and authorising loan of certain funds by Dargaville Borough Council to Dargaville Milk Treatment Corporation Limited
 
-Whereas the Dargaville Borough Council (in this section referred to as the Council) received from the New Zealand Milk Board (in this section referred to as the Board) funds derived from excess funds paid by milk consumers amounting to $7,500.81: And whereas the Council agreed with the Board that those funds would be held and reserved as additional capital for equipping a new milk treatment station at Dargaville: And whereas the Council has lent the sum of $5,900 for that purpose to the Dargaville Milk Treatment Corporation Limited (in this section referred to as the Corporation): And whereas the Council desires to lend the remainder of the funds, together with interest earned on their investment, to the Corporation: And whereas the Council has no power to make such loans and it is desirable to validate and authorise them: Be it therefore enacted as follows:
+Whereas the Dargaville Borough Council (in this section referred to as the **Council**) received from the New Zealand Milk Board (in this section referred to as the **Board**) funds derived from excess funds paid by milk consumers amounting to $7,500.81:
+
+And whereas the Council agreed with the Board that those funds would be held and reserved as additional capital for equipping a new milk treatment station at Dargaville:
+
+And whereas the Council has lent the sum of $5,900 for that purpose to the Dargaville Milk Treatment Corporation Limited (in this section referred to as the **Corporation**):
+
+And whereas the Council desires to lend the remainder of the funds, together with interest earned on their investment, to the Corporation:
+
+And whereas the Council has no power to make such loans and it is desirable to validate and authorise them:
+
+Be it therefore enacted as follows:
 
 (1) The action of the Council in lending the sum of $5,900 to the Corporation is hereby validated and declared to have been lawful.
 
@@ -59,11 +89,21 @@ Whereas the Dargaville Borough Council (in this section referred to as the Counc
 
 <a id="DLM388768"></a>
 
-#### 5 Validating agreement between the Grey town Borough Council and Frederick Atkinson Hobson
+#### 5 Validating agreement between the Greytown Borough Council and Frederick Atkinson Hobson
 
-Whereas the Mayor, Councillors, and Citizens of the Borough of Greytown (in this section referred to as the Corporation) on the 30th day of December 1966 agreed with Frederick Atkinson Hobson of Greytown, labourer (in this section referred to as the vendor) to purchase the land described in subsection (3) of this section from the vendor: And whereas the purchase price of $3,344 was, in terms of the agreement, to be paid by a deposit of $1,600 on the 22nd day of December 1966, by the payment of an instalment of $896 on the 22nd day of December 1967, and by the payment of a final instalment of $848 on the 22nd day of December 1968: And whereas the Corporation did not obtain the consent of the Minister of Internal Affairs to the method of payment for the land as required by section 165 of the Municipal Corporations Act 1954: And whereas doubts have arisen as to the validity of the agreement: And whereas it is desirable that the agreement and the actions of the Corporation in making the payments as aforesaid be validated: Be it therefore enacted as follows:
+Whereas the Mayor, Councillors, and Citizens of the Borough of Greytown (in this section referred to as the **Corporation**) on 30 December 1966 agreed with Frederick Atkinson Hobson of Greytown, labourer (in this section referred to as the **vendor**) to purchase the land described in subsection (3) from the vendor:
 
-(1) Notwithstanding anything in any Act or rule of law, the agreement (a copy of which is held by the Department of Internal Affairs on file 105/920) between the Corporation and the vendor whereby the Corporation is to purchase the land described in subsection (3) of this section from the vendor is hereby validated and confirmed, and the Corporation shall be deemed to have at all times been authorised and empowered to enter into and execute the agreement which shall be binding on the parties thereto and shall for all purposes, without further authority than this section, be effective according to its tenor.
+And whereas the purchase price of $3,344 was, in terms of the agreement, to be paid by a deposit of $1,600 on 22 December 1966, by the payment of an instalment of $896 on 22 December 1967, and by the payment of a final instalment of $848 on 22 December 1968:
+
+And whereas the Corporation did not obtain the consent of the Minister of Internal Affairs to the method of payment for the land as required by section 165 of the Municipal Corporations Act 1954:
+
+And whereas doubts have arisen as to the validity of the agreement:
+
+And whereas it is desirable that the agreement and the actions of the Corporation in making the payments as aforesaid be validated:
+
+Be it therefore enacted as follows:
+
+(1) Notwithstanding anything in any Act or rule of law, the agreement (a copy of which is held by the Department of Internal Affairs on file 105/920) between the Corporation and the vendor whereby the Corporation is to purchase the land described in subsection (3) from the vendor is hereby validated and confirmed, and the Corporation shall be deemed to have at all times been authorised and empowered to enter into and execute the agreement which shall be binding on the parties thereto and shall for all purposes, without further authority than this section, be effective according to its tenor.
 
 (2) The actions of the Corporation in making the payments of $1,600 and $896 as aforesaid are hereby validated and declared to have been lawful.
 
@@ -75,7 +115,15 @@ All that piece of land in the Wellington Land District, situated in the Borough 
 
 #### 6 Authorising expenditure of certain money by Cromwell Borough Council for purposes of a new civic chamber
 
-Whereas the Cromwell Borough Council (in this section referred to as the Council) holds certain money derived from the sale of land in its Land Sales Account: And whereas the Council is required, under section 150 of the Municipal Corporations Act 1954, to expend that money in the purchase of other land to be held for the same purposes as the land sold: And whereas the Council wishes to provide new offices for itself in a memorial hall which the Council administers: And whereas it is desirable to authorise the Council to use part of the money in the Land Sales Account in providing the offices: Be it therefore enacted as follows:
+Whereas the Cromwell Borough Council (in this section referred to as the **Council**) holds certain money derived from the sale of land in its Land Sales Account:
+
+And whereas the Council is required, under section 150 of the Municipal Corporations Act 1954, to expend that money in the purchase of other land to be held for the same purposes as the land sold:
+
+And whereas the Council wishes to provide new offices for itself in a memorial hall which the Council administers:
+
+And whereas it is desirable to authorise the Council to use part of the money in the Land Sales Account in providing the offices:
+
+Be it therefore enacted as follows:
 
 Notwithstanding anything to the contrary in section 150 of the Municipal Corporations Act 1954, the Council is hereby authorised and empowered to expend from its Land Sales Account, towards the provision of new offices for the Council, an amount not exceeding $3,200.
 
@@ -83,9 +131,17 @@ Notwithstanding anything to the contrary in section 150 of the Municipal Corpora
 
 #### 7 Declaring an area of land in the City of New Plymouth to be street
 
-Whereas an area of land in the City of New Plymouth is zoned under the district planning scheme for residential use: And whereas the only means of access to the land from an existing street is that part of the land described in subsection (3) of this section (in this section referred to as the proposed street): And whereas the width of the proposed street is 33 ft: And whereas the New Plymouth City Council is of the opinion that the proposed street, notwithstanding its narrow width, is adequate for present and future traffic, and for the maintenance of water, sewerage, and other services, and desires that it be declared street: Be it therefore enacted as follows:
+Whereas an area of land in the City of New Plymouth is zoned under the district planning scheme for residential use:
 
-(1) Notwithstanding anything to the contrary in the Municipal Corporations Act 1954 or in any other Act, the land described in subsection (3) of this section is hereby declared to be a street vested in the Mayor, Councillors, and Citizens of the City of New Plymouth freed and discharged from all encumbrances, easements, and other restrictions affecting it immediately before the commencement of this Act.
+And whereas the only means of access to the land from an existing street is that part of the land described in subsection (3) (in this section referred to as the **proposed street**):
+
+And whereas the width of the proposed street is 33 ft:
+
+And whereas the New Plymouth City Council is of the opinion that the proposed street, notwithstanding its narrow width, is adequate for present and future traffic, and for the maintenance of water, sewerage, and other services, and desires that it be declared street:
+
+Be it therefore enacted as follows:
+
+(1) Notwithstanding anything to the contrary in the Municipal Corporations Act 1954 or in any other Act, the land described in subsection (3) is hereby declared to be a street vested in the Mayor, Councillors, and Citizens of the City of New Plymouth freed and discharged from all encumbrances, easements, and other restrictions affecting it immediately before the commencement of this Act.
 
 (2) The District Land Registrar for the Taranaki Land District is hereby authorised to make such entries in the register books and do all such other things as may be necessary to give effect to the provisions of this section.
 
@@ -97,7 +153,13 @@ All that piece of land in the Taranaki Land District, situated in the City of Ne
 
 #### 8 Validating refund by Otorohanga Borough Council to District Fund Account from loan money
 
-Whereas, before the Otorohanga Borough Council (in this section referred to as the Council) obtained consent to raise a loan of $8,000 to be known as the Staff Housing Loan 1966 (in this section referred to as the loan) the Council expended out of its District Fund Account for certain purposes for which the loan was to be raised the sum of $8,000: And whereas when that consent had been obtained and the loan raised the Council refunded to its District Fund Account out of the proceeds of the loan the sum of $8,000, but had no authority to do so: And whereas it is desirable to validate the refund: Be it therefore enacted as follows:
+Whereas, before the Otorohanga Borough Council (in this section referred to as the **Council**) obtained consent to raise a loan of $8,000 to be known as the Staff Housing Loan 1966 (in this section referred to as the **loan**) the Council expended out of its District Fund Account for certain purposes for which the loan was to be raised the sum of $8,000:
+
+And whereas when that consent had been obtained and the loan raised the Council refunded to its District Fund Account out of the proceeds of the loan the sum of $8,000, but had no authority to do so:
+
+And whereas it is desirable to validate the refund:
+
+Be it therefore enacted as follows:
 
 The action of the Council in refunding the sum of $8,000 to its District Fund Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
 
@@ -105,21 +167,35 @@ The action of the Council in refunding the sum of $8,000 to its District Fund Ac
 
 #### 9 Validating rates made and levied by Napier City Council
 
-Whereas on the 22nd day of May 1968 the Napier City Council (in this section referred to as the Council), by resolution, made and levied rates for the year ending on the 31st day of March 1969: And whereas on the 14th day of August 1968 the Council delivered to the occupiers of the land in respect of which the rates were made and levied rates assessments as provided by the Rating Act 1967: And whereas doubts have arisen as to the validity of the said rates assessments: Be it therefore enacted as follows:
+Whereas on 22 May 1968 the Napier City Council (in this section referred to as the **Council**), by resolution, made and levied rates for the year ending on 31 March 1969:
+
+And whereas on 14 August 1968 the Council delivered to the occupiers of the land in respect of which the rates were made and levied rates assessments as provided by the Rating Act 1967:
+
+And whereas doubts have arisen as to the validity of the said rates assessments:
+
+Be it therefore enacted as follows:
 
 (1) The rates assessments delivered by the Council to the occupiers of the land in respect of rates made and levied by the Council as aforesaid are hereby validated and declared to have been lawfully delivered; and the said rates are hereby declared to have been lawfully made and levied.
 
-(2) The said rates are hereby declared to have become due and payable on the 14th day of August 1968, and an additional charge of 10 percent will be added to all the said rates unpaid after the 14th day of February 1969.
+(2) The said rates are hereby declared to have become due and payable on 14 August 1968, and an additional charge of 10% will be added to all the said rates unpaid after 14 February 1969.
 
-(3) The date on or before which every ratepayer was entitled to be allowed a discount of 2½ percent of so much of the amount of the said rates paid by him by such date pursuant to the Rating Act 1967 is hereby declared to have been the 13th day of September 1968.
+(3) The date on or before which every ratepayer was entitled to be allowed a discount of 2.5% of so much of the amount of the said rates paid by him by such date pursuant to the Rating Act 1967 is hereby declared to have been 13 September 1968.
 
 <a id="DLM388774"></a>
 
 #### 10 Authorising Wellington City Council to apply money held in its Mortgage Insurance Fund for the purpose of housing
 
-Whereas the Wellington City Council (in this section referred to as the Council) has established a fund for mortgage insurance purposes pursuant to section 345 of the Municipal Corporations Act 1954 (in this section referred to as the Act): And whereas the credit balance in that fund is in excess of the Council’s contingent liabilities pursuant to the Act: And whereas the money held in the fund may be lawfully applied only as an insurance to the Council against losses arising out of mortgages to which the provisions of sections 337 to 343 of the Act apply: And whereas it is desirable to authorise the Council to apply for housing purposes so much of the money held in the fund as from time to time exceeds the amount representing the Council’s contingent liabilities as aforesaid: Be it therefore enacted as follows:
+Whereas the Wellington City Council (in this section referred to as the **Council**) has established a fund for mortgage insurance purposes pursuant to section 345 of the Municipal Corporations Act 1954 (in this section referred to as the **Act**):
 
-Notwithstanding anything in section 345 of the Municipal Corporations Act 1954 or in any other Act or in any rule of law, the Council is hereby authorised to apply so much of the money held in its Mortgage Insurance Fund as from time to time exceeds the amount representing the Council’s contingent liabilities pursuant to the said section 345 for the purpose of housing in terms of Part XXIV of the Act.
+And whereas the credit balance in that fund is in excess of the Council's contingent liabilities pursuant to the Act:
+
+And whereas the money held in the fund may be lawfully applied only as an insurance to the Council against losses arising out of mortgages to which the provisions of sections 337 to 343 of the Act apply:
+
+And whereas it is desirable to authorise the Council to apply for housing purposes so much of the money held in the fund as from time to time exceeds the amount representing the Council's contingent liabilities as aforesaid:
+
+Be it therefore enacted as follows:
+
+Notwithstanding anything in section 345 of the Municipal Corporations Act 1954 or in any other Act or in any rule of law, the Council is hereby authorised to apply so much of the money held in its Mortgage Insurance Fund as from time to time exceeds the amount representing the Council's contingent liabilities pursuant to the said section 345 for the purpose of housing in terms of Part 24 of the Act.
 
 ### County Council
 
@@ -127,7 +203,13 @@ Notwithstanding anything in section 345 of the Municipal Corporations Act 1954 o
 
 #### 11 Validating refund by Whangarei County Council to County Fund Account from loan money
 
-Whereas, before the Whangarei County Council (in this section referred to as the Council) obtained consent to raise a loan of $76,000 to be known as the Bridge Loan 1967 (in this section referred to as the loan), the Council expended out of its County Fund Account for certain purposes for which the loan was to be raised the sum of $15,289.94: And whereas when that consent had been obtained and the loan raised the Council refunded to its County Fund Account out of the proceeds of the loan the sum of $15,289.94, but had no authority to do so: And whereas it is desirable to validate the refund: Be it therefore enacted as follows:
+Whereas, before the Whangarei County Council (in this section referred to as the **Council**) obtained consent to raise a loan of $76,000 to be known as the Bridge Loan 1967 (in this section referred to as the **loan**), the Council expended out of its County Fund Account for certain purposes for which the loan was to be raised the sum of $15,289.94:
+
+And whereas when that consent had been obtained and the loan raised the Council refunded to its County Fund Account out of the proceeds of the loan the sum of $15,289.94, but had no authority to do so:
+
+And whereas it is desirable to validate the refund:
+
+Be it therefore enacted as follows:
 
 The action of the Council in refunding the sum of $15,289.94 to its County Fund Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
 
@@ -137,44 +219,39 @@ The action of the Council in refunding the sum of $15,289.94 to its County Fund 
 
 #### 12 Amending Nelson Harbour Board and Nelson City Empowering Act 1961
 
-The Nelson Harbour Board and Nelson City Empowering Act 1961 is hereby amended by repealing the Schedule, and substituting the following Schedule:
-
-> ## “Schedule Harbour Works
->
-> |  |  |
-> | --- | --- |
-> | 1. Extension of swinging basin and reclamation of tidal lands delineated on plan aforesaid: | $ |
-> | - (a) Construction of retaining walls | 70,000.00 |
-> | - (b) Operation of suction dredger over two years | 116,000.00 |
-> | 2. Further construction of roads and essential services on reclaimed land | 90,929.16 |
-> | 3. Construction of further berthage on the northern face of the reclamation known as Kingsford Quay, 220 feet | 124,000.00 |
-> | 4. Construction of navigation aids and beacons | 6,654.00 |
-> | 5. Construction of a tug and launch jetty | 12,416.84 |
-> |  | $420,000.00” |
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM388781"></a>
 
 #### 13 Validating certain expenditure incurred by the Marlborough Harbour Board
 
-The expenditure by the Marlborough Harbour Board during the financial year ended on the 30th day of September 1967 of the sum of $443.57 in connection with the 1967 annual conference of the New Zealand Harbours Association is hereby validated and declared to have been lawfully incurred.
+The expenditure by the Marlborough Harbour Board during the financial year ended on 30 September 1967 of the sum of $443.57 in connection with the 1967 annual conference of the New Zealand Harbours Association is hereby validated and declared to have been lawfully incurred.
 
 <a id="DLM388782"></a>
 
 #### 14 Amending Otago Harbour Board Empowering Act 1965 and validating refund by Otago Harbour Board to its Harbour Fund Account from loan money
 
-(1) The Otago Harbour Board Empowering Act 1965 (in this section referred to as the Act) is hereby amended by repealing the Schedule, and substituting the following Schedule:
+<details><summary>Amendment history</summary>
 
-> ## “Schedule Harbour Works for Which Borrowing is Authorised
->
-> Construction of new oil wharf and incidental dredging; construction of new transit sheds and cargo platform at Dunedin; recondition Victoria Wharf, Dunedin; purchase and erection of wharf cranes at Dunedin; construction of new wharf to replace Export Wharf, Port Chalmers, and incidental dredging, also removal of Bowen Pier; construction of transit sheds and cargo platform at Port Chalmers; purchase of land, compensation to tenants, and cost of reclamation for new wharf at Port Chalmers; purchase and erection of wharf cranes at Port Chalmers; extend and recondition George Street pier, Port Chalmers; contingencies $5,812,000.”
+- Section 14: repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 
-(2) The refund of $26,180.17 by the Otago Harbour Board to its Harbour Fund Account out of the proceeds of any loan raised under section 4 of the Act, being the total sum expended from that Account before the passing of this section on the construction of a new oil wharf and incidental dredging and the purchase and erection of wharf cranes at Dunedin, being works referred to in the Schedule to the Act (as substituted by subsection (1) of this section), is hereby validated and declared to have been lawful.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM388784"></a>
 
 #### 15 Authorising refund by Lyttelton Harbour Board to Harbour Fund Account from loan money
 
-Whereas the Lyttelton Harbour Board Loan and Empowering Act 1962 (in this section referred to as the Act) authorised the Lyttelton Harbour Board (in this section referred to as the Board) to borrow the sum of $5,000,000 to be applied for the purpose of carrying out the works specified in the Schedule to the Act (as substituted by section 33 of the Local Legislation Act 1966): And whereas the Board has expended out of its Harbour Fund Account the sum of $100,000 in carrying out certain portions of the works specified in the Schedule to the Act: And whereas the Board has since obtained authority to raise a loan of $300,000 known as the Inner Harbour Modernisation Loan (No. 2) 1968 (in this section referred to as the loan) for the purpose of carrying out certain other portions of the works specified in the Schedule to the Act: And whereas it is desirable to authorise the Board to refund the said sum of $100,000 to its Harbour Fund Account out of the proceeds of the loan: Be it therefore enacted as follows:
+Whereas the Lyttelton Harbour Board Loan and Empowering Act 1962 (in this section referred to as the **Act**) authorised the Lyttelton Harbour Board (in this section referred to as the **Board**) to borrow the sum of $5,000,000 to be applied for the purpose of carrying out the works specified in the Schedule of the Act (as substituted by [section 33](../1966/108-local-legislation-act-1966.md#DLM381145) of the Local Legislation Act 1966):
+
+And whereas the Board has expended out of its Harbour Fund Account the sum of $100,000 in carrying out certain portions of the works specified in the Schedule of the Act:
+
+And whereas the Board has since obtained authority to raise a loan of $300,000 known as the Inner Harbour Modernisation Loan (No 2) 1968 (in this section referred to as the **loan**) for the purpose of carrying out certain other portions of the works specified in the Schedule of the Act:
+
+And whereas it is desirable to authorise the Board to refund the said sum of $100,000 to its Harbour Fund Account out of the proceeds of the loan:
+
+Be it therefore enacted as follows:
 
 The Board is hereby authorised to refund the sum of $100,000 to its Harbour Fund Account out of the proceeds of the loan.
 
@@ -182,7 +259,11 @@ The Board is hereby authorised to refund the sum of $100,000 to its Harbour Fund
 
 #### 16 Authorising refund by Wellington Harbour Board to Harbour Fund Account from loan money
 
-Whereas before the Wellington Harbour Board (in this section referred to as the Board) obtained authority under the Wellington Harbour Board Loan and Empowering Act 1967 to apply money and to raise loans for the reclamation of an area of approximately 6 acres and the construction of perimeter breastwork and other associated works forming part of the Taranaki Street Wharf Development, being the work referred to in item 1 of the Third Schedule to the Wellington Harbour Board Loan and Empowering Act 1967 (in this section referred to as the works), the Board expended out of its Harbour Fund Account on the works the sum of $147,000: And whereas authority to apply money and raise loans for the works has since been obtained and it is desirable to authorise the Board to refund the said sum so expended to its Harbour Fund Account out of the proceeds of the said money or loans: Be it therefore enacted as follows:
+Whereas before the Wellington Harbour Board (in this section referred to as the **Board**) obtained authority under the [Wellington Harbour Board Loan and Empowering Act 1967](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM65867) to apply money and to raise loans for the reclamation of an area of approximately 6 acres and the construction of perimeter breastwork and other associated works forming part of the Taranaki Street Wharf Development, being the work referred to in item 1 of [Schedule 3](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM66102) of the Wellington Harbour Board Loan and Empowering Act 1967 (in this section referred to as the **works**), the Board expended out of its Harbour Fund Account on the works the sum of $147,000:
+
+And whereas authority to apply money and raise loans for the works has since been obtained and it is desirable to authorise the Board to refund the said sum so expended to its Harbour Fund Account out of the proceeds of the said money or loans:
+
+Be it therefore enacted as follows:
 
 The Board is hereby authorised to refund the sum of $147,000 to its Harbour Fund Account out of money authorised to be applied or loans raised for the purpose of the works.
 
@@ -190,39 +271,69 @@ The Board is hereby authorised to refund the sum of $147,000 to its Harbour Fund
 
 #### 17 Amending Wellington Harbour Board Loan and Empowering Act 1967
 
-Subsection (1) of section 11 of the Wellington Harbour Board Loan and Empowering Act 1967 is hereby amended by inserting, after the words “part of the Thorndon Wharf development”, the words “and the harbour work specified in item 1 of the said Third Schedule, being part of the Taranaki Street Wharf development, in such proportions as the Board may determine,”.
+*Amendment(s) incorporated in the [Act](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM65867).*
 
 <a id="DLM388787"></a>
 
 #### 18 Extending area of reclamation in respect of which Wellington Harbour Board may borrow and expend money
 
-Whereas by sections 4 and 7 of the Wellington Harbour Board Loan and Empowering Act 1967 (in this section referred to as the Act) the Wellington Harbour Board (in this section referred to as the Board) had vested in it for an estate in fee simple, and was authorised to reclaim, the area of land containing 28 acres 1 rood 16.1 perches comprised and described in item 2 of the Second Schedule to the Act: And whereas the Act authorises the Board to expend in and towards the construction of the harbour work specified in item 3 of the Third Schedule to the Act the total sum of $5,911,272: And whereas the said harbour work includes the reclamation of an area of approximately 21 acres (being part of the 28 acres 1 rood 16.1 perches hereinbefore referred to): And whereas the Board has been authorised, pursuant to section 185 of the Harbours Act 1950, to reclaim from the Wellington Harbour a further area of land containing 6 acres and 8 perches, shown coloured red on plan M.D. 13109 deposited in the office of the Marine Department at Wellington, which land also forms part of the said harbour work: And whereas the total area of the reclamation required for the said harbour work is now 34 acres 1 rood 24.1 perches: And whereas authority to expend the said sum of $5,911,272 is restricted to the said area of approximately 21 acres and it is desirable to extend that authority to expend that money to the total area of 34 acres 1 rood 24.1 perches: Be it therefore enacted as follows:
+Whereas by [sections 4](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM65885) and [7](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM65888) of the Wellington Harbour Board Loan and Empowering Act 1967 (in this section referred to as the **Act**) the Wellington Harbour Board (in this section referred to as the **Board**) had vested in it for an estate in fee simple, and was authorised to reclaim, the area of land containing 28 acres 1 rood 16.1 perches comprised and described in [item 2](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM66100) of Schedule 2 of the Act:
 
-Notwithstanding anything to the contrary in the Act, the Board may expend the said sum of $5,911,272 or any part of that sum in and towards the reclamation of an area of 34 acres 1 rood 24.1 perches of land (being the area of land containing 28 acres 1 rood 16.1 perches comprised and described in item 2 of the Second Schedule to the Act plus the area of land containing 6 acres and 8 perches shown coloured red on plan M.D. 13109 deposited in the office of the Marine Department at Wellington) and other associated works forming part of the Thorndon Wharf development.
+And whereas the Act authorises the Board to expend in and towards the construction of the harbour work specified in [item 3](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM66102) of Schedule 3 of the Act the total sum of $5,911,272:
 
-### Miscellaneous Provisions
+And whereas the said harbour work includes the reclamation of an area of approximately 21 acres (being part of the 28 acres 1 rood 16.1 perches hereinbefore referred to):
+
+And whereas the Board has been authorised, pursuant to section 185 of the Harbours Act 1950, to reclaim from the Wellington Harbour a further area of land containing 6 acres and 8 perches, shown coloured red on plan MD 13109 deposited in the office of the Marine Department at Wellington, which land also forms part of the said harbour work:
+
+And whereas the total area of the reclamation required for the said harbour work is now 34 acres 1 rood 24.1 perches:
+
+And whereas authority to expend the said sum of $5,911,272 is restricted to the said area of approximately 21 acres and it is desirable to extend that authority to expend that money to the total area of 34 acres 1 rood 24.1 perches:
+
+Be it therefore enacted as follows:
+
+Notwithstanding anything to the contrary in the Act, the Board may expend the said sum of $5,911,272 or any part of that sum in and towards the reclamation of an area of 34 acres 1 rood 24.1 perches of land (being the area of land containing 28 acres 1 rood 16.1 perches comprised and described in [item 2](../../local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md#DLM66100) of Schedule 2 of the Act plus the area of land containing 6 acres and 8 perches shown coloured red on plan MD 13109 deposited in the office of the Marine Department at Wellington) and other associated works forming part of the Thorndon Wharf development.
+
+### Miscellaneous provisions
 
 <a id="DLM388789"></a>
 
 #### 19 Validating and authorising the making and levying of general rate by Saddle Hill Pest Destruction Board and making provision with respect to representation on the Board
 
-Whereas by Order in Council made on the 20th day of May 1968 the district of the County of Peninsula was united with the district of the City of Dunedin to form one undivided borough under the name of the City of Dunedin (in this section referred to as the city) and the council of that county was dissolved on and from the 1st day of August 1968: And whereas before inclusion in the city, the district of the County of Peninsula was included in the pest destruction district of the Saddle Hill Pest Destruction Board (in this section referred to as the Board): And whereas on the 29th day of May 1968 the Board made a general rate (in this section referred to as the rate) to be levied, on all rateable property within its district, for the year ending on the 31st day of March 1969: And whereas section 29 of the Agricultural Pests Destruction Act 1967 provides that any borough lying wholly or in part within any pest destruction district shall be deemed not to form part of that district: And whereas it is desirable that the rate be levied for the year ending on the 31st day of March 1969 throughout the Board’s district as it existed on the date the rate was made notwithstanding that the part of the city that was the County of Peninsula does not now form part of that district: And whereas it is also desirable to provide that the city be represented on the Board: Be it therefore enacted as follows:
+Whereas by Order in Council made on 20 May 1968 the district of the County of Peninsula was united with the district of the City of Dunedin to form 1 undivided borough under the name of the City of Dunedin (in this section referred to as the **city**) and the council of that county was dissolved on and from 1 August 1968:
 
-(1) Notwithstanding anything to the contrary in the Agricultural Pests Destruction Act 1967 or in any other Act, the Board shall be deemed to have been authorised to levy the rate made by the Board on the 29th day of May 1968 for the year ending on the 31st day of March 1969 on all rateable property within the district of the Board as that district existed on the 29th day of May 1968, and all actions of the Board before the commencement of this section with respect to the making and levying of the rate are hereby validated and declared to have been lawful.
+And whereas before inclusion in the city, the district of the County of Peninsula was included in the pest destruction district of the Saddle Hill Pest Destruction Board (in this section referred to as the **Board**):
 
-(2) Notwithstanding anything to the contrary in the Agricultural Pests Destruction Act 1967 or in any other Act, the two members of the Board representing the Peninsula Ward of the pest destruction district for the term ending on the 12th day of October 1968 shall remain members of the Board until the 31st day of March 1969.
+And whereas on 29 May 1968 the Board made a general rate (in this section referred to as the **rate**) to be levied, on all rateable property within its district, for the year ending on 31 March 1969:
 
-(3) Notwithstanding anything to the contrary in the Agricultural Pests Destruction Act 1967, if in any financial year the Dunedin City Council consents to work being done by the Board in terms of subsection (2) of section 29 of the Agricultural Pests Destruction Act 1967, the Minister of Agriculture shall, on the nomination of the City Council, appoint a member to represent the Council on the Board. The member so appointed shall hold office during such period as the Board carries out work with the consent of the Council.
+And whereas section 29 of the Agricultural Pests Destruction Act 1967 provides that any borough lying wholly or in part within any pest destruction district shall be deemed not to form part of that district:
 
-(4) The member so appointed shall be a ratepayer in respect of land in the City of Dunedin which, immediately before the 29th day of May 1968, formed part of the rateable property within the Board’s district.
+And whereas it is desirable that the rate be levied for the year ending on 31 March 1969 throughout the Board's district as it existed on the date the rate was made notwithstanding that the part of the city that was the County of Peninsula does not now form part of that district:
 
-(5) The member of the Board appointed under subsection (3) of this section shall vacate office if he ceases to be a ratepayer in accordance with subsection (4) of this section, or if he would have vacated his office under the provisions of subsection (1) of section 48 of the Agricultural Pests Destruction Act 1967, other than paragraph (d) of that subsection, if he had been an elective member of the Board.
+And whereas it is also desirable to provide that the city be represented on the Board:
+
+Be it therefore enacted as follows:
+
+(1) Notwithstanding anything to the contrary in the Agricultural Pests Destruction Act 1967 or in any other Act, the Board shall be deemed to have been authorised to levy the rate made by the Board on 29 May 1968 for the year ending on 31 March 1969 on all rateable property within the district of the Board as that district existed on 29 May 1968, and all actions of the Board before the commencement of this section with respect to the making and levying of the rate are hereby validated and declared to have been lawful.
+
+(2) Notwithstanding anything to the contrary in the Agricultural Pests Destruction Act 1967 or in any other Act, the 2 members of the Board representing the Peninsula Ward of the pest destruction district for the term ending on 12 October 1968 shall remain members of the Board until 31 March 1969.
+
+(3) Notwithstanding anything to the contrary in the Agricultural Pests Destruction Act 1967, if in any financial year the Dunedin City Council consents to work being done by the Board in terms of subsection (2) of section 29 of the Agricultural Pests Destruction Act 1967, the Minister of Agriculture shall, on the nomination of the city Council, appoint a member to represent the Council on the Board. The member so appointed shall hold office during such period as the Board carries out work with the consent of the Council.
+
+(4) The member so appointed shall be a ratepayer in respect of land in the City of Dunedin which, immediately before 29 May 1968, formed part of the rateable property within the Board's district.
+
+(5) The member of the Board appointed under subsection (3) shall vacate office if he ceases to be a ratepayer in accordance with subsection (4), or if he would have vacated his office under the provisions of subsection (1) of section 48 of the Agricultural Pests Destruction Act 1967, other than paragraph (d) of that subsection, if he had been an elective member of the Board.
 
 <a id="DLM388790"></a>
 
 #### 20 Authorising South Canterbury Catchment Board to raise a special loan
 
-Whereas the South Canterbury Catchment Board (in this section referred to as the Board) has expended out of its Loan Interest Account the sum of $22,000 to repay outstanding debentures issued in respect of the Board’s Orari - Waihi - Temuka Loan 1956, which matured on the 1st day of May 1968: And whereas the Local Authorities Loans Board has no authority to sanction the raising of a loan for the purpose of enabling the Board to refund the said sum to its Loan Interest Account: And whereas it is desirable that the Board be authorised to raise a special loan of not more than $22,000 for the purpose of recouping its Loan Interest Account in respect of the sum expended from that account as aforesaid: Be it therefore enacted as follows:
+Whereas the South Canterbury Catchment Board (in this section referred to as the **Board**) has expended out of its Loan Interest Account the sum of $22,000 to repay outstanding debentures issued in respect of the Board's Orari - Waihi - Temuka Loan 1956, which matured on 1 May 1968:
+
+And whereas the Local Authorities Loans Board has no authority to sanction the raising of a loan for the purpose of enabling the Board to refund the said sum to its Loan Interest Account:
+
+And whereas it is desirable that the Board be authorised to raise a special loan of not more than $22,000 for the purpose of recouping its Loan Interest Account in respect of the sum expended from that account as aforesaid:
+
+Be it therefore enacted as follows:
 
 The Board is hereby authorised and empowered to borrow by way of special loan under the Local Authorities Loans Act 1956 an amount not exceeding $22,000 for the purpose of refunding to its Loan Interest Account the sum expended from that account as aforesaid and, notwithstanding anything in section 34 of that Act, the special loan may be raised without the prior consent of the ratepayers.
 
@@ -230,7 +341,13 @@ The Board is hereby authorised and empowered to borrow by way of special loan un
 
 #### 21 Validating refund by Waipawa Hospital Board to General Account from loan money
 
-Whereas, before the Waipawa Hospital Board (in this section referred to as the Board) obtained authority to raise a loan of $300,000 to be known as the Hospital Works Loan 1966 (in this section referred to as the loan), the Board expended out of its General Account for certain purposes for which the loan was to be raised the sum of $6,622.23: And whereas when that authority had been obtained and the loan raised the Board refunded to its General Account out of the proceeds of the loan the sum of $6,622.23 but had no authority to do so: And whereas it is desirable to validate the refund: Be it therefore enacted as follows:
+Whereas, before the Waipawa Hospital Board (in this section referred to as the **Board**) obtained authority to raise a loan of $300,000 to be known as the Hospital Works Loan 1966 (in this section referred to as the **loan**), the Board expended out of its General Account for certain purposes for which the loan was to be raised the sum of $6,622.23:
+
+And whereas when that authority had been obtained and the loan raised the Board refunded to its General Account out of the proceeds of the loan the sum of $6,622.23 but had no authority to do so:
+
+And whereas it is desirable to validate the refund:
+
+Be it therefore enacted as follows:
 
 The action of the Board in refunding the sum of $6,622.23 to its General Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
 
@@ -238,7 +355,13 @@ The action of the Board in refunding the sum of $6,622.23 to its General Account
 
 #### 22 Validating refund by Waitomo Electric Power Board to Power Fund Account from loan money
 
-Whereas, before the Waitomo Electric Power Board (in this section referred to as the Board) obtained authority to raise a loan of $18,000 to be known as the Housing Loan 1966 (in this section referred to as the loan), the Board expended out of its Power Fund Account for certain purposes for which the loan was to be raised the sum of $8,000: And whereas when that authority had been obtained and the loan raised the Board refunded to its Power Fund Account out of the proceeds of the loan the sum of $8,000 but had no authority to do so: And whereas it is desirable to validate the refund: Be it therefore enacted as follows:
+Whereas, before the Waitomo Electric Power Board (in this section referred to as the **Board**) obtained authority to raise a loan of $18,000 to be known as the Housing Loan 1966 (in this section referred to as the **loan**), the Board expended out of its Power Fund Account for certain purposes for which the loan was to be raised the sum of $8,000:
+
+And whereas when that authority had been obtained and the loan raised the Board refunded to its Power Fund Account out of the proceeds of the loan the sum of $8,000 but had no authority to do so:
+
+And whereas it is desirable to validate the refund:
+
+Be it therefore enacted as follows:
 
 The action of the Board in refunding the sum of $8,000 to its Power Fund Account out of the proceeds of the loan is hereby validated and declared to have been lawful.
 
@@ -246,7 +369,15 @@ The action of the Board in refunding the sum of $8,000 to its Power Fund Account
 
 #### 23 Validating payment by Hutt Valley and Bays Fire Board to Garry Edward Williams and Maurice Edward Reynolds
 
-Whereas Garry Edward Williams and Maurice Edward Reynolds, formerly firemen employed by Hutt Valley and Bays Fire Board, being a Board duly constituted under the Fire Services Act 1949 (in this section referred to as the Board), were on the 21st day of March 1963 injured in the course of their employment: And whereas Garry Edward Williams and Maurice Edward Reynolds brought actions at common law against the Board to recover damages in respect of the injuries so sustained: And whereas those actions were unsuccessful but the Board nevertheless resolved to pay to Garry Edward Williams the sum of $3,330.80 and to Maurice Edward Reynolds the sum of $738.50 as voluntary payments with a denial of liability: And whereas the Board had no authority to make such payments and it is expedient that the payments made be validated: Be it therefore enacted as follows:
+Whereas Garry Edward Williams and Maurice Edward Reynolds, formerly firemen employed by Hutt Valley and Bays Fire Board, being a Board duly constituted under the Fire Services Act 1949 (in this section referred to as the **Board**), were on 21 March 1963 injured in the course of their employment:
+
+And whereas Garry Edward Williams and Maurice Edward Reynolds brought actions at common law against the Board to recover damages in respect of the injuries so sustained:
+
+And whereas those actions were unsuccessful but the Board nevertheless resolved to pay to Garry Edward Williams the sum of $3,330.80 and to Maurice Edward Reynolds the sum of $738.50 as voluntary payments with a denial of liability:
+
+And whereas the Board had no authority to make such payments and it is expedient that the payments made be validated:
+
+Be it therefore enacted as follows:
 
 The payments made by the Board to Garry Edward Williams of the sum of $3,330.80 and to Maurice Edward Reynolds of the sum of $738.50 in respect of injuries sustained by them during the course of their employment by the Board are hereby validated and declared to have been lawfully made.
 
@@ -254,7 +385,11 @@ The payments made by the Board to Garry Edward Williams of the sum of $3,330.80 
 
 #### 24 Authorising refund by Wairoa Electric Power Board to Power Fund Account from loan money
 
-Whereas before the Wairoa Electric Power Board (in this section referred to as the Board) obtained authority to raise a loan of $40,000 to be known as the Reticulation Loan 1968 (in this section referred to as the loan), the Board expended out of its Power Fund Account for certain purposes for which the loan was to be raised the sum of $24,075: And whereas authority to raise the loan has since been obtained and it is desirable to authorise the Board to refund the said sum so expended to its Power Fund Account out of the proceeds of the loan: Be it therefore enacted as follows:
+Whereas before the Wairoa Electric Power Board (in this section referred to as the **Board**) obtained authority to raise a loan of $40,000 to be known as the Reticulation Loan 1968 (in this section referred to as the **loan**), the Board expended out of its Power Fund Account for certain purposes for which the loan was to be raised the sum of $24,075:
+
+And whereas authority to raise the loan has since been obtained and it is desirable to authorise the Board to refund the said sum so expended to its Power Fund Account out of the proceeds of the loan:
+
+Be it therefore enacted as follows:
 
 The Board is hereby authorised to refund the sum of $24,075 to its Power Fund Account out of the proceeds of the loan.
 
@@ -262,24 +397,81 @@ The Board is hereby authorised to refund the sum of $24,075 to its Power Fund Ac
 
 #### 25 Validating notice given under Kaituna River District Amendment Act 1961
 
-Whereas by subsection (2) of section 5 of the Kaituna River District Amendment Act 1961 (in this section referred to as the Act) it was provided that the River Board, which for the purposes of the Act means the Tauranga County Council (in this section referred to as the Board), should, within fourteen days after the Act came into force, cause to be given public notice of the classifications validated by subsection (1) of section 5 of the Act, of the place where the classification lists might be inspected for a period of twenty-one days, and of the right of appeal conferred by the Act: And whereas notice was not given within the period of fourteen days specified by the Act: And whereas doubts have arisen as to the effect of the delay in giving notice and it is desirable that these doubts be removed: Be it therefore enacted as follows:
+Whereas by subsection (2) of section 5 of the Kaituna River District Amendment Act 1961 (in this section referred to as the **Act**) it was provided that the River Board, which for the purposes of the Act means the Tauranga County Council (in this section referred to as the **Board**), should, within 14 days after the Act came into force, cause to be given public notice of the classifications validated by subsection (1) of section 5 of the Act, of the place where the classification lists might be inspected for a period of 21 days, and of the right of appeal conferred by the Act:
 
-(1) The Board shall be deemed to have given public notice in accordance with subsection (2) of section 5 of the Act within the period of fourteen days specified in that subsection; and the said classifications are hereby confirmed and validated and declared to be in full force and effect.
+And whereas notice was not given within the period of 14 days specified by the Act:
 
-(2) This section shall not affect any proceedings commenced in any Court before the passing of this section; and for the purposes of any such proceedings this section shall be deemed not to have been passed.
+And whereas doubts have arisen as to the effect of the delay in giving notice and it is desirable that these doubts be removed:
+
+Be it therefore enacted as follows:
+
+(1) The Board shall be deemed to have given public notice in accordance with subsection (2) of section 5 of the Act within the period of 14 days specified in that subsection; and the said classifications are hereby confirmed and validated and declared to be in full force and effect.
+
+(2) This section shall not affect any proceedings commenced in any court before the passing of this section; and for the purposes of any such proceedings this section shall be deemed not to have been passed.
 
 <a id="DLM388797"></a>
 
 #### 26 Validating payment by Wanganui Pest Destruction Board of an honorarium
 
-Whereas by section 31 of the Local Legislation Act 1965 the Wanganui Pest Destruction Board (in this section referred to as the Board) was authorised to pay, during the financial year ended with the 31st day of March 1966, to the Chairman for the time being of the Supply Committee, by way of honorarium, the sum of $200: And whereas the Board did not pay that amount until the 20th day of July 1966: And whereas the Board also paid, during the financial year ended with the 31st day of March 1967, the sum of $150 by way of honorarium to the Chairman of the Supply Committee but had no authority to do so: Be it therefore enacted as follows:
+Whereas by [section 31](../1965/122-local-legislation-act-1965.md#DLM374077) of the Local Legislation Act 1965 the Wanganui Pest Destruction Board (in this section referred to as the **Board**) was authorised to pay, during the financial year ended with 31 March 1966, to the Chairman for the time being of the Supply Committee, by way of honorarium, the sum of $200:
 
-The payments by the Board to the Chairman of the Supply Committee of an honorarium of $200 on the 20th day of July 1966, and of $150 on the 18th day of November 1966, are hereby validated and declared to have been lawfully made.
+And whereas the Board did not pay that amount until 20 July 1966:
+
+And whereas the Board also paid, during the financial year ended with 31 March 1967, the sum of $150 by way of honorarium to the Chairman of the Supply Committee but had no authority to do so:
+
+Be it therefore enacted as follows:
+
+The payments by the Board to the Chairman of the Supply Committee of an honorarium of $200 on 20 July 1966, and of $150 on 18 November 1966, are hereby validated and declared to have been lawfully made.
 
 <a id="DLM388798"></a>
 
 #### 27 Amending section 32 of the Local Legislation Act 1965
 
-Section 32 of the Local Legislation Act 1965 is hereby amended by omitting from subsection (2) the words “twelfth day of October, nineteen hundred and sixty-eight”, and substituting the words “9th day of October 1971”.
+*Amendment(s) incorporated in the [Act](../1965/122-local-legislation-act-1965.md#DLM374010).*
 
-This Act is administered in the Department of Internal Affairs
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Legislation Act 1968. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 (2002 No 84): [section 266](../2002/84-local-government-act-2002.md#DLM174092)
