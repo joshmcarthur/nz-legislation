@@ -1,0 +1,3123 @@
+---
+title: "Local Electoral Act 2001"
+work: "act/public/2001/35"
+number: "2001 No 35"
+assent: "2001-05-29"
+---
+
+<a id="DLM93300"></a>
+
+# Local Electoral Act 2001
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2001-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 29 May 2001
+
+**Commencement:** see section 2
+
+The Parliament of New Zealand enacts as follows:
+
+<a id="DLM93304"></a>
+
+#### 1 Title
+
+This Act is the Local Electoral Act 2001.
+
+<a id="DLM93305"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<a id="DLM93306"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to modernise the law governing the conduct of local elections and polls and, in doing this, to—
+
+- (a) provide sufficient flexibility in the law to readily accommodate new technologies and processes as they are developed (through the use of regulations to prescribe matters of detail that will be the subject of future change); and
+- (b) adopt uniform rules in relation to—
+  - (i) the timing of local elections; and
+  - (ii) the right of individuals to vote, stand for election, and nominate candidates for election; and
+  - (iii) the appointment, powers, and duties of electoral officers and other electoral officials; and
+  - (iv) the compilation of electoral rolls; and
+  - (v) the procedures to be adopted for the conduct of elections and polls; and
+  - (vi) offences against this Act and penalties for those offences; and
+  - (vii) disputed elections; and
+  - (viii) electoral expenses; and
+  - (ix) extraordinary vacancies; and
+- (c) allow diversity (through local decision-making) in relation to—
+  - (i) the particular electoral system to be used for local elections and polls; and
+  - (ii) the particular voting method to be used for local elections and polls; and
+- (d) implement the principles set out in section 4.
+
+<a id="DLM93308"></a>
+
+#### 4 Principles
+
+(1) The principles that this Act is designed to implement are the following:
+
+- (a) fair and effective representation for individuals and communities:
+- (b) all qualified persons have a reasonable and equal opportunity to—
+  - (i) cast an informed vote:
+  - (ii) nominate 1 or more candidates:
+  - (iii) accept nomination as a candidate:
+- (c) public confidence in, and public understanding of, local electoral processes through—
+  - (i) the provision of a regular election cycle:
+  - (ii) the provision of elections that are managed independently from the elected body:
+  - (iii) protection of the freedom of choice of voters and the secrecy of the vote:
+  - (iv) the provision of transparent electoral systems and voting methods and the adoption of procedures that produce certainty in electoral outcomes:
+  - (v) the provision of impartial mechanisms for resolving disputed elections and polls.
+
+(2) Local authorities, electoral officers, and other electoral officials must, in making decisions under this Act or any other enactment, take into account those principles specified in subsection (1) that are applicable (if any), so far as is practicable in the circumstances.
+
+(3) This section does not override any other provision in this Act or any other enactment.
+
+<a id="DLM93309"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="DLM93310"></a>
+
+#### 5 Interpretation
+
+(1) In this Act, unless the context otherwise requires,—
+
+**Chief Registrar of Electors** means the person who is the Chief Registrar as defined in section 3(1) of the Electoral Act 1993
+
+**close of nominations,** in relation to any election, means 12 noon on nomination day
+
+**close of voting,** in relation to any election or poll, means,—
+
+- (a) if booth voting is the method of voting used at the election or poll, 7 pm on polling day:
+- (b) if postal voting is the method of voting used at the election or poll, 12 noon on polling day:
+- (c) if any other method of voting is used at the election or poll, the prescribed time and day at which the period during which an elector may cast a vote at an election or poll ends
+
+**community** has the same meaning as in section 2(1) of the Local Government Act 1974
+
+**community board** has the same meaning as in section 2(1) of the Local Government Act 1974
+
+**district** has the same meaning as in section 2(1) of the Local Government Act 1974
+
+**election** means election to any office in, under, or in connection with any local authority, community board, or other body required by law to be filled by the election of the electors of any local government area
+
+**elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
+
+**electoral officer** means a person appointed under section 12(1); and includes any person for the time being exercising all or any of the duties and powers of that person
+
+**electoral official** means an electoral officer, a deputy electoral officer, and any person authorised to exercise any power or perform any duty of an electoral officer under section 12(2)
+
+**electoral system** means any of the following electoral systems that are prescribed for use at an election or poll:
+
+- (a) the system commonly known as First Past the Post:
+- (b) the system commonly known as Single Transferable Voting (STV) using Meek’s method of counting votes
+
+**electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
+
+**extraordinary vacancy** means a vacancy occurring in any elective office except for the purpose of any triennial or other general election
+
+**local authority** means a territorial authority or regional council; and also includes any other elected or partly-elected body (other than a community board) to which this Act, or any of its predecessors, is applied or has been made to apply by any other enactment
+
+**local government area** means the area comprised within the jurisdiction of a local authority; and includes a subdivision of that area
+
+**Meek’s method of counting votes** is the method of counting votes described in Schedule 1
+
+**member of a local authority,** in relation to a local authority, includes the Mayor
+
+**Minister** means the Minister of Local Government
+
+**nomination day** means the 50th day before polling day
+
+**official document** includes any facsimile, electronic document, or electronic message created or transmitted by or to an electoral officer or other electoral official under this Act or regulations made under this Act
+
+**official place** means any place at which there are provided, for the time being, opportunities or facilities for members of the public to—
+
+- (a) vote; or
+- (b) apply for an ordinary or special vote; or
+- (c) inspect the electoral roll; or
+- (d) apply for enrolment or for amendment of the electoral roll; or
+- (e) lodge nominations of candidates for an election
+
+**poll** means the submission to the vote of electors for decision of a proposal or the provision of opinion on a proposal or other matter, other than an election, that is required to be submitted under this Act or any other Act to which this Act, or any of its predecessors, is applied or has been made to apply
+
+**polling day** means the day on which the voting period for an election or poll ends
+
+**region** has the same meaning as in section 2(1) of the Local Government Act 1974
+
+**regional council** has the same meaning as in section 2(1) of the Local Government Act 1974
+
+**Registrar of Electors** means a person who is a Registrar as defined in section 3(1) of the Electoral Act 1993
+
+**roll** or **roll of electors**, in relation to any local authority, means any list or roll made in a manner provided by law that contains the names of the persons entitled to vote at an election or poll
+
+**subdivision** means a ward of a district of a territorial authority, a constituency of a region, or any other division of a local government area for electoral purposes or for the purposes of any poll
+
+**territorial authority** has the same meaning as in section 2(1) of the Local Government Act 1974; but does not include the Minister of Local Government
+
+**voting document** includes, if appropriate provision for electronic voting is made in regulations under this Act,—
+
+- (a) an electronic document or electronic message that is designed to enable a voter to record his or her vote at an election or poll and transmit it electronically for counting; and
+- (b) any copy of that document or message (with or without the voter’s vote recorded); and
+- (c) any record of that document or message with the voter’s vote recorded
+
+**voting method** means any of the following methods of voting that are prescribed for use at an election or poll:
+
+- (a) the method of voting commonly known as booth voting:
+- (b) the method of voting commonly known as postal voting:
+- (c) any form of electronic voting:
+- (d) any method of voting involving a combination of more than 1 of the methods of voting referred to in paragraphs (a) to (c):
+- (e) any other method of voting (however described)
+
+**voting period,** in relation to an election or poll, means—
+
+- (a) if booth voting is the method of voting used at the election or poll, the period between 9 am and 7 pm on polling day and any earlier prescribed period:
+- (b) if postal voting is the method of voting used at the election or poll, the period of 22½ days ending with 12 noon on polling day:
+- (c) if any other method of voting is used at the election or poll, the prescribed period during which an elector may cast a vote at the election or poll.
+
+(2) In this Act, every reference to the electoral officer is, unless the context otherwise requires, a reference to the electoral officer responsible for the conduct or undertaking of the election or poll or other thing to which the reference relates.
+
+(3) In this Act, every reference to an election on a specified date or day is, unless the context otherwise requires, a reference to an election, the polling day for which is on that date or day.
+
+1976 No 144 s 2
+
+<a id="DLM93437"></a>
+
+#### 6 Act binds Crown
+
+This Act binds the Crown.
+
+<a id="DLM93438"></a>
+
+#### 7 Application
+
+This Act applies to—
+
+- (a) every election of the Mayor of a territorial authority; and
+- (b) every election of 1 or more members of a territorial authority; and
+- (c) every election of 1 or more members of a regional council; and
+- (d) every election of 1 or more members of a community board; and
+- (e) every election of 1 or more members of a licensing trust; and
+- (f) every election of 1 or more members of a district health board; and
+- (g) any other election to which this Act, or its predecessors, is applied by any other Act, to the extent provided in that Act; and
+- (h) every poll required by any Act to be taken under this Act, or its predecessors; and
+- (i) any other election conducted as a consequence of a direction under section 8; and
+- (j) any referendum deemed to be a poll by section 9.
+
+<a id="DLM93439"></a>
+
+#### 8 Holding of other elections
+
+(1) A local authority may direct the electoral officer to conduct an election (whether on behalf of some other person or body or otherwise) that is not required to be held under this or any other Act.
+
+(2) More than 1 election may be conducted as a consequence of a direction under this section at the same time.
+
+(3) An election conducted as a consequence of a direction under this section may be conducted in conjunction with any other election or poll, or separately.
+
+(4) An election conducted as a consequence of a direction under this section is an election to which this Act applies.
+
+(5) This section does not prevent a local authority from directing the conduct of an election otherwise than under this section on behalf of some other person or body, if that election is conducted separately from any other election or poll.
+
+<a id="DLM93440"></a>
+
+#### 9 Holding of referendum
+
+(1) A local authority may direct the electoral officer to conduct a referendum that is not required to be held under this or any other Act on—
+
+- (a) any matter relating to—
+  - (i) the services that are provided or that may be provided by the local authority; or
+  - (ii) any policy or intended policy of the local authority; or
+- (b) any proposal relating to—
+  - (i) the current or future activities or objectives of the local authority; or
+  - (ii) the current or future well-being of its local government area.
+
+(2) The local authority—
+
+- (a) must determine whether the matter that is the subject of the referendum affects all or part of its local government area; and
+- (b) must direct the electoral officer to conduct the referendum for all or the appropriate electors of the local government area accordingly.
+
+(3) More than 1 referendum may be conducted at the same time as a consequence of a direction under this section.
+
+(4) A referendum may be conducted as a consequence of a direction under this section in conjunction with any other election or poll, or separately.
+
+(5) A referendum conducted as a consequence of a direction under this section is a poll to which this Act applies.
+
+(6) This section does not prevent a local authority from directing the conduct of a referendum otherwise than under this section on a matter or proposal referred to in subsection (1), if that referendum is conducted separately from any election or poll.
+
+(7) The result of any referendum conducted as a consequence of a direction under this section is not binding on the local authority unless it resolves otherwise or any enactment provides otherwise.
+
+<a id="DLM93441"></a>
+
+#### 10 Triennial general election
+
+(1) The next triennial general election of members of every local authority and community board is on 13 October 2001.
+
+(2) A general election of members of every local authority or community board must be held on the second Saturday in October in every third year after the general election referred to in subsection (1).
+
+1976 No 144 s 4
+
+<a id="DLM93442"></a>
+
+#### 11 Triennial general election not necessary in certain cases
+
+Despite section 10, if a general election of any local authority or community board is held within 12 months before the date of a triennial general election under that section, a triennial general election must not be held for that local authority or community board.
+
+1976 No 144 s 5
+
+### Officials
+
+<a id="DLM93444"></a>
+
+#### 12 Electoral officer
+
+(1) For every local authority there must at all times be an electoral officer appointed by the local authority to exercise the powers and carry out the duties conferred on the electoral officer by this Act and any other enactment, in relation to that local authority.
+
+(2) The electoral officer may—
+
+- (a) delegate to any person or class of persons any power or duty under this Act or regulations made under this Act (except this power of delegation):
+- (b) appoint or engage any person or class of persons for the purposes of carrying out any of those powers or duties.
+
+(3) An electoral officer, unless he or she dies, resigns, is dismissed from office, or becomes incapable of acting, remains in office until his or her successor comes into office.
+
+<a id="DLM93445"></a>
+
+#### 13 Deputy electoral officer
+
+(1) Every electoral officer must appoint a deputy electoral officer.
+
+(2) The deputy electoral officer must act as electoral officer if the electoral officer dies, resigns, is dismissed from office, or becomes incapable of acting, and must continue to act until—
+
+- (a) the electoral officer is again capable of acting; or
+- (b) a new electoral officer is appointed and comes into office.
+
+(3) The deputy electoral officer has all the powers of the electoral officer and must carry out the duties of the electoral officer while the deputy is acting as the electoral officer.
+
+<a id="DLM93446"></a>
+
+#### 14 Rules applying to electoral officers, deputy electoral officers, and other electoral officials
+
+(1) An electoral officer, deputy electoral officer, or other electoral official is not subject to the directions of any local authority or community board in the exercise of powers or the carrying out of duties under this Act or regulations made under this Act.
+
+(2) An electoral officer, deputy electoral officer, or other electoral official must not exercise any powers or carry out any duties under this Act or any regulations made under this Act unless he or she has made a declaration containing the prescribed details and the declaration is current.
+
+(3) For the purposes of subsection (2), a declaration is current until,—
+
+- (a) in the case of a declaration made on or after 1 February in the year in which a triennial general election is to be held, the close of 31 January in the third year after the year in which the declaration is made:
+- (b) in the case of a declaration made at any other time, the close of 31 January in the year in which the next triennial general election is to be held.
+
+(4) A person must not be appointed or act as electoral officer, deputy electoral officer, or other electoral official if that person is—
+
+- (a) a candidate in any election to be conducted; or
+- (b) a member of any local authority or community board for whom an election or poll is to be conducted.
+
+(5) The principal administrative officer or chief executive of a local authority (however described) must not be appointed or act as an electoral officer, deputy electoral officer, or other electoral official, unless the local authority concerned is satisfied that no other course of action is reasonably practicable in the circumstances.
+
+(6) Subsection (1) is subject to section 8(1) and section 9(1).
+
+### Duties of electoral officers
+
+<a id="DLM93449"></a>
+
+#### 15 General duties of electoral officer
+
+(1) An electoral officer is responsible for conducting every election or poll—
+
+- (a) falling within the description of the type of election or poll he or she was appointed to conduct; and
+- (b) to be held or taken within the local government area for which he or she was appointed to conduct elections and polls.
+
+(2) An electoral officer is responsible, in accordance with the provisions of this Act and regulations made under this Act, for—
+
+- (a) the compilation and certification of electoral rolls:
+- (b) the publication of any public notice relating to elections and polls and the calling of nominations, required to be given:
+- (c) receiving nominations, candidate profile statements, and deposits required to be paid:
+- (d) issuing and receiving ordinary and special votes and other official documents:
+- (e) the processing and counting of votes:
+- (f) the declaration of results:
+- (g) receiving returns of electoral expenses:
+- (h) investigating possible offences and reporting alleged offences to the police.
+
+(3) The electoral officer has all the powers and duties conferred on the electoral officer by this Act or any other enactment.
+
+(4) Subsections (1) and (2) are subject to sections 16 to 19.
+
+<a id="DLM93450"></a>
+
+#### 16 Conduct of elections and polls for territorial authorities and community boards
+
+Every election of 1 or more members of a territorial authority and its community boards (if any) or poll of electors of that territorial authority or those community boards must be conducted by an electoral officer as provided in section 15.
+
+1976 No 144 s 5B(1)
+
+<a id="DLM93451"></a>
+
+#### 17 Conduct of elections and polls for local authorities that are not territorial authorities
+
+Every election of 1 or more members of a local authority that is not a territorial authority by the electors of a local government area or poll of those electors must be conducted by the electoral officer for the local authority as provided in section 15 and either section 18 or section 19.
+
+<a id="DLM93452"></a>
+
+#### 18 Conduct of election or poll in conjunction with other election or poll
+
+If section 17 applies, and the election of 1 or more members of a local authority that is not a territorial authority or a poll of the electors of that authority is to be conducted in conjunction with the election of 1 or more territorial authorities in the same local government area, for the purposes of the election of members of the local authority that is not a territorial authority or the poll of electors of that authority,—
+
+- (a) the electoral roll for the election or poll comprises the relevant part or parts of the electoral roll or rolls compiled by the electoral officer or officers of the territorial authority or authorities that are wholly or partly within the local government area of the local authority that is not a territorial authority and the relevant details of any other person qualified to vote at the election or poll; and
+- (b) it is not necessary for the electoral officer of the local authority that is not a territorial authority to compile and certify that electoral roll; and
+- (c) the electoral officer or officers of the territorial authority or authorities that are wholly or partly within the local government area of the local authority that is not a territorial authority are responsible for—
+  - (i) issuing and receiving ordinary and special votes and other official documents; and
+  - (ii) the processing and counting of the votes; and
+  - (iii) carrying out any other duty delegated to that officer or officers under section 12(2) by the electoral officer of the local authority for whom the election or poll is held or taken; and
+- (d) if any electors at the election or poll are in a local government area that is not within the district of a territorial authority, the duties referred to in paragraph (c) must, in respect of those electors, be carried out by 1 of the electoral officers referred to in that paragraph appointed by the local authority for whom the election is held or poll is taken.
+
+<a id="DLM93454"></a>
+
+#### 19 Conduct of separate election or poll
+
+(1) If section 17 applies, but the election of 1 or more members of a local authority that is not a territorial authority or the poll of the electors of that authority is not to be conducted in conjunction with an election of members of any territorial authority or a poll of electors of that authority, the electoral officer of the local authority that is not a territorial authority may—
+
+- (a) carry out all duties required by section 15(2); or
+- (b) require the electoral officer or electoral officers of the territorial authorities wholly or partly within the local government area of the local authority that is not a territorial authority to take responsibility for carrying out any duty delegated to that person under section 12(2) by the electoral officer of the local authority for whom the election or poll is held or taken.
+
+(2) If any of the electors at the election or poll are in a local government area that is not within the district of a territorial authority and subsection (1)(b) applies, the duties referred to in subsection (1)(b) must, in respect of those electors, be carried out by 1 of the electoral officers referred to in that paragraph, appointed by the local authority for whom the election is held or poll is taken.
+
+<a id="DLM93943"></a>
+
+## Part 2 Local elections and polls
+
+### Electoral rights
+
+<a id="DLM93945"></a>
+
+#### 20 Right to vote in election or poll
+
+(1) Every person whose name appears on the electoral roll in force in any district of a territorial authority or in the local government area of any other local authority as a residential elector or a ratepayer elector is, unless the person has ceased to possess a qualification as a residential elector or ratepayer elector, an elector and is entitled to exercise 1 vote—
+
+- (a) at every election for which that roll indicates the elector is qualified to exercise a vote; and
+- (b) at every poll for which that roll indicates the elector is qualified to exercise a vote.
+
+(2) Every person who has qualified as a residential elector before the close of voting, and who applied to enrol as an elector not later than the day before the close of voting but whose name does not appear on the electoral roll or whose voting entitlements are incorrectly recorded on that roll, is an elector and is entitled to exercise 1 vote—
+
+- (a) at every election for which that elector is qualified to exercise a vote; and
+- (b) at every poll for which that elector is qualified to exercise a vote.
+
+(3) Every person who has qualified as a ratepayer elector before the close of voting and who applied to enrol as a ratepayer elector not later than the day before the close of voting but whose name does not appear on the electoral roll or whose voting entitlements are incorrectly recorded on that roll, is an elector and is entitled to exercise 1 vote—
+
+- (a) at every election for which that elector is qualified to exercise a vote; and
+- (b) at every poll for which that elector is qualified to exercise a vote.
+
+(4) No person is entitled to vote more than once at the same election or poll.
+
+1976 No 144 s 7A
+
+<a id="DLM93946"></a>
+
+#### 21 Special voting
+
+Any elector may vote at an election or poll as a special voter if—
+
+- (a) the elector’s name does not appear on the copy of the roll used for that election or poll or has been wrongly deleted from that copy; or
+- (b) in the case of an election or poll relating to a ward, community, or constituency, the elector has qualified as an elector and the name of the elector is entered on a roll for the territorial authority or other local authority in whose district or region the ward, community, or constituency is situated, but is not entered on a roll in respect of that ward, community, or constituency; or
+- (c) the elector is a person to whom, for any other reason, section 20(2) or (3) applies; or
+- (d) the elector spoils, loses, or does not receive his or her voting documents; or
+- (e) the elector satisfies the electoral officer that it will not be possible or practicable for the elector to vote by casting an ordinary vote without incurring hardship or undue inconvenience.
+
+<a id="DLM93947"></a>
+
+#### 22 Voting by special voters
+
+(1) Despite anything to the contrary in this Act, a special voter may vote in any manner and subject to any condition prescribed by regulations made under this Act, and the voting documents must be dealt with in the prescribed manner.
+
+(2) Subject to this Act and to any regulations made under this Act, the provisions of this Act and any regulations made under this Act, as far as applicable and with the necessary modifications, apply with respect to voting by special voters and to their votes.
+
+<a id="DLM93948"></a>
+
+#### 23 Residential electors
+
+Every parliamentary elector is qualified as a residential elector of a local government area if the address in respect of which the person is registered as a parliamentary elector is within the local government area.
+
+1974 No 66 s 101F(1)
+
+<a id="DLM93949"></a>
+
+#### 24 Ratepayer electors
+
+(1) Every parliamentary elector is qualified as a ratepayer elector of a region, a district, or a community if the address for which the person is registered as a parliamentary elector is outside the region, district, or community, and—
+
+- (a) that person is identified in the appropriate valuation roll as the sole ratepayer in respect of a rateable property within the region, district, or community; or
+- (b) that person is nominated to be enrolled as a ratepayer elector in respect of property within the region, district, or community, occupied by 1 or more ratepayers, none of whom is qualified as a residential elector within the region, district, or community.
+
+(2) Subsection (1) does not authorise the nomination of different persons by the same ratepayer or ratepayers in respect of different properties within the same region, district, or community.
+
+1974 No 66 s 101 F(2)
+
+<a id="DLM93965"></a>
+
+#### 25 Candidate qualifications
+
+(1) Every parliamentary elector is qualified to be a candidate at every election held under this Act if the person is—
+
+- (a) a New Zealand citizen; or
+- (b) a person (not being an alien within the meaning of section 2 of the Citizenship Act 1977) who, at the commencement of the Local Elections and Polls Amendment Act 1982,—
+  - (i) was enrolled as an elector of the district of a local authority; or
+  - (ii) being qualified for enrolment as an elector of the district of a local authority, had made application for enrolment as an elector of that district.
+
+(2) This section is subject to section 58.
+
+<a id="DLM93967"></a>
+
+#### 26 Right to nominate candidate
+
+Two or more electors of a local government area or, in the case of an election in any subdivision, 2 or more electors of that subdivision, are qualified to nominate, in the manner provided in section 55, 1 or more qualified persons as candidates at the election in that area or subdivision.
+
+1976 No 144 s 12(1)
+
+### Electoral systems for elections
+
+<a id="DLM93969"></a>
+
+#### 27 Local authority may resolve to change electoral systems
+
+(1) Any local authority may, not later than 12 September in the year that is 2 years before the year in which the next triennial general election is to be held, resolve that that triennial general election will be held using a specified electoral system other than that used for the previous triennial general election.
+
+(2) A resolution under this section—
+
+- (a) takes effect, subject to paragraph (b), for the purposes of the next triennial general election of the local authority and its community boards (if any); and
+- (b) continues in effect until either—
+  - (i) a further resolution under this section takes effect; or
+  - (ii) a poll of electors of the local authority is held under section 33.
+
+(3) This section is subject to section 32.
+
+<a id="DLM93975"></a>
+
+#### 28 Public notice of right to demand poll on electoral system
+
+(1) Every local authority must, not later than 19 September in the year that is 2 years before the year in which the next triennial general election is to be held, give public notice of the right to demand, under section 29, a poll on the electoral system to be used for the next 2 triennial general elections of the local authority and its community boards (if any).
+
+(2) If the local authority has passed a resolution under section 27 in respect of the next triennial election, every notice under subsection (1) must include—
+
+- (a) notice of that resolution; and
+- (b) a statement that a poll is required to countermand that resolution.
+
+(3) This section is subject to section 32.
+
+<a id="DLM93979"></a>
+
+#### 29 Electors may demand poll
+
+(1) A specified number of electors of a local authority may demand that a poll be held on a proposal by those electors that a specified electoral system be used at the next 2 triennial elections of the local authority and its community boards (if any).
+
+(2) This section is subject to section 32.
+
+(3) In this section and sections 30 and 31,—
+
+**demand** means a demand referred to in subsection (1)
+
+**specified number of electors,** in relation to a local authority, means a number of electors equal to or greater than 5% of the number of electors enrolled as eligible to vote at the previous general election of the local authority.
+
+<a id="DLM93985"></a>
+
+#### 30 Requirements for valid demand
+
+(1) A demand must be made by notice in writing—
+
+- (a) signed by a specified number of electors; and
+- (b) delivered to the principal office of the local authority, either—
+  - (i) before the date of the public notice given under section 28; or
+  - (ii) no later than 90 days after the date of the public notice given under section 28.
+
+(2) An elector may sign a demand and be treated as 1 of the specified number of electors only if—
+
+- (a) the name of that elector appears,—
+  - (i) in the case of a territorial authority, on the electoral roll of the territorial authority; and
+  - (ii) in the case of any other local authority, on the electoral roll of any territorial authority or other local authority as the name of a person eligible to vote in an election of that local authority; or
+- (b) in a case where the name of an elector does not appear on a roll in accordance with paragraph (a),—
+  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the Electoral Act 1993 or is currently the subject of a direction by the Chief Registrar under section 115 of that Act (which relates to unpublished names); and
+  - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the local authority; or
+- (c) the address given by the elector who signed the demand is—
+  - (i) confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
+  - (ii) within the district of the local authority; or
+- (d) the elector has enrolled, or has been nominated, as a ratepayer elector and is qualified to vote as a ratepayer elector in elections of the local authority.
+
+(3) Every elector who signs a demand must state, against his or her signature,—
+
+- (a) the elector’s name; and
+- (b) the address for which the person is qualified as an elector of the local authority.
+
+(4) The principal administrative officer of the local authority must, as soon as is practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with section 29 and this section.
+
+(5) This section is subject to section 32.
+
+<a id="DLM93989"></a>
+
+#### 31 Local authority may resolve to hold poll
+
+(1) A local authority may, not later than 28 February in the year immediately before the year in which the next triennial election is to be held, resolve that a poll be held on a proposal that a specified electoral system be used for the next 2 triennial general elections of the local authority and its community boards (if any).
+
+(2) A local authority may pass a resolution under subsection (1), irrespective of whether—
+
+- (a) the time for delivering a demand specified in section 30(1) has expired; or
+- (b) any valid demand under section 29 is received by the date specified in section 30(1).
+
+(3) The principal administrative officer of the local authority must, as soon as is practicable, give notice to the electoral officer of any resolution under subsection (1).
+
+(4) This section is subject to section 32.
+
+<a id="DLM93993"></a>
+
+#### 32 Limitation on change to electoral systems
+
+Sections 27 to 31 do not apply if—
+
+- (a) the electoral system to be used at the next triennial general election of the local authority and its community boards (if any) was determined under section 33 by a poll held in the year immediately before the year in which the previous triennial general election of the local authority was held; or
+- (b) another enactment requires a particular electoral system to be used for the election of members of a local authority.
+
+<a id="DLM93995"></a>
+
+#### 33 Poll of electors
+
+(1) If the electoral officer for a local authority receives notice under section 30(4) or section 31(3), the electoral officer must, as soon as is practicable after receiving that notice, give public notice of the poll under section 52.
+
+(2) Despite subsection (1), if an electoral officer for a local authority receives 1 or more notices under both section 30(4) and section 31(3), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice must be combined and 1 poll only must be taken.
+
+(3) A poll held under this section must be held not later than 82 days after the date on which—
+
+- (a) the notice referred to in subsection (1) is received; or
+- (b) the last notice referred to in subsection (2) is received.
+
+(4) Every poll under this section determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its community boards (if any) is to be—
+
+- (a) the electoral system used at the previous general election of the local authority; or
+- (b) the electoral system specified in any resolution under section 27; or
+- (c) the electoral system specified in any demand of which the electoral officer has received notice under section 30(4) and, if notice of more than 1 demand is received, 1 of the systems specified in those demands and, if so, which one; or
+- (d) the electoral system specified in any resolution of which the electoral officer has received notice under section 31(3).
+
+<a id="DLM94300"></a>
+
+#### 34 Effect of poll
+
+If a poll is held under section 33, the electoral system adopted or confirmed must be used—
+
+- (a) for the next 2 triennial general elections; and
+- (b) for all subsequent general elections until a further resolution under section 27 takes effect or a further poll is held under section 33, whichever occurs first.
+
+### Electoral systems for polls
+
+<a id="DLM94303"></a>
+
+#### 35 Electoral systems for polls
+
+(1) Every poll conducted for a local authority must be conducted using an electoral system adopted by resolution of the local authority—
+
+- (a) for the purposes of the particular poll; or
+- (b) for the purposes of 2 or more polls that are to be conducted at the same time.
+
+(2) If a poll is to be conducted for a local authority and there is no applicable resolution, that poll must be conducted using the electoral system commonly known as First Past the Post.
+
+### Voting methods
+
+<a id="DLM94305"></a>
+
+#### 36 Voting method for elections and polls
+
+(1) Every election or poll conducted for a local authority must be conducted using 1 or more methods of voting adopted by resolution of the local authority—
+
+- (a) for the purposes of a particular election or poll; or
+- (b) for the purposes of more than 1 election or more than 1 poll, or both, that are to be conducted at the same time.
+
+(2) If an election or poll is to be conducted and there is no applicable resolution under subsection (1), that election or poll must be conducted by postal voting.
+
+(3) Despite subsections (1) and (2),—
+
+- (a) if any election or poll is to be conducted in conjunction with the election of 1 or more territorial authorities in the same local government area, the voting method to be used for that election or poll within the district of each territorial authority is the voting method or methods to be used for the election of that territorial authority:
+- (b) if 2 or more elections or 2 or more polls are to be conducted within the district of a territorial authority separately from any election of that territorial authority, and, as a consequence of the operation of subsection (1) or subsection (2), those elections and polls are required to be conducted using different voting methods,—
+  - (i) the local authorities concerned must determine which of those voting methods must be used to conduct the elections and polls; and
+  - (ii) if no agreement is reached under subparagraph (i), those elections and polls must be conducted by postal voting.
+
+<a id="DLM94306"></a>
+
+#### 37 Consultation
+
+(1) Before passing any resolution under section 36(1) that will apply to elections or polls conducted for any other local authority, the local authority concerned must consult that local authority.
+
+(2) In determining what resolution is to be adopted under section 36, the local authority concerned must have regard to the results of any consultation under subsection (1).
+
+### Electoral rolls
+
+<a id="DLM94308"></a>
+
+#### 38 Compilation of electoral roll
+
+(1) In every year in which a triennial general election is to be held, the electoral officer for every territorial authority must compile a roll of electors of the district of that territorial authority to be known as the electoral roll.
+
+(2) If-
+
+- (a) an election to fill an extraordinary vacancy; or
+- (b) a poll of electors—
+
+is to be held within a district at any time other than in conjunction with a triennial general election, the electoral officer for the territorial authority for the district or, as the case may require, the electoral officer of the local authority for whom the election or poll is to be held or taken must compile a roll of electors entitled to vote in that election or poll.
+
+(3) Every electoral roll must—
+
+- (a) include the name of every residential elector and ratepayer elector of the district of the territorial authority or, as the case may require, the local authority for whom the election or poll is to be held or taken who, as at the prescribed date, is entitled, under this Act and regulations made under this Act, to be included in the roll; and
+- (b) include any other prescribed details; and
+- (c) comply with any other prescribed requirements.
+
+(4) For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Chief Registrar of Electors under section 113 of the Electoral Act 1993 a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
+
+<a id="DLM94309"></a>
+
+#### 39 Public notice of procedures for enrolment as ratepayer on electoral roll
+
+(1) The electoral officer—
+
+- (a) must ensure that public notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector, is given during the month of May in each year in which a triennial general election is held; and
+- (b) must ensure that notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector is delivered with at least 1 rates assessment delivered by the local authority before September in each year in which a triennial general election is held; and
+- (c) may give any additional public notice and any specific notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector that the electoral officer considers desirable.
+
+(2) Any public notice given under subsection (1) may be given jointly by the electoral officers of 2 or more territorial authorities and, in determining whether that public notice is to be given jointly, each electoral officer must have regard to the effectiveness and cost of the public notice.
+
+1976 No 144 s 7BEB
+
+<a id="DLM94311"></a>
+
+#### 40 No person to be enrolled more than once for local authority or community board
+
+The name of any person must not appear more than once in the same electoral roll.
+
+<a id="DLM94312"></a>
+
+#### 41 Supply of information by Chief Registrar of Electors
+
+If the electoral officer wishes to find out whether any person is qualified as a ratepayer elector under section 24 and is registered as a parliamentary elector in respect of an address outside the region, district, or community, the Chief Registrar of Electors, on the request of the electoral officer, must inform the electoral officer whether that person is registered as a parliamentary elector in respect of that address.
+
+1976 No 144 s 7BF
+
+<a id="DLM94314"></a>
+
+#### 42 Roll to be available for public inspection
+
+(1) A copy of an electoral roll must,—
+
+- (a) if the roll is compiled by an electoral officer of a territorial authority, be kept at the principal office of the territorial authority and at every other place within the district that the electoral officer and the occupier of that place agree is a place at which a copy of the roll may be kept:
+- (b) if the roll is compiled by an electoral officer of a local authority that is not a territorial authority, be kept at the principal office of the local authority and at every other place within the local government area that the electoral officer and the occupier of that place agree is a place at which a copy of the roll may be kept.
+
+(2) The electoral officer must give public notice of the place or places where the roll is kept.
+
+(3) The electoral officer must ensure that the copy of the roll kept at the principal office of the territorial authority or, as the case may require, the local authority, is open for public inspection at all reasonable hours during a period of not less than 28 days before the closing of the roll in the year in which the roll is compiled.
+
+(4) The copy or copies of the roll kept at any other place must be open for public inspection whenever the place is open to members of the public.
+
+1976 No 144 s 7D
+
+<a id="DLM94315"></a>
+
+#### 43 Inspection of rolls at meetings and hui
+
+(1) The electoral officer must, at the request of any person, make the electoral roll available for public inspection, under the supervision of any person nominated by the electoral officer, at any meeting or hui.
+
+(2) A request made under subsection (1) need not be granted unless the electoral officer is satisfied that a large number of persons are likely to attend the meeting or hui in respect of which the request is made.
+
+(3) If a roll is made available for public inspection under subsection (1), the roll must be made available at such times and places as the electoral officer thinks fit.
+
+1993 No 87 s 111
+
+<a id="DLM94316"></a>
+
+#### 44 Application for registration as parliamentary elector
+
+(1) Subsection (2) applies to any person who claims to be qualified as a parliamentary elector in respect of an address within the district of a territorial authority but whose name—
+
+- (a) does not appear on the electoral roll because it does not appear on the appropriate parliamentary roll; or
+- (b) is incorrectly recorded on the electoral roll; or
+- (c) is recorded on the electoral roll with an incorrect address or occupation.
+
+(2) Any person to whom this subsection applies may make application for registration or correction of registration as a parliamentary elector in the form prescribed by the Electoral Act 1993 or by regulations made under that Act.
+
+1976 No 144 s 7E
+
+<a id="DLM94317"></a>
+
+#### 45 Completion of electoral roll
+
+The electoral officer must, as soon as practicable after the closing of the electoral roll, obtain from the Chief Registrar of Electors under section 113 of the Electoral Act 1993 a further computer-compiled list, and must complete the compilation of the electoral roll,—
+
+- (a) in the case of residential electors, by using that list; or
+- (b) in the case of ratepayer electors, from the applications received until the closing of the electoral roll.
+
+1976 No 144 s 7F
+
+<a id="DLM94318"></a>
+
+#### 46 Removal of names from electoral roll
+
+(1) The electoral officer may at any time remove from the electoral roll the name of any person entered on that roll as a ratepayer elector if, to the knowledge of the electoral officer, that person is no longer qualified in respect of the property for which that person was enrolled.
+
+(2) If the name of any person entered on an electoral roll as a ratepayer elector is removed from that roll for any reason other than the death of that person, the electoral officer must immediately give to that person, by notice in writing addressed to that person at that person’s last known address, notice of the removal of that person’s name.
+
+1976 No 144 s 7FA
+
+<a id="DLM94319"></a>
+
+#### 47 Amendments to roll
+
+(1) The electoral officer may, on the application of any person who is or claims to be entitled to be enrolled or any other person or otherwise, make any necessary corrections to any names, addresses, occupations, abbreviations, marks, or other details, appearing in the electoral roll.
+
+(2) Despite subsection (1), the electoral officer must not amend any information received under section 113 of the Electoral Act 1993 unless the electoral officer is satisfied that the elector is dead, in which case the electoral officer must remove the name of the elector from the electoral roll.
+
+(3) If the electoral officer receives advice from the Chief Registrar of Electors that a person whose name is included on the electoral roll as a ratepayer elector is eligible to be included on the roll as a residential elector, the electoral officer must amend the roll accordingly.
+
+1976 No 144 s 7G
+
+<a id="DLM94320"></a>
+
+#### 48 Objections to roll
+
+(1) Any person may, not later than the day on which the electoral roll closes, object to the electoral roll on either of the following grounds:
+
+- (a) that any person entered on the roll as a ratepayer elector does not possess the necessary qualification for entry on the roll at the time when the objection is lodged; or
+- (b) that the person making the objection is not on the roll and possesses the necessary qualification to be entered on the roll as a ratepayer elector at the time when the objection is lodged.
+
+(2) Every objection must be lodged in writing with the electoral officer and, in the case of an objection under subsection (1)(b), must, if an application for enrolment is required by regulations made under this Act, include a completed application for enrolment.
+
+(3) The electoral officer must—
+
+- (a) inquire into and determine whether or not the objection should be allowed; and
+- (b) give the objector written notice of the decision.
+
+1976 No 144 s 7GA
+
+<a id="DLM94321"></a>
+
+#### 49 Appeals to District Court in respect of roll
+
+(1) Any person aggrieved by any decision of the electoral officer under section 48 may appeal to a District Court Judge against the decision.
+
+(2) The appeal may be brought by the appellant lodging a notice of appeal in the office of the District Court that is closest to the principal office of the local authority that appointed the electoral officer.
+
+(3) The notice of appeal must be lodged within 7 days after the date on which the appellant receives, under section 48(3)(b), written notice of the decision to which the appeal relates.
+
+(4) Either before or immediately after lodging the notice of appeal, the appellant must serve a copy of the notice of appeal on the electoral officer.
+
+(5) The District Court must fix a time and place for the hearing of the appeal.
+
+(6) The appeal must be heard as soon as practicable and the Registrar of the court must notify the appellant and the electoral officer of the time and place of hearing.
+
+(7) A District Court Judge must hear and determine the objection and may order—
+
+- (a) the addition to the roll of the name of any person who possesses the necessary qualifications; and
+- (b) the removal of the name of any person who does not.
+
+1976 No 144 s 7GB
+
+<a id="DLM94322"></a>
+
+#### 50 Closing of electoral roll
+
+(1) An electoral roll closes at the time prescribed in respect of the election or poll to which the roll relates, and remains closed until the election is held or the poll is taken.
+
+(2) No alteration or addition may be made in or to any electoral roll while it is closed, except—
+
+- (a) in cases where an appeal was pending under section 49 when the roll was closed; or
+- (b) for the purpose of complying with a claim for enrolment or of an application for the alteration of an entry in the electoral roll, delivered to the electoral officer before the closing of the roll; or
+- (c) if the electoral officer is satisfied that an elector is dead.
+
+1976 No 144 s 7H(3)
+
+<a id="DLM94323"></a>
+
+#### 51 When roll in force
+
+(1) The electoral officer must ensure that the electoral roll is completed and must, before the time prescribed for the certification of the electoral roll, certify that the roll has been compiled.
+
+(2) The electoral roll comes into force on the prescribed day in respect of the election or poll for which it was compiled and remains in force until another electoral roll comes into force.
+
+(3) Any copy of the electoral roll certified by the electoral officer to be a correct copy of the electoral roll, or of any roll compiled under this Act is, in the absence of evidence to the contrary, sufficient evidence that the roll has been properly compiled.
+
+(4) The fact that a copy of any electoral roll has been certified to be a correct copy by any person purporting to be authorised to do so is, in the absence of evidence to the contrary, sufficient evidence that the person is so authorised.
+
+1976 No 144 ss 7H, 7I
+
+<a id="DLM94324"></a>
+
+## Part 3 Conduct of elections and polls
+
+### Notice of election or poll
+
+<a id="DLM94326"></a>
+
+#### 52 Notice of election or poll
+
+(1) An electoral officer responsible for the conduct of an election or poll must give public notice of that election or poll—
+
+- (a) stating the date of the election or poll; and
+- (b) identifying the local government area in respect of which the election or poll is to be held; and
+- (c) identifying the electoral officer or electoral officers who will be responsible for conducting the election or poll; and
+- (d) stating the electoral system to be used for the election or poll; and
+- (e) stating the voting method or voting methods to be used for the election or poll; and
+- (f) advising electors of—
+  - (i) the day and time when the electoral roll closes; and
+  - (ii) when and how the electoral roll may be inspected; and
+  - (iii) when and how persons may enrol or amend enrolment details; and
+- (g) stating whether a resolution has been made under section 79 that voting documents are to be processed during the voting period; and
+- (h) containing any other information that is required or allowed to be included in the notice by regulations made under this Act.
+
+(2) Notice under subsection (1) must be given not later than 28 days before the earlier of—
+
+- (a) the closing of the electoral roll; or
+- (b) the day and time by which nominations must be received.
+
+(3) If an electoral officer is required to give public notice of more than 1 election or more than 1 poll, or both, the notices required to be given under this section may be combined.
+
+(4) An electoral officer who gives public notice under this section must send a copy of that notice to any other electoral officer involved in the conduct of the election or poll.
+
+<a id="DLM94328"></a>
+
+#### 53 Additional material to be included in notice in respect of election
+
+In the case of an election, a notice under section 52 must also state—
+
+- (a) the day and time by which nominations must be received; and
+- (b) the rights of a candidate to submit a candidate profile statement and the manner in which it may be submitted; and
+- (c) the manner in which nominations must be made; and
+- (d) the amount of any deposit required to be paid in respect of nominations and the manner in which that deposit must be paid; and
+- (e) the number of vacancies to be filled.
+
+<a id="DLM94329"></a>
+
+#### 54 Additional material to be included in notice in respect of poll
+
+In the case of a poll, a notice under section 52 must also—
+
+- (a) state the proposal or subject matter of the poll; and
+- (b) in the case of a binding poll, state the consequences of each possible result of the poll; and
+- (c) in the case of a non-binding poll, state the intentions (if any) of the local authority or other body on whose behalf the poll is conducted in respect of each possible result of the poll.
+
+### Candidacy
+
+<a id="DLM94331"></a>
+
+#### 55 Nomination of candidates
+
+(1) Any 2 electors who are qualified to nominate a candidate may nominate a person who is qualified to be a candidate as a candidate at an election—
+
+- (a) in the prescribed manner; and
+- (b) before 12 noon on nomination day (the close of nominations).
+
+(2) An electoral officer must not accept the nomination of a candidate unless—
+
+- (a) the person nominated, by notice in writing, consents to nomination and certifies that he or she is qualified to be a candidate under section 25 and is not disqualified under section 58; and
+- (b) the person nominated is qualified to be a candidate; and
+- (c) the persons who nominated the candidate are qualified to nominate the candidate; and
+- (d) the nomination complies with subsections (1) and (4); and
+- (e) the nomination is accompanied by the deposit prescribed for the applicable class of election.
+
+(3) The consent and certification required by subsection (2)(a)—
+
+- (a) need not be given at the time when the nomination paper is lodged but, if given separately from the nomination paper, must be given before the close of nominations; and
+- (b) may be given in a manner other than in writing that is approved by the electoral officer, if the person concerned is outside New Zealand.
+
+(4) A nomination under subsection (1) must state—
+
+- (a) the name under which the candidate is seeking election:
+- (b) any organisation or group with which the candidate claims to be affiliated for the purposes of identifying that affiliation in the voting documents at the election:
+- (c) whether or not a candidate who does not claim any affiliation referred to in paragraph (b) wishes to be identified in the voting documents at the election as an independent candidate.
+
+(5) Any person may inspect any nomination or consent without payment of any fee at any time during ordinary office hours at the office of the electoral officer.
+
+<a id="DLM94334"></a>
+
+#### 56 Name of candidate
+
+An electoral officer must not accept the nomination of a candidate if the electoral officer is not satisfied, by the evidence (if any) that the electoral officer requires, that the name under which the candidate is nominated is—
+
+- (a) the name under which the candidate’s birth was registered; or
+- (b) the name which the candidate adopted by deed poll or by statutory declaration under section 21 of the Births, Deaths, and Marriages Registration Act 1995, at least 6 months before nomination day; or
+- (c) the name by which the candidate was commonly known during the 6 months before nomination day, not being a name that—
+  - (i) might cause offence to a reasonable person; or
+  - (ii) is unreasonably long; or
+  - (iii) without adequate justification, is, or includes, or resembles an official title or rank; or
+  - (iv) is likely to cause confusion or to mislead electors.
+
+<a id="DLM94336"></a>
+
+#### 57 Affiliation of candidate
+
+(1) If an electoral officer is in any doubt about a candidate’s eligibility to claim an affiliation, the electoral officer may require the candidate to produce evidence sufficient to satisfy the electoral officer of the candidate’s eligibility to claim that affiliation.
+
+(2) If an electoral officer considers that the candidate is not eligible to claim an affiliation or that the affiliation claimed might cause offence to a reasonable person or is likely to cause confusion to or mislead electors,—
+
+- (a) the electoral officer must, after consultation with the candidate, allow the affiliation that the electoral officer and the candidate agree on to appear on voting documents in place of the affiliation specified in the notice of nomination; or
+- (b) if the consultation referred to in paragraph (a) does not result in agreement or is not reasonably practicable to undertake, the electoral officer must not allow any affiliation in respect of that candidate to appear on voting documents.
+
+(3) In this section, an **affiliation** is an endorsement by any organisation or group (whether incorporated or unincorporated).
+
+<a id="DLM94343"></a>
+
+#### 58 Candidacy for both regional council and constituent authority prohibited
+
+(1) In this section,—
+
+**constituent authority,** in relation to any region, means—
+
+- (a) a territorial authority having jurisdiction over a constituent district; or
+- (b) a community board for a community that is wholly or partly within the region
+
+**member,** in relation to a constituent authority, includes a Mayor.
+
+(2) No person may, at the same time, be both a candidate for election to a regional council for a region and a candidate for election to a constituent authority of that region.
+
+(3) No member of a constituent authority of a region may be a candidate for election to the regional council for the region.
+
+(4) No member of a regional council for a region may be a candidate for election to a constituent authority of that region.
+
+(5) Subsections (3) and (4) do not apply if a general election of members of the regional council of a region is to be held concurrently with a general election of members of a constituent authority of that region.
+
+1974 No 66 s 101GA
+
+<a id="DLM94350"></a>
+
+#### 59 Forfeiture of deposit and refund of deposit
+
+(1) If the total number of votes received by any candidate is less than the minimum number of votes prescribed for the purposes of this section in relation to the electoral system used at the election, the deposit is forfeited and paid into the general fund of the local authority.
+
+(2) Despite subsection (1), the deposit must be returned to the person who paid it or, as the case may require, to his or her personal representatives, if subsection (1) does not apply or if the candidate—
+
+- (a) withdraws or retires; or
+- (b) is elected without an election; or
+- (c) dies before the close of voting; or
+- (d) becomes incapable under any Act of holding office for which he or she was a candidate before the close of voting.
+
+1976 No 144 s 15
+
+<a id="DLM94353"></a>
+
+#### 60 Withdrawal, death, or incapacity of candidate before close of nominations
+
+(1) Any candidate at an election may, before the close of nominations, withdraw his or her nomination by written notice given to the electoral officer.
+
+(2) If the electoral officer receives notice under subsection (1), the nomination must be treated in all respects as if it had not been made.
+
+(3) If the electoral officer receives advice before the close of nominations that a candidate has died, that candidate’s nomination must be treated in all respects as if it had not been made.
+
+(4) If the electoral officer receives advice before the close of nominations that a candidate is, or has become, incapable under any Act of holding the office for which he or she is a candidate, that candidate’s nomination must be treated in all respects as if it had not been made.
+
+1976 No 144 ss 16, 17(1)
+
+### Candidate profile statements
+
+<a id="DLM94355"></a>
+
+#### 61 Candidate profile statements
+
+(1) Every candidate may provide to the electoral officer a candidate profile statement that complies with subsection (2) and, if applicable, subsection (3).
+
+(2) A candidate profile statement,—
+
+- (a) if—
+  - (i) in English or Māori or both, must not exceed 150 words in each of the languages used in the statement:
+  - (ii) in a language other than English or Māori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
+- (b) must accompany the candidate’s nomination paper; and
+- (c) must be confined to information concerning the candidate (including any group or organisation with which the candidate claims under section 55(4) to be affiliated, or his or her status as an independent candidate), and the candidate’s policies and intentions if elected to office; and
+- (d) must comply with any prescribed requirements; and
+- (e) may include a recent photograph of the candidate alone.
+
+(3) If a candidate profile statement is submitted in Māori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
+
+(4) If the electoral officer is not satisfied that a candidate profile statement complies with subsection (2) or, if applicable, subsection (3), the electoral officer must, as soon as practicable, return the statement to the candidate and must—
+
+- (a) specify the concerns of the electoral officer and the reasons for those concerns; and
+- (b) specify a period, which must not be less than 3 days from the date of return of the statement, during which the candidate may submit an amended candidate profile statement to the electoral officer.
+
+(5) A candidate is to be treated as having failed to provide a candidate profile statement, if subsection (4) applies to the candidate and the candidate—
+
+- (a) fails to submit an amended candidate profile statement within the period specified in subsection (4)(b); or
+- (b) submits an amended candidate profile statement that, in the opinion of the electoral officer, does not comply with subsection (2) or, if applicable, subsection (3).
+
+(6) An electoral officer—
+
+- (a) is not required to verify or investigate any information included in a candidate profile statement:
+- (b) may include, in or with any candidate profile statement that is published, displayed, or distributed, any disclaimer concerning the accuracy of the information contained in the statement that the electoral officer considers appropriate:
+- (c) is not liable in respect of—
+  - (i) any statement contained in or omitted from the candidate profile statement or the work of a translator prudently selected by the electoral officer; or
+  - (ii) the exercise of the powers and functions conferred on the electoral officer by this section.
+
+<a id="DLM94360"></a>
+
+#### 62 Provision of candidate profile statements to electors
+
+(1) An electoral officer who receives a candidate profile statement in accordance with section 61 must ensure that all prescribed requirements concerning the publication, display, or distribution of candidate profile statements to electors at the election are complied with.
+
+(2) Any failure by an electoral officer to comply with this section does not invalidate an election.
+
+### Procedures after close of nominations
+
+<a id="DLM94362"></a>
+
+#### 63 If number of candidates does not exceed number of vacancies, candidates to be declared elected
+
+(1) If, at the close of nominations for an election, the number of candidates does not exceed the number of vacancies to be filled, the electoral officer must, as soon as practicable after the close of nominations, declare all nominated candidates to be elected.
+
+(2) A declaration under subsection (1) must be given by public notice in the prescribed manner.
+
+1976 No 144 s 18(1)
+
+<a id="DLM94363"></a>
+
+#### 64 Vacancies remaining unfilled to be extraordinary vacancies
+
+If, at the close of nominations for an election, the number of candidates is less than the number of vacancies to be filled, a vacancy remaining unfilled—
+
+- (a) is an extraordinary vacancy; and
+- (b) is to be treated as occurring on polling day, even though on polling day any other member or members continue in office under section 116.
+
+### Further notice of election or poll
+
+<a id="DLM94365"></a>
+
+#### 65 Further notice to electors of election or poll
+
+(1) As soon as practicable after the close of nominations or the closing of the electoral roll, whichever is the later, the electoral officer must give further public notice of the election or poll, and of every other election and poll that will be conducted in conjunction with the election or poll.
+
+(2) Every notice under subsection (1) must—
+
+- (a) state the date of the election or poll; and
+- (b) state the day and time at which the voting period begins and ends; and
+- (c) state the electoral system to be used for the election or poll; and
+- (d) state the voting method or voting methods to be used for the election or poll; and
+- (e) contain any other information that is required or allowed to be included in the notice by regulations made under this Act.
+
+(3) In the case of an election, a notice under subsection (1) must also state the number of vacancies to be filled and the names and affiliations, if any, of the candidates.
+
+(4) A notice under subsection (1) may also contain any other information relating to the conduct of the election or poll that the electoral officer considers desirable to encourage participation by electors in the election or poll.
+
+1976 No 144 s 20(1)
+
+### Scrutineers
+
+<a id="DLM94368"></a>
+
+#### 66 Scrutineers at election
+
+A candidate may, by notice in writing, appoint 1 or more scrutineers for the purposes of an election.
+
+<a id="DLM94369"></a>
+
+#### 67 Scrutineers at poll
+
+Any 10 or more electors who are in favour of or opposed to any 1 proposal at a poll may, by notice in writing, appoint 1 or more scrutineers for the purposes of the poll.
+
+<a id="DLM94370"></a>
+
+#### 68 General rules affecting scrutineers
+
+(1) An appointment under section 66 or section 67 is not valid unless a copy of the notice of appointment is delivered by the candidate, or the 10 electors, as the case may be, to the electoral officer not less than 7 days before the commencement of the voting period at the election or poll.
+
+(2) A person appointed as a scrutineer must not act in that capacity until he or she has made a declaration containing the prescribed details.
+
+(3) A person must not be appointed as a scrutineer if he or she is—
+
+- (a) a candidate, in the case of an election; or
+- (b) a member or employee of any local authority or community board for whom an election or poll is being conducted; or
+- (c) under the age of 18 years.
+
+(4) Not more than 1 scrutineer for any candidate or for or against any 1 proposal may be present at the same place, for the purposes of performing his or her duties as a scrutineer, at the same time.
+
+(5) Nothing in this Act or any regulations made under this Act makes it unlawful for a scrutineer to communicate to any person information on the names of persons who have voted.
+
+1976 No 144 s 27(1)–(3)
+
+### Retirement of candidates, etc
+
+<a id="DLM94375"></a>
+
+#### 69 Candidate may retire after close of nominations
+
+A candidate may retire by delivering to the electoral officer a notice in writing indicating that he or she wishes to retire,—
+
+- (a) if an election is required to be held, at any time after the close of nominations and before polling day; or
+- (b) if an election is not required to be held, at any time before a declaration has been made under section 63.
+
+1976 No 144 s 21(1)
+
+<a id="DLM94376"></a>
+
+#### 70 Death, incapacity, or invalid nomination of mayoral candidate after close of nominations
+
+(1) This section applies if, after the close of nominations but before the close of voting, an electoral officer becomes aware that a candidate in a mayoral election—
+
+- (a) has died; or
+- (b) has become incapable under any Act of holding the office for which the candidate was nominated; or
+- (c) was not validly nominated; or
+- (d) was not qualified to be nominated as a candidate.
+
+(2) If it is practicable to do so before polling day, the electoral officer must, by public notice,—
+
+- (a) give notice of the death, or the incapacity, or the invalid nomination of the candidate; and
+- (b) countermand the notice of the election given under section 65; and
+- (c) declare the election to be void.
+
+(3) Any votes in the election must not be counted but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
+
+(4) A new election must be held and the provisions of section 102 apply accordingly, with any necessary modifications.
+
+1976 No 144 s 22
+
+<a id="DLM94377"></a>
+
+#### 71 Retirement, death, incapacity, or invalid nomination of candidate
+
+(1) This section and section 72 apply if—
+
+- (a) the electoral officer receives notice under section 69 of the retirement of a candidate in any election; or
+- (b) the electoral officer becomes aware, after the close of nominations but before the close of voting, that a candidate in any election other than a mayoral election—
+  - (i) has died; or
+  - (ii) has become incapable under any Act of holding the office for which the candidate was nominated; or
+  - (iii) was not validly nominated; or
+  - (iv) was not qualified to be nominated as a candidate.
+
+(2) If it is practicable to do so before polling day, the electoral officer must give public notice of the retirement, death, incapacity, or the invalid nomination of the candidate.
+
+(3) The electoral officer must take such steps as are practicable to ensure that electors do not vote for a candidate in ignorance of the retirement, death, incapacity, or invalid nomination of that candidate.
+
+(4) Any failure by the electoral officer to ensure that an elector or electors do not vote for a candidate in ignorance of the retirement, death, incapacity, or invalid nomination of the candidate does not invalidate an election.
+
+(5) Any vote cast for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, is void.
+
+1976 No 144 s 23(1), (2)
+
+<a id="DLM94380"></a>
+
+#### 72 If election becomes unnecessary
+
+(1) If the retirement, death, incapacity, or invalid nomination of a candidate means that the election is unnecessary, the electoral officer must, as soon as practicable after the close of nominations, give public notice declaring all remaining candidates to be elected in the prescribed manner.
+
+(2) If subsection (1) applies, the votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
+
+1976 No 144 s 23(3)
+
+### Adjourned elections or polls
+
+<a id="DLM94382"></a>
+
+#### 73 Adjournment of election or poll
+
+(1) This section applies if the electoral officer believes on reasonable grounds that electors are, or are likely to be, denied a reasonable opportunity to cast a valid vote at an election or poll because of—
+
+- (a) natural disaster; or
+- (b) adverse weather conditions; or
+- (c) the breakdown of communication or energy services; or
+- (d) riot or disorder; or
+- (e) any other event.
+
+(2) If this section applies, the electoral officer may adjourn the close of voting for a period not exceeding 14 days, and may continue to adjourn the close of voting, if necessary, until the election or poll can be held or taken, as the case may be.
+
+(3) The electoral officer must give public notice of every adjournment under this section as soon as practicable, and may give any other notice that the electoral officer considers desirable.
+
+1976 No 144 s 48
+
+### Voting, processing, and counting of votes
+
+<a id="DLM94384"></a>
+
+#### 74 Electoral officer to maintain security and secrecy at election or poll
+
+The electoral officer must take all reasonable steps to ensure that—
+
+- (a) the security of voting documents and other electoral records is maintained; and
+- (b) voting documents and other electoral records are dealt with in the prescribed manner; and
+- (c) no electoral official, Justice of the Peace, or scrutineer discloses any information as to any candidate for whom, or the proposal for which, the voter is about to vote or has voted unless that disclosure—
+  - (i) is required to conduct the count; or
+  - (ii) is otherwise authorised by law or any Court of competent jurisdiction; and
+- (d) the processing and counting of votes, and the scrutiny of the electoral roll, are conducted in a manner that facilitates checking of the processes adopted to conduct those duties (whether at a recount, inquiry, or otherwise).
+
+<a id="DLM94385"></a>
+
+#### 75 What voting documents for election must contain
+
+(1) Every voting document for an election must contain the following directions to the voter:
+
+- (a) the voter should read the directions carefully before voting; and
+- (b) if the First Past the Post electoral system is being used at the election,—
+  - (i) how and where on the voting document a voter exercises his or her vote (for example, a tick against a box); and
+  - (ii) the minimum and maximum number of candidates for which a voter may exercise his or her vote; and
+- (c) if the Single Transferable Voting electoral system is being used at the election,—
+  - (i) how and where on the voting document a voter indicates his or her preferences; and
+  - (ii) the minimum and maximum number of candidates for which a voter may indicate his or her preferences; and
+- (d) what the voter should do if he or she spoils the voting document; and
+- (e) what the voter must do with the voting document after voting; and
+- (f) any other relevant requirements that are particular to the voting method or the electoral system that is being used.
+
+(2) In addition to the directions to the voter, every voting document for an election must contain the following:
+
+- (a) information necessary to identify the elector on the electoral roll and the voting documents issued to that elector; and
+- (b) the name of the local government area to which the election relates; and
+- (c) the position or positions to be filled at the election; and
+- (d) the name under which each candidate is seeking election, and the name of any organisation or group with which the candidate claims to be affiliated or, if applicable, the status of the candidate as an independent candidate; and
+- (e) information that is necessary to distinguish any candidates that have the same or very similar names; and
+- (f) an illustration of how and where the voter indicates his or her choice or preferences, as the case may be.
+
+(3) Voting documents for an election may contain any other information that the electoral officer considers appropriate to ensure that—
+
+- (a) all electors who are qualified to vote have a reasonable and equal opportunity to vote (including, without limitation, information in a language other than English); and
+- (b) the secrecy of the vote is maintained.
+
+<a id="DLM94386"></a>
+
+#### 76 What voting documents for polls must contain
+
+(1) Every voting document for a poll must contain the following directions to the voter:
+
+- (a) the voter should read the directions carefully before voting; and
+- (b) if the First Past the Post electoral system is being used for the poll, how and where on the voting document a voter exercises his or her vote (for example, a tick against a box); and
+- (c) if the Single Transferable Voting electoral system is being used for the poll, how and where on the voting document a voter indicates his or her preference; and
+- (d) what the voter should do if he or she spoils the voting document; and
+- (e) what the voter must do with the voting document after voting; and
+- (f) any other requirements that are particular to the voting method or electoral system that is being used.
+
+(2) In addition to the directions to the voter, every voting document for a poll must contain the following:
+
+- (a) information that is necessary to identify the elector on the electoral roll and the voting document issued to that elector; and
+- (b) the name of the local government area to which the poll relates; and
+- (c) a full statement of the proposal of the poll and whether or not the poll is a binding poll or a non-binding poll; and
+- (d) an illustration of how and where the voter indicates his or her choice or preferences, as the case may be.
+
+(3) Voting documents for a poll may contain any other information that the electoral officer considers appropriate to ensure that—
+
+- (a) all electors who are qualified to vote have a reasonable and equal opportunity to vote (including, without limitation, information in a language other than English); and
+- (b) the secrecy of the vote is maintained.
+
+<a id="DLM94387"></a>
+
+#### 77 Approval of voting documents for use at elections and polls
+
+A voting document may not be used at an election or poll unless it is consistent with at least one of the general formats that have been approved for use by the Secretary for Local Government or a person appointed by the Secretary for the purpose of approving formats for voting documents under this section.
+
+<a id="DLM94388"></a>
+
+#### 78 Voting
+
+(1) An elector may cast a vote using a voting document during the voting period in accordance with regulations made under this Act.
+
+(2) No vote received by the electoral officer after the close of voting may be counted, unless permitted by regulations made under this Act.
+
+<a id="DLM94389"></a>
+
+#### 79 Early processing of votes
+
+A local authority may determine, by a resolution, that the voting documents in an election or poll are to be processed during the voting period.
+
+<a id="DLM94394"></a>
+
+#### 80 Processing before close of voting
+
+(1) If a local authority has made a determination under section 79, the electoral officer must ensure that voting documents received before the close of voting are processed in the prescribed manner.
+
+(2) Subsection (1) does not require the electoral officer to ensure the taking of any particular step (whether prescribed or otherwise) in relation to the processing of a voting document during the voting period if the electoral officer decides, on reasonable grounds, that it is not efficient to take that step in relation to that voting document in that period.
+
+(3) Any step that, in relation to a voting document, is started but not completed at the close of voting must be completed after the close of voting in the prescribed manner.
+
+(4) If the processing of a voting document is not completed at the close of voting, the processing of the voting document must be completed after the close of voting.
+
+<a id="DLM94395"></a>
+
+#### 81 Scrutineers’ presence at processing prohibited before close of voting
+
+(1) No scrutineer may be present when any step referred to in section 80 is being taken during the voting period.
+
+(2) Any scrutineer may be present when—
+
+- (a) a scrutiny to which section 83 applies is being conducted; or
+- (b) any step referred to in section 80 is being completed after the close of voting.
+
+(3) Subsection (2) is subject to section 68(4).
+
+<a id="DLM94397"></a>
+
+#### 82 Justices of the Peace to observe processing before close of voting
+
+(1) The electoral officer must appoint at least 1 Justice of the Peace, and may appoint as many additional Justices as the electoral officer considers necessary, to observe the processing of voting documents under section 80.
+
+(2) At least 1 Justice appointed under subsection (1) must be present when any step referred to in section 80 is being taken during the voting period or is being completed after the close of voting.
+
+(3) Every Justice appointed under subsection (1) must give a certificate to the electoral officer stating whether or not the Justice is satisfied that section 80 and the regulations prescribing the procedure for early processing of voting documents were complied with while the Justice was observing the processing of voting documents.
+
+(4) A Justice who gives a certificate stating that he or she is not satisfied that section 80 or that the applicable regulations were complied with must attach a report to the certificate setting out any way in which the section or regulations, as the case may be, were not complied with.
+
+<a id="DLM94398"></a>
+
+#### 83 Scrutiny of roll
+
+(1) The electoral officer must, in the presence of those scrutineers who choose to be present and any Justice of the Peace appointed under section 82 who chooses to be present, record, before or after the counting of the votes, the name of all electors who appear to have voted at the election or poll.
+
+(2) If the electoral officer is satisfied that more than 1 vote has been cast in the name of any elector at the same election or poll, the electoral officer must disallow every vote cast in the name of that elector, in the prescribed manner.
+
+(3) Despite subsection (2), if the electoral officer is satisfied that the elector cast only 1 vote and was not in any way involved with the casting of the other vote or votes, the electoral officer must allow the elector’s vote and disallow the other vote or votes.
+
+(4) Subsection (1) is subject to section 68(4).
+
+<a id="DLM94700"></a>
+
+#### 84 Counting of votes
+
+(1) Immediately after the close of voting, the electoral officer must, in the presence of those scrutineers who choose to be present and any Justice of the Peace appointed under section 82 who chooses to be present, count the votes cast at the election or poll in accordance with—
+
+- (a) the procedures prescribed for counting in respect of the electoral system used for the election or poll; and
+- (b) the procedures prescribed for counting in respect of the voting method or voting methods used at the election or poll.
+
+(2) Subsections (3) to (5) apply if elections for the position of Mayor and a member or members of the territorial authority are held at the same time using either the Single Transferable Voting electoral system or the First Past the Post electoral system.
+
+(3) If the electoral officer is satisfied, after the close of voting, that any person who is a candidate for the position of Mayor and is also a candidate at the election of the member or members of the territorial authority will be declared to be elected as Mayor, the electoral officer must endorse that opinion on the candidate’s nomination form for the position of Mayor.
+
+(4) If the electoral officer makes an endorsement under subsection (3), that candidate ceases to be available for election, and cannot be elected at the election of the member or members of the territorial authority.
+
+(5) If, for any reason, a person is declared to be elected as Mayor and that person is also elected to be a member of the territorial authority, section 88 applies.
+
+(6) Subsection (1) is subject to section 68(4).
+
+<a id="DLM94702"></a>
+
+#### 85 Preliminary results
+
+At any time after the close of voting and before the official result of the election or poll is declared, the electoral officer conducting the election or poll may make announcements concerning the preliminary results.
+
+<a id="DLM94704"></a>
+
+#### 86 Declaration of result
+
+The electoral officer conducting an election or poll must give public notice declaring the official result of the election or poll in the prescribed manner as soon as practicable after—
+
+- (a) the scrutiny of the roll has been completed; and
+- (b) the validity of all special votes has been determined; and
+- (c) all valid votes have been counted.
+
+<a id="DLM94706"></a>
+
+#### 87 Death or incapacity of elected candidate before declaration of result of election
+
+(1) This section applies if—
+
+- (a) a candidate in any election dies or becomes incapable under any Act of holding the office for which the candidate was nominated; and
+- (b) the death or incapacity occurs after the close of voting; and—
+  - (i) before the declaration of the result of the election under section 86; or
+  - (ii) if an amended declaration of the result of the election is ordered under section 92(3), before that amended declaration has been given; and
+- (c) that candidate would, had the death or incapacity not occurred, have been declared to be elected.
+
+(2) If the candidate is a candidate other than a candidate in a mayoral election,—
+
+- (a) the electoral officer must give public notice declaring any other successful candidate at the election to be elected; and
+- (b) the vacancy arising from the death or incapacity of the candidate is to be treated as an extraordinary vacancy occurring on the date of the declaration or of the amended declaration, as the case may be.
+
+(3) If the candidate is a candidate in a mayoral election, the electoral officer must, by public notice,—
+
+- (a) give notice of the death, or the incapacity, or the invalid nomination of the candidate; and
+- (b) countermand the notice of the election given under section 65; and
+- (c) declare the election to be void.
+
+(4) If subsection (3) applies, any votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
+
+(5) If subsection (3) applies, a new election must be held and the provisions of section 102 apply accordingly, with any necessary modifications.
+
+1976 No 144 s 44
+
+<a id="DLM94707"></a>
+
+#### 88 What happens if same person elected as Mayor and another member
+
+(1) If, at any elections for the Mayor and a member or members of a territorial authority held at the same time, a person is declared to be elected as the Mayor and that person is also elected to be another member (and that person is not deprived of either office by a recount under section 92 or on a petition under section 93), that person is to be treated as having vacated office as another member.
+
+(2) If subsection (1) applies and the elections were conducted using the First Past the Post electoral system, then,—
+
+- (a) subject to paragraph (b), the electoral officer conducting the election must give an amended declaration under section 86 declaring the highest polling unelected candidate at the election to be elected; and
+- (b) if the district of the territorial authority is divided into wards for electoral purposes, the electoral officer conducting the election must give an amended declaration under section 86 declaring the highest polling unelected candidate at the election in the ward at which the person elected as Mayor was also elected as another member to be elected.
+
+(3) If subsection (1) applies and the elections were conducted using the Single Transferable Voting electoral system, then,—
+
+- (a) subject to paragraph (b), the electoral officer must—
+  - (i) determine the unelected candidate who would have been declared to be elected if the person elected as Mayor had not stood at the election; and
+  - (ii) give an amended declaration under section 86 declaring that unelected candidate to be elected:
+- (b) if the district of the territorial authority is divided into wards for electoral purposes, the electoral officer conducting the election must—
+  - (i) determine the unelected candidate who would have been declared to be elected at the election in the ward at which the person who was elected as Mayor was also elected as another member, if the person elected as Mayor had not stood at that election; and
+  - (ii) give an amended declaration under section 86 declaring that unelected candidate to be elected.
+
+(4) In every case to which subsection (2) or subsection (3) applies, the period of 21 days referred to in section 93(2) in respect of the person declared by that amended declaration to be elected as a member, begins to run from the date of the amended declaration.
+
+(5) If there is no other candidate who may lawfully be declared to be elected by means of the amended declaration, an extraordinary vacancy in the office of member is to be treated as having occurred on the date on which the Mayor came into office as Mayor.
+
+1974 No 66 s 101W
+
+<a id="DLM94722"></a>
+
+#### 89 Electoral records
+
+(1) As soon as practicable after the completion of the official count, the electoral officer must secure all voting documents and specified materials in the prescribed manner.
+
+(2) The voting documents and materials referred to in subsection (1) must be deposited with the Registrar of the District Court that, in the opinion of the electoral officer, is nearest to the principal office of the local authority.
+
+(3) The Registrar of the District Court must ensure that the voting documents and materials received under subsection (2)—
+
+- (a) are kept securely—
+  - (i) for a period of 21 days after public notice is given declaring the result of the election or poll; or
+  - (ii) in a case where an application is made for a recount or a petition demanding an inquiry is filed, until the completion of the recount or inquiry; and
+- (b) are then destroyed.
+
+(4) Access to the voting documents and materials received under subsection (2) must not be given to any person except—
+
+- (a) on the order of a court of competent jurisdiction; or
+- (b) in accordance with regulations made under this Act.
+
+(5) In this section, **specified materials** means those documents or records specified in regulations made under this Act as materials to which this section applies.
+
+<a id="DLM94725"></a>
+
+## Part 4 Disputed elections and polls
+
+### Recount of votes cast at election
+
+<a id="DLM94727"></a>
+
+#### 90 Application for recount
+
+(1) If any candidate has reason to believe that the public declaration by the electoral officer of the number of votes received by any candidate is incorrect, and that on a recount of those votes the first-mentioned candidate might be elected, he or she may, within 3 days after the public declaration, apply to a District Court Judge for a recount of the votes.
+
+(2) Every application for a recount must be accompanied by the prescribed deposit.
+
+(3) If the District Court Judge is satisfied that the applicant has reasonable grounds to believe that the declaration is incorrect and that on a recount the applicant might be elected, the District Court Judge must, as soon as practicable after receiving the application, and the deposit required by subsection (2),—
+
+- (a) cause a recount of the votes to be made; and
+- (b) give notice in writing to the electoral officer and to each of the candidates and to each scrutineer appointed under section 66 or section 91 of the time and place at which the recount will be made.
+
+1976 No 144 s 43(1)-(3)
+
+<a id="DLM94728"></a>
+
+#### 91 Scrutineers at recount
+
+(1) Each candidate may, by notice in writing, appoint 1 or more scrutineers for the recount, whether or not the candidate has already appointed 1 or more scrutineers under section 66.
+
+(2) Subsections (2) and (3) of section 68 apply, with any necessary modifications, for the purposes of an appointment under this section.
+
+(3) Not more than 1 scrutineer for any candidate (whether appointed under section 66 or under this section) may be present at the same time at a recount.
+
+1976 No 144 s 43(4), (5)
+
+<a id="DLM94729"></a>
+
+#### 92 Conduct of recount
+
+(1) At the recount, the electoral officer must produce to the District Court Judge all the voting documents used at the election.
+
+(2) The recount must be made in the presence of the District Court Judge, or of an officer appointed by him or her for the purpose, and—
+
+- (a) must, as far as is practicable, be made in the manner provided in the case of the original count unless the District Court Judge orders otherwise; and
+- (b) section 74 (relating to security and secrecy) applies, with any necessary modifications, to the recount.
+
+(3) If, on the recount, the District Court Judge finds that the public declaration was incorrect, the Judge must order the electoral officer to give an amended declaration under section 86 of the result of the election.
+
+(4) The District Court Judge may make any order as to the costs of, and incidental to, the recount that the Judge considers just and, subject to any order, must direct the deposit made under section 90 to be returned to the person who made it.
+
+1976 No 144 s 43(6)—(9)
+
+### Inquiry into election or poll
+
+<a id="DLM94731"></a>
+
+#### 93 Petition for inquiry
+
+(1) Any candidate or any 10 electors with a complaint about the conduct of an election or poll may file a petition in the District Court demanding—
+
+- (a) an inquiry into the conduct of the election or poll; or
+- (b) an inquiry into the conduct of a candidate or any other person at the election or poll.
+
+(2) A petition under subsection (1) must—
+
+- (a) be filed within 21 days after public notice is given declaring the result or, as the case may be, the amended result of the election or poll; and
+- (b) be filed in the District Court to which the voting documents for the election or poll to be inquired into were forwarded; and
+- (c) be accompanied by the prescribed deposit; and
+- (d) specify the specific grounds on which the complaint is based; and
+- (e) be heard and determined by a District Court Judge.
+
+(3) If a petition under subsection (1) is filed at a District Court, the Registrar of that Court must immediately send a copy of the petition to the electoral officer.
+
+1976 No 144 s 99
+
+<a id="DLM94732"></a>
+
+#### 94 Specified grounds only to be investigated
+
+(1) No grounds other than those stated in the petition may be investigated, except with the leave of the District Court Judge hearing the petition.
+
+(2) Leave may be given under subsection (1)—
+
+- (a) only after reasonable notice has been given to any affected person; and
+- (b) on such terms and conditions (if any) that the District Court Judge considers just.
+
+(3) Despite subsection (1),—
+
+- (a) if the petition concerns an election, evidence may be given to prove that the election of any defeated candidate would be invalid in the same manner as if the petition had complained of the candidate’s election:
+- (b) if the petition concerns a poll, evidence may be given to prove that a proposal other than that declared to be carried was—
+  - (i) carried and not rejected; or
+  - (ii) rejected and not carried.
+
+1976 No 144 s 100
+
+<a id="DLM94733"></a>
+
+#### 95 Who may be respondent
+
+(1) Notice of an intention to oppose a petition may be filed in the District Court in which the petition is filed by—
+
+- (a) any candidate or any 10 electors, if the petition concerns an election; or
+- (b) any 10 electors, if the petition concerns a poll; or
+- (c) an electoral officer or other electoral official, if the petition complains of the conduct of the electoral officer or other electoral official.
+
+(2) The person or persons who file a notice under subsection (1) are the respondent or respondents to the petition.
+
+1976 No 144 s 101
+
+<a id="DLM94734"></a>
+
+#### 96 Time for holding inquiry
+
+The inquiry must be commenced within 14 days after the filing of the petition, and not less than 7 days’ public notice must be given of the time and place at which the inquiry will be held.
+
+1976 No 144 s 102
+
+<a id="DLM94735"></a>
+
+#### 97 Powers of District Court Judge
+
+(1) For the purposes of the inquiry, the District Court Judge conducting it—
+
+- (a) has and may exercise all the powers of citing parties, compelling evidence, and maintaining order that the Judge would have in the Judge’s ordinary civil jurisdiction; and
+- (b) may, in addition, at any time during the inquiry direct a recount or scrutiny of the votes given at the election or poll.
+
+(2) If a recount or scrutiny is conducted under subsection (1)(b), the District Court Judge must disallow the vote of every person who—
+
+- (a) has voted, despite not being entitled to vote at the election or poll; or
+- (b) has voted more than once at the election or poll.
+
+1976 No 144 s 103
+
+<a id="DLM94736"></a>
+
+#### 98 Result of inquiry
+
+The District Court Judge must determine whether,—
+
+- (a) as a result of an irregularity that in the Judge’s opinion materially affected the result of the election or poll, the election or poll is void:
+- (b) in the case of an election, the candidate whose election is complained of, or any and which other candidate, was elected:
+- (c) in the case of a poll, any and which proposal was carried.
+
+1976 No 144 s 104
+
+<a id="DLM94737"></a>
+
+#### 99 Election or poll not void by reason of certain irregularities
+
+(1) If subsection (2) applies, an election or poll must not be declared void on the ground of—
+
+- (a) any irregularity in any of the proceedings preliminary to the voting; or
+- (b) any failure to hold the election or poll at any place appointed for holding the election or poll; or
+- (c) a failure to comply with the directions contained in this Act or any regulations made under this Act as to the conduct of the election or poll or the counting of the votes; or
+- (d) by any mistake in the use of prescribed forms.
+
+(2) This subsection applies if the District Court Judge conducting an inquiry into the conduct of an election or poll, having taken account of whether the election or poll was conducted in accordance with the principles set out in section 4, considers that the irregularity, failure, or mistake referred to in subsection (1) did not affect the result of the election or poll.
+
+1976 No 144 s 120
+
+<a id="DLM94738"></a>
+
+#### 100 Costs of inquiry
+
+(1) The District Court Judge may order that all or part of the expenses of, or incidental to, the inquiry are to be met by—
+
+- (a) any party or parties to the inquiry; or
+- (b) any electoral officer or other electoral official if the Judge declares the election or poll void on the ground of negligence or intentional or reckless misconduct by that electoral officer or other electoral official.
+
+(2) The order has the same effect and may be enforced as a judgment for a debt obtained under the District Courts Act 1947.
+
+(3) Despite subsection (1), no order may be made against any person who is not a party to the inquiry unless the person has been summoned to appear and give evidence at the inquiry.
+
+1976 No 144 s 106(1)
+
+<a id="DLM94739"></a>
+
+#### 101 Return of deposit
+
+(1) The District Court Judge must direct that the deposit required by section 93(2)(c) be returned to the person who paid it unless, in the opinion of the Judge, the petitioner or petitioners have failed to establish—
+
+- (a) the grounds of complaint specified in the petition; or
+- (b) any other grounds investigated with the leave of the Judge.
+
+(2) If paragraph (a) or paragraph (b) of subsection (1) applies, the deposit, or any part of the deposit remaining after any order under section 100 is satisfied, is forfeited to the Crown.
+
+(3) This section applies subject to any order made under section 100.
+
+Compare. 1976 No 144 s 106(2)
+
+<a id="DLM94740"></a>
+
+#### 102 New election or poll if election or poll declared void
+
+(1) If an election or poll is declared void, a new election or poll must be held or taken under the same provisions, as far as practicable, as those applicable to the void election or poll.
+
+(2) The new election or poll must be held or taken,—
+
+- (a) in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 82 days after the date on which the electoral officer is notified of the declaration:
+- (b) in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 82 days after 27 December.
+
+(3) The only persons eligible to vote at the new election or poll are the persons who were eligible to vote at the void election or poll.
+
+(4) The electoral roll to be used for the new election or poll is the electoral roll used at the void election or poll, without any amendments or additions.
+
+(5) Despite subsections (3) and (4), if an election or poll is declared void as a result of an irregularity in the electoral roll, the District Court Judge may order that, for the purposes of the new election or poll,—
+
+- (a) specified amendments or additions or deletions be made to that roll; or
+- (b) specified kinds of amendments or additions or deletions be made to that roll; or
+- (c) an updated version of that roll be prepared incorporating 1 or more of the changes authorised under paragraphs (a) or (b).
+
+(6) The only persons eligible to be nominated as candidates at the new election are the persons who were qualified to be nominated as candidates at the void election.
+
+1976 No 144 s 107
+
+<a id="DLM94741"></a>
+
+#### 103 Order to be final
+
+(1) Every determination or order under this Part is final and may not be removed into the High Court by any procedure.
+
+(2) No proceedings may be brought in the High Court questioning the validity of any election or poll under this Act.
+
+1976 No 144 s 108
+
+<a id="DLM94742"></a>
+
+## Part 5 Electoral expenses
+
+<a id="DLM94743"></a>
+
+#### 104 Interpretation
+
+In this Part,—
+
+**applicable period before the close of polling day** means the period beginning 3 months before the close of polling day and ending with the close of polling day
+
+**electoral activity,** in relation to a candidate at an election, means an activity—
+
+- (a) that is carried out by the candidate or with the candidate’s authority; and
+- (b) that relates to the candidate solely in the candidate’s capacity as a candidate and not to the candidate—
+  - (i) in his or her capacity as a member of the local authority or community board, or as the holder of any other office; or
+  - (ii) in any other capacity; and
+- (c) that comprises—
+  - (i) advertising of any kind; or
+  - (ii) radio or television broadcasting; or
+  - (iii) publishing, issuing, distributing, or displaying addresses, notices, posters, pamphlets, handbills, billboards, and cards; or
+  - (iv) any electronic communication to the public, including (without limitation) the establishment or operation of a website or other method of communication to the public using the Internet; and
+- (d) that relates exclusively to the campaign for the election of the candidate; and
+- (e) that takes place within the applicable period before the close of polling day
+
+**electoral donation,** in relation to a candidate at an election,—
+
+- (a) means a donation (whether of money or the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000) made to the candidate, or to any person on the candidate’s behalf, for use by or on behalf of the candidate in the campaign for his or her election; and
+- (b) includes, if goods or services are provided to the candidate, or to any person on the candidate’s behalf, under a contract at 90% or less of their reasonable market value, the amount of the difference between the contractual price of the goods or services and the reasonable market value of those goods or services; but
+- (c) does not include the labour of any person that is provided to the candidate free of charge by that person
+
+**electoral expenses,** in relation to a candidate at an election,—
+
+- (a) means expenses that are incurred by or on behalf of the candidate in respect of any electoral activity; and
+- (b) includes expenses that are incurred by or on behalf of the candidate, before or after the applicable period before the close of polling day, in respect of any electoral activity; and
+- (c) includes the reasonable market value of any materials applied in respect of any electoral activity that are given to the candidate or that are provided to the candidate free of charge or below reasonable market value; and
+- (d) includes the cost of any printing or postage in respect of any electoral activity, whether or not the expenses in respect of the printing or postage are incurred by or on behalf of the candidate; but
+- (e) does not include the expenses of operating a vehicle on which election advertising appears if that vehicle is used in good faith by the candidate as the candidate’s personal means of transport; and
+- (f) does not include expenses incurred by the candidate in preparing a candidate profile statement; and
+- (g) does not include the labour of any person that is provided to the candidate free of charge by that person
+
+**population** means the population, as at the day that is 3 months before the close of polling day, of a local government area as specified in a certificate issued in respect of that area under section 2(5) of the Local Government Act 1974.
+
+1993 No 87 ss 213(1), 214F
+
+<a id="DLM94755"></a>
+
+#### 105 Periods for claiming and paying expenses
+
+(1) No claim against a candidate, or against any agent of a candidate, in respect of any electoral expenses is recoverable unless it is sent to the candidate within 30 days after the day on which the successful candidates are declared to be elected.
+
+(2) All electoral expenses incurred by or on behalf of a candidate must be paid within 60 days after the day on which the successful candidates are declared to be elected.
+
+1993 No 87 s 206
+
+<a id="DLM94756"></a>
+
+#### 106 Procedure if claim disputed
+
+(1) If a candidate, in the case of a claim for electoral expenses sent in to him or her within the time allowed by this Act, disputes it, or fails to pay it within 60 days,—
+
+- (a) the claim is a disputed claim; and
+- (b) the claimant may, if he or she thinks fit, within a further 30 days, bring an action for the disputed claim in any court of competent jurisdiction.
+
+(2) Any sum paid by the candidate to satisfy the judgment or order of the Court in any action referred to in subsection (1) is to be treated as paid within the time allowed by this Act.
+
+1993 No 87 s 207
+
+<a id="DLM94757"></a>
+
+#### 107 Leave to pay claim after time limited
+
+(1) A District Court may, on the application of the claimant or the candidate, grant leave to the candidate to pay a disputed claim, or to pay a claim for any electoral expenses, even though it is sent in after the time allowed by this Act, if the Court considers it in the interests of justice to grant that leave.
+
+(2) Any sum specified in the order granting that leave may be paid by the candidate and, when paid, is to be treated as paid within the time allowed by this Act.
+
+1993 No 87 s 208
+
+<a id="DLM94758"></a>
+
+#### 108 Payments to be vouched by bill
+
+Every payment made in respect of any electoral expenses must, except when it is less than $200 (inclusive of goods and services tax), be vouched by—
+
+- (a) a bill stating the particulars; and
+- (b) a receipt.
+
+1993 No 87 s 209
+
+<a id="DLM94759"></a>
+
+#### 109 Return of electoral expenses
+
+(1) Within 55 days after the day on which the successful candidates at any election are declared to be elected, every candidate at the election must transmit to the electoral officer a return setting out—
+
+- (a) the candidate’s electoral expenses; and
+- (b) the name and address of each person who made an electoral donation to the candidate and the amount of each electoral donation; and
+- (c) if an electoral donation of money or of the equivalent of money is made to the candidate anonymously and the amount of that donation exceeds $1,000,—
+  - (i) the amount of that donation; and
+  - (ii) the fact that it has been received anonymously.
+
+(2) Every return under subsection (1) must be in the form prescribed in Schedule 2 or to similar effect.
+
+(3) If the candidate is outside New Zealand on the day on which the successful candidates are declared to be elected, the return must be transmitted by the candidate to the electoral officer within 21 days after the date of the candidate’s return to New Zealand.
+
+(4) It is the duty of every electoral officer to ensure that this section is complied with.
+
+1993 No 87 s 210(1)-(3)
+
+<a id="DLM94760"></a>
+
+#### 110 Return to be open for public inspection
+
+The electoral officer must keep every return under section 109 in the electoral officer’s office, or at some other convenient place to be appointed by the principal administrative officer of the local authority, for a period of 6 months after it has been received by the electoral officer, and—
+
+- (a) during that period the return must be open to inspection by any person; and
+- (b) at the expiry of that period the electoral officer must ensure that the return is destroyed.
+
+1993 No 87 s 211
+
+<a id="DLM94762"></a>
+
+#### 111 Maximum amount of electoral expenses
+
+(1) The total electoral expenses (inclusive of goods and services tax) of a candidate must not—
+
+- (a) exceed $3,500 if any local government area over which the election is held has a population smaller than 5000:
+- (b) exceed $7,000 if any local government area over which the election is held has a population smaller than 10 000 and larger than 4999:
+- (c) exceed $14,000 if any local government area over which the election is held has a population smaller than 20 000 and larger than 9999:
+- (d) exceed $20,000 if any local government area over which the election is held has a population smaller than 40 000 and larger than 19 999:
+- (e) exceed $30,000 if any local government area over which the election is held has a population smaller than 60 000 and larger than 39 999:
+- (f) exceed $40,000 if any local government area over which the election is held has a population smaller than 80 000 and larger than 59 999:
+- (g) exceed $50,000 if any local government area over which the election is held has a population smaller than 100 000 and larger than 79 999:
+- (h) exceed $55,000 if any local government area over which the election is held has a population smaller than 150 000 and larger than 99 999:
+- (i) exceed $60,000 if any local government area over which the election is held has a population smaller than 250 000 and larger than 149 999:
+- (j) exceed $70,000 if any local government area over which the election is held has a population of 250 000 or more.
+
+(2) Despite subsection (1), if a candidate is a candidate for more than 1 election held at the same time, the total electoral expenses (inclusive of goods and services tax) of that candidate must not exceed the highest amount permitted under subsection (1) in respect of any 1 of the elections for which the person is a candidate.
+
+1993 No 87 s 213(2)
+
+<a id="DLM94763"></a>
+
+#### 112 Apportionment of electoral expenses
+
+(1) If any activity of the kind described in paragraphs (a) to (d) of the definition of the term **electoral activity** (as set out in section 104) is, in relation to a candidate at an election, carried on both before and within the applicable period before the close of polling day,—
+
+- (a) the expenses incurred in respect of the activity (being expenses incurred by or on behalf of the candidate) must be properly apportioned so that a fair proportion of those expenses is attributed to the carrying on of the activity in the applicable period before the close of polling day; and
+- (b) the fair proportion of those expenses are electoral expenses.
+
+(2) If any election activity relates exclusively to campaigns for the election of 2 or more candidates, any electoral expenses in respect of that electoral activity must be apportioned equally in relation to each of those candidates.
+
+1993 No 87 ss 213(4), 214(1)
+
+<a id="DLM94765"></a>
+
+#### 113 Advertisements for candidates
+
+(1) No person may publish or cause to be published in any newspaper, periodical, notice, poster, pamphlet, handbill, billboard, or card, or broadcast or permit to be broadcast over any radio or television station, any advertisement that is used or appears to be used to promote or procure the election of a candidate at an election, unless subsection (2) or subsection (4) applies.
+
+(2) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1) if—
+
+- (a) the publication of that advertisement is authorised in writing by the candidate or the candidate’s agent or, in the case of an advertisement relating to more than 1 candidate, the candidates or an agent acting for all of those candidates; and
+- (b) the advertisement contains a statement setting out the true name of the person or persons for whom or at whose direction it is published and the address of his or her place of residence or business.
+
+(3) A candidate is not responsible for an act committed by an agent without the consent or connivance of the candidate.
+
+(4) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1) if—
+
+- (a) the publication of the advertisement is endorsed by an organisation or body representing residents or ratepayers in the community or district in which the advertisement is published; and
+- (b) the advertisement contains a statement setting out—
+  - (i) the true name of the person or persons for whom or at whose direction it is published and the address of his or her residence or place of business; and
+  - (ii) the true name of the organisation or body that has endorsed the publication of the advertisement and the address of the place of business of that organisation or body.
+
+(5) This section does not restrict the publication of any news or comments relating to an election in a newspaper or other periodical, or on the Internet, or in any other medium of electronic communication accessible by the public, or in a radio or television broadcast made by a broadcaster within the meaning of section 2 of the Broadcasting Act 1989.
+
+1993 No 87 s 221
+
+<a id="DLM94766"></a>
+
+#### 114 Use of public money
+
+Sections 111 and 112 do not validate any use of public money that would otherwise be unlawful.
+
+1993 No 87 s 213(5)
+
+<a id="DLM94767"></a>
+
+## Part 6 Term of elected members and extraordinary vacancies
+
+### Term of membership of elected members
+
+<a id="DLM94769"></a>
+
+#### 115 When members come into office
+
+(1) A candidate at a triennial general election who is declared to be elected before polling day comes into office on polling day.
+
+(2) In any other case, a candidate at any election comes into office on the day after the day on which the candidate is declared to be elected.
+
+(3) A person appointed to fill an extraordinary vacancy comes into office at the time of his or her appointment.
+
+<a id="DLM94770"></a>
+
+#### 116 When members leave office
+
+Every member of a local authority or community board, unless vacating office sooner, vacates office,—
+
+- (a) in a case where the member’s office is the subject of an election, when the members elected at the next election come into office:
+- (b) in a case where provision is made by any enactment to fill a vacancy by appointment, when the member’s successor comes into office.
+
+### Filling of extraordinary vacancies
+
+<a id="DLM94773"></a>
+
+#### 117 Extraordinary vacancy in local authority or community board
+
+(1) If a vacancy occurs in the office of a member of a local authority or in the office of an elected member of a community board more than 12 months before the next triennial general election, the vacancy must be filled by an election under this Act.
+
+(2) If a vacancy occurs in the office of a member of a local authority or in the office of an elected member of a community board 12 months or less than 12 months before the next triennial general election, the principal administrative officer of the local authority concerned must notify the local authority or community board of the vacancy immediately.
+
+(3) On receiving notice under subsection (2), the local authority or community board must, at its next ordinary meeting or, if that is not practicable, at its next subsequent ordinary meeting, determine by resolution—
+
+- (a) that the vacancy will be filled by the appointment by the local authority or community board of a person named in the resolution who is qualified to be elected as a member; or
+- (b) that the vacancy is not to be filled.
+
+(4) If for any reason the person specified in the resolution is unavailable, or otherwise unable to be notified of the appointment, a further vacancy occurs in that office.
+
+(5) Despite subsection (3), if the vacancy is for the office of Mayor, the vacancy must not be left unfilled but must be filled by appointment of 1 of the other members of the local authority as Mayor.
+
+(6) If any member is appointed or elected to fill a vacancy in the office of Mayor,—
+
+- (a) the person is to be treated as having vacated the office of a member; and
+- (b) the vacancy in the office of a member is an extraordinary vacancy and this section and sections 118 to 120 apply.
+
+<a id="DLM94778"></a>
+
+#### 118 Notice of intention to fill vacancy by appointment
+
+(1) If, under section 117(3)(a), a local authority or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or community board, it must immediately, unless the vacancy is for the office of Mayor, give public notice of—
+
+- (a) the resolution; and
+- (b) the process or criteria by which the person named in the resolution was selected for appointment.
+
+(2) The local authority or community board must, at a meeting held not later than the expiry of the prescribed period, by resolution confirm the appointment described in the resolution under subsection (1); and the person appointed is for all purposes to be treated as having been elected to fill the vacancy on the date on which that resolution is made.
+
+(3) For the purposes of subsection (2), the **expiry of the prescribed period** is 30 days after the date of notification of the resolution under subsection (1).
+
+(4) If for any reason the person specified in the resolution is unavailable or otherwise unable to be confirmed in the appointment, a further vacancy occurs in that office.
+
+<a id="DLM94781"></a>
+
+#### 119 Notice of intention to leave vacancy unfilled
+
+If, under section 117(3)(b), a local authority or community board resolves not to fill a vacancy, it must immediately give public notice of its decision.
+
+<a id="DLM94782"></a>
+
+#### 120 Election to fill extraordinary vacancy
+
+(1) If an extraordinary vacancy is to be filled by an election,—
+
+- (a) the principal administrative officer of the local authority concerned must give notice of the vacancy to the electoral officer; and
+- (b) the election must be held not later than 82 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
+
+(2) If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or community board—
+
+- (a) that is unfilled at the time the extraordinary vacancy occurred; or
+- (b) that is created after the extraordinary vacancy occurred and before the election commences.
+
+(3) If the electoral officer receives notice of an extraordinary vacancy to which subsection (2)(b) refers before the commencement of voting at the election, the electoral officer may—
+
+- (a) countermand the notice previously given in respect of the election to fill the first-mentioned vacancy or vacancies; and
+- (b) give fresh notice appointing the polling day for an election to fill all the vacancies.
+
+(4) All nominations received in respect of the countermanded election that are still in effect on the date of the giving of the fresh public notice continue in effect as if they had been made in respect of the election to be held on the substituted day appointed by the electoral officer.
+
+(5) Any qualified person who was not nominated as a candidate at the countermanded election may be nominated as a candidate at the election to be held on the substituted date.
+
+<a id="DLM94784"></a>
+
+## Part 7 Offences
+
+<a id="DLM94785"></a>
+
+#### 121 Illegal nomination, etc
+
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who—
+
+- (a) consents to being nominated as a candidate for an elective office knowing that he or she is incapable under any Act of holding that office; or
+- (b) signs a nomination paper purporting to nominate as a candidate a person who is, to the knowledge of the person signing, incapable under any Act of holding that office; or
+- (c) signs a nomination paper purporting to nominate another person as a candidate knowing that he or she is not qualified to vote at the election of the person named in the nomination paper as the candidate.
+
+1976 No 144 s 53
+
+<a id="DLM94786"></a>
+
+#### 122 Interfering with or influencing voters
+
+(1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $5,000, who—
+
+- (a) interferes in any way with any person who is about to vote with the intention of influencing or advising that person as to how he or she should vote:
+- (b) prints, publishes, distributes, or delivers to any person (using any medium or means of communication) a document, paper, notice, or message, being or purporting to be in imitation of any voting document to be used at the election or poll that,—
+  - (i) in the case of an election, includes the name of a candidate or candidates, together with any direction or indication as to the candidate or candidates for whom any person should vote:
+  - (ii) in the case of a poll, includes a statement or indication as to how any person should vote:
+  - (iii) in any way contains or suggests any such direction or indication or other matter likely to influence how any person votes:
+- (c) prints, publishes, or distributes any instruction on the method of marking the voting document that differs in any material way from the instructions required by this Act or any regulations made under this Act to accompany the voting document.
+
+(2) Despite subsection (1)(b), it is not an offence under that subsection to print, publish, distribute, or deliver a card or leaflet (not being an imitation voting document) on which is printed—
+
+- (a) the names of all or any of the candidates and the elective offices for which they are candidates (with or without the name of the organisations or groups to which those candidates are affiliated, and including those who are independent); and
+- (b) nothing else.
+
+(3) Nothing in this section applies to—
+
+- (a) any official statement or announcement made or exhibited under the authority of this Act or regulations made under this Act; or
+- (b) any candidate profile statement, published, displayed, or distributed under the authority of this Act or regulations made under this Act.
+
+1976 No 144 s 54
+
+<a id="DLM94787"></a>
+
+#### 123 Offences in respect of official documents
+
+(1) Every person commits an offence who—
+
+- (a) intentionally removes, obliterates, or alters any official mark or official writing on any voting document, or other official document used at an election or poll:
+- (b) intentionally places any mark or writing that might be mistaken for an official mark or official writing on any voting document, or other official document used at an election or poll:
+- (c) forges, counterfeits, fraudulently marks, defaces, or fraudulently destroys any voting document, or other official document used at an election or poll, or the official mark on that document:
+- (d) supplies, without authority, a voting document to any person:
+- (e) obtains or has possession of any voting document, other than one issued to that person under this Act or any regulations made under this Act for the purpose of recording his or her vote, without authority:
+- (f) intentionally destroys, opens, or otherwise interferes with any ballot box or box or parcel of voting documents without authority.
+
+(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment,—
+
+- (a) in the case of an electoral officer or other electoral official, to imprisonment for a term not exceeding 2 years:
+- (b) in the case of any other person, to imprisonment for a term not exceeding 6 months.
+
+1976 No 144 s 56(1)–(3)
+
+<a id="DLM94788"></a>
+
+#### 124 Voting offences
+
+Every person commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years, who—
+
+- (a) votes or applies to vote more than once at the same election or poll; or
+- (b) without authority, removes, deletes, or otherwise interferes with any voting document, or other record of a vote that has been cast.
+
+1976 No 144 s 56(4)
+
+<a id="DLM94789"></a>
+
+#### 125 Bribery
+
+(1) Every person commits the offence of bribery who, directly or indirectly, on that person’s own or by another person,—
+
+- (a) gives, lends, agrees to give or lend, offers, promises, or promises to obtain any money or valuable consideration to or for any elector, or to or for any person on behalf of any elector, or to or for any other person, in order to induce any elector to vote or refrain from voting; or
+- (b) gives or obtains, agrees to give or obtain, offers, promises, or promises to obtain or to try to obtain any office or place of employment to or for any elector, or to or for any person on behalf of any elector, or to or for any other person, in order to induce the elector to vote or refrain from voting; or
+- (c) corruptly does any act referred to in paragraph (a) or paragraph (b) on account of an elector having voted or refrained from voting; or
+- (d) makes any gift, loan, offer, promise, or agreement referred to in paragraph (a) or paragraph (b) for, or with, any person in order to induce that person to obtain or try to obtain the election of any person or the vote of any elector; or
+- (e) upon or as a consequence of any gift, loan, offer, promise, or agreement referred to in paragraph (a) or paragraph (b), obtains, or tries to obtain, the election of any person or the vote of any elector; or
+- (f) advances or pays, or causes to be paid, any money to or for the use of any other person, intending that that money or any part of it will be used for bribery at any election or poll; or
+- (g) knowingly pays or causes to be paid any money to any person in discharge or repayment of any money wholly or partly used for bribery at any election or poll.
+
+(2) An elector commits the offence of bribery if,—
+
+- (a) before or during the voting period at the election or poll, he or she, directly or indirectly, on his or her own or by another person, receives, or agrees or contracts for, any money, gift, loan, or valuable consideration, office, place, or employment for himself or herself or for any other person for voting or agreeing to refrain from voting:
+- (b) after the voting period at the election or poll, he or she directly or indirectly, on his or her own or by another person, receives any money or valuable consideration on account of any person having voted or refrained from voting or having induced any other person to vote or refrain from voting.
+
+(3) Every person who commits bribery is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+
+1976 No 144 s 57
+
+<a id="DLM94790"></a>
+
+#### 126 Treating
+
+(1) Every person commits the offence of treating who corruptly, before, during, or after an election or poll, and directly or indirectly, on that person’s own or by another person, gives or provides, or pays wholly or in part the expense of giving or providing, any food, drink, entertainment, or provision to or for any person—
+
+- (a) for the purpose of influencing that person or any other person to vote or refrain from voting; or
+- (b) for the purpose of obtaining his or her election; or
+- (c) on account of that person or any other person having voted or refrained from voting, or being about to vote or refrain from voting.
+
+(2) Every holder of a licence under the Sale of Liquor Act 1989 commits the offence of treating who knowingly supplies any food, drink, entertainment, or provision—
+
+- (a) to any person, if the supply is demanded for 1 or more of the purposes specified in subsection (1); or
+- (b) to any person, whether an elector or not, for the purpose of obtaining the election of a candidate or affecting the result of a poll, and without receiving payment for it at the time when it is supplied.
+
+(3) Every elector who corruptly accepts or takes any such food, drink, entertainment, or provision also commits the offence of treating.
+
+(4) Despite subsections (1) to (3), the provision of light refreshments after any meeting relating to an election or poll does not constitute the offence of treating.
+
+(5) Every person who commits the offence of treating is liable on conviction or indictment to imprisonment for a term not exceeding 2 years.
+
+1976 No 144 s 58
+
+<a id="DLM94791"></a>
+
+#### 127 Undue influence
+
+(1) Every person commits the offence of undue influence—
+
+- (a) who, directly or indirectly, on that person’s own or by another person, makes use of or threatens to make use of any force, violence, or restraint against any person—
+  - (i) in order to induce or compel that person to vote or refrain from voting:
+  - (ii) on account of that person having voted or refrained from voting:
+- (b) who, by abduction, duress, or any fraudulent device or means,—
+  - (i) impedes or prevents the free exercise of the vote of any elector:
+  - (ii) compels, induces, or prevails upon any elector either to vote or to refrain from voting.
+
+(2) Every person who commits the offence of undue influence is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+
+1976 No 144 s 59; 1997 No 13 s 59
+
+<a id="DLM94792"></a>
+
+#### 128 Personation
+
+(1) Every person commits the offence of personation who, at any election or poll,—
+
+- (a) votes in the name of some other person (whether living or dead), or of a fictitious person:
+- (b) having voted, votes again at the same election or poll:
+- (c) having returned a voting document, applies for or returns another voting document with the intention of returning an additional valid voting document or invalidating a vote already cast at the same election or poll (whether or not any voting document he or she returns is valid).
+
+(2) Every person who commits the offence of personation is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
+
+1976 No 144 s 60; 1997 No 13 s 60
+
+<a id="DLM94793"></a>
+
+#### 129 Infringement of secrecy
+
+(1) Every electoral officer, deputy electoral officer, and other electoral official—
+
+- (a) must maintain and assist in maintaining the secrecy of the voting; and
+- (b) must not communicate to any person, except for a purpose authorised by law, any information likely to compromise the secrecy of the voting.
+
+(2) No person, except as provided by this Act or regulations made under this Act, may—
+
+- (a) interfere with or attempt to interfere with a voter when marking or recording his or her vote; or
+- (b) attempt to obtain, in the building or other place where the voter has marked or recorded his or her vote and immediately before or after that vote has been marked or recorded, any information as to any candidate for whom, or the proposal for or against which, the voter is about to vote or has voted; or
+- (c) communicate at any time to any person any information obtained in the building or other place where the voter has marked or recorded his or her vote and immediately before or after that vote has been marked or recorded, as to—
+  - (i) any candidate for whom, or the proposal for or against which, the voter is about to vote or has voted; or
+  - (ii) any number on a voting document marked or transmitted by the voter.
+
+(3) Every person present at the counting of votes must—
+
+- (a) maintain and assist in maintaining the secrecy of the voting; and
+- (b) must not, except as is provided by this Act or regulations made under this Act, communicate any information obtained at that counting as to any candidate for whom, or proposal for or against which, any vote is cast by a particular voter.
+
+(4) No person may, directly or indirectly, induce any voter to display or provide access to his or her voting document or any copy of that document after it has been marked or transmitted, so as to make known to any person the name of any candidate for or against whom, or proposal for or against which, the voter has voted.
+
+(5) Every person commits an offence who contravenes or fails to comply with this section.
+
+(6) Every person who commits an offence against subsection (5) is liable on summary conviction to imprisonment for a term not exceeding 6 months.
+
+1976 No 144 s 62
+
+<a id="DLM94794"></a>
+
+#### 130 Disclosing voting or state of election or poll
+
+(1) Every electoral officer, deputy electoral officer, other electoral official, Justice of the Peace, or scrutineer commits an offence who—
+
+- (a) makes known for what candidate or candidates or for which proposal any particular voter has voted for or against, except as provided by this Act or regulations made under this Act; or
+- (b) before the close of voting, makes known the state of the election or poll or gives or pretends to give any information by which the state of the election or poll may be known.
+
+(2) Subsection (1)(b) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
+
+(3) A person who commits an offence against subsection (1) is liable on summary conviction to a fine—
+
+- (a) not exceeding $5,000 for an electoral officer or deputy electoral officer:
+- (b) not exceeding $2,000 for any other person.
+
+1976 No 144 s 63
+
+<a id="DLM94795"></a>
+
+#### 131 Penalty for electoral officer, deputy electoral officer, and other electoral officials
+
+Every electoral officer, deputy electoral officer, or other electoral official commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who is guilty of any intentional or reckless act of commission or omission contrary to the provisions of this Act or regulations made under this Act in respect of any election or poll, and for which no other penalty is imposed by this Act or regulations made under this Act.
+
+1976 No 144 s 64
+
+### Electoral expenses
+
+<a id="DLM94797"></a>
+
+#### 132 Payments in breach of section 105
+
+(1) Every person commits an offence who makes a payment in contravention of section 105.
+
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
+
+<a id="DLM94798"></a>
+
+#### 133 Failure to transmit return
+
+(1) Every candidate commits an offence who fails to transmit a return of electoral expenses in the prescribed form to the electoral officer within the prescribed period.
+
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000 and, if he or she has been elected, to a further fine not exceeding $400 for every day on which he or she continues to act until the return is transmitted.
+
+1993 No 87 s 210(4)
+
+<a id="DLM94799"></a>
+
+#### 134 False return
+
+(1) Every candidate commits an offence who transmits a return of electoral expenses knowing that it is false in any material particular, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000.
+
+(2) Every candidate commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who transmits a return of electoral expenses that is false in any material particular unless the candidate proves—
+
+- (a) that he or she had no intention to mis-state or conceal the facts; and
+- (b) that he or she took all reasonable steps to ensure that the information was accurate.
+
+<a id="DLM95300"></a>
+
+#### 135 Unauthorised expenditure
+
+(1) Every person commits an offence who publishes or broadcasts any material promoting the election of any candidate without the written authority of the candidate or the candidate’s agent.
+
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000.
+
+<a id="DLM95303"></a>
+
+#### 136 Excessive expenditure
+
+(1) Every candidate or other person commits an offence who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any electoral expenses any sum in excess of the prescribed maximum amount, knowing that the payment is in excess of the prescribed maximum amount, and is liable on conviction on indictment to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000.
+
+(2) Every candidate or other person commits an offence who directly or indirectly pays or knowingly aids or abets any person in paying for or on account of any electoral expenses any sum in excess of the prescribed maximum amount and is liable on summary conviction to a fine not exceeding $5,000, unless the candidate or other person proves that he or she took all reasonable steps to ensure that the electoral expenses did not exceed the prescribed maximum amount.
+
+### General provisions
+
+<a id="DLM95305"></a>
+
+#### 137 Property may be stated as being in electoral officer
+
+In any proceedings for an offence in relation to any voting documents or other official documents, files, records, instruments, or devices used officially for an election or poll, the property in those documents, files, records, and instruments is to be treated as that of the electoral officer at that election or poll.
+
+1976 No 144 s 61
+
+<a id="DLM95306"></a>
+
+#### 138 Duty to take action in respect of offences
+
+(1) If the electoral officer at any election or poll—
+
+- (a) receives a written complaint that an offence under this Part has been committed; or
+- (b) believes for any other reason that an offence under this Part may have been committed,—
+
+the electoral officer must report that matter to the police together with the results of any enquiries made by the electoral officer that he or she considers appropriate.
+
+(2) Subsection (1) does not prevent any person from reporting an alleged offence to the police.
+
+<a id="DLM95308"></a>
+
+## Part 8 Miscellaneous provisions
+
+<a id="DLM95311"></a>
+
+#### 139 Regulations
+
+(1) The Governor-General may, by Order in Council, make regulations—
+
+- (a) prescribing the powers and duties of electoral officers or other electoral officials, either generally or in relation to any specified class of election or poll or in relation to any specified election or specified poll:
+- (b) authorising the use of 1 or both electoral systems in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised electoral system, and prescribing conditions, standards, performance measures, and forms for the operation of that system:
+- (c) authorising the use of 1 or more voting methods in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised voting method, and prescribing conditions, standards, performance measures, and forms for the operation of that method:
+- (d) prescribing conditions, standards, performance measures, procedures, and forms for the operation of special voting:
+- (e) authorising the use of special procedures for the casting of votes by any specified class of person, including (without limitation) persons with specified disabilities, and persons living or travelling overseas or living in remote locations:
+- (f) prescribing standards, performance measures, procedures, and forms for the purposes of enrolment or the compilation and use of electoral rolls, authorising the creation and use of electoral rolls for the purpose of any specified class of election or poll or for any specified election or poll or any other specified purpose, and regulating the use of electoral rolls generally:
+- (g) prescribing deposits or fees to be paid under this Act or regulations made under this Act or authorising the imposition of reasonable charges for the performance of specified functions:
+- (h) prescribing standards, performance measures, procedures, and forms for the conduct of elections or polls, or any specified class of election or poll, or any specified election or poll, and regulating the conduct of those elections or polls:
+- (i) regulating the conduct of electoral officers, deputy electoral officers, other electoral officials, scrutineers, candidates, voters, electors, and any other person, at elections or polls, or at any specified class of election or poll, or at any specified election or poll:
+- (j) prescribing forms required for the purposes of this Act or in connection with the enrolment of electors or in connection with any election or poll:
+- (k) prescribing offences in respect of the contravention of, or non compliance with, any regulations made under this Act:
+- (l) prescribing penalties for offences against regulations made under this Act, not exceeding a fine of $2,000:
+- (m) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations may not be made under subsection (1)(c) authorising the use of a voting method (other than booth voting or postal voting or a combination of both methods) unless the Minister advises that he or she is satisfied that the voting method to be authorised for use will be able to operate in a manner consistent with the principles described in section 4.
+
+(3) The Minister may not give the advice referred to in subsection (2) unless he or she has first consulted with those organisations or bodies that the Minister considers to be representative of organisations or persons likely to be substantially affected by the regulations.
+
+1976 No 144 s 123
+
+<a id="DLM95313"></a>
+
+#### 140 Powers and duties of electoral officers
+
+Regulations made under section 139(1)(a) may include (without limitation) provision for the following:
+
+- (a) 2 or more electoral officers to undertake specified duties or exercise specified powers in relation to the same election or poll:
+- (b) 1 or more electoral officers to issue directions to other electoral officers in relation to a specified class of election or poll, or any specified election or poll:
+- (c) 1 or more electoral officers to exercise, in relation to a specified class of election or poll or any specified election or poll some, but not all, of the powers given to electoral officers by this Act or regulations made under this Act.
+
+<a id="DLM95317"></a>
+
+#### 141 Voting methods
+
+Regulations made under section 139(1)(c) may include (without limitation) provisions prohibiting or regulating the use of the same or different voting methods for different elections or polls, or elections and polls,—
+
+- (a) that are conducted—
+  - (i) at the same or similar times; or
+  - (ii) in the same or in similar local government areas; or
+  - (iii) by the same electoral officer:
+- (b) using the same or different electoral systems.
+
+<a id="DLM95318"></a>
+
+#### 142 Electoral rolls
+
+Regulations made under section 139(1)(f) may include (without limitation)—
+
+- (a) provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more communities:
+- (b) requirements for residential electors or ratepayer electors, or any class of residential elector or ratepayer elector, to complete and deliver specified information (whether as a condition of enrolment or otherwise):
+- (c) requirements for the Chief Registrar of Electors or a Registrar of Electors to supply specified information in the prescribed manner to an electoral officer, or other electoral official, or any other class of person (with or without fee or on payment of a reasonable charge):
+- (d) requirements concerning the procedures for enrolment of ratepayer electors:
+- (e) provisions regulating the method and form of nomination of ratepayer electors for enrolment by organisations, bodies, societies or associations, or other persons (whether corporate or unincorporate):
+- (f) provisions regulating the inspection, copying by and use of electoral rolls by local authorities, electoral officials, members of the public or any class of persons, either generally or for any specified purposes.
+
+<a id="DLM95319"></a>
+
+#### 143 Conduct of elections and polls
+
+(1) Regulations made under section 139(1)(h) may include (without limitation)—
+
+- (a) provisions—
+  - (i) prescribing the method of conducting elections to fill extraordinary vacancies, and requiring any other class of election to be held using that method:
+  - (ii) varying the method of conducting polls prescribed in this Act if the poll is conducted under section 18 or section 19:
+- (b) provisions regulating—
+  - (i) the nomination of candidates:
+  - (ii) candidate profile statements:
+  - (iii) the issuing, handling, and processing of voting documents and other official documents:
+  - (iv) the management of official places:
+  - (v) communication between voters and other persons:
+  - (vi) procedures for voting:
+  - (vii) the handling of spoilt voting documents:
+  - (viii) procedures after the close of voting:
+  - (ix) the scrutiny of the electoral roll:
+  - (x) the conduct of the official count:
+  - (xi) the declaration of the result of the election or poll:
+- (c) provisions authorising or requiring electoral officers to publish, display, or distribute in the prescribed manner neutral information designed to assist voters to exercise an informed vote at polls conducted under this Act.
+
+(2) Without limiting the powers conferred by section 139(1)(h), different provision may be made for the matters referred to in subsection (1)(b) in respect of—
+
+- (a) each electoral system:
+- (b) each voting method:
+- (c) ordinary and special voting respectively:
+- (d) elections and polls respectively:
+- (e) different classes of elections and polls.
+
+<a id="DLM95321"></a>
+
+#### 144 Transitional regulations
+
+Without limiting the powers conferred by section 139, the Governor-General may, by Order in Council, make regulations—
+
+- (a) prescribing transitional provisions concerning the coming into force of this Act or any of its provisions, which may be in addition to or in place of the transitional provisions of this Part:
+- (b) to facilitate the bringing into force of any regulations made under this Act:
+- (c) providing that, subject to such conditions as may be specified in the regulations, during a specified transitional period,—
+- (i) specified provisions of this Act (including definitions) do not apply:
+- (ii) specified terms have the meanings given to them by the regulations:
+- (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
+
+<a id="DLM95322"></a>
+
+#### 145 Expiry of section 144
+
+Section 144 expires on the close of 30 June 2002 and on the close of that date is repealed.
+
+<a id="DLM95323"></a>
+
+#### 146 Regulations having effect under this Act
+
+(1) The Local Government (Electoral) Regulations 1992 (SR 1992/62) are to be treated as regulations made under this Act.
+
+(2) The regulations specified in subsection (1) may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding provision in this Act), as if this section contained the relevant empowering provision (as it read immediately before the commencement of this section).
+
+<a id="DLM95324"></a>
+
+#### 147 Cost of elections and polls
+
+(1) If the electoral officer of a local authority conducts an election or poll, the reasonable costs and expenses of conducting that election or poll (except expenses of scrutineers and other expenses incurred by or on behalf of candidates) must be paid by the local authority.
+
+(2) If an electoral officer of a local authority conducts an election or poll using the services of any electoral official employed by or engaged by or on behalf of another local authority, the local authority for whom the election or poll is conducted must pay to the local authority whose employees or contractors have provided services the reasonable costs and expenses incurred by that local authority, as agreed by or on behalf of the local authorities concerned.
+
+(3) Any dispute about the amount to be paid under subsection (2) must be determined by the Auditor-General after any inquiry that the Auditor-General thinks fit.
+
+(4) The decision of the Auditor-General under subsection (3) is final and binding on the local authorities concerned.
+
+(5) Nothing in this section limits the provisions of any other Act.
+
+1976 No 144 s 118
+
+<a id="DLM95325"></a>
+
+#### 148 Validation of irregularities
+
+(1) The Governor-General may, by Order in Council published in the *Gazette*, do any of the things described in subsection (2) if—
+
+- (a) anything is omitted to be done at the time required by or under this Act or any regulations made under this Act; or
+- (b) anything cannot be done at the time required by or under this Act or any regulations made under this Act; or
+- (c) anything is done before or after the time required by or under this Act or any regulations made under this Act; or
+- (d) anything is otherwise irregularly done in matter of form; or
+- (e) sufficient provision is not made by or under this Act or any regulations made under this Act.
+
+(2) The things are,—
+
+- (a) at any time before or after the time within which the thing is required to be done, to extend that time; or
+- (b) to validate anything done before or after the time required; or
+- (c) to validate anything irregularly done in matter of form; or
+- (d) to make such other provision for the case as he or she thinks fit.
+
+1976 No 144 s 122; 1997 No 53 s 63
+
+<a id="DLM95326"></a>
+
+#### 149 Amendments to section 101ZQ of Local Government Act 1974
+
+(1) Section 101ZQ of the Local Government Act 1974 is amended by inserting, after subsection (2), the following subsection:
+
+> (“(2A) A territorial authority, at its first meeting after each triennial general election, must consider the question of whether its community boards should include appointed members.”
+
+(2) Section 101ZQ of the Local Government Act 1974 is amended by repealing subsection (4), and substituting the following subsections:
+
+> (“(4) If a territorial authority wishes to appoint as a member of a community board, a person who has, at the most recent triennial general election, been elected as a member of a community board,—
+>
+> - (“(a) the territorial authority may make that appointment, but only at the meeting referred to in subsection (2A):
+> - (“(b) the appointment referred to in paragraph (a) does not take effect unless the person appointed resigns from the position of member of a community board to which he or she was elected no later than the day after the date on which the appointment is made.
+>
+> (“(4A) Despite section 101ZB, the vacancy created by the resignation of a person referred to in subsection (4) from the position of member of a community board to which the person was elected, must be filled in the following way:
+>
+> - (“(a) the vacancy must, instead of being treated as an extraordinary vacancy, be filled by the declaration, in the manner provided by paragraph (b), of the election of the highest polling unelected candidate at the election at which the person referred to in subsection (4) was also elected:
+> - (“(b) the electoral officer conducting the election must give an amended declaration under section 86 of the Local Electoral Act 2001 declaring the unelected candidate required to be elected under paragraph (a) to be elected.
+>
+> (“(4B) In every case in which subsection (4A) applies, the period of 21 days referred to in section 93(2) of the Local Electoral Act 2001 in respect of the person declared by that amended declaration to be elected as a member of a community board, begins to run from the date of that declaration.
+>
+> (“(4C) Despite subsection (4A), if there is no other candidate who may lawfully be declared to be elected by means of the amended declaration, an extraordinary vacancy in the office to which the person referred to in subsection (4) was elected is to be treated as having occurred on the date on which that person came into office as a consequence of the appointment referred to in subsection (4).”
+
+<a id="DLM95328"></a>
+
+#### 150 Amendment to Schedule 2 of New Zealand Public Health and Disability Act 2000
+
+Schedule 2 of the New Zealand Public Health and Disability Act 2000 is amended by inserting after clause 9, the following clause:
+
+> #### “9A Elections in 2004 and subsequently to be conducted using Single Transferable Voting
+>
+> The elections of DHBs to be held at the triennial general election in 2004 and at every subsequent triennial general election must be conducted by the Single Transferable Voting electoral system (STV) using Meek’s method of counting votes.”
+
+<a id="DLM95330"></a>
+
+#### 151 Amendments to other enactments
+
+The enactments set out in Schedule 3 are amended in the manner set out in that schedule.
+
+<a id="DLM95331"></a>
+
+#### 152 Repeals and revocations
+
+(1) The enactments set out in Part 1 of Schedule 4 are repealed.
+
+(2) The regulations set out in Part 2 of Schedule 4 are revoked.
+
+<a id="DLM95332"></a>
+
+#### 153 Transitional provisions relating to electoral systems
+
+Sections 27 to 35 (which relate to electoral systems for elections and polls) do not apply to the triennial general election to be held on 13 October 2001 or to any poll taken in conjunction with that election, and that election (and any poll taken in conjunction with that election) must be conducted using the First Past the Post electoral system.
+
+<a id="DLM95334"></a>
+
+#### 154 Transitional provisions relating to returning officers
+
+(1) Every person who, immediately before the commencement of this Act, was the returning officer for a local authority is, without further appointment, the electoral officer for that local authority.
+
+(2) Despite section 14(2) and subsection (1), a person who becomes an electoral officer by operation of subsection (1) must complete a declaration of the appropriate kind as soon as practicable after the commencement of this section.
+
+<a id="DLM95335"></a>
+
+#### 155 Transitional provisions relating to electoral rolls
+
+Sections 38 to 51 (which relate to electoral rolls) do not apply to the triennial general election to be held on 13 October 2001 or to any poll taken in conjunction with that election.
+
+<a id="DLM95336"></a>
+
+#### 156 Further transitional provisions relating to electoral rolls
+
+(1) For the purposes of the triennial general election and any poll to be held on 13 October 2001,—
+
+- (a) sections 7B to 7K of the Local Elections and Polls Act 1976 continue to apply subject to the provisions of this section and with any other necessary modifications; but
+- (b) the residential electoral roll required by section 7BA of that Act and the ratepayer electoral roll required by section 7BB of that Act must, if the rolls relate to the same local government area, be treated as 1 electoral roll for the purposes of this Act.
+
+(2) For the purposes of the triennial general election and any poll to be held on 13 October 2001:
+
+- (a) section 7BA of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1), there appeared the words “or, as the case requires, section 23 of the Local Electoral Act 2001”:
+- (b) section 7BB of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1)(a), there appeared the words “or, as the case requires, section 24 of the Local Electoral Act 2001”:
+- (c) section 7BE of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1), there appeared the words “or, as the case requires, section 24 of the Local Electoral Act 2001”:
+- (d) section 7BF of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1), there appeared the words “or, as the case requires, section 24 of the Local Electoral Act 2001”.
+
+(3) For the purposes of the triennial general election and any poll to be held on 13 October 2001, section 7H of the Local Elections and Polls Act 1976 applies as if,—
+
+- (a) for the words “before the 18th day before polling day” which appear in subsection (1), there were substituted the words “before 14 September 2001”; and
+- (b) for the words “on the 18th day before polling day” which appear in subsection (2), there were substituted the words “on 14 September 2001”.
+
+(4) For the purposes of the triennial general election and any poll to be held on 13 October 2001, section 111 of the Local Elections and Polls Act 1976 applies as if,—
+
+- (a) for the words “sections 22 and 107 of this Act”, which appear in subsection (1), there were substituted the words “section 70 of the Local Electoral Act 2001”; and
+- (b) for the words “4 o’clock in the afternoon of the 43rd day”, which appear in subsection (1), there were substituted the words “4 o’clock in the afternoon of 31 August 2001”; and
+- (c) for the words “paragraph (b) or paragraph (c) of section 37 of this Act”, which appear in subsection (2), there were substituted the words “section 20(2) or section 21 of the Local Electoral Act 2001”.
+
+(5) For the purposes of the triennial general election and any poll to be held on 13 October 2001, any power or duty conferred on the principal administrative officer of a local authority by sections 7B to 7K of the Local Elections and Polls Act 1976 may instead be exercised by the electoral officer of that authority.
+
+(6) This section overrides section 151.
+
+<a id="DLM95337"></a>
+
+#### 157 Transitional provisions relating to voting documents
+
+For the purposes of the triennial general election and any poll to be held on 13 October 2001,—
+
+- (a) sections 75 to 77 do not apply to voting documents:
+- (b) sections 25 and 25A of the Local Elections and Polls Act 1976 apply to the voting documents to be used at the election and any poll, and those sections and the provisions referred to in those sections apply—
+  - (i) as if every reference to a “voting paper” or “voting papers” were a reference to a “voting document” or “voting documents”, as the case may require; and
+  - (ii) with any modifications specified in regulations made under this Act; and
+  - (iii) with any other necessary modifications.
+
+<a id="DLM95338"></a>
+
+## Schedule 1 Meek’s method of counting votes
+
+s 5
+
+<a id="LMS1360762"></a>
+
+## Part A General description of Single Transferable Voting system used for elections
+
+<a id="LMS457824"></a>
+
+#### 1 Single Transferable Voting system
+
+Every Single Transferable Voting system for elections has the following features:
+
+- (a) voting by order of preference for the candidates:
+- (b) a quota for election, calculated from the number of votes and the number of positions to be filled:
+- (c) a first count of first preferences only, and the election of any candidate who equals or exceeds the quota (except in the special case of a multi-way tie):
+- (d) redistribution of surplus votes (above the quota) for any candidate in accordance with the voter’s further preferences, and election of any candidate who then reaches the quota:
+- (e) when no further distribution of surpluses is possible, the exclusion of the candidate who then has the fewest votes, and redistribution of those votes:
+- (f) further counting, election, redistribution of surpluses, and exclusion, as necessary, until all positions for election are filled.
+
+<a id="LMS1360766"></a>
+
+## Part B Features of Meek’s method of counting votes
+
+### Features of Meek’s method of counting votes that distinguish it from other methods of counting Single Transferable Votes
+
+<a id="LMS457826"></a>
+
+#### 2 Vote transfer
+
+Votes are transferred to the next preference of the voter in the exact order indicated by the voter on the voting document unless the candidate has already been excluded.
+
+<a id="LMS457827"></a>
+
+#### 3 Value of surpluses
+
+The total value of a surplus or surpluses is shared in due proportion across both transferable and non-transferable voting documents.
+
+<a id="LMS457828"></a>
+
+#### 4 Sharing of votes
+
+If a candidate is elected later in the count, or an elected candidate receives further votes, the surplus to be transferred is shared across all voting documents credited to that candidate in due proportions, not just across the voting documents that gave immediate rise to the surplus.
+
+<a id="LMS457829"></a>
+
+#### 5 Recalculation of quota
+
+As votes become non-transferable (eg, because the number of preferences recorded in the voting document is exhausted), the quota is recalculated to reflect the smaller total of votes remaining active. The new quota then applies to already elected candidates as well as others, giving them further surpluses to redistribute.
+
+<a id="LMS457830"></a>
+
+#### 6 Need for computer technology
+
+Because the procedure required to conduct a count using Meek’s method of counting votes requires a candidate to be assigned a scaling factor (a **keep value)** representing the proportion of each vote that will actually be credited to each candidate, the number of calculations involved requires the count to be conducted using computer technology rather than by means of a manual count.
+
+### General description of Meek’s method of counting votes
+
+<a id="LMS457831"></a>
+
+#### 7 Algorithm and article
+
+Meek’s method of counting votes requires the use of Algorithm 123 in the form described in an article in *The Computer Journal* (UK), Vol 30, No 3, 1987, pp 277-81 (the **article**). (A discussion of the mathematical equations that prove the existence and uniqueness of the method is set out in the article).
+
+<a id="LMS907013"></a>
+
+#### 8 Authority for modifications
+
+Algorithm 123 (in the form described in the article) and the formulas and procedures proposed in the article may, for the purposes of designing a computer program to implement Meek’s method of counting votes, incorporate the following modifications:
+
+- (a) the formula used for determining the quota for election quoted in paragraph 2.5 of the article, (ie, “total votes—total excess)/(number of seats plus 1)”), may be modified by adding the figure 0.000000001 to the product of that calculation (any remainder after the ninth decimal digit being disregarded). (The addition of one-billionth of a vote to the quota removes the unlikely possibility of a tie):
+- (b) any other modification authorised by regulations made under this Act.
+
+### Duties of programmers and certifiers
+
+<a id="LMS907015"></a>
+
+#### 9 Duties of programmers
+
+Every person responsible for the design of a computer program intended to implement Meek’s method of counting votes must take all reasonable steps to ensure that the program produces outcomes that are consistent with Algorithm 123 in the form described in the article and any authorised modifications.
+
+<a id="LMS981263"></a>
+
+#### 10 Duties of certifiers
+
+A computer program may not be used at any election or poll under this Act for the purpose of implementing Meek’s method of counting votes unless a certifier appointed for the purpose by the Secretary for Local Government has first certified that the program produces outcomes that are consistent with Algorithm 123 (in the form described in the article) and any authorised modifications.
+
+<a id="LMS981265"></a>
+
+#### 11 Technical description
+
+(1) For the purposes of assisting programmers and certifiers to perform the duties imposed by clauses 9 and 10, a technical description of the processes involved in the implementation of Algorithm 123 (in the form described in the article) and the preparation of computer programs (incorporating any or all of the modifications authorised under clause 8) may be prescribed by regulations made under this Act.
+
+(2) The description referred to in subclause (1) may include material in 1 or more computer languages or other code.
+
+<a id="LMS1360777"></a>
+
+## Part C General description of process used to conduct count at election under system of Single Transferable Voting using Meek’s method of counting votes
+
+<a id="LMS981266"></a>
+
+#### 12 Purpose of Part C
+
+(1) The purpose of clauses 13 to 25 is to provide voters, local authorities, and electoral officials with a general explanation of the process used to conduct an election under the system of Single Transferable Voting using Meek’s method of counting votes (incorporating the modification referred to in clause 8(a)).
+
+(2) Clauses 13 to 25 do not affect the interpretation or application of the other provisions of this Act or any regulations made under this Act.
+
+<a id="LMS981267"></a>
+
+#### 13 Interpretation
+
+In clauses 13 to 25, unless the context otherwise requires,—
+
+**non-transferable vote** means a voting document on which no next preference for a non-excluded candidate is indicated or can be identified by the electoral officer
+
+**surplus** means the number of votes that a candidate obtains at any stage of the counting of votes in excess of the quota
+
+**total surplus** means the sum of all candidates’ surpluses at any stage of the counting of votes.
+
+### Mayoral or single member vacancy
+
+<a id="LMS981269"></a>
+
+#### 14 Election to fill mayoral or single member vacancy
+
+(1) Before commencing the official count, the electoral officer rejects as informal any voting document on which the voter’s first preference is not able to be determined.
+
+(2) The number of valid voting documents is determined.
+
+(3) The **absolute majority of votes** is the number of votes sufficient to secure the election of any candidate. It is determined by dividing the total number of valid votes, excluding non-transferable votes, by 2. If the number is not a whole number, the quotient is rounded up to the next whole number.
+
+<a id="LMS981270"></a>
+
+#### 15 First preference votes
+
+(1) The number of first preference votes recorded for each candidate is determined and recorded.
+
+(2) If any candidate obtains an absolute majority of votes, that candidate is treated as being elected and the count ceases.
+
+(3) If no candidate has an absolute majority of votes, the candidate who has the fewest votes is excluded and each voting document for that candidate, unless it is non-transferable, is counted to the candidate next in the order of the elector’s preference.
+
+(4) This process is continued until 1 candidate has an absolute majority of votes.
+
+<a id="LMS981271"></a>
+
+#### 16 Equal votes
+
+If, on any count, 2 or more candidates have an equal number of votes and 1 of them has to be excluded, the electoral officer determines which candidate had the fewest votes the first time the candidates’ totals were different and excludes the candidate with the lowest total votes.
+
+<a id="LMS981272"></a>
+
+#### 17 Ties
+
+If the candidates had an equal number of votes at all stages of the count, a random (or pseudo-random) process is used to choose which candidate is excluded.
+
+### Multi-member vacancies
+
+<a id="LMS981273"></a>
+
+#### 18 Preliminary matters
+
+(1) Before commencing the official count, the electoral officer rejects as informal any voting document on which the voter’s first preference is not able to be determined, or on which a unique first preference vote is recorded for a candidate who is no longer available for election.
+
+(2) The number of valid voting documents is determined.
+
+### Formulas
+
+<a id="LMS981274"></a>
+
+#### 19 Quota
+
+The quota is calculated (to 9 decimal digits after the point with any remainder being disregarded) in accordance with the following formula:
+
+![Image](35-local-electoral-act-2001/2001_no_35_local_electoral_act_2001_eqn1.jpg)
+
+where—
+
+- (q) is the quota
+- (v) is the total number of valid votes, less the number of non-transferable votes
+- (n) is the total number of members to be elected.
+
+<a id="LMS981275"></a>
+
+#### 20 Keep value
+
+(1) When a candidate’s votes exceed the quota, a new keep value is calculated in accordance with the following formula:
+
+![Image](35-local-electoral-act-2001/2001_no_35_local_electoral_act_2001_eqn2.jpg)
+
+where—
+
+- (k) is the candidate’s new keep value
+- (ck) is the candidate’s current keep value
+- (q) is the current quota
+- (cv) is the candidate’s current votes.
+
+(2) In calculating the keep value under subclause (1), both the multiplication and the division are taken to 9 decimal digits after the point and, in each case, rounded up if not exact.
+
+<a id="LMS981277"></a>
+
+#### 21 General procedure
+
+(1) The number of valid voting documents is counted and the quota determined. The quota is adjusted downwards as voting documents become non-transferable.
+
+(2) At each stage in the count, each candidate has an associated keep value, which indicates the proportion of every vote, or part of a vote, received by that candidate that is kept by him or her.
+
+(3) Each candidate’s keep value is initially set at 1.0, and that candidate retains the full value of all votes, or parts of votes, received. If any candidate withdraws, that candidate’s keep value is set to 0.0.
+
+(4) If a candidate reaches the current quota for election, a new keep value is calculated, indicating the value of each vote or part of a vote retained by him or her.
+
+(5) A candidate is excluded at any stage of the count if the sum of his or her votes and the total surplus is less than the votes of any other non-excluded candidate.
+
+(6) If a candidate is excluded, his or her keep value is set to 0.0.
+
+(7) Any candidate whose votes equal or exceed the current quota is elected.
+
+### Counting of votes
+
+<a id="LMS981278"></a>
+
+#### 22 The first iteration
+
+(1) The votes credited to each candidate are set to 0.0.
+
+(2) Non-transferable votes are set to 0.0.
+
+(3) The first preferences for the candidates are tallied and the initial quota is determined.
+
+(4) Any candidate whose votes equal or exceed the current quota is elected.
+
+<a id="LMS981279"></a>
+
+#### 23 Second and subsequent iterations
+
+(1) A new value of the quota is calculated to allow for any increases in non-transferable votes.
+
+(2) A new keep value for each elected candidate is calculated.
+
+(3) The votes are recounted using the latest keep values, which automatically perform the required redistributions, and increase the non-transferable votes, if relevant.
+
+(4) Any candidate whose vote now equals or exceeds the current quota is elected.
+
+(5) If the sum of the lowest candidate’s votes and the total surplus is less than the votes of any other non-excluded candidate, or if the total surplus is less than 0.0001, the lowest candidate is excluded and his or her keep value reset to 0.0.
+
+(6) Iterations continue until the required number of members are elected.
+
+<a id="LMS981280"></a>
+
+#### 24 Equal votes
+
+If, on any count, 2 or more candidates have an equal number of votes and 1 of them has to be excluded, the electoral officer determines which candidate had the fewest votes the first time the candidates’ totals were different and excludes the candidate with the lowest total votes.
+
+<a id="LMS981281"></a>
+
+#### 25 Ties
+
+If the candidates had an equal number of votes at all stages of the count, a random (or pseudo-random) process is used to choose which candidate is excluded.
+
+<a id="LMS1360778"></a>
+
+## Part D Application to polls
+
+<a id="LMS981282"></a>
+
+#### 26
+
+Clauses 1 to 25 apply in relation to the counting of Single Transferable Votes cast in polls using Meek’s method of counting votes, with any necessary modifications, as if every reference to a candidate were a reference to a proposal.
+
+<a id="DLM95376"></a>
+
+## Schedule 2 Return of electoral expenses and electoral donations
+
+s 109
+
+<a id="LMS1360779"></a>
+
+### *Under section 109 of the Local Electoral Act 2001*
+
+I, A.B, a candidate at the election held on the  \_\_\_\_  day of 20, make the following return of all electoral expenses incurred by me or on my behalf at the election and of all electoral donations made to me or to any person on my behalf.
+
+###### ELECTORAL EXPENSES
+
+(*Here set out separately the name and description of every person or body of persons to whom or which any sum was paid, and the reason for which it was paid. Sums paid for radio broadcasting, television broadcasting, newspaper advertising, posters, pamphlets, etc, must be set out separately and under separate headings.)*
+
+###### ELECTORAL DONATIONS
+
+(*Here set out the name and description of every person or body of persons from whom or which any donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000 (inclusive of any goods and services tax)) was received by the candidate or by any other person on the candidate’s behalf for use by or on behalf of the candidate in the campaign for his or her election. The amount of each donation received is to be set out separately. If a donation of a sum of more than $1,000 was received from an anonymous person, the amount of the donation must be stated and the fact that the person who made the donation is anonymous must also be stated.)*
+
+Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_ .
+
+A.B.  \_\_\_\_
+
+<a id="DLM95378"></a>
+
+## Schedule 3 Enactments amended
+
+s 151
+
+<a id="DLM2032603"></a>
+
+### Part 1 Acts amended
+
+<a id="LMS1360780"></a>
+
+#### Electoral Act 1993 (1993 No 87)
+
+Omit from section 113(1) the words “principal administrative officer” and substitute the words “electoral officer”.
+
+Repeal section 113(6) and substitute:
+
+> (“(6) If an electoral officer requires specified information for any purpose other than a purpose specified in subsection (1), and the latest information already available to the electoral officer is not suitable for the purpose, the electoral officer may make a special request to the Chief Registrar for the information, which must be supplied subject to, and in accordance with, any regulations made under section 267.”
+
+Repeal section 113(9) and substitute:
+
+> (“(9) If an electoral official of a local authority (as defined in section 5 of the Local Electoral Act 2001) acting on behalf of that local authority wishes to obtain, for the purposes of compiling a roll of electors for the local authority and for no other purpose, any specified information, the Chief Registrar may, in accordance with regulations made under this Act, give that electoral official, on payment of the prescribed fee, a computer-compiled list or electronic storage medium containing that information.”
+
+Omit from section 113(9A) the words “Any officer” and substitute the words “Any electoral official”.
+
+Omit from section 113(10) the words “the principal administrative officer” and substitute the words “an electoral officer or electoral official”.
+
+Repeal sections 274 to 281.
+
+<a id="LMS1360781"></a>
+
+#### Goods and Services Tax Act 1985 (1985 No 141)
+
+Repeal section 5(6C) and substitute:
+
+> (“(6C) For the purposes of this Act, the amount of any deposit refered to in and paid under section 144 of the Electoral Act 1993 or section 55 of the Local Electoral Act 2001 is to be treated as consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Electoral Act 1993 or (as the case may be) the relevant local authority, in the course of or furtherance of a taxable activity, and that supply must be treated as taking place when and if the deposit is forfeited under section 144 of the Electoral Act 1993 or (as the case may be), under section 59 of the Local Electoral Act 2001.”
+
+<a id="LMS1360782"></a>
+
+#### Human Rights Act 1993 (1993 No 82)
+
+Omit from section 31(c) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+<a id="LMS1360783"></a>
+
+#### Income Tax Act 1994 (1994 No 164)
+
+Omit from the definition of **election day worker** in section OB1 the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+<a id="LMS1360784"></a>
+
+#### Legal Services Act 2000 (2000 No 42)
+
+Omit from section 7(4)(c) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+<a id="LMS1360788"></a>
+
+#### Local Government Act 1974 (1974 No 66)
+
+Omit from the definition of **elector** in section 2(1) the words “section 101F of this Act” and substitute the words “section 23 or section 24 of the Local Electoral Act 2001”.
+
+Repeal the definition of **general election** in section 2(1) and substitute:
+
+> **“general election** means the triennial general election or a general election of members of a territorial authority or regional council held under the Local Electoral Act 2001”.
+
+Omit from section 37ZZZE(3) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+Omit from section 37ZZZF the words “Returning Officer” wherever they appear and substitute in each case the words “electoral officer”. Repeal section 37ZZZG and substitute:
+
+> #### “37ZZZG Official result of poll
+>
+> In addition to complying with section 86 of the Local Electoral Act 2001, the electoral officer must,—
+>
+> - (“(a) when declaring the official result of the poll, state the total number of electors on the roll or rolls compiled for the purpose of the poll; and
+> - (“(b) as soon as practicable after declaring the result, notify the Secretary and Commission of that result.”
+
+Repeal sections 101F, 101G, 101GA, 101O, 101Q(1), 101R, and 101W.
+
+Omit from section 101Q(2) the words “such mayor or chairperson” and substitute the words “Mayor or Chairperson of a territorial authority or regional council”.
+
+Repeal section 101ZB(2) and substitute:
+
+> (“(2) Sections 117 to 120 of the Local Electoral Act 2001 apply to every extraordinary vacancy.”
+
+Repeal sections 101ZC, 101ZD, and 101ZE.
+
+Omit from section 101ZH(3) the words “Returning Officer” and substitute the words “electoral officer”.
+
+Repeal section 101ZR(1) and substitute:
+
+> (“(1) Elections of members of a community board must be conducted under the Local Electoral Act 2001.”
+
+Insert in section 101ZR(2) after the words “the board shall”, the words “, subject to sections 117 to 120 of the Local Electoral Act 2001,”.
+
+Omit from section 707ZZN(5) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+Omit from the Seventeenth Schedule the item relating to the Local Elections and Polls Act 1976 and substitute:
+
+> “2001 No 35—The Local Electoral Act 2001”.
+
+<a id="LMS1360789"></a>
+
+#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
+
+Omit from section 19(4) the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
+
+Omit from section 92(1)(h) the word “returning” and substitute the word “electoral”.
+
+Omit from the definition of **triennial general election** in clause 1 of Schedule 2 the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
+
+Omit from clause 6 of Schedule 2 the word “Returning” in both places where it appears and substitute in each case the word “electoral”.
+
+Omit from the heading above clause 8 of Schedule 2 the words “Local Election and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
+
+Omit from clause 8(1) of Schedule 2 and the heading to that clause the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001 and any regulations made under that Act”.
+
+Omit from clause 10 of Schedule 2 the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
+
+Omit from clause 11(1) of Schedule 2 the words “the roll of residential electors for that part of the territorial authority’s district that is the same as” and substitute the words “the part of the roll containing the details of the residential electors on the roll for that territorial authority’s district whose addresses are within”.
+
+Repeal clause 11(2) of Schedule 2 and substitute:
+
+> (“(2) In any other case, the relevant parts of the rolls containing the details of the residential electors of the districts of the territorial authorities that are situated wholly or partly within the district of a DHB whose addresses are within the district of the DHB are the rolls of electors for the election of the DHB.”
+
+Omit from clause 11(3) of Schedule 2 the words “principal administrative” and substitute the word “electoral”.
+
+Omit from clause 11(3) of Schedule 2 the word “residential”.
+
+Omit clause 12(2) of Schedule 2 and substitute:
+
+> (“(2) The Local Electoral Act 2001 and any regulations made under that Act relating to postal voting apply, with all necessary modifications, to every election of a DHB as if the DHB concerned had determined, under section 36(1) of that Act, that the election be conducted by postal vote.”
+
+Omit from clause 12(3) of Schedule 2 the word “returning” in both places where it appears and substitute in each case the word “electoral”.
+
+Omit from clause 14 of Schedule 2 the words “section 6 of the Local Elections and Polls Act 1976”, and substitute the words “section 108 of the Local Electoral Act 2001”.
+
+Omit from clause 17(2) the words “section 112 of the Local Elections and Polls Act 1976”, and substitute the words “section 25 of the Local Electoral Act 2001”.
+
+<a id="LMS1360791"></a>
+
+#### Privacy Act 1993 (1993 No 28)
+
+Omit from Part I of the Second Schedule the item relating to the Local Elections and Polls Act 1976 and substitute:
+
+> |  |  |
+> | --- | --- |
+> | “Local Electoral Act 2001 | sections 38 and 109”. |
+
+<a id="LMS1360792"></a>
+
+#### Public Works Act 1981 (1981 No 35)
+
+Repeal section 204(1) and substitute:
+
+> (“(1) For the purpose of any poll under this Part, the electoral officer of each territorial authority whose district or part of it is included in the proposed irrigation district must, at the Minister’s request, prepare a special roll of the ratepayers each of whom is a ratepayer in respect of land in the proposed irrigation district.”
+
+Omit from section 207(2) the expression “by the Local Elections and Polls Act 1976” and substitute the expression “under the Local Electoral Act 2001”.
+
+<a id="LMS1360794"></a>
+
+#### Sale of Liquor Act 1989 (1989 No 63)
+
+Repeal section 194 and substitute:
+
+> #### “194 Conduct of elections
+>
+> (“(1) Subject to this Part and any regulations made under this Act, every election of the members of a licensing trust must be conducted under the Local Electoral Act 2001.
+>
+> (“(2) If a trust district is situated wholly within the district of any territorial authority, the electoral roll in respect of residential electors for that territorial authority is the roll of electors for elections of members of the licensing trust.
+>
+> (“(3) In any other case, the electoral rolls in respect of the residential electors for the districts of the territorial authorities that are situated wholly or partly within the trust district, or within any ward of a divided trust district, are the rolls of electors for elections of members of the licensing trust.
+>
+> (“(4) It is the duty of the electoral officer of each territorial authority within which the trust district is situated, or the electoral officer of the territorial authority situated wholly or partially within the trust district, to indicate on the electoral roll in respect of the residential electors of that territorial authority by appropriate words, abbreviations, or marks, the names of the persons entitled to vote at elections of members of the licensing trust. If the trust is divided into wards the electoral rolls must also show the ward in respect of which every person is entitled to vote.”
+
+Repeal section 200(1)(b).
+
+Omit from section 202(1)(a) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+Omit from section 202(2) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+Omit from section 202(4) the words “Section 51 of the Local Elections and Polls Act 1976” and substitute the words “Section 117 of the Local Electoral Act 2001”.
+
+<a id="LMS1360796"></a>
+
+#### Summary Proceedings Act 1957 (1957 No 87)
+
+Omit from Part II of the First Schedule the item relating to the Local Elections and Polls Act 1976 and substitute:
+
+|  |  |  |
+| --- | --- | --- |
+| The Local Electoral Act 2001 | 123 and 124 | Offences in respect of official documents and voting offences. |
+
+<a id="DLM2032614"></a>
+
+### Part 2 Regulations amended
+
+<a id="LMS1360797"></a>
+
+#### Electoral Regulations 1996 (SR 1996/93)
+
+Revoke regulations 14(1)(a) and (b) and substitute:
+
+> - (“(a) under section 113(9) of the Act by an electoral official of a local authority (as defined by section 5 of the Local Electoral Act 2001); or
+> - (“(b) under section 113 of the Act by an electoral officer of a local authority (as defined by section 2 of the Local Government Act 1974),—”.
+
+<a id="LMS1360798"></a>
+
+#### Sale of Liquor Regulations 1990 (SR 1990/61)
+
+Omit from regulation 39(2)(c) the words “a Returning Officer” and substitute the words “an electoral officer”.
+
+Omit from regulation 39(2)(d) the words “the Returning Officer” and substitute the words “the electoral officer”.
+
+Omit from regulation 39(3) the words “the Returning Officer” and substitute the words “the electoral officer”.
+
+Omit from regulation 39(5) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+
+<a id="DLM95800"></a>
+
+## Schedule 4 Repeals and revocations
+
+s 152
+
+<a id="DLM2032617"></a>
+
+### Part 1 Enactments repealed
+
+<a id="LMS1360799"></a>
+
+#### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
+
+So much of the Fourth Schedule as relates to the Local Elections and Polls Act 1976.
+
+<a id="LMS1360800"></a>
+
+#### Local Elections and Polls Act 1976 (1976 No 144)
+
+<a id="LMS1360801"></a>
+
+#### Local Government Amendment Act 1991 (1991 No 49)
+
+Section 5.
+
+<a id="LMS1360802"></a>
+
+#### Local Government Amendment Act 1992 (1992 No 42)
+
+Sections 11 to 13.
+
+<a id="LMS1360803"></a>
+
+#### Local Government Amendment Act (No 3) 1996 (1996 No 83)
+
+So much of the Second Schedule as relates to the Local Elections and Polls Act 1976.
+
+<a id="LMS1360804"></a>
+
+#### Postal Services Act 1998 (1998 No 2)
+
+So much of the Schedule as relates to the Local Elections and Polls Act 1976.
+
+<a id="LMS1360805"></a>
+
+#### Sale of Liquor Amendment Act 1991 (1991 No 52)
+
+Section 3.
+
+<a id="DLM2504205"></a>
+
+### Part 2 Regulations revoked
+
+<a id="LMS1360806"></a>
+
+#### Harbour Boards Elections Regulations 1952 (SR 1952/16)
+
+<a id="LMS1360807"></a>
+
+#### Hospital Boards and Committees of Management Regulations 1959 (SR 1959/130)
+
+<a id="LMS1360808"></a>
+
+#### Local Elections and Polls (Postal Voting) Order 1971 (SR 1971/129)
+
+<a id="LMS1360809"></a>
+
+#### Local Elections and Polls (Postal Voting) Order 1974 (SR 1974/113)
+
+<a id="LMS1360810"></a>
+
+#### Local Elections and Polls (Postal Voting) Order (No 2) 1974 (SR 1974/132)
+
+<a id="LMS1360811"></a>
+
+#### Soil Conservation Combined District Election Regulations 1944 (SR 1944/17)
+
+**Legislative history**
+
+28 November 2000 Introduction (Bill 88-1)
+
+13 December 2000 First reading and referral to Justice and Electoral Committee
+
+3 May 2001 Reported from Justice and Electoral Committee (Bill 88-2)
+
+15 May 2001 Second reading
+
+17, 22, 23 May 2001 Committee of the whole House, third reading
+
+29 May 2001 Royal assent
+
+This Act is administered in the Department of Internal Affairs.
