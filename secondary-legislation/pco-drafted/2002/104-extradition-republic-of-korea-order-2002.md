@@ -10,7 +10,7 @@ gazetted: "2002-04-26"
 
 # Extradition (Republic of Korea) Order 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/104/en/2002-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/104/en/2002-04-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Ivor Richardson, Administrator of the Government
 
@@ -26,7 +26,7 @@ Pursuant to [sections 15](../../../act/public/1999/55-extradition-act-1999.md#DL
 
 <a id="DLM124223"></a>
 
-#### 1 Title and commencement
+#### 1 Title
 
 This order is the Extradition (Republic of Korea) Order 2002.
 
