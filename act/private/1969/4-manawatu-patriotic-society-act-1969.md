@@ -9,15 +9,49 @@ assent: "1969-09-29"
 
 # Manawatu Patriotic Society Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1969/4-manawatu-patriotic-society-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1969/4-manawatu-patriotic-society-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1969/4-manawatu-patriotic-society-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/private/1969/4/en/1969-09-29A/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1969/4-manawatu-patriotic-society-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1969/4-manawatu-patriotic-society-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1969/4-manawatu-patriotic-society-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/private/1969/4/en/1969-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 September 1969
 
 **Assent:** 29 September 1969
 
-An Act to amalgamate all the funds of the Manawatu Patriotic Society, to empower the Society to sell certain land, to lend the whole or part of the proceeds of that sale to the Palmerston North Returned Services’ Association (Incorporated) on the security of a second mortgage, and to provide for the dissolution of the Society as from the 1st day of January 1990 and for the vesting of its assets and funds in the Palmerston North Returned Services’ Association (Incorporated) subject to certain trusts in respect thereof
+**Commencement:** 29 September 1969
 
-WHEREAS the Manawatu Patriotic Society a body corporate at Palmerston North (hereinafter called “the Society”) was incorporated pursuant to section 12 of the War Funds Act 1915 by an Order in Council dated the 28th day of August 1916 and published in the *Gazette* of the 31st day of that month: And whereas the Society maintains firstly an “Anzac Fund” comprising certain money, Government stock, and the land described in the Schedule to this Act (hereinafter called “the said land”) and secondly a “Sick and Wounded Fund” consisting of certain money, investments, and other assets: And whereas the assets of the said “Anzac Fund” represent donations for the erection and maintenance of a club building for returned servicemen: And whereas a building was erected on the said land in 1917 and has since been used as a club by the Palmerston North Returned Services’ Association (Incorporated) a duly incorporated society at Palmerston North (hereinafter called “the Association”): And whereas the Sick and Wounded Fund has been used and applied by the Society in making grants and donations for relief and other charitable purposes to officers and men who enlisted in Palmerston North and the County of Kairanga and served in the 1914–1919 war and to dependants of such officers and men (hereinafter called “the said charitable purposes”): And whereas the Association has now acquired premises of its own and it is considered expedient to sell the said land, but doubts have arisen as to the authority of the Society to do so: And whereas for some considerable time the functions of the Society have been limited to the making of grants and donations for the said charitable purposes: And whereas the Society desires that all its funds be amalgamated and held by it as a war fund for the purpose of making grants and donations for the said charitable purposes: And whereas the Society further desires to lend the whole or part of the proceeds of the sale of the said land to the Association on the security of a second mortgage over land owned by the Association, but has no authority to do so: And whereas the Society considers that by the 1st day of January 1990 there will be few if any persons living who will then qualify for grants and donations from the funds of the Society: And whereas the Society proposes that it then be dissolved and its assets and funds vested in the Association subject to the Association for a period of 20 years thereafter continuing to make grants and donations for the said charitable purposes: And whereas the Association agrees with this proposal: And whereas effect cannot be given to the proposal unless it is implemented by legislation:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to amalgamate all the funds of the Manawatu Patriotic Society, to empower the society to sell certain land, to lend the whole or part of the proceeds of that sale to the Palmerston North Returned Services' Association (Incorporated) on the security of a second mortgage, and to provide for the dissolution of the society as from 1 January 1990 and for the vesting of its assets and funds in the Palmerston North Returned Services' Association (Incorporated) subject to certain trusts in respect thereof
+
+<a id="DLM106255"></a>
+
+## Preamble
+
+Whereas the Manawatu Patriotic Society a body corporate at Palmerston North (hereinafter called the **society**) was incorporated pursuant to section 12 of the War Funds Act 1915 by an Order in Council dated 28 August 1916 and published in the *Gazette* of 31 August:
+
+And whereas the society maintains firstly an Anzac Fund comprising certain money, Government stock, and the land described in the Schedule (hereinafter called the **said land**) and secondly a Sick and Wounded Fund consisting of certain money, investments, and other assets:
+
+And whereas the assets of the said Anzac Fund represent donations for the erection and maintenance of a club building for returned servicemen:
+
+And whereas a building was erected on the said land in 1917 and has since been used as a club by the Palmerston North Returned Services' Association (Incorporated) a duly incorporated society at Palmerston North (hereinafter called the **association**):
+
+And whereas the Sick and Wounded Fund has been used and applied by the society in making grants and donations for relief and other charitable purposes to officers and men who enlisted in Palmerston North and the County of Kairanga and served in the 1914–1919 war and to dependants of such officers and men (hereinafter called the **said charitable purposes**):
+
+And whereas the association has now acquired premises of its own and it is considered expedient to sell the said land, but doubts have arisen as to the authority of the society to do so:
+
+And whereas for some considerable time the functions of the society have been limited to the making of grants and donations for the said charitable purposes:
+
+And whereas the society desires that all its funds be amalgamated and held by it as a war fund for the purpose of making grants and donations for the said charitable purposes:
+
+And whereas the society further desires to lend the whole or part of the proceeds of the sale of the said land to the association on the security of a second mortgage over land owned by the association, but has no authority to do so:
+
+And whereas the society considers that by 1 January 1990 there will be few if any persons living who will then qualify for grants and donations from the funds of the society:
+
+And whereas the society proposes that it then be dissolved and its assets and funds vested in the association subject to the association for a period of 20 years thereafter continuing to make grants and donations for the said charitable purposes:
+
+And whereas the association agrees with this proposal:
+
+And whereas effect cannot be given to the proposal unless it is implemented by legislation.
 
 <a id="DLM106258"></a>
 
@@ -31,46 +65,46 @@ This Act may be cited as the Manawatu Patriotic Society Act 1969.
 
 In this Act, unless the context otherwise requires,—
 
-“Society” means the Manawatu Patriotic Society incorporated as described in the Preamble to this Act:
+**association** means the Palmerston North Returned Services' Association (Incorporated) a society duly incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
 
-“Association” means the Palmerston North Returned Services’ Association (Incorporated) a society duly incorporated under the Incorporated Societies Act 1908.
+**society** means the Manawatu Patriotic Society incorporated as described in the [Preamble](#DLM106255).
 
 <a id="DLM106264"></a>
 
-#### 3 Funds of the Society amalgamated
+#### 3 Funds of the society amalgamated
 
-From the commencement of this Act until the expiration of the 1st day of January 1990 all the assets and funds of the Society shall be held by the Society as a war fund which shall be deemed to have been specifically constituted for the purpose of making grants and donations for relief and other charitable purposes to officers and men who enlisted in Palmerston North and the County of Kairanga and served in the 1914–1919 war and to dependants of such officers and men.
+From the commencement of this Act until the expiration of 1 January 1990 all the assets and funds of the society shall be held by the society as a war fund which shall be deemed to have been specifically constituted for the purpose of making grants and donations for relief and other charitable purposes to officers and men who enlisted in Palmerston North and the County of Kairanga and served in the 1914–1919 war and to dependants of such officers and men.
 
 <a id="DLM106265"></a>
 
 #### 4 Sale of land authorised
 
-The Society is hereby authorised to sell the land described in the Schedule to this Act in such manner and on such terms and conditions as it thinks fit.
+The society is hereby authorised to sell the land described in the Schedule in such manner and on such terms and conditions as it thinks fit.
 
 <a id="DLM106266"></a>
 
 #### 5 Loan on second mortgage
 
-The Society is hereby authorised to lend the whole or any part of the money received by the Society from the sale of the land described in the Schedule to this Act to the Association upon the security of a second mortgage of an estate in fee simple in land owned by the Association upon such terms and at such rate of interest (being not less than 5 percent per annum) as the Society determines.
+The society is hereby authorised to lend the whole or any part of the money received by the society from the sale of the land described in the Schedule to the association upon the security of a second mortgage of an estate in fee simple in land owned by the association upon such terms and at such rate of interest (being not less than 5% per annum) as the society determines.
 
 <a id="DLM106267"></a>
 
-#### 6 Dissolution of Society
+#### 6 Dissolution of society
 
-(1) As from the 1st day of January 1990—
+(1) As from 1 January 1990—
 
-- (a) The Society shall be deemed to have been dissolved:
-- (b) All real and personal property then held by the Society shall cease to form part of a war fund and shall become vested in the Association subject to—
-  - (i) All liabilities, charges, and encumbrances affecting the same:
-  - (ii) The payment thereout by the Association of all debts and other liabilities lawfully incurred by the Society and existing immediately before its dissolution.
+- (a) the society shall be deemed to have been dissolved:
+- (b) all real and personal property then held by the society shall cease to form part of a war fund and shall become vested in the association subject to—
+  - (i) all liabilities, charges, and encumbrances affecting the same:
+  - (ii) the payment thereout by the association of all debts and other liabilities lawfully incurred by the society and existing immediately before its dissolution.
 
-(2) For the purposes of subparagraph (ii) of paragraph (b) of subsection (1) of this section the debts and liabilities of the Society shall be debts and liabilities of the Association and the Association, to the extent of the property vested in it by paragraph (b) of that subsection, shall be liable accordingly.
+(2) For the purposes of subparagraph (ii) of paragraph (b) of subsection (1) the debts and liabilities of the society shall be debts and liabilities of the association and the association, to the extent of the property vested in it by paragraph (b) of that subsection, shall be liable accordingly.
 
 <a id="DLM106268"></a>
 
-#### 7 Obligations of Association
+#### 7 Obligations of association
 
-The real and personal property that becomes vested in the Association under paragraph (b) of subsection (1) of section 6 of this Act shall, subject to the provisions of subparagraphs (i) and (ii) of that paragraph, be held by the Association for a period of 20 years from the 1st day of January 1990 upon trust for the purpose mentioned in section 3 of this Act but, on the expiration of that period, the residue of that property shall be freed and discharged from the trust and may thereafter be used and applied by the Association for any of the purposes for which the Association is for the time being incorporated.
+The real and personal property that becomes vested in the association under paragraph (b) of subsection (1) of section 6 shall, subject to the provisions of subparagraphs (i) and (ii) of that paragraph, be held by the association for a period of 20 years from 1 January 1990 upon trust for the purpose mentioned in [section 3](#DLM106264) but, on the expiration of that period, the residue of that property shall be freed and discharged from the trust and may thereafter be used and applied by the association for any of the purposes for which the association is for the time being incorporated.
 
 <a id="DLM106269"></a>
 
@@ -83,3 +117,48 @@ This Act is hereby declared to be a private Act.
 ## Schedule
 
 All that parcel of land containing 12.03 perches, more or less, being part Section 330, Town of Palmerston North, being Lots 9 and 10 and part Lot 8 on Deposited Plan 155 and being all the land comprised in certificate of title, Volume 250, folio 69 (Wellington Registry).
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Manawatu Patriotic Society Act 1969. The reprint incorporates all the amendments to the Act as at 29 September 1969, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
