@@ -9,13 +9,21 @@ assent: "1964-11-13"
 
 # Export Guarantee Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/50-export-guarantee-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/50-export-guarantee-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/50-export-guarantee-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/50/en/1964-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/50-export-guarantee-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/50-export-guarantee-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/50-export-guarantee-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/50/en/2001-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2001
 
 **Assent:** 13 November 1964
 
-An Act to establish the Export Guarantee Office and to define its powers and functions
+**Commencement:** 13 November 1964
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to establish the Export Guarantee Office and to define its powers and functions
 
 <a id="DLM354000"></a>
 
@@ -29,15 +37,21 @@ This Act may be cited as the Export Guarantee Act 1964.
 
 In this Act, unless the context otherwise requires,—
 
-“Committee” means the Export Guarantee Advisory Committee constituted under this Act:
+**financial year** means any period of 12 months ending with 31 December
 
-“Financial year” means any period of twelve months ending with the thirty-first day of December:
+**General Manager** means the General Manager of the Export Guarantee Office
 
-“General Manager” means the General Manager of the Export Guarantee Office appointed under this Act:
+**Minister** means the Minister of Finance
 
-“Minister” means the Minister of the Crown for the time being charged with the administration of the State Insurance Office:
+**the Office** means the Export Guarantee Office established under this Act.
 
-“The Office” means the Export Guarantee Office established under this Act.
+<details><summary>Amendment history</summary>
+
+- Section 2 **Committee**: repealed, on 20 November 1989, by section 2(2) of the Export Guarantee Amendment Act 1989 (1989 No 115).
+- Section 2 **General Manager**: substituted, on 28 June 1990, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/37-export-guarantee-amendment-act-1990.md) of the Export Guarantee Amendment Act 1990 (1990 No 37).
+- Section 2 **Minister**: substituted, on 1 August 1990, by section 2 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+
+</details>
 
 <a id="DLM354016"></a>
 
@@ -49,7 +63,13 @@ There shall be an Office to be called the Export Guarantee Office which, under t
 
 #### 4 General Manager
 
-The administrative head of the Office shall be the General Manager who shall be the person for the time being holding office as General Manager of the State Insurance Office under the State Insurance Act 1963.
+The administrative head of the Office shall be the General Manager who shall be the person for the time being holding office as Secretary to the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: substituted, on 1 August 1990, by section 3 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+
+</details>
 
 <a id="DLM354019"></a>
 
@@ -61,43 +81,62 @@ The General Manager is hereby constituted a corporation sole under the style of 
 
 #### 6 Administration
 
-(1) The State Insurance Office shall, on behalf of the Export Guarantee Office, exercise such functions and perform such duties as may be necessary for the administration of this Act or as the Minister may direct.
+(1) The Treasury shall, on behalf of the Export Guarantee Office, exercise such functions and perform such duties as may be necessary for the administration of this Act or as the Minister may direct.
 
-(2) The General Manager may from time to time allocate to any employee of the State Insurance Office such duties and functions in connection with the administration of the Export Guarantee Office as he thinks fit and, while any such employee is acting pursuant to any such allocation, he shall be deemed for the purpose of this Act to be an employee of the Export Guarantee Office.
+(2) The General Manager may from time to time allocate to any employee of the Treasury such duties and functions in connection with the administration of the Export Guarantee Office as the General Manager thinks fit and, while any such employee is acting pursuant to any such allocation, that employee shall be deemed for the purpose of this Act to be an employee of the Export Guarantee Office.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: substituted, on 1 August 1990, by section 4 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+
+</details>
 
 <a id="DLM354022"></a>
 
 #### 7 General functions of Office
 
-(1) The general functions of the Office shall be to promote the export trade of New Zealand by—
+(1) The Office, under the control of the General Manager, is authorised for the purpose of promoting the export trade of New Zealand, to undertake the following activities:
 
-- (a) Providing to persons carrying on business in New Zealand insurance against loss arising from all or any of the following causes:
-  - (i) The non-payment, in whole or in part, for goods supplied or services provided beyond New Zealand:
-  - (ii) The frustration or other failure of any contract or other transaction in respect of the supply of goods or the provision of services beyond New Zealand:
-  - (iii) The payment of expenses necessary to complete any contract or other transaction in respect of the supply of goods or the provision of services beyond New Zealand:
-  - (iv) Any loss, due to any cause not referred to in any of the foregoing provisions of this paragraph, arising out of and in the course of the export or the development of the export of particular goods or services from New Zealand.
-- (b) Guaranteeing a banker or other lender repayment, in whole or in part, of any amount advanced by the banker or other lender to facilitate the export from New Zealand of particular goods or services pursuant to any transaction in respect of which the Office may enter into a contract of insurance under this Act:
-- (c) Providing services for the purpose of avoiding or mitigating any loss against which the Office may insure.
+- (a) providing to persons carrying on business in New Zealand insurance against the loss arising from all or any of the following causes:
+  - (i) the non-payment, in whole or in part, for goods supplied or services provided beyond New Zealand:
+  - (ii) the frustration or other failure of any contract or other transaction in respect of the supply of goods or the provision of services beyond New Zealand:
+  - (iii) the payment of expenses necessary to complete any contract or other transaction in respect of the supply of goods or the provision of services beyond New Zealand:
+  - (iv) any loss, due to any cause not referred to in any of the foregoing provisions of this paragraph, arising out of, or in the course of, the export or the development of the export of particular goods or services from New Zealand:
+- (b) guaranteeing a banker or other lender repayment, in whole or in part, of any amount advanced by the banker or other lender to facilitate the export from New Zealand of particular goods or services pursuant to any transaction in respect of which the Office may enter into a contract of insurance under this Act:
+- (c) providing services for the purposes of avoiding or mitigating any loss against which the Office may insure.
 
-(2) The Office shall have such other functions as are conferred on it under this Act or otherwise.
+(2) The Office may carry out such other activities as may be authorised by this Act or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: substituted, on 1 August 1990, by section 5 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+
+</details>
 
 <a id="DLM354024"></a>
 
 #### 8 Determination of policy of Office
 
-(1) The Minister shall from time to time determine the classes of risks that shall be the subject of contracts entered into by the Office and the nature and extent of any service to be provided by the Office under paragraph (c) of subclause (1) of section 7 of this Act:
+(1) The Minister shall from time to time determine the classes of risks that shall be the subject of contracts entered into by the Office and the nature and extent of any service to be provided by the Office under paragraph (c) of subsection (1) of [section 7](#DLM354022):
 
-Provided that, in the exercise of the powers conferred on him by this section, the Minister shall have regard to the general policy of the Government, as communicated to him by the Minister of Overseas Trade, affecting any such classes of risks or any such services.
+provided that, in the exercise of the powers conferred on him by this section, the Minister shall have regard to the general policy of the Government, as communicated to him by the Minister of Foreign Affairs and Trade, affecting any such classes of risks or any such services.
 
-(2) The General Manager shall comply with any general or special directions given in writing by the Minister for the purpose of giving effect to the provisions of subsection (1) of this section:
+(2) The General Manager shall comply with any general or special directions given in writing by the Minister for the purpose of giving effect to the provisions of subsection (1):
 
-Provided that nothing in this subsection shall—
+provided that nothing in this subsection shall—
 
-- (a) Authorise the Minister to give directions with respect to any contract made or proposed to be made with a particular person; or
-- (b) Authorise the Minister to give directions in respect of any matter not within the functions of the Office; or
-- (c) Affect the validity of any contract entered into with the General Manager.
+- (a) authorise the Minister to give directions with respect to any contract made or proposed to be made with a particular person; or
+- (b) authorise the Minister to give directions in respect of any matter not within the functions of the Office; or
+- (c) affect the validity of any contract entered into with the General Manager.
 
-(3) Without limiting the provisions of subsection (2) of this section, the Minister may from time to time give directions, in accordance with that subsection, as to the maximum percentage of loss which the Office may assume in respect of any class of contract entered into under this Act.
+(3) Without limiting the provisions of subsection (2), the Minister may from time to time give directions, in accordance with that subsection, as to the maximum percentage of loss which the Office may assume in respect of any class of contract entered into under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 1 August 1990, by section 6 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+- Section 8(1) proviso: amended, on 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+
+</details>
 
 <a id="DLM354026"></a>
 
@@ -105,7 +144,7 @@ Provided that nothing in this subsection shall—
 
 (1) The General Manager may from time to time enter into, perform, and enforce contracts which may be lawfully made for the purpose of carrying out the functions of the Office, and generally do whatever he considers necessary in connection with, or incidental to those functions.
 
-(2) The General Manager shall not enter into contracts of insurance under this section in respect of any class of risk to which paragraph (a) of subsection (1) of section 7 of this Act is not applicable.
+(2) The General Manager shall not enter into contracts of insurance under this section in respect of any class of risk to which paragraph (a) of subsection (1) of [section 7](#DLM354022) is not applicable.
 
 (3) Any contract entered into by the General Manager under this section shall be subject to such terms and conditions and shall provide for the payment of such premiums or charges as the General Manager in his discretion thinks fit.
 
@@ -113,23 +152,29 @@ Provided that nothing in this subsection shall—
 
 (5) Subject to the provisions of this Act, the General Manager shall, for the purposes of exercising his powers under this Act and carrying out the functions of the Office, have all the powers, duties, liabilities, and discretions conferred on the General Manager of the State Insurance Office by sections 9, 10, and 17 of the State Insurance Act 1963 and, for the purposes of this Act, the provisions of those sections, as far as they are applicable and with the necessary modifications, shall apply accordingly.
 
+<a id="DLM354027"></a>
+
+#### 9A Power to sell business and property
+
+Notwithstanding [section 7](#DLM354022) or any other provision of this Act, or any rule of law, the General Manager may, at the direction of the Minister, at any time or times, sell or otherwise dispose of the whole or any part of the assets and liabilities or business undertaking of the Office to such persons and on such terms and conditions as the General Manager thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 1 August 1990, by section 7 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+
+</details>
+
 <a id="DLM354029"></a>
 
 #### 10 Contracts in national interest
 
-(1) Where an application is made for a contract of insurance or other contract under this Act and the proposed contract would impose upon the Office a liability that the Office is not authorised to undertake, or would not undertake in the ordinary course of business, the General Manager may refer the application to the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Where the Minister, after consultation with the Minister of Overseas Trade, is of the opinion that it is in the national interest that the General Manager should enter into a contract to which the application relates, the Minister may authorise the General Manager to do so and, notwithstanding the provisions of any enactment or rule, the General Manager may enter into, perform, and enforce any contract authorised as aforesaid.
+- Section 10: repealed, on 1 August 1990, by section 9(1) of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
 
-(3) Any such authorisation shall be in writing and may contain such conditions and directions in respect of the proposed contract as the Minister thinks fit, including conditions or directions as to the amount of the premium or other charge to be charged or the percentage of the loss to which indemnity is to extend or any other relevant matters.
+</details>
 
-(4) Every contract under this section shall be entered into by the General Manager on behalf of the Crown and all proceedings in respect of any such contract may be instituted by or against the General Manager on behalf of the Crown.
-
-(5) For the purposes of this section the General Manager shall establish a special account in which shall be recorded all money received or required to be paid under any contract entered into under this section.
-
-(6) Any amount standing to the credit of the special account referred to in subsection (5) of this section shall from time to time be paid to the Consolidated Revenue Account, or otherwise dealt with, as directed by the Minister of Finance.
-
-(7) If at any time the amount in the special account referred to in subsection (5) of this section is insufficient to discharge the amounts payable under this section, the Minister of Finance shall, without further appropriation than this section, pay the amount of the deficiency out of the Consolidated Revenue Account.
+*\[Repealed\]*
 
 <a id="DLM354033"></a>
 
@@ -137,103 +182,126 @@ Provided that nothing in this subsection shall—
 
 (1) The General Manager may from time to time, by writing under his hand delegate to any employee of the Office all or any of his functions, powers, authorities, discretions, rights, and duties, whether under this or any other Act or otherwise howsoever, including any functions, powers, authorities, rights, and duties, delegated to him under any enactment or vested in him by virtue of any policy, instrument, or document of whatsoever nature:
 
-Provided that the General Manager shall not delegate any power delegated to him under the State Services Act 1962 without the written consent of the State Services Commission.
+provided that the General Manager shall not delegate any power delegated to him under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) without the written consent of the State Services Commissioner.
 
 (2) The provisions of subsections (2) to (6) of section 8 of the State Insurance Act 1963 shall apply to any delegation under this section and, for the purposes of this section, those subsections shall be read as if all references therein to the General Manager of the State Insurance Office were references to the General Manager of the Export Guarantee Office.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1) proviso: amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 11(1) proviso: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+
+</details>
+
+<a id="DLM354034"></a>
+
+#### 11A General Manager may appoint agent
+
+(1) The General Manager may, from time to time, appoint a person as agent for the General Manager for the purpose of exercising any of the powers of the General Manager under this Act or any other Act. Any such appointment shall be on such terms and conditions (including conditions as to the payment of fees) as shall be agreed.
+
+(2) For the purposes of subsection (1), the General Manager may pay out of the Export Guarantee Account to an agent appointed under that subsection such amounts as the General Manager considers necessary for the administration of policies of insurance, the discharge of liabilities, and the general conduct of insurance business by the agent on behalf of the General Manager.
+
+(3) Amounts paid to an agent of the General Manager under subsection (2) shall be held by the agent on behalf of the General Manager.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 August 1990, by section 8 of the Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
+
+</details>
 
 <a id="DLM354036"></a>
 
 #### 12 Advisory Committee
 
-(1) There is hereby established a Committee to be known as the Export Guarantee Advisory Committee.
+<details><summary>Amendment history</summary>
 
-(2) The Committee shall consist of—
+- Section 12: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
 
-- (a) The Secretary of Industries and Commerce:
-- (b) The General Manager:
-- (c) Not more than six other persons (in this Act referred to as appointed members) appointed in that behalf by the Minister of Overseas Trade.
+</details>
 
-(3) Except as otherwise provided by this Act, every appointed member of the Committee shall be appointed for a term not exceeding three years, but may from time to time be reappointed.
-
-(4) Notwithstanding anything to the contrary in this Act, every appointed member, unless he sooner vacates his office under section 14 of this Act, shall continue in office until his successor comes into office.
+*\[Repealed\]*
 
 <a id="DLM354039"></a>
 
 #### 13 Chairman of Committee
 
-(1) The Minister of Overseas Trade shall appoint a member of the Committee to be Chairman thereof.
+<details><summary>Amendment history</summary>
 
-(2) The Chairman shall be appointed for a term not exceeding three years but may from time to time be reappointed to that office:
+- Section 13: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
 
-Provided that the Chairman shall hold office as such only for such period as he remains a member of the Committee.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM354041"></a>
 
 #### 14 Extraordinary vacancies
 
-(1) Any appointed member may at any time be removed from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General or may at any time resign his office by written notice to the Minister of Overseas Trade.
+<details><summary>Amendment history</summary>
 
-(2) If any appointed member dies or resigns, or is removed from or vacates his office, his office shall become vacant and the vacancy shall be deemed to be an extraordinary vacancy.
+- Section 14: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
 
-(3) An extraordinary vacancy shall be filled in the manner in which the appointment to the vacant office was originally made.
+</details>
 
-(4) Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
-
-(5) The powers of the Committee shall not be affected by any vacancy in its membership.
+*\[Repealed\]*
 
 <a id="DLM354043"></a>
 
 #### 15 Deputies of members
 
-(1) If the General Manager is absent from any meeting of the Committee, he may appoint any employee of the Office to attend the meeting in his stead.
+<details><summary>Amendment history</summary>
 
-(2) If the Secretary of Industries and Commerce is absent from any meeting of the Committee, he may appoint any officer of his Department to attend the meeting in his stead.
+- Section 15: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
 
-(3) If the Minister of Overseas Trade is satisfied that any appointed member is incapacitated by illness, absence, or other sufficient cause from performing the duties of his office, that Minister may appoint a deputy to act for the member during his incapacity.
+</details>
 
-(4) Any deputy appointed or acting under this section shall, while he acts as such, be deemed to be a member of the Committee.
-
-(5) No appointment of a deputy, and no acts done by a deputy as such, and no act done by the Committee while any deputy is acting as such, shall in any proceedings be questioned on the ground that the occasion for his appointment or acting had not arisen or had ceased.
+*\[Repealed\]*
 
 <a id="DLM354046"></a>
 
 #### 16 Meetings of Committee
 
-(1) The Chairman shall preside at all meetings of the Committee at which he is present.
+<details><summary>Amendment history</summary>
 
-(2) If the Chairman is absent from any meeting, the members present shall elect one of their number to act as Chairman for that meeting.
+- Section 16: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
 
-(3) At all meetings of the Committee the quorum necessary for the transaction of business shall be not less than half the number of members in office.
+</details>
 
-(4) Every question before the Committee shall be determined by a majority of the valid votes of the members present recorded thereon.
-
-(5) The Chairman at any meeting shall have a deliberative vote, and, in the case of any equality of votes, shall also have a casting vote.
-
-(6) Subject to the provisions of this Act and of any regulations thereunder, the Committee may regulate its proceedings in such manner as it thinks fit.
+*\[Repealed\]*
 
 <a id="DLM354048"></a>
 
 #### 17 Functions of Committee
 
-The general functions of the Committee shall be to advise the Minister of Overseas Trade on matters relating to the export trade of New Zealand so far as those matters relate to the functions of the Office under this Act.
+<details><summary>Amendment history</summary>
+
+- Section 17: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM354050"></a>
 
 #### 18 Fees and travelling allowances
 
-(1) The Committee is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+<details><summary>Amendment history</summary>
 
-(2) There shall be paid to the appointed members of the Committee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- Section 18: repealed, on 20 November 1989, by section 2(3) of the Export Guarantee Amendment Act 1989 (1989 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM354052"></a>
 
 #### 19 Contracts by General Manager
 
-Subject to the provisions of section 10 of this Act, the General Manager shall be described in all deeds, policies, instruments, and other documents of any kind relating to the business of the Office by his corporate name; and where the General Manager is authorised to enter into any contract or exercise any power, that authority may be exercised as follows:
+Subject to the provisions of [section 10](#DLM354029), the General Manager shall be described in all deeds, policies, instruments, and other documents of any kind relating to the business of the Office by his corporate name; and where the General Manager is authorised to enter into any contract or exercise any power, that authority may be exercised as follows:
 
-- (a) Where the contract or the exercise of the power is required to be by deed or in writing under seal, it shall be exercised in writing under the seal of the General Manager and signed by him with his personal name with the addition of his corporate style in the presence of one or more witnesses:
-- (b) Where the contract or exercise of the power is required to be in writing but is not required to be by deed or in writing under seal, it shall be signed by the General Manager in his personal name with the addition of his corporate style:
-- (c) Any delegation under section 11 of this Act may authorise the delegation of the use of the seal of office of the General Manager in accordance with that section to any employee of the Office approved in that behalf by the Minister; but otherwise the power of delegation contained in the said section 11 shall apply with respect to the execution of documents under this section.
+- (a) where the contract or the exercise of the power is required to be by deed or in writing under seal, it shall be exercised in writing under the seal of the General Manager and signed by him with his personal name with the addition of his corporate style in the presence of 1 or more witnesses:
+- (b) where the contract or exercise of the power is required to be in writing but is not required to be by deed or in writing under seal, it shall be signed by the General Manager in his personal name with the addition of his corporate style:
+- (c) any delegation under [section 11](#DLM354033) may authorise the delegation of the use of the seal of office of the General Manager in accordance with that section to any employee of the Office approved in that behalf by the Minister; but otherwise the power of delegation contained in the said section 11 shall apply with respect to the execution of documents under this section.
 
 <a id="DLM354053"></a>
 
@@ -245,19 +313,60 @@ Neither the General Manager, nor any other officer, employee, agent, or represen
 
 #### 21 Financial provisions
 
-(1) Subject to the provisions of this Act, all money belonging to the Office shall be held in the State Insurance Account established under the State Insurance Act 1963 and the provisions of that Act, as far as they are applicable and with the necessary modifications, shall apply to the collection, disbursement, and investment of any such money and to the audit of the accounts of the Office.
+(1) Subject to this Act, all money belonging to the Office shall be held in an account to be called the Export Guarantee Account with the Reserve Bank or any registered bank.
 
-(2) Subject to such terms and conditions as the Minister of Finance may from time to time approve, the General Manager of the State Insurance Office may, without further authority than this section, from time to time advance from the State Insurance Account such amount as may be required for the conduct of the business of the Office.
+(2) If at any time the money held in the Export Guarantee Account is insufficient to discharge the liabilities of the Office, the Minister of Finance shall, on such terms and conditions as he or she thinks fit and without further appropriation than this section, pay the amount of the deficiency out of a Crown Bank Account.
 
-(3) If at any time the money held in the State Insurance Account on behalf of the Office is insufficient to discharge the liabilities of the Office, the Minister of Finance shall, on such terms and conditions as he thinks fit and without further appropriation than this section, pay the amount of the deficiency out of the Consolidated Revenue Account.
+<details><summary>Amendment history</summary>
+
+- Section 21: substituted, on 28 June 1990, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/37-export-guarantee-amendment-act-1990.md) of the Export Guarantee Amendment Act 1990 (1990 No 37).
+- Section 21(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
+
+<a id="DLM354057"></a>
+
+#### 21A Investments
+
+All money belonging to the Office may from time to time be invested—
+
+- (a) in Government securities:
+- (b) on deposit with a registered bank:
+- (c) in any manner, or in securities, that may from time to time be authorised by the Minister of Finance.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 28 June 1990, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/37-export-guarantee-amendment-act-1990.md) of the Export Guarantee Amendment Act 1990 (1990 No 37).
+
+</details>
+
+<a id="DLM354059"></a>
+
+#### 21B Auditor-General to be auditor of Export Guarantee Office
+
+The Export Guarantee Office is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM354062"></a>
 
 #### 22 Annual report and accounts
 
-(1) As soon as reasonably practicable after the end of each financial year, the General Manager shall prepare a balance sheet and such other statements of account as are necessary to show fully the position of the Office and the financial results of its operations during that year together with a report of the operations of the Office for that year.
+(1) As soon as reasonably practicable after the end of each financial year, the General Manager shall prepare a statement of financial position and such other statements of account as are necessary to show fully the position of the Office and the financial results of its operations during that year together with a report of the operations of the Office for that year.
 
-(2) A copy of the report, and of the accounts and balance sheet certified by the Audit Office, shall be laid before Parliament if then sitting, and, if not, within twenty days after the commencement of the next ensuing session.
+(2) A copy of the report, and of the accounts and statement of financial position certified by the Auditor-General, shall be laid before Parliament if then sitting, and, if not, within 20 days after the commencement of the next ensuing session.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 22(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 22(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
 
 <a id="DLM354064"></a>
 
@@ -269,7 +378,13 @@ The Office shall be exempt from the payment of income tax, including social secu
 
 #### 24 Consequential amendment
 
-Part I of the Schedule to the Parliamentary Commissioner (Ombudsman) Act 1962 is hereby amended by inserting, after the words “The Department of Statistics”, the words “The Export Guarantee Office”.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 26 June 1975, by [section 33(1)](../1975/9-ombudsmen-act-1975.md#DLM431202) of the Ombudsmen Act 1975 (1975 No 9).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM354067"></a>
 
@@ -277,4 +392,67 @@ Part I of the Schedule to the Parliamentary Commissioner (Ombudsman) Act 1962 is
 
 The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving effect to the provisions of this Act and for the due administration thereof.
 
-This Act is administered in the State Insurance Office.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Export Guarantee Act 1964. The reprint incorporates all the amendments to the Act as at 1 July 2001, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Foreign Affairs Amendment Act 1993 (1993 No 48): [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
+
+Export Guarantee Amendment Act (No 2) 1990 (1990 No 81)
+
+[Export Guarantee Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/37-export-guarantee-amendment-act-1990.md) (1990 No 37)
+
+State Sector Amendment Act (No 2) 1989 (1989 No 136): [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
+
+Export Guarantee Amendment Act 1989 (1989 No 115)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Ombudsmen Act 1975 (1975 No 9): [section 33(1)](../1975/9-ombudsmen-act-1975.md#DLM431202)
