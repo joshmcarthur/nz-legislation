@@ -1,0 +1,72 @@
+---
+title: "United Nations (Police) Act 1964"
+work: "act/public/1964/1"
+number: "1964 No 1"
+assent: "1964-06-21"
+---
+
+<a id="DLM350925"></a>
+
+# United Nations (Police) Act 1964
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/1-united-nations-police-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/1-united-nations-police-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/1/en/1964-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 21 June 1964
+
+An Act to confer jurisdiction on the Courts of New Zealand in respect of acts or omissions of members of the Police while outside New Zealand as members of a unit of the Police forming part of a United Nations force and to provide for the discipline of such members in respect of misconduct or neglect of duty \[*21 June 1964*
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+
+<a id="DLM350930"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act shall be cited as the United Nations (Police) Act 1964.
+
+(2) This Act shall be deemed to have come into force on the fourteenth day of May, nineteen hundred and sixty-four.
+
+<a id="DLM350931"></a>
+
+#### 2 Interpretation
+
+In this Act, unless the context otherwise requires, “the Police” means the Police of New Zealand.
+
+<a id="DLM350933"></a>
+
+#### 3 Application of Act
+
+(1) This Act applies to any act done or omitted outside New Zealand by any member of the Police while he is a member of a unit of the Police forming part of a United Nations force.
+
+(2) For the purposes of this section a unit of the Police shall be deemed to form part of a United Nations force from the time the unit leaves New Zealand to undertake duties with that force until the unit returns to New Zealand.
+
+<a id="DLM350934"></a>
+
+#### 4 Trial in New Zealand in respect of crimes committed outside New Zealand
+
+(1) Subject to the provisions of this Act, where any member of the Police does or omits any act to which this Act applies, and that act or omission would, if it occurred in New Zealand, be a crime under any enactment, whether passed before or after the passing of this Act, he commits a crime and is liable to be proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand; and the Courts of New Zealand shall have jurisdiction accordingly.
+
+(2) Notwithstanding anything in any other enactment, proceedings for the trial and punishment of any member of the Police shall not be instituted under this Act in any Court except with the consent of the Attorney-General and on his certificate that it is expedient that the proceedings should be instituted:
+
+Provided that a member may be arrested and detained in custody notwithstanding that the consent of the Attorney-General to the institution of a prosecution for the crime has not been obtained.
+
+<a id="DLM350935"></a>
+
+#### 5 Arrest and detention of offender
+
+(1) The provisions of the Crimes Act 1961 relating to arrest shall apply in respect of the arrest of any member of the Police for any act or omission to which this Act applies in all respects as if the act or omission had occurred in New Zealand.
+
+(2) Any member of the Police arrested under this section may be detained and held in custody until such time as he can be dealt with according to law.
+
+<a id="DLM350936"></a>
+
+#### 6 Misconduct or neglect of duty
+
+Where any member of the Police does or omits any act to which this Act applies, and that act or omission would, if it occurred in New Zealand, be misconduct or neglect of duty for the purposes of the Police Act 1958, he may be charged under that Act and proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand.
+
+<a id="DLM350937"></a>
+
+#### 7 Saving of jurisdiction
+
+Nothing in this Act shall limit or affect the provisions of any enactment or rule of law relating to the liability of persons in respect of acts done or omitted beyond New Zealand.
+
+This Act is administered in the Department of External Affairs.
