@@ -1,0 +1,91 @@
+---
+title: "Imprest Supply Act 1921"
+work: "act/public/1921/6"
+number: "1921 No 6"
+assent: "1921-10-21"
+---
+
+<a id="LMS1049549"></a>
+
+# Imprest Supply Act 1921
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1921/6-imprest-supply-act-1921.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1921/6-imprest-supply-act-1921.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1921/6-imprest-supply-act-1921.md) · [Official version](https://www.legislation.govt.nz/act/public/1921/6/en/1921-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 21 October 1921
+
+An Act to apply a Sum of Money out of the Public Account and other Accounts to the Service of the Year ending the Thirty-first Day of March, Nineteen hundred and twenty-two.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+
+<a id="LMS1049553"></a>
+
+#### 1 Short Title.
+
+This Act may be cited as the Imprest Supply Act, 1921.
+
+<a id="LMS1049554"></a>
+
+#### 2 Imprest grants.
+
+In addition to all sums otherwise granted, there may be issued and applied, by way of imprest, towards making good the supply granted to His Majesty for the service of the year ending the thirty-first day of March, nineteen hundred and twenty-two,—
+
+- (a.) Out of the respective funds and accounts (being part of the Public Account) specified in the First Schedule hereto, any sums of money not exceeding in the whole three million seven hundred and ninety-five thousand one hundred and twenty-five pounds, as set forth in that Schedule:
+- (b.) Out of the respective accounts mentioned in the Second Schedule hereto, the respective sums therein set forth, not exceeding in the whole forty thousand one hundred and thirty pounds.
+
+<a id="LMS1049555"></a>
+
+#### 3 To be charged as expressed in future Act.
+
+The aforesaid sums shall be charged in the manner hereafter to be expressed in any Act or Acts passed in this present session of Parliament for appropriating the public revenues of the Dominion for the year ending the thirty-first day of March, nineteen hundred and twenty-two.
+
+<a id="LMS1049556"></a>
+
+#### 4 Authority to transfer £7,500 to Scenery Preservation Account.
+
+The sum of seven thousand five hundred pounds shall be transferred, without further authority than this Act, from the Ordinary Revenue Account or other account into the Scenery Preservation Account, and shall be repaid to such fund or account out of the moneys to be raised by the Minister of Finance for the purposes of the Scenery Preservation Act, 1908, and shall be made a first charge thereon.
+
+**SCHEDULES**
+
+<a id="LMS1049559"></a>
+
+## FIRST SCHEDULE
+
+|  |  |
+| --- | --- |
+| The Consolidated Fund— | £ |
+| Ordinary Revenue Account | 2,500,000 |
+| State Forests Account | 9,500 |
+| State Coal-mines Account | 30,000 |
+| Scenery Preservation Account | 7,500 |
+| Nauru and Ocean Islands Account | 26,625 |
+| The Public Works Fund— |  |
+| General Purposes Account | 850,000 |
+| Electric Supply Account | 100,000 |
+| Separate Accounts— |  |
+| Land for Settlements Account | 5,000 |
+| Land for Settlements Account— |  |
+| Opening up Crown Lands for Settlement |  |
+| Account | 7,000 |
+| Native Land Settlement Account | 500 |
+| Fishing Industry Promotion Account | 1,000 |
+| War Expenses Account | 250,000 |
+| Westport Harbour Account | 8,000 |
+|  | £3,795,125 |
+
+<a id="LMS1049561"></a>
+
+## SECOND SCHEDULE
+
+|  |  |
+| --- | --- |
+|  | £ |
+| The Government Insurance Account | 10,000 |
+| The Government Accident Insurance Account | 1,000 |
+| The State Fire Insurance Account | 6,750 |
+| The Public Trustee’s Account | 19,000 |
+| The Native Trustee’s Account | 1,080 |
+| The State Advances Account— |  |
+| Advances to Settlers Branch Account | 2,000 |
+| Advances to Workers Branch Account | 200 |
+| Advances to Local Authorities Branch | 100 |
+|  | £40,130 |
