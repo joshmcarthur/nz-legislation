@@ -1,5 +1,5 @@
 ---
-title: "Native Purposes Act 1945"
+title: "Maori Purposes Act 1945"
 work: "act/public/1945/42"
 number: "1945 No 42"
 assent: "1945-12-07"
@@ -7,144 +7,249 @@ assent: "1945-12-07"
 
 <a id="DLM239702"></a>
 
-# Native Purposes Act 1945
+# Maori Purposes Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/42-native-purposes-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/42-native-purposes-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/42-native-purposes-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/42/en/1945-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/42-native-purposes-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/42-native-purposes-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/42-native-purposes-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/42/en/1971-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 1971
+
+**Former title:** Native Purposes Act 1945
 
 **Assent:** 7 December 1945
 
-An Act to amend the Laws relating to Natives and Native Land, to adjust certain Claims and Disputes in Relation to Native Land, to confer Jurisdiction upon the Native Land Court, and for other Purposes.
+**Commencement:** 7 December 1945
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Te Puni Kōkiri.
+
+<details><summary>Amendment history</summary>
+
+- Act name: replaced, on 27 November 1947, pursuant to [section 9(1)(b)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
+
+An Act to amend the laws relating to Maori and Maori land, to adjust certain claims and disputes in relation to Maori land, to confer jurisdiction upon the Maori Land Court, and for other purposes
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Title: amended, on 27 November 1947, pursuant to [section 4(2)](../1947/59-maori-purposes-act-1947.md#DLM245847) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM239707"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Native Purposes Act, 1945.
+This Act may be cited as the Maori Purposes Act 1945.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 27 November 1947, pursuant to [section 9(1)(b)](../1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM239708"></a>
 
-#### 2 Provisions of Native Land Act, 1931, to apply to this Act.
+#### 2 Provisions of Maori Land Act 1931 to apply to this Act
 
-Words and expressions used in this Act shall, unless the contrary intention appears, have the same meaning as in the Native Land Act, 1931 (hereinafter referred to as the principal Act), and the provisions of the principal Act, so far as applicable, shall extend and apply to the cases provided for by this Act in as full and ample a manner as if this Act had been incorporated with and formed part of the principal Act.
+Words and expressions used in this Act shall, unless the contrary intention appears, have the same meaning as in the Maori Land Act 1931 (hereinafter referred to as the **principal Act**), and the provisions of the principal Act, so far as applicable, shall extend and apply to the cases provided for by this Act in as full and ample a manner as if this Act had been incorporated with and formed part of the principal Act.
 
-See Reprint of Statutes, Vol. VI, p. 103
+<details><summary>Amendment history</summary>
+
+- Section 2 heading: amended, on 27 November 1947, pursuant to [section 4(1)](../1947/59-maori-purposes-act-1947.md#DLM245847) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 2: amended, on 27 November 1947, pursuant to [section 4(1)](../1947/59-maori-purposes-act-1947.md#DLM245847) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM239709"></a>
 
-## Part I Amendment of Laws
+## Part 1 Amendment of laws
 
 <a id="DLM239710"></a>
 
-#### 3 Delegation of powers by Native Trustee.
+#### 3 Delegation of powers by Maori Trustee
 
-(1) The Native Trustee may from time to time, by Warrant under his hand and seal, delegate to any Registrar of the Court (hereinafter in this section referred to as a Registrar), any of the powers, functions, and duties conferred or imposed upon the Native Trustee by any statute, deed, will, or other instrument.
+<details><summary>Amendment history</summary>
 
-(2) Any such delegation may relate to any particular matter or thing or may be expressed in general terms, and may at any time be varied or revoked by the Native Trustee.
+- Section 3: repealed, on 1 April 1954, by [section 53(1)](../1953/95-maori-trustee-act-1953.md#DLM282964) of the Māori Trustee Act 1953 (1953 No 95).
 
-(3) Notwithstanding that any powers, functions, or duties have been so delegated by the Native Trustee to a Registrar, the Registrar shall, in respect of those powers, functions, or duties, be subject to the direction, supervision, and control of the Native Trustee.
+</details>
 
-(4) A Registrar shall not be personally liable in damages for any act or thing done or omitted to be done by him in good faith and in pursuance and exercise or in the intended pursuance and exercise of any powers, functions, or duties delegated to him by the Native Trustee.
-
-(5) The fact that any Registrar purports to exercise or perform any of the powers, functions, or duties of the Native Trustee shall be conclusive evidence of his authority so to act, and no Court or person shall be concerned to inquire whether or not those powers, functions, or duties have been duly delegated to the Registrar. All acts and things done or omitted to be done by a Registrar in pursuance and exercise or in the intended pursuance and exercise of any such powers, functions, or duties shall have the same effect and consequence as if they had been done or had been omitted to be done by the Native Trustee.
-
-(6) Where any declaration, transfer, assurance, consent, or other deed or document requires to be signed by a Registrar pursuant to any powers, functions, or duties so delegated to him, the Registrar shall sign his personal name, adding the words, “acting under the authority of the Native Trustee pursuant to section three of the Native Purposes Act, 1945”; and, where the document requires to be sealed, he shall affix thereto the Native Trustee’s seal of office. Any such declaration, transfer, assurance, consent, or other deed or document so executed shall have the same force and effect as if it were executed by the Native Trustee.
-
-(7) The provisions of this section shall be deemed to be in addition to, and not in derogation of, the provisions of section nine of the Native Trustee Act, 1930.
-
-See Reprint of Statutes, Vol. VI, p. 375
+*\[Repealed\]*
 
 <a id="DLM239712"></a>
 
-#### 4 Appointment of Deputy Registrars of Native Land Court districts.
+#### 4 Appointment of Deputy Registrars of Maori Land Court districts
 
-(1) In respect of each Native Land Court district constituted under the provisions of section twelve of the principal Act, there shall be a Deputy Registrar:
+<details><summary>Amendment history</summary>
 
-Provided that where one person has been appointed Registrar of two or more districts, one person may be appointed Deputy Registrar of those districts.
+- Section 4: repealed, on 30 September 1952, by section 12 of the Maori Land Amendment Act 1952 (1952 No 9).
 
-(2) Subject to the provisions of subsection three hereof, a Deputy Registrar shall, under the direction and control of the Registrar, perform such official duties as he is required to perform by the Registrar.
+</details>
 
-(3) During any absence from duty of the Registrar, or during any vacancy in the office of Registrar, the Deputy Registrar shall have and may exercise and perform all the powers, functions, and duties of the Registrar, including his powers, functions, and duties as a member of any Board and as the administrative officer of any Board, and also any powers, functions, and duties delegated by the Native Trustee to the Registrar pursuant to the provisions of section three of this Act.
-
-(4) The fact that a Deputy Registrar exercises and performs any of the powers, functions, or duties of the Registrar shall be sufficient evidence of his authority so to do, and no person shall be concerned to inquire whether the occasion has arisen requiring or authorizing him so to do.
-
-See Reprint of Statutes, Vol. VI, p. 108
+*\[Repealed\]*
 
 <a id="DLM239714"></a>
 
-#### 5 Certificate of title may be issued for land set apart or acquired by the Crown for Native housing.
+#### 5 Certificate of title may be issued for land set apart or acquired by the Crown for Maori housing
 
-(1) Where any land has, whether before or after the commencement of this Act, been set apart under section two of the Native Housing Amendment Act, 1938, or been acquired on behalf of the Crown for any of the purposes of the Native Housing Act, 1935, the District Land Registrar shall, at the request of the Board of Native Affairs, issue in the name of His Majesty the King, a certificate of title for an estate in fee-simple in the land, with a memorial endorsed thereon that the land is subject to the Native Housing Act, 1935; and shall, at the like request, cancel the memorial as to the whole or any part of the land.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding any Act or rule of law to the contrary, the fee-simple estate in the land shall not be merged in any other interest possessed by His Majesty, but shall enure as a separate estate available for the purposes of the Native Housing Act, 1935.
+- Section 5: repealed, on 1 January 1971, by [section 11(2)](../1970/120-maori-purposes-act-1970.md#DLM396102) of the Maori Purposes Act 1970 (1970 No 120).
 
-1938, No. 17, 1935, No. 34
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM239716"></a>
 
-#### 6 Amendment of provisions of Native Housing Amendment Act, 1938, as to issue of titles.
+#### 6 Amendment of provisions of Maori Housing Amendment Act 1938 as to issue of titles
 
-(1) Section twelve of the Native Housing Amendment Act, 1938, is hereby amended as follows:—
+*Amendment(s) incorporated in the [Act(s)](../1938/17-native-housing-amendment-act-1938.md#DLM224191).*
 
-- (a) By omitting from subsection one the words “and the Governor-General may, by Warrant under his hand, authorize the issue of a certificate of title accordingly:”
-- (b) By inserting, after subsection one, the following subsection:—
+<details><summary>Amendment history</summary>
 
-  > (“(1A) Where any land is transferred by the Board to such a purchaser, the memorandum of transfer shall disclose that the land so transferred is subject to the provisions of this section, and the District Land Registrar shall enter on the certificate of title issued in the name of the transferee a memorial in accordance with subsection two of this section.”
+- Section 6 heading: amended, on 27 November 1947, pursuant to [section 2(1)](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
 
-(2) Section sixteen of the Native Housing Amendment Act, 1938, is hereby amended by omitting from subsection two the words “and the Governor-General may, by Warrant under his hand, authorize the issue of a certificate of title accordingly”.
-
-1938, No. 17
+</details>
 
 <a id="DLM239717"></a>
 
-## Part II Miscellaneous Powers
+## Part 2 Miscellaneous powers
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 25 October 1956, pursuant to [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
+
+</details>
 
 ### Waikato-Maniapoto District
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 October 1956, pursuant to [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
+
+</details>
+
 <a id="DLM239718"></a>
 
-#### 7 Extending time for application for probate of will of James McGregor.
+#### 7 Extending time for application for probate of will of James McGregor
 
-Whereas James McGregor of Opoutere near Waihi, Farmer, died on or about the twenty-fourth day of November, nineteen hundred and forty-one, leaving a will (hereinafter referred to as the said will): And whereas doubts existed as to whether the said James McGregor was a Native or a European within the meaning of the principal Act: And whereas no application was made within two years from the death of the testator, as prescribed by section one hundred and seventy-five of the principal Act, for a grant of probate of the said will, or for a grant of letters of administration with the said will annexed, or for a succession order in pursuance of the dispositions of the said will: And whereas it has been determined by the Court that the said James McGregor was in fact a Native within the meaning of the principal Act, and it is desirable to confer jurisdiction on the Court to hear any such application: Be it therefore enacted as follows:—
+<details><summary>Amendment history</summary>
 
-(1) The said James McGregor shall be deemed to have been a Native within the meaning of the principal Act.
+- Section 7: repealed, on 25 October 1956, by [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
 
-(2) Nothing contained in section one hundred and seventy-five of the principal Act shall apply to the said will, and the Court is hereby authorized and empowered to hear and determine an application for a grant of probate of the said will, or for a grant of letters of administration with the said will annexed, or for a succession order in pursuance of the dispositions of the said will, if the application is made to the Court not later than six months after the passing of this Act.
+</details>
 
-See Reprint of Statutes, Vol. VI. p. 103, Ibid., p. 170
+*\[Repealed\]*
 
 ### South Island District
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 October 1956, pursuant to [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
+
+</details>
+
 <a id="DLM239720"></a>
 
-#### 8 Authorizing limited inquiry into succession to the interests of Ngatau Reriti, deceased, in Kekerione 1N Block.
+#### 8 Authorising limited inquiry into succession to the interests of Ngatau Reriti, deceased, in Kekerione 1N Block
 
-Whereas the Court, upon inquiry into the claims and allegations made in Petition No. 186 of 1936, of Te Rau-o-te-rangi Jacobs, concerning the award by the Court of forty shares to members of the Hough family on granting succession, on the twenty-second day of September, nineteen hundred and twenty-two, to the interests of Ngatau Reriti, deceased, in the land known as Kekerione 1N Block, has recommended, in effect, that the award as aforesaid should be the subject of review: Be it therefore enacted as follows:—
+<details><summary>Amendment history</summary>
 
-(1) The Court is hereby authorized and empowered upon application being made within six months after the passing of this Act, by or on behalf of Te Rau-o-te-rangi Jacobs or any person claiming through or under her, to inquire into the justice and merit of the award of the shares aforesaid, and, if the Court thinks it right and proper so to do, to cancel, vary, or amend the award in such manner as appears just.
+- Section 8: repealed, on 25 October 1956, by [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
 
-(2) For the purpose of giving effect to its determination, the Court may amend any former order made by the Court in respect of the interests of Ngatau Reriti, deceased, in Kekerione 1N Block, and may make such other order or orders as may appear necessary or expedient.
+</details>
+
+*\[Repealed\]*
 
 ### General
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 October 1956, pursuant to [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
+
+</details>
+
 <a id="DLM239722"></a>
 
-#### 9 Chief Judge may refer petitions in Schedule to Native Land Court for report.
+#### 9 Chief Judge may refer petitions in Schedule to Maori Land Court for report
 
-(1) The Chief Judge is hereby authorized to refer to the Native Land Court, or to a Judge thereof, for inquiry and report, the claims and allegations made by the petitioners in the petitions mentioned in the Schedule hereto.
+<details><summary>Amendment history</summary>
 
-(2) The Chief Judge may, upon such inquiry and report, make to the Native Minister such recommendation in any case as appears to him just and equitable.
+- Section 9: repealed, on 25 October 1956, by [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
 
-(3) Except with the leave of the Court, it shall not be lawful for any person to alienate or otherwise deal with any land the subject of a petition mentioned in the Schedule hereto until the report and recommendation under this section have been considered by the Native Affairs Committee of the House of Representatives.
+</details>
 
-(4) The report and recommendation under this section shall be laid before Parliament on as early a date as possible, and shall stand referred to the Native Affairs Committee of the House of Representatives.
+*\[Repealed\]*
 
 <a id="DLM239724"></a>
 
 ## Schedule
 
-Petitions to be referred to the Native Land Court or a Judge thereof:—
+<details><summary>Amendment history</summary>
 
-- (1) Petition No. 38 of 1945, of Mary te One, praying for protection in respect of certain improvements on the land known as Hutt Section 19, Subsection 21G.
-- (2) Petition No. 97 of 1945, of Ngatau Pinenga and others, concerning the title to the Te Koutu B Block.
+- Schedule: repealed, on 25 October 1956, by [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765) of the Maori Purposes Act 1956 (1956 No 43).
+
+</details>
+
+*\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Maori Purposes Act 1945. The reprint incorporates all the amendments to the Act as at 1 January 1971, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Maori Purposes Act 1970 (1970 No 120): [section 11(2)](../1970/120-maori-purposes-act-1970.md#DLM396102)
+
+Maori Purposes Act 1956 (1956 No 43): [section 6(1)](../1956/43-maori-purposes-act-1956.md#DLM294765)
+
+Māori Trustee Act 1953 (1953 No 95): [section 53(1)](../1953/95-maori-trustee-act-1953.md#DLM282964)
+
+Maori Land Amendment Act 1952 (1952 No 9): section 12
+
+Maori Purposes Act 1947 (1947 No 59): [sections 2](../1947/59-maori-purposes-act-1947.md#DLM245843), [4(1), (2)](../1947/59-maori-purposes-act-1947.md#DLM245847), [9(1)(b)](../1947/59-maori-purposes-act-1947.md#DLM245856)
