@@ -9,13 +9,21 @@ assent: "1988-03-31"
 
 # Ministry of Works and Development Abolition Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/42/en/1988-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/42/en/1992-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 1992
 
 **Assent:** 31 March 1988
 
-**An Act to provide for matters consequential on the abolition of the Ministry of Works and Development**
+**Commencement:** see section 1(2)
 
-Be it enacted by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the State Services Commission.
+
+An Act to provide for matters consequential on the abolition of the Ministry of Works and Development
 
 <a id="DLM131604"></a>
 
@@ -23,7 +31,7 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Ministry of Works and Development Abolition Act 1988.
 
-(2) This Act shall come into force on the 1st day of April 1988.
+(2) This Act shall come into force on 1 April 1988.
 
 <a id="DLM131605"></a>
 
@@ -31,9 +39,9 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Responsible department of State” means any department of State which has assumed responsibility for any matter to which any provision in this Act applies:
+**responsible department of State** means any department of State which has assumed responsibility for any matter to which any provision in this Act applies
 
-“Responsible Minister of the Crown” means any Minister of the Crown who has assumed responsibility for any matter to which any provision in this Act applies or, where there is no such Minister, the Minister of State Services.
+**responsible Minister of the Crown** means any Minister of the Crown who has assumed responsibility for any matter to which any provision in this Act applies or, where there is no such Minister, the Minister of State Services.
 
 <a id="DLM131610"></a>
 
@@ -51,11 +59,11 @@ In this Act, unless the context otherwise requires,—
 
 (1) Where, before the commencement of this section, the Minister of Works and Development or any officer of the Ministry of Works and Development, in relation to the conduct of the affairs of that Ministry, has—
 
-- (a) Initiated any criminal proceedings; or
-- (b) Become a party to any proceedings whatsoever; or
-- (c) Become a party to any arbitration, whether an arbitration within the meaning of the Arbitration Act 1908 or not; or
-- (d) Made an application to any department of State, local authority, court, tribunal, or any other body pursuant to any Act; or
-- (e) Initiated any action under the authority of any statutory provision formerly administered by the Ministry of Works and Development—
+- (a) initiated any criminal proceedings; or
+- (b) become a party to any proceedings whatsoever; or
+- (c) become a party to any arbitration, whether an arbitration within the meaning of the Arbitration Act 1908 or not; or
+- (d) made an application to any department of State, local authority, court, tribunal, or any other body pursuant to any Act; or
+- (e) initiated any action under the authority of any statutory provision formerly administered by the Ministry of Works and Development—
 
 then such action, application, arbitration, or proceedings may be continued, completed, determined and enforced by or against any responsible Minister of the Crown.
 
@@ -67,19 +75,19 @@ then such action, application, arbitration, or proceedings may be continued, com
 
 Where any provision is made in any contract entered into by or on behalf of the Minister of Works and Development (whether on behalf of the Crown or otherwise) whereby the Commissioner of Works is empowered to hear and decide any matters in dispute between the parties, the following provisions shall apply:
 
-- (a) Any dispute may be heard and determined by the chief executive of the responsible department of State:
-- (b) Any reference to the chief executive of the responsible department of State shall be deemed to extend to and include any delegate of the chief executive:
-- (c) Notwithstanding any Act, rule of law, or provision in a contract to the contrary, the provisions of this section shall not invalidate or render null and void any contract to which they apply, and such contract shall enure for the benefit of and bind the parties to it:
-- (d) Where the Commissioner of Works, or any appointee of the Commissioner of Works, has commenced to hear any dispute before the commencement of this Act, the Commissioner or appointee may continue with the hearing and may issue a decision on behalf of the chief executive of the responsible department of State.
+- (a) any dispute may be heard and determined by the chief executive of the responsible department of State:
+- (b) any reference to the chief executive of the responsible department of State shall be deemed to extend to and include any delegate of the chief executive:
+- (c) notwithstanding any Act, rule of law, or provision in a contract to the contrary, the provisions of this section shall not invalidate or render null and void any contract to which they apply, and such contract shall enure for the benefit of and bind the parties to it:
+- (d) where the Commissioner of Works, or any appointee of the Commissioner of Works, has commenced to hear any dispute before the commencement of this Act, the Commissioner or appointee may continue with the hearing and may issue a decision on behalf of the chief executive of the responsible department of State.
 
 <a id="DLM131613"></a>
 
-#### 6 Savings as to continuance and transfer of consents, etc.
+#### 6 Savings as to continuance and transfer of consents, etc
 
 (1) Except where otherwise provided in this Act, any consent, privilege, grant, permit, or other right howsoever held by the Minister of Works and Development or by any officer of the Ministry of Works and Development in relation to the affairs of that Ministry may be transferred by a responsible Minister of the Crown—
 
-- (a) In accordance with its terms and conditions; or
-- (b) Otherwise to any Minister of the Crown, department of State, or to any other person upon such terms and conditions as the responsible Minister of the Crown in his or her absolute discretion may determine but subject to any statutory provisions in that regard—
+- (a) in accordance with its terms and conditions; or
+- (b) otherwise to any Minister of the Crown, department of State, or to any other person upon such terms and conditions as the responsible Minister of the Crown in his or her absolute discretion may determine but subject to any statutory provisions in that regard—
 
 and until transferred every such consent, privilege, grant, permit, or other right shall enure for the benefit of the Crown.
 
@@ -93,41 +101,115 @@ and until transferred every such consent, privilege, grant, permit, or other rig
 
 (1) Any lease, licence, statutory land charge, mortgage, debenture, instrument by way of security, deed of covenant, deed of encumbrance, easement, *profit à prendre*, or any other like interest howsoever held by the Minister of Works and Development (whether for and on behalf of the Crown or otherwise) shall forthwith upon the commencement of this Act vest in the Minister of Lands acting for and on behalf of the Crown, who may do all such things and matters in relation to the administration of such interests as may be necessary or expedient.
 
-(2) Any instrument relating to any interest referred to in subsection (1) of this section may be acted upon by any District Land Registrar, Registrar of Companies, or Registrar of the High Court in relation to any variation, discharge, or other action upon request from the Minister of Lands acting for and on behalf of the Crown.
+(2) Any instrument relating to any interest referred to in subsection (1) may be acted upon by any District Land Registrar, Registrar of Companies, or Registrar of the High Court in relation to any variation, discharge, or other action upon request from the Minister of Lands acting for and on behalf of the Crown.
 
 <a id="DLM131615"></a>
 
 #### 8 Amendments to local Acts
 
-The enactments specified in the Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in the [Schedule](#DLM131616) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM131616"></a>
 
-## Schedule Enactments Amended
+## Schedule Enactments amended
 
-Section 8
+[s 8](#DLM131615)
 
-| Enactment | Amendments |
-| --- | --- |
-| 1960, No. 15 (Local)— The Auckland Metropolitan Drainage Act 1960 | By omitting from section 99(1)(a) the words “Minister of Works or, if the work is being executed or carried on by, or under the control of, some other Minister, of that other Minister”, and substituting the words “Minister of the Crown under whose control that work is being executed or carried on”. |
-| By omitting from section 99(2) the words “of Works, or such other Minister as aforesaid,”. |  |
-| 1963, No. 18 (Local)— The Auckland Regional Authority Act 1963 | By repealing section 17b(2) (as inserted by section 2 of the Auckland Regional Authority Amendment Act 1969), and substituting the following subsection:<br>(“(2) Any such committee to which any of such functions, rights, powers, and duties are so delegated shall, for the purposes of considering or exercising any of those functions, rights, powers, and duties comprise not only the members of the Authority appointed to it by the Authority but also 5 additional members, 1 of whom shall be appointed by the Minister of Agriculture, 1 of whom shall be appointed by the Minister for the Environment, 1 of whom shall be appointed by the Minister of Lands, 1 of whom shall be appointed by the Minister of Forests, and 1 of whom shall be appointed by the Auckland Harbour Board.” |
-| By omitting from section 37(5) (as substituted by section 3(1) of the Auckland Regional Authority Amendment Act 1970) the words “Minister of Works and Development”, and substituting the words “Minister of Local Government”. |  |
-| By omitting from section 39(3) the words “Minister of Works and Development”, and substituting the words “Minister of Lands”. |  |
-| 1973, No. 9 (Local)—The Auckland Regional Authority Amendment Act 1973 | By repealing section 3(1)(a) and (b). |
-| 1951, No. 21 (Local)—The Christchurch District Drainage Act 1951 | By omitting from section 91(1)(a) the words “Minister of Works or, if the work is being executed or carried on under the control of some other Minister, of that other Minister”, and substituting the words “Minister of the Crown under whose control the work is being executed or carried on”. |
-| By omitting from section 91(2) the words “of Works, or such other Minister as aforesaid,”. |  |
-| 1967, No. 3 (Local)—The Hutt Valley Drainage Act 1967 | By omitting from section 50(1) the words “of Works; or, if the work is being executed or carried on by or under the control of some other Minister, of that other Minister”, and substituting the words “of the Crown having control of that work”. |
-| By omitting from section 50(2) the words “of Works, or other Minister as aforesaid,”. |  |
-| 1963, No. 15 (Local)—The North Shore Drainage Act 1963 | By omitting from section 78(1)(a) the words “of Works or, if the work is being executed or carried on by or under the control of some other Minister, of that other Minister”, and substituting the words “of the Crown under whose control the work is being executed or carried on”. |
-| 1920, No. 20 (Local)—The Taieri River Improvement Act 1920 | By omitting from section 3 the word “eight”, and substituting the figure “5”. |
-| By omitting from section 3 the words “, and three Commissioners shall from time to time be appointed by the Minister of Public Works”. |  |
-| By omitting from section 25 the words “Minister of Public Works”, and substituting the words “Otago Catchment Board”. |  |
-| 1972, No. 3 (Local)—The Wellington Regional Water Board Act 1972 | By omitting from section 16(2) the words “Minister of Works”, and substituting the words “Minister for the Environment.” |
-| By omitting from section 27(2) the words “Minister of Works”, and substituting the words “Minister of Local Government”. |  |
-| By omitting from section 72(1) the words “Minister of Works” wherever they occur, and substituting in each case the words “Minister of Local Government”. |  |
-| By omitting from section 77(1)(a) the words “Minister of Works; or, if the work is being used, operated, executed, or carried on by or under the control of some other Minister, of that other Minister”, and substituting the words “Minister of the Crown under whose control the work is being used, operated, executed, or carried on”. |  |
-| By omitting from section 77(2) the words “of Works or other Minister as aforesaid”. |  |
-| By omitting from section 110(2) the words “Minister of Works”, and substituting the words “Minister of Local Government”. |  |
+<a id="DLM2785201"></a>
 
-This Act is administered in the State Services Commission.
+#### Auckland Metropolitan Drainage Act 1960 (1960 No 15 (L))
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md)*.
+
+<a id="DLM3814808"></a>
+
+#### Auckland Regional Authority Act 1963 (1963 No 18 (L))
+
+<a id="DLM2785202"></a>
+
+#### Auckland Regional Authority Amendment Act 1973 (1973 No 9 (L))
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1973/9-auckland-regional-authority-amendment-act-1973.md)*.
+
+<a id="DLM2785203"></a>
+
+#### Christchurch District Drainage Act 1951 (1951 No 21 (L))
+
+*Amendment(s) incorporated in the [Act(s)](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM55503)*.
+
+<a id="DLM2785204"></a>
+
+#### Hutt Valley Drainage Act 1967 (1967 No 3 (L))
+
+*Amendment(s) incorporated in the [Act(s)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65213)*.
+
+<a id="DLM2785205"></a>
+
+#### North Shore Drainage Act 1963 (1963 No 15 (L))
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md)*.
+
+<a id="DLM2785206"></a>
+
+#### Taieri River Improvement Act 1920 (1920 No 20 (L))
+
+*Amendment(s) incorporated in the [Act(s)](../../local/1920/20-taieri-river-improvement-act-1920.md#DLM42108)*.
+
+<a id="DLM2785207"></a>
+
+#### Wellington Regional Water Board Act 1972 (1972 No 3 (L))
+
+*Amendment(s) incorporated in the [Act(s)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016)*.
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 July 1992, by [section 78](../1992/42-local-government-amendment-act-1992.md#DLM261859) of the Local Government Amendment Act 1992 (1992 No 42).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Ministry of Works and Development Abolition Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 1992, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Amendment Act 1992 (1992 No 42): [section 78](../1992/42-local-government-amendment-act-1992.md#DLM261859)
