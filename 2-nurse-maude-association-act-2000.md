@@ -9,11 +9,17 @@ assent: "2000-08-19"
 
 # Nurse Maude Association Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2000/2-nurse-maude-association-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2000/2-nurse-maude-association-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2000/2-nurse-maude-association-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/private/2000/2/en/2000-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2000/2-nurse-maude-association-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2000/2-nurse-maude-association-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2000/2-nurse-maude-association-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/private/2000/2/en/2000-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 August 2000
 
 **Assent:** 19 August 2000
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM119851"></a>
 
@@ -26,9 +32,7 @@ assent: "2000-08-19"
 - (A) the Association to be renamed as the Nurse Maude Association; and
 - (B) the structure of the Association to be modernised and reorganised:
 
-(3) The objects of this Act cannot be achieved without the authority of Parliament:
-
-The Parliament of New Zealand therefore enacts as follows:
+(3) The objects of this Act cannot be achieved without the authority of Parliament.
 
 <a id="DLM119854"></a>
 
@@ -48,7 +52,7 @@ This Act comes into force on the 28th day after the date on which it receives th
 
 In this Act, unless the context otherwise requires,—
 
-**Association** means the Nurse Maude Association constituted by section 4
+**Association** means the Nurse Maude Association constituted by [section 4](#DLM119873)
 
 **Board** means the Board of the Association
 
@@ -74,7 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 (3) The Association is the same body known as the Nurse Maude District Nursing Association existing immediately before the commencement of this Act under the Nurse Maude District Nursing Association Act 1967.
 
-1967 No 1 s 3(P)
+1967 No 1 (P) s 3
 
 <a id="DLM119874"></a>
 
@@ -94,7 +98,7 @@ The objects of the Association are charitable.
 
 (2) For the purposes of this section, **persons in need** means persons in New Zealand who need care, support, or assistance because they are sick, injured, infirm, or disabled.
 
-1967 No 1 s 7(P)
+1967 No 1 (P) s 7
 
 <a id="DLM119877"></a>
 
@@ -105,13 +109,13 @@ For the purposes of pursuing its objects, the Association has—
 - (a) full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
 - (b) for the purposes of paragraph (a), full rights, powers, and privileges.
 
-1967 No 1 s 8(P)
+1967 No 1 (P) s 8
 
 <a id="DLM119878"></a>
 
 #### 8 No payments to members
 
-Except as provided in section 9, no direct or indirect payment by way of dividend, bonus, or other payment may be made to a member of the Association from the income and property of the Association.
+Except as provided in [section 9](#DLM119879), no direct or indirect payment by way of dividend, bonus, or other payment may be made to a member of the Association from the income and property of the Association.
 
 <a id="DLM119879"></a>
 
@@ -122,8 +126,8 @@ Except as provided in section 9, no direct or indirect payment by way of dividen
 - (a) the payment of remuneration to employees of the Association or members of the Association in return for services or goods:
 - (b) the repayment of money borrowed or the payment of interest on money borrowed:
 - (c) the payment of necessary administrative expenses:
-- (d) the payment of remuneration or the provision of other benefits to a Board member for services as a Board member as set out in the Schedule:
-- (e) the payment of the expenses of a Board member as set out in the Schedule.
+- (d) the payment of remuneration or the provision of other benefits to a Board member for services as a Board member as set out in the [Schedule](#DLM119899):
+- (e) the payment of the expenses of a Board member as set out in the [Schedule](#DLM119899).
 
 (2) Payments made under subsection (1) must be reasonable, and must not exceed a fair value.
 
@@ -136,7 +140,7 @@ The membership of the Association consists of—
 - (a) ordinary members; and
 - (b) other classes of members as are from time to time authorised by the Association in general meeting.
 
-1967 No 1 s 9(P)
+1967 No 1 (P) s 9
 
 <a id="DLM119881"></a>
 
@@ -146,7 +150,7 @@ The membership of the Association consists of—
 
 (2) A person paying an annual subscription is an ordinary member of the Association from the date of payment of the subscription to the close of the annual general meeting for the financial year during which the subscription was paid.
 
-1967 No 1 s 9(P)
+1967 No 1 (P) s 9
 
 <a id="DLM119882"></a>
 
@@ -160,7 +164,7 @@ The membership of the Association consists of—
 
 (4) The register is conclusive evidence of membership.
 
-1967 No 1 s 9(2)(P)
+1967 No 1 (P) s 9(2)
 
 <a id="DLM119883"></a>
 
@@ -168,7 +172,7 @@ The membership of the Association consists of—
 
 The financial year of the Association ends on 30 June in each year or another day as may be decided from time to time by the Board.
 
-1967 No 1 s 11(P)
+1967 No 1 (P) s 11
 
 <a id="DLM119884"></a>
 
@@ -192,13 +196,13 @@ The financial year of the Association ends on 30 June in each year or another da
 - (b) signed by at least 1 ordinary member; and
 - (c) delivered to the chief executive officer at least 7 days before the date of the annual general meeting.
 
-1967 No 1 s 12(P)
+1967 No 1 (P) s 12
 
 <a id="DLM119885"></a>
 
 #### 15 Chairperson
 
-As soon as practicable after each election of Board members, the Board must appoint 1 of its members to be the Chairperson of the Board.
+As soon as practicable after each election of Board members, the Board must appoint one of its members to be the Chairperson of the Board.
 
 <a id="DLM119886"></a>
 
@@ -221,13 +225,13 @@ As soon as practicable after each election of Board members, the Board must appo
 
 The management of the affairs of the Association must be managed by or under the direction or supervision of the Board.
 
-1967 No 1 s 12(P)
+1967 No 1 (P) s 12
 
 <a id="DLM119888"></a>
 
 #### 18 Powers of Board
 
-(1) The Board has all the powers necessary for the purposes of section 17.
+(1) The Board has all the powers necessary for the purposes of [section 17](#DLM119887).
 
 (2) Without limiting subsection (1), the Board may—
 
@@ -242,7 +246,7 @@ The management of the affairs of the Association must be managed by or under the
 
 (3) The exercise of the Board’s powers is subject to the terms of any deed of trust or endowment.
 
-1967 No 1 s 8(P)
+1967 No 1 (P) s 8
 
 <a id="DLM119889"></a>
 
@@ -289,7 +293,7 @@ A contract or other enforceable obligation may be entered into by the Associatio
 
 - (a) an obligation that, if entered into by a natural person, would, by law, be required to be by deed, may be entered into on behalf of the Association, in writing, signed under the name of the Association by—
   - (i) 2 or more Board members of the Association; or
-  - (ii) 1 or more attorneys appointed by the Association in accordance with section 23:
+  - (ii) 1 or more attorneys appointed by the Association in accordance with [section 23](#DLM119893):
 - (b) an obligation that, if entered into by a natural person is, by law, required to be in writing, may be entered into on behalf of the Association, in writing, by a person acting under the Association’s express or implied authority:
 - (c) an obligation that, if entered into by a natural person, is not, by law, required to be in writing, may be entered into on behalf of the Association, in writing or orally, by a person acting under the Association’s express or implied authority.
 
@@ -301,7 +305,7 @@ A contract or other enforceable obligation may be entered into by the Associatio
 
 (2) An act of the attorney in accordance with the instrument binds the Association.
 
-(3) The provisions of Part XII of the Property Law Act 1952 apply, with the necessary modifications, in relation to a power of attorney executed by the Association to the same extent as if the Association were a natural person and as if the commencement of the liquidation of the Association were the death of a person within the meaning of that Part.
+(3) The provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the Property Law Act 1952 apply, with the necessary modifications, in relation to a power of attorney executed by the Association to the same extent as if the Association were a natural person and as if the commencement of the liquidation of the Association were the death of a person within the meaning of that Part.
 
 <a id="DLM119894"></a>
 
@@ -309,9 +313,9 @@ A contract or other enforceable obligation may be entered into by the Associatio
 
 (1) The Association must appoint an auditor to audit the financial statements of the Association as soon as practicable after the end of each financial year.
 
-(2) The auditor must be a person who could not be precluded, under section 199 of the Companies Act 1993, from being appointed as auditor if the Association were a company under that Act.
+(2) The auditor must be a person who could not be precluded, under [section 199](../../public/1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993, from being appointed as auditor if the Association were a company under that Act.
 
-1967 No 1 s 14(P)
+1967 No 1 (P) s 14
 
 <a id="DLM119895"></a>
 
@@ -319,13 +323,13 @@ A contract or other enforceable obligation may be entered into by the Associatio
 
 The costs, charges, disbursements, and expenses of preparing, promoting, and passing this Act may be paid by the Association.
 
-1967 No 1 s 17(P)
+1967 No 1 (P) s 17
 
 <a id="DLM119896"></a>
 
 #### 26 Further provisions applying to Board
 
-The provisions set out in the Schedule apply in respect of the Association and Board.
+The provisions set out in the [Schedule](#DLM119899) apply in respect of the Association and Board.
 
 <a id="DLM119897"></a>
 
@@ -333,21 +337,21 @@ The provisions set out in the Schedule apply in respect of the Association and B
 
 (1) The Association may be put into liquidation if, at a special general meeting of the Association’s members, it passes a special resolution appointing a liquidator and the resolution is confirmed at a subsequent special general meeting called for that purpose and held not sooner than the 28th day and not later than the 42nd day after the day on which the resolution to be confirmed was passed.
 
-(2) Part XVI of the Companies Act 1993 applies, with such modifications as may be necessary, to the liquidation of the Association as if the resolution has been passed under section 241(2) of that Act.
+(2) [Part 16](../../public/1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 applies, with such modifications as may be necessary, to the liquidation of the Association as if the resolution has been passed under [section 241(2)](../../public/1993/105-companies-act-1993.md#DLM321678) of that Act.
 
-(3) For the purposes of subsection (2) and without limiting that subsection, section 313(4) of the Companies Act 1993 must be read as if paragraphs (a) and (b) were omitted, and the words “to charitable purposes that come within the objects specified in section 6” were substituted.
+(3) For the purposes of subsection (2) and without limiting that subsection, [section 313(4)](../../public/1993/105-companies-act-1993.md#DLM322809) of the Companies Act 1993 must be read as if paragraphs (a) and (b) were omitted, and the words “to charitable purposes that come within the objects specified in section 6” were substituted.
 
 <a id="DLM119898"></a>
 
 #### 28 Repeals
 
-The Nurse Maude District Nursing Association Act 1967 (1967 No 1(P)) is repealed.
+The Nurse Maude District Nursing Association Act 1967 (1967 No 1 (P)) is repealed.
 
 <a id="DLM119899"></a>
 
 ## Schedule Provisions applying in respect of Association and Board
 
-s 9(1), 26
+[ss 9(1)](#DLM119879), [26](#DLM119896)
 
 ### Association
 
@@ -365,7 +369,7 @@ s 9(1), 26
 
 (5) Business transacted at an annual general meeting must be authorised by ordinary resolution unless otherwise expressly required by the Act.
 
-1967 No 1 s 10(P)
+1967 No 1 (P) s 10
 
 <a id="DLM120302"></a>
 
@@ -398,7 +402,7 @@ s 9(1), 26
 
 #### 4 Quorum and voting
 
-(1) Ata meeting of the Association the quorum necessary for the transaction of business is 10 ordinary members.
+(1) At a meeting of the Association the quorum necessary for the transaction of business is 10 ordinary members.
 
 (2) Each ordinary member has 1 vote and the Chairperson has 1 vote and a casting vote.
 
@@ -457,7 +461,7 @@ The Association’s members in general meeting may, by ordinary resolution, auth
 
 (4) Proxy votes are not permitted.
 
-1967 No 1 s 12(9)(P)
+1967 No 1 (P) s 12(9)
 
 <a id="DLM120310"></a>
 
@@ -469,7 +473,7 @@ The Board may pay out of the funds of the Association the expenses of a Board me
 - (b) meetings of a committee appointed by the Board:
 - (c) a conference, or convention, or any other activity related to the objects of the Association.
 
-1967 No 1 s 12(10)(P)
+1967 No 1 (P) s 12(10)
 
 <a id="DLM120311"></a>
 
@@ -493,7 +497,7 @@ Subject to this Act, the Board may regulate its procedure in such manner as it t
 
 (6) A committee purporting to act pursuant to a delegation is, until the contrary is proved, presumed to be acting in accordance with the terms of the delegation.
 
-1967 No 1 s 12(11)(P)
+1967 No 1 (P) s 12(11)
 
 <a id="DLM120313"></a>
 
@@ -503,16 +507,49 @@ Subject to this Act, the Board may regulate its procedure in such manner as it t
 
 (2) The minutes of the meetings, if purporting to be signed by the Chairperson of the meeting or by the Chairperson of the next meeting, are prima facie evidence in any proceedings of the facts stated.
 
-1967 No 1 s 16(P)
+1967 No 1 (P) s 16
 
-**Legislative history**
+**Notes**
 
-23 February 2000 Introduction (Bill 323–1)
+### 1 General
 
-1 March 2000 First reading and referral to Health Committee
+This is a reprint of the Nurse Maude Association Act 2000. The reprint incorporates all the amendments to the Act as at 20 August 2000, as specified in the list of amendments at the end of these notes.
 
-27 July 2000 Reported from Health Committee
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-16 August 2000 Second reading, third reading
+### 2 Status of reprints
 
-19 August 2000 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
