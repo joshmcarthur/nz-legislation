@@ -9,7 +9,7 @@ assent: "1978-10-05"
 
 # Trustee Companies Management Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/39/en/1978-10-05A/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/39-trustee-companies-management-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/39/en/1978-10-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 October 1978
 
@@ -21,7 +21,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title
 
-This Act may be cited as the Trustee Companies Management Amendment Act 1978, and shall be read together with and deemed part of the Trustee Companies Management Act 1975 (hereinafter referred to as the principal Act).
+This Act may be cited as the Trustee Companies Management Amendment Act 1978, and shall be read together with and deemed part of the [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) (hereinafter referred to as the principal Act).
 
 <a id="LMS985985"></a>
 
@@ -148,7 +148,7 @@ Provided that this subsection shall not apply in the case of an original company
 
 #### 10 Amendment to Stamp and Cheque Duties Act 1971
 
-Section 11 of the Stamp and Cheque Duties Act 1971 is hereby amended by adding to subsection (2) the following paragraph:
+[Section 11](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400067) of the Stamp and Cheque Duties Act 1971 is hereby amended by adding to subsection (2) the following paragraph:
 
 > - (“(p) Part I of the Trustee Companies Management Amendment Act 1978.”
 
@@ -160,9 +160,9 @@ Section 11 of the Stamp and Cheque Duties Act 1971 is hereby amended by adding t
 
 #### 11 Claims by beneficiaries against company
 
-Section 18 of the principal Act is hereby amended by inserting, after subsection (5), the following subsection:
+[Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) of the principal Act is hereby amended by inserting, after subsection (5), the following subsection:
 
-> (“(5a) Where the Court is satisfied that the amount that could be recovered under a judgment given against a company under this section would be more than the net worth of the company, the Court may at any time (whether at the time the judgment is given or thereafter) make an order determining that the maximum amount that can be recovered under the judgment is the amount that the Court considers is the net worth of the company as a going concern (including any unpaid capital and any other amount liable to be contributed by the shareholders to the company in the event of the winding up thereof).”
+> (“(5A) Where the Court is satisfied that the amount that could be recovered under a judgment given against a company under this section would be more than the net worth of the company, the Court may at any time (whether at the time the judgment is given or thereafter) make an order determining that the maximum amount that can be recovered under the judgment is the amount that the Court considers is the net worth of the company as a going concern (including any unpaid capital and any other amount liable to be contributed by the shareholders to the company in the event of the winding up thereof).”
 
 <a id="LMS985991"></a>
 
@@ -194,10 +194,14 @@ Provided that nothing in this section shall derogate from—
 
 #### 14 Amendment to deed relating to Nuhaka Farm Forestry Fund
 
-(1) In this section the term “the Deed” means the Deed dated the 21st day of December 1973 and executed by the Perpetual Trustees, Estate, and Agency Company of New Zealand Limited and constituting a Group Investment Fund under the Trustee Companies Act 1967 known as “Group Investment Fund No. 21 (Farm Forestry)” and otherwise known as the “Nuhaka Farm Forestry Fund”.
+(1) In this section the term “the Deed” means the Deed dated the 21st day of December 1973 and executed by the Perpetual Trustees, Estate, and Agency Company of New Zealand Limited and constituting a Group Investment Fund under the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) known as “Group Investment Fund No. 21 (Farm Forestry)” and otherwise known as the “Nuhaka Farm Forestry Fund”.
 
 (2) Notwithstanding clause 5.01 of the Deed, failure to pay the initial capital of the Group Investment Fund constituted by the Deed to the Trustee within 6 months of the date of the Deed shall not in any way affect the validity, force, or effect of the Deed or any trust created thereby and the Trustee shall not be obliged by virtue of that clause to refund any amount received by it on account of the Fund.
 
 (3) Every reference (whether in writing or not) to the amount of the initial capital of the Group Investment Fund constituted by the Deed, made before the commencement of this Act in respect of the sale or purchase or proposed sale or purchase of units in the Fund, shall be deemed to have been a reference to the amount of the initial capital that was in fact subscribed.
+
+**Legislative history**
+
+1978-10-05 Royal assent
 
 This Act is administered in the Department of Justice.
