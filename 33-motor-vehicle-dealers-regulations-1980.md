@@ -10,9 +10,9 @@ gazetted: "1980-03-05"
 
 # Motor Vehicle Dealers Regulations 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1980/33/en/1999-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1980/33/en/2003-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 1999
+**Version as at:** 15 December 2003
 
 Keith Holyoake, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Motor Vehicle Dealers Regulations 1980: revoked, on 15 December 2003, pursuant to [section 146](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188946) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+
+</details>
 
 Pursuant to section 148 of the Motor Vehicle Dealers Act 1975, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -1435,7 +1441,7 @@ Date of notification in *Gazette*: 28 November 1991.
 
 ### 1 General
 
-This is a reprint of the Motor Vehicle Dealers Regulations 1980. The reprint incorporates all the amendments to the regulations as at 13 September 1999, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Motor Vehicle Dealers Regulations 1980. The reprint incorporates all the amendments to the regulations as at 15 December 2003, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
@@ -1475,6 +1481,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Motor Vehicle Sales Act 2003 (2003 No 12): [section 146](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188946)
 
 [Motor Vehicle Dealers Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) (SR 1999/261)
 
