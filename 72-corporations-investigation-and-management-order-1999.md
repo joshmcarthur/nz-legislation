@@ -10,7 +10,7 @@ gazetted: "1999-03-25"
 
 # Corporations (Investigation and Management) Order 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/72/en/1999-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/72/en/1999-03-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 26 March 1999
 
@@ -28,7 +28,7 @@ A general outline of these changes is set out in the notes at the end of this re
 
 This order is administered by the Ministry of Economic Development.
 
-Pursuant to [section 62](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM145305) of the Corporations (Investigation and Management) Act 1989, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
+Pursuant to [section 62](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM145305) of the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -92,7 +92,7 @@ Marie Shroff,<br>Clerk of the Executive Council.
 
 *This note is not part of the order, but is intended to indicate its general effect.*
 
-This order removes certain companies in the Equiticorp group of companies from statutory management under the [Corporations (Investigations and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) on the close of 26 March 1999.
+This order removes certain companies in the Equiticorp group of companies from statutory management under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) on the close of 26 March 1999.
 
 The companies that this order applies to were made subject to receivership under the Companies Special Investigations Act 1958 by the [Companies Special Investigations Order 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/1-companies-special-investigations-order-1989.md), the [Companies Special Investigations Order (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/8-companies-special-investigations-order-no-2-1989.md), and the [Companies Special Investigations Order (No 4) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/65-companies-special-investigations-order-no-4-1989.md). All of the companies were made subject to statutory management under the [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) by the [Corporations (Investigation and Management) Order 1989](../1989/72-corporations-investigation-and-management-order-1989.md#DLM129877).
 
