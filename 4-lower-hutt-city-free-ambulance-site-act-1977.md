@@ -9,15 +9,25 @@ assent: "1977-06-21"
 
 # Lower Hutt City (Free Ambulance Site) Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/local/1977/4/en/1977-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/local/1977/4/en/1977-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 June 1977
 
 **Assent:** 21 June 1977
 
+**Commencement:** 21 June 1977
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
 An Act to validate a deed relating to a free ambulance station at Lower Hutt, to authorise the transfer of a portion of the land on which the said free ambulance station is presently situated to the Red Cross Society, to enable the erection of new premises thereon, to authorise the transfer of another portion of the said land to the Lower Hutt City Corporation for the purpose of street, and to repeal the Free Ambulance (Lower Hutt Site) Act 1954
 
-WHEREAS the New Zealand Free Ambulance Transport Service (Wellington District) (Incorporated), a society duly incorporated under the Incorporated Societies Act 1908 (hereinafter called the Ambulance Society) is established for rendering first aid to, and for the transport of, sick and injured persons and for establishing an organisation with certain powers and duties necessary therefor and incidental thereto: And whereas the Ambulance Society operates in the City of Wellington and in districts adjacent thereto or nearby including the cities of Lower Hutt and Upper Hutt and the boroughs of Petone and Eastbourne, and the county of Hutt: And whereas by the Free Ambulance (Lower Hutt Site) Act 1944 the transfer to the Ambulance Society of a certain piece of land situated in Laings Road in the City of Lower Hutt together with the buildings erected thereon was validated: And whereas by the Free Ambulance (Lower Hutt Site) Act 1954 the Act of 1944 was repealed to enable such local authorities to arrange the erection of a free ambulance station elsewhere in Lower Hutt: And whereas the land described in the First and Second Schedules to the deed set out in the Schedule hereto (hereinafter called the said land) is in excess of the envisaged requirements of the Ambulance Society: And whereas the New Zealand Red Cross Society (Incorporated) (hereinafter called the Red Cross Society) had applied to the Ambulance Society for a transfer of such surplus land being that land described in the said First Schedule as a replacement site for its operations: And whereas the Ambulance Society and those local authorities affected have agreed to transfer to the Red Cross Society the said land without consideration: And whereas the Lower Hutt City Council has applied to the Ambulance Society to have transferred to it for the purposes of street a portion of the Ambulance Society’s land also surplus to its envisaged requirements: And whereas the deed set out in the Schedule hereto has accordingly been executed by the parties thereto: And whereas it is expedient to validate the said deed:
+<a id="DLM72886"></a>
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+## Preamble
+
+Whereas the New Zealand Free Ambulance Transport Service (Wellington District) (Incorporated), a society duly incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) (hereinafter called the Ambulance Society) is established for rendering first aid to, and for the transport of, sick and injured persons and for establishing an organisation with certain powers and duties necessary therefor and incidental thereto: And whereas the Ambulance Society operates in the City of Wellington and in districts adjacent thereto or nearby including the cities of Lower Hutt and Upper Hutt and the boroughs of Petone and Eastbourne, and the county of Hutt: And whereas by the Free Ambulance (Lower Hutt Site) Act 1944 the transfer to the Ambulance Society of a certain piece of land situated in Laings Road in the City of Lower Hutt together with the buildings erected thereon was validated: And whereas by the Free Ambulance (Lower Hutt Site) Act 1954 the Act of 1944 was repealed to enable such local authorities to arrange the erection of a free ambulance station elsewhere in Lower Hutt: And whereas the land described in the First and Second Schedules to the deed set out in the [Schedule](#DLM72893) hereto (hereinafter called the said land) is in excess of the envisaged requirements of the Ambulance Society: And whereas the New Zealand Red Cross Society (Incorporated) (hereinafter called the Red Cross Society) had applied to the Ambulance Society for a transfer of such surplus land being that land described in the said First Schedule as a replacement site for its operations: And whereas the Ambulance Society and those local authorities affected have agreed to transfer to the Red Cross Society the said land without consideration: And whereas the Lower Hutt City Council has applied to the Ambulance Society to have transferred to it for the purposes of street a portion of the Ambulance Society's land also surplus to its envisaged requirements: And whereas the deed set out in the [Schedule](#DLM72893) has accordingly been executed by the parties thereto: And whereas it is expedient to validate the said deed.
 
 <a id="DLM72889"></a>
 
@@ -29,7 +39,7 @@ This Act may be cited as the Lower Hutt City (Free Ambulance Site) Act 1977.
 
 #### 2 Validation of deed
 
-The deed set out in the Schedule hereto is hereby validated and declared to have been executed lawfully by the parties thereto.
+The deed set out in the [Schedule](#DLM72893) is hereby validated and declared to have been executed lawfully by the parties thereto.
 
 <a id="DLM72891"></a>
 
@@ -37,8 +47,8 @@ The deed set out in the Schedule hereto is hereby validated and declared to have
 
 So long as—
 
-- (a) The land described in the Second and Third Schedules to the said deed and any buildings thereon are used for the purposes of the Ambulance Society; and
-- (b) The land described in the First Schedule to the said deed and any buildings thereon are used by the Red Cross Society for the purposes of its constitution and no other purpose—
+- (a) the land described in the Second and Third Schedules to the said deed and any buildings thereon are used for the purposes of the Ambulance Society; and
+- (b) the land described in the First Schedule to the said deed and any buildings thereon are used by the Red Cross Society for the purposes of its constitution and no other purpose—
 
 the said land and buildings shall be deemed not to be rateable property for the purposes of the Rating Act 1967, and in respect thereof the Ambulance Society and the Red Cross Society, respectively, shall be exempt from the liability to pay rates.
 
@@ -48,7 +58,7 @@ the said land and buildings shall be deemed not to be rateable property for the 
 
 The Free Ambulance (Lower Hutt Site) Act 1954 is hereby consequentially repealed.
 
-<a id="LMS1155924"></a>
+<a id="DLM72893"></a>
 
 ## Schedule
 
@@ -68,78 +78,123 @@ WHEREAS by a certain Deed bearing date the 5th day of July 1954 made between the
   - (a) For the validation of the terms of this Deed; and
   - (b) For the consequential amendments to the Free Ambulance (Lower Hutt Site) Act 1954.
 
-<a id="LMS1155925"></a>
+<a id="DLM73212"></a>
 
-## FIRST SCHEDULE
+## First Schedule
 
-All that piece of land situate in the City of Lower Hutt containing twenty-one perches (21.0p) be the same a little more or less, part of Sections 21 and 25 of the Hutt District being also Lot 14 on Deposited Plan No. 9398 and being part of the land contained in certificate of title, Volume 654, folio 15 (Wellington Registry).
+ALL that piece of land situate in the City of Lower Hutt containing twenty-one perches (21.0p) be the same a little more or less, part of Sections 21 and 25 of the Hutt District being also Lot 14 on Deposited Plan No. 9398 and being part of the land contained in certificate of title, Volume 654, folio 15 (Wellington Registry).
 
-<a id="LMS1155926"></a>
+<a id="DLM73213"></a>
 
-## SECOND SCHEDULE
+## Second Schedule
 
-All that parcel of land situate in the City of Lower Hutt containing One hundred and seventy-seven square metres (177m2) be the same a little more or less, being part Sections 21 and 25 of the Hutt District being also part Lots 1, 2, and 3 on Deposited Plan No. 9398 being Lot 1 on a plan of subdivision prepared by Messrs Cuttriss, McKenzie, and Martin and being another part of the land contained in certificate of title, Volume 654, folio 15 (Wellington Registry).
+ALL that parcel of land situate in the City of Lower Hutt containing One hundred and seventy-seven square metres (177m<sup>2</sup>) be the same a little more or less, being part Sections 21 and 25 of the Hutt District being also part Lots 1, 2, and 3 on Deposited Plan No. 9398 being Lot 1 on a plan of subdivision prepared by Messrs Cuttriss, McKenzie, and Martin and being another part of the land contained in certificate of title, Volume 654, folio 15 (Wellington Registry).
 
-<a id="LMS1155928"></a>
+<a id="DLM73214"></a>
 
-## THIRD SCHEDULE
+## Third Schedule
 
-All that parcel of land situate in the City of Lower Hutt containing One rood eighteen decimal three nine perches (1r 18.39p) be the same a little more or less, being part Sections 21 and 25 of the Hutt District being also Lots 4, 5, and 6 and part Lots 1, 2, and 3 on Deposited Plan No. 9398 and being the remaining part of the land contained in certificate of title, Volume 654, folio 15 (Wellington Registry).
+ALL that parcel of land situate in the City of Lower Hutt containing One rood eighteen decimal three nine perches (1r 18.39p) be the same a little more or less, being part Sections 21 and 25 of the Hutt District being also Lots 4, 5, and 6 and part Lots 1, 2, and 3 on Deposited Plan No. 9398 and being the remaining part of the land contained in certificate of title, Volume 654, folio 15 (Wellington Registry).
 
-IN WITNESS WHEREOF these presents have been executed the day and year first hereinbefore written.
+In witness whereof these presents have been executed the day and year first hereinbefore written.
 
 THE COMMON SEAL of THE WELLINGTON FREE AMBULANCE SERVICE INCORPORATED was hereunto affixed in the presence of:
 
-C. C. Middlebrook, President.
+\[Seal\]
 
-\[L.S.\]
+C C Middlebrook, President
 
-M. J. Brown, Board member.
+M J Brown, Board member
 
-G. W. Stanley, Supt. Sec.
+G W Stanley, Supt Sec
 
 THE COMMON SEAL of the MAYOR COUNCILLORS AND CITIZENS OF THE CITY OF LOWER HUTT was hereunto affixed pursuant to a resolution of the Council in the presence of:
 
-J. Kennedy-Good, Mayor.
+\[Seal\]
 
-\[L.S.\]
+J Kennedy-Good, Mayor
 
-E. C. Perry, Town Clerk.
+E C Perry, Town Clerk
 
 THE COMMON SEAL of the MAYOR COUNCILLORS AND BURGESSES OF THE BOROUGH OF PETONE was hereunto affixed pursuant to a resolution of the Council in the presence of:
 
-H. Lang, Town Clerk.
+\[Seal\]
 
-\[L.S.\]
+H Lang, Town Clerk
 
 THE COMMON SEAL of the MAYOR COUNCILLORS AND CITIZENS OF THE CITY OF UPPER HUTT was hereunto affixed pursuant to a resolution of the Council in the presence of:
 
-D. T. Nicholson, Mayor.
+\[Seal\]
 
-\[L.S.\]
+D T Nicholson, Mayor
 
-E. K. Putter, Deputy Town Clerk.
+E K Putter, Deputy Town Clerk
 
 THE COMMON SEAL of the MAYOR COUNCILLORS AND BURGESSES OF THE BOROUGH OF EASTBOURNE was hereunto affixed pursuant to a resolution of the Council in the presence of:
 
-C. L. Bishop, Mayor.
+\[Seal\]
 
-\[L.S.\]
+C L Bishop, Mayor
 
-M. A. Ballinger, Town Clerk.
+M A Ballinger, Town Clerk
 
 THE COMMON SEAL of the CHAIRMAN COUNCILLORS AND INHABITANTS OF THE COUNTY OF HUTT was hereunto affixed pursuant to a resolution of the Council in the presence of:
 
-L. G. Williams, County Chairman.
+\[Seal\]
 
-\[L.S.\]
+L G Williams, County Chairman
 
-B. J. Pohlen, County Clerk.
+B J Pohlen, County Clerk
 
 THE COMMON SEAL of the NEW ZEALAND RED CROSS SOCIETY (INCORPORATED) was hereunto affixed in the presence of:
 
-G. H. Yates, National Chairman.
+\[Seal\]
 
-\[L.S.\]
+G H Yates, National Chairman
 
-G. H. Bridge, Hon. National Treasurer.
+G H Bridge, Hon National Treasurer
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Lower Hutt City (Free Ambulance Site) Act 1977. The reprint incorporates all the amendments to the Act as at 22 June 1977, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
