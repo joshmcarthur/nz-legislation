@@ -9,13 +9,21 @@ assent: "1988-07-29"
 
 # Clerk of the House of Representatives Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/126/en/1988-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/126/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 January 2005
 
 **Assent:** 29 July 1988
 
-An Act to provide for the appointment of the Clerk of the House of Representatives and of other officers of the House of Representatives, and to establish, by Act of Parliament, the Office of the Clerk of the House of Representatives
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Office of the Clerk of the House of Representatives.
+
+An Act to provide for the appointment of the Clerk of the House of Representatives and of other officers of the House of Representatives, and to establish, by Act of Parliament, the Office of the Clerk of the House of Representatives
 
 <a id="DLM135658"></a>
 
@@ -23,7 +31,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Clerk of the House of Representatives Act 1988.
 
-(2) This Act shall come into force on the 1st day of August 1988.
+(2) This Act shall come into force on 1 August 1988.
 
 ### Clerk of the House of Representatives
 
@@ -39,12 +47,19 @@ There shall from time to time be appointed, as an officer of the House of Repres
 
 The functions of the Clerk of the House of Representatives shall be—
 
-- (a) To note all proceedings of the House of Representatives and of any committee of the House:
-- (b) To carry out such duties and exercise such powers as may be conferred on the Clerk of the House of Representatives by law or by the Standing Orders and practice of the House of Representatives:
-- (c) To act as the principal officer of the Office of the Clerk of the House of Representatives and, in that capacity, to manage that office efficiently, effectively, and economically:
-- (d) To ensure that the members of the staff of the Office of the Clerk of the House of Representatives carry out their duties (including duties imposed on them by law or by the Standing Orders or practice of the House of Representatives) and maintain—
-  - (i) Proper standards of integrity and conduct; and
-  - (ii) Concern for the public interest.
+- (a) to note all proceedings of the House of Representatives and of any committee of the House:
+- (b) to carry out such duties and exercise such powers as may be conferred on the Clerk of the House of Representatives by law or by the Standing Orders and practice of the House of Representatives:
+- (c) to act as the principal officer of the Office of the Clerk of the House of Representatives and, in that capacity, to manage that office efficiently, effectively, and economically:
+- (d) to ensure that the members of the staff of the Office of the Clerk of the House of Representatives carry out their duties (including duties imposed on them by law or by the Standing Orders or practice of the House of Representatives) and maintain—
+  - (i) proper standards of integrity and conduct; and
+  - (ii) concern for the public interest:
+- (e) to be responsible, under the direction of the Speaker of the House of Representatives, for the official report of the proceedings of the House of Representatives and its committees.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(e): added, on 1 February 1992, by section 10 of the Parliamentary Service Amendment Act 1991 (1991 No 146).
+
+</details>
 
 ### Deputy Clerk of the House of Representatives
 
@@ -72,14 +87,20 @@ There shall from time to time be appointed, as an officer of the House of Repres
 
 (1) In the event of both the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives being unable for any reason (including a vacancy in either office or vacancies in both offices) to carry out their duties, the Speaker of the House of Representatives may appoint any other person to act as the Clerk of the House of Representatives for the time being; and any person so appointed shall, so long as his or her appointment continues, have all the powers and functions of the Clerk of the House of Representatives.
 
-(2) Notwithstanding subsection (1) of this section, if the absence from duty or other disability of both the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives extends over a period of more than 3 months, no person shall, after the expiry of that period, be appointed to act or continue to act as the Clerk of the House of Representatives except with the approval of the Governor-General.
+(2) Notwithstanding subsection (1), if the absence from duty or other inability to perform the functions of the office of both the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives extends over a period of more than 3 months, no person shall, after the expiry of that period, be appointed to act or continue to act as the Clerk of the House of Representatives except with the approval of the Governor-General.
 
-(3) Notwithstanding subsections (1) and (2) of this section, where—
+(3) Notwithstanding subsections (1) and (2), where—
 
-- (a) Both the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives are unable for any reason (including a vacancy in either office or vacancies in both offices) to carry out their duties; and
-- (b) There is no Speaker of the House of Representatives or the Speaker of the House of Representatives is absent from New Zealand or is for any reason unable to carry out the duties of the office of Speaker of the House of Representatives,—
+- (a) both the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives are unable for any reason (including a vacancy in either office or vacancies in both offices) to carry out their duties; and
+- (b) there is no Speaker of the House of Representatives or the Speaker of the House of Representatives is absent from New Zealand or is for any reason unable to carry out the duties of the office of Speaker of the House of Representatives,—
 
 the Governor-General may appoint a person to act as the Clerk of the House of Representatives while both the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives are unable to carry out their duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 ### Provisions relating to Clerk and Deputy Clerk of the House of Representatives
 
@@ -89,34 +110,40 @@ the Governor-General may appoint a person to act as the Clerk of the House of Re
 
 The Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives shall each be appointed by the Governor-General on the recommendation of the Speaker of the House of Representatives after consultation by the Speaker with—
 
-- (a) The Prime Minister; and
-- (b) The Leader of the Opposition; and
-- (c) Such other members of the House of Representatives as the Speaker considers desirable.
+- (a) the Prime Minister; and
+- (b) the Leader of the Opposition; and
+- (c) such other members of the House of Representatives as the Speaker considers desirable.
 
 <a id="DLM135671"></a>
 
 #### 8 Remuneration and conditions of employment
 
-(1) The remuneration of the Clerk of the House of Representatives and the remuneration of the Deputy Clerk of the House of Representatives shall be determined from time to time by the Higher Salaries Commission pursuant to the Higher Salaries Commission Act 1977.
+(1) The remuneration of the Clerk of the House of Representatives and the remuneration of the Deputy Clerk of the House of Representatives shall be determined from time to time by the Remuneration Authority under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
 (2) Except as otherwise provided in this Act, the terms and conditions of employment of the Clerk of the House of Representatives and the terms and conditions of employment of the Deputy Clerk of the House of Representatives shall be determined from time to time by the Speaker of the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+
+</details>
 
 <a id="DLM135673"></a>
 
 #### 9 Prohibition on holding other office
 
-A person who holds the office of Clerk of the House of Representatives or the office of Deputy Clerk of the House of Representatives shall not be capable of being a member of Parliament, and shall not, without the approval of the Speaker of the House of Representatives in each particular case, hold any office of trust or profit, other than that person’s office as Clerk of the House of Representatives or Deputy Clerk of the House of Representatives, or engage in any occupation for reward outside the office of Clerk of the House of Representatives or Deputy Clerk of the House of Representatives.
+A person who holds the office of Clerk of the House of Representatives or the office of Deputy Clerk of the House of Representatives shall not be capable of being a member of Parliament, and shall not, without the approval of the Speaker of the House of Representatives in each particular case, hold any office of trust or profit, other than that person's office as Clerk of the House of Representatives or Deputy Clerk of the House of Representatives, or engage in any occupation for reward outside the office of Clerk of the House of Representatives or Deputy Clerk of the House of Representatives.
 
 <a id="DLM135674"></a>
 
 #### 10 Term of office
 
-(1) Subject to section 11(1) of this Act, the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives shall each be appointed for a term of 7 years; but shall be eligible for reappointment from time to time.
+(1) Subject to [section 11(1)](#DLM135675), the Clerk of the House of Representatives and the Deputy Clerk of the House of Representatives shall each be appointed for a term of 7 years; but shall be eligible for reappointment from time to time.
 
-(2) Where the term for which any person has been appointed as Clerk of the House of Representatives or Deputy Clerk of the House of Representatives expires, that person, unless sooner vacating or removed from office under section 11 of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+(2) Where the term for which any person has been appointed as Clerk of the House of Representatives or Deputy Clerk of the House of Representatives expires, that person, unless sooner vacating or removed from office under [section 11](#DLM135675), shall continue to hold office, by virtue of the appointment for the term that has expired, until—
 
-- (a) That person is reappointed; or
-- (b) A successor to that person is appointed.
+- (a) that person is reappointed; or
+- (b) a successor to that person is appointed.
 
 <a id="DLM135675"></a>
 
@@ -124,9 +151,16 @@ A person who holds the office of Clerk of the House of Representatives or the of
 
 (1) Any person who holds the office of Clerk of the House of Representatives or the office of Deputy Clerk of the House of Representatives may at any time resign the office by writing addressed to the Speaker of the House of Representatives, or to the Governor-General if there is no Speaker or the Speaker is absent from New Zealand or is for any reason unable to carry out the duties of the office of Speaker, and shall so resign the office on attaining the age of 68 years.
 
-(2) The Clerk of the House of Representative or the Deputy Clerk of the House of Representatives may at any time be removed or suspended from office by the Governor-General, upon an address from the House of Representatives, fordisability, bankruptcy, neglect of duty, or misconduct.
+(2) The Clerk of the House of Representatives or the Deputy Clerk of the House of Representatives may at any time be removed or suspended from office by the Governor-General, upon an address from the House of Representatives, for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct.
 
-(3) At any time when Parliament is not in session, the Clerk of the House of Representatives or the Deputy Clerk of the House of Representatives may be suspended from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General; but any such suspension shall not continue in force beyond 2 months after the beginning of the next ensuing session of Parliament.
+(3) At any time when Parliament is not in session, the Clerk of the House of Representatives or the Deputy Clerk of the House of Representatives may be suspended from office by the Governor-General for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General; but any such suspension shall not continue in force beyond 2 months after the beginning of the next ensuing session of Parliament.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 11(3): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
 
 <a id="DLM135677"></a>
 
@@ -146,7 +180,7 @@ A person who holds the office of Clerk of the House of Representatives or the of
 
 #### 13 Revocation of delegations
 
-(1) Every delegation under section 12 of this Act shall be revocable in writing at will.
+(1) Every delegation under [section 12](#DLM135677) shall be revocable in writing at will.
 
 (2) Any such delegation, until it is revoked, shall continue in force according to its tenor, notwithstanding that the Clerk of the House of Representatives by whom it was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of that Clerk of the House of Representatives.
 
@@ -174,11 +208,22 @@ The Clerk of the House of Representatives shall be responsible to the Speaker of
 
 #### 17 Functions of State Services Commission in relation to Office
 
-(1) The State Services Commission may from time to time, at the request of the Speaker of the House of Representatives, exercise in respect of the Office of the Clerk of the House of Representatives any of the functions conferred on the State Services Commission by section 6 of the State Sector Act 1988.
+(1) The State Services Commission may from time to time, at the request of the Speaker of the House of Representatives, exercise in respect of the Office of the Clerk of the House of Representatives any of the functions conferred on the State Services Commission by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-(2) For the purposes of this section, section 6 of the State Sector Act 1988 shall apply with all necessary modifications and as if the Office of the Clerk of the House of Representatives were a Department within the meaning of that Act and as if the Clerk of the House of Representatives were the chief executive of that Department.
+(2) For the purposes of this section, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 shall apply with all necessary modifications and as if the Office of the Clerk of the House of Representatives were a department within the meaning of that Act and as if the Clerk of the House of Representatives were the chief executive of that department.
 
-### Other Officers of the House of Representatives
+(3) The Clerk of the House of Representatives must consult the State Services Commissioner before issuing any code of conduct in the exercise of his or her functions under [section 3(d)](#DLM135661).
+
+(4) The State Services Commissioner may advise the Speaker of the House of Representatives on any matter concerning ethics, values, and standards in relation to the Office of the Clerk.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 17(4): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+
+</details>
+
+### Other officers of the House of Representatives
 
 <a id="DLM135686"></a>
 
@@ -190,7 +235,7 @@ The Clerk of the House of Representatives may from time to time appoint, as offi
 
 #### 19 Appointments on merit
 
-The Clerk of the House of Representatives, in making an appointment under section 18 of this Act, shall give preference to the person who is best suited to the position.
+The Clerk of the House of Representatives, in making an appointment under [section 18](#DLM135686), shall give preference to the person who is best suited to the position.
 
 <a id="DLM135688"></a>
 
@@ -208,7 +253,7 @@ The Clerk of the House of Representatives shall notify the members of the staff 
 
 #### 22 Review of appointments
 
-(1) The Clerk of the House of Representatives shall establish, after consultation with the State Services Commission, a procedure for reviewing appointments made under section 18 of this Act that are the subject of any complaint by a member of the staff of the Office of the Clerk of the House of Representatives.
+(1) The Clerk of the House of Representatives shall establish, after consultation with the State Services Commission, a procedure for reviewing appointments made under [section 18](#DLM135686) that are the subject of any complaint by a member of the staff of the Office of the Clerk of the House of Representatives.
 
 (2) The procedure shall be approved by the Speaker of the House of Representatives before being established.
 
@@ -218,54 +263,89 @@ The Clerk of the House of Representatives shall notify the members of the staff 
 
 #### 23 Removal from office
 
-The Clerk of the House of Representatives may, subject to any conditions of employment included in any award or agreement, remove any employee appointed under section 18 of this Act from that employee’s office or employment.
+The Clerk of the House of Representatives may, subject to any conditions of employment included in any award or agreement, remove any employee appointed under [section 18](#DLM135686) from that employee's office or employment.
 
 <a id="DLM135692"></a>
 
 #### 24 Employment principles
 
-The Clerk of the House of Representatives shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if he or she were the chief executive of a Department, the provisions of sections 56 and 58 of the State Sector Act 1988.
+The Clerk of the House of Representatives shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if he or she were the chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-### Labour Relations
+### Employment relations
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
 
 <a id="DLM135696"></a>
 
-#### 25 Application of Labour Relations Act 1987
+#### 25 Application of Employment Relations Act 2000
 
-Except as otherwise provided in section 26 of this Act and in the Schedule to this Act, the Labour Relations Act 1987 shall apply in relation to employees appointed under section 18 of this Act.
+Except as otherwise provided in [section 26](#DLM135699), the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) applies in relation to employees appointed under [section 18](#DLM135686).
+
+<details><summary>Amendment history</summary>
+
+- Section 25: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
 
 <a id="DLM135699"></a>
 
-#### 26 Negotiations of conditions of employment
+#### 26 Negotiation of conditions of employment
 
-(1) The Clerk of the House of Representatives shall negotiate under Part VII of the Labour Relations Act 1987 the conditions of employment for all employees appointed under section 18 of this Act.
+(1) The Clerk of the House of Representatives must negotiate under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) every collective agreement applicable to employees appointed under [section 18](#DLM135686).
 
-(2) The negotiations shall be conducted by the Clerk of the House of Representatives in consultation with the State Services Commission.
+(2) The Clerk of the House of Representatives must conduct the negotiations—
 
-### State Sector
+- (a) with a union of which employees are members; and
+- (b) in consultation with the State Services Commissioner.
+
+(3) In this section, **union** has the meaning given to that term by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+### State sector
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 15 May 1991, pursuant to section 150(1) of the Employment Contracts Act 1991 (1991 No 22).
+
+</details>
 
 <a id="DLM136104"></a>
 
 #### 27 Application of provisions of State Sector Act 1988
 
-The provisions of the State Sector Act 1988 specified in the Schedule to this Act shall have effect, subject to the provisions of that Schedule, in relation to employees appointed under section 18 of this Act.
+<details><summary>Amendment history</summary>
 
-### Government Service
+- Section 27: repealed, on 15 May 1991, by section 150(1) of the Employment Contracts Act 1991 (1991 No 22).
+
+</details>
+
+*\[Repealed\]*
+
+### Government service
 
 <a id="DLM136107"></a>
 
 #### 28 Government service
 
-(1) For the purposes of the Government Superannuation Fund Act 1956, service as an officer of the House of Representatives appointed under this Act shall be deemed to be Government service.
+(1) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), service as an officer of the House of Representatives appointed under this Act shall be deemed to be Government service.
 
-(2) Where any person who is appointed under this Act as an officer of the House of Representatives is, at the date of that person’s appointment, an officer of the State services, the period of that person’s service as an officer of the House of Representatives appointed under this Act shall be deemed to be continuous service in that branch of the State services in which that person was employed at that date for the purposes of—
+(2) Where any person who is appointed under this Act as an officer of the House of Representatives is, at the date of that person's appointment, an officer of the State services, the period of that person's service as an officer of the House of Representatives appointed under this Act shall be deemed to be continuous service in that branch of the State services in which that person was employed at that date for the purposes of—
 
-- (a) The Government Superannuation Fund Act 1956:
-- (b) Entitlement to leave of absence.
+- (a) the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000):
+- (b) entitlement to leave of absence.
 
-(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 by reason of that person’s appointment under this Act as an officer of the House of Representatives.
+(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by reason of that person's appointment under this Act as an officer of the House of Representatives.
 
-### Financial Provisions
+### Financial provisions
 
 <a id="DLM136109"></a>
 
@@ -277,108 +357,151 @@ All salaries and allowances and other expenditure payable or incurred under or i
 
 #### 30 Audit
 
-(1) The Audit Office shall be the auditor of all money and stores of the Clerk of the House of Representatives and of all books and accounts and transactions relating thereto.
+The Office of the Clerk of the House of Representatives is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
-(2) The provisions of the Public Finance Act 1977 shall apply to the money and stores of the Clerk of the House of Representatives as if they were public money and public stores within the meaning of that Act.
+<details><summary>Amendment history</summary>
 
-### Official Information
+- Section 30: substituted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
+
+### Official information
 
 <a id="DLM136113"></a>
 
 #### 31 Right of access to personal information
 
-(1) Part IV of the Official Information Act 1982 shall apply in relation to the Office of the Clerk of the House of Representatives as if that Office were an organisation within the meaning of that Act.
+(1) [Part 4](../1982/156-official-information-act-1982.md#DLM65636) of the Official Information Act 1982 shall apply in relation to the Office of the Clerk of the House of Representatives as if that Office were an organisation within the meaning of that Act.
 
-(2) Section 35 of the Official Information Act 1982 shall apply accordingly with all necessary modifications.
+(2) [Section 35](../1982/156-official-information-act-1982.md#DLM65679) of the Official Information Act 1982 shall apply accordingly with all necessary modifications.
 
-### Transitional Provisions
+### Transitional provisions
 
 <a id="DLM136115"></a>
 
 #### 32 Transitional provisions
 
-(1) The person holding office immediately before the 1st day of August 1988 as the Clerk of the House of Representatives shall be deemed to have been appointed to that office under this Act for a term of 7 years beginning on the 1st day of August 1988.
+(1) The person holding office immediately before 1 August 1988 as the Clerk of the House of Representatives shall be deemed to have been appointed to that office under this Act for a term of 7 years beginning on 1 August 1988.
 
-(2) The person holding office immediately before the 1st day of August 1988 as the Deputy Clerk of the House of Representatives shall be deemed to have been appointed to that office under this Act for a term of 7 years beginning on the 1st day of August 1988.
+(2) The person holding office immediately before 1 August 1988 as the Deputy Clerk of the House of Representatives shall be deemed to have been appointed to that office under this Act for a term of 7 years beginning on 1 August 1988.
 
-(3) The persons (other than the Deputy Clerk of the House of Representatives) who, immediately before the 1st day of August 1988, hold office (whether or not in an acting capacity) under section 26 of the Parliamentary Service Act 1985, shall be deemed to have been appointed under section 18 of this Act (in the same capacity) and to be, as from the commencement of the 1st day of August 1988, members of the staff of the Office of the Clerk of the House of Representatives.
+(3) The persons (other than the Deputy Clerk of the House of Representatives) who, immediately before 1 August 1988, hold office (whether or not in an acting capacity) under section 26 of the Parliamentary Service Act 1985, shall be deemed to have been appointed under [section 18](#DLM135686) (in the same capacity) and to be, as from the commencement of 1 August 1988, members of the staff of the Office of the Clerk of the House of Representatives.
 
-(4) Any person who, immediately before the 1st day of August 1988, holds office (whether or not in an acting capacity) as the Director of the Select Committee Office or as a Senior Committee Secretary or as a Committee Secretary or as an Assistant Committee Secretary and who is an employee of the Parliamentary Service, shall be deemed to have been appointed to office under section 18 of this Act (in the same capacity) and to be, as from the commencement of the 1st day of August 1988, a member of the staff of the Office of the Clerk of the House of Representatives.
+(4) Any person who, immediately before 1 August 1988, holds office (whether or not in an acting capacity) as the Director of the Select Committee Office or as a Senior Committee Secretary or as a Committee Secretary or as an Assistant Committee Secretary and who is an employee of the Parliamentary Service, shall be deemed to have been appointed to office under [section 18](#DLM135686) (in the same capacity) and to be, as from the commencement of 1 August 1988, a member of the staff of the Office of the Clerk of the House of Representatives.
 
-(5) Any other person who, immediately before the 1st day of August 1988, is an employee of the Parliamentary Service and who, on or after the 1st day of August 1988 but before the close of the 31st day of August 1988, is informed in writing by the Speaker of the House of Representatives that that person is to be transferred to the staff of the Office of the Clerk of the House of Representatives shall, if that person has agreed to be so transferred, be transferred accordingly and shall become, as from the close of the day on which that person is so informed in writing of his or her transfer, a member of that staff.
+(5) Any other person who, immediately before 1 August 1988, is an employee of the Parliamentary Service and who, on or after 1 August 1988 but before the close of 31 August 1988, is informed in writing by the Speaker of the House of Representatives that that person is to be transferred to the staff of the Office of the Clerk of the House of Representatives shall, if that person has agreed to be so transferred, be transferred accordingly and shall become, as from the close of the day on which that person is so informed in writing of his or her transfer, a member of that staff.
 
-(6) The terms and conditions of employment of the persons to whom subsections (1) to (5) of this section apply shall, on the 1st day of August 1988 or, in the case of a person to whom subsection (5) of this section applies, on the date on which that person becomes a member of the staff of the Office of the Clerk of the House of Representatives, (and thereafter until varied or superseded) be, except as amended by this Act, identical with the terms and conditions of that person’s employment immediately before the 1st day of August 1988 or the date on which that person became a member of the staff of the Office of the Clerk of the House of Representatives.
+(6) The terms and conditions of employment of the persons to whom subsections (1) to (5) apply shall, on 1 August 1988 or, in the case of a person to whom subsection (5) applies, on the date on which that person becomes a member of the staff of the Office of the Clerk of the House of Representatives, (and thereafter until varied or superseded) be, except as amended by this Act, identical with the terms and conditions of that person's employment immediately before 1 August 1988 or the date on which that person became a member of the staff of the Office of the Clerk of the House of Representatives.
 
-(7) Nothing in subsection (6) of this section prevents any terms or conditions of employment continued in force by that subsection from being varied or superseded by a determination under the Higher Salaries Commission Act 1977 or by an award or agreement.
+(7) Nothing in subsection (6) prevents any terms or conditions of employment continued in force by that subsection from being varied or superseded by a determination under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) or by an award or agreement.
 
-### Amendments to Other Acts
+<details><summary>Amendment history</summary>
+
+- Section 32(7): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+
+</details>
+
+### Amendments to other Acts
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2000, pursuant to [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
+
+</details>
 
 <a id="DLM136118"></a>
 
 #### 33 Amendments to Parliamentary Service Act 1985
 
-(1) The Parliamentary Service Act 1985 is hereby amended by repealing sections 19 to 27.
+<details><summary>Amendment history</summary>
 
-(2) Section 57(1) of the Parliamentary Service Act 1985 is hereby amended by repealing paragraphs (a) to (c), and substituting the following paragraphs:
+- Section 33: repealed, on 1 July 2000, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
 
-> - (“(a) Regulating the conduct of employees in the Parliamentary Service; and prescribing the obligations and rights of such employees in relation to the performance of official duties:
-> - (“(b) Prescribing rules covering private employment of, and private practice by, employees in the Parliamentary Service, and retention of fees or payments for services rendered within the course of an employee’s normal duties:
-> - (“(c) Prescribing, in relation to employees in the Parliamentary Service, retirement policy and the conditions of retirement; and prescribing terms for granting resigning leave, retiring leave, grants in lieu of retiring leave, and compassionate grants to dependants of employees in the event of the death of an employee:”.
+</details>
 
-(3) The Parliamentary Service Amendment Act 1988 is hereby amended by repealing sections 3 and 4.
+*\[Repealed\]*
 
 <a id="DLM136120"></a>
 
 #### 34 Amendment to Constitution Act 1986
 
-The Constitution Act 1986 is hereby amended by repealing so much of the First Schedule as relates to section 20 of the Parliamentary Service Act 1985.
+<details><summary>Amendment history</summary>
+
+- Section 34: repealed, on 1 July 2000, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM136122"></a>
 
-## Schedule Application of Provisions of State Sector Act 1988
+## Schedule Application of provisions of State Sector Act 1988
 
-Sections 25, 27
+[ss 25](#DLM135696), [27](#DLM136104)
 
-<a id="LMS1187674"></a>
+<details><summary>Amendment history</summary>
 
-#### 1 Conciliation and arbitration
+- Schedule: repealed, on 15 May 1991, by section 150(2) of the Employment Contracts Act 1991 (1991 No 22).
 
-(1) Where—
+</details>
 
-- (a) Negotiations for an award cannot be initiated by reason of the provisions of section 134(4) of the Labour Relations Act 1987; and
-- (b) The parties do not agree to use the procedure for a voluntary settlement under section 164 of the Labour Relations Act 1987,—
+**Notes**
 
-the procedure prescribed in the Third Schedule to the State Sector Act 1988 shall be used to fix conditions of employment of employees appointed under section 18 of this Act.
+### 1 General
 
-(2) For the purposes of this clause, the Third Schedule to the State Sector Act 1988 shall apply as if—
+This is a reprint of the Clerk of the House of Representatives Act 1988. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
 
-- (a) For the words “State Services Commission” wherever they appear, there were substituted in each case the words “Clerk of the House of Representatives”; and
-- (b) For the words “employees of the Public Service” in clause 1(1), there were substituted the words “employees appointed under section 18 of the Clerk of the House of Representatives Act 1988”.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-<a id="LMS1187675"></a>
+### 2 Status of reprints
 
-#### 2 Compulsory arbitration and agreement not to strike or lock out
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-(1) Section 71 of the State Sector Act 1988 shall apply to any award or agreement—
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-- (a) Negotiated under—
-  - (i) Part VII of the Labour Relations Act 1987; or
-  - (ii) Clause 1 of this Schedule; and
-- (b) Applying only to employees appointed under section 18 of this Act.
+### 3 How reprints are prepared
 
-(2) For the purposes of this clause, section 71 of the State Sector Act 1988 shall be read as if—
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-- (a) For the words “the Commission” wherever they appear, there were substituted in each case the words “the Clerk of the House of Representatives”; and
-- (b) For the words “employees of the Public Service” in subsection (5), there were substituted the words “employees appointed under section 18 of the Clerk of the House of Representatives Act 1988”.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-(3) For the purposes of this clause, the Fourth Schedule to the State Sector Act 1988 shall be read as if, for the words “State Services Commission” in clause 8(1), there were substituted the words “Clerk of the House of Representatives”.
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-<a id="LMS1187676"></a>
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-#### 3 Contravention of agreement not to strike or lock out
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-(1) Section 72 of the State Sector Act 1988 shall apply in respect of any contravention of a clause included in an award or agreement pursuant to section 71 of that Act (as applied by clause 2 of this Schedule).
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-(2) For the purposes of this clause, section 72(3) of the State Sector Act 1988 shall be read as if, for the words “State Services Commission”, there were substituted the words “Clerk of the House of Representatives”.
+### 5 List of amendments incorporated in this reprint (most recent first)
 
-This Act is administered in the Office of the Clerk of the House of Representatives.
+State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
+
+Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
+
+Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
+
+Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
+
+Parliamentary Service Act 2000 (2000 No 17): [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)
+
+Parliamentary Service Amendment Act 1991 (1991 No 146): section 10
+
+Employment Contracts Act 1991 (1991 No 22): section 150
