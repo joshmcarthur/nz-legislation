@@ -9,17 +9,25 @@ assent: "1990-08-01"
 
 # Health Research Council Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/68-health-research-council-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/68-health-research-council-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/68-health-research-council-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/68/en/1990-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/68-health-research-council-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/68-health-research-council-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/68-health-research-council-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/68/en/2005-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 January 2005
 
 **Assent:** 1 August 1990
 
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Health.
+
 An Act—
 
-- (a) To establish the Health Research Council of New Zealand and to define its functions and powers; and
-- (b) To dissolve the Medical Research Council of New Zealand; and
-- (c) To provide for matters incidental thereto
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- (a) to establish the Health Research Council of New Zealand and to define its functions and powers; and
+- (b) to dissolve the Medical Research Council of New Zealand; and
+- (c) to provide for matters incidental thereto
 
 <a id="DLM213021"></a>
 
@@ -27,7 +35,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Health Research Council Act 1990.
 
-(2) This Act shall come into force on the 1st day of October 1990.
+(2) This Act shall come into force on 1 October 1990.
 
 <a id="DLM213022"></a>
 
@@ -35,29 +43,32 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Appointed member” means a member of the Council who is appointed under any of the provisions of paragraphs (b) to (d) of section 8(1) of this Act:
+**biomedical research** means—
 
-“Biomedical research” means—
+- (a) research in the biomedical sciences relevant to human health; and
+- (b) research into the causes, consequences, diagnosis, and treatment of human illness
 
-- (a) Research in the biomedical sciences relevant to human health; and
-- (b) Research into the causes, consequences, diagnosis, and treatment of human illness:
+**Council** means the Health Research Council of New Zealand constituted by this Act
 
-“Council” means the Health Research Council of New Zealand constituted by this Act:
+**health research** means research that has or may have relevance to human health; and includes biomedical research and public health research
 
-“Financial year” means a year ending on the 30th day of June:
+**Minister** means the Minister of Health
 
-“Health research” means research that has or may have relevance to human health; and includes biomedical research and public health research:
+**public health research** means research into factors that influence the health of a population; and includes—
 
-“Minister” means the Minister of Health:
+- (a) research into health systems and health services; and
+- (b) research into the environmental, socio-economic, cultural, and behavioural factors that determine health status
 
-“Public health research” means research into factors that influence the health of a population; and includes—
+**research committee** means a committee established by [section 13](#DLM213075) or [section 15](#DLM213077).
 
-- (a) Research into health systems and health services; and
-- (b) Research into the environmental, socioeconomic, cultural, and behavioural factors that determine health status.
+1950 No 20 s 2; 1956 No 85 s 2(1); 1965 No 29 s 2(2)
 
-“Research committee” means a committee established by section 13 or section 15 of this Act.
+<details><summary>Amendment history</summary>
 
-1950, No. 20, s. 2; 1956, No. 85, s. 2(1); 1965, No. 29, s. 2(2)
+- Section 2 **appointed member**: repealed, on 20 December 1991, by [section 2](../1991/153-health-research-council-amendment-act-1991.md#DLM259650) of the Health Research Council Amendment Act 1991 (1991 No 153).
+- Section 2 **financial year**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213041"></a>
 
@@ -73,17 +84,27 @@ The purpose of this Act is to improve human health by promoting and funding heal
 
 <a id="DLM213043"></a>
 
-## Part I Health Research Council of New Zealand
+## Part 1 Health Research Council of New Zealand
 
 <a id="DLM213044"></a>
 
 #### 5 Health Research Council of New Zealand
 
-(1) There is hereby constituted a corporation called the Health Research Council of New Zealand.
+(1) There is hereby constituted a statutory entity called the Health Research Council of New Zealand.
 
-(2) The Council shall be a body corporate with perpetual succession and a common seal, and, subject to this Act and to any other Act or rule of law, shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+(2) The Council is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-1950, No. 20, s. 3(1); 1965, No. 29, s. 2(3)
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Council except to the extent that this Act expressly provides otherwise.
+
+1950 No 20 s 3(1); 1965 No 29 s 2(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213048"></a>
 
@@ -91,43 +112,64 @@ The purpose of this Act is to improve human health by promoting and funding heal
 
 (1) The functions of the Council shall be—
 
-- (a) To advise the Minister on national health research policy:
-- (b) To administer funds granted to the Council for the purpose of implementing national health research policy:
-- (c) To negotiate, once every 3 years, the bulk-funding allocations that may be made to the Council by the Government for the funding of health research:
-- (d) To foster the recruitment, education, training, and retention of those engaged in health research in New Zealand:
-- (e) To initiate and support health research:
-- (f) To encourage initiatives into health research by soliciting research proposals and applications, particularly in areas considered by the Council to have a high priority:
-- (g) To consult, for the purpose of establishing priorities in relation to health research, with—
-  - (i) The Minister of Health; and
-  - (ii) The Department of Health; and
-  - (iii) Area health boards; and
-  - (iv) Other persons who fund or produce research, whether in the public sector or the private sector; and
-  - (v) Persons who have a knowledge of health issues from the consumer perspective:
-- (h) To promote and disseminate the results of health research in ways that will be most effective in encouraging their contribution to health science, health policy, and health care delivery:
-- (i) To advertise actively for applications for grants to support proposals or personal awards in relation to health research:
-- (j) To appoint the members of the Biomedical Research Committee, the Public Health Research Committee, the Maori Health Committee, and the Ethics Committee:
-- (k) To ensure the development and application of appropriate assessment standards by committees or subcommittees that assess health research proposals:
-- (l) To administer any additional funds that may be made available to the Council from either public or private sources for the support of health research.
+- (a) to advise the Minister on national health research policy:
+- (b) to administer funds granted to the Council for the purpose of implementing national health research policy:
+- (c) to negotiate, once every 3 years, the bulk-funding allocations that may be made to the Council by the Government for the funding of health research:
+- (d) to foster the recruitment, education, training, and retention of those engaged in health research in New Zealand:
+- (e) to initiate and support health research:
+- (f) to encourage initiatives into health research by soliciting research proposals and applications, particularly in areas considered by the Council to have a high priority:
+- (g) to consult, for the purpose of establishing priorities in relation to health research, with—
+  - (i) the Minister of Health; and
+  - (ii) the Ministry of Health; and
+  - (iii) *\[Repealed\]*
+  - (iv) other persons who fund or produce research, whether in the public sector or the private sector; and
+  - (v) persons who have a knowledge of health issues from the consumer perspective:
+- (h) to promote and disseminate the results of health research in ways that will be most effective in encouraging their contribution to health science, health policy, and health care delivery:
+- (i) to advertise actively for applications for grants to support proposals or personal awards in relation to health research:
+- (j) to appoint the members of the Biomedical Research Committee, the Public Health Research Committee, the Maori Health Committee, and the Ethics Committee:
+- (k) to ensure the development and application of appropriate assessment standards by committees or subcommittees that assess health research proposals:
+- (l) to administer any additional funds that may be made available to the Council from either public or private sources for the support of health research:
+- (m) any other functions conferred on it by the Minister in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
-(2) In the performance of its functions under this Act, the Council shall have regard to the general policy of the Government in relation to health research.
+(2) *\[Repealed\]*
 
-1950, No. 20, s. 9; 1965, No. 29, s. 8
+1950 No 20 s 9; 1965 No 29 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1)(g)(ii): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 6(1)(g)(iii): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 6(1)(m): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213052"></a>
 
 #### 7 Powers of Council
 
-(1) The Council shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+(1) *\[Repealed\]*
 
-(2) Without limiting the generality of subsection (1) of this section, the Council shall have power—
+(2) Without limiting [section 17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004, the Council may—
 
-- (a) To expend any of its funds in the exercise of its functions in such manner as, subject to the terms of any trust or endowment, the Council thinks fit:
-- (b) To make, subject to section 31 of this Act, grants to any person, institution, or body of persons (whether incorporated or not) for the purposes of health research:
-- (c) To expend money in payment of the administration expenses of the Council.
+- (a) expend any of its funds in the exercise of its functions in such manner as, subject to the terms of any trust or endowment, the Council thinks fit:
+- (b) make, subject to [section 31](#DLM213302) of this Act, grants to any person, institution, or body of persons (whether incorporated or not) for the purposes of health research.
+- (c) *\[Repealed\]*
 
-(3) In the exercise of its powers under this Act, the Council shall have regard to the general policy of the Government in relation to health research.
+(3) *\[Repealed\]*
 
-1950, No. 20, s. 10(a), (b), (c), (f), (h); 1965, No. 29, s. 9(1)
+1950 No 20 s 10(a), (b), (c), (f), (h); 1965 No 29 s 9(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2)(c): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213058"></a>
 
@@ -135,79 +177,74 @@ The purpose of this Act is to improve human health by promoting and funding heal
 
 (1) The Council shall consist of—
 
-- (a) The Director-General of Health appointed under the Health Act 1956 or any other officer of the Department of Health nominated from time to time by the Director-General of Health:
-- (b) One person who shall be appointed as a representative of area health boards:
-- (c) Four persons who are or have been actively engaged in health research:
-- (d) Three persons who have skills and experience in areas such as community affairs, law, or management or knowledge of health issues from the consumer perspective.
+- (a) 5 persons who are or have been actively engaged in health research:
+- (b) 5 persons who have skills and experience in areas such as community affairs, health administration, law, or management or knowledge of health issues from a consumer perspective.
 
-(2) The persons appointed under paragraphs (b) to (d) of subsection (1) of this section shall be appointed by the Minister.
+(2) Subsection (1) does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
 
-1950, No. 20, s. 4(1)
+(3) Members of the Council are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+1950 No 20 s 4(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 8: substituted, on 20 December 1991, by [section 3](../1991/153-health-research-council-amendment-act-1991.md#DLM259651) of the Health Research Council Amendment Act 1991 (1991 No 153).
+- Section 8(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213062"></a>
 
 #### 9 Term of office
 
-(1) Subject to subsection (5) of this section, every appointed member shall be appointed for a term of 3 years.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subsection (3) of this section, every appointed member shall be eligible for reappointment from time to time.
+- Section 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Upon the completion by any person of 2 consecutive terms as an appointed member, that person shall cease to be eligible for reappointment until after the lapse of 3 years during which that person did not hold office as an appointed member.
+</details>
 
-(4) Where the term for which an appointed member has been appointed expires, that member, unless sooner vacating or removed from office under section 10 of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
-
-- (a) That member is reappointed; or
-- (b) A successor to that member is appointed; or
-- (c) That member is informed in writing by the Minister that that member is not to be reappointed and that a successor to that member is not to be appointed.
-
-(5) With respect to the first appointed members, the following provisions shall apply:
-
-- (a) Two of those members shall retire on the 1st day of October 1991, and 3 of those members shall retire on the 1st day of October 1992:
-- (b) The members to retire in any year pursuant to paragraph (a) of this subsection shall (unless they otherwise agree among themselves) be determined by lot, but in no event shall both the members who retire on the 1st day of October 1991 or more than 2 of the members who retire on the 1st day of October 1992 have been appointed under paragraph (c) or paragraph (d) of section 8(1) of this Act.
-
-1950, No. 20, s. 4(3), (4), (5), (7); 1965, No. 29, s. 3(2), (3)
+*\[Repealed\]*
 
 <a id="DLM213066"></a>
 
 #### 10 Extraordinary vacancies
 
-(1) Any appointed member may at any time be removed from office by the Minister for disability affecting performance of duty, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Any appointed member may at any time resign his or her office by giving written notice to that effect to the Minister.
+-
+- Section 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) If any appointed member dies or resigns or is removed from office, the vacancy so created shall be deemed to be an extraordinary vacancy.
+</details>
 
-(4) An extraordinary vacancy shall be filled in the manner in which the appointment to the vacant office was originally made.
-
-(5) The powers of the Council shall not be affected by any vacancy in its membership.
-
-1956, No. 20, s. 4(3), (6), (8); 1965, No. 29, s. 3(2)
+*\[Repealed\]*
 
 <a id="DLM213069"></a>
 
 #### 11 Chairperson
 
-(1) The Minister shall from time to time appoint one of the appointed members of the Council to be its Chairperson.
+<details><summary>Amendment history</summary>
 
-(2) If the Chairperson ceases to be an appointed member of the Council, he or she shall thereupon vacate the office of Chairperson.
+-
+- Section 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-1950, No. 20, s. 5(1); 1965, No. 29, s. 4
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213072"></a>
 
 #### 12 Deputy Chairperson
 
-(1) The Council, at any meeting, may appoint one of its members to be the Deputy Chairperson of the Council.
+<details><summary>Amendment history</summary>
 
-(2) Unless the Deputy Chairperson sooner resigns from that office, or is appointed to be the Chairperson of the Council, or vacates his or her office as a member of the Council, he or she shall hold the office of Deputy Chairperson of the Council for a term expiring with the 30th day of September in the year following that in which he or she was last appointed as Deputy Chairperson of the Council, and shall be eligible for reappointment.
+- Section 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) If the Deputy Chairperson is appointed to be the Chairperson of the Council, or ceases to be a member of the Council, he or she shall thereupon vacate the office of Deputy Chairperson.
+</details>
 
-(4) During any vacancy in the office of Chairperson of the Council or in the absence of the Chairperson from New Zealand or while the Chairperson is incapacitated by sickness or otherwise, the Deputy Chairperson shall have and may exercise all the powers and functions of the Chairperson.
+*\[Repealed\]*
 
-1950, No. 20, s. 5a; 1965, No. 29, s. 5
-
-### Research Committees
+### Research committees
 
 <a id="DLM213075"></a>
 
@@ -239,14 +276,14 @@ The principal function of the Public Health Research Committee shall be to advis
 
 The general functions of each research committee shall be—
 
-- (a) To advise the Council on the sum of money required for the research committee’s proposed research programme, including—
-  - (i) Administrative overheads; and
-  - (ii) Fellowships and awards:
-- (b) To advise the Council on priorities in relation to the type of health research in respect of which the research committee is established:
-- (c) To determine, within the policy determined from time to time by the Council, the appropriate methods and the appropriate mechanism for assessing and ranking applications for grants for the purposes of health research:
-- (d) To recommend to the Council the programme of health research to be supported:
-- (e) To determine, within the general policy of the Council, whether applications for grants submitted to it should be supported, and to accord a priority ranking to those applications that are to be supported:
-- (f) To monitor, in accordance with guidelines set by the Council, the performance of grantees, and to report to the Council on the performance of grantees.
+- (a) to advise the Council on the sum of money required for the research committee's proposed research programme, including—
+  - (i) administrative overheads; and
+  - (ii) fellowships and awards:
+- (b) to advise the Council on priorities in relation to the type of health research in respect of which the research committee is established:
+- (c) to determine, within the policy determined from time to time by the Council, the appropriate methods and the appropriate mechanism for assessing and ranking applications for grants for the purposes of health research:
+- (d) to recommend to the Council the programme of health research to be supported:
+- (e) to determine, within the general policy of the Council, whether applications for grants submitted to it should be supported, and to accord a priority ranking to those applications that are to be supported:
+- (f) to monitor, in accordance with guidelines set by the Council, the performance of grantees, and to report to the Council on the performance of grantees.
 
 <a id="DLM213080"></a>
 
@@ -262,11 +299,11 @@ The general functions of each research committee shall be—
 
 Each research committee shall—
 
-- (a) Adopt assessment, monitoring, and evaluation methods that are appropriate to the type of health research proposals that the research committee will be required to consider:
-- (b) Publicise as widely as possible the criteria the research committee will follow:
-- (c) Actively seek health research proposals in priority areas:
-- (d) Assess applications received and advise the Council of those that the research committee has determined are to be supported:
-- (e) Where the research committee declines to support an application made to the Council for a grant for the purposes of health research, inform the applicant in writing of the research committee’s reasons for declining to support the application.
+- (a) adopt assessment, monitoring, and evaluation methods that are appropriate to the type of health research proposals that the research committee will be required to consider:
+- (b) publicise as widely as possible the criteria the research committee will follow:
+- (c) actively seek health research proposals in priority areas:
+- (d) assess applications received and advise the Council of those that the research committee has determined are to be supported:
+- (e) where the research committee declines to support an application made to the Council for a grant for the purposes of health research, inform the applicant in writing of the research committee's reasons for declining to support the application.
 
 <a id="DLM213082"></a>
 
@@ -278,17 +315,17 @@ Each research committee shall—
 
 (3) The members of each research committee—
 
-- (a) Shall be appointed from time to time by the Council; and
-- (b) May include both members of the Council and persons who are not members of the Council.
+- (a) shall be appointed from time to time by the Council; and
+- (b) may include both members of the Council and persons who are not members of the Council.
 
 (4) In appointing members of a research committee, the Council shall have regard to—
 
-- (a) Their personal attributes; and
-- (b) Their ability to contribute to the discharge of the functions of the research committee.
+- (a) their personal attributes; and
+- (b) their ability to contribute to the discharge of the functions of the research committee.
 
 (5) The chairperson of each research committee shall be a member of the Council from time to time appointed for the purpose by the Council.
 
-(6) Subject to subsection (7) of this section, every member of a research committee shall be appointed for a term of 3 years, but may from time to time be reappointed.
+(6) Subject to subsection (7), every member of a research committee shall be appointed for a term of 3 years, but may from time to time be reappointed.
 
 (7) Upon the completion by any person of 2 consecutive terms as a member of a research committee, that person shall cease to be eligible for reappointment as a member of that research committee until after the lapse of 3 years during which that person did not hold office as a member of that research committee.
 
@@ -314,17 +351,17 @@ The principal functions of the Maori Health Committee shall be to advise the Cou
 
 (2) The members of the Maori Health Committee—
 
-- (a) Shall be appointed from time to time by the Council; and
-- (b) May include both members of the Council and persons who are not members of the Council.
+- (a) shall be appointed from time to time by the Council; and
+- (b) may include both members of the Council and persons who are not members of the Council.
 
 (3) In appointing members of the Maori Health Committee, the Council shall have regard to—
 
-- (a) Their personal attributes; and
-- (b) Their ability to contribute to the discharge of the functions of the Maori Health Committee.
+- (a) their personal attributes; and
+- (b) their ability to contribute to the discharge of the functions of the Maori Health Committee.
 
 (4) The chairperson of the Maori Health Committee shall be a member of the Council from time to time appointed for the purpose by the Council.
 
-(5) Subject to subsection (6) of this section, every member of the Maori Health Committee shall be appointed for a term of 3 years, but may from time to time be reappointed.
+(5) Subject to subsection (6), every member of the Maori Health Committee shall be appointed for a term of 3 years, but may from time to time be reappointed.
 
 (6) Upon the completion by any person of 2 consecutive terms as a member of the Maori Health Committee, that person shall cease to be eligible for reappointment as a member of that committee until after the lapse of 3 years during which that person did not hold office as a member of that committee.
 
@@ -342,17 +379,29 @@ There is hereby established, as a committee of the Council, an Ethics Committee.
 
 (1) The functions of the Ethics Committee shall be—
 
-- (a) To consider and make recommendations to the Council on ethical issues in relation to health research, especially those emerging through the development of new areas of health research:
-- (b) To provide and review ethical guidelines for the Council:
-- (c) Subject to paragraph (d) of this subsection, to ensure that, in respect of each application submitted to the Council for a grant for the purposes of health research, an independent ethical assessment of the proposed health research is made either by the Ethics Committee itself or by a committee approved by the Ethics Committee:
-- (d) Where an application for a grant for the purposes of health research is submitted to the Council in respect of health research that is of national importance or great complexity, to itself make an independent ethical assessment of the proposed health research:
-- (e) To review, at the request of any person who has made an application for a grant for the purposes of health research, the independent ethical assessment made, in respect of the proposed health research, by a committee approved under paragraph (c) of this subsection:
-- (f) To give, in relation to ethics committees established by other bodies, advice on—
-  - (i) The membership of those committees; and
-  - (ii) The procedures to be adopted, and the standards to be observed, by those committees:
-- (g) To provide independent comment on ethical problems that may arise in any aspect of health research.
+- (a) to consider and make recommendations to the Council on ethical issues in relation to health research, especially those emerging through the development of new areas of health research:
+- (b) to provide and review ethical guidelines for the Council:
+- (c) subject to paragraph (d), to ensure that, in respect of each application submitted to the Council for a grant for the purposes of health research, an independent ethical assessment of the proposed health research is made either by the Ethics Committee itself or by a committee approved by the Ethics Committee:
+- (d) where an application for a grant for the purposes of health research is submitted to the Council in respect of health research that is of national importance or great complexity, to itself make an independent ethical assessment of the proposed health research:
+- (e) to review, at the request of any person who has made an application for a grant for the purposes of health research, the independent ethical assessment made, in respect of the proposed health research, by a committee approved under paragraph (c):
+- (f) to give, in relation to ethics committees established by other bodies, advice on—
+  - (i) the membership of those committees; and
+  - (ii) the procedures to be adopted, and the standards to be observed, by those committees:
+- (g) to provide independent comment on ethical problems that may arise in any aspect of health research:
+- (h) to perform any other functions (whether or not related to health research) it is for the time being—
+  - (i) given by or under any enactment; or
+  - (ii) authorised to perform by the Minister, by written notice to the Health Research Council after consultation with it.
 
-(2) The Ethics Committee or any ethics committee approved under subsection (1)(c) of this section may, in carrying out an independent ethical assessment under paragraph (c) or paragraph (d) of subsection (1) of this section, consult, as it thinks fit, with other persons or bodies.
+(1A) The Minister must, as soon as practicable after giving a notice to the Health Research Council under subsection (1)(h)(ii), publish a copy in the *Gazette* and present a copy to the House of Representatives.
+
+(2) The Ethics Committee or any ethics committee approved under subsection (1)(c) may, in carrying out an independent ethical assessment under paragraph (c) or paragraph (d) of subsection (1), consult, as it thinks fit, with other persons or bodies.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(h): added, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 25(1A): inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+</details>
 
 <a id="DLM213091"></a>
 
@@ -360,41 +409,71 @@ There is hereby established, as a committee of the Council, an Ethics Committee.
 
 (1) The members of the Ethics Committee shall comprise—
 
-- (a) The Chairperson of the Council or a member of the Council nominated from time to time by the Chairperson of the Council:
-- (b) Two persons to be appointed from time to time by the Council, both of whom shall have qualifications in science and one of whom shall be a member of the Council:
-- (c) Four other persons, not being members of the Council, to be appointed from time to time by the Council.
+- (a) the Chairperson of the Council or a member of the Council nominated from time to time by the Chairperson of the Council:
+- (b) 2 persons to be appointed from time to time by the Council, both of whom shall have qualifications in science and one of whom shall be a member of the Council:
+- (c) 4 other persons, not being members of the Council, to be appointed from time to time by the Council.
 
-(2) In appointing persons under subsection (1)(b) or subsection (1)(c) of this section, the Council shall have regard to the need among the members of the Ethics Committee for a diversity of knowledge and experience in relation to ethics, philosophy, law, theology, nursing, women’s health, patient advocacy, and tikanga Maori.
+(2) In appointing persons under subsection (1)(b) or subsection (1)(c), the Council shall have regard to the need among the members of the Ethics Committee for a diversity of knowledge and experience in relation to ethics, philosophy, law, theology, nursing, women's health, patient advocacy, and tikanga Maori.
 
 (3) The Ethics Committee shall from time to time appoint one of its members to be the chairperson of the Ethics Committee.
 
-### General Provisions Relating to Committees
+### General provisions relating to committees
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213093"></a>
 
 #### 27 Appointment of committees
 
-The Council may establish other committees and appoint the members thereof (whether members of the Council or not).
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213095"></a>
 
 #### 28 Power of committees to appoint subcommittees
 
-Each committee of the Council may, with the approval of the Council, establish subcommittees or other working groups which may include or comprise persons who are not members of the Council.
+<details><summary>Amendment history</summary>
+
+- Section 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213097"></a>
 
 #### 29 Power of delegation
 
-The Council may delegate to any committee of the Council such functions as the Council may determine.
+<details><summary>Amendment history</summary>
+
+- Section 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213099"></a>
 
 #### 30 Procedure of committees
 
-Subject to this Act, to any regulations made under it, and to any general or special directions of the Council, any committee of the Council may regulate its procedure in such manner as it thinks fit.
+<details><summary>Amendment history</summary>
 
-### Grants for Health Research
+- Section 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+### Grants for health research
 
 <a id="DLM213302"></a>
 
@@ -402,18 +481,24 @@ Subject to this Act, to any regulations made under it, and to any general or spe
 
 (1) Where an application for a grant for the purposes of health research is made to the Council, the Council—
 
-- (a) Shall refer that application to a research committee so that a scientific assessment of the health research may be made by that research committee; and
-- (b) Shall refer that application to the Ethics Committee so that that Committee may make, or arrange for the making of, an independent ethical assessment of the health research.
+- (a) shall refer that application to a research committee so that a scientific assessment of the health research may be made by that research committee; and
+- (b) shall refer that application to the Ethics Committee so that that Committee may make, or arrange for the making of, an independent ethical assessment of the health research.
 
-(2) No application shall be granted unless the Council considers, after having regard to the scientific assessment made by the research committee to which the application was referred under subsection (1)(a) of this section and to the independent ethical assessment made pursuant to subsection (1)(b) of this section, that—
+(2) No application shall be granted unless the Council considers, after having regard to the scientific assessment made by the research committee to which the application was referred under subsection (1)(a) and to the independent ethical assessment made pursuant to subsection (1)(b), that—
 
-- (a) The scientific design of the proposed research is sound; and
-- (b) The study is both relevant and feasible given the available resources; and
-- (c) The research is ethically acceptable.
+- (a) the scientific design of the proposed research is sound; and
+- (b) the study is both relevant and feasible given the available resources; and
+- (c) the research is ethically acceptable.
 
 (3) The Council shall have regard to the effect that its decisions on applications for grants for the purpose of health research may have on the future availability of research providers.
 
-(4) Within the general policy of the Government in relation to health research, the Council shall be responsible for identifying and setting priorities for undertaking health research, and in undertaking this task it shall take into account the views of the Minister, the Department of Health, the community, and researchers.
+(4) Within the general policy of the Government in relation to health research, the Council shall be responsible for identifying and setting priorities for undertaking health research, and in undertaking this task it shall take into account the views of the Minister, the Ministry of Health, the community, and researchers.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): amended, on 1 July 1993, pursuant to [section 38(3)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
+
+</details>
 
 <a id="DLM213304"></a>
 
@@ -421,11 +506,11 @@ Subject to this Act, to any regulations made under it, and to any general or spe
 
 (1) Every person who or organisation which receives a grant under this Act shall make available to the Council such information as the Council from time to time requires for the purpose of monitoring and evaluating the progress and outcome of the research.
 
-(2) Information made available pursuant to a requirement under subsection (1) of this section shall be referred by the Council to—
+(2) Information made available pursuant to a requirement under subsection (1) shall be referred by the Council to—
 
-- (a) The research committee that made, in respect of the health research, the scientific assessment required by section 31(1)(a) of this Act; and
-- (b) The Ethics Committee; and
-- (c) Any committee that made, in respect of the health research, the independent ethical assessment required by section 31(1)(b) of this Act.
+- (a) the research committee that made, in respect of the health research, the scientific assessment required by [section 31(1)(a)](#DLM213302); and
+- (b) the Ethics Committee; and
+- (c) any committee that made, in respect of the health research, the independent ethical assessment required by [section 31(1)(b)](#DLM213302).
 
 (3) Those evaluations shall be taken into consideration when any future application by the grantee to the Council for a grant for the purposes of health research is being considered.
 
@@ -441,85 +526,97 @@ The Council shall make the results of the research it funds available to any int
 
 (1) The Council shall develop close and supportive relationships with any charitable, private, or other organisations that fund health research.
 
-(2) For the purpose of subsection (1) of this section, the Council shall set up formal mechanisms of liaison to develop a national health research strategy for New Zealand.
+(2) For the purpose of subsection (1), the Council shall set up formal mechanisms of liaison to develop a national health research strategy for New Zealand.
 
 (3) The Council may make available to other organisations, on a cost-recovery basis, its procedures for—
 
-- (a) The assessment of applications:
-- (b) The preparation of contracts:
-- (c) The administration of research funds.
+- (a) the assessment of applications:
+- (b) the preparation of contracts:
+- (c) the administration of research funds.
 
 (4) Liaison under this section may include joint ventures in support of specific research proposals.
 
-(5) The Council shall develop and maintain close links with the Department of Health and area health boards to assist those bodies in meeting their research needs.
+(5) The Council shall develop and maintain close links with the Ministry of Health and persons purchasing or providing health services to assist those bodies in meeting their research needs.
 
-(6) The Council may, by agreement with the Director-General of Health or with an area health board,—
+(6) The Council may, by agreement with the Director-General of Health or any person purchasing or providing health services,—
 
-- (a) Act as the agent of the Director-General of Health or of the area health board in letting contracts for health research; or
-- (b) Perform the scientific assessment of in-house research carried out by or on behalf of the Department of Health or the area health board.
+- (a) act as the agent of the Director-General of Health or of the person purchasing or providing health services in letting contracts for health research; or
+- (b) perform the scientific assessment of in-house research carried out by or on behalf of the Ministry of Health or the person purchasing or providing health services.
 
-### Miscellaneous Provisions
+<details><summary>Amendment history</summary>
+
+- Section 34(5): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 34(6): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+
+</details>
+
+### Miscellaneous provisions
 
 <a id="DLM213310"></a>
 
 #### 35 Contracts of Council
 
-(1) Any contract which, if made by private persons, must be by deed shall, if made by the Council, be in writing under the common seal of the Council.
+<details><summary>Amendment history</summary>
 
-(2) Any contract which, if made by private persons, must be signed by the parties to be charged therewith shall, if made by the Council, be either under the common seal of the Council or signed by a member or officer of the Council on behalf of and by authority of the Council.
+- Section 35: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Any contract which, if made by private persons, may be made orally may be made in the manner specified in subsection (1) of this section as in the case of a deed, or in the manner specified in subsection (2) of this section as in the case of a contract required to be in writing, or may be made orally by or on behalf of the Council by any member or officer of the Council acting by authority of the Council, but no oral contract shall be made for any sum exceeding $2,000.
+</details>
 
-(4) The Council may by writing under its common seal empower any person, either generally or in respect of any specified matters, to execute instruments on its behalf in any place in or beyond New Zealand. Any instrument executed by the Council, and if executed as a deed shall have the same effect as if it were under the common seal of the Council.
-
-(5) Notwithstanding anything to the contrary in the foregoing provisions of this section, no contract made by or on behalf of the Council shall be invalid by reason only that it was not made in manner provided by this section, if it was made pursuant to a resolution of the Council or to give effect to a resolution of the Council in relation to contracts generally or in relation to that particular contract.
-
-1950, No. 20, s. 17(1)–(3)
+*\[Repealed\]*
 
 <a id="DLM213312"></a>
 
 #### 36 Seal
 
-(1) The common seal of the Council shall be judicially noticed in all Courts and for all purposes.
+<details><summary>Amendment history</summary>
 
-(2) The common seal of the Council shall not be affixed to any document except pursuant to a resolution of the Council, and the execution of any document so sealed shall be attested by 2 members of the Council.
+- Section 36: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-1950, No. 20, s. 17(4)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213314"></a>
 
 #### 37 Rules
 
-(1) The Council may from time to time, by resolution, make rules not inconsistent with this Act, or with any regulations made under this Act for all or any of the following purposes, namely:
+<details><summary>Amendment history</summary>
 
-- (a) Regulating its proceedings and the conduct of its meetings:
-- (b) Providing for the custody of its property and the use of its common seal:
-- (c) Prescribing the duties of its officers and other servants:
-- (d) Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Council or of any committee thereof.
+- Section 37: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) Notice of every resolution proposed to be submitted to any meeting of the Council for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Council for the time being in New Zealand not less than 14 clear days before the day fixed for the meeting, by sending the same to the member by post addressed to the member at the member’s last known place of abode or business in New Zealand, and shall be deemed to have been received by the member on the fourth day after the day on which it was posted.
+</details>
 
-1950, No. 20, s. 18
+*\[Repealed\]*
 
 <a id="DLM213316"></a>
 
 #### 38 Annual report
 
-(1) The Council shall, as soon as practicable after the end of each year ending with the 30th day of June, furnish to the Minister a report of its proceedings and operations during that year.
+(1) *\[Repealed\]*
 
-(2) The Council shall include in every annual report of the Council—
+(2) The Council shall include in every annual report of the Council under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004—
 
-- (a) A report on how the health research supported by the Council has contributed to the implementation of national health research policy; and
-- (b) A list of grants awarded during the year; and
-- (c) A description of research projects completed during the year or in progress at the end of the year; and
-- (d) An outline of the policies of the Council (including its priorities); and
-- (e) A discussion of issues of social or cultural importance in relation to health research.
+- (a) a report on how the health research supported by the Council has contributed to the implementation of national health research policy; and
+- (b) a list of grants awarded during the year; and
+- (c) a description of research projects completed during the year or in progress at the end of the year; and
+- (d) an outline of the policies of the Council (including its priorities); and
+- (e) a discussion of issues of social or cultural importance in relation to health research.
 
-(3) The Council shall include in every annual report of the Council the financial statements prepared by the Council, in accordance with Part V of the Public Finance Act 1989, in respect of the financial year to which the report relates, together with the audit report and the management statement relating to those financial statements.
+(3) *\[Repealed\]*
 
-(4) A copy of every annual report of the Council shall be tabled in the House of Representatives in accordance with section 44 of the Public Finance Act 1989.
+(4) *\[Repealed\]*
 
-1950, No. 20, s. 23
+1950 No 20 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 38(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 38(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 38(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+-
+
+</details>
 
 <a id="DLM213321"></a>
 
@@ -527,29 +624,42 @@ The Council shall make the results of the research it funds available to any int
 
 The income of the Council shall be exempt from income tax.
 
-1950, No. 20, s. 20; 1989, No. 50, s. 10
+1950 No 20 s 20; 1989 No 50 s 10
 
 <a id="DLM213322"></a>
 
 #### 40 Further provisions applying to Council
 
-The provisions set out in the First Schedule to this Act shall apply in respect of the Council.
+The provisions set out in [Schedule 1](#DLM213351) shall apply in respect of the Council.
 
 <a id="DLM213323"></a>
 
 #### 41 Authority to make contributions for purposes of health research
 
-(1) Any local authority or other public body, any corporation sole, any company or other incorporated body, any unincorporated body of persons, any trustee or trustees (including any statutory trustee or trustees or board of trustees), or any other person may, unless expressly prohibited by any Act, or by any instrument of trust, make to the Council, and the Council may accept, donations or gifts or real or personal property for the purposes of health research.
+(1) Any local authority or other public body, any corporation sole, any company or other incorporated body, any unincorporated body of persons, any trustee or trustees (including any statutory trustee or trustees or board of trustees), or any other person may, unless expressly prohibited by any Act, or by any instrument of trust, make to the Council donations or gifts or real or personal property for the purposes of health research.
 
-(2) For the purposes of this section the term “local authority” means a local authority within the meaning of Part I of the Local Authorities Loans Act 1956, whether by virtue of section 2 of that Act or of any Order in Council thereunder, or by virtue of any other Act; and includes such other public bodies as are from time to time declared by the Governor-General in Council to be local authorities for the purposes of this section.
+(2) *\[Repealed\]*
 
-1950, No. 20, s. 19(1), (3)
+1950 No 20 s 19(1), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 41(2): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM213326"></a>
 
 #### 42 Protection of persons acting under authority of Act
 
-No person who does any act in pursuance or intended pursuance of any of the functions conferred on him or her by or under this Act shall be under any civil or criminal liability in respect of the act, whether on the ground of want of jurisdiction, or mistake of law or fact, or on any other ground, unless he or she has acted in bad faith or without reasonable care.
+<details><summary>Amendment history</summary>
+
+- Section 42: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213328"></a>
 
@@ -557,11 +667,11 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
-1950, No. 20, s. 24
+1950 No 20 s 24
 
 <a id="DLM213329"></a>
 
-## Part II Dissolution of Medical Research Council of New Zealand
+## Part 2 Dissolution of Medical Research Council of New Zealand
 
 <a id="DLM213330"></a>
 
@@ -587,7 +697,7 @@ On the commencement of this Act all assets and liabilities of the Medical Resear
 
 (3) On the commencement of this Act all money payable to the Medical Research Council of New Zealand shall become payable to the Health Research Council of New Zealand.
 
-1950, No. 20, s. 13(1)
+1950 No 20 s 13(1)
 
 <a id="DLM213333"></a>
 
@@ -599,15 +709,15 @@ On the commencement of this Act all proceedings pending by or against the Medica
 
 #### 48 Transitional provision in relation to persons employed on research and as tenured investigators
 
-(1) Every person who, immediately before the commencement of this Act, was an employee of the Medical Research Council of New Zealand, who was engaged on health research for that Council shall (subject to clause 3(2) of the First Schedule to this Act) continue to be employed by the Health Research Council of New Zealand until the later of—
+(1) Every person who, immediately before the commencement of this Act, was an employee of the Medical Research Council of New Zealand, who was engaged on health research for that Council shall (subject to [clause 3(2)](#DLM213356) of Schedule 1) continue to be employed by the Health Research Council of New Zealand until the later of—
 
-- (a) The completion of the first relevant Health Research Council of New Zealand funding round that takes place after the commencement of this Act; or
-- (b) The expiration of the 31st day of December 1991.
+- (a) the completion of the first relevant Health Research Council of New Zealand funding round that takes place after the commencement of this Act; or
+- (b) the expiration of 31 December 1991.
 
 (2) Every person who was, immediately before the commencement of this Act, a person funded, directly or indirectly, by the Medical Research Council of New Zealand as a tenured investigator for a term that has not expired shall (subject to the contract under which that person is funded) continue to be funded by the Health Research Council of New Zealand until the earlier of—
 
-- (a) The expiration of that term; or
-- (b) The expiration of the 31st day of December 1993.
+- (a) the expiration of that term; or
+- (b) the expiration of 31 December 1993.
 
 <a id="DLM213335"></a>
 
@@ -619,7 +729,7 @@ Subject to the other provisions of this Act, and unless in any case the context 
 
 #### 50 Final accounts of Medical Research Council of New Zealand
 
-(1) As soon as reasonably practicable after the commencement of this section, the Director-General of Health shall cause to be prepared final accounts of the Medical Research Council of New Zealand as at the close of the 30th day of September 1990.
+(1) As soon as reasonably practicable after the commencement of this section, the Director-General of Health shall cause to be prepared final accounts of the Medical Research Council of New Zealand as at the close of 30 September 1990.
 
 (2) A copy of the final accounts, together with a copy of the report of the Audit Office on those accounts, shall be sent by the Director-General of Health to the Minister of Health.
 
@@ -627,152 +737,127 @@ Subject to the other provisions of this Act, and unless in any case the context 
 
 <a id="DLM213337"></a>
 
-## Part III Consequential Amendments and Repeals
+## Part 3 Consequential amendments and repeals
 
 <a id="DLM213338"></a>
 
 #### 51 Consequential amendment to War Pensions Act 1954
 
-(1) Section 18C(1) of the War Pensions Act 1954 (as inserted by section 2 of the War Pensions Amendment Act 1968) is hereby amended by repealing paragraph (e), and substituting the following paragraph:
+(1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).*
 
-> - (“(e) One member to be appointed by the Minister on the nomination of the Health Research Council of New Zealand:”.
-
-(2) Notwithstanding subsection (1) of this section, the person holding office immediately before the commencement of this Act as the member of the War Pensions Medical Research Trust Board appointed under section 18C(1)(e) of the War Pensions Act 1954 shall, unless that person sooner vacates office under section 18D of that Act, continue in office as a member of that Board until the expiration of the term for which that person was appointed.
+(2) Notwithstanding subsection (1), the person holding office immediately before the commencement of this Act as the member of the War Pensions Medical Research Trust Board appointed under [section 18C(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 shall, unless that person sooner vacates office under [section 18D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act, continue in office as a member of that Board until the expiration of the term for which that person was appointed.
 
 <a id="DLM213339"></a>
 
 #### 52 Consequential amendment to Ministry of Transport Act 1968
 
-(1) Section 13I(2) of the Ministry of Transport Act 1968 (as inserted by section 5 of the Ministry of Transport Amendment Act 1973) is hereby amended by repealing paragraph (g), and substituting the following paragraph:
+(1) *Amendment(s) incorporated in the Act(s).*
 
-> - (“(g) One member, to be nominated by the Health Research Council of New Zealand:”.
-
-(2) Notwithstanding subsection (1) of this section, the person holding office immediately before the commencement of this Act as the member of the Road Traffic Safety Research Council appointed under section 13I(2)(g) of the Ministry of Transport Act 1968 shall, unless that person sooner vacates office under section 13I(3)(b) of that Act, continue in office as a member of that Council until the expiration of the term for which that person was appointed.
+(2) Notwithstanding subsection (1), the person holding office immediately before the commencement of this Act as the member of the Road Traffic Safety Research Council appointed under section 13I(2)(g) of the Ministry of Transport Act 1968 shall, unless that person sooner vacates office under section 13I(3)(b) of that Act, continue in office as a member of that Council until the expiration of the term for which that person was appointed.
 
 <a id="DLM213340"></a>
 
-#### 53 Consequential amendments to Local Authorities (Members’ Interests) Act 1968
+#### 53 Consequential amendments to Local Authorities (Members' Interests) Act 1968
 
-(1) The Local Authorities (Members’ Interests) Act 1968 is hereby amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:
+(1) *Amendment(s) incorporated in the [Act(s)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390522).*
 
-> |  |  |
-> | --- | --- |
-> | “The Health Research Council of New Zealand | 1990, No. 68—The Health Research Council Act 1990.” |
-
-(2) The Local Authorities (Members’ Interests) Act 1968 is hereby further amended by omitting from Part II of the First Schedule the item relating to the Medical Research Council of New Zealand.
+(2) The [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) is hereby further amended by omitting from [Part 2](../1968/147-local-authorities-members-interests-act-1968.md#DLM390522) of Schedule 1 the item relating to the Medical Research Council of New Zealand.
 
 <a id="DLM213342"></a>
 
 #### 54 Consequential amendment to Estate and Gift Duties Act 1968
 
-Section 73(2) of the Estate and Gift Duties Act 1968 is hereby amended by repealing paragraph (d), and substituting the following paragraph:
-
-> - (“(d) Any gift to the Health Research Council of New Zealand for the purposes of health research:”.
+*Amendment(s) incorporated in the [Act(s)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387126).*
 
 <a id="DLM213343"></a>
 
 #### 55 Consequential amendments to Stamp and Cheque Duties Act 1971
 
-(1) Section 13(1) of the Stamp and Cheque Duties Act 1971 is hereby amended by repealing paragraph (b), and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (“(b) The Health Research Council of New Zealand for the purposes of health research; or”.
+- Section 55: repealed, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
-(2) Section 14(1) of the Stamp and Cheque Duties Act 1971 is hereby amended by repealing paragraph (b), and substituting the following paragraph:
+</details>
 
-> - (“(b) The Health Research Council of New Zealand for the purposes of health research; or”.
+*\[Repealed\]*
 
 <a id="DLM213345"></a>
 
 #### 56 Consequential amendment to Income Tax Act 1976
 
-Section 146(1) of the Income Tax Act 1976 is hereby amended by repealing paragraph (c), and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (“(c) The Medical Research Council of New Zealand established under the Medical Research Council Act 1950 or the Health Research Council of New Zealand constituted under the Health Research Council Act 1990; or”.
+- Section 56: repealed, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213347"></a>
 
 #### 57 Consequential amendment to Medicines Act 1981
 
-Section 30(1) of the Medicines Act 1981 is hereby amended by omitting the words “Medical Research Council of New Zealand”, and substituting the words “Health Research Council of New Zealand”.
+*Amendment(s) incorporated in the [Act(s)](../1981/118-medicines-act-1981.md#DLM55429).*
 
 <a id="DLM213348"></a>
 
 #### 58 Consequential amendments to Official Information Act 1982
 
-(1) The Official Information Act 1982 is hereby amended by inserting in the First Schedule (as substituted by section 23(1) of the Official Information Amendment Act 1987), in its appropriate alphabetical order, the item “Health Research Council of New Zealand”.
+<details><summary>Amendment history</summary>
 
-(2) The Official Information Act 1982 is hereby further amended by omitting from the First Schedule (as substituted by section 23(1) of the Official Information Act 1987) the item “Medical Research Council of New Zealand”.
+- Section 58: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213350"></a>
 
 #### 59 Repeals
 
-The enactments specified in the Second Schedule to this Act are hereby repealed.
+The enactments specified in [Schedule 2](#DLM213377) are hereby repealed.
 
-**SCHEDULES**
+<a id="DLM213351"></a>
 
-<a id="LMS1196753"></a>
+## Schedule 1 Provisions applying in respect of Council
 
-## FIRST SCHEDULE Provisions Applying in Respect of Council
-
-Section 40
+[s 40](#DLM213322)
 
 <a id="DLM213352"></a>
 
 #### 1 Meetings
 
-(1) The first meeting of the Council shall be held before the 30th day of November 1990 on a date to be appointed by the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subclauses (1) and (3) of this clause, meetings of the Council shall be held at such times and places as the Council or its Chairperson from time to time appoints, but the Council shall meet at least once in each financial year.
+- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The Chairperson, or any 3 members, may at any time call a special meeting.
+</details>
 
-(4) The quorum necessary for the transaction of business at any meeting of the Council shall be 5 members.
-
-(5) At all meetings of the Council its Chairperson shall preside if he or she is present. If the Chairperson and the Deputy Chairperson are absent, the members present shall appoint one of their number to be chairperson of that meeting.
-
-(6) All questions arising at any meeting of the Council shall be decided by a majority of the valid votes recorded thereon.
-
-(7) At any meeting of the Council the Chairperson or other person presiding shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
-
-(8) A resolution in writing signed, or assented to by letter, telegram, telex, or facsimile transmission, by all the members of the Council shall be as valid and effectual as if it had been passed at a meeting of the Council duly called and constituted.
-
-(9) Subject to the provisions of this Act and of any regulations or rules made under this Act, the Council may regulate its procedure in such manner as it thinks fit.
-
-1950, No. 20, ss. 5(2), 6(1), (2), (3), (4), (5), (6), (8); 1965, No. 29, ss. 4, 6(1)
+*\[Repealed\]*
 
 <a id="DLM213354"></a>
 
 #### 2 Fees and allowances of members of Council and committees
 
-There may be paid out of money appropriated by Parliament for the purpose to the members of the Council and the members of each committee established by or under this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+<details><summary>Amendment history</summary>
 
-1950, No. 20, s. 7; 1951, No. 79, s. 10(1)
+- Schedule 1 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213356"></a>
 
 #### 3 Employees
 
-(1) The Council may appoint—
+<details><summary>Amendment history</summary>
 
-- (a) A Director; and
-- (b) Employees to engage in research; and
-- (c) Such other employees, including employees on secondment from other organisations, as it thinks necessary for the efficient performance of its functions.
+- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) The Council may, subject to any contract of service, at any time terminate or suspend the employment of any of the Council’s officers and employees.
+</details>
 
-(3) The Director and the employees appointed under subclause (1)(c) of this clause shall be employed on such terms and conditions of employment, and shall be paid such salaries and allowances, as the Council from time to time determines after consultation with the State Services Commission.
-
-(4) Any person appointed under subclause (1)(b) of this clause shall—
-
-- (a) Except in special circumstances, be employed on specific research projects; and
-- (b) Be employed on contract for a term of not more than 5 years; and
-- (c) Be eligible to apply for reappointment; and
-- (d) Be subject to such other terms and conditions of employment as the Council from time to time determines after consultation with the State Services Commission.
-
-(5) Any determination under subclause (3) or subclause (4) of this clause shall take effect on such date (whether the date of the determination or any earlier or later date) as may be specified in the determination.
-
-(6) If no date is so specified, the determination shall take effect on the date of the determination.
+*\[Repealed\]*
 
 <a id="DLM213358"></a>
 
@@ -780,11 +865,11 @@ There may be paid out of money appropriated by Parliament for the purpose to the
 
 (1) For the purpose of providing a superannuation fund or retiring allowance for any of the officers or employees of the Council, sums by way of subsidy may from time to time be paid into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme approved by the Minister of Finance for the purposes of this clause.
 
-(2) Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Council, is a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to be an officer or employee of the Council; and that Act shall apply to that person in all respects as if that person’s service as such an officer or employee were Government service.
+(2) Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Council, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to be an officer or employee of the Council; and that Act shall apply to that person in all respects as if that person's service as such an officer or employee were Government service.
 
-(3) Subject to the Government Superannuation Fund Act 1956, nothing in subclause (2) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2) of this clause, to a person who is in the service of the Council as an officer or an employee and is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person who is in the service of the Council, means the Council.
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who is in the service of the Council as an officer or an employee and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person who is in the service of the Council, means the Council.
 
 <a id="DLM213359"></a>
 
@@ -792,98 +877,262 @@ There may be paid out of money appropriated by Parliament for the purpose to the
 
 The Council is hereby declared to be a local authority for the purposes of the National Provident Fund Act 1950.
 
-1950, No. 20, s. 3(2); 1954, No. 49, s. 7(3)
+1950 No 20 s 3(2); 1954 No 49 s 7(3)
 
 <a id="DLM213360"></a>
 
 #### 6 Crown may provide services for Council
 
-The Crown, acting through any Government department, may from time to time, at the request of the Council, execute any work or enter into any arrangements for the execution or provision by the Government department for the Council of any work or service, or for the supply to the Council of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213362"></a>
 
 #### 7 Application of certain Acts to members and employees
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as a member of the Council or by reason only of that person’s employment under clause 3 of this Schedule.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1196752"></a>
+- Schedule 1 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-#### 8 Council to be Crown agency for purposes of Public Finance Act 1989
+</details>
 
-The Council shall be a Crown agency for the purposes of the Public Finance Act 1989, and, notwithstanding anything in section 1(3) of that Act, Part V of that Act shall apply to the Council as if that Part of that Act were in force on the commencement of this Act.
+*\[Repealed\]*
+
+<a id="DLM213364"></a>
+
+#### 8 Crown entity
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213367"></a>
 
 #### 9 Money to be appropriated by Parliament for purposes of this Act
 
-All fees, salaries, allowances, and other expenditure payable or incurred under or in the administration of this Act shall be payable out of public money to be appropriated by Parliament for the purpose.
+<details><summary>Amendment history</summary>
 
-1950, No. 20, s. 15
+- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213369"></a>
 
 #### 10 Funds of Council
 
-The funds of the Council shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) All money appropriated by Parliament for the purposes of the Council and paid to the Council for the purposes of the Council:
-- (b) All other money lawfully received by the Council for the purposes of the Council:
-- (c) All accumulations of income derived from any such money.
+- Schedule 1 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213371"></a>
 
 #### 11 Bank accounts
 
-(1) The Council shall open at any bank or banks such accounts as are necessary for the exercise of its functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) All money received by the Council, or by any employee of the Council shall, as soon as practicable after it has been received, be paid into such bank accounts of the Council as the Council from time to time determines.
+- Schedule 1 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The withdrawal or payment of money from any such accounts shall be authorised in such manner as the Council thinks fit.
+</details>
 
-(4) The withdrawal or payment of money from any such accounts shall be by cheque signed by such person or persons as the Council from time to time authorises.
+*\[Repealed\]*
 
 <a id="DLM213373"></a>
 
 #### 12 Unauthorised expenditure
 
-The Council may, in any financial year, expend for purposes not authorised by this Act or any other enactment any sum or sums not amounting in the aggregate to more than $2,000.
+<details><summary>Amendment history</summary>
 
-1950, No. 20, s. 11
+- Schedule 1 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213375"></a>
 
 #### 13 Investment of money
 
-Subject to the terms of any trust or endowment, any money held by the Council which is not immediately required for expenditure by the Council may be invested pursuant to section 25 of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
 
-1950, No. 20, s. 16; 1988, No. 119, s. 14(1)
+- Schedule 1 clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-<a id="LMS1196754"></a>
+</details>
 
-## SECOND SCHEDULE Enactments Repealed
+*\[Repealed\]*
 
-Section 59
+<a id="DLM213377"></a>
 
-1950, No. 20—The Medical Research Council Act 1950. (R.S. Vol. 10, p. 75.)
+## Schedule 2 Enactments repealed
 
-1951, No. 45—The Medical Research Council Amendment Act 1951. (R.S. Vol. 10, p. 87.)
+[s 59](#DLM213350)
 
-1951, No. 79—The Fees and Travelling Allowances Act 1951: So much of the First Schedule as relates to the Medical Research Council and so much of the Second Schedule as relates to the Medical Research Council Act 1950. (R.S. Vol. 6, p. 403.)
+<a id="DLM3688854"></a>
 
-1956, No. 85—The Medical Research Council Amendment Act 1956. (R.S. Vol. 10, p. 87.)
+#### Fees and Travelling Allowances Act 1951 (1951 No 79) (RS Vol 6, p 403)
 
-1965, No. 29—The Medical Research Council Amendment Act 1965. (R.S. Vol. 10, p. 88.)
+*Amendment(s) incorporated in the Act(s).*
 
-1981, No. 77—The Medical Research Council Amendment Act 1981. (R.S. Vol. 10, p. 89.)
+<a id="DLM2782408"></a>
 
-1986, No. 101—The Medical Research Council Amendment Act 1986.
+#### Land Tax Amendment Act 1989 (1989 No 50)
 
-1987, No. 39—The Medical Research Council Amendment Act 1987.
+*Amendment(s) incorporated in the Act(s)*.
 
-1988, No. 20—The State Sector Act 1988: So much of the Fifth Schedule as relates to the Medical Research Council Act 1950.
+<a id="DLM2782400"></a>
 
-1988, No. 119—The Trustee Amendment Act 1988: So much of the Second Schedule as relates to the Medical Research Council Act 1950.
+#### Medical Research Council Act 1950 (1950 No 20) (RS Vol 10, p 75)
 
-1989, No. 50—The Land Tax Amendment Act 1989: So much of the Second Schedule as relates to the Medical Research Council Act 1950.
+<a id="DLM2782401"></a>
 
-This Act is administered in the Department of Health.
+#### Medical Research Council Amendment Act 1951 (1951 No 45) (RS Vol 10, p 87)
+
+<a id="DLM2782402"></a>
+
+#### Medical Research Council Amendment Act 1956 (1956 No 85) (RS Vol 10, p 87)
+
+<a id="DLM2782403"></a>
+
+#### Medical Research Council Amendment Act 1965 (1965 No 29) (RS Vol 10, p 88)
+
+<a id="DLM2782404"></a>
+
+#### Medical Research Council Amendment Act 1981 (1981 No 77) (RS Vol 10, p 89)
+
+<a id="DLM2782405"></a>
+
+#### Medical Research Council Amendment Act 1986 (1986 No 101)
+
+<a id="DLM2782406"></a>
+
+#### Medical Research Council Amendment Act 1987 (1987 No 39)
+
+<a id="DLM3688855"></a>
+
+#### State Sector Act 1988 (1988 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2782407"></a>
+
+#### Trustee Amendment Act 1988 (1988 No 119)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+**Finance Act 1994**
+
+1994-07-06
+
+see section 1
+
+<a id="DLM3688826"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Finance Act 1994.
+
+(2) Except as provided in subsection (3), this Act shall come into force on the day on which it receives the Royal assent.
+
+(3) Subject to subsection (4), [sections 5 to 7](../1994/73-finance-act-1994.md#DLM332897) shall come into force on a day to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing different sections into force on different days.
+
+(4) A day may be appointed pursuant to subsection (3) bringing [section 6](../1994/73-finance-act-1994.md#DLM332898) or [section 7](../1994/73-finance-act-1994.md#DLM332899) into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50% of the shares in GCS Limited are no longer held by Ministers of the Crown on behalf of the Crown.
+
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 1(3): section 5 brought into force, on 18 November 1994, by the [Finance Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/253-finance-act-commencement-order-1994.md#DLM197220) (SR 1994/253).
+- Section 1(3): sections 6 and 7 brought into force, on 29 December 1994, by the [Finance Act Commencement Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197228) (SR 1994/266).
+- Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+
+</details>
+
+### Health reforms (transitional provisions)
+
+<a id="DLM3688839"></a>
+
+#### 9 Amendment to Health Reforms (Transitional Provisions) Act 1993
+
+(1) [Schedule 4](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295712) of the [Health Reforms (Transitional Provisions) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) is hereby amended, as from the commencement of that [Schedule 4](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295712), by repealing the item relating to paragraph (b) of [section 8(1)](#DLM213058) of the Health Research Council Act 1990.
+
+(2) Without limiting subsection (1), it is hereby declared that the repeal of paragraph (b) of [section 8(1)](#DLM213058) of the Health Research Council Act 1990 by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transitional Provisions) Act 1993 shall be deemed not to have affected—
+
+- (a) the membership of the Health Research Council; or
+- (b) the validity of any appointment made under [section 8(1)(b)](#DLM213058) of the Health Research Council Act 1990 (as substituted by [section 3](../1991/153-health-research-council-amendment-act-1991.md#DLM259651) of the Health Research Council Amendment Act 1991) in the period beginning on 1 July 1993 and ending with the commencement of this subsection; or
+- (c) the validity of any action taken by the Council or any member of the Council in the period beginning on 1 July 1993 and ending with the commencement of this subsection.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Health Research Council Act 1990. The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
+
+Income Tax Act 1994 (1994 No 164): section YB 3(1)
+
+Health Amendment Act 1993 (1993 No 24): section 38(3)
+
+Health Reforms (Transitional Provisions) Act 1993 (1993 No 23): [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182)
+
+[Health Research Council Amendment Act 1991](../1991/153-health-research-council-amendment-act-1991.md#DLM259644) (1991 No 153)
