@@ -10,9 +10,9 @@ gazetted: "1995-08-10"
 
 # Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/159/en/1998-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/159-fisheries-southern-scallop-fishery-annual-allowable-catch-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/159/en/2001-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 1995
+**Version as at:** 1 October 2001
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -22,7 +22,17 @@ At Wellington this 7th day of August 1995
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-Pursuant to [section 28ZL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 (as inserted by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the Fisheries Amendment Act (No 2) 1992), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Fisheries, hereby makes the following order.
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995: revoked, on 1 October 2001, pursuant to [section 314(1)(zn)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
+
+</details>
+
+Pursuant to [section 28ZL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md) of the [Fisheries Amendment Act (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md)), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Fisheries, hereby makes the following order.
 
 **Order**
 
@@ -56,8 +66,20 @@ Marie Shroff,<br>Clerk of the Executive Council.
 
 This order, which applies to every southern scallop season commencing on or after 30 August 1995, reduces the annual allowable catch for the Southern Scallop fishery from 850 tonnes (meatweight) to 720 tonnes (meatweight).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 10 August 1995.
 
-This order is administered by the Ministry of Fisheries.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (Southern Scallop Fishery Annual Allowable Catch) Order 1995 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Fisheries Act 1996 (1996 No 88): [section 314(1)(zn)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399971)
