@@ -9,17 +9,25 @@ assent: "1998-08-31"
 
 # Employment Services and Income Support (Integrated Administration) Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/96/en/1998-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/96/en/1999-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 1999
 
 **Assent:** 31 August 1998
 
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Social Development.
+
 An Act—
 
-- (a) To provide for the integration of employment services and income support services; and
-- (b) To facilitate the transfer of the administration of the Social Security Act 1964 and of functions under certain other enactments; and
-- (c) To amend related enactments and to provide for related matters
-
-Be it enacted by the Parliament of New Zealand as follows:
+- (a) to provide for the integration of employment services and income support services; and
+- (b) to facilitate the transfer of the administration of the Social Security Act 1964 and of functions under certain other enactments; and
+- (c) to amend related enactments and to provide for related matters
 
 <a id="DLM428896"></a>
 
@@ -35,22 +43,22 @@ Be it enacted by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Chief executive” means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964:
+**chief executive** means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-“Responsible department” means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964:
+**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-“Responsible Minister”, in relation to any provisions of the Social Security Act 1964, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions.
+**responsible Minister**, in relation to any provisions of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions.
 
 <a id="DLM429004"></a>
 
 #### 3 Application of employment contracts
 
-(1) This section and section 4 apply to any employee of the Department of Social Welfare or Department of Labour who transfers (in circumstances to which section 61A of the State Sector Act 1988 applies) to the responsible department (which employee is, in this section and in section 4, a “transferred employee”).
+(1) This section and [section 4](#DLM429005) apply to any employee of the Department of Social Welfare or Department of Labour who transfers (in circumstances to which [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies) to the responsible department (which employee is, in this section and in section 4, a **transferred employee**).
 
 (2) Unless a transferred employee’s employment contract otherwise provides and subject to subsection (3), the transferred employee’s employment contract continues to apply to that employee, on and from the date the employee transfers to the responsible department, on the same terms and conditions (including the period of the contract)—
 
-- (a) As if it were a contract that had been made in respect of the responsible department; and
-- (b) As if it were binding on both that employee and on the chief executive of the responsible department, and on any other party to that contract.
+- (a) as if it were a contract that had been made in respect of the responsible department; and
+- (b) as if it were binding on both that employee and on the chief executive of the responsible department, and on any other party to that contract.
 
 (3) If there is a change to an employee’s duties or location arising out of his or her transfer to the responsible department, the conditions of employment of that employee may be varied by agreement to reflect that change but the conditions of employment (as so varied) must be no less favourable than those that the employee was entitled to receive under the employment contract applying to the employee at the date of the transfer.
 
@@ -70,10 +78,10 @@ For the purposes of any provisions of a transferred employee’s employment cont
 
 #### 5 Transfer not sufficient to entitle employee to redundancy or severance payment
 
-No employee of the Department of Social Welfare or the Department of Labour who is transferred to the responsible department (in circumstances to which section 61A of the State Sector Act 1988 applies) is entitled to receive any compensation for redundancy or any severance payment because—
+No employee of the Department of Social Welfare or the Department of Labour who is transferred to the responsible department (in circumstances to which [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies) is entitled to receive any compensation for redundancy or any severance payment because—
 
-- (a) The position held by that employee in the Department of Social Welfare or the Department of Labour has ceased to exist; or
-- (b) He or she has ceased by virtue of that transfer to be an employee of the Department of Social Welfare or the Department of Labour.
+- (a) the position held by that employee in the Department of Social Welfare or the Department of Labour has ceased to exist; or
+- (b) he or she has ceased by virtue of that transfer to be an employee of the Department of Social Welfare or the Department of Labour.
 
 <a id="DLM429007"></a>
 
@@ -89,48 +97,48 @@ No employee of the Department of Social Welfare or the Department of Labour who 
 
 #### 7 Continuation of existing proceedings
 
-(1) If, before the commencement of this Act, the Minister of Social Welfare has, in his or her capacity as the Minister responsible for the administration of the Social Security Act 1964, initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the responsible Minister.
+(1) If, before the commencement of this Act, the Minister of Social Welfare has, in his or her capacity as the Minister responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), initiated or become a party to any proceedings, the proceedings may be continued, completed, and enforced by or against the responsible Minister.
 
 (2) If, before the commencement of this Act,—
 
-- (a) The Director-General of Social Welfare has, in relation to the administration of the Social Security Act 1964, the Social Welfare (Transitional Provisions) Act 1990, or the War Pensions Act 1954, initiated or become a party to any proceedings; or
-- (b) The Secretary for War Pensions in the Department of Social Welfare has initiated or become a party to any proceedings; or
-- (c) The unit of the Department of Social Welfare called Income Support (and formerly called the New Zealand Income Support Service) has initiated or become a party to any proceedings,—
+- (a) the Director-General of Social Welfare has, in relation to the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), or the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), initiated or become a party to any proceedings; or
+- (b) the Secretary for War Pensions in the Department of Social Welfare has initiated or become a party to any proceedings; or
+- (c) the unit of the Department of Social Welfare called Income Support (and formerly called the New Zealand Income Support Service) has initiated or become a party to any proceedings,—
 
 the proceedings may be continued, completed, and enforced by or against the chief executive of the responsible department or (as the case may be) the officer of the responsible department who is the Secretary for War Pensions.
 
 (3) If, before the commencement of this Act,—
 
-- (a) The chief executive of the Department of Labour has, inhis or her capacity as a person exercising or performing any function, duty, or power under the Social Security Act 1964, initiated or become a party to any proceedings; or
-- (b) The unit of the Department of Labour called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit has initiated or become a party to any proceedings,—
+- (a) the chief executive of the Department of Labour has, in his or her capacity as a person exercising or performing any function, duty, or power under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), initiated or become a party to any proceedings; or
+- (b) the unit of the Department of Labour called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit has initiated or become a party to any proceedings,—
 
 the proceedings may be continued, completed, and enforced by or against the chief executive of the responsible department.
 
-(4) If, before the commencement of this Act, any person has applied under section 10A of the Social Security Act 1964 for a review of any decision made under that Act or the Social Welfare (Transitional Provisions) Act 1990,—
+(4) If, before the commencement of this Act, any person has applied under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 for a review of any decision made under that Act or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md),—
 
-- (a) The review may be continued and completed as if the chief executive of the responsible department were a party to the review, and the chief executive is bound by the decision made on the review; and
-- (b) If a Benefits Review Committee had not been constituted for the review before the commencement of this Act, the Committee is to consist of—
-  - (i) One person referred to in section 10A(3)(a) of the Social Security Act 1964; and
-  - (ii) Two officers of the responsible department who are appointed by the chief executive.
+- (a) the review may be continued and completed as if the chief executive of the responsible department were a party to the review, and the chief executive is bound by the decision made on the review; and
+- (b) if a Benefits Review Committee had not been constituted for the review before the commencement of this Act, the Committee is to consist of—
+  - (i) 1 person referred to in [section 10A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
+  - (ii) 2 officers of the responsible department who are appointed by the chief executive.
 
 (5) If, before the commencement of this Act, any person has—
 
-- (a) Exercised a right of appeal under section 12j or section 53A of the Social Security Act 1964; or
-- (b) Exercised a right of appeal under section 12Q or section 12R of that Act; or
-- (c) Exercised a right of appeal under section 16A of the War Pensions Act 1954; or
-- (d) Exercised a right of appeal under regulation 10 of the Health Entitlement Cards Regulations 1993,—
+- (a) exercised a right of appeal under [section 12J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+- (b) exercised a right of appeal under [section 12Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 12R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+- (c) exercised a right of appeal under [section 16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954; or
+- (d) exercised a right of appeal under [regulation 10](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM177222) of the Health Entitlement Cards Regulations 1993,—
 
-the appeal may be continued and completed as if the chief executive of the responsible department were a party to the appeal instead of the Director-General of Social Welfare, and (subject to section 12Q or section 1 2R of the Social Security Act 1964) the chief executive is bound by the decision made on the appeal.
+the appeal may be continued and completed as if the chief executive of the responsible department were a party to the appeal instead of the Director-General of Social Welfare, and (subject to [section 12Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 12R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) the chief executive is bound by the decision made on the appeal.
 
-(6) If, before the commencement of this Act, any person has exercised a right of review under section 15D of the War Pensions Act 1954, the review may be continued and completed by the National Review Officer in the responsible department, and the Secretary for War Pensions in the responsible department is bound by the decision made on the review.
+(6) If, before the commencement of this Act, any person has exercised a right of review under [section 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, the review may be continued and completed by the National Review Officer in the responsible department, and the Secretary for War Pensions in the responsible department is bound by the decision made on the review.
 
-(7) If, before the commencement of this Act, any person has exercised a right of appeal under section 16 or section 85A of the War Pensions Act 1954, the appeal may be continued and completed as if the Secretary for War Pensions in the responsible department were a party to the appeal, and the Secretary is bound by the decision made on the appeal.
+(7) If, before the commencement of this Act, any person has exercised a right of appeal under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954, the appeal may be continued and completed as if the Secretary for War Pensions in the responsible department were a party to the appeal, and the Secretary is bound by the decision made on the appeal.
 
 (8) If, before the commencement of this Act, any person was entitled, or claimed to be entitled, to issue any proceedings, apply for or exercise any right of review, or to exercise any right of appeal, referred to in any of subsections (1) to (7),—
 
-- (a) That person may, after the commencement of this Act, commence the proceedings, review, or appeal as if (as the case requires) the responsible Minister, or the chief executive of the responsible department, or the officer of the responsible department who is the Secretary for War Pensions, were the appropriate person in respect of whom the proceedings, review, or appeal relates:
-- (b) The provisions of subsections (1) to (7) apply to any such proceedings, review, or appeal commenced under paragraph (a) as if they had been commenced prior to the commencement of this Act:
-- (c) No such proceedings, review, or appeal may be commenced in respect of any person other than the responsible Minister, chief executive, or officer specified in paragraph (a).
+- (a) that person may, after the commencement of this Act, commence the proceedings, review, or appeal as if (as the case requires) the responsible Minister, or the chief executive of the responsible department, or the officer of the responsible department who is the Secretary for War Pensions, were the appropriate person in respect of whom the proceedings, review, or appeal relates:
+- (b) the provisions of subsections (1) to (7) apply to any such proceedings, review, or appeal commenced under paragraph (a) as if they had been commenced prior to the commencement of this Act:
+- (c) no such proceedings, review, or appeal may be commenced in respect of any person other than the responsible Minister, chief executive, or officer specified in paragraph (a).
 
 <a id="DLM429009"></a>
 
@@ -138,8 +146,8 @@ the appeal may be continued and completed as if the chief executive of the respo
 
 All names, brands, stamps, logos, emblems, marks, forms, and other representations or documents that were, immediately before the date of commencement of this Act, in use by the Department of Social Welfare for the purposes of the unit called Income Support (formerly called the New Zealand Income Support Service) or by the Department of Labour for the purposes of the unit called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit—
 
-- (a) Continue to have effect in relation to anything done before that date; and
-- (b) May continue to be used, and are to have effect, for the purposes of the functions, duties, and powers of the responsible Minister, the responsible department, or chief executive of the responsible department under the Social Security Act 1964.
+- (a) continue to have effect in relation to anything done before that date; and
+- (b) may continue to be used, and are to have effect, for the purposes of the functions, duties, and powers of the responsible Minister, the responsible department, or chief executive of the responsible department under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 <a id="DLM429010"></a>
 
@@ -147,10 +155,11 @@ All names, brands, stamps, logos, emblems, marks, forms, and other representatio
 
 Nothing in this Act affects the appointment of any person as—
 
-- (a) A community representative on a Benefits Review Committee under section 10A(3)(a) of the Social Security Act 1964; or
-- (b) A member of a medical appeal board under section 53Aof the Social Security Act 1964; or
-- (c) The medical member of the War Pensions Advisory Board under section 5A of the War Pensions Act 1954 or a deputy member under section 5E of that Act; or (d) A member of the War Pensions Appeal Board under section 8 of the War Pensions Act 1954 or a deputy member under section 10 of that Act; or
-- (e) A nominee of the New Zealand Returned Services’ Association on any War Pensions Claims Panel under section 15 of the War Pensions Act 1954.
+- (a) a community representative on a Benefits Review Committee under [section 10A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+- (b) a member of a medical appeal board under [section 53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+- (c) the medical member of the War Pensions Advisory Board under [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or a deputy member under [section 5E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or
+- (d) a member of the War Pensions Appeal Board under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 or a deputy member under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of that Act; or
+- (e) a nominee of the New Zealand Returned Services’ Association on any War Pensions Claims Panel under [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954.
 
 <a id="DLM429011"></a>
 
@@ -158,23 +167,31 @@ Nothing in this Act affects the appointment of any person as—
 
 (1) Unless the context otherwise requires, in any regulation, rule, order, agreement, deed, instrument, application, notice, direction, contract, lease, or other document whatsoever in force at the commencement of this Act,—
 
-- (a) Every reference to the Director-General (or the chief executive of the Department of Social Welfare), when used in relation to the unit of the Department of Social Welfare called Income Support (formerly called the New Zealand Income Support Service), is a reference to the chief executive of the responsible department:
-- (b) Every reference to the Secretary of Labour (or the chief executive of the Department of Labour), when used in relation to his or her functions, duties, or powers under the Social Security Act 1964 or to the unit of the Department of Labour called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit is a reference to the chief executive of the responsible department:
-- (c) Every reference to the unit of the Department of Social Welfare called Income Support (formerly called the New Zealand Income Support Service), where the unit is referred to in its own right and the reference does not apply to other units of that department, is a reference to the responsible department:
-- (d) Every reference to the Department of Social Welfare, when used in relation to the Social Security Act 1964, the Social Welfare (Transitional Provisions) Act 1990, or the War Pensions Act 1954, is a reference to the responsible department:
-- (e) Every reference to the unit of the Department of Labour called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit, where the unit is referred to in its own right and the reference does not apply to units of that department other than a unit mentioned in this paragraph, is a reference to the responsible department.
+- (a) every reference to the Director-General (or the chief executive of the Department of Social Welfare), when used in relation to the unit of the Department of Social Welfare called Income Support (formerly called the New Zealand Income Support Service), is a reference to the chief executive of the responsible department:
+- (b) every reference to the Secretary of Labour (or the chief executive of the Department of Labour), when used in relation to his or her functions, duties, or powers under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or to the unit of the Department of Labour called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit is a reference to the chief executive of the responsible department:
+- (c) every reference to the unit of the Department of Social Welfare called Income Support (formerly called the New Zealand Income Support Service), where the unit is referred to in its own right and the reference does not apply to other units of that department, is a reference to the responsible department:
+- (d) every reference to the Department of Social Welfare, when used in relation to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), or the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), is a reference to the responsible department:
+- (e) every reference to the unit of the Department of Labour called the New Zealand Employment Service, the Community Employment Group, or the Local Employment Coordination Unit, where the unit is referred to in its own right and the reference does not apply to units of that department other than a unit mentioned in this paragraph, is a reference to the responsible department.
 
-(2) In sections 27i to 27zi of the Social Security Act 1964 (as saved by sections 256 and 258 of the Child Support Act 1991), references to the Director-General are to be read as references to the chief executive of the responsible department.
+(2) In [sections 27I to 27ZI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as saved by [sections 256](../1991/142-child-support-act-1991.md#DLM257729) and [258](../1991/142-child-support-act-1991.md#DLM257733) of the Child Support Act 1991), references to the Director-General are to be read as references to the chief executive of the responsible department.
 
-(3) In sections 6, 93, 105, 112, 114, and 115 of the Family Proceedings Act 1980 (as saved by section 259 of the Child Support Act 1991), references to the Department of Social Welfare are to be read as references to the responsible department.
+(3) In [sections 6](../1980/94-family-proceedings-act-1980.md#DLM40063), [93](../1980/94-family-proceedings-act-1980.md#DLM41212), [105](../1980/94-family-proceedings-act-1980.md#DLM41253), [112](../1980/94-family-proceedings-act-1980.md#DLM41269), [114](../1980/94-family-proceedings-act-1980.md#DLM41273), and [115](../1980/94-family-proceedings-act-1980.md#DLM41275) of the Family Proceedings Act 1980 (as saved by [section 259](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991), references to the Department of Social Welfare are to be read as references to the responsible department.
 
-(4) In section 101A of the Family Proceedings Act 1980 (as saved by section 259 of the Child Support Act 1991), references to the Director-General of Social Welfare are to be read as references to the chief executive of the responsible department.
+(4) In [section 101A](../1980/94-family-proceedings-act-1980.md#DLM41238) of the Family Proceedings Act 1980 (as saved by [section 259](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991), references to the Director-General of Social Welfare are to be read as references to the chief executive of the responsible department.
+
+(5) Despite subsection (1), every reference in a reciprocal social security agreement in respect of which an Order in Council made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 is in force to the Director-General of Social Welfare or to the Director-General, is to be read as a reference to the chief executive of the department for the time being responsible for the administration of the [Department of Social Welfare Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(5): added, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+
+</details>
 
 <a id="DLM429013"></a>
 
 #### 11 Amendments to other Acts
 
-The Acts specified in the Schedule are amended in the manner indicated in that schedule.
+The Acts specified in the [Schedule](#DLM429015) are amended in the manner indicated in that schedule.
 
 <a id="DLM429014"></a>
 
@@ -182,151 +199,204 @@ The Acts specified in the Schedule are amended in the manner indicated in that s
 
 The following enactments are consequentially repealed:
 
-- (a) Section 20 of the Department of Social Welfare Act 1971:
-- (b) Section 3 of the Social Security Amendment Act 1987:
-- (c) Section 34 of the Social Welfare (Transitional Provisions) Act 1990:
-- (d) The Immigration Amendment Act (No. 2) 1991:
-- (e) The Education Amendment Act (No. 3) 1991:
-- (f) Sections 15(1) and 16(1) of the Education Amendment Act 1993:
-- (g) So much of the Second Schedule of the Social Welfare (Transitional Provisions) Amendment Act (No. 2) 1993 as relates to section 2 of the Social Security Act 1964:
-- (h) So much of the Second Schedule of the Department of Justice (Restructuring) Act 1995 as relates to section 36F of the Penal Institutions Act 1954:
-- (i) Section 16 of the Tax Administration Amendment Act 1996:
-- (j) Section 3 7 and the Third Schedule of the Social Security Amendment Act 1996:
-- (k) Section 4 of the Social Security Amendment Act (No. 2) 1997.
+- (a)–(c) *Amendment(s) incorporated in the Act(s)*:
+- (d) the Immigration Amendment Act (No 2) 1991:
+- (e) the Education Amendment Act (No 3) 1991:
+- (f)–(k) *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM429015"></a>
 
-## Schedule Enactments Amended
+## Schedule Enactments amended
 
-Section 11
+[s 11](#DLM429013)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1964, No. 136—The Social Security Act 1964 (R.S. Vol. 32, p. 625) | By repealing section 2. |
-| By repealing the definitions of the terms “chief executive”, “Department”, and “Director-General” in section 3(1), and substituting, in their appropriate alphabetical order, the following definitions:<br>“‘Chief executive’ means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:<br>“‘Department’ means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:<br>“‘Minister,’ in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions:”. |  |
-| By inserting in section 3(1), after the definition of the term “strike”, the following definition:<br>“‘Student allowance’ means an allowance established by regulations made under section 303 of the Education Act 1989:”. |  |
-| By omitting from section 3 wherever they appear the words “Director-General”, and substituting in each case the words “chief executive”. |  |
-| By repealing sections 3A and 10, and the Twenty-Ninth Schedule. |  |
-| By repealing section 5, and substituting the following section:<br>#### “5 Chief executive to comply with directions<br>(“(1) In the exercise of powers, functions, and discretions conferred on the chief executive by this Act or the Social Welfare (Transitional Provisions) Act 1990, the chief executive must comply with any general or special directions given to the chief executive in writing by the Minister.<br>(“(2) As soon as practicable after giving a direction under subsection (1), the Minister must publish in the *Gazette* and present to the House of Representatives a copy of the direction.” |  |
-| By omitting from sections 10A(1) and 12(1) the words “section 10 of”, and omitting from section 12K(1B) the words “under section 10”. |  |
-| By repealing section 10A(3)(b). |  |
-| By omitting from section 10A(3)(c) the words “In any other case, two”, and substituting the word “Two”. |  |
-| By omitting from sections 10A, 11, 11A, 11B, 12, 12i, 12j, 12K, 12L, 12M, 12O, 12P, 21, 27A, 27B, 27BA, 27G, 27H, 29A, 31, 39A, 39C, 39E, 41, 53A, 60F, 60FA, 60FC, 60H, 60HA, 60HC, 60HD, 60HE, 60J, 60JA, 60JC, 61, 61CA, 61D, 61DB, 61DC, 61DD, 61DE, 61E, 61EA, 61EC, 61FA, 61FC, 61G, 62, 63, 63A, 64, 66, 66A, 68, 68A, 69, 69c, 69E, 69F, 69FA, 69G, 69H, 69I, 70, 70A, 70B, 71, 71A, 73, 74, 74A, 75, 75A, 76, 77, 80, 80B, 80BB, 80BC, 80BD, 80D, 81, 82, 82A, 83, 86, 86A, 86I, 132C, the Third Schedule, the Sixth Schedule, the Sixteenth Schedule, the Eighteenth Schedule, and Schedule 30 the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| By omitting from sections 10A, 126A, and 126B the words “Department of Social Welfare” wherever they appear, and substituting in each case the word “department”. |  |
-| By omitting from section 11 B(1) the words “pursuant to section 10”. |  |
-| By omitting from section 12J(1) the words “under section 10 of this Act”. |  |
-| By omitting from section 60HC(4) the words “or the chief executive of the Department of Labour”. |  |
-| By omitting from section 60j the words “of the Department of Labour” wherever they appear. |  |
-| By repealing subsection (1) of section 60JB, and substituting the following subsection:<br>(“(1) The chief executive must end the reduction in a person’s benefit under section 60JA if, as the case requires,—<br>- (“(a) The person complies with the request to attend and participate in a mandatory interview under section 60HA or section 60HD(6); or<br>- (“(b) The chief executive is satisfied that the person—<br>- (“(i) Has remedied the failure under section 60j for which the reduction was made; or<br>- (“(ii) Has undertaken some other activity referred to in section 60J.” |  |
-| By omitting from section 60JB(2)(b) the words “Director-General”, and substituting the words “chief executive”. |  |
-| By omitting from sections 68A(4), 82(7)(a)(iii) and (c), 86(1C), 124, and 126B(C)(ii) the words “Minister of Social Welfare” wherever they appear, and substituting in each case the word “Minister”. |  |
-| By omitting from section 77(3)(a) the words “subsection (2)(a) and (b) of this section”, and substituting the expression “subsection (2)”. |  |
-| By inserting in section 86(1), after the words “other benefit”, the words “or student allowance”. |  |
-| By inserting in paragraphs (1A) to (ID) of section 86, after the words “any benefit”, the words “or student allowance”. |  |
-| By inserting in section 86(2), after the words “other benefit”, the words “or student allowance”. |  |
-| By inserting in section 86(3), after the words “any benefit”, the words “or student allowance”. |  |
-| By omitting from section 124 the words “Director-General of Social Welfare” and “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| By omitting from section 124(l)(c) the words “social welfare”, and substituting the words “income support or employment”. |  |
-| By omitting from section 126 the words “of Labour”. |  |
-| By omitting from section 126A(1) the definition of the term “chief executive”. |  |
-| By repealing subsections (3) to (5) of section 126A, and substituting the following subsections:<br>(“(3) For the purpose of this section, the chief executive of the Department for Courts may from time to time, in accordance with arrangements made with the chief executive of the department for the time being responsible for the administration of this Act, request the chief executive of the latter department to supply, from information kept by that department, the last known address of any beneficiary.<br>(“(4) On receipt of a request made under subsection (3), the chief executive of the department may supply the information requested to any officer or employee of the Department for Courts who is authorised by the chief executive of that department to receive that information.<br>(“(5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the 2 chief executives.” |  |
-| By repealing sections 131A to 131G. |  |
-| 1947, No. 16—The District Courts Act 1947 (R.S. Vol. 28, p. 57) | By omitting from paragraph (c) of the definition of the term “employer” in section 84F the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| By omitting from section 84L(4) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of that Act”. |  |
-| By omitting from section 84L(4)(a) the words “the Department of Social Welfare”, and substituting the words “that department”. |  |
-| 1954, No. 51—The Penal Institutions Act 1954 (R.S. Vol. 18, p. 557) | By repealing section 36F and the heading immediately above that section, and substituting the following heading and section:<br>### “Disclosure of Inmate Information<br>#### “36F Inmate information may be disclosed<br>(“(1) The purpose of this section is to facilitate the disclosure of information by the Department of Corrections to the department for the time being responsible for the administration of the Social Security Act 1964 (‘the requesting department’), for the purpose of enabling the chief executive of the requesting department to exercise, in respect of any inmate, the power conferred by section 76 of that Act (which provides for the withdrawal of a benefit during detention in a penal institution).<br>(“(2) For the purpose of this section, the chief executive of the requesting department may from time to time, in accordance with arrangements made from time to time between the Secretary and the chief executive, request the Secretary to supply the information specified in subsection (4) in respect of inmates who are received in any institution during such period as is specified in the request.<br>(“(3) Every request made under subsection (2) must be in writing.<br>(“(4) The information referred to in subsection (2) is as follows:<br>- (“(a) Such biographical information as is sufficient to identify the inmate:<br>- (“(b) The name of the institution in which the inmate is or was detained:<br>- (“(c) The date on which the inmate was received in the institution.<br>(“(5) On receipt of a request made under subsection (2), the Secretary may supply the information requested to any officer or employee of the requesting department who is authorised in that behalf by the chief executive of that department.” |
-| 1954, No. 54—The War Pensions Act 1954 (R.S. Vol. 15, p. 725) | By repealing the definition of the term “Department” in section 2(1), and substituting the following definition:<br>‘‘Department’ means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:”. |
-| By omitting from section 16(6) the words “(as defined in section 2 of the Department of Social Welfare Act 1971)”. |  |
-| By omitting from section 16A(2) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department”. |  |
-| 1956, No. 65—The Health Act 1956 (R.S. Vol. 31, p. 467) | By omitting from section 22C(2)(d) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |
-| 1957, No. 87—The Summary Proceedings Act 1957 (R.S. Vol. 9, p. 583) | By omitting from section 87AA(1) the words “Director-General of Social Welfare” where they first appear, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 (‘the chief executive’)”. |
-| By omitting from section 87AA the words “Director-General of Social Welfare” where they secondly and thirdly appear, and substituting in each case the words “chief executive”. |  |
-| 1964, No. 32—The Family Benefits (Home Ownership) Act 1964 (R.S. Vol. 16, p. 139) | By inserting in section 2(1), after the definition of the term “charge holder”, the following definition:<br>“‘Chief executive’ means the chief executive of the department:”. |
-| By repealing the definition of the term “Commission” in section 2(1). |  |
-| By repealing the definition of the term “Department” in section 2(1), and substituting the following definition:<br>“‘Department’ means the department for the time being responsible for the administration of the Social Security Act 1964:”. |  |
-| By inserting in section 2(1), after the definition of the term “land”, the following definition:<br>“‘Minister’ means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:”. |  |
-| By omitting from section 4(1), and also from section 5(1), the words “of Social Welfare”. |  |
-| By omitting from section 4(1) the words “Social Security Commission”, and substituting the words “chief executive”. |  |
-| By omitting from sections 4, 5, 6, 6A, 7, 8, 10, 11, 13, 16, 19, 21, and 26 the word “Commission” wherever it appears, and substituting in each case the words “chief executive”. |  |
-| By omitting from section 18(1) the words “Chairman of the Commission”, and substituting the words “chief executive”. |  |
-| By omitting from section 22 the words “any one of the Commissioners of the Social Security Commission”, and substituting the words “the chief executive, or the chief executive”. |  |
-| 1969, No. 52—The Administration Act 1969 (R.S. Vol. 19, p. 1) | By omitting from section 65(2) and (3) the words “Social Security Commission” wherever they appear, and substituting in each case the words “the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| 1973, No. 5—The Rates Rebates Act 1973 (R.S. Vol. 24, p. 719) | By omitting from paragraph (d)(iii) of the definition of the term “income” in section 2 the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 35, p. 469) | By adding to Part I of the First Schedule the following item:<br>“The Department of Work and Income.” |
-| 1980, No. 94—The Family Proceedings Act 1980 (R.S. Vol. 28, p. 545) | By omitting from section 91(1) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |
-| By omitting from section 101B the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| 1987, No. 200—The Finance Act 1987 (R.S. Vol. 37, p. 190) | By repealing section 10. |
-| 1987, No. 74—The Immigration Act 1987 (R.S. Vol. 33, p. 163) | By repealing section 141 A, and substituting the following section:<br>#### “141A Disclosure of immigration information<br>(“(1) In this section, unless the context otherwise requires, the term ‘benefit’ has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—<br>- (“(a) A lump sum payable under section 61DB or section 61 DC or section 61DD of that Act:<br>- (“(b) Any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act.<br>(“(2) The purpose of this section is to facilitate the disclosure of information by the Department of Labour to the department for the time being responsible for the administration of the Social Security Act 1964 for the purposes of verifying—<br>- (“(a) The entitlement or eligibility of any person to or for any benefit; or<br>- (“(b) The amount of any benefit to which any person is or was entitled or for which any person is or was eligible.<br>(“(3) For the purpose of this section, the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may from time to time, in accordance with arrangements made from time to time between that chief executive and the chief executive of the Department of Labour, request the chief executive of the Department of Labour to supply, in respect of the following persons, the information specified in subsection (4):<br>- (“(a) Persons whom the chief executive of the Department of Labour believes are in New Zealand unlawfully:<br>- (“(b) Persons who are in New Zealand lawfully but only by virtue of being the holder of a temporary permit of whatever type.<br>(“(4) The information referred to in subsection (3) is as follows:<br>- (“(a) The person’s full name:<br>- (“(b) Any aliases known to be used by the person:<br>- (“(c) The person’s date of birth:<br>- (“(d) The person’s nationality:<br>- (“(e) The person’s address (if known):<br>- (“(f) The expiry date of any permit granted to the person.<br>(“(5) On receipt of a request made under subsection (3), the chief executive of the Department of Labour may, for the purpose of this section, supply the information requested to any officer or employee or agent of the department for the time being responsible for the administration of the Social Security Act 1964 who is authorised for the purpose by the chief executive of that department.<br>(“(6) Information supplied pursuant to a request made under subsection (3) may be supplied in such form as is determined by agreement between the chief executive of the Department of Labour and the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964.” |
-| 1989, No. 80—The Education Act 1989 (R.S. Vol. 34, p. 17) | By repealing section 226A, and substituting the following sections:<br>#### “226A Disclosure of enrolment information by institutions<br>(“(1) In this section, unless the context otherwise requires,—<br>“‘Allowance’ means an allowance established. by regulations made under section 303:<br>“‘Benefit’ means a community wage under Part 2 of the Social Security Act 1964, or an independent youth benefit under section 60F of that Act:<br>“‘Chief executive’ means the chief executive of the department:<br>“‘Department’ means the department for the time being responsible for the administration of the Social Security Act 1964 and for the administration of Part XXV:<br>“‘Specified period’ means any period specified in a notice under subsection (3).<br>(“(2) The purpose of this section is to facilitate the disclosure of information by institutions to the department, in order to verify—<br>- (“(a) The entitlement or eligibility of any person to or for any benefit or allowance; or<br>- (“(b) The amount of any benefit or allowance to which any person is or was entitled or for which any person is or was eligible.<br>(“(3) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution (or, where they are unable to agree, in accordance with arrangements under that Act settled by the Privacy Commissioner appointed under the Privacy Act 1993), by notice in writing or electronically require the institution to supply all or any of the information set out in subsection (6), in respect of people—<br>- (“(a) Who are (or were in any specified period) enrolled as full-time students at the institution; or<br>- (“(b) Whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance) is supplied to the institution by the chief executive, together with the notice.<br>(“(4) A notice under subsection (3) may require the institution to supply the information specified in the notice either immediately or at specified times during the academic year, or both, and in the latter case may require the institution to supply at those times only details of any changes to the information the institution has previously supplied under this section.<br>(“(5) A notice under subsection (3) may include—<br>- (“(a) An identification number assigned by the chief executive to any person who is referred to in the notice; or<br>- (“(b) An identification number assigned to any such person by the institution; or<br>- (“(c) Both.<br>(“(6) The details referred to in subsection (3) are—<br>- (“(a) Their—<br>- (“(i) Full names and addresses; and<br>- (“(ii) Their dates of birth:<br>- (“(b) Their identification numbers (being either or both of the identification numbers referred to in subsection (5)):<br>- (“(c) Details of their recognised courses of study or parts of the courses in which they are so enrolled:<br>- (“(d) If, during the specified period, they enrolled for any such course or ceased to be so enrolled or ceased to be enrolled as full-time students, the details of each such event and the respective dates on which the event occurred:<br>- (“(e) Details of their academic performance in any such course:<br>- (“(f) Details of their citizenship or residency status in New Zealand:<br>- (“(g) Details of any allowances granted to the person by the institution on behalf of the Secretary in any academic year before the 1999 academic year.<br>(“(7) As soon as possible after the time or times specified in a requirement under subsection (3), an institution must supply the information required to the chief executive or any employee or agent of the department authorised by the chief executive to receive such information.<br>(“(8) Information supplied by an institution under subsection (7) must be in a form previously agreed between the institution and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.<br>(“(9) Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of the Education Act 1989, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a tertiary institution, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.<br>#### “226B Offences concerning information requests<br>(“(1) Any institution that intentionally fails or refuses to comply with section 226A(7) commits an offence and is liable on summary conviction to the penalty specified in subsection (2).<br>(“(2) The maximum penalty for an offence against subsection (1) is a fine not exceeding $5,000, and, where the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.” |
-| By repealing section 238B, and substituting the following sections:<br>#### “238B Disclosure of enrolment information by private training establishments<br>(“(1) In this section, unless the context otherwise requires,—<br>“‘Allowance’ means an allowance established by regulations made under section 303:<br>“‘Benefit’ means a community wage under Part 2 of the Social Security Act 1964, or an independent youth benefit under section 60F of that Act:<br>“‘Chief executive’ means the chief executive of the department:<br>“‘Department’ means the department for the time being responsible for the administration of the Social Security Act 1964 and for the administration of Part XXV:<br>“‘Specified period’, means any period specified in a notice under subsection (3).<br>(“(2) The purpose of this section is to facilitate the disclosure of information by governing bodies of private training establishments to the department, in order to verify—<br>- (“(a) The entitlement or eligibility of any person to or for any benefit or allowance; or<br>- (“(b) The amount of any benefit or allowance to which any person is or was entitled or for which any person is or was eligible.<br>(“(3) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution (or, where they are unable to agree, in accordance with arrangements under that Act settled by the Privacy Commissioner appointed under the Privacy Act 1993), by notice in writing or electronically require the institution to supply all or any of the information set out in subsection (4), in respect of people—<br>- (“(a) Who are (or were in any specified period) enrolled as full-time students at the private training establishment; or<br>- (“(b) Whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance) is supplied to the private training establishment by the chief executive, together with the notice.<br>(“(4) A notice under subsection (3) may require the private training establishment to supply the information specified in the notice either immediately or at specified times during the academic year, or both, and in the latter case may require the private training establishment to supply at those times only details of any changes to the information the private training establishment has previously supplied under this section.<br>(“(5) A notice under subsection (3) may include—<br>- (“(a) An identification number assigned by the chief executive to any person who is referred to in the notice; or<br>- (“(b) An identification number assigned to any such person by the private training establishment; or<br>- (“(c) Both.<br>(“(6) The details referred to in subsection (3) are—<br>- (“(a) Their—<br>- (“(i) Full names and addresses; and<br>- (“(ii) Their dates of birth:<br>- (“(b) Their identification numbers (being either or both of the identification numbers referred to in subsection (5)):<br>- (“(c) Details of their recognised courses of study or parts of the courses in which they are so enrolled:<br>- (“(d) If, during the specified period, they enrolled for any such course or ceased to be so enrolled or ceased to be enrolled as a full-time student, the details of each such event and the respective dates on which the event occurred:<br>- (“(e) Details of their academic performance in any such course:<br>- (“(f) Details of their citizenship or residency status in New Zealand:<br>- (“(g) Details of any allowances granted to them by the private training establishment on behalf of the Secretary in any academic year before the 1999 academic year.<br>(“(7) As soon as possible after the time or times specified in a requirement under subsection (3), a private training establishment must supply the information required to the chief executive or any employee or agent of the department authorised by the chief executive to receive such information.<br>(“(8) Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.<br>(“(9) Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of the Education Act 1989, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.<br>#### “238C Offences concerning information requests<br>(“(1) A private training establishment that intentionally fails or refuses to comply with section 238B(7) commits an offence and is liable on summary conviction to the penalty specified in subsection (2).<br>(“(2) The maximum penalty for an offence against subsection (1) is a fine not exceeding $5,000, and, where the offence is a continuing one, a fine not exceeding $500 for each day the offence continues.” |  |
-| By omitting from section 303(2)(b) the words “prescribed by the Minister by notice in the *Gazette*”, and substituting the words “set out in those regulations”. |  |
-| By adding to section 303 the following subsections:<br>(“(4) The power to make regulations under subsection (1) includes (and is deemed always to have included) power to make regulations—<br>- (“(a) Authorising the Secretary, for the purposes of assessing the eligibility of any person for an allowance, to take into account the income of that person’s parents or spouse:<br>- (“(b) Defining the terms ‘parent’ and ‘spouse’ for the purposes of the regulations:<br>- (“(c) Stating when and to what extent that income is to be taken into account.<br>(“(5) Until regulations under this section set out the value of allowances established by the regulations, the allowances have the annual or other value prescribed by the Minister by notice in the *Gazette*.” |  |
-| By omitting from section 305(2) the words “the chief executive officer, academic board, or Council of that tertiary institution”, and substituting the words “an employee of the Ministry”. |  |
-| By inserting in section 305, after subsection (2), the following subsection:<br>(“(2A) An application for a review under subsection (2) must be brought within 3 months after the person receives notification of the decision, or (if the Secretary considers there is good reason for the delay) within such further period as the Secretary may allow on application made either before or after the expiration of that period of 3 months.” |  |
-| By inserting in section 305(3)(c), after the word “Secretary”, the words “(other than by an employee of the Ministry under delegation)”. |  |
-| By inserting, after section 306, the following section:<br>#### “306A Disclosure of enrolment information by secondary schools<br>The provisions of section 226A apply to any secondary school as if such a school were an institution within the meaning of that section.” |  |
-| By repealing subsections (1) and (2) of section 307, and substituting the following subsections:<br>(“(1) In this section, unless the context otherwise requires,—<br>“‘Allowance’ means an allowance established by regulations under section 303:<br>“‘Applicant’ means a person who has applied for or has been granted an allowance.<br>(“(2) For a purpose specified in subsection (2A), the Secretary may require any person (whether or not an applicant) to do all or any of the following things:<br>- (“(a) Produce to the Secretary any paper, documents, records, or things—<br>- (“(i) In the person’s possession or under the person’s control; and<br>- (“(ii) Relevant to an applicant; and<br>- (“(b) Allow copies of any such papers, documents, or records to be made:<br>- (“(c) Furnish to the Secretary, or any person authorised for the purpose by the Secretary, any information or particulars—<br>- (“(i) Required by the Secretary or that authorised person; and<br>- (“(ii) Relevant to an applicant.<br>(“(2A) The purposes referred to in subsection (2) are—<br>- (“(a) To establish the entitlement or continuing entitlement of an applicant to an allowance or to receive an allowance at a particular rate, or both:<br>- (“(b) To establish the location or financial circumstances of an applicant who is indebted to the Crown in respect of the payment to that applicant of an allowance, or the payment to that applicant of an allowance at a rate, to which he or she was not entitled.” |  |
-| By repealing subsection (4) of section 307, and substituting the following subsection:<br>(“(4) A person (whether or not an applicant) who is asked questions during an investigation under subsection (3) must answer the questions.” |  |
-| By repealing 307A, and substituting the following sections:<br>#### “307A Use of student allowance information for purposes of Social Security Act 1964<br>(“(1) In this section, unless the context otherwise requires,—<br>“‘Allowance’ means an allowance established by regulations under section 303:<br>“‘Allowance information’ means any information held by the Ministry about a person who has applied for or has been granted an allowance:<br>“‘Beneficiary’ means any person who is receiving, or has received, any benefit; and includes an applicant for a benefit:<br>“‘Beneficiary information’ means information held by the department about a beneficiary:<br>“‘Benefit’ has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—<br>- (“(a) A lump sum payable under section 61DB or section 61 DC or section 61DD of that Act:<br>- (“(b) Any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act:<br>“‘Department’ means the department for the time being responsible for the administration of the Social Security Act 1964:<br>“‘Tax file number’ has the same meaning as in section OB 1 of the Income Tax Act 1994.<br>(“(2) During any period in which the Ministry and the department are the same department,—<br>- (“(a) Allowance information and beneficiary information may be held on the same system or systems within that department:<br>- (“(b) Allowance information about any person and beneficiary information about the same person may be held on the same file within that department:<br>- (“(c) Allowance information about any person may be used by the department for the purposes of verifying—<br>- (“(i) The entitlement or eligibility of any person to or for any benefit; or<br>- (“(ii) The amount of any benefit to which any person is or was entitled or for which any person is or was eligible:<br>- (“(d) Beneficiary information about any person may be used by the department for the purposes of verifying—<br>- (“(i) The entitlement or eligibility of any person to or for any allowance; or<br>- (“(ii) The amount of any allowance to which any person is or was entitled or for which any person is or was eligible:<br>- (“(e) Allowance information or beneficiary information, or both, about any person may be used by the department—<br>- (“(i) For the purpose of recovering from that person any amount for which that person is indebted to the Crown; or<br>- (“(ii) For the purpose of prosecuting that person for any offence; or<br>- (“(iii) For the purpose of imposing any pecuniary penalty—<br>in respect of the payment to that person of an allowance or benefit, or the payment to that person of an allowance or benefit at a rate, to which he or she was not entitled.<br>#### “307B Recovery of debts<br>(“(1) This section applies to any person who is indebted to the Crown in respect of the payment to that person of an allowance, or the payment to that person of an allowance at a rate, to which he or she was not entitled.<br>(“(2) The Secretary is entitled to recover the amount of the debt—<br>- (“(a) By deduction from any allowance or from any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or<br>- (“(b) At the suit of the Secretary; or<br>- (“(c) By deduction notice under section 86A of the Social Security Act 1964.<br>(“(3) For the purposes of subsection (2)(c), sections 86A and 86B to 86j of the Social Security Act 1964 apply with any necessary modifications.” |  |
-| 1990, No. 26—The Social Welfare (Transitional Provisions) Act 1990 Vol. 32, p. 883) | By repealing section 2, and substituting the following section:<br>#### “2 Interpretation<br>In this Act, unless the context otherwise requires,—<br>- (“(a) ‘Minister’, in relation to any provisions of this Act, means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions; and<br>- (“(b) Expressions otherwise defined in section 3(1) of the Social Security Act 1964 and in section 2 of the War Pensions Act 1954 have the meanings so defined.” |
-| By omitting from sections 4, 8, 9, 17, 17A, 17B, 18, and 30 the words “Director-General” and “Director-General’s” wherever they appear, and substituting, respectively, in each case the words “chief executive” and “chief executive’s”. |  |
-| By repealing paragraph (a) of section 46(1), and substituting the following paragraph:<br>- (“(a) The chief executive of the department for the time being responsible for the administration of this Part of this Act:”. |  |
-| By repealing sub clause (3) of clause 7 of the Third Schedule, and substituting the following sub clause:<br>(“(3) The chief executive of the department for the time being responsible for the administration of Part III of this Act may appoint any employee of the department to be that person’s deputy for the purposes of attending any meeting of the Board.” |  |
-| 1991, No. 71—The Legal Services Act 1991 | By omitting from paragraph (d)(iv) of the definition of the term “income” in section 2 the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| 1991, No. 142—The Child Support Act 1991 | By omitting from paragraph (c) of the definition of the term “financially independent” in section 2(1) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| By omitting from section 12(a) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 21(1)(b) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 240(2)(c) the words “Director-General of Social Welfare or any officer of the Department of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or any officer of that department”. |  |
-| By omitting from section 240(2)(d) the words “Director-General of Social Welfare or any officer of the Department of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or any officer of that department”. |  |
-| By omitting from section 240(6)(a) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 240(10) the words “Director-General of Social Welfare or any officer of the Department of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or any officer of that department”. |  |
-| By omitting from section 256(2) the words “Director-General of Social Welfare” and “Director-General”, and substituting, respectively, the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” and “chief executive”. |  |
-| By omitting from section 261(1)(b) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| 1992, No. 13—The Accident Rehabilitation and Compensation Insurance Act 1992 | By repealing section 78, and substituting the following section:<br>#### “78 Payments to and from department responsible for payment of benefits<br>(“(1) Where any payment (including a payment under section 7 4) is made by the Corporation to a person who does not establish a claim to any treatment, service, rehabilitation, related transport, compensation, grant, or allowance under this Act but who establishes a claim to a benefit under the Social Security Act 1964, the department for the time being responsible for the administration of that Act (with the concurrence of the Corporation) may treat the amount so paid or so much thereof as it thinks fit as having been paid in respect of that benefit, and may refund to the Corporation, out of money appropriated by Parliament for the purpose, so much of the payment as is treated under this subsection as having been paid in respect of that benefit.<br>(“(2) Any amount that is treated under subsection (1) as having been paid in respect of any such benefit is deemed for all purposes to have been so paid.<br>(“(3) Where any payment is made under the Social Security Act 1964 to a person who establishes a claim to any treatment, service, rehabilitation, related transport, compensation, grant, or allowance under this Act, if the amount paid in respect of the benefit is in excess of the amount properly payable having regard to the compensation, the Corporation (with the concurrence of the department for the time being responsible for the administration of that Act) may treat the amount so paid or so much thereof as it thinks fit as having been paid in respect of that treatment, service, rehabilitation, related transport, compensation, grant, or allowance and may refund to that department, so much of the payment as is treated under this subsection as having been paid in respect of that treatment, service, rehabilitation, related transport, compensation, grant, or allowance.<br>(“(4) Any amount that is treated under subsection (3) as having been paid in respect of that treatment, service, rehabilitation, related transport, compensation, grant, or allowance is deemed for all purposes to have been so paid.<br>(“(5) Where any amount is paid by the Corporation under this section to any person, then, so far as the person does not establish a claim to it as treatment, service, rehabilitation, related transport, or compensation, or a grant or allowance, and the amount is not treated under subsection (1) as having been paid in respect of a benefit under the Social Security Act 1964, it constitutes a debt due to the Corporation which may be recovered by the Corporation in accordance with section 77.” |
-| By omitting from section 164(2) the words “Departments of Labour, Corrections, and Social Welfare, and the New Zealand Customs Service”, and substituting the words “Department of Labour, Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 165(2) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 165(3) the words “Director-General of Social Welfare” and “Director-General”, and substituting, respectively, the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” and “chief executive”. |  |
-| By omitting from section 165(4) the words “Department of Social Welfare” and “Director-General of Social Welfare”, and substituting, respectively, the words “department for the time being responsible for the administration of the Social Security Act 1964” and “chief executive of that department”. |  |
-| By omitting from section 165(5) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| 1992, No. 141—The Student Loan Scheme Act 1992 | By omitting from section 23 the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| 1993, No. 28—The Privacy Act 1993 | By repealing paragraph (e) of the definition of the term “specified agency” in section 97, and substituting the following paragraph:<br>- (“(e) The department for the time being responsible for the administration of the Social Security Act 1964:”. |
-| By adding to that definition the following paragraph:<br>- (“(h) Any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 1964.” |  |
-| By omitting from section 103(1A) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from the Third Schedule the expression “section 307A” where it appears opposite the words “Education Act 1989”, and substituting the expression “sections 226A and 238B”. |  |
-| 1994, No. 164—The Income Tax Act 1994 | By omitting from section CB 5(1)(f) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |
-| By omitting from section KD 5(8)(a)(ii) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section KD 5(8)(b) the words “Director-General of Social Welfare”, and substituting the words “chief executive of that department”. |  |
-| By omitting from section KD 5(10)(c) the words “Director-General of Social Welfare” and “Director-General”, and substituting, respectively, the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” and “chief executive”. |  |
-| By omitting from section KD 6 the words “Director-General of Social Welfare” wherever they appear, and substituting in each case the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section KD 6 the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| By omitting from section KD 7 the words “Director-General of Social Welfare” wherever they appear, and substituting in each case the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section KD 7 the words “Director-General” wherever theyappear, and substituting in each case the words “chief executive”. |  |
-| By omitting from section KD 9 the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from the last proviso to section NC 6(1) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section NI 1(2) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section NI 2 the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By inserting in section OB 1, after the definition of the term “charitable trust”, the following definition:<br>“‘Chief executive of the department for the time being responsible for the administration of the Social Security Act 1964’ and ‘chief executive’, in the definition of ‘financially independent’ and in Part KD, means the chief executive of that department appointed under the State Sector Act 1988; and includes any person for the time being authorised (whether by delegation by the chief executive or otherwise) to exercise or perform any of the powers or functions of the chief executive:”. |  |
-| By repealing the definition of the term “Director-General of Social Welfare” in section OB 1. |  |
-| By omitting from paragraph (a)(iv) of the definition of the term “employer” in section OB 1 the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from paragraph (c) of the definition of the term “financially independent” in section OB 1 the words “Director-General of Social Welfare”, and substituting the words “chief executive”. |  |
-| 1994, No. 166—The Tax Administration Act 1994 | By omitting from section 33A(3)(b) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| By omitting from section 81(4)(f) the words “Department of Social Welfare” and from section 81(4)(f)(i) the words “Director-General of Social Welfare”, and substituting, respectively, the words “department for the time being responsible for the administration of the Social Security Act 1964” and “chief executive of that department”. |  |
-| By omitting from section 82(1), (2), (6), (7), and (9) the words “Department of Social Welfare”, and substituting in each case the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 82(2) and (9) the words “Director-General of Social Welfare”, and substituting in each case the words “chief executive of that department”. |  |
-| By omitting from section 83(1), (3), (5), and (7) the words “Department of Social Welfare”, and substituting in each case the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 83(1), (3), and (7) the words “Director-General of Social Welfare”, and substituting in each case the words “chief executive of that department”. |  |
-| By omitting from section 83(2) the words “Director-General of Social Welfare” and “Department of Social Welfare”, and substituting, respectively, the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” and “department”. |  |
-| By omitting from section 84(1), (2), and (6) the words “Department of Social Welfare”, and substituting in each case the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By repealing subsection (3) of section 84, and substituting the following subsection:<br>(“(3) Where, in relation to any qualifying person and spouse (if any), information is supplied by the Commissioner to any authorised officer of the department for the time being responsible for the administration of the Social Security Act 1964, the chief executive of that department may compare that information with any beneficiary information held by the department which relates to that qualifying person and spouse (if any).” |  |
-| By omitting from section 84(1)(a) and (6) the words “Director-General of Social Welfare”, and substituting in each case the words “chief executive of that department”. |  |
-| By omitting from section 84(4) the words “Director-General of Social Welfare, the Director-General”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964, the chief executive”. |  |
-| By omitting from section 85(1) the words “Department of Social Welfare” in both places where they appear, and substituting (where they first appear) the words “department for the time being responsible for the administration of the Social Security Act 1964” and (where they secondly appear) the word “department”. |  |
-| By omitting from section 85(2), (3), (4), and (6) the words “Department of Social Welfare”, and substituting in each case the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By omitting from section 85(2) and (6) the words “Director-General of Social Welfare”, and substituting in each case the words “chief executive of that department”. |  |
-| By omitting from section 87(4)(b) the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Social Security Act 1964”. |  |
-| By repealing section 225A, and substituting the following section:<br>#### “225A Power to make interim payments of family tax credit<br>(“(1) The Governor-General may from time to time, by Order in Council,—<br>- (“(a) Specify a class of persons being paid an income-tested benefit to whom the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may make payments under section KD 6(1)(b) of the Income Tax Act 1994, or to whom the chief executive must cease making such payments:<br>- (“(b) Appoint a date on which the chief executive of that department may begin to make payments under section KD 6(1)(b) of the Income Tax Act 1994 or a date on which the chief executive must cease making such payments.<br>(“(2) An Order in Council made under subsection (1) may—<br>- (“(a) Provide that the chief executive of that department may make payments, or is to cease making payments, under section KD 6(1)(b) of the Income Tax Act 1994 to all persons receiving an income-tested benefit; or<br>- (“(b) Specify a class of persons being paid an income-tested benefit to whom the chief executive of that department may make payments under section KD 6(1)(b) of the Income Tax Act 1994, or must cease making such payments, by reference to one or more of the following:<br>- (“(i) The type of income-tested benefit received by the person:<br>- (“(ii) The amount of the income-tested benefit received by the person:<br>- (“(iii) The amount of the family tax credit to which the person may be entitled, as determined by the chief executive of that department:<br>- (“(iv) Any amount used or calculated by the chief executive of that department in determining the amount of family tax credit to which a person may be entitled.<br>(“(3) Every Order in Council made under subsection (1) is deemed to be a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.” |  |
-| 1996, No. 27—The Customs and Excise Act 1996 | By repealing section 280, and substituting the following section:<br>#### “280 Supply of arrival and departure information for benefit purposes<br>(“(1) In this section, unless the context otherwise requires, the term ‘benefit’ has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—<br>- (“(a) A lump sum payable under section 61 DA or section 61 DC or section 61 DD of that Act:<br>- (“(b) Any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act.<br>(“(2) The purpose of this section is to facilitate the exchange of information between the Customs and the department for the time being responsible for the administration of the Social Security Act 1964 for the purposes of verifying—<br>- (“(a) The entitlement or eligibility of any individual to or for any benefit; or<br>- (“(b) The amount of any benefit to which an individual is or was entitled or for which an individual is or was eligible.<br>(“(3) For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may from time to time, in accordance with arrangements made from time to time between that chief executive and the Chief Executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).<br>(“(4) Nothing in subsection (3) applies in respect of persons who are exempted, by regulations made under the Immigration Act 1987 or by virtue of any special direction under that Act, from the requirement to surrender an arrival card pursuant to section 126(1)(a) of that Act, or, as the case may be, a departure card pursuant to section 126(2) of that Act.<br>(“(5) The information referred to in subsection (3) is as follows:<br>- (“(a) The person’s full name:<br>- (“(b) The person’s date of birth:<br>- (“(c) The person’s sex:<br>- (“(d) The person’s passport number:<br>- (“(e) The person’s country of citizenship:<br>- (“(f) If the person arrived or, as the case may be, departed by aircraft, the flight number:<br>- (“(g) If the person arrived or, as the case may be, departed by ship, the name of the ship:<br>- (“(h) The date on which the person arrived in or, as the case may be, departed from New Zealand.<br>(“(6) On receipt of a request made under subsection (3), the Chief Executive of the Customs may supply the information requested to any officer or employee or agent of the other department who is authorised for the purpose by the chief executive of that department.<br>(“(7) Information supplied under a request made under subsection (3) may be supplied in such a form as is determined by agreement between those chief executives. |
-| 1998, No. 19—The Social Security Amendment Act 1998 | By repealing so much of Part A of Schedule 1 as relates to sections 226A and 238B of the Education Act 1989. |
-| By repealing so much of Part A of Schedule 1 as relates to section 78(1) to (3) of the Accident Rehabilitation Compensation and Insurance Act 1992. |  |
+<a id="DLM2608618"></a>
 
-This Act is administered in the Department of Work and Income.
+#### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2608608"></a>
+
+#### Administration Act 1969 (1969 No 52) (RS Vol 19, p 1)
+
+*Amendment(s) incorporated in the [Act(s)](../1969/52-administration-act-1969.md#DLM393030).*
+
+<a id="DLM2608617"></a>
+
+#### Child Support Act 1991 (1991 No 142)
+
+*Amendment(s) incorporated in the [Act(s)](../1991/142-child-support-act-1991.md#DLM253157).*
+
+<a id="DLM2608623"></a>
+
+#### Customs and Excise Act 1996 (1996 No 27)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).*
+
+<a id="DLM2608602"></a>
+
+#### District Courts Act 1947 (1947 No 16) (RS Vol 28, p 57)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).*
+
+<a id="DLM2608614"></a>
+
+#### Education Act 1989 (1989 No 80) (RS Vol 34, p 17)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).*
+
+<a id="DLM2608607"></a>
+
+#### Family Benefits (Home Ownership) Act 1964 (1964 No 32) (RS Vol 16, p 139)
+
+*Amendment(s) incorporated in the [Act(s)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351694).*
+
+<a id="DLM2608611"></a>
+
+#### Family Proceedings Act 1980 (1980 No 94) (RS Vol 28, p 545)
+
+*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM41209).*
+
+<a id="DLM2608612"></a>
+
+#### Finance Act 1987 (1987 No 200) (RS Vol 37, p 190)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md).*
+
+<a id="DLM2608605"></a>
+
+#### Health Act 1956 (1956 No 65) (RS Vol 31, p 467)
+
+*Amendment(s) incorporated in the [Act(s)](../1956/65-health-act-1956.md#DLM306636).*
+
+<a id="DLM2608613"></a>
+
+#### Immigration Act 1987 (1987 No 74) (RS Vol 33, p 163)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
+
+<a id="DLM2608621"></a>
+
+#### Income Tax Act 1994 (1994 No 164)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2608616"></a>
+
+#### Legal Services Act 1991 (1991 No 71)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2608610"></a>
+
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 35, p 469)
+
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431205).*
+
+<a id="DLM2608603"></a>
+
+#### Penal Institutions Act 1954 (1954 No 51) (RS Vol 18, p 557)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM2608620"></a>
+
+#### Privacy Act 1993 (1993 No 28)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
+
+<a id="DLM2608609"></a>
+
+#### Rates Rebates Act 1973 (1973 No 5) (RS Vol 24, p 719)
+
+*Amendment(s) incorporated in the [Act(s)](../1973/5-rates-rebate-act-1973.md#DLM409601).*
+
+<a id="DLM2608601"></a>
+
+#### Social Security Act 1964 (1964 No 136) (RS Vol 32, p 625)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
+
+<a id="DLM2608624"></a>
+
+#### Social Security Amendment Act 1998 (1998 No 19)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md).*
+
+<a id="DLM2608615"></a>
+
+#### Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) (RS Vol 32, p 883)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).*
+
+<a id="DLM2608619"></a>
+
+#### Student Loan Scheme Act 1992 (1992 No 141)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md).*
+
+<a id="DLM2608606"></a>
+
+#### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM312233).*
+
+<a id="DLM2608622"></a>
+
+#### Tax Administration Act 1994 (1994 No 166)
+
+*Amendment(s) incorporated in the [Act(s)](../1994/166-tax-administration-act-1994.md#DLM351039).*
+
+<a id="DLM2608604"></a>
+
+#### War Pensions Act 1954 (1954 No 54) (RS Vol 15, p 725)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Employment Services and Income Support (Integrated Administration) Act 1998. The reprint incorporates all the amendments to the Act as at 1 October 1999, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
