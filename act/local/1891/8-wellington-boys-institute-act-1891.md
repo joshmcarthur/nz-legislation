@@ -1,0 +1,30 @@
+---
+title: "Wellington Boys' Institute Act 1891"
+work: "act/local/1891/8"
+number: "1891 No 8"
+assent: "1891-09-17"
+---
+
+<a id="DLM22458"></a>
+
+# Wellington Boys' Institute Act 1891
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1891/8-wellington-boys-institute-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1891/8-wellington-boys-institute-act-1891.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1891/8-wellington-boys-institute-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/local/1891/8/en/1891-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 17 September 1891
+
+An Act to authorise the Mayor, Councillors, and Citizens of the City of Wellington to lease certain Lands situate in the City of Wellington to any Society or Institute established, or to be established, in the said City for affording Instruction and Recreation to Boys and Youths, or to any Trustees for any such Society or Institute.
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+
+<a id="DLM22463"></a>
+
+#### 1 Short Title.
+
+The Short Title of this Act is “The Wellington Boys’ Institute Act, 1891.”
+
+<a id="DLM22464"></a>
+
+#### 2 Wellington Corporation may lease certain land to Boys’ Institute. Proviso.
+
+The Mayor, Councillors, and citizens of the City of Wellington (hereinafter called “the Corporation”) may lease by private treaty to any society or institute established, or to be established, in the City of Wellington for affording instruction and recreation to boys and youths, or to any trustees for any such society or institute, a parcel of land forming part of the lands referred to in “The Te Aro Reclamation Act, 1879,” and known as section nine, block five, on a plan dated the twelfth day of March, one thousand eight hundred and ninety-one, signed by Thomas Ward, surveyor, for any term not exceeding forty-two years, to take effect in possession or within six months from the making of the lease, at a nominal rental, or such other rental (being less than the most improved rent) as the Corporation may deem proper: Provided always that such lease shall stipulate that, if at any time the society or institute in favour of which the same shall have been granted shall cease to carry on operations, or the land thereby demised shall be used for any purpose other than the affording of such instruction and recreation as aforesaid, the Corporation may re-enter upon the said land, and thereby determine the said term.
