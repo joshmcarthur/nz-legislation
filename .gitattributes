@@ -1,0 +1,3 @@
+# Makes local diffs name the section that changed, once you've run this:
+#   git config diff.legislation.xfuncname '^#{2,6} .*$'
+*.md diff=legislation
