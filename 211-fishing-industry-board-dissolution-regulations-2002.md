@@ -10,9 +10,9 @@ gazetted: "2002-07-25"
 
 # Fishing Industry Board (Dissolution) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/211/en/2002-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/211/en/2002-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2002
+**Version as at:** 1 October 2002
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Fisheries.
+
+<details><summary>Amendment history</summary>
+
+- Fishing Industry Board (Dissolution) Regulations 2002: revoked, on 1 October 2002, pursuant to [section 5](../../../act/public/2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) of the Fishing Industry Board Repeal Act 2001 (2001 No 34).
+
+</details>
 
 Pursuant to section 35(1) of the Fishing Industry Board Act 1963, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -156,7 +162,7 @@ Date of notification in *Gazette*: 25 July 2002.
 
 ### 1 General
 
-This is a reprint of the Fishing Industry Board (Dissolution) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 30 September 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fishing Industry Board (Dissolution) Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 October 2002, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -198,3 +204,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Fishing Industry Board (Dissolution) Amendment Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/309-fishing-industry-board-dissolution-amendment-regulations-2002.md) (SR 2002/309)
+
+Fishing Industry Board Repeal Act 2001 (2001 No 34): [section 5](../../../act/public/2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784)
