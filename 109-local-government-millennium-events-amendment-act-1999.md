@@ -9,11 +9,23 @@ assent: "1999-09-09"
 
 # Local Government (Millennium Events) Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/109/en/1999-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/109-local-government-millennium-events-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/109/en/2000-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2000
 
 **Assent:** 9 September 1999
 
-An Act to amend the Local Government Act 1974
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Millennium Events) Amendment Act 1999: expired, on the close of 31 March 2000, by [section 2](#DLM42775).
+
+</details>
+
+An Act to amend The [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,7 +33,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Local Government (Millennium Events) Amendment Act 1999, and is part of the Local Government Act 1974.
+(1) This Act may be cited as the Local Government (Millennium Events) Amendment Act 1999, and is part of The [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
 
 (2) This Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -37,9 +49,9 @@ This Act expires on the close of 31 March 2000.
 
 In this Act, unless the context otherwise requires,—
 
-“District plan” has the same meaning as in the Resource Management Act 1991:
+**District plan** has the same meaning as in The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-“Event” includes—
+**Event** includes—
 
 - (a) A public performance involving the gathering of people for a concert or other entertainment:
 - (b) A meeting, parade, sporting event, exhibition, filming, or festival:
@@ -47,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 - (d) The provision of parking for vehicles of persons attending or associated with an event:
 - (e) The erection or removal of structures that are part of, or associated with, an event:
 
-“Millennium event” means an event—
+**Millennium event** means an event—
 
 - (a) The sole or principal purpose of which is to celebrate the beginning of the next millennium on 1 January 2000; and
 - (b) That is to take place during the period beginning on 24 December 1999 and ending with the close of 10 January 2000.
@@ -56,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 4 Specifying or amending provisions of district plans or draft district plans in relation to millennium events
 
-(1) The Governor-General may by Order in Council, made on the recommendation of the Minister, specify or amend, in relation to a millennium event, 1 or more provisions of a district plan or draft district plan notified under the Resource Management Act 1991.
+(1) The Governor-General may by Order in Council, made on the recommendation of the Minister, specify or amend, in relation to a millennium event, 1 or more provisions of a district plan or draft district plan notified under The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (2) The Minister may make a recommendation under subsection (1) only if the Minister is satisfied that it is reasonable to do so, having regard to—
 
@@ -77,10 +89,22 @@ In this Act, unless the context otherwise requires,—
 
 (2) The provisions are—
 
-- (a) Rule 2.12(b) of the operative Auckland District Scheme 1991:
+- (a) Rule 2.12(b) of The Operative Auckland District Scheme 1991:
 - (b) Rule 4A.1.C of the Auckland District Plan: Isthmus Section as notified on 1 July 1993:
 - (c) Rule 15.5.1.3(b) of the proposed Auckland District Plan: Central Area Section as notified on 7 October 1997.
 
 (3) This section applies despite any other Act or rule of law.
 
-This Act is administered in the Department of Internal Affairs.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Local Government (Millennium Events) Amendment Act 1999 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Local Government (Millennium Events) Amendment Act 1999 (1999 No 109): [section 2](#DLM42775)
