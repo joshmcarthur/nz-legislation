@@ -1,0 +1,42 @@
+---
+title: "Dunedin City Corporation Empowering Amendment Act 1930"
+work: "act/local/1930/3"
+number: "1930 No 3"
+assent: "1930-09-29"
+---
+
+<a id="DLM47079"></a>
+
+# Dunedin City Corporation Empowering Amendment Act 1930
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1930/3-dunedin-city-corporation-empowering-amendment-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/local/1930/3/en/1930-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 29 September 1930
+
+An Act to further amend the Dunedin City Corporation Empowering Act, 1924.
+
+<a id="DLM47083"></a>
+
+## Preamble.
+
+WHEREAS by the Dunedin City Corporation Empowering Act, 1924, the said Corporation is empowered, *inter alia*, to impound, collect, divert, and take away for its absolute use and benefit all the waters in the Waipori River for the purpose of generating electricity and supplying the same as motive power and for fighting and for any other purpose whatsoever: And whereas the said Corporation is also empowered to erect dams or weirs across the said river to a height and on such sites as are specified in the hereinbefore-recited Act: And whereas doubts have arisen as to the powers of the said Corporation to erect dams or weirs at sites other than those indicated or referred to in the hereinbefore-recited Act: And whereas the said Corporation is now desirous of erecting other dams or weirs in the said river to the intent that the waters of the said river may be again used at a site or sites below the position of the main generating-station of the electricity undertaking of the said Corporation for the purpose of generating electricity as provided by the said Act: And whereas it is advisable that such doubts should be removed:
+
+Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+
+<a id="DLM47086"></a>
+
+#### 1 Short Title.
+
+This Act may be cited as the Dunedin City Corporation Empowering Amendment Act, 1930, and shall be read together with and deemed part of the Dunedin City Corporation Empowering Act, 1924 (hereinafter referred to as the principal Act).
+
+<a id="DLM47087"></a>
+
+#### 2 Power to construct dams across Waipori River below present main generating-station.
+
+The said Corporation is hereby empowered to construct and erect dams or weirs across the Waipori River below the site of the main generating-station of the electricity undertaking of the said Corporation at any such site or sites in the said river as the Corporation may determine, and is hereby authorized to impound, collect, divert, take away, and use the waters of the said river at and from the hereinbefore mentioned site or sites for all the purposes of the principal Act.
+
+<a id="DLM47088"></a>
+
+#### 3 Provisions of principal Act to apply to this Act.
+
+The provisions of the principal Act shall, *mutatis mutandis*, apply to the exercise by the said Corporation of the powers conferred by this Act.
