@@ -1,0 +1,112 @@
+---
+title: "Auckland Harbour Board (Reclamations) Empowering Amendment Act 1972"
+work: "act/local/1972/2"
+number: "1972 No 2"
+assent: "1972-07-29"
+---
+
+<a id="DLM69397"></a>
+
+# Auckland Harbour Board (Reclamations) Empowering Amendment Act 1972
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/2/en/1972-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 29 July 1972
+
+An Act to amend the Auckland Harbour Board (Reclamations) Empowering Act 1967
+
+BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+
+<a id="DLM70002"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the Auckland Harbour Board (Reclamations) Empowering Amendment Act 1972, and shall be read together with and deemed part of the Auckland Harbour Board (Reclamations) Empowering Act 1967 (hereinafter referred to as the principal Act).
+
+<a id="DLM70003"></a>
+
+#### 2 Special Act
+
+This Act shall be deemed to be a special Act within the meaning of the Harbours Act 1950.
+
+<a id="DLM70004"></a>
+
+#### 3 Amending section 5 of principal Act
+
+Section 5 of the principal Act is hereby amended by adding to subsection (1) the following proviso:
+
+> “Provided that any such development shall make provision for a public reserve on the land first described in Part Va of the First Schedule to this Act so as to provide public access to the Waiuku River.”
+
+<a id="DLM70005"></a>
+
+#### 4 Authority to reclaim
+
+The First Schedule to the principal Act is hereby amended by inserting, after Part V, the new Part Va set out in the First Schedule to this Act.
+
+<a id="DLM70006"></a>
+
+#### 5 Authority to develop
+
+The Second Schedule to the principal Act is hereby amended by inserting, after Part V, the new Part Va set out in the Second Schedule to this Act.
+
+<a id="DLM70007"></a>
+
+#### 6 Authority for Board to transfer land to local authorities
+
+The principal Act is hereby further amended by inserting, after section 5, the following section:
+
+> #### “5a Authority for Board to transfer land to local authorities
+>
+> (“(1) Notwithstanding anything to the contrary in the Harbours Act 1950 or in any other Act, the Board may sell, exchange (and in respect of any such exchange may give or receive any money or other consideration for equality of exchange), transfer, or otherwise dispose of the whole or any part or parts of the areas described in the Second Schedule to this Act (other than the areas described in Parts VI, VII, and VIII of that Schedule) to the local authority having jurisdiction in the district adjoining any such land or, if such land has been reclaimed under the authority of this Act or any other Act, to the local authority in whose district the reclaimed land has been included pursuant to section 9 of this Act, for such industrial, commercial, or other purposes whatsoever as the Board may think fit, with or without consideration, and on such terms and conditions as may be agreed upon by the Board and such local authority.
+>
+> (“(2) Any consideration, or money for equality of exchange, paid by a local authority to the Board for the sale or exchange of any land under subsection (1) of this section may be payable as an annual sum in perpetuity or may otherwise be for such amount or amounts payable at such time or times and in such manner as may be agreed upon by the Board and the local authority.
+>
+> (“(3) The consideration for any such sale, exchange, transfer, or other disposition, and all or any of the terms or conditions thereof agreed to may be evidenced by deed executed by the Board and the local authority which shall bind both parties accordingly.
+>
+> (“(4) Any money received by the Board pursuant to the sale or exchange of any land under subsection (1) of this section shall form part of the general funds of the Board.
+>
+> (“(5) The fee simple of any land vested in a local authority under the authority of this section shall not be sold or otherwise transferred by the local authority, except to the Board, without the prior written consent of the Board and the Minister of Internal Affairs.”
+
+<a id="DLM70009"></a>
+
+#### 7 Adjoining local authority
+
+For the purposes of section 9 of the principal Act, the Waiuku Borough Council shall be deemed to be the local authority whose district adjoins the land described in the First and Second Schedules to this Act.
+
+**SCHEDULES**
+
+<a id="LMS1477510"></a>
+
+## FIRST SCHEDULE New Part Va of First Schedule to Principal Act
+
+Section 4
+
+> ### “PART Va *Waiuku—Parts Waiuku River*
+>
+> All those areas in the North Auckland Land District, being part of the tidal lands of the Manukau Harbour, situated in Block III, Maioro Survey District, containing a total of 8 acres 3 roods 39 perches, more or less, comprised in part certificate of title, Volume 9B, folio 1172, and comprising—
+>
+> *First*: All that area containing 4 acres 2 roods 9 perches, more or less, as shown edged red on the plan numbered S.O. 47282 (M.D. 14485) lodged in the office of the Chief Surveyor at Auckland.
+>
+> *Secondly*: All that area containing 3 acres 2 roods 7 perches, more or less, as shown edged red on the plan numbered S.O. 46940 (M.D. 14486) lodged in the office of the Chief Surveyor at Auckland.
+>
+> *Thirdly*: All that area containing 2 roods 20 perches, more or less, as shown edged red on the plan numbered S.O. 47282 (M.D. 14485) lodged in the office of the Chief Surveyor at Auckland.
+>
+> *Fourthly*: All that area containing 1 rood 3 perches, more or less, as shown edged red on the plan numbered S.O. 47282 (M.D. 14485) lodged in the office of the Chief Surveyor at Auckland.”
+
+<a id="LMS1477512"></a>
+
+## SECOND SCHEDULE New Part Va of Second Schedule to Principal Act
+
+Section 5
+
+> ### “PART Va *Waiuku—Parts Waiuku River and Land Adjoining*
+>
+> All those areas in the North Auckland Land District, being part of the tidal lands of the Manukau Harbour, situated in Block III, Maioro Survey District, containing a total of 11 acres 3 roods 5.17 perches, more or less, comprised in part certificate of title, Volume 9B, folio 1172, comprising—
+>
+> *First*: All those areas containing a total of 8 acres 3 roods 39 perches as described in the First Schedule.
+>
+> *Secondly*: All those areas containing a total of 2 acres 3 roods 6 perches, more or less, as shown coloured green on the plan numbered S.O. 47282 (M.D. 14485) lodged in the office of the Chief Surveyor at Auckland.
+>
+> *Thirdly*: All that area containing 0.17 perches, more or less, as shown coloured green on the plan numbered S.O. 47282 (M.D. 14485) lodged in the office of the Chief Surveyor at Auckland.
+>
+> *Fourthly*: All that area in the North Auckland Land District being part Allotment 70A, Village of Waiuku, and reclaimed land, as shown on D.P. 21325, situated in Block III, Maioro Survey District, containing 1 rood 17 perches, more or less, comprised in certificate of title, Volume 475, folio 20, and as more particularly shown on the plan numbered S.O. 47282 (M.D. 14485) lodged in the office of the Chief Surveyor at Auckland and thereon coloured yellow.”
