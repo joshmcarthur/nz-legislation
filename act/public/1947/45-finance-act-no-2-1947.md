@@ -9,565 +9,630 @@ assent: "1947-11-25"
 
 # Finance Act (No 2) 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/45-finance-act-no-2-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/45-finance-act-no-2-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/45-finance-act-no-2-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/45/en/1947-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/45-finance-act-no-2-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/45-finance-act-no-2-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/45-finance-act-no-2-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/45/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2003
 
 **Assent:** 25 November 1947
 
-An Act to make Provision with respect to Public Finance and other Matters.
+**Commencement:** 25 November 1947
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Treasury.
+
+An Act to make provision with respect to public finance and other matters
 
 <a id="DLM244646"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Finance Act (No. 2), 1947.
+This Act may be cited as the Finance Act (No 2) 1947.
 
 <a id="DLM4505301"></a>
 
-## Part I Public Revenues
+## Part 1 Public revenues
 
 <a id="DLM244647"></a>
 
-#### 2 Minister of Industries and Commerce may charter ships on behalf of the Crown.
+#### 2 Minister of Industries and Commerce may charter ships on behalf of the Crown
 
-(1) It shall be lawful and be deemed to have been lawful for the Minister of Industries and Commerce from time to time, on behalf of His Majesty the King, to enter into any contract of charterparty, for such period of hire and upon such terms and conditions as the Minister thinks fit, for the hire of any ship for the carriage of goods and passengers, or of goods only, or of passengers only.
+<details><summary>Amendment history</summary>
 
-(2) It shall be lawful for the Minister to ratify and confirm on behalf of His Majesty any contract of charterparty entered into before the passing of this Act by any person acting as agent for His Majesty, and any such contract of charterparty, when so ratified and confirmed by the Minister, shall be deemed to have been lawfully entered into.
+- Section 2: repealed, on 1 April 1957, by section 21(1) of the Industries and Commerce Act 1956 (1956 No 50).
 
-(3) The Minister may from time to time exercise on behalf of His Majesty all His Majesty’s rights and powers under any such contract (whether entered into before or after the passing of this Act).
+</details>
 
-(4) It shall be lawful and be deemed to have been lawful for the Minister from time to time to delegate either generally or particularly to such person as he thinks fit all or any of his powers under this section.
-
-(5) Subject to any general or special directions given by the Minister, the person to whom any powers have been so delegated may exercise those powers in the same manner, and with the same effect, as if they had been directly conferred on that person by this section and not by delegation.
-
-(6) Every person purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
-
-(7) Any such delegation may be at any time revoked or amended by the Minister, in whole or in part, and no such delegation shall prevent the personal exercise by the Minister of any of the powers conferred on him by this section.
+*\[Repealed\]*
 
 <a id="DLM244648"></a>
 
-#### 3 Abolition of Main Highways Account.
+#### 3 Abolition of Main Highways Account
 
-(1) The Main Highways Account established under section thirteen of the Main Highways Act, 1922, is hereby abolished, and all moneys standing to the credit of that Account shall, without further authority than this section, be deemed to have been transferred to the Public Works Account.
+<details><summary>Amendment history</summary>
 
-(2) All moneys which, if this section had not been passed, would have been payable into the Main Highways Account shall be paid into the Public Account to the credit of the Consolidated Fund.
+- Section 3: repealed, on 1 April 1954, by section 43(1) of the National Roads Act 1953 (1953 No 118).
 
-(3) All moneys which, if this section had not been passed, would have been payable out of the Main Highways Account shall be paid out of moneys from time to time appropriated by Parliament for the purpose.
+</details>
 
-(4) The enactments specified in the First Schedule to this Act are hereby consequentially amended in the manner indicated in that Schedule.
-
-(5) The enactments specified in the Second Schedule to this Act are hereby repealed to the extent indicated in that Schedule.
-
-(6) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-seven.
+*\[Repealed\]*
 
 <a id="DLM244649"></a>
 
-#### 4 Amending provisions as to Electric Supply Account.
+#### 4 Amending provisions as to Electric Supply Account
 
-**1944, No. 7**
+<details><summary>Amendment history</summary>
 
-(1) This section shall be read together with and deemed part of the State Supply of Electrical Energy Act, 1917 (in this section referred to as the principal Act).
+- Section 4: repealed, on 17 December 1968, by section 56 of the Electricity Act 1968 (1968 No 125).
 
-(2) For the purposes of sections five to fourteen of the principal Act and of section nine of the Finance Act (No. 2), 1944, all schemes under the principal Act shall be deemed to be one scheme.
+</details>
 
-(3) Section eleven of the principal Act is hereby amended as follows:—
-
-- (a) By omitting from subsection one the words “two per centum”, and substituting the words “one per centum”:
-- (b) By omitting from subsection three the word “one-eighth” wherever it occurs, and substituting in each case the word “one-quarter”.
-
-(4) This section shall be deemed to have come into force on the first day of April, nineteen hundred and forty-seven.
+*\[Repealed\]*
 
 <a id="DLM244650"></a>
 
-#### 5 Retiring-allowance of Chairman of New Zealand Dairy Products Marketing Commission.
+#### 5 Retiring allowance of Chairman of New Zealand Dairy Products Marketing Commission
 
-**1947, No. 2**
+<details><summary>Amendment history</summary>
 
-Section thirty of the Dairy Products Marketing Commission Act, 1947, is hereby amended by adding the following subsection:—
+- Section 5: repealed, on 1 September 1961, by section 73 of the Dairy Production and Marketing Board Act 1961 (1961 No 5).
 
-> (“(3) On the retirement of any Chairman of the Commission who has served for not less than five years continuously as Chairman of the Commission the Commission shall pay to him by way of retiring-allowance such amount for such period as the Governor-General in Council from time to time approves, either generally or in any particular case.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244651"></a>
 
-#### 6 Public Trustee may purchase dwellings for accommodation of staff.
+#### 6 Public Trustee may purchase dwellings for accommodation of staff
 
-(1) With the approval of the Minister of Finance, the Public Trustee may from time to time, for the purpose of providing residential accommodation for officers of the Public Trust Office, expend moneys out of the Assurance and Reserve Fund, or out of the Investment Fluctuation Account, for all or any of the following purposes:—
+<details><summary>Amendment history</summary>
 
-- (a) The purchase or other acquisition of any estate or interest in any land with a dwelling erected thereon:
-- (b) The purchase or other acquisition of any estate or interest in any land and the erection; of a dwelling thereon:
-- (c) The alteration, repair, rebuilding, subdivision, or improvement of any such dwelling:
-- (d) The improvement of any such land.
+- Section 6: repealed, on 1 April 1958, by section 142(1) of the Public Trust Office Act 1957 (1957 No 36).
 
-(2) The Public Trustee may let any dwelling so purchased or erected or any part thereof to any officer of the Public Trust Office for such term and at such rent and otherwise upon such terms and conditions as he thinks fit.
+</details>
 
-(3) In the event of any dwelling acquired or erected by the Public Trustee for the purposes of this section being no longer required for those purposes, the Public Trustee may sell, let, exchange, or otherwise dispose of the same in such manner and on such terms as the Public Trustee, with the approval of the Minister of Finance, thinks fit.
+*\[Repealed\]*
 
 <a id="DLM244652"></a>
 
-#### 7 General increase of salaries of Government servants from 30th September, 1947.
+#### 7 General increase of salaries of Government servants from 30 September 1947
 
-(1) Notwithstanding anything to the contrary in section nineteen of the Public Service Act, 1912, or in any other enactment, and without limiting any other powers in that behalf, it is hereby declared that there may be paid from moneys appropriated by Parliament for the payment of salaries and of allowances in the nature of salary to persons employed by the Crown, such amounts by way of increase of salary from the thirtieth day of September, nineteen hundred and forty-seven, as shall not exceed in any case the rate of twenty-five pounds a year.
+(1) Notwithstanding anything to the contrary in section 19 of the Public Service Act 1912 or in any other enactment, and without limiting any other powers in that behalf, it is hereby declared that there may be paid from moneys appropriated by Parliament for the payment of salaries and of allowances in the nature of salary to persons employed by the Crown, such amounts by way of increase of salary from 30 September 1947 as shall not exceed in any case the rate of 25 pounds a year.
 
-(2) This section shall be deemed to have come into force on the first day of October, nineteen hundred and forty-seven.
+(2) This section shall be deemed to have come into force on 1 October 1947.
 
 <a id="DLM244653"></a>
 
-#### 8 Salary increases as at 1st October, 1947, to be added to maximum remuneration of retired public servants and teachers who are temporarily re-employed.
+#### 8 Salary increases as at 1 October 1947 to be added to maximum remuneration of retired public servants and teachers who are temporarily re-employed
 
-(1) For the purpose of computing the amount of the retiring-allowance under Part I or Part IV of the Public Service Superannuation Act, 1927, that may be paid in respect of any month to any contributor to whom subsection two of section thirty-three or subsection two of section seventy-eight of that Act applies, the annual salary on the basis of which he was contributing to the Public Service Superannuation Fund or to the Teachers’ Superannuation Fund at the date of his retirement shall be deemed to be increased by the annual amount of any increase of salary to which he is for the time being entitled by reason of the general increase in salary of twenty-five pounds a year as at the first day of October, nineteen hundred and forty-seven.
+(1) For the purpose of computing the amount of the retiring allowance under Part 1 or Part 4 of the Public Service Superannuation Act 1927 that may be paid in respect of any month to any contributor to whom subsection (2) of section 33 or subsection (2) of section 78 of that Act applies, the annual salary on the basis of which he was contributing to the Public Service Superannuation Fund or to the Teachers' Superannuation Fund at the date of his retirement shall be deemed to be increased by the annual amount of any increase of salary to which he is for the time being entitled by reason of the general increase in salary of 25 pounds a year as at 1 October 1947.
 
 (2) If any question arises as to whether any increase of salary is an increase to which this section applies, it shall be determined by the Minister of Finance, and his decision shall be final.
 
-(3) This section shall be deemed to have come into force on the first day of October, nineteen hundred and forty-seven.
+(3) This section shall be deemed to have come into force on 1 October 1947.
 
 <a id="DLM244654"></a>
 
-#### 9 Power to exempt certain allowances from income-tax and social security charge.
+#### 9 Power to exempt certain allowances from income tax and social security charge
 
-(1) The Commissioner of Taxes may from time to time determine whether and to what extent any allowance in respect of or in relation to the employment or service of any person constitutes a reimbursement of expenditure exclusively incurred by him in the production of his assessable income, and the allowance shall to the extent so determined be exempt from income tax and social security charge.
+<details><summary>Amendment history</summary>
 
-(2) Every determination of the Commissioner under this section shall be final and conclusive.
+- Section 9: repealed, on 1 April 1955, by section 246(1) of the Land and Income Tax Act 1954 (1954 No 67).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244655"></a>
 
-#### 10 Extending time for prosecutions and recovery of penal tax under Land and Income Tax Act, 1923.
+#### 10 Extending time for prosecutions and recovery of penal tax under Land and Income Tax Aet 1923
 
-**Ibid., pp. 331, 332**
+<details><summary>Amendment history</summary>
 
-(1) Section one hundred and fifty-one of the Land and Income Tax Act, 1923, is hereby amended by omitting the words “four years”, and substituting the words “ten years”.
+- Section 10: repealed, on 1 April 1955, by section 246(1) of the Land and Income Tax Act 1954 (1954 No 67).
 
-(2) Section one hundred and fifty-nine of the Land and Income Tax Act, 1923, is hereby amended by omitting the words “four years”, and substituting the words “ten years”.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244656"></a>
 
-#### 11 Extending period for allowance of special depreciation.
+#### 11 Extending period for allowance of special depreciation
 
-**1945, No. 37**
+<details><summary>Amendment history</summary>
 
-Section fifteen of the Land and Income Tax Amendment Act, 1945, is hereby amended by omitting from subsection one the words “nineteen hundred and forty-eight”, and substituting the words “nineteen hundred and forty-nine”.
+- Section 11: repealed, on 3 December 1948, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md) of the Finance Act (No 2) 1948 (1948 No 78).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244657"></a>
 
-#### 12 As to deduction of losses from income of companies for purposes of social security charge.
+#### 12 As to deduction of losses from income of companies for purposes of social security charge
 
-**1938, No. 7**
+<details><summary>Amendment history</summary>
 
-(1) Section one hundred and twenty-five of the Social Security Act, 1938, is hereby amended by inserting in subsection six, after the words “(including any income that is not chargeable under this Part of this Act)”, the words “after deducting any loss which has been deducted under section one hundred and twenty-six of this Act”.
+- Section 12: repealed (applying with respect to the charge on income derived during the year that ended on 31 March 1953 and every subsequent year), on 27 November 1953, by section 4(2)(c) of the Social Security Amendment Act 1953 (1953 No 114).
 
-(2) This section shall apply with respect to the charge for the income year that ended on the thirty-first day of March, nineteen hundred and forty-seven, and for every subsequent year.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4505311"></a>
 
-## Part II Death Duties
+## Part 2 Death duties
+
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
+
+</details>
 
 <a id="DLM244658"></a>
 
-#### 13 This Part to be read with Death Duties Act, 1921.
+#### 13 This Part to be read with Death Duties Act 1921
 
-This Part of this Act shall be read together with and deemed part of the Death Duties Act, 1921 (in this Part referred to as the principal Act).
+<details><summary>Amendment history</summary>
+
+- Section 13: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244659"></a>
 
-#### 14 Commencement of this Part.
+#### 14 Commencement of this Part
 
-Except as provided in paragraph (*b*) of section seventeen of this Act, this Part of this Act shall apply with respect to the estates of all persons dying after the thirty-first day of December, nineteen hundred and forty-seven, and with respect to all gifts made after that date, and the principal Act shall apply with respect to other estates and gifts as if this Part of this Act had not been passed.
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244660"></a>
 
-#### 15 Estates exempted from estate duty.
+#### 15 Estates exempted from estate duty
 
-**1940, No. 6**
+<details><summary>Amendment history</summary>
 
-(1) Section twelve of the principal Act, as amended by section twenty-six of the Finance Act, 1940, is hereby further amended by omitting the words “two hundred pounds” and substituting the words “five hundred pounds”.
+- Section 15: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
 
-(2) Section twenty-six of the Finance Act, 1940, is hereby amended by repealing subsection two.
+</details>
 
-(3) The First Schedule of the Finance Act, 1940, is hereby amended by omitting the words “Exceeding 200 but not exceeding 500..1 per cent.”
+*\[Repealed\]*
 
 <a id="DLM244661"></a>
 
-#### 16 Reduction of duty on property situated out of New Zealand.
+#### 16 Reduction of duty on property situated out of New Zealand
 
-Section thirty-two of the principal Act is hereby amended by omitting from subsection four the word “save”, and substituting the words “unless application therefor, supported by evidence of payment of the duty in the other country, is made in writing”.
+<details><summary>Amendment history</summary>
+
+- Section 16: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244662"></a>
 
-#### 17 Further exemptions from gift duty.
+#### 17 Further exemptions from gift duty
 
-Notwithstanding anything to the contrary in the principal Act, no gift duty shall be payable in respect of any of the following matters, namely:—
+<details><summary>Amendment history</summary>
 
-- (a) Payments made to a widow by a person who has been her deceased husband’s employer, if—
-  - (i) The employer is an incorporated public company; or
-  - (ii) The employer is an incorporated private company, and the Commissioner is satisfied that the widow is not, and her deceased husband was not, connected by ties of blood or marriage with any director of that company; or
-  - (iii) The employer is an unincorporated firm or an individual, and the Commissioner is satisfied that the widow is not, and her deceased husband was not, connected by ties of blood or marriage with the employer or any of the employers:
-- (b) Gifts made in New Zealand after the thirty-first day of December, nineteen hundred and forty-six, and before the first day of January, nineteen hundred and fifty, to provide food and clothing for general distribution in Great Britain, or for distribution in Great Britain through any charitable organization or for any charitable purpose.
+- Section 17: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244663"></a>
 
-#### 18 Reduction of succession duty where margin above limit of value is small.
+#### 18 Reduction of succession duty where margin above limit of value is small
 
-**1940, No. 6**
+<details><summary>Amendment history</summary>
 
-Section twenty-seven of the Finance Act, 1940, is hereby amended by adding to subsection eight the following proviso:—
+- Section 18: repealed (with effect on 21 July 1955), on 28 October 1955, by section 89(1) of the Estate and Gift Duties Act 1955 (1955 No 105).
 
-> “Provided that the total succession duty payable under this subsection and under subsection six or subsection seven of this section (as the case may be) shall where necessary be reduced so as not to exceed the total of—
->
-> - (“(a) The amount of the succession duty which would have been so payable if the amount of the succession had been one thousand pounds; and
-> - (“(b) The amount by which the value of the succession exceeds one thousand pounds.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4505319"></a>
 
-## Part III Soil Conservation and Rivers Control
+## Part 3 Soil conservation and rivers control
 
 <a id="DLM244664"></a>
 
-#### 19 This Part to be read with Soil Conservation and Rivers Control Act, 1941.
+#### 19 This Part to be read with Soil Conservation and Rivers Control Act 1941
 
-**1941, No. 12**
-
-This Part of this Act shall be read together with and deemed part of the Soil Conservation and Rivers Control Act, 1941 (in this Part referred to as the principal Act).
+This Part shall be read together with and deemed part of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (in this Part referred to as “the principal Act”).
 
 <a id="DLM244665"></a>
 
-#### 20 Completion of works not to affect classification for rating in certain cases.
+#### 20 Completion of works not to affect classification for rating in certain cases
 
-Notwithstanding anything to the contrary in the principal Act or any other Act, where before the passing of this Act any moneys have been advanced by the Council to a Catchment Board for the purpose of carrying out any works, and the Board has agreed to repay those moneys, with or without interest, the completion or partial completion of the works before the making of the classification for the purposes of the rate to be levied under section eighty-five, eighty-six, eighty-seven, or eighty-eight of the principal Act shall not affect the classification.
+<details><summary>Amendment history</summary>
+
+- Section 20: repealed, on 22 October 1952, by section 18(2) of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244666"></a>
 
-#### 21 Unauthorized expenditure.
+#### 21 Unauthorised expenditure
 
-(1) Any Catchment Board may in any financial year, out of its combined General Account and Administrative Account, expend for purposes not authorized by any Act or law for the time being in force any sum or sums not amounting in the aggregate to more than one per centum of the combined general rate, works rate, and administrative rate made for that year by the Board, nor in any case to more than one hundred pounds:
+<details><summary>Amendment history</summary>
 
-Provided that if one per centum of the combined rates as aforesaid for any financial year does not amount to thirty pounds the Board may in that year expend the sum of thirty pounds for the purposes aforesaid.
+- Section 21: repealed, on 21 October 1959, by [section 21(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323085) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
-**Repeal.**
+</details>
 
-(2) This section is in substitution for section one hundred and sixteen of the principal Act, and that section is hereby accordingly repealed.
+*\[Repealed\]*
 
 <a id="DLM244667"></a>
 
-#### 22 Catchment Boards may provide dwellings for their employees.
+#### 22 Boards may provide dwellings for their employees
 
-(1) With the consent in writing of the Minister and subject to such conditions as he may impose, any Catchment Board—
+(1) Any Catchment Board—
 
-- (a) May purchase or otherwise acquire any estate or interest in any land, and may erect dwellings thereon for disposal under this section:
-- (b) May erect dwellings for disposal under this section on any land which is the property of the Board and which is not held in trust for any other purpose:
-- (c) May purchase or otherwise acquire any estate or interest in any land with dwellings thereon for disposal under this section.
+- (a) may purchase or otherwise acquire any estate or interest in any land, and may erect dwellings thereon for disposal under this section:
+- (b) may erect dwellings for disposal under this section on any land which is the property of the Board and which is not held in trust for any other purpose:
+- (c) may purchase or otherwise acquire any estate or interest in any land with dwellings thereon for disposal under this section:
+- (d) may advance money to any person employed by the Board to enable him to erect a house on any land of which he is the owner, or to acquire land and erect a house thereon, or to acquire land with a suitable house already erected thereon, and may provide for the repayment of the advance with interest by instalments.
 
 (2) All land, and the dwellings thereon, disposed of under this section shall be disposed of by way of sale or lease to persons employed in the service of the Board.
 
 (3) In the event of any dwelling acquired or erected by the Board for the purposes of this section being no longer required for those purposes, the Board may sell, let, exchange, or otherwise dispose of the same in such manner and on such terms as the Board, with the approval of the Minister, thinks fit.
 
-(4) The Board may from time to time borrow moneys by way of special loan under the Local Bodies Loans Act, 1926, by special order and without taking the steps prescribed by sections nine to thirteen of that Act, for the purposes of exercising the powers conferred by this section.
+(4) The Board may from time to time borrow money for the purposes of exercising the powers conferred by this section.
+
+(5) If money is advanced to any person under this section, interest shall be paid at such rate as may be approved by the Minister of Finance.
+
+(6) If provision is made for the repayment by instalments of any money advanced to any person under this section those instalments may be made weekly, fortnightly, or monthly, as may be arranged, for a period not exceeding 30 years in the case of houses erected mainly of wood, and thirty six and a half years in the case of other houses.
+
+(7) Every weekly or other instalment made as aforesaid shall consist partly of principal and partly of interest, and the amount of principal and interest respectively paid during each period of 6 months shall be calculated according to such scale or scales as may from time to time be fixed by the Minister of Finance.
+
+(8) Notwithstanding anything in the provisions of this section, the Catchment Board and any mortgagor, at any time after at least one-tenth of the principal money owing by the mortgagor has been repaid, may enter into a new agreement with respect to payment by instalments of the balance of the principal then outstanding, and for the purposes of that agreement any arrears of interest may be capitalised and be treated as outstanding principal:
+
+provided that no such agreement shall be made for instalments to extend over a longer period from the date of the agreement than the appropriate period mentioned in subsection (6).
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22 heading: amended, on 13 October 1976, pursuant to section 6 of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 22(1): amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22(1): amended, on 15 November 1968, by section 4 of the Soil Conservation and Rivers Control Amendment Act 1968 (1968 No 23).
+- Section 22(1)(b): amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22(1)(d): inserted, on 13 October 1972, by section 6(1) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 22(1)(d): amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22(2): amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22(3): amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 22(4): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 22(5): inserted, on 13 October 1972, by section 6(2) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 22(6): inserted, on 13 October 1972, by section 6(2) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 22(7): inserted, on 13 October 1972, by section 6(2) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 22(8): inserted, on 13 October 1972, by section 6(2) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 22(8): amended, on 1 April 1988, by [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+
+</details>
 
 <a id="DLM244672"></a>
 
-#### 23 Date of annual meetings of Catchment Boards.
+#### 23 Date of annual meetings of Catchment Boards
 
-Section sixty-five of the principal Act is hereby amended by omitting from subsection one the words “thirty days after the third Saturday in May”, and substituting the words “sixty days after the third Wednesday in November”.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 27 August 1953, by section 103(1) of the Local Elections and Polls Act 1953 (1953 No 16).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4505327"></a>
 
-## Part IV Local Authorities and Public Bodies
+## Part 4 Local authorities and public bodies
 
 <a id="DLM244673"></a>
 
-#### 24 Authorizing local authorities to grant free travel to disabled servicemen.
+#### 24 Authorising local authorities to grant free travel to disabled servicemen
 
-(1) It shall be lawful and be deemed to have been lawful for any local authority or public body to permit any serviceman who is disabled as a result of war service to travel without charge on any tramway or other service established for the conveyance of passengers and conducted by that local authority or public body.
+<details><summary>Amendment history</summary>
 
-(2) Any other local authority may contribute moneys out of its general funds towards the cost of travel by any such serviceman residing within its district on any service to which subsection one of this section applies.
+- Section 24: repealed, on 9 December 1977, by [section 2(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/75-finance-act-1977.md) of the Finance Act 1977 (1977 No 75).
 
-(3) Any expenditure incurred by a local authority before the passing of this Act for the purpose mentioned in the last preceding subsection is hereby validated and declared to have been lawfully incurred.
+</details>
 
-**1941, No. 25**
-
-(4) For the purposes of this section the term “serviceman” has the same meaning as in Part I of the Rehabilitation Act, 1941.
+*\[Repealed\]*
 
 <a id="DLM244674"></a>
 
-#### 25 Authorizing local authorities and others to expend moneys in connection with the establishment and maintenance of war memorials.
+#### 25 Authorising local authorities and others to expend moneys in connection with the establishment and maintenance of war memorials
 
-(1) In this section the term “local authority” means a local authority within the meaning of the Local Government Loans Board Act, 1926, whether by virtue of section two of that Act or of any Order in Council thereunder, or by virtue of the provisions of any other Act; and includes any other body, whether incorporated or not, which is declared by the Governor-General in Council to be a local authority for the purposes of this section.
+<details><summary>Amendment history</summary>
 
-**Ibid., Vol. VII, p. 522**
+- Section 25: repealed, on 9 December 1977, by [section 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/75-finance-act-1977.md) of the Finance Act 1977 (1977 No 75).
 
-(2) It shall be lawful and be deemed to have been lawful for any local authority to expend moneys out of its general fund or account in or towards the establishment or maintenance of permanent memorials in respect of the Second World War, whether the memorials are vested in or under the control of the local authority or not, and the establishment by it, whether alone or in conjunction with any other local authority, of such a memorial shall be deemed to be a public work within the meaning of the Public Works Act, 1928.
+</details>
 
-(3) Any person, including a company or other incorporated body, a corporation sole, an unincorporated body of persons, and a trustee or board of trustees (whether statutory or not), may from time to time, unless expressly prohibited by any Act or by any instrument of trust, make grants towards the establishment or maintenance of any permanent memorial in respect of the Second World War.
-
-**Ibid., p. 415**
-
-(4) Any local authority within the meaning of the Local Bodies’ Loans Act, 1926, may, by special order and without taking the steps prescribed by sections nine to thirteen of that Act, but subject to the provisions of the Local Government Loans Board Act, 1926, raise a special loan for any public work referred to in subsection two of this section. Any other local authority within the meaning of this section may, subject to the provisions of the Local Government Loans Board Act, 1926, borrow moneys for the purposes of any such public work as aforesaid.
-
-**Ibid., p. 522**
-
-(5) Any approved war memorial as defined by section fifteen of the Finance Act, 1919, may be altered to incorporate a permanent memorial in respect of the Second World War, and any such alteration shall be deemed to be the establishment of a permanent memorial for the purposes of this section.
+*\[Repealed\]*
 
 <a id="DLM244675"></a>
 
-#### 26 Empowering local authorities to contribute towards Flood Relief Funds for Great Britain.
+#### 26 Empowering local authorities to contribute towards Flood Relief Funds for Great Britain
 
-It shall be lawful and be deemed to have been lawful for any local authority or public body to expend moneys out of its general fund or account for the purpose of contributing towards any fund established and to be used for the relief of distress caused by the disastrous floods in Great Britain in the year nineteen hundred and forty-seven.
+It shall be lawful and be deemed to have been lawful for any local authority or public body to expend moneys out of its general fund or account for the purpose of contributing towards any fund established and to be used for the relief of distress caused by the disastrous floods in Great Britain in the year 1947.
 
 <a id="DLM244676"></a>
 
-#### 27 Validating expenditure incurred by local authorities in connection with the visit of Field-Marshal Montgomery.
+#### 27 Validating expenditure incurred by local authorities in connection with the visit of Field-Marshal Montgomery
 
-It shall be lawful and be deemed to have been lawful for any local authority or public body to expend moneys out of its general fund or account for the purpose of taking part in the reception, welcome, or entertainment of Field-Marshal the Right Honourable the Viscount Montgomery of Alamein, K.G., G.C.B., D.S.O., or for the purpose of making any presentation to him on the occasion of his visit to New Zealand.
+It shall be lawful and be deemed to have been lawful for any local authority or public body to expend moneys out of its general fund or account for the purpose of taking part in the reception, welcome, or entertainment of Field-Marshal the Right Honourable the Viscount Montgomery of Alamein, KG, GCB, DSO, or for the purpose of making any presentation to him on the occasion of his visit to New Zealand.
 
 <a id="DLM244677"></a>
 
-#### 28 Unauthorized expenditure of Harbour Boards.
+#### 28 Unauthorised expenditure of Harbour Boards
 
-Section one hundred and twenty-nine of the Public Revenues Act, 1926, is hereby amended by omitting from subsection four the words “five hundred pounds,” and substituting the words “one thousand pounds”.
+<details><summary>Amendment history</summary>
+
+- Section 28: repealed, on 16 October 1952, by section 13(2) of the Public Revenues Amendment Act 1952 (1952 No 26).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244678"></a>
 
-#### 29 Unauthorized expenditure of Hospital Boards.
+#### 29 Unauthorised expenditure of Hospital Boards
 
-**Ibid.**
+<details><summary>Amendment history</summary>
 
-Section one hundred and twenty-nine of the Public Revenues Act, 1926, is hereby amended by adding to subsection five the following proviso:—
+- Section 29: repealed, on 16 October 1952, by section 13(2) of the Public Revenues Amendment Act 1952 (1952 No 26).
 
-> “Provided that if one per centum of the amount levied on contributory local authorities as aforesaid for any financial year does not amount to ten pounds the Board may in that year expend the sum of ten pounds for the purposes aforesaid.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244679"></a>
 
-#### 30 Authorizing local authorities to continue certain payments under superannuation schemes.
+#### 30 Authorising local authorities to continue certain payments under superannuation schemes
 
-(1) Where any local authority has in respect of any superannuation scheme entered into any contract before the first day of August, nineteen hundred and forty-seven, with any of its employees for payment to any such employee upon his retirement before becoming entitled to a pension or retiring-allowance of amounts calculated in relation to the contributions made by the local authority to the superannuation scheme, the local authority may continue to make payments in accordance with any such contracts:
+<details><summary>Amendment history</summary>
 
-Provided that no such payment shall be made to any employee if the terms or conditions of the superannuation scheme in its application to that employee have been varied since the date of the aforesaid contract.
+- Section 30: repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
-(2) For the purposes of this section the term “local authority” means a local authority within the meaning of the Local Government Loans Board Act, 1926 (whether by virtue of section two of that Act, or of any Order in Council thereunder, or by virtue of any other Act).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4505332"></a>
 
-## Part V Miscellaneous
+## Part 5 Miscellaneous
 
 <a id="DLM244682"></a>
 
-#### 31 Amending provisions as to rates of wages of agricultural workers on dairy-farms.
+#### 31 Amending provisions as to rates of wages of agricultural workers on dairy farms
 
-(1) Section fourteen of the Agricultural Workers Act, 1936, is hereby amended, as from the first day of November, nineteen hundred and forty-seven, as follows:—
+<details><summary>Amendment history</summary>
 
-**1936, No. 30**
+- Section 31: repealed, on 1 June 1963, by section 32(1) of the Agricultural Workers Act 1962 (1962 No 137).
 
-- (a) By omitting from subsection three the reference to section twenty of the Marketing Act, 1936, and substituting a reference to sections sixteen and thirty-six of the Dairy Products Marketing Commission Act, 1947:
+</details>
 
-**1936, No. 5**
-
-- (b) By adding to subsection four the words “or by such greater amount as may from time to time be fixed by the Governor-General by Order in Council”:
-
-**1947, No. 2**
-
-- (c) By inserting, after subsection four, the following subsection:—
-  > - (“(4a) Every Order in Council under this section shall come into force on such date as may be specified in that behalf in the Order. The date so specified may be before or after the date of the Order.”
-
-**Serial number 1947/174**
-
-(2) The Agricultural Workers Wage-fixation Order 1947 shall for all purposes be deemed to have been made with full power and authority and to be and to have been valid and of full effect on and from the date on which the Order is expressed to have come into force.
+*\[Repealed\]*
 
 <a id="DLM244683"></a>
 
-#### 32 Abolishing income qualification for entry to National Provident Fund.
+#### 32 Abolishing income qualification for entry to National Provident Fund
 
-Section ten of the National Provident Fund Act, 1926, is hereby amended by repealing paragraph (*d*) of subsection one and also by repealing subsection two.
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed, on 23 November 1950, by section 80(1) of the National Provident Fund Act 1950 (1950 No 55).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244684"></a>
 
-#### 33 Reconstitution of Awarua Licensing District and Committee.
+#### 33 Reconstitution of Awarua Licensing District and Committee
 
-**1945, No. 10**
+<details><summary>Amendment history</summary>
 
-(1) Notwithstanding anything contained in subsection three of section ten of the Electoral Amendment Act, 1945, or in the report of the Representation Commission made pursuant to section six of that Act on the seventh day of June, nineteen hundred and forty-six, that portion of the Electoral District of Awarua which is not included in the Invercargill Licensing District or in the Mataura No-licence District or in the Clutha No-licence District is hereby declared to be, and to have been as from the taking effect of the said report, a licensing district for the purposes of the Licensing Act, 1908, to be known as the Awarua Licensing District.
+- Section 33: repealed, on 1 May 1962, by section 9(2) of the Licensing Amendment Act 1961 (1961 No 135).
 
-(2) The following persons, namely, Thomas Vincent Hardy and David Erskine Sinclair Mason, being persons holding office as members of the Licensing Committee for the Licensing District of Awarua on the date of the taking effect of the said report, are hereby declared to be, and to have been as from that date, members of the Licensing Committee for the Awarua Licensing District, as constituted by this section, for the purposes of the Licensing Act, 1908, notwithstanding that no election under section forty-four of that Act was held in the year nineteen hundred and forty-seven.
+</details>
 
-(3) The following persons, namely, Albert Napper, Andrew Sydney Alexander Ronald, and John Watt, being persons appointed by the Govenor-General on the fifteenth day of August, nineteen hundred and forty-seven, to fill vacancies in the membership of the Licensing Committee for the said district, are hereby declared to be, and to have been as from their appointment, members of the Licensing Committee for the Awarua Licensing District for the purposes of the Licensing Act, 1908.
+*\[Repealed\]*
 
 <a id="DLM244685"></a>
 
-#### 34 Reconstitution of Wallace Licensing District and Committee.
+#### 34 Reconstitution of Wallace Licensing District and Committee
 
-**1945, No. 10**
+<details><summary>Amendment history</summary>
 
-(1) Notwithstanding anything contained in subsection three of section ten of the Electoral Amendment Act, 1945, or in the report of the Representation Commission made pursuant to section six of that Act on the seventh day of June, nineteen hundred and forty-six, that portion of the Electoral District of Wallace which is not included in the Mataura No-licence District is hereby declared to be, and to have been as from the taking effect of the said report, a licensing district for the purposes of the Licensing Act, 1908, to be known as the Wallace Licensing District.
+- Section 34: repealed, on 1 May 1962, by section 9(2) of the Licensing Amendment Act 1961 (1961 No 135).
 
-(2) The following persons, namely, Francis Malcolm (senior), Rudolph Neil Metzger, Samuel John Sanford, and David Martin Tweedie, being the persons declared elected as members of the Licensing Committee for the Licensing District of Wallace at the election in the month of March, nineteen hundred and forty-seven, are hereby declared to be, and to have been as from their election, members of the Licensing Committee for the Wallace Licensing District, as constituted by this section, for the purposes of the Licensing Act, 1908.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244686"></a>
 
-#### 35 Miscellaneous amendments of the Wool Disposal Act, 1945.
+#### 35 Miscellaneous amendments of the Wool Disposal Act 1945
 
-**1945, No. 32**
+<details><summary>Amendment history</summary>
 
-(1) Section two of the Wool Disposal Act, 1945 (in this section referred to as the principal Act), is hereby amended by repealing the definitions of the terms “broker”, “financial year”, and “wool”, and substituting the following definitions:—
+- Section 35: repealed, on 1 January 1952, by section 33(1)(c) of the Wool Commission Act 1951 (1951 No 82).
 
-> “‘Broker’ means any person who in the ordinary course of business regularly sells wool or sheep-skins at an auction approved by the Commission:
->
-> “‘Financial year’ means the period of twelve months ending on the thirtieth day of June in any year:
->
-> “‘Wool’ means sheep’s wool or lambs’ wool, whether greasy, washed, scoured, carbonized, sliped, or fellmongered, or wool on the skin; but does not include manufactured wool (including wool tops), wool noils, dags or dag wool, or wool waste:”.
+</details>
 
-(2) Section two of the principal Act is hereby further amended by inserting, after the definition of the term “Minister”, the following definition:—
-
-> “‘Scourer’ means a person who subjects wool to a process of washing, scouring, or carbonizing; and ‘scoured’ and ‘scouring’ have corresponding meanings:”.
-
-(3) Section seventeen of the principal Act is hereby amended by repealing paragraphs (*b*) and (*c*) of subsection one, and substituting the following paragraphs and proviso:—
-
-> - (“(b) Delivered to a manufacturer:
-> - (“(c) Delivered to a scourer:
-> - (“d) Exported from New Zealand:
->
-> “Provided that no wool shall be subject to the contributory charge more than once.”
-
-(4) Section seventeen of the principal Act is hereby further amended by repealing subsection three, and substituting the following subsections:—
-
-> (“(3) The rates of the contributory charge shall be prescribed from time to time by the regulations and shall be such rates as are determined by the Governor-General, after taking into consideration any advice tendered to the Minister by the Commission.
->
-> (“(3a) Out of the moneys received by way of contributory charge under this section the following payments shall be made:—
->
-> - (“(a) The amounts required to meet the share of the industry in the operating expenses of the Joint Organization as provided in paragraph three of Part III of the Disposals Plan:
-> - (“(b) The amounts required to pay any interest payable out of the Wool Disposal Account in respect of moneys advanced under section sixteen of this Act:
-> - (“(c) The amounts payable to the Wool Board under subsection five of this section.
->
-> (“(3b) Any moneys received by way of contributory charge that are in excess of the moneys required to pay the amounts referred to in the last preceding subsection shall constitute a reserve. The reserve may from time to time be applied in payment of those amounts or any of them or any part thereof, and any such applications of the reserve shall be taken into account in determining the rates of the contributory charge to be prescribed under this section.
->
-> (“(3c) The Commission may from time to time invest any moneys in the said reserve in any manner in which trustees are for the time being authorized to invest trust funds.”
-
-(5) Section seventeen of the principal Act is hereby further amended by repealing subsection six, and substituting the following subsection:—
-
-> (“(6) Upon the winding-up of the Joint Organization the balance (if any) of the moneys received by way of contributory charge under this section, including any moneys in the said reserve and any investments representing the same and any interest earned from the investments, shall be paid or transferred to the Wool Board, and shall be applied by the Wool Board in such manner as it thinks fit for the benefit of the wool-growing industry.”
-
-(6) Section eighteen of the principal Act is hereby amended by repealing subsection one, and substituting the following subsection:—
-
-> (“(1) The Commission may appoint a suitable person to be the General Manager thereof (who may be one of the members of the Commission) and such other officers as it deems necessary for the efficient carrying-out of its functions under this Act.”
+*\[Repealed\]*
 
 <a id="DLM244687"></a>
 
-#### 36 Amending definition of “wool” for purposes of Wool Industry Act, 1944.
+#### 36 Amending definition of wool for purposes of Wool Industry Act 1944
 
-**1944, No. 27 1946, No. 40**
+<details><summary>Amendment history</summary>
 
-(1) Section two of the Wool Industry Act, 1944 (as amended by section eighty of the Statutes Amendment Act, 1946), is hereby further amended by repealing the definition of the term “wool”; and substituting the following definition:—
+- Section 36: repealed, on 7 February 1978, by section 75(2) of the Wool Industry Act 1977 (1977 No 92).
 
-> “‘Wool’ means, sheep’s wool or lambs’ wool, whether greasy, washed, scoured, carbonized, sliped, or fellmongered, or wool on the skin; but does not include manufactured wool (including wool tops), wool noils, dags or dag wool, or wool waste:”.
+</details>
 
-**Repeal.**
-
-(2) Section eighty of the Statutes Amendment Act, 1946, is hereby consequentially repealed.
+*\[Repealed\]*
 
 <a id="DLM244688"></a>
 
-#### 37 Ordinary Board of Appeal to have power to hear appeals under Public Service Amendment Act, 1946.
+#### 37 Ordinary Board of Appeal to have power to hear appeals under Public Service Amendment Act 1946
 
-**1946, No. 42**
+<details><summary>Amendment history</summary>
 
-Section twenty of the Public Service Amendment Act, 1946, is hereby amended by inserting in subsection one, after the words “shall be heard”, the words “either by the Board of Appeal established under the principal Act or”.
+- Section 37: repealed, on 25 August 1952, by section 2(7) of the Public Service Amendment Act 1952 (1952 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244689"></a>
 
-#### 38 Public Service Act, 1912, to apply to Commissioner of Supply.
+#### 38 Public Service Act 1912 to apply to Commissioner of Supply
 
-**1946, No. 42**
+<details><summary>Amendment history</summary>
 
-(1) Section twenty-two of the Public Service Amendment Act, 1946, is hereby amended by repealing paragraph (*g*).
+- Section 38: repealed, on 1 January 1963, by section 77(1) of the State Services Act 1962 (1962 No 132).
 
-(2) The person holding the position of Commissioner of Supply on the passing of this Act shall be deemed from the passing of this Act to be an officer (within the meaning of the Public Service Act, 1912) holding the position of Commissioner of Supply.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM244690"></a>
 
-#### 39 Validating distribution of surplus funds of the National Council for Reclamation of Waste Material.
+#### 39 Validating distribution of surplus funds of the National Council for Reclamation of Waste Material
 
-The distribution of the surplus funds of the National Council for Reclamation of Waste Material, amounting to two thousand five hundred and sixty pounds six shillings and sixpence, by making grants of two hundred and fifty pounds to Heritage (Auckland), Incorporated, and of one hundred pounds to Heritage (Wellington), Incorporated, and dividing the residue among the several branches of the New Zealand Red Cross Society and of the St. John Ambulance Association is hereby validated and declared to have been lawfully made.
+The distribution of the surplus funds of the National Council for Reclamation of Waste Material, amounting to 2,560 pounds 6 shillings and 6 pence, by making grants of 250 pounds to Heritage (Auckland), Incorporated, and of 100 pounds to Heritage (Wellington), Incorporated, and dividing the residue among the several branches of the New Zealand Red Cross Society and of the St John Ambulance Association is hereby validated and declared to have been lawfully made.
 
-**SCHEDULES**
+<a id="DLM244691"></a>
 
-<a id="LMS1469905"></a>
+## Schedule 1 Amendments consequential on abolition of Main Highways Account
 
-## FIRST SCHEDULE Amendments consequential on Abolition of Main Highways Account
+[s 3(4)](#DLM244648)
 
-Section 3(4)
+<details><summary>Amendment history</summary>
 
-| Title of Enactment. | Number of Section affected. | Nature of Amendment. |
-| --- | --- | --- |
-| 1916 No. 18— |  |  |
-| The Appropriation Act, 1916<br>(Reprint of Statutes, Vol. V, p. 427) | Section 9 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (1) the words “Main Highways Account”, and substituting the words “Consolidated Fund”. |
-| 1922, No. 47— |  |  |
-| The Main Highways Act, 1922<br>(Reprint of Statutes, Vol. III, p. 701) | Section 18 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (1) the words “the Main Highways Account”, and substituting the words “moneys appropriated by Parliament for the purpose”. |
-| Section 19 (as amended by the said section 3(2)) | By omitting from subsection (1) the words “the Main Highways Account”, and substituting the words “moneys appropriated by Parliament for the purpose”. |  |
-| 1925, No. 27— |  |  |
-| The Main Highways Amendment Act, 1925<br>(Reprint of Statutes, Vol. III, p. 705) | Section 2 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (2) the words “the Main Highways Account”, and substituting the words “moneys appropriated by Parliament for the purpose”; by omitting from subsection (3) the words “Main Highways Account”, and substituting the word “Crown”; and by omitting from subsection (3) the words “Save as provided in this subsection, the expenses incurred as aforesaid shall remain charged on the Main Highways Account”. |
-| Section 4 | By omitting from subsection (1) the words “Main Highways Account”, and substituting the word “Crown” |  |
-| Section 7 | By omitting from subsection (1) and also from subsection (3) the words “the Main Highways Account”, and substituting in each case the words “moneys appropriated by Parliament for the purpose”. |  |
-| Section 8 (as amended by the said section 3(2)) | By omitting from subsection (1) the words “the Main Highways Account”, and substituting the words “moneys appropriated by Parliament for the purpose”. |  |
-| 1926, No. 43— |  |  |
-| The Main Highways Amendment Act, 1926<br>(Reprint of Statutes, Vol. III, p. 709) | Section 2 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (1) the words “the Main Highways Account, without further appropriation than this section”, and substituting the words “moneys appropriated by Parliament for the purpose”. |
-| 1927, No. 47— |  |  |
-| The Motor-spirits Taxation Act, 1927<br>(Reprint of Statutes, Vol. VII, p. 211.) | Section 9 | By repealing subsection (1), and substituting the following subsection:—<br>- (“(1) Eight per centum of the residue of the moneys paid into the Consolidated Fund as hereinbefore provided, after deducting the expenses of administration, the amount of any refunds hereinbefore provided for, and the amount of any refunds o. drawbacks of duty made or allowed under the Customs Act, 1913, shall, without further appropriation than this section, be apportioned among those Borough Councils in whose districts there is a population of six thousand or upwards, in amounts bearing to each other approximately the same proportions as exist for the time being between the populations of the several boroughs.” |
-| 1927, No. 51— |  |  |
-| The Main Highways Amendment Act, 1927<br>(Reprint of Statutes, Vol. III, p. 710) | Section 2 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (1) the words “In addition to the expenditure from the Main Highways Account authorized by section fifteen of the principal Act”, and also the words “from the Main Highways Account” at the end of the subsection. |
-| Section 4 | By omitting the words “the Main Highways Account”, and substituting the words “moneys appropriated by Parliament”. |  |
-| 1928, No. 28— |  |  |
-| The Main Highways Amendment Act, 1928<br>(Reprint of Statutes, Vol. III, p. 712) | Section 5 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting the words “the Main Highways Account, as the case may require”, and substituting the words “moneys appropriated by Parliament for the purpose”. |
-| 1930, No. 6— |  |  |
-| The Finance Act, 1930<br>(Reprint of Statutes, Vol. III, p. 717) | Section 39 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (1) and also from subsection (2) the words “out of the Main Highways Account”. |
-| 1933, No. 30— |  |  |
-| The Municipal Corporations Act, 1933. | Section 71 (as amended by section 3(2) of the Finance Act (No. 2), 1935) | By omitting from subsection (1) the words “Main Highways Account” wherever they occur, and substituting in each case the words “Consolidated Fund”. |
-| 1936, No. 39— |  |  |
-| The Main Highways Amendment Act, 1936 | Section 5 | By omitting from subsection (1) and also from subsection (2) the words “the Main Highways Account”, and substituting in each ease the words “moneys appropriated by Parliament for the purpose”; and by omitting from subsection (3) the words “without further appropriation than this section, be refunded out of the Main Highways Account”, and substituting the words “be refunded out of moneys appropriated by Parliament for the purpose”. |
-| 1938, No. 13— |  |  |
-| The Finance Act,1938 | Section 13 | By omitting from subsection (1) the words “and that specified fees payable to the Crown shall be payable otherwise than into the Main Highways Account”. |
-| 1939, No. 18— |  |  |
-| The Hutt Road Act, 1939 | Section 6 | By omitting from subsection (2) the words “Main Highways Account”, and substituting the words “Consolidated Fund”. |
+- Schedule 1: repealed, on 1 April 1954, by section 43(1) of the National Roads Act 1953 (1953 No 118).
 
-<a id="LMS1469907"></a>
+</details>
 
-## SECOND SCHEDULE Enactments repealed
+<a id="DLM244693"></a>
 
-Section 3(5)
+## Schedule 2 Enactments repealed
 
-| Title of Enactment. | Extent of Repeal. |
-| --- | --- |
-| 1922, No. 47— |  |
-| The Main Highways Act, 1922 | Sections 12, 13, 14, 15, 16, 17, and 21. |
-| (Reprint of Statutes, Vol. III, p. 693) |  |
-| 1927, No. 74— |  |
-| The Finance Act 1927 (No. 2) | Section 24. |
-| (Reprint of Statutes, Vol. III, p. 714) |  |
-| 1928, No. 53— |  |
-| The Finance Act, 1928 | Sections 5 and 28. |
-| (Reprint of Statutes, Vol. III, p. 715) |  |
-| 1930, No. 6— |  |
-| The Finance Act, 1930 | Sections 35 and 37. |
-| (Reprint of Statutes, Vol. III, p. 716) |  |
-| 1931, No. 44— |  |
-| The Finance Act, 1931 (No. 4) | Section 45. |
-| 1932, No. 11— |  |
-| The Finance Act, 1932 | Section 39. |
-| 1934, No. 31— |  |
-| The Finance Act (No. 3), 1934 | Sections 4 and 28. |
-| 1935, No. 5— |  |
-| The Finance Act, 1935 | Section 20. |
-| 1935, No. 41— |  |
-| The Finance Act (No. 2), 1935 | Section 3. |
-| 1936, No. 39— |  |
-| The Main Highways Amendment Act, 1936 | So much of the Schedule as relates to sections 12, 14, 15, 16, and 17, of the Main Highways Act, 1922, and to section 4 of the Finance Act (No. 3), 1934. |
-| 1937, No. 17— |  |
-| The Finance Act, 1937 | Section 12. |
-| 1938, No. 13— |  |
-| The Finance Act, 1938 | Section 3. |
-| 1939, No. 3— |  |
-| The Finance Act, 1939 | Section 3. |
-| 1939, No. 9— |  |
-| The Transport Law Amendment Act, 1939 | Subsections (3) and (5) of section 4. |
-| 1939, No. 18— |  |
-| The Hutt Road Act, 1939 | Section 6(5). |
-| 1940, No. 6— |  |
-| The Finance Act, 1940 | Section 4. |
-| 1946, No. 16— |  |
-| The Finance Act, 1946 | Section 7. |
+[s 3(5)](#DLM244648)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 1 April 1954, by section 43(1) of the National Roads Act 1953 (1953 No 118).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Finance Act (No 2) 1947. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): [section 43(3)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131667)
+
+Wool Industry Act 1977 (1977 No 92): section 75(2)
+
+Finance Act 1977 (1977 No 75): [sections 2(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/75-finance-act-1977.md), [4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/75-finance-act-1977.md)
+
+Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26): section 6
+
+Electricity Act 1968 (1968 No 125): section 56
+
+Soil Conservation and Rivers Control Amendment Act 1968 (1968 No 23): section 4
+
+Agricultural Workers Act 1962 (1962 No 137): section 32(1)
+
+State Services Act 1962 (1962 No 132): section 77(1)
+
+Licensing Amendment Act 1961 (1961 No 135): section 9(2)
+
+Dairy Production and Marketing Board Act 1961 (1961 No 5): section 73
+
+Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48): [section 21(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323085)
+
+Public Trust Office Act 1957 (1957 No 36): section 142(1)
+
+Industries and Commerce Act 1956 (1956 No 50): section 21(1)
+
+Estate and Gift Duties Act 1955 (1955 No 105): section 89(1)
+
+Land and Income Tax Act 1954 (1954 No 67): section 246(1)
+
+National Roads Act 1953 (1953 No 118): section 43(1)
+
+Social Security Amendment Act 1953 (1953 No 114): section 4(2)(c)
+
+Local Elections and Polls Act 1953 (1953 No 16): section 103(1)
+
+Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38): section 18(2)
+
+Public Revenues Amendment Act 1952 (1952 No 26): section 13(2)
+
+Public Service Amendment Act 1952 (1952 No 4): section 2(7)
+
+Wool Commission Act 1951 (1951 No 82): section 33(1)(c)
+
+National Provident Fund Act 1950 (1950 No 55): section 80(1)
+
+Finance Act (No 2) 1948 (1948 No 78): [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md)
