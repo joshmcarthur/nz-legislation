@@ -9,9 +9,11 @@ assent: "1994-07-01"
 
 # Cornish Companies Management Act Repeal Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/25/en/1994-07-01A/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/25-cornish-companies-management-act-repeal-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/25/en/1994-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 July 1994
+
+**Commencement:** 1 July 1994
 
 An Act to repeal the Cornish Companies Management Act 1974
 
@@ -29,10 +31,10 @@ This Act may be cited as the Cornish Companies Management Act Repeal Act 1994.
 
 (1) The following enactments are hereby repealed:
 
-- (a) The Cornish Companies Management Act 1974:
-- (b) The Cornish Companies Management Amendment Act 1978:
-- (c) The Cornish Companies Management Amendment Act 1980.
+- (a) the Cornish Companies Management Act 1974:
+- (b) the Cornish Companies Management Amendment Act 1978:
+- (c) the Cornish Companies Management Amendment Act 1980.
 
 (2) The Cornish Companies Management Order 1990 is hereby consequentially revoked.
 
-This Act is administered in the Department of Justice.
+This Act is administered by the Ministry of Commerce
