@@ -9,13 +9,19 @@ assent: "2003-10-21"
 
 # Reserves and Other Lands Disposal Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/104/en/2003-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/104/en/2003-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 October 2003
 
 **Assent:** 21 October 2003
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Land Information New Zealand.
 
 <a id="DLM218883"></a>
 
@@ -72,13 +78,13 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Paparoa land is declared to be road.
 
-(3) The declaration under subsection (2) must be treated as if it had been made under section 114 of the Public Works Act 1981 and as if the requirements of that section had been satisfied.
+(3) The declaration under subsection (2) must be treated as if it had been made under [section 114](../1981/35-public-works-act-1981.md#DLM47315) of the Public Works Act 1981 and as if the requirements of that section had been satisfied.
 
 <a id="DLM219400"></a>
 
 #### 6 Background to Gore land
 
-(1) Section 36(1)(b) of the Reserves and other Lands Disposal Act 1926 vested land, including the Gore land, in the Corporation of the Borough of Gore (a predecessor of the Gore District Council) in trust without power of sale as a municipal endowment.
+(1) [Section 36(1)(b)](../1926/62-reserves-and-other-lands-disposal-act-1926.md#DLM202918) of the Reserves and other Lands Disposal Act 1926 vested land, including the Gore land, in the Corporation of the Borough of Gore (a predecessor of the Gore District Council) in trust without power of sale as a municipal endowment.
 
 (2) The Gore District Council seeks to have the ability to dispose of the Gore land.
 
@@ -96,9 +102,9 @@ The trust without power of sale as a municipal endowment affecting the Gore land
 
 (2) Even though approval was given in 1983 to revoke the reserve on the Port Chalmers land, that revocation did not occur.
 
-(3) The Port Chalmers land remains subject to the Reserves Act 1977.
+(3) The Port Chalmers land remains subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(4) The Port Chalmers land was transferred to private owners by dealings 934896.1 and 967484.1, and was mortgaged by dealing 967484.2, contrary to section 112 of the Reserves Act 1977.
+(4) The Port Chalmers land was transferred to private owners by dealings 934896.1 and 967484.1, and was mortgaged by dealing 967484.2, contrary to [section 112](../1977/66-reserves-act-1977.md#DLM445045) of the Reserves Act 1977.
 
 <a id="DLM219403"></a>
 
@@ -106,19 +112,19 @@ The trust without power of sale as a municipal endowment affecting the Gore land
 
 (1) The reservation of the Port Chalmers land as a reserve for local purpose (buildings) is revoked.
 
-(2) The revocation under subsection (1) must be treated as if it occurs under section 24 of the Reserves Act 1977 and as if the requirements of that section had been satisfied.
+(2) The revocation under subsection (1) must be treated as if it occurs under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 and as if the requirements of that section had been satisfied.
 
-(3) The dealings referred to in section 8(4) are valid and have always been valid despite section 112 of the Reserves Act 1977.
+(3) The dealings referred to in [section 8(4)](#DLM219402) are valid and have always been valid despite [section 112](../1977/66-reserves-act-1977.md#DLM445045) of the Reserves Act 1977.
 
 <a id="DLM219404"></a>
 
 #### 10 Background to Picton land
 
-(1) Section 80 of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1910 vested the Picton (sites 5 and 6) land in the Corporation of the Borough of Picton (a predecessor of the Marlborough District Council) in trust as an endowment.
+(1) [Section 80](../1910/80-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1910.md#DLM178076) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1910 vested the Picton (sites 5 and 6) land in the Corporation of the Borough of Picton (a predecessor of the Marlborough District Council) in trust as an endowment.
 
 (2) The Marlborough District Council seeks to have the ability to lease the Picton (sites 5 and 6) land free of the trust referred to in subsection (1).
 
-(3) The Picton (site 7) land is vested in the Marlborough District Council, subject to the restrictions in section 46(2) and (3) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1925.
+(3) The Picton (site 7) land is vested in the Marlborough District Council, subject to the restrictions in [section 46(2)](../1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md#DLM201024) and (3) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1925.
 
 (4) The Marlborough District Council seeks to have the ability to lease the Picton (site 7) land free of the restrictions referred to in subsection (3).
 
@@ -132,7 +138,7 @@ The trust as an endowment affecting the Picton (sites 5 and 6) land is discharge
 
 #### 12 Picton (site 7) land freed of restrictions
 
-The restrictions imposed by section 46(2) and (3) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1925 are discharged from the Picton (site 7) land.
+The restrictions imposed by [section 46(2)](../1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md#DLM201024) and (3) of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1925 are discharged from the Picton (site 7) land.
 
 <a id="DLM219407"></a>
 
@@ -140,16 +146,47 @@ The restrictions imposed by section 46(2) and (3) of the Reserves and other Land
 
 The Registrar-General of Land is authorised and directed to make entries in the appropriate registers and to do any other things necessary to give effect to this Act.
 
-**Legislative history**
+**Notes**
 
-17 April 2003 Introduction (Bill 207–1)
+### 1 General
 
-15 October 2002 First reading and referral to Primary Production Committee
+This is a reprint of the Reserves and Other Lands Disposal Act 2003. The reprint incorporates all the amendments to the Act as at 22 October 2003, as specified in the list of amendments at the end of these notes.
 
-13 December 2002 Reported from Primary Production Committee
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-16 October 2003 Second reading, committee of the whole House, third reading
+### 2 Status of reprints
 
-21 October 2003 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This Act is administered in Land Information New Zealand.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
