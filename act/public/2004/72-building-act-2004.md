@@ -9,11 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2004-08-24A/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2004-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 August 2004
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,17 +37,21 @@ This Act is the Building Act 2004.
 
 (1) The following provisions come into force on 30 November 2004:
 
-- (a) section 1:
-- (b) Part 1 (except sections 12 to 14):
-- (c) sections 131 and 132:
-- (d) subpart 1 of Part 3:
-- (e) Part 4:
-- (f) Part 5 (except sections 414 and 415, 429 to 448, and 450):
-- (g) Schedule 3.
+- (a) section [1](#DLM306039):
+- (b) Part [1](#DLM306040) (except sections [12 to 14](#DLM306328)):
+- (c) sections [131](#DLM307308) and [132](#DLM307309):
+- (d) subpart [1](#DLM307364) of Part 3:
+- (e) Part [4](#DLM308268):
+- (f) Part [5](#DLM308694) (except sections [414](#DLM309090) and [415](#DLM309091), [429 to 448](#DLM309312), and [450](#DLM309336)):
+- (g) Schedule [3](#DLM309342).
 
-(2) The rest of this Act comes into force on 31 March 2005 (except sections 45(1)(e) and 45(2) to 45(4) and 84 to 89).
+(2) The rest of this Act comes into force on 31 March 2005 (except sections [45(1)(e)](#DLM306381) and [45(2) to 45(4)](#DLM306381) and [84 to 89](#DLM306834)).
 
-(3) Sections 45(1)(e) and 45(2) to 45(4) and 84 to 89 come into force on 30 November 2009.
+(3) Sections [45(1)(e)](#DLM306381) and [45(2) to 45(4)](#DLM306381) and [84 to 89](#DLM306834) come into force on 30 November 2009.
+
+2007-11-30
+
+[section 45(1)(e)](#DLM306381) [section 45(2) to 45(4)](#DLM306381) [section 84](#DLM306834) [section 85](#DLM306835) [section 86](#DLM306839) [section 87](#DLM306840) [section 88](#DLM306841) [section 89](#DLM306843)
 
 ### Purpose and principles
 
@@ -95,7 +97,7 @@ The purpose of this Act is to provide for the regulation of building work, the e
   - (i) household units (whether on the same land or on other property); and
   - (ii) other property:
 - (j) the need to provide for the protection of other property from physical damage resulting from the construction, use, and demolition of a building:
-- (k) the need to provide, both to and within buildings to which section 118 applies, facilities that ensure that reasonable and adequate provision is made for people with disabilities to enter and carry out normal activities and processes in a building:
+- (k) the need to provide, both to and within buildings to which section [118](#DLM306890) applies, facilities that ensure that reasonable and adequate provision is made for people with disabilities to enter and carry out normal activities and processes in a building:
 - (l) the need to facilitate the preservation of buildings of significant cultural, historical, or heritage value:
 - (m) the need to facilitate the efficient use of energy and energy conservation and the use of renewable sources of energy in buildings:
 - (n) the need to facilitate the efficient and sustainable use in buildings of—
@@ -120,20 +122,20 @@ The purpose of this Act is to provide for the regulation of building work, the e
   - (i) the purpose of this Act:
   - (ii) interpretation:
   - (iii) the application of this Act to the Crown:
-- (b) Part 2 and Schedules 1 and 2 deal with matters relating to the building code and building control, including—
+- (b) Part [2](#DLM306332) and Schedules [1](#DLM309339) and [2](#DLM309341) deal with matters relating to the building code and building control, including—
   - (i) the requirements relating to building work (for example, the requirement for a building consent):
   - (ii) the requirements relating to the use of buildings (for example, the requirement for a compliance schedule or the provisions relating to access to buildings by persons with disabilities):
   - (iii) provisions for certain categories of buildings (including dangerous, earthquake-prone, or insanitary buildings):
   - (iv) provisions for the safety of dams:
-- (c) Part 3—
+- (c) Part [3](#DLM307363)—
   - (i) sets out the main functions, duties, and powers of the chief executive, territorial authorities, building consent authorities, and regional authorities under this Act:
-  - (ii) empowers the chief executive to register building consent authorities and regional authorities that have been accredited to allow them to perform functions under Parts 2 and 3:
+  - (ii) empowers the chief executive to register building consent authorities that have been accredited to allow them to perform functions under Parts [2](#DLM306332) and [3](#DLM307363):
   - (iii) provides for the appointment of a building consent accreditation body and the accreditation of building consent authorities:
   - (iv) provides for the appointment of a dam owner accreditation body and the accreditation of dam owners:
   - (v) provides for the appointment of a product certification accreditation body and the accreditation of product certification bodies:
   - (vi) sets out a process for the certification of building methods or products:
-- (d) Part 4 and Schedule 3 deal with matters relating to the licensing and disciplining of building practitioners, the establishment of the Building Practitioners Board, and the making of rules relating to licensed building practitioners:
-- (e) Part 5 and Schedule 4 deal with miscellaneous matters that underpin the substantive provisions of this Act, including—
+- (d) Part [4](#DLM308268) and Schedule [3](#DLM309342) deal with matters relating to the licensing and disciplining of building practitioners, the establishment of the Building Practitioners Board, and the making of rules relating to licensed building practitioners:
+- (e) Part [5](#DLM308694) and Schedule [4](#DLM309388) deal with miscellaneous matters that underpin the substantive provisions of this Act, including—
   - (i) offences and criminal proceedings:
   - (ii) implied terms of contracts that provide for building work to be carried out in relation to household units:
   - (iii) regulation-making powers:
@@ -142,13 +144,19 @@ The purpose of this Act is to provide for the regulation of building work, the e
 
 (3) This section is intended only as a guide to the general scheme and effect of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(c)(ii) was amended, as from 14 April 2005, by section [16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “and regional authorities”.
+
+</details>
+
 ### Application of Act to the Crown
 
 <a id="DLM306051"></a>
 
 #### 6 Act binds the Crown
 
-(1) This Act binds the Crown except as provided in subsections (2) to (4).
+(1) This Act binds the Crown except as provided in subsections [(2) to (4)](#DLM306051).
 
 (2) This Act does not apply to a Crown building or Crown building work if the Minister of Defence certifies in writing that the building or building work is necessary for reasons of national security.
 
@@ -158,9 +166,9 @@ The purpose of this Act is to provide for the regulation of building work, the e
 - (b) the offence is alleged to have been committed by the Crown organisation; and
 - (c) the proceedings are commenced—
   - (i) against the Crown organisation in its own name and the proceedings do not cite the Crown as a defendant; and
-  - (ii) in accordance with the Crown Organisations (Criminal Liability) Act 2002.
+  - (ii) in accordance with the [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440).
 
-(4) The Crown may not be prosecuted for an offence against this Act, except to the extent and in the manner provided for in subsection (3).
+(4) The Crown may not be prosecuted for an offence against this Act, except to the extent and in the manner provided for in subsection [(3)](#DLM306051).
 
 1991 No 150 s 5
 
@@ -178,9 +186,9 @@ In this Act, unless the context otherwise requires,—
 
 **acceptable solution** means a solution that must be accepted as complying with the building code
 
-**accredited dam owner** means an owner of a dam who is accredited under section 258
+**accredited dam owner** means an owner of a dam who is accredited under section [258](#DLM308233)
 
-**allotment** has the meaning given to it by section 10
+**allotment** has the meaning given to it by section [10](#DLM306323)
 
 **alter**, in relation to a building, includes to rebuild, re-erect, repair, enlarge, and extend the building
 
@@ -188,32 +196,39 @@ In this Act, unless the context otherwise requires,—
 
 **Authority** means the Building Industry Authority established under section 10(1) of the former Act
 
-**Board** has the meaning given to it by section 282
+**Board** has the meaning given to it by section [282](#DLM308271)
 
-**building** has the meaning given to it by sections 8 and 9
+**building** has the meaning given to it by sections [8](#DLM306318) and [9](#DLM306321)
 
-**building code** means the regulations made under section 400
+**building code** means the regulations made under section [400](#DLM309067)
 
-**building consent** means a consent to carry out building work granted by a building consent authority under section 49
+**building consent** means a consent to carry out building work granted by a building consent authority under section [49](#DLM306385)
 
-**building consent accreditation body** means the person referred to in section 248(2)
+**building consent accreditation body** means the person referred to in section [248(2)](#DLM308210)
 
-**building consent authority** means a person whose name is entered in the register referred to in section 273(1)(a)
+**building consent authority** means a person whose name is entered in the register referred to in section [273(1)(a)](#DLM308255)
 
-**building levy** means a levy payable under section 53
+**building levy** means a levy payable under section [53](#DLM306390)
 
-**building method or product** has the meaning given to it by section 20
+**building method or product** has the meaning given to it by section [20](#DLM306344)
 
-**building work**—
+**building work** —
 
 - (a) means work—
   - (i) for, or in connection with, the construction, alteration, demolition, or removal of a building; and
   - (ii) on an allotment that is likely to affect the extent to which an existing building on that allotment complies with the building code; and
-- (b) includes—
-  - (i) sitework; and
-  - (ii) building design
+- (b) includes sitework; and
+- (c) includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act; and
+- (d) in Part [4](#DLM308268), and the definition in this section of **supervise**, also includes design work (relating to building work) of a kind declared by the Governor-General by Order in Council to be building work for the purposes of Part [4](#DLM308268)
 
-**cable car**—
+<details><summary>Amendment history</summary>
+
+- building work: paragraph (b) of this definition was substituted, as from 14 April 2005, by section [3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31)
+- building work: paragraphs (c) and (d) of this definition were inserted, as from 14 April 2005, by section [3(1)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+**cable car** —
 
 - (a) means a vehicle—
   - (i) that carries people or goods on or along an inclined plane or a suspended cable; and
@@ -221,19 +236,19 @@ In this Act, unless the context otherwise requires,—
   - (iii) the traction for which is supplied by a cable or any other means; but
 - (b) does not include a lift that carries people or goods between the floors of a building
 
-**certificate of acceptance** means a certificate issued under section 96
+**certificate of acceptance** means a certificate issued under section [96](#DLM306854)
 
 **chief executive** means the chief executive of the Ministry
 
-**code compliance certificate** means a certificate issued by a building consent authority under section 95
+**code compliance certificate** means a certificate issued by a building consent authority under section [95](#DLM306852)
 
-**compliance document** has the meaning given to it by section 22
+**compliance document** has the meaning given to it by section [22](#DLM306347)
 
-**compliance schedule** means a compliance schedule required under section 100
+**compliance schedule** means a compliance schedule required under section [100](#DLM306860)
 
 **construct**, in relation to a building, includes to design, build, erect, prefabricate, and relocate the building
 
-**Crown organisation** has the meaning given to it by section 4 of the Crown Organisations (Criminal Liability) Act 2002
+**Crown organisation** has the meaning given to it by section [4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440)
 
 **dam**—
 
@@ -247,27 +262,33 @@ In this Act, unless the context otherwise requires,—
   - (iii) a canal; but
 - (c) does not include a stopbank designed to control floodwaters
 
-**dam owner accreditation body** means the person referred to in section 256
+**dam owner accreditation body** means the person referred to in section [256](#DLM308229)
 
-**dam safety assurance programme** means a dam safety assurance programme prepared by an owner of a dam under section 140
+**dam safety assurance programme** means a dam safety assurance programme prepared by an owner of a dam under section [140](#DLM307321)
 
-**determination** means a determination made by the chief executive under subpart 1 of Part 3
+**determination** means a determination made by the chief executive under subpart [1](#DLM307364) of Part 3
 
 **employee** includes,—
 
-- (a) in relation to a Crown organisation, the chief executive or principal officer (however described) of that organisation and any member of the senior executive service who works for that organisation; and
-- (b) in relation to the New Zealand Defence Force, a member of the Armed Forces (as that term is defined in section 2(1) of the Defence Act 1990)
+- (a) in relation to a Crown organisation, the chief executive or principal officer (however described) of that organisation; and
+- (b) in relation to the New Zealand Defence Force, a member of the Armed Forces (as that term is defined in section [2(1)](../1990/28-defence-act-1990.md#DLM204978) of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972))
+
+<details><summary>Amendment history</summary>
+
+- employee: paragraph (a) of this definition was amended, as from 25 January 2005, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) State Sector Amendment Act (No 2) 2004 (2004 No 114) by omitting the words “and any member of the senior executive service who works for that organisation”.
+
+</details>
 
 **energy work** means—
 
 - (a) gasfitting; or
 - (b) prescribed electrical work
 
-**energy work certificate** means a certificate of the kind referred to in section 19(1)(e)
+**energy work certificate** means a certificate of the kind referred to in section [19(1)(e)](#DLM306341)
 
-**enforcement officer** means an officer of a territorial authority who is authorised, under section 229, to issue infringement notices under section 372
+**enforcement officer** means an officer of a territorial authority who is authorised, under section [229](#DLM307879), to issue infringement notices under section [372](#DLM309023)
 
-**estimated value**, in relation to building work, means the estimated aggregate of the values, determined in accordance with section 10 of the Goods and Services Tax Act 1985, of all goods and services to be supplied for the building work
+**estimated value**, in relation to building work, means the estimated aggregate of the values, determined in accordance with section [10](../1985/141-goods-and-services-tax-act-1985.md#DLM82442) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), of all goods and services to be supplied for the building work
 
 **falsework**, in relation to building work or the maintenance of a building,—
 
@@ -284,9 +305,9 @@ In this Act, unless the context otherwise requires,—
 
 **functional requirements**, in relation to a building, means those functions that the building is required to perform for the purposes of this Act
 
-**gasfitting** has the meaning given to it by section 2 of the Plumbers, Gasfitters, and Drainlayers Act 1976
+**gasfitting** has the meaning given to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) of the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
 
-**household unit**—
+**household unit** —
 
 - (a) means a building or group of buildings, or part of a building or group of buildings, that is—
   - (i) used, or intended to be used, only or mainly for residential purposes; and
@@ -301,7 +322,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) activities undertaken in response to fire or any other reasonably foreseeable emergency; but
 - (b) does not include any other maintenance and repairs or rebuilding
 
-**licensed building practitioner** means a building practitioner whose name is, for the time being, entered in the register established and maintained under section 298(1)
+**licensed building practitioner** means a building practitioner whose name is, for the time being, entered in the register established and maintained under section [298(1)](#DLM308616)
 
 **means of escape from fire**, in relation to a building that has a floor area,—
 
@@ -312,23 +333,23 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**natural hazard** has the meaning given to it by section 71
+**natural hazard** has the meaning given to it by section [71](#DLM306818)
 
 **network utility operator** means a person who—
 
 - (a) undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, or geothermal energy; or
 - (b) operates or proposes to operate a network for the purpose of—
-  - (i) telecommunication as defined in section 5 of the Telecommunications Act 2001; or
-  - (ii) radiocommunications as defined in section 2(1) of the Radiocommunications Act 1989; or
-- (c) is an electricity operator or electricity distributor as defined in section 2 of the Electricity Act 1992 for the purpose of line function services as defined in that section; or
+  - (i) telecommunication as defined in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960); or
+  - (ii) radiocommunications as defined in section [2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575); or
+- (c) is an electricity operator or electricity distributor as defined in section [2](../1992/122-electricity-act-1992.md#DLM281866) of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) for the purpose of line function services as defined in that section; or
 - (d) undertakes or proposes to undertake the distribution of water for supply (including irrigation); or
 - (e) undertakes or proposes to undertake a drainage or sewerage system
 
-**notice to fix** has the meaning given to it by section 164(2)
+**notice to fix** has the meaning given to it by section [164(2)](#DLM307354)
 
 **NUO system** means a system owned or controlled by a network utility operator
 
-**other property**—
+**other property** —
 
 - (a) means any land or buildings, or part of any land or buildings, that are—
   - (i) not held under the same allotment; or
@@ -352,23 +373,23 @@ In this Act, unless the context otherwise requires,—
 - (b) a corporation sole; and
 - (c) a body of persons (whether corporate or unincorporate)
 
-**person with a disability** means a person who has an impairment or a combination of impairments that limits the extent to which the person can engage in the activities, pursuits, and processes of everyday life, including, without limitation, any of the following:
+**person with a disability** means a person who has an impairment or a combination of impairments that limits the extent to which the person can engage in the activities, pursuits, and processes of everyday life, including, without limitation, any of the following
 
 - (a) a physical, sensory, neurological, or intellectual impairment:
 - (b) a mental illness
 
-**plans and specifications**—
+**plans and specifications** —
 
 - (a) means the drawings, specifications, and other documents according to which a building is proposed to be constructed, altered, demolished, or removed; and
 - (b) includes the proposed procedures for inspection during the construction, alteration, demolition, or removal of a building; and
 - (c) in the case of the construction or alteration of a building, also includes—
   - (i) the intended use of the building; and
-  - (ii) the specified systems that the applicant for building consent considers will be required to be included in a compliance schedule required under section 100; and
+  - (ii) the specified systems that the applicant for building consent considers will be required to be included in a compliance schedule required under section [100](#DLM306860); and
   - (iii) the proposed procedures for inspection and routine maintenance for the purposes of the compliance schedule for those specified systems
 
-**prescribed electrical work** has the meaning given to it by section 2(1) of the Electricity Act 1992
+**prescribed electrical work** has the meaning given to it by section [2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)
 
-**product certification accreditation body** means the person referred to in section 261(2)
+**product certification accreditation body** means the person referred to in section [261(2)](#DLM308238)
 
 **property**—
 
@@ -378,23 +399,23 @@ In this Act, unless the context otherwise requires,—
 **publicly notify** means publish a notice—
 
 - (a) in 1 or more daily newspapers circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
-- (b) in the *Gazette*; and
+- (b) in the *Gazette* ; and
 - (c) on the Internet in an electronic form that is publicly accessible at all reasonable times
 
-**recognised engineer**, in relation to a dam, means an engineer who meets the requirements in section 149
+**recognised engineer**, in relation to a dam, means an engineer who meets the requirements in section [149](#DLM307331)
 
 **regional authority** means—
 
 - (a) a regional council; or
 - (b) a unitary authority
 
-**regional council** has the meaning given to it by section 5(1) of the Local Government Act 2002
+**regional council** has the meaning given to it by section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**Registrar** has the meaning given to it by section 282
+**Registrar** has the meaning given to it by section [282](#DLM308271)
 
 **regulations** means regulations in force under this Act
 
-**residential property developer** means a person who, in trade, does any of the following things in relation to a household unit for the purpose of selling the household unit:
+**residential property developer** means a person who, in trade, does any of the following things in relation to a **household unit** for the purpose of selling the household unit
 
 - (a) builds the household unit; or
 - (b) arranges for the household unit to be built; or
@@ -405,29 +426,36 @@ In this Act, unless the context otherwise requires,—
 - (a) means building work that—
   - (i) requires a building consent; and
   - (ii) relates to an element of a building that is critical to the integrity of the building and the health and safety of its occupants; and
-  - (iii) is declared by the Governor-General, by Order in Council, to be a restricted building work for the purposes of this Act; and
-- (b) includes, without limitation, work on—
-  - (i) the building envelope; and
-  - (ii) the structural support of a building
+  - (iii) is building work of a kind declared by the Governor-General by Order in Council to be a restricted building work for the purposes of this Act; and
+- (b) includes building work on—
+  - (i) the building envelope of a building; or
+  - (ii) the structural support of a building; and
+- (c) includes design work (relating to building work) that is design work of a kind declared by the Governor-General by Order in Council to be restricted building work for the purposes of this Act
 
-**rules** means any rules made under section 353
+<details><summary>Amendment history</summary>
 
-**scaffolding used in the course of the construction process**—
+- restricted building work: this definition was substituted, as from 14 April 2005, by section [3(2)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31).
 
-- (a) means a structure, framework, swinging stage, suspended scaffolding, or boatswain’s chair, that is of a temporary nature and that is used or intended to be used for—
+</details>
+
+**rules** means any rules made under section [353](#DLM308684)
+
+**scaffolding used in the course of the construction process** —
+
+- (a) means a structure, framework, swinging stage, suspended scaffolding, or boatswain's chair, that is of a temporary nature and that is used or intended to be used for—
   - (i) the support or protection of workers engaged in, or in connection with, construction work for the purpose of carrying out the work; or
   - (ii) the support of materials used in connection with the work; and
 - (b) includes any plank, coupling, fastening, fitting, or device used in connection with the construction, erection, or use of scaffolding
 
-**scope of accreditation**, in relation to a building consent authority that is not a territorial authority, means the scope of technical competence for which the building consent authority is accredited by a building consent accreditation body in accordance with section 252
+**scope of accreditation**, in relation to a building consent authority that is not a territorial authority, means the scope of technical competence for which the building consent authority is accredited by a building consent accreditation body in accordance with section [252](#DLM308218)
 
 **sitework** means work on a building site, including earthworks, preparatory to, or associated with, the construction, alteration, demolition, or removal of a building
 
 **specialised accommodation** means a building that is declared by the Governor-General, by Order in Council, to be specialised accommodation for the purposes of this Act
 
-**specified intended life** has the meaning given to it by section 113(3)
+**specified intended life** has the meaning given to it by section [113(3)](#DLM306877)
 
-**specified system**—
+**specified system** —
 
 - (a) means a system or feature that—
   - (i) is contained in a building; and
@@ -442,23 +470,29 @@ In this Act, unless the context otherwise requires,—
 - (a) is performed competently; and
 - (b) complies with the building consent under which it is carried out
 
-**territorial authority**—
+**territorial authority** means a city council or district council named in Part [2](../2002/84-local-government-act-2002.md#DLM174261) of Schedule 2 of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and—
 
-- (a) has the meaning given to it by section 5(1) of the Local Government Act 2002; and
-- (b) includes any organisation that is authorised to permit structures under section 12(1)(b) of the Resource Management Act 1991
+- (a) in relation to land within the district of a territorial authority, or a building on or proposed to be built on any such land, means that territorial authority; and
+- (b) in relation to any part of a coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part
+
+<details><summary>Amendment history</summary>
+
+- territorial authority: this definition was substituted, as from 14 April 2005, by section [3(3)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to—
 
 - (a) the supply or acquisition of goods or services; or
 - (b) the acquisition of household units or any interest in land
 
-**unitary authority** has the meaning given to it by section 5(1) of the Local Government Act 2002
+**unitary authority** has the meaning given to it by section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
 **verification method** means a method by which compliance with the building code may be verified
 
 **working day** means any day except—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period beginning on 20 December in any year and ending with the close of 10 January in the following year.
 
@@ -470,47 +504,54 @@ In this Act, unless the context otherwise requires,—
 
 #### 8 Building: what it means and includes
 
-(1) In this Act, unless the context otherwise requires, **building**—
+(1) In this Act, unless the context otherwise requires, building—
 
 - (a) means a temporary or permanent movable or immovable structure (including a structure intended for occupation by people, animals, machinery, or chattels); and
 - (b) includes—
   - (i) a mechanical, electrical, or other system; and
-  - (ii) a fence as defined in section 2 of the Fencing of Swimming Pools Act 1987; and
-  - (iii) a vehicle or motor vehicle (including a vehicle or motor vehicle as defined in section 2(1) of the Land Transport Act 1998) that is immovable and is occupied by people on a permanent or long-term basis; and
+  - (ii) a fence as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md); and
+  - (iii) a vehicle or motor vehicle (including a vehicle or motor vehicle as defined in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)) that is immovable and is occupied by people on a permanent or longterm basis; and
   - (iv) a mast pole or a telecommunication aerial that is on, or forms part of, a building and that is more than 7 m in height above the point of its attachment or base support (except a dish aerial that is less than 2 m wide); and
-- (c) also includes—
-  - (i) a cable car that is attached to, or services, a building; and
-  - (ii) any 2 or more buildings that, on completion of building work, are intended to be managed as 1 building with a common use and a common set of ownership arrangements.
+- (c) includes any 2 or more buildings that, on completion of building work, are intended to be managed as one building with a common use and a common set of ownership arrangements; and
+- (d) includes the non-moving parts of a cable car attached to or servicing a building; and
+- (e) after 30 March 2008, includes the moving parts of a cable car attached to or servicing a building.
 
-(2) Subsection (1)(b)(i) only applies if—
+(2) Subsection [(1)(b)(i)](#DLM306318) only applies if—
 
-- (a) the mechanical, electrical, or other system is attached to the structure referred to in subsection (1)(a); and
+- (a) the mechanical, electrical, or other system is attached to the structure referred to in subsection [(1)(a)](#DLM306318); and
 - (b) the system—
   - (i) is required by the building code; or
   - (ii) if installed, is required to comply with the building code.
 
-(3) Subsection (1)(c) only applies in relation to—
+(3) Subsection [(1)(c)](#DLM306318) only applies in relation to—
 
-- (a) subpart 2 of Part 2; and
+- (a) subpart [2](#DLM306335) of Part 2; and
 - (b) a building consent; and
 - (c) a code compliance certificate; and
 - (d) a compliance schedule.
 
-(4) This section is subject to section 9.
+(4) This section is subject to section [9](#DLM306321).
 
 1991 No 150 s 3
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c) was substituted, as from 14 April 2005, by section [4](../2005/31-building-amendment-act-2005.md#DLM340849) Building Amendment Act 2005 (2005 No 31).
+- Subsection (1)(d) and (1)(e) were inserted, as from 14 April 2005, by section [4](../2005/31-building-amendment-act-2005.md#DLM340849) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM306321"></a>
 
 #### 9 Building: what it does not include
 
-In this Act, **building** does not include—
+In this Act, building does not include—
 
 - (a) a NUO system, or part of a NUO system, that—
   - (i) is external to the building; and
-  - (ii) is connected to, or is intended to be connected to, the building to provide for the successful functioning of the NUO system in accordance with the system’s intended design and purpose; and
+  - (ii) is connected to, or is intended to be connected to, the building to provide for the successful functioning of the NUO system in accordance with the system's intended design and purpose; and
   - (iii) is not a mast pole or a telecommunication aerial that is on, or forms part of, a building; or
-- (b) cranes (including any cranes as defined in regulations made under the Health and Safety in Employment Act 1992); or
+- (b) cranes (including any cranes as defined in regulations made under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)); or
 - (c) any of the following, whether or not incorporated within another structure:
   - (i) ski tows:
   - (ii) other similar stand-alone machinery systems; or
@@ -518,9 +559,9 @@ In this Act, **building** does not include—
   - (i) whether or not it has a means of propulsion; and
   - (ii) regardless of what that means of propulsion is; or
 - (e) aircraft (including any machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth); or
-- (f) any offshore installation (as defined in section 222 of the Maritime Transport Act 1994) to be used for petroleum mining; or
-- (g) containers as defined in section 2(1) of the Hazardous Substances and New Organisms Act 1996; or
-- (h) magazines as defined in section 222 of the Hazardous Substances and New Organisms Act 1996; or
+- (f) any offshore installation (as defined in section [222](../1994/104-maritime-transport-act-1994.md#DLM336955) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659)) to be used for petroleum mining; or
+- (g) containers as defined in section [2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
+- (h) magazines as defined in section [222](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385665) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
 - (i) scaffolding used in the course of the construction process; or
 - (j) falsework.
 
@@ -532,19 +573,19 @@ In this Act, **building** does not include—
 
 #### 10 Meaning of allotment
 
-(1) In this Act, unless the context otherwise requires, **allotment** means a parcel of land—
+(1) In this Act, unless the context otherwise requires, allotment means a parcel of land—
 
 - (a) that is a continuous area of land; and
 - (b) whose boundaries are shown on a survey plan, whether or not as a subdivision—
-  - (i) approved by way of a subdivision consent granted under the Resource Management Act 1991; or
+  - (i) approved by way of a subdivision consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
   - (ii) allowed or granted under any other Act; and
 - (c) that is—
-  - (i) subject to the Land Transfer Act 1952 and comprised in 1 certificate of title or for which 1 certificate of title could be issued under that Act; or
+  - (i) subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and comprised in 1 certificate of title or for which 1 certificate of title could be issued under that Act; or
   - (ii) not subject to that Act and was acquired by its owner under 1 instrument of conveyance.
 
-(2) For the purposes of subsection (1), an allotment is taken—
+(2) For the purposes of subsection [(1)](#DLM306323), an allotment is taken—
 
-- (a) to be a continuous area of land even if part of it is physically separated from any other part by a road or in any other manner, unless the division of the allotment into those parts has been allowed by a subdivision consent granted under the Resource Management Act 1991 or a subdivision approval under any former enactment relating to the subdivision of land:
+- (a) to be a continuous area of land even if part of it is physically separated from any other part by a road or in any other manner, unless the division of the allotment into those parts has been allowed by a subdivision consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or a subdivision approval under any former enactment relating to the subdivision of land:
 - (b) to include the balance of any land from which any allotment is being or has been subdivided.
 
 1991 No 150 s 4
@@ -561,26 +602,33 @@ Under this Act, the chief executive—
 
 - (a) issues compliance documents and reviews those documents; and
 - (b) warns against, or bans the use of, particular building methods or products; and
-- (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under section 46; and
-- (d) monitors and reports annually to the Minister in accordance with section 169; and
+- (c) specifies the kinds of applications for a building consent that must be copied to the New Zealand Fire Service Commission under section [46](#DLM306382); and
+- (d) monitors and reports annually to the Minister in accordance with section [169](#DLM307366); and
 - (e) publishes guidance information on the requirements of this Act and the building code; and
-- (f) registers building consent authorities and regional authorities that have been accredited to allow them to perform functions under Parts 2 and 3; and
-- (g) makes determinations under subpart 1 of Part 3; and
-- (h) reviews the operation of territorial authorities and building consent authorities in relation to their functions under this Act; and
+- (f) registers building consent authorities that have been accredited to allow them to perform functions under Parts [2](#DLM306332) and [3](#DLM307363); and
+- (g) makes determinations under subpart [1](#DLM307364) of Part 3; and
+- (h) reviews the operation of territorial authorities, regional authorities, and building consent authorities in relation to their functions under this Act; and
 - (i) grants and revokes accreditation of building consent authorities or appoints a building consent accreditation body to do so; and
 - (j) grants and revokes accreditation of dam owners or appoints a dam owner accreditation body to do so; and
-- (k) appoints a product certification accreditation body under section 261; and
+- (k) appoints a product certification accreditation body under section [261](#DLM308238); and
 - (l) disseminates information and provides educational programmes on matters relating to building control; and
 - (m) takes enforcement action (including taking proceedings for offences under this Act) if the chief executive considers that it is desirable to do so—
   - (i) to establish or clarify any matter of principle relating to building or the interpretation of this Act; or
   - (ii) in cases where 1 or more territorial authorities are unwilling or unable to take enforcement action; and
-- (n) establishes and maintains the registers referred to in section 273; and
-- (o) appoints the Registrar under section 310; and
-- (p) prepares proposed rules under section 354; and
+- (n) establishes and maintains the registers referred to in section [273](#DLM308255); and
+- (o) appoints the Registrar under section [310](#DLM308631); and
+- (p) prepares proposed rules under section [354](#DLM308685); and
 - (q) carries out any other functions and duties specified in this Act; and
-- (r) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (q).
+- (r) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs [(a) to (q)](#DLM306325).
 
 1991 No 150 s 12(1)
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (f) was amended, as from 14 April 2005, by section [16(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 by omitting the words “and regional authorities”.
+- Paragraph (h) was amended, as from 14 April 2005, by section [3(4)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “, regional authorities,” after the words “territorial authorities”.
+
+</details>
 
 <a id="DLM306328"></a>
 
@@ -596,11 +644,11 @@ Under this Act, the chief executive—
 
 (2) Under this Act, a territorial authority—
 
-- (a) performs the functions of a building consent authority set out in subsection (1)(a) (including the issue of building consents subject to a waiver or modification of the building code) if—
+- (a) performs the functions of a building consent authority set out in subsection [(1)(a)](#DLM306328) (including the issue of building consents subject to a waiver or modification of the building code) if—
   - (i) the territorial authority is also a building consent authority; and
   - (ii) an owner applies to the territorial authority for a building consent; and
 - (b) issues project information memoranda; and
-- (c) grants exemptions under Schedule 1; and
+- (c) grants exemptions under Schedule [1](#DLM309339); and
 - (d) grants waivers and modifications of the building code; and
 - (e) issues certificates of acceptance; and
 - (f) issues and amends compliance schedules; and
@@ -610,9 +658,9 @@ Under this Act, the chief executive—
   - (i) they are altered; or
   - (ii) their use is changed; or
   - (iii) their specified intended life changes; and
-- (j) performs functions relating to dangerous, earthquake-prone, or insanitary buildings; and
+- (j) performs functions relating to dangerous, earthquake prone, or insanitary buildings; and
 - (k) carries out any other functions and duties specified in this Act; and
-- (l) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (k).
+- (l) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs [(a) to (k)](#DLM306328).
 
 <a id="DLM306329"></a>
 
@@ -620,7 +668,7 @@ Under this Act, the chief executive—
 
 Under this Act, a regional authority—
 
-- (a) performs the functions of a building consent authority set out in section 12 to the extent that those functions relate to dams (including the issue of building consents subject to a waiver or modification of the building code); and
+- (a) performs the functions of a building consent authority set out in section [12](#DLM306328) to the extent that those functions relate to dams (including the issue of building consents subject to a waiver or modification of the building code); and
 - (b) considers and approves dam classifications; and
 - (c) considers and approves dam safety assurance programmes; and
 - (d) administers the provisions of this Act relating to—
@@ -630,31 +678,39 @@ Under this Act, a regional authority—
 - (e) enforces the provisions of the building code and this Act and regulations that relate to dams; and
 - (f) adopts a policy on dangerous dams; and
 - (g) carries out any other functions and duties specified in this Act; and
-- (h) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs (a) to (g).
+- (h) carries out any functions that are incidental and related to, or consequential upon, the functions set out in paragraphs [(a) to (g)](#DLM306329).
 
 <a id="DLM306330"></a>
 
-#### 14 Role of building consent authority and territorial authority in relation to regional authority if building is partly dam
+#### 14 Roles of building consent authorities, territorial authorities, and regional authorities in relation to dams
 
-(1) If a building consists partly of a dam,—
+(1) The regional authority is responsible for performing functions under this Act relating to a building that is a dam.
 
-- (a) a regional authority is responsible for performing functions under this Act relating to that part of the building that is a dam; and
-- (b) a building consent authority or a territorial authority, as the case may be, is responsible for performing functions under this Act relating to that part of the building that is not a dam.
+(2) If a building includes a dam,—
 
-(2) If a building is wholly a dam, a regional authority is responsible for performing functions under this Act relating to the dam.
+- (a) the regional authority is responsible for performing functions under this Act relating to the dam; and
+- (b) the building consent authority and territorial authority are responsible for performing functions under this Act relating to the parts of the building that are not a dam.
 
-(3) For the purposes of subsection (1),—
+(3) For the purposes of subsection [(1)](#DLM306330),—
 
-- (a) a building consent authority or, as the case may be, a territorial authority must do everything reasonably practicable to liaise with a regional authority in the performance of functions and duties, and the exercise of powers, in relation to a building that is partly a dam; and
-- (b) sections 220 to 232, 276 to 281, and 31 to 116 apply—
-  - (i) as if every reference in those sections to a building consent authority or, as the context requires, a territorial authority were a reference to a regional authority; and
-  - (ii) with all necessary modifications.
+- (a) sections [31 to 39](#DLM306362) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority; and
+- (b) sections [40 to 116](#DLM306376), [220 to 232](#DLM307864), and [276 to 281](#DLM308261) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority were a reference to a regional authority.
+
+(4) For the purposes of subsection [(2)](#DLM306330), sections [31 to 116](#DLM306362), [220 to 232](#DLM307864), and [276 to 281](#DLM308261) apply (with all necessary modifications) as if every reference in them to a building consent authority or territorial authority included a reference to a regional authority.
+
+(5) The building consent authority and territorial authority must do everything reasonably practicable to liaise with the regional authority in performing functions or duties, or exercising powers, in relation to a building that includes a dam.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 was substituted, as from 14 April 2005, by section [5](../2005/31-building-amendment-act-2005.md#DLM340850) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM306332"></a>
 
 ## Part 2 Building
 
-<a id="DLM308269"></a>
+<a id="DLM306333"></a>
 
 ### Subpart 1 Preliminary
 
@@ -711,7 +767,7 @@ All building work must comply with the building code to the extent required by t
 - (a) achieve performance criteria that are additional to, or more restrictive than, the performance criteria prescribed in the building code in relation to that building work; or
 - (b) take any action in respect of that building work if it complies with the building code.
 
-(2) Subsection (1) is subject to any express provision to the contrary in any Act.
+(2) Subsection [(1)](#DLM306339) is subject to any express provision to the contrary in any Act.
 
 1991 No 150 s 7(2)
 
@@ -721,20 +777,26 @@ All building work must comply with the building code to the extent required by t
 
 #### 19 How compliance with building code is established
 
-(1) A building consent authority or, as the case may be, a regional authority must accept any or all of the following as establishing compliance with the building code:
+(1) A building consent authority must accept any or all of the following as establishing compliance with the building code:
 
-- (a) compliance with regulations referred to in section 20:
+- (a) compliance with regulations referred to in section [20](#DLM306344):
 - (b) compliance with the provisions of a compliance document:
-- (c) a determination to that effect made by the chief executive under subpart 1 of Part 3:
-- (d) a current product certificate issued under section 269, if any relevant condition in that product certificate is met:
-- (e) to the extent that compliance with a requirement imposed by regulations made under the Electricity Act 1992 or the Gas Act 1992 is compliance with any particular provisions of the building code, a certificate issued under any of those regulations to the effect that any energy work complies with those requirements.
+- (c) a determination to that effect made by the chief executive under subpart [1](#DLM307364) of Part 3:
+- (d) a current product certificate issued under section [269](#DLM308249), if any relevant condition in that product certificate is met:
+- (e) to the extent that compliance with a requirement imposed by regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) is compliance with any particular provisions of the building code, a certificate issued under any of those regulations to the effect that any energy work complies with those requirements.
 
 (2) In considering whether something complies with the building code, a building consent authority or, as the case may be, a regional authority—
 
-- (a) must have regard to any relevant warning issued, and ban declared, under section 26(2); and
-- (b) may have regard to any guidance information published by the chief executive under section 175.
+- (a) must have regard to any relevant warning issued, and ban declared, under section [26(2)](#DLM306354); and
+- (b) may have regard to any guidance information published by the chief executive under section [175](#DLM307372).
 
 1991 No 150 s 50
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or, as the case may be, a regional authority”.
+
+</details>
 
 ### Regulations may specify only 1 means of complying with building code
 
@@ -742,19 +804,19 @@ All building work must comply with the building code to the extent required by t
 
 #### 20 Regulations may specify that there is only 1 means of complying with building code
 
-(1) Regulations may be made under section 401 that specify that there is only 1 means of complying with all or any of the provisions of the building code.
+(1) Regulations may be made under section [401](#DLM309068) that specify that there is only 1 means of complying with all or any of the provisions of the building code.
 
-(2) Without limiting subsection (1), the regulations may specify the means of compliance with the building code by requiring the use in the prescribed circumstances (if any) of all or any of the following:
+(2) Without limiting subsection [(1)](#DLM306344), the regulations may specify the means of compliance with the building code by requiring the use in the prescribed circumstances (if any) of all or any of the following:
 
 - (a) prescribed acceptable solutions:
 - (b) prescribed verification methods:
-- (c) building methods, methods of construction, building design, or building materials (**building methods or products**) that have a current product certificate issued under section 269.
+- (c) building methods, methods of construction, building design, or building materials (building methods or products) that have a current product certificate issued under section [269](#DLM308249).
 
 <a id="DLM306345"></a>
 
 #### 21 What happens if regulations specifying that there is only 1 means of complying with building code are made or not made
 
-(1) If regulations referred to in section 20 are made, a person who carries out any building work must, in order to comply with the building code, comply with those regulations to the extent that they are relevant to the building work.
+(1) If regulations referred to in section [20](#DLM306344) are made, a person who carries out any building work must, in order to comply with the building code, comply with those regulations to the extent that they are relevant to the building work.
 
 (2) If the regulations are not made, a person may comply with the building code by any means, including by complying with a compliance document.
 
@@ -764,11 +826,11 @@ All building work must comply with the building code to the extent required by t
 
 #### 22 Compliance document for use in establishing compliance with building code
 
-(1) The chief executive may, by notice in the *Gazette*, issue a document for use in establishing compliance with the building code (a **compliance document**).
+(1) The chief executive may, by notice in the *Gazette*, issue a document for use in establishing compliance with the building code (a compliance document).
 
 (2) A person who complies with a compliance document must, for the purposes of this Act, be treated as having complied with the provisions of the building code to which the document relates.
 
-(3) Subsection (2) is subject to any regulations referred to in section 20.
+(3) Subsection [(2)](#DLM306347) is subject to any regulations referred to in section [20](#DLM306344).
 
 1991 No 150 s 49(1)
 
@@ -786,7 +848,7 @@ A person may comply with a compliance document in order to comply with the provi
 
 (1) The chief executive may, by notice in the *Gazette*, amend or revoke a compliance document at any time.
 
-(2) If subsection (1) applies, the amendment or revocation does not have retrospective effect.
+(2) If subsection [(1)](#DLM306349) applies, the amendment or revocation does not have retrospective effect.
 
 1991 No 150 s 49(6)
 
@@ -810,9 +872,41 @@ A person may comply with a compliance document in order to comply with the provi
 - (b) relates to regulatory approvals, dispensations, or waivers; or
 - (c) is inconsistent with this Act or the regulations.
 
-(4) Material may be incorporated by reference in a compliance document in accordance with sections 405 to 413.
+(4) Material may be incorporated by reference in a compliance document in accordance with sections [405 to 413](#DLM309074).
 
 1991 No 150 s 49(3), (4)
+
+<a id="DLM306351"></a>
+
+#### 25A Compliance documents to be available on Ministry's website
+
+(1) The chief executive must ensure that—
+
+- (a) promptly after a new compliance document is issued, a digital copy is publicly available on the Ministry's website:
+- (b) even after a compliance document has been amended or revoked, a digital copy of it in its original form continues to be publicly available on the website:
+- (c) promptly after a compliance document is amended, there are publicly available on the Ministry's website—
+  - (i) a digital copy of the amendment; and
+  - (ii) a digital copy of the document in its up-to-date form.
+
+(2) The digital copy in its original form of a compliance document that has been amended—
+
+- (a) must indicate that it has been amended; and
+- (b) must give references, or provide links, to digital copies of all amendments; and
+- (c) must give a reference, or provide a link, to the digital copy of the document in its up-to-date form.
+
+(3) The digital copy in its original form of a compliance document that has been revoked—
+
+- (a) must indicate that it has been revoked; and
+- (b) must state when it was revoked; and
+- (c) if it has been replaced by another compliance document, must give a reference, or provide a link, to a digital copy of the replacement document in its up-to-date form.
+
+(4) The digital copies must be available free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A was inserted, as from 14 April 2005, by section [6](../2005/31-building-amendment-act-2005.md#DLM340852) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 ### Warnings and bans
 
@@ -832,7 +926,7 @@ A person may comply with a compliance document in order to comply with the provi
 - (a) the warning or ban; and
 - (b) the date on which the warning or ban comes into force; and
 - (c) in the case of a ban, whether the ban applies to building work for which a building consent has been issued before the date on which the ban comes into force; and
-- (d) whether the procedure in section 29 has been followed in relation to the warning or ban.
+- (d) whether the procedure in section [29](#DLM306358) has been followed in relation to the warning or ban.
 
 (4) The chief executive—
 
@@ -843,26 +937,26 @@ A person may comply with a compliance document in order to comply with the provi
 
 <a id="DLM306355"></a>
 
-#### 27 Offence to use building method or product in breach of ban under section 26
+#### 27 Offence to use building method or product in breach of ban under section [26](#DLM306354)
 
-(1) A person must not use a building method or product if doing so breaches a ban under section 26.
+(1) A person must not use a building method or product if doing so breaches a ban under section [26](#DLM306354).
 
-(2) A person commits an offence if the person fails to comply with subsection (1).
+(2) A person commits an offence if the person fails to comply with subsection [(1)](#DLM306355).
 
 (3) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
 
 <a id="DLM306356"></a>
 
-#### 28 Limits on certain powers of building consent authority in cases involving bans under section 26
+#### 28 Limits on certain powers of building consent authority in cases involving bans under section [26](#DLM306354)
 
-(1) A building consent authority must not exercise any of the powers specified in subsection (2) if doing so results, or could result, in a person breaching a ban under section 26.
+(1) A building consent authority must not exercise any of the powers specified in subsection [(2)](#DLM306356) if doing so results, or could result, in a person breaching a ban under section [26](#DLM306354).
 
 (2) The powers are—
 
 - (a) to grant a building consent for building work; or
 - (b) to issue a code compliance certificate for building work.
 
-(3) However, subsection (2)(b) does not apply if the building consent to which the code compliance certificate relates was granted before the ban under section 26 came into force.
+(3) However, subsection [(2)(b)](#DLM306356) does not apply if the building consent to which the code compliance certificate relates was granted before the ban under section [26](#DLM306354) came into force.
 
 ### Procedural requirements for compliance documents, warnings, and bans
 
@@ -877,18 +971,18 @@ A person may comply with a compliance document in order to comply with the provi
 - (c) issue a warning or declare a ban; or
 - (d) amend or revoke a warning or ban.
 
-(2) Before doing any of the things referred to in subsection (1), the chief executive must—
+(2) Before doing any of the things referred to in subsection [(1)](#DLM306358), the chief executive must—
 
 - (a) seek to identify all reasonably practicable options for achieving the objective of the document, warning, or ban; and
 - (b) assess those options by considering—
   - (i) the benefits and costs of each option; and
   - (ii) the extent to which the objective would be promoted or achieved by each option; and
-  - (iii) any other matters that, in the chief executive’s opinion, are relevant; and
+  - (iii) any other matters that, in the chief executive's opinion, are relevant; and
 - (c) publicly notify a statement of proposal; and
 - (d) give persons an opportunity to make submissions on the statement of proposal; and
 - (e) consider those submissions.
 
-(3) For the purposes of subsection (2)(c), the chief executive must notify—
+(3) For the purposes of subsection [(2)(c)](#DLM306358), the chief executive must notify—
 
 - (a) where copies of the statement of proposal may be obtained; and
 - (b) that submissions on the statement of proposal may be made to the chief executive by a specified date (which date must not be less than 10 working days after the date of the public notification).
@@ -897,13 +991,13 @@ A person may comply with a compliance document in order to comply with the provi
 
 - (a) a detailed statement of the proposal (which may be a copy of the proposed document, warning, or ban); and
 - (b) a statement of the reasons for the proposal; and
-- (c) an analysis of the reasonably practicable options, including the proposal, identified under subsection (2); and
+- (c) an analysis of the reasonably practicable options, including the proposal, identified under subsection [(2)](#DLM306358); and
 - (d) a detailed statement of the proposed transitional changes (if any) for the document, warning, or ban; and
 - (e) the date on which the document, warning, or ban is proposed to come into force; and
 - (f) a statement as to whether the document, warning, or ban will apply to building work for which a building consent has been issued before the date on which the document, warning, or ban comes into force; and
 - (g) any other information that the chief executive considers relevant.
 
-(5) The chief executive is not required to comply with subsection (2) if the chief executive is satisfied that—
+(5) The chief executive is not required to comply with subsection [(2)](#DLM306358) if the chief executive is satisfied that—
 
 - (a) the document or warning needs to be issued, or the ban needs to be declared, urgently; or
 - (b) the document, warning, or ban needs to be amended urgently; or
@@ -916,12 +1010,12 @@ A person may comply with a compliance document in order to comply with the provi
 
 #### 30 Procedural requirements for urgent compliance documents, warnings, and bans
 
-(1) If section 29(5) applies, the chief executive must—
+(1) If section [29(5)](#DLM306358) applies, the chief executive must—
 
-- (a) consult on the document, warning, or ban (as the case may be) in accordance with section 29(2) to (4); and
+- (a) consult on the document, warning, or ban (as the case may be) in accordance with section [29(2) to (4)](#DLM306358); and
 - (b) after that consultation, publicly notify whether he or she has decided to amend, replace, or revoke the document, warning, or ban.
 
-(2) The chief executive must comply with subsection (1) within 6 months of issuing, amending, replacing, or revoking the document, warning, or ban concerned.
+(2) The chief executive must comply with subsection [(1)](#DLM306359) within 6 months of issuing, amending, replacing, or revoking the document, warning, or ban concerned.
 
 (3) In the public notification, the chief executive must—
 
@@ -930,7 +1024,7 @@ A person may comply with a compliance document in order to comply with the provi
 
 <a id="DLM306360"></a>
 
-### Subpart 3 Building work—Project information memoranda and building consents
+### Subpart 3 Building work-Project information memoranda and building consents
 
 ### Project information memoranda
 
@@ -943,7 +1037,7 @@ A person may comply with a compliance document in order to comply with the provi
 - (a) on receiving an application for a building consent, apply for a project information memorandum to the territorial authority for the district in which the proposed building work is to be situated; and
 - (b) on receiving the project information memorandum from the territorial authority, provide a copy of the memorandum to the owner.
 
-(2) Subsection (1) does not apply if—
+(2) Subsection [(1)](#DLM306362) does not apply if—
 
 - (a) the building consent authority is the territorial authority for the district in which the proposed building work is to be situated (in which case the territorial authority must issue the project information memorandum for the building work and provide a copy of the memorandum to the owner); or
 - (b) a project information memorandum has been issued before the application for a building consent is made.
@@ -971,9 +1065,9 @@ An owner may apply to a territorial authority for a project information memorand
   - (ii) are likely to be relevant to the design and construction of the proposed building; and
 - (c) any other information that the territorial authority (acting as agent for a network utility operator by prior agreement with that network utility operator) requires in respect of proposed connections to public utilities from the proposed building work.
 
-(2) The territorial authority may not make a requirement under subsection (1)(b) if more than 10 working days have elapsed since the date on which the territorial authority received the application.
+(2) The territorial authority may not make a requirement under subsection [(1)(b)](#DLM306364) if more than 10 working days have elapsed since the date on which the territorial authority received the application.
 
-(3) For the purposes of subsection (1)(b), the authorisations and requirements referred to in that subsection include, without limitation, authorisations and requirements in respect of—
+(3) For the purposes of subsection [(1)(b)](#DLM306364), the authorisations and requirements referred to in that subsection include, without limitation, authorisations and requirements in respect of—
 
 - (a) the intended use of the proposed building; and
 - (b) the location and external dimensions of the proposed building; and
@@ -989,13 +1083,13 @@ An owner may apply to a territorial authority for a project information memorand
 
 #### 34 Issue of project information memorandum
 
-(1) A territorial authority must issue a project information memorandum within 20 working days after receiving an application under section 31(1)(a) or section 32.
+(1) A territorial authority must issue a project information memorandum within 20 working days after receiving an application under section [31(1)(a)](#DLM306362) or section [32](#DLM306363).
 
-(2) However, if the territorial authority requires any information under section 33(1)(b) or (c), the period specified in subsection (1) is suspended until it receives the information.
+(2) However, if the territorial authority requires any information under section [33(1)(b)](#DLM306364) or [(c)](#DLM306364), the period specified in subsection [(1)](#DLM306365) is suspended until it receives the information.
 
 (3) The territorial authority must issue the project information memorandum within 10 working days after receiving that information.
 
-(4) A territorial authority may, within the period specified in subsection (1) or, if applicable, in subsection (3), reissue a project information memorandum if the territorial authority—
+(4) A territorial authority may, within the period specified in subsection [(1)](#DLM306365) or, if applicable, in subsection [(3)](#DLM306365), reissue a project information memorandum if the territorial authority—
 
 - (a) considers, on reasonable grounds, that the project information memorandum contains an error or omission; or
 - (b) receives information that affects the project information memorandum.
@@ -1018,16 +1112,16 @@ An owner may apply to a territorial authority for a project information memorand
 - (d) details of any authorisation in respect of the proposed building work that the territorial authority, on its own behalf and on behalf of any network utility operator (if the territorial authority is acting as agent for a network utility operator by prior agreement with the network utility operator), is authorised to refuse or require under any Act, except this Act, and, in respect of each authorisation,—
   - (i) a statement of the requirements to be met in order for the authorisation to be granted or imposed; and
   - (ii) the conditions to which an authorisation will be subject; and
-- (e) if the territorial authority considers that the owner of the building or proposed building to which the project information memorandum relates is likely to be required, under section 21A of the Fire Service Act 1975, to make provision for a scheme that provides for evacuation from the scene of a fire, a statement to that effect; and
-- (f) if the territorial authority considers that notification to the New Zealand Historic Places Trust is likely to be required under section 39, a statement to that effect; and
+- (e) if the territorial authority considers that the owner of the building or proposed building to which the project information memorandum relates is likely to be required, under section [21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), to make provision for a scheme that provides for evacuation from the scene of a fire, a statement to that effect; and
+- (f) if the territorial authority considers that notification to the New Zealand Historic Places Trust is likely to be required under section [39](#DLM306374), a statement to that effect; and
 - (g) either—
   - (i) confirmation, subject to this Act, that building work may be carried out subject to the requirements of a building consent and subject also to all other necessary authorisations being obtained; or
   - (ii) notification that building work may not be carried out because any necessary authorisation has been refused, despite the issue of any building consent; and
-- (h) if section 75 applies, the statement referred to in section 75(2).
+- (h) if section [75](#DLM306823) applies, the statement referred to in section [75(2)](#DLM306823).
 
 (2) In this section,—
 
-**land concerned**—
+**land concerned** —
 
 - (a) means the land on which the proposed building work is to be carried out; and
 - (b) includes any other land likely to affect or be affected by the building work
@@ -1036,15 +1130,15 @@ An owner may apply to a territorial authority for a project information memorand
 
 - (a) is likely to be relevant to the design and construction or alteration of the building or proposed building; and
 - (b) is known to the territorial authority; and
-- (c) is not apparent from the district plan under the Resource Management Act 1991.
+- (c) is not apparent from the district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-1991 No 150 s 31(2)–(4)
+1991 No 150 s 31(2)-(4)
 
 <a id="DLM306371"></a>
 
 #### 36 Territorial authority may attach development contribution notice to project information memorandum
 
-If a territorial authority considers that a development contribution under the Local Government Act 2002 is payable by the owner, the territorial authority may attach to the project information memorandum a notice, in the prescribed form, to the effect that a code compliance certificate for the building work will not be issued unless the development contribution is paid (**development contribution notice**).
+If a territorial authority considers that a development contribution under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) is payable by the owner, the territorial authority may attach to the project information memorandum a notice, in the prescribed form, to the effect that a code compliance certificate for the building work will not be issued unless the development contribution is paid (development contribution notice).
 
 <a id="DLM306372"></a>
 
@@ -1052,7 +1146,7 @@ If a territorial authority considers that a development contribution under the L
 
 (1) This section applies if a territorial authority considers that—
 
-- (a) a resource consent under the Resource Management Act 1991 has not yet been obtained; and
+- (a) a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) has not yet been obtained; and
 - (b) the resource consent will or may materially affect building work to which a project information memorandum relates.
 
 (2) The territorial authority must attach to the project information memorandum a certificate, in the prescribed form, to the effect that until the resource consent has been obtained—
@@ -1074,11 +1168,11 @@ If a project information memorandum contains information previously supplied to 
 
 #### 39 Territorial authority must advise New Zealand Historic Places Trust in certain circumstances
 
-(1) If the conditions set out in subsection (2) apply, a territorial authority must advise the New Zealand Historic Places Trust within 5 days after receiving an application for a project information memorandum.
+(1) If the conditions set out in subsection [(2)](#DLM306374) apply, a territorial authority must advise the New Zealand Historic Places Trust within 5 days after receiving an application for a project information memorandum.
 
 (2) The conditions are—
 
-- (a) that the application affects a registered historic place, historic area, wāhi tapu, or wāhi tapu area; and
+- (a) that the application affects a registered historic place, historic area, w¯ahi tapu, or w¯ahi tapu area; and
 - (b) that the territorial authority has not previously issued a project information memorandum for the building work to which the application applies.
 
 1991 No 150 s 30(4)
@@ -1101,17 +1195,17 @@ If a project information memorandum contains information previously supplied to 
 
 #### 41 Building consent not required in certain cases
 
-(1) Despite section 40, a building consent is not required in relation to—
+(1) Despite section [40](#DLM306376), a building consent is not required in relation to—
 
-- (a) a Crown building or Crown building work to which, under section 6, this Act does not apply; or
-- (b) any building work described in Schedule 1; or
+- (a) a Crown building or Crown building work to which, under section [6](#DLM306051), this Act does not apply; or
+- (b) any building work described in Schedule [1](#DLM309339); or
 - (c) any building work in respect of which a building consent cannot practicably be obtained in advance because the building work has to be carried out urgently—
   - (i) for the purpose of saving or protecting life or health or preventing serious damage to property; or
   - (ii) in order to ensure that a specified system in a building that is covered by a compliance schedule, or would be covered if a compliance schedule were issued in respect of the building, is maintained in a safe condition or is made safe; or
-- (d) any energy work that, under section 43, does not require a building consent; or
+- (d) any energy work that, under section [43](#DLM306379), does not require a building consent; or
 - (e) any building work that a territorial authority is authorised to carry out under this Act.
 
-(2) The Governor-General may, by Order in Council, add any building work or class of building works to Schedule 1 as being building work for which a building consent is not required.
+(2) The Governor-General may, by Order in Council, add any building work or class of building works to Schedule [1](#DLM309339) as being building work for which a building consent is not required.
 
 1991 No 150 s 32(2), (3)
 
@@ -1119,9 +1213,9 @@ If a project information memorandum contains information previously supplied to 
 
 #### 42 Owner must apply for certificate of acceptance if building work carried out urgently
 
-(1) If, in reliance on section 41(1)(c), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under section 96.
+(1) If, in reliance on section [41(1)(c)](#DLM306377), building work is carried out without a building consent having been obtained in respect of that work, the owner must, as soon as practicable after completion of the building work, apply for a certificate of acceptance under section [96](#DLM306854).
 
-(2) A person commits an offence if the person fails to apply for a certificate of acceptance in accordance with subsection (1).
+(2) A person commits an offence if the person fails to apply for a certificate of acceptance in accordance with subsection [(1)](#DLM306378).
 
 (3) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -1160,15 +1254,15 @@ If a project information memorandum contains information previously supplied to 
 
 - (a) be in the prescribed form; and
 - (b) be accompanied by plans and specifications that are—
-  - (i) required by regulations made under section 402; or
+  - (i) required by regulations made under section [402](#DLM309069); or
   - (ii) if the regulations do not so require, required by a building consent authority; and
 - (c) contain or be accompanied by any other information that the building consent authority reasonably requires; and
 - (d) be accompanied by the charge fixed by the building consent authority; and
 - (e) in the case of an application for a building consent that relates to restricted building work, state the name of each licensed building practitioner who, as far as the applicant is aware at the time the application is made, will be involved in carrying out or supervising the restricted building work that is the subject of the application; and
-- (f) if the owner applies for a project information memorandum for the building work under section 32 and the project information memorandum is then issued, be accompanied by—
+- (f) if the owner applies for a project information memorandum for the building work under section [32](#DLM306363) and the project information memorandum is then issued, be accompanied by—
   - (i) the project information memorandum; and
-  - (ii) a development contribution notice under section 36 (if any); and
-  - (iii) a certificate issued under section 37 (if any); and
+  - (ii) a development contribution notice under section [36](#DLM306371) (if any); and
+  - (iii) a certificate issued under section [37](#DLM306372) (if any); and
 - (g) be accompanied by either one of the following:
   - (i) if a compliance schedule is required as a result of the building work, a list of all specified systems for the building; or
   - (ii) if an amendment to an existing compliance schedule is required as a result of the building work, a list of all specified systems that are being—
@@ -1176,17 +1270,17 @@ If a project information memorandum contains information previously supplied to 
     - (B) added to the building in the course of the building work:
     - (C) removed from the building in the course of the building work.
 
-(2) If an application for a building consent relates to restricted building work, any plans and specifications referred to in subsection (1) that accompany the application must—
+(2) If an application for a building consent relates to restricted building work, any plans and specifications referred to in subsection [(1)](#DLM306381) that accompany the application must—
 
 - (a) be prepared by, or under the supervision of, 1 or more licensed building practitioners; and
 - (b) be certified by 1 or more licensed building practitioners.
 
-(3) For the purposes of subsection (2), the licensed building practitioners concerned must be licensed building practitioners—
+(3) For the purposes of subsection [(2)](#DLM306381), the licensed building practitioners concerned must be licensed building practitioners—
 
 - (a) whose licences authorise them to certify the plans and specifications; and
 - (b) who, between them, certified the plans and specifications.
 
-(4) The certification under subsection (2)(b) must state, if the restricted building work was to be properly completed in accordance with the plans and specifications that accompanied the application,—
+(4) The certification under subsection [(2)(b)](#DLM306381) must state, if the restricted building work was to be properly completed in accordance with the plans and specifications that accompanied the application,—
 
 - (a) that the restricted building work will comply with the building code; or
 - (b) whether waivers or modifications are required to the building code and, if so, what those waivers or modifications are.
@@ -1207,34 +1301,34 @@ If a project information memorandum contains information previously supplied to 
 
 <a id="DLM306383"></a>
 
-#### 47 New Zealand Fire Service Commission may give advice on applications under section 46
+#### 47 New Zealand Fire Service Commission may give advice on applications under section [46](#DLM306382)
 
-(1) The New Zealand Fire Service Commission may, within 10 working days after receiving a copy of an application for a building consent under section 46, provide the building consent authority concerned with a memorandum that sets out advice on the following matters in respect of the building to which the application relates:
+(1) The New Zealand Fire Service Commission may, within 10 working days after receiving a copy of an application for a building consent under section [46](#DLM306382), provide the building consent authority concerned with a memorandum that sets out advice on the following matters in respect of the building to which the application relates:
 
 - (a) provisions for means of escape from fire:
 - (b) the needs of persons who are authorised by law to enter the building to undertake fire-fighting.
 
-(2) The New Zealand Fire Service Commission must not, in the memorandum referred to in subsection (1), set out advice that provides for the building to meet performance criteria that exceed the requirements of the building code.
+(2) The New Zealand Fire Service Commission must not, in the memorandum referred to in subsection [(1)](#DLM306383), set out advice that provides for the building to meet performance criteria that exceed the requirements of the building code.
 
-(3) If the New Zealand Fire Service Commission does not provide a memorandum within the period specified in subsection (1), the building consent authority may proceed to determine the application without the memorandum.
+(3) If the New Zealand Fire Service Commission does not provide a memorandum within the period specified in subsection [(1)](#DLM306383), the building consent authority may proceed to determine the application without the memorandum.
 
 <a id="DLM306384"></a>
 
 #### 48 Processing application for building consent
 
-(1) A building consent authority must, within 20 working days after receiving an application for a building consent that complies with section 45,—
+(1) A building consent authority must, within 20 working days after receiving an application for a building consent that complies with section [45](#DLM306381),—
 
 - (a) grant the application; or
 - (b) refuse the application.
 
-(2) A building consent authority may, within the period specified in subsection (1), require further reasonable information in respect of the application, and, if it does so, the period is suspended until it receives that information.
+(2) A building consent authority may, within the period specified in subsection [(1)](#DLM306384), require further reasonable information in respect of the application, and, if it does so, the period is suspended until it receives that information.
 
 (3) In deciding whether to grant or refuse an application for a building consent, the building consent authority must have regard to—
 
-- (a) a memorandum provided by the New Zealand Fire Service Commission under section 47 (if any); and
-- (b) whether a building method or product to which a current warning or ban under section 26(2) relates will, or may, be used or applied in the building work to which the building consent relates.
+- (a) a memorandum provided by the New Zealand Fire Service Commission under section [47](#DLM306383) (if any); and
+- (b) whether a building method or product to which a current warning or ban under section [26(2)](#DLM306354) relates will, or may, be used or applied in the building work to which the building consent relates.
 
-(4) Subsection (3) does not limit section 49(1).
+(4) Subsection [(3)](#DLM306384) does not limit section [49(1)](#DLM306385).
 
 1991 No 150 s 34(1), (2)
 
@@ -1247,7 +1341,7 @@ If a project information memorandum contains information previously supplied to 
 (2) However, a building consent authority is not required to grant a building consent until it receives—
 
 - (a) any charge fixed by it in relation to the consent; and
-- (b) any levy payable under section 53.
+- (b) any levy payable under section [53](#DLM306390).
 
 1991 No 150 s 34(3)
 
@@ -1271,8 +1365,8 @@ If a building consent authority refuses to grant an application for a building c
 - (a) be issued in the prescribed form; and
 - (b) have attached to it a copy of—
   - (i) the project information memorandum for the building work to which the building consent relates; and
-  - (ii) a development contribution notice under section 36 (if any); and
-  - (iii) a certificate issued under section 37 (if any); and
+  - (ii) a development contribution notice under section [36](#DLM306371) (if any); and
+  - (iii) a certificate issued under section [37](#DLM306372) (if any); and
 - (c) if a compliance schedule is required as a result of the building work, state—
   - (i) the specified systems that must be covered by the compliance schedule; and
   - (ii) the performance standards for the specified systems that are required by the building code; and
@@ -1285,13 +1379,13 @@ If a building consent authority refuses to grant an application for a building c
 - (a) relieve the owner of the building or proposed building to which the building consent relates of any duty or responsibility under any other Act relating to or affecting the building or proposed building; or
 - (b) permit the construction, alteration, demolition, or removal of the building or proposed building if that construction, alteration, demolition, or removal would be in breach of any other Act.
 
-(3) If a building consent authority does not receive a project information memorandum from the territorial authority within the time required in section 34(1) or, as the case may be, section 34(3), the building consent authority may issue the building consent despite subsection (1)(b)(i).
+(3) If a building consent authority does not receive a project information memorandum from the territorial authority within the time required in section [34(1)](#DLM306365) or, as the case may be, section [34(3)](#DLM306365), the building consent authority may issue the building consent despite subsection [(1)(b)(i)](#DLM306387).
 
 (4) However, the building consent authority must, on receiving the project information memorandum from the territorial authority, provide the owner with a copy of—
 
 - (a) the project information memorandum; and
-- (b) a development contribution notice under section 36 (if any); and
-- (c) a certificate issued under section 37 (if any).
+- (b) a development contribution notice under section [36](#DLM306371) (if any); and
+- (c) a certificate issued under section [37](#DLM306372) (if any).
 
 1991 No 150 s 35(1), (3)
 
@@ -1312,10 +1406,7 @@ A building consent lapses and is of no effect if the building work to which it r
 
 #### 53 Applicant for building consent liable to pay levy
 
-(1) An applicant for a building consent is liable to pay to the chief executive a levy for, or in connection with, the performance of the chief executive’s functions under this Act if—
-
-- (a) the applicant’s application for the building consent is granted; and
-- (b) the building consent is issued under section 51.
+(1) An applicant for a building consent is liable to pay to the chief executive a levy for, or in connection with, the performance of the chief executive's functions under this Act if the building consent is granted.
 
 (2) The levy—
 
@@ -1324,23 +1415,30 @@ A building consent lapses and is of no effect if the building work to which it r
   - (ii) at the prescribed rate; and
 - (b) must be paid—
   - (i) to the building consent authority as the agent of the chief executive; and
-  - (ii) at the time the building consent is issued.
+  - (ii) at the time the building consent is granted.
 
-(3) Subsection (2)(a)(ii) is subject to section 431.
+(3) Subsection [(2)(a)(ii)](#DLM306390) is subject to section [431](#DLM309314).
 
 1991 No 150 s 23B(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 14 April 2005, by section [7(1)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31).
+- Subsection (2)(b)(ii) was amended, as from 14 April 2005, by section [7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31) by substituting the word “granted” for the word “issued”.
+
+</details>
 
 <a id="DLM306393"></a>
 
 #### 54 Building consent authority must advise applicant of amount of levy payable
 
-A building consent authority must, before it grants a building consent, advise the applicant of the amount of levy for which the applicant may be liable under section 53.
+A building consent authority must, before it grants a building consent, advise the applicant of the amount of levy for which the applicant may be liable under section [53](#DLM306390).
 
 <a id="DLM306394"></a>
 
 #### 55 Exemption from levy
 
-Despite section 53, an applicant for a building consent is not liable to pay a levy if the building work for which the building consent is issued has an estimated value of less than the prescribed minimum estimated value (if any).
+Despite section [53](#DLM306390), an applicant for a building consent is not liable to pay a levy if the building work for which the building consent is issued has an estimated value of less than the prescribed minimum estimated value (if any).
 
 1991 No 150 s 23B(1)
 
@@ -1348,7 +1446,13 @@ Despite section 53, an applicant for a building consent is not liable to pay a l
 
 #### 56 Payment of levy sufficient unless estimated value of building work changes
 
-If a levy has already been paid for building work for which a building consent is issued, no further levy is payable for that building work unless its estimated value changes.
+If a levy has already been paid for building work for which a building consent is granted, no further levy is payable for that building work unless its estimated value changes.
+
+<details><summary>Amendment history</summary>
+
+- Section 56 was amended, as from 14 April 2005, by section [7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31) by substituting the word “granted” for the word “issued”.
+
+</details>
 
 <a id="DLM306397"></a>
 
@@ -1356,7 +1460,7 @@ If a levy has already been paid for building work for which a building consent i
 
 (1) If building work is, or is proposed to be, completed in stages, the estimated value of the building work must be taken, for the purpose of assessing the levy payable for the building work, to include the estimated value of the preceding stage (if that preceding stage had an estimated value of less than the prescribed minimum estimated value).
 
-(2) For the purposes of subsection (1), any new building work in connection with a building must be treated as a further stage of any previous building work in connection with that building if—
+(2) For the purposes of subsection [(1)](#DLM306397), any new building work in connection with a building must be treated as a further stage of any previous building work in connection with that building if—
 
 - (a) a building consent was, or ought to have been, obtained for that previous building work; and
 - (b) the code compliance certificate for that building work has not been issued as at the date of the application for a building consent for the new building work.
@@ -1367,9 +1471,9 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 58 Liability to pay levy: building consent authority
 
-(1) A building consent authority, on the issue of a building consent, becomes liable to the territorial authority for the levy payable under section 53 in relation to the building work to which the building consent relates.
+(1) A building consent authority, on the grant of a building consent, becomes liable to the territorial authority for the levy payable under section [53](#DLM306390) in relation to the building work to which the building consent relates.
 
-(2) A building consent authority must pay the levy to the territorial authority at the same time that it provides, under section 238(2)(d), copies of information about the collection of that levy.
+(2) A building consent authority must pay the levy to the territorial authority at the same time that it provides, under section [238(2)(d)](#DLM307892), copies of information about the collection of that levy.
 
 (3) A person commits an offence if the person fails to pay the levy in accordance with this section.
 
@@ -1377,28 +1481,41 @@ If a levy has already been paid for building work for which a building consent i
 
 1991 No 150 s 23C(1)
 
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [7(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31) by substituting the word “grant” for the word “issue”.
+
+</details>
+
 <a id="DLM306800"></a>
 
 #### 59 Liability to pay levy: territorial authority
 
-(1) A territorial authority, on issuing a building consent or on receiving all or any of the information specified in section 238(1)(c), becomes liable to the chief executive for the levy payable under section 53 in relation to the building work to which the building consent relates.
+(1) A territorial authority, on granting a building consent or on receiving all or any of the information specified in section [238(1)(c)](#DLM307892), becomes liable to the chief executive for the levy payable under section [53](#DLM306390) in relation to the building work to which the building consent relates.
 
-(2) The total amount of the levy for which a territorial authority becomes liable is due and payable to the chief executive by the 20th day of the month following the month in which the relevant building consent was issued.
+(2) The total amount of the levy for which a territorial authority becomes liable is due and payable to the chief executive by the 20th day of the month following the month in which the relevant building consent was granted.
 
 (3) Every payment of the levy must be accompanied by a certificate of the territorial authority, or of an officer or agent of the territorial authority, that states that the payment is correct—
 
 - (a) according to the financial records of the territorial authority; and
-- (b) to the best of that person’s knowledge and belief.
+- (b) to the best of that person's knowledge and belief.
 
 1991 No 150 s 23C(1), (2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [7(2)(c)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31) by substituting the word “granting” for the word “issuing”.
+- Subsection (2) was amended, as from 14 April 2005, by section [7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31) by substituting the word “granted” for the word “issued”.
+
+</details>
 
 <a id="DLM306803"></a>
 
 #### 60 Territorial authority may retain part of levy
 
-(1) A territorial authority may retain 3% of the levies for which the territorial authority is liable, under section 59, in any month.
+(1) A territorial authority may retain 3% of the levies for which the territorial authority is liable, under section [59](#DLM306800), in any month.
 
-(2) Subsection (1) is subject to section 61.
+(2) Subsection [(1)](#DLM306803) is subject to section [61](#DLM306804).
 
 1991 No 150 s 23C(4)
 
@@ -1406,13 +1523,13 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 61 Chief executive may recover unpaid levies from territorial authority
 
-(1) The consequences specified in subsection (2) apply if a territorial authority that is liable to pay levies to the chief executive under section 59(1) fails to pay the levies by the date referred to in section 59(2).
+(1) The consequences specified in subsection [(2)](#DLM306804) apply if a territorial authority that is liable to pay levies to the chief executive under section [59(1)](#DLM306800) fails to pay the levies by the date referred to in section [59(2)](#DLM306800).
 
 (2) The consequences are that—
 
-- (a) section 60(1) does not apply; and
+- (a) section [60(1)](#DLM306803) does not apply; and
 - (b) the chief executive may recover, as a debt due from the territorial authority, the amount of those levies and any interest on that amount calculated—
-  - (i) in monthly instalments at the monthly basic lending rate of the Ministry’s bank; and
+  - (i) in monthly instalments at the monthly basic lending rate of the Ministry's bank; and
   - (ii) for the period of each month, or part of a month, starting on the date payment is due and ending on the date payment is made.
 
 1991 No 150 s 23C(5), (6)
@@ -1421,11 +1538,11 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 62 Territorial authority may recover unpaid levies from applicant for building consent
 
-(1) The consequence specified in subsection (2) applies if an applicant for a building consent fails to pay a levy or part of a levy under section 53 by the time referred to in section 53(2)(b)(ii).
+(1) The consequence specified in subsection [(2)](#DLM306805) applies if an applicant for a building consent fails to pay a levy or part of a levy under section [53](#DLM306390) by the time referred to in section [53(2)(b)(ii)](#DLM306390).
 
 (2) The consequence is that the territorial authority may recover, as a debt due from the applicant, the amount of those levies and any interest on that amount calculated—
 
-- (a) in monthly instalments at the monthly basic lending rate of the territorial authority’s bank; and
+- (a) in monthly instalments at the monthly basic lending rate of the territorial authority's bank; and
 - (b) for the period of each month, or part of a month, starting on the date payment is due and ending on the date payment is made.
 
 1991 No 150 s 23C(8)
@@ -1434,7 +1551,7 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 63 Chief executive may obtain information in order to assess amount of levy payable
 
-(1) The chief executive may require any or all of the persons referred to in subsection (2) to provide any information about the estimated value of building work specified in a building consent that may be necessary to enable the chief executive to assess the amount of levy that is payable under section 53.
+(1) The chief executive may require any or all of the persons referred to in subsection [(2)](#DLM306806) to provide any information about the estimated value of building work specified in a building consent that may be necessary to enable the chief executive to assess the amount of levy that is payable under section [53](#DLM306390).
 
 (2) The persons are—
 
@@ -1442,9 +1559,9 @@ If a levy has already been paid for building work for which a building consent i
 - (b) the relevant building consent authority:
 - (c) if applicable, the relevant territorial authority.
 
-(3) An applicant who provides information to the chief executive under subsection (1) may request the chief executive to treat the information as confidential, and, except if compliance with the request would be contrary to any other law, the chief executive must comply with the request to the fullest extent possible.
+(3) An applicant who provides information to the chief executive under subsection [(1)](#DLM306806) may request the chief executive to treat the information as confidential, and, except if compliance with the request would be contrary to any other law, the chief executive must comply with the request to the fullest extent possible.
 
-(4) A person commits an offence if the person fails to comply with a requirement to provide information under subsection (1).
+(4) A person commits an offence if the person fails to comply with a requirement to provide information under subsection [(1)](#DLM306806).
 
 (5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -1454,13 +1571,13 @@ If a levy has already been paid for building work for which a building consent i
 
 #### 64 Audit of issue of building consents for purpose of ascertaining payment of levy
 
-(1) A territorial authority must, at all times, keep in safe custody all records of building consents issued within its district, including—
+(1) A territorial authority must, at all times, keep in safe custody all records of building consents granted within its district, including—
 
 - (a) the estimated value of the building work to which each consent relates; and
-- (b) the amount of any levy payable under section 53; and
+- (b) the amount of any levy payable under section [53](#DLM306390); and
 - (c) the date of payment of the levy to the territorial authority.
 
-(2) The chief executive or the chief executive’s authorised officers or agents may, for the purpose of ascertaining whether the levy for which a territorial authority is liable has been paid, and whether this section has been complied with,—
+(2) The chief executive or the chief executive's authorised officers or agents may, for the purpose of ascertaining whether the levy for which a territorial authority is liable has been paid, and whether this section has been complied with,—
 
 - (a) require a territorial authority to make available for examination the following records of the territorial authority:
   - (i) records of building consents; and
@@ -1468,19 +1585,25 @@ If a levy has already been paid for building work for which a building consent i
 - (b) examine those records; and
 - (c) make copies of those records.
 
-(3) A territorial authority must, on being advised of a requirement under subsection (2)(a), comply immediately with that requirement.
+(3) A territorial authority must, on being advised of a requirement under subsection [(2)(a)](#DLM306807), comply immediately with that requirement.
 
-(4) The chief executive’s authorised officers or agents must report to the chief executive the result of any examination that they have conducted under subsection (2).
+(4) The chief executive's authorised officers or agents must report to the chief executive the result of any examination that they have conducted under subsection [(2)](#DLM306807).
 
 1991 No 150 s 23E
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [7(2)(a)](../2005/31-building-amendment-act-2005.md#DLM340854) Building Amendment Act 2005 (2005 No 31) by substituting the word “granted” for the word “issued”.
+
+</details>
 
 <a id="DLM306809"></a>
 
 #### 65 Chief executive may enter into agreements for auditing certain information
 
-(1) The chief executive may enter into an agreement with any person for the purpose of enabling the person to act as agent for the chief executive in determining whether payment of the levy has been made in accordance with sections 53 to 62.
+(1) The chief executive may enter into an agreement with any person for the purpose of enabling the person to act as agent for the chief executive in determining whether payment of the levy has been made in accordance with sections [53 to 62](#DLM306390).
 
-(2) A person with whom the chief executive enters into an agreement referred to in subsection (1) may, while the agreement is in force, access any information that the chief executive may access under sections 63 and 64.
+(2) A person with whom the chief executive enters into an agreement referred to in subsection [(1)](#DLM306809) may, while the agreement is in force, access any information that the chief executive may access under sections [63](#DLM306806) and [64](#DLM306807).
 
 1991 No 150 s 23G
 
@@ -1503,9 +1626,15 @@ As soon as practicable after the expiry of 3 years beginning on the commencement
 
 (1) A building consent authority that is a territorial authority may grant an application for a building consent subject to a waiver or modification of the building code.
 
-(2) A waiver or modification of the building code under subsection (1) may be subject to any conditions that the territorial authority considers appropriate.
+(2) A waiver or modification of the building code under subsection [(1)](#DLM306812) may be subject to any conditions that the territorial authority considers appropriate.
 
-(3) Subsection (1) is subject to section 69.
+(3) The territorial authority cannot grant an application for a building consent subject to a waiver or modification of the building code relating to access and facilities for people with disabilities.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was substituted, as from 14 April 2005, by section [8](../2005/31-building-amendment-act-2005.md#DLM340855) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM306814"></a>
 
@@ -1519,10 +1648,10 @@ If a territorial authority grants a building consent subject to a waiver or modi
 
 (1) This section applies to a waiver or modification of the building code that relates to—
 
-- (a) an existing building to which section 118 applies; and
+- (a) an existing building to which section [118](#DLM306890) applies; and
 - (b) access and facilities for use by people with disabilities.
 
-(2) If this section applies, the chief executive may grant a waiver or modification only in a determination issued under subpart 1 of Part 3.
+(2) If this section applies, the chief executive may grant a waiver or modification only in a determination issued under subpart [1](#DLM307364) of Part 3.
 
 (3) This section does not apply to a waiver or modification of the building code that relates to a new building.
 
@@ -1540,15 +1669,15 @@ If a territorial authority grants a building consent subject to a waiver or modi
 - (a) the application must be made to a territorial authority; and
 - (b) the territorial authority must refer the part of the application that relates to energy work to the chief executive.
 
-(3) If any part of the application is referred to the chief executive under subsection (2)(b), the chief executive must—
+(3) If any part of the application is referred to the chief executive under subsection [(2)(b)](#DLM306816), the chief executive must—
 
-- (a) consult with the chief executive of the department of State responsible for the administration of the Gas Act 1992 and the Electricity Act 1992; and
+- (a) consult with the chief executive of the department of State responsible for the administration of the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) and the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857); and
 - (b) decide—
   - (i) whether to grant the waiver or modification in relation to the energy work; and
   - (ii) if he or she decides to grant the waiver or modification, whether any conditions should be imposed in respect of the waiver or modification; and
   - (iii) if so, what the conditions should be.
 
-(4) An application referred to in subsection (1) must be treated, for the purposes of section 177, as an application by the applicant for the building consent to which the referral relates, and, accordingly, subpart 1 of Part 3 applies to the application—
+(4) An application referred to in subsection [(1)](#DLM306816) must be treated, for the purposes of section [177](#DLM307374), as an application by the applicant for the building consent to which the referral relates, and, accordingly, subpart [1](#DLM307364) of Part 3 applies to the application—
 
 - (a) to the extent that it is applicable; and
 - (b) with all necessary modifications.
@@ -1566,12 +1695,12 @@ If a territorial authority grants a building consent subject to a waiver or modi
 - (a) the land on which the building work is to be carried out is subject or is likely to be subject to 1 or more natural hazards; or
 - (b) the building work is likely to accelerate, worsen, or result in a natural hazard on that land or any other property.
 
-(2) Subsection (1) does not apply if the building consent authority is satisfied that adequate provision has been or will be made to—
+(2) Subsection [(1)](#DLM306818) does not apply if the building consent authority is satisfied that adequate provision has been or will be made to—
 
 - (a) protect the land, building work, or other property referred to in that subsection from the natural hazard or hazards; or
 - (b) restore any damage to that land or other property as a result of the building work.
 
-(3) In this section and sections 72 to 74, **natural hazard** means any of the following:
+(3) In this section and sections [72 to 74](#DLM306819), natural hazard means any of the following:
 
 - (a) erosion (including coastal erosion, bank erosion, and sheet erosion):
 - (b) falling debris (including soil, rock, snow, and ice):
@@ -1585,7 +1714,7 @@ If a territorial authority grants a building consent subject to a waiver or modi
 
 #### 72 Building consent for building on land subject to natural hazards must be granted in certain cases
 
-Despite section 71, a building consent authority must grant a building consent if the building consent authority considers that—
+Despite section [71](#DLM306818), a building consent authority must grant a building consent if the building consent authority considers that—
 
 - (a) the building work to which an application for a building consent relates will not accelerate, worsen, or result in a natural hazard on the land on which the building work is to be carried out or any other property; and
 - (b) the land is subject or is likely to be subject to 1 or more natural hazards; and
@@ -1595,17 +1724,17 @@ Despite section 71, a building consent authority must grant a building consent i
 
 <a id="DLM306820"></a>
 
-#### 73 Conditions on building consents granted under section 72
+#### 73 Conditions on building consents granted under section [72](#DLM306819)
 
-(1) A building consent authority that grants *a* building consent under section 72 must include, as a condition of the consent, that the building consent authority will, on issuing the consent, notify the consent to,—
+(1) A building consent authority that grants a building consent under section [72](#DLM306819) must include, as a condition of the consent, that the building consent authority will, on issuing the consent, notify the consent to,—
 
 - (a) in the case of an application made by, or on behalf of, the Crown, the appropriate Minister and the Surveyor-General; and
 - (b) in the case of an application made by, or on behalf of, the owners of Maori land, the Registrar of the Maori Land Court; and
 - (c) in any other case, the Registrar-General of Land.
 
-(2) The notification under subsection (1)(a) or (b) must be accompanied by a copy of the project information memorandum that relates to the building consent in question.
+(2) The notification under subsection [(1)(a)](#DLM306820) or [(b)](#DLM306820) must be accompanied by a copy of the project information memorandum that relates to the building consent in question.
 
-(3) The notification under subsection (1)(c) must identify the natural hazard concerned.
+(3) The notification under subsection [(1)(c)](#DLM306820) must identify the natural hazard concerned.
 
 1991 No 150 s 36(2), (3)
 
@@ -1613,19 +1742,19 @@ Despite section 71, a building consent authority must grant a building consent i
 
 #### 74 Steps after notification
 
-(1) On receiving a notification under section 73,—
+(1) On receiving a notification under section [73](#DLM306820),—
 
 - (a) the Surveyor-General or the Registrar of the Maori Land Court, as the case may be, must enter in his or her records the particulars of the notification together with a copy of the project information memorandum that accompanied the notification:
 - (b) the Registrar-General of Land must record, as an entry on the certificate of title to the land on which the building work is carried out,—
-  - (i) that a building consent has been granted under section 72; and
+  - (i) that a building consent has been granted under section [72](#DLM306819); and
   - (ii) particulars that identify the natural hazard concerned.
 
-(2) If an entry has been recorded on a duplicate of the certificate of title referred to in subsection (1)(b) under section 641A of the Local Government Act 1974 or section 36 of the former Act, the Registrar-General of Land does not need to record another entry on the duplicate.
+(2) If an entry has been recorded on a duplicate of the certificate of title referred to in subsection [(1)(b)](#DLM306821) under section [641A](../1974/66-local-government-act-1974.md#DLM423347) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or section 36 of the former Act, the Registrar-General of Land does not need to record another entry on the duplicate.
 
-(3) Subsection (4) applies if a building consent authority determines that any of the following entries is no longer required:
+(3) Subsection [(4)](#DLM306821) applies if a building consent authority determines that any of the following entries is no longer required:
 
-- (a) an entry referred to in subsection (1)(b):
-- (b) an entry under section 641A of the Local Government Act 1974:
+- (a) an entry referred to in subsection [(1)(b)](#DLM306821):
+- (b) an entry under section [641A](../1974/66-local-government-act-1974.md#DLM423347) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (c) an entry under section 36 of the former Act.
 
 (4) The building consent authority must notify the Surveyor-General, the Registrar of the Maori Land Court, or the Registrar-General of Land, as the case may be, who must amend his or her records or remove the entry from the certificate of title.
@@ -1643,28 +1772,28 @@ Despite section 71, a building consent authority must grant a building consent i
 - (a) an application for a project information memorandum relates to the construction of a building on land that is comprised, or partly comprised, of 2 or more allotments of 1 or more existing subdivisions (whether comprised in the same certificate of title or not); and
 - (b) those allotments are held by the owner in fee simple.
 
-(2) The territorial authority must state in the project information memorandum that, as a condition of the grant of a building consent for the building work to which the project information memorandum relates, 1 or more of those allotments specified by the territorial authority (the **specified allotments**) must not be transferred or leased except in conjunction with any specified other or others of those allotments.
+(2) The territorial authority must state in the project information memorandum that, as a condition of the grant of a building consent for the building work to which the project information memorandum relates, 1 or more of those allotments specified by the territorial authority (the specified allotments) must not be transferred or leased except in conjunction with any specified other or others of those allotments.
 
 1991 No 150 s 37(1), (2)
 
 <a id="DLM306824"></a>
 
-#### 76 Exemption from section 75
+#### 76 Exemption from section [75](#DLM306823)
 
-(1) Section 75 does not apply if—
+(1) Section [75](#DLM306823) does not apply if—
 
 - (a) the owner proposes to construct a building with party walls that will be on the boundaries of the allotments referred to in that section; or
-- (b) the owner has applied to the Registrar-General of Land under section 82 for the Registrar’s consent to the preparation of a plan (as defined by that section).
+- (b) the owner has applied to the Registrar-General of Land under section [82](#DLM306830) for the Registrar's consent to the preparation of a plan (as defined by that section).
 
-(2) Section 82 applies if subsection (1)(b) applies.
+(2) Section [82](#DLM306830) applies if subsection [(1)(b)](#DLM306824) applies.
 
 1991 No 150 s 37(11)
 
 <a id="DLM306825"></a>
 
-#### 77 Building consent must not be granted until condition is imposed under section 75
+#### 77 Building consent must not be granted until condition is imposed under section [75](#DLM306823)
 
-(1) A building consent authority must not grant a building consent for building work to which section 75 applies until the territorial authority has issued a certificate imposing the condition referred to in section 75(2).
+(1) A building consent authority must not grant a building consent for building work to which section [75](#DLM306823) applies until the territorial authority has issued a certificate imposing the condition referred to in section [75(2)](#DLM306823).
 
 (2) The territorial authority must impose that condition if the building consent authority requests it to do so.
 
@@ -1677,13 +1806,13 @@ Despite section 71, a building consent authority must grant a building consent i
 
 <a id="DLM306826"></a>
 
-#### 78 Registrar-General of Land must record entry on certificate of title when certificate is lodged under section 77
+#### 78 Registrar-General of Land must record entry on certificate of title when certificate is lodged under section [77](#DLM306825)
 
-(1) If a certificate referred to in section 77(1) is lodged with the Registrar-General of Land, he or she must record, as an entry on each certificate of title for the specified allotments, that the certificate of title is subject to the condition referred to in section 75(2).
+(1) If a certificate referred to in section [77(1)](#DLM306825) is lodged with the Registrar-General of Land, he or she must record, as an entry on each certificate of title for the specified allotments, that the certificate of title is subject to the condition referred to in section [75(2)](#DLM306823).
 
 (2) The Registrar-General of Land does not need to record the entry on the duplicate of the certificates of title.
 
-(3) Subsection (1) is subject to section 82.
+(3) Subsection [(1)](#DLM306826) is subject to section [82](#DLM306830).
 
 1991 No 150 s 37(2)
 
@@ -1691,7 +1820,7 @@ Despite section 71, a building consent authority must grant a building consent i
 
 #### 79 Effect of entry recorded on certificate of title
 
-If an entry referred to in section 78(1) is recorded on the certificates of title for the specified allotments, none of those allotments may be transferred or leased except in conjunction with the specified other or others of those allotments.
+If an entry referred to in section [78(1)](#DLM306826) is recorded on the certificates of title for the specified allotments, none of those allotments may be transferred or leased except in conjunction with the specified other or others of those allotments.
 
 1991 No 150 s 37(3)
 
@@ -1701,9 +1830,9 @@ If an entry referred to in section 78(1) is recorded on the certificates of titl
 
 (1) This section applies if—
 
-- (a) an entry referred to in section 78(1) is made on 2 or more certificates of title; and
+- (a) an entry referred to in section [78(1)](#DLM306826) is made on 2 or more certificates of title; and
 - (b) any of the land less than the whole of the land comprised in all those certificates of title is, at the time the entry is recorded, independently subject to a registered instrument under which a power to sell, a right of renewal, or a right or obligation to purchase is lawfully conferred or imposed; and
-- (c) that power, right, or obligation referred to in paragraph (b) becomes exercisable but is not able to be exercised or fully exercised because of section 79.
+- (c) that power, right, or obligation referred to in paragraph [(b)](#DLM306828) becomes exercisable but is not able to be exercised or fully exercised because of section [79](#DLM306827).
 
 (2) The whole of the land comprised in all those certificates of title is taken to be subject to the registered instrument and all the powers, rights, and obligations under the instrument, as if the instrument had been registered against the land at the time the entry is recorded.
 
@@ -1715,12 +1844,12 @@ If an entry referred to in section 78(1) is recorded on the certificates of titl
 
 (1) This section applies if—
 
-- (a) the registered instrument referred to in section 80(2) is a mortgage, charge, or lien; and
+- (a) the registered instrument referred to in section [80(2)](#DLM306828) is a mortgage, charge, or lien; and
 - (b) any of the land to which that mortgage, charge, or lien is extended is already subject to a registered mortgage, charge, or lien.
 
-(2) The registered mortgage, charge, or lien has priority over any mortgage, charge, or lien extended over land under section 80(2).
+(2) The registered mortgage, charge, or lien has priority over any mortgage, charge, or lien extended over land under section [80(2)](#DLM306828).
 
-(3) If a registered mortgage, charge, or lien is extended over the land comprised in a certificate of title by section 80, it has priority over any mortgage, charge, or lien against the land that is registered after the entry is recorded against the certificate of title to that land under that section.
+(3) If a registered mortgage, charge, or lien is extended over the land comprised in a certificate of title by section [80](#DLM306828), it has priority over any mortgage, charge, or lien against the land that is registered after the entry is recorded against the certificate of title to that land under that section.
 
 1991 No 150 s 37(5), (6)
 
@@ -1728,12 +1857,12 @@ If an entry referred to in section 78(1) is recorded on the certificates of titl
 
 #### 82 Registrar-General of Land may require preparation of plan
 
-(1) If a certificate referred to in section 77 is lodged with the Registrar-General of Land, but the Registrar-General is satisfied that it is not practicable or desirable to record the entry on the certificates of title specified in section 78, the Registrar-General may require that—
+(1) If a certificate referred to in section [77](#DLM306825) is lodged with the Registrar-General of Land, but the Registrar-General is satisfied that it is not practicable or desirable to record the entry on the certificates of title specified in section [78](#DLM306826), the Registrar-General may require that—
 
-- (a) a plan be deposited under the Land Transfer Act 1952; and
+- (a) a plan be deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (b) 1 or more certificates of title under that Act be issued for the land in terms of the plan.
 
-(2) In subsection (1), **plan** means a plan prepared in accordance with section 167 of the Land Transfer Act 1952 that amalgamates all the allotments—
+(2) In subsection [(1)](#DLM306830), plan means a plan prepared in accordance with section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that amalgamates all the allotments—
 
 - (a) into 1 allotment; or
 - (b) if the circumstances render it expedient or desirable, into 2 or more allotments.
@@ -1746,13 +1875,13 @@ If an entry referred to in section 78(1) is recorded on the certificates of titl
 
 (1) This section applies if—
 
-- (a) the requirements of sections 75 to 81 or the requirements of section 643(1) to (6) of the Local Government Act 1974 or any previous enactments were met to enable a building to be built on 2 or more allotments; and
+- (a) the requirements of sections [75 to 81](#DLM306823) or the requirements of section [643(1) to (6)](../1974/66-local-government-act-1974.md#DLM423362) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or any previous enactments were met to enable a building to be built on 2 or more allotments; and
 - (b) any of the following applies:
   - (i) the building is removed, demolished, or destroyed; or
   - (ii) the boundaries of the allotments are adjusted in a manner that results in the building being contained entirely within the boundaries of 1 allotment; or
   - (iii) circumstances have otherwise changed.
 
-(2) The owner may apply to a territorial authority for approval for the entry under section 78 to be removed.
+(2) The owner may apply to a territorial authority for approval for the entry under section [78](#DLM306826) to be removed.
 
 (3) If the territorial authority decides to approve the removal of the entry,—
 
@@ -1761,20 +1890,20 @@ If an entry referred to in section 78(1) is recorded on the certificates of titl
   - (ii) signed by the owner; and
 - (b) the certificate must be lodged with the Registrar-General of Land.
 
-(4) If a certificate referred to in subsection (3)(b) is lodged with the Registrar-General of Land, he or she must record an appropriate entry on—
+(4) If a certificate referred to in subsection [(3)(b)](#DLM306831) is lodged with the Registrar-General of Land, he or she must record an appropriate entry on—
 
 - (a) the certificate of title for each allotment or part of the allotment; and
-- (b) any mortgage, charge, or lien whose application was extended to additional land under section 80.
+- (b) any mortgage, charge, or lien whose application was extended to additional land under section [80](#DLM306828).
 
-(5) If subsection (4)(b) applies, any mortgage, charge, or lien whose application was extended to additional land under section 80 ceases to apply to that additional land.
+(5) If subsection [(4)(b)](#DLM306831) applies, any mortgage, charge, or lien whose application was extended to additional land under section [80](#DLM306828) ceases to apply to that additional land.
 
 (6) The Registrar-General of Land does not need to record the entry on the duplicate certificate of title unless that duplicate has had an entry recorded on it under—
 
-- (a) section 78; or
-- (b) section 643 of the Local Government Act 1974; or
+- (a) section [78](#DLM306826); or
+- (b) section [643](../1974/66-local-government-act-1974.md#DLM423362) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
 - (c) the corresponding provisions of any previous enactment.
 
-(7) Subsections (2) and (3) apply, with any necessary modifications, to any request by an owner of land if the requirements of section 643(1) to (6) of the Local Government Act 1974 or any previous enactment or sections 75 to 81 were applied in error.
+(7) Subsections [(2)](#DLM306831) and [(3)](#DLM306831) apply, with any necessary modifications, to any request by an owner of land if the requirements of section [643(1) to (6)](../1974/66-local-government-act-1974.md#DLM423362) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or any previous enactment or sections [75 to 81](#DLM306823) were applied in error.
 
 1991 No 150 s 37(8), (9), (10)
 
@@ -1792,16 +1921,24 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 <a id="DLM306835"></a>
 
-#### 85 Offence for person to carry out or supervise restricted building work if person is not licensed building practitioner
+#### 85 Offences relating to carrying out or supervising restricted building work
 
-(1) A person commits an offence if the person—
+(1) A person who is not a licensed building practitioner commits an offence if he or she carries out restricted building work while not supervised by a licensed building practitioner whose licence authorises the practitioner to carry out or supervise the carrying out of restricted building work of that kind.
 
-- (a) carries out or supervises restricted building work; and
-- (b) is not—
-  - (i) a licensed building practitioner; or
-  - (ii) a licensed building practitioner whose licence authorises him or her to carry out or supervise the restricted building work.
+(1A) A licensed building practitioner commits an offence if he or she—
+
+- (a) carries out restricted building work of a kind that his or her licence does not authorise him or her to carry out or supervise the carrying out of; or
+- (b) supervises the carrying out of restricted building work of a kind that his or her licence does not authorise him or her to carry out or supervise the carrying out of.
 
 (2) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 85 was amended, as from 14 April 2005, by section [9(1)](../2005/31-building-amendment-act-2005.md#DLM340856) Building Amendment Act 2005 (2005 No 31) by substituting the heading “Offences relating to carrying out or supervising restricted building work” for the heading “Offence for person to carry out or supervise restricted building work if person is not licensed building practitioner”.
+- Subsection (1) was substituted, as from 14 April 2005, by section [9(2)](../2005/31-building-amendment-act-2005.md#DLM340856) Building Amendment Act 2005 (2005 No 31).
+- Subsection (1A) was inserted, as from 14 April 2005, by section [9(2)](../2005/31-building-amendment-act-2005.md#DLM340856) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM306839"></a>
 
@@ -1823,16 +1960,16 @@ All restricted building work must be carried out or supervised by a licensed bui
 (1) Before restricted building work commences under a building consent, the owner must give the building consent authority written notice of the name of every licensed building practitioner who—
 
 - (a) is engaged to carry out, or supervise, the restricted building work under the building consent; and
-- (b) was not stated in the application for the building consent under section 45(1)(e).
+- (b) was not stated in the application for the building consent under section [45(1)(e)](#DLM306381).
 
 (2) After any restricted building work commences under a building consent, the owner must give the building consent authority a written notice if—
 
 - (a) a licensed building practitioner ceases to be engaged to carry out, or supervise, the restricted building work under the building consent; or
 - (b) another licensed building practitioner is engaged to carry out, or supervise, the restricted building work.
 
-(3) The notice under subsection (2) must—
+(3) The notice under subsection [(2)](#DLM306840) must—
 
-- (a) state that 1 or both of the circumstances specified in subsection (2)(a) and (b) apply; and
+- (a) state that 1 or both of the circumstances specified in subsection [(2)(a)](#DLM306840) and [(b)](#DLM306840) apply; and
 - (b) be given as soon as practicable; and
 - (c) name the other licensed building practitioner concerned (if any).
 
@@ -1840,7 +1977,7 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 #### 88 Licensed building practitioner to certify restricted building work
 
-(1) Each licensed building practitioner who carries out or supervises restricted building work under a building consent must, on completion of the restricted building work, give to the persons specified in subsection (2) a certificate, in the prescribed form, stating that—
+(1) Each licensed building practitioner who carries out or supervises restricted building work under a building consent must, on completion of the restricted building work, give to the persons specified in subsection [(2)](#DLM306841) a certificate, in the prescribed form, stating that—
 
 - (a) the restricted building work complies with the building consent; and
 - (b) if applicable, any specified systems in the building to which the restricted building work relates are capable of performing to the performance standards set out in the compliance schedule attached to the building consent.
@@ -1850,14 +1987,14 @@ All restricted building work must be carried out or supervised by a licensed bui
 - (a) the owner; and
 - (b) the territorial authority for the district in which the restricted building work is situated.
 
-(3) A licensed building practitioner who carries out or supervises restricted building work that relates only to part of a specified system may give a certificate under subsection (1) that is qualified to the effect that the restricted building work on the other parts of the specified system must meet the requirements in subsection (1)(a) and (b).
+(3) A licensed building practitioner who carries out or supervises restricted building work that relates only to part of a specified system may give a certificate under subsection [(1)](#DLM306841) that is qualified to the effect that the restricted building work on the other parts of the specified system must meet the requirements in subsection [(1)(a)](#DLM306841) and [(b)](#DLM306841).
 
-(4) A certificate given under subsection (1) does not, of itself,—
+(4) A certificate given under subsection [(1)](#DLM306841) does not, of itself,—
 
 - (a) create any liability in relation to any matter to which the certificate relates; or
 - (b) give rise to any civil liability to the owner that would not otherwise exist if the licensed building practitioner was not required to provide the certificate.
 
-(5) Subsection (4) does not limit section 397(c).
+(5) Subsection [(4)](#DLM306841) does not limit section [397(c)](#DLM309062).
 
 ### Other provisions relating to building work generally
 
@@ -1888,7 +2025,7 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (2) The provisions (if any) that are endorsed on a building consent in relation to inspection during the carrying out of building work must be taken to include the provisions of this section.
 
-(3) In this section, **inspection** means the taking of all reasonable steps to ensure that building work is being carried out in accordance with a building consent.
+(3) In this section, inspection means the taking of all reasonable steps to ensure that building work is being carried out in accordance with a building consent.
 
 1991 No 150 s 76(1), (2), (3)
 
@@ -1909,12 +2046,18 @@ All restricted building work must be carried out or supervised by a licensed bui
 - (a) the owner of the building to which the building work relates; and
 - (b) the building consent authority that it is proposed will issue the code compliance certificate.
 
-(3) Subsection (4) applies if—
+(3) Subsection [(4)](#DLM306847) applies if—
 
-- (a) a building consent authority that is not a territorial authority is unable or refuses to issue a code compliance certificate in relation to building work for which it granted a building consent; and
-- (b) no other building consent authority will agree to issue a code compliance certificate for the building work under subsection (2).
+- (a) a building consent authority that is not a territorial authority or a regional authority is unable or refuses to issue a code compliance certificate in relation to building work for which it granted a building consent; and
+- (b) no other building consent authority will agree to issue a code compliance certificate for the building work under subsection [(2)](#DLM306847).
 
-(4) The owner of the building to which the building work relates must apply for a certificate of acceptance under section 96.
+(4) The owner of the building to which the building work relates must apply for a certificate of acceptance under section [96](#DLM306854).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(a) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+
+</details>
 
 <a id="DLM306849"></a>
 
@@ -1928,9 +2071,9 @@ All restricted building work must be carried out or supervised by a licensed bui
 - (b) in the prescribed form; and
 - (c) either—
   - (i) to the building consent authority that granted the building consent for the building work; or
-  - (ii) if section 91(2) applies, to the building consent authority that it is proposed will issue the code compliance certificate.
+  - (ii) if section [91(2)](#DLM306847) applies, to the building consent authority that it is proposed will issue the code compliance certificate.
 
-(3) If applicable, the owner must include with the application all certificates issued by licensed building practitioners under section 88 that state, when those certificates are considered together, that—
+(3) If applicable, the owner must include with the application all certificates issued by licensed building practitioners under section [88](#DLM306841) that state, when those certificates are considered together, that—
 
 - (a) in a case where a compliance schedule is required as a result of restricted building work, the specified systems in the building are capable of performing to the performance standards set out in the building consent; or
 - (b) in a case where an amendment to an existing compliance schedule is required as a result of the building work, the specified systems that are being altered in, or added to, the building in the course of the restricted building work are capable of performing to the performance standards set out in the building consent.
@@ -1945,19 +2088,19 @@ All restricted building work must be carried out or supervised by a licensed bui
 
 (1) A building consent authority must decide whether to issue a code compliance certificate for building work to which a building consent relates within—
 
-- (a) 20 working days after the date specified in subsection (2); or
-- (b) any further period after the date specified in subsection (2) that may be agreed between the owner and the building consent authority concerned.
+- (a) 20 working days after the date specified in subsection [(2)](#DLM306850); or
+- (b) any further period after the date specified in subsection [(2)](#DLM306850) that may be agreed between the owner and the building consent authority concerned.
 
-(2) The date referred to in subsection (1)(a) and (b) is—
+(2) The date referred to in subsection [(1)(a)](#DLM306850) and [(b)](#DLM306850) is—
 
-- (a) the date on which an application for a code compliance certificate is made under section 92; or
+- (a) the date on which an application for a code compliance certificate is made under section [92](#DLM306849); or
 - (b) if no application is made, the expiry of—
   - (i) 2 years after the date on which the building consent for the building work was granted; or
   - (ii) any further period that may be agreed between the owner and the building consent authority concerned.
 
-(3) Subsection (1) applies whether or not an application for a code compliance certificate is made under section 92.
+(3) Subsection [(1)](#DLM306850) applies whether or not an application for a code compliance certificate is made under section [92](#DLM306849).
 
-(4) A building consent authority may, within the period specified in subsection (1), require further reasonable information in respect of the application for a code compliance certificate, and, if it does so, the period is suspended until it receives the information.
+(4) A building consent authority may, within the period specified in subsection [(1)](#DLM306850), require further reasonable information in respect of the application for a code compliance certificate, and, if it does so, the period is suspended until it receives the information.
 
 <a id="DLM306851"></a>
 
@@ -1970,16 +2113,16 @@ All restricted building work must be carried out or supervised by a licensed bui
   - (i) in a case where a compliance schedule is required as a result of the building work, the specified systems in the building are capable of performing to the performance standards set out in the building consent; or
   - (ii) in a case where an amendment to an existing compliance schedule is required as a result of the building work, the specified systems that are being altered in, or added to, the building in the course of the building work are capable of performing to the performance standards set out in the building consent.
 
-(2) In deciding whether to issue a code compliance certificate, a building consent authority must have regard to whether a building method or product to which a current warning or ban under section 26(2) relates has, or may have, been used or applied in the building work to which the certificate would relate.
+(2) In deciding whether to issue a code compliance certificate, a building consent authority must have regard to whether a building method or product to which a current warning or ban under section [26(2)](#DLM306354) relates has, or may have, been used or applied in the building work to which the certificate would relate.
 
 (3) If the owner fails to provide to a building consent authority an energy work certificate in relation to energy work in respect of which a building consent has been granted, the failure is a sufficient reason for the building consent authority to refuse to issue a code compliance certificate in respect of the energy work.
 
-(4) If a development contribution has been required to be paid or made under section 198 of the Local Government Act 2002, a building consent authority that is other than the territorial authority that made the requirement must refuse to issue a code compliance certificate in respect of the relevant building work until the building consent authority has received—
+(4) If a development contribution has been required to be paid or made under section [198](../2002/84-local-government-act-2002.md#DLM173823) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), a building consent authority that is other than the territorial authority that made the requirement must refuse to issue a code compliance certificate in respect of the relevant building work until the building consent authority has received—
 
 - (a) evidence that the development contribution has been paid or made by the owner concerned to the territorial authority; or
 - (b) a copy of a written agreement between the owner and the territorial authority that the code compliance certificate may be issued.
 
-(5) Subsection (1) is subject to subsection (4).
+(5) Subsection [(1)](#DLM306851) is subject to subsection [(4)](#DLM306851).
 
 1991 No 150 s 43(3), (3A)
 
@@ -2001,20 +2144,31 @@ A code compliance certificate must be issued—
 
 #### 96 Territorial authority may issue certificate of acceptance in certain circumstances
 
-(1) A territorial authority may, on application, issue a certificate of acceptance for building work if—
+(1) A territorial authority may, on application, issue a certificate of acceptance for building work already done—
 
-- (a) an owner, or the owner’s predecessor in title (whether an immediate predecessor in title or otherwise), carried out building work for which—
-  - (i) a building consent was required; and
-  - (ii) the building consent was not obtained; or
-- (b) section 42 applies (which relates to building work that had to be carried out urgently); or
-- (c) section 91(3) and (4) applies (which relates to the situation where a building consent authority that is not a territorial authority is unable or refuses to issue a code compliance certificate in relation to building work for which it granted a building consent).
+- (a) if—
+  - (i) the work was done by the owner or any predecessor in title of the owner; and
+  - (ii) a building consent was required for the work but not obtained; or
+- (b) if section [42](#DLM306378) (which relates to building work that had to be carried out urgently) applies; or
+- (c) if subsections [(3)](#DLM306847) and [(4)](#DLM306847) of section 91 (which apply if a building consent authority that is not a territorial authority or a regional authority is unable or refuses to issue a code compliance certificate in relation to building work for which it granted a building consent) apply; or
+- (d) if—
+  - (i) the work affects premises to which section [362A](#DLM308697) applies; and
+  - (ii) a building consent for the work was obtained before 31 March 2005; and
+  - (iii) the territorial authority is unable or refuses to issue a code compliance certificate for the work; and
+  - (iv) the application for the certificate of acceptance was made before 31 March 2010.
 
 (2) A territorial authority may issue a certificate of acceptance only if it is satisfied, to the best of its knowledge and belief and on reasonable grounds, that, insofar as it could ascertain, the building work complies with the building code.
 
 (3) This section—
 
-- (a) does not limit section 40 (which provides that a person must not carry out any building work except in accordance with a building consent); and
+- (a) does not limit section [40](#DLM306376) (which provides that a person must not carry out any building work except in accordance with a building consent); and
 - (b) accordingly, does not relieve a person from the requirement to obtain a building consent for building work.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 14 April 2005, by section [10](../2005/31-building-amendment-act-2005.md#DLM340857) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM306856"></a>
 
@@ -2024,12 +2178,12 @@ An application for a certificate of acceptance must—
 
 - (a) be in the prescribed form; and
 - (b) if available, be accompanied by plans and specifications that are—
-  - (i) required by regulations made under section 402; or
+  - (i) required by regulations made under section [402](#DLM309069); or
   - (ii) if the regulations do not so require, required by the territorial authority; and
 - (c) contain or be accompanied by any other information that the territorial authority reasonably requires; and
 - (d) be accompanied by the charge fixed by the territorial authority; and
-- (e) in the case of an application under section 96(1)(a), be accompanied by any fees, charges, or levies that would have been payable had the owner, or the owner’s predecessor in title, applied for a building consent before carrying out the building work; and
-- (f) if a project information memorandum for the building work has been issued under section 34, be accompanied by the project information memorandum; and
+- (e) in the case of an application under section [96(1)(a)](#DLM306854), be accompanied by any fees, charges, or levies that would have been payable had the owner, or the owner's predecessor in title, applied for a building consent before carrying out the building work; and
+- (f) if a project information memorandum for the building work has been issued under section [34](#DLM306365), be accompanied by the project information memorandum; and
 - (g) if a compliance schedule is required as a result of the building work, have attached to it a list of all specified systems for the building; or
 - (h) if an amendment to an existing compliance schedule is required as a result of the building work, have attached to it a list of all specified systems that are being—
   - (i) altered in the course of the building work:
@@ -2045,7 +2199,7 @@ An application for a certificate of acceptance must—
 - (a) grant the application; or
 - (b) refuse the application.
 
-(2) A territorial authority may, within the period specified in subsection (1), require further reasonable information in respect of the application, and, if it does so, the period is suspended until it receives the information.
+(2) A territorial authority may, within the period specified in subsection [(1)](#DLM306857), require further reasonable information in respect of the application, and, if it does so, the period is suspended until it receives the information.
 
 <a id="DLM306858"></a>
 
@@ -2060,7 +2214,7 @@ An application for a certificate of acceptance must—
 
 (2) A certificate of acceptance may, if a territorial authority inspected the building work, be qualified to the effect that only parts of the building work were able to be inspected.
 
-(3) A territorial authority’s liability for the issue of a certificate of acceptance is limited to the same extent that the territorial authority was able to inspect the building work in question.
+(3) A territorial authority's liability for the issue of a certificate of acceptance is limited to the same extent that the territorial authority was able to inspect the building work in question.
 
 ### Compliance schedules
 
@@ -2068,20 +2222,38 @@ An application for a certificate of acceptance must—
 
 #### 100 Requirement for compliance schedule
 
-(1) A compliance schedule is required for a building (including a building used wholly or partly as a single household unit) if the building—
+(1) A building not used wholly as a single household unit—
 
-- (a) has a cable car attached to it; or
-- (b) is serviced by a cable car.
+- (a) requires a compliance schedule if—
+  - (i) it has a specified system; or
+  - (ii) it has a cable car attached to it or servicing it; and
+- (b) requires the schedule for all specified systems it has and any cable car it has attached to it or servicing it.
 
-(2) A compliance schedule is required for a building (except a building used wholly as a single household unit) if the building has any specified systems.
+(2) A building used wholly as a single household unit—
+
+- (a) requires a compliance schedule only if it has a cable car attached to it or servicing it; and
+- (b) requires the schedule only for the cable car.
+
+(3) Before 31 March 2008,—
+
+- (a) a building not used wholly as a single household unit—
+  - (i) requires a compliance schedule only if it has a specified system other than a cable car; and
+  - (ii) does not require a compliance schedule for any cable car attached to it or servicing it; and
+- (b) a building used wholly as a single household unit does not require a compliance schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 100 was substituted, as from 14 April 2005, by section [11](../2005/31-building-amendment-act-2005.md#DLM340858) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM306862"></a>
 
 #### 101 Owner must comply with requirement for compliance schedule
 
-(1) An owner of a building for which a compliance schedule is required under section 100 must obtain the compliance schedule.
+(1) An owner of a building for which a compliance schedule is required under section [100](#DLM306860) must obtain the compliance schedule.
 
-(2) A person commits an offence if the person fails to comply with subsection (1).
+(2) A person commits an offence if the person fails to comply with subsection [(1)](#DLM306862).
 
 (3) A person who commits an offence under this section is liable to a fine not exceeding $20,000 and, in the case of a continuing offence, to a further fine not exceeding $2,000 for every day or part of a day during which the offence has continued.
 
@@ -2107,15 +2279,15 @@ An application for a certificate of acceptance must—
 - (d) if applicable, the specified systems that relate to—
   - (i) means of escape from fire; and
   - (ii) safety barriers; and
-  - (iii) means of access, and facilities for use, by persons with disabilities that meet the requirements of section 118; and
+  - (iii) means of access, and facilities for use, by persons with disabilities that meet the requirements of section [118](#DLM306890); and
   - (iv) handheld hose reels for fire-fighting; and
-  - (v) any signs that are required by the building code or by section 120.
+  - (v) any signs that are required by the building code or by section [120](#DLM306893).
 
-(2) For the purposes of subsection (1)(c), the inspection, maintenance, and reporting procedures of the compliance schedule may be identified—
+(2) For the purposes of subsection [(1)(c)](#DLM306864), the inspection, maintenance, and reporting procedures of the compliance schedule may be identified—
 
 - (a) by description in the compliance schedule; or
 - (b) by reference to—
-  - (i) a prescribed acceptable solution or prescribed verification method in a regulation referred to in section 20; or
+  - (i) a prescribed acceptable solution or prescribed verification method in a regulation referred to in section [20](#DLM306344); or
   - (ii) a compliance document; or
   - (iii) a building method or product.
 
@@ -2125,7 +2297,7 @@ An application for a certificate of acceptance must—
 
 #### 104 Building consent authority must notify territorial authority of issue of compliance schedule
 
-If a building consent authority issues a compliance schedule under section 102, the building consent authority must, within 5 working days after issuing the compliance schedule, provide a copy of it to the territorial authority in whose district the building is situated.
+If a building consent authority issues a compliance schedule under section [102](#DLM306863), the building consent authority must, within 5 working days after issuing the compliance schedule, provide a copy of it to the territorial authority in whose district the building is situated.
 
 <a id="DLM306866"></a>
 
@@ -2134,7 +2306,7 @@ If a building consent authority issues a compliance schedule under section 102, 
 An owner of a building for which a compliance schedule has been issued must ensure—
 
 - (a) that each of the specified systems stated in the compliance schedule is performing, and will continue to perform, to the performance standards for that system; and
-- (b) that the owner provides to the territorial authority an annual building warrant of fitness in accordance with section 108; and
+- (b) that the owner provides to the territorial authority an annual building warrant of fitness in accordance with section [108](#DLM306870); and
 - (c) that the compliance schedule is kept—
   - (i) in the building; or
   - (ii) in another building in the district of the territorial authority; or
@@ -2150,7 +2322,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 #### 106 Application by owner for amendment to compliance schedule
 
-(1) An owner of a building that has 1 or more specified systems may, at any time and entirely at the owner’s discretion, apply to the territorial authority of the district in which the building is situated for an amendment to a compliance schedule for the building.
+(1) An owner of a building that has 1 or more specified systems may, at any time and entirely at the owner's discretion, apply to the territorial authority of the district in which the building is situated for an amendment to a compliance schedule for the building.
 
 (2) However, the owner must apply to the territorial authority for an amendment to a compliance schedule for the building if the owner considers that the amendment is required to ensure that the specified systems are performing, and will continue to perform, to the performance standards for those systems.
 
@@ -2178,7 +2350,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 (2) If this section applies, the territorial authority may amend the compliance schedule—
 
 - (a) on its own initiative; and
-- (b) without an application for an amendment to the compliance schedule being made under section 106.
+- (b) without an application for an amendment to the compliance schedule being made under section [106](#DLM306867).
 
 (3) However, before making an amendment to a compliance schedule under this section, the territorial authority must—
 
@@ -2199,7 +2371,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 #### 108 Annual building warrant of fitness
 
-(1) An owner of a building for which a compliance schedule has been issued must supply to the territorial authority a building warrant of fitness in accordance with subsection (3).
+(1) An owner of a building for which a compliance schedule has been issued must supply to the territorial authority a building warrant of fitness in accordance with subsection [(3)](#DLM306870).
 
 (2) The purpose of a building warrant of fitness is to ensure that the specified systems stated in the compliance schedule are performing, and will continue to perform, to the performance standards for those systems that are set out in the relevant building consent.
 
@@ -2222,7 +2394,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 (6) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
 
-(7) In subsection (3)(d), a reference to a licensed building practitioner is a reference to the licensed building practitioner or licensed building practitioners who carried out the inspection, maintenance, and reporting procedures stated in a compliance schedule during the previous 12 months.
+(7) In subsection [(3)(d)](#DLM306870), a reference to a licensed building practitioner is a reference to the licensed building practitioner or licensed building practitioners who carried out the inspection, maintenance, and reporting procedures stated in a compliance schedule during the previous 12 months.
 
 1991 No 150 s 45(1), (2)
 
@@ -2230,7 +2402,7 @@ An owner of a building for which a compliance schedule has been issued must ensu
 
 #### 109 Territorial authority must consider recommendation to amend compliance schedule
 
-A territorial authority must, in relation to a recommendation made by a licensed building practitioner under section 108(3)(d) for a compliance schedule to be amended,—
+A territorial authority must, in relation to a recommendation made by a licensed building practitioner under section [108(3)(d)](#DLM306870) for a compliance schedule to be amended,—
 
 - (a) give the owner of the building concerned a reasonable opportunity to make written submissions on the recommendation; and
 - (b) consider those submissions (if any); and
@@ -2250,7 +2422,7 @@ An owner of a building for which a compliance schedule has been issued must—
 - (c) produce those reports for inspection, when required, by—
   - (i) the territorial authority; and
   - (ii) any person or organisation who or that has the right to inspect the building under any Act; and
-- (d) show the location of those reports and the compliance schedule on the building warrant of fitness displayed in accordance with section 108(4).
+- (d) show the location of those reports and the compliance schedule on the building warrant of fitness displayed in accordance with section [108(4)](#DLM306870).
 
 1991 No 150 s 45(3)
 
@@ -2265,10 +2437,10 @@ An owner of a building for which a compliance schedule has been issued must—
 
 (2) The territorial authority may charge a fee for an inspection under this section.
 
-(3) In this section, **inspection** means the taking of all reasonable steps to ensure that—
+(3) In this section, inspection means the taking of all reasonable steps to ensure that—
 
-- (a) an annual building warrant of fitness supplied under section 108 is correct; and
-- (b) every report under section 110 is correct.
+- (a) an annual building warrant of fitness supplied under section [108](#DLM306870) is correct; and
+- (b) every report under section [110](#DLM306872) is correct.
 
 ### Alterations to existing buildings
 
@@ -2278,20 +2450,26 @@ An owner of a building for which a compliance schedule has been issued must—
 
 (1) A building consent authority must not grant a building consent for the alteration of an existing building, or part of an existing building, unless the building consent authority is satisfied that, after the alteration, the building will—
 
-- (a) comply, as nearly as is reasonably practicable and to the same extent as if it were a new building, with the provisions of the building code that relate to—
+- (a) comply, as nearly as is reasonably practicable , with the provisions of the building code that relate to—
   - (i) means of escape from fire; and
-  - (ii) access and facilities for persons with disabilities (if this is a requirement in terms of section 118); and
+  - (ii) access and facilities for persons with disabilities (if this is a requirement in terms of section [118](#DLM306890)); and
 - (b) continue to comply with the other provisions of the building code to at least the same extent as before the alteration.
 
-(2) Despite subsection (1), a territorial authority may, by written notice to the owner of a building, allow the alteration of an existing building, or part of an existing building, without the building complying with provisions of the building code specified by the territorial authority if the territorial authority is satisfied that,—
+(2) Despite subsection [(1)](#DLM306875), a territorial authority may, by written notice to the owner of a building, allow the alteration of an existing building, or part of an existing building, without the building complying with provisions of the building code specified by the territorial authority if the territorial authority is satisfied that,—
 
 - (a) if the building were required to comply with the relevant provisions of the building code, the alteration would not take place; and
 - (b) the alteration will result in improvements to attributes of the building that relate to—
   - (i) means of escape from fire; or
   - (ii) access and facilities for persons with disabilities; and
-- (c) the improvements referred to in paragraph (b) outweigh any detriment that is likely to arise as a result of the building not complying with the relevant provisions of the building code.
+- (c) the improvements referred to in paragraph [(b)](#DLM306875) outweigh any detriment that is likely to arise as a result of the building not complying with the relevant provisions of the building code.
 
 1991 No 150 s 38
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 14 April 2005, by section [12](../2005/31-building-amendment-act-2005.md#DLM340860) Building Amendment Act 2005 (2005 No 31) by omitting the words “and to the same extent as if it were a new building”.
+
+</details>
 
 <a id="DLM306877"></a>
 
@@ -2304,7 +2482,7 @@ An owner of a building for which a compliance schedule has been issued must—
 - (a) the condition that the building must be altered, removed, or demolished on or before the end of the specified intended life; and
 - (b) any other conditions that the territorial authority considers necessary.
 
-(3) In subsection (2), **specified intended life**, in relation to a building, means the period of time, as stated in an application for a building consent or in the consent itself, for which the building is proposed to be used for its intended use.
+(3) In subsection [(2)](#DLM306877), specified intended life, in relation to a building, means the period of time, as stated in an application for a building consent or in the consent itself, for which the building is proposed to be used for its intended use.
 
 1991 No 150 s 39
 
@@ -2314,7 +2492,7 @@ An owner of a building for which a compliance schedule has been issued must—
 
 #### 114 Owner must give notice of change of use, extension of life, or subdivision of buildings
 
-(1) In this section and section 115, **change the use**, in relation to a building, means to change the use of the building in a manner described in the regulations.
+(1) In this section and section [115](#DLM306880), change the use, in relation to a building, means to change the use of the building in a manner described in the regulations.
 
 (2) An owner of a building must give written notice to the territorial authority if the owner proposes—
 
@@ -2322,7 +2500,7 @@ An owner of a building for which a compliance schedule has been issued must—
 - (b) to extend the life of a building that has a specified intended life; or
 - (c) to subdivide land in a manner that affects a building.
 
-(3) A person commits an offence if the person fails to comply with subsection (2).
+(3) A person commits an offence if the person fails to comply with subsection [(2)](#DLM306879).
 
 (4) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -2336,38 +2514,85 @@ An owner of a building must not change the use of the building,—
 
 - (a) in a case where the change involves the incorporation in the building of 1 or more household units where household units did not exist before, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use, will comply, as nearly as is reasonably practicable, with the building code in all respects; and
 - (b) in any other case, unless the territorial authority gives the owner written notice that the territorial authority is satisfied, on reasonable grounds, that the building, in its new use, will—
-  - (i) comply, as nearly as is reasonably practicable and to the same extent as if it were a new building, with the provisions of the building code that relate to—
-    - (A) means of escape from fire, protection of other property, sanitary facilities, structural performance, and fire-rating performance; and
-    - (B) access and facilities for persons with disabilities (if this is a requirement under section 118); and
+  - (i) comply, as nearly as is reasonably practicable, with every provision of the building code that relates to either or both of the following matters:
+    - (A) means of escape from fire, protection of other property, sanitary facilities, structural performance, and fire-rating performance:
+    - (B) access and facilities for people with disabilities (if this is a requirement under section [118](#DLM306890)); and
   - (ii) continue to comply with the other provisions of the building code to at least the same extent as before the change of use.
 
 1991 No 150 s 46(2)
 
+<details><summary>Amendment history</summary>
+
+- Paragraph (b)(i) was substituted, as from 14 April 2005, by section [13](../2005/31-building-amendment-act-2005.md#DLM340861) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
 <a id="DLM306882"></a>
 
-#### 116 Code compliance requirements: extension of life and subdivision
+#### 116 Code compliance requirements: extension of life
 
-(1) The life of a building that has a specified intended life must not be extended unless the territorial authority is satisfied, on reasonable grounds, that the building has been altered (if necessary) in compliance with section 112.
+(1) The owner of a building with a specified intended life must not extend its life without the written consent of the territorial authority.
 
-(2) A subdivision that affects a building must not be given effect unless the territorial authority is satisfied, on reasonable grounds, that the building will—
+(2) This subsection applies to a building with a specified intended life if—
 
-- (a) comply, as nearly as is reasonably practicable and to the same extent as if it were a new building, with the provisions of the building code that relate to—
-  - (i) means of escape from fire; or
-  - (ii) access and facilities for persons with disabilities (if this is a requirement under section 118); or
+- (a) under section [113(2)](#DLM306877), a building consent for its building or alteration was issued subject to the condition that it must be altered on or before the end of the specified intended life; or
+- (b) under section 39(1) of the Building Act 1991, a building consent for its building or alteration was issued subject to the condition that it shall be altered on or before the end of the specified intended life.
+
+(3) The territorial authority must not give its consent to the extension of the life of a building to which subsection [(2)](#DLM306882) applies unless satisfied, on reasonable grounds, that the building—
+
+- (a) has been altered in accordance with the condition; and
+- (b) complies with section [112](#DLM306875).
+
+<details><summary>Amendment history</summary>
+
+- Section 116 was substituted, as from 14 April 2005, by section [14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+<a id="DLM306884"></a>
+
+#### 116A Code compliance requirements: subdivision
+
+A territorial authority must not issue a certificate under section [224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for the purpose of giving effect to a subdivision affecting a building or part of a building unless satisfied, on reasonable grounds, that the building—
+
+- (a) will comply, as nearly as is reasonably practicable, with every provision of the building code that relates to one or more of the following matters:
+  - (i) means of escape from fire:
+  - (ii) access and facilities for persons with disabilities (if this is a requirement under section [118](#DLM306890)):
   - (iii) protection of other property; and
-- (b) continue to comply with the other provisions of the building code to at least the same extent as before the application for a subdivision was made.
+- (b) will continue to comply with the other provisions of the building code to at least the same extent as it did before the application for a subdivision was made.
 
-(3) A territorial authority must not issue a certificate under section 224(f) of the Resource Management Act 1991 for the purpose of giving effect to a subdivision that affects a building unless it is satisfied on reasonable grounds of the matters stated in subsection (2).
+<details><summary>Amendment history</summary>
 
-1991 No 150 s 46(3), (4)
+- Sections 116A and 116B were inserted, as from 14 April 2005, by section [14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+<a id="DLM306886"></a>
+
+#### 116B Offence to use building for use for which it is not safe or not sanitary, or if it has inadequate means of escape from fire
+
+(1) No person may—
+
+- (a) use a building, or knowingly permit another person to use a building, for a use for which the building is not safe or not sanitary; or
+- (b) use a building, or knowingly permit another person to use a building, that has inadequate means of escape from fire.
+
+(2) A person who fails to comply with subsection [(1)](#DLM306886) commits an offence.
+
+(3) A person who commits an offence under this section is liable to a fine not exceeding $100,000 and, in the case of a continuing offence, to a further fine not exceeding $10,000 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Sections 116A and 116B were inserted, as from 14 April 2005, by section [14(1)](../2005/31-building-amendment-act-2005.md#DLM340862) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 ### Access to buildings by persons with disabilities
 
 <a id="DLM306889"></a>
 
-#### 117 Definition for sections 118 to 120
+#### 117 Definition for sections [118 to 120](#DLM306890)
 
-In sections 118 to 120, unless the context otherwise requires, **building** includes—
+In sections [118 to 120](#DLM306890), unless the context otherwise requires, building includes—
 
 - (a) parts of a building (including driveways, access ways, passages within and between complexes and developments, and associated landscaping (if any)); and
 - (b) any premises or facilities.
@@ -2381,7 +2606,7 @@ In sections 118 to 120, unless the context otherwise requires, **building** incl
 - (a) visit or work in that building; and
 - (b) carry out normal activities and processes in that building.
 
-(2) This section applies, but is not limited, to buildings that are intended to be used for, or associated with, 1 or more of the purposes specified in Schedule 2.
+(2) This section applies, but is not limited, to buildings that are intended to be used for, or associated with, 1 or more of the purposes specified in Schedule [2](#DLM309341).
 
 1991 No 150 s 47A(1)
 
@@ -2392,23 +2617,23 @@ In sections 118 to 120, unless the context otherwise requires, **building** incl
 (1) This section applies to—
 
 - (a) the New Zealand Standard Specification No 4121 (the code of practice for design for access and use of buildings by persons with disabilities), together with any modifications to that standard specification in force immediately before the commencement of this section; or
-- (b) if an Order in Council is made under subsection (3),—
-  - (i) the standard specification referred to in paragraph (a) incorporating an amendment that is adopted by the order; or
-  - (ii) a standard specification that is in substitution for the standard specification referred to in paragraph (a) that is adopted by the order.
+- (b) if an Order in Council is made under subsection [(3)](#DLM306891),—
+  - (i) the standard specification referred to in paragraph [(a)](#DLM306891) incorporating an amendment that is adopted by the order; or
+  - (ii) a standard specification that is in substitution for the standard specification referred to in paragraph [(a)](#DLM306891) that is adopted by the order.
 
 (2) A standard specification to which this section applies is to be taken as a compliance document.
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, adopt—
 
-- (a) an amendment to the standard specification referred to in subsection (1)(a); or
+- (a) an amendment to the standard specification referred to in subsection [(1)(a)](#DLM306891); or
 - (b) a standard specification that is in substitution for the standard specification referred to in that subsection.
 
 (4) The Minister must, no later than 6 months after the date on which an amendment or a standard specification is promulgated by the Standards Council,—
 
-- (a) make a recommendation under subsection (3) in relation to the amendment or standard specification; or
+- (a) make a recommendation under subsection [(3)](#DLM306891) in relation to the amendment or standard specification; or
 - (b) decide not to make a recommendation.
 
-(5) In this section, **Standards Council** means the Standards Council continued in existence under section 3 of the Standards Act 1988.
+(5) In this section, **Standards Council** means the Standards Council continued in existence under section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md).
 
 1991 No 150 s 47A(3)
 
@@ -2416,7 +2641,7 @@ In sections 118 to 120, unless the context otherwise requires, **building** incl
 
 #### 120 Access symbol must be displayed
 
-If any provision required by section 118 is made at a building in compliance with that section, a notice or sign that indicates in accordance with the international access symbol that provision is made for the needs of persons with disabilities must be displayed outside the building or so as to be visible from outside it.
+If any provision required by section [118](#DLM306890) is made at a building in compliance with that section, a notice or sign that indicates in accordance with the international access symbol that provision is made for the needs of persons with disabilities must be displayed outside the building or so as to be visible from outside it.
 
 1991 No 150 s 47A(5)
 
@@ -2430,14 +2655,14 @@ If any provision required by section 118 is made at a building in compliance wit
 
 #### 121 Meaning of dangerous building
 
-(1) A building is **dangerous** for the purposes of this Act if,—
+(1) A building is dangerous for the purposes of this Act if,—
 
 - (a) in the ordinary course of events (excluding the occurrence of an earthquake), the building is likely to cause—
   - (i) injury or death (whether by collapse or otherwise) to any persons in it or to persons on other property; or
   - (ii) damage to other property; or
 - (b) in the event of fire, injury or death to any persons in the building or to persons on other property is likely because of fire hazard or the occupancy of the building.
 
-(2) For the purpose of determining whether a building is dangerous in terms of subsection (1)(b), a territorial authority—
+(2) For the purpose of determining whether a building is dangerous in terms of subsection [(1)(b)](#DLM306896), a territorial authority—
 
 - (a) may seek advice from members of the New Zealand Fire Service who have been notified to the territorial authority by the Fire Service National Commander as being competent to give advice; and
 - (b) if the advice is sought, must have due regard to the advice.
@@ -2448,14 +2673,14 @@ If any provision required by section 118 is made at a building in compliance wit
 
 #### 122 Meaning of earthquake-prone building
 
-(1) A building is **earthquake prone** for the purposes of this Act if, having regard to its condition and to the ground on which it is built, and because of its construction, the building—
+(1) A building is earthquake prone for the purposes of this Act if, having regard to its condition and to the ground on which it is built, and because of its construction, the building—
 
 - (a) will have its ultimate capacity exceeded in a moderate earthquake (as defined in the regulations); and
 - (b) would be likely to collapse causing—
   - (i) injury or death to persons in the building or to persons on any other property; or
   - (ii) damage to any other property.
 
-(2) Subsection (1) does not apply to a building that is used wholly or mainly for residential purposes unless the building—
+(2) Subsection [(1)](#DLM306897) does not apply to a building that is used wholly or mainly for residential purposes unless the building—
 
 - (a) comprises 2 or more storeys; and
 - (b) contains 3 or more household units.
@@ -2466,7 +2691,7 @@ If any provision required by section 118 is made at a building in compliance wit
 
 #### 123 Meaning of insanitary building
 
-A building is **insanitary** for the purposes of this Act if the building—
+A building is insanitary for the purposes of this Act if the building—
 
 - (a) is offensive or likely to be injurious to health because—
   - (i) of how it is situated or constructed; or
@@ -2487,13 +2712,13 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 - (a) put up a hoarding or fence to prevent people from approaching the building nearer than is safe:
 - (b) attach in a prominent place on, or adjacent to, the building a notice that warns people not to approach the building:
-- (c) give written notice requiring work to be carried out on the building, within a time stated in the notice (which must not be less than 10 days after the notice is given under section 125), to—
+- (c) give written notice requiring work to be carried out on the building, within a time stated in the notice (which must not be less than 10 days after the notice is given under section [125](#DLM307301)), to—
   - (i) reduce or remove the danger; or
   - (ii) prevent the building from remaining insanitary.
 
 (2) This section does not limit the powers of a territorial authority under this Part.
 
-(3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
+(3) A person commits an offence if the person fails to comply with a notice given under subsection [(1)(c)](#DLM307300).
 
 (4) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
 
@@ -2501,9 +2726,9 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 <a id="DLM307301"></a>
 
-#### 125 Requirements for notice given under section 124
+#### 125 Requirements for notice given under section [124](#DLM307300)
 
-(1) A notice given under section 124(1)(c) must—
+(1) A notice given under section [124(1)(c)](#DLM307300) must—
 
 - (a) be fixed to the building concerned; and
 - (b) state whether the owner of the building must obtain a building consent in order to carry out the work required by the notice.
@@ -2512,12 +2737,12 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 - (a) the owner of the building; and
 - (b) an occupier of the building; and
-- (c) every person who has an interest in the land on which the building is situated under a mortgage or other encumbrance registered under the Land Transfer Act 1952; and
-- (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under section 137 of the Land Transfer Act 1952; and
+- (c) every person who has an interest in the land on which the building is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (e) any statutory authority, if the land or building has been classified; and
 - (f) the New Zealand Historic Places Trust, if the building is a heritage building.
 
-(3) However, the notice, if fixed on the building, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (2).
+(3) However, the notice, if fixed on the building, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection [(2)](#DLM307301).
 
 1991 No 150 s 71
 
@@ -2525,14 +2750,14 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 #### 126 Territorial authority may carry out work
 
-(1) A territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work if any work required under a notice given by the territorial authority under section 124(1)(c) is not completed, or not proceeding with reasonable speed, within—
+(1) A territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work if any work required under a notice given by the territorial authority under section [124(1)(c)](#DLM307300) is not completed, or not proceeding with reasonable speed, within—
 
 - (a) the time stated in the notice; or
 - (b) any further time that the territorial authority may allow.
 
-(2) Before the territorial authority applies to a District Court under subsection (1), the territorial authority must give the owner of the building not less than 10 days’ written notice of its intention to do so.
+(2) Before the territorial authority applies to a District Court under subsection [(1)](#DLM307302), the territorial authority must give the owner of the building not less than 10 days' written notice of its intention to do so.
 
-(3) If a territorial authority carries out building work under the authority of an order made under subsection (1),—
+(3) If a territorial authority carries out building work under the authority of an order made under subsection [(1)](#DLM307302),—
 
 - (a) the owner of the building is liable for the costs of the work; and
 - (b) the territorial authority may recover those costs from the owner; and
@@ -2544,7 +2769,7 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 #### 127 Building work includes demolition of building
 
-Any work required or authorised to be done under section 124(1)(c) or section 126 may include the demolition of all or part of a building.
+Any work required or authorised to be done under section [124(1)(c)](#DLM307300) or section [126](#DLM307302) may include the demolition of all or part of a building.
 
 1991 No 150 s 65(6)
 
@@ -2552,7 +2777,7 @@ Any work required or authorised to be done under section 124(1)(c) or section 12
 
 #### 128 Prohibition on using dangerous, earthquake-prone, or insanitary building
 
-(1) If a territorial authority has put up a hoarding or fence in relation to a building or attached a notice warning people not to approach a building under section 124(1), no person may—
+(1) If a territorial authority has put up a hoarding or fence in relation to a building or attached a notice warning people not to approach a building under section [124(1)](#DLM307300), no person may—
 
 - (a) use or occupy the building; or
 - (b) permit another person to use or occupy the building.
@@ -2567,7 +2792,7 @@ Any work required or authorised to be done under section 124(1)(c) or section 12
 
 (1) This section applies if, because of the state of a building,—
 
-- (a) immediate danger to the safety of people is likely in terms of section 121 or section 122 or section 123; or
+- (a) immediate danger to the safety of people is likely in terms of section [121](#DLM306896) or section [122](#DLM306897) or section [123](#DLM306898); or
 - (b) immediate action is necessary to fix insanitary conditions.
 
 (2) The chief executive of a territorial authority may, by warrant issued under his or her signature, cause any action to be taken that is necessary in his or her judgment to—
@@ -2575,13 +2800,13 @@ Any work required or authorised to be done under section 124(1)(c) or section 12
 - (a) remove that danger; or
 - (b) fix those insanitary conditions.
 
-(3) If the territorial authority takes action under subsection (2),—
+(3) If the territorial authority takes action under subsection [(2)](#DLM307305),—
 
 - (a) the owner of the building is liable for the costs of the action; and
 - (b) the territorial authority may recover those costs from the owner; and
 - (c) the amount recoverable by the territorial authority becomes a charge on the land on which the building is situated.
 
-(4) The chief executive of the territorial authority and the territorial authority are not under any liability arising from the issue, in good faith, of a warrant under subsection (2).
+(4) The chief executive of the territorial authority and the territorial authority are not under any liability arising from the issue, in good faith, of a warrant under subsection [(2)](#DLM307305).
 
 1991 No 150 s 70(1), (4)
 
@@ -2589,7 +2814,7 @@ Any work required or authorised to be done under section 124(1)(c) or section 12
 
 #### 130 Territorial authority must apply to District Court for confirmation of warrant
 
-(1) If the chief executive of a territorial authority issues a warrant under section 129(2), the territorial authority, on completion of the action stated in the warrant, must apply to a District Court for confirmation of the warrant.
+(1) If the chief executive of a territorial authority issues a warrant under section [129(2)](#DLM307305), the territorial authority, on completion of the action stated in the warrant, must apply to a District Court for confirmation of the warrant.
 
 (2) On hearing the application, the District Court may—
 
@@ -2597,12 +2822,12 @@ Any work required or authorised to be done under section 124(1)(c) or section 12
 - (b) confirm the warrant subject to modification; or
 - (c) set the warrant aside.
 
-(3) Subsection (1) does not apply if—
+(3) Subsection [(1)](#DLM307306) does not apply if—
 
 - (a) the owner of the building concerned notifies the territorial authority that—
-  - (i) the owner does not dispute the entry into the owner’s land; and
+  - (i) the owner does not dispute the entry into the owner's land; and
   - (ii) confirmation of the warrant by a District Court is not required; and
-- (b) the owner pays the costs referred to in section 129(3)(a).
+- (b) the owner pays the costs referred to in section [129(3)(a)](#DLM307305).
 
 1991 No 150 s 70(2), (3)
 
@@ -2617,14 +2842,14 @@ Any work required or authorised to be done under section 124(1)(c) or section 12
 (2) The policy must state—
 
 - (a) the approach that the territorial authority will take in performing its functions under this Part; and
-- (b) the territorial authority’s priorities in performing those functions; and
+- (b) the territorial authority's priorities in performing those functions; and
 - (c) how the policy will apply to heritage buildings.
 
 <a id="DLM307309"></a>
 
 #### 132 Adoption and review of policy
 
-(1) A policy under section 131 must be adopted in accordance with the special consultative procedure in section 83 of the Local Government Act 2002.
+(1) A policy under section [131](#DLM307308) must be adopted in accordance with the special consultative procedure in section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (2) A policy may be amended or replaced only in accordance with the special consultative procedure, and this section applies to that amendment or replacement.
 
@@ -2670,7 +2895,7 @@ This subpart does not apply to—
 
 (4) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
 
-(5) For the purposes of this section, the prescribed criteria and standards for dam safety may incorporate, in accordance with sections 405 to 413, the standards, requirements, or recommended practices of national or international organisations that are concerned with the operation and safety of dams.
+(5) For the purposes of this section, the prescribed criteria and standards for dam safety may incorporate, in accordance with sections [405 to 413](#DLM309074), the standards, requirements, or recommended practices of national or international organisations that are concerned with the operation and safety of dams.
 
 <a id="DLM307315"></a>
 
@@ -2684,7 +2909,7 @@ This subpart does not apply to—
   - (ii) states that the engineer is a recognised engineer; and
   - (iii) has attached to it evidence that the engineer is a recognised engineer.
 
-(2) The owner must comply with subsection (1) no later than,—
+(2) The owner must comply with subsection [(1)](#DLM307315) no later than,—
 
 - (a) if the dam was commissioned before the commencement of this Part, 3 months after the regulations prescribing the criteria and standards for dam safety come into force; or
 - (b) if the dam is commissioned after the commencement of this Part, 3 months after the date on which the dam was commissioned.
@@ -2693,23 +2918,23 @@ This subpart does not apply to—
 
 #### 136 Regional authority must decide whether to approve or refuse dam classification
 
-(1) A regional authority must, as soon as practicable after receiving a classification given by an owner to a dam under section 135, give written notice to the owner as to whether the regional authority—
+(1) A regional authority must, as soon as practicable after receiving a classification given by an owner to a dam under section [135](#DLM307315), give written notice to the owner as to whether the regional authority—
 
 - (a) approves the classification; or
 - (b) refuses to approve the classification.
 
-(2) A regional authority may refuse to approve a classification only if the regional authority is satisfied, on reasonable grounds, that the engineer who provided the certificate referred to in section 135(1)(b) is not a recognised engineer.
+(2) A regional authority may refuse to approve a classification only if the regional authority is satisfied, on reasonable grounds, that the engineer who provided the certificate referred to in section [135(1)(b)](#DLM307315) is not a recognised engineer.
 
 <a id="DLM307317"></a>
 
 #### 137 Dam classification provided to regional authority by accredited dam owner deemed to have been approved
 
-Despite sections 134 to 136,—
+Despite sections [134 to 136](#DLM307314),—
 
 - (a) an accredited dam owner is not required to—
   - (i) submit a classification given to a dam by the accredited dam owner for audit; and
-  - (ii) provide the regional authority with the certificate referred to in section 135(1)(b); and
-- (b) the classification given to a dam by the accredited dam owner is deemed, on receipt of the classification by the regional authority, to have been approved by that regional authority under section 136.
+  - (ii) provide the regional authority with the certificate referred to in section [135(1)(b)](#DLM307315); and
+- (b) the classification given to a dam by the accredited dam owner is deemed, on receipt of the classification by the regional authority, to have been approved by that regional authority under section [136](#DLM307316).
 
 <a id="DLM307318"></a>
 
@@ -2718,18 +2943,18 @@ Despite sections 134 to 136,—
 (1) If a regional authority refuses to approve the classification given by an owner to a dam,—
 
 - (a) the regional authority must direct the owner to have the classification audited by a recognised engineer; and
-- (b) the owner must, within the time required by subsection (2), submit to the regional authority—
+- (b) the owner must, within the time required by subsection [(2)](#DLM307318), submit to the regional authority—
   - (i) a re-audited classification; and
-  - (ii) a certificate from the recognised engineer that meets the requirements in section 135(1)(b).
+  - (ii) a certificate from the recognised engineer that meets the requirements in section [135(1)(b)](#DLM307315).
 
 (2) The time required is—
 
 - (a) 15 working days after the date on which the regional authority refused to approve the classification; or
 - (b) any later date that the regional authority in any particular case may allow.
 
-(3) Subsection (1) and section 136 apply, with all necessary modifications, to a re-audited classification.
+(3) Subsection [(1)](#DLM307318) and section [136](#DLM307316) apply, with all necessary modifications, to a re-audited classification.
 
-(4) A person commits an offence if the person fails to comply with a regional authority’s direction under subsection (1)(a).
+(4) A person commits an offence if the person fails to comply with a regional authority's direction under subsection [(1)(a)](#DLM307318).
 
 (5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -2737,17 +2962,17 @@ Despite sections 134 to 136,—
 
 #### 139 Owner must review dam classification
 
-(1) An owner of a dam must review the dam’s classification—
+(1) An owner of a dam must review the dam's classification—
 
 - (a) within 5 years after the regional authority approves, or is deemed to approve, the classification; and
 - (b) after the first review, at intervals of not more than 5 years.
 
-(2) The owner must also review the dam’s classification if, at any time,—
+(2) The owner must also review the dam's classification if, at any time,—
 
 - (a) any building work that requires a building consent is carried out on the dam; and
 - (b) the building work results, or could result, in a change to the potential impact of a failure of the dam on persons, property, or the environment.
 
-(3) Sections 135 to 138 apply, with all necessary modifications, to a classification that is given to a dam following a review under this section.
+(3) Sections [135 to 138](#DLM307315) apply, with all necessary modifications, to a classification that is given to a dam following a review under this section.
 
 ### Dam safety assurance programmes
 
@@ -2755,7 +2980,7 @@ Despite sections 134 to 136,—
 
 #### 140 Requirement for dam safety assurance programme
 
-(1) This section applies to an owner of a dam that has been classified under section 134, or reclassified under section 139, as—
+(1) This section applies to an owner of a dam that has been classified under section [134](#DLM307314), or reclassified under section [139](#DLM307319), as—
 
 - (a) a medium potential impact dam; or
 - (b) a high potential impact dam.
@@ -2765,7 +2990,7 @@ Despite sections 134 to 136,—
 - (a) prepare, or arrange for the preparation of, a dam safety assurance programme for the dam; and
 - (b) submit the dam safety assurance programme to a recognised engineer for audit.
 
-(3) A person commits an offence if the person fails to comply with subsection (2).
+(3) A person commits an offence if the person fails to comply with subsection [(2)](#DLM307321).
 
 (4) A person who commits an offence under this section is liable to a fine not exceeding $20,000.
 
@@ -2787,15 +3012,15 @@ A dam safety assurance programme must—
 
 #### 142 Owner must provide dam safety assurance programme to regional authority
 
-(1) An owner of a dam to whom section 140 applies must provide the regional authority in whose region the dam is situated with—
+(1) An owner of a dam to whom section [140](#DLM307321) applies must provide the regional authority in whose region the dam is situated with—
 
-- (a) the owner’s dam safety assurance programme; and
+- (a) the owner's dam safety assurance programme; and
 - (b) a certificate from an engineer that—
   - (i) states that the dam safety assurance programme meets the prescribed criteria and standards for dam safety; and
   - (ii) states that the engineer is a recognised engineer; and
   - (iii) has attached to it evidence that the engineer is a recognised engineer.
 
-(2) The owner must comply with subsection (1) no later than,—
+(2) The owner must comply with subsection [(1)](#DLM307323) no later than,—
 
 - (a) if the dam has been classified as a high potential impact dam, 1 year after the date on which the regional authority approves, or is deemed to approve, that classification; or
 - (b) if the dam has been classified as a medium potential impact dam, 2 years after the date on which the regional authority approves, or is deemed to approve, that classification.
@@ -2809,18 +3034,18 @@ A dam safety assurance programme must—
 - (a) approves the dam safety assurance programme; or
 - (b) refuses to approve the dam safety assurance programme.
 
-(2) A regional authority may refuse to approve a dam safety assurance programme only if the regional authority is satisfied, on reasonable grounds, that the engineer who provided the certificate referred to in section 142(1)(b) is not a recognised engineer.
+(2) A regional authority may refuse to approve a dam safety assurance programme only if the regional authority is satisfied, on reasonable grounds, that the engineer who provided the certificate referred to in section [142(1)(b)](#DLM307323) is not a recognised engineer.
 
 <a id="DLM307325"></a>
 
 #### 144 Dam safety assurance programme provided to regional authority by accredited dam owner deemed to have been approved
 
-Despite sections 140 to 143,—
+Despite sections [140 to 143](#DLM307321),—
 
 - (a) an accredited dam owner is not required to—
-  - (i) submit the owner’s dam safety assurance programme for audit; and
-  - (ii) provide the regional authority with the certificate referred to in section 142(1)(b); and
-- (b) the dam safety assurance programme provided to the regional authority by the accredited dam owner is deemed, on its receipt by the regional authority, to have been approved by that regional authority under section 143.
+  - (i) submit the owner's dam safety assurance programme for audit; and
+  - (ii) provide the regional authority with the certificate referred to in section [142(1)(b)](#DLM307323); and
+- (b) the dam safety assurance programme provided to the regional authority by the accredited dam owner is deemed, on its receipt by the regional authority, to have been approved by that regional authority under section [143](#DLM307324).
 
 <a id="DLM307326"></a>
 
@@ -2829,18 +3054,18 @@ Despite sections 140 to 143,—
 (1) If a regional authority refuses to approve a dam safety assurance programme,—
 
 - (a) the regional authority must direct the owner of the dam concerned to have the dam safety assurance programme audited by a recognised engineer; and
-- (b) the owner must, within the time required by subsection (2), submit to the regional authority—
+- (b) the owner must, within the time required by subsection [(2)](#DLM307326), submit to the regional authority—
   - (i) a re-audited dam safety assurance programme; and
-  - (ii) a certificate from the recognised engineer that meets the requirements of section 142(1)(b).
+  - (ii) a certificate from the recognised engineer that meets the requirements of section [142(1)(b)](#DLM307323).
 
 (2) The time required is—
 
 - (a) 15 working days after the date on which the regional authority refused to approve the dam safety assurance programme; or
 - (b) any later date that the regional authority in any particular case may allow.
 
-(3) Subsection (1) and section 143 apply, with all necessary modifications, to a re-audited dam safety assurance programme.
+(3) Subsection [(1)](#DLM307326) and section [143](#DLM307324) apply, with all necessary modifications, to a re-audited dam safety assurance programme.
 
-(4) A person commits an offence if the person fails to comply with a direction under subsection (1)(a).
+(4) A person commits an offence if the person fails to comply with a direction under subsection [(1)(a)](#DLM307326).
 
 (5) A person who commits an offence under this section is liable to a fine not exceeding $10,000.
 
@@ -2848,7 +3073,7 @@ Despite sections 140 to 143,—
 
 #### 146 Review of dam safety assurance programme
 
-(1) An owner of a dam to whom section 140 applies must review the dam safety assurance programme of a dam,—
+(1) An owner of a dam to whom section [140](#DLM307321) applies must review the dam safety assurance programme of a dam,—
 
 - (a) in the case of a dam that has been classified as a high potential impact dam,—
   - (i) within 5 years after the date on which the regional authority approves, or is deemed to approve, the dam safety assurance programme; and
@@ -2862,13 +3087,13 @@ Despite sections 140 to 143,—
 - (a) building work that requires a building consent is carried out on the dam; and
 - (b) the building work results, or could result, in a change to the potential impact of the dam on persons, property, or the environment.
 
-(3) Sections 142 and 143 apply, with all necessary modifications, to a reviewed dam safety assurance programme.
+(3) Sections [142](#DLM307323) and [143](#DLM307324) apply, with all necessary modifications, to a reviewed dam safety assurance programme.
 
 <a id="DLM307328"></a>
 
-#### 147 Requirements of sections 140 to 142 relate to amendments to dam safety assurance programme
+#### 147 Requirements of sections [140 to 142](#DLM307321) relate to amendments to dam safety assurance programme
 
-The requirements of sections 140 to 142 that apply to preparing a dam safety assurance programme apply also to an amendment to that programme.
+The requirements of sections [140 to 142](#DLM307321) that apply to preparing a dam safety assurance programme apply also to an amendment to that programme.
 
 <a id="DLM307329"></a>
 
@@ -2895,14 +3120,14 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 (1) A recognised engineer is an engineer who—
 
 - (a) has no financial interest in the dam concerned; and
-- (b) is registered under the Chartered Professional Engineers of New Zealand Act 2002; and
+- (b) is registered under the [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380); and
 - (c) has—
   - (i) the prescribed qualifications; and
   - (ii) the prescribed competencies.
 
-(2) In subsection (1)(a), **financial interest** does not include—
+(2) In subsection [(1)(a)](#DLM307331), financial interest does not include—
 
-- (a) involvement in the construction of the dam as a fully-paid engineer; or
+- (a) involvement in the construction of the dam as a fully paid engineer; or
 - (b) entitlement to a fee for undertaking an audit.
 
 ### Dam compliance certificate
@@ -2911,7 +3136,7 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 
 #### 150 Owner of dam must supply annual dam compliance certificate
 
-(1) An owner of a dam for which a dam safety assurance programme has been approved, or is deemed to have been approved, must supply to the regional authority a dam compliance certificate in accordance with subsection (2).
+(1) An owner of a dam for which a dam safety assurance programme has been approved, or is deemed to have been approved, must supply to the regional authority a dam compliance certificate in accordance with subsection [(2)](#DLM307333).
 
 (2) The dam compliance certificate must—
 
@@ -2924,7 +3149,7 @@ An owner of a dam for which a dam safety assurance programme has been approved, 
 - (e) contain the prescribed information; and
 - (f) have attached to it a certificate from an engineer that—
   - (i) confirms that—
-    - (A) the engineer has reviewed the owner’s reports and other documents relating to the procedures in the dam safety assurance programme that the owner has followed in the previous 12 months; and
+    - (A) the engineer has reviewed the owner's reports and other documents relating to the procedures in the dam safety assurance programme that the owner has followed in the previous 12 months; and
     - (B) all procedures in the dam safety assurance programme have been complied with during the previous 12 months; and
   - (ii) states that the engineer is a recognised engineer; and
   - (iii) has attached to it evidence that the engineer is a recognised engineer.
@@ -2959,7 +3184,7 @@ Each regional authority and each owner of a dam must provide information to the 
 
 #### 153 Meaning of dangerous dam
 
-A dam is **dangerous** for the purposes of this Act if the dam—
+A dam is dangerous for the purposes of this Act if the dam—
 
 - (a) is a high potential impact dam or a medium potential impact dam; and
 - (b) is likely to collapse—
@@ -2976,19 +3201,19 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 - (a) put up a hoarding or fence to prevent people from approaching the dam nearer than is safe:
 - (b) attach in a prominent place on, or adjacent to, the dam a notice that warns people not to approach the dam:
-- (c) give written notice requiring work to be carried out on the dam, within a time stated in the notice (which must not be less than 10 days after the notice is given under section 155), to reduce or remove the danger.
+- (c) give written notice requiring work to be carried out on the dam, within a time stated in the notice (which must not be less than 10 days after the notice is given under section [155](#DLM307339)), to reduce or remove the danger.
 
 (2) This section does not limit the powers of a regional authority under this Part.
 
-(3) A person commits an offence if the person fails to comply with a notice given under subsection (1)(c).
+(3) A person commits an offence if the person fails to comply with a notice given under subsection [(1)(c)](#DLM307338).
 
 (4) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
 
 <a id="DLM307339"></a>
 
-#### 155 Requirements for notice given under section 154
+#### 155 Requirements for notice given under section [154](#DLM307338)
 
-(1) A notice given under section 154(1)(e) must—
+(1) A notice given under section [154(1)(c)](#DLM307338) must—
 
 - (a) be fixed to the dam concerned; and
 - (b) state whether the owner of the dam must obtain a building consent in order to carry out the work required by the notice.
@@ -2997,25 +3222,25 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 - (a) the owner of the dam; and
 - (b) an occupier of the dam; and
-- (c) every person who has an interest in the land on which the dam is situated under a mortgage or other encumbrance registered under the Land Transfer Act 1952; and
-- (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under section 137 of the Land Transfer Act 1952; and
+- (c) every person who has an interest in the land on which the dam is situated under a mortgage or other encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (d) every person claiming an interest in the land that is protected by a caveat lodged and in force under section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (e) any statutory authority, if the land or dam has been classified; and
 - (f) the New Zealand Historic Places Trust, if the dam is a heritage dam.
 
-(3) However, the notice, if fixed on the dam, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection (2).
+(3) However, the notice, if fixed on the dam, is not invalid because a copy of it has not been given to any or all of the persons referred to in subsection [(2)](#DLM307339).
 
 <a id="DLM307340"></a>
 
 #### 156 Regional authority may carry out work
 
-(1) A regional authority may apply to a District Court for an order authorising the regional authority to carry out building work if any work required under a notice given by the regional authority under section 154(1)(c) is not completed, or not proceeding with reasonable speed, within—
+(1) A regional authority may apply to a District Court for an order authorising the regional authority to carry out building work if any work required under a notice given by the regional authority under section [154(1)(c)](#DLM307338) is not completed, or not proceeding with reasonable speed, within—
 
 - (a) the time stated in the notice; or
 - (b) any further time that the regional authority may allow.
 
-(2) Before the regional authority applies to a District Court under subsection (1), the regional authority must give the owner of the dam not less than 10 days’ written notice of its intention to do so.
+(2) Before the regional authority applies to a District Court under subsection [(1)](#DLM307340), the regional authority must give the owner of the dam not less than 10 days' written notice of its intention to do so.
 
-(3) If a regional authority carries out building work under the authority of an order made under subsection (1),—
+(3) If a regional authority carries out building work under the authority of an order made under subsection [(1)](#DLM307340),—
 
 - (a) the owner of the dam is liable for the costs of the work; and
 - (b) the regional authority may recover those costs from the owner; and
@@ -3029,13 +3254,13 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 (2) The chief executive of a regional authority may, by warrant issued under his or her signature, cause any action to be taken that is necessary in his or her judgment to remove that danger.
 
-(3) If the regional authority takes action under subsection (2),—
+(3) If the regional authority takes action under subsection [(2)](#DLM307341),—
 
 - (a) the owner of the dam is liable for the costs of the action; and
 - (b) the regional authority may recover those costs from the owner; and
 - (c) the amount recoverable by the regional authority becomes a charge on the land on which the dam is situated.
 
-(4) The chief executive of the regional authority and the regional authority are not under any liability arising from the issue, in good faith, of a warrant under subsection (2).
+(4) The chief executive of the regional authority and the regional authority are not under any liability arising from the issue, in good faith, of a warrant under subsection [(2)](#DLM307341).
 
 1991 No 150 s 70(1), (2), (4)
 
@@ -3043,7 +3268,7 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 #### 158 Regional authority must apply to District Court for confirmation of warrant
 
-(1) If the chief executive of a regional authority issues a warrant under section 157(2), the regional authority, on completion of the action stated in the warrant, must apply to a District Court for confirmation of the warrant.
+(1) If the chief executive of a regional authority issues a warrant under section [157(2)](#DLM307341), the regional authority, on completion of the action stated in the warrant, must apply to a District Court for confirmation of the warrant.
 
 (2) On hearing the application, the District Court may—
 
@@ -3051,12 +3276,12 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 - (b) confirm the warrant subject to modification; or
 - (c) set the warrant aside.
 
-(3) Subsection (1) does not apply if—
+(3) Subsection [(1)](#DLM307342) does not apply if—
 
 - (a) the owner of the dam concerned notifies the regional authority that—
-  - (i) the owner does not dispute the entry into the owner’s land; and
+  - (i) the owner does not dispute the entry into the owner's land; and
   - (ii) confirmation of the warrant by a District Court is not required; and
-- (b) the owner pays the costs referred to in section 157(3)(a).
+- (b) the owner pays the costs referred to in section [157(3)(a)](#DLM307341).
 
 1991 No 150 s 70(3)
 
@@ -3064,13 +3289,13 @@ A dam is **dangerous** for the purposes of this Act if the dam—
 
 #### 159 Building work includes decommissioning and demolition of dam
 
-Any work required or authorised to be carried out under section 154(1)(c), or action taken under section 157, may include the decommissioning and demolition of a dam.
+Any work required or authorised to be carried out under section [154(1)(c)](#DLM307338), or action taken under section [157](#DLM307341), may include the decommissioning and demolition of a dam.
 
 <a id="DLM307344"></a>
 
 #### 160 Power of regional authority not limited
 
-The provisions of sections 154 to 159 are in addition to, and do not limit, the powers of a regional authority under section 157.
+The provisions of sections [154 to 159](#DLM307338) are in addition to, and do not limit, the powers of a regional authority under section [157](#DLM307341).
 
 ### Policy on dangerous dams
 
@@ -3083,14 +3308,14 @@ The provisions of sections 154 to 159 are in addition to, and do not limit, the 
 (2) The policy must state—
 
 - (a) the approach that the regional authority will take in performing its functions under this Part; and
-- (b) the regional authority’s priorities in performing those functions; and
+- (b) the regional authority's priorities in performing those functions; and
 - (c) how the policy will apply to heritage dams.
 
 <a id="DLM307347"></a>
 
 #### 162 Adoption and review of policy
 
-(1) A policy under section 161 must be adopted in accordance with the special consultative procedure in section 83 of the Local Government Act 2002.
+(1) A policy under section [161](#DLM307346) must be adopted in accordance with the special consultative procedure in section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (2) A policy may be amended or replaced only in accordance with the special consultative procedure, and this section applies to that amendment or replacement.
 
@@ -3133,7 +3358,7 @@ In this subpart, unless the context otherwise requires,—
 - (b) a building warrant of fitness or dam warrant of fitness is not correct; or
 - (c) the inspection, maintenance, or reporting procedures stated in a compliance schedule are not being, or have not been, properly complied with.
 
-(2) A responsible authority must issue to the specified person concerned a notice (a **notice to fix**) requiring the person—
+(2) A responsible authority must issue to the specified person concerned a notice (a notice to fix) requiring the person—
 
 - (a) to remedy the contravention of, or to comply with, this Act or the regulations; or
 - (b) to correct the warrant of fitness; or
@@ -3144,40 +3369,55 @@ In this subpart, unless the context otherwise requires,—
 - (a) notify the other authority that it holds that view; and
 - (b) give the other authority the reasons for that view.
 
-(4) The other responsible authority referred to in subsection (3) must issue the notice to fix if it considers that this section applies.
+(4) The other responsible authority referred to in subsection [(3)](#DLM307354) must issue the notice to fix if it considers that this section applies.
 
 1991 No 150 s 42(1)
 
 <a id="DLM307355"></a>
 
-#### 165 Requirements for notice to fix
+#### 165 Form and content of notice to fix
 
-A notice to fix—
+(1) The following provisions apply to a notice to fix:
 
-- (a) must be in the prescribed form; and
-- (b) must state—
-  - (i) a reasonable timeframe within which the notice must be complied with; and
-  - (ii) the type of building work that must be carried out to fix the building work (if applicable); and
-  - (iii) if it relates to building work that is, or has been, carried out without a building consent, that the owner must obtain a certificate of acceptance for that building work; and
-  - (iv) if it requires building work to be carried out, that the specified person to whom the notice is issued must contact the territorial authority for the district in which the building is situated on completion of that building work; and
-- (c) if it relates to building work, may direct that all or any building work cease immediately until the responsible authority is satisfied that the specified person concerned is able and willing to resume operations in compliance with this Act and the regulations.
+- (a) it must be in the prescribed form:
+- (b) it must state a reasonable timeframe within which it must be complied with:
+- (c) if it relates to building work that is being or has been carried out without a building consent, it may require the making of an application for a certificate of acceptance for the work:
+- (d) if it requires building work to be carried out, it may require the making of an application for a building consent, or for an amendment to an existing building consent, for the work:
+- (e) if it requires building work to be carried out, it must require the territorial authority, the regional authority, or both to be contacted when the work is completed:
+- (f) if it relates to building work, it may direct that all or any building work cease immediately until the responsible authority is satisfied that the person carrying it out is able and willing to resume operations in compliance with this Act and the regulations.
+
+(2) Nothing in subsection [(1)](#DLM307355) limits or affects the generality of section [164](#DLM307354).
+
+<details><summary>Amendment history</summary>
+
+- Section 165 was substituted, as from 14 April 2005, by section [15(1)](../2005/31-building-amendment-act-2005.md#DLM340866) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM307357"></a>
 
 #### 166 Special provisions for notices to fix from building consent authority
 
-(1) If section 164 applies because a building consent authority that granted a building consent for building work considers that the building work has not been, or is not being, carried out in accordance with this Act or the building consent, a notice to fix applies only—
+(1) If section [164](#DLM307354) applies because a building consent authority that is not a territorial authority or a regional authority that granted a building consent for building work considers that the building work has not been, or is not being, carried out in accordance with this Act or the building consent, a notice to fix applies only—
 
 - (a) to building work required during the period in which a building consent is operative; or
 - (b) in respect of building work for which a building consent should have been obtained; or
 - (c) in respect of building work for which a building consent was not required but where there was a requirement that the work meet the building code.
 
-(2) A building consent authority that issues a notice to fix must, within 5 working days after issuing it, give a copy of it to—
+(2) A building consent authority that is not a territorial authority that issues a notice to fix must, within 5 working days after issuing it, give a copy of it to—
 
-- (a) the territorial authority for the district in which the building work is situated; or
-- (b) if the territorial authority has transferred, under section 233, any of its functions, duties, or powers under this Act to another territorial authority, the territorial authority to whom the functions, duties, or powers have been transferred.
+- (a) the territorial authority; or
+- (b) if the territorial authority has transferred, under section [233](#DLM307885), any of its functions, duties, or powers under this Act to another territorial authority, the territorial authority to whom the functions, duties, or powers have been transferred.
 
 1991 No 150 s 42(3)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [3(6)(a)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “that is not a territorial authority or a regional authority” after the word “authority”.
+- Subsection (2) was amended, as from 14 April 2005, by section [3(6)(b)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “that is not a territorial authority” after the word “authority” where it first occurs.
+- Subsection (2)(a) was amended, as from 14 April 2005, by section [3(6)(c)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by omitting the words “for the district in which the building work is situated”.
+
+</details>
 
 <a id="DLM307361"></a>
 
@@ -3185,21 +3425,21 @@ A notice to fix—
 
 (1) If a specified person to whom a notice to fix was issued is required to notify a territorial authority or, as the case may be, a regional authority that the relevant building work has been completed, the territorial authority or regional authority must, on receipt of the notice from the specified person concerned, inspect, or arrange for its authorised agent to inspect, the building work to which the notice to fix relates.
 
-(2) After the building work has been inspected under subsection (1), the territorial authority or regional authority must, by written notice to the specified person concerned, either—
+(2) After the building work has been inspected under subsection [(1)](#DLM307361), the territorial authority or regional authority must, by written notice to the specified person concerned, either—
 
 - (a) confirm that the notice to fix has been complied with; or
 - (b) refuse to confirm that the notice to fix has been complied with.
 
-(3) The territorial authority or regional authority must, on giving the confirmation under subsection (2)(a), forward a copy of the confirmation to the responsible authority that issued the notice to fix (if that responsible authority is different from the territorial authority or regional authority).
+(3) The territorial authority or regional authority must, on giving the confirmation under subsection [(2)(a)](#DLM307361), forward a copy of the confirmation to the responsible authority that issued the notice to fix (if that responsible authority is different from the territorial authority or regional authority).
 
-(4) If the territorial authority or regional authority refuses, under subsection (2)(b), to confirm that a notice to fix has been complied with, the territorial authority or regional authority must—
+(4) If the territorial authority or regional authority refuses, under subsection [(2)(b)](#DLM307361), to confirm that a notice to fix has been complied with, the territorial authority or regional authority must—
 
 - (a) give the specified person concerned written notice of—
   - (i) the refusal; and
   - (ii) the reasons for the refusal; and
 - (b) issue a further notice to fix in respect of the building work.
 
-(5) Section 164 applies to a notice to fix issued under subsection (4)(b).
+(5) Section [164](#DLM307354) applies to a notice to fix issued under subsection [(4)(b)](#DLM307361).
 
 <a id="DLM307362"></a>
 
@@ -3226,11 +3466,11 @@ A notice to fix—
 (1) The chief executive must monitor current and emerging trends in building design, building technologies, and other factors that may affect—
 
 - (a) the building code and compliance documents:
-- (b) any warnings issued, and bans declared, under section 26 in relation to any building method or product:
-- (c) any guidance information published by the chief executive under section 175:
+- (b) any warnings issued, and bans declared, under section [26](#DLM306354) in relation to any building method or product:
+- (c) any guidance information published by the chief executive under section [175](#DLM307372):
 - (d) any other functions and duties of the chief executive under this Act.
 
-(2) The chief executive must, in each year, make a report to the Minister on the performance of his or her functions under subsection (1).
+(2) The chief executive must, in each year, make a report to the Minister on the performance of his or her functions under subsection [(1)](#DLM307366).
 
 <a id="DLM307367"></a>
 
@@ -3247,12 +3487,12 @@ The chief executive must, in performing his or her functions, consult with,—
 
 #### 171 Chief executive may seek advice from building advisory panel
 
-(1) The chief executive may, at any time, seek advice from a building advisory panel appointed under section 172 on—
+(1) The chief executive may, at any time, seek advice from a building advisory panel appointed under section [172](#DLM307369) on—
 
 - (a) current and emerging trends in building design, building technologies, and other factors that may affect—
   - (i) the building code and compliance documents:
-  - (ii) any warnings issued, or bans declared, under section 26 in relation to any building method or product:
-  - (iii) any guidance information published by the chief executive under section 175:
+  - (ii) any warnings issued, or bans declared, under section [26](#DLM306354) in relation to any building method or product:
+  - (iii) any guidance information published by the chief executive under section [175](#DLM307372):
 - (b) whether this Act or the regulations are achieving their purpose:
 - (c) building issues that are not covered by this Act, but which the panel considers should be dealt with by legislation:
 - (d) any other matter that the chief executive considers appropriate for the panel to advise on.
@@ -3274,11 +3514,11 @@ The chief executive must, in performing his or her functions, consult with,—
 
 - (a) before appointing a member, publicly notify a vacancy in a manner that enables suitably qualified individuals to apply for appointment; and
 - (b) in appointing a member,—
-  - (i) take into account the need for members of the panel to have among them a breadth of experience and expertise, and knowledge of, or experience in, matters that come within the panel’s function (including, without limitation, matters that relate to consumer, cultural, disability, energy efficiency, health and safety, heritage, or sustainable development issues); and
+  - (i) take into account the need for members of the panel to have among them a breadth of experience and expertise, and knowledge of, or experience in, matters that come within the panel's function (including, without limitation, matters that relate to consumer, cultural, disability, energy efficiency, health and safety, heritage, or sustainable development issues); and
   - (ii) ensure that there is an appropriate balance in the membership of the panel so that the members represent a broad range of interests, rather than the interests of a particular group; and
-  - (iii) consult, as the chief executive considers appropriate, persons who have an expertise or interest in matters that come within the panel’s function.
+  - (iii) consult, as the chief executive considers appropriate, persons who have an expertise or interest in matters that come within the panel's function.
 
-(3) The chief executive may, at any time, co-opt suitable persons onto the panel if doing so is necessary for the purposes of subsection (2)(b)(i) and (ii).
+(3) The chief executive may, at any time, co-opt suitable persons onto the panel if doing so is necessary for the purposes of subsection [(2)(b)(i)](#DLM307369) and [(ii)](#DLM307369).
 
 (4) The terms on which a member of the panel is appointed are the terms set by the chief executive when appointing the member.
 
@@ -3286,27 +3526,27 @@ The chief executive must, in performing his or her functions, consult with,—
 
 (6) A member of the panel may resign by written notice to the chief executive.
 
-(7) The panel is a statutory board for the purposes of the Fees and Travelling Allowances Act 1951.
+(7) The panel is a statutory board for the purposes of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(8) There may be paid, out of public money to the members of the panel, remuneration by way of fees, salaries, or allowances, and travelling allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly.
+(8) There may be paid, out of public money to the members of the panel, remuneration by way of fees, salaries, or allowances, and travelling allowances and travelling expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly.
 
 <a id="DLM307370"></a>
 
 #### 173 Function of panel
 
-(1) The function of the panel is to provide independent and specialist advice to the chief executive on any of the matters referred to in section 171(1).
+(1) The function of the panel is to provide independent and specialist advice to the chief executive on any of the matters referred to in section [171(1)](#DLM307368).
 
-(2) It is not the panel’s function to advise the chief executive on the performance of the chief executive’s functions or duties, or the exercise of the chief executive’s powers, under this Act.
+(2) It is not the panel's function to advise the chief executive on the performance of the chief executive's functions or duties, or the exercise of the chief executive's powers, under this Act.
 
-(3) Subsection (2) does not apply if the chief executive seeks the panel’s advice on the matters referred to in that subsection.
+(3) Subsection [(2)](#DLM307370) does not apply if the chief executive seeks the panel's advice on the matters referred to in that subsection.
 
 <a id="DLM307371"></a>
 
-#### 174 Chief executive must report on panel’s operation
+#### 174 Chief executive must report on panel's operation
 
 (1) The chief executive must ensure that information about the operation of the panel is, in each year, included in the annual report of the Ministry.
 
-(2) For the purposes of subsection (1), the chief executive must, without limitation, include information about—
+(2) For the purposes of subsection [(1)](#DLM307371), the chief executive must, without limitation, include information about—
 
 - (a) who the members of the panel are; and
 - (b) the number of times that the panel met; and
@@ -3332,15 +3572,13 @@ The chief executive must, in performing his or her functions, consult with,—
 (2) Any information published by the chief executive under this section—
 
 - (a) is only a guide; and
-- (b) if used, does not relieve any person of the obligation to consider any matter to which that information relates according to the circumstances of the particular case.
-
-### Power of chief executive to make determinations
+- (b) if used, does not relieve any person of the obligation to consider any matter to which that information relates according to the circumstances of the particular case. Power of chief executive to make determinations
 
 <a id="DLM307373"></a>
 
 #### 176 Meaning of party
 
-In sections 177 to 190, **party**, in relation to a determination, means any or all of the following persons affected by the determination:
+In sections [177 to 190](#DLM307374), party, in relation to a determination, means any or all of the following persons affected by the determination:
 
 - (a) the territorial authority:
 - (b) the building consent authority:
@@ -3351,7 +3589,7 @@ In sections 177 to 190, **party**, in relation to a determination, means any or 
   - (ii) a dam, the regional authority:
 - (f) if the matter for determination relates to the provision of access and facilities for persons with disabilities to, and within, a building, any person who—
   - (i) has a direct interest in the matter; and
-  - (ii) applies to the chief executive for a determination under section 177:
+  - (ii) applies to the chief executive for a determination under section [177](#DLM307374):
 - (g) any person or organisation who or that has a right or an obligation under any other Act to give written notice to a territorial authority in respect of matters to which this Act relates.
 
 1991 No 150 s 16
@@ -3363,23 +3601,30 @@ In sections 177 to 190, **party**, in relation to a determination, means any or 
 A party may apply to the chief executive for a determination in relation to 1 or more of the following matters:
 
 - (a) whether particular matters comply with the building code:
-- (b) a building consent authority’s decision to—
+- (b) a building consent authority's decision to—
   - (i) issue, or refuse to issue, a building consent, code compliance certificate, or compliance schedule; or
-  - (ii) refuse to allow, under section 52(b), an extension of the period during which building work must be commenced before a building consent lapses; or
-  - (iii) issue a notice to fix; or
-  - (iv) refuse to allow, under section 93(2)(b)(ii), an extension of the period during which the building consent authority must decide whether or not to issue a code compliance certificate; or
-  - (v) amend a building consent, notice to fix, or code compliance certificate; or
-  - (vi) impose a condition on a notice to fix or compliance schedule or to amend that condition:
-- (c) a territorial authority’s decision to—
-  - (i) grant or refuse a waiver or modification of the building code under section 67; or
-  - (ii) issue, or refuse to issue, a certificate of acceptance under section 96; or
-  - (iii) amend a compliance schedule under section 106 or section 107; or
+  - (iii) refuse to allow, under section [52(b)](#DLM306388), an extension of the period during which building work must be commenced before a building consent lapses; or
+  - (iv) issue a notice to fix; or
+  - (v) refuse to allow, under section [93(2)(b)(ii)](#DLM306850), an extension of the period during which the building consent authority must decide whether or not to issue a code compliance certificate; or
+  - (vi) amend a building consent, notice to fix, or code compliance certificate; or
+  - (vii) impose a condition on a notice to fix or compliance schedule or to amend that condition:
+- (c) a territorial authority's decision to—
+  - (i) grant or refuse a waiver or modification of the building code under section [67](#DLM306812); or
+  - (ii) issue, or refuse to issue, a certificate of acceptance under section [96](#DLM306854); or
+  - (iii) amend a compliance schedule under section [106](#DLM306867) or section [107](#DLM306868); or
+  - (iiia) issue or refuse to issue a certificate for public use under section [363A](#DLM309001); or
   - (iv) issue, amend, or impose a condition on a notice to fix:
-- (d) the exercise by a territorial authority of its powers under sections 112 and 115 to 116 (which relate to alterations to, or changes in the use of, a building) and the issue by a territorial authority of a certificate under section 224(f) of the Resource Management Act 1991:
-- (e) the exercise by a territorial authority of its powers under section 124 or section 129 (which relate to dangerous, earthquake-prone, and insanitary buildings) or the failure to exercise those powers:
-- (f) the exercise by a regional authority of its powers under subpart 5 of Part 2 in relation to a dam or the failure to exercise those powers.
+- (d) the exercise by a territorial authority of its powers under sections [112](#DLM306875) and [115 to 116](#DLM306880) (which relate to alterations to, or changes in the use of, a building) and the issue by a territorial authority of a certificate under section [224(f)](../1991/69-resource-management-act-1991.md#DLM237221) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (e) the exercise by a territorial authority of its powers under section [124](#DLM307300) or section [129](#DLM307305) (which relate to dangerous, earthquake-prone, and insanitary buildings) or the failure to exercise those powers:
+- (f) the exercise by a regional authority of its powers under subpart 5 of Part [2](#DLM306332) in relation to a dam or the failure to exercise those powers.
 
 1991 No 150 s 17(1)
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (c)(iiia) was inserted, as from 14 April 2005, by section [22(2)](../2005/31-building-amendment-act-2005.md#DLM340875) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM307376"></a>
 
@@ -3403,7 +3648,7 @@ A party may apply to the chief executive for a determination in relation to 1 or
 - (a) refuse an application for a determination; and
 - (b) return the application to the applicant (and do no more in relation to the application).
 
-(2) Subsection (1) applies only if, in the chief executive’s opinion,—
+(2) Subsection [(1)](#DLM307377) applies only if, in the chief executive's opinion,—
 
 - (a) the application is not genuine or is vexatious or frivolous; or
 - (b) the applicant is not a party; or
@@ -3418,26 +3663,26 @@ A party may apply to the chief executive for a determination in relation to 1 or
 (2) If the chief executive receives the notice, the chief executive—
 
 - (a) must notify the parties in relation to the application about the withdrawal of the application; and
-- (b) may apportion costs under section 190; and
+- (b) may apportion costs under section [190](#DLM307388); and
 - (c) must do no more in relation to the application.
 
 <a id="DLM307379"></a>
 
 #### 181 Chief executive may make determination on own initiative
 
-(1) The chief executive may, if he or she considers it necessary for achieving the purposes of this Act, direct that he or she will make a determination on a matter referred to in section 177—
+(1) The chief executive may, if he or she considers it necessary for achieving the purposes of this Act, direct that he or she will make a determination on a matter referred to in section [177](#DLM307374)—
 
 - (a) on his or her own initiative; and
 - (b) without an application for a determination being made under that section.
 
 (2) The chief executive—
 
-- (a) may give a direction under subsection (1) either before or after a decision or a power that relates to the matter is made or, as the case may be, is exercised by any person referred to in section 177; and
+- (a) may give a direction under subsection [(1)](#DLM307379) either before or after a decision or a power that relates to the matter is made or, as the case may be, is exercised by any person referred to in section [177](#DLM307374); and
 - (b) must,—
   - (i) in a case where a direction is given after the decision is made, or the power is exercised, confirm, reverse, or modify the decision or the exercise of the power in his or her determination; or
   - (ii) in a case where a direction is given before the decision is made, or the power is exercised, determine the matter in his or her determination.
 
-(3) The chief executive must, as soon as practicable after giving a direction under subsection (1),—
+(3) The chief executive must, as soon as practicable after giving a direction under subsection [(1)](#DLM307379),—
 
 - (a) send a copy of the direction to every party in relation to the matter to which it relates; and
 - (b) publicly notify the direction.
@@ -3456,7 +3701,7 @@ A party may apply to the chief executive for a determination in relation to 1 or
 (3) This section—
 
 - (a) does not affect injunctive proceedings; and
-- (b) is subject to section 381.
+- (b) is subject to section [381](#DLM309033).
 
 1991 No 150 s 17(3)
 
@@ -3464,9 +3709,9 @@ A party may apply to the chief executive for a determination in relation to 1 or
 
 #### 183 Decision or exercise of power suspended until determination made
 
-(1) Until the chief executive makes a determination on a matter, any decision or exercise of a power by any person referred to in section 177 that relates to that matter is suspended unless and to the extent that the chief executive directs otherwise.
+(1) Until the chief executive makes a determination on a matter, any decision or exercise of a power by any person referred to in section [177](#DLM307374) that relates to that matter is suspended unless and to the extent that the chief executive directs otherwise.
 
-(2) However, a requirement in a notice to fix issued under section 164 to cease building work for safety reasons remains in force until the determination is made.
+(2) However, a requirement in a notice to fix issued under section [164](#DLM307354) to cease building work for safety reasons remains in force until the determination is made.
 
 1991 No 150 s 17(4)
 
@@ -3483,7 +3728,7 @@ The chief executive must, within 10 working days after the date on which he or s
 
 #### 185 When determination must be completed
 
-(1) If the chief executive decides to make a determination, he or she must, within the time required under subsection (2),—
+(1) If the chief executive decides to make a determination, he or she must, within the time required under subsection [(2)](#DLM307383),—
 
 - (a) make the determination; and
 - (b) give a copy of the determination to the parties concerned.
@@ -3493,7 +3738,7 @@ The chief executive must, within 10 working days after the date on which he or s
 - (a) 60 working days after the date on which the chief executive receives the application; or
 - (b) any further time that the chief executive and the parties may agree.
 
-(3) If the chief executive requires a party to provide documents under section 186(3)(a), the period specified in subsection (2)(a) does not include the period that—
+(3) If the chief executive requires a party to provide documents under section [186(3)(a)](#DLM307384), the period specified in subsection [(2)(a)](#DLM307383) does not include the period that—
 
 - (a) starts on the day on which the chief executive makes that requirement; and
 - (b) ends on the earlier of—
@@ -3507,7 +3752,7 @@ The chief executive must, within 10 working days after the date on which he or s
 (1) In making a determination, the chief executive must—
 
 - (a) avoid unnecessary delay and formality; and
-- (b) recognise tikanga Māori, and receive evidence, written or spoken, in Māori; and
+- (b) recognise tikanga Maori, and receive evidence, written or spoken, in Maori; and
 - (c) receive any relevant evidence, whether or not it would be admissible in a court of law; and
 - (d) comply with the principles of natural justice.
 
@@ -3518,9 +3763,9 @@ The chief executive must, within 10 working days after the date on which he or s
 - (a) may require the applicant or another party to provide documents relating to the application within any reasonable period that the chief executive may, from time to time, specify; and
 - (b) must require—
   - (i) the applicant to provide each of the other parties (if any) with copies of the application and any documents accompanying the application; and
-  - (ii) the applicant or another party to provide each of the other parties with copies of any documents provided under paragraph (a).
+  - (ii) the applicant or another party to provide each of the other parties with copies of any documents provided under paragraph [(a)](#DLM307384).
 
-(4) If the applicant or another party fails to comply with a requirement to provide documents under subsection (3)(a) within the period specified by the chief executive, the chief executive may, at the expiry of that period, make the determination without receiving the documents.
+(4) If the applicant or another party fails to comply with a requirement to provide documents under subsection [(3)(a)](#DLM307384) within the period specified by the chief executive, the chief executive may, at the expiry of that period, make the determination without receiving the documents.
 
 (5) A submission in respect of an application for a determination received by the chief executive before the chief executive has determined the matter must be considered by the chief executive.
 
@@ -3533,9 +3778,9 @@ The chief executive must, within 10 working days after the date on which he or s
 (1) The chief executive may engage a suitable person to assist the chief executive in relation to—
 
 - (a) any application for a determination; and
-- (b) matters to which a direction under section 181 relates.
+- (b) matters to which a direction under section [181](#DLM307379) relates.
 
-(2) The person may do anything the chief executive may do under sections 177, 179, 180, 183 to 186, and 188 to 190, but the chief executive alone makes a determination.
+(2) The person may do anything the chief executive may do under sections [177](#DLM307374), [179](#DLM307377), [180](#DLM307378), [183 to 186](#DLM307381), and [188 to 190](#DLM307386), but the chief executive alone makes a determination.
 
 (3) The chief executive may, in making a determination, rely on a report from the person.
 
@@ -3559,7 +3804,7 @@ The chief executive must, within 10 working days after the date on which he or s
 - (a) waivers or modifications of the building code; and
 - (b) conditions that a territorial authority or regional authority, as the case may be, is able to grant or impose.
 
-(4) Subsection (1) is subject to section 181(2)(b).
+(4) Subsection [(1)](#DLM307386) is subject to section [181(2)(b)](#DLM307379).
 
 1991 No 150 s 20
 
@@ -3577,58 +3822,73 @@ The chief executive may, within 20 working days after making a determination, am
 
 <a id="DLM307388"></a>
 
-#### 190 Parties’ costs
+#### 190 Parties' costs
 
 (1) The parties in relation to an application for a determination bear their own costs.
 
-(2) However, the chief executive may, by written direction to the applicant or another party, require that person to meet some or all of the other party’s costs in respect of the determination or application if, in the chief executive’s opinion, the party has contributed unreasonably to costs or delays.
+(2) However, the chief executive may, by written direction to the applicant or another party, require that person to meet some or all of the other party's costs in respect of the determination or application if, in the chief executive's opinion, the party has contributed unreasonably to costs or delays.
 
-(3) A party in whose favour a direction under subsection (2) is given may enforce that direction by filing it in the prescribed form (if any) in a District Court.
+(3) A party in whose favour a direction under subsection [(2)](#DLM307388) is given may enforce that direction by filing it in the prescribed form (if any) in a District Court.
 
-(4) A direction that is filed in the District Court under subsection (3) is enforceable as a judgment of the District Court in its civil jurisdiction.
+(4) A direction that is filed in the District Court under subsection [(3)](#DLM307388) is enforceable as a judgment of the District Court in its civil jurisdiction.
 
 ### Power of chief executive to register persons as building consent authorities or regional authorities for purposes of this Act
 
 <a id="DLM307390"></a>
 
-#### 191 Chief executive may enter person’s name in register of building consent authorities or of regional authorities
+#### 191 Chief executive may enter person's name in register of building consent authorities
 
-(1) The chief executive may, on the application of a person made in accordance with section 194, enter the name of the person concerned in the appropriate register.
+The chief executive may, on the application of a person made in accordance with section [194](#DLM307398), enter the person's name in the register of building consent authorities kept under section [273(1)(a)](#DLM308255).
 
-(2) In this section and sections 192, 193, 196, 197, and 203, **appropriate register** means, as the case may be,—
+<details><summary>Amendment history</summary>
 
-- (a) the register of building consent authorities kept under section 273(1)(a); or
-- (b) the register of regional authorities kept under section 273(1)(b).
+- Section 191 was substituted, as from 14 April 2005, by section [16(1)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM307392"></a>
 
 #### 192 Criteria for registration
 
-(1) Before entering a person’s name in the appropriate register, the chief executive must be satisfied that—
+(1) Before entering a person's name in the register of building consent authorities, the chief executive must be satisfied that—
 
-- (a) the person holds a current accreditation from a building consent accreditation body appointed under section 248; and
+- (a) the person holds a current accreditation from a building consent accreditation body appointed under section [248](#DLM308210); and
 - (b) the person meets the prescribed criteria and standards for registration; and
-- (c) in the case of a person who wishes to be registered as a building consent authority but who is not a territorial authority, the person has adequate means to cover any civil liabilities that may arise in the performance of the functions of a building consent authority.
+- (c) in the case of a person who wishes to be registered as a building consent authority but who is not a territorial authority or a regional authority, the person has adequate means to cover any civil liabilities that may arise in the performance of the functions of a building consent authority.
 
-(2) In considering whether a person has adequate means to cover any civil liabilities under subsection (1)(c), the chief executive may have regard to whether the person—
+(2) In considering whether a person has adequate means to cover any civil liabilities under subsection [(1)(c)](#DLM307392), the chief executive may have regard to whether the person—
 
-- (a) holds an insurance policy that meets the minimum terms and conditions prescribed by regulations made under section 402; or
-- (b) holds an insurance policy under a scheme of insurance approved by regulations made under section 402; or
+- (a) holds an insurance policy that meets the minimum terms and conditions prescribed by regulations made under section [402](#DLM309069); or
+- (b) holds an insurance policy under a scheme of insurance approved by regulations made under section [402](#DLM309069); or
 - (c) has put in place any arrangements that provide for effective consumer protection (for example, by giving a bond or having a guarantor).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(c)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “register of building consent authorities” for the words “appropriate register”.
+- Subsection (1)(c) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+
+</details>
 
 <a id="DLM307395"></a>
 
 #### 193 Effect of registration
 
-(1) A person whose name is entered in the appropriate register may perform the functions of a building consent authority or, as the case may be, of a regional authority under this Part and Part 2.
+(1) A person whose name is entered in the register of building consent authorities may perform the functions of a building consent authority under this Part and Part [2](#DLM306332).
 
-(2) However, a person whose name is entered in the register of building consent authorities but who is not a territorial authority may perform only those functions that correspond with, or are within, the person’s scope of accreditation.
+(2) However, a person whose name is entered in the register of building consent authorities but who is not a territorial authority or a regional authority may perform only those functions that correspond with, or are within, the person's scope of accreditation.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(d)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “register of building consent authorities may perform the functions of a building consent authority” for the words “appropriate register may perform the functions of a building consent authority or, as the case may be, of a regional authority”.
+- Subsection (2) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+
+</details>
 
 <a id="DLM307398"></a>
 
 #### 194 Application for registration
 
-An application for registration under section 191 must—
+An application for registration under section [191](#DLM307390) must—
 
 - (a) be made in writing to the chief executive; and
 - (b) be given in the prescribed manner (if any); and
@@ -3639,103 +3899,155 @@ An application for registration under section 191 must—
 
 #### 195 Chief executive must decide application for registration
 
-The chief executive must, as soon as practicable after receiving an application for registration that complies with section 194,—
+The chief executive must, as soon as practicable after receiving an application for registration that complies with section [194](#DLM307398),—
 
 - (a) decide whether to register the applicant; and
 - (b) give the applicant written notice of his or her decision; and
-- (c) if the chief executive decides to refuse the application, state the reasons for the refusal in the notice given under paragraph (b).
+- (c) if the chief executive decides to refuse the application, state the reasons for the refusal in the notice given under paragraph [(b)](#DLM307399).
 
 <a id="DLM307800"></a>
 
 #### 196 Registration continuous so long as person meets criteria for registration
 
-(1) The chief executive must assess at least once every 3 years, and may assess at any other time, whether a building consent authority or regional authority whose name is entered in the appropriate register (**registered person**) continues to meet the criteria for registration specified in section 192.
+(1) The chief executive must assess at least once every 3 years, and may assess at any other time, whether a building consent authority whose name is entered in the register of building consent authorities continues to meet the criteria for registration specified in section [192](#DLM307392).
 
-(2) A registered person who continues to meet those criteria is entitled to the continuation of the person’s registration, subject to section 203.
+(2) A building consent authority that continues to meet those criteria is entitled to the continuation of its registration, subject to section [203](#DLM307830).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(e)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “whose name is entered in the register of building consent authorities” for the words “or regional authority whose name is entered in the appropriate register (registered person)”.
+- Subsection (2) was amended, as from 14 April 2005, by section [16(2)(f)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority that continues to meet those criteria is entitled to the continuation of its” for the words “registered person who continues to meet those criteria is entitled to the continuation of the person's”.
+
+</details>
 
 <a id="DLM307803"></a>
 
 #### 197 Consequences of failure to meet criteria for registration
 
-(1) Subsection (2) or subsection (3) applies if, after making an assessment under section 196, the chief executive determines that a registered person no longer meets the criteria for registration.
+(1) Subsection [(2)](#DLM307803) or subsection [(3)](#DLM307803) applies if, after making an assessment under section [196](#DLM307800), the chief executive determines that a building consent authority no longer meets the criteria for registration.
 
-(2) In the case of a building consent authority that is not a territorial authority,—
+(2) In the case of a building consent authority that is not a territorial authority or a regional authority,—
 
 - (a) the chief executive must—
-  - (i) suspend the person’s registration until the person satisfies the chief executive that the person meets those criteria; and
-  - (ii) record the suspension in the appropriate register; and
-- (b) if the person does not so satisfy the chief executive within 12 months after the suspension, or any further period that the chief executive may determine, the chief executive must—
-  - (i) revoke the person’s registration; and
-  - (ii) remove the person’s name from the appropriate register.
+  - (i) suspend the authority's registration until the authority satisfies the chief executive that the authority meets those criteria; and
+  - (ii) record the suspension in the register of building consent authorities; and
+- (b) if the authority does not so satisfy the chief executive within 12 months after the suspension, or any further period that the chief executive may determine, the chief executive must—
+  - (i) revoke the authority's registration; and
+  - (ii) remove the authority's name from the register of building consent authorities.
 
 (3) In the case of a territorial authority or a regional authority, the chief executive must recommend to the Minister that the Minister appoint 1 or more persons to act in the place of the territorial authority or, as the case may be, the regional authority in relation to all or any of its functions.
 
-(4) If subsection (3) applies, sections 277 to 281 apply with all necessary modifications.
+(4) If subsection [(3)](#DLM307803) applies, sections [277 to 281](#DLM308263) apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (2) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+- Subsection (2)(a)(i) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (2)(a)(i) was amended, as from 14 April 2005, by section [16(2)(k)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority” for the word “person”.
+- Subsection (2)(a)(ii) was amended, as from 14 April 2005, by section [16(2)(c)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “register of building consent authorities” for the words “appropriate register”.
+- Subsection (2)(b) was amended, as from 14 April 2005, by section [16(2)(k)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority” for the word “person”.
+- Subsection (2)(b)(i) and (ii) were amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (2)(b)(ii) was amended, as from 14 April 2005, by section [16(2)(c)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “register of building consent authorities” for the words “appropriate register”.
+
+</details>
 
 <a id="DLM307812"></a>
 
 #### 198 Effect of suspension
 
-(1) A person is not registered, for the purposes of this Part and Part 2, for the period for which the person’s registration is suspended under section 197(2).
+(1) An authority is not registered, for the purposes of this Part and Part [2](#DLM306332), for the period for which the authority's registration is suspended under section [197(2)](#DLM307803).
 
-(2) At the end of the period of suspension, the person’s registration is immediately revived (unless there is some other ground to suspend or revoke that person’s registration).
+(2) At the end of the period of suspension, the authority's registration is immediately revived (unless there is some other ground to suspend or revoke that authority's registration).
 
-(3) Despite subsection (1), the chief executive may authorise a person to perform limited functions as a building consent authority during the period of suspension if the chief executive is satisfied that doing so is necessary in the public interest (for example, to enable code compliance certificates to be issued by the person in respect of building consents that were granted before the date of suspension).
+(3) Despite subsection [(1)](#DLM307812), the chief executive may authorise an authority to perform limited functions as a building consent authority during the period of suspension if the chief executive is satisfied that doing so is necessary in the public interest (for example, to enable code compliance certificates to be issued by the person in respect of building consents that were granted before the date of suspension).
 
-(4) An authority given under subsection (3) may—
+(4) An authority given under subsection [(3)](#DLM307812) may—
 
 - (a) be subject to any conditions that the chief executive thinks fit; and
 - (b) be revoked by the chief executive at any time.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(l)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “An authority” for the words “A person”.
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (2) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's” wherever it occurs.
+- Subsection (3) was amended, as from 14 April 2005, by section [16(2)(m)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “an authority” for the words “a person”.
+
+</details>
 
 <a id="DLM307817"></a>
 
 #### 199 Offence for person to perform functions of building consent authority or regional authority if person not registered, etc
 
-(1) A person commits an offence if the person performs any of the functions of a building consent authority or of a regional authority without being registered under section 191.
+(1) A person commits an offence if the person performs any of the functions of a building consent authority without being registered under section [191](#DLM307390).
 
 (2) A person commits an offence if the person—
 
-- (a) is a building consent authority that is not a territorial authority; and
-- (b) performs any of the functions of a building consent authority that do not correspond with, or are not within, the person’s scope of accreditation.
+- (a) is a building consent authority that is not a territorial authority or a regional authority; and
+- (b) performs any of the functions of a building consent authority that do not correspond with, or are not within, the person's scope of accreditation.
 
 (3) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(h)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or of a regional authority”.
+- Subsection (2)(a) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+
+</details>
+
 <a id="DLM307820"></a>
 
-#### 200 Complaints about registered persons
+#### 200 Complaints about building consent authorities
 
-(1) The chief executive may receive complaints alleging that a registered person—
+(1) The chief executive may receive complaints alleging that a building consent authority—
 
-- (a) has failed, or is failing, without good reason to properly perform any of the person’s functions under this Part or Part 2:
+- (a) has failed, or is failing, without good reason to properly perform any of the authority's functions under this Part or Part [2](#DLM306332):
 - (b) has been, or is, negligent in performing those functions.
 
 (2) As soon as practicable after receiving a complaint, the chief executive must—
 
-- (a) inform the registered person concerned of the complaint; and
+- (a) inform the building consent authority concerned of the complaint; and
 - (b) decide whether to accept or decline the complaint.
 
-(3) The chief executive must, immediately after making a decision under subsection (2),—
+(3) The chief executive must, immediately after making a decision under subsection [(2)](#DLM307820),—
 
-- (a) give written notice of the decision to the person who made the complaint and the registered person concerned; and
+- (a) give written notice of the decision to the person who made the complaint and the building consent authority concerned; and
 - (b) if the chief executive decides to accept the complaint, proceed to investigate the complaint.
 
 (4) The chief executive may decline to accept, and is not required to investigate, a complaint that he or she considers vexatious or frivolous.
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 200 was amended, as from 14 April 2005, by section [16(2)(i)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authorities” for the words “registered persons”.
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (1)(a) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (2)(a) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (3)(a) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+
+</details>
 
 <a id="DLM307826"></a>
 
 #### 201 Chief executive may conduct investigation on own initiative
 
-(1) If the chief executive considers that there are reasonable grounds for believing that any of the matters specified in section 200(1) applies, the chief executive may decide to investigate the matter—
+(1) If the chief executive considers that there are reasonable grounds for believing that any of the matters specified in section [200(1)](#DLM307820) applies, the chief executive may decide to investigate the matter—
 
 - (a) on his or her own initiative; and
-- (b) without a complaint under section 200 being made.
+- (b) without a complaint under section [200](#DLM307820) being made.
 
-(2) The chief executive must, immediately after making a decision under subsection (1),—
+(2) The chief executive must, immediately after making a decision under subsection [(1)](#DLM307826),—
 
-- (a) give written notice of the decision to the registered person concerned; and
+- (a) give written notice of the decision to the building consent authority concerned; and
 - (b) proceed to investigate the matter.
 
-(3) To avoid doubt, this section does not affect the chief executive’s power to conduct a review of a territorial authority or regional authority under section 276.
+(3) To avoid doubt, this section does not affect the chief executive's power to conduct a review of a territorial authority or regional authority under section [276](#DLM308261).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+
+</details>
 
 <a id="DLM307828"></a>
 
@@ -3743,40 +4055,61 @@ The chief executive must, as soon as practicable after receiving an application 
 
 (1) This section applies if the chief executive proceeds to investigate—
 
-- (a) a complaint under section 200; or
-- (b) a matter on his or her own initiative under section 201.
+- (a) a complaint under section [200](#DLM307820); or
+- (b) a matter on his or her own initiative under section [201](#DLM307826).
 
-(2) The chief executive must, in the notice to the registered person concerned given under section 200(3) or, as the case may be, section 201(2),—
+(2) The chief executive must, in the notice to the building consent authority concerned given under section [200(3)](#DLM307820) or, as the case may be, section [201(2)](#DLM307826),—
 
-- (a) state that the chief executive has reason to believe that 1 or more grounds exist entitling him or her to exercise the disciplinary powers under section 203; and
+- (a) state that the chief executive has reason to believe that 1 or more grounds exist entitling him or her to exercise the disciplinary powers under section [203](#DLM307830); and
 - (b) provide particulars that will clearly inform the registered person of the ground or grounds; and
-- (c) give the registered person a reasonable opportunity to make written submissions on the matter; and
+- (c) give the building consent authority a reasonable opportunity to make written submissions on the matter; and
 - (d) consider those submissions (if any).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person” wherever they occur.
+
+</details>
 
 <a id="DLM307830"></a>
 
 #### 203 Disciplinary powers of chief executive
 
-(1) This section applies if the chief executive, after conducting an investigation and considering the submissions made by a registered person (if any), is satisfied that the registered person—
+(1) This section applies if the chief executive, after conducting an investigation and considering the submissions made by a building consent authority (if any), is satisfied that the building consent authority—
 
-- (a) has failed without good reason to properly perform any of the person’s functions under this Part or Part 2:
+- (a) has failed without good reason to properly perform any of the authority's functions under this Part or Part [2](#DLM306332):
 - (b) has been negligent in performing those functions.
 
 (2) The chief executive may do 1 or more of the following:
 
-- (a) issue a warning to the registered person:
-- (b) require the registered person to take remedial action—
+- (a) issue a warning to the building consent authority:
+- (b) require the building consent authority to take remedial action—
   - (i) within a specified time; and
   - (ii) that is subject to any conditions that the chief executive thinks fit (if any):
-- (c) limit the functions that the registered person may perform under this Part or Part 2 and record the limitation in the appropriate register accordingly:
-- (d) in the case of a building consent authority that is not a territorial authority,—
-  - (i) suspend the person’s registration and record the suspension in the appropriate register accordingly; or
-  - (ii) if the chief executive considers that the circumstances warrant it, revoke the person’s registration and remove the person’s name from the appropriate register:
+- (c) limit the functions that the building consent authority may perform under this Part or Part [2](#DLM306332) and record the limitation in the appropriate register accordingly:
+- (d) in the case of a building consent authority that is not a territorial authority or a regional authority,—
+  - (i) suspend the authority's registration and record the suspension in the appropriate register accordingly; or
+  - (ii) if the chief executive considers that the circumstances warrant it, revoke the authority's registration and remove the authority's name from the register of building consent authorities
 - (e) in the case of a territorial authority or regional authority, recommend to the Minister that the Minister appoint 1 or more persons to act in the place of the territorial authority or, as the case may be, the regional authority in relation to all or any of its functions.
 
-(3) If subsection (2)(e) applies, sections 277 to 281 apply with all necessary modifications.
+(3) If subsection [(2)(e)](#DLM307830) applies, sections [277 to 281](#DLM308263) apply with all necessary modifications.
 
-(4) If the chief executive takes any action referred to in subsection (2), he or she must give written notice of the action to the registered person and the reasons for the action.
+(4) If the chief executive takes any action referred to in subsection [(2)](#DLM307830), he or she must give written notice of the action to the building consent authority and the reasons for the action.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (1)(a) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (2)(a) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (2)(b) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (2)(c) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+- Subsection (2)(d) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+- Subsection (2)(d)(i) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (2)(d)(ii) was amended, as from 14 April 2005, by section [16(2)(c)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “register of building consent authorities” for the words “appropriate register”.
+- Subsection (2)(d)(ii) was amended, as from 14 April 2005, by section [16(2)(j)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the word “authority's” for the word “person's”.
+- Subsection (4) was amended, as from 14 April 2005, by section [16(2)(g)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by substituting the words “building consent authority” for the words “registered person”.
+
+</details>
 
 ### Further powers of chief executive
 
@@ -3787,8 +4120,8 @@ The chief executive must, as soon as practicable after receiving an application 
 (1) The purpose of this section is to enable the chief executive to—
 
 - (a) monitor the performance by territorial authorities, building consent authorities, or regional authorities of their functions under this Act; and
-- (b) carry out the review of territorial authorities under section 276; and
-- (c) assist the Minister in determining whether to exercise the Minister’s power under section 277 (which relates to the non-performance of functions by a territorial authority).
+- (b) carry out the review of territorial authorities under section [276](#DLM308261); and
+- (c) assist the Minister in determining whether to exercise the Minister's power under section [277](#DLM308263) (which relates to the non-performance of functions by a territorial authority).
 
 (2) For the purpose of this section, the chief executive—
 
@@ -3803,12 +4136,12 @@ The chief executive must, as soon as practicable after receiving an application 
   - (i) make any surveys, investigations, tests, and measurements that are reasonably necessary for the purposes of this section; and
   - (ii) generally do any other things that are reasonably necessary to enable the surveys, investigations, tests, and measurements to be carried out.
 
-(3) Subsection (2) does not—
+(3) Subsection [(2)](#DLM307842) does not—
 
 - (a) limit any Act that imposes a prohibition or restriction on the availability of any information; or
 - (b) authorise the chief executive, or any person acting on behalf of the chief executive, to enter any household unit being used as such without the permission of the occupier of the household unit.
 
-(4) In this section, **relevant information**—
+(4) In this section, relevant information—
 
 - (a) means any information of any description that relates to the performance by a territorial authority, building consent authority, or regional authority of its functions under this Act; and
 - (b) includes information that is kept in any form (whether in electronic form or otherwise).
@@ -3819,9 +4152,9 @@ The chief executive must, as soon as practicable after receiving an application 
 
 #### 205 Limits on power to enter land or building
 
-The power to enter land or buildings under section 204(2) is subject to the following conditions:
+The power to enter land or buildings under section [204(2)](#DLM307842) is subject to the following conditions:
 
-- (a) the person entering must, if requested on entry or at any subsequent time, produce to the owner or occupier of that land or building the written warrant referred to in section 206:
+- (a) the person entering must, if requested on entry or at any subsequent time, produce to the owner or occupier of that land or building the written warrant referred to in section [206](#DLM307844):
 - (b) entry may be made only at reasonable times.
 
 1991 No 150 s 79(3)
@@ -3840,7 +4173,7 @@ The power to enter land or buildings under section 204(2) is subject to the foll
 
 (3) A person commits an offence if the person—
 
-- (a) fails to comply with subsection (2); or
+- (a) fails to comply with subsection [(2)](#DLM307844); or
 - (b) impersonates or falsely pretends to be a person named in a warrant supplied under this section.
 
 (4) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
@@ -3851,75 +4184,75 @@ The power to enter land or buildings under section 204(2) is subject to the foll
 
 #### 207 Duties of person supplied with warrant
 
-An authorised person supplied with a warrant under section 206—
+An authorised person supplied with a warrant under section [206](#DLM307844)—
 
 - (a) must, on the termination of his or her authority, surrender the warrant to the chief executive; and
 - (b) must not purport to act under a warrant after the termination of his or her authority to act on behalf of the chief executive.
 
 1991 No 150 s 79(5)
 
-### Appeal from chief executive’s decisions
+### Appeal from chief executive's decisions
 
 <a id="DLM307847"></a>
 
 #### 208 Appeals to District Court
 
-(1) The persons referred to in subsection (2) may appeal to a District Court against—
+(1) The persons referred to in subsection [(2)](#DLM307847) may appeal to a District Court against—
 
-- (a) a determination by the chief executive under section 188; or
-- (b) the chief executive’s decision to—
+- (a) a determination by the chief executive under section [188](#DLM307386); or
+- (b) the chief executive's decision to—
   - (i) decline to register the person as a building consent authority or, as the case may be, a regional authority; or
-  - (ii) take any action referred to in section 203.
+  - (ii) take any action referred to in section [203](#DLM307830).
 
 (2) The persons are,—
 
-- (a) in the case of an appeal under subsection (1)(a),—
+- (a) in the case of an appeal under subsection [(1)(a)](#DLM307847),—
   - (i) the applicant for the determination; or
   - (ii) any other party; or
-- (b) in the case of an appeal under subsection (1)(b)(i), the applicant for registration; or
-- (c) in the case of an appeal under subsection (1)(b)(ii), the building consent authority or, as the case may be, the regional authority concerned.
+- (b) in the case of an appeal under subsection [(1)(b)(i)](#DLM307847), the applicant for registration; or
+- (c) in the case of an appeal under subsection [(1)(b)(ii)](#DLM307847), the building consent authority or, as the case may be, the regional authority concerned.
 
 <a id="DLM307848"></a>
 
 #### 209 Procedure for commencing appeal
 
-(1) An appeal under section 208 must be made—
+(1) An appeal under section [208](#DLM307847) must be made—
 
 - (a) by the appellant filing a notice of appeal with the Registrar of the District Court within 15 working days after,—
-  - (i) in the case of an appeal under section 208(1)(a), the date of the determination or the date on which the chief executive amends the determination by way of clarification under section 189; or
-  - (ii) in the case of an appeal under section 208(1)(b), the date of the relevant decision of the chief executive; and
+  - (i) in the case of an appeal under section [208(1)(a)](#DLM307847), the date of the determination or the date on which the chief executive amends the determination by way of clarification under section [189](#DLM307387); or
+  - (ii) in the case of an appeal under section [208(1)(b)](#DLM307847), the date of the relevant decision of the chief executive; and
 - (b) otherwise in accordance with the District Courts Rules (except to any extent that those rules are inconsistent with this section).
 
-(2) The Registrar of the District Court may extend the time for making an appeal under section 208(1)(a) if the chief executive amends the determination by way of clarification under section 189.
+(2) The Registrar of the District Court may extend the time for making an appeal under section [208(1)(a)](#DLM307847) if the chief executive amends the determination by way of clarification under section [189](#DLM307387).
 
 <a id="DLM307849"></a>
 
 #### 210 Steps after appeal is commenced
 
-(1) Either before or immediately after an appeal under section 208 is made, the appellant must serve a copy of the notice of appeal on—
+(1) Either before or immediately after an appeal under section [208](#DLM307847) is made, the appellant must serve a copy of the notice of appeal on—
 
 - (a) the chief executive; and
-- (b) in the case of an appeal under section 208(1)(a), any other party.
+- (b) in the case of an appeal under section [208(1)(a)](#DLM307847), any other party.
 
-(2) A person served with the notice under subsection (1) who wishes to appear on the appeal must give notice of the person’s intention to appear to—
+(2) A person served with the notice under subsection [(1)](#DLM307849) who wishes to appear on the appeal must give notice of the person's intention to appear to—
 
 - (a) the appellant; and
 - (b) the Registrar of the District Court; and
-- (c) any other person to whom the appellant is required to serve notice under subsection (1).
+- (c) any other person to whom the appellant is required to serve notice under subsection [(1)](#DLM307849).
 
-(3) The notice to appear under subsection (2) must be served within 10 working days after the party was served with the notice of appeal.
+(3) The notice to appear under subsection [(2)](#DLM307849) must be served within 10 working days after the party was served with the notice of appeal.
 
 <a id="DLM307850"></a>
 
 #### 211 Powers of District Court on appeal
 
-(1) On the hearing of an appeal under section 208, a District Court may—
+(1) On the hearing of an appeal under section [208](#DLM307847), a District Court may—
 
 - (a) confirm, reverse, or modify the determination or decision of the chief executive; or
 - (b) refer the matter back to the chief executive in accordance with the rules of Court; or
 - (c) make any determination or decision that the chief executive could have made in respect of the matter.
 
-(2) This section does not give the District Court power to review any part of the chief executive’s determination or decision other than the part against which the appellant has appealed.
+(2) This section does not give the District Court power to review any part of the chief executive's determination or decision other than the part against which the appellant has appealed.
 
 (3) Subject to any order of the District Court, every determination and decision of the chief executive against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
 
@@ -3933,36 +4266,43 @@ An authorised person supplied with a warrant under section 206—
 
 <a id="DLM307853"></a>
 
-#### 212 Territorial authority must act as building consent authority within its district
+#### 212 Territorial authority must act as building consent authority for its district
 
-(1) A territorial authority must perform the functions of a building consent authority within its district in relation to—
+(1) A territorial authority must perform the functions of a building consent authority within its district, and for any coastal marine area (within the meaning of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) adjacent to its district that is not within the district of another territorial authority, in relation to—
 
 - (a) any application for a building consent made to the territorial authority; and
 - (b) any building consent granted under that application.
 
-(2) Subsection (1) does not apply in the case of dams.
+(2) Subsection [(1)](#DLM307853) does not apply in the case of dams.
 
 (3) A territorial authority must, in performing its functions as a building consent authority,—
 
 - (a) issue a project information memorandum before granting a building consent; and
-- (b) provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under section 46.
+- (b) provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under section [46](#DLM306382).
 
-(4) Subsection (1)—
+(4) Subsection [(1)](#DLM307853)—
 
-- (a) is subject to the territorial authority’s power to transfer, under section 233, any or all of its functions, duties, or powers under this Act to another territorial authority; and
+- (a) is subject to the territorial authority's power to transfer, under section [233](#DLM307885), any or all of its functions, duties, or powers under this Act to another territorial authority; and
 - (b) does not apply to any function so transferred by the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 212 was amended, as from 14 April 2005, by section [17(1)](../2005/31-building-amendment-act-2005.md#DLM340870) Building Amendment Act 2005 (2005 No 31) by substituting the word “for” for the word “within”.
+- Subsection (1) was amended, as from 14 April 2005, by section [17(2)](../2005/31-building-amendment-act-2005.md#DLM340870) Building Amendment Act 2005 (2005 No 31) by inserting the words “, and for any coastal marine area (within the meaning of the Resource Management Act 1991) adjacent to its district that is not within the district of another territorial authority,” after the word “district”.
+
+</details>
 
 <a id="DLM307856"></a>
 
 #### 213 Territorial authority may make arrangements relating to functions of building consent authority
 
-(1) A territorial authority may comply with section 212(1) by—
+(1) A territorial authority may comply with section [212(1)](#DLM307853) by—
 
 - (a) performing the functions of a building consent authority itself; or
 - (b) making arrangements for 1 or more other building consent authorities to perform those functions on its behalf; or
-- (c) a combination of the methods described in paragraphs (a) and (b).
+- (c) a combination of the methods described in paragraphs [(a)](#DLM307856) and [(b)](#DLM307856).
 
-(2) An arrangement under subsection (1) may be made—
+(2) An arrangement under subsection [(1)](#DLM307856) may be made—
 
 - (a) by contract; or
 - (b) by any other means.
@@ -3971,7 +4311,7 @@ An authorised person supplied with a warrant under section 206—
 
 #### 214 How liability apportioned if territorial authority makes arrangements relating to functions of building consent authority
 
-If a territorial authority makes an arrangement under section 213(1) for another building consent authority to perform all or any of the territorial authority’s functions on its behalf,—
+If a territorial authority makes an arrangement under section [213(1)](#DLM307856) for another building consent authority to perform all or any of the territorial authority's functions on its behalf,—
 
 - (a) the territorial authority is liable for the acts and omissions of the other building consent authority when the other building consent authority is acting in that capacity; but
 - (b) the territorial authority and building consent authority may apportion the liability—
@@ -3982,7 +4322,7 @@ If a territorial authority makes an arrangement under section 213(1) for another
 
 #### 215 Territorial authority must gain accreditation and be registered
 
-A territorial authority must, for the purpose of ensuring that it complies with section 212(1),—
+A territorial authority must, for the purpose of ensuring that it complies with section [212(1)](#DLM307853),—
 
 - (a) apply for, and gain, accreditation under this Part; and
 - (b) apply to be, and be registered as, a building consent authority under this Part; and
@@ -3997,7 +4337,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 - (a) be informed of their obligations under this Act; and
 - (b) participate effectively under this Act.
 
-(2) The information that must be kept by a territorial authority under subsection (1) includes—
+(2) The information that must be kept by a territorial authority under subsection [(1)](#DLM307859) includes—
 
 - (a) all plans and specifications submitted to the territorial authority in relation to an application for a building consent; and
 - (b) any of the following information issued or received by the territorial authority in respect of a building:
@@ -4008,17 +4348,17 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (v) compliance schedules:
   - (vi) building warrants of fitness:
   - (vii) energy work certificates relating to building work:
-  - (viii) any other records that relate to the information referred to in subparagraphs (i) to (vii); and
-- (c) any orders issued by the District Court under section 126 in respect of a building; and
+  - (viii) any other records that relate to the information referred to in subparagraphs [(i) to (vii)](#DLM307859); and
+- (c) any orders issued by the District Court under section [126](#DLM307302) in respect of a building; and
 - (d) any records of any information on any land or building received by the territorial authority from a statutory authority; and
 - (e) a summary of written complaints received by the territorial authority concerning alleged breaches of this Act or the former Act; and
-- (f) information on how the territorial authority dealt with each of the complaints referred to in paragraph (e); and
-- (g) all information provided to the territorial authority by a building consent authority under section 238.
+- (f) information on how the territorial authority dealt with each of the complaints referred to in paragraph [(e)](#DLM307859); and
+- (g) all information provided to the territorial authority by a building consent authority under section [238](#DLM307892).
 
 (3) A territorial authority must keep the information referred to in—
 
-- (a) subsections (1) and (2)(a) to (d) and (g), at least for the life of the building to which the information relates; and
-- (b) subsection (2)(e) and (f), at least for 10 years from when each complaint was received by the territorial authority.
+- (a) subsections [(1)](#DLM307859) and [(2)(a) to (d)](#DLM307859) and [(g)](#DLM307859), at least for the life of the building to which the information relates; and
+- (b) subsection [(2)(e)](#DLM307859) and [(f)](#DLM307859), at least for 10 years from when each complaint was received by the territorial authority.
 
 1991 No 150 s 27(1), (2)
 
@@ -4028,36 +4368,36 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 (1) A person—
 
-- (a) has a right to access the information referred to in section 216(1) and (2); and
+- (a) has a right to access the information referred to in section [216(1)](#DLM307859) and [(2)](#DLM307859); and
 - (b) must, on request, be given access to that information by the territorial authority during ordinary office hours.
 
-(2) The right conferred by subsection (1)—
+(2) The right conferred by subsection [(1)](#DLM307860)—
 
-- (a) is subject to the provisions of the Local Government Official Information and Meetings Act 1987; and
-- (b) does not extend to a plan or specification that is marked confidential by any or all of the following persons for the reason set out in subsection (3):
+- (a) is subject to the provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
+- (b) does not extend to a plan or specification that is marked confidential by any or all of the following persons for the reason set out in subsection [(3)](#DLM307860):
   - (i) the person who submitted the plan or specification:
   - (ii) the owner of the building to which the plan or specification relates:
   - (iii) any subsequent owner of that building; and
 - (c) is subject to any prescribed limits.
 
-(3) The reason referred to in subsection (2)(b) is any requirement of the owner of the building relating to the security of the building.
+(3) The reason referred to in subsection [(2)(b)](#DLM307860) is any requirement of the owner of the building relating to the security of the building.
 
 (4) A territorial authority—
 
-- (a) must make photocopying facilities available to persons who wish to access information under subsection (1); and
+- (a) must make photocopying facilities available to persons who wish to access information under subsection [(1)](#DLM307860); and
 - (b) may charge a reasonable fee for the use of those facilities.
 
-(5) Subsection (4) is subject to section 44A of the Local Government Official Information and Meetings Act 1987.
+(5) Subsection [(4)](#DLM307860) is subject to section [44A](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
 
 1991 No 150 s 27(3), (4)
 
 <a id="DLM307861"></a>
 
-#### 218 Territorial authority must provide information to chief executive for purpose of facilitating performance of chief executive’s function under section 169
+#### 218 Territorial authority must provide information to chief executive for purpose of facilitating performance of chief executive's function under section [169](#DLM307366)
 
-(1) For the purpose of facilitating the performance of the chief executive’s function under section 169 (which relates to monitoring current and emerging trends in building design, etc), a territorial authority must provide information to the chief executive in accordance with the regulations.
+(1) For the purpose of facilitating the performance of the chief executive's function under section [169](#DLM307366) (which relates to monitoring current and emerging trends in building design, etc), a territorial authority must provide information to the chief executive in accordance with the regulations.
 
-(2) However, a territorial authority is only required to provide information under subsection (1) about its functions, duties, and powers under this Act.
+(2) However, a territorial authority is only required to provide information under subsection [(1)](#DLM307861) about its functions, duties, and powers under this Act.
 
 <a id="DLM307862"></a>
 
@@ -4068,7 +4408,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 - (a) may impose a fee or charge—
   - (i) in relation to a building consent; and
   - (ii) for the performance of any other function or service under this Act; and
-- (b) must collect the levy which an applicant is liable to pay to the chief executive under section 53.
+- (b) must collect the levy which an applicant is liable to pay to the chief executive under section [53](#DLM306390).
 
 (2) If a fee, charge, or levy is payable to a territorial authority for the performance of a function or service under this Act, the territorial authority may refuse to perform the function or service, unless the fee, charge, or levy is paid.
 
@@ -4088,15 +4428,15 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 (2) The territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work.
 
-(3) Before the territorial authority applies to a District Court under subsection (2), the territorial authority must give the owner of the building not less than 10 days’ notice of its intention to do so.
+(3) Before the territorial authority applies to a District Court under subsection [(2)](#DLM307864), the territorial authority must give the owner of the building not less than 10 days' notice of its intention to do so.
 
-(4) If a territorial authority carries out building work under the authority of an order made under subsection (2),—
+(4) If a territorial authority carries out building work under the authority of an order made under subsection [(2)](#DLM307864),—
 
 - (a) the owner of the building is liable for the costs of the work; and
 - (b) the territorial authority may recover those costs from the owner; and
 - (c) the amount recoverable by the territorial authority becomes a charge on the land on which the work was carried out.
 
-(5) Any building work required to be carried out under subsection (2) may include the demolition of all or part of a building.
+(5) Any building work required to be carried out under subsection [(2)](#DLM307864) may include the demolition of all or part of a building.
 
 1991 No 150 s 74
 
@@ -4107,18 +4447,18 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 (1) If a territorial authority is entitled under this Act to recover the costs of carrying out any building work from the owner of any building or land,—
 
 - (a) the money payable becomes a charge on the land; and
-- (b) the provisions of the Local Government (Rating) Act 2002 and the Local Government Act 2002 apply accordingly.
+- (b) the provisions of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) and the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) apply accordingly.
 
 (2) The territorial authority—
 
 - (a) may destroy, sell, or otherwise dispose of any materials that result from the carrying out of any work by the territorial authority; and
 - (b) in the case of the sale of any materials,—
-  - (i) must apply the proceeds of the sale towards payment of the amount payable to the territorial authority under subsection (1); and
+  - (i) must apply the proceeds of the sale towards payment of the amount payable to the territorial authority under subsection [(1)](#DLM307865); and
   - (ii) must pay the surplus (if any) to the owner.
 
 (3) If the territorial authority exercises the powers conferred by this section, the exercise of those powers does not relieve a person from any penalty for failure to comply with the requirements of a notice under this Act.
 
-(4) Any building work that is carried out, or is to be carried out, by a territorial authority under this section is declared to be a public work for the purposes of the Public Works Act 1981.
+(4) Any building work that is carried out, or is to be carried out, by a territorial authority under this section is declared to be a public work for the purposes of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
 1991 No 150 s 75
 
@@ -4136,20 +4476,20 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (iii) any building; and
 - (b) to enter premises for—
   - (i) the purpose of inspecting the building; or
-  - (ii) the purpose of determining whether the building is dangerous, earthquake prone, or insanitary within the meaning of subpart 6 of Part 2.
+  - (ii) the purpose of determining whether the building is dangerous, earthquake prone, or insanitary within the meaning of subpart 6 of Part [2](#DLM306332).
 
-(2) An authorised officer must, on entering private land under subsection (1), and when requested at any subsequent time, produce to the occupier of the land written evidence of the authorised officer’s identity.
+(2) An authorised officer must, on entering private land under subsection [(1)](#DLM307867), and when requested at any subsequent time, produce to the occupier of the land written evidence of the authorised officer's identity.
 
-(3) The powers conferred by this section are in addition to, and do not limit, the powers conferred by section 173 of the Local Government Act 2002.
+(3) The powers conferred by this section are in addition to, and do not limit, the powers conferred by section [173](../2002/84-local-government-act-2002.md#DLM173448) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(4) In this section and sections 223 to 228,—
+(4) In this section and sections [223 to 228](#DLM307872),—
 
-**authorised officer** means an officer of a territorial authority to whom either or both of the following applies:
+**authorised officer** means an officer of a territorial authority to whom either or both of the following applies
 
 - (a) he or she is authorised to carry out inspections; or
 - (b) he or she is authorised to enter land—
   - (i) by this Act; or
-  - (ii) by an order of the District Court made under section 227
+  - (ii) by an order of the District Court made under section [227](#DLM307876)
 
 **inspection** means the taking of all reasonable steps—
 
@@ -4163,7 +4503,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 - (c) to enable a territorial authority to—
   - (i) identify dangerous, earthquake-prone, or insanitary buildings within its district; and
   - (ii) carry out its functions or duties in relation to those buildings:
-- (d) to satisfy a territorial authority as to whether a certificate of acceptance for building work should be issued under section 96.
+- (d) to satisfy a territorial authority as to whether a certificate of acceptance for building work should be issued under section [96](#DLM306854).
 
 1991 No 150 s 76(1), (2), (3), (11)
 
@@ -4171,7 +4511,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 #### 223 Duty to assist inspections
 
-(1) The persons specified in subsection (2) must give all reasonable assistance to enable an authorised officer to inspect all or part of a building or building work.
+(1) The persons specified in subsection [(2)](#DLM307872) must give all reasonable assistance to enable an authorised officer to inspect all or part of a building or building work.
 
 (2) The persons are—
 
@@ -4185,7 +4525,7 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 
 #### 224 Warrant must be produced
 
-An authorised officer must, on entering private land and when requested at any subsequent time, produce to the occupier of the building a written warrant issued under section 174 of the Local Government Act 2002.
+An authorised officer must, on entering private land and when requested at any subsequent time, produce to the occupier of the building a written warrant issued under section [174](../2002/84-local-government-act-2002.md#DLM173449) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 1991 No 150 s 76(5)
 
@@ -4193,7 +4533,7 @@ An authorised officer must, on entering private land and when requested at any s
 
 #### 225 Offence to impersonate authorised officer
 
-(1) A person commits an offence if the person impersonates or falsely pretends to be an authorised officer named in a warrant referred to in section 224.
+(1) A person commits an offence if the person impersonates or falsely pretends to be an authorised officer named in a warrant referred to in section [224](#DLM307873).
 
 (2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -4203,12 +4543,12 @@ An authorised officer must, on entering private land and when requested at any s
 
 #### 226 Restriction on entry to household unit
 
-(1) Despite section 222, an authorised officer may not enter a household unit that is being used as a household unit without—
+(1) Despite section [222](#DLM307867), an authorised officer may not enter a household unit that is being used as a household unit without—
 
 - (a) the consent of the occupier of the household unit; or
-- (b) an order of a District Court made under section 227.
+- (b) an order of a District Court made under section [227](#DLM307876).
 
-(2) Subsection (1) does not limit the power conferred by section 173 of the Local Government Act 2002 (which allows a local authority entry into occupied land or buildings without prior notice in cases of emergency).
+(2) Subsection [(1)](#DLM307875) does not limit the power conferred by section [173](../2002/84-local-government-act-2002.md#DLM173448) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (which allows a local authority entry into occupied land or buildings without prior notice in cases of emergency).
 
 1991 No 150 s 76(7)
 
@@ -4218,10 +4558,10 @@ An authorised officer must, on entering private land and when requested at any s
 
 (1) A District Court, on the application of an authorised officer, may make an order authorising the officer to enter a household unit.
 
-(2) The Court may make the order under subsection (1)—
+(2) The Court may make the order under subsection [(1)](#DLM307876)—
 
 - (a) only if it is satisfied that—
-  - (i) the proposed entry is necessary for the purposes of section 222; and
+  - (i) the proposed entry is necessary for the purposes of section [222](#DLM307867); and
   - (ii) the authorised officer has taken all reasonable steps to obtain the consent of the occupier to the proposed entry; and
 - (b) subject to any conditions that it thinks fit.
 
@@ -4233,8 +4573,8 @@ An authorised officer must, on entering private land and when requested at any s
 
 An authorised officer must,—
 
-- (a) if he or she intends to apply for an order under section 227, give the occupier of the household unit to which that application relates not less than 10 days’ written notice of his or her intention to do so; and
-- (b) before he or she enters a household unit under the authority of an order under section 227, serve the order on the occupier of the household unit to which that order relates.
+- (a) if he or she intends to apply for an order under section [227](#DLM307876), give the occupier of the household unit to which that application relates not less than 10 days' written notice of his or her intention to do so; and
+- (b) before he or she enters a household unit under the authority of an order under section [227](#DLM307876), serve the order on the occupier of the household unit to which that order relates.
 
 1991 No 150 s 76(10)
 
@@ -4246,8 +4586,8 @@ An authorised officer must,—
 
 (1) A territorial authority—
 
-- (a) may authorise any of its officers to issue infringement notices under section 372; and
-- (b) if it grants an authorisation under paragraph (a), must supply the enforcement officer with a warrant.
+- (a) may authorise any of its officers to issue infringement notices under section [372](#DLM309023); and
+- (b) if it grants an authorisation under paragraph [(a)](#DLM307879), must supply the enforcement officer with a warrant.
 
 (2) The warrant must clearly state the functions and powers that the enforcement officer has been authorised to carry out under this Act.
 
@@ -4260,11 +4600,11 @@ An authorised officer must,—
 (1) An enforcement officer who exercises or purports to exercise a power conferred by or under this Act—
 
 - (a) must carry on him or her—
-  - (i) the warrant supplied under section 229; and
+  - (i) the warrant supplied under section [229](#DLM307879); and
   - (ii) evidence of his or her identity; and
-- (b) must produce, if required to do so, the warrant and the evidence referred to in paragraph (a).
+- (b) must produce, if required to do so, the warrant and the evidence referred to in paragraph [(a)](#DLM307880).
 
-(2) An enforcement officer who holds a warrant issued under section 229 must, on the termination of his or her appointment as an enforcement officer, surrender the warrant to the territorial authority.
+(2) An enforcement officer who holds a warrant issued under section [229](#DLM307879) must, on the termination of his or her appointment as an enforcement officer, surrender the warrant to the territorial authority.
 
 1991 No 150 s 77(3), (4)
 
@@ -4272,7 +4612,7 @@ An authorised officer must,—
 
 #### 231 Offence to impersonate enforcement officer
 
-(1) A person commits an offence if the person impersonates or falsely pretends to be an enforcement officer named in a warrant supplied under section 229.
+(1) A person commits an offence if the person impersonates or falsely pretends to be an enforcement officer named in a warrant supplied under section [229](#DLM307879).
 
 (2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -4284,7 +4624,7 @@ An authorised officer must,—
 
 #### 232 Delegation of powers by territorial authority and its officers
 
-Clause 32 of Schedule 7 of the Local Government Act 2002 applies, with all necessary modifications, in respect of powers conferred by this Act on a territorial authority and its officers.
+Clause [32](../2002/84-local-government-act-2002.md#DLM176007) of Schedule 7 of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) applies, with all necessary modifications, in respect of powers conferred by this Act on a territorial authority and its officers.
 
 1991 No 150 s 78
 
@@ -4302,9 +4642,9 @@ A territorial authority may transfer 1 or more of its functions, duties, or powe
 
 #### 234 Procedure for transfer
 
-If a territorial authority proposes to transfer any of its functions, duties, or powers under section 233, the territorial authority must—
+If a territorial authority proposes to transfer any of its functions, duties, or powers under section [233](#DLM307885), the territorial authority must—
 
-- (a) use the special consultative procedure in section 83 of the Local Government Act 2002; and
+- (a) use the special consultative procedure in section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
 - (b) serve notice on the Minister of its proposal to transfer the function, duty, or power; and
 - (c) agree with the other territorial authority to whom the function, duty, or power is to be transferred that the transfer is desirable on either or both of the following grounds:
   - (i) efficiency:
@@ -4316,7 +4656,7 @@ If a territorial authority proposes to transfer any of its functions, duties, or
 
 #### 235 Territorial authorities may agree on terms of transfer
 
-A territorial authority from whom functions, duties, or powers are to be transferred under section 233 and a territorial authority to whom those functions, duties, or powers are to be transferred—
+A territorial authority from whom functions, duties, or powers are to be transferred under section [233](#DLM307885) and a territorial authority to whom those functions, duties, or powers are to be transferred—
 
 - (a) must enter into an agreement in respect of the transfer; and
 - (b) may agree on the terms and conditions of the transfer.
@@ -4327,7 +4667,7 @@ A territorial authority from whom functions, duties, or powers are to be transfe
 
 #### 236 Effect of transfer
 
-(1) A territorial authority to whom a function, duty, or power is transferred under section 233—
+(1) A territorial authority to whom a function, duty, or power is transferred under section [233](#DLM307885)—
 
 - (a) may perform the function or duty, or exercise the power, as if the function or duty were imposed, or the power were conferred, on that territorial authority under this Act; and
 - (b) may, unless the agreement in respect of the transfer provides otherwise, cancel, at any time, the transfer in accordance with that agreement.
@@ -4346,21 +4686,27 @@ A territorial authority from whom functions, duties, or powers are to be transfe
 
 This subpart applies to a building consent authority that—
 
-- (a) is registered under section 273; and
+- (a) is registered under section [273](#DLM308255); and
 - (b) provides services as a building consent authority in a district; but
 - (c) is not—
-  - (i) the territorial authority for the district; or
-  - (ii) a territorial authority to whom a function, duty, or power is transferred under section 233.
+  - (i) the territorial authority for the district, or another territorial authority to which a function, duty, or power is transferred under section [233](#DLM307885); or
+  - (ii) the regional authority for the region, or another regional authority to which a function, duty, or power is transferred under section [244](#DLM308204)
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (c) was substituted, as from 14 April 2005, by section [3(7)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM307892"></a>
 
 #### 238 Duties of building consent authority
 
-(1) A building consent authority must, in performing its functions under Part 2,—
+(1) A building consent authority must, in performing its functions under Part [2](#DLM306332),—
 
 - (a) obtain a project information memorandum before granting a building consent; and
-- (b) provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under section 46; and
-- (c) provide to the territorial authority for the relevant district copies of the information referred to in subsection (2).
+- (b) provide to the New Zealand Fire Service Commission a copy of every application for a building consent of a kind specified by notice under section [46](#DLM306382); and
+- (c) provide to the territorial authority for the relevant district copies of the information referred to in subsection [(2)](#DLM307892).
 
 (2) The information is—
 
@@ -4373,9 +4719,9 @@ This subpart applies to a building consent authority that—
   - (v) building warrants of fitness:
   - (vi) energy work certificates:
   - (vii) notices to fix:
-  - (viii) any other records that relate to the information referred to in subparagraphs (i) to (vii); and
+  - (viii) any other records that relate to the information referred to in subparagraphs [(i) to (vii)](#DLM307892); and
 - (c) records of any information on any land or building received by the building consent authority from a statutory authority; and
-- (d) details about any levy collected under section 53; and
+- (d) details about any levy collected under section [53](#DLM306390); and
 - (e) the following information about the building consent authority:
   - (i) the name and contact address of the building consent authority:
   - (ii) the scope of accreditation of the building consent authority:
@@ -4383,7 +4729,7 @@ This subpart applies to a building consent authority that—
 
 (3) A building consent authority must provide the copies of the information to the territorial authority for the relevant district within 5 working days after the building consent authority issues or receives the information.
 
-(4) A building consent authority commits an offence if it fails to comply with subsection (3).
+(4) A building consent authority commits an offence if it fails to comply with subsection [(3)](#DLM307892).
 
 (5) A building consent authority that commits an offence under this section is liable to a fine not exceeding $5,000 and, in the case of a continuing offence, to a further fine not exceeding $500 for every day or part of a day during which the offence has continued.
 
@@ -4402,11 +4748,11 @@ A building consent authority must provide information to the chief executive in 
 - (a) may impose a fee or charge payable by a member of the public—
   - (i) in relation to a building consent; and
   - (ii) for the performance of any other function or service under this Act; and
-- (b) must collect the levy for which an applicant is liable to pay to the chief executive under section 53.
+- (b) must collect the levy for which an applicant is liable to pay to the chief executive under section [53](#DLM306390).
 
 (2) If a fee, charge, or levy is payable to a building consent authority for the performance of a function or service under this Act, the building consent authority may refuse to perform the function or service, unless the fee, charge, or levy is paid.
 
-(3) A failure by a person to pay a fee, charge, or levy does not affect the duty of a building consent authority under section 238 to provide copies of certain information to the territorial authority.
+(3) A failure by a person to pay a fee, charge, or levy does not affect the duty of a building consent authority under section [238](#DLM307892) to provide copies of certain information to the territorial authority.
 
 <a id="DLM307895"></a>
 
@@ -4418,11 +4764,22 @@ A building consent authority must provide information to the chief executive in 
 
 #### 241 Regional authority must gain accreditation and be registered
 
-A regional authority must, for the purpose of ensuring that it performs the function of a building consent authority in relation to dams,—
+(1) A regional authority must, for the purpose of ensuring that it performs the function of a building consent authority in relation to dams,—
 
 - (a) apply for, and gain, accreditation under this Part; and
 - (b) apply to be, and be registered as, a building consent authority under this Part; and
 - (c) maintain that accreditation and registration at all times.
+
+(2) Subsection [(1)](#DLM307897)—
+
+- (a) is subject to the regional authority's power under section [244](#DLM308204) to transfer any of its functions under this Act to another regional authority; and
+- (b) does not apply to any function it transfers to another regional authority.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 14 April 2005, by section [18](../2005/31-building-amendment-act-2005.md#DLM340871) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM307899"></a>
 
@@ -4432,16 +4789,24 @@ A regional authority must provide information to the chief executive in accordan
 
 <a id="DLM308200"></a>
 
-#### 243 Regional authorities may impose fee or charge and recover costs
+#### 243 Regional authorities may impose fee or charge and recover costs, and must collect levy
 
-(1) A regional authority may—
+(1) A regional authority—
 
-- (a) impose a fee or charge for—
-  - (i) issuing a project information memorandum under section 34; and
-  - (ii) the performance of any other function or service under this Act; and
-- (b) recover its costs from the owner if it carries out building work under section 156.
+- (a) may impose a fee or charge—
+  - (i) for issuing a project information memorandum under section [34](#DLM306365); or
+  - (ii) for performing any other function or service under this Act; and
+- (b) may recover its costs from the owner if it carries out building work under section [156](#DLM307340); and
+- (c) must collect the levy an applicant is liable to pay to the chief executive under section [53](#DLM306390).
 
 (2) If a fee or charge is payable to a regional authority for the performance of a function or service under this Act, the regional authority may decline to perform the function or service, unless the fee or charge is paid.
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 243 was amended, as from 14 April 2005, by section [19(1)](../2005/31-building-amendment-act-2005.md#DLM340872) Building Amendment Act 2005 (2005 No 31) by adding the words “, and must collect levy”.
+- Subsection (1) was substituted, as from 14 April 2005, by section [19(2)](../2005/31-building-amendment-act-2005.md#DLM340872) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 ### Transfer of functions, duties, and powers of regional authority
 
@@ -4455,9 +4820,9 @@ A regional authority may transfer 1 or more of its functions, duties, or powers 
 
 #### 245 Procedure for transfer
 
-If a regional authority proposes to transfer any of its functions, duties, or powers under section 244, the regional authority must—
+If a regional authority proposes to transfer any of its functions, duties, or powers under section [244](#DLM308204), the regional authority must—
 
-- (a) use the special consultative procedure in section 83 of the Local Government Act 2002; and
+- (a) use the special consultative procedure in section [83](../2002/84-local-government-act-2002.md#DLM172328) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
 - (b) serve notice on the Minister of its proposal to transfer the function, duty, or power; and
 - (c) agree with the other regional authority to whom the function, duty, or power is to be transferred that the transfer is desirable on either or both of the following grounds:
   - (i) efficiency:
@@ -4467,7 +4832,7 @@ If a regional authority proposes to transfer any of its functions, duties, or po
 
 #### 246 Regional authorities may agree on terms of transfer
 
-A regional authority from whom functions, duties, or powers are to be transferred under section 244 and a regional authority to whom those functions, duties, or powers are to be transferred—
+A regional authority from whom functions, duties, or powers are to be transferred under section [244](#DLM308204) and a regional authority to whom those functions, duties, or powers are to be transferred—
 
 - (a) must enter into an agreement in respect of the transfer; and
 - (b) may agree on the terms and conditions of the transfer.
@@ -4476,7 +4841,7 @@ A regional authority from whom functions, duties, or powers are to be transferre
 
 #### 247 Effect of transfer
 
-(1) A regional authority to whom a function, duty, or power is transferred under section 244—
+(1) A regional authority to whom a function, duty, or power is transferred under section [244](#DLM308204)—
 
 - (a) may perform the function or duty, or exercise the power, as if the function or duty were imposed, or the power were conferred, on that regional authority under this Act; and
 - (b) may, unless the agreement in respect of the transfer provides otherwise, cancel, at any time, the transfer in accordance with that agreement.
@@ -4500,7 +4865,7 @@ A regional authority from whom functions, duties, or powers are to be transferre
 
 (2) A reference in this subpart to a building consent accreditation body is a reference to—
 
-- (a) the person appointed under subsection (1); or
+- (a) the person appointed under subsection [(1)](#DLM308210); or
 - (b) if no person is appointed, the chief executive.
 
 ### Requirements for building consent accreditation body
@@ -4511,8 +4876,14 @@ A regional authority from whom functions, duties, or powers are to be transferre
 
 The chief executive must, by notice in the *Gazette*, specify—
 
-- (a) the minimum frequency of audits that the building consent accreditation body must conduct on accredited building consent authorities and accredited regional authorities (which must be at least once every 3 years); and
+- (a) the minimum frequency of audits that the building consent accreditation body must conduct on accredited building consent authorities (which must be at least once every 3 years); and
 - (b) any other matters the chief executive considers necessary or appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was amended, as from 14 April 2005, by section [16(2)(n)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “and accredited regional authorities”.
+
+</details>
 
 ### Accreditation of building consent authorities or regional authorities
 
@@ -4520,9 +4891,15 @@ The chief executive must, by notice in the *Gazette*, specify—
 
 #### 250 Accreditation
 
-The building consent accreditation body may, on the application of a person made in accordance with section 253, accredit that person to perform the functions of a building consent authority or a regional authority under this Part and Part 2.
+The building consent accreditation body may, on the application of a person made in accordance with section [253](#DLM308220), accredit that person to perform the functions of a building consent authority under this Part and Part [2](#DLM306332).
 
 1991 No 150 s 51
+
+<details><summary>Amendment history</summary>
+
+- Section 250 was amended, as from 14 April 2005, by section [16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or a regional authority”.
+
+</details>
 
 <a id="DLM308217"></a>
 
@@ -4534,19 +4911,25 @@ Before granting accreditation, the building consent accreditation body must be s
 
 #### 252 Scope of accreditation of building consent authority that is not territorial authority
 
-(1) This section applies to a building consent authority that is not a territorial authority.
+(1) This section applies to a building consent authority that is not a territorial authority or a regional authority.
 
 (2) The building consent accreditation body must, before granting accreditation to a building consent authority to whom this section applies, determine the scope of accreditation having regard to the prescribed criteria and standards for accreditation.
 
-(3) The scope of accreditation relates to 1 or more types of building in relation to which the building consent authority concerned is authorised to perform functions under this Part and Part 2.
+(3) The scope of accreditation relates to 1 or more types of building in relation to which the building consent authority concerned is authorised to perform functions under this Part and Part [2](#DLM306332).
 
 (4) An accredited building consent authority may, at any time, request the building consent accreditation body to change the scope of its accreditation.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [3(5)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “or a regional authority” after the words “territorial authority”.
+
+</details>
 
 <a id="DLM308220"></a>
 
 #### 253 Application for accreditation
 
-An application for accreditation under section 250 must—
+An application for accreditation under section [250](#DLM308215) must—
 
 - (a) be made in writing; and
 - (b) be given in the prescribed manner (if any); and
@@ -4557,33 +4940,47 @@ An application for accreditation under section 250 must—
 
 #### 254 Revocation of accreditation
 
-(1) An accreditation under section 250 may be revoked, or the scope of accreditation may be amended, by—
+(1) An accreditation under section [250](#DLM308215) may be revoked, or the scope of accreditation may be amended, by—
 
 - (a) the building consent accreditation body; or
 - (b) the chief executive.
 
 (2) An accreditation may be revoked only if the building consent accreditation body or the chief executive—
 
-- (a) is satisfied that the building consent authority or the regional authority no longer meets the prescribed criteria and standards for accreditation; and
-- (b) has first given the building consent authority or the regional authority concerned a reasonable opportunity to be heard.
+- (a) is satisfied that the building consent authority no longer meets the prescribed criteria and standards for accreditation; and
+- (b) has first given the building consent authority concerned a reasonable opportunity to be heard.
 
-(3) Despite subsection (2)(a), the building consent accreditation body or the chief executive must not revoke the accreditation of a building consent authority or a regional authority if—
+(3) Despite subsection [(2)(a)](#DLM308221), the building consent accreditation body or the chief executive must not revoke the accreditation of a building consent authority if—
 
 - (a) the prescribed criteria and standards for accreditation are amended; and
 - (b) the building consent authority or regional authority no longer meets those criteria and standards solely as a result of the amendments.
 
-(4) The limit in subsection (3) applies only during the period of 3 months after the date on which the amendments come into force.
+(4) The limit in subsection [(3)](#DLM308221) applies only during the period of 3 months after the date on which the amendments come into force.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a) was amended, as from 14 April 2005, by section [16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or the regional authority”.
+- Subsection (2)(b) was amended, as from 14 April 2005, by section [16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or the regional authority”.
+- Subsection (3) was amended, as from 14 April 2005, by section [16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or a regional authority”.
+
+</details>
 
 <a id="DLM308225"></a>
 
 #### 255 Building consent accreditation body must notify chief executive of grant and revocation of accreditation
 
-(1) The building consent accreditation body must notify the chief executive when it grants or revokes an accreditation of a building consent authority or a regional authority.
+(1) The building consent accreditation body must notify the chief executive when it grants or revokes an accreditation of a building consent authority .
 
 (2) The notification must be given—
 
 - (a) in the manner notified by the chief executive to the building consent accreditation body from time to time; and
 - (b) within 7 days after the grant or revocation to which it relates.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or a regional authority”.
+
+</details>
 
 <a id="DLM308227"></a>
 
@@ -4602,7 +4999,7 @@ An application for accreditation under section 250 must—
 
 (2) A reference in this subpart to a dam owner accreditation body is a reference to—
 
-- (a) a person appointed under subsection (1); or
+- (a) a person appointed under subsection [(1)](#DLM308229); or
 - (b) if no person is appointed, the chief executive.
 
 ### Requirements for dam owner accreditation body
@@ -4622,11 +5019,11 @@ The chief executive must, by notice in the *Gazette*, specify—
 
 #### 258 Accreditation
 
-(1) The dam owner accreditation body may, on the application of an owner of a dam made in accordance with subsection (3), accredit that person under this subpart.
+(1) The dam owner accreditation body may, on the application of an owner of a dam made in accordance with subsection [(3)](#DLM308233), accredit that person under this subpart.
 
 (2) Before granting accreditation, the dam owner accreditation body must be satisfied that the applicant meets the prescribed criteria and standards.
 
-(3) An application for accreditation under subsection (1) must—
+(3) An application for accreditation under subsection [(1)](#DLM308233) must—
 
 - (a) be made in writing; and
 - (b) be given in the prescribed manner (if any); and
@@ -4637,7 +5034,7 @@ The chief executive must, by notice in the *Gazette*, specify—
 
 #### 259 Revocation of accreditation
 
-(1) An accreditation under section 258(1) may be revoked by—
+(1) An accreditation under section [258(1)](#DLM308233) may be revoked by—
 
 - (a) the dam owner accreditation body; or
 - (b) the chief executive.
@@ -4647,12 +5044,12 @@ The chief executive must, by notice in the *Gazette*, specify—
 - (a) is satisfied that the accredited dam owner no longer meets the prescribed criteria and standards; and
 - (b) has first given the accredited dam owner concerned a reasonable opportunity to be heard.
 
-(3) Despite subsection (2)(a), the dam owner accreditation body or the chief executive must not revoke the accreditation of a dam owner if—
+(3) Despite subsection [(2)(a)](#DLM308234), the dam owner accreditation body or the chief executive must not revoke the accreditation of a dam owner if—
 
 - (a) the prescribed criteria and standards for accreditation are amended; and
 - (b) the accredited dam owner no longer meets those criteria and standards solely as a result of the amendments.
 
-(4) The limit in subsection (3) applies only during the period of 3 months after the date on which the amendments come into force.
+(4) The limit in subsection [(3)](#DLM308234) applies only during the period of 3 months after the date on which the amendments come into force.
 
 <a id="DLM308235"></a>
 
@@ -4665,9 +5062,9 @@ The chief executive must, by notice in the *Gazette*, specify—
 - (a) in the manner notified by the chief executive to the dam owner accreditation body from time to time; and
 - (b) within 7 days after the grant or revocation to which it relates.
 
-(3) The chief executive must, on receiving notification under subsection (1),—
+(3) The chief executive must, on receiving notification under subsection [(1)](#DLM308235),—
 
-- (a) in the case of a notice that accreditation has been granted, enter the name of the dam owner on the register kept under section 273(1)(c); or
+- (a) in the case of a notice that accreditation has been granted, enter the name of the dam owner on the register kept under section [273(1)(c)](#DLM308255); or
 - (b) in the case of a notice that accreditation has been revoked, remove the name of the dam owner from that register.
 
 <a id="DLM308236"></a>
@@ -4687,7 +5084,7 @@ The chief executive must, by notice in the *Gazette*, specify—
 
 (2) A reference in this subpart to a product certification accreditation body is a reference to—
 
-- (a) the person appointed under subsection (1); or
+- (a) the person appointed under subsection [(1)](#DLM308238); or
 - (b) if no person is appointed, the chief executive.
 
 ### Requirements for product certification accreditation body
@@ -4703,7 +5100,7 @@ The chief executive must, by notice in the *Gazette*, specify—
 
 (2) The chief executive may, by notice in the *Gazette*, specify certifications of building methods or products provided by persons outside New Zealand that are to be treated as product certifications for the purposes of this subpart.
 
-(3) Subsection (2) applies only if the chief executive is satisfied that the building methods and products concerned meet the prescribed criteria and standards for certification.
+(3) Subsection [(2)](#DLM308240) applies only if the chief executive is satisfied that the building methods and products concerned meet the prescribed criteria and standards for certification.
 
 ### Accreditation of product certification bodies
 
@@ -4711,7 +5108,7 @@ The chief executive must, by notice in the *Gazette*, specify—
 
 #### 263 Accreditation
 
-The product certification accreditation body may, on the application of a person or body made in accordance with section 265, accredit that person or body to perform the functions of a product certification body under this subpart.
+The product certification accreditation body may, on the application of a person or body made in accordance with section [265](#DLM308244), accredit that person or body to perform the functions of a product certification body under this subpart.
 
 <a id="DLM308243"></a>
 
@@ -4721,14 +5118,14 @@ Before granting accreditation, the product certification accreditation body must
 
 - (a) has the necessary ability to perform all or any of the functions specified in this subpart competently, impartially, consistently, transparently, and in an accountable manner, having regard to—
   - (i) the technical competence of the applicant to perform the functions for which the applicant wishes to be accredited; and
-  - (ii) the applicant’s systems, and in particular whether those systems will allow the applicant to perform the functions for which the applicant wishes to be accredited; and
+  - (ii) the applicant's systems, and in particular whether those systems will allow the applicant to perform the functions for which the applicant wishes to be accredited; and
 - (b) complies with the prescribed criteria and standards for accreditation.
 
 <a id="DLM308244"></a>
 
 #### 265 Application for accreditation
 
-An application for accreditation under section 263 must—
+An application for accreditation under section [263](#DLM308242) must—
 
 - (a) be made in writing; and
 - (b) be given in the prescribed manner (if any); and
@@ -4739,7 +5136,7 @@ An application for accreditation under section 263 must—
 
 #### 266 Revocation of accreditation
 
-(1) An accreditation under section 263 may be revoked by—
+(1) An accreditation under section [263](#DLM308242) may be revoked by—
 
 - (a) the product certification accreditation body that granted the accreditation; or
 - (b) the chief executive.
@@ -4749,12 +5146,12 @@ An application for accreditation under section 263 must—
 - (a) is satisfied that the product certification body no longer meets the prescribed criteria and standards for accreditation; and
 - (b) has first given the product certification body concerned a reasonable opportunity to be heard.
 
-(3) Despite subsection (2)(a), the product certification accreditation body or the chief executive must not revoke the accreditation of a product certification body if—
+(3) Despite subsection [(2)(a)](#DLM308245), the product certification accreditation body or the chief executive must not revoke the accreditation of a product certification body if—
 
 - (a) the prescribed criteria and standards for accreditation are amended; and
 - (b) the product certification body no longer meets those criteria and standards solely as a result of the amendments.
 
-(4) The limit in subsection (3) applies only during the period of 3 months after the date on which the amendments come into force.
+(4) The limit in subsection [(3)](#DLM308245) applies only during the period of 3 months after the date on which the amendments come into force.
 
 <a id="DLM308246"></a>
 
@@ -4783,7 +5180,7 @@ An application for accreditation under section 263 must—
 
 #### 269 Issue of product certificate
 
-(1) A product certification body must issue a product certificate if it is satisfied that a building method or product that is the subject of an application under section 268 meets the prescribed criteria and standards for certification.
+(1) A product certification body must issue a product certificate if it is satisfied that a building method or product that is the subject of an application under section [268](#DLM308248) meets the prescribed criteria and standards for certification.
 
 (2) A product certificate must state whether there are any matters that should be taken into account in the use or application of the building method or product, and if so, what those matters are.
 
@@ -4797,7 +5194,7 @@ An application for accreditation under section 263 must—
 
 (3) The proprietor of the building method or product must provide the product certification body with any information or matter that the product certification body requires for the purposes of the audit.
 
-(4) A person commits an offence if the person fails to provide any information or matter that the product certification body requires under subsection (3).
+(4) A person commits an offence if the person fails to provide any information or matter that the product certification body requires under subsection [(3)](#DLM308250).
 
 (5) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
@@ -4813,7 +5210,7 @@ An application for accreditation under section 263 must—
 (2) A product certificate may be revoked only if—
 
 - (a) the certificate has been obtained by fraud, misrepresentation, or concealment of facts; or
-- (b) the building method or product no longer meets the prescribed criteria and standards for certification (whether this becomes apparent as a result of an annual review of a product certificate under section 270 or otherwise); or
+- (b) the building method or product no longer meets the prescribed criteria and standards for certification (whether this becomes apparent as a result of an annual review of a product certificate under section [270](#DLM308250) or otherwise); or
 - (c) any certification, or similar authorisation issued or granted in respect of that building method or product, has been revoked or cancelled for any reason; or
 - (d) the building code no longer applies to the building method or product because of an amendment to the code.
 
@@ -4824,7 +5221,7 @@ An application for accreditation under section 263 must—
 - (a) the prescribed criteria and standards for certification are amended; and
 - (b) the building method or product to which the product certificate relates no longer meets those criteria and standards solely as a result of the amendments.
 
-(5) The limit in subsection (4) applies only during the period of 3 months after the date on which the amendments come into force.
+(5) The limit in subsection [(4)](#DLM308251) applies only during the period of 3 months after the date on which the amendments come into force.
 
 1991 No 150 s 61
 
@@ -4851,11 +5248,11 @@ An application for accreditation under section 263 must—
 
 (1) The chief executive must establish and maintain the following registers:
 
-- (a) a register of building consent authorities for the purposes of section 191:
-- (b) a register of regional authorities for the purposes of section 191:
-- (c) a register of accredited dam owners notified to the chief executive under section 260:
-- (d) a register of accredited product certification bodies notified to the chief executive under section 267:
-- (e) a register of certified building methods or products notified to the chief executive under section 272.
+- (a) a register of building consent authorities for the purposes of section [191](#DLM307390):
+- (b) *\[Repealed\]*
+- (c) a register of accredited dam owners notified to the chief executive under section [260](#DLM308235):
+- (d) a register of accredited product certification bodies notified to the chief executive under section [267](#DLM308246):
+- (e) a register of certified building methods or products notified to the chief executive under section [272](#DLM308252).
 
 (2) The chief executive must—
 
@@ -4864,17 +5261,23 @@ An application for accreditation under section 263 must—
 
 (3) Each register may be kept—
 
-- (a) as an electronic register (for example, on the Ministry’s website); or
+- (a) as an electronic register (for example, on the Ministry's website); or
 - (b) in any other manner that the chief executive thinks fit.
 
 (4) Each register must be operated at all reasonable times unless—
 
-- (a) the chief executive suspends the operation of the register, in whole or in part, in accordance with subsection (5); or
-- (b) otherwise provided in regulations made under section 402.
+- (a) the chief executive suspends the operation of the register, in whole or in part, in accordance with subsection [(5)](#DLM308255); or
+- (b) otherwise provided in regulations made under section [402](#DLM309069).
 
 (5) The chief executive may refuse access to a register or otherwise suspend the operation of the register, in whole or in part, if the chief executive considers that it is not practical to provide access to the register.
 
 1991 No 150 s 53(1)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(b) was repealed, as from 14 April 2005, by section [20(1)](../2005/31-building-amendment-act-2005.md#DLM340873) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM308257"></a>
 
@@ -4884,19 +5287,25 @@ The purpose of each register is—
 
 - (a) to enable members of the public to know,—
   - (i) in the case of the register of building consent authorities, the names and contact details of those building consent authorities and, if applicable, the scope of their accreditation; and
-  - (ii) in the case of the register of regional authorities, the names and contact details of those regional authorities; and
+  - (ii) *\[Repealed\]*
   - (iii) in the case of the register of accredited dam owners, the names and contact details of those dam owners; and
   - (iv) in the case of the register of accredited product certification bodies, the names and contact details of those product certification bodies; and
   - (v) in the case of the register of certified building methods or products, which building methods or products are certified; and
 - (b) to facilitate the compliance, audit, and other supporting and administrative functions of the chief executive under this Act.
 
+<details><summary>Amendment history</summary>
+
+- Paragraph (a)(ii) was repealed, as from 14 April 2005, by section [20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
 <a id="DLM308259"></a>
 
 #### 275 Content of register of building consent authorities
 
-The register of building consent authorities referred to in section 273(1)(a) must, in addition to the names of the building consent authorities, contain the following information:
+The register of building consent authorities referred to in section [273(1)(a)](#DLM308255) must, in addition to the names of the building consent authorities, contain the following information:
 
-- (a) details of any limits imposed by the chief executive, under section 203(2)(c), on the functions that those authorities may perform:
+- (a) details of any limits imposed by the chief executive, under section [203(2)(c)](#DLM307830), on the functions that those authorities may perform:
 - (b) any prescribed information:
 - (c) in the case of building consent authorities that are not territorial authorities, the scope of accreditation of each of those authorities.
 
@@ -4923,7 +5332,7 @@ The register of building consent authorities referred to in section 273(1)(a) mu
 - (a) report to the Minister if he or she believes that either or both of the following applies:
   - (i) the territorial authority is not properly performing its functions or duties under this Act:
   - (ii) the territorial authority is not properly exercising its powers under this Act; and
-- (b) if paragraph (a) applies, state in the report the facts on which that belief is based.
+- (b) if paragraph [(a)](#DLM308261) applies, state in the report the facts on which that belief is based.
 
 1991 No 150 s 15
 
@@ -4933,12 +5342,12 @@ The register of building consent authorities referred to in section 273(1)(a) mu
 
 #### 277 Non-performance by territorial authority
 
-(1) This section applies if the Minister considers, in accordance with section 278, that a territorial authority is not properly performing its functions or duties, or exercising its powers, under this Act.
+(1) This section applies if the Minister considers, in accordance with section [278](#DLM308264), that a territorial authority is not properly performing its functions or duties, or exercising its powers, under this Act.
 
 (2) The Minister may, in consultation with the Minister of Local Government, appoint 1 or more persons to act in place of the territorial authority by—
 
-- (a) performing all or any of the territorial authority’s functions or duties under this Act:
-- (b) exercising all or any of the territorial authority’s powers under this Act.
+- (a) performing all or any of the territorial authority's functions or duties under this Act:
+- (b) exercising all or any of the territorial authority's powers under this Act.
 
 1991 No 150 s 29(1)
 
@@ -4946,14 +5355,14 @@ The register of building consent authorities referred to in section 273(1)(a) mu
 
 #### 278 Criteria for appointment or renewal of appointment
 
-(1) In determining whether an appointment under section 277 should be made, the Minister must consider whether the territorial authority is capable of performing its functions or duties, or exercising its powers, under this Act to the extent that the Minister considers necessary to achieve the purposes of this Act.
+(1) In determining whether an appointment under section [277](#DLM308263) should be made, the Minister must consider whether the territorial authority is capable of performing its functions or duties, or exercising its powers, under this Act to the extent that the Minister considers necessary to achieve the purposes of this Act.
 
 (2) If the Minister makes an appointment under that section, he or she must, in determining whether the appointment should be renewed,—
 
-- (a) consider the matter specified in subsection (1); and
+- (a) consider the matter specified in subsection [(1)](#DLM308264); and
 - (b) revoke the appointment and direct the territorial authority to resume the performance of its functions or duties, or the exercise of its powers, under this Act if he or she considers that the territorial authority is capable of doing so.
 
-(3) If subsection (2)(b) applies, the Minister must give the person appointed under section 277 notice of the revocation of that person’s appointment.
+(3) If subsection [(2)(b)](#DLM308264) applies, the Minister must give the person appointed under section [277](#DLM308263) notice of the revocation of that person's appointment.
 
 1991 No 150 s 29(7)
 
@@ -4961,7 +5370,7 @@ The register of building consent authorities referred to in section 273(1)(a) mu
 
 #### 279 Effect of appointment
 
-If a person is appointed under section 277,—
+If a person is appointed under section [277](#DLM308263),—
 
 - (a) that person has all the functions, duties, and powers of a territorial authority as if they had been imposed or conferred on that person directly by this Act and not by the appointment; and
 - (b) this Act applies accordingly.
@@ -4974,7 +5383,7 @@ If a person is appointed under section 277,—
 
 (1) This section applies to all costs, charges, and expenses incurred by—
 
-- (a) the Minister for the purposes of section 277; or
+- (a) the Minister for the purposes of section [277](#DLM308263); or
 - (b) a person appointed under that section in performing any functions or duties, or exercising any powers, of a territorial authority.
 
 (2) The costs, charges, and expenses to which this section applies—
@@ -4990,15 +5399,15 @@ If a person is appointed under section 277,—
 
 (1) The Minister—
 
-- (a) may make an appointment under section 277 only if he or she has given the territorial authority not less than 15 working days’ written notice of his or her intention to do so; and
+- (a) may make an appointment under section [277](#DLM308263) only if he or she has given the territorial authority not less than 15 working days' written notice of his or her intention to do so; and
 - (b) must specify the period for which the appointment is made.
 
 (2) The appointment may—
 
 - (a) be on any terms and conditions that the Minister thinks fit; and
-- (b) be renewed in accordance with section 278.
+- (b) be renewed in accordance with section [278](#DLM308264).
 
-(3) A person appointed under section 277 may resign from his or her appointment by giving not less than 20 working days’ written notice of his or her intention to resign to the Minister.
+(3) A person appointed under section [277](#DLM308263) may resign from his or her appointment by giving not less than 20 working days' written notice of his or her intention to resign to the Minister.
 
 1991 No 150 s 29(2), (5), (6)
 
@@ -5006,7 +5415,7 @@ If a person is appointed under section 277,—
 
 ## Part 4 Regulation of building practitioners
 
-<a id="LMS1244357"></a>
+<a id="DLM308269"></a>
 
 ### Subpart 1 Preliminary
 
@@ -5018,19 +5427,19 @@ If a person is appointed under section 277,—
 
 In this Part, unless the context otherwise requires,—
 
-**appeal authority**—
+**appeal authority** —
 
-- (a) in relation to an appeal against a decision of the Registrar under section 330(1), means the Board; and
-- (b) in relation to an appeal against a decision of the Board under section 330(2), means the District Court
+- (a) in relation to an appeal against a decision of the Registrar under section [330(1)](#DLM308657), means the Board; and
+- (b) in relation to an appeal against a decision of the Board under section [330(2)](#DLM308657), means the District Court
 
 **applicable minimum standards for licensing** means the minimum standards for licensing that—
 
 - (a) apply to the class of licence in question; and
 - (b) are contained in the rules
 
-**Board** means the Building Practitioners Board established by section 341
+**Board** means the Building Practitioners Board established by section [341](#DLM308670)
 
-**building inspection work** means any of the following:
+**building inspection work** means any of the following
 
 - (a) the assessment and approval of building design documents:
 - (b) the undertaking of inspections of building work:
@@ -5040,18 +5449,18 @@ In this Part, unless the context otherwise requires,—
 
 **decision** includes—
 
-- (a) any action taken under section 318; and
+- (a) any action taken under section [318](#DLM308643); and
 - (b) an order
 
 **decision-maker**, in relation to an appeal, means the person or body that made the decision or took the action appealed against
 
 **disciplinary matter** means an inquiry into, or complaint about, the conduct of a licensed building practitioner or a decision on that inquiry or complaint
 
-**LBP standards** has the meaning set out in section 353
+**LBP standards** has the meaning set out in section [353](#DLM308684)
 
-**register** means the register of building practitioners established and maintained under section 298
+**register** means the register of building practitioners established and maintained under section [298](#DLM308616)
 
-**Registrar** means the officer appointed under section 310.
+**Registrar** means the officer appointed under section [310](#DLM308631).
 
 ### General procedure of Board and Registrar under this Part
 
@@ -5066,7 +5475,7 @@ In the performance and exercise of their decision-making functions and powers un
 - (c) comply with any applicable procedures under the rules; and
 - (d) comply with the regulations.
 
-2002 No 17 s 25
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [25](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144853)
 
 <a id="DLM308294"></a>
 
@@ -5074,7 +5483,7 @@ In the performance and exercise of their decision-making functions and powers un
 
 Except as otherwise provided in this Act, the Board and the Registrar may regulate their own procedure for making decisions under this Part.
 
-2002 No 17 s 26
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [26](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144854)
 
 <a id="DLM308295"></a>
 
@@ -5100,7 +5509,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 An individual is entitled to be licensed as a building practitioner if the individual satisfies the Registrar—
 
 - (a) that he or she meets the applicable minimum standards for licensing; and
-- (b) that he or she is not precluded from holding a licence because of any action taken by the Board under section 318;and
+- (b) that he or she is not precluded from holding a licence because of any action taken by the Board under section [318](#DLM308643); and
 - (c) that his or her registration, licence, or other recognition under another enactment in respect of any substantially equivalent occupation has not been suspended or cancelled in respect of a disciplinary matter at any time within the last 5 years; and
 - (d) that he or she has paid the prescribed fee.
 
@@ -5114,19 +5523,19 @@ An application for a licence under this subpart must be made to the Registrar in
 
 #### 288 Registrar to license applicant or decline application
 
-(1) If the Registrar is satisfied that the applicant is entitled, under section 286, to be licensed as a building practitioner, the Registrar must—
+(1) If the Registrar is satisfied that the applicant is entitled, under section [286](#DLM308299), to be licensed as a building practitioner, the Registrar must—
 
 - (a) issue to the applicant a particular class of licence; and
 - (b) send to the applicant evidence of the issue of that licence, in a form specified in the rules; and
-- (c) enter that person’s name in the register; and
+- (c) enter that person's name in the register; and
 - (d) issue a unique identifier (for example, a registration number) to the applicant, and notify the applicant what that identifier is.
 
 (2) If the Registrar is not satisfied that the applicant is entitled to be licensed as a building practitioner, the Registrar must notify the applicant of—
 
-- (a) the Registrar’s decision; and
-- (b) the applicant’s right of appeal against the decision.
+- (a) the Registrar's decision; and
+- (b) the applicant's right of appeal against the decision.
 
-(3) Subsection (2) does not limit section 283.
+(3) Subsection [(2)](#DLM308601) does not limit section [283](#DLM308293).
 
 ### Provisions relating to licences
 
@@ -5136,7 +5545,7 @@ An application for a licence under this subpart must be made to the Registrar in
 
 A licensed building practitioner must, if asked by any person, produce for inspection by the person either—
 
-- (a) the evidence of the issue of a licence sent to that person under section 288(1)(b); or
+- (a) the evidence of the issue of a licence sent to that person under section [288(1)(b)](#DLM308601); or
 - (b) a copy of that evidence.
 
 <a id="DLM308604"></a>
@@ -5153,9 +5562,9 @@ A licence continues in force until it is cancelled or suspended under this subpa
 
 (1) This section applies to a person who is registered, licensed, or otherwise recognised under any other enactment (for example, a registered architect), but does not apply at any time when that registration, licence, or other recognition is suspended or cancelled.
 
-(2) An order made under section 285 may treat the person as if they hold a licence of a class or classes specified in the order.
+(2) An order made under section [285](#DLM308297) may treat the person as if they hold a licence of a class or classes specified in the order.
 
-(3) A person who is treated as holding a licence of a particular class or classes under subsection (2) may not apply under this Act for a licence of another class that is substantially equivalent to the licence that he or she is treated as holding.
+(3) A person who is treated as holding a licence of a particular class or classes under subsection [(2)](#DLM308606) may not apply under this Act for a licence of another class that is substantially equivalent to the licence that he or she is treated as holding.
 
 (4) The licensing provisions of this subpart do not apply to a person who is treated under this section and the rules as if he or she holds a licence (for example, he or she need not apply for a licence or pay any fees under this subpart).
 
@@ -5169,21 +5578,21 @@ A licence continues in force until it is cancelled or suspended under this subpa
 
 (2) That assessment must be made in the manner required by the rules.
 
-(3) A licensed building practitioner who continues to meet those standards is entitled to the continuation of his or her licence, subject to section 303.
+(3) A licensed building practitioner who continues to meet those standards is entitled to the continuation of his or her licence, subject to section [303](#DLM308622).
 
 <a id="DLM308609"></a>
 
 #### 293 Consequences of failure to meet applicable minimum standards for licensing
 
-(1) If, after making an assessment under section 292, the Registrar determines that the licensed building practitioner no longer meets the applicable minimum standards for licensing, the Registrar must—
+(1) If, after making an assessment under section [292](#DLM308608), the Registrar determines that the licensed building practitioner no longer meets the applicable minimum standards for licensing, the Registrar must—
 
-- (a) suspend the person’s licence until the person satisfies the Registrar that he or she meets those standards; and
+- (a) suspend the person's licence until the person satisfies the Registrar that he or she meets those standards; and
 - (b) record the suspension in the register.
 
 (2) If the person does not so satisfy the Registrar within 12 months after the suspension, or any further period that the Registrar may determine, the Registrar must—
 
-- (a) cancel the person’s licence; and
-- (b) remove the person’s name from the register.
+- (a) cancel the person's licence; and
+- (b) remove the person's name from the register.
 
 ### Cancellation and suspension of licence
 
@@ -5191,28 +5600,28 @@ A licence continues in force until it is cancelled or suspended under this subpa
 
 #### 294 Cancellation of licence
 
-The Registrar must cancel a person’s licence and remove the person’s name from the register—
+The Registrar must cancel a person's licence and remove the person's name from the register—
 
 - (a) if the person, by written notice, requests the Registrar to cancel his or her licence; or
-- (b) in accordance with section 293(2) (consequences of failure to meet applicable minimum standards for licensing); or
-- (c) in accordance with section 318 (disciplinary penalties); or
-- (d) in accordance with section 319 (non-payment of fines or costs).
+- (b) in accordance with section [293(2)](#DLM308609) (consequences of failure to meet applicable minimum standards for licensing); or
+- (c) in accordance with section [318](#DLM308643) (disciplinary penalties); or
+- (d) in accordance with section [319](#DLM308644) (non-payment of fines or costs).
 
 <a id="DLM308612"></a>
 
 #### 295 Mandatory suspension of licence
 
-(1) The Registrar must suspend a person’s licence and record the suspension in the register in accordance with section 293(1) (consequences of failure to meet applicable minimum standards for licensing).
+(1) The Registrar must suspend a person's licence and record the suspension in the register in accordance with section [293(1)](#DLM308609) (consequences of failure to meet applicable minimum standards for licensing).
 
 (2) The Registrar must, in the case of a person who is the subject of disciplinary proceedings under this subpart,—
 
-- (a) suspend the person’s licence until an order is made under section 318 or until those disciplinary proceedings are otherwise finished if, in the opinion of the Registrar, suspension of the person’s licence is necessary for the purpose of protecting the public; and
+- (a) suspend the person's licence until an order is made under section [318](#DLM308643) or until those disciplinary proceedings are otherwise finished if, in the opinion of the Registrar, suspension of the person's licence is necessary for the purpose of protecting the public; and
 - (b) record that suspension in the register.
 
-(3) The Board must suspend a person’s licence and direct the Registrar to record the suspension in the register in accordance with—
+(3) The Board must suspend a person's licence and direct the Registrar to record the suspension in the register in accordance with—
 
-- (a) section 318 (disciplinary penalties); or
-- (b) section 319 (non-payment of fines or costs).
+- (a) section [318](#DLM308643) (disciplinary penalties); or
+- (b) section [319](#DLM308644) (non-payment of fines or costs).
 
 <a id="DLM308613"></a>
 
@@ -5220,11 +5629,11 @@ The Registrar must cancel a person’s licence and remove the person’s name fr
 
 (1) A licensed building practitioner may, by written notice, request the Registrar to suspend his or her licence for a period specified in the notice.
 
-(2) The Registrar must then suspend that person’s licence, and record the suspension in the register, for that specified period (subject to the rules).
+(2) The Registrar must then suspend that person's licence, and record the suspension in the register, for that specified period (subject to the rules).
 
-(3) A person whose licence is suspended under this section may, by written notice to the Registrar, request the Registrar to revive the person’s licence.
+(3) A person whose licence is suspended under this section may, by written notice to the Registrar, request the Registrar to revive the person's licence.
 
-(4) The Registrar must then revive that person’s licence (unless there is some other ground to suspend or cancel that person’s licence under this subpart).
+(4) The Registrar must then revive that person's licence (unless there is some other ground to suspend or cancel that person's licence under this subpart).
 
 <a id="DLM308614"></a>
 
@@ -5232,7 +5641,7 @@ The Registrar must cancel a person’s licence and remove the person’s name fr
 
 (1) A person is not a licensed building practitioner, for the purposes of this Act, for the period for which his or her licence is suspended.
 
-(2) At the end of the period of suspension, the person’s licence is immediately revived (unless there is some other ground to suspend or cancel that person’s licence under this subpart).
+(2) At the end of the period of suspension, the person's licence is immediately revived (unless there is some other ground to suspend or cancel that person's licence under this subpart).
 
 ### Register of licensed building practitioners
 
@@ -5245,7 +5654,7 @@ The Registrar must cancel a person’s licence and remove the person’s name fr
 (2) The Registrar must enter in the register—
 
 - (a) the name of every licensed building practitioner; and
-- (b) the information about that person that is specified in section 301 to the extent that the information is relevant to that person.
+- (b) the information about that person that is specified in section [301](#DLM308619) to the extent that the information is relevant to that person.
 
 (3) The Registrar must make any other entries in the register that may be required, permitted, or directed to be entered by or under this subpart or the regulations.
 
@@ -5256,7 +5665,7 @@ The Registrar must cancel a person’s licence and remove the person’s name fr
 The purpose of the register is—
 
 - (a) to enable members of the public to—
-  - (i) determine whether a person is a licensed building practitioner and, if so, the status and relevant history of the person’s licence; and
+  - (i) determine whether a person is a licensed building practitioner and, if so, the status and relevant history of the person's licence; and
   - (ii) choose a suitable building practitioner from a list of licensed building practitioners; and
   - (iii) know how to contact the building practitioner; and
   - (iv) know which licensed building practitioners have been disciplined within the last 3 years; and
@@ -5273,7 +5682,7 @@ The purpose of the register is—
 
 (2) The register must be operated at all times unless—
 
-- (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection (3); or
+- (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection [(3)](#DLM308618); or
 - (b) otherwise provided in the regulations.
 
 (3) The Registrar may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the Registrar considers that it is not practical to provide access to the register.
@@ -5289,22 +5698,22 @@ The purpose of the register is—
 - (c) date of birth:
 - (d) address for communications under this Act:
 - (e) residential address:
-- (f) name of any company or body corporate that is associated with the licensed building practitioner (for example, that person’s employer or the company of which that person is a director):
+- (f) name of any company or body corporate that is associated with the licensed building practitioner (for example, that person's employer or the company of which that person is a director):
 - (g) email and website address:
 - (h) phone number:
 - (i) fax number:
 - (j) any unique identifier issued by the Registrar (for example, a registration number):
 - (k) any other prescribed information:
-- (l) information about the status and history of the person’s licence, particularly—
+- (l) information about the status and history of the person's licence, particularly—
   - (i) the class of licence held by the person; and
-  - (ii) the date on which the person’s name was entered in the register; and
-  - (iii) any action taken under section 318 on a disciplinary matter in respect of the person in the last 3 years:
+  - (ii) the date on which the person's name was entered in the register; and
+  - (iii) any action taken under section [318](#DLM308643) on a disciplinary matter in respect of the person in the last 3 years:
 - (m) any other information that the Registrar considers necessary or desirable for the purpose of the register.
 
 (2) The register must also show—
 
 - (a) whether a licence was suspended in the last 3 years; and
-- (b) if paragraph (a) applies,—
+- (b) if paragraph [(a)](#DLM308619) applies,—
   - (i) the ground under this Act for the suspension (for example, whether for non-payment of a levy that was required from the licensed building practitioner, or on another ground); and
   - (ii) the period of suspension; and
   - (iii) any conditions for termination of the suspension.
@@ -5317,7 +5726,7 @@ The purpose of the register is—
 
 (1) Each applicant for a licence, and each licensed building practitioner, must give written notice to the Registrar of any change in circumstances within 10 working days after the change.
 
-(2) **Change of circumstances**—
+(2) Change of circumstances—
 
 - (a) means any change in the information that the person has provided to the Registrar under this subpart; and
 - (b) includes any change that may be prescribed (if any).
@@ -5337,17 +5746,17 @@ The purpose of the register is—
 - (a) reply to both questions, and supply any information necessary to ensure that the information shown on the register is correct; and
 - (b) pay to the Registrar the prescribed levy.
 
-(3) If a licensed building practitioner does not comply with subsection (2), the Registrar must contact the licensed building practitioner, in a manner provided for in the rules, and advise the licensed building practitioner that his or her licence will be suspended unless the person complies with subsection (2), and pays a late fee, within the period, provided for in the rules.
+(3) If a licensed building practitioner does not comply with subsection [(2)](#DLM308622), the Registrar must contact the licensed building practitioner, in a manner provided for in the rules, and advise the licensed building practitioner that his or her licence will be suspended unless the person complies with subsection [(2)](#DLM308622), and pays a late fee, within the period, provided for in the rules.
 
 (4) If the licensed building practitioner does not do so, the Registrar must—
 
-- (a) suspend the person’s licence until the person does so; and
+- (a) suspend the person's licence until the person does so; and
 - (b) record the suspension in the register.
 
-(5) If the licensed building practitioner does not comply with subsection (2), and pay the late fee, within 12 months after the date on which the person is contacted under subsection (3), the Registrar must—
+(5) If the licensed building practitioner does not comply with subsection [(2)](#DLM308622), and pay the late fee, within 12 months after the date on which the person is contacted under subsection [(3)](#DLM308622), the Registrar must—
 
-- (a) cancel the person’s licence; and
-- (b) remove the person’s name from the register.
+- (a) cancel the person's licence; and
+- (b) remove the person's name from the register.
 
 <a id="DLM308623"></a>
 
@@ -5355,7 +5764,7 @@ The purpose of the register is—
 
 The Registrar may, at any time, make any amendments to the register that are necessary to—
 
-- (a) reflect any changes in the name of a licensed building practitioner or the information specified in section 301; or
+- (a) reflect any changes in the name of a licensed building practitioner or the information specified in section [301](#DLM308619); or
 - (b) correct a mistake caused by any error or omission on the part of the Registrar or any person to whom the Registrar has delegated his or her functions, duties, or powers.
 
 ### Searches of register
@@ -5376,13 +5785,13 @@ The register may be searched only by reference to criteria to be specified in th
 
 #### 307 Search purposes
 
-A search of the register may be carried out only for a purpose referred to in section 299.
+A search of the register may be carried out only for a purpose referred to in section [299](#DLM308617).
 
 <a id="DLM308628"></a>
 
 #### 308 When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out in accordance with sections 305 to 307 constitutes an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+A search of the register for personal information that has not been carried out in accordance with sections [305 to 307](#DLM308625) constitutes an action that is an interference with the privacy of an individual under section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 <a id="DLM308629"></a>
 
@@ -5398,7 +5807,7 @@ A search of the register for personal information that has not been carried out 
 
 #### 310 Appointment of Registrar of Licensed Building Practitioners
 
-The chief executive must appoint, under the State Sector Act 1988, a Registrar of Licensed Building Practitioners.
+The chief executive must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Registrar of Licensed Building Practitioners.
 
 <a id="DLM308632"></a>
 
@@ -5408,14 +5817,22 @@ The functions of the Registrar are—
 
 - (a) to establish and maintain the register; and
 - (b) to make decisions about whether persons meet the requirements for licensing or continued licensing, to issue, cancel, and suspend licences as part of the licensing system, and to perform the other functions relating to licensing under this subpart; and
-- (c) to provide administrative support for the Board sufficient to enable the Board to perform its functions efficiently and effectively; and
-- (d) to perform any other functions conferred on the Registrar by this Act.
+- (c) to help the Board to receive and investigate complaints under sections [315](#DLM308640) and [316](#DLM308641); and
+- (d) to provide other administrative support for the Board sufficient to enable the Board to perform its functions efficiently and effectively; and
+- (e) to perform any other function conferred on the Registrar by this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Paragraphs (c) and (d) were substituted, as from 14 April 2005, by section [21](../2005/31-building-amendment-act-2005.md#DLM340874) Building Amendment Act 2005 (2005 No 31).
+- Paragraph (e) was inserted, as from 14 April 2005, by section [21](../2005/31-building-amendment-act-2005.md#DLM340874) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM308635"></a>
 
 #### 312 Power of Registrar to delegate
 
-(1) The Registrar may delegate to any person (whether an employee of the State services or not), either generally or particularly, any of the Registrar’s functions, duties, and powers except the power of delegation.
+(1) The Registrar may delegate to any person (whether an employee of the State services or not), either generally or particularly, any of the Registrar's functions, duties, and powers except the power of delegation.
 
 (2) A delegation—
 
@@ -5432,7 +5849,7 @@ The functions of the Registrar are—
 
 #### 313 Certificate of Registrar to be conclusive evidence
 
-(1) A certificate signed by the Registrar, or any person authorised by the Registrar, in relation to the matters referred to in subsection (2) is for all purposes conclusive evidence, in the absence of proof to the contrary, of those matters specified in the certificate.
+(1) A certificate signed by the Registrar, or any person authorised by the Registrar, in relation to the matters referred to in subsection [(2)](#DLM308636) is for all purposes conclusive evidence, in the absence of proof to the contrary, of those matters specified in the certificate.
 
 (2) The matters are—
 
@@ -5450,14 +5867,14 @@ The functions of the Registrar are—
 
 (1) A person commits an offence if the person holds himself or herself out as a person who is licensed to carry out or supervise building work or building inspection work, or building work or building inspection work of a certain type, while not being so licensed.
 
-(2) A person who commits an offence under subsection (1) is liable to a fine not exceeding $20,000.
+(2) A person who commits an offence under subsection [(1)](#DLM308638) is liable to a fine not exceeding $20,000.
 
 (3) A person commits an offence if the person—
 
-- (a) fails to produce evidence of the issue of a licence as required by section 289; or
-- (b) fails to give written notice of a change in circumstances in accordance with section 302.
+- (a) fails to produce evidence of the issue of a licence as required by section [289](#DLM308603); or
+- (b) fails to give written notice of a change in circumstances in accordance with section [302](#DLM308621).
 
-(4) A person who commits an offence under subsection (3) is liable to a fine not exceeding $5,000.
+(4) A person who commits an offence under subsection [(3)](#DLM308638) is liable to a fine not exceeding $5,000.
 
 ### Discipline
 
@@ -5469,7 +5886,7 @@ The functions of the Registrar are—
 
 (2) A complaint or inquiry, and any decision on the complaint or inquiry, may relate to a person who is no longer a licensed building practitioner but who was a licensed building practitioner at the time of the relevant conduct.
 
-2002 No 17 s 20
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [20](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144844)
 
 <a id="DLM308641"></a>
 
@@ -5477,9 +5894,9 @@ The functions of the Registrar are—
 
 (1) The Board must, as soon as practicable after receiving a complaint, investigate the complaint and determine whether or not to proceed with it.
 
-(2) However, subsection (3) applies if the Board receives a complaint about a licensed building practitioner—
+(2) However, subsection [(3)](#DLM308641) applies if the Board receives a complaint about a licensed building practitioner—
 
-- (a) who is a licensed building practitioner only because he or she is treated under section 291 and the rules as if he or she holds a licence because he or she is registered, licensed, or otherwise recognised under any other enactment (for example, a registered architect); and
+- (a) who is a licensed building practitioner only because he or she is treated under section [291](#DLM308606) and the rules as if he or she holds a licence because he or she is registered, licensed, or otherwise recognised under any other enactment (for example, a registered architect); and
 - (b) who is, in the opinion of the Board, subject to a substantially similar or more stringent disciplinary regime by or under that other enactment.
 
 (3) The Board may not investigate or proceed with the complaint, but must refer it to the body that is responsible for dealing with complaints under that other enactment.
@@ -5488,56 +5905,56 @@ The functions of the Registrar are—
 
 #### 317 Grounds for discipline of licensed building practitioners
 
-(1) The Board may (in relation to a matter raised by a complaint or by its own inquiries) take any of the actions referred to in section 318 if it is satisfied that—
+(1) The Board may (in relation to a matter raised by a complaint or by its own inquiries) take any of the actions referred to in section [318](#DLM308643) if it is satisfied that—
 
 - (a) both of the following matters apply:
   - (i) a licensed building practitioner has been convicted, whether before or after he or she is licensed, by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 6 months or more; and
-  - (ii) the commission of the offence reflects adversely on the person’s fitness to carry out or supervise building work or building inspection work; or
+  - (ii) the commission of the offence reflects adversely on the person's fitness to carry out or supervise building work or building inspection work; or
 - (b) a licensed building practitioner has carried out or supervised building work or building inspection work in a negligent or incompetent manner; or
 - (c) a licensed building practitioner has carried out or supervised building work or building inspection work of a type that cannot be carried out or supervised by persons who hold the class of licence that the licensed building practitioner holds; or
 - (d) a licensed building practitioner has carried out or supervised building work or building inspection work that does not comply with a building consent; or
 - (e) a licensed building practitioner has, for the purpose of obtaining a licence (either for himself or herself or for any other person),—
   - (i) either orally or in writing, made any declaration or representation, knowing it to be false or misleading in a material particular; or
-  - (ii) produced to the Registrar or made use of any document, knowing it to contain a declaration or representation referred to in subparagraph (i); or
+  - (ii) produced to the Registrar or made use of any document, knowing it to contain a declaration or representation referred to in subparagraph [(i)](#DLM308642); or
   - (iii) produced to the Registrar or made use of any document, knowing that it was not genuine.
 
 (2) The Board may take the action whether or not the person is still a licensed building practitioner.
 
-2002 No 17 s 21
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [21](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144846)
 
 <a id="DLM308643"></a>
 
 #### 318 Disciplinary penalties
 
-(1) In any case to which section 317 applies, the Board may—
+(1) In any case to which section [317](#DLM308642) applies, the Board may—
 
 - (a) do both of the following things:
-  - (i) cancel the person’s licence and direct the Registrar to remove the person’s name from the register; and
+  - (i) cancel the person's licence and direct the Registrar to remove the person's name from the register; and
   - (ii) order that the person may not apply to be relicensed before the expiry of a specified period:
-- (b) suspend the person’s licence for a period of no more than 12 months or until the person meets specified conditions relating to the licence (but, in any case, not for a period of more than 12 months) and direct the Registrar to record the suspension in the register:
+- (b) suspend the person's licence for a period of no more than 12 months or until the person meets specified conditions relating to the licence (but, in any case, not for a period of more than 12 months) and direct the Registrar to record the suspension in the register:
 - (c) restrict the type of building work or building inspection work that the person may carry out or supervise under the class of licence that he or she holds and direct the Registrar to record the restriction in the register:
 - (d) order that the person be censured:
 - (e) order that the person undertake training specified in the order:
 - (f) order that the person pay a fine not exceeding $10,000.
 
-(2) The Board may take only 1 type of action in subsection (1)(a) to (d) in relation to a case, except that it may impose a fine under subsection (1)(f) in addition to taking the action under subsection (1)(b) or (d).
+(2) The Board may take only 1 type of action in subsection [(1)(a) to (d)](#DLM308643) in relation to a case, except that it may impose a fine under subsection [(1)(f)](#DLM308643) in addition to taking the action under subsection [(1)(b)](#DLM308643) or [(d)](#DLM308643).
 
-(3) No fine may be imposed under subsection (1)(f) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
+(3) No fine may be imposed under subsection [(1)(f)](#DLM308643) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
 
-(4) In any case to which section 317 applies, the Board may order that the person must pay the costs and expenses of, and incidental to, the inquiry by the Board.
+(4) In any case to which section [317](#DLM308642) applies, the Board may order that the person must pay the costs and expenses of, and incidental to, the inquiry by the Board.
 
 (5) In addition to requiring the Registrar to notify in the register an action taken by the Board under this section, the Board may publicly notify the action in any other way it thinks fit.
 
-2002 No 17 s 23
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [23](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144850)
 
 <a id="DLM308644"></a>
 
 #### 319 Non-payment of fines or costs
 
-If money payable by a person under section 318(1)(f) or (4) remains unpaid for 60 days or more after the date of the order, the Board may—
+If money payable by a person under section [318(1)(f)](#DLM308643) or [(4)](#DLM308643) remains unpaid for 60 days or more after the date of the order, the Board may—
 
-- (a) cancel the person’s licence and direct the Registrar to remove the person’s name from the register; or
-- (b) suspend the person’s licence until the person pays the money and, if he or she does not do so within 12 months, cancel his or her licence and direct the Registrar to remove his or her name from the register.
+- (a) cancel the person's licence and direct the Registrar to remove the person's name from the register; or
+- (b) suspend the person's licence until the person pays the money and, if he or she does not do so within 12 months, cancel his or her licence and direct the Registrar to remove his or her name from the register.
 
 <a id="DLM308645"></a>
 
@@ -5548,7 +5965,7 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 - (a) are payable to the Registrar:
 - (b) are recoverable as a debt due to the Registrar from that person, whether or not he or she remains a licensed building practitioner.
 
-(2) For the purposes of this section, **fine** does not include a fine imposed in respect of the commission of an offence against a provision of this Act.
+(2) For the purposes of this section, fine does not include a fine imposed in respect of the commission of an offence against a provision of this Act.
 
 ### Powers and procedure of Board on disciplinary matters
 
@@ -5571,9 +5988,9 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 - (c) permit a person appearing as a witness before it to give evidence by tendering a written statement and verifying that statement by oath, statutory declaration, or otherwise:
 - (d) appoint any persons as special advisers to assist the Board (for example, to advise on technical evidence).
 
-(2) A hearing before the Board on a disciplinary matter is a judicial proceeding for the purposes of sections 108 and 109 of the Crimes Act 1961.
+(2) A hearing before the Board on a disciplinary matter is a judicial proceeding for the purposes of sections [108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
-2002 No 17 s 27
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [27](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144856)
 
 <a id="DLM308649"></a>
 
@@ -5589,12 +6006,12 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 
 - (a) the date and time when, and the place where, the person must attend; and
 - (b) the documents, things, or information that the person is required to bring and produce to the Board; and
-- (c) if a sum in respect of witnesses’ fees, allowances, and expenses is not paid at the time of the summons, the entitlement to be paid or tendered a sum at some reasonable time before the hearing; and
+- (c) if a sum in respect of witnesses' fees, allowances, and expenses is not paid at the time of the summons, the entitlement to be paid or tendered a sum at some reasonable time before the hearing; and
 - (d) the penalty for failing to attend.
 
 (3) The Board may require that any documents, things, or information produced under this section be verified by oath, statutory declaration, or otherwise.
 
-2002 No 17 s 29
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [29](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144858)
 
 <a id="DLM308650"></a>
 
@@ -5603,32 +6020,32 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 (1) A summons may be served—
 
 - (a) by delivering it personally to the person summoned; or
-- (b) by posting it to the person summoned at that person’s usual place of residence.
+- (b) by posting it to the person summoned at that person's usual place of residence.
 
 (2) A summons must,—
 
-- (a) if it is to be served under subsection (1)(a), be served at least 48 hours before the attendance of the witness is required:
-- (b) if it is to be served under subsection (1)(b), be served at least 10 days before the attendance of the witness is required.
+- (a) if it is to be served under subsection [(1)(a)](#DLM308650), be served at least 48 hours before the attendance of the witness is required:
+- (b) if it is to be served under subsection [(1)(b)](#DLM308650), be served at least 10 days before the attendance of the witness is required.
 
 (3) A summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.
 
-2002 No 17 s 30
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [30](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144859)
 
 <a id="DLM308651"></a>
 
-#### 325 Witnesses’ fees, allowances, and expenses
+#### 325 Witnesses' fees, allowances, and expenses
 
-(1) A witness appearing before the Board under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the Summary Proceedings Act 1957.
+(1) A witness appearing before the Board under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
-2002 No 17 s 31
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [31](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144860)
 
 <a id="DLM308652"></a>
 
 #### 326 Failure to comply with summons
 
-(1) A person summoned under section 323 commits an offence if he or she, without sufficient cause,—
+(1) A person summoned under section [323](#DLM308649) commits an offence if he or she, without sufficient cause,—
 
 - (a) fails to attend in accordance with the summons; or
 - (b) does not give evidence when required to do so; or
@@ -5638,9 +6055,9 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 
 (2) A person who commits an offence under this section is liable to a fine not exceeding $2,000.
 
-(3) A person must not be convicted of an offence under this section if witnesses’ fees, allowances, and expenses to which the person is entitled under section 325 have not been paid or tendered to him or her.
+(3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under section [325](#DLM308651) have not been paid or tendered to him or her.
 
-2002 No 17 s 32
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [32](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144861)
 
 <a id="DLM308653"></a>
 
@@ -5653,7 +6070,7 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 
 (2) Every counsel appearing before the Board in relation to a disciplinary matter has the same privileges and immunities as counsel in a court.
 
-2002 No 17 s 33
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [33](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144862)
 
 <a id="DLM308654"></a>
 
@@ -5661,7 +6078,7 @@ If money payable by a person under section 318(1)(f) or (4) remains unpaid for 6
 
 If the Board, acting in accordance with this Act and the rules in relation to a disciplinary matter, takes an action or otherwise exercises any power in respect of a person who is or was a licensed building practitioner, that action or other exercise of any power has effect whether or not that person remains a licensed building practitioner.
 
-2002 No 17 s 34
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [34](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144863)
 
 <a id="DLM308655"></a>
 
@@ -5680,7 +6097,7 @@ A written certificate signed by any person authorised by the Board is for all pu
 - (a) decline to license the person as a building practitioner; or
 - (b) suspend or cancel his or her licence.
 
-(2) A person may appeal to a District Court against any decision of the Board to take any action referred to in section 318.
+(2) A person may appeal to a District Court against any decision of the Board to take any action referred to in section [318](#DLM308643).
 
 <a id="DLM308658"></a>
 
@@ -5704,7 +6121,7 @@ An appeal—
 
 #### 333 Notice of right of appeal
 
-When notifying a person under this Part of any decision or action against which section 330 gives him or her a right of appeal, the decision-maker must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
+When notifying a person under this Part of any decision or action against which section [330](#DLM308657) gives him or her a right of appeal, the decision-maker must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
 
 <a id="DLM308661"></a>
 
@@ -5712,7 +6129,7 @@ When notifying a person under this Part of any decision or action against which 
 
 A decision or action against which an appeal is lodged under this subpart continues in force unless the appeal authority to which the appeal is brought orders otherwise.
 
-2002 No 17 s 36
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [36](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144866)
 
 <a id="DLM308662"></a>
 
@@ -5732,13 +6149,13 @@ A decision or action against which an appeal is lodged under this subpart contin
 - (a) any part of a decision or action not appealed against; or
 - (b) any decision or action not appealed against at all.
 
-2002 No 17 s 37
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [37](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144867)
 
 <a id="DLM308663"></a>
 
-#### 336 Appeal authority’s decision final
+#### 336 Appeal authority's decision final
 
-Except as provided in section 340, the decision of the appeal authority on an appeal under this subpart is final.
+Except as provided in section [340](#DLM308667), the decision of the appeal authority on an appeal under this subpart is final.
 
 <a id="DLM308664"></a>
 
@@ -5746,7 +6163,7 @@ Except as provided in section 340, the decision of the appeal authority on an ap
 
 (1) Instead of determining an appeal under this subpart, the appeal authority may direct the decision-maker to reconsider, either generally or in respect of any specified aspect, the whole or any part of the decision or action.
 
-(2) In giving a direction under subsection (1), the appeal authority—
+(2) In giving a direction under subsection [(1)](#DLM308664), the appeal authority—
 
 - (a) must state its reasons for the direction; and
 - (b) may give any other directions it thinks just as to the matter referred back for reconsideration.
@@ -5755,8 +6172,8 @@ Except as provided in section 340, the decision of the appeal authority on an ap
 
 - (a) must reconsider the matter; and
 - (b) in doing so, must—
-  - (i) take the appeal authority’s reasons into account; and
-  - (ii) give effect to the appeal authority’s directions.
+  - (i) take the appeal authority's reasons into account; and
+  - (ii) give effect to the appeal authority's directions.
 
 <a id="DLM308665"></a>
 
@@ -5770,12 +6187,12 @@ On an appeal under this subpart, the appeal authority may order any party to the
 
 (1) On an appeal under this subpart, the appeal authority may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a licensed building practitioner or any other person.
 
-(2) In deciding whether to make an order under subsection (1), the appeal authority must have regard to—
+(2) In deciding whether to make an order under subsection [(1)](#DLM308666), the appeal authority must have regard to—
 
 - (a) the interests of any person (including, without limitation, the privacy of any complainant); and
 - (b) the public interest.
 
-(3) If the appeal authority prohibits the publication of the name or particulars of the affairs of a licensed building practitioner, the Registrar must remove the name or particulars of the affairs of that licensed building practitioner from the register in relation to the matter under appeal to the extent necessary to reflect the appeal authority’s prohibition on publication.
+(3) If the appeal authority prohibits the publication of the name or particulars of the affairs of a licensed building practitioner, the Registrar must remove the name or particulars of the affairs of that licensed building practitioner from the register in relation to the matter under appeal to the extent necessary to reflect the appeal authority's prohibition on publication.
 
 <a id="DLM308667"></a>
 
@@ -5785,12 +6202,12 @@ On an appeal under this subpart, the appeal authority may order any party to the
 
 (2) The appeal must be heard and determined in accordance with the appropriate rules of Court.
 
-(3) Part IV of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
 
-(4) Subsection (3) overrides subsection (2).
+(4) Subsection [(3)](#DLM308667) overrides subsection [(2)](#DLM308667).
 
 <a id="DLM308668"></a>
 
@@ -5814,9 +6231,9 @@ The Building Practitioners Board is established.
 
 <a id="DLM308672"></a>
 
-#### 343 Board’s functions
+#### 343 Board's functions
 
-The Board’s functions are—
+The Board's functions are—
 
 - (a) to approve rules relating to licensed building practitioners that are prepared in accordance with this subpart; and
 - (b) to receive, investigate, and hear complaints about, and to inquire into the conduct of, and discipline, licensed building practitioners in accordance with subpart 2; and
@@ -5835,20 +6252,20 @@ The Board’s functions are—
 
 #### 345 Criteria for appointment
 
-(1) The Minister may recommend a person for appointment as a member of the Board only if, in the Minister’s opinion, the person is qualified for appointment—
+(1) The Minister may recommend a person for appointment as a member of the Board only if, in the Minister's opinion, the person is qualified for appointment—
 
 - (a) having regard to the functions, duties, and powers of the Board; and
-- (b) because of that person’s knowledge, experience, or expertise.
+- (b) because of that person's knowledge, experience, or expertise.
 
 (2) The Minister may accept nominations for membership of the Board, but each member is appointed to undertake the functions and duties of a member rather than to represent the interests of any person.
 
-(3) One member of the Board must be a barrister or solicitor of at least 5 years’ standing.
+(3) One member of the Board must be a barrister or solicitor of at least 5 years' standing.
 
 <a id="DLM308675"></a>
 
 #### 346 Further provisions relating to Board and its members
 
-Schedule 3 applies to the Board and its members.
+Schedule [3](#DLM309342) applies to the Board and its members.
 
 ### Reporting by Board
 
@@ -5864,7 +6281,7 @@ The Board must prepare an annual report on its operations for each period ending
 
 (1) An annual report must contain the following information and reports in respect of the period to which it relates:
 
-- (a) a report on operations, including the information that is necessary to enable an informed assessment to be made of the Board’s performance during the period; and
+- (a) a report on operations, including the information that is necessary to enable an informed assessment to be made of the Board's performance during the period; and
 - (b) the number of persons in each class of licence against whom the Board took disciplinary action during the period.
 
 (2) An annual report must be in writing, dated, and signed on behalf of the Board by 2 members.
@@ -5879,7 +6296,7 @@ The Board must provide the annual report to the Minister as soon as practicable 
 
 #### 350 Board to publish reports
 
-As soon as practicable after giving the annual report to the Minister under section 349, the Board must—
+As soon as practicable after giving the annual report to the Minister under section [349](#DLM308679), the Board must—
 
 - (a) publicly notify that the report has been given to the Minister and where copies of the report may be inspected and purchased; and
 - (b) make copies of the report available to the public at the place set out in the public notification, on request, for inspection free of charge and for purchase at a reasonable cost.
@@ -5888,7 +6305,7 @@ As soon as practicable after giving the annual report to the Minister under sect
 
 #### 351 Annual reports to be presented to House of Representatives
 
-The Minister must present a copy of the annual report given to him or her under section 349 to the House of Representatives no later than 10 parliamentary working days after the date on which the Minister receives that report.
+The Minister must present a copy of the annual report given to him or her under section [349](#DLM308679) to the House of Representatives no later than 10 parliamentary working days after the date on which the Minister receives that report.
 
 <a id="DLM308682"></a>
 
@@ -5899,9 +6316,9 @@ The Minister must present a copy of the annual report given to him or her under 
 (2) However, a request may be refused if—
 
 - (a) withholding the information is necessary to protect the privacy of any person (including a deceased person); and
-- (b) there would, under the Official Information Act 1982, be good reason for withholding the information if—
-  - (i) the request had been made under section 12 of that Act and section 9(2)(a) of that Act applied; and
-  - (ii) the need to protect the privacy of any person were not outweighed by the Minister’s need to have the information in order to discharge the Minister’s ministerial duties; and
+- (b) there would, under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), be good reason for withholding the information if—
+  - (i) the request had been made under section [12](../1982/156-official-information-act-1982.md#DLM65382) of that Act and section [9(2)(a)](../1982/156-official-information-act-1982.md#DLM65371) of that Act applied; and
+  - (ii) the need to protect the privacy of any person were not outweighed by the Minister's need to have the information in order to discharge the Minister's ministerial duties; and
 - (c) the information relates to a particular matter in respect of which the Board or any person appointed or employed by the Board is required to act judicially.
 
 ### Rules
@@ -5910,7 +6327,7 @@ The Minister must present a copy of the annual report given to him or her under 
 
 #### 353 Rules relating to licensed building practitioners
 
-(1) There must be made, and there must always be, rules containing the following minimum standards (**LBP standards):**
+(1) There must be made, and there must always be, rules containing the following minimum standards (LBP standards):
 
 - (a) minimum standards of competence (including standards relating to knowledge and skills) that must be met for each class of licence; and
 - (b) minimum standards for demonstrating current competence for each class of licence that must be met for continued licensing, and for the frequency at which assessments of current competence must be carried out.
@@ -5923,13 +6340,13 @@ The Minister must present a copy of the annual report given to him or her under 
 
 (3) The rules must be consistent with this Act.
 
-2002 No 17 s 40
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [40](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872)
 
 <a id="DLM308685"></a>
 
 #### 354 Chief executive to prepare proposed rules
 
-The chief executive must prepare proposed rules under section 353.
+The chief executive must prepare proposed rules under section [353](#DLM308684).
 
 <a id="DLM308686"></a>
 
@@ -5939,9 +6356,9 @@ In preparing a rule containing LBP standards, the chief executive must—
 
 - (a) ensure that the proposed rule is consistent with the purposes of this Act; and
 - (b) consult with licensed building practitioners or any persons whom the chief executive reasonably considers to be representative of licensed building practitioners or of other persons or classes of persons affected by the proposed rule; and
-- (c) take into account international best practice and New Zealand’s international obligations.
+- (c) take into account international best practice and New Zealand's international obligations.
 
-2002 No 17 s 41
+[2002 No 17](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) s [41](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144877)
 
 <a id="DLM308687"></a>
 
@@ -5977,15 +6394,15 @@ If the Board declines to approve a proposed rule,—
 
 (2) Before making an amendment to a rule under this section, the Board must—
 
-- (a) advise the chief executive of the Board’s intention to do so; and
+- (a) advise the chief executive of the Board's intention to do so; and
 - (b) give the chief executive a reasonable opportunity to make submissions on the matter; and
 - (c) consider those submissions.
 
 <a id="DLM308690"></a>
 
-#### 359 Requirements of sections 355 to 358 relate to amendments and revocations by Board
+#### 359 Requirements of sections [355 to 358](#DLM308686) relate to amendments and revocations by Board
 
-The requirements of sections 355 to 358 that apply to making a rule apply also to an amendment or revocation of that rule.
+The requirements of sections [355 to 358](#DLM308686) that apply to making a rule apply also to an amendment or revocation of that rule.
 
 <a id="DLM308691"></a>
 
@@ -6008,7 +6425,7 @@ The rules are made once they are approved by the Minister.
 
 #### 362 Status of rules
 
-The rules are deemed to be regulations for the purpose of the Regulations (Disallowance) Act 1989 but not for the purpose of the Acts and Regulations Publication Act 1989.
+The rules are deemed to be regulations for the purpose of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) but not for the purpose of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 <a id="DLM308694"></a>
 
@@ -6020,20 +6437,122 @@ The rules are deemed to be regulations for the purpose of the Regulations (Disal
 
 ### Offence relating to building control
 
+<a id="DLM308697"></a>
+
+#### 362A Premises in respect of which duty arises under section [363](#DLM308699)
+
+(1) This section applies to premises that—
+
+- (a) are intended to be open to members of the public or are being used by members of the public; and
+- (b) comprise all or part of a building.
+
+(2) For the purposes of subsection [(1)](#DLM308697), premises may be intended to be open to members of the public—
+
+- (a) whether or not members of the public are charged for their use (or, as the case may be, whether or not it is intended that members of the public are to be charged for their use); and
+- (b) whether or not members of the public will, regularly or from time to time, be excluded from them.
+
+<details><summary>Amendment history</summary>
+
+- Section 362A was inserted, as from 14 April 2005, by section [22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
 <a id="DLM308699"></a>
 
-#### 363 Offence to permit public use of building for which no building consent or code compliance certificate has been granted
+#### 363 Protecting safety of members of public using premises open to public or intended for public use
 
-(1) This section applies to a building that is intended for public use.
+(1) A person who owns, occupies, or controls premises to which section [362A](#DLM308697) applies must not use, or permit the use of, any part of the premises that is affected by building work—
 
-(2) A person commits an offence if the person uses, or permits to be used, any part of a building to which this section applies that is affected by building work—
+- (a) if—
+  - (i) a building consent is required for the work; but
+  - (ii) no building consent has been granted for it; or
+- (b) if a building consent has been granted for the work, but—
+  - (i) no code compliance certificate has been issued for the work; and
+  - (ii) no certificate for public use has been issued under section [363A](#DLM309001) for the part; or
+- (c) if a building consent has been granted for the work, and a certificate for public use has been issued under section [363A](#DLM309001) for the part, but—
+  - (i) no code compliance certificate has been issued for the work; and
+  - (ii) the certificate for public use has been issued for the part subject to conditions that have not been complied with.
 
-- (a) for which a building consent is required, but no building consent has been granted; or
-- (b) for which a building consent has been granted, but no code compliance certificate has been issued.
+(2) For the purposes of subsection [(1)](#DLM308699), a part of premises may be affected by building work—
 
-(3) A person who commits an offence under this section is liable to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+- (a) whether or not the work has been completed; and
+- (b) whether the work is being or has been done to or in, or involves or involved the building of,—
+  - (i) the part itself; or
+  - (ii) some other part of the building that the premises comprise or form part of.
 
-(4) For the purposes of subsection (1), a building is intended for public use if the building is intended to be open to the public, or is being used by the public, whether for free or on payment of a charge.
+(3) A person who fails to comply with subsection [(1)](#DLM308699) commits an offence.
+
+(4) A person who commits an offence under this section is liable to a fine not exceeding $200,000 and, in the case of a continuing offence, to a further fine not exceeding $20,000 for every day or part of a day during which the offence has continued.
+
+<details><summary>Amendment history</summary>
+
+- Section 363 was substituted, as from 14 April 2005, by section [22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+<a id="DLM309001"></a>
+
+#### 363A Public use of premises may be allowed before issue of code compliance certificate in some circumstances
+
+(1) A person who owns, occupies, or controls premises to which section [362A](#DLM308697) applies may apply in the prescribed form to the territorial authority for a certificate for public use for the premises or a part of the premises if—
+
+- (a) a building consent has been granted for building work affecting the premises or part; and
+- (b) no code compliance certificate has been issued for the work.
+
+(2) The territorial authority may issue a certificate for public use for the premises or part if, and only if, satisfied on reasonable grounds that members of the public can use the premises or part (as the case may be) safely.
+
+(3) A certificate for public use—
+
+- (a) must be in the prescribed form; and
+- (b) may be issued subject to conditions.
+
+(4) The territorial authority must decide whether to issue the certificate—
+
+- (a) within 20 working days after the authority receives an application for it; or
+- (b) within any further period agreed between the applicant and the authority.
+
+(5) Within the period stated in subsection [(4)](#DLM309001), the territorial authority may require the applicant to give it further reasonable information in respect of the application; and if it does so, the period is suspended until it receives the information.
+
+(6) Nothing in this section relieves the owner of a building from the obligation imposed by section [92(1)](#DLM306849) to apply to a building consent authority for a code compliance certificate after all building work to be carried out under a building consent granted to the owner is completed.
+
+<details><summary>Amendment history</summary>
+
+- Sections 363A to 363C were inserted, as from 14 April 2005, by section [22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+<a id="DLM309003"></a>
+
+#### 363B Application of section [363](#DLM308699) to building work where consent granted, or work begun, before 31 March 2005
+
+(1) This section applies to building work if it affects premises to which section [362A](#DLM308697) applies, and—
+
+- (a) a building consent was granted for it before 31 March 2005; or
+- (b) it began before 31 March 2005.
+
+(2) Before 31 March 2010, section [363(1)](#DLM308699) does not apply to building work to which this section applies.
+
+(3) On and after 31 March 2010, section [363(1)](#DLM308699) does not apply to building work to which this section applies if a certificate of acceptance has been issued for it under section [96(1)](#DLM306854) before 31 March 2010.
+
+<details><summary>Amendment history</summary>
+
+- Sections 363A to 363C were inserted, as from 14 April 2005, by section [22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+<a id="DLM309005"></a>
+
+#### 363C Section [363](#DLM308699) does not apply to building work commenced before commencement of Building Act 1991
+
+(1) Section [363(1)](#DLM308699) does not apply to building work commenced before 1 July 1992.
+
+(2) Subsection [(1)](#DLM309005) applies whether the work was completed before, on, or after 1 July 1992.
+
+<details><summary>Amendment history</summary>
+
+- Sections 363A to 363C were inserted, as from 14 April 2005, by section [22(1)](../2005/31-building-amendment-act-2005.md#DLM340875) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM309007"></a>
 
@@ -6044,9 +6563,17 @@ The rules are deemed to be regulations for the purpose of the Regulations (Disal
 - (a) completes a sale of the household unit:
 - (b) allows a purchaser of the household unit to enter into possession of the household unit.
 
-(2) Subsection (1) does not apply if the residential property developer and the purchaser of the household unit enter into a written agreement, in the prescribed form, that the residential property developer may do either or both of the things referred to in that subsection before a code compliance certificate is issued in relation to the household unit concerned.
+(2) Subsection [(1)](#DLM309007) does not apply if the residential property developer and the purchaser of the household unit enter into a written agreement, in the prescribed form, that the residential property developer may do either or both of the things referred to in that subsection before a code compliance certificate is issued in relation to the household unit concerned.
 
 (3) A person who commits an offence under this section is liable to a fine not exceeding $200,000.
+
+(4) Subsection [(1)](#DLM309007) does not apply if the contract for the sale and purchase of the household unit was entered into before 30 November 2004.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was inserted, as from 14 April 2005, by section [23](../2005/31-building-amendment-act-2005.md#DLM340881) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 ### Offences relating to administration of Act
 
@@ -6096,7 +6623,7 @@ The rules are deemed to be regulations for the purpose of the Regulations (Disal
 
 (2) A person who commits an offence under this section is liable to a fine not exceeding $5,000.
 
-1991 No 150 s 80(K)
+1991 No 150 s 80(k)
 
 <a id="DLM309015"></a>
 
@@ -6115,11 +6642,11 @@ The rules are deemed to be regulations for the purpose of the Regulations (Disal
 
 #### 370 Interpretation
 
-In this section and sections 371 to 374,—
+In this section and sections [371 to 374](#DLM309022),—
 
-**infringement fee**, in relation to an infringement offence, means the amount prescribed by regulations made under section 402 as the infringement fee for the offence
+**infringement fee**, in relation to an infringement offence, means the amount prescribed by regulations made under section [402](#DLM309069) as the infringement fee for the offence
 
-**infringement offence** means an offence that is declared, by regulations made under section 402, to be an infringement offence for the purposes of this Act.
+**infringement offence** means an offence that is declared, by regulations made under section [402](#DLM309069), to be an infringement offence for the purposes of this Act.
 
 <a id="DLM309022"></a>
 
@@ -6127,10 +6654,10 @@ In this section and sections 371 to 374,—
 
 (1) A person who is alleged to have committed an infringement offence may either—
 
-- (a) be proceeded against under the Summary Proceedings Act 1957; or
-- (b) be served with an infringement notice under section 372.
+- (a) be proceeded against under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+- (b) be served with an infringement notice under section [372](#DLM309023).
 
-(2) If an infringement notice has been issued under section 372, proceedings for the offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+(2) If an infringement notice has been issued under section [372](#DLM309023), proceedings for the offence to which the notice relates may be commenced in accordance with section [21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and in that case the provisions of that section apply with all necessary modifications.
 
 <a id="DLM309023"></a>
 
@@ -6144,9 +6671,9 @@ In this section and sections 371 to 374,—
 (2) An infringement notice may be served—
 
 - (a) by an enforcement officer (not necessarily the person who issued the notice) personally delivering it (or a copy of it) to the person alleged to have committed the infringement offence; or
-- (b) by post addressed to the person’s last known place of residence or business.
+- (b) by post addressed to the person's last known place of residence or business.
 
-(3) For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person under subsection (2)(b) must be treated as having been served on that person when it was posted.
+(3) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person under subsection [(2)(b)](#DLM309023) must be treated as having been served on that person when it was posted.
 
 <a id="DLM309024"></a>
 
@@ -6158,8 +6685,8 @@ An infringement notice must be in the prescribed form and must contain the follo
 - (b) the amount of the infringement fee prescribed for the offence; and
 - (c) the time within which the infringement fee must be paid; and
 - (d) the address of the place at which the infringement fee must be paid; and
-- (e) a summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
-- (f) a statement of the person’s right to request a hearing; and
+- (e) a summary of the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and
+- (f) a statement of the person's right to request a hearing; and
 - (g) a statement of what will happen if the person neither pays the infringement fee nor requests a hearing; and
 - (h) any other particulars that may be prescribed.
 
@@ -6177,7 +6704,7 @@ All infringement fees paid in respect of infringement offences must be paid to t
 
 (1) Except as otherwise provided in this Act, all offences against this Act may be prosecuted, and all fines or sums of money imposed or declared to be due or owing by or under this Act may be sued for and recovered before a court of competent jurisdiction.
 
-(2) In this section, **court of competent jurisdiction** means a court having jurisdiction for punishment of offences of the same nature or for the recovery of fines or sums of money of the relevant amount.
+(2) In this section, court of competent jurisdiction means a court having jurisdiction for punishment of offences of the same nature or for the recovery of fines or sums of money of the relevant amount.
 
 1991 No 150 s 85
 
@@ -6196,18 +6723,18 @@ Any of the following persons may lay an information for an offence against this 
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
-- (d) any person referred to in section 176(g).
+- (d) any person referred to in section [176(g)](#DLM307373).
 
 <a id="DLM309030"></a>
 
 #### 378 Time limit for laying information
 
-Despite section 14 of the Summary Proceedings Act 1957, an information for an offence against this Act may be laid at any time within 6 months after the time when the matter giving rise to the information first became known, or should have become known, to any of the following persons:
+Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information for an offence against this Act may be laid at any time within 6 months after the time when the matter giving rise to the information first became known, or should have become known, to any of the following persons:
 
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
-- (d) any person referred to in section 176(g).
+- (d) any person referred to in section [176(g)](#DLM307373).
 
 1991 No 150 s 80
 
@@ -6229,20 +6756,20 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 #### 381 District Court may grant injunctions for certain continuing breaches
 
-(1) On the application of any person referred to in subsection (2), a District Court may grant an injunction or make some other appropriate order if it appears to the District Court that—
+(1) On the application of any person referred to in subsection [(2)](#DLM309033), a District Court may grant an injunction or make some other appropriate order if it appears to the District Court that—
 
-- (a) a person is committing or is about to commit a breach of section 40 or section 165; or
-- (b) a building is dangerous, earthquake prone, or insanitary in terms of subpart 6 of Part 2 and the territorial authority has failed to take appropriate action; or
-- (c) a dam is dangerous in terms of subpart 7 of Part 2 and the regional authority has failed to take appropriate action.
+- (a) a person is committing or is about to commit a breach of section [40](#DLM306376) or section [165](#DLM307355); or
+- (b) a building is dangerous, earthquake prone, or insanitary in terms of subpart 6 of Part [2](#DLM306332) and the territorial authority has failed to take appropriate action; or
+- (c) a dam is dangerous in terms of subpart 7 of Part [2](#DLM306332) and the regional authority has failed to take appropriate action.
 
 (2) The persons are—
 
 - (a) the chief executive; or
 - (b) a territorial authority; or
 - (c) a regional authority; or
-- (d) any person referred to in section 176(g).
+- (d) any person referred to in section [176(g)](#DLM307373).
 
-(3) An injunction may be granted, or an order may be made, under subsection (1)—
+(3) An injunction may be granted, or an order may be made, under subsection [(1)](#DLM309033)—
 
 - (a) even if proceedings for the offence constituted by the breach have not been taken; or
 - (b) if the person is convicted of that offence, either—
@@ -6255,16 +6782,16 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 #### 382 Terms of injunction or order
 
-(1) An injunction may be granted, or an order may be made, under section 381—
+(1) An injunction may be granted, or an order may be made, under section [381](#DLM309033)—
 
-- (a) restraining the person concerned from engaging in the conduct described in section 381(1)(a) or (b) or (c); or
+- (a) restraining the person concerned from engaging in the conduct described in section [381(1)(a)](#DLM309033) or [(b)](#DLM309033) or [(c)](#DLM309033); or
 - (b) for the purpose of ensuring that the person does not engage in that conduct.
 
 (2) The injunction may be granted and the order made on any other terms that the District Court considers appropriate.
 
-(3) In the case of a building that does not comply with the provisions of the building code, the injunction or order may be issued in respect of the owner of the building, whether or not the owner has committed an offence against section 40 or section 168, and without prejudice to the liability of any other person.
+(3) In the case of a building that does not comply with the provisions of the building code, the injunction or order may be issued in respect of the owner of the building, whether or not the owner has committed an offence against section [40](#DLM306376) or section [168](#DLM307362), and without prejudice to the liability of any other person.
 
-(4) The District Court may, at any time, rescind or vary an injunction granted or order made under section 381.
+(4) The District Court may, at any time, rescind or vary an injunction granted or order made under section [381](#DLM309033).
 
 1991 No 150 s 81(3)
 
@@ -6272,7 +6799,7 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 #### 383 District Court may direct chief executive to make determination
 
-On an application under section 381(1), the District Court may direct the chief executive to make a determination under subpart 1 of Part 3 in respect of any matters that the Court specifies.
+On an application under section [381(1)](#DLM309033), the District Court may direct the chief executive to make a determination under subpart [1](#DLM307364) of Part 3 in respect of any matters that the Court specifies.
 
 1991 No 150 s 81(2)
 
@@ -6280,25 +6807,25 @@ On an application under section 381(1), the District Court may direct the chief 
 
 #### 384 District Court may grant interim injunctions
 
-(1) If an application is made to the District Court under section 381(1) for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the District Court may,—
+(1) If an application is made to the District Court under section [381(1)](#DLM309033) for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the District Court may,—
 
 - (a) if it is satisfied that the person has engaged in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
-- (b) if in the District Court’s opinion it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
+- (b) if in the District Court's opinion it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
 
-(2) Subsection (1) applies whether or not it appears to the District Court that the person intends to engage again, or to continue to engage, in conduct of the kind referred to in that subsection.
+(2) Subsection [(1)](#DLM309036) applies whether or not it appears to the District Court that the person intends to engage again, or to continue to engage, in conduct of the kind referred to in that subsection.
 
 1991 No 150 s 81(4)
 
 <a id="DLM309037"></a>
 
-#### 385 Application of section 381 to Crown organisation
+#### 385 Application of section [381](#DLM309033) to Crown organisation
 
-(1) Despite section 17(1)(a) of the Crown Proceedings Act 1950,—
+(1) Despite section [17(1)(a)](../1950/54-crown-proceedings-act-1950.md#DLM261954) of the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466),—
 
-- (a) the District Court may, under section 381, grant an injunction against a Crown organisation, but only in its own name; and
-- (b) for the purposes of imposing or enforcing an injunction referred to in paragraph (a), the Crown organisation, if not a body corporate, is to be treated as if it were a separate legal personality.
+- (a) the District Court may, under section [381](#DLM309033), grant an injunction against a Crown organisation, but only in its own name; and
+- (b) for the purposes of imposing or enforcing an injunction referred to in paragraph [(a)](#DLM309037), the Crown organisation, if not a body corporate, is to be treated as if it were a separate legal personality.
 
-(2) If the District Court grants an injunction against a Crown organisation, the provisions of sections 381 to 384 apply with all necessary modifications.
+(2) If the District Court grants an injunction against a Crown organisation, the provisions of sections [381 to 384](#DLM309033) apply with all necessary modifications.
 
 1991 No 150 s 81
 
@@ -6306,13 +6833,13 @@ On an application under section 381(1), the District Court may direct the chief 
 
 #### 386 Liability of principal for acts of agents
 
-(1) The consequence specified in subsection (2) applies if a person (**person A**) commits an offence against this Act while acting as an agent (including a contractor) or employee of another person (**person B**).
+(1) The consequence specified in subsection [(2)](#DLM309038) applies if a person (person A) commits an offence against this Act while acting as an agent (including a contractor) or employee of another person (person B).
 
 (2) Person B is liable under this Act in the same manner and to the same extent as if person B had personally committed the offence.
 
-(3) The liability of person B under subsection (2) is without prejudice to the liability of person A.
+(3) The liability of person B under subsection [(2)](#DLM309038) is without prejudice to the liability of person A.
 
-(4) Despite subsection (2), if proceedings are brought under that subsection, it is a defence if the defendant proves,—
+(4) Despite subsection [(2)](#DLM309038), if proceedings are brought under that subsection, it is a defence if the defendant proves,—
 
 - (a) in the case of a natural person (including a partner in a firm), that—
   - (i) he or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed; or
@@ -6324,7 +6851,7 @@ On an application under section 381(1), the District Court may direct the chief 
 
 (5) If a body corporate is convicted of an offence against this Act, every director and every person concerned in the management of the body corporate is guilty of the same offence if it is proved—
 
-- (a) that the act that constituted the offence took place with that person’s authority, permission, or consent; and
+- (a) that the act that constituted the offence took place with that person's authority, permission, or consent; and
 - (b) that he or she knew or could reasonably be expected to have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
 1991 No 150 s 82A
@@ -6333,11 +6860,11 @@ On an application under section 381(1), the District Court may direct the chief 
 
 #### 387 Liability for acts of employees or agents of Crown organisations
 
-(1) Section 386 does not apply if a person acting as agent or employee of a Crown organisation commits an offence under this Act.
+(1) Section [386](#DLM309038) does not apply if a person acting as agent or employee of a Crown organisation commits an offence under this Act.
 
-(2) If an offence referred to in section 6(1)(a) of the Crown Organisations (Criminal Liability) Act 2002 is committed by a person acting as the agent or employee of a Crown organisation, the Crown organisation must (without affecting the personal liability of the agent or employee) be treated for all legal purposes as having committed that offence.
+(2) If an offence referred to in section [6(1)(a)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156462) of the [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440) is committed by a person acting as the agent or employee of a Crown organisation, the Crown organisation must (without affecting the personal liability of the agent or employee) be treated for all legal purposes as having committed that offence.
 
-(3) Despite subsection (2), if proceedings for an offence referred to in section 6(1)(a) of the Crown Organisations (Criminal Liability) Act 2002 are brought against a Crown organisation in reliance on subsection (2), it is a good defence if the Crown organisation proves that—
+(3) Despite subsection [(2)](#DLM309039), if proceedings for an offence referred to in section [6(1)(a)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156462) of the [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440) are brought against a Crown organisation in reliance on subsection [(2)](#DLM309039), it is a good defence if the Crown organisation proves that—
 
 - (a) the organisation took all reasonable steps to remedy any effects of the act or omission constituting the offence; and
 - (b) either—
@@ -6346,7 +6873,7 @@ On an application under section 381(1), the District Court may direct the chief 
 
 (4) If a Crown organisation is convicted of an offence against this Act, the chief executive or principal officer (however described) of the organisation and every person concerned in the management of the organisation is guilty of the same offence if it is proved—
 
-- (a) that the act that constituted the offence took place with that person’s authority, permission, or consent; and
+- (a) that the act that constituted the offence took place with that person's authority, permission, or consent; and
 - (b) that he or she knew or could reasonably be expected to have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
 1991 No 150 s 82
@@ -6357,7 +6884,7 @@ On an application under section 381(1), the District Court may direct the chief 
 
 (1) Except as otherwise provided in this Act, in a prosecution for an offence of contravening or permitting a contravention of this Act, it is not necessary to prove that the defendant intended to commit the offence.
 
-(2) It is a defence in any prosecution that is referred to in subsection (1) if the defendant proves—
+(2) It is a defence in any prosecution that is referred to in subsection [(1)](#DLM309040) if the defendant proves—
 
 - (a) that all of the following circumstances apply:
   - (i) the action or event to which the prosecution relates was necessary for the purposes of saving or protecting life or health, or preventing serious damage to property; and
@@ -6373,18 +6900,18 @@ On an application under section 381(1), the District Court may direct the chief 
 
 #### 389 Fines to be paid to territorial authority or regional authority instituting prosecution
 
-(1) A court must order that a fine imposed on any person in relation to the person’s conviction for an offence under this Act be paid to the territorial authority or, as the case may be, the regional authority that laid the information for that offence.
+(1) A court must order that a fine imposed on any person in relation to the person's conviction for an offence under this Act be paid to the territorial authority or, as the case may be, the regional authority that laid the information for that offence.
 
-(2) However, an amount equal to 10% of every amount payable to the territorial authority or the regional authority under subsection (1) must be credited to a Crown Bank Account nominated by the Minister of Finance for the purposes of this subsection.
+(2) However, an amount equal to 10% of every amount payable to the territorial authority or the regional authority under subsection [(1)](#DLM309041) must be credited to a Crown Bank Account nominated by the Minister of Finance for the purposes of this subsection.
 
-(3) If any money awarded by a court in respect of loss or damage is recovered as a fine, and that fine is ordered to be paid to a territorial authority or a regional authority under subsection (1), no deduction is to be made under subsection (2) in respect of that money.
+(3) If any money awarded by a court in respect of loss or damage is recovered as a fine, and that fine is ordered to be paid to a territorial authority or a regional authority under subsection [(1)](#DLM309041), no deduction is to be made under subsection [(2)](#DLM309041) in respect of that money.
 
-(4) An order of the court made under subsection (1) is sufficient authority for the Registrar receiving payment of the fine to—
+(4) An order of the court made under subsection [(1)](#DLM309041) is sufficient authority for the Registrar receiving payment of the fine to—
 
-- (a) pay 10% of the fine to the Crown in accordance with subsection (2); and
+- (a) pay 10% of the fine to the Crown in accordance with subsection [(2)](#DLM309041); and
 - (b) pay the balance of the fine to the territorial authority or the regional authority entitled to it under the order.
 
-(5) Nothing in section 73 of the Public Finance Act 1989 applies to a fine ordered to be paid to a territorial authority or a regional authority under subsection (1).
+(5) Nothing in section [73](../1989/44-public-finance-act-1989.md#DLM163137) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) applies to a fine ordered to be paid to a territorial authority or a regional authority under subsection [(1)](#DLM309041).
 
 (6) To avoid doubt, this section does not apply if the information for the offence has been laid by a person other than a territorial authority or a regional authority.
 
@@ -6402,7 +6929,7 @@ On an application under section 381(1), the District Court may direct the chief 
 
 - (a) the chief executive; and
 - (b) any employee or agent of the chief executive; and
-- (c) any person engaged by the chief executive under section 187 to assist the chief executive in relation to an application for a determination: and
+- (c) any person engaged by the chief executive under section [187](#DLM307385) to assist the chief executive in relation to an application for a determination: and
 - (d) any member, employee, or agent of a territorial authority or regional authority; and
 - (e) any member of a committee appointed by the chief executive, a territorial authority, or a regional authority.
 
@@ -6412,54 +6939,73 @@ On an application under section 381(1), the District Court may direct the chief 
 
 <a id="DLM309044"></a>
 
-#### 391 Civil proceedings against building consent authorities or regional authorities
+#### 391 Civil proceedings against building consent authorities
 
-Any civil proceedings against a building consent authority or a regional authority in respect of the performance of its statutory function in issuing a building consent or a code compliance certificate must be brought in tort and not in contract.
+Any civil proceedings against a building consent authority in respect of the performance of its statutory function in issuing a building consent or a code compliance certificate must be brought in tort and not in contract.
 
 1991 No 150 s 90
 
+<details><summary>Amendment history</summary>
+
+- The heading to section 391 was amended, as from 14 April 2005, by section [16(2)(r)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authorities”.
+- Section 391 was amended, as from 14 April 2005, by section [16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or a regional authority”.
+
+</details>
+
 <a id="DLM309047"></a>
 
-#### 392 Building consent authority or regional authority not liable
+#### 392 Building consent authority not liable
 
-(1) No civil proceedings may be brought against a building consent authority or a regional authority for anything done or omitted to be done in good faith in reliance on any of the following documents:
+(1) No civil proceedings may be brought against a building consent authority for anything done or omitted to be done in good faith in reliance on any of the following documents:
 
 - (a) a compliance document:
-- (b) a determination made by the chief executive under subpart 1 of Part 3:
-- (c) a current product certificate issued under subpart 7 of Part 3:
-- (d) a code compliance certificate issued under section 95:
-- (e) a certificate issued under any regulations made under the Electricity Act 1992 or the Gas Act 1992.
+- (b) a determination made by the chief executive under subpart [1](#DLM307364) of Part 3:
+- (c) a current product certificate issued under subpart [7](#DLM308236) of Part 3:
+- (d) a code compliance certificate issued under section [95](#DLM306852):
+- (e) a certificate issued under any regulations made under the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) or the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411).
 
-(2) Subsection (3) applies if—
+(2) Subsection [(3)](#DLM309047) applies if—
 
-- (a) a building consent has been issued under section 72; and
-- (b) the building consent authority or regional authority has given a notification under section 73; and
-- (c) the building consent authority or regional authority has not given a notification under section 74(4) that it has determined that the entry made on the certificate of title of the land is no longer required; and
+- (a) a building consent has been issued under section [72](#DLM306819); and
+- (b) the building consent authority has given a notification under section [73](#DLM306820); and
+- (c) the building consent authority has not given a notification under section [74(4)](#DLM306821) that it has determined that the entry made on the certificate of title of the land is no longer required; and
 - (d) the building to which the building consent relates suffers damage arising directly or indirectly from a natural hazard.
 
-(3) The persons specified in subsection (4) are not liable in any civil proceedings brought by any person who has an interest in the building referred to in subsection (2) on the grounds that the building consent authority or regional authority issued a building consent for the building in the knowledge that the building for which the consent was issued, or the land on which the building was situated, was, or was likely to be, subject to damage arising, directly or indirectly, from a natural hazard.
+(3) The persons specified in subsection [(4)](#DLM309047) are not liable in any civil proceedings brought by any person who has an interest in the building referred to in subsection [(2)](#DLM309047) on the grounds that the building consent authority issued a building consent for the building in the knowledge that the building for which the consent was issued, or the land on which the building was situated, was, or was likely to be, subject to damage arising, directly or indirectly, from a natural hazard.
 
 (4) The persons are—
 
-- (a) the building consent authority or regional authority concerned; and
-- (b) every member, employee, or agent of that building consent authority or regional authority.
+- (a) the building consent authority concerned; and
+- (b) every member, employee, or agent of that building consent authority .
 
 1991 No 150 s 36(4)
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 392 was amended, as from 14 April 2005, by section [16(2)(s)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authority”.
+- Subsection (1) was amended, as from 14 April 2005, by section [16(2)(o)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or a regional authority”.
+- Subsection (2)(b) was amended, as from 14 April 2005, by section [16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authority”.
+- Subsection (2)(c) was amended, as from 14 April 2005, by section [16(2)(q)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authority”.
+- Subsection (3) was amended, as from 14 April 2005, by section [16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authority”.
+- Subsection (4)(a) was amended, as from 14 April 2005, by section [16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authority”.
+- Subsection (4)(b) was amended, as from 14 April 2005, by section [16(2)(p)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or regional authority”.
+
+</details>
 
 <a id="DLM309055"></a>
 
 #### 393 Limitation defences
 
-(1) The provisions of the Limitation Act 1950 apply to civil proceedings against any person if those proceedings arise from—
+(1) The provisions of the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) apply to civil proceedings against any person if those proceedings arise from—
 
 - (a) building work associated with the design, construction, alteration, demolition, or removal of any building; or
 - (b) the performance of a function under this Act or a previous enactment relating to the construction, alteration, demolition, or removal of the building.
 
 (2) However, civil proceedings relating to building work may not be brought against a person after 10 years or more from the date of the act or omission on which the proceedings are based.
 
-(3) For the purposes of subsection (2), the date of the act or omission is,—
+(3) For the purposes of subsection [(2)](#DLM309055), the date of the act or omission is,—
 
-- (a) in the case of civil proceedings that are brought against a territorial authority, a building consent authority, a regional authority, or the chief executive in relation to the issue of a building consent or a code compliance certificate under Part 2 or a determination under Part 3, the date of issue of the consent, certificate, or determination, as the case may be; and
+- (a) in the case of civil proceedings that are brought against a territorial authority, a building consent authority, a regional authority, or the chief executive in relation to the issue of a building consent or a code compliance certificate under Part [2](#DLM306332) or a determination under Part [3](#DLM307363), the date of issue of the consent, certificate, or determination, as the case may be; and
 - (b) in the case of civil proceedings that are brought against a person in relation to the issue of an energy work certificate, the date of the issue of the certificate.
 
 1991 No 150 s 91
@@ -6477,21 +7023,21 @@ Any civil proceedings against a building consent authority or a regional authori
 (1) Any notice or other document required to be served on, or given to, any person under this Act is sufficiently served if it is—
 
 - (a) delivered personally to the person; or
-- (b) delivered to the person at the person’s usual or last known place of residence or business; or
-- (c) sent by fax or email to the person’s fax number or email address; or
-- (d) posted in a letter addressed to the person at the person’s usual or last known place of residence or business.
+- (b) delivered to the person at the person's usual or last known place of residence or business; or
+- (c) sent by fax or email to the person's fax number or email address; or
+- (d) posted in a letter addressed to the person at the person's usual or last known place of residence or business.
 
-(2) If a notice or other document is to be served on a body (whether incorporated or not), service on an officer of the body in accordance with subsection (1) is taken to be service on the body.
+(2) If a notice or other document is to be served on a body (whether incorporated or not), service on an officer of the body in accordance with subsection [(1)](#DLM309058) is taken to be service on the body.
 
-(3) If a notice or other document is to be served on a partnership, service on any one of the partners in accordance with subsection (1) or subsection (2) is taken to be service on the partnership.
+(3) If a notice or other document is to be served on a partnership, service on any one of the partners in accordance with subsection [(1)](#DLM309058) or subsection [(2)](#DLM309058) is taken to be service on the partnership.
 
-(4) Despite subsection (1), if a notice or other document is to be served on a Crown organisation for the purposes of this Act, it may be served—
+(4) Despite subsection [(1)](#DLM309058), if a notice or other document is to be served on a Crown organisation for the purposes of this Act, it may be served—
 
 - (a) by delivering it personally to an employee of the organisation at its head office or principal place of business; or
-- (b) by delivering it at the organisation’s head office or principal place of business, including by fax; or
+- (b) by delivering it at the organisation's head office or principal place of business, including by fax; or
 - (c) in accordance with a method agreed between the informant and the organisation.
 
-(5) A notice or other document sent by post to a person in accordance with subsection (1)(d) must be treated as having been received by that person at the time at which the letter would have been delivered in the ordinary course of post.
+(5) A notice or other document sent by post to a person in accordance with subsection [(1)(d)](#DLM309058) must be treated as having been received by that person at the time at which the letter would have been delivered in the ordinary course of post.
 
 1991 No 150 s 87
 
@@ -6499,7 +7045,7 @@ Any civil proceedings against a building consent authority or a regional authori
 
 #### 395 Notices in relation to Maori land
 
-Part X of Te Ture Whenua Maori Act 1993 applies to the service of notices under this Act on owners of Maori land, except that the period fixed for anything to be done by the owners must not be extended by more than 14 working days under section 181(4) of that Act, unless otherwise provided by the territorial authority or the regional authority concerned.
+Part [10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) applies to the service of notices under this Act on owners of Maori land, except that the period fixed for anything to be done by the owners must not be extended by more than 14 working days under section [181(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291805) of that Act, unless otherwise provided by the territorial authority or the regional authority concerned.
 
 1991 No 150 s 88
 
@@ -6507,16 +7053,16 @@ Part X of Te Ture Whenua Maori Act 1993 applies to the service of notices under 
 
 <a id="DLM309061"></a>
 
-#### 396 Application of sections 397 to 399
+#### 396 Application of sections [397 to 399](#DLM309062)
 
-(1) Sections 397 to 399 apply—
+(1) Sections [397 to 399](#DLM309062) apply—
 
 - (a) to a contract entered into, on or after the commencement of this Act, that provides for—
   - (i) building work to be carried out under the contract in relation to 1 or more household units; or
   - (ii) the sale of 1 or more household units by, or on behalf of, a residential property developer; and
 - (b) despite any provision to the contrary in any agreement or contract.
 
-(2) For the purposes of this section, sections 397 to 399 must be read as if a contract referred to in subsection (1)(a)(ii) were a contract that provides for building work to be carried out (either before or after the contract is entered into) in relation to the household unit or, as the case may be, the household units being sold under the contract.
+(2) For the purposes of this section, sections [397 to 399](#DLM309062) must be read as if a contract referred to in subsection [(1)(a)(ii)](#DLM309061) were a contract that provides for building work to be carried out (either before or after the contract is entered into) in relation to the household unit or, as the case may be, the household units being sold under the contract.
 
 <a id="DLM309062"></a>
 
@@ -6544,18 +7090,24 @@ Despite any enactment or rule of law, in every contract to which this section ap
 
 #### 398 Proceedings for breach of warranties may be taken by person who was not party to contract for building work
 
-(1) An owner of the building or land in respect of which building work was carried out under a contract to which this section applies may take proceedings for a breach of any of the warranties set out in section 397 as if the owner were a party to the contract.
+(1) An owner of the building or land in respect of which building work was carried out under a contract to which this section applies may take proceedings for a breach of any of the warranties set out in section [397](#DLM309062) as if the owner were a party to the contract.
 
-(2) In this section, **proceedings** includes—
+(2) In this section, proceedings includes—
 
-- (a) adjudication under the Construction Contracts Act 2002; and
-- (b) a claim under the Weathertight Homes Resolution Services Act 2002.
+- (a) adjudication under the [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058); and
+- (b) a claim under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 1 April 2007, by section [127(1)(a)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting “2006” for “2002”. *See* sections [128 to 160](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
+
+</details>
 
 <a id="DLM309065"></a>
 
 #### 399 Person may not give away benefit of warranties
 
-A provision of an agreement or instrument that purports to restrict or remove the right of a person to take proceedings for a breach of any of the warranties set out in section 397 is of no effect in so far as the provision relates to a breach other than a breach that was known, or ought reasonably to have been known, by the person to exist at the time the agreement or instrument was executed.
+A provision of an agreement or instrument that purports to restrict or remove the right of a person to take proceedings for a breach of any of the warranties set out in section [397](#DLM309062) is of no effect in so far as the provision relates to a breach other than a breach that was known, or ought reasonably to have been known, by the person to exist at the time the agreement or instrument was executed.
 
 ### Regulations
 
@@ -6568,7 +7120,7 @@ A provision of an agreement or instrument that purports to restrict or remove th
 - (a) functional requirements for buildings; and
 - (b) the performance criteria that buildings must comply with in their intended use.
 
-(2) Any regulations made under subsection (1) may prescribe that the functional requirements for buildings and the performance criteria with which buildings must comply in their intended use apply—
+(2) Any regulations made under subsection [(1)](#DLM309067) may prescribe that the functional requirements for buildings and the performance criteria with which buildings must comply in their intended use apply—
 
 - (a) generally throughout New Zealand or in particular regions of New Zealand only; and
 - (b) generally over a range of circumstances or in particular circumstances only.
@@ -6583,9 +7135,9 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 - (a) acceptable solutions or verification methods, or both, that must be used to comply with the building code; and
 - (b) the particular circumstances in which those acceptable solutions or verification methods, or both, must be used; and
-- (c) the circumstances in which building methods or products that have a current product certificate issued under section 269 must be used.
+- (c) the circumstances in which building methods or products that have a current product certificate issued under section [269](#DLM308249) must be used.
 
-(2) Any regulations made under subsection (1) must state whether those regulations apply to building work for which a building consent has been issued, but for which a code compliance certificate has not been issued.
+(2) Any regulations made under subsection [(1)](#DLM309068) must state whether those regulations apply to building work for which a building consent has been issued, but for which a code compliance certificate has not been issued.
 
 <a id="DLM309069"></a>
 
@@ -6595,17 +7147,17 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 **Building levy:**
 
-- (a) prescribing the rate of the levy to be paid under section 53:
+- (a) prescribing the rate of the levy to be paid under section [53](#DLM306390):
 - (b) providing for the method by which the levy will be calculated:
 - (c) providing for the payment and collection of the levy:
 
 **Licensing:**
 
-- (d) prescribing the fees or charges payable in respect of the performance of the Registrar’s functions under Part 4, including the fees and charges for—
+- (d) prescribing the fees or charges payable in respect of the performance of the Registrar's functions under Part [4](#DLM308268), including the fees and charges for—
   - (i) an application to be licensed as a building practitioner; and
   - (ii) the issue of that licence; and
   - (iii) the renewal of that licence:
-- (e) providing for the following matters relating to the levy payable by licensed building practitioners under section 303 for, or in connection with, the costs of the operation and administration of the Board:
+- (e) providing for the following matters relating to the levy payable by licensed building practitioners under section [303](#DLM308622) for, or in connection with, the costs of the operation and administration of the Board:
   - (i) different levies for different classes of licensed building practitioners; and
   - (ii) the amount of the levy; and
   - (iii) the method by which the levy will be calculated; and
@@ -6618,7 +7170,7 @@ A provision of an agreement or instrument that purports to restrict or remove th
   - (i) the information that must be provided by persons who make complaints against a licensed building practitioner or a former licensed building practitioner; and
   - (ii) the way in which that information must be evaluated; and
   - (iii) the way in which decisions on whether or not to proceed with the complaint must be made and implemented:
-- (g) prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register of licensed building practitioners established and maintained under section 298, including matters that relate to—
+- (g) prescribing procedures, requirements, and other matters, not inconsistent with this Act, for the register of licensed building practitioners established and maintained under section [298](#DLM308616), including matters that relate to—
   - (i) the operation of the register:
   - (ii) access to the register:
   - (iii) the location of, and hours of access to, the register:
@@ -6636,17 +7188,17 @@ A provision of an agreement or instrument that purports to restrict or remove th
 - (m) prescribing time limits for the purposes of this Act:
 - (n) prescribing building work that amounts to restricted building work:
 - (o) prescribing systems that amount to specified systems for the purposes of this Act:
-- (p) defining moderate earthquake for the purposes of sections 122 and 153:
-- (q) defining moderate flood for the purposes of section 153:
-- (r) prescribing the minimum terms and conditions of an insurance policy for the purposes of section 192(2)(a):
-- (s) providing for the approval of schemes of insurance for the purposes of section 192(2)(b):
+- (p) defining moderate earthquake for the purposes of sections [122](#DLM306897) and [153](#DLM307337):
+- (q) defining moderate flood for the purposes of section [153](#DLM307337):
+- (r) prescribing the minimum terms and conditions of an insurance policy for the purposes of section [192(2)(a)](#DLM307392):
+- (s) providing for the approval of schemes of insurance for the purposes of section [192(2)(b)](#DLM307392):
 - (t) prescribing the criteria and standards that an applicant must meet to be accredited as—
   - (i) a building consent authority; or
-  - (ii) a regional authority; or
+  - (ii) *\[Repealed\]*
   - (iii) a dam owner; or
   - (iv) a product certification body:
-- (u) prescribing the criteria and standards that a product certification body must apply in determining applications for a product certificate under section 269 (which must include, without limitation, criteria and standards about the effects on human health of particular building methods or products):
-- (v) determining or fixing scales of charges or other criteria for the purpose of fixing charges by the chief executive under Part 3:
+- (u) prescribing the criteria and standards that a product certification body must apply in determining applications for a product certificate under section [269](#DLM308249) (which must include, without limitation, criteria and standards about the effects on human health of particular building methods or products):
+- (v) determining or fixing scales of charges or other criteria for the purpose of fixing charges by the chief executive under Part [3](#DLM307363):
 - (w) providing for matters for which fees are payable under this Act and the amount of those fees:
 - (x) specifying criteria and standards that a dam owner must apply in—
   - (i) classifying dams; or
@@ -6654,12 +7206,18 @@ A provision of an agreement or instrument that purports to restrict or remove th
 - (y) specifying infringement offences for the purposes of this Act:
 - (z) setting the infringement fee for each infringement offence (which may not exceed $20,000):
 - (za) prescribing the forms that must be used for issuing an infringement notice:
-- (zb) prescribing, for the purposes of section 364(2), the form and content of the written agreement referred to in that subsection:
+- (zb) prescribing, for the purposes of section [364(2)](#DLM309007), the form and content of the written agreement referred to in that subsection:
 - (zc) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) The fees and charges prescribed under subsection (1)(d) must be reasonable, having regard to the need to recover the costs incurred by the Registrar in performing his or her functions under this Act.
+(2) The fees and charges prescribed under subsection [(1)(d)](#DLM309069) must be reasonable, having regard to the need to recover the costs incurred by the Registrar in performing his or her functions under this Act.
 
 1991 No 150 s 48(2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(t)(ii) was repealed, as from 14 April 2005, by section [20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM309071"></a>
 
@@ -6667,10 +7225,10 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 (1) This section applies to—
 
-- (a) an Order in Council proposed to be made under section 285; or
-- (b) regulations proposed to be made under section 400 or section 401.
+- (a) an Order in Council proposed to be made under section [285](#DLM308297); or
+- (b) regulations proposed to be made under section [400](#DLM309067) or section [401](#DLM309068).
 
-(2) Before making a recommendation for the making of an Order in Council or regulations under those sections, the Minister must be satisfied that the chief executive has consulted in accordance with subsections (3) and (4).
+(2) Before making a recommendation for the making of an Order in Council or regulations under those sections, the Minister must be satisfied that the chief executive has consulted in accordance with subsections [(3)](#DLM309071) and [(4)](#DLM309071).
 
 (3) The chief executive must—
 
@@ -6691,7 +7249,7 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 #### 404 Certain regulations must not come into force earlier than specified date
 
-Any regulations made under section 402(1)(n) must not come into force earlier than the date on which sections 45(1)(e) and 45(2) to 45(4) and 84 to 89 come into force.
+Any regulations made under section [402(1)(n)](#DLM309069) must not come into force earlier than the date on which sections [45(1)(e)](#DLM306381) and [45(2) to 45(4)](#DLM306381) and [84 to 89](#DLM306834) come into force.
 
 ### Incorporation of material by reference
 
@@ -6699,7 +7257,7 @@ Any regulations made under section 402(1)(n) must not come into force earlier th
 
 #### 405 Incorporation of material by reference into regulations and compliance document
 
-(1) The following material may be incorporated by reference into any regulations or compliance document (**instruments**) made or issued under this Act:
+(1) The following material may be incorporated by reference into any regulations or compliance document (instruments) made or issued under this Act:
 
 - (a) standards, requirements, or recommended practices of national or international organisations:
 - (b) any other written material that, in the opinion of the Minister or, as appropriate, the chief executive, is too large or is impractical to include in, or print as part of, the instrument concerned.
@@ -6730,7 +7288,7 @@ An amendment to, or replacement of, material incorporated by reference in an ins
 
 #### 407 Proof of material incorporated by reference
 
-(1) A copy of material incorporated by reference in an instrument, including any amendment to, or replacement of, the material (**material**), must be—
+(1) A copy of material incorporated by reference in an instrument, including any amendment to, or replacement of, the material (material), must be—
 
 - (a) certified as a correct copy of the material by the Minister or, as appropriate, the chief executive; and
 - (b) retained by the Minister or, as appropriate, the chief executive.
@@ -6751,69 +7309,99 @@ Material incorporated by reference in an instrument that expires or that is revo
 
 - (a) the Minister proposes to make a recommendation for—
   - (i) regulations to be made under this Act that incorporate material by reference; or
-  - (ii) regulations under section 406(c)(i) that state that an amendment to, or replacement of, material incorporated by reference in regulations has legal effect as part of the regulations; or
+  - (ii) regulations under section [406(c)(i)](#DLM309075) that state that an amendment to, or replacement of, material incorporated by reference in regulations has legal effect as part of the regulations; or
 - (b) the chief executive proposes to—
   - (i) issue a compliance document that incorporates material by reference; or
-  - (ii) publish, under section 406(c)(ii), a notice in the *Gazette* that adopts an amendment to, or replacement of, material incorporated by reference in a compliance document.
+  - (ii) publish, under section [406(c)(ii)](#DLM309075), a notice in the *Gazette* that adopts an amendment to, or replacement of, material incorporated by reference in a compliance document.
 
-(2) Before doing any of the things referred to in subsection (1), the Minister or, as the case may be, the chief executive must—
+(2) Before doing any of the things referred to in subsection [(1)](#DLM309078), the Minister or, as the case may be, the chief executive must—
 
-- (a) make copies of the material proposed to be incorporated by reference or the proposed amendment to, or replacement of, material incorporated by reference (**proposed material**) available for inspection during working hours for a reasonable period, free of charge, at the Ministry’s office in Wellington; and
-- (b) make copies of the proposed material available for purchase at a reasonable price at the Ministry’s office in Wellington; and
-- (c) make copies of the proposed material available free of charge on an Internet website maintained by or on behalf of the Ministry; and
+- (a) make copies of the material proposed to be incorporated by reference or the proposed amendment to, or replacement of, material incorporated by reference (proposed material) available for inspection during working hours for a reasonable period, free of charge, at the Ministry's office in Wellington; and
+- (b) make copies of the proposed material available for purchase at a reasonable price at the Ministry's office in Wellington; and
+- (c) *\[Repealed\]*
 - (d) give notice in the *Gazette* stating that—
   - (i) the proposed material is available for inspection during working hours, free of charge, the place at which it can be inspected, and the period during which it can be inspected; and
   - (ii) copies of the proposed material can be purchased and the place at which they can be purchased; and
-  - (iii) the proposed material is available on the Internet, free of charge, and the website address; and
+  - (iii) *\[Repealed\]*
 - (e) allow a reasonable opportunity for persons to comment on the proposal to incorporate the proposed material by reference; and
 - (f) consider any comments they make.
 
-(3) The reference in subsection (2) to the proposed material includes, if the material is not in an official New Zealand language, an accurate translation in an official New Zealand language of the material.
+(2A) Before doing any of the things referred to in subsection [(1)](#DLM309078), the Minister or, as the case may be, the chief executive—
+
+- (a) may make copies of the proposed material available in any other way that he or she considers appropriate in the circumstances (for example, on an Internet website); and
+- (b) must, if paragraph [(a)](#DLM309078) applies, give notice in the *Gazette* stating that the proposed material is available in other ways and details of where or how it can be accessed or obtained.
+
+(3) The reference in subsections [(2)](#DLM309078) and [(2A)](#DLM309078) to the proposed material includes, if the material is not in an official New Zealand language, an accurate translation in an official New Zealand language of the material.
 
 (4) A failure to comply with this section does not invalidate an instrument that incorporates material by reference.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(c) was repealed, as from 14 April 2005, by section [24(1)(a)](../2005/31-building-amendment-act-2005.md#DLM340882) Building Amendment Act 2005 (2005 No 31).
+- Subsection (2)(d)(iii) was repealed, as from 14 April 2005, by section [24(1)(b)](../2005/31-building-amendment-act-2005.md#DLM340882) Building Amendment Act 2005 (2005 No 31).
+- Subsection (2A) was inserted, as from 14 April 2005, by section [24(2)](../2005/31-building-amendment-act-2005.md#DLM340882) Building Amendment Act 2005 (2005 No 31).
+- Subsection (3) was amended, as from 14 April 2005, by section [24(3)](../2005/31-building-amendment-act-2005.md#DLM340882) Building Amendment Act 2005 (2005 No 31) by substituting the words “subsections (2) and (2A)” for the expression “subsection (2)”.
+
+</details>
 
 <a id="DLM309083"></a>
 
 #### 410 Access to material incorporated by reference
 
-(1) The chief executive must—
+(1) The chief executive—
 
-- (a) make the material referred to in subsection (2) (**material**) available for inspection during working hours free of charge at the Ministry’s office in Wellington; and
-- (b) make copies of the material available for purchase at a reasonable price at the Ministry’s office; and
-- (c) make copies of the material available, free of charge, on an Internet website maintained by or on behalf of the Ministry; and
-- (d) give notice in the *Gazette* stating that—
+- (a) must make the material referred to in subsection [(2)](#DLM309083) (**material**) available for inspection during working hours free of charge at the Ministry's office in Wellington; and
+- (b) must make copies of the material available for purchase at a reasonable price at all of the Ministry's offices; and
+- (c) must make so much of the material as relates to the following matters available for inspection during working hours, free of charge, at all of the Ministry's offices:
+  - (i) the use of timber, concrete, concrete masonry, glass, and plaster coating in the construction of buildings; and
+  - (ii) the design of buildings using timber, concrete, concrete masonry, and steel; and
+  - (iii) plumbing installation; and
+  - (iv) access for persons with disabilities; and
+  - (v) energy efficiency in buildings; and
+- (d) may make copies of the material available in any other way that the chief executive considers appropriate in the circumstances (for example, on an Internet website); and
+- (e) must give notice in the *Gazette* stating that—
   - (i) the material is incorporated in an instrument and the date on which the instrument was made; and
-  - (ii) the material is available for inspection during working hours, free of charge, and the place at which it can be inspected; and
-  - (iii) copies of the material can be purchased and the place at which they can be purchased.
-  - (iv) the material is available on the Internet, free of charge, and the website address.
+  - (ii) the material is available for inspection during working hours, free of charge, at the Ministry's office in Wellington and the location of that office; and
+  - (iii) copies of the material can be purchased at all of the Ministry's offices and the location of those offices; and
+  - (iv) the material referred to in paragraph [(c)](#DLM309083) is available for inspection during working hours, free of charge, at all of the Ministry's offices and the location of those offices; and
+  - (v) if copies of the material are made available under paragraph [(d)](#DLM309083), the material is available in other ways and details of where or how it can be accessed or obtained.
+
+(1A) Subsection [(1)(c)](#DLM309083) does not apply to any material that relates only to product standards or product testing standards.
 
 (2) The material is—
 
 - (a) material incorporated by reference in an instrument:
-- (b) any amendment to, or replacement of, that material that is incorporated in the instrument or the material referred to in paragraph (a) with the amendments or replacement material incorporated:
-- (c) if the material referred to in paragraph (a) or paragraph (b) is not in an official New Zealand language, as well as the material itself, an accurate translation in an official New Zealand language of the material.
+- (b) any amendment to, or replacement of, that material that is incorporated in the instrument or the material referred to in paragraph [(a)](#DLM309083) with the amendments or replacement material incorporated:
+- (c) if the material referred to in paragraph [(a)](#DLM309083) or paragraph [(b)](#DLM309083) is not in an official New Zealand language, as well as the material itself, an accurate translation in an official New Zealand language of the material.
 
 (3) A failure to comply with this section does not invalidate an instrument that incorporates material by reference.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 14 April 2005, by section [25](../2005/31-building-amendment-act-2005.md#DLM340883) Building Amendment Act 2005 (2005 No 31).
+- Subsection (1A) was inserted, as from 14 April 2005, by section [25](../2005/31-building-amendment-act-2005.md#DLM340883) Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
 <a id="DLM309086"></a>
 
-#### 411 Acts and Regulations Publication Act 1989 not applicable to material incorporated by reference
+#### 411 [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) not applicable to material incorporated by reference
 
-The Acts and Regulations Publication Act 1989 does not apply to material incorporated by reference in an instrument or to an amendment to, or replacement of, that material.
+The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) does not apply to material incorporated by reference in an instrument or to an amendment to, or replacement of, that material.
 
 <a id="DLM309087"></a>
 
-#### 412 Application of Regulations (Disallowance) Act 1989 to material incorporated by reference
+#### 412 Application of [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) to material incorporated by reference
 
-(1) Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in an instrument made or issued under this Act to be laid before the House of Representatives.
+(1) Nothing in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) requires material that is incorporated by reference in an instrument made or issued under this Act to be laid before the House of Representatives.
 
-(2) The Regulations (Disallowance) Act 1989, apart from the modification to the application of section 4 of that Act made by subsection (1), applies to an instrument made or issued under this Act that incorporates material by reference.
+(2) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), apart from the modification to the application of section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of that Act made by subsection [(1)](#DLM309087), applies to an instrument made or issued under this Act that incorporates material by reference.
 
 <a id="DLM309088"></a>
 
-#### 413 Application of Standards Act 1988 not affected
+#### 413 Application of [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) not affected
 
-Sections 405 to 412 do not affect the application of sections 22 to 25 of the Standards Act 1988.
+Sections [405 to 412](#DLM309074) do not affect the application of sections [22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md).
 
 ### Amendments and repeal
 
@@ -6821,7 +7409,7 @@ Sections 405 to 412 do not affect the application of sections 22 to 25 of the St
 
 #### 414 Amendments to other enactments
 
-The enactments specified in Schedule 4 are amended in the manner indicated in that schedule.
+The enactments specified in Schedule [4](#DLM309388) are amended in the manner indicated in that schedule.
 
 <a id="DLM309091"></a>
 
@@ -6829,12 +7417,12 @@ The enactments specified in Schedule 4 are amended in the manner indicated in th
 
 (1) The Building Act 1991 is repealed.
 
-(2) Despite the repeal of the Building Act 1991 by subsection (1),—
+(2) Despite the repeal of the Building Act 1991 by subsection [(1)](#DLM309091),—
 
 - (a) the Building Regulations 1992 (SR 1992/150) continue in force as if they had been made under this Act and may be amended or revoked accordingly; and
 - (b) the Building Industry Authority Levy Order 1995 (SR 1995/241) continues in force—
   - (i) as if it had been made under this Act and may be amended or revoked accordingly; and
-  - (ii) until the commencement of the first Order in Council that prescribes the rate of the building levy under section 53.
+  - (ii) until the commencement of the first Order in Council that prescribes the rate of the building levy under section [53](#DLM306390).
 
 <a id="DLM309092"></a>
 
@@ -6860,14 +7448,20 @@ The enactments specified in Schedule 4 are amended in the manner indicated in th
   - (i) the rest of this Act (except some provisions) comes into force; and
   - (ii) the Building Act 1991 is repealed; and
   - (iii) the building control provisions of the Act (for example, the provisions relating to building consents, code compliance certificates, and compliance schedules) come into force; and
-- (d) between 30 November 2004 and 31 May 2006, persons who held an approval as a building certifier under the former Act may apply to be registered as a building consent authority under section 191; and
-- (e) between 30 November 2004 and 31 May 2006, territorial authorities and regional authorities must apply to be registered under section 191; and
-- (f) on and after 30 November 2007, only building consent authorities or territorial authorities that are registered under section 191 may perform functions relating to building control; and
+- (d) between 30 November 2004 and 31 May 2006, persons who held an approval as a building certifier under the former Act may apply to be registered as a building consent authority under section [191](#DLM307390); and
+- (e) between 30 November 2004 and 31 May 2006, territorial authorities and regional authorities must apply to be registered under section [191](#DLM307390); and
+- (f) on and after 30 November 2007, only building consent authorities that are registered under section [191](#DLM307390) may perform functions relating to building control; and
 - (g) on 30 November 2009,—
   - (i) the requirement that restricted building work must be carried out or supervised by a licensed building practitioner comes into force; and
   - (ii) the transitional period ends.
 
 (2) This section is a guide only to the general scheme and effect of these provisions.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(f) was amended, as from 14 April 2005, by section [3(8)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by omitting the words “or territorial authorities”.
+
+</details>
 
 ### No compensation for loss of office
 
@@ -6887,7 +7481,7 @@ The Authority is dissolved.
 
 <a id="DLM309300"></a>
 
-#### 419 Assets and liabilities vest in the Crown
+#### 419 Assets and liabilities vest in Crown
 
 All rights, assets, liabilities, and debts that the Authority had immediately before the commencement of this section must be treated as the rights, assets, liabilities, and debts of the Crown on that commencement.
 
@@ -6897,10 +7491,10 @@ All rights, assets, liabilities, and debts that the Authority had immediately be
 
 (1) Despite the repeal of the former Act and the dissolution of the Authority, no civil proceedings may be brought against any of its members, building referees, or employees for any act done or omitted to be done by that person in good faith under the former Act.
 
-(2) Subsection (1)—
+(2) Subsection [(1)](#DLM309301)—
 
 - (a) is for the avoidance of doubt; and
-- (b) does not limit the provisions of the Interpretation Act 1999.
+- (b) does not limit the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
 <a id="DLM309302"></a>
 
@@ -6913,22 +7507,22 @@ All rights, assets, liabilities, and debts that the Authority had immediately be
   - (i) the employee is offered equivalent employment in the Ministry (whether or not the employee accepts the offer); or
   - (ii) the employee is offered, and accepts, other employment in the Ministry.
 
-(2) In this section, **equivalent employment** is employment in the Ministry—
+(2) In this section, equivalent employment is employment in the Ministry—
 
 - (a) in substantially the same position; and
 - (b) in the same general locality; and
 - (c) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
 - (d) on terms that treat the period of service with the Authority (and any other period of service recognised by the Authority as continuous service) as if it were continuous service with the Ministry.
 
-1988 No 20 s 30E
+[1988 No 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) s [30E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <a id="DLM309303"></a>
 
 #### 422 Reappointment of employee of Authority to Ministry
 
-Sections 60 to 61B and 65 of the State Sector Act 1988 do not apply to the appointment of an employee of the Authority to a position in the Ministry if the employee’s position in the Authority ceases to exist as a result of the dissolution of the Authority.
+Sections [60 to 61B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) do not apply to the appointment of an employee of the Authority to a position in the Ministry if the employee's position in the Authority ceases to exist as a result of the dissolution of the Authority.
 
-1988 No 20 s 30F
+[1988 No 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) s [30F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <a id="DLM309304"></a>
 
@@ -6938,12 +7532,12 @@ Sections 60 to 61B and 65 of the State Sector Act 1988 do not apply to the appoi
 
 (2) The report must—
 
-- (a) describe the Authority’s operations for the financial year commencing immediately before the commencement of this section; and
+- (a) describe the Authority's operations for the financial year commencing immediately before the commencement of this section; and
 - (b) include—
-  - (i) financial statements of the Authority prepared, in accordance with Part V of the Public Finance Act 1989, for that financial year; and
+  - (i) financial statements of the Authority prepared, in accordance with Part [5](../1989/44-public-finance-act-1989.md#DLM162706) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), for that financial year; and
   - (ii) an audit report prepared by the Auditor-General and a management statement relating to those financial statements.
 
-(3) The Minister must present a copy of the report delivered to the Minister under this section to the House of Representatives under section 44A of the Public Finance Act 1989.
+(3) The Minister must present a copy of the report delivered to the Minister under this section to the House of Representatives under section [44A](../1989/44-public-finance-act-1989.md#DLM162472) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
 <a id="DLM309305"></a>
 
@@ -6954,7 +7548,7 @@ Sections 60 to 61B and 65 of the State Sector Act 1988 do not apply to the appoi
 (2) To avoid doubt, on and after the commencement of this section,—
 
 - (a) a reference to the Authority in the Building Act 1991 must be read as a reference to the chief executive; and
-- (b) the Building Act 1991 must be read with all necessary modifications to enable the chief executive to perform the functions and duties, and exercise the powers, of the Authority until the repeal of that Act under section 415.
+- (b) the Building Act 1991 must be read with all necessary modifications to enable the chief executive to perform the functions and duties, and exercise the powers, of the Authority until the repeal of that Act under section [415](#DLM309091).
 
 <a id="DLM309306"></a>
 
@@ -6968,19 +7562,19 @@ Any proceedings to which the Authority is, or becomes, a party (whether before o
 
 #### 426 Validation of levy
 
-All money received by the Authority from levies imposed under Part IIIA of the former Act must be taken to be and always to have been lawfully imposed and collected.
+All money received by the Authority from levies imposed under Part 3A of the former Act must be taken to be and always to have been lawfully imposed and collected.
 
 <a id="DLM309309"></a>
 
 #### 427 Validation of past expenditure of levy
 
-Despite section 23K(3) of the former Act, all applications made before the commencement of this section of levies imposed under Part IIIA of the former Act and of any proceeds from those levies received by the Authority for any purpose are validated and must be taken to be and to always have been lawfully applied.
+Despite section 23K(3) of the former Act, all applications made before the commencement of this section of levies imposed under Part 3A of the former Act and of any proceeds from those levies received by the Authority for any purpose are validated and must be taken to be and to always have been lawfully applied.
 
 <a id="DLM309310"></a>
 
 #### 428 Validation of accumulation of levy
 
-(1) Despite the provisions of Part IIIA of the former Act, the matters referred to in subsection (2) are validated and must be taken to be and always to have been lawful.
+(1) Despite the provisions of Part 3A of the former Act, the matters referred to in subsection [(2)](#DLM309310) are validated and must be taken to be and always to have been lawful.
 
 (2) The matters are—
 
@@ -7001,7 +7595,7 @@ Despite section 23K(3) of the former Act, all applications made before the comme
 
 #### 430 Transitional provision for building levy under former Act
 
-If, before the commencement of this section, a person is liable to pay a levy under Part IIIA of the former Act and the levy remains unpaid after payment is due, then, on and after the commencement of this section,—
+If, before the commencement of this section, a person is liable to pay a levy under Part 3A of the former Act and the levy remains unpaid after payment is due, then, on and after the commencement of this section,—
 
 - (a) the person must pay the levy to the chief executive as if the levy were payable under this Act; and
 - (b) this Act applies to the levy in all respects.
@@ -7010,11 +7604,11 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 #### 431 Transitional provision for rate of building levy under this Act
 
-(1) Despite section 53(2)(a)(ii), the building levy must, during the period specified in subsection (2), be calculated at the rate set out in clause 2 of the Building Industry Authority Levy Order 1995.
+(1) Despite section [53(2)(a)(ii)](#DLM306390), the building levy must, during the period specified in subsection [(2)](#DLM309314), be calculated at the rate set out in clause 2 of the Building Industry Authority Levy Order 1995.
 
 (2) The period is the period that—
 
-- (a) begins on the commencement of Part 2; and
+- (a) begins on the commencement of Part [2](#DLM306332); and
 - (b) ends on the commencement of the first Order in Council that sets the prescribed rate of the building levy.
 
 <a id="DLM309315"></a>
@@ -7029,25 +7623,31 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (2) On and from the commencement of this section,—
 
-- (a) the application referred to in subsection (1)(a) must be treated as if it were an application, as the case may be, under section 31 or section 32; and
-- (b) the application referred to in subsection (1)(b) must be treated as if it were an application under section 45; and
-- (c) the application referred to in subsection (1)(c) must be determined as if this Act had not been passed.
+- (a) the application referred to in subsection [(1)(a)](#DLM309315) must be treated as if it were an application, as the case may be, under section [31](#DLM306362) or section [32](#DLM306363); and
+- (b) the application referred to in subsection [(1)(b)](#DLM309315) must be treated as if it were an application under section [45](#DLM306381); and
+- (c) the application referred to in subsection [(1)(c)](#DLM309315) must be determined as if this Act had not been passed.
 
-(3) For the purposes of subsection (2)(c),—
+(3) For the purposes of subsection [(2)(c)](#DLM309315),—
 
 - (a) section 59 of the former Act remains in force as if this Act had not been passed; and
-- (b) a certificate of accreditation issued under that section must be treated as if it were a product certificate issued under section 269.
+- (b) a certificate of accreditation issued under that section must be treated as if it were a product certificate issued under section [269](#DLM308249).
 
 <a id="DLM309316"></a>
 
 #### 433 Transitional provision for building consents granted under former Act
 
-(1) A building consent that was granted under section 34 of the former Act before the commencement of this section must, on that commencement, be treated as if it were a building consent granted under section 49.
+(1) A building consent that was granted under section 34 of the former Act before the commencement of this section must, on that commencement, be treated as if it were a building consent granted under section [49](#DLM306385).
 
 (2) However,—
 
-- (a) section 93 does not apply; and
-- (b) accordingly, a building consent authority or, as the case may be, a regional authority is not required to issue a code compliance certificate for the building work concerned within the period specified in that section.
+- (a) section [93](#DLM306850) does not apply; and
+- (b) accordingly, a building consent authority is not required to issue a code compliance certificate for the building work concerned within the period specified in that section.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 14 April 2005, by section [16(2)(b)](../2005/31-building-amendment-act-2005.md#DLM340868) Building Amendment Act 2005 (2005 No 31) by omitting the words “or, as the case may be, a regional authority”.
+
+</details>
 
 <a id="DLM309318"></a>
 
@@ -7057,7 +7657,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 - (a) an entry on a certificate of title under section 36(2) of the former Act; and
 - (b) an entry in the records of the Surveyor-General or the Maori Land Court under section 36(7) of the former Act; and
-- (c) an entry under section 641A of the Local Government Act 1974.
+- (c) an entry under section [641A](../1974/66-local-government-act-1974.md#DLM423347) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531).
 
 (2) On and from the commencement of this section, an entry to which this section applies must be treated as if it had been made under this Act and the provisions of this Act apply accordingly with all necessary modifications.
 
@@ -7074,8 +7674,8 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (2) On and from the commencement of this section, a notice to which this section applies must,—
 
-- (a) in the case of the notice referred to in subsection (1)(a), be treated as if it were a notice given under section 164 of this Act; and
-- (b) in the case of the notice referred to in subsection (1)(b) or (c) or (d), be treated as if it were a notice given under section 124(1)(c) of this Act.
+- (a) in the case of the notice referred to in subsection [(1)(a)](#DLM309319), be treated as if it were a notice given under section [164](#DLM307354) of this Act; and
+- (b) in the case of the notice referred to in subsection [(1)(b)](#DLM309319) or [(c)](#DLM309319) or [(d)](#DLM309319), be treated as if it were a notice given under section [124(1)(c)](#DLM307300) of this Act.
 
 <a id="DLM309320"></a>
 
@@ -7085,7 +7685,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (2) An application for a code compliance certificate in respect of building work to which this section applies must be considered and determined as if this Act had not been passed.
 
-(3) For the purposes of subsection (2), section 43 of the former Act—
+(3) For the purposes of subsection [(2)](#DLM309320), section 43 of the former Act—
 
 - (a) remains in force as if this Act had not been passed; but
 - (b) must be read as if—
@@ -7098,18 +7698,18 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (1) This section applies if—
 
-- (a) an owner, or the owner’s predecessor in title (whether an immediate predecessor in title or otherwise), carried out building work before the commencement of this section for which—
+- (a) an owner, or the owner's predecessor in title (whether an immediate predecessor in title or otherwise), carried out building work before the commencement of this section for which—
   - (i) a building consent was required under the former Act; and
   - (ii) the building consent was not obtained; or
 - (b) a building certifier is unable or refuses to issue either of the following in respect of building work for which a building consent was issued before the commencement of this section:
   - (i) a building certificate under section 56 of the former Act; or
-  - (ii) a code compliance certificate under section 95.
+  - (ii) a code compliance certificate under section [95](#DLM306852).
 
 (2) A territorial authority may, on application, issue a certificate of acceptance.
 
-(3) For the purposes of subsection (2), sections 96(2) and (3) and 97 to 99 apply with all necessary modifications.
+(3) For the purposes of subsection [(2)](#DLM309321), sections [96(2)](#DLM306854) and [(3)](#DLM306854) and [97 to 99](#DLM306856) apply with all necessary modifications.
 
-(4) A reference to a building certifier in this section includes a reference to a building certifier that applied for registration, and is registered, under section 191 as a building consent authority.
+(4) A reference to a building certifier in this section includes a reference to a building certifier that applied for registration, and is registered, under section [191](#DLM307390) as a building consent authority.
 
 <a id="DLM309322"></a>
 
@@ -7117,12 +7717,29 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (1) On the commencement of this section,—
 
-- (a) a code compliance certificate issued under section 43 of the former Act has effect as if it had been issued under section 95 of this Act; and
-- (b) a compliance schedule issued under section 44 of the former Act has effect as if it had been issued under section 102 of this Act.
+- (a) a code compliance certificate issued under section 43 of the former Act has effect as if it had been issued under section [95](#DLM306852) of this Act; and
+- (b) a compliance schedule issued under section 44 of the former Act has effect as if it had been issued under section [102](#DLM306863) of this Act.
 
-(2) Section 103 applies in relation to a compliance schedule referred to in subsection (1)(b) as if the reference in that section to licensed building practitioners were a reference to independent qualified persons who have been accepted by a territorial authority as being qualified to carry out the inspection or maintenance of any specified system stated in the compliance schedule.
+(2) Before 30 November 2009,—
 
-(3) Subsection (2) applies during the period commencing on the date of commencement of this section and ending on the date of commencement of sections 84 to 89.
+- (a) the reference in sections [103(1)(c)](#DLM306864) and [108(7)](#DLM306870) to licensed building practitioners, in relation to a territorial authority, includes a reference to independently qualified people accepted by the authority as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule:
+- (b) the references in sections [108(3)(c)](#DLM306870), [108(3)(d)](#DLM306870), [108(7)](#DLM306870), [109](#DLM306871), and [110(a)](#DLM306872) to a licensed building practitioner, in relation to a territorial authority, include references to an independently qualified person accepted by the authority as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule.
+
+(3) A person who immediately before the commencement of this section was accepted by a territorial authority as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule continues to be accepted until the authority withdraws its acceptance.
+
+(4) Before 30 November 2009, a territorial authority—
+
+- (a) may accept any person as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule:
+- (b) may withdraw its acceptance of any person as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule (whether the acceptance occurred before or after the commencement of this section).
+
+(5) If not earlier withdrawn, a territorial authority's acceptance of a person as being qualified to carry out the inspection, maintenance, and reporting procedures required for a specified system stated in a compliance schedule expires on 30 November 2009.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (2) and (3) were substituted, as from 14 April 2005, by section [26](../2005/31-building-amendment-act-2005.md#DLM340884) Building Amendment Act 2005 (2005 No 31).
+- Subsections (4) and (5) were inserted, as from 14 April 2005, by section [26](../2005/31-building-amendment-act-2005.md#DLM340884) Building Amendment Act 2005 (2005 No 31).
+
+</details>
 
 <a id="DLM309325"></a>
 
@@ -7133,7 +7750,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 - (a) a document for use in establishing compliance with the building code has been prepared or approved under section 49(1) of the former Act; and
 - (b) in a case where that document has been approved, the approval has not been withdrawn under section 49(6) of that Act.
 
-(2) On and from the commencement of this section, the document referred to in subsection (1) must be treated as if it were a compliance document.
+(2) On and from the commencement of this section, the document referred to in subsection [(1)](#DLM309325) must be treated as if it were a compliance document.
 
 <a id="DLM309326"></a>
 
@@ -7143,7 +7760,7 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (2) An appeal against a decision to refuse to grant approval as a building certifier that has been commenced under section 52(9) of the former Act, but not completed, before the commencement of this section must be continued and completed in all respects under the former Act as if this Act had not been passed.
 
-(3) For the purposes of this section and section 441, sections 51 to 53 of the former Act remain in force as if this Act had not been passed.
+(3) For the purposes of this section and section [441](#DLM309327), sections 51 to 53 of the former Act remain in force as if this Act had not been passed.
 
 <a id="DLM309327"></a>
 
@@ -7153,33 +7770,33 @@ If, before the commencement of this section, a person is liable to pay a levy un
 
 (2) The chief executive may, until the close of 31 May 2006, grant the application.
 
-(3) An approval as a building certifier that is continued or renewed under subsection (2) expires at the close of 31 May 2006.
+(3) An approval as a building certifier that is continued or renewed under subsection [(2)](#DLM309327) expires at the close of 31 May 2006.
 
 <a id="DLM309328"></a>
 
 #### 442 Meaning of approved building certifier
 
-In sections 443 to 446, **approved building certifier** means a person—
+In sections [443 to 446](#DLM309329), approved building certifier means a person—
 
 - (a) who, immediately before the commencement of this section, held a current approval as a building certifier under section 51 of the former Act; and
-- (b) whose approval is continued or renewed, and has not expired, under the former Act or section 441.
+- (b) whose approval is continued or renewed, and has not expired, under the former Act or section [441](#DLM309327).
 
 <a id="DLM309329"></a>
 
 #### 443 Approved building certifiers have until 31 May 2006 to apply to be registered as building consent authority
 
-Every approved building certifier has until 31 May 2006 to apply to be registered as a building consent authority under section 191.
+Every approved building certifier has until 31 May 2006 to apply to be registered as a building consent authority under section [191](#DLM307390).
 
 <a id="DLM309330"></a>
 
 #### 444 What happens if approved building certifier applies to be registered as building consent authority by 31 May 2006
 
-(1) An approved building certifier who applies to be registered as a building consent authority by 31 May 2006 may, during the transitional period, issue either of the following in respect of building work for which a building consent was issued before the commencement of this section:
+(1) An approved building certifier who applies to be registered as building consent authority by 31 May 2006 may, during the transitional period, issue either of the following in respect of building work for which a building consent was issued before the commencement of this section:
 
 - (a) a building certificate under section 56 of the former Act; or
-- (b) a code compliance certificate under section 95.
+- (b) a code compliance certificate under section [95](#DLM306852).
 
-(2) In this section, **transitional period** means the period commencing on the date of commencement of this section and ending on 30 November 2007.
+(2) In this section, transitional period means the period commencing on the date of commencement of this section and ending on 30 November 2007.
 
 <a id="DLM309331"></a>
 
@@ -7188,36 +7805,36 @@ Every approved building certifier has until 31 May 2006 to apply to be registere
 (1) If an approved building certifier does not apply to be registered as a building consent authority by 31 May 2006, the approved building certifier must not, after the close of that date, accept any further applications for—
 
 - (a) a building certificate under section 56 of the former Act; or
-- (b) a code compliance certificate under section 95.
+- (b) a code compliance certificate under section [95](#DLM306852).
 
-(2) An approved building certifier may, in respect of an application for a certificate referred to in subsection (1) that was made before the close of 31 May 2006, issue the certificate until the close of 30 November 2007.
+(2) An approved building certifier may, in respect of an application for a certificate referred to in subsection [(1)](#DLM309331) that was made before the close of 31 May 2006, issue the certificate until the close of 30 November 2007.
 
-(3) However, an approved building certifier must arrange for any other application for a certificate referred to in subsection (1) to be transferred to a building consent authority or territorial authority if the certificate has not been issued or refused by 30 November 2007.
+(3) However, an approved building certifier must arrange for any other application for a certificate referred to in subsection [(1)](#DLM309331) to be transferred to a building consent authority or territorial authority if the certificate has not been issued or refused by 30 November 2007.
 
-(4) A building consent authority or a territorial authority to whom an application is transferred under subsection (3) may issue a code compliance certificate under section 95.
+(4) A building consent authority or a territorial authority to whom an application is transferred under subsection [(3)](#DLM309331) may issue a code compliance certificate under section [95](#DLM306852).
 
 <a id="DLM309332"></a>
 
-#### 446 Certain provisions of former Act apply for purposes of sections 444 and 445
+#### 446 Certain provisions of former Act apply for purposes of sections [444](#DLM309330) and [445](#DLM309331)
 
-(1) For the purposes of sections 444 and 445,—
+(1) For the purposes of sections [444](#DLM309330) and [445](#DLM309331),—
 
 - (a) sections 54 to 57 of the former Act remain in force as if this Act had not been passed; and
-- (b) a building consent authority must accept, under section 19(1), a building certificate issued under section 56 of the former Act as establishing compliance with the building code; and
-- (c) a party may apply, under section 177, for a determination in relation to a decision by an approved building certifier to issue, or refuse to issue, a building certificate or a code compliance certificate.
+- (b) a building consent authority must accept, under section [19(1)](#DLM306341), a building certificate issued under section 56 of the former Act as establishing compliance with the building code; and
+- (c) a party may apply, under section [177](#DLM307374), for a determination in relation to a decision by an approved building certifier to issue, or refuse to issue, a building certificate or a code compliance certificate.
 
-(2) For the purposes of subsection (1)(c), sections 176 to 190 apply with all necessary modifications.
+(2) For the purposes of subsection [(1)(c)](#DLM309332), sections [176 to 190](#DLM307373) apply with all necessary modifications.
 
-(3) In this section, **party**—
+(3) In this section, party—
 
-- (a) has the meaning given by section 176; and
+- (a) has the meaning given by section [176](#DLM307373); and
 - (b) includes an approved building certifier.
 
 <a id="DLM309333"></a>
 
 #### 447 Transitional provision for certificate of accreditation issued under former Act
 
-A certificate of accreditation issued under section 59 of the former Act in respect of any proprietary item (being a material, method of construction, design, or component relating to building work) before the commencement of this section must, on and from that commencement, be treated as if it were a product certificate issued under section 269 and the provisions of this Act apply accordingly with all necessary modifications.
+A certificate of accreditation issued under section 59 of the former Act in respect of any proprietary item (being a material, method of construction, design, or component relating to building work) before the commencement of this section must, on and from that commencement, be treated as if it were a product certificate issued under section [269](#DLM308249) and the provisions of this Act apply accordingly with all necessary modifications.
 
 <a id="DLM309334"></a>
 
@@ -7226,7 +7843,7 @@ A certificate of accreditation issued under section 59 of the former Act in resp
 (1) This section applies to the following proceedings:
 
 - (a) proceedings under section 54 or section 55 of the former Act in relation to a building certifier; and
-- (b) proceedings under Part IX of the former Act (including court proceedings related to an application for a determination under section 17 of that Act).
+- (b) proceedings under Part 9 of the former Act (including court proceedings related to an application for a determination under section 17 of that Act).
 
 (2) Any proceedings to which this section applies that were commenced, but not completed, before the date of commencement of this section must be continued and completed in all respects under the former Act as if this Act had not been passed.
 
@@ -7234,27 +7851,27 @@ A certificate of accreditation issued under section 59 of the former Act in resp
 
 #### 449 Territorial authorities and regional authorities must apply to be registered by 31 May 2006
 
-A territorial authority or a regional authority must, by 31 May 2006, apply to be registered under section 191.
+A territorial authority or a regional authority must, by 31 May 2006, apply to be registered under section [191](#DLM307390).
 
 <a id="DLM309336"></a>
 
 #### 450 Territorial authority may act as building consent authority during transition to this Act
 
-(1) A territorial authority may, during the period specified in subsection (3), act as a building consent authority (including in relation to a dam) even though the territorial authority has yet to be registered under section 191.
+(1) A territorial authority may, during the period specified in subsection [(3)](#DLM309336), act as a building consent authority (including in relation to a dam) even though the territorial authority has yet to be registered under section [191](#DLM307390).
 
-(2) If a territorial authority acts as a building consent authority under subsection (1),—
+(2) If a territorial authority acts as a building consent authority under subsection [(1)](#DLM309336),—
 
 - (a) the territorial authority must be taken to have all the functions, duties, and powers of a building consent authority under this Act; and
 - (b) this Act applies with all necessary modifications.
 
 (3) The period is the period that—
 
-- (a) begins on the date of commencement of Part 2; and
+- (a) begins on the date of commencement of Part [2](#DLM306332); and
 - (b) ends on the earlier of—
-  - (i) the date on which an application for registration by the territorial authority under section 191 is granted or refused; or
+  - (i) the date on which an application for registration by the territorial authority under section [191](#DLM307390) is granted or refused; or
   - (ii) 30 November 2007.
 
-(4) This section overrides sections 14 and 193.
+(4) This section overrides sections [14](#DLM306330) and [193](#DLM307395).
 
 ### Review of building code
 
@@ -7272,42 +7889,48 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 - (a) the extent to which the building code complies with and meets the requirements of this Act; and
 - (b) the extent to which the building code is stated in sufficient detail to provide clear guidance on performance standards that buildings must meet to ensure compliance with the building code.
 
-<a id="DLM5770963"></a>
+<a id="DLM309339"></a>
 
 ## Schedule 1 Exempt building work
 
-s 41(1)(b)
+s [41(1)(b)](#DLM306377)
 
 A building consent is not required for the following building work:
 
-- (a) any lawful repair and maintenance using comparable materials, or replacement with a comparable component or assembly in the same position, of any component or assembly incorporated or associated with a building, including all lawful repair and maintenance of that nature that is carried out in accordance with the Plumbers, Gasfitters, and Drainlayers Act 1976:
+- (a) any lawful repair and maintenance using comparable materials, or replacement with a comparable component or assembly in the same position, of any component or assembly incorporated or associated with a building, including all lawful repair and maintenance of that nature that is carried out in accordance with the [Plumbers, Gasfitters, and Drainlayers Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md):
 - (b) the construction of any motorway sign, or similar simple structure owned or controlled by any network utility operator or other organisation:
-- (c) the construction of any retaining wall that retains not more than 1.5 metres depth of ground and that does not support any surcharge or any load additional to the load of that ground (for example, the load of vehicles on a road):
-- (d) the construction of any wall (except a retaining wall), fence (except a fence as defined in section 2 of the Fencing of Swimming Pools Act 1987), or hoarding of a height not exceeding 2 metres above the supporting ground:
-- (e) the construction of any tank or pool and any structural support of the tank or pool (except a swimming pool as defined in section 2 of the Fencing of Swimming Pools Act 1987), including any tank or pool that is part of any other building for which a building consent is required,—
+- (c) construction of any retaining wall that retains not more than 1.5 metres depth of ground and that does not support any surcharge or any load additional to the load of that ground (for example, the load of vehicles on a road):
+- (d) the construction of any wall (except a retaining wall), fence (except a fence as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md)), or hoarding of a height not exceeding 2 metres above the supporting ground:
+- (e) the construction of any tank or pool and any structural support of the tank or pool (except a swimming pool as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md)), including any tank or pool that is part of any other building for which a building consent is required,—
   - (i) not exceeding 35 000 litres capacity and supported directly by the ground; or
   - (ii) not exceeding 2 000 litres capacity and supported not more than 2 metres above the supporting ground; or
   - (iii) not exceeding 500 litres capacity and supported not more than 4 metres above the supporting ground:
 - (f) the construction of any tent or marquee not exceeding 30 square metres in floor area and remaining in use for not more than 1 month:
 - (g) the construction of any platform, bridge, or the like from which it is not possible for a person to fall more than 1 metre even if it collapses:
 - (h) the construction of any temporary storage stack of goods or materials:
-- (i) building work in connection with any detached building (except a building that is required to be licensed in terms of the Hazardous Substances and New Organisms Act 1996 or a building closer than its own height to any residential accommodation or to any legal boundary) that—
+- (i) building work in connection with any detached building (except a building that is required to be licensed in terms of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) or a building closer than its own height to any residential accommodation or to any legal boundary) that—
   - (i) houses fixed plant or machinery, the only normal visits to which are intermittent visits for routine inspection and maintenance of that plant or machinery; or
   - (ii) into which, or into the immediate vicinity of which, people cannot or do not normally go; or
   - (iii) is used only by people engaged in the construction or maintenance of another building for which a building consent is required; or
   - (iv) does not exceed 1 storey and does not exceed 10 square metres in floor area, and does not contain sleeping accommodation or sanitary facilities or facilities for the storage of potable water:
 - (j) building work in connection with the closing in of an existing veranda, patio, or the like so as to provide an enclosed porch, conservatory, or the like with a floor area not exceeding 5 square metres:
-- (k) any other building work in respect of which the territorial authority considers that a building consent is not necessary for the purposes of this Act because that building work—
+- (k) any other building work in respect of which the territorial authority (or, as the case requires, the regional authority) considers that a building consent is not necessary for the purposes of this Act because that building work—
   - (i) is unlikely to be carried out otherwise than in accordance with the building code; or
   - (ii) if carried out otherwise than in accordance with the building code, is unlikely to endanger people or any building, whether on the same land or on other property.
 
-1991 No 150 Third Schedule
+Compare 1991 No 150 schedule 3
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (k) was amended, as from 14 April 2005, by section [3(9)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by inserting the words “(or, as the case requires, the regional authority)” after the word “authority”.
+
+</details>
 
 <a id="DLM309341"></a>
 
 ## Schedule 2 Buildings in respect of which requirement for provision of access and facilities for persons with disabilities applies
 
-s 118(2)
+s [118(2)](#DLM306890)
 
 The buildings in respect of which the requirement for the provision of access and facilities for persons with disabilities apply are, without limitation, as follows:
 
@@ -7338,15 +7961,17 @@ The buildings in respect of which the requirement for the provision of access an
 - (y) factories and industrial buildings where more than 10 persons are employed:
 - (z) other buildings, premises, or facilities to which the public are to be admitted, whether for free or on payment of a charge.
 
-1991 No 150 s 47A(4)
+Compare 1991 No 150 s 47A(4)
 
 <a id="DLM309342"></a>
 
 ## Schedule 3 Further provisions applying to Board
 
-s 346
+s [346](#DLM308675)
 
-### Members’ appointment
+<a id="DLM309343"></a>
+
+###### Members' appointment
 
 <a id="DLM309344"></a>
 
@@ -7360,7 +7985,7 @@ s 346
 - (b) be given only after the person to be appointed has—
   - (i) consented in writing to being a member; and
   - (ii) certified in writing that he or she is not disqualified from being a member; and
-  - (iii) disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under clauses 15 to 18 at the time of the certificate.
+  - (iii) disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under clauses [15 to 18](#DLM309363) at the time of the certificate.
 
 <a id="DLM309345"></a>
 
@@ -7371,10 +7996,16 @@ s 346
 (2) The following persons are disqualified from being a member:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a member or promoter of, or being concerned or taking part in the management of, a company under section 382, section 383, or section 385 of the Companies Act 1993:
-- (c) a person who is subject to a property order made under section 10, section 11, section 12, section 30, or section 31 of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under section 32 of that Act:
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) a person who is subject to a property order made under section [10](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), section [11](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), section [12](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), section [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or section [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), or whose property is managed by a trustee corporation under section [32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
 - (d) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person:
-- (e) a person who has failed to disclose all interests under clause 1.
+- (e) a person who has failed to disclose all interests under clause [1](#DLM309344).
+
+<details><summary>Amendment history</summary>
+
+- Subclause (2)(b) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+
+</details>
 
 <a id="DLM309347"></a>
 
@@ -7387,18 +8018,18 @@ s 346
 (3) A member continues in office despite the expiry of his or her term of office until—
 
 - (a) the member is reappointed; or
-- (b) the member’s successor is appointed; or
+- (b) the member's successor is appointed; or
 - (c) the Governor-General informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed at that time.
 
-(4) This clause is subject to clause 9.
+(4) This clause is subject to clause [9](#DLM309354).
 
 <a id="DLM309348"></a>
 
-#### 4 Validity of members’ acts
+#### 4 Validity of members' acts
 
 The acts of a person as a member are valid even if—
 
-- (a) the person’s appointment was defective; or
+- (a) the person's appointment was defective; or
 - (b) the person is not qualified to be a member.
 
 <a id="DLM309349"></a>
@@ -7407,7 +8038,9 @@ The acts of a person as a member are valid even if—
 
 A member may hold that office concurrently with any other office.
 
-### Resignation and removal of members
+<a id="DLM309350"></a>
+
+###### Resignation and removal of members
 
 <a id="DLM309351"></a>
 
@@ -7423,8 +8056,8 @@ A member may hold that office concurrently with any other office.
 
 (1) The Governor-General may, on the advice of the Minister given after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Board) at any time for any of the following reasons proved to the satisfaction of the Governor-General:
 
-- (a) breach of the member’s duties or the Board’s collective duties under this schedule; or
-- (b) failure or inability to perform, or inadequate performance of, the member’s duties and responsibilities as a member; or
+- (a) breach of the member's duties or the Board's collective duties under this schedule; or
+- (b) failure or inability to perform, or inadequate performance of, the member's duties and responsibilities as a member; or
 - (c) misconduct by the member; or
 - (d) any other just cause.
 
@@ -7444,12 +8077,14 @@ A member is not entitled to any compensation or other payment or benefit relatin
 
 A member ceases to hold office if he or she—
 
-- (a) resigns in accordance with clause 6; or
-- (b) is removed from office in accordance with clause 7 or any other enactment; or
-- (c) becomes disqualified from being a member under clause 2; or
+- (a) resigns in accordance with clause [6](#DLM309351); or
+- (b) is removed from office in accordance with clause [7](#DLM309352) or any other enactment; or
+- (c) becomes disqualified from being a member under clause [2](#DLM309345); or
 - (d) otherwise ceases to hold office in accordance with any enactment.
 
-### Vacancies in membership of Board
+<a id="DLM309355"></a>
+
+###### Vacancies in membership of Board
 
 <a id="DLM309356"></a>
 
@@ -7457,7 +8092,7 @@ A member ceases to hold office if he or she—
 
 (1) If a member, for any reason, ceases to hold office as a member, the Governor-General may appoint another person to act as a member.
 
-(2) A member who is appointed under subclause (1) is appointed for the residue of the term for which the vacating member was appointed.
+(2) A member who is appointed under subclause [(1)](#DLM309356) is appointed for the residue of the term for which the vacating member was appointed.
 
 <a id="DLM309357"></a>
 
@@ -7465,7 +8100,9 @@ A member ceases to hold office if he or she—
 
 The powers and functions of the Board are not affected by any vacancy in its membership.
 
-### Duties of members
+<a id="DLM309358"></a>
+
+###### Duties of members
 
 <a id="DLM309359"></a>
 
@@ -7473,7 +8110,7 @@ The powers and functions of the Board are not affected by any vacancy in its mem
 
 (1) The duties of members of the Board under this Schedule are duties owed to the Minister, and do not provide any ground of action for any other person.
 
-(2) If the Board breaches any of its duties under clause 14,—
+(2) If the Board breaches any of its duties under clause [14](#DLM309361),—
 
 - (a) each member of the Board is accountable to the Minister for the breach; and
 - (b) that breach justifies all or any of the members being removed from office.
@@ -7493,39 +8130,47 @@ A member, when acting as a member, must act—
 
 #### 14 Collective duties of Board
 
-The Board must—
+The Board must——
 
 - (a) not contravene this Act; and
 - (b) act in a manner consistent with the objectives and functions of the Board; and
 - (c) perform its functions efficiently and effectively and in a manner consistent with the spirit of service to the public.
 
-### Disclosure of interests of members in matters of Board
+<a id="DLM309362"></a>
+
+###### Disclosure of interests of members in matters of Board
 
 <a id="DLM309363"></a>
 
 #### 15 Meaning of interested
 
-(1) A member is **interested** in a matter relating to the Board if, and only if, the member—
+(1) A member is interested in a matter relating to the Board if, and only if, the member—
 
 - (a) is a party to, or will or may derive a material financial benefit from, the matter; or
 - (b) has a material financial interest in a person to whom the matter relates; or
 - (c) is a director, officer, member, or trustee of a person who will or may derive a material financial benefit from the matter; or
-- (d) is the parent, child, spouse or de facto partner (whether of the same or opposite sex) of a person who will or may derive a material financial benefit from the matter; or
+- (d) is the parent, child, spouse  civil union partner, or de facto partner of a person who will or may derive a material financial benefit from the matter; or
 - (e) is otherwise directly or indirectly materially interested in the matter.
 
 (2) However, a member is not interested in a matter merely because he or she is a member of a professional building industry body.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1)(d) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “civil union partner, or de facto partner” for the words “or de facto partner (whether of the same or opposite sex)”.
+
+</details>
 
 <a id="DLM309365"></a>
 
 #### 16 Obligation to disclose interest
 
-A member who is interested in a matter relating to the Board must disclose the nature of the interest in accordance with clause 17 as soon as practicable after the member becomes aware that he or she is interested.
+A member who is interested in a matter relating to the Board must disclose the nature of the interest in accordance with clause [17](#DLM309366) as soon as practicable after the member becomes aware that he or she is interested.
 
 <a id="DLM309366"></a>
 
 #### 17 Method of disclosure of interest
 
-(1) If clause 16 applies, the member must disclose the details listed in subclause (2) in an interests register and to—
+(1) If clause [16](#DLM309365) applies, the member must disclose the details listed in subclause [(2)](#DLM309366) in an interests register and to—
 
 - (a) the chairperson or, if there is no chairperson, the deputy chairperson; or
 - (b) if the member concerned is the chairperson or the positions of the chairperson and deputy chairperson are vacant, the Minister.
@@ -7544,7 +8189,9 @@ A member who is interested in a matter relating to the Board—
 - (a) must not vote or take part in any deliberation or decision of the Board relating to the matter; and
 - (b) must be disregarded for the purpose of forming a quorum for that part of a meeting of the Board during which a deliberation or decision relating to the matter occurs or is made.
 
-### Confidentiality of information
+<a id="DLM309368"></a>
+
+###### Confidentiality of information
 
 <a id="DLM309369"></a>
 
@@ -7554,15 +8201,17 @@ A member who is interested in a matter relating to the Board—
 
 - (a) for the purposes of the Board; or
 - (b) as required or permitted by law; or
-- (c) in accordance with subclause (2); or
-- (d) in complying with clauses 16 and 17.
+- (c) in accordance with subclause [(2)](#DLM309369); or
+- (d) in complying with clauses [16](#DLM309365) and [17](#DLM309366).
 
 (2) A member may disclose, make use of, or act on the information if—
 
 - (a) the member is first authorised to do so by the Board; and
 - (b) the disclosure, use, or act in question will not, or will not be likely to, prejudice the Board.
 
-### Liability of Board and others
+<a id="DLM309370"></a>
+
+###### Liability of Board and others
 
 <a id="DLM309371"></a>
 
@@ -7570,17 +8219,21 @@ A member who is interested in a matter relating to the Board—
 
 No member of the Board is liable for any act or omission done, in good faith, in the performance or intended performance and exercise of the functions and powers of the Board.
 
-### Members’ remuneration and allowances
+<a id="DLM309372"></a>
+
+###### Members' remuneration and allowances
 
 <a id="DLM309373"></a>
 
-#### 21 Members’ remuneration and allowances
+#### 21 Members' remuneration and allowances
 
-(1) The Board is a statutory board for the purposes of the Fees and Travelling Allowances Act 1951.
+(1) The Board is a statutory board for the purposes of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There may be paid, out of public money to the members of the Board, remuneration by way of fees, salary, or allowances and travelling allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly.
+(2) There may be paid, out of public money to the members of the Board, remuneration by way of fees, salary, or allowances and travelling allowances and travelling expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly.
 
-### Chairperson and deputy chairperson
+<a id="DLM309374"></a>
+
+###### Chairperson and deputy chairperson
 
 <a id="DLM309375"></a>
 
@@ -7618,11 +8271,13 @@ The chairperson and the deputy chairperson each holds that office from the date 
 
 <a id="DLM309379"></a>
 
-#### 26 Performance and exercise of chairperson’s functions, duties, and powers during vacancy
+#### 26 Performance and exercise of chairperson's functions, duties, and powers during vacancy
 
 If there is no chairperson or, for any reason, the chairperson is unable to perform and exercise his or her functions, duties, and powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
 
-### Procedures of Board
+<a id="DLM309380"></a>
+
+###### Procedures of Board
 
 <a id="DLM309381"></a>
 
@@ -7636,7 +8291,7 @@ Except as otherwise provided in this Act, the members may regulate their own pro
 
 (1) The Board or the chairperson must appoint the dates, times, and places for meetings of the Board, and give notice of those meetings to each member not present when the appointment is made.
 
-(2) The chairperson or any 2 members may call a special meeting of the Board by giving at least 7 days’ notice of the special meeting, and the business to be transacted at the meeting, to each member for the time being in New Zealand.
+(2) The chairperson or any 2 members may call a special meeting of the Board by giving at least 7 days' notice of the special meeting, and the business to be transacted at the meeting, to each member for the time being in New Zealand.
 
 (3) Only the business stated in the notice of the special meeting may be transacted at the special meeting.
 
@@ -7644,7 +8299,7 @@ Except as otherwise provided in this Act, the members may regulate their own pro
 
 - (a) must be written, and state the date, time, and place of the meeting; and
 - (b) may be given by post, delivery, or electronic communication; and
-- (c) must be sent to the member’s last known address in New Zealand.
+- (c) must be sent to the member's last known address in New Zealand.
 
 (5) An irregularity in a notice of a meeting is waived if all members entitled to receive the notice either—
 
@@ -7681,7 +8336,7 @@ A meeting of the Board may be held—
 - (b) if there is no chairperson or he or she is not present, the deputy chairperson; or
 - (c) in any other case, a member chosen by the members present to be the chairperson of the meeting.
 
-(2) The person chosen under subclause (1) may perform and exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
+(2) The person chosen under subclause [(1)](#DLM309385) may perform and exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
 
 <a id="DLM309386"></a>
 
@@ -7705,307 +8360,307 @@ A meeting of the Board may be held—
 
 ## Schedule 4 Enactments amended
 
-s 414
+s [414](#DLM309090)
 
-<a id="DLM1854117"></a>
+<a id="DLM309389"></a>
 
-### Part 1 Amendments to other Acts (other than local Acts)
+### 1 Amendments to other Acts (other than local Acts)
 
-<a id="LMS1244390"></a>
+<a id="DLM309390"></a>
 
-#### Boilers, Lifts, and Cranes Act 1950 (1950 No 53)
-
-Omit from section 9A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
-
-<a id="LMS1244393"></a>
-
-#### Building Research Levy Act 1969 (1969 No 23)
-
-Omit from the definition of **building consent** in section 2 the words “Building Act 1991” and substitute the words “Building Act 2004”.
-
-Omit from the definition of **construction work or work** in section 2 the words “Building Act 1991” and substitute the words “Building Act 2004”.
-
-<a id="LMS1244394"></a>
-
-#### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
-
-Insert in section 20, after subsection (2):
-
-> (“(2A) If the Registration Authority determines not to proceed with a complaint because the matter relates to a building practitioner who is licensed under the Building Act 2004, the Registration Authority must refer the complaint to the Registrar of Licensed Building Practitioners appointed under that Act.”
-
-Repeal section 22(5) and substitute:
-
-> (“(5) In addition to notifying the order in the register, the Registration Authority—
->
-> - (“(a) must notify the Registrar of Licensed Building Practitioners appointed under the Building Act 2004 of the order and the reasons for it; and
-> - (“(b) may publicly notify the order in any other way that it thinks fit.
->
-> (“(6) Subsection (5) applies only if—
->
-> - (“(a) the person has not exercised his or her rights of appeal under sections 35 and 38 within the applicable time limit; or
-> - (“(b) has unsuccessfully exhausted his or her rights of appeal under those sections.”
-
-Insert in section 40(1)(a), after the word “for”, the words “each class of”.
-
-Insert in section 40(1)(b), after the word “registration”, the words “in each class”.
-
-Insert in section 40(2), after paragraph (b), the following heading and paragraph:
-
-> **“Classes of registration of chartered professional engineers**
->
-> - (“(ba) classes of registration of chartered professional engineers under this Act:”
-
-<a id="LMS1244395"></a>
-
-#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
-
-Omit from section 467A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
-
-<a id="LMS1244396"></a>
-
-#### Civil Defence Emergency Management Act 2002 (2002 No 33)
-
-Omit from section 17(3)(b) the words “Building Act 1991” and substitute the words “Building Act 2004”.
-
-<a id="LMS1244397"></a>
-
-#### Costs in Criminal Cases Act 1967 (1967 No 129)
-
-Insert in section 4(5), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
-
-Insert in section 7(3), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
-
-Insert in section 10(2), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
-
-<a id="LMS1244398"></a>
-
-#### Crown Organisations (Criminal Liability) Act 2002 (2002 No 37)
-
-Omit from section 3 the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
-
-Omit from section 6(1)(a) the words “an offence against section 80 of the Building Act 1991” and substitute the words “an offence against the Building Act 2004”.
-
-Omit from section 7 the words “Building Act 1991” and substitute the words “Building Act 2004”.
-
-<a id="LMS1244399"></a>
-
-#### Dairy Industry Act 1952 (1952 No 55)
+###### Boilers, Lifts, and Cranes Act 1950 (1950 No 53)
 
 Omit from section 9A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
 
-<a id="LMS1244400"></a>
+<a id="DLM309391"></a>
 
-#### Disabled Persons Community Welfare Act 1975 (1975 No 122)
+###### [Building Research Levy Act 1969](../1969/23-building-research-levy-act-1969.md#DLM391230) (1969 No 23)
 
-Omit from section 22A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+Omit from the definition of building consent in section [2](../1969/23-building-research-levy-act-1969.md#DLM391236) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244401"></a>
+Omit from the definition of construction work or work in section [2](../1969/23-building-research-levy-act-1969.md#DLM391236) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-#### Earthquake Commission Act 1993 (1993 No 84)
+<a id="DLM309392"></a>
 
-Insert in clause 3(d) of the Third Schedule, after the words “Building Act 1991”, the words “or an entry under section 74 of the Building Act 2004”.
+###### [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) (2002 No 17)
 
-<a id="LMS1244402"></a>
+Insert in section [20](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144844), after subsection [(2)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144844):
 
-#### Education Act 1989 (1989 No 80)
+> (2A) If the Registration Authority determines not to proceed with a complaint because the matter relates to a building practitioner who is licensed under the Building Act 2004, the Registration Authority must refer the complaint to the Registrar of Licensed Building Practitioners appointed under that Act.
 
-Omit from section 139B the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+Repeal section [22(5)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144847) and substitute:
 
-<a id="LMS1244403"></a>
-
-#### Electricity Act 1992 (1992 No 122)
-
-Repeal section 169(9) and substitute:
-
-> (“(9) authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that the Secretary or, as the case may be, the chief executive thinks fit:”.
-
-<a id="LMS1244407"></a>
-
-#### Fencing of Swimming Pools Act 1987 (1987 No 178)
-
-Repeal the definition of **fence** in section 2 and substitute:
-
-> “**fence**—
+> (5) In addition to notifying the order in the register, the Registration Authority—
 >
-> - (“(a) means a fence that complies with the requirements of the building code in force under the Building Act 2004 in respect of swimming pools subject to this Act; and
-> - (“(b) includes any part of a building and any gates or doors that form part of the fence”
+> - (a) must notify the Registrar of Licensed Building Practitioners appointed under the Building Act 2004 of the order and the reasons for it; and
+> - (b) may publicly notify the order in any other way that it thinks fit.
+>
+> (6) Subsection (5) applies only if—
+>
+> - (a) the person has not exercised his or her rights of appeal under sections 35 and 38 within the applicable time limit; or
+> - (b) has unsuccessfully exhausted his or her rights of appeal under those sections.
 
-Omit from section 7(3) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Insert in section [40(1)(a)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872), after the word “for”, the words “each class of”.
 
-Omit from section 8(1) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Insert in section [40(1)(b)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872), after the word “registration”, the words “in each class”.
 
-Omit from the heading to section 13A the words “**Building Act 1991**” and substitute the words “**Building Act 2004**”.
+Insert in section [40(2)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872), after paragraph [(b)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872), the following heading and paragraph:
 
-Omit from section 13A the words “Building Act 1991” and substitute the words “Building Act 2004”.
+> **Classes of registration of chartered professional engineers**
+>
+> - (ba) classes of registration of chartered professional engineers under this Act:
 
-Repeal section 13B and substitute:
+<a id="DLM309393"></a>
 
-> #### “13B Fencing in accordance with Schedule must be treated as means of compliance
+###### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
+
+Omit from section [467A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155333) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+
+<a id="DLM309394"></a>
+
+###### [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (2002 No 33)
+
+Omit from section [17(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+
+<a id="DLM309395"></a>
+
+###### [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) (1967 No 129)
+
+Insert in section [4(5)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385048), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
+
+Insert in section [7(3)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385054), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
+
+Insert in section [10(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385062), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
+
+<a id="DLM309396"></a>
+
+###### [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440) (2002 No 37)
+
+Omit from section [3](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156446) the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
+
+Omit from section [6(1)(a)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156462) the words “an offence against section 80 of the Building Act 1991” and substitute the words “an offence against the Building Act 2004”.
+
+Omit from section [7](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156464) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+
+<a id="DLM309397"></a>
+
+###### Dairy Industry Act 1952 (1952 No 55)
+
+Omit from section 9A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+
+<a id="DLM309398"></a>
+
+###### [Disabled Persons Community Welfare Act 1975](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789) (1975 No 122)
+
+Omit from section [22A](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437089) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+
+<a id="DLM309399"></a>
+
+###### [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) (1993 No 84)
+
+Insert in clause [3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of Schedule 3, after the words “Building Act 1991”, the words “or an entry under section 74 of the Building Act 2004”.
+
+<a id="DLM309500"></a>
+
+###### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+
+Omit from section [139B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+
+<a id="DLM309501"></a>
+
+###### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+
+Repeal section [169(9)](../1992/122-electricity-act-1992.md#DLM283361) and substitute:
+
+> (9) authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that the Secretary or, as the case may be, the chief executive thinks fit:
+
+<a id="DLM309502"></a>
+
+###### [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) (1987 No 178)
+
+Repeal the definition of **fence** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) and substitute:
+
+> **fence**—
+>
+> - (a) means a fence that complies with the requirements of the building code in force under the Building Act 2004 in respect of swimming pools subject to this Act; and
+> - (b) includes any part of a building and any gates or doors that form part of the fence
+
+Omit from section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+
+Omit from section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+
+Omit from the heading to section [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+
+Omit from section [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+
+Repeal section [13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) and substitute:
+
+> #### 13B Fencing in accordance with Schedule must be treated as means of compliance
 >
 > Any provision that is made for the fencing of swimming pools that is in accordance with the Schedule must, in respect of—
 >
-> - (“(a) matters subject to the Building Act 2004, be treated as a compliance document establishing compliance with the building code for the purposes of section 19 of that Act, and the requirements of this Act:
-> - (“(b) building and premises not subject to the Building Act 2004, be treated as a reasonable and adequate provision for the purposes of this Act.”
+> - (a) matters subject to the Building Act 2004, be treated as a compliance document establishing compliance with the building code for the purposes of section 19 of that Act, and the requirements of this Act:
+> - (b) building and premises not subject to the Building Act 2004, be treated as a reasonable and adequate provision for the purposes of this Act.
 
-<a id="LMS1244426"></a>
+<a id="DLM309506"></a>
 
-#### Fire Service Act 1975 (1975 No 42)
+###### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
 
-Repeal the definition of **building** in section 2 and substitute:
+Repeal the definition of **building** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and substitute:
 
-> “**building** has the meaning given by the Building Act 2004”.
+> **building** has the meaning given by the Building Act 2004
 
-Repeal the definition of **building code** in section 2 and substitute:
+Repeal the definition of **building code** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and substitute:
 
-> “**building code** has the meaning given by section 7 of the Building Act 2004”.
+> **building code** has the meaning given by section 7 of the Building Act 2004
 
-Repeal the definition of **fire hazard** in section 2 and substitute:
+Repeal the definition of **fire hazard** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and substitute:
 
-> “**fire hazard** has the meaning given by section 7 of the Building Act 2004”.
+> **fire hazard** has the meaning given by section 7 of the Building Act 2004
 
-Repeal the definition of **household unit** in section 2 and substitute:
+Repeal the definition of **household unit** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and substitute:
 
-> “**household unit** has the meaning given by section 7 of the Building Act 2004”.
+> **household unit** has the meaning given by section 7 of the Building Act 2004
 
-Repeal the definition of **means of escape from fire** in section 2 and substitute:
+Repeal the definition of **means of escape from fire** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and substitute:
 
-> “**means of escape from fire** has the meaning given by section 7 of the Building Act 2004”.
+> **means of escape from fire** has the meaning given by section 7 of the Building Act 2004
 
-Repeal the definition of **sitework** in section 2 and substitute:
+Repeal the definition of **sitework** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) and substitute:
 
-> “**sitework** has the meaning given by section 7 of the Building Act 2004”.
+> **sitework** has the meaning given by section 7 of the Building Act 2004
 
-Omit from section 21(1) the words “Building Industry Authority” and substitute the words “chief executive of the department of State responsible for the administration of the Building Act 2004.”
+Omit from section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “Building Industry Authority” and substitute the words “chief executive of the department of State responsible for the administration of the Building Act 2004”.
 
-Omit from section 21(3) the words “Building Industry Authority, where appropriate” and substitute the words “chief executive of the department of State responsible for the administration of the Building Act 2004, if appropriate”.
+Omit from section [21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “Building Industry Authority, where appropriate” and substitute the words “chief executive of the department of State responsible for the administration of the Building Act 2004, if appropriate”.
 
-Omit from section 21(6) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [21(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 21A(3) the words “or section 47A of the Building Act 1991” and substitute the words “or section 118 of the Building Act 2004.”
+Omit from section [21A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “or section 47A of the Building Act 1991” and substitute the words “or section 118 of the Building Act 2004”.
 
-Omit from section 21A(11) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [21A(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 29(5) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 29(6) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [29(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244427"></a>
+<a id="DLM309519"></a>
 
-#### Gas Act 1992 (1992 No 124)
+###### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
 
-Repeal section 54(1)(o) and substitute:
+Repeal section [54(1)(o)](../1992/124-gas-act-1992.md#DLM286529) and substitute:
 
-> - (“(o) authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific gas installations, gas appliances, fittings, persons, or things from requirements imposed by regulations made under this section, subject to any conditions that the Secretary or, as the case requires, the chief executive thinks fit:”.
+> - (o) authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific gas installations, gas appliances, fittings, persons, or things from requirements imposed by regulations made under this section, subject to any conditions that the Secretary or, as the case requires, the chief executive thinks fit:
 
-<a id="LMS1244428"></a>
+<a id="DLM309520"></a>
 
-#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+###### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
 
-Omit from section 102 the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [102](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384682) the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
 
-<a id="LMS1244429"></a>
+<a id="DLM309521"></a>
 
-#### Health Act 1956 (1956 No 65)
+###### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
 
-Omit from section 39(1) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [39(1)](../1956/65-health-act-1956.md#DLM306962) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 65A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [65A](../1956/65-health-act-1956.md#DLM307068) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
 
-Omit from section 120C(1) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [120C(1)](../1956/65-health-act-1956.md#DLM308431) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 128A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [128A](../1956/65-health-act-1956.md#DLM308492) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
 
-<a id="LMS1244430"></a>
+<a id="DLM309522"></a>
 
-#### Health and Safety in Employment Act 1992 (1992 No 96)
+###### [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (1992 No 96)
 
-Repeal section 20(13)(a) and substitute:
+Repeal section [20(13)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and substitute:
 
-> - (“(a) adopt with modification—
->   - (“(i) any document previously approved by another Minister of the Crown; or
->   - (“(ii) any compliance document (within the meaning of the Building Act 2004); or”.
+> - (a) adopt with modification—
+>   - (i) any document previously approved by another Minister of the Crown; or
+>   - (ii) any compliance document (within the meaning of the Building Act 2004); or.
 
-Omit from section 20(13)(b) the words “approved by another Minister of the Crown (or by the authority) and later adopted by the Minister” and substitute the words “referred to in paragraph (a)”.
+Omit from section [20(13)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) the words “approved by another Minister of the Crown (or by the authority) and later adopted by the Minister” and substitute the words “referred to in paragraph (a)”.
 
-Omit from section 20(13) the word “authority” on the second occasion the word appears and substitute the words “the chief executive of the department of State responsible for the administration of the Building Act 2004.”
+Omit from section [20(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) the word “authority” on the second occasion the word appears and substitute the words “the chief executive of the department of State responsible for the administration of the Building Act 2004”.
 
-<a id="LMS1244431"></a>
+<a id="DLM309523"></a>
 
-#### Historic Places Act 1993 (1993 No 38)
+###### [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) (1993 No 38)
 
-Omit from section 34(2) the words “for the purposes of section 31(2)(b) of the Building Act 1991” and substitute the words “for the purposes of section 34(1)(b) of the Building Act 2004”.
+Omit from section [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) the words “for the purposes of section 31(2)(b) of the Building Act 1991” and substitute the words “for the purposes of section 34(1)(b) of the Building Act 2004”.
 
-Omit from section 35(b) the words “section 31 of the Building Act 1991” and substitute the words “section 34 of the Building Act 2004.”
+Omit from section [35(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) the words “section 31 of the Building Act 1991” and substitute the words “section 34 of the Building Act 2004”.
 
-<a id="LMS1244432"></a>
+<a id="DLM309524"></a>
 
-#### Hospitals Act 1957 (1957 No 40)
+###### Hospitals Act 1957 (1957 No 40)
 
 Omit from section 131(1) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244433"></a>
+<a id="DLM309525"></a>
 
-#### Human Rights Act 1993 (1993 No 82)
+###### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
 
-Omit from section 43(3) the words “section 47A of the Building Act 1991” and substitute the words “section 118 of the Building Act 2004”.
+Omit from section [43(3)](../1993/82-human-rights-act-1993.md#DLM304617) the words “section 47A of the Building Act 1991” and substitute the words “section 118 of the Building Act 2004”.
 
-<a id="LMS1244435"></a>
+<a id="DLM309526"></a>
 
-#### Local Government Act 1974 (1974 No 66)
+###### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
 
-Omit from the definition of **building consent** in section 2 the words “section 2 of the Building Act 1991” and substitute the words “section 7 of the Building Act 2004.”
+Omit from the definition of **building consent** in section [2](../1974/66-local-government-act-1974.md#DLM415539) the words “section 2 of the Building Act 1991” and substitute the words “section 7 of the Building Act 2004”.
 
-<a id="LMS1244437"></a>
+<a id="DLM309527"></a>
 
-#### Local Government Act 2002 (2002 No 84)
+###### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
 
-Omit from section 152 the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [152](../2002/84-local-government-act-2002.md#DLM172995) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
 
-Omit from section 195(1)(c) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [195(1)(c)](../2002/84-local-government-act-2002.md#DLM173495) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Repeal section 198(1) and substitute:
+Repeal section [198(1)](../2002/84-local-government-act-2002.md#DLM173823) and substitute:
 
-> (“(1) A territorial authority may require a development contribution to be made to the territorial authority before—
+> (1) A territorial authority may require a development contribution to be made to the territorial authority before—
 >
-> - (“(a) a resource consent is granted under the Resource Management Act 1991 for a development within its district:
-> - (“(b) a building consent is granted under the Building Act 2004 for building work situated in its district (whether by the territorial authority or a building consent authority); and
-> - (“(c) an authorisation for a service connection is granted.”
+> - (a) a resource consent is granted under the Resource Management Act 1991 for a development within its district:
+> - (b) a building consent is granted under the Building Act 2004 for building work situated in its district (whether by the territorial authority or a building consent authority); and
+> - (c) an authorisation for a service connection is granted.
 
-Add to section 198, as subclause (3):
+Add to section [198](../2002/84-local-government-act-2002.md#DLM173823), as subclause (3):
 
-> (“(3) In this section, **building consent authority** means a person whose name is entered in the register referred to in section 273(1)(a) of the Building Act 2004:”
+> (3) In this section, building consent authority means a person whose name is entered in the register referred to in section 273(1)(a) of the Building Act 2004:
 
-Omit from section 202(1)(b)(ii) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [202(1)(b)(ii)](../2002/84-local-government-act-2002.md#DLM173840) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 208(b) the words “section 43 of the Building Act 1991” and substitute the words “section 95 of the Building Act 2004”.
+Omit from section [208(b)](../2002/84-local-government-act-2002.md#DLM173850) the words “section 43 of the Building Act 1991” and substitute the words “section 95 of the Building Act 2004”.
 
-Omit from section 209(1)(b) the words “section 41 of the Building Act 1991” and substitute the words “section 52 of the Building Act 2004”.
+Omit from section [209(1)(b)](../2002/84-local-government-act-2002.md#DLM173853) the words “section 41 of the Building Act 1991” and substitute the words “section 52 of the Building Act 2004”.
 
-Omit from section 211 the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [211](../2002/84-local-government-act-2002.md#DLM173856) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 220(4) the words “section 32(1) of the Building Act 1991” and substitute the words “section 40 of the Building Act 2004”.
+Omit from section [220(4)](../2002/84-local-government-act-2002.md#DLM174000) the words “section 32(1) of the Building Act 1991” and substitute the words “section 40 of the Building Act 2004”.
 
-Omit from section 222 the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [222](../2002/84-local-government-act-2002.md#DLM174004) the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
 
-Omit from section 225(2)(a)(i) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [225(2)(a)(i)](../2002/84-local-government-act-2002.md#DLM174012) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from clause 4(b)(ii) of Schedule 14 the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from clause [4(b)(ii)](../2002/84-local-government-act-2002.md#DLM176097) of Schedule 14 the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244438"></a>
+<a id="DLM309528"></a>
 
-#### Local Government Official Information and Meetings Act 1987 (1987 No 174)
+###### [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) (1987 No 174)
 
-Insert in section 44A(2)(d), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
+Insert in section [44A(2)(d)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065), after the words “Building Act 1991”, the words “, the Building Act 2004,”.
 
-Add to section 44A(2)(e) the words “or the Building Act 2004”.
+Add to section [44A(2)(e)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) the words “or the Building Act 2004”.
 
-Add to section 44A(2)(h) the words “or the Building Act 2004”.
+Add to section [44A(2)(h)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) the words “or the Building Act 2004”.
 
-<a id="LMS1244439"></a>
+<a id="DLM309529"></a>
 
-#### Meat Act 1981 (1981 No 56)
+###### Meat Act 1981 (1981 No 56)
 
-Omit from the heading to section 8A the words “**Building Act 1991**” and substitute the words “**Building Act 2004**”.
+Omit from the heading to section 8A the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
 Omit from section 8A the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
 
@@ -8013,186 +8668,190 @@ Omit from section 26(2)(b)(i) the words “Building Act 1991” and substitute t
 
 Repeal section 49(1B) and substitute:
 
-> (“(1B) Regulations made under subsection (1)(r) may require persons undertaking building work to achieve performance criteria additional to, or more restrictive than, those specified in the building code in force under the Building Act 2004.”
+> (1B) Regulations made under subsection (1)(r) may require persons undertaking building work to achieve performance criteria additional to, or more restrictive than, those specified in the building code in force under the Building Act 2004.
 
-<a id="LMS1244440"></a>
+<a id="DLM309530"></a>
 
-#### Ombudsmen Act 1975 (1975 No 9)
+###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
 
-Omit from Part 2 of Schedule 1 the following item:
+Omit from Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 the following item:
 
 > The Building Industry Authority.
 
-Insert in Part 2 of Schedule 1, in its appropriate alphabetical order, the following item:
+Insert in Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1, in its appropriate alphabetical order, the following item:
 
 > Building Practitioners Board.
 
-<a id="LMS1244441"></a>
+<a id="DLM309531"></a>
 
-#### Privacy Act 1993 (1993 No 28)
+###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
 
-Omit from Part 1 of Schedule 2 the item relating to the Building Act 1991 and substitute the following item:
+Omit from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 the item relating to the Building Act 1991 and substitute the following item:
 
 > Building Act 2004 Sections 216, 273, and 298
 
-<a id="LMS1244442"></a>
+<a id="DLM309532"></a>
 
-#### Public Audit Act 2001 (2001 No 10)
+###### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
 
-Insert in Schedule 2, in its appropriate alphabetical order, the following item:
+Insert in Schedule [2](../2001/10-public-audit-act-2001.md#DLM88987), in its appropriate alphabetical order, the following item:
 
-> Building Practitioners Board
+> Building Practitioners Board.
 
-<a id="LMS1244443"></a>
+<a id="DLM309533"></a>
 
-#### Public Finance Act 1989 (1989 No 44)
+###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
 
-Omit from the Fourth, Fifth, Sixth, and Seventh Schedules the following item: Building Industry Authority.
+Omit from Schedules [4](../1989/44-public-finance-act-1989.md#DLM163544), [5](../1989/44-public-finance-act-1989.md#DLM163652), [6](../1989/44-public-finance-act-1989.md#DLM163731), and [7](../1989/44-public-finance-act-1989.md#DLM163806) the following item: Building Industry Authority.
 
-<a id="LMS1244444"></a>
+<a id="DLM309534"></a>
 
-#### Public Works Act 1981 (1981 No 35)
+###### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
 
-Omit from section 184 the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [184](../1981/35-public-works-act-1981.md#DLM47790) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244445"></a>
+<a id="DLM309535"></a>
 
-#### Radiation Protection Act 1965 (1965 No 23)
+###### [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) (1965 No 23)
 
-Omit from section 24A the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [24A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) the words “Building Act 1991” in every place where they appear and substitute in each case the words “Building Act 2004”.
 
-<a id="LMS1244446"></a>
+<a id="DLM309536"></a>
 
-#### Resource Management Act 1991 (1991 No 69)
+###### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
 
-Omit from section 10B(1) the words “as defined in section 2 of the Building Act 1991” and substitute the words “as defined in section 7 of the Building Act 2004”.
+Omit from section [10B(1)](../1991/69-resource-management-act-1991.md#DLM231938) the words “as defined in section 2 of the Building Act 1991” and substitute the words “as defined in section 7 of the Building Act 2004”.
 
-Omit from section 10B the words “Building Act 1991” on the second, third, and fourth occasions the words appear and substitute in each case the words “Building Act 2004”.
+Omit from section [10B](../1991/69-resource-management-act-1991.md#DLM231938) the words “Building Act 1991” on the second, third, and fourth occasions the words appear and substitute in each case the words “Building Act 2004”.
 
-Repeal section 68(2A) and substitute:
+Repeal section [68(2A)](../1991/69-resource-management-act-1991.md#DLM233635) and substitute:
 
-> (“(2A) Rules may be made under this section for the protection of other property (as defined in section 7 of the Building Act 2004) from the effects of surface water, which require persons undertaking building work to achieve performance criteria additional to, or more restrictive than, those specified in the building code as defined in section 7 of the Building Act 2004.”
+> (2A) Rules may be made under this section for the protection of other property (as defined in section 7 of the Building Act 2004) from the effects of surface water, which require persons undertaking building work to achieve performance criteria additional to, or more restrictive than, those specified in the building code as defined in section 7 of the Building Act 2004.
 
-Repeal section 76(2A) and substitute:
+Repeal section [76(2A)](../1991/69-resource-management-act-1991.md#DLM233685) and substitute:
 
-> (“(2A) Rules may be made under this section, for the protection of other property (as defined in section 7 of the Building Act 2004) from the effects of surface water, which require persons undertaking building work to achieve performance criteria additional to, or more restrictive than, those specified in the building code as defined in section 7 of the Building Act 2004.”
+> (2A) Rules may be made under this section, for the protection of other property (as defined in section 7 of the Building Act 2004) from the effects of surface water, which require persons undertaking building work to achieve performance criteria additional to, or more restrictive than, those specified in the building code as defined in section 7 of the Building Act 2004.
 
-Omit from section 224(f) the words “section 46(4) of the Building Act 1991” and substitute the words “section 116(3) of the Building Act 2004”.
+Omit from section [224(f)](../1991/69-resource-management-act-1991.md#DLM237221) the words “section 46(4) of the Building Act 1991” and substitute the words “section 116(3) of the Building Act 2004”.
 
-<a id="LMS1244448"></a>
+<a id="DLM309537"></a>
 
-#### Sale of Liquor Act 1989 (1989 No 63)
+###### [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (1989 No 63)
 
-Omit from the definition of **building code** in section 2 the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from the definition of **building code** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from the heading to section 131A the words “**Building Act 1991**” and substitute the words “**Building Act 2004**”.
+Omit from the heading to section [131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-Omit from section 131A the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
+Omit from section [131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “Building Act 1991” in both places where they appear and substitute in each case the words “Building Act 2004”.
 
-Omit from section 134 the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [134](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244449"></a>
+<a id="DLM309538"></a>
 
-#### Sentencing Act 2002 (2002 No 9)
+###### [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9)
 
-Omit from section 4(4) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+Omit from section [4(4)](../2002/9-sentencing-act-2002.md#DLM135350) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
-<a id="LMS1244450"></a>
+<a id="DLM309539"></a>
 
-#### Weathertight Homes Resolution Services Act 2002 (2002 No 47)
+###### [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) (2002 No 47)
 
-Omit from section 22(3)(b)(ii) the words “section 17 of the Building Act 1991” and substitute the words “section 177 of the Building Act 2004”.
+*\[Repealed\]*
 
-Omit from section 44(6) the words “Section 17(3) of the Building Act 1991” and substitute the words “Section 182 of the Building Act 2004”.
+<details><summary>Amendment history</summary>
 
-<a id="DLM1854153"></a>
+- “Weathertight Homes Resolution Services Act 2002”: this item was repealed, as from 1 April 2007, by section [127(1)(b)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) Weathertight Homes Resolution Services Act 2006 (2006 No 84). *See* sections [128 to 160](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404186) of that Act for the transitional provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426343) [Weathertight Homes Resolution Services Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md#DLM426338) (SR 2007/21).
 
-### Part 2 Local Acts amended
+</details>
 
-<a id="LMS1244451"></a>
+<a id="DLM309541"></a>
 
-#### Auckland Improvement Trust Act 1971 (1971 No 9)
+### 2 Local Acts amended
 
-Omit from section 4(1D) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+<a id="DLM309542"></a>
 
-Omit from section 5(1D) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+###### [Auckland Improvement Trust Act 1971](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM68744) (1971 No 9)
 
-<a id="LMS1244452"></a>
+Omit from section [4(1D)](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM68785) the words “Building Act 1991” and substitute the words “Building Act 2004”
 
-#### Summit Road (Canterbury) Protection Act 2001 (2001 No 3)
+Omit from section [5(1D)](../../local/1971/9-auckland-improvement-trust-act-1971.md#DLM68797) the words “Building Act 1991” and substitute the words “Building Act 2004”
 
-Omit from section 35 the words “Building Act 1991” and substitute the words “Building Act 2004”.
+<a id="DLM309543"></a>
 
-<a id="DLM1854156"></a>
+###### [Summit Road (Canterbury) Protection Act 2001](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85720) (2001 No 3)
 
-### Part 3 Regulations amended
+Omit from section [35](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85795) the words “Building Act 1991” and substitute the words “Building Act 2004”
 
-<a id="LMS1244453"></a>
+<a id="DLM309544"></a>
 
-#### Dangerous Goods (Class 3—Flammable Liquids) Regulations 1985 (SR 1985/188)
+### 3 Regulations amended
+
+<a id="DLM309545"></a>
+
+###### Dangerous Goods (Class 3-Flammable Liquids) Regulations 1985 (SR 1985/188)
 
 Omit from regulation 63(5) the words “section 43 of the Building Act 1991” and substitute the words “section 95 of the Building Act 2004”.
 
-<a id="LMS1244454"></a>
+<a id="DLM309546"></a>
 
-#### District Courts Rules 1992 (SR 1992/109)
+###### [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (SR 1992/109)
 
-Revoke rule 452(1)(a)(vi) and substitute:
+Revoke rule [452(1)(a)(vi)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and substitute:
 
-> - (“(vi) sections 227, 126, 130, 156, 158, 330, and 381 of the Building Act 2004:”.
+> - (vi) sections 227, 126, 130, 156, 158, 330, and 381 of the Building Act 2004:
 
-<a id="LMS1244455"></a>
+<a id="DLM309547"></a>
 
-#### Domestic Violence Act Commencement Order 1998 (SR 1998/343)
+###### [Domestic Violence Act Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) (SR 1998/343)
 
-Omit from Schedules 1 and 2 the items relating to the Building Act 1991 and substitute in each case the following item:
-
-> Building Act 2004 Sections 216, 273, and 298
-
-<a id="LMS1244456"></a>
-
-#### Domestic Violence (Public Registers) Regulations 1998 (SR 1998/342)
-
-Omit from Schedule 1 the item relating to the Building Act 1991 and substitute the following item:
+Omit from Schedules [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) the items relating to the Building Act 1991 and substitute in each case the following item:
 
 > Building Act 2004 Sections 216, 273, and 298
 
-<a id="LMS1244457"></a>
+<a id="DLM309548"></a>
 
-#### Education (Early Childhood Centres) Regulations 1998 (SR 1998/85)
+###### [Domestic Violence (Public Registers) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) (SR 1998/342)
 
-Revoke regulation 3(5)(b) and (c) and substitute:
+Omit from Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) the items relating to the Building Act 1991 and substitute the following item:
 
-> - (“(b) evidence that the premises comply with the Building Act 2004 in respect of their use as a centre; and
-> - (“(c) a copy of either of the following (whichever applies):
->   - (“(i) a compliance schedule required under section 100 of the Building Act 2004; or
->   - (“(ii) a current building warrant of fitness issued under section 108 of that Act.”
+> Building Act 2004 Sections 216, 273, and 298
 
-Omit from regulation 17(1) the words “Building Act 1991” and substitute the words “Building Act 2004”.
+<a id="DLM309549"></a>
 
-<a id="LMS1244459"></a>
+###### [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) (SR 1998/85)
 
-#### Electricity Regulations 1997 (SR 1997/60)
+Revoke regulation [3(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) and [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) and substitute:
 
-Revoke regulation 104 and substitute:
+> - (b) evidence that the premises comply with the Building Act 2004 in respect of their use as a centre; and
+> - (c) a copy of either of the following (whichever applies):
+>   - (i) a compliance schedule required under section 100 of the Building Act 2004; or
+>   - (ii) a current building warrant of fitness issued under section 108 of that Act.
 
-> #### “104 Chief executive responsible for Building Act 2004 may grant exemptions
+Omit from regulation [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) the words “Building Act 1991” and substitute the words “Building Act 2004”
+
+<a id="DLM309550"></a>
+
+###### [Electricity Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) (SR 1997/60)
+
+Revoke regulation [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) and substitute:
+
+> #### 104 Chief executive responsible for Building Act 2004 may grant exemptions
 >
-> (“(1) The chief executive of the department of State responsible for the administration of the Building Act 2004 may, in writing, and for any period that the chief executive specifies, exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from any requirement imposed by any regulations in Part 4 or Part 5 in any case where—
+> (1) The chief executive of the department of State responsible for the administration of the Building Act 2004 may, in writing, and for any period that the chief executive specifies, exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from any requirement imposed by any regulations in Part 4 or Part 5 in any case where—
 >
-> - (“(a) compliance with an electrical code of practice is taken to be compliance with that regulation; and
-> - (“(b) that electrical code of practice is approved by the chief executive for use in establishing compliance with the provisions of the building code made under the Building Act 2004.
+> - (a) compliance with an electrical code of practice is taken to be compliance with that regulation; and
+> - (b) that electrical code of practice is approved by the chief executive for use in establishing compliance with the provisions of the building code made under the Building Act 2004.
 >
-> (“(2) The chief executive may amend or withdraw an exemption granted under these regulations—
+> (2) The chief executive may amend or withdraw an exemption granted under these regulations—
 >
-> - (“(a) in order to prevent danger or potential danger to the safety of a person or property, on giving 20 working days’ notice to the holder of the exemption; or
-> - (“(b) if the holder asks the chief executive to withdraw the exemption.
+> - (a) in order to prevent danger or potential danger to the safety of a person or property, on giving 20 working days' notice to the holder of the exemption; or
+> - (b) if the holder asks the chief executive to withdraw the exemption.
 >
-> (“(3) The chief executive may grant the exemption subject to any conditions that the chief executive thinks fit.”
+> (3) The chief executive may grant the exemption subject to any conditions that the chief executive thinks fit.
 
-<a id="LMS1244460"></a>
+<a id="DLM309552"></a>
 
-#### Fire Safety and Evacuation of Buildings Regulations 1992 (SR 1992/361)
+###### Fire Safety and Evacuation of Buildings Regulations 1992 (SR 1992/361)
 
 Omit from regulation 13(3)(e) the words “Building Act 1991” and substitute the words “Building Act 2004”.
 
@@ -8208,58 +8867,54 @@ Omit from regulation 19(5) the words “section 46(1) of the Building Act 1991�
 
 Omit from regulation 20(2) the words “section 31 of the Building Act 1991” and substitute the words “section 34 of the Building Act 2004”.
 
-<a id="LMS1244462"></a>
+<a id="DLM309553"></a>
 
-#### Gas Regulations 1993 (SR 1993/76)
+###### [Gas Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) (SR 1993/76)
 
-Revoke regulation 31 and substitute:
+Revoke regulation [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) and substitute:
 
-> #### “31 Chief executive responsible for Building Act 2004 may grant exemptions
+> #### 31 Chief executive responsible for Building Act 2004 may grant exemptions
 >
-> (“(1) The chief executive of the department of State responsible for the administration of the Building Act 2004 may, in writing, and for any period that the chief executive specifies, exempt any specific gas installation, gas appliance, fittings, person, or thing from any requirement imposed by regulation 12 if the exemption is required as a result of the grant of a waiver or modification of the building code, or a compliance document (within the meaning of the Building Act 2004), in relation to an application for a building consent that is referred to the chief executive under section 70 of that Act.
+> (1) The chief executive of the department of State responsible for the administration of the Building Act 2004 may, in writing, and for any period that the chief executive specifies, exempt any specific gas installation, gas appliance, fittings, person, or thing from any requirement imposed by regulation 12 if the exemption is required as a result of the grant of a waiver or modification of the building code, or a compliance document (within the meaning of the Building Act 2004), in relation to an application for a building consent that is referred to the chief executive under section 70 of that Act.
 >
-> (“(2) The chief executive may amend or withdraw an exemption granted under this regulation in order to prevent a gas hazard.
+> (2) The chief executive may amend or withdraw an exemption granted under this regulation in order to prevent a gas hazard.
 >
-> (“(3) The chief executive may grant the exemption subject to any conditions that the chief executive thinks fit.”
+> (3) The chief executive may grant the exemption subject to any conditions that the chief executive thinks fit.
 
-<a id="LMS1244463"></a>
+<a id="DLM309555"></a>
 
-#### Hospitals Regulations 1993 (SR 1993/156)
+###### Hospitals Regulations 1993 (SR 1993/156)
 
-Revoke clauses 10 and 11 of the First Schedule and substitute:
+Revoke clauses 10 and 11 of Schedule 1 and substitute:
 
-> (“10) Evidence that the premises comply with the Building Act 2004 in respect of their use.
->
-> (“11) A copy of either of the following (whichever applies):
->
-> - (“(a) a compliance schedule required under section 100 of the Building Act 2004; or
-> - (“(b) a current building warrant of fitness issued under section 108 of that Act.”
+> - (10) Evidence that the premises comply with the Building Act 2004 in respect of their use.
+> - (11) A copy of either of the following (whichever applies):
+>   - (a) a compliance schedule required under section 100 of the Building Act 2004; or
+>   - (b) a current building warrant of fitness issued under section 108 of that Act.
 
-<a id="LMS1244464"></a>
+<a id="DLM309556"></a>
 
-#### Old People’s Homes Regulations 1987 (SR 1987/336)
+###### Old People's Homes Regulations 1987 (SR 1987/336)
 
 Revoke regulation 24(3)(b)(ii) and (iii) and substitute:
 
-> - (“(ii) evidence that the premises comply with the Building Act 2004 in respect of their use; and
-> - (“(iii) a copy of a current building warrant of fitness issued under section 108 of the Building Act 2004.”
+> - (ii) evidence that the premises comply with the Building Act 2004 in respect of their use; and
+> - (iii) a copy of a current building warrant of fitness issued under section 108 of the Building Act 2004.
 
-Revoke clauses 1B and 1C of the Third Schedule and substitute:
+Revoke clauses 1B and 1C of Schedule 3 and substitute:
 
-> (“1B) Evidence that the premises comply with the Building Act 2004 in respect of their use.
->
-> (“1C) A copy of either of the following (whichever applies):
->
-> - (“(a) a compliance schedule required under section 100 of the Building Act 2004; or
-> - (“(b) a current building warrant of fitness issued under section 108 of that Act.”
+> - (1B) Evidence that the premises comply with the Building Act 2004 in respect of their use.
+> - (1C) A copy of either of the following (whichever applies):
+>   - (a) a compliance schedule required under section 100 of the Building Act 2004; or
+>   - (b) a current building warrant of fitness issued under section 108 of that Act.
 
-<a id="LMS1244468"></a>
+<a id="DLM309557"></a>
 
-#### Rating Valuations (Local Authority Charges) Regulations 1999 (SR 1999/146)
+###### [Rating Valuations (Local Authority Charges) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/146-rating-valuations-local-authority-charges-regulations-1999.md#DLM285632) (SR 1999/146)
 
-Revoke the definition of **building consent** in regulation 2 and substitute:
+Revoke the definition of **building consent** in regulation [2](../../../secondary-legislation/pco-drafted/1999/146-rating-valuations-local-authority-charges-regulations-1999.md#DLM285637) and substitute:
 
-> “**building consent** has the meaning given by section 7 of the Building Act 2004”.
+> **building consent** has the meaning given by section 7 of the Building Act 2004
 
 **Legislative history**
 
@@ -8274,7 +8929,3 @@ Revoke the definition of **building consent** in regulation 2 and substitute:
 10, 11 August 2004 Committee of the whole House (Bill 78–3)
 
 12 August 2004 Third reading
-
-24 August 2004 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
