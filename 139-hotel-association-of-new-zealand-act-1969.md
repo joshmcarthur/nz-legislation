@@ -9,13 +9,21 @@ assent: "1969-10-24"
 
 # Hotel Association of New Zealand Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/1969-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/1995-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 1995
 
 **Assent:** 24 October 1969
 
-An Act to constitute the Hotel Association of New Zealand and to provide for the assistance and control of its members
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
+
+An Act to constitute the Hotel Association of New Zealand and to provide for the assistance and control of its members
 
 <a id="DLM394332"></a>
 
@@ -23,7 +31,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Hotel Association of New Zealand Act 1969.
 
-(2) This Act shall come into force on the first day of January, nineteen hundred and seventy.
+(2) This Act shall come into force on 1 January 1970.
 
 <a id="DLM394333"></a>
 
@@ -31,15 +39,29 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 In this Act, unless the context otherwise requires,—
 
-“Association” means the Hotel Association of New Zealand established by this Act:
+**association** means the Hotel Association of New Zealand established by this Act
 
-“Disciplinary Committee” means the Disciplinary Committee of the Association:
+**disciplinary committee** means the Disciplinary Committee of the Association
 
-“Hotel industry” includes the business of licensed hotelkeeping, tourist-house keeping, or tavernkeeping, and any other business or activity which may lawfully be conducted in conjunction therewith:
+**hotel** means any premises used or intended to be used in the course of business principally for the provision to the public of—
 
-“Hotelkeeper’s licence” includes a special hotelkeeper’s licence and an extended hotelkeeper’s licence:
+- (a) lodging; and
+- (b) liquor, meals, and refreshments for consumption on the premises
 
-“Minister” means the Minister of Justice.
+**hotel industry** includes the business of operating hotels, taverns, and tourist-houses; and includes any other business or activity that may lawfully be conducted in conjunction therewith
+
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+**tavern** means any premises used or intended to be used in the course of business principally for the provision to the public of liquor and other refreshments; but does not include an airport bar
+
+**tourist-house** means a hotel in which liquor is sold to members of the public only if they are lodging on the premises, or are on the premises for the purpose of having a meal.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: substituted, on 1 July 1994, by [section 2](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331598) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 2 **Minister**: substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+
+</details>
 
 ### Hotel Association of New Zealand
 
@@ -47,230 +69,307 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Constitution of Hotel Association of New Zealand
 
-(1) There shall be an Association to be called the Hotel Association of New Zealand.
+(1) There shall be an association to be called the Hotel Association of New Zealand.
 
-(2) Subject to section 4 of this Act, every person (including a body corporate, but excluding any licensing trust and any employee of a licensing trust) holding a hotelkeeper’s, tourist-house keeper’s, or tavernkeeper’s licence, or a manager’s certificate (other than that of the manager of a restaurant), for the time being in force under the Sale of Liquor Act 1962 shall be a member of the Association, whether or not he applies for membership thereof.
+(2) Every person (including a body corporate, but excluding a licensing trust and an employee of a licensing trust) who is the holder of—
 
-(3) Every member of the Association who ceases to hold such a licence or manager’s certificate shall cease to be a member of the Association, unless he retains his membership in accordance with its rules.
+- (a) an on-licence; or
+- (b) an off-licence; or
+- (c) a general manager's certificate—
 
-(4) The Association shall be a body corporate with perpetual succession and a common seal, and with power to sue and be sued and to hold real and personal property and to do and suffer all that bodies corporate may do and suffer.
+granted under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) in respect of a hotel, a tavern, or a tourist-house, is eligible to be a member of the association.
 
-(5) The purposes of the Association shall be—
+(3) Every member of the association who ceases to hold such a licence or general manager's certificate shall cease to be a member of the association, unless he retains his membership in accordance with its rules.
 
-- (a) To promote in any manner which the Association thinks fit the general advancement of the hotel industry and the interests of those engaged therein in New Zealand:
-- (b) To encourage, promote, or assist in any manner which the Association thinks fit improvements and developments in the hotel industry and in the provision of facilities and services for the public and overseas visitors in licensed hotels, tourist houses, and taverns in New Zealand:
-- (c) To establish and enforce a code of ethics for regulating the business conduct of its members:
-- (d) To make representations to any authorities concerned directly or indirectly with the hotel industry:
-- (e) To procure or assist in the dissemination, by a journal or otherwise, of information relating to the hotel industry:
-- (f) To grant pecuniary or other assistance to or to collaborate with any other person or body of persons (whether incorporated or not) in matters which the Association considers to affect in any way the interests of the Association or any of its members as such:
-- (g) To establish branches of the Association in such parts of New Zealand as it thinks fit and to provide for the constitution and powers of such branches.
+(4) The association shall be a body corporate with perpetual succession and a common seal, and with power to sue and be sued and to hold real and personal property and to do and suffer all that bodies corporate may do and suffer.
+
+(5) The purposes of the association shall be—
+
+- (a) to promote in any manner which the association thinks fit the general advancement of the hotel industry and the interests of those engaged therein in New Zealand:
+- (b) to encourage, promote, or assist in any manner which the association thinks fit improvements and developments in the hotel industry and in the provision of facilities and services for the public and overseas visitors in licensed hotels, tourist houses, and taverns in New Zealand:
+- (c) to establish and enforce a code of ethics for regulating the business conduct of its members:
+- (d) to make representations to any authorities concerned directly or indirectly with the hotel industry:
+- (e) to procure or assist in the dissemination, by a journal or otherwise, of information relating to the hotel industry:
+- (f) to grant pecuniary or other assistance to or to collaborate with any other person or body of persons (whether incorporated or not) in matters which the association considers to affect in any way the interests of the association or any of its members as such:
+- (g) to establish branches of the association in such parts of New Zealand as it thinks fit and to provide for the constitution and powers of such branches.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): substituted, on 1 July 1994, by [section 3(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331599) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 3(3): amended, on 1 July 1994, by [section 3(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331599) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394354"></a>
 
 #### 4 Right to elect against membership
 
-(1) Notwithstanding anything in section 3 of this Act, any holder of a hotelkeeper’s, tourist-house keeper’s, or tavernkeeper’s licence, or of a manager’s certificate, may, by giving to the Association one month’s notice in writing, elect to cease to be a member of the Association.
+<details><summary>Amendment history</summary>
 
-(2) A person who gives such a notice shall cease to be a member on the expiry of the said one month, and shall not again become a member until he subsequently applies for membership and is accepted or elected as a member pursuant to the Association’s rules.
+- Section 4: repealed, on 1 July 1994, by [section 5](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331801) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM394356"></a>
 
-#### 5 Administration of the Association
+#### 5 Administration of the association
 
-(1) The Association shall be administered by an Executive Council which shall be constituted as the Association’s rules may from time to time provide.
+(1) The association shall be administered by a board of management which shall be constituted as the association's rules may from time to time provide.
 
-(2) Notwithstanding anything in subsection (1) of this section, the Association’s rules may provide for delegation to a Committee of Management, the President, or any other officer or committee of the Association, either generally or on specified occasions, of all or any of the powers of the Executive Council of the Association.
+(2) Notwithstanding anything in subsection (1), the association's rules may provide for delegation to a committee or to the chief executive, either generally or on specified occasions, of all or any of the powers of the board of management.
 
-(3) Subject to the provisions of this Act and to the Association’s rules, the Executive Council of the Association shall have the sole and entire management and superintendence of the affairs and property of the Association, and may exercise on its behalf all its powers and functions.
+(3) Subject to the provisions of this Act and to the association's rules, the board of management of the association shall have the sole and entire management and superintendence of the affairs and property of the association, and may exercise on its behalf all its powers and functions.
 
-(4) The constitution or acts of the Executive Council or of any other committee of the Association shall not be invalidated or questioned on the ground that the number of members is incomplete, or because of any error or irregularity in the election or appointment of any member.
+(4) The constitution or acts of the board of management or of any other committee of the association shall not be invalidated or questioned on the ground that the number of members is incomplete, or because of any error or irregularity in the election or appointment of any member.
 
-(5) The persons respectively holding office at the commencement of this Act as President, Vice-Presidents, Treasurer, members of the Executive Council, and members of the Committee of Management of the Hotel Association of New Zealand Industrial Association of Employers shall be deemed to have been also duly elected or appointed to corresponding offices in the Association established by this Act, and pending the making of rules under section 8 of this Act they may respectively exercise such powers and functions on behalf of the Association as the Executive Council may decide.
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 1 July 1994, by [section 6(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331802) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 5(2): substituted, on 1 July 1994, by [section 6(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331802) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 5(3): amended, on 1 July 1994, by [section 6(3)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331802) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 5(4): amended, on 1 July 1994, by [section 6(3)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331802) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 5(5): repealed, on 1 July 1994, by [section 6(4)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331802) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394361"></a>
 
-#### 6 Powers of the Association
+#### 6 Powers of the association
 
-It shall be lawful for the Association—
+It shall be lawful for the association—
 
-- (a) To acquire and hold any freehold or leasehold land or other property reasonably required for offices or otherwise for the use of the Association or of any of its committees, officers, or servants in any place or places in New Zealand:
-- (b) To sell, lease, exchange, or mortgage any real or personal property vested in it:
-- (c) To borrow money, whether by way of bank overdraft or otherwise, for such of the purposes of the Association as the Executive Council of the Association may from time to time consider desirable:
-- (d) To employ or engage, on such terms and conditions in all respects as the Executive Council of the Association thinks fit, officers (including a Chief Executive), servants, and agents:
-- (e) To enter into contracts of insurance, on such terms as the Association thinks fit, for the purpose of providing insurance for members of the committees of the Association, officers and employees of the Association and other persons engaged in the Association’s affairs, or the dependants of any such members, officers, employees, or other persons, in the event of their sustaining accidental injury or death arising out of the performance of functions on behalf of the Association; and to pay the premiums payable in respect of such contracts:
-- (f) To do all things which are reasonably necessary or expedient to carry out the purposes of the Association.
+- (a) to acquire and hold any freehold or leasehold land or other property reasonably required for offices or otherwise for the use of the association or of any of its committees, officers, or servants in any place or places in New Zealand:
+- (b) to sell, lease, exchange, or mortgage any real or personal property vested in it:
+- (c) to borrow money, whether by way of bank overdraft or otherwise, for such of the purposes of the association as the board of management of the association may from time to time consider desirable:
+- (d) to employ or engage, on such terms and conditions in all respects as the board of management of the association thinks fit, officers (including a chief executive), servants, and agents:
+- (e) to enter into contracts of insurance, on such terms as the association thinks fit, for the purpose of providing insurance for members of the committees of the association, officers and employees of the association and other persons engaged in the association's affairs, or the dependants of any such members, officers, employees, or other persons, in the event of their sustaining accidental injury or death arising out of the performance of functions on behalf of the association; and to pay the premiums payable in respect of such contracts:
+- (f) to do all things which are reasonably necessary or expedient to carry out the purposes of the association.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(c): amended, on 1 July 1994, by [section 7](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331803) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 6(d): amended, on 1 July 1994, by [section 7](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331803) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394363"></a>
 
 #### 7 Form of contracts
 
-(1) Contracts on behalf of the Association may be made as follows:
+(1) Contracts on behalf of the association may be made as follows:
 
-- (a) A contract which if made by private persons would by law be required to be by deed may be made on behalf of the Association in writing under its common seal attested in such manner as may be provided in its rules:
-- (b) A contract which if made between private persons would by law be required to be in writing signed by the parties to be charged therewith may be made on behalf of the Association in writing signed by any person acting under its authority, express or implied:
-- (c) A contract which if made by private persons would by law be valid although made orally, and not reduced into writing, may be made orally on behalf of the Association by any person acting under its authority, express or implied.
+- (a) a contract which if made by private persons would by law be required to be by deed may be made on behalf of the association in writing under its common seal attested in such manner as may be provided in its rules:
+- (b) a contract which if made between private persons would by law be required to be in writing signed by the parties to be charged therewith may be made on behalf of the association in writing signed by any person acting under its authority, express or implied:
+- (c) a contract which if made by private persons would by law be valid although made orally, and not reduced into writing, may be made orally on behalf of the association by any person acting under its authority, express or implied.
 
-(2) A contract made according to this section shall be effectual, and shall bind the Association and its successors and all other parties thereto.
+(2) A contract made according to this section shall be effectual, and shall bind the association and its successors and all other parties thereto.
 
 <a id="DLM394364"></a>
 
-#### 8 Rules of the Association
+#### 8 Rules of the association
 
-(1) The Association in general meeting may from time to time make rules, not inconsistent with this Act, prescribing or providing for all or any of the following matters:
+(1) The association in general meeting may from time to time make rules, not inconsistent with this Act, prescribing or providing for all or any of the following matters:
 
-- (a) The regulation and good government of the Association and of its members and affairs:
-- (b) The constitution of the Executive Council, a Committee of Management, and any other committees of the Association:
-- (c) The election, appointment, resignation, or removal of the President, Vice-Presidents, and any other officers, servants or agents of the Association, and their respective powers, duties, and functions:
-- (d) The filling of extraordinary vacancies in any office in the Association:
-- (e) The holding of meetings of the Association and of any committees thereof and the procedure and manner of voting at such meetings:
-- (f) The use and custody of the common seal of the Association:
-- (g) Life memberships, honorary memberships, and other special classes of membership of the Association, or other distinctions:
-- (h) The fees or other payments, annual or otherwise, which shall be payable to the Association by the several classes of members:
-- (i) The custody, investment, and expenditure of the funds and property of the Association:
-- (j) The formation of branches of the Association in New Zealand, the powers of such branches, and the manner in which their constitutions or rules shall be established, made, or amended:
-- (k) The admission to membership of persons who are not members by virtue of subsection (2) of section 3 of this Act, the retention of membership by persons who would otherwise cease to be members under subsection (3) of that section, and the admission to membership of persons who have ceased to be members under section 4 of this Act and who subsequently apply for membership:
-- (l) A code of ethics for regulating the business conduct of members of the Association:
-- (m) The procedure whereby rules may be made or amended:
-- (n) Generally for carrying into full effect the purposes of the Association.
+- (a) the regulation and good government of the association and of its members and affairs:
+- (b) the constitution of the board of management and any committees of the association:
+- (c) the election, appointment, resignation, or removal of the president, vice-presidents, and any other officers, servants or agents of the association, and their respective powers, duties, and functions:
+- (d) the filling of extraordinary vacancies in any office in the association:
+- (e) the holding of meetings of the association and of any committees thereof and the procedure and manner of voting at such meetings:
+- (f) the use and custody of the common seal of the association:
+- (g) life memberships, honorary memberships, and other special classes of membership of the association, or other distinctions:
+- (h) the fees or other payments, annual or otherwise, which shall be payable to the association by the several classes of members:
+- (i) the custody, investment, and expenditure of the funds and property of the association:
+- (j) the formation of branches of the association in New Zealand, the powers of such branches, and the manner in which their constitutions or rules shall be established, made, or amended:
+- (k) the admission of persons to membership of the association and the retention of membership by persons who would otherwise cease to be members under [section 3(3)](#DLM394351):
+- (l) a code of ethics for regulating the business conduct of members of the association:
+- (m) the procedure whereby rules may be made or amended:
+- (n) generally for carrying into full effect the purposes of the association.
 
-(2) No rules made under paragraph (h) or paragraph (1) of subsection (1) of this section shall come into force until they have been approved by the Minister.
+(2) No rules made under paragraph (h) or paragraph (l) of subsection (1) shall come into force until they have been approved by the Minister.
 
-(3) All sums payable pursuant to rules made under paragraph (h) of subsection (1) of this section shall be debts due from the member to the Association, and shall be recoverable accordingly.
+(3) All sums payable pursuant to rules made under paragraph (h) of subsection (1) shall be debts due from the member to the association, and shall be recoverable accordingly.
 
-### Disciplinary Provisions
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(b): substituted, on 1 July 1994, by [section 8(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331804) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 8(1)(k): substituted, on 1 July 1994, by [section 8(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331804) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
+
+### Disciplinary provisions
 
 <a id="DLM394368"></a>
 
-#### 9 Constitution of Disciplinary Committee
+#### 9 Constitution of disciplinary committee
 
-(1) There shall be a Committee to be known as the Disciplinary Committee of the Hotel Association of New Zealand, to be appointed in accordance with this section and to exercise the powers and functions conferred on it by this Act.
+(1) There shall be a committee to be known as the Disciplinary Committee of the Hotel Association of New Zealand, to be appointed in accordance with this section and to exercise the powers and functions conferred on it by this Act.
 
-(2) The Disciplinary Committee shall consist of—
+(2) The disciplinary committee shall consist of—
 
-- (a) A barrister or solicitor of the Supreme Court, who shall be appointed by the Minister after consultation with the Association and shall be Chairman:
-- (b) The President for the time being of the Association:
-- (c) Four members of the Association to be appointed by the Minister after consultation with the Association, of whom two shall be resident in the North Island and two shall be resident in the South Island.
+- (a) a barrister or solicitor of the High Court, who shall be appointed by the board of management and shall be chairman:
+- (b) the president for the time being of the association:
+- (c) 4 members of the association to be appointed by the board of management, of whom 2 shall be resident in the North Island and 2 shall be resident in the South Island.
 
-(3) The Minister may from time to time, on the request of the member concerned or on the recommendation of the Association or of his own motion, remove from office any member of the Disciplinary Committee, or fill any vacancy in its membership, or appoint any duly qualified person to act temporarily in the place of any member appointed under paragraph (a) or paragraph (c) of subsection (2) of this section.
+(3) The board of management may from time to time, on the request of the member concerned or on the recommendation of the association or of its own motion, remove from office any member of the disciplinary committee, or fill any vacancy in its membership, or appoint any duly qualified person to act temporarily in the place of any member appointed under paragraph (a) or paragraph (c) of subsection (2).
 
-(4) At all meetings or sittings of the Disciplinary Committee, four members, including the Chairman, shall constitute a quorum. The decisions of the Committee shall be in accordance with the votes of a majority of the members present; but in the case of an equality of votes the Chairman shall have a casting vote as well as his deliberative vote.
+(4) At all meetings or sittings of the disciplinary committee, 4 members, including the chairman, shall constitute a quorum. The decisions of the committee shall be in accordance with the votes of a majority of the members present; but in the case of an equality of votes the chairman shall have a casting vote as well as his deliberative vote.
 
-(5) The Association shall provide the Disciplinary Committee with such secretarial and other assistance as may be necessary.
+(5) The association shall provide the disciplinary committee with such secretarial and other assistance as may be necessary.
 
-(6) Except as otherwise provided by this Act, the Disciplinary Committee shall regulate its own procedure.
+(6) Except as otherwise provided by this Act, the disciplinary committee shall regulate its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2)(a): amended, on 1 July 1994, by [section 9(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331805) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(2)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 9(2)(c): amended, on 1 July 1994, by [section 9(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331805) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(3): amended, on 1 July 1994, by [section 9(2)(a)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331805) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 9(3): amended, on 1 July 1994, by [section 9(2)(b)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331805) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394372"></a>
 
-#### 10 Charges before Disciplinary Committee
+#### 10 Charges before disciplinary committee
 
-(1) Where a charge has been made to the Disciplinary Committee by any person that any member of the Association has failed to fulfil his responsibilities under any of the provisions of the Sale of Liquor Act 1962, or has committed any breach of the code of ethics or of any other rules in force under this Act, the Disciplinary Committee shall have power, whether or not since the making of the charge the member has given notice of his election to cease to be a member, and whether or not that notice has taken effect, to inquire into the charge.
+(1) Where a charge has been made to the disciplinary committee by any person that any person has, while a member of the association, failed to fulfil that member's responsibilities under any of the provisions of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), or has committed any breach of the code of ethics or of any other rules in force under this Act, the disciplinary committee may, whether or not that person is still a member of the association, inquire into the charge.
 
-(2) If, after inquiring into the charge, the Disciplinary Committee is satisfied that it is established, it may if it thinks fit do any one or more of the following things:
+(2) If, after inquiring into the charge, the disciplinary committee is satisfied that it is established, it may if it thinks fit do any 1 or more of the following things:
 
-- (a) Order the person charged to pay such sum by way of penalty, not exceeding one hundred dollars, as the Disciplinary Committee thinks fit:
-- (b) Censure him:
-- (c) Order him to pay such sum for costs or expenses as it thinks fit:
-- (d) Recommend that the Association apply under section 213 or section 214 of the Sale of Liquor Act 1962 for the cancellation or suspension of his licence or certificate.
+- (a) order the person charged to pay such sum by way of penalty, not exceeding $100, as the disciplinary committee thinks fit:
+- (b) censure him:
+- (c) order him to pay such sum for costs or expenses as it thinks fit.
+- (d) *\[Repealed\]*
 
-(3) If the Disciplinary Committee makes any finding or order against which any person is entitled to appeal under section 12 of this Act, it shall state its reasons for the finding or order which shall, if so requested by that person, be delivered in writing.
+(3) If the disciplinary committee makes any finding or order against which any person is entitled to appeal under [section 12](#DLM394376), it shall state its reasons for the finding or order which shall, if so requested by that person, be delivered in writing.
 
-(4) Any sum payable as a penalty or as costs or expenses pursuant to an order of the Disciplinary Committee under this section shall be a debt due to the Association from the person charged, and shall be recoverable accordingly.
+(4) Any sum payable as a penalty or as costs or expenses pursuant to an order of the disciplinary committee under this section shall be a debt due to the association from the person charged, and shall be recoverable accordingly.
 
-(5) The Association may in its discretion use the whole or part of any sum recovered as a penalty under this section to reimburse or compensate any member of the public for expenditure, loss, or inconvenience occasioned to him as a result of the conduct of the person charged in the matter giving rise to the charge.
+(5) The association may in its discretion use the whole or part of any sum recovered as a penalty under this section to reimburse or compensate any member of the public for expenditure, loss, or inconvenience occasioned to him as a result of the conduct of the person charged in the matter giving rise to the charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): substituted, on 1 July 1994, by [section 10(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331806) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 10(2)(d): repealed, on 1 July 1994, by [section 10(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331806) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394375"></a>
 
 #### 11 Right of person affected to be heard
 
-The Disciplinary Committee shall not make any finding or order adverse to a person charged under section 10 of this Act without giving him a reasonable opportunity of being heard.
+The disciplinary committee shall not make any finding or order adverse to a person charged under [section 10](#DLM394372) without giving him a reasonable opportunity of being heard.
 
 <a id="DLM394376"></a>
 
-#### 12 Appeal from decision of Disciplinary Committee
+#### 12 Appeal from decision of disciplinary committee
 
-(1) Where under section 10 of this Act the Disciplinary Committee makes any finding or order adverse to the person charged he may, within fourteen days after the date of the finding or order or, if he resides in the Chatham Islands, within three months after that date, give notice of appeal, in writing, to the Chairman of the Disciplinary Committee.
+(1) A person against whom the disciplinary committee makes an order or who is censured by the disciplinary committee under [section 10](#DLM394372) may appeal to the District Court against any finding made by the disciplinary committee or the order or censure.
 
-(2) Copies of the notice of appeal shall be served by the appellant on the Association and on the person who made the charge to which the finding or order that is appealed against relates.
+(2) Every appeal shall be brought within 28 days after the date on which the appellant received notification of the finding or order or censure appealed against, or within such further period as the District Court may allow.
 
-(3) On receipt of the notice of appeal, the Chairman shall immediately inform the Minister, who shall thereupon appoint an appeal tribunal consisting of a Magistrate and two assessors, of whom one shall be nominated by the Association and one by the appellant.
+(3) Notice of the appeal shall be served on the association and on the person who made the charge to which the finding or order or censure that is appealed against relates.
 
-(4) The appeal tribunal shall hear the appellant and the Association and such other persons as it may think fit to hear, and may confirm, reverse, or modify the Disciplinary Committee’s decision or refer the matter back to the Disciplinary Committee for further consideration, and may make such order as to costs or expenses as it thinks fit.
+(4) On any appeal to the District Court against a decision of the disciplinary committee, the District Court may confirm, modify, or reverse the decision of the disciplinary committee.
 
-(5) The decision of the Magistrate and at least one of the assessors shall be the decision of the appeal tribunal; but if neither of the assessors is in agreement with the Magistrate, the decision of the Magistrate shall be the decision of the appeal tribunal. The decision of the appeal tribunal shall be final and conclusive.
+(5) No decision of the disciplinary committee shall take effect while the person to whom the decision relates remains entitled to appeal against it under this section or while any such appeal by that person awaits determination by the District Court.
 
-(6) If the appellant does not appear at the time appointed for hearing the appeal his appeal shall be dismissed.
+<details><summary>Amendment history</summary>
 
-(7) If the appellant does not prosecute his appeal with due diligence, the Association may apply to the appeal tribunal for the dismissal of the appeal.
+- Section 12: substituted, on 1 July 1994, by [section 11](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331807) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
 
-(8) The appeal tribunal shall be deemed for the purposes of the appeal to be a Commission of Inquiry under the Commissions of Inquiry Act 1908, and the provisions of that Act, except sections 2 and 4a and 13 to 15, shall apply accordingly.
-
-(9) Subject to the provisions of this section, the appeal tribunal may regulate its procedure on the appeal as it thinks fit.
-
-(10) No decision of the Disciplinary Committee shall take effect while the person to whom the decision relates remains entitled to appeal against it under this section or while any such appeal by him awaits determination by the appeal tribunal.
-
-(11) The appeal tribunal shall cause a copy or memorandum of its decision on the appeal to be transmitted to the Disciplinary Committee, and such proceedings shall be had on the decision as if it had been given by the Disciplinary Committee.
+</details>
 
 <a id="DLM394379"></a>
 
 #### 13 Publication of decisions in disciplinary proceedings
 
-(1) Unless otherwise directed under subsection (2) of this section, the Association shall cause particulars of any decision of an appeal tribunal or of the Disciplinary Committee which has taken effect under this Act, and of the reasons for the decision, to be published in the *New Zealand Licensee* or such other publication concerned with the hotel industry as the Association considers appropriate.
+(1) Unless otherwise directed under subsection (2), the association shall cause particulars of any decision of a District Court or of the disciplinary committee which has taken effect under this Act, and of the reasons for the decision, to be published in the *New Zealand Licensee* or such other publication concerned with the hotel industry as the association considers appropriate.
 
-(2) An appeal tribunal or the Disciplinary Committee, as the case may be, may direct, if in the circumstances it considers such publication unnecessary or undesirable, that there be no such publication in respect of a decision given by it or that the particulars to be so published be limited to any specified extent.
+(2) A District Court or the disciplinary committee, as the case may be, may direct, if in the circumstances it considers such publication unnecessary or undesirable, that there be no such publication in respect of a decision given by it or that the particulars to be so published be limited to any specified extent.
 
 (3) This section shall not affect any rights of publication otherwise existing.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 1 July 1994, by [section 12(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331808) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 13(2): amended, on 1 July 1994, by [section 12(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331808) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394382"></a>
 
 #### 14 Witnesses may be required to attend and give evidence
 
-(1) The Disciplinary Committee may, by notice in writing signed by its Chairman, require any person to attend and give evidence before it at the hearing of any inquiry by it under this Act and to produce all books and documents in that person’s custody or under his control relating to the subject-matter of any such inquiry.
+(1) The disciplinary committee may, by notice in writing signed by its chairman, require any person to attend and give evidence before it at the hearing of any inquiry by it under this Act and to produce all books and documents in that person's custody or under his control relating to the subject matter of any such inquiry.
 
-(2) The Disciplinary Committee may require evidence to be given on oath, and either orally or in writing, and for that purpose the Chairman of the Committee may administer an oath.
+(2) The disciplinary committee may require evidence to be given on oath, and either orally or in writing, and for that purpose the chairman of the committee may administer an oath.
 
-(3) Every person who without lawful justification refuses or fails to attend and give evidence when required to do so by the Disciplinary Committee, or to answer truly and fully any question put to him by a member of the Disciplinary Committee, or to produce to the Disciplinary Committee any book or document required of him, commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding one hundred dollars.
+(3) Every person who without lawful justification refuses or fails to attend and give evidence when required to do so by the disciplinary committee, or to answer truly and fully any question put to him by a member of the disciplinary committee, or to produce to the disciplinary committee any book or document required of him, commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding $100.
 
 <a id="DLM394383"></a>
 
 #### 15 Immunity of witnesses and counsel
 
-Witnesses and counsel shall have the same privileges and immunities in relation to inquiries conducted by the Disciplinary Committee under this Act as if they were proceedings in a Court of law.
+Witnesses and counsel shall have the same privileges and immunities in relation to inquiries conducted by the disciplinary committee under this Act as if they were proceedings in a court of law.
 
 <a id="DLM394384"></a>
 
-#### 16 Witnesses’ expenses
+#### 16 Witnesses' expenses
 
-(1) Every witness giving evidence or attending to give evidence at any inquiry by the Disciplinary Committee under this Act shall be entitled to such sum for his expenses and loss of time as he would be entitled to if he were a witness in criminal proceedings in a Magistrate’s Court.
+(1) Every witness giving evidence or attending to give evidence at any inquiry by the disciplinary committee under this Act shall be entitled to such sum for his expenses and loss of time as he would be entitled to if he were a witness in criminal proceedings in a District Court.
 
-(2) Subject to any order made by the Disciplinary Committee as to the payment of costs or expenses, all such witnesses’ expenses shall be paid by the Association.
+(2) Subject to any order made by the disciplinary committee as to the payment of costs or expenses, all such witnesses' expenses shall be paid by the association.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM394386"></a>
 
 #### 17 Fees, travelling expenses, and costs of proceedings
 
-(1) The Chairman of the Disciplinary Committee shall be entitled to reasonable fees and travelling expenses, and the other members of the Committee shall be entitled to reasonable travelling expenses, in connection with the performance of his or their functions under this Act.
+(1) The chairman of the disciplinary committee shall be entitled to reasonable fees and travelling expenses, and the other members of the committee shall be entitled to reasonable travelling expenses, in connection with the performance of his or their functions under this Act.
 
-(2) Subject to the provisions of this Act, all such fees and expenses and all other costs of proceedings of the Disciplinary Committee shall be defrayed by the Association.
+(2) Subject to the provisions of this Act, all such fees and expenses and all other costs of proceedings of the disciplinary committee shall be defrayed by the association.
 
-### General Provisions
+### General provisions
 
 <a id="DLM394388"></a>
 
 #### 18 Association may apply for cancellation or suspension of certain licences or certificates
 
-The Association shall have the same rights as a member of the Police to apply under section 213 or section 214 of the Sale of Liquor Act 1962 for the cancellation or suspension of any hotelkeeper’s, tourist-house keeper’s, or tavernkeeper’s licence or any manager’s certificate (other than that of the manager of a restaurant), and shall be entitled to be heard and to call evidence in support of such an application, whether made by the Association or by a member of the Police.
+<details><summary>Amendment history</summary>
+
+- Section 18: repealed, on 1 July 1994, by [section 13](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331809) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM394390"></a>
 
-#### 19 Protection of Association and other bodies and persons
+#### 19 Protection of association and other bodies and persons
 
-Subject to section 15 of this Act, neither the Association nor any branch thereof nor any member, officer, or servant of the Association or of any branch thereof or of the Disciplinary Committee shall be under any criminal or civil liability whatsoever in respect of anything done or omitted to be done, or in respect of any words spoken or written, at or for the purposes of any inquiry or other proceedings under this Act, unless it is proved to the satisfaction of the Court before which any proceedings are taken that the defendant in those proceedings has acted in bad faith.
+Subject to [section 15](#DLM394383), neither the association nor any branch thereof nor any member, officer, or servant of the association or of any branch thereof or of the disciplinary committee shall be under any criminal or civil liability whatsoever in respect of anything done or omitted to be done, or in respect of any words spoken or written, at or for the purposes of any inquiry or other proceedings under this Act, unless it is proved to the satisfaction of the court before which any proceedings are taken that the defendant in those proceedings has acted in bad faith.
 
 <a id="DLM394391"></a>
 
 #### 20 Jurisdiction of other authorities not to be limited
 
-Except as expressly provided in this Act, nothing herein shall be construed to limit the jurisdiction of any Court or of the Licensing Control Commission or any Licensing Committee, or to limit the liability of any person to be prosecuted for any offence against the Sale of Liquor Act 1962 or any other enactment.
+Except as expressly provided in this Act, nothing in this Act shall be construed to limit the jurisdiction of any court or of the Licensing Authority or any District Licensing Agency, or to limit the liability of any person to be prosecuted for any offence against the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: substituted, on 1 July 1994, by [section 14](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331810) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+
+</details>
 
 <a id="DLM394393"></a>
 
@@ -278,13 +377,90 @@ Except as expressly provided in this Act, nothing herein shall be construed to l
 
 (1) The Sale of Liquor Act 1962 is hereby amended by omitting from—
 
-- (a) Subsection (3) of section 103; and
-- (b) Paragraph (b) of subsection (1) of section 104; and
-- (c) Subsection (5a) of section 126 (as inserted by section 17 of the Sale of Liquor Amendment Act 1964); and
-- (d) Subsection (5) of section 177 (as added by section 18 of the Sale of Liquor Amendment Act 1964)—
+- (a) subsection (3) of section 103; and
+- (b) paragraph (b) of subsection (1) of section 104; and
+- (c) subsection (5A) of section 126 (as inserted by section 17 of the Sale of Liquor Amendment Act 1964); and
+- (d) *\[Repealed\]*
 
 the word “Incorporated”, and substituting in each case the words “established under the Hotel Association of New Zealand Act 1969”.
 
-(2) Subject to subsection (1) of this section, nothing in this Act shall affect the property, rights, powers, functions, or obligations of the Hotel Association of New Zealand Industrial Association of Employers.
+(2) Subject to subsection (1), nothing in this Act shall affect the property, rights, powers, functions, or obligations of the Hotel Association of New Zealand Industrial Association of Employers.
 
-This Act is administered in the Department of Justice.
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(d): repealed, on 16 December 1977, by section 6(4)(b) of the Sale of Liquor Amendment Act 1977 (1977 No 88).
+
+</details>
+
+**Hotel Association of New Zealand Amendment Act 1994**
+
+1994-07-01
+
+1 July 1994
+
+<a id="DLM4172400"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the [Hotel Association of New Zealand Amendment Act 1994](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331592), and shall be read together with and deemed part of the Hotel Association of New Zealand Act 1969 (hereinafter referred to as “the principal Act”).
+
+<a id="DLM4172402"></a>
+
+#### 4 Transitional provision as to membership
+
+Notwithstanding the provisions of section 3(2) of the principal Act (as substituted by section 3 of this Act), any person who was a member of the association immediately before the commencement of this Act shall, subject to this Act, be deemed to continue to be a member after the commencement of this Act.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Hotel Association of New Zealand Act 1969. The reprint incorporates all the amendments to the Act as at 1 October 1995, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+[Hotel Association of New Zealand Amendment Act 1994](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331592) (1995 No 38)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Sale of Liquor Amendment Act 1977 (1977 No 88): section 6(4)(b)
