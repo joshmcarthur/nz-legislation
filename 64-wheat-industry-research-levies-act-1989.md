@@ -1,0 +1,783 @@
+---
+title: "Wheat Industry Research Levies Act 1989"
+work: "act/public/1989/64"
+number: "1989 No 64"
+assent: "1989-08-17"
+---
+
+<a id="DLM167916"></a>
+
+# Wheat Industry Research Levies Act 1989
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/64-wheat-industry-research-levies-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/64/en/1989-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Assent:** 17 August 1989
+
+An Act to provide money for research into the growing of wheat and the manufacture of wheat into flour, bread, and other products by imposing levies on persons and organisations engaged in wheat growing, flourmilling, baking, and related industries
+
+BE IT ENACTED by the Parliament of New Zealand as follows:
+
+<a id="DLM167921"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Wheat Industry Research Levies Act 1989.
+
+(2) This Act shall come into force on the 1st day of September 1989.
+
+<a id="DLM167922"></a>
+
+#### 2 Interpretation
+
+In this Act, unless the context otherwise requires,—
+
+“Auditor” means a person who is qualified for appointment as auditor of a company under the Companies Act 1955:
+
+“Bakers Association” means the New Zealand Association of Bakers Incorporated:
+
+“Baking Industry Research Trust Account” means the account established pursuant to section 17(3) of this Act:
+
+“Committee” means the Wheatgrowing, Flourmilling, and Baking Research Liaison Committee established by section 28 of this Act:
+
+“Document” has the meaning given to it by section 2(1) of the Official Information Act 1982:
+
+“Feed manufacturer” means a person whose business or part of whose business is the processing of grain for the production of stock food:
+
+“Financial year” means the period of 12 months ending on the 30th day of June:
+
+“Flour” means flour derived from wheat:
+
+“Flourmillers Association” means the New Zealand Flourmillers Association Incorporated:
+
+“Flourmilling Industry Research Trust Account” means the account established pursuant to section 17(2) of this Act:
+
+“Grain merchant” means a person whose business or part of whose business is the buying and selling of wheat and who purchases more than 30 tonnes of wheat in any year:
+
+“Importer” has the meaning given to it by section 2(1) of the Customs Act 1966:
+
+“Industry Association” means—
+
+- (a) United Wheatgrowers:
+- (b) The Flourmillers Association:
+- (c) The Bakers Association:
+
+“Minister” means the Minister of Science and Technology:
+
+“Purchaser of wheat” means a person (other than a flourmiller, grain merchant, or feed manufacturer) who purchases more than 30 tonnes of wheat in any year:
+
+“Referendum” means a referendum held pursuant to section 9 of this Act:
+
+“Research Trust Account” means a bank account established pursuant to section 17 of this Act:
+
+“United Wheatgrowers” means United Wheatgrowers (N.Z.) Limited, a company formed and registered under the Companies Act 1933:
+
+“Wheatgrowing Industry Research Trust Account” means the account established pursuant to section 17(1) of this Act:
+
+“Working day” means any day of the week other than—
+
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (b) A day in the period beginning with the 25th day of December in any year and ending with the 15th day of January in the following year.
+
+1974, No. 5, s. 2; 1981, No. 106, s. 2
+
+<a id="DLM167965"></a>
+
+#### 3 Act to bind the Crown
+
+This Act binds the Crown.
+
+### Wheat Industry Research Levies
+
+<a id="DLM167967"></a>
+
+#### 4 Levies for research purposes
+
+(1) Subject to the provisions of this Act, levies calculated in accordance with section 6 of this Act are imposed on, and shall be payable by, the following persons:
+
+- (a) The producers of any wheat grown in New Zealand and sold or delivered to a flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat:
+- (b) Persons carrying on business as flourmillers:
+- (c) The purchasers or other persons taking delivery of flour or wheatmeal from a flourmill:
+- (d) The purchasers or other persons taking delivery, from any importer of flour or wheatmeal, of flour or wheatmeal imported into New Zealand.
+
+(2) Where, in respect of any flour or wheatmeal imported into New Zealand, no levy would, apart from this subsection, be payable under subsection (1)(d) of this section because that flour or wheatmeal is imported into New Zealand by an importer for that importers own use, that importer shall be deemed, for the purposes of this Act, to be a purchaser taking delivery of that flour or wheatmeal from an importer, and the levy imposed by subsection (1)(d) of this section shall be imposed on, and payable by, that importer accordingly.
+
+1974, No. 5, s. 3(1)
+
+<a id="DLM167968"></a>
+
+#### 5 No levy payable where flour or wheatmeal rejected by purchaser
+
+(1) No levy shall be payable, under section 4(1)(a) of this Act, in respect of any wheat that is sold or delivered to any person (being a flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat) if that wheat is subsequently rejected by that person and is returned to, or disposed of (other than by sale) at the direction of, the producer of the wheat.
+
+(2) No levy shall be payable, under section 4(1)(b) or (c) of this Act, in respect of any flour or wheatmeal that is delivered by a flourmiller from that flourmiller’s flourmill if that flour or wheatmeal is subsequently rejected by the purchaser or other person taking delivery of that flour or wheatmeal from that flourmill and is returned to, or disposed of (other than by sale) at the direction of, that flourmiller.
+
+(3) No levy shall be payable, under section 4(1)(d) of this Act, in respect of any flour or wheatmeal imported into New Zealand if that flour or wheatmeal is subsequently rejected by the purchaser or other person taking delivery of that flour or wheatmeal from the importer of that flour or wheatmeal and is returned to, or disposed of (other than by sale) at the direction of, that importer.
+
+(4) Where any wheat, flour, or wheatmeal is rejected by any person in any of the circumstances specified in subsection (1) or subsection (2) or subsection (3) of this section, and that wheat, flour, or wheatmeal is subsequently dealt with in circumstances in which a levy would be payable under section 4 of this Act, nothing in subsection (1) or subsection (2) or subsection (3) of this section exempts that wheat, flour, or wheatmeal from any levy payable under section 4 of this Act in those latter circumstances.
+
+<a id="DLM167969"></a>
+
+#### 6 Determination of rates of levies
+
+(1) Subject to subsection (2) of this section, the levy imposed by section 4(1)(a) of this Act shall be at such rate as may from time to time be determined by United Wheatgrowers.
+
+(2) No rate of levy shall be determined by United Wheatgrowers under subsection (1) of this section except on the recommendation of the Electoral Committee of that company, and any such recommendation may be made only if it is supported by at least 75 percent of the persons present and voting at the meeting of the Electoral Committee at which the recommendation is considered.
+
+(3) Subject to sections 8 and 9 of this Act, the levy imposed by section 4(1)(b) of this Act shall be at such rate as may from time to time be determined by the Flourmillers Association.
+
+(4) Subject to sections 8 and 9 of this Act, the levy imposed by section 4(1)(c) of this Act shall be at such rate as may from time to time be determined by the Bakers Association.
+
+(5) Subject to section 9 of this Act, the levy imposed by section 4(1)(d) of this Act shall be at the same rate as is from time to time determined for the purposes of section 4(1)(c) of this Act.
+
+1974, No. 5, s. 3(1)
+
+<a id="DLM167970"></a>
+
+#### 7 Computation of levies
+
+The levies imposed by section 4 of this Act shall be computed as follows:
+
+- (a) In respect of the levy payable by any producer of wheat, it shall be computed by reference to the quantity of wheat sold or delivered by that producer to any grain merchant, flourmiller, feed manufacturer, or other purchaser of wheat:
+- (b) In respect of the levy payable by a flourmiller, it shall be computed by reference to the quantity of flour or wheatmeal delivered by the flourmiller from that flourmiller’s flourmill:
+- (c) In respect of the levy payable by a purchaser or other person taking delivery of flour or wheatmeal from a flourmill, it shall be computed by reference to the quantity of that flour or wheatmeal:
+- (d) In respect of the levy payable by a purchaser or other person taking delivery of flour or wheatmeal imported into New Zealand, it shall be computed by reference to the quantity of that flour or wheatmeal.
+
+1974, No. 5, s. 3(2)
+
+<a id="DLM167971"></a>
+
+#### 8 Maximum rates of levies
+
+The amount of the levies imposed by section 4 of this Act shall not exceed,—
+
+- (a) In the case of a flourmiller, $4 for every tonne of flour or wheatmeal delivered from the flourmill:
+- (b) In the case of a purchaser or other person taking delivery of flour or wheatmeal from a flourmill, $4 for every tonne of that flour or wheatmeal.
+
+1974, No. 5, s. 3(3); 1983, No. 100, s. 2(1)
+
+<a id="DLM167972"></a>
+
+#### 9 Referendum on rates of certain levies
+
+(1) Where, in accordance with clauses 1 and 2 of the Schedule to this Act, any person or persons demand that a referendum be held with respect to the rate of the levy imposed by paragraph (b) or paragraph (c) of subsection (1) of section 4 of this Act, a referendum shall be held—
+
+- (a) In the case of the levy imposed by paragraph (b) of that subsection, by the Flourmillers Association:
+- (b) In the case of the levy imposed by paragraph (c) of that subsection, by the Bakers Association.
+
+(2) Where a referendum is required to be held with respect to the rate of any levy, that referendum shall be held in relation to the rate that is in force in respect of that levy on the date on which the demand for the referendum is made.
+
+(3) If a referendum rejects the rate of any levy, the following provisions shall apply:
+
+- (a) The levy shall be deemed to be imposed at the rate of 0 cents for a period of 12 months beginning on the 28th day after the date on which the result of the referendum is published in the Gazette, and no amendment made to the rate of the levy (whether made before or after that date) shall come into force until the expiry of that period:
+- (b) No referendum shall be held with respect to that levy before the expiry of the period referred to in paragraph (a) of this subsection:
+- (c) Subject to the power conferred by section 6 of this Act to alter the rate of the levy at any subsequent time, at the expiry of the period referred to in paragraph (a) of this subsection the levy shall be imposed at the rate at which that levy was imposed immediately before the commencement of that period unless, before the expiry of that period, a different rate has been determined in accordance with section 6 of this Act, in which case the levy shall be imposed at the latter rate.
+
+(4) Where a referendum is held under this Act in respect of any levy, and the rate of that levy is not rejected at that referendum, no demand for a referendum in respect of that levy shall be made before the expiry of the period of 12 months beginning on the date on which the demand for the first-mentioned referendum was made, unless the rate of that levy is increased during that period.
+
+(5) The provisions of the Schedule to this Act shall apply with respect to the holding of a referendum.
+
+<a id="DLM167973"></a>
+
+#### 10 Notification of rates of levies
+
+(1) The rates of the levies determined in accordance with section 6 of this Act shall be published in the Gazette at least 28 days before the date on which they are to come into force.
+
+(2) Any notice under this section may be in like manner amended or revoked at any time.
+
+(3) Where an amendment alters the rate of any levy imposed by section 4 of this Act, the notice effecting that amendment shall be published in the Gazette at least 28 days before the date on which the amendment comes into force.
+
+1974, No. 5, s. 3(4), (5)
+
+<a id="DLM167974"></a>
+
+#### 11 Recovery of levies
+
+All levies imposed by section 4 of this Act shall be recoverable in any Court of competent jurisdiction as a debt due,—
+
+- (a) In the case of the levy imposed by section 4(1)(a) of this Act, to United Wheatgrowers:
+- (b) In the case of the levy imposed by section 4(1)(b) of this Act, to the Flourmillers Association:
+- (c) In the case of the levies imposed by paragraphs (c) and (d) of section 4(1) of this Act, to the Bilkers Association.
+
+1974, No. 5, s. 4(1)
+
+<a id="DLM167975"></a>
+
+#### 12 Collection of levies
+
+(1) Every person (being a flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat) who buys from a producer any wheat in respect of which a levy is payable under section 4(1)(a) of this Act shall, when making payment to the producer for the wheat, deduct from that payment the levy payable in respect of that wheat by the producer, and shall from time to time, as required by United Wheatgrowers, pay the proceeds of the levy into the Wheatgrowing Industry Research Trust Account.
+
+(2) The amount of any levy payable under section 4(1)(c) of this Act by a purchaser or other person taking delivery of any flour or wheatmeal from a flourmill may be recoverable in the first place from the flourmiller.
+
+(3) The amount of any levy payable under section 4(1)(d) of this Act by a purchaser or other person taking delivery of any flour or wheatmeal imported into New Zealand may be recoverable in the first place from the importer of that flour or wheatmeal into New Zealand.
+
+(4) On payment, by a flourmiller or an importer, of the amount of any levy on behalf of any other person, that flourmiller or importer shall be entitled to recover the amount of that levy from the person on whose behalf the levy was so paid, as a debt due to that flourmiller or importer, and may deduct the amount so paid from any money at any time owing by the flourmiller or importer to any such person.
+
+1974, No. 5, s. 4(1)
+
+<a id="DLM167976"></a>
+
+#### 13 Bakers Association may arrange for collection of levy by Customs Department
+
+(1) The Comptroller of Customs may from time to time, on behalf of the Crown, enter into an arrangement with the Bakers Association for the collection, by the Customs Department, of the levy imposed by section 4(1)(d) of this Act.
+
+(2) Any arrangement under subsection (1) of this section may be made on such terms and conditions as may be agreed between the Comptroller of Customs and the Bakers Association.
+
+<a id="DLM167978"></a>
+
+#### 14 Customs Department to supply Bakers Association with information on imports of flour and wheatmeal
+
+(1) The Customs Department shall, at the request of the Bakers Association, and on payment by the Bakers Association of such reasonable fee (if any) as the Comptroller of Customs may determine, supply to the Bakers Association such information relating to the importation into New Zealand of flour and wheatmeal as is held by the Customs Department and is necessary to enable the Bakers Association to collect the levy imposed by section 4(1)(d) of this Act.
+
+(2) No person shall communicate to any other person, except for the purpose of collecting or recovering the levy imposed by section 4(1)(d) of this Act or in respect of any prosecution under this Act or for some other purpose authorised by law, any information relating to the importation into New Zealand of flour or wheatmeal, where that information comes to the knowledge of the first-mentioned person pursuant to subsection (1) of this section.
+
+(3) Nothing in subsection (1) of this section limits or affects the Official Information Act 1982.
+
+<a id="DLM167980"></a>
+
+#### 15 Liability of producer to cease when levy deducted from purchase price
+
+Where, pursuant to section 12(1) of this Act, any flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat deducts, from any payment made to any producer of wheat, the amount of the levy payable, under section 4(1)(a) of this Act, by that producer in respect of any wheat, that producer shall cease to be liable for the payment of that levy in respect of that wheat, notwithstanding that the flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat—
+
+- (a) Fails to account to United Wheatgrowers for that levy; or
+- (b) Is unable to pay that levy to United Wheatgrowers, whether on account of insolvency or for any other reason.
+
+1987, No. 197, s. 7
+
+<a id="DLM167981"></a>
+
+#### 16 Invoice to be issued
+
+(1) Subject to subsection (4) of this section, where any person (being a flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat, or an importer of flour or wheatmeal into New Zealand),—
+
+- (a) Pursuant to subsection (1) or subsection (4) of section 12 of this Act, deducts from any payment made to any other person; or
+- (b) Includes, in any account rendered to any other person,— the amount of any levy payable, under section 4 of thus Act, by that other person in respect of any wheat, flour, or wheatmeal, the first-mentioned person shall, on making that payment or rendering that account, provide that other person with an invoice containing the particulars specified in subsection (2) of this section.
+
+(2) The following particulars shall be included in every invoice issued pursuant to subsection (1) of this section:
+
+- (a) The name and address of the person issuing the invoice:
+- (b) The name and address of the person to whom the invoice is issued:
+- (c) The date on which the invoice is issued:
+- (d) The quantity of wheat, flour, or wheatmeal to which the payment or account relates:
+- (e) The total amount of the levy deducted from the payment or, as the case may require, included in the account.
+
+(3) Every person who issues any invoice required to be issued by subsection (1) of this section shall retain a copy of that invoice for a period of not less than 5 years.
+
+(4) An invoice is not required to be issued under subsection (1) of this section to any person if the information required to be included in any such invoice is included in a goods and services tax invoice supplied to that person by the person who would otherwise be required to issue the invoice.
+
+1987, No. 197, s. 9
+
+<a id="DLM167982"></a>
+
+#### 17 Research Trust Accounts
+
+(1) For the purposes of this Act United Wheatgrowers shall establish at a bank an account to be known as the Wheatgrowing Industry Research Trust Account, and all levies imposed by section 4(1)(a) of this Act shall be collected and paid into that account in such manner as United Wheatgrowers may from time to time approve.
+
+(2) For the purposes of this Act the Flourmillers Association shall establish at a bank an account to be known as the Flourmilling Industry Research Trust Account, and all levies imposed by section 4(1)(b) of this Act shall be collected and paid into that account in such manner as the Flourmillers Association may from time to time approve.
+
+(3) For the purposes of this Act the Bakers Association shall establish at a bank an account to be known as the Baking Industry Research Trust Account, and all levies imposed by section 4(1)(c) or (d) of this Act shall be collected and paid into that account in such manner as the Bakers Association may from time to time approve.
+
+(4) All interest from time to time accruing from the investment of any levies collected pursuant to this Act and paid into a Research Trust Account shall be paid into that account, and section 21 of this Act shall apply to that interest as if it were levies collected pursuant to this Act.
+
+(5) The expenses involved in the administration of a Research Trust Account, including any expenses incurred in connection with the preparation and auditing of the accounts and balance sheets required by section 25 of this Act or the preparation of the reports required by section 26 of this Act, shall be payable out of the money required by this section to be paid into that account.
+
+1974, No. 5, s. 4(2)
+
+<a id="DLM167984"></a>
+
+#### 18 Investment of levies
+
+Any money in a Research Trust Account that is not immediately required to be expended pursuant to section 21 of this Act may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+
+<a id="DLM167985"></a>
+
+#### 19 Collection fees
+
+(1) Any person authorised by United Wheatgrowers or the Flourmillers Association or the Bakers Association may deduct from any levies collected pursuant to section 12 of this Act by that person a collection fee of such amount (being not less than 2.5 percent, and not more than 5 percent, of any levy so collected) as may be agreed between that person and United Wheatgrowers or, as the case may require, the Flourmillers Association or the Bakers Association.
+
+(2) Where agreement on the amount of the collection fee cannot be reached between an Industry Association and any person who collects levies pursuant to section 12 of this Act, the amount of the collection fee that may be deducted by that person shall be determined by an arbitrator appointed by agreement between that person and that Association, or, if no agreement can be reached on that appointment, by an arbitrator appointed by the Minister.
+
+(3) The fees and expenses of any arbitrator appointed pursuant to subsection (2) of this section shall be paid out of the appropriate Research Trust Account.
+
+1974, No. 5, s. 4(3)
+
+<a id="DLM167986"></a>
+
+#### 20 Trust in relation to levies
+
+Notwithstanding any rule of law to the contrary, but subject to section 19 of this Act, the amount of any levy collected or purported to have been collected by any flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat, or by any importer of flour or wheatmeal into New Zealand, pursuant to section 12(1) or (2) or (3) of this Act shall be deemed to be money held in trust for the Industry Association entitled in the particular case to recover the levy pursuant to section 11 of this Act by that flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat, or by that importer, as the case may be, until that amount has been paid into the appropriate Research Trust Account pursuant to section 17 of this Act.
+
+1957, No. 100, s. 3(8a); 1978, No. 133, s. 2(2)
+
+<a id="DLM167987"></a>
+
+#### 21 Expenditure of levies
+
+(1) The money received by United Wheatgrowers in respect of the levy imposed by section 4(1)(a) of this Act shall be expended by that company for the purpose of promoting and conducting research and other scientific work that, in the opinion of that company, is of benefit, whether directly or indirectly, to the wheat growing industry.
+
+(2) The money received by the Flourmillers Association in respect of the levy imposed by section 4(1)(b) of this Act shall be expended by that Association for the purpose of promoting and conducting research and other scientific work that, in the opinion of that Association, is of benefit, whether directly or indirectly, to the flourmilling industry.
+
+(3) The money received by the Bakers Association in respect of the levies imposed by section 4(1)(c) and (d) of this Act shall be expended by that Association for the purpose of promoting or conducting research and other scientific work that, in the opinion of that Association, is of benefit, whether directly or indirectly, to the baking industry or other flour-using industries, or both.
+
+1974, No. 5, s. 5
+
+<a id="DLM167988"></a>
+
+#### 22 Power to inspect documents and obtain information
+
+(1) Subject to subsection (3) of this section, for the purposes of ensuring that any levy imposed by section 4 of this Act is collected, any person (being an auditor) specifically or generally authorised in writing in that behalf by the Minister may, from time to time, at the request of any Industry Association,—
+
+- (a) Require any person (being a flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat, or an importer of flour or wheatmeal into New Zealand) to produce for inspection, within such reasonable period as the authorised person may specify, any document in the possession or under the control of that person, and may take copies of or extracts from any such document:
+- (b) Require any such person to furnish, within such reasonable period as the authorised person may specify, any information or particulars relevant to the collection of any levy payable under section 4 of this Act.
+
+(2) Every authorisation given under subsection (1) of this section shall contain—
+
+- (a) A reference to this section; and
+- (b) The full name of the authorised person; and
+- (c) A statement of the powers conferred on the authorised person by subsection (1) of this section.
+
+(3) No person shall be required, pursuant to any provision of subsection (1) of this section, to produce any document, or to furnish any information or particulars, if the production of that document, or the furnishing of that information or those particulars, as the case may require, would or could tend to incriminate that person, and that person shall be informed of that right before any person exercises the power conferred by any of the provisions of subsection (1) of this section to require the production of any document, or the furnishing of any information or particulars.
+
+(4) Where, at the request of an Industry Association, any person authorised to do so exercises any of the powers conferred by paragraph (a) or paragraph (b) of subsection (1) of this section, the expenses incurred by that person in exercising any such power shall be met out of the appropriate Research Trust Account by that Industry Association.
+
+1987, No. 197, s. 14
+
+<a id="DLM167989"></a>
+
+#### 23 Report on exercise of powers to inspect documents and obtain information
+
+Where any person authorised to do so exercises any of the powers conferred by paragraph (a) or paragraph (b) of section 22(1) of this Act, that person shall, as soon as practicable, make a report to the Minister.
+
+1987, No. 197, s. 15
+
+<a id="DLM167990"></a>
+
+#### 24 Disclosure of information obtained pursuant to power to inspect documents and obtain information
+
+(1) Except in respect of a prosecution under this Act or an action for the recovery of any amount due under this Act, no person who exercises any of the powers conferred by paragraph (a) or paragraph (b) of section 22(1) of this Act shall disclose to any other person (other than the Minister or any person authorised in that behalf by the Minister) any information obtained by that person as a result of the exercise of any such power.
+
+(2) Notwithstanding anything in subsection (1) of this section, the provisions of the Official Information Act 1982 shall apply in respect of any information that is held by the Minister and that was obtained pursuant to section 22(1) of this Act.
+
+1987, No. 197, s. 16
+
+<a id="DLM167991"></a>
+
+#### 25 Auditing of Research Trust Accounts
+
+(1) At the end of each financial year, there shall be prepared in respect of each Research Trust Account an income and expenditure account showing the financial transactions relating to the account during that year, together with a balance sheet as at the last day of the financial year.
+
+(2) The income and expenditure accounts and balance sheets required by subsection (1) of this section shall be caused to be prepared as follows:
+
+- (a) In respect of the Wheatgrowing Industry Research Trust Account, by United Wheatgrowers:
+- (b) In respect of the Flourmilling Industry Research Trust Account, by the Flourmillers Association:
+- (c) In respect of the Baking Industry Research Trust Account, by the Bakers Association.
+
+(3) As soon as practicable after the end of each financial year, each Industry Association shall submit the income and expenditure account and balance sheet caused to be prepared for that year under subsection (1) of this section by that Association to an auditor for audit.
+
+(4) On receiving the auditor’s report on the balance sheet and account prepared under subsection (1) of this section, each Industry Association shall send a copy of that report, and of the balance sheet and account to which it relates, to the Minister.
+
+<a id="DLM167993"></a>
+
+#### 26 Report on expenditure of levies
+
+(1) There shall be appended to every income and expenditure account prepared under section 25(1) of this Act a report, caused to be prepared by the Industry Association responsible for the preparation of that account, indicating, in relation to the Research Trust Account to which the account relates, the purposes for which the money in that Research Trust Account was expended during the financial year to which the income and expenditure account relates.
+
+(2) Every such report shall—
+
+- (a) Indicate the total amount paid out of the Research Trust Account during that financial year to fund research and other scientific work:
+- (b) In relation to each research project or scientific work so funded,—
+  - (i) Give details of the nature and purposes of that project or work; and
+  - (ii) Indicate the total amount paid out of the Research Trust Account during that financial year to fund that project or work.
+
+<a id="DLM167994"></a>
+
+#### 27 Copies of audited accounts, balance sheets, and auditor’s report to be made available on request
+
+(1) A copy of—
+
+- (a) An auditor’s report prepared under section 25(3) of this Act; and
+- (b) The balance sheet and account to which the report relates; and
+- (c) The report appended to that account pursuant to section 26 of this Act—
+
+shall be made available, by the Industry Association that is required by section 25 or section 26 of this Act to cause that balance sheet, account, or report to be prepared, to any person who requests such a copy and pays the fee (if any) determined by that Association.
+
+(2) Any fee charged under subsection (1) of this section for a copy of any report, balance sheet, or account shall be no more than is reasonably required to recover the costs of making the copy.
+
+### Wheatgrowing, Flourmilling and Baking Research Liaison Committee
+
+<a id="DLM167997"></a>
+
+#### 28 Wheatgrowing, Flourmilling, and Baking Research Liaison Committee
+
+(1) For the purposes of this Act there is hereby established a committee to be known as the Wheatgrowing, Flourmilling, and Baking Research liaison Committee.
+
+(2) The Committee shall comprise—
+
+- (a) Two persons appointed by United Wheatgrowers to represent wheatgrowers:
+- (b) Two persons appointed by the Flourmillers Association to represent flourmillers:
+- (c) Two persons appointed by the Bakers Association to represent bakers and related industries.
+
+1974, No. 5, s. 6
+
+<a id="DLM167998"></a>
+
+#### 29 Functions of Committee
+
+The functions of the Committee shall be—
+
+- (a) To receive and consider proposals for research and other scientific work that is, or may be, of benefit, whether directly or indirectly, to the wheatgrowing, flourmilling, baking, and other flour-using industries, or any of those industries:
+- (b) To be a forum in which the problems of the wheatgrowing, flourmilling, baking, and other flour-using industries, and possible solutions to those problems, can be discussed:
+- (c) To consider whether opportunities exist for research and other scientific work that is, or may be, of benefit, whether directly or indirectly, to the wheatgrowing, flourmilling, baking, and other flour-using industries, or any of those industries, to be carried out on a co-operative basis, and to try to arrange financial support from those industries for such research or work:
+- (d) To review the operation of this Act in accordance with section 30 of this Act.
+
+<a id="DLM167999"></a>
+
+#### 30 Review of operation of Act
+
+As soon as practicable after the expiry of the period of 3 years beginning on the date of commencement of this Act, and then at intervals of not more than 3 years, the Committee shall—
+
+- (a) Review the operation of this Act since—
+  - (i) The date of its commencement (in the case of the first review carried out under this paragraph); or
+  - (ii) The date of the last review carried out under this paragraph (in the case of every subsequent review); and
+- (b) Consider—
+  - (i) Whether the Committee should be retained or abolished; and
+  - (ii) Whether any amendments to this Act are necessary or desirable; and
+  - (iii) Whether or not this Act should be repealed; and
+- (c) Report its findings to the Minister.
+
+1986, No. 1, s. 35(1)
+
+<a id="DLM169300"></a>
+
+#### 31 Members of Committee to hold office during pleasure
+
+Each member of the Committee shall hold office during the pleasure of the Industry Association by which that member is appointed.
+
+<a id="DLM169301"></a>
+
+#### 32 Substitutes
+
+If any member of the Committee is unable, by reason of illness, absence from New Zealand, or other sufficient cause, to attend any meeting of the Committee, that member may, by writing signed by that member, authorise any person to attend the meeting in the place of that member, and the person so authorised shall for all purposes be deemed to be a member of the Committee.
+
+<a id="DLM169302"></a>
+
+#### 33 Procedure of Committee
+
+(1) Subject to this section, the Committee may regulate its own procedure.
+
+(2) The Committee may appoint subcommittees, which may comprise or include persons who are not members of the Committee.
+
+(3) The Committee shall elect its own presiding member and deputy presiding member.
+
+1974, No. 5, s. 6
+
+<a id="DLM169303"></a>
+
+#### 34 Operating expenses of Committee
+
+The operating expenses of the Committee shall be met, in accordance with such terms as are from time to time agreed among the Industry Associations, out of the Research Trust Accounts.
+
+### Offences
+
+<a id="DLM169304"></a>
+
+#### 35 Offences
+
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who—
+
+- (a) Fraudulently avoids or attempts to avoid paying any levy payable by that person under section 4 of this Act; or
+- (b) Refuses or fails, without reasonable excuse, to collect any levy required to be collected by that person under section 12 of this Act; or
+- (c) Subject to section 19 of this Act, being a person who is required by section 12 of this Act to collect any levy, refuses or fails, without reasonable excuse, to pay the amount of any levy collected by that person into the appropriate Research Trust Account in accordance with section 17 of this Act; or
+- (d) Being a person who is required by section 16 of this Act to issue an invoice to any other person,—
+  - (i) Fails to issue an invoice when so required; or
+  - (ii) Issues any invoice required by that section that to that person s. knowledge is in any material aspect erroneous or incomplete; or
+  - (iii) Fails to retain for a period of not less than 5 years a copy of any invoice issued by that person in accordance with that section; or
+- (e) Makes any statement knowing that it is both incorrect and material in any information or particulars furnished (whether in writing or not) under section 22 of this Act; or
+- (f) Knowingly makes any material omission from any information or particulars so furnished; or
+- (g) Refuses or fails, without reasonable excuse, to comply with any requirement made under paragraph (a) or paragraph (b) of section 22(1) of this Act.
+
+(2) Every person commits an offence and is liable on summary conviction—
+
+- (a) In the case of an individual, to a fine not exceeding $1,000; or
+- (b) In the case of a body corporate, to a fine not exceeding $5,000— who acts in contravention of section 14(2) or section 24(1) of this Act or of subclause (1) or subclause (2) of clause 17 of the Schedule to this Act.
+
+(3) Any offence against this section committed by any employee or agent in the course of employment or agency shall be deemed to have been also committed by the employee’s or agent’s employer or principal if it is proved that the act or omission constituting the offence occurred with that employer’s or principal’s authority, permission, or consent.
+
+1974, No. 5, s. 4(5)
+
+### Repeals, Revocation, and Transitional Provisions
+
+<a id="DLM169306"></a>
+
+#### 36 Repeals and revocation
+
+(1) The following enactments are hereby repealed:
+
+- (a) The Wheat Research Levy Act 1974:
+- (b) The Wheat Research Levy Amendment Act 1981:
+- (c) The Wheat Research Levy Amendment Act 1983.
+
+(2) The Wheat Research Levy Notice (No. 2) 1986 (S.R. 1986/303) is hereby revoked.
+
+<a id="DLM169307"></a>
+
+#### 37 Transitional provisions relating to levies collected or payable on commencement of this Act
+
+(1) All levies imposed under section 3 of the Wheat Research Levy Act 1974 standing to the credit of the separate account referred to in section 4(2) of that Act on the date of the commencement of this Act shall be paid into the Research Trust Accounts as follows:
+
+- (a) The amount in the account known as the Number 1 Account shall be divided equally between the Flourmilling Industry Research Trust Account and the Baking Industry Research Trust Account:
+- (b) The amount in the account known as the Number 2 Account shall be paid into the Wheatgrowing Industry Research Trust Account.
+
+(2) The following provisions shall apply in relation to all levies imposed under section 3 of the Wheat Research Levy Act 1974 that were payable immediately before the commencement of this Act:
+
+- (a) All such levies imposed under section 3(1)(a) of that Act shall, on the commencement of this Act, become payable to and be recoverable by United Wheatgrowers, and shall be paid into the Wheatgrowing Industry Research Trust Account:
+- (b) All such levies imposed under section 3(1)(b) of that Act shall, on the commencement of this Act, become payable to and be recoverable by the Flourmillers Association, and shall be paid into the Flourmilling Industry Research Trust Account:
+- (c) All such levies imposed under section 3(1)(c) of that Act shall, on the commencement of this Act, become payable to and be recoverable by the Bakers Association, and shall be paid into the Baking Industry Research Trust Account.
+
+<a id="DLM169308"></a>
+
+#### 38 Transitional provisions relating to rates of levies
+
+Until such time as a different rate comes into force, in respect of a particular levy, in accordance with the provisions of this Act, the rates of the levies imposed by section 4 of this Act shall be as follows:
+
+- (a) In the case of the levy imposed by subsection (1)(a) of that section on each producer of wheat grown in New Zealand and sold or delivered to a flourmiller, grain merchant, feed manufacturer, or other purchaser of wheat, 50 cents for every tonne of wheat so sold or delivered by that producer:
+- (b) In the case of the levy imposed by subsection (1)(b) of that section on each person who carries on business as a flourmiller, $1 for every tonne of flour or wheatmeal delivered by that person from that person’s flourmill:
+- (c) In the case of the levy imposed by subsection (1)(c) of that section on each purchaser or other person who takes delivery of flour or wheatmeal from a flourmill, $1 for every tonne of that flour or wheatmeal:
+- (d) In the case of the levy imposed by subsection (1)(d) of that section on each purchaser or other person who takes delivery, from any importer of flour or wheatmeal, of flour or wheatmeal imported into New Zealand, $1 for every tonne of that flour or wheatmeal.
+
+<a id="DLM169329"></a>
+
+## Schedule Provisions Relating to Holding of Referendum
+
+<a id="DLM169312"></a>
+
+#### 1 Persons who may demand referendum
+
+A demand for a referendum may be made—
+
+- (a) In the case of a demand for a referendum in respect of the levy imposed by section 4(1)(b) of this Act, by any person or persons—
+  - (i) Who has or have paid that levy at any time during the period of 12 months immediately preceding the date on which the demand is made; and
+  - (ii) Whose total payments of that levy during that period, whether individually or collectively, amount to not less than 15 percent of the total amount received by the Flourmillers Association in respect of that levy during that period:
+- (b) In the case of a demand for a referendum in respect of the levy imposed by paragraph (c) of subsection (1) of section 4 of this Act, by any person or persons—
+  - (i) On whom that levy, or the levy imposed by paragraph (d) of that subsection, or both, are imposed; and
+  - (ii) Who has or have paid either or both of those levies at any time during the period of 12 months immediately preceding the date on which the demand is made; and
+  - (iii) Whose total payments of either or both of those levies during that period, whether individually or collectively, amount to not less than 15 percent of the total amount received by the Bakers Association in respect of both levies during that period.
+
+<a id="DLM169313"></a>
+
+#### 2 Form and contents of demand
+
+A demand for a referendum shall—
+
+- (a) Be made in writing; and
+- (b) Be signed by every person who is making the demand, who shall state against the signature—
+  - (i) The person’s name and address; and
+  - (ii) The total amount of the relevant levy or levies paid by that person during the period specified in paragraph (a)(i) or paragraph (b)(ii) of clause 1 of this Schedule, as me case requires; and
+- (c) Be accompanied by such evidence of the payment of the amount or amounts stated in accordance with paragraph (b)(ii) of this clause as will enable the Industry Association to which the demand is made to satisfy itself that the person or persons making the demand are entitled to do so; and
+- (d) Be delivered or sent to the principal office of—
+  - (i) The Flourmillers Association, in the case of a demand for a referendum in respect of the levy imposed by paragraph (b) of subsection (1) of section 4 of this Act:
+  - (ii) The Bakers Association, in the case of a demand for a referendum in respect of the levy imposed by paragraph (c) of that subsection.
+
+<a id="DLM169314"></a>
+
+#### 3 Advertising of referendum
+
+(1) Where—
+
+- (a) The Flourmillers Association or the Bakers Association receives a demand for a referendum; and
+- (b) The requirements specified in clauses 1 and 2 of this Schedule with respect to the demand are met,—
+
+the Industry Association receiving that demand shall, not later than 14 working days after the date on which that demand was so received, publish, once in each week for 2 successive weeks, a notice setting out the matters specified in subclause (3) of this clause.
+
+(2) The notice required by subclause (1) of this clause shall be published in the Gazette and in the main daily newspapers circulating in New Zealand.
+
+(3) The notice required by subclause (1) of this clause shall—
+
+- (a) State that a referendum is to be held pursuant to this Act, and specify—
+  - (i) The levy in respect of which the referendum is to be held; and
+  - (ii) The rate of that levy for the purposes of that referendum; and
+- (b) State the qualifications for voting in the referendum; and
+- (c) Invite persons entitled to vote in that referendum to request voting papers for that referendum, and give details of how those voting papers may be obtained; and
+- (d) State the date by which voting papers must be received by the returning officer, which date shall be not earlier than the 56th working day after the date on which the demand for the referendum was received by the relevant Industry Association and not later than the 70th working day after that date.
+
+<a id="DLM169315"></a>
+
+#### 4 Appointment of returning officer
+
+Where an Industry Association is required to hold a referendum, that Association shall, as soon as practicable after receiving the demand for that referendum, appoint a suitable person to be the returning officer for that referendum.
+
+<a id="DLM169316"></a>
+
+#### 5 Persons qualified to vote in referendum
+
+(1) Every person is qualified to vote in a referendum held in respect of the levy imposed by section 4(1)(b) of this Act who has paid that levy at any time during the period of 12 months immediately preceding the date on which the demand for the referendum was made.
+
+(2) Every person is qualified to vote in a referendum held in respect of the levy imposed by paragraph (c) of subsection (1) of section 4 of this Act who has paid that levy, or the levy imposed by paragraph (d) of that subsection, or both, at any time during the period of 12 months immediately preceding the date on which the demand for the referendum was made.
+
+<a id="DLM169317"></a>
+
+#### 6 Votes to be allocated to voter in accordance with amount of levy paid
+
+(1) Every person who is qualified to vote in a referendum held in respect of the levy imposed by section 4(1)(b) of this Act shall be entitled to 1 vote for every $1 paid by that person in respect of that levy during the period referred to in clause 5(1) of this Schedule.
+
+(2) Every person who is qualified to vote in a referendum held in respect of the levy imposed by paragraph (c) of subsection (1) of section 4 of this Act shall be entitled to 1 vote for every $1 paid by that person in respect of that levy, or the levy imposed by paragraph (d) of that subsection, or both, during the period referred to in clause 5(2) of this Schedule.
+
+<a id="DLM169318"></a>
+
+#### 7 Provisions applicable to partnerships, joint tenants, etc
+
+Where any amount paid in respect of the levy imposed by section 4(1)(b) or (c) or (d) of this Act is paid on behalf of 2 or more persons (whether as partners, joint tenants, tenants in common, or otherwise), that amount shall not be taken into account more than once, in respect of a particular referendum, in determining,—
+
+- (a) For the purposes of paragraph (a)(ii) or paragraph (b)(iii) of clause 1 of this Schedule, the total amount of the levies paid by the person or persons demanding the referendum:
+- (b) For the purposes of clause 6 of this Schedule, the allocation of votes to persons qualified to vote in that referendum.
+
+<a id="DLM169319"></a>
+
+#### 8 Referendum to be held by postal vote
+
+Every referendum shall be conducted by postal vote
+
+<a id="DLM169320"></a>
+
+#### 9 Requests for voting papers
+
+Every request for a voting paper for a referendum shall—
+
+- (a) Be made in writing; and
+- (b) State the name and address of the person requesting the voting paper; and
+- (c) Be signed by that person; and
+- (d) State the total amount of the relevant levy or levies paid by that person during the period specified in subclause (1) or subclause (2) of clause 6 of this Schedule, as the case requires; and
+- (e) Be accompanied by such evidence of the payment of the amount or amounts stated in accordance with paragraph (d) of this clause as will enable the returning officer—
+  - (i) To satisfy himself or herself that the person requesting the voting paper is entitled to vote in the referendum; and
+  - (ii) To determine the number of votes to which the person is entitled; and
+- (f) Be delivered or sent to the returning officer at the principal office of the Flourmillers Association or, as the case requires, the Bakers Association.
+
+<a id="DLM169321"></a>
+
+#### 10 Returning officer to issue voting papers
+
+(1) On receiving a request for a voting paper in accordance with clause 9 of this Schedule, the returning officer shall,—
+
+- (a) If that request is so received no later than 7 days before the date by which voting papers for the referendum must be received by the returning officer; and
+- (b) If the returning officer is satisfied that the person requesting the voting paper is entitled to vote in the referendum,—
+
+forward a voting paper to that person by posting it to the address given by that person.
+
+(2) Every voting paper shall—
+
+- (a) Be in the form in the Appendix to this Schedule; and
+- (b) Bear on its face a number, with the first voting paper bearing the number 1 and all succeeding voting papers bearing consecutive numbers, so that no 2 voting papers for the same referendum bear the same number; and
+- (c) Specify the number of votes to which the voter is entitled.
+
+(3) With the voting paper sent to the voter shall be sent an envelope addressed to the returning officer and bearing on its face the consecutive number of the voting paper.
+
+(4) If the returning officer is satisfied that a voting paper has been lost or not delivered, the returning officer may issue another in its place; and in any such case the returning officer shall take all reasonable steps to ensure that whichever voting paper is returned, only one is included in the count of votes.
+
+(5) The returning officer shall keep a list of voters on which the returning officer shall enter in consecutive order the consecutive number printed on each voting paper issued by the returning officer and against that number the name of the voter and the number of votes to which the voter is entitled.
+
+<a id="DLM169322"></a>
+
+#### 11 Return of votes to returning officer
+
+(1) No voting paper shall be valid unless it is received by the returning officer—
+
+- (a) In the envelope sent to the voter with it; and
+- (b) By noon on the day by which voting papers must be received by the returning officer.
+
+(2) No voting paper shall be valid—
+
+- (a) If anything not authorised by this Schedule is so written or marked on it that the voter may be identified; or
+- (b) If it does not, in the opinion of the returning officer, clearly indicate the proposal for which the voter desired to vote.
+
+<a id="DLM169323"></a>
+
+#### 12 Procedure after close of voting
+
+(1) Forthwith after noon on the day by which voting papers must be received by the returning officer, the returning officer shall, in respect of the envelopes received by the returning officer in connection with the referendum and that purport to contain voting papers, compare the numbers on the envelopes with the numbers entered on the list of voters kept pursuant to clause 10(5) of this Schedule, and shall reject any envelope not appearing to be issued in connection with the referendum or not appearing to contain the genuine voting paper of a person entitled to vote.
+
+(2) The returning officer shall then—
+
+- (a) Open the envelopes not rejected under subclause (1) of this clause; and
+- (b) Reject any voting paper the returning officer considers invalid; and
+- (c) Ascertain the number of votes received for each proposal.
+
+(3) In respect of every valid voting paper, votes shall be alloted to the proposal for which the voter has voted, according to the number of votes appearing beside the voter’s name on the list of voters kept pursuant to clause 10(5) of this Schedule.
+
+<a id="DLM169324"></a>
+
+#### 13 Declaration of result of referendum
+
+After ascertaining the number of votes recorded for each proposal, the returning officer shall, as soon as practicable, publish—
+
+- (a) In the Gazette·, and
+- (b) In the main daily newspapers circulating in New Zealand—
+
+the result of the referendum.
+
+<a id="DLM169325"></a>
+
+#### 14 Majority required to reject rate of levy
+
+If the majority of the total number of valid votes recorded at the referendum is in favour of the proposal against the rate of any levy, then, and not otherwise, the rate of that levy shall be deemed to be rejected.
+
+<a id="DLM169326"></a>
+
+#### 15 Expenses incurred in holding referendum to be paid out of Research Trust Account
+
+All expenses incurred by the Flourmillers Association or the Bakers Association in connection with the holding of a referendum shall be payable out of the appropriate Research Trust Account.
+
+<a id="DLM169327"></a>
+
+#### 16 Disposal of voting papers, lists of voters, etc
+
+(1) As soon as practicable after the completion of counting of the votes at a referendum, the returning officer shall enclose in separate packets the following material:
+
+- (a) All requests received by the returning officer for voting papers:
+- (b) All the used voting papers (with the valid votes being kept separate from the votes rejected as invalid):
+- (c) The list kept by the returning officer pursuant to clause 10(5) of this Schedule.
+
+(2) The returning officer shall keep the packets made up under subclause (1) of this clause for 1 year after the publication of the result of the referendum in the Gazette, and shall not open them or permit them to be opened except on the order of some Court of competent jurisdiction.
+
+(3) Subject to any order of any Court, the returning officer shall destroy the packets at the end of the period specified in subclause (2) of this clause.
+
+<a id="DLM169328"></a>
+
+#### 17 Maintenance of secrecy in relation to levy payments and voting
+
+(1) No person shall communicate to any other person, except for some purpose authorised by law, any information relating to the amount of any levy paid by any person, where that information comes to the knowledge of the first-mentioned person pursuant to clause 2 or clause 9 of this Schedule.
+
+(2) No returning officer shall communicate to any person, except for some purpose authorised by law, any information as to the proposal for which any vote is given in any particular voting paper.
+
+<a id="LMS1193044"></a>
+
+## Schedule APPENDIX Voting Paper at a Referendum Under the Wheat Industry Research Levies Act 1989
+
+cl. 10(2)(a)
+
+<a id="LMS1193040"></a>
+
+###### Directions to Voter
+
+<a id="LMS1193041"></a>
+
+##### (Read carefully before voting)
+
+- (1.) If you support the rate of the levy, write “X” in the square at the end of the line “I vote for the rate of the levy”. If you oppose the rate of the levy, write “X” in the square at the end of the line “I vote against the rate of the levy”.
+
+  (NOTE: If the majority of the votes cast in this referendum is against the rate of the levy, the rate of the levy will be set at 0 cents for a period of 12 months. If the majority of the votes cast in this referendum is for the rate of the levy, the rate of the levy will remain the same (until it is changed in accordance with the procedures set out in the Wheat Industry Research Levies Act 1989).)
+
+- (2.) After completing this voting paper, send or deliver it to the returning officer, in the enclosed addressed official envelope, so as to be received by noon on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
+
+  A voting paper not sent in the official envelope is invalid.
+
+<a id="LMS1193042"></a>
+
+##### VOTING PAPER
+
+- The rate of the levy under section 4(1) (*b or c*) of the Wheat Industry Research Levies Act 1989 is \[*State the rate of the levy*\].
+
+|  |
+| --- |
+| I vote for the rate of the levy |
+| I vote against the rate of the levy |
+
+This Act is administered in the Department of Scientific and Industrial Research.
