@@ -9,13 +9,19 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2005-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 April 2005
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Building and Housing.
 
 <a id="DLM343169"></a>
 
@@ -27,7 +33,7 @@ This Act is the Registered Architects Act 2005.
 
 #### 2 Commencement
 
-(1) Parts 3 and 4 and the Schedule come into force on 1 July 2005.
+(1) [Parts 3](#DLM344047) and [4](#DLM344080) and the [Schedule](#DLM344305) come into force on 1 July 2005.
 
 (2) The rest of this Act comes into force on 1 July 2006.
 
@@ -56,26 +62,26 @@ In this Act, unless the context otherwise requires,—
 
 **Architects Education and Registration Board** means the board constituted under section 33 of the Architects Act 1963
 
-**Board** means the New Zealand Registered Architects’ Board established by section 47
+**Board** means the New Zealand Registered Architects’ Board established by [section 47](#DLM344048)
 
 **decision** includes—
 
-- (a) any action taken under section 26; and
+- (a) any action taken under [section 26](#DLM344023); and
 - (b) an order
 
 **disciplinary matter** means an inquiry into, or complaint about, the conduct of a registered architect or a decision on that inquiry or complaint
 
-**financial year**, in relation to the Board, has the meaning set out in section 66
+**financial year**, in relation to the Board, has the meaning set out in [section 66](#DLM344069)
 
 **member** means a member of the Board
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**registered** means registered under section 10
+**registered** means registered under [section 10](#DLM344005)
 
-**registered architect** has the meaning set out in section 6
+**registered architect** has the meaning set out in [section 6](#DLM343199)
 
-**rules** means the rules referred to in section 67 and approved by the Minister under section 69.
+**rules** means the rules referred to in [section 67](#DLM344071) and approved by the Minister under [section 69](#DLM344074).
 
 <a id="DLM343196"></a>
 
@@ -93,7 +99,7 @@ This Act binds the Crown.
 
 #### 6 Title of registered architect
 
-A person is a registered architect if he or she—
+A person is a **registered architect** if he or she—
 
 - (a) is registered; and
 - (b) holds a current certificate of registration.
@@ -104,7 +110,7 @@ A person is a registered architect if he or she—
 
 (1) No person, other than a registered architect, may use in connection with his or her business, trade, employment, calling, or profession—
 
-- (a) the title “registered architect”; or
+- (a) the title “registered architect” ; or
 - (b) any words, initials, or abbreviations of that title that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a registered architect.
 
 (2) No person who designs buildings, prepares plans and specifications for buildings, or supervises the construction of buildings may use the title “architect” unless he or she is a registered architect.
@@ -122,7 +128,7 @@ A person is a registered architect if he or she—
 An individual, on payment of the fee set by the Board, is entitled to be registered as a registered architect if the individual satisfies the Board—
 
 - (a) that he or she meets the applicable minimum standards for registration; and
-- (b) that he or she is not precluded from being registered because of any action taken by the Board under section 26.
+- (b) that he or she is not precluded from being registered because of any action taken by the Board under [section 26](#DLM344023).
 
 <a id="DLM344004"></a>
 
@@ -134,7 +140,7 @@ Every application for registration as a registered architect under this Part mus
 
 #### 10 Board to register applicant or decline application
 
-(1) If the Board is satisfied that an applicant is entitled, under section 8, to be registered as a registered architect, the Board must—
+(1) If the Board is satisfied that an applicant is entitled, under [section 8](#DLM344003), to be registered as a registered architect, the Board must—
 
 - (a) register the applicant; and
 - (b) notify the applicant that he or she is registered; and
@@ -147,7 +153,7 @@ Every application for registration as a registered architect under this Part mus
 - (b) notify the applicant of its decision and the reasons for it; and
 - (c) notify the applicant of his or her right of appeal against the decision.
 
-(3) Subsection (2) does not limit section 28.
+(3) Subsection (2) does not limit [section 28](#DLM344026).
 
 <a id="DLM344006"></a>
 
@@ -173,7 +179,7 @@ Every application for registration as a registered architect under this Part mus
 
 #### 13 Consequences of failure to meet applicable minimum standards for registration
 
-(1) If, after making an assessment under section 12, the Board determines that a registered architect no longer meets the applicable minimum standards for registration, the Board must—
+(1) If, after making an assessment under [section 12](#DLM344007), the Board determines that a registered architect no longer meets the applicable minimum standards for registration, the Board must—
 
 - (a) suspend the person’s registration until the person satisfies the Board that he or she meets those standards; and
 - (b) record the suspension in the register.
@@ -191,9 +197,9 @@ The Board must cancel a person’s registration and remove the person’s name f
 
 - (a) if the person dies; or
 - (b) if the person, by written notice, requests the Board to cancel his or her registration; or
-- (c) in accordance with section 13(2) (consequences of failure to meet applicable minimum standards for registration); or
-- (d) in accordance with section 26(1) (disciplinary penalties); or
-- (e) in accordance with section 27 (non-payment of fines or costs).
+- (c) in accordance with [section 13(2)](#DLM344008) (consequences of failure to meet applicable minimum standards for registration); or
+- (d) in accordance with [section 26(1)](#DLM344023) (disciplinary penalties); or
+- (e) in accordance with [section 27](#DLM344024) (non-payment of fines or costs).
 
 <a id="DLM344010"></a>
 
@@ -201,9 +207,9 @@ The Board must cancel a person’s registration and remove the person’s name f
 
 The Board must suspend a person’s registration and record the suspension in the register in accordance with—
 
-- (a) section 13(1) (consequences of failure to meet applicable minimum standards for registration); or
-- (b) section 26(1) (disciplinary penalties); or
-- (c) section 27 (non-payment of fines or costs).
+- (a) [section 13(1)](#DLM344008) (consequences of failure to meet applicable minimum standards for registration); or
+- (b) [section 26(1)](#DLM344023) (disciplinary penalties); or
+- (c) [section 27](#DLM344024) (non-payment of fines or costs).
 
 <a id="DLM344011"></a>
 
@@ -217,7 +223,7 @@ The Board may suspend a person’s registration and record the suspension in the
 
 (1) A person is not a registered architect, for the purposes of this Act, for the period for which his or her registration is suspended.
 
-(2) At the end of the period of suspension, the person’s registration is immediately revived (unless it has been cancelled) and, if the person’s registration has expired, the Board may issue a certificate of registration to him or her under section 10.
+(2) At the end of the period of suspension, the person’s registration is immediately revived (unless it has been cancelled) and, if the person’s registration has expired, the Board may issue a certificate of registration to him or her under [section 10](#DLM344005).
 
 ### Register of registered architects
 
@@ -231,7 +237,7 @@ The Board may suspend a person’s registration and record the suspension in the
 
 - (a) enter in the register—
   - (i) the name of every person referred to in subsection (1); and
-  - (ii) the information about that person that is specified in section 21; and
+  - (ii) the information about that person that is specified in [section 21](#DLM344017); and
 - (b) make any other entries in the register that may be required, permitted, or directed to be entered by or under this Part.
 
 <a id="DLM344015"></a>
@@ -292,7 +298,7 @@ The Board must—
 
 The Board may, at any time, make any amendments to the register that are necessary to—
 
-- (a) reflect any changes in the name of a registered architect or the information specified in section 21; or
+- (a) reflect any changes in the name of a registered architect or the information specified in [section 21](#DLM344017); or
 - (b) correct a mistake caused by any error or omission on the part of the Board or any person to whom the Board has delegated its functions, duties, or powers.
 
 ### Discipline
@@ -305,17 +311,17 @@ The Board may, at any time, make any amendments to the register that are necessa
 
 (2) The Board must, as soon as practicable after receiving a complaint, investigate the complaint and determine whether or not to proceed with it.
 
-(3) If the Board determines not to proceed with a complaint because the matter relates to a building practitioner who is licensed under the Building Act 2004, the Board must refer the complaint to the Registrar of Licensed Building Practitioners appointed under that Act.
+(3) If the Board determines not to proceed with a complaint because the matter relates to a building practitioner who is licensed under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the Board must refer the complaint to the Registrar of Licensed Building Practitioners appointed under that Act.
 
 (4) A complaint or inquiry, and any decision on the complaint or inquiry, may relate to a person who is no longer a registered architect but who was a registered architect at the time of the relevant conduct.
 
-2002 No 17 s 20
+2002 No 17 [s 20](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144844)
 
 <a id="DLM344022"></a>
 
 #### 25 Grounds for discipline of registered architects
 
-(1) The Board may (in relation to a matter raised by a complaint or by its own inquiries) take any of the actions referred to in section 26 if it is satisfied that—
+(1) The Board may (in relation to a matter raised by a complaint or by its own inquiries) take any of the actions referred to in [section 26](#DLM344023) if it is satisfied that—
 
 - (a) both of the following matters apply:
   - (i) a registered architect has been convicted, whether before or after he or she is registered, by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 6 months or more; and
@@ -329,17 +335,17 @@ The Board may, at any time, make any amendments to the register that are necessa
 
 (2) The Board may take the action whether or not the person is still a registered architect.
 
-2002 No 17 s 21
+2002 No 17 [s 21](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144846)
 
 <a id="DLM344023"></a>
 
 #### 26 Disciplinary penalties
 
-(1) In any case to which section 25 applies, the Board may—
+(1) In any case to which [section 25](#DLM344022) applies, the Board may—
 
 - (a) do both of the following things:
   - (i) cancel the person’s registration and remove the person’s name from the register; and
-  - (ii) order that the person may not apply to be reregistered before the expiry of a specified period:
+  - (ii) order that the person may not apply to be re-registered before the expiry of a specified period:
 - (b) suspend the person’s registration for a period of no more than 12 months or until the person meets specified conditions relating to the registration (but, in any case, not for a period of more than 12 months) and record the suspension in the register:
 - (c) order that the person be censured:
 - (d) order that the person may, for a period not exceeding 3 years, practise only subject to any conditions as to employment, supervision, or otherwise that the Board may specify in the order:
@@ -353,25 +359,25 @@ The Board may, at any time, make any amendments to the register that are necessa
 
 (3) No fine may be imposed under subsection (1)(f) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
 
-(4) In any case to which section 25 applies, the Board may order that the person must pay costs and expenses of, and incidental to, the inquiry by the Board.
+(4) In any case to which [section 25](#DLM344022) applies, the Board may order that the person must pay costs and expenses of, and incidental to, the inquiry by the Board.
 
 (5) In addition to notifying the action taken by the Board in the register, the Board—
 
-- (a) must notify the Registrar of Licensed Building Practitioners appointed under the Building Act 2004 of the action and the reasons for it; and
+- (a) must notify the Registrar of Licensed Building Practitioners appointed under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) of the action and the reasons for it; and
 - (b) may publicly notify the action in any other way that it thinks fit.
 
-2002 No 17 s 22
+2002 No 17 [s 22](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144847)
 
 <a id="DLM344024"></a>
 
 #### 27 Non-payment of fines or costs
 
-If money payable by a person under section 26(1)(f) or (4) remains unpaid for 60 days or more, the Board may—
+If money payable by a person under [section 26(1)(f) or (4)](#DLM344023) remains unpaid for 60 days or more, the Board may—
 
 - (a) cancel the person’s registration and remove the person’s name from the register; or
 - (b) suspend the person’s registration until the person pays the money and, if he or she does not do so within 12 months, cancel his or her registration and remove his or her name from the register.
 
-2002 No 17 s 23
+2002 No 17 [s 23](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144850)
 
 ### Decision-making functions and general procedure of Board under this Part
 
@@ -384,9 +390,9 @@ In the performance and exercise of its decision-making functions and powers unde
 - (a) give written notice of, and reasons for, its decision to any person to whom the decision relates; and
 - (b) observe the rules of natural justice; and
 - (c) comply with any applicable procedures under the rules; and
-- (d) comply with any regulations made under section 77.
+- (d) comply with any regulations made under [section 77](#DLM344085).
 
-2002 No 17 s 25
+2002 No 17 [s 25](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144853)
 
 <a id="DLM344027"></a>
 
@@ -405,28 +411,28 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 - (a) receive evidence on oath (and for that purpose a member of the Board or an employee of the Board may administer an oath):
 - (b) permit a person appearing as a witness before it to give evidence by tendering a written statement and verifying that statement by oath, statutory declaration, or otherwise.
 
-(2) A hearing before the Board on a disciplinary matter is a judicial proceeding for the purposes of sections 108 and 109 of the Crimes Act 1961.
+(2) A hearing before the Board on a disciplinary matter is a judicial proceeding for the purposes of [sections 108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961.
 
-2002 No 17 s 27
+2002 No 17 [s 27](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144856)
 
 <a id="DLM344030"></a>
 
 #### 31 District Court may authorise Board to summon witnesses on disciplinary matters
 
-(1) A District Court Judge may, on the application of the Board or the person to whom the proceedings relate, give a certificate authorising the Board to issue a summons under section 32.
+(1) A District Court Judge may, on the application of the Board or the person to whom the proceedings relate, give a certificate authorising the Board to issue a summons under [section 32](#DLM344031).
 
 (2) A District Court Judge must not give a certificate under subsection (1) unless satisfied that—
 
 - (a) the evidence of the witness is or may be material to the hearing of a disciplinary matter by the Board; and
 - (b) it is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
 
-2002 No 17 s 28
+2002 No 17 [s 28](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144857)
 
 <a id="DLM344031"></a>
 
 #### 32 Issuing of summons by Board
 
-(1) The Board must, on production of a certificate referred to in section 31, issue a summons to a person requiring that person to attend a hearing before the Board and to do all or any of the following:
+(1) The Board must, on production of a certificate referred to in [section 31](#DLM344030), issue a summons to a person requiring that person to attend a hearing before the Board and to do all or any of the following:
 
 - (a) give evidence:
 - (b) give evidence under oath:
@@ -441,7 +447,7 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 
 (3) The Board may require that any documents, things, or information produced under this section be verified by oath, statutory declaration, or otherwise.
 
-2002 No 17 s 29
+2002 No 17 [s 29](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144858)
 
 <a id="DLM344032"></a>
 
@@ -459,23 +465,23 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 
 (3) A summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.
 
-2002 No 17 s 30
+2002 No 17 [s 30](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144859)
 
 <a id="DLM344033"></a>
 
 #### 34 Witnesses’ fees, allowances, and expenses
 
-(1) A witness appearing before the Board under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the Summary Proceedings Act 1957.
+(1) A witness appearing before the Board under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
-2002 No 17 s 31
+2002 No 17 [s 31](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144860)
 
 <a id="DLM344034"></a>
 
 #### 35 Failure to comply with summons
 
-(1) A person summoned under section 32 commits an offence if he or she, without sufficient cause,—
+(1) A person summoned under [section 32](#DLM344031) commits an offence if he or she, without sufficient cause,—
 
 - (a) fails to attend in accordance with the summons; or
 - (b) does not give evidence when required to do so; or
@@ -485,9 +491,9 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 
 (2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
 
-(3) A person must not be convicted of an offence under this section if witnesses’ fees, allowances, and expenses to which the person is entitled under section 34 have not been paid or tendered to him or her.
+(3) A person must not be convicted of an offence under this section if witnesses’ fees, allowances, and expenses to which the person is entitled under [section 34](#DLM344033) have not been paid or tendered to him or her.
 
-2002 No 17 s 32
+2002 No 17 [s 32](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144861)
 
 <a id="DLM344035"></a>
 
@@ -500,9 +506,9 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 - (a) provides documents, things, or information to the Board in relation to a disciplinary matter; or
 - (b) gives evidence or answers questions at a hearing of the Board in relation to a disciplinary matter.
 
-(3) Every counsel appearing before the Board in relation to a disciplinary matter has the same privileges and immunities as counsel in a court.
+(3) Every counsel appearing before the Board in relation to a disciplinary matter has the same privileges and immunities as counsel in court.
 
-2002 No 17 s 33
+2002 No 17 [s 33](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144862)
 
 <a id="DLM344036"></a>
 
@@ -510,7 +516,7 @@ Except as otherwise provided in this Act, the Board may regulate its own procedu
 
 If the Board, acting in accordance with this Act and the rules in relation to a disciplinary matter, takes an action or otherwise exercises any power in respect of a person who is or was a registered architect, that action or other exercise of any power has effect whether or not that person remains a registered architect.
 
-2002 No 17 s 34
+2002 No 17 [s 34](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144863)
 
 ### Appeal of decisions
 
@@ -522,20 +528,20 @@ If the Board, acting in accordance with this Act and the rules in relation to a 
 
 - (a) decline to register the person as a registered architect; or
 - (b) suspend or cancel his or her registration; or
-- (c) take any action referred to in section 26.
+- (c) take any action referred to in [section 26](#DLM344023).
 
 (2) An appeal—
 
 - (a) must be brought to the District Court by way of notice of appeal in accordance with the rules of court; and
 - (b) must be lodged within 20 working days after notice of the decision or action is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
 
-2002 No 17 s 35
+2002 No 17 [s 35](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144865)
 
 <a id="DLM344039"></a>
 
 #### 39 Notice of right of appeal
 
-When notifying a person under this Act of any decision or action against which section 38 gives him or her a right of appeal, the Board must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
+When notifying a person under this Act of any decision or action against which [section 38](#DLM344038) gives him or her a right of appeal, the Board must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
 
 <a id="DLM344040"></a>
 
@@ -543,7 +549,7 @@ When notifying a person under this Act of any decision or action against which s
 
 A decision or action against which an appeal is lodged under this Part continues in force unless the District Court orders otherwise.
 
-2002 No 17 s 36
+2002 No 17 [s 36](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144866)
 
 <a id="DLM344041"></a>
 
@@ -558,18 +564,18 @@ A decision or action against which an appeal is lodged under this Part continues
 - (a) may confirm, reverse, or modify the decision or action appealed against; and
 - (b) may make any other decision or take any other action that the person or body that made the decision or took the action appealed against could have made or taken.
 
-(4) The Court must not review—
+(4) The court must not review—
 
 - (a) any part of a decision or action not appealed against; or
 - (b) any decision or action not appealed against at all.
 
-2002 No 17 s 37
+2002 No 17 [s 37](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144867)
 
 <a id="DLM344042"></a>
 
 #### 42 Court’s decision final
 
-Except as provided in section 46, the decision of the District Court on an appeal under this Part is final.
+Except as provided in [section 46](#DLM344046), the decision of the District Court on an appeal under this Part is final.
 
 <a id="DLM344043"></a>
 
@@ -577,7 +583,7 @@ Except as provided in section 46, the decision of the District Court on an appea
 
 (1) Instead of determining an appeal under this Part, the District Court may direct the Board to reconsider, either generally or in respect of any specified aspect, the whole or any part of the decision or action.
 
-(2) In giving a direction under subsection (1), the Court—
+(2) In giving a direction under subsection (1), the court—
 
 - (a) must state its reasons for the direction; and
 - (b) may give any other directions it thinks just in relation to the matter referred back for reconsideration.
@@ -586,8 +592,8 @@ Except as provided in section 46, the decision of the District Court on an appea
 
 - (a) must reconsider the matter; and
 - (b) in doing so, must—
-  - (i) take the Court’s reasons into account; and
-  - (ii) give effect to the Court’s directions.
+  - (i) take the court’s reasons into account; and
+  - (ii) give effect to the court’s directions.
 
 <a id="DLM344044"></a>
 
@@ -601,12 +607,12 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (1) On any appeal under this subpart, the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a registered architect or any other person.
 
-(2) In deciding whether to make an order under subsection (1), the Court must have regard to—
+(2) In deciding whether to make an order under subsection (1), the court must have regard to—
 
 - (a) the interests of any person (including, without limitation, the privacy of any complainant); and
 - (b) the public interest.
 
-(3) If the District Court prohibits the publication of the name or particulars of the affairs of a registered architect, the Board must remove the name or particulars of the affairs of that registered architect from the register in relation to the matter under appeal to the extent necessary to reflect the Court’s prohibition on publication.
+(3) If the District Court prohibits the publication of the name or particulars of the affairs of a registered architect, the Board must remove the name or particulars of the affairs of that registered architect from the register in relation to the matter under appeal to the extent necessary to reflect the court’s prohibition on publication.
 
 <a id="DLM344046"></a>
 
@@ -616,7 +622,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (2) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(3) Part 4 of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
@@ -660,9 +666,9 @@ The Board—
 The Board’s functions are—
 
 - (a) to make, and from 1 July 2006 always have, rules relating to registered architects that are prepared and approved in accordance with this Part:
-- (b) to register persons, issue certificates of registration, assess whether persons meet the requirements for continued registration, and perform the other functions relating to registration in accordance with Part 2:
-- (c) to keep and maintain the register and carry out the other functions relating to the register in accordance with Part 2:
-- (d) to receive, investigate, and hear complaints about, inquire into the conduct of, and discipline, registered architects in accordance with Part 2:
+- (b) to register persons, issue certificates of registration, assess whether persons meet the requirements for continued registration, and perform the other functions relating to registration in accordance with [Part 2](#DLM343197):
+- (c) to keep and maintain the register and carry out the other functions relating to the register in accordance with [Part 2](#DLM343197):
+- (d) to receive, investigate, and hear complaints about, inquire into the conduct of, and discipline, registered architects in accordance with [Part 2](#DLM343197):
 - (e) to provide information to the public about the registration system for registered architects:
 - (f) to perform any functions or duties, or exercise any powers, that are delegated to the Board under any other enactment.
 
@@ -702,7 +708,7 @@ The Minister may only recommend a person for appointment as a member of the Boar
 
 #### 54 Further provisions as to Board and its members
 
-The Schedule applies to the Board and its members.
+The [Schedule](#DLM344305) applies to the Board and its members.
 
 ### Committees of Board
 
@@ -712,7 +718,7 @@ The Schedule applies to the Board and its members.
 
 (1) The Board may, by resolution, appoint 1 or more committees to—
 
-- (a) perform any of the Board’s functions or duties, or exercise any of the Board’s powers, that are delegated to the committee under clause 33 of the Schedule:
+- (a) perform any of the Board’s functions or duties, or exercise any of the Board’s powers, that are delegated to the committee under [clause 33](#DLM344347) of the Schedule:
 - (b) inquire into, and report to the Board on, any matters within the scope of the Board’s functions, duties, or powers that are referred to the committee by the Board.
 
 (2) The committee is subject in all things to the control of the Board and may, at any time, be discharged, altered, or reconstituted by the Board.
@@ -744,11 +750,11 @@ The Board must prepare an annual report on its operations for each financial yea
 (1) An annual report must contain the following information and reports in respect of the financial year to which it relates:
 
 - (a) a report on operations, including the information that is necessary to enable an informed assessment to be made of the Board’s performance during the financial year; and
-- (b) annual financial statements and a statement of responsibility prepared in accordance with section 60; and
-- (c) the auditor’s report in accordance with section 61; and
+- (b) annual financial statements and a statement of responsibility prepared in accordance with [section 60](#DLM344063); and
+- (c) the auditor’s report in accordance with [section 61](#DLM344064); and
 - (d) the number of registered architects at the end of the financial year; and
 - (e) the number of persons whom the Board registered and the number of persons whom the Board declined to register during the financial year; and
-- (f) the number of persons whose registration was cancelled, or whose registration was suspended under section 15, during the financial year; and
+- (f) the number of persons whose registration was cancelled, or whose registration was suspended under [section 15](#DLM344010), during the financial year; and
 - (g) the number of persons against whom the Board took disciplinary action during the financial year; and
 - (h) the amount of the fee for an application for registration or renewal of registration that is set by the Board during the financial year.
 
@@ -758,7 +764,7 @@ The Board must prepare an annual report on its operations for each financial yea
 
 #### 60 Annual financial statements and statement of responsibility
 
-(1) The Board must prepare its annual financial statements with respect to its affairs for each financial year in accordance with generally accepted accounting practice (within the meaning of section 3 of the Financial Reporting Act 1993, applied as if the Board were a reporting entity).
+(1) The Board must prepare its annual financial statements with respect to its affairs for each financial year in accordance with generally accepted accounting practice (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, applied as if the Board were a reporting entity).
 
 (2) The annual financial statements must contain—
 
@@ -781,7 +787,7 @@ The Board must prepare an annual report on its operations for each financial yea
 
 #### 61 Audit
 
-(1) The Board must, within 90 days after the end of each financial year, submit the report on operations, the annual financial statements, and the statement of responsibility required under section 59(1)(a) and (b) to the Auditor-General for audit.
+(1) The Board must, within 90 days after the end of each financial year, submit the report on operations, the annual financial statements, and the statement of responsibility required under [section 59(1)(a) and (b)](#DLM344062) to the Auditor-General for audit.
 
 (2) The Auditor-General must audit those documents, and provide an audit report on them to the Board, within 30 days after receiving them.
 
@@ -795,7 +801,7 @@ The Board must provide the annual report to the Minister as soon as practicable 
 
 #### 63 Board to publish reports
 
-As soon as practicable after giving a report to the Minister under section 62, the Board must—
+As soon as practicable after giving a report to the Minister under [section 62](#DLM344065), the Board must—
 
 - (a) publicly notify that the report has been given to the Minister and where copies of the report may be inspected and purchased; and
 - (b) make copies of the report available to the public at the place set out in the public notification, on request, for inspection free of charge and for purchase at a reasonable cost.
@@ -804,7 +810,7 @@ As soon as practicable after giving a report to the Minister under section 62, t
 
 #### 64 Annual reports to be presented to House of Representatives
 
-The Minister must present a copy of the report given to him or her under section 62 to the House of Representatives no later than 10 parliamentary working days after the date on which the Minister receives that report.
+The Minister must present a copy of the report given to him or her under [section 62](#DLM344065) to the House of Representatives no later than 10 parliamentary working days after the date on which the Minister receives that report.
 
 <a id="DLM344068"></a>
 
@@ -815,8 +821,8 @@ The Minister must present a copy of the report given to him or her under section
 (2) However, a request may be refused if—
 
 - (a) withholding the information is necessary to protect the privacy of any person (including a deceased person); or
-- (b) there would, under the Official Information Act 1982, be good reason for withholding the information if—
-  - (i) the request had been made under section 12 of that Act and section 9(2)(a) of that Act applied; and
+- (b) there would, under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), be good reason for withholding the information if—
+  - (i) the request had been made under [section 12](../1982/156-official-information-act-1982.md#DLM65382) of that Act and [section 9(2)(a)](../1982/156-official-information-act-1982.md#DLM65371) of that Act applied; and
   - (ii) the need to protect the privacy of any person were not outweighed by the Minister’s need to have the information in order to discharge the Minister’s ministerial duties; or
 - (c) the information relates to a particular matter in respect of which the Board or any person appointed or employed by the Board is required to act judicially.
 
@@ -832,7 +838,7 @@ The financial year of the Board ends on 30 June or on any other date determined 
 
 #### 67 Board must make rules relating to registered architects
 
-(1) The Board must make, and from 1 July 2006 always have, rules containing the following minimum standards **(registered architects standards)**:
+(1) The Board must make, and from 1 July 2006 always have, rules containing the following minimum standards (**registered architects standards**):
 
 - (a) minimum standards of competence (including standards relating to knowledge and skills) that must be met; and
 - (b) minimum standards for demonstrating current competence that must be met for continued registration, and for the frequency at which assessments of current competence must be carried out; and
@@ -843,7 +849,7 @@ The financial year of the Board ends on 30 June or on any other date determined 
 **Title of registered architect**
 
 - (a) the form of words, initials, and abbreviations that may be used to represent a person as a registered architect (without limiting any others that may be used consistently with this Act):
-- (b) the form of words, initials, and abbreviations that must be used if the title “registered architect” (or words, initials, or abbreviations of that title to which section 7(1)(b) applies) or “architect” is used in representing qualifications or titles awarded by overseas agencies:
+- (b) the form of words, initials, and abbreviations that must be used if the title “registered architect” (or words, initials, or abbreviations of that title to which [section 7(1)(b)](#DLM344001) applies) or “architect” is used in representing qualifications or titles awarded by overseas agencies:
 
 **Registration of registered architects**
 
@@ -872,7 +878,7 @@ The financial year of the Board ends on 30 June or on any other date determined 
 
 (4) The rules must be consistent with this Act.
 
-2002 No 17 s 39
+2002 No 17 [s 39](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144871)
 
 <a id="DLM344073"></a>
 
@@ -884,7 +890,7 @@ In preparing a rule, the Board must—
 - (b) consult with registered architects and any persons that it reasonably considers to be representative of other persons or classes of persons affected by the proposed rule; and
 - (c) take into account international best practice and New Zealand’s international obligations.
 
-2002 No 17 s 40
+2002 No 17 [s 40](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872)
 
 <a id="DLM344074"></a>
 
@@ -926,7 +932,7 @@ If the Minister declines to approve a rule,—
 - (b) give the Board a reasonable opportunity to make submissions on the matter; and
 - (c) consider those submissions.
 
-(3) The Minister must comply with section 69(3) before approving a rule under this section.
+(3) The Minister must comply with [section 69(3)](#DLM344074) before approving a rule under this section.
 
 <a id="DLM344077"></a>
 
@@ -934,19 +940,19 @@ If the Minister declines to approve a rule,—
 
 (1) If the Minister considers that it is necessary to do so for the purposes of ensuring consistency with any relevant legislation, the Minister may require the Board to review and resubmit for approval 1 or more of the rules made under this Act.
 
-(2) Sections 68 to 71 apply to the review of and resubmission for approval of rules under subsection (1).
+(2) [Sections 68 to 71](#DLM344073) apply to the review of and resubmission for approval of rules under subsection (1).
 
 <a id="DLM344078"></a>
 
 #### 73 Requirements relating to amendments and revocations
 
-The requirements of sections 68 to 71 that apply to making a rule containing a registered architects standard apply also to any amendment or revocation of that rule.
+The requirements of [sections 68 to 71](#DLM344073) that apply to making a rule containing a registered architects standard apply also to any amendment or revocation of that rule.
 
 <a id="DLM344079"></a>
 
 #### 74 Application of Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989 to rules
 
-The rules are regulations for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+The rules are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 <a id="DLM344080"></a>
 
@@ -1014,9 +1020,9 @@ The Governor-General may, by Order in Council on the recommendation of the Minis
 
 - (a) 30 June 2007; or
 - (b) that person’s registration is cancelled under this Act; or
-- (c) that person’s current annual practising certificate issued under section 55 of the Architects Act 1963 expires in accordance with section 80(b).
+- (c) that person’s current annual practising certificate issued under section 55 of the Architects Act 1963 expires in accordance with [section 80(b)](#DLM344091).
 
-(2) On and after 1 July 2006, this Act, including section 13 (which entitles the Board to suspend or cancel registration for failure to meet minimum standards for registration), applies in full to every person who is deemed to be registered under subsection (1).
+(2) On and after 1 July 2006, this Act, including [section 13](#DLM344008) (which entitles the Board to suspend or cancel registration for failure to meet minimum standards for registration), applies in full to every person who is deemed to be registered under subsection (1).
 
 <a id="DLM344091"></a>
 
@@ -1024,7 +1030,7 @@ The Governor-General may, by Order in Council on the recommendation of the Minis
 
 Every current annual practising certificate issued under section 55 of the Architects Act 1963 to any person who, immediately before 1 July 2006, was registered as an architect under that Act—
 
-- (a) is deemed to be a certificate of registration issued to that person under section 10; and
+- (a) is deemed to be a certificate of registration issued to that person under [section 10](#DLM344005); and
 - (b) continues in full force and effect until the earlier of the following:
   - (i) 30 June 2007; or
   - (ii) it is cancelled under this Act; or
@@ -1042,13 +1048,9 @@ The Architects Education and Registration Board must pay to the Board an amount 
 
 #### 82 Related amendments to other Acts
 
-(1) On 1 July 2005, the Ombudsmen Act 1975 is amended by inserting in Part 2 of Schedule 1, after the item relating to The New Zealand Railways Corporation, the following item:
+(1) *Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296)*.
 
-> New Zealand Registered Architects’ Board and every subsidiary of the New Zealand Registered Architects’ Board
-
-(2) On 1 July 2005, Schedule 2 of the Public Audit Act 2001 is amended by inserting, after the item relating to the New Zealand Maori Arts and Crafts Institute, the following item:
-
-> New Zealand Registered Architects’ Board
+(2) *Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM88987)*.
 
 ### Other transitional and consequential provisions
 
@@ -1056,11 +1058,7 @@ The Architects Education and Registration Board must pay to the Board an amount 
 
 #### 83 Related amendment to Privacy Act 1993
 
-On 1 July 2006, Part 1 of Schedule 2 of the Privacy Act 1993 is amended by inserting, in its appropriate alphabetical order, the following item:
-
-> Registered Architects Act 2005
->
-> sections 18 to 23
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
 <a id="DLM344300"></a>
 
@@ -1081,13 +1079,13 @@ On 1 July 2006,—
 
 - (a) the Architects Act 1963 is repealed:
 - (b) the Architects Regulations 2002 (SR 2002/398) are revoked:
-- (c) Schedule 2 of the Public Audit Act 2001 is amended by omitting the item relating to the Architects Education and Registration Board.
+- (c) *Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM88987)*.
 
 <a id="DLM344302"></a>
 
 #### 86 Existing matters and existing proceedings
 
-(1) Despite section 85, the Architects Act 1963 continues to apply in respect of any matters that were commenced, but not completed, under it before its repeal.
+(1) Despite [section 85](#DLM344301), the Architects Act 1963 continues to apply in respect of any matters that were commenced, but not completed, under it before its repeal.
 
 (2) However, any court action or disciplinary or other proceeding that was commenced under the Architects Act 1963 before its repeal must be continued under this Act, but on the basis that no order may be made, or action taken, at the end of the action or proceeding unless the same could have been made or taken under the Architects Act 1963, or the relevant person who was registered as an architect under that Act agrees.
 
@@ -1095,19 +1093,15 @@ On 1 July 2006,—
 
 #### 87 Securities Act 1978 amended
 
-On 1 July 2006, Schedule 2 of the Securities Act 1978 is amended by repealing item 11, and substituting the following item:
-
-> - (“11) Registration as a registered architect under the Registered Architects Act 2005.”
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)*.
 
 <a id="DLM344305"></a>
 
 ## Schedule Further provisions applying to Board and its members
 
-s 54
+[s 54](#DLM344055)
 
-<a id="LMS1246976"></a>
-
-###### Appointment, term, resignation, and removal of members
+### Appointment, term, resignation, and removal of members
 
 <a id="DLM344307"></a>
 
@@ -1118,7 +1112,7 @@ s 54
 (2) The notice of appointment must—
 
 - (a) state the date on which the appointment takes effect; and
-- (b) be given only after the person to be appointed has consented in writing to being a member, certified in writing that he or she is not disqualified from being a member, and disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under clauses 13 to 16 at the time of the certificate.
+- (b) be given only after the person to be appointed has consented in writing to being a member, certified in writing that he or she is not disqualified from being a member, and disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under [clauses 13 to 16](#DLM344321) at the time of the certificate.
 
 <a id="DLM344308"></a>
 
@@ -1127,10 +1121,10 @@ s 54
 The following persons are disqualified from being members:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a member or promoter of, or being concerned or taking part in the management of, a company under section 382, section 383, or section 385 of the Companies Act 1993:
-- (c) a person who is subject to a property order made under section 10, section 11, section 12, section 30, or section 31 of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under section 32 of that Act:
+- (b) a person who is prohibited from being a member or promoter of, or being concerned or taking part in the management of, a company under [section 382](../1993/105-companies-act-1993.md#DLM323249), [section 383](../1993/105-companies-act-1993.md#DLM323252), or [section 385](../1993/105-companies-act-1993.md#DLM323259) of the Companies Act 1993:
+- (c) a person who is subject to a property order made under [section 10](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [section 11](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [section 12](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
 - (d) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person:
-- (e) a person who has failed to disclose interests under clause 1(2):
+- (e) a person who has failed to disclose interests under [clause 1(2)](#DLM344307):
 - (f) a person who is not a natural person.
 
 <a id="DLM344309"></a>
@@ -1146,7 +1140,7 @@ The following persons are disqualified from being members:
   - (ii) the member’s successor is appointed; or
   - (iii) the Governor-General informs the member by written notice (with a copy to the Board) that the member is not to be reappointed and no successor is to be appointed.
 
-(2) This clause is subject to clause 8.
+(2) This clause is subject to [clause 8](#DLM344314).
 
 <a id="DLM344310"></a>
 
@@ -1194,14 +1188,12 @@ The acts of a person as a member are valid even if—
 
 A member ceases to hold office if he or she—
 
-- (a) resigns in accordance with clause 6; or
-- (b) is removed from office in accordance with clause 7 or any other enactment; or
-- (c) becomes disqualified from being a member under clause 2; or
+- (a) resigns in accordance with [clause 6](#DLM344312); or
+- (b) is removed from office in accordance with [clause 7](#DLM344313) or any other enactment; or
+- (c) becomes disqualified from being a member under [clause 2](#DLM344308); or
 - (d) otherwise ceases to hold office in accordance with any enactment.
 
-<a id="LMS1246977"></a>
-
-###### Duties of members
+### Duties of members
 
 <a id="DLM344316"></a>
 
@@ -1209,12 +1201,12 @@ A member ceases to hold office if he or she—
 
 (1) A member is accountable to the Minister for performing his or her duties and responsibilities as a member.
 
-(2) If the Board breaches any of its duties under clause 11,—
+(2) If the Board breaches any of its duties under [clause 11](#DLM344318),—
 
 - (a) each member of the Board is accountable to the Minister for the breach; and
 - (b) that breach justifies all or any of the members being removed from office.
 
-(3) The duties of members and the Board under this schedule are duties owed only to the Minister (in the case of duties under clause 11) and only to the Minister and the Board (in the case of all other duties), and do not provide any ground of action for any other person.
+(3) The duties of members and the Board under this schedule are duties owed only to the Minister (in the case of duties under [clause 11](#DLM344318)) and only to the Minister and the Board (in the case of all other duties), and do not provide any ground of action for any other person.
 
 <a id="DLM344317"></a>
 
@@ -1260,9 +1252,7 @@ The Board must—
 - (b) makes proper inquiry if the need for inquiry is indicated by the circumstances; and
 - (c) has no knowledge that the reliance is unwarranted.
 
-<a id="LMS1246978"></a>
-
-###### Disclosure of interests of members in matters of Board
+### Disclosure of interests of members in matters of Board
 
 <a id="DLM344321"></a>
 
@@ -1282,13 +1272,13 @@ The Board must—
 
 #### 14 Obligation to disclose interest
 
-A member who is interested in a transaction or proposed transaction of, or other matter relating to, the Board must disclose the nature of the interest in accordance with clause 15 as soon as practicable after the member becomes aware that he or she is interested.
+A member who is interested in a transaction or proposed transaction of, or other matter relating to, the Board must disclose the nature of the interest in accordance with [clause 15](#DLM344323) as soon as practicable after the member becomes aware that he or she is interested.
 
 <a id="DLM344323"></a>
 
 #### 15 Method of disclosure of interest
 
-(1) If clause 14 applies, the member must disclose the details listed in subclause (2) in an interests register and to—
+(1) If [clause 14](#DLM344322) applies, the member must disclose the details listed in subclause (2) in an interests register and to—
 
 - (a) the chairperson or, if there is no chairperson, the deputy chairperson; or
 - (b) if the member concerned is the chairperson or the positions of the chairperson and deputy chairperson are vacant, the Minister.
@@ -1307,9 +1297,7 @@ A member who is interested in a transaction or proposed transaction of, or other
 - (a) must not vote or take part in any deliberation or decision of the Board or any Board committee relating to the matter; and
 - (b) must be disregarded for the purpose of forming a quorum for that part of a meeting of the Board or Board committee during which a deliberation or decision relating to the matter occurs or is made.
 
-<a id="LMS1246979"></a>
-
-###### Confidentiality of information
+### Confidentiality of information
 
 <a id="DLM344326"></a>
 
@@ -1320,16 +1308,14 @@ A member who is interested in a transaction or proposed transaction of, or other
 - (a) for the purposes of the Board; or
 - (b) as required or permitted by law; or
 - (c) in accordance with subclause (2); or
-- (d) in complying with clauses 14 and 15.
+- (d) in complying with [clauses 14](#DLM344322) and [15](#DLM344323).
 
 (2) A member may disclose, make use of, or act on the information if—
 
 - (a) the member is first authorised to do so by the Board; and
 - (b) the disclosure, use, or act in question will not, or will not be likely to, prejudice the Board.
 
-<a id="LMS1246980"></a>
-
-###### Liability of Board and others
+### Liability of Board and others
 
 <a id="DLM344328"></a>
 
@@ -1337,9 +1323,7 @@ A member who is interested in a transaction or proposed transaction of, or other
 
 Neither the Board nor a member, employee, or agent of the Board is liable for any act or omission done, in good faith, in the pursuance or intended pursuance and exercise of the functions and powers of the Board.
 
-<a id="LMS1246981"></a>
-
-###### Members’ remuneration and allowances
+### Members’ remuneration and allowances
 
 <a id="DLM344330"></a>
 
@@ -1347,9 +1331,7 @@ Neither the Board nor a member, employee, or agent of the Board is liable for an
 
 A member is entitled to receive, from the funds of the Board, remuneration and allowances for services as a member in accordance with the framework determined by the Government from time to time for the classification and remuneration of members of statutory and other bodies.
 
-<a id="LMS1246982"></a>
-
-###### Chairperson and deputy chairperson
+### Chairperson and deputy chairperson
 
 <a id="DLM344332"></a>
 
@@ -1393,9 +1375,7 @@ The chairperson and the deputy chairperson each holds that office from the date 
 
 If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions, duties, and powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
 
-<a id="LMS1246983"></a>
-
-###### Procedures of Board
+### Procedures of Board
 
 <a id="DLM344338"></a>
 
@@ -1473,9 +1453,7 @@ A meeting of the Board may be held—
 
 (2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
 
-<a id="LMS1246984"></a>
-
-###### Delegation
+### Delegation
 
 <a id="DLM344347"></a>
 
@@ -1483,27 +1461,25 @@ A meeting of the Board may be held—
 
 (1) The Board may, by resolution and written notice to a member, to an employee, to a committee of the Board, or to any other person or persons, delegate (either generally or specifically) any of the functions, duties, and powers of the Board to that member, employee, committee, or person or persons.
 
-(2) However, the Board may not delegate its power to make a decision under section 10, section 13, or section 26.
+(2) However, the Board may not delegate its power to make a decision under [section 10](#DLM344005), [section 13](#DLM344008), or [section 26](#DLM344023).
 
 <a id="DLM344348"></a>
 
 #### 34 Effect of delegation
 
-(1) If any functions, duties, or powers are delegated under clause 33, the delegate—
+(1) If any functions, duties, or powers are delegated under [clause 33](#DLM344347), the delegate—
 
 - (a) may, unless the delegation provides otherwise, perform the function or duty, or exercise the power, in the same manner, subject to the same restrictions and duties, and with the same effect as if the delegate were the Board; and
 - (b) may delegate the function, duty, or power only if approved by the Minister.
 
 (2) A delegate who purports to perform a function or duty, or exercise a power, under a delegation is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of that delegation.
 
-(3) A delegation under clause 33—
+(3) A delegation under [clause 33](#DLM344347)—
 
 - (a) may be revoked at will by resolution of the Board and written notice to the delegate; but
 - (b) does not prevent the Board from performing the function or duty, or exercising the power.
 
-<a id="LMS1246985"></a>
-
-###### Method of contracting
+### Method of contracting
 
 <a id="DLM344350"></a>
 
@@ -1514,7 +1490,7 @@ A meeting of the Board may be held—
 (2) An obligation that, if entered into by an individual, is required to be by deed may be entered into on behalf of the Board in writing, signed under the name of the Board, by—
 
 - (a) 2 or more of its members; or
-- (b) 1 or more attorneys appointed by the Board in accordance with clause 36.
+- (b) 1 or more attorneys appointed by the Board in accordance with [clause 36](#DLM344351).
 
 (3) An obligation that, if entered into by an individual, is required to be in writing may be entered into on behalf of the Board in writing by a person acting under the Board’s express or implied authority.
 
@@ -1529,7 +1505,7 @@ A meeting of the Board may be held—
 
 #### 36 Attorneys
 
-(1) The Board may, by an instrument in writing executed in accordance with clause 35(2), appoint a person as its attorney either generally or in relation to a specified matter.
+(1) The Board may, by an instrument in writing executed in accordance with [clause 35(2)](#DLM344350), appoint a person as its attorney either generally or in relation to a specified matter.
 
 (2) An act of the attorney in accordance with the instrument binds the Board.
 
@@ -1541,9 +1517,7 @@ A meeting of the Board may be held—
 
 (2) A person purporting to execute any documentation on behalf of the Board under any authority is, in the absence of proof to the contrary, presumed to be acting in accordance with that authority.
 
-<a id="LMS1246986"></a>
-
-###### Employees
+### Employees
 
 <a id="DLM344354"></a>
 
@@ -1574,11 +1548,9 @@ A meeting of the Board may be held—
 
 #### 39 Application of Acts to members and employees
 
-No person is, by reason only of that person’s appointment as a member of, or employment by, the Board, deemed to be employed in the State services for the purposes of the State Sector Act 1988 or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
+No person is, by reason only of that person’s appointment as a member of, or employment by, the Board, deemed to be employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-<a id="LMS1246987"></a>
-
-###### Financial provisions
+### Financial provisions
 
 <a id="DLM344358"></a>
 
@@ -1593,7 +1565,7 @@ The funds of the Board consist of—
 
 #### 41 Bank accounts
 
-(1) The Board must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the Reserve Bank of New Zealand Act 1989).
+(1) The Board must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
 
 (2) All money received by the Board must be paid into that bank account or 1 of those bank accounts as soon as practicable after it has been received.
 
@@ -1603,7 +1575,7 @@ The funds of the Board consist of—
 
 #### 42 Investment of money
 
-Any money that belongs to the Board and that is not immediately required may be invested subject to the restrictions in section 161 of the Crown Entities Act 2004 (applied as if the Board were a Crown entity).
+Any money that belongs to the Board and that is not immediately required may be invested subject to the restrictions in [section 161](../2004/115-crown-entities-act-2004.md#DLM330566) of the Crown Entities Act 2004 (applied as if the Board were a Crown entity).
 
 <a id="DLM344361"></a>
 
@@ -1615,11 +1587,9 @@ The Board must not borrow from any person, or amend the terms of any borrowing, 
 
 #### 44 Auditor-General to be auditor of Board
 
-The Board is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+The Board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
-<a id="LMS1246988"></a>
-
-###### Subsidiaries
+### Subsidiaries
 
 <a id="DLM344364"></a>
 
@@ -1627,16 +1597,47 @@ The Board is a public entity as defined in section 4 of the Public Audit Act 200
 
 The Board must not form, or acquire shares in, any body corporate except as approved by the Minister.
 
-**Legislative history**
+**Notes**
 
-15 October 2003 Introduction (Bill 82–1)
+### 1 General
 
-5 November 2003 First reading and referral to Government Administration Committee
+This is a reprint of the Registered Architects Act 2005. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
 
-14 April 2004 Reported from Government Administration Committee (Bill 82–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-12 April 2005 Second reading, committee of the whole House, third reading
+### 2 Status of reprints
 
-20 April 2005 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This Act is administered in the Department of Building and Housing.
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
