@@ -9,13 +9,19 @@ assent: "2000-05-15"
 
 # Energy Efficiency and Conservation Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2000-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/14-energy-efficiency-and-conservation-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/14/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 April 2005
 
 **Assent:** 15 May 2000
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry for the Environment.
 
 <a id="DLM54951"></a>
 
@@ -35,27 +41,27 @@ This Act comes into force on 1 July 2000.
 
 In this Act, unless the context otherwise requires,—
 
-**Authority** means the Energy Efficiency and Conservation Authority established by section 20
+**Authority** means the Energy Efficiency and Conservation Authority established by [section 20](#DLM54993)
 
 **energy conservation** means a reduction in energy use
 
 **energy efficiency** means a change to energy use that results in an increase in net benefits per unit of energy
 
-**environment** has the meaning given to it by the Resource Management Act 1991
+**environment** has the meaning given to it by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Minister** means the Minister who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **publicly notify** means publishing a notice—
 
 - (a) in 1 or more daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin; and
-- (b) in the *Gazette;* and
+- (b) in the *Gazette*; and
 - (c) on the Internet in an electronic form that is publicly accessible;—
 
-  and **public notification** has a corresponding meaning
+and **public notification** has a corresponding meaning
 
 **strategy** means a national energy efficiency and conservation strategy
 
-**transferred employee** means a person employed in the Ministry of Economic Development immediately before 1 July 2000 who is transferred to the Authority under section 32.
+**transferred employee** means a person employed in the Ministry of Economic Development immediately before 1 July 2000 who is transferred to the Authority under [section 32](#DLM55723).
 
 <a id="DLM54971"></a>
 
@@ -78,7 +84,7 @@ In achieving the purpose of this Act, all persons exercising responsibilities, p
 - (a) the health and safety of people and communities, and their social, economic, and cultural well-being; and
 - (b) the need to maintain and enhance the quality of the environment; and
 - (c) the reasonably foreseeable needs of future generations; and
-- (d) the principles of the Treaty of Waitangi.
+- (d) the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
 ### Ministerial responsibilities
 
@@ -88,7 +94,7 @@ In achieving the purpose of this Act, all persons exercising responsibilities, p
 
 The Minister is responsible for—
 
-- (a) developing the Government’s policy on the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy:
+- (a) developing the Government's policy on the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy:
 - (b) developing a national energy efficiency and conservation strategy:
 - (c) promoting public awareness in New Zealand of the importance of energy efficiency and conservation, and the use of renewable sources of energy, by—
   - (i) providing information and advice; and
@@ -106,14 +112,14 @@ The Minister is responsible for—
 
 The Minister must ensure that,—
 
-- (a) on or before 1 April 2001, a draft strategy is prepared and publicly notified in accordance with section 15; and
-- (b) on or before 1 October 2001, the strategy is issued under section 17.
+- (a) on or before 1 April 2001, a draft strategy is prepared and publicly notified in accordance with [section 15](#DLM54986); and
+- (b) on or before 1 October 2001, the strategy is issued under [section 17](#DLM54988).
 
 <a id="DLM54978"></a>
 
 #### 9 Ongoing obligation to ensure strategy in place
 
-The Minister must ensure that, at all times after the initial strategy referred to in section 8 comes into force under section 12(1), there is a strategy in force.
+The Minister must ensure that, at all times after the initial strategy referred to in [section 8](#DLM54977) comes into force under [section 12(1)](#DLM54982), there is a strategy in force.
 
 ### Contents and term of strategy
 
@@ -121,12 +127,12 @@ The Minister must ensure that, at all times after the initial strategy referred 
 
 #### 10 Purpose and contents of strategy
 
-(1) The purpose of a strategy is to give effect to the Government’s policy on the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy.
+(1) The purpose of a strategy is to give effect to the Government's policy on the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy.
 
 (2) The strategy must state—
 
-- (a) the Government’s policies in relation to the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy; and
-- (b) the objectives to be pursued to achieve the Government’s policies in relation to the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy; and
+- (a) the Government's policies in relation to the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy; and
+- (b) the objectives to be pursued to achieve the Government's policies in relation to the promotion in New Zealand of energy efficiency, energy conservation, and the use of renewable sources of energy; and
 - (c) targets to achieve those policies and objectives, being targets that are measurable, reasonable, practicable, and considered appropriate by the Minister; and
 - (d) means by which those policies and objectives, and any such targets, are to be achieved; and
 - (e) such other matters as may be necessary to achieve the purpose of this Act.
@@ -135,20 +141,20 @@ The Minister must ensure that, at all times after the initial strategy referred 
 
 #### 11 Consistency with national policy statements
 
-A strategy must be consistent with any national policy statement for the time being in force under the Resource Management Act 1991.
+A strategy must be consistent with any national policy statement for the time being in force under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM54982"></a>
 
 #### 12 Term of strategy
 
-(1) Subject to subsection (4), a strategy comes into force on the day after the date on which it is first published under section 17 and continues in force for a term of 5 years from that date.
+(1) Subject to subsection (4), a strategy comes into force on the day after the date on which it is first published under [section 17](#DLM54988) and continues in force for a term of 5 years from that date.
 
 (2) The Minister must, at least 6 months before the end of the term of a strategy, determine whether or not the strategy needs to be replaced by a new strategy.
 
 (3) If the Minister determines that the strategy should be replaced, the Minister must, as soon as practicable,—
 
 - (a) give public notification that the determination has been made; and
-- (b) ensure that a replacement strategy is prepared and issued in accordance with the procedure specified in sections 13 to 17.
+- (b) ensure that a replacement strategy is prepared and issued in accordance with the procedure specified in [sections 13 to 17](#DLM54984).
 
 (4) If the Minister determines that the strategy does not need to be replaced, the strategy continues in force for a term of 5 years beginning with the expiry of the immediately preceding term of the strategy.
 
@@ -178,7 +184,7 @@ A strategy must be consistent with any national policy statement for the time be
 
 #### 14 Approval of draft strategy by Minister if draft prepared by Authority
 
-(1) If a direction is given to the Authority under section 13(1), the Authority must, after considering any comments received under section 13 and preparing a draft strategy, submit the draft strategy to the Minister for approval.
+(1) If a direction is given to the Authority under [section 13(1)](#DLM54984), the Authority must, after considering any comments received under section 13 and preparing a draft strategy, submit the draft strategy to the Minister for approval.
 
 (2) The Minister may, before approving the draft strategy, require the Authority to make such changes to the draft strategy as the Minister considers appropriate.
 
@@ -186,7 +192,7 @@ A strategy must be consistent with any national policy statement for the time be
 
 #### 15 Public notice of draft strategy
 
-(1) After considering any comments received under section 13 and preparing a draft strategy or after approving a draft strategy under section 14, as the case may require, the Minister must ensure that the draft strategy—
+(1) After considering any comments received under [section 13](#DLM54984) and preparing a draft strategy or after approving a draft strategy under [section 14](#DLM54985), as the case may require, the Minister must ensure that the draft strategy—
 
 - (a) is publicly notified; and
 - (b) is available for inspection by any person at such places as the Minister considers appropriate.
@@ -207,7 +213,7 @@ A strategy must be consistent with any national policy statement for the time be
 
 (2) Every such submission must be in writing.
 
-(3) A submission on the draft strategy must be received by the Authority no later than the date specified in the public notice given under section 15.
+(3) A submission on the draft strategy must be received by the Authority no later than the date specified in the public notice given under [section 15](#DLM54986).
 
 (4) The Authority must, following the expiry of the time for making submissions, arrange for a report and recommendations to be made to the Minister in respect of all submissions received in accordance with subsections (2) and (3).
 
@@ -215,11 +221,11 @@ A strategy must be consistent with any national policy statement for the time be
 
 #### 17 Publication of strategy
 
-(1) The Minister must consider the report and recommendations made under section 16, and may make such changes to the draft strategy as the Minister thinks fit.
+(1) The Minister must consider the report and recommendations made under [section 16](#DLM54987), and may make such changes to the draft strategy as the Minister thinks fit.
 
 (2) After considering the report and recommendations, the Minister must—
 
-- (a) provide every person who made a submission with a summary of the recommendations and of the Minister’s decision on the recommendations; and
+- (a) provide every person who made a submission with a summary of the recommendations and of the Minister's decision on the recommendations; and
 - (b) make the strategy available for public inspection at such places as the Minister considers appropriate; and
 - (c) give public notification of the issue of the strategy (which notification must give reasonable notice of the contents of the strategy, incorporating any changes made under this section), and of the places at which it is available for inspection.
 
@@ -229,11 +235,11 @@ A strategy must be consistent with any national policy statement for the time be
 
 #### 18 Replacement strategy
 
-(1) Despite section 12, the Minister may at any time prepare and publish a draft replacement strategy.
+(1) Despite [section 12](#DLM54982), the Minister may at any time prepare and publish a draft replacement strategy.
 
-(2) In preparing a draft replacement strategy, the Minister must follow the procedure specified in sections 13 to 17.
+(2) In preparing a draft replacement strategy, the Minister must follow the procedure specified in [sections 13 to 17](#DLM54984).
 
-(3) Despite section 12(1), the current strategy remains in force while a draft replacement strategy is being prepared.
+(3) Despite [section 12(1)](#DLM54982), the current strategy remains in force while a draft replacement strategy is being prepared.
 
 <a id="DLM54991"></a>
 
@@ -241,11 +247,11 @@ A strategy must be consistent with any national policy statement for the time be
 
 (1) The Minister may from time to time make amendments of a minor nature to a current strategy.
 
-(2) Before the Minister makes amendments to a current strategy under subsection (1), the Authority must consult with such persons as the Minister considers appropriate, including (without limitation) the persons specified in section 13(2).
+(2) Before the Minister makes amendments to a current strategy under subsection (1), the Authority must consult with such persons as the Minister considers appropriate, including (without limitation) the persons specified in [section 13(2)](#DLM54984).
 
-(3) The Minister must, in accordance with section 15 (which applies with any necessary modifications), publicly notify any amendments to a current strategy.
+(3) The Minister must, in accordance with [section 15](#DLM54986) (which applies with any necessary modifications), publicly notify any amendments to a current strategy.
 
-(4) Nothing in this section or section 15 requires the Authority or the Minister to receive submissions in relation to amendments that the Minister proposes to make under this section to a strategy.
+(4) Nothing in this section or [section 15](#DLM54986) requires the Authority or the Minister to receive submissions in relation to amendments that the Minister proposes to make under this section to a strategy.
 
 ### Energy Efficiency and Conservation Authority
 
@@ -255,9 +261,16 @@ A strategy must be consistent with any national policy statement for the time be
 
 (1) This section establishes the Energy Efficiency and Conservation Authority.
 
-(2) The Authority is a body corporate with perpetual succession.
+(2) The Authority is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-(3) The Authority is a Crown entity for the purposes of the Public Finance Act 1989.
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Authority except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 20(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM54995"></a>
 
@@ -278,52 +291,72 @@ A strategy must be consistent with any national policy statement for the time be
 
 (2) The Authority must perform its functions to achieve the purpose of this Act, and in accordance with the strategy for the time being in force.
 
+(3) Subsection (2) does not limit [section 14(2)](../2004/115-crown-entities-act-2004.md#DLM329928) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM54997"></a>
 
 #### 22 Powers
 
-(1) Except as provided in this Act, the Authority has—
+(1) *\[Repealed\]*
 
-- (a) the rights, powers, and privileges of a natural person; and
-- (b) the power to do any thing it is authorised to do by or under—
-  - (i) this Act; or
-  - (ii) any other enactment; or
-  - (iii) any rule of law.
+(2) The Authority may—
 
-(2) Without limiting the generality of subsection (1), the Authority has the power—
+- (a) *\[Repealed\]*
+- (b) make grants, awards, or loans of money; and
+- (c) enter into agreements for the administration of grants; and
+- (d) *\[Repealed\]*
 
-- (a) to receive money paid to the Authority by the Crown or by any other person or agency; and
-- (b) to make grants, awards, or loans of money; and
-- (c) to enter into agreements for the administration of grants; and
-- (d) to acquire, hold, lease, dispose of, or occupy any land, buildings, or real or personal property as the Authority sees fit.
+(3) This section does not limit [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
-(3) The Authority may exercise its rights, powers, or privileges only for the purpose of performing its functions.
+<details><summary>Amendment history</summary>
+
+- Section 22(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2)(d): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55705"></a>
 
-#### 23 Authority to comply with Government policy and Minister’s directions
+#### 23 Authority to comply with Government policy and Minister's directions
 
-(1) In the performance and exercise of its functions, duties, and powers, the Authority must—
+<details><summary>Amendment history</summary>
 
-- (a) give effect to the policy of the Government as it affects the functions of the Authority; and
-- (b) comply with any directions relating to the policy of the Government that are given by the Minister to the Authority in writing.
+- Section 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) Where a direction is given to the Authority under this section, the Minister must, as soon as practicable after giving the direction,—
+</details>
 
-- (a) publish a copy of it in the *Gazette;* and
-- (b) present a copy of it to the House of Representatives.
+*\[Repealed\]*
 
 <a id="DLM55707"></a>
 
 #### 24 Membership of Authority
 
-(1) The Authority consists of no fewer than 6 and no more than 8 members appointed by the Minister.
+(1) The board of the Authority consists of no fewer than 6, and no more than 8, members.
 
 (2) Before appointing a member of the Authority, the Minister must publicly invite nominations of persons who wish to be appointed as members of the Authority.
 
-(3) The members of the Authority hold office during the pleasure of the Minister.
+(3) *\[Repealed\]*
 
-(4) The powers of the Authority are not affected by any vacancy in its membership.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 24(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 24(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55710"></a>
 
@@ -340,55 +373,79 @@ A strategy must be consistent with any national policy statement for the time be
 - (e) governance and public sector management:
 - (f) science and technology.
 
+(3) This section does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM55712"></a>
 
 #### 26 Resignation from office
 
-A member of the Authority may at any time resign from office by written notice to the Minister.
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55714"></a>
 
 #### 27 Appointment of chairperson and deputy chairperson
 
-(1) The Minister must appoint 1 of the members of the Authority as the chairperson and another member as the deputy chairperson.
+<details><summary>Amendment history</summary>
 
-(2) A member appointed to the office of chairperson or deputy chairperson, unless that person sooner ceases to be a member of the Authority, holds office as chairperson or deputy chairperson during the pleasure of the Minister.
+- Section 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) If the chairperson or deputy chairperson vacates office as a member or is removed by the Minister from the office of chairperson or deputy chairperson, the Minister may appoint any existing member or any new member as chairperson or deputy chairperson.
+</details>
 
-(4) Any person who is appointed as chairperson or deputy chairperson may resign that office by writing addressed to the Minister without resigning as a member of the Authority.
-
-(5) If the deputy chairperson is appointed as chairperson, he or she must vacate office as deputy chairperson.
+*\[Repealed\]*
 
 <a id="DLM55716"></a>
 
-#### 28 Exercise of chairperson’s functions, powers, and duties by deputy chairperson
+#### 28 Exercise of chairperson's functions, powers, and duties by deputy chairperson
 
-(1) During every vacancy in the office of chairperson, or while the chairperson is for any reason unable to perform the functions, powers, and duties of the chairperson, the deputy chairperson has and may exercise all of the functions, powers, and duties of the chairperson.
+<details><summary>Amendment history</summary>
 
-(2) No acts done by the deputy chairperson acting as the chairperson may in any proceedings be questioned on the grounds that the occasion for the deputy chairperson so acting had not arisen or had ceased.
+- Section 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55718"></a>
 
 #### 29 Authority deemed to be public authority
 
-(1) The Authority is deemed to be a public authority for the purposes of the Inland Revenue Acts.
+<details><summary>Amendment history</summary>
 
-(2) In this section, **Inland Revenue Acts** has the meaning given to it by section 3(1) of the Tax Administration Act 1994.
+- Section 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55720"></a>
 
 #### 30 Annual report on performance
 
-(1) The Authority must, as soon as practicable after the end of each financial year, furnish to the Minister a report on its operations during that financial year.
+<details><summary>Amendment history</summary>
 
-(2) The Minister must present a copy of the report to the House of Representatives under section 44A of the Public Finance Act 1989.
+- Section 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55722"></a>
 
 #### 31 Further provisions applying to Authority
 
-The provisions in the Schedule apply in relation to the Authority.
+The provisions in the [Schedule](#DLM55739) apply in relation to the Authority.
 
 <a id="DLM55723"></a>
 
@@ -417,7 +474,7 @@ The provisions in the Schedule apply in relation to the Authority.
 Every transferred employee becomes, on his or her transfer, an employee of the Authority, but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee,—
 
 - (a) the contract of employment of that employee is deemed to have been unbroken; and
-- (b) the employee’s period of service with the ministry, and every other period of service of the employee that is recognised by the ministry as continuous service, is deemed to have been a period of service with the Authority.
+- (b) the employee's period of service with the ministry, and every other period of service of the employee that is recognised by the ministry as continuous service, is deemed to have been a period of service with the Authority.
 
 <a id="DLM55726"></a>
 
@@ -428,7 +485,7 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 - (a) the position held by the person in the Ministry of Economic Development has ceased to exist; or
 - (b) the person has ceased to be an employee of the Ministry of Economic Development.
 
-(2) This section applies despite section 32(4).
+(2) This section applies despite [section 32(4)](#DLM55723).
 
 ### Regulations
 
@@ -457,7 +514,7 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 
 #### 37 Incorporation of material by reference
 
-(1) Regulations made under section 36 may incorporate the following information by reference:
+(1) Regulations made under [section 36](#DLM55728) may incorporate the following information by reference:
 
 - (a) standards, requirements, or recommended practices of international organisations:
 - (b) any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the regulations.
@@ -472,13 +529,13 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 
 #### 38 Confidentiality of information
 
-(1) This section applies to information supplied to the Authority in accordance with regulations made under section 36(1)(f).
+(1) This section applies to information supplied to the Authority in accordance with regulations made under [section 36(1)(f)](#DLM55728).
 
 (2) The information may be used only for statistical purposes.
 
-(3) Subject to subsection (5), no person, other than an employee of the Authority, may be permitted to see information that relates to a particular person, except for the purposes of a prosecution or proposed prosecution against regulations made under section 36.
+(3) Subject to subsection (5), no person, other than an employee of the Authority, may be permitted to see information that relates to a particular person, except for the purposes of a prosecution or proposed prosecution against regulations made under [section 36](#DLM55728).
 
-(4) Except for the purposes of a prosecution or proposed prosecution against regulations made under section 36, information that is not particular to any 1 person—
+(4) Except for the purposes of a prosecution or proposed prosecution against regulations made under [section 36](#DLM55728), information that is not particular to any one person—
 
 - (a) may be disclosed only to—
   - (i) an employee of the Authority; or
@@ -490,251 +547,351 @@ Every transferred employee becomes, on his or her transfer, an employee of the A
 - (a) that person has consented to the publication of the information in that manner, or has already permitted its publication in that manner; or
 - (b) the publication of the information in that manner could not reasonably have been foreseen by the Authority or any employee of the Authority.
 
-(6) Nothing in the Official Information Act 1982 or the Privacy Act 1993 requires the Authority to disclose information to which this section applies.
+(6) Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) requires the Authority to disclose information to which this section applies.
 
 <a id="DLM55731"></a>
 
 #### 39 Offence
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, without lawful excuse, publishes or discloses, otherwise than in accordance with section 38, any information to which that section applies.
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, without lawful excuse, publishes or discloses, otherwise than in accordance with [section 38](#DLM55730), any information to which that section applies.
 
 ### Related amendments to other Acts
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55733"></a>
 
 #### 40 Amendment to Ombudsmen Act 1975
 
-The Ombudsmen Act 1975 is amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:
+<details><summary>Amendment history</summary>
 
-Energy Efficiency and Conservation Authority.
+- Section 40: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55735"></a>
 
 #### 41 Amendment to Official Information Act 1982
 
-The Official Information Act 1982 is amended by inserting in the First Schedule, in its appropriate alphabetical order, the following item:
+<details><summary>Amendment history</summary>
 
-Energy Efficiency and Conservation Authority.
+- Section 41: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55737"></a>
 
 #### 42 Amendment to Public Finance Act 1989
 
-The Public Finance Act 1989 is amended by inserting in the Fourth, Fifth, Sixth, and Seventh Schedules, in its appropriate alphabetical order, the following item:
+<details><summary>Amendment history</summary>
 
-Energy Efficiency and Conservation Authority.
+- Section 42: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55739"></a>
 
 ## Schedule Provisions relating to Authority
 
-s 31
+[s 31](#DLM55722)
 
 ### Remuneration and expenses
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55741"></a>
 
 #### 1 Remuneration and expenses of members
 
-The members of the Authority are to be paid, out of the funds of the Authority, such remuneration by way of fees, salary, or allowances, and such travelling allowances and travelling expenses, as are from time to time determined by the Minister.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Meetings
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55744"></a>
 
 #### 2 Time and place of meetings
 
-(1) Meetings of the Authority are to be held at such times and places as the Authority or the chairperson from time to time appoints.
+<details><summary>Amendment history</summary>
 
-(2) At all meetings of the Authority, the chairperson presides if he or she is present.
+- Schedule clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) If the chairperson is not present, or if there is no chairperson, the deputy chairperson, if present, must preside.
+</details>
 
-(4) If neither the chairperson nor the deputy chairperson is present, or if there is no chairperson and no deputy chairperson, the members present must appoint 1 of their number to be the chairperson for the meeting.
+*\[Repealed\]*
 
 <a id="DLM55746"></a>
 
 #### 3 Special meetings
 
-(1) The chairperson, or any 2 members, may at any time call a special meeting of the Authority by giving not less than 7 days notice of the special meeting, and of the business to be transacted at the meeting, to each member of the Authority for the time being in New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) No business other than that specified in a notice of special meeting may be transacted at that meeting.
+- Schedule clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55748"></a>
 
 #### 4 Quorum
 
-At all meetings of the Authority, the quorum necessary for the transaction of business is—
+<details><summary>Amendment history</summary>
 
-- (a) 4 members; or
-- (b) if the number of members of the Authority exceeds 6, 5 members.
+- Schedule clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55750"></a>
 
 #### 5 Consensus
 
-(1) At all meetings of the Authority, members must make every effort to reach a consensus on all questions arising at the meetings.
+<details><summary>Amendment history</summary>
 
-(2) If a consensus cannot be reached on a question, the question must be decided by a majority of at least 75% of the valid votes cast by members present at the meeting and voting.
+- Schedule clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55752"></a>
 
 #### 6 Resolutions
 
-(1) A resolution in writing signed or assented to by letter, telegram, telex, fax message, or electronic message by all members of the Authority is as valid and effectual as if it had been passed at a meeting of the Authority duly called and constituted.
+<details><summary>Amendment history</summary>
 
-(2) Any such resolution may consist of several documents in like form, each signed or purporting to have been despatched by 1 or more members.
+- Schedule clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55754"></a>
 
 #### 7 Teleconference meeting
 
-A resolution is as valid and effectual as if it had been passed at a meeting of the Authority duly called and constituted if—
+<details><summary>Amendment history</summary>
 
-- (a) a telephone or video conference of at least 5 members of the Authority is held; and
-- (b) all reasonable efforts have been made to enable every member to participate in the conference; and
-- (c) each member who participates in the conference is able to individually express his or her consensus with, or vote on, any question arising during the meeting; and
-- (d) the resolution is assented to by consensus or, if clause 5(2) applies, by a majority of at least 75% of the members participating in the conference.
+- Schedule clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55756"></a>
 
 #### 8 Procedure
 
-Subject to this Act, the Authority may regulate its procedure in such manner as it thinks fit.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Disclosure of interest
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55759"></a>
 
 #### 9 Obligation to disclose pecuniary interest
 
-A member who, otherwise than as a member, has, directly or indirectly, a pecuniary interest in—
+<details><summary>Amendment history</summary>
 
-- (a) the Authority’s performance of a function or exercise of a power; or
-- (b) an arrangement, agreement, or contract, made or entered into, or proposed to be made or entered into, by the Authority,—
+- Schedule clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-  must, as soon as practicable after the relevant facts have come to the member’s notice, disclose the nature of the interest in accordance with clause 11.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55761"></a>
 
 #### 10 Pecuniary interest
 
-A member has a pecuniary interest if that pecuniary interest is one to which section 6 of the Local Authorities (Members’ Interests) Act 1968 would apply if he or she were a member of a local authority.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55763"></a>
 
 #### 11 Disclosure to Minister or chairperson
 
-(1) A member required by clause 9 to disclose the nature of an interest must disclose it—
+<details><summary>Amendment history</summary>
 
-- (a) to the Minister if—
-  - (i) the person is the chairperson of the Authority; or
-  - (ii) the positions of chairperson and deputy chairperson of the Authority are vacant; or
-- (b) to the chairperson of the Authority in any other case.
+- Schedule clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) The chairperson of the Authority must inform the Minister of any interest disclosed to the chairperson under subclause (1)(b).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55765"></a>
 
 #### 12 Disclosure to meeting
 
-After becoming required to disclose the nature of an interest under clause 9, the member—
+<details><summary>Amendment history</summary>
 
-- (a) must, at a meeting of the Authority at which any deliberation or decision relating to the matter occurs or is made, disclose to the members present that he or she has an interest in the matter; and
-- (b) may not take part in the deliberation or decision.
+- Schedule clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55767"></a>
 
 #### 13 Quorum
 
-A member required by clause 9 to disclose the nature of an interest in a matter is to be disregarded in determining whether or not there is a quorum present for part of a meeting of the Authority during which a deliberation or decision relating to the matter occurs or is made.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55769"></a>
 
 #### 14 Power of Minister to waive or modify
 
-The Minister may, by written notice to the Authority, waive or modify any of the provisions of clauses 9 to 13 in respect of a particular member or matter or class of matters that, in the Minister’s opinion, does not constitute a direct or indirect material interest.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55771"></a>
 
 #### 15 Obligation to notify House of Representatives if power to waive or modify is exercised
 
-The Minister must present to the House of Representatives a copy of a notice issued under clause 14 within 12 sitting days after the date on which the Minister issues the notice.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Provision of services by the Crown
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55774"></a>
 
 #### 16 Crown may provide services for Authority
 
-The Crown, acting through a Government department, may from time to time at the request of the Authority, execute any work or enter into any arrangements for the execution or provision by the Government department for the Authority of any work or service, or for the supply to the Authority of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Committees and delegation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55777"></a>
 
 #### 17 Committees
 
-(1) The Authority may from time to time, by resolution, appoint, alter, discharge, continue, or reconstitute any committee to advise the Authority on any matters relating to the Authority’s functions and powers that are referred to the committee by the Authority.
+<details><summary>Amendment history</summary>
 
-(2) Every committee is to consist of such number of persons as the Authority thinks fit to enable the committee to carry out such of the functions and powers as may be delegated to the committee under clause 18.
+- Schedule clause 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Any person may be appointed to be a member of a committee, whether or not that person is a member of the Authority.
+</details>
 
-(4) Subject to this Act, and to any direction given by the Authority, every committee may regulate its own procedure.
+*\[Repealed\]*
 
 <a id="DLM55779"></a>
 
 #### 18 Delegation of functions and powers
 
-(1) Subject to subclause (2), the Authority may from time to time, either generally or specifically, delegate any of the Authority’s functions and powers to any of its committees, members, or employees.
+<details><summary>Amendment history</summary>
 
-(2) The Authority must not delegate the following powers:
+- Schedule clause 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-- (a) the power of delegation conferred by subclause (1); or
-- (b) the power to borrow money conferred by clause 31.
+</details>
 
-(3) Every delegation must be in writing.
-
-(4) A delegation may be made to—
-
-- (a) a specified person; or
-- (b) a person belonging to a specified class of persons; or
-- (c) the holder for the time being of a specified office or appointment; or
-- (d) the holder for the time being of an office or appointment of a specified class.
-
-(5) Every delegation under this clause is revocable at will, but the revocation does not take effect until it is communicated to the delegate.
-
-(6) A delegation continues in force according to its terms until it is revoked, despite any change in the membership of the Authority or of any committee.
-
-(7) No delegation under this clause prevents the performance or exercise of a function or power by the Authority.
+*\[Repealed\]*
 
 <a id="DLM55781"></a>
 
 #### 19 Exercise of functions and powers under delegation
 
-(1) The committee or person to whom a delegation is made under clause 18 may exercise or perform the delegated functions or powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) is subject to any general or special directions given or conditions imposed by the Authority.
+- Schedule clause 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Every committee or person purporting to act pursuant to a delegation under clause 18 is presumed, in the absence of proof to the contrary, to be acting in accordance with the terms of the delegation.
+</details>
+
+*\[Repealed\]*
 
 ### Documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55784"></a>
 
 #### 20 Execution of documents
 
-(1) The Authority may from time to time, in writing, authorise any 1 or more members or employees of the Authority to execute any deeds, instruments, contracts, or other documents on behalf of the Authority, and may at any time in the same manner revoke the authority.
+<details><summary>Amendment history</summary>
 
-(2) An authority given under subclause (1) to an employee of the Authority may be given to—
+- Schedule clause 20: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-- (a) the chief executive; or
-- (b) a specified employee; or
-- (c) an employee of a specified class; or
-- (d) the holder for the time being of a specified office or of an office of a specified class.
+</details>
 
-(3) Every person purporting to execute a document on behalf of the Authority under any such authority is, in the absence of evidence to the contrary, presumed to be acting in accordance with that authority.
+*\[Repealed\]*
 
 ### Employment
 
@@ -746,157 +903,254 @@ The Crown, acting through a Government department, may from time to time at the 
 
 (2) The chief executive must not be a member of the Authority.
 
-(3) The chief executive is to be appointed on such terms and conditions as are determined by the Authority.
+(3) [Section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004 applies to the appointment of a chief executive under this clause.
 
-(4) The Authority must not determine any terms and conditions of employment for the chief executive without—
+(4) *\[Repealed\]*
 
-- (a) consulting the State Services Commissioner; and
-- (b) having regard to all recommendations made by the State Services Commissioner about those terms and conditions within a reasonable time of being consulted.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 21(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule clause 21(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55790"></a>
 
 #### 22 Appointment of employees
 
-(1) The Authority may appoint such employees, including employees on secondment from other organisations, as it thinks necessary for the efficient performance of its functions.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the terms and conditions of employment, the Authority may at any time terminate or suspend the employment of any of the Authority’s employees.
+- Schedule clause 22: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Before entering into negotiations for a collective employment contract under the Employment Contracts Act 1991, the Authority must consult with the State Services Commissioner about the conditions of employment to be included in the collective employment contract.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55792"></a>
 
 #### 23 Liability of members and employees
 
-No member or employee of the Authority is personally liable for any liability of the Authority, or for any act done or omitted by the Authority, or by the chief executive or any employee of the Authority in good faith in pursuance or intended pursuance of the functions or powers of the Authority or of the chief executive.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55794"></a>
 
 #### 24 Personnel policy
 
-(1) The Authority must operate a personnel policy that complies with the principle of being a good employer.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this clause, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- Schedule clause 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-- (a) good and safe working conditions; and
-- (b) an equal employment opportunities programme; and
-- (c) the impartial selection of suitably qualified people for appointment; and
-- (d) recognition of—
-  - (i) the aims and aspirations of Maori; and
-  - (ii) the employment requirements of Maori; and
-  - (iii) the need for involvement of Maori as employees of the Authority; and
-- (e) opportunities for the enhancement of the abilities of individual employees; and
-- (f) recognition of the aims and aspirations, and the cultural differences, of ethnic and minority groups; and
-- (g) recognition of the employment requirements of women; and
-- (h) recognition of the employment requirements of persons with disabilities.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55796"></a>
 
 #### 25 Equal employment opportunities programme
 
-(1) In each year, the Authority must—
+<details><summary>Amendment history</summary>
 
-- (a) develop and publish an equal employment opportunities programme for the Authority; and
-- (b) ensure that the programme for that year is complied with.
+- Schedule clause 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) For the purposes of this clause and clause 24, an equal employment opportunities programme is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55798"></a>
 
 #### 26 Superannuation or retiring allowances
 
-(1) The Authority may from time to time establish superannuation schemes in accordance with sections 84A to 84D of the State Sector Act 1988.
+(1) *\[Repealed\]*
 
-(2) Despite anything in this Act, a person who, immediately before becoming an employee of the Authority, was a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be employed in the Government service so long as that person continues to be an employee of the Authority; and that Act applies to that person in all respects as if that person’s service as an employee of the Authority were Government service.
+(2) Despite anything in this Act, a person who, immediately before becoming an employee of the Authority, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is, for the purposes of that Act, deemed to be employed in the Government service so long as that person continues to be an employee of the Authority; and that Act applies to that person in all respects as if that person's service as an employee of the Authority were Government service.
 
 (3) Nothing in subclause (2) entitles a person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purposes of applying the Government Superannuation Fund Act 1956 in accordance with subclause (2), the term **controlling authority**, in relation to that employee, means the Authority.
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) in accordance with subclause (2), the term **controlling authority**, in relation to that employee, means the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 26(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55801"></a>
 
 #### 27 Employees not in service of the Crown
 
-Subject to clause 26(2), no person is deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as an employee of the Authority.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55803"></a>
 
 #### 28 Consultants, agents, etc
 
-The Authority or the chief executive may from time to time appoint consultants, agents, specialists, and advisory committees, to provide advice in relation to the exercise of the Authority’s or the chief executive’s functions and powers, and to exercise such functions and powers as may be delegated under this Act to those persons or committees.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Financial provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55806"></a>
 
 #### 29 Funds of Authority
 
-The funds of the Authority consist of—
+<details><summary>Amendment history</summary>
 
-- (a) all money appropriated by Parliament and paid to the Authority; and
-- (b) all money lawfully contributed, donated, or bequeathed to the Authority or otherwise lawfully payable to it; and
-- (c) all money received by the Authority by way of fees, rent, or otherwise in respect of—
-  - (i) any real or personal property vested in or controlled by the Authority; or
-  - (ii) the performance or exercise of any of the functions or powers of the Authority; and
-- (d) all money received by the Authority from the sale or other disposal of any of its real or personal property; and
-- (e) all accumulations of income derived from any such money.
+- Schedule clause 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55808"></a>
 
 #### 30 Bank accounts
 
-(1) The Authority must open at any registered bank or registered banks (within the meaning of the Reserve Bank of New Zealand Act 1989) such accounts as are necessary for the exercise of its functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) All money received by the Authority, or by any member or employee of the Authority for the purposes of the Authority must, as soon as practicable after it has been received, be paid into such bank accounts of the Authority as the Authority from time to time determines.
+- Schedule clause 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55810"></a>
 
 #### 31 Power to borrow
 
-The Authority may borrow money subject to the approval of the Minister of Finance.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 31: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55812"></a>
 
 #### 32 Investment of money
 
-Subject to the terms of any trust or endowment, money held on behalf of the Authority and that is not immediately required for expenditure may be invested—
+<details><summary>Amendment history</summary>
 
-- (a) in accordance with section 25 of the Public Finance Act 1989; or
-- (b) in such other manner as the Authority, with the prior approval of the Minister, may determine.
+- Schedule clause 32: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55814"></a>
 
 #### 33 Expenditure not otherwise authorised
 
-The Authority may, in any financial year, expend for lawful purposes not otherwise authorised by this Act or any other enactment, any sum or sums not amounting in the aggregate to more than $5,000.
+<details><summary>Amendment history</summary>
+
+- Schedule clause 33: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM55816"></a>
 
-#### 34 Audit Office to be auditor of Authority
+#### 34 Auditor-General to be auditor of Authority
 
-The Audit Office is the auditor of the Authority, and for that purpose the Audit Office has and may exercise all of the functions, powers, and duties that the Audit Office has under the Public Finance Act 1977 in respect of public money and public stores.
+<details><summary>Amendment history</summary>
 
-### Application of Archives Act 1957
+- Schedule clause 34: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+### Application of Public Records Act 2005
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM55822"></a>
 
-#### 35 Archives Act 1957 to apply
+#### 35 Public Records Act 2005 to apply
 
-The Authority is a Government office for the purposes of the Archives Act 1957.
+<details><summary>Amendment history</summary>
 
-**Legislative history**
+- Schedule clause 35: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule clause 35 heading: amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 
-20 August 1998 Introduction and first reading (Bill 189–1)
+</details>
 
-9 September 1998 Second reading and referral to Transport and Environment Committee
+*\[Repealed\]*
 
-15 July 1999 Reported from Transport and Environment Committee (Bill 189–2)
+**Notes**
 
-16 February 2000 Consideration of report
+### 1 General
 
-5 April, 10 May 2000 Committee of the whole House
+This is a reprint of the Energy Efficiency and Conservation Act 2000. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
 
-10 May 2000 Third Reading
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-15 May 2000 Royal assent
+### 2 Status of reprints
 
-This Act is administered in the Ministry for the Environment.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
