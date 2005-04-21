@@ -9,13 +9,19 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2005-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 April 2005
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Archives New Zealand (Te Rua Mahara o te Kāwanatanga).
 
 <a id="DLM345532"></a>
 
@@ -51,7 +57,7 @@ The purposes of this Act are—
 - (d) to enhance public confidence in the integrity of public records and local authority records; and
 - (e) to provide an appropriate framework within which public offices and local authorities create and maintain public records and local authority records, as the case may be; and
 - (f) through the systematic creation and preservation of public archives and local authority archives, to enhance the accessibility of records that are relevant to the historical and cultural heritage of New Zealand and to New Zealanders’ sense of their national identity; and
-- (g) to encourage the spirit of partnership and goodwill envisaged by the Treaty of Waitangi (Te Tiriti o Waitangi), as provided for by section 7; and
+- (g) to encourage the spirit of partnership and goodwill envisaged by the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), as provided for by [section 7](#DLM345713); and
 - (h) to support the safekeeping of private records.
 
 <a id="DLM345537"></a>
@@ -64,19 +70,19 @@ In this Act, unless the context otherwise requires,—
 
 **administrative head** means, in relation to—
 
-- (a) a public office that is not a public office to which paragraph (b) applies, the person responsible for the performance of that office, for example, a chief executive within the meaning of section 2(1) of the Public Finance Act 1989:
+- (a) a public office that is not a public office to which paragraph (b) applies, the person responsible for the performance of that office, for example, a chief executive within the meaning of [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989:
 - (b) a public office that involves carrying out a statutory function, the holder of that office, for example, the Registrar-General of Land:
-- (c) a local authority, the person responsible for the performance of the local authority, for example, the chief executive appointed under section 42 of the Local Government Act 2002 or the chief executive of an organisation referred to in paragraph (b) of the definition of the term **local authority** in section 4
+- (c) a local authority, the person responsible for the performance of the local authority, for example, the chief executive appointed under [section 42](../2002/84-local-government-act-2002.md#DLM171859) of the Local Government Act 2002 or the chief executive of an organisation referred to in paragraph (b) of the definition of the term local authority in section 4
 
-**approved repository** means a repository approved by the Minister under section 26
+**approved repository** means a repository approved by the Minister under [section 26](#DLM345745)
 
-**Archives Council and Council** mean the Archives Council established by section 14
+**Archives Council** and **Council** mean the Archives Council established by [section 14](#DLM345724)
 
-**Archives New Zealand** means the department of State called Archives New Zealand (Te Rua Mahara o te Kāwanatanga) and the national repository, both of which are continued by section 9
+**Archives New Zealand** means the department of State called Archives New Zealand (Te Rua Mahara o te Kāwanatanga) and the national repository, both of which are continued by [section 9](#DLM345717)
 
-**Chief Archivist** means the Chief Archivist referred to in section 10
+**Chief Archivist** means the Chief Archivist referred to in [section 10](#DLM345719)
 
-**controlling local authority,** in relation to a local authority record,—
+**controlling local authority**, in relation to a local authority record,—
 
 - (a) means the local authority that controls the local authority record; and
 - (b) includes any successor to that local authority
@@ -88,9 +94,9 @@ In this Act, unless the context otherwise requires,—
   - (ii) in relation to a public archive, the public office that has power to determine conditions of access to the public archive; and
 - (b) includes any successor to that public office
 
-**discharge register** means the register referred to in section 19(1)(b)
+**discharge register** means the register referred to in [section 19(1)(b)](#DLM345733)
 
-**discharged record** means a record the status of which as a public record is cancelled in accordance with section 25
+**discharged record** means a record the status of which as a public record is cancelled in accordance with [section 25](#DLM345743)
 
 **disposal**, in relation to a public record or local authority record, means—
 
@@ -108,8 +114,8 @@ In this Act, unless the context otherwise requires,—
 
 **local authority**—
 
-- (a) has the same meaning as in section 5(1) of the Local Government Act 2002; and
-- (b) includes the following organisations defined in section 5(1) of that Act:
+- (a) has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; and
+- (b) includes the following organisations defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act:
   - (i) a council-controlled organisation:
   - (ii) a council-controlled trading organisation:
   - (iii) a local government organisation
@@ -133,21 +139,21 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a public record—
   - (i) that has been in existence for at least 25 years or has been transferred to the control of the Chief Archivist; and
-  - (ii) that is classified as an open access record under section 44(2); and
-  - (iii) to which public access has not been prohibited under section 49:
+  - (ii) that is classified as an open access record under [section 44(2)](#DLM345772); and
+  - (iii) to which public access has not been prohibited under [section 49](#DLM345779):
 - (b) a local authority archive—
-  - (i) that is classified as an open access record under section 46(2); and
-  - (ii) to which public access has not been prohibited under section 49
+  - (i) that is classified as an open access record under [section 46(2)](#DLM345775); and
+  - (ii) to which public access has not been prohibited under [section 49](#DLM345779)
 
 **parliamentary record** means a record presented to, or belonging to, the House of Representatives or any of its committees
 
-**prescribed record** means a record declared under section 38 to be a prescribed record for the purposes of this Act
+**prescribed record** means a record declared under [section 38](#DLM345762) to be a prescribed record for the purposes of this Act
 
 **private record** means a record that is not created in, or received by, a public office or local authority, and that is not a Minister’s paper
 
-**protected record** means a local authority record declared under section 40 to be a protected record for the purposes of this Act
+**protected record** means a local authority record declared under [section 40](#DLM345765) to be a protected record for the purposes of this Act
 
-**public access register** means the register referred to in section 19(1)(d)
+**public access register** means the register referred to in [section 19(1)(d)](#DLM345733)
 
 **public archive** means a public record that is under the control of the Chief Archivist
 
@@ -156,23 +162,23 @@ In this Act, unless the context otherwise requires,—
 - (a) means the legislative, executive, and judicial branches of the Government of New Zealand; and
 - (b) means the agencies or instruments of those branches of government; and
 - (c) includes (without limiting the agencies or instruments)—
-  - (i) departments as defined in section 2 of the State Sector Act 1988; and
-  - (ii) Offices of Parliament as defined in section 2(1) of the Public Finance Act 1989; and
-  - (iii) State enterprises as defined in section 2 of the State-Owned Enterprises Act 1986; and
-  - (iv) Crown entities as defined in section 7(1) of the Crown Entities Act 2004; and
+  - (i) departments as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
+  - (ii) Offices of Parliament as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989; and
+  - (iii) State enterprises as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986; and
+  - (iv) Crown entities as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
   - (v) the Parliamentary Counsel Office; and
   - (vi) the Parliamentary Service; and
   - (vii) the Office of the Clerk of the House of Representatives; and
   - (viii) the New Zealand Police; and
   - (ix) the New Zealand Defence Force; and
   - (x) the New Zealand Security Intelligence Service; and
-  - (xi) any person or class of persons declared by an Order in Council made under section 5(1)(a)(i) to be a public office for the purposes of this Act
+  - (xi) any person or class of persons declared by an Order in Council made under [section 5(1)(a)(i)](#DLM345711) to be a public office for the purposes of this Act
 
 **public record**—
 
 - (a) means a record or a class of records, in any form, in whole or in part, created or received (whether before or after the commencement of this Act) by a public office in the conduct of its affairs; and
 - (b) includes—
-  - (i) a record or a class of records declared under section 5(1)(a)(ii) to be a public record for the purposes of this Act; and
+  - (i) a record or a class of records declared under [section 5(1)(a)(ii)](#DLM345711) to be a public record for the purposes of this Act; and
   - (ii) estray records; but
 - (c) does not include—
   - (i) a special collection; or
@@ -187,22 +193,22 @@ In this Act, unless the context otherwise requires,—
 **responsible Minister** means—
 
 - (a) the Minister of the Crown for the time being responsible for the administration of a controlling public office; or
-- (b) in the case of a controlling local authority, the Minister of the Crown for the time being responsible for the administration of the Local Government Act 2002
+- (b) in the case of a controlling local authority, the Minister of the Crown for the time being responsible for the administration of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**restricted access record** means a record to which access has been restricted in accordance with section 44(3)
+**restricted access record** means a record to which access has been restricted in accordance with [section 44(3)](#DLM345772)
 
-**special collection—**
+**special collection**—
 
 - (a) means records collected by a public office for purposes such as research or the preservation of records; but
 - (b) does not include public records
 
-**standards** means the standards issued by the Chief Archivist under section 27
+**standards** means the standards issued by the Chief Archivist under [section 27](#DLM345747)
 
-**Statistician** has the meaning given to it in section 2 of the Statistics Act 1975
+**Statistician** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975
 
 **student** means a person enrolled at a tertiary education institution
 
-**tertiary education institution** has the same meaning as in section 7(1)(e) of the Crown Entities Act 2004
+**tertiary education institution** has the same meaning as in [section 7(1)(e)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
 **tikanga Māori** means Māori customary values and practices.
 
@@ -222,11 +228,11 @@ In this Act, unless the context otherwise requires,—
 
 (2) Subsection (1) permits compliance to be varied under this section in respect of—
 
-- (a) any provision of this Act, except section 17 (which requires public records and local authority records to be created and maintained) and section 18 (which prohibits the unauthorised disposal of public records and protected records):
+- (a) any provision of this Act, except [section 17](#DLM345729) (which requires public records and local authority records to be created and maintained) and [section 18](#DLM345730) (which prohibits the unauthorised disposal of public records and protected records):
 - (b) any regulations made under this Act:
 - (c) any standards.
 
-(3) Subsection (1)(b)(i) does not apply to the public offices referred to in paragraph (c)(i) and (v) to (x) of the definition of **public office** in section 4.
+(3) Subsection (1)(b)(i) does not apply to the public offices referred to in paragraph (c)(i) and (v) to (x) of the definition of public office in [section 4](#DLM345537).
 
 (4) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend or revoke an Order in Council made under subsection (1).
 
@@ -240,7 +246,7 @@ In this Act, unless the context otherwise requires,—
 
 (6) Before making a recommendation in relation to local authority records under subsection (1)(b)(iii) or subsection (4), the Minister must—
 
-- (a) consult with the Minister of the Crown for the time being responsible for the administration of the Local Government Act 2002; and
+- (a) consult with the Minister of the Crown for the time being responsible for the administration of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
 - (b) have regard to advice received from the Archives Council.
 
 <a id="DLM345712"></a>
@@ -250,20 +256,20 @@ In this Act, unless the context otherwise requires,—
 This Act does not apply to—
 
 - (a) ballot papers or voting papers (or any associated electoral materials) sent to the Clerk of the House of Representatives under—
-  - (i) section 187 of the Electoral Act 1993; or
-  - (ii) section 50 of the Referenda (Postal Voting) Act 2000:
-- (b) voting documents and specified materials received by Registrars of District Courts under section 89(2) of the Local Electoral Act 2001.
+  - (i) [section 187](../1993/87-electoral-act-1993.md#DLM310020) of the Electoral Act 1993; or
+  - (ii) [section 50](../2000/48-referenda-postal-voting-act-2000.md#DLM74635) of the Referenda (Postal Voting) Act 2000:
+- (b) voting documents and specified materials received by Registrars of District Courts under [section 89(2)](../2001/35-local-electoral-act-2001.md#DLM94722) of the Local Electoral Act 2001.
 
 <a id="DLM345713"></a>
 
 #### 7 Treaty of Waitangi (Te Tiriti o Waitangi)
 
-In order to recognise and respect the Crown’s responsibility to take appropriate account of the Treaty of Waitangi (Te Tiriti o Waitangi),—
+In order to recognise and respect the Crown’s responsibility to take appropriate account of the [Treaty of Waitangi (Te Tiriti o Waitangi)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834),—
 
-- (a) section 11 (which relates to the functions and duties of the Chief Archivist) requires the Chief Archivist to ensure that, for the purposes of performing the Chief Archivist’s functions, processes are in place for consulting with Māori; and
-- (b) section 14 (which relates to the establishment of the Archives Council) requires at least 2 members of the Archives Council to have a knowledge of tikanga Māori; and
-- (c) section 15 (which relates to the functions of the Archives Council) specifically recognises that the Archives Council may provide advice concerning recordkeeping and archive matters in which tikanga Māori is relevant; and
-- (d) section 26 (which relates to the approval of repositories) recognises that an iwi-based or hapu-based repository may be approved as a repository where public archives may be deposited for safekeeping.
+- (a) [section 11](#DLM345720) (which relates to the functions and duties of the Chief Archivist) requires the Chief Archivist to ensure that, for the purposes of performing the Chief Archivist’s functions, processes are in place for consulting with Māori; and
+- (b) [section 14](#DLM345724) (which relates to the establishment of the Archives Council) requires at least 2 members of the Archives Council to have a knowledge of tikanga Māori; and
+- (c) [section 15](#DLM345725) (which relates to the functions of the Archives Council) specifically recognises that the Archives Council may provide advice concerning recordkeeping and archive matters in which tikanga Māori is relevant; and
+- (d) [section 26](#DLM345745) (which relates to the approval of repositories) recognises that an iwi-based or hapu-based repository may be approved as a repository where public archives may be deposited for safekeeping.
 
 <a id="DLM345714"></a>
 
@@ -306,13 +312,13 @@ This Act binds the Crown.
 - (a) to exercise a leadership role in recordkeeping in public offices and in the management of public archives in New Zealand; and
 - (b) in relation to public records,—
   - (i) to authorise the disposal of public records; and
-  - (ii) to issue standards in accordance with section 27; and
+  - (ii) to issue standards in accordance with [section 27](#DLM345747); and
   - (iii) to review, amend, or revoke those standards; and
   - (iv) to issue instructions in accordance with this Act; and
   - (v) to provide advice, or to issue guidelines, on the procedures or best practice for the creation, maintenance, or efficient management of public records and to review, amend, or revoke the advice or guidelines; and
   - (vi) to monitor and report on the compliance of public offices with this Act; and
-  - (vii) to provide protocols and processes for deferring the transfer of public records under section 22; and
-  - (viii) to issue criteria for the independent auditing of public offices under section 33 and to review, amend, or revoke the criteria; and
+  - (vii) to provide protocols and processes for deferring the transfer of public records under [section 22](#DLM345739); and
+  - (viii) to issue criteria for the independent auditing of public offices under [section 33](#DLM345754) and to review, amend, or revoke the criteria; and
 - (c) in relation to public archives,—
   - (i) to control and administer public archives; and
   - (ii) to ensure the preservation of public archives; and
@@ -335,7 +341,7 @@ This Act binds the Crown.
 
 #### 12 Chief Archivist to act independently
 
-In relation to the disposal of public records under section 20(1), the Chief Archivist—
+In relation to the disposal of public records under [section 20(1)](#DLM345735), the Chief Archivist—
 
 - (a) must act independently in the performance of his or her functions; and
 - (b) is not subject to directions from the Minister.
@@ -396,11 +402,11 @@ In relation to the disposal of public records under section 20(1), the Chief Arc
 
 - (a) advice concerning recordkeeping and archive matters including (without limitation)—
   - (i) recordkeeping and archive matters in which tikanga Māori is relevant:
-  - (ii) the Orders in Council that may be made under section 5:
-  - (iii) authorisations to dispose of public records under section 20(3):
-  - (iv) the approval of repositories under section 26:
-  - (v) appropriate criteria for the independent audit of Archives New Zealand conducted under section 34:
-- (b) recommendations under section 55 on appeals to the Minister.
+  - (ii) the Orders in Council that may be made under [section 5](#DLM345711):
+  - (iii) authorisations to dispose of public records under [section 20(3)](#DLM345735):
+  - (iv) the approval of repositories under [section 26](#DLM345745):
+  - (v) appropriate criteria for the independent audit of Archives New Zealand conducted under [section 34](#DLM345755):
+- (b) recommendations under [section 55](#DLM345788) on appeals to the Minister.
 
 (2) For the purpose of performing its functions under this Act, the Council has full powers, rights, and privileges.
 
@@ -459,14 +465,14 @@ In relation to the disposal of public records under section 20(1), the Chief Arc
 
 (1) The Chief Archivist must keep the following registers:
 
-- (a) a register of all transfers deferred under section 22; and
-- (b) a register of public records discharged under section 25; and
-- (c) a register of all records prescribed under section 38; and
+- (a) a register of all transfers deferred under [section 22](#DLM345739); and
+- (b) a register of public records discharged under [section 25](#DLM345743); and
+- (c) a register of all records prescribed under [section 38](#DLM345762); and
 - (d) a public access register that contains information on—
-  - (i) restrictions on public access to public records imposed under section 44(3); and
-  - (ii) prohibitions imposed under section 49 on public access to public archives or protected records in the control of the Chief Archivist; and
+  - (i) restrictions on public access to public records imposed under [section 44(3)](#DLM345772); and
+  - (ii) prohibitions imposed under [section 49](#DLM345779) on public access to public archives or protected records in the control of the Chief Archivist; and
   - (iii) the grounds for the prohibitions and restrictions recorded under this paragraph; and
-  - (iv) the conditions agreed to under section 40(4)(a) as to public access for protected records transferred to the control of the Chief Archivist.
+  - (iv) the conditions agreed to under [section 40(4)(a)](#DLM345765) as to public access for protected records transferred to the control of the Chief Archivist.
 
 (2) The Chief Archivist must make the registers available for public inspection at Archives New Zealand.
 
@@ -489,7 +495,7 @@ In relation to the disposal of public records under section 20(1), the Chief Arc
 - (a) the intention to dispose of the public record, with a general description of the public record concerned; and
 - (b) the place where additional information may be obtained on the public record concerned and the person to whom any comments may be sent.
 
-(3) The Chief Archivist must not, without the Minister’s written authorisation, dispose of a public record created or received by Archives New Zealand (except if section 21 or section 23 applies).
+(3) The Chief Archivist must not, without the Minister’s written authorisation, dispose of a public record created or received by Archives New Zealand (except if [section 21](#DLM345737) or [section 23](#DLM345740) applies).
 
 (4) The Minister may, on the advice of the Archives Council given on the recommendation of the Chief Archivist, authorise in writing the disposal of a public record of Archives New Zealand.
 
@@ -507,10 +513,10 @@ In relation to the disposal of public records under section 20(1), the Chief Arc
 (2) Subsection (1) applies unless—
 
 - (a) the public records are to be destroyed in accordance with the provisions of this Act or are required to be destroyed by or under another Act; or
-- (b) the administrative head of the controlling public office and the Chief Archivist agree in writing that the public records may be transferred, before the expiry of the 25 year period, to—
+- (b) the administrative head of the controlling public office and the Chief Archivist agree in writing that the public records may be transferred, before the expiry of the 25-year period, to—
   - (i) the possession of Archives New Zealand and the control of the Chief Archivist; or
   - (ii) the possession of an approved repository and the control of the Chief Archivist; or
-- (c) the transfer of the public records is to be deferred under section 22.
+- (c) the transfer of the public records is to be deferred under [section 22](#DLM345739).
 
 ### Deferral of transfer
 
@@ -518,22 +524,22 @@ In relation to the disposal of public records under section 20(1), the Chief Arc
 
 #### 22 Deferred transfer of public records
 
-(1) The requirement to transfer public records under section 21(1) does not apply—
+(1) The requirement to transfer public records under [section 21(1)](#DLM345737) does not apply—
 
-- (a) to public records that are individual schedules provided to the Statistician under Part III of the Statistics Act 1975; or
+- (a) to public records that are individual schedules provided to the Statistician under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975; or
 - (b) if the administrative head of the controlling public office and the Chief Archivist have agreed in writing that the transfer of the public records may be deferred for a specified period on any conditions that the administrative head and the Chief Archivist consider appropriate; or
 - (c) to public records that are in electronic form, if the Chief Archivist instructs the controlling public office in writing to continue to maintain and control those records after the expiry of the 25-year period; or
 - (d) if a responsible Minister, after consultation with the Minister, certifies that—
   - (i) 1 or more of the circumstances referred to in subsection (6) applies in respect of a public record; and
   - (ii) the transfer of the public record may be deferred for a specified period.
 
-(2) In subsection (1)(a), **schedule** has the meaning given to it in section 2 of the Statistics Act 1975.
+(2) In subsection (1)(a), **schedule** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975.
 
 (3) In the case of public records referred to in subsection (1)(a), the records—
 
-- (a) must be transferred to the control of the Chief Archivist and the possession of Archives New Zealand after a period of 100 years from the day appointed by the Governor-General by Proclamation under section 23(2) of the Statistics Act 1975; and
-- (b) are subject to sections 37D and 37DA of the Statistics Act 1975; and
-- (c) are not subject to Part 3.
+- (a) must be transferred to the control of the Chief Archivist and the possession of Archives New Zealand after a period of 100 years from the day appointed by the Governor-General by Proclamation under [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975; and
+- (b) are subject to [sections 37D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) and [37DA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975; and
+- (c) are not subject to [Part 3](#DLM345769).
 
 (4) An agreement entered into under subsection (1)(b) may be renewed for further specified periods by agreement between the administrative head of the controlling public office and the Chief Archivist.
 
@@ -555,7 +561,7 @@ In relation to the disposal of public records under section 20(1), the Chief Arc
 
 (7) A deferral permitted under subsection (1)(d) may be renewed by the responsible Minister, after consultation with the Minister.
 
-(8) Every transfer deferred under this section must be noted in the register of deferred transfers, in accordance with section 19(1)(a).
+(8) Every transfer deferred under this section must be noted in the register of deferred transfers, in accordance with [section 19(1)(a)](#DLM345733).
 
 <a id="DLM345740"></a>
 
@@ -589,8 +595,8 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 
 - (a) the Chief Archivist considers that the public record is suitable to be discharged; and
 - (b) the public record is an open access record that is not in current use; and
-- (c) the release of the public record is consistent with the principles of the Privacy Act 1993; and
-- (d) the public record is not subject to a request under the Official Information Act 1982; and
+- (c) the release of the public record is consistent with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (d) the public record is not subject to a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
 - (e) the administrative head of the controlling public office agrees to the public record being discharged; and
 - (f) the person to whom the public record is to be discharged is not a Minister of the Crown, the Chief Archivist, an employee of Archives New Zealand, the Archives Council, a member of the Archives Council, or an employee of the controlling public office.
 
@@ -600,14 +606,14 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 - (b) the administrative head of the controlling public office agrees to the class of public records being discharged; and
 - (c) the Chief Archivist and the administrative head have entered into an agreement for the discharge of the class of public records on a record by record basis; and
 - (d) there are appropriate procedures to ensure that a record is discharged only to the person who is the subject of the information, or to the duly authorised agent of that person; and
-- (e) the discharge of the class of records is consistent with the principles of the Privacy Act 1993.
+- (e) the discharge of the class of records is consistent with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 (3) A public record that is discharged—
 
 - (a) becomes the property of the person to whom it is discharged; and
 - (b) ceases to have status as a public record or to be subject to this Act.
 
-(4) A public record discharged under this section must be noted in the discharge register, in accordance with section 19(1)(b).
+(4) A public record discharged under this section must be noted in the discharge register, in accordance with [section 19(1)(b)](#DLM345733).
 
 ### Approved repositories
 
@@ -683,7 +689,7 @@ Standards issued by the Chief Archivist may include (without limitation) all or 
 
 (1) The Chief Archivist may, on such terms and conditions (if any) that the Chief Archivist thinks appropriate, exempt a public office or a local authority that has requested the exemption from compliance with a standard or instruction issued by the Chief Archivist.
 
-(2) The administrative head of the public office or local authority in respect of which a decision is taken under subsection (1) may appeal against the decision under section 51.
+(2) The administrative head of the public office or local authority in respect of which a decision is taken under subsection (1) may appeal against the decision under [section 51](#DLM345784).
 
 <a id="DLM345752"></a>
 
@@ -700,7 +706,7 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 (1) The Chief Archivist must make an annual report to the Minister on the state of recordkeeping within public offices.
 
-(2) This report may be included in the annual report given to the Minister under section 30(1) of the State Sector Act 1988.
+(2) This report may be included in the annual report given to the Minister under [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
 (3) The Minister must present the report of the Chief Archivist to the House of Representatives.
 
@@ -737,8 +743,8 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 As soon as is reasonably practicable after the end of the financial year in which an audit has been conducted—
 
-- (a) the Chief Archivist must prepare a report to the Minister on the audits conducted under section 33; and
-- (b) the Minister must prepare a report on the audit conducted under section 34; and
+- (a) the Chief Archivist must prepare a report to the Minister on the audits conducted under [section 33](#DLM345754); and
+- (b) the Minister must prepare a report on the audit conducted under [section 34](#DLM345755); and
 - (c) in each case, the Minister must present the report to the House of Representatives.
 
 <a id="DLM345757"></a>
@@ -793,7 +799,7 @@ As soon as is reasonably practicable after the end of the financial year in whic
   - (i) has first given the Chief Archivist the opportunity to purchase the prescribed record on behalf of the Crown; and
   - (ii) before transferring the prescribed record to another person, has informed that other person that the record is a prescribed record.
 
-(5) The Chief Archivist must note the status of a prescribed record in the register of prescribed records, in accordance with section 19(1)(c).
+(5) The Chief Archivist must note the status of a prescribed record in the register of prescribed records, in accordance with [section 19(1)(c)](#DLM345733).
 
 (6) The Chief Archivist must—
 
@@ -834,7 +840,7 @@ The Chief Archivist may—
 
 #### 41 Transitional provision
 
-Despite section 66(b) (which repeals Part XVII of the Local Government Act 1974), section 40 applies to any classes of local archives protected by notice in the *Gazette* given under section 256 of the Local Government Act 1974 as if those classes of local archives were protected records under this Act.
+Despite [section 66(b)](#DLM346104) (which repeals [Part 17](../1974/66-local-government-act-1974.md#DLM419861) of the Local Government Act 1974), [section 40](#DLM345765) applies to any classes of local archives protected by notice in the *Gazette* given under [section 256](../1974/66-local-government-act-1974.md#DLM419895) of the Local Government Act 1974 as if those classes of local archives were protected records under this Act.
 
 ### Parliamentary records, Ministers’ papers, private records, and other records
 
@@ -864,7 +870,7 @@ Despite section 66(b) (which repeals Part XVII of the Local Government Act 1974)
   - (iii) publication, acknowledgement, and copying of the papers or records:
   - (iv) future ownership of the papers or records.
 
-(4) Papers and records referred to in subsection (1) are not subject to the Official Information Act 1982 just because they are deposited in Archives New Zealand.
+(4) Papers and records referred to in subsection (1) are not subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) just because they are deposited in Archives New Zealand.
 
 (5) Records deposited under subsection (1)(d) remain—
 
@@ -883,18 +889,18 @@ Despite section 66(b) (which repeals Part XVII of the Local Government Act 1974)
 
 #### 43 Requirement to classify access status
 
-(1) When public records have been in existence for 25 years or are about to be transferred to the control of the Chief Archivist under section 21, the administrative head of the controlling public office must, in accordance with section 44, classify the records as either—
+(1) When public records have been in existence for 25 years or are about to be transferred to the control of the Chief Archivist under [section 21](#DLM345737), the administrative head of the controlling public office must, in accordance with [section 44](#DLM345772), classify the records as either—
 
 - (a) open access records; or
 - (b) restricted access records.
 
-(2) The administrative head of a controlling public office may, at any time, change the classification of a public record, in accordance with section 44.
+(2) The administrative head of a controlling public office may, at any time, change the classification of a public record, in accordance with [section 44](#DLM345772).
 
 <a id="DLM345772"></a>
 
 #### 44 Basis for determining access status
 
-(1) In classifying the access status of a public record under section 43, the administrative head of the controlling public office must consider whether—
+(1) In classifying the access status of a public record under [section 43](#DLM345771), the administrative head of the controlling public office must consider whether—
 
 - (a) there are good reasons to restrict public access to the public record, having regard to any relevant standard or advice issued by the Chief Archivist; or
 - (b) another enactment requires the public record to be withheld from public access.
@@ -914,9 +920,9 @@ Despite section 66(b) (which repeals Part XVII of the Local Government Act 1974)
 
 (6) Archives New Zealand and the Chief Archivist must comply with conditions of public access imposed under subsection (3)(b).
 
-(7) A restriction on public access to a public record must be noted in the public access register, in accordance with section 19(1)(d).
+(7) A restriction on public access to a public record must be noted in the public access register, in accordance with [section 19(1)(d)](#DLM345733).
 
-(8) Every controlling public office is responsible for dealing with requests for official information under the Official Information Act 1982 and requests for personal information under the Privacy Act 1993.
+(8) Every controlling public office is responsible for dealing with requests for official information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and requests for personal information under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 ### Access status of local authority records
 
@@ -924,18 +930,18 @@ Despite section 66(b) (which repeals Part XVII of the Local Government Act 1974)
 
 #### 45 Requirement to classify access status of local authority records
 
-(1) When a local authority record becomes a local authority archive, the administrative head of the controlling local authority must, in accordance with section 46, classify it as either—
+(1) When a local authority record becomes a local authority archive, the administrative head of the controlling local authority must, in accordance with [section 46](#DLM345775), classify it as either—
 
 - (a) an open access record; or
 - (b) a restricted access record.
 
-(2) The administrative head of a controlling local authority may, at any time, change the classification of a local authority record in accordance with section 46.
+(2) The administrative head of a controlling local authority may, at any time, change the classification of a local authority record in accordance with [section 46](#DLM345775).
 
 <a id="DLM345775"></a>
 
 #### 46 Basis for determining access status of local authority records
 
-(1) In classifying the access status of a local authority record under section 45, the administrative head of the controlling local authority must consider whether—
+(1) In classifying the access status of a local authority record under [section 45](#DLM345774), the administrative head of the controlling local authority must consider whether—
 
 - (a) there are good reasons to restrict public access to the local authority record, having regard to any relevant standard or advice issued by the Chief Archivist; or
 - (b) another enactment requires the local authority record to be withheld from public access.
@@ -978,7 +984,7 @@ The Chief Archivist may give written authority, on any conditions that the Chief
 - (a) in the interest of preserving the public archive or protected record; or
 - (b) pending the classification, repair, or other treatment of the public archive or protected record.
 
-(2) A prohibition on public access must be noted in the public access register, in accordance with section 19(1)(d).
+(2) A prohibition on public access must be noted in the public access register, in accordance with [section 19(1)(d)](#DLM345733).
 
 (3) The administrative head of a local authority may prohibit the public from accessing or copying a local authority archive for any period that he or she thinks necessary—
 
@@ -991,7 +997,7 @@ The Chief Archivist may give written authority, on any conditions that the Chief
 
 #### 50 Period for which restricted access may apply
 
-The period of time for which public access to a public record may be restricted under section 44(3)(a)(i), may—
+The period of time for which public access to a public record may be restricted under [section 44(3)(a)(i)](#DLM345772), may—
 
 - (a) on the written request of the Chief Archivist, be reviewed after the expiry of 10 years from the date that the restriction is recorded in the public access register; and
 - (b) before its expiry, be extended for further periods as specified by the administrative head of the controlling public office.
@@ -1010,19 +1016,19 @@ The period of time for which public access to a public record may be restricted 
 
 (1) The administrative head of a controlling public office may appeal to the Minister against a decision of the Chief Archivist—
 
-- (a) declining a request to defer the transfer of a public record under section 22(1)(b):
-- (b) instructing a public office under section 22(1)(c) to maintain and control its electronic public records beyond the expiry of the 25-year period referred to in that provision:
-- (c) declining a request for an exemption under section 30.
+- (a) declining a request to defer the transfer of a public record under [section 22(1)(b)](#DLM345739):
+- (b) instructing a public office under [section 22(1)(c)](#DLM345739) to maintain and control its electronic public records beyond the expiry of the 25-year period referred to in that provision:
+- (c) declining a request for an exemption under [section 30](#DLM345751).
 
-(2) The administrative head of a controlling local authority may appeal to the Minister against a decision of the Chief Archivist to decline a request for an exemption under section 30.
+(2) The administrative head of a controlling local authority may appeal to the Minister against a decision of the Chief Archivist to decline a request for an exemption under [section 30](#DLM345751).
 
-(3) Sections 52, 53(3), and 54 to 56 apply, with the necessary modifications, to an appeal by a controlling local authority under this Act.
+(3) [Sections 52](#DLM345785), [53(3)](#DLM345786), and [54 to 56](#DLM345787) apply, with the necessary modifications, to an appeal by a controlling local authority under this Act.
 
 <a id="DLM345785"></a>
 
 #### 52 Commencement of appeal
 
-(1) An appeal under section 51(1) is commenced by the administrative head of a controlling public office lodging a written notice with the Minister within 20 working days after the date when the decision of the Chief Archivist is notified to the controlling public office.
+(1) An appeal under [section 51(1)](#DLM345784) is commenced by the administrative head of a controlling public office lodging a written notice with the Minister within 20 working days after the date when the decision of the Chief Archivist is notified to the controlling public office.
 
 (2) The notice of appeal must include—
 
@@ -1036,16 +1042,16 @@ The period of time for which public access to a public record may be restricted 
 (1) Subsections (2) and (3) apply—
 
 - (a) between the time when the Chief Archivist makes a decision that is subject to a right of appeal and the expiry of the time for lodging an appeal; or
-- (b) if an appeal is lodged, between the time when the decision is made and the time when the appeal is determined by the Minister and notified under section 56(3) to the Chief Archivist and the administrative head of the controlling public office or of the local authority, as the case may be.
+- (b) if an appeal is lodged, between the time when the decision is made and the time when the appeal is determined by the Minister and notified under [section 56(3)](#DLM345789) to the Chief Archivist and the administrative head of the controlling public office or of the local authority, as the case may be.
 
 (2) During the period of time referred to in subsection (1)(a) or (b), as the case may be,—
 
 - (a) the Chief Archivist must not issue an instruction or take further action in respect of the matter to which the appeal relates:
-- (b) in the case of an appeal under section 51(1)(a), the public office is not required to transfer the public record concerned:
-- (c) in the case of an appeal under section 51(1)(b), the public office must continue to maintain and control its electronic records:
-- (d) in the case of an appeal under section 51(1)(c), the public office must continue to comply with the standard or instruction from which an exemption has been requested.
+- (b) in the case of an appeal under [section 51(1)(a)](#DLM345784), the public office is not required to transfer the public record concerned:
+- (c) in the case of an appeal under [section 51(1)(b)](#DLM345784), the public office must continue to maintain and control its electronic records:
+- (d) in the case of an appeal under [section 51(1)(c)](#DLM345784), the public office must continue to comply with the standard or instruction from which an exemption has been requested.
 
-(3) If a local authority appeals under section 51(2),—
+(3) If a local authority appeals under [section 51(2)](#DLM345784),—
 
 - (a) the Chief Archivist must not issue an instruction or take further action in respect of the matter to which the appeal relates; and
 - (b) the local authority must continue to comply with the standard or instruction from which an exemption has been requested.
@@ -1054,7 +1060,7 @@ The period of time for which public access to a public record may be restricted 
 
 #### 54 Process of appeal
 
-As soon as is reasonably practicable after receiving a notice of appeal under section 52, the Minister must—
+As soon as is reasonably practicable after receiving a notice of appeal under [section 52](#DLM345785), the Minister must—
 
 - (a) notify the Archives Council and the Chief Archivist that an appeal has been lodged; and
 - (b) provide copies of all relevant documentation received from the controlling public office to—
@@ -1065,7 +1071,7 @@ As soon as is reasonably practicable after receiving a notice of appeal under se
 
 #### 55 Recommendation of Archives Council
 
-As soon as is reasonably practicable after receiving notification under section 54, the Archives Council must—
+As soon as is reasonably practicable after receiving notification under [section 54](#DLM345787), the Archives Council must—
 
 - (a) consider the appeal and the reasons submitted for the appeal; and
 - (b) make a recommendation to the Minister to allow or disallow the appeal, in whole or in part; and
@@ -1100,13 +1106,13 @@ As soon as is reasonably practicable after receiving notification under section 
 
 #### 57 Application of Copyright Act 1994
 
-This Act does not limit the Copyright Act 1994.
+This Act does not limit the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633).
 
 <a id="DLM345792"></a>
 
 #### 58 Application of Official Information Act 1982
 
-To avoid doubt, public records transferred under this Act to the possession of Archives New Zealand or an approved repository are not subject to the Official Information Act 1982 just because they have been so transferred.
+To avoid doubt, public records transferred under this Act to the possession of Archives New Zealand or an approved repository are not subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) just because they have been so transferred.
 
 <a id="DLM345793"></a>
 
@@ -1150,12 +1156,12 @@ Every person commits an offence who wilfully or negligently—
 
 #### 62 Penalties
 
-(1) Every person who commits an offence against section 61 is liable,—
+(1) Every person who commits an offence against [section 61](#DLM345796) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in every other case, to a fine not exceeding $10,000.
 
-(2) A person convicted of an offence against section 61 may, in addition to any penalty imposed for the offence, be prohibited by order of the court from having access to Archives New Zealand for any period that the court thinks fit.
+(2) A person convicted of an offence against [section 61](#DLM345796) may, in addition to any penalty imposed for the offence, be prohibited by order of the court from having access to Archives New Zealand for any period that the court thinks fit.
 
 ### Regulation-making power
 
@@ -1178,14 +1184,14 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 64 Savings
 
-(1) Despite section 66(a), a matter referred to in subsection (2) that is in force immediately before the commencement of this Act continues in force for the period (if any) provided for in subsection (2), as if this Act had not been enacted.
+(1) Despite [section 66(a)](#DLM346104), a matter referred to in subsection (2) that is in force immediately before the commencement of this Act continues in force for the period (if any) provided for in subsection (2), as if this Act had not been enacted.
 
 (2) The matters to which subsection (1) applies are—
 
 - (a) a certificate issued under section 8(2)(c) of the Archives Act 1957, until whichever is the sooner of—
   - (i) the expiry of the period of deferral directed by the Minister; or
-  - (ii) a transfer made under section 21(1) of this Act; or
-  - (iii) an agreement made under section 22(1)(b) of this Act; and
+  - (ii) a transfer made under [section 21(1)](#DLM345737) of this Act; or
+  - (iii) an agreement made under [section 22(1)(b)](#DLM345739) of this Act; and
 - (b) in the case of a public archive in the possession of Archives New Zealand, conditions imposed under section 14 of the Archives Act 1957, for the period (if any) stated in the conditions; and
 - (c) an authorisation given under section 21 of the Archives Act 1957, until whichever is the sooner of—
   - (i) the completion of the authorised publication; or
@@ -1193,27 +1199,27 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (3) This Act does not apply to public records referred to in section 3(a) to (d) of the Archives Act 1957 and made or received by the relevant Government office before the commencement of this Act.
 
-(4) However, section 42(1)(d) overrides subsection (3).
+(4) However, [section 42(1)(d)](#DLM345768) overrides subsection (3).
 
 <a id="DLM346102"></a>
 
 #### 65 Transitional provisions
 
-(1) Despite section 66(a), the agreements or other matters referred to in subsection (2) that are in force immediately before the commencement of this Act continue in force in the manner specified in that subsection.
+(1) Despite [section 66(a)](#DLM346104), the agreements or other matters referred to in subsection (2) that are in force immediately before the commencement of this Act continue in force in the manner specified in that subsection.
 
 (2) The agreements and other matters to which subsection (1) applies are—
 
-- (a) an agreement made under section 8(2)(a) or (b) of the Archives Act 1957, for the term of the agreement, as if it were made under section 22(1)(b) of this Act:
-- (b) an agreement made under section 11 of the Archives Act 1957, for the term of the agreement, as if it were made under section 42(2)(a)(iii) of this Act:
-- (c) an agreement made under section 13 of the Archives Act 1957, as if it were made under section 24 of this Act:
+- (a) an agreement made under section 8(2)(a) or (b) of the Archives Act 1957, for the term of the agreement, as if it were made under [section 22(1)(b)](#DLM345739) of this Act:
+- (b) an agreement made under section 11 of the Archives Act 1957, for the term of the agreement, as if it were made under [section 42(2)(a)(iii)](#DLM345768) of this Act:
+- (c) an agreement made under section 13 of the Archives Act 1957, as if it were made under [section 24](#DLM345741) of this Act:
 - (d) a certificate of authority given under section 16(6) of the Archives Act 1957—
   - (i) as if it authorised the disposal of public records; and
-  - (ii) as if it were given under section 20(1)(c) of this Act; and
+  - (ii) as if it were given under [section 20(1)(c)](#DLM345735) of this Act; and
   - (iii) until the authorised disposals are completed:
-- (e) an approval given or deposit made under section 19(1) of the Archives Act 1957, as if the approval were given and the deposit made under section 26 of this Act:
-- (f) a deposit made by the Registrar of Deeds under section 19(2) of the Archives Act 1957, as if consent were given under section 26 of this Act:
-- (g) in the case of a public archive in the possession of Archives New Zealand, restrictions on inspection imposed under section 20(1)(b), (c), or (ca) of the Archives Act 1957, as if the public archive had been classified under section 43(1)(b) as a restricted access record in accordance with section 44(3):
-- (h) in the case of a public archive in the possession of Archives New Zealand, conditions referred to in subsection (3) as to public access, as if the public archive had been classified under section 43(1)(b) as a restricted access record in accordance with section 44(3).
+- (e) an approval given or deposit made under section 19(1) of the Archives Act 1957, as if the approval were given and the deposit made under [section 26](#DLM345745) of this Act:
+- (f) a deposit made by the Registrar of Deeds under section 19(2) of the Archives Act 1957, as if consent were given under [section 26](#DLM345745) of this Act:
+- (g) in the case of a public archive in the possession of Archives New Zealand, restrictions on inspection imposed under section 20(1)(b), (c), or (ca) of the Archives Act 1957, as if the public archive had been classified under [section 43(1)(b)](#DLM345771) as a restricted access record in accordance with [section 44(3)](#DLM345772):
+- (h) in the case of a public archive in the possession of Archives New Zealand, conditions referred to in subsection (3) as to public access, as if the public archive had been classified under [section 43(1)(b)](#DLM345771) as a restricted access record in accordance with [section 44(3)](#DLM345772).
 
 (3) Subsection (2)(h) applies to conditions imposed under—
 
@@ -1230,319 +1236,237 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 The following enactments are repealed:
 
 - (a) the Archives Act 1957:
-- (b) Part XVII of the Local Government Act 1974.
+- (b) [Part 17](../1974/66-local-government-act-1974.md#DLM419861) of the Local Government Act 1974.
 
 <a id="DLM346105"></a>
 
 #### 67 Amendments to enactments
 
-(1) The Acts specified in Parts 1 and 2 of the Schedule are amended in the manner indicated in those Parts.
+(1) The Acts specified in [Parts 1](#DLM1799406) and [2](#DLM1799438) of the Schedule are amended in the manner indicated in those Parts.
 
-(2) The regulations specified in Part 3 of the Schedule are amended in the manner indicated in that Part.
+(2) The regulations specified in [Part 3](#DLM1799441) of the Schedule are amended in the manner indicated in that Part.
 
 <a id="DLM346106"></a>
 
 ## Schedule Enactments amended
 
-s 67
+[s 67](#DLM346105)
 
 <a id="DLM1799406"></a>
 
 ### Part 1 Consequential amendments to Acts
 
-<a id="LMS1247067"></a>
+<a id="DLM1799407"></a>
 
 #### Adoption (Intercountry) Act 1997 (1997 No 109)
 
-Omit from section 13(1) the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](../1997/109-adoption-intercountry-act-1997.md#DLM423032)*.
 
-<a id="LMS1247068"></a>
+<a id="DLM1799408"></a>
 
 #### Archives, Culture, and Heritage Reform Act 2000 (2000 No 32)
 
-Repeal so much of the Schedule as relates to the Archives Act 1957.
+*Amendment(s) incorporated in the [Act(s)](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67198).*
 
-<a id="LMS1247069"></a>
+<a id="DLM1799409"></a>
 
 #### Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
 
-Omit from the definition of **Chief Archivist** in section 2 the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).*
 
-<a id="LMS1247071"></a>
+<a id="DLM1799411"></a>
 
 #### Copyright Act 1994 (1994 No 143)
 
-Repeal the definition of **National Archives** in section 2(1).
+*Amendment(s) incorporated in the [Act(s)](../1994/143-copyright-act-1994.md#DLM345633)*.
 
-Insert in section 2(1), in its appropriate alphabetical order:
-
-> “Archives New Zealand has the same meaning as in section 4 of the Public Records Act 2005”.
-
-Repeal paragraph (a)(i) of the definition of **archive** in section 50(1) and substitute:
-
-> - (“(i) Archives New Zealand (Te Rua Mahara o te Kāwanatanga); or”.
-
-Repeal paragraph (b) of the definition of **archive** in section 50(1) and substitute:
-
-> - (“(b) includes, in relation only to its holding of public archives (within the meaning of section 4 of the Public Records Act 2005), an approved repository within the meaning of that section of that Act:”.
-
-Omit from section 85(3)(b) the words “the National Archives” and substitute the words “Archives New Zealand (Te Rua Mahara o te Kāwanatanga)”.
-
-Omit from section 187(2)(b) the words “the National Archives” and substitute the words “Archives New Zealand (Te Rua Mahara o te Kāwanatanga)”.
-
-Repeal so much of the Second Schedule as relates to the Archives Act 1957.
-
-<a id="LMS1247072"></a>
+<a id="DLM1799415"></a>
 
 #### Crown Research Institutes Act 1992 (1992 No 47)
 
-Omit from the heading to section 45 the expression “**Archives Act 1957**” and substitute the expression “**Public Records Act 2005**”.
+*Amendment(s) incorporated in the [Act(s)](../1992/47-crown-research-institutes-act-1992.md#DLM265661)*.
 
-Omit from section 45 the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
-
-Omit from section 45 the words “Government office” and substitute the words “public office”.
-
-<a id="LMS1247073"></a>
+<a id="DLM1799416"></a>
 
 #### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
-Repeal so much of the Second Schedule as relates to the Archives Act 1957.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)*.
 
-<a id="LMS1247074"></a>
+<a id="DLM1799417"></a>
 
 #### Education Act 1989 (1989 No 80)
 
-Repeal section 143(3).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).*
 
-<a id="LMS1247075"></a>
+<a id="DLM1799418"></a>
 
 #### Electronic Transactions Act 2002 (2002 No 35)
 
-Omit from section 25(2) the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md)*.
 
-<a id="LMS1247076"></a>
+<a id="DLM1799419"></a>
 
 #### Energy Efficiency and Conservation Act 2000 (2000 No 14)
 
-Omit from the heading above clause 35 of the Schedule the expression “*Archives Act 1957*” and substitute the expression “*Public Records Act 2005*”.
+*Amendment(s) incorporated in the [Act(s)](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55822)*.
 
-Omit from the heading to clause 35 of the Schedule the expression “**Archives Act 1957**” and substitute the expression “**Public Records Act 2005**”.
-
-Omit from clause 35 of the Schedule the words “Government office” and substitute the words “public office”.
-
-<a id="LMS1247079"></a>
+<a id="DLM1799420"></a>
 
 #### Families Commission Act 2003 (2003 No 128)
 
-Repeal section 60 and the heading above that section and substitute:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md)*.
 
-> ### “Application of Public Records Act 2005
->
-> #### “60 Public Records Act 2005 to apply
->
-> The Commission is a public office for the purposes of the Public Records Act 2005.”
-
-<a id="LMS1247080"></a>
+<a id="DLM1799422"></a>
 
 #### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
-Repeal so much of the Fourth Schedule as relates to the Archives Act 1957.
+*Amendment(s) incorporated in the [Act(s)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52803)*.
 
-<a id="LMS1247081"></a>
+<a id="DLM1799423"></a>
 
 #### Gambling Act 2003 (2003 No 51)
 
-Repeal section 233(d) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../2003/51-gambling-act-2003.md#DLM209724)*.
 
-> - (“(d) the Public Records Act 2005.”
-
-<a id="LMS1247082"></a>
+<a id="DLM1799424"></a>
 
 #### Housing Corporation Act 1974 (1974 No 19)
 
-Repeal clause 45(2) of Schedule 1A and substitute:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)*.
 
-> (“(2) Every subsidiary of the Corporation is a public office for the purposes of the Public Records Act 2005.”
-
-<a id="LMS1247083"></a>
+<a id="DLM1799425"></a>
 
 #### Income Tax Act 1994 (1994 No 164)
 
-Repeal so much of Schedule 20 as relates to the Archives Act 1957.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)*.
 
-<a id="LMS1247084"></a>
+<a id="DLM1799426"></a>
 
 #### National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19)
 
-Omit from sections 9(4)(a) and 10(3)(b) the expression “Archives Act 1957” and substitute in each case the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM191961)*.
 
-Repeal section 11(4) and substitute:
-
-> (“(4) Subsection (2) does not limit section 26 of the Public Records Act 2005.”
-
-Omit from paragraph (d)(i) of the definition of **public document** in section 29(1) the words “section 2 of the Archives Act 1957” and substitute the words “section 4 of the Public Records Act 2005”.
-
-<a id="LMS1247089"></a>
+<a id="DLM1799428"></a>
 
 #### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
-Repeal clause 49 of Schedule 3 and the heading above that clause and substitute:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)*.
 
-> ### “Public Records Act 2005 to apply
->
-> #### “49 Public Records Act 2005 to apply
->
-> The Public Records Act 2005 applies to information held by DHBs that is of a kind specified by regulations made under this Act.”
-
-Repeal clause 33 of Schedule 6 and the heading above that clause and substitute:
-
-> ### “Public Records Act 2005 to apply
->
-> #### “33 Public Records Act 2005 to apply
->
-> An organisation (other than NZBS) is a public office for the purposes of the Public Records Act 2005.”
-
-<a id="LMS1247092"></a>
+<a id="DLM1799431"></a>
 
 #### New Zealand Trade and Enterprise Act 2003 (2003 No 27)
 
-Omit from section 4(c) the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197075)*.
 
-Repeal section 83 and the heading above that section and substitute:
-
-> ### “Application of Public Records Act 2005
->
-> #### “83 Public Records Act 2005 to apply
->
-> NZTE is a public office for the purposes of the Public Records Act 2005.”
-
-<a id="LMS1247093"></a>
+<a id="DLM1799433"></a>
 
 #### Ombudsmen Act 1975 (1975 No 9)
 
-Insert in Part 1 of Schedule 1, in its appropriate alphabetical order:
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431205)*.
 
-> Archives New Zealand (Te Rua Mahara o te Kāwanatanga)
-
-<a id="LMS1247094"></a>
+<a id="DLM1799434"></a>
 
 #### Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69)
 
-Omit from section 5(4) the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)*.
 
-<a id="LMS1247095"></a>
+<a id="DLM1799435"></a>
 
 #### Public Trust Act 2001 (2001 No 100)
 
-Repeal so much of Schedule 2 as relates to the Archives Act 1957.
+*Amendment(s) incorporated in the [Act(s)](../2001/100-public-trust-act-2001.md#DLM124535)*.
 
-<a id="LMS1247096"></a>
+<a id="DLM1799436"></a>
 
 #### State Sector Act 1988 (1988 No 20)
 
-Omit from the First Schedule the item “Archives New Zealand:” and substitute the item “Archives New Zealand (Te Rua Mahara o te Kāwanatanga):”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)*.
 
-<a id="LMS1247101"></a>
+<a id="DLM1799437"></a>
 
 #### Statistics Act 1975 (1975 No 1)
 
-Insert in section 2, in its appropriate alphabetical order:
-
-> “**public record** has the meaning given to it in section 4 of the Public Records Act 2005”.
-
-Insert in section 21, after subsection (2):
-
-> (“(2A) An employee of Archives New Zealand who has access to public records that are subject to the restriction of section 37(2), must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.”
-
-Repeal section 37D and substitute:
-
-> #### “37D Disclosure of historical documents
->
-> Despite section 37, the Statistician may authorise the disclosure, after 100 years, of individual schedules (whether provided under Part III or otherwise) that the Statistician has classified as historical documents, after having regard to the advice of the Chief Archivist.
->
-> #### “37DA Disclosure of individual schedules for statistical purposes
->
-> (“(1) Despite sections 37 and 37C, on and from the date of the transfer under section 22(3)(a) of the Public Records Act 2005 of individual schedules provided to the Statistician under Part III, the Statistician must authorise, solely for statistical purposes, the disclosure of those individual schedules.
->
-> (“(2) An individual schedule must not be disclosed under this section unless—
->
-> - (“(a) every person involved in the statistical project makes a statutory declaration similar to the declaration of secrecy prescribed by section 21; and
-> - (“(b) the Statistician is satisfied that the security of the individual schedules and any information contained in them will not be impaired.
->
-> (“(3) The published results of a statistical project referred to in subsection (2) must not divulge more information than the Statistician could publish under this Part.”
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)*.
 
 <a id="DLM1799438"></a>
 
 ### Part 2 Related amendments to Acts
 
-<a id="LMS1247102"></a>
+<a id="DLM1799439"></a>
 
 #### Police Complaints Authority Act 1988 (1988 No 2)
 
-Add to section 32:
+*Amendment(s) incorporated in the [Act(s)](../1988/2-police-complaints-authority-act-1988.md#DLM126508)*.
 
-> (“(4) Subsection (1) applies to a person employed by Archives New Zealand (Te Rua Mahara o te Kāwanatanga) or by or in a repository approved under section 26 of the Public Records Act 2005, and who has access to public records in respect of which the Authority is subject to an obligation of secrecy under this section.”
-
-<a id="LMS1247103"></a>
+<a id="DLM1799440"></a>
 
 #### Tax Administration Act 1994 (1994 No 166)
 
-Add to section 87(5)(d) the word “; or”.
-
-Add to section 87(5):
-
-> - (“(e) being a person employed by Archives New Zealand (Te Rua Mahara o te Kāwanatanga) or by or in a repository approved under section 26 of the Public Records Act 2005, has access to public records in respect of which the Department is subject to an obligation of secrecy under section 81.”
+*Amendment(s) incorporated in the [Act(s)](../1994/166-tax-administration-act-1994.md#DLM353116)*.
 
 <a id="DLM1799441"></a>
 
 ### Part 3 Consequential amendments to regulations
 
-<a id="LMS1247104"></a>
+<a id="DLM1799442"></a>
 
 #### Children, Young Persons, and Their Families (Residential Care) Regulations 1996 (SR 1996/354)
 
-Omit from regulation 58(3) the expression “Archives Act 1957” and substitute the expression “Public Records Act 2005”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226488)*.
 
-<a id="LMS1247105"></a>
+<a id="DLM1799443"></a>
 
 #### Copyright (General Matters) Regulations 1995 (SR 1995/146)
 
-Revoke regulation 5A(1)(b) and substitute:
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md#DLM201699)*.
 
-> - (“(b) Archives New Zealand (Te Rua Mahara o te Kāwanatanga):”.
-
-<a id="LMS1247107"></a>
+<a id="DLM1799444"></a>
 
 #### New Zealand Public Health and Disability (Archives) Regulations 2001 (SR 2001/248)
 
-Revoke regulations 4 to 6 and substitute:
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/2001/248-new-zealand-public-health-and-disability-archives-regulations-2001.md#DLM73684)*.
 
-> #### “4 Information that must be regarded as public records or public archives
->
-> (“(1) The Public Records Act 2005 applies to—
->
-> - (“(a) information that has been officially made or received—
->   - (“(i) by a DHB in the conduct of its affairs; or
->   - (“(ii) by an employee of a DHB in the course of his or her official duties; and
-> - (“(b) health information, as defined in subclause (3), if it is made or received as provided for in subclause (1)(a).
->
-> (“(2) For the purposes of the application of the Public Records Act 2005, information referred to in subclause (1) must be regarded as public records (as defined in section 4 of the Public Records Act 2005).
->
-> (“(3) In this regulation, **health information** means, in relation to an identifiable individual, information—
->
-> - (“(a) about the health of that individual, including that individual’s medical history:
-> - (“(b) about any disabilities that individual has, or has had:
-> - (“(c) about any services that are being provided, or have been provided, to that individual:
-> - (“(d) provided by that individual in connection with the donation, by that individual, of any body part, or any bodily substance, of that individual.”
+**Notes**
 
-**Legislative history**
+### 1 General
 
-1 September 2004 Introduction (Bill 189–1)
+This is a reprint of the Public Records Act 2005. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
 
-16 September 2004 First reading and referral to Government Administration Committee
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-12 April 2005 Second reading, committee of the whole House, third reading
+### 2 Status of reprints
 
-20 April 2005 Royal assent
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This Act is administered in Archives New Zealand (Te Rua Mahara o te Kāwanatanga).
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
