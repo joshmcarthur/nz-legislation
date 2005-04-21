@@ -9,13 +9,19 @@ assent: "2003-05-05"
 
 # National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2003-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/19/en/2005-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 April 2005
 
 **Assent:** 5 May 2003
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the National Library of New Zealand Te Puna Mātauranga o Aotearoa.
 
 <a id="DLM191965"></a>
 
@@ -45,13 +51,13 @@ The purpose of this Act is to provide for the preservation, protection, developm
 - (a) maintain and enhance the National Library; and
 - (b) maintain and enhance the Alexander Turnbull Library, as part of the National Library; and
 - (c) continue the mutually supportive roles of—
-  - (i) the National Librarian, as chief executive of the National Library; and
+  - (i) the National Librarian, as Chief Executive of the National Library; and
   - (ii) the Chief Librarian of the Alexander Turnbull Library, as an employee of the National Library; and
 - (d) establish an unincorporated body called the Guardians Kaitiaki of the Alexander Turnbull Library for the purpose, among other things, of providing assurance to the people of New Zealand that the collections of the Alexander Turnbull Library are held in perpetuity; and
 - (e) establish an unincorporated body called the Library and Information Advisory Commission Ngā Kaiwhakamārama i ngā Kohikohinga Kōrero for the purpose of providing advice to the Minister on library and information issues, including mātauranga Māori; and
 - (f) dissolve the incorporated body called the Trustees of the National Library, which was established by the National Library Act 1965; and
-- (g) enable the Minister to notify requirements that copies of public documents be provided to the National Library, for the purposes of assisting in preserving New Zealand’s documentary heritage; and
-- (h) ensure that the power to require public documents referred to in paragraph (g) extends to internet documents and authorises the National Librarian to copy such documents; and
+- (g) enable the Minister to notify requirements that copies of public documents be provided to the National Library, for the purposes of assisting in preserving New Zealand's documentary heritage; and
+- (h) ensure that the power to require public documents referred to in paragraph (g) extends to Internet documents and authorises the National Librarian to copy such documents; and
 - (i) provide for other related matters.
 
 <a id="DLM191969"></a>
@@ -60,11 +66,11 @@ The purpose of this Act is to provide for the preservation, protection, developm
 
 In this Act, unless the context otherwise requires,—
 
-**Alexander Turnbull Library** means the Alexander Turnbull Library continued by section 11
+**Alexander Turnbull Library** means the Alexander Turnbull Library continued by [section 11](#DLM192211)
 
-**Chief Librarian** means the Chief Librarian of the Alexander Turnbull Library referred to in section 13
+**Chief Librarian** means the Chief Librarian of the Alexander Turnbull Library referred to in [section 13](#DLM192214)
 
-**Commission** means the Library and Information Advisory Commission Ngā Kaiwhakamārama i ngā Kohikohinga Kōrero established by section 22
+**Commission** means the Library and Information Advisory Commission Ngā Kaiwhakamārama i ngā Kohikohinga Kōrero established by [section 22](#DLM192226)
 
 **document** means a document in any form; and includes—
 
@@ -76,15 +82,15 @@ In this Act, unless the context otherwise requires,—
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and phototonic
 
-**Guardians** means the Guardians Kaitiaki of the Alexander Turnbull Library referred to in section 16
+**Guardians** means the Guardians Kaitiaki of the Alexander Turnbull Library referred to in [section 16](#DLM192218)
 
 **information** includes information in the form of a document, data, text, images, sound, or speech
 
 **Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
 
-**National Librarian** means the National Librarian referred to in section 8
+**National Librarian** means the National Librarian referred to in [section 8](#DLM191998)
 
-**National Library** means the department of State known as the National Library of New Zealand Te Puna Mātauranga o Aotearoa that is continued by section 6
+**National Library** means the department of State known as the National Library of New Zealand Te Puna Mātauranga o Aotearoa that is continued by [section 6](#DLM191996)
 
 **year** means a year ending on 30 June.
 
@@ -130,7 +136,7 @@ The purpose of the National Library is to enrich the cultural and economic life 
 
 (1) There is an office of National Librarian.
 
-(2) The National Librarian is also the chief executive of the National Library.
+(2) The National Librarian is also the Chief Executive of the National Library.
 
 (3) The person holding office as National Librarian immediately before the commencement of this Act continues to hold that office on the commencement of this Act on the same terms and conditions.
 
@@ -159,8 +165,14 @@ The purpose of the National Library is to enrich the cultural and economic life 
 
 (4) Subsection (3)—
 
-- (a) does not limit the Archives Act 1957; and
-- (b) applies subject to section 11(2).
+- (a) does not limit the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528); and
+- (b) applies subject to [section 11(2)](#DLM192211).
+
+<details><summary>Amendment history</summary>
+
+- Section 9(4)(a): amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+
+</details>
 
 ### Oral histories
 
@@ -181,7 +193,13 @@ The purpose of the National Library is to enrich the cultural and economic life 
 (3) This section—
 
 - (a) applies whether or not the oral history was created or acquired by, or on behalf of, the Crown; and
-- (b) does not limit the Archives Act 1957.
+- (b) does not limit the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3)(b): amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+
+</details>
 
 <a id="DLM192210"></a>
 
@@ -193,14 +211,20 @@ The purpose of the National Library is to enrich the cultural and economic life 
 
 (1) There is the library known as the Alexander Turnbull Library, consisting of—
 
-- (a) the documents bequeathed to the Crown in 1918 by Alexander Horsburgh Turnbull of Wellington by the second codicil to his will set out in Schedule 1; and
+- (a) the documents bequeathed to the Crown in 1918 by Alexander Horsburgh Turnbull of Wellington by the second codicil to his will set out in [Schedule 1](#DLM192278); and
 - (b) bequests, donations, and other additions to, and acquisitions for the purposes of the Alexander Turnbull Library.
 
 (2) The Crown must continue to own the collections of the Alexander Turnbull Library in perpetuity.
 
-(3) Except to the extent provided by section 15, the collections of the Alexander Turnbull Library must remain in the custody of the National Library at all times.
+(3) Except to the extent provided by [section 15](#DLM192216), the collections of the Alexander Turnbull Library must remain in the custody of the National Library at all times.
 
-(4) Subsection (2) does not limit section 19 of the Archives Act 1957.
+(4) Subsection (2) does not limit [section 26](../2005/40-public-records-act-2005.md#DLM345745) of the Public Records Act 2005.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(4): substituted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+
+</details>
 
 <a id="DLM192213"></a>
 
@@ -218,7 +242,7 @@ The purposes of the Alexander Turnbull Library are—
 
 (1) There is an office of Chief Librarian of the Alexander Turnbull Library.
 
-(2) The Chief Librarian is the person for the time being appointed to that office by the National Librarian under the State Sector Act 1988.
+(2) The Chief Librarian is the person for the time being appointed to that office by the National Librarian under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 (3) The Chief Librarian must not, at the same time, hold—
 
@@ -231,13 +255,13 @@ The purposes of the Alexander Turnbull Library are—
 
 #### 14 Functions and powers of Chief Librarian
 
-The Chief Librarian must perform the functions and exercise the powers delegated to him or her by the National Librarian under section 41 of the State Sector Act 1988 for preserving, protecting, developing, and making accessible the collections of the Alexander Turnbull Library.
+The Chief Librarian must perform the functions and exercise the powers delegated to him or her by the National Librarian under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 for preserving, protecting, developing, and making accessible the collections of the Alexander Turnbull Library.
 
 <a id="DLM192216"></a>
 
 #### 15 Documents may be made available for public exhibition
 
-(1) The Chief Librarian may, to the extent that the power is delegated in accordance with section 14, make 1 or more documents from the collections of the Alexander Turnbull Library available on a temporary basis for public exhibition in New Zealand or elsewhere, on terms and conditions that the Chief Librarian thinks fit.
+(1) The Chief Librarian may, to the extent that the power is delegated in accordance with [section 14](#DLM192215), make 1 or more documents from the collections of the Alexander Turnbull Library available on a temporary basis for public exhibition in New Zealand or elsewhere, on terms and conditions that the Chief Librarian thinks fit.
 
 (2) In determining whether to exercise the power under subsection (1), the Chief Librarian must have regard to the following matters:
 
@@ -246,7 +270,7 @@ The Chief Librarian must perform the functions and exercise the powers delegated
 - (c) the physical condition and rarity of the document; and
 - (d) the physical environment in which the document will be exhibited; and
 - (e) any risks to which the document is likely to be exposed while in transit to, or in the custody of, the person or authority responsible for the exhibition of the document; and
-- (f) terms and conditions imposed by the National Librarian in a delegation made under section 14.
+- (f) terms and conditions imposed by the National Librarian in a delegation made under [section 14](#DLM192215).
 
 <a id="DLM192217"></a>
 
@@ -290,7 +314,7 @@ The purpose of the Guardians is to provide assurance to the people of New Zealan
 - (a) the capacity of the Alexander Turnbull Library to acquire documents to be used for the purposes of research, scholarship, or mātauranga Māori, or by other libraries and the people of New Zealand:
 - (b) the provision of services to enable access and research using the collections of the Alexander Turnbull Library:
 - (c) the appropriate and adequate protection of the collections of the Alexander Turnbull Library:
-- (d) a decision made by the Chief Librarian under section 15 to make documents from the collections of the Alexander Turnbull Library available for public exhibition:
+- (d) a decision made by the Chief Librarian under [section 15](#DLM192216) to make documents from the collections of the Alexander Turnbull Library available for public exhibition:
 - (e) the means to maintain—
   - (i) the identity and status of the collections of the Alexander Turnbull Library:
   - (ii) the character of the services distinguishing that library as a research library:
@@ -303,11 +327,11 @@ The purpose of the Guardians is to provide assurance to the people of New Zealan
 
 #### 19 Reports
 
-(1) The Chief Librarian must report to the National Librarian each year on his or her performance of the functions and exercise of the powers delegated in accordance with section 14.
+(1) The Chief Librarian must report to the National Librarian each year on his or her performance of the functions and exercise of the powers delegated in accordance with [section 14](#DLM192215).
 
 (2) The National Librarian must each year—
 
-- (a) report to the Guardians on the performance of the functions and exercise of the powers delegated to the Chief Librarian in accordance with section 14 and on other matters that the National Librarian thinks fit; and
+- (a) report to the Guardians on the performance of the functions and exercise of the powers delegated to the Chief Librarian in accordance with [section 14](#DLM192215) and on other matters that the National Librarian thinks fit; and
 - (b) attach to that report a copy of the latest report received by him or her from the Chief Librarian under subsection (1).
 
 (3) The Guardians must report to the Minister each year, which report must include—
@@ -317,7 +341,13 @@ The purpose of the Guardians is to provide assurance to the people of New Zealan
 
 (4) The Minister must, as soon as practicable after receiving a report under subsection (3), present the report to the House of Representatives.
 
-(5) This section does not limit section 30 of the State Sector Act 1988 or section 39 of the Public Finance Act 1989.
+(5) This section does not limit [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(5): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
 
 <a id="DLM192223"></a>
 
@@ -325,7 +355,7 @@ The purpose of the Guardians is to provide assurance to the people of New Zealan
 
 The Guardians are entitled to be paid, out of money appropriated by Parliament for the purpose,—
 
-- (a) fees determined by the Minister in accordance with Government policy; and
+- (a) fees determined by the Minister in accordance with government policy; and
 - (b) reimbursing allowances or actual and reasonable expenses incurred in undertaking the function of the Guardians.
 
 <a id="DLM192224"></a>
@@ -349,7 +379,7 @@ The Guardians are entitled to be paid, out of money appropriated by Parliament f
 (2) The Commission consists of—
 
 - (a) up to 6 members; and
-- (b) the National Librarian, as an ex officio member.
+- (b) the National Librarian, as an *ex officio* member.
 
 (3) The members of the Commission must be appointed by the Minister, by notice in the *Gazette*, after consultation with the Minister of Māori Affairs.
 
@@ -388,22 +418,22 @@ The Minister may establish 1 or more advisory bodies, in addition to the Commiss
 
 #### 26 Reports
 
-The Commission, and any advisory body established under section 25, must report to the Minister each year on the performance of their functions during the preceding year.
+The Commission, and any advisory body established under [section 25](#DLM192229), must report to the Minister each year on the performance of their functions during the preceding year.
 
 <a id="DLM192231"></a>
 
 #### 27 Fees and allowances
 
-The members of the Commission, and the members of any advisory body established under section 25, are entitled to be paid, out of money appropriated by Parliament for the purpose,—
+The members of the Commission, and the members of any advisory body established under [section 25](#DLM192229), are entitled to be paid, out of money appropriated by Parliament for the purpose,—
 
-- (a) fees determined by the Minister in accordance with Government policy; and
+- (a) fees determined by the Minister in accordance with government policy; and
 - (b) reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of the Commission or advisory body, as the case may be.
 
 <a id="DLM192232"></a>
 
 #### 28 Administration
 
-The National Library must provide administrative services for the Commission and any advisory body established under section 25.
+The National Library must provide administrative services for the Commission and any advisory body established under [section 25](#DLM192229).
 
 <a id="DLM192233"></a>
 
@@ -415,13 +445,13 @@ The National Library must provide administrative services for the Commission and
 
 (1) In this Part, unless the context otherwise requires,—
 
-**authorisation,** in relation to an internet document, means an authorisation notified under section 31(3)
+**authorisation**, in relation to an Internet document, means an authorisation notified under [section 31(3)](#DLM192257)
 
-**electronic document** means a public document in which information is stored or displayed by means of an electronic recording device, computer, or other electronic medium, and includes an internet document
+**electronic document** means a public document in which information is stored or displayed by means of an electronic recording device, computer, or other electronic medium, and includes an Internet document
 
-**internet document** means a public document that is published on the Internet, whether or not there is any restriction on access to the document; and includes the whole or part of a website
+**Internet document** means a public document that is published on the Internet, whether or not there is any restriction on access to the document; and includes the whole or part of a website
 
-**make a copy**, in relation to an internet document, means to make a copy of the document for the purpose of storing and using it in accordance with this Part; and includes circumventing any technological protection measures which otherwise would prevent or hinder the copying, storage, or use of the document
+**make a copy**, in relation to an Internet document, means to make a copy of the document for the purpose of storing and using it in accordance with this Part; and includes circumventing any technological protection measures which otherwise would prevent or hinder the copying, storage, or use of the document
 
 **printer**, in relation to any printed public document, means the owner of the undertaking by which the document is printed or otherwise produced
 
@@ -432,9 +462,9 @@ The National Library must provide administrative services for the Commission and
   - (ii) available to the public upon request; or
   - (iii) available to the public on the Internet; and
 - (b) that is printed or produced by any other means in New Zealand, or is commissioned to be printed or otherwise produced outside New Zealand by a person who is resident in New Zealand or whose principal place of business is in New Zealand; and
-- (c) in which copyright exists under the Copyright Act 1994 or that is a document of a kind referred to in section 27(1) of that Act; but
+- (c) in which copyright exists under the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) or that is a document of a kind referred to in [section 27(1)](../1994/143-copyright-act-1994.md#DLM345939) of that Act; but
 - (d) does not include—
-  - (i) a public record within the meaning of section 2 of the Archives Act 1957, except public records made available to the public (for example, public records that have an ISBN or ISSN number); or
+  - (i) a public record within the meaning of [section 4](../2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005, except public records made available to the public (for example, public records that have an ISBN or ISSN number); or
   - (ii) a reprint of a document whose content and form are identical to the content and form of a document already given to the National Librarian under this Act or any previous Act
 
 **publication** means making publicly available in the manner specified in a requirement, whether or not there is any restriction on the acquisition or use of the document by members of the public
@@ -442,13 +472,13 @@ The National Library must provide administrative services for the Commission and
 **publisher** means,—
 
 - (a) in relation to a printed public document, the publisher of that document; and
-- (b) in relation to any other public document other than an internet document, the person who produced in New Zealand, or commissioned the production outside New Zealand of, the copies of the document issued to, or available on request by, the public; and
-- (c) in relation to an internet document, the person who has control over the content of the website, or part of the website, on which the document is located
+- (b) in relation to any other public document other than an Internet document, the person who produced in New Zealand, or commissioned the production outside New Zealand of, the copies of the document issued to, or available on request by, the public; and
+- (c) in relation to an Internet document, the person who has control over the content of the website, or part of the website, on which the document is located
 
-**requirement** means a requirement notified by the Minister under section 31(1); and includes—
+**requirement** means a requirement notified by the Minister under [section 31(1)](#DLM192257); and includes—
 
-- (a) an authorisation notified under section 31(3); and
-- (b) an amendment notified under section 31(4)
+- (a) an authorisation notified under [section 31(3)](#DLM192257); and
+- (b) an amendment notified under [section 31(4)](#DLM192257)
 
 **restriction**, in relation to the acquisition, use, or availability of, or access to, a public document of any kind,—
 
@@ -457,17 +487,23 @@ The National Library must provide administrative services for the Commission and
 
 (2) For the avoidance of doubt, a public document that has been made available on the Internet is the document at a particular time and, if that document is changed in any respect, it becomes a different public document for the purposes of this Part.
 
+<details><summary>Amendment history</summary>
+
+- Section 29(1) **public document** paragraph (d)(i): amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+
+</details>
+
 <a id="DLM192256"></a>
 
 #### 30 Purpose of this Part
 
-The purpose of this Part is to assist in preserving New Zealand’s documentary heritage so that it is available, subject to any applicable terms or conditions, for the benefit of New Zealanders.
+The purpose of this Part is to assist in preserving New Zealand's documentary heritage so that it is available, subject to any applicable terms or conditions, for the benefit of New Zealanders.
 
 <a id="DLM192257"></a>
 
 #### 31 Notice of requirement for public documents
 
-(1) The Minister may, by notice in the *Gazette*, require a publisher of a public document (other than an internet document) to give to the National Librarian, at the publisher’s own expense, a specified number of copies (not exceeding 3) of—
+(1) The Minister may, by notice in the *Gazette*, require a publisher of a public document (other than an Internet document) to give to the National Librarian, at the publisher's own expense, a specified number of copies (not exceeding 3) of—
 
 - (a) the public document in printed form; and
 - (b) if the document is an electronic document, the medium that contains the document.
@@ -477,7 +513,7 @@ The purpose of this Part is to assist in preserving New Zealand’s documentary 
 - (a) within 20 working days from the date of first publication of the document (or a longer period, if any, that is specified in the notice); and
 - (b) on, or in accordance with, any terms and conditions as to format, public access, or other matters that are specified in the notice.
 
-(3) The Minister may, by notice in the *Gazette*, authorise the National Librarian to make a copy, at any time or times and at his or her discretion, of public documents that are internet documents in accordance with any terms and conditions as to format, public access, or other matters that are specified in the notice.
+(3) The Minister may, by notice in the *Gazette*, authorise the National Librarian to make a copy, at any time or times and at his or her discretion, of public documents that are Internet documents in accordance with any terms and conditions as to format, public access, or other matters that are specified in the notice.
 
 (4) The Minister may, by notice in the *Gazette*, amend or revoke a requirement notified under subsection (1) or subsection (3).
 
@@ -487,9 +523,9 @@ The purpose of this Part is to assist in preserving New Zealand’s documentary 
 
 (1) A requirement must specify—
 
-- (a) the date on which it comes into force, which, subject to subsection (2), must be at least 3 months after the date on which the notice is published in the *Gazette;* and
+- (a) the date on which it comes into force, which, subject to subsection (2), must be at least 3 months after the date on which the notice is published in the *Gazette*; and
 - (b) whether it applies to all classes of public documents or only to a specified class or classes of public documents; and
-- (c) in the case of a requirement notified under section 31(1), whether it applies to all publishers of those public documents or only to a specified class or classes of publishers of those documents.
+- (c) in the case of a requirement notified under [section 31(1)](#DLM192257), whether it applies to all publishers of those public documents or only to a specified class or classes of publishers of those documents.
 
 (2) Despite subsection (1)(a), a requirement that relates to books to which section 30A of the National Library Act 1965 would have applied if that Act had not been repealed by this Act is not subject to the minimum period of 3 months specified in subsection (1)(a).
 
@@ -497,7 +533,7 @@ The purpose of this Part is to assist in preserving New Zealand’s documentary 
 
 #### 33 Publishers to assist National Librarian to store and use documents
 
-(1) If, at any time, the National Librarian makes a written request for assistance, a publisher of an electronic document to which a requirement relates must, at the publisher’s own expense, provide reasonable assistance within 20 working days of receiving the request to enable the National Librarian to store and use an identical copy of the document.
+(1) If, at any time, the National Librarian makes a written request for assistance, a publisher of an electronic document to which a requirement relates must, at the publisher's own expense, provide reasonable assistance within 20 working days of receiving the request to enable the National Librarian to store and use an identical copy of the document.
 
 (2) A written request under subsection (1) may relate to—
 
@@ -512,7 +548,7 @@ The purpose of this Part is to assist in preserving New Zealand’s documentary 
 
 (2) For the purposes of carrying out his or her duties, the National Librarian and any employee, contractor, or agent of the National Library may possess, copy, store in electronic form (whether off-line or on-line), and use any copy of a deposited document.
 
-(3) The National Librarian may provide not more than 3 copies of a deposited document for use by members of the public (whether at the premises of the National Library or elsewhere) but, except as provided in subsection (4) or with the publisher’s agreement, must not make the document available on the Internet.
+(3) The National Librarian may provide not more than 3 copies of a deposited document for use by members of the public (whether at the premises of the National Library or elsewhere) but, except as provided in subsection (4) or with the publisher's agreement, must not make the document available on the Internet.
 
 (4) If a deposited document is made publicly available on the Internet by the publisher without restriction on its access or use by members of the public, the National Librarian may make the document available for access and use by members of the public on the Internet (as well as in the manner permitted by subsection (3)).
 
@@ -522,13 +558,13 @@ The purpose of this Part is to assist in preserving New Zealand’s documentary 
 
 #### 35 Status of requirement as regulation
 
-A requirement is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+A requirement is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 <a id="DLM192262"></a>
 
 #### 36 Consultation
 
-(1) Before the Minister notifies a requirement, the Minister must consult the publishers or representatives of the publishers likely to be affected by the proposed requirement about the terms and conditions referred to in section 31(2)(b) or (3).
+(1) Before the Minister notifies a requirement, the Minister must consult the publishers or representatives of the publishers likely to be affected by the proposed requirement about the terms and conditions referred to in [section 31(2)(b) or (3)](#DLM192257).
 
 (2) Subsection (1) does not apply in respect of a requirement that relates to books to which section 30A of the National Library Act 1965 would have applied if that Act had not been repealed by this Act.
 
@@ -536,7 +572,7 @@ A requirement is a regulation for the purposes of the Regulations (Disallowance)
 
 #### 37 Copies of document
 
-Except as otherwise expressly provided in a requirement, copies of a public document given to the National Librarian in accordance with a requirement notified under section 31(1) must be—
+Except as otherwise expressly provided in a requirement, copies of a public document given to the National Librarian in accordance with a requirement notified under [section 31(1)](#DLM192257) must be—
 
 - (a) identical copies of the document; and
 - (b) of the same standard as the best copy of the document that has been published in New Zealand.
@@ -551,7 +587,7 @@ Except as otherwise expressly provided in a requirement, copies of a public docu
 
 - (a) the requirement authorises the Minister to grant exemptions from it; and
 - (b) a written application for the exemption has been made to the Minister; and
-- (c) the Minister is satisfied that the criteria for exemptions set out in the requirement are met and that it is appropriate to grant the exemption in the circumstances.
+- (c) the Minister is satisfied that the criteria for exemptions set out in the requirements are met and that it is appropriate to grant the exemption in the circumstances.
 
 (3) An exemption may be granted on the terms and conditions that the Minister thinks fit.
 
@@ -563,7 +599,7 @@ Except as otherwise expressly provided in a requirement, copies of a public docu
 
 (1) A publisher to whom a requirement applies must comply with that requirement.
 
-(2) A publisher to whom a requirement notified under section 31(3) applies must permit the National Librarian to make a copy of that document in accordance with that requirement.
+(2) A publisher to whom a requirement notified under [section 31(3)](#DLM192257) applies must permit the National Librarian to make a copy of that document in accordance with that requirement.
 
 (3) If the name of the publisher does not appear on a printed public document and the printer of that document is resident in New Zealand or has its principal place of business in New Zealand,—
 
@@ -574,13 +610,13 @@ Except as otherwise expressly provided in a requirement, copies of a public docu
 
 #### 40 Offence and penalty
 
-A publisher or printer who, without reasonable excuse, fails to comply with section 39 commits an offence and, on summary conviction, is liable to a fine not exceeding $5,000.
+A publisher or printer who, without reasonable excuse, fails to comply with [section 39](#DLM192265) commits an offence and, on summary conviction, is liable to a fine not exceeding $5,000.
 
 <a id="DLM192267"></a>
 
 #### 41 Savings
 
-(1) Despite section 46(1), section 30A of the National Library Act 1965 continues to apply in relation to a book if its date of publication (as defined in section 30A of that Act) is a date before the commencement of this Act.
+(1) Despite [section 46(1)](#DLM192276), section 30A of the National Library Act 1965 continues to apply in relation to a book if its date of publication (as defined in section 30A of that Act) is a date before the commencement of this Act.
 
 (2) Subsection (1) applies in relation to a book whether the 30-day period referred to in section 30A of the National Library Act 1965 expires before, on, or after the commencement of this Act.
 
@@ -588,14 +624,14 @@ A publisher or printer who, without reasonable excuse, fails to comply with sect
 
 #### 42 Transitional provision
 
-Despite section 46(1), section 30A of the National Library Act 1965 applies in relation to a book if—
+Despite [section 46(1)](#DLM192276), section 30A of the National Library Act 1965 applies in relation to a book if—
 
 - (a) its date of publication (as defined in section 30A of that Act) is a date on or after the commencement of this Act; and
 - (b) no requirement is in force in relation to the book.
 
 <a id="DLM192269"></a>
 
-#### 43 National Librarian’s other powers and rights not limited
+#### 43 National Librarian's other powers and rights not limited
 
 This Part does not limit any power or right that the National Librarian has in relation to a public document, other than under this Part.
 
@@ -620,7 +656,7 @@ This Part does not limit any power or right that the National Librarian has in r
 
 (4) The National Librarian must, as soon as practicable after the commencement of this Act, provide to the Minister a report on the operations of the Trustees during the period from the end of the last year for which such a report has been provided to the Minister to the commencement of this Act.
 
-(5) The Minister must present a copy of the report referred to in subsection (4) to the House of Representatives in accordance with section 44A of the Public Finance Act 1989.
+(5) The Minister must present a copy of the report referred to in subsection (4) to the House of Representatives in accordance with [section 44A](../1989/44-public-finance-act-1989.md#DLM162472) of the Public Finance Act 1989.
 
 ### Regulations
 
@@ -628,7 +664,7 @@ This Part does not limit any power or right that the National Librarian has in r
 
 #### 45 Regulations
 
-The Governor General may, by Order in Council, make regulations providing for matters that are contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+The Governor-General may, by Order in Council, make regulations providing for matters that are contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 ### Repeal, revocations, and amendments
 
@@ -644,13 +680,13 @@ The Governor General may, by Order in Council, make regulations providing for ma
 
 #### 47 Consequential and related amendments
 
-The Acts specified in Schedule 2 are amended in the manner indicated in that schedule.
+The Acts specified in [Schedule 2](#DLM192279) are amended in the manner indicated in that schedule.
 
 <a id="DLM192278"></a>
 
 ## Schedule 1 Provisions of Second Codicil to Will of Alexander Horsburgh Turnbull
 
-s 11
+[s 11](#DLM192211)
 
 I bequeath to His Majesty the King all my Library comprising my printed books pamphlets engravings charts manuscripts sketches maps photographs plans and pictures as and to constitute a Reference Library in the City of Wellington for the use and reference of persons and students interested in the subjects specialised in the said Library.
 
@@ -664,82 +700,109 @@ I desire (but without imposing any trust)—
 
 ## Schedule 2 Enactments amended
 
-s 47
+[s 47](#DLM192277)
 
 <a id="DLM1913926"></a>
 
 ### Part 1 Consequential amendments
 
-<a id="LMS1239671"></a>
+<a id="DLM1913927"></a>
 
 #### Copyright Act 1994 (1994 No 143)
 
-Repeal so much of the Second Schedule as relates to the National Library Act 1965.
+*Amendment(s) incorporated in the [Act(s)](../1994/143-copyright-act-1994.md#DLM347405).*
 
-<a id="LMS1239672"></a>
+<a id="DLM1913928"></a>
 
 #### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
-Omit from section 131(4)(k) and (5)(f) the words “section 30A of the National Library Act 1965” and substitute in each case the words “Part 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003”.
+*Amendment(s) incorporated in the [Act(s)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163).*
 
-<a id="LMS1239673"></a>
+<a id="DLM1913929"></a>
 
-#### Local Authorities (Members’ Interests) Act 1968 (1968 No 147)
+#### Local Authorities (Members' Interests) Act 1968 (1968 No 147)
 
-Omit from Part 2 of the First Schedule the reference to the Trustees of the National Library.
+*Amendment(s) incorporated in the [Act(s)](../1968/147-local-authorities-members-interests-act-1968.md#DLM390522).*
 
-<a id="LMS1239674"></a>
+<a id="DLM1913930"></a>
 
 #### Public Audit Act 2001 (2001 No 10)
 
-Omit from Part 1 of Schedule 4 the amendment to the National Library Act 1965.
+*Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM89121).*
 
-<a id="LMS1239675"></a>
+<a id="DLM1913931"></a>
 
 #### Public Bodies Contracts Act 1959 (1959 No 98)
 
-Omit from Part 2 of the First Schedule the reference to the Trustees of the National Library.
+*Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324284).*
 
-<a id="LMS1239676"></a>
+<a id="DLM1913932"></a>
 
 #### Public Finance Act 1989 (1989 No 44)
 
-Omit from the Fourth, Fifth, and Seventh Schedules the references to the Trustees of the National Library.
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163544).*
 
-<a id="LMS1239677"></a>
+<a id="DLM1913933"></a>
 
 #### State Sector Act 1988 (1988 No 20)
 
-Omit from the First Schedule the item “National Library Department” and substitute the item “National Library of New Zealand Te Puna Mātauranga o Aotearoa”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
 
 <a id="DLM1913934"></a>
 
 ### Part 2 Related amendment
 
-<a id="LMS1239678"></a>
+<a id="DLM1913935"></a>
 
 #### Official Information Act 1982 (1982 No 156)
 
-Omit from paragraph (e)(ii) of the definition of **official information** the word “; and” and substitute the word “; or”.
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64790).*
 
-Add to paragraph (e) of the definition of **official information:**
+**Notes**
 
-> - (“(iii) any oral history provided to the National Library of New Zealand Te Puna Mātauranga o Aotearoa in accordance with section 10 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003; and.”
+### 1 General
 
-**Legislative history**
+This is a reprint of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003. The reprint incorporates all the amendments to the Act as at 21 April 2005, as specified in the list of amendments at the end of these notes.
 
-14 March 2002 Introduction (Bill 202–1)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2 May 2002 First reading and referral to Education and Science Committee
+### 2 Status of reprints
 
-19 November 2002 Reported from Education and Science Committee (Bill 202–2)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-1 April 2003 Second reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-8 April 2003 Committee of the whole House (Bill 202–3)
+### 3 How reprints are prepared
 
-29 April 2003 Third reading
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-5 May 2003 Royal assent
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-This Act is administered in National Library of New Zealand Te Puna Mātauranga o Aotearoa.
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
