@@ -9,13 +9,21 @@ assent: "1972-10-20"
 
 # Pacific Islands Polynesian Education Foundation Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/1972-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2005-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 April 2005
 
 **Assent:** 20 October 1972
 
-An Act to establish a Pacific Islands Polynesian Education Foundation
+**Commencement:** 20 October 1972
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Education.
+
+An Act to establish a Pacific Islands Polynesian Education Foundation
 
 <a id="DLM409229"></a>
 
@@ -29,32 +37,38 @@ This Act may be cited as the Pacific Islands Polynesian Education Foundation Act
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the Board of Trustees of the Foundation:
+**Board** means the Board of Trustees of the Foundation
 
-“Contributor” means a person who is for the time being a contributor to the foundation within the meaning of section 6 of this Act:
+**contributor** means a person who is for the time being a contributor to the Foundation within the meaning of [section 6](#DLM409250)
 
-“Education” includes pre-school education:
+**education** includes pre-school education
 
-“Financial year” means a period of 12 months ending with the last day of December:
+**financial year** means a period of 12 months ending with the last day of December
 
-“Foundation” means the Pacific Islands Polynesian Education Foundation constituted by this Act:
+**Foundation** means the Pacific Islands Polynesian Education Foundation constituted by this Act
 
-“Polynesian” means a member of the Polynesian race living in New Zealand who is both—
+**Polynesian** means a member of the Polynesian race living in New Zealand who is both—
 
-- (a) A native of any island of the Pacific Ocean (other than New Zealand); and
-- (b) A New Zealand citizen or a person who has been granted permanent residence or who has been permitted to enter New Zealand with the intention of permanent residence,—
+- (a) a native of any island of the Pacific Ocean (other than New Zealand); and
+- (b) a New Zealand citizen or a person who has been granted permanent residence or who has been permitted to enter New Zealand with the intention of permanent residence,—
 
-and includes any descendant of any such member of the Polynesian race:
+and includes any descendant of any such member of the Polynesian race
 
-“Minister” means the Minister of Education:
+**Minister** means the Minister of Education
 
-“Trustee” means a member of the Board.
+**trustee** means a member of the Board.
 
 <a id="DLM409247"></a>
 
 #### 3 Administration of Act
 
-This Act shall be administered by the Department of Education under the control of the Minister.
+This Act shall be administered by the Ministry of Education under the control of the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+
+</details>
 
 <a id="DLM409248"></a>
 
@@ -64,7 +78,7 @@ This Act shall be administered by the Department of Education under the control 
 
 (2) The Foundation shall consist of the contributors to the Foundation.
 
-(3) The Foundation shall be a body corporate with per-petual succession and a common seal, and shall be capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
+(3) The Foundation shall be a body corporate with perpetual succession and a common seal, and shall be capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
 
 <a id="DLM409249"></a>
 
@@ -78,10 +92,10 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 
 (1) During any financial year contributors to the Foundation shall be—
 
-- (a) All persons who have, during that financial year or during the immediately preceding financial year, contributed the sum of $1 or more to the funds of the Foundation or who have made gifts to the Foundation of other property of a value of not less than $1:
-- (b) All persons who are for the time being accepted by the Board as life members of the Foundation.
+- (a) all persons who have, during that financial year or during the immediately preceding financial year, contributed the sum of $1 or more to the funds of the Foundation or who have made gifts to the Foundation of other property of a value of not less than $1:
+- (b) all persons who are for the time being accepted by the Board as life members of the Foundation.
 
-(2) The Board may accept as a life member of the Foundation any person who gives to the funds of the Foundation an amount of not less than $40 in one or more donations, or who makes a gift to the Foundation of other property of a value of not less than $40.
+(2) The Board may accept as a life member of the Foundation any person who gives to the funds of the Foundation an amount of not less than $40 in 1 or more donations, or who makes a gift to the Foundation of other property of a value of not less than $40.
 
 (3) The Board shall at all times keep a register in which shall be entered the names and addresses of all contributors and the money or property from time to time contributed by each, together with the dates of those contributions. All entries in the register shall, in the absence of proof to the contrary, be sufficient evidence of the matters so recorded.
 
@@ -95,7 +109,7 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 
 (2) Notice of the calling of any such general meeting shall be given by an advertisement published in some newspaper circulating in the district where the meeting is to be held and the Board may also give such other notice as it thinks fit in the circumstances.
 
-(3) Every question before any general meeting shall be decided by a majority of the votes of the contributors then present and entitled to vote. Each contributor shall have one vote only but in the event of an equality of votes for and against any proposed resolution the person acting as chairman of the meeting shall also have a casting vote.
+(3) Every question before any general meeting shall be decided by a majority of the votes of the contributors then present and entitled to vote. Each contributor shall have 1 vote only but in the event of an equality of votes for and against any proposed resolution the person acting as chairman of the meeting shall also have a casting vote.
 
 (4) No person shall be entitled to vote as a contributor at any meeting of contributors unless he has attained the age of 18 years.
 
@@ -109,42 +123,53 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 
 (2) The Board shall consist of:
 
-- (a) One Trustee, to be appointed by the Governor-General, who shall be the Chairman:
-- (b) The Director-General of Education, who shall be the Deputy-Chairman:
-- (c) The Secretary for Maori and Island Affairs:
-- (d) One Trustee, who shall be the officer in the Department of Education for the time being holding appointment as the officer for Maori and Islands Education or some other officer of that Department appointed as a Trustee by the Director-General of Education:
-- (e) Five other Trustees, to be appointed by the Governor-General on the joint nomination in each case of the Minister and the Minister of Island Affairs. Of those 5 Trustees—
-  - (i) One shall be appointed after such consultation with the Niuean community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
-  - (ii) One shall be appointed after such consultation with the Cook Islands community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
-  - (iii) One shall be appointed after such consultation with the Samoan community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
-  - (iv) One shall be appointed after such consultation with the Tokelauan community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
-  - (v) One shall be appointed after such consultation with the Tongan community in New Zealand as in the opinion of those Ministers is reasonable and practicable.
+- (a) 1 trustee, to be appointed by the Governor-General, who shall be the chairman:
+- (b) the Secretary of Education, who shall be the deputy chairman:
+- (c) the chief executive of the Ministry of Maori Development:
+- (d) 1 trustee, who shall be the officer in the Ministry of Education for the time being holding appointment as the officer for Maori and Islands Education or some other officer of that department appointed as a trustee by the Secretary of Education:
+- (e) 5 other trustees, to be appointed by the Governor-General on the joint nomination in each case of the Minister and the Minister of Pacific Island Affairs. Of those 5 trustees—
+  - (i) 1 shall be appointed after such consultation with the Niuean community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
+  - (ii) 1 shall be appointed after such consultation with the Cook Islands community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
+  - (iii) 1 shall be appointed after such consultation with the Samoan community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
+  - (iv) 1 shall be appointed after such consultation with the Tokelauan community in New Zealand as in the opinion of those Ministers is reasonable and practicable:
+  - (v) 1 shall be appointed after such consultation with the Tongan community in New Zealand as in the opinion of those Ministers is reasonable and practicable.
 
-(3) In the absence from any meeting of any member being an officer of any Department of the Public Service he may authorise any other officer of his Department to attend that meeting in his stead. Any person who attends any meeting of the Board pursuant to this subsection shall for the purposes of that meeting be deemed to be a member of the Board.
+(3) In the absence from any meeting of any member being an officer of any department of the Public Service he may authorise any other officer of his department to attend that meeting in his stead. Any person who attends any meeting of the Board pursuant to this subsection shall for the purposes of that meeting be deemed to be a member of the Board.
 
-(4) In the absence from any meeting of any member appointed under subsection (2) of this section he may, with the joint approval of the Minister and of the Minister of Island Affairs, authorise any other person to attend that meeting in his stead. Any person who attends any meeting of the Board pursuant to this subsection shall, for the purposes of that meeting, be deemed to be a member of the Board.
+(4) In the absence from any meeting of any member appointed under subsection (2) he may, with the joint approval of the Minister and of the Minister of Pacific Island Affairs, authorise any other person to attend that meeting in his stead. Any person who attends any meeting of the Board pursuant to this subsection shall, for the purposes of that meeting, be deemed to be a member of the Board.
 
-(5) Any person appointed to the Board by the Governor-General under subsection (2) of this section shall be appointed for a term of 3 years but shall be eligible for reappointment.
+(5) Any person appointed to the Board by the Governor-General under subsection (2) shall be appointed for a term of 3 years but shall be eligible for reappointment.
 
-(6) Any Trustee appointed by the Governor-General may be at any time removed from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General, or may at any time resign his office by writing addressed to the Minister.
+(6) Any trustee appointed by the Governor-General may be at any time removed from office by the Governor-General for inability to adequately perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General, or may at any time resign his office by writing addressed to the Minister.
 
-(7) If any appointed Trustee dies, is removed from office, or resigns, the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made. Every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
+(7) If any appointed trustee dies, is removed from office, or resigns, the vacancy so created shall be filled in the manner in which the appointment to the vacant office was originally made. Every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
 
-(8) Unless he sooner vacates his office as provided in subsection (7) of this section, every appointed Trustee shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
+(8) Unless he sooner vacates his office as provided in subsection (7), every appointed trustee shall continue in office until his successor comes into office, notwithstanding that the term for which he was appointed may have expired.
 
 (9) The powers of the Board shall not be affected by any vacancy in the membership thereof.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2)(b): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 8(2)(c): replaced, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 8(2)(d): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 8(2)(e): amended, on 30 March 1987, by section 2(1) of the Pacific Islands Polynesian Education Foundation Amendment Act 1987 (1987 No 43).
+- Section 8(4): amended, on 30 March 1987, by section 2(1) of the Pacific Islands Polynesian Education Foundation Amendment Act 1987 (1987 No 43).
+- Section 8(6): amended, on 25 October 2001, by [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+
+</details>
 
 <a id="DLM409256"></a>
 
 #### 9 Chairman at meetings of the Board and contributors
 
-(1) The Chairman shall preside at all meetings of the Board and all meetings of contributors at which he is present.
+(1) The chairman shall preside at all meetings of the Board and all meetings of contributors at which he is present.
 
-(2) If the Chairman is absent from any such meeting and the Deputy Chairman is present, the Deputy Chairman shall preside.
+(2) If the chairman is absent from any such meeting and the deputy chairman is present, the deputy chairman shall preside.
 
-(3) If both the Chairman and the Deputy Chairman are absent from a meeting of the Board, the meeting shall elect some other Trustee present to be chairman of that meeting and the Trustee so elected shall have and may exercise all the powers and functions of the Chairman for the purposes of that meeting.
+(3) If both the chairman and the deputy chairman are absent from a meeting of the Board, the meeting shall elect some other trustee present to be chairman of that meeting and the trustee so elected shall have and may exercise all the powers and functions of the chairman for the purposes of that meeting.
 
-(4) If both the Chairman and Deputy Chairman are absent from a meeting of contributors, the contributors present and entitled to vote shall elect a chairman for the meeting from amongst the Trustees (if any) present at the meeting and if no Trustee is present then from amongst the contributors present; and the person elected shall have and may exercise all the powers and functions of the Chairman for the purposes of that meeting.
+(4) If both the chairman and deputy chairman are absent from a meeting of contributors, the contributors present and entitled to vote shall elect a chairman for the meeting from amongst the trustees (if any) present at the meeting and if no trustee is present then from amongst the contributors present; and the person elected shall have and may exercise all the powers and functions of the chairman for the purposes of that meeting.
 
 <a id="DLM409257"></a>
 
@@ -152,15 +177,15 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 
 (1) Meetings of the Board shall be held at least once in every year at such times and places as the Board from time to time determines.
 
-(2) The Chairman may at any time call a special meeting of the Board.
+(2) The chairman may at any time call a special meeting of the Board.
 
-(3) It shall be the duty of the Chairman or the Secretary to call a special meeting of the Board at any time when he is requested in writing to do so by any 5 Trustees.
+(3) It shall be the duty of the chairman or the secretary to call a special meeting of the Board at any time when he is requested in writing to do so by any 5 trustees.
 
-(4) At any meeting of the Board 5 Trustees shall form a quorum.
+(4) At any meeting of the Board 5 trustees shall form a quorum.
 
-(5) Every question before the Board shall be determined by a majority of the votes of the Trustees present at the meeting:
+(5) Every question before the Board shall be determined by a majority of the votes of the trustees present at the meeting:
 
-Provided that in the event of an equality of votes the Chairman shall in addition to his deliberative vote also have a casting vote.
+provided that in the event of an equality of votes the chairman shall in addition to his deliberative vote also have a casting vote.
 
 (6) The Board and every committee appointed by the Board shall at all times cause proper minute books to be kept in which shall be entered minutes of the proceedings of the Board or committee, as the case may be, with proper details of the business transacted thereat.
 
@@ -172,7 +197,7 @@ Provided that in the event of an equality of votes the Chairman shall in additio
 
 #### 11 Fees and travelling allowances
 
-The Board may pay to any Trustee, or to any member of a Special Committee, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly. The Board and all such Committees are hereby declared to be statutory Boards within the meaning of that Act.
+The Board may pay to any trustee, or to any member of a Special Committee, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly. The Board and all such committees are hereby declared to be statutory Boards within the meaning of that Act.
 
 <a id="DLM409259"></a>
 
@@ -180,26 +205,26 @@ The Board may pay to any Trustee, or to any member of a Special Committee, remun
 
 (1) The Board may from time to time, by resolution, establish—
 
-- (a) An Executive Committee of not less than 3 Trustees:
+- (a) an Executive Committee of not less than 3 trustees:
 - (b) Special Committees for particular purposes.
 
-(2) Every member of the Executive Committee shall be a Trustee, but no person shall be debarred from membership of any Special Committee by reason only of the fact that he is not a Trustee or a contributor.
+(2) Every member of the Executive Committee shall be a trustee, but no person shall be debarred from membership of any Special Committee by reason only of the fact that he is not a trustee or a contributor.
 
-(3) The Board may delegate to the Executive Committee or to any Special Committee, or to any Trustee, or to any officer of the Board any of its powers, except this power of delegation.
+(3) The Board may delegate to the Executive Committee or to any Special Committee, or to any trustee, or to any officer of the Board any of its powers, except this power of delegation.
 
-(4) Subject to any general or special directions given or conditions attached by the Board, any powers and functions so delegated may be performed and exercised by the Committee or person concerned with the same effect as if those powers and functions had been directly conferred by this Act and not by delegation.
+(4) Subject to any general or special directions given or conditions attached by the Board, any powers and functions so delegated may be performed and exercised by the committee or person concerned with the same effect as if those powers and functions had been directly conferred by this Act and not by delegation.
 
-(5) Every Committee or person purporting to act under any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation, in the absence of proof to the contrary.
+(5) Every committee or person purporting to act under any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation, in the absence of proof to the contrary.
 
 (6) Every such delegation shall be revocable at will, and no such delegation shall prevent the performance or exercise of any function or power by the Board.
 
-(7) Until any such delegation is revoked, it shall continue in force according to its tenor, notwithstanding any change in the membership of the Board or of any Committee.
+(7) Until any such delegation is revoked, it shall continue in force according to its tenor, notwithstanding any change in the membership of the Board or of any committee.
 
 <a id="DLM409260"></a>
 
 #### 13 Common seal
 
-The common seal of the Foundation shall not be affixed to any document except pursuant to a resolution of the Board or for the purposes of giving effect to any power delegated by the Board, and the execution of any document so sealed shall be attested by 2 Trustees, and by the Secretary or by some officer authorised by the Board in that behalf.
+The common seal of the Foundation shall not be affixed to any document except pursuant to a resolution of the Board or for the purposes of giving effect to any power delegated by the Board, and the execution of any document so sealed shall be attested by 2 trustees, and by the secretary or by some officer authorised by the Board in that behalf.
 
 <a id="DLM409261"></a>
 
@@ -207,27 +232,30 @@ The common seal of the Foundation shall not be affixed to any document except pu
 
 (1) Any contract which, if made between private persons, must be by deed, shall, if made by the Foundation, be in writing under the common seal of the Foundation.
 
-(2) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, if made by the Foundation, be either under the common seal of the Foundation or signed on behalf of the Foundation by some Trustee or officer of the Foundation duly authorised in that behalf.
+(2) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, if made by the Foundation, be either under the common seal of the Foundation or signed on behalf of the Foundation by some trustee or officer of the Foundation duly authorised in that behalf.
 
-(3) Any contract which, if made between private persons, may be made orally, may be made in the manner specified in subsection (1) of this section as in the case of a deed, or in the manner specified in subsection (2) of this section as in the case of a contract required to be in writing, or may be made orally by or on behalf of the Foundation by any person acting under its authority, express or implied.
+(3) Any contract which, if made between private persons, may be made orally, may be made in the manner specified in subsection (1) as in the case of a deed, or in the manner specified in subsection (2) as in the case of a contract required to be in writing, or may be made orally by or on behalf of the Foundation by any person acting under its authority, express or implied.
 
 (4) Notwithstanding anything in the foregoing provisions of this section, no contract made by or on behalf of the Foundation shall be invalid by reason only that it was not made in manner provided in the foregoing provisions of this section, if it was made pursuant to a resolution of the Board or to give effect to a resolution of the Board.
 
-(5) The Board is hereby declared to be a local authority for the purposes of the Local Authorities (Members’ Interests) Act 1968.
+(5) The Board is hereby declared to be a local authority for the purposes of the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002).
 
-(6) The Local Authorities (Members’ Interests) Act 1968 is hereby amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:
-
-> The Board of Trustees of the Pacific Islands Polynesian Education Foundation
->
-> 1972, No. 138—The Pacific Islands Polynesian Education Foundation Act 1972.”
+(6) *Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM409262"></a>
 
 #### 15 Appointment of officers and collectors
 
-(1) There shall be appointed in accordance with the State Services Act 1962 all such officers and servants of the Board as may be necessary for the efficient exercise and performance of the powers and functions of the Board, including a secretary and a treasurer.
+(1) There shall be appointed in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) all such officers and servants of the Board as may be necessary for the efficient exercise and performance of the powers and functions of the Board, including a secretary and a treasurer.
 
-(2) The Board may appoint such persons as it thinks fit for the purpose of collecting voluntary contributions and donations from the public for the purposes of the Foundation. No person shall be deemed to be subject to the State Services Act 1962 by reason of his appointment under this subsection.
+(2) The Board may appoint such persons as it thinks fit for the purpose of collecting voluntary contributions and donations from the public for the purposes of the Foundation. No person shall be deemed to be subject to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by reason of his appointment under this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 15(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+
+</details>
 
 <a id="DLM409264"></a>
 
@@ -241,9 +269,15 @@ The Board may accept on behalf of the Foundation by way of bequest, devise, or g
 
 (1) Subject to the provisions of this Act, the Board shall, in respect of any land or other property vested in the Foundation, have authority to do all such things as it considers necessary for the due administration thereof on behalf of the Foundation.
 
-(2) Without limiting the generality of the authority conferred on the Board by subsection (1) of this section, any land vested in the Foundation may be occupied by the Board as a farm and the Board may carry out such farming operations thereon as it thinks fit.
+(2) Without limiting the generality of the authority conferred on the Board by subsection (1), any land vested in the Foundation may be occupied by the Board as a farm and the Board may carry out such farming operations thereon as it thinks fit.
 
-(3) The Board may, with the consent of the Public Trustee and subject to such terms and conditions as may be agreed upon with him, appoint the Public Trustee to be its agent for the purpose of administering, on behalf of the Foundation, any money, land, or other property, and the Board may authorise the Public Trustee to exercise in respect of any property vested in the Foundation all or any of the powers, authorities, and discretions that the Board itself may exercise in respect of that property.
+(3) The Board may, with the consent of Public Trust and subject to such terms and conditions as may be agreed upon with it, appoint Public Trust to be its agent for the purpose of administering, on behalf of the Foundation, any money, land, or other property, and the Board may authorise Public Trust to exercise in respect of any property vested in the Foundation all or any of the powers, authorities, and discretions that the Board itself may exercise in respect of that property.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+
+</details>
 
 <a id="DLM409267"></a>
 
@@ -265,12 +299,18 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (1) There may from time to time be paid to the Foundation out of money appropriated by Parliament for the purpose—
 
-- (a) Such grants as the Minister of Finance from time to time approves:
-- (b) Such subsidies as the Minister of Finance from time to time approves on devises, bequests, and other contributions and gifts to the Foundation of money, land, and other property.
+- (a) such grants as the Minister of Finance from time to time approves:
+- (b) such subsidies as the Minister of Finance from time to time approves on devises, bequests, and other contributions and gifts to the Foundation of money, land, and other property.
 
-(2) Any payment or grant made under paragraph (a) of subsection (1) of this section may, with the approval of the Minister of Finance, be made by the issue of Government securities of the appropriate amount to the Foundation. Where any Government securities are so issued, the Board shall not sell or otherwise dispose of them without the consent of the Minister of Finance.
+(2) Any payment or grant made under paragraph (a) of subsection (1) may, with the approval of the Minister of Finance, be made by the issue of government securities of the appropriate amount to the Foundation. Where any government securities are so issued, the Board shall not sell or otherwise dispose of them without the consent of the Minister of Finance.
 
-(3) Any local authority within the meaning of the Local Authorities Loans Act 1956, or other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, or any other person may, unless expressly prohibited by any Act or instrument of trust affecting it, them, or him, make to the Foundation donations or gifts of money, and the Board may accept any such donations or gifts.
+(3) Any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), or other public body, any public corporation, any company or other incorporated body, any unincorporated body of persons, or any other person may, unless expressly prohibited by any Act or instrument of trust affecting it, them, or him, make to the Foundation donations or gifts of money, and the Board may accept any such donations or gifts.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM409271"></a>
 
@@ -278,32 +318,36 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (1) The capital of the Foundation shall consist of:
 
-- (a) All money contributed by contributors, whether in trust or otherwise:
-- (b) All money paid to the Foundation by way of grants, subsidies, donations, and gifts under section 20 of this Act or otherwise except—
-  - (i) The interest arising from Government securities issued pursuant to subsection (2) of the said section 20:
-  - (ii) The income arising from any shares, debentures, or other like securities issued to or held on behalf of the Foundation and being the subject of a gift to the Foundation:
-  - (iii) Any money paid to the Foundation in the form of an annuity or with an express direction by the donor that it is to be applied as income:
-  - (iv) Any subsidy paid in respect of any income or money referred to in subparagraphs (ii) and (iii) of this paragraph:
-- (c) All property held by or on behalf of the Foundation under this Act:
-- (d) All money derived from the sale of any property held by or on behalf of the Foundation under this Act:
-- (e) All money borrowed under section 23 of this Act.
+- (a) all money contributed by contributors, whether in trust or otherwise:
+- (b) all money paid to the Foundation by way of grants, subsidies, donations, and gifts under [section 20](#DLM409269) or otherwise except—
+  - (i) the interest arising from government securities issued pursuant to subsection (2) of the said section 20:
+  - (ii) the income arising from any shares, debentures, or other like securities issued to or held on behalf of the Foundation and being the subject of a gift to the Foundation:
+  - (iii) any money paid to the Foundation in the form of an annuity or with an express direction by the donor that it is to be applied as income:
+  - (iv) any subsidy paid in respect of any income or money referred to in subparagraphs (ii) and (iii):
+- (c) all property held by or on behalf of the Foundation under this Act:
+- (d) all money derived from the sale of any property held by or on behalf of the Foundation under this Act:
+- (e) all money borrowed under [section 23](#DLM409274).
 
 (2) The income of the Foundation shall consist of:
 
-- (a) All income derived from the investment of money by or on behalf of the Foundation under this Act:
-- (b) All income derived from the administration of property held by or on behalf of the Foundation:
-- (c) All money derived from the leasing of land under section 19 of this Act:
-- (d) All other money not forming part of the capital of the Foundation.
+- (a) all income derived from the investment of money by or on behalf of the Foundation under this Act:
+- (b) all income derived from the administration of property held by or on behalf of the Foundation:
+- (c) all money derived from the leasing of land under [section 19](#DLM409268):
+- (d) all other money not forming part of the capital of the Foundation.
 
 <a id="DLM409272"></a>
 
 #### 22 Powers of investment
 
-(1) Any money held by or on behalf of the Foundation, whether as capital or unexpended income, may, at the discretion of the Board, from time to time be invested in any securities in which trust funds may be invested by trustees in accordance with the Trustee Act 1956 or in accordance with any other statutory authority.
+(1) Any money held by or on behalf of the Foundation, whether as capital or unexpended income, may, at the discretion of the Board, from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
 
-(2) Notwithstanding any rule of law or equity to the contrary, the Board shall not be obliged to convert any securities which are the subject of a gift to the Board and which are not securities in which the Board may invest money pursuant to subsection (1) of this section.
+(2) Notwithstanding any rule of law or equity to the contrary, the Board shall not be obliged to convert any property which is the subject of a gift to the Board and which is not property in which the Board may properly invest money pursuant to subsection (1).
 
-(3) Any money held by or on behalf of the Foundation, whether as capital or unexpended income, may, with the consent of the Minister, be applied in the purchase of any land or interest in land.
+<details><summary>Amendment history</summary>
+
+- Section 22: replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+
+</details>
 
 <a id="DLM409274"></a>
 
@@ -315,9 +359,9 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (3) The Board may give as security for any money borrowed under this section:
 
-- (a) A mortgage of or charge on any land, or any interest in land owned by the Foundation:
-- (b) A mortgage of or charge on any personal property owned by the Foundation:
-- (c) A floating charge on the property of the Foundation.
+- (a) a mortgage of or charge on any land, or any interest in land owned by the Foundation:
+- (b) a mortgage of or charge on any personal property owned by the Foundation:
+- (c) a floating charge on the property of the Foundation.
 
 <a id="DLM409275"></a>
 
@@ -325,26 +369,35 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (1) Subject to the provisions of this Act, the Board may apply the income of the Foundation in such manner as the Board thinks fit for all or any of the following purposes:
 
-- (a) The education and vocational training of Polynesians:
-- (b) The establishment, conduct, equipment, management or maintenance of schools at which a majority of the pupils are Polynesian pupils, or the grant of financial assistance for any of those purposes:
-- (c) The grant of financial assistance or of equipment or material to established schools or other educational institutions at which Polynesians are receiving education:
-- (d) The making of grants to other funds established or bodies formed for the promotion of the education of Polynesians:
-- (e) The furtherance of the knowledge and appreciation of the advantages of better education amongst the Polynesian people:
-- (f) The provision of bursaries with or without boarding allowances to assist Polynesians to attend any public or private secondary school:
-- (g) The provision or bursaries to assist Polynesians to attend any New Zealand or overseas university, agricultural college, technical institute, or institution of similar status:
-- (h) The advancement of money by way of loan, on such terms and conditions as the Board thinks fit, to any Polynesian to assist him to attend any New Zealand or overseas university, agricultural college, technical institute, or institution of similar status:
-- (i) The provision of post-graduate scholarships to Polynesians holding university degrees or diplomas for the purpose of enabling them to continue their studies or conduct special research either in New Zealand or elsewhere:
-- (j) The payment of travelling expenses to holders of any post-graduate scholarships, and the making of grants to meet the expenses of the wife or dependent children of any such holder:
-- (k) The making of special research or study grants to any Polynesian who is not the holder of a post-graduate scholarship but who is proposing to undertake some special research or study which in the opinion of the Board merits assistance:
-- (l) The making of grants to any Polynesian for vocational training:
-- (m) The provision of books, clothing, and other equipment for the holders of special bursaries, scholarships, or grants, or the making of grants to the parents or guardians of any such holders to assist them to provide books, clothing, and other equipment for any such holders:
-- (n) The provision, furnishing, maintenance, and management of residential accommodation for Polynesians in relation to their education or vocational training:
-- (o) The making of such other provision as the Board thinks expedient in order to further the purposes for which the Foundation is established:
-- (p) The improvement, development, or the making of effective and profitable use of any land or other property held by or on behalf of the Foundation, the purchase or other acquisition of other property to be used with it, and all proper expenses of management of any such property:
-- (q) The payment of costs of administration of the affairs of the Foundation, including its committees and agencies and the provision of office accommodation and equipment:
-- (r) The making for any purposes not hereinbefore mentioned or otherwise specifically mentioned in this Act of payments not exceeding in the aggregate the sum of $500 in any one financial year.
+- (a) the education and vocational training of Polynesians:
+- (b) the establishment, conduct, equipment, management or maintenance of schools at which a majority of the pupils are Polynesian pupils, or the grant of financial assistance for any of those purposes:
+- (c) the grant of financial assistance or of equipment or material to established schools or other educational institutions at which Polynesians are receiving education:
+- (d) the making of grants to other funds established or bodies formed for the promotion of the education of Polynesians:
+- (e) the furtherance of the knowledge and appreciation of the advantages of better education amongst the Polynesian people:
+- (f) the provision of bursaries with or without boarding allowances to assist Polynesians to attend any public or private secondary school:
+- (g) the provision of bursaries to assist Polynesians to attend any New Zealand or overseas university, agricultural college, technical institute, or institution of similar status:
+- (h) the advancement of money by way of loan, on such terms and conditions as the Board thinks fit, to any Polynesian to assist him to attend any New Zealand or overseas university, agricultural college, technical institute, or institution of similar status:
+- (i) the provision of post-graduate scholarships to Polynesians holding university degrees or diplomas for the purpose of enabling them to continue their studies or conduct special research either in New Zealand or elsewhere:
+- (j) the payment of travelling expenses to holders of any post-graduate scholarships, and the making of grants to meet the expenses of the wife, husband, civil union partner, de facto partner, or dependent children of any such holder:
+- (k) the making of special research or study grants to any Polynesian who is not the holder of a post-graduate scholarship but who is proposing to undertake some special research or study which in the opinion of the Board merits assistance:
+- (l) the making of grants to any Polynesian for vocational training:
+- (m) the provision of books, clothing, and other equipment for the holders of special bursaries, scholarships, or grants, or the making of grants to the parents or guardians of any such holders to assist them to provide books, clothing, and other equipment for any such holders:
+- (n) the provision, furnishing, maintenance, and management of residential accommodation for Polynesians in relation to their education or vocational training:
+- (o) the making of such other provision as the Board thinks expedient in order to further the purposes for which the Foundation is established:
+- (p) the improvement, development, or the making of effective and profitable use of any land or other property held by or on behalf of the Foundation, the purchase or other acquisition of other property to be used with it, and all proper expenses of management of any such property:
+- (q) the payment of costs of administration of the affairs of the Foundation, including its committees and agencies and the provision of office accommodation and equipment:
+- (r) the making for any purposes not hereinbefore mentioned or otherwise specifically mentioned in this Act of payments not exceeding in the aggregate the sum of $500 in any one financial year.
 
-(2) The Board may apply such part of the capital of the Foundation as consists of money for all or any of the purposes referred to in paragraph (p) of subsection (1) of this section and, subject to the provisions of this Act, may, in addition, convert into money any of that capital which does not consist of money and apply the money resulting from the conversion for those purposes.
+(2) The Board may apply such part of the capital of the Foundation as consists of money for all or any of the purposes referred to in paragraph (p) of subsection (1) and, subject to the provisions of this Act, may, in addition, convert into money any of that capital which does not consist of money and apply the money resulting from the conversion for those purposes.
+
+(3) Notwithstanding anything in [section 21](#DLM409271) or in the foregoing provisions of this section, where on or after 1 January 1974 the Foundation receives any money paid by way of grants, subsidies, donations, or gifts, being money that is not contributed or paid subject to any trust or any express direction by the donor as to whether it is to be applied as capital or as income, the Foundation may in its discretion receive the contribution or payment as either capital or income, and the provisions of this Act relating to capital and income shall in either case apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(j): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 24(3): inserted, on 9 October 1975, by section 2 of the Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96).
+
+</details>
 
 <a id="DLM409278"></a>
 
@@ -360,13 +413,19 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (1) All money belonging to the Foundation amounting to $10 and upwards shall, within 7 days after it has come into the hands of the proper officer of the Foundation, be paid into an account of the Foundation at such bank as the Board from time to time appoints.
 
-(2) No money shall be withdrawn from the bank except by authority of the Board and by cheque or other instrument (not being a promissory note or bill) signed by the Treasurer or by an officer of the Foundation approved by the Board and countersigned by one of the Trustees who is for the time being authorised in that behalf by the Board.
+(2) No money shall be withdrawn from the bank except by authority of the Board and by cheque or other instrument (not being a promissory note or bill) signed by the treasurer or by an officer of the Foundation approved by the Board and countersigned by one of the trustees who is for the time being authorised in that behalf by the Board.
 
 (3) The Board may from time to time authorise the opening of an imprest account in the name of an officer of the Board and may direct what payments may be made from any such imprest account.
 
-(4) The Board shall from time to time fix the maximum amount that may be held at any time in the imprest account not exceeding such amount as the Audit Office may approve.
+(4) The Board shall from time to time fix the maximum amount that may be held at any time in the imprest account not exceeding such amount as the Auditor-General may approve.
 
 (5) A statement of payments made from the imprest account shall be submitted to the Board for approval at its first ordinary meeting thereafter.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(4): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM409280"></a>
 
@@ -374,7 +433,7 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (1) The Board shall for each financial year make an estimate, in a form approved by the Minister of Finance, of the amount of the expenditure for all purposes and the receipts of the Foundation in that year. The estimate shall show separately the estimated amount of capital expenditure and income expenditure.
 
-(2) The estimate shall be forwarded in duplicate to the Minister on or before the 1st day of May in the financial year to which it relates.
+(2) The estimate shall be forwarded in duplicate to the Minister on or before 1 May in the financial year to which it relates.
 
 <a id="DLM409281"></a>
 
@@ -384,27 +443,54 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (2) A separate account shall be kept in respect of every trust fund or trust property under the control of the Board.
 
-(3) The said books of account shall be open at all reasonable times to the inspection of any Trustee.
+(3) The said books of account shall be open at all reasonable times to the inspection of any trustee.
 
 <a id="DLM409282"></a>
 
 #### 29 Annual balance
 
-(1) The Board shall, before the 1st day of April in every year, cause its accounts for the immediately preceding financial year to be balanced and a true statement of account to be prepared in the form approved by the Controller and Auditor-General showing:
+(1) The Board shall, before 1 April in every year, cause its accounts for the immediately preceding financial year to be balanced and a true statement of account to be prepared in the form approved by the Controller and Auditor-General showing:
 
-- (a) The source and application of the Foundation’s funds during the financial year; and
-- (b) The income and expenditure of the Foundation for the financial year; and
-- (c) The balance sheet of the Foundation at the end of the financial year.
+- (a) the source and application of the Foundation's funds during the financial year; and
+- (b) the income and expenditure of the Foundation for the financial year; and
+- (c) the statement of financial position of the Foundation at the end of the financial year.
 
-(2) Every such statement of accounts shall be audited by the Audit Office which for that purpose shall have and may, exercise all the powers which it has under the Public Revenues Act 1953, in respect of public money and the audit of local authorities’ accounts.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1)(c): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 29(2): repealed, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
+
+<a id="DLM409286"></a>
+
+#### 29A Auditor-General to be auditor of Board
+
+The Board is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM409288"></a>
 
 #### 30 Annual report
 
-(1) The Board shall, not later than the 30th day of June in each year, furnish to the Minister and to the Minister of Island Affairs, a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year with the report of the Audit Office thereon.
+(1) The Board shall, not later than 30 June in each year, furnish to the Minister and to the Minister of Pacific Island Affairs, a report of its proceedings and operations for its preceding financial year, together with a copy of its accounts for that year with the report of the Auditor-General thereon.
 
-(2) A copy of the report and of the accounts with the report of the Audit Office thereon shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+(2) A copy of the report and of the accounts with the report of the Auditor-General thereon shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 30(1): amended, on 30 March 1987, by section 2(1) of the Pacific Islands Polynesian Education Foundation Amendment Act 1987 (1987 No 43).
+- Section 30(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+
+</details>
 
 <a id="DLM409290"></a>
 
@@ -414,11 +500,13 @@ Notwithstanding the terms of any trust affecting any such land, the Board may le
 
 (2) The income of the Foundation shall be exempt from income tax.
 
-(3) The Third Schedule to the Payroll Tax Act 1970 is hereby amended by inserting, after item 39, the following item:
+(3) *\[Repealed\]*
 
-> #### “39A
->
-> The Pacific Islands Polynesian Education Foundation.”
+<details><summary>Amendment history</summary>
+
+- Section 31(3): repealed, on 1 October 1973, by [section 2(2)(c)](../1973/21-payroll-tax-repeal-act-1973.md#DLM409759) of the Payroll Tax Repeal Act 1973 (1973 No 21).
+
+</details>
 
 <a id="DLM409292"></a>
 
@@ -440,4 +528,73 @@ No member of the Board shall be personally liable for any act or default done or
 
 The Governor-General may from time to time, by Order in Council, make all such regulations as he deems to be necessary for the purpose of giving full effect to the provisions of this Act.
 
-This Act is administered in the Department of Education
+**Notes**
+
+### 1 General
+
+This is a reprint of the Pacific Islands Polynesian Education Foundation Act 1972. The reprint incorporates all the amendments to the Act as at 26 April 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Local Government Act 2002 (2002 No 84):[section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+Education Standards Act 2001 (2001 No 88): [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+Ministry of Maori Development Act 1991 (1991 No 145): [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786)
+
+Education Act 1989 (1989 No 80): [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Pacific Islands Polynesian Education Foundation Amendment Act 1987 (1987 No 43)
+
+Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
+
+Payroll Tax Repeal Act 1973 (1973 No 21): [section 2(2)(c)](../1973/21-payroll-tax-repeal-act-1973.md#DLM409759)
