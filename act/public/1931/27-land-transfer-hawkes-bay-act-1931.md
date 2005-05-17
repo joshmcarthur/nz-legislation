@@ -9,61 +9,93 @@ assent: "1931-11-09"
 
 # Land Transfer (Hawke's Bay) Act 1931
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/27/en/1931-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/27/en/2005-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 May 2005
 
 **Assent:** 9 November 1931
 
-An Act to authorize the making of a New Land Transfer Register for the Land Registration District of Hawke’s Bay (in Replacement of the Land Transfer Register destroyed by Fire following the Hawke’s Bay Earthquake of the Third Day of February, Nineteen hundred and thirty-one) and for Matters incidental thereto.
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Justice.
+
+An Act to authorise the making of a new land transfer register for the Land Registration District of Hawke's Bay (in replacement of the land transfer register destroyed by fire following the Hawke's Bay earthquake of 3 February 1931) and for matters incidental thereto
 
 <a id="DLM209580"></a>
 
-#### 1 Short Title and commencement.
+#### 1 Short Title and commencement
 
-(1) This Act may be cited as the Land Transfer (Hawke’s Bay) Act, 1931, and shall be read together with and deemed part of the Land Transfer Act, 1915 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the Land Transfer (Hawke's Bay) Act 1931, and is part of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) (the **principal Act**).
 
-(2) This Act shall be deemed to have come into force on the fourth day of February, nineteen hundred and thirty-one.
+(2) This Act shall be deemed to have come into force on 4 February 1931.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(1): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
 
 <a id="DLM209582"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
 In this Act, if not inconsistent with the context,—
 
-“Certificate of title” includes a folium of the provisional register:
+**certificate of title** includes a folium of the provisional register
 
-“Conclusive” used with reference to a certificate of title, or to the register copy of a certificate of title, or to a registered instrument, or to the entry of a memorial of a registered instrument, means that such certificate of title or register copy or registered instrument or entry, as the case may be, has the same effect as if the certificate of title or register copy or registered instrument or entry had been issued, made, registered, or entered under the provisions of the principal Act:
+**conclusive**, used with reference to a certificate of title, or to the register copy of a certificate of title, or to a registered instrument, or to the entry of a memorial of a registered instrument, means that such certificate of title or register copy or registered instrument or entry, as the case may be, has the same effect as if the certificate of title or register copy or registered instrument or entry had been issued, made, registered, or entered under the provisions of the principal Act
 
-“Destroyed” means lost, destroyed, or rendered indecipherable by or in consequence of the Hawke’s Bay earthquake:
+**destroyed** means lost, destroyed, or rendered indecipherable by or in consequence of the Hawke's Bay earthquake
 
-“District” means the Land Registration District of Hawke’s Bay:
+**District** means the Land Registration District of Hawke's Bay
 
-“New register” means the register for the district made under the authority of this Act, and includes a provisional register:
+**new register** means the register for the district made under the authority of this Act, and includes a provisional register
 
-“Old register” means the register for the district in existence immediately prior to the third day of February, nineteen hundred and thirty-one, and includes the provisional register:
+**old register** means the register for the district in existence immediately prior to 3 February 1931, and includes the provisional register
 
-“Registrar” means the District Land Registrar for the district:
+**Registrar** means the Registrar-General
 
-The expressions “transfer”, “mortgage”, and “lease” mean respectively memorandum of transfer, memorandum of mortgage, and memorandum of lease:
+The expressions **transfer**, **mortgage**, and **lease** mean respectively memorandum of transfer, memorandum of mortgage, and memorandum of lease
 
-“The Hawke’s Bay earthquake” or “the earthquake” means the earthquake that occurred in Hawke’s Bay on the third day of February, nineteen hundred and thirty-one, and includes all fires consequent thereon or incidental thereto:
+**the Hawke's Bay earthquake** or **the earthquake** means the earthquake that occurred in Hawke's Bay on 3 February 1931, and includes all fires consequent thereon or incidental thereto
 
-“The said date” means the third day of February, nineteen hundred and thirty-one.
+**the said date** means 3 February 1931.
 
-### The New Register
+<details><summary>Amendment history</summary>
+
+- Section 2 **Registrar**: replaced, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
+
+### The new register
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 22 December 1933, pursuant to [section 3(2)](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214773) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+
+</details>
 
 <a id="DLM209807"></a>
 
-#### 3 Registrar directed to make new register.
+#### 3 Registrar directed to make new register
 
-Subject to the provisions of this Act, the Registrar is hereby authorized and directed to make a new register for the district.
+<details><summary>Amendment history</summary>
 
-### Provisions applicable where Outstanding Duplicates of Instruments Extant
+- Section 3: repealed, on 22 December 1933, by [section 3(2)](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214773) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+
+</details>
+
+*\[Repealed\]*
+
+### Provisions applicable where outstanding duplicates of instruments extant
 
 <a id="DLM209810"></a>
 
-#### 4 Provisions applicable in cases where outstanding duplicates have not been destroyed.
+#### 4 Provisions applicable in cases where outstanding duplicates have not been destroyed
 
 (1) The provisions of this section shall apply only in cases where certificates of title or other instruments that were registered in the old register or duplicates of instruments that were embodied in the old register have not been destroyed.
 
@@ -71,74 +103,91 @@ Subject to the provisions of this Act, the Registrar is hereby authorized and di
 
 (3) In the case of certificates of title, the Registrar, in lieu of making and authenticating copies as provided for in the last preceding subsection, may issue new certificates of title which shall, subject to the provisions of this Act, have the same force and effect as if they were certificates of title issued under the provisions of the principal Act. Every such certificate shall have endorsed thereon a memorandum to the effect that it is issued in lieu of a certificate of title the register copy of which has been destroyed.
 
-(4) In any case where an instrument was executed in triplicate, and whether or not a triplicate was presented for registration, if two copies of such instrument have been destroyed, the provisions of subsection two of this section shall apply with respect to the remaining triplicate if the Registrar is satisfied that the same is a true triplicate of such instrument. Unless and until the Registrar endorses thereon a memorandum to the effect that it is conclusive, no such remaining triplicate shall be conclusive as to any memorials that may have been endorsed upon the triplicate that was retained by the Registrar, and the Registrar shall endorse upon it a memorandum that it is not conclusive as to such memorials (if any). Subject to the foregoing provisions of this subsection, every such remaining triplicate shall for the purposes of this section be regarded as if it were the registered triplicate upon which memorials were or may have been endorsed by the Registrar.
+(4) In any case where an instrument was executed in triplicate, and whether or not a triplicate was presented for registration, if 2 copies of such instrument have been destroyed, the provisions of subsection (2) shall apply with respect to the remaining triplicate if the Registrar is satisfied that the same is a true triplicate of such instrument. Unless and until the Registrar endorses thereon a memorandum to the effect that it is conclusive, no such remaining triplicate or duplicate copy adopted in accordance with the next succeeding subsection shall be conclusive as to any memorials that may have been endorsed upon the triplicate that was retained by the Registrar, and the Registrar shall endorse upon it a memorandum that it is not conclusive as to such memorials (if any). Subject to the foregoing provisions of this subsection, every such remaining triplicate or adopted duplicate shall for the purposes of this section be regarded as if it were the registered triplicate upon which memorials were or may have been endorsed by the Registrar.
+
+(5) On the adoption of any triplicate of any registered instrument it shall be lawful for the Registrar to receive with the adopted triplicate 2 copies thereof, and to certify one of such copies free of cost, and to issue the same in substitution for the outstanding duplicate of the instrument upon which memorials are to be endorsed under [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act, and thereafter such copy shall have the same force and effect as if it were the original duplicate upon which memorials may be endorsed by the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(4): amended, on 22 December 1933, by [section 8(a)](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214780) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+- Section 4(5): inserted, on 22 December 1933, by [section 8(b)](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214780) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+- Section 4(5): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
 
 <a id="DLM209814"></a>
 
-#### 5 Evidential value of certificates and other instruments issued or authenticated under last preceding section.
+#### 5 Evidential value of certificates and other instruments issued or authenticated under last preceding section
 
-(1) Except as provided in subsection three hereof, no certificate of title issued under the last preceding section, or issued in substitution for any such certificate of title, or issued in respect of any part of the land comprised in any such certificate of title, and no copy of any instrument authenticated under that section, shall, until the expiration of one year from the date of the issue of such certificate of title, or from the date of the issue of the first such certificate where more than one certificate of title has been issued, or from the date of the Registrar’s authentication of such copy, as the case may be, or until the expiration of one year from the date of the passing of this Act, whichever period is the later to expire, be conclusive as to the proprietorship of any mortgage, lease, easement, or *profit à prendre*, or as to the non-existence on the third day of February, nineteen hundred and thirty-one, of—
+(1) Except as provided in subsection (3), no certificate of title issued under the last preceding section, or issued in substitution for any such certificate of title, or issued in respect of any part of the land comprised in any such certificate of title, and no copy of any instrument authenticated under that section, shall, until the expiration of 1 year from the date of the issue of such certificate of title, or from the date of the issue of the first such certificate where more than 1 certificate of title has been issued, or from the date of the Registrar's authentication of such copy, as the case may be, or until the expiration of 1 year from the date of the passing of this Act, whichever period is the later to expire, be conclusive as to the proprietorship of any mortgage, lease, easement, or *profit à prendre*, or as to the non-existence on 3 February 1931 of—
 
-- (a) Any charge created otherwise than by a registered mortgage (not including a sub-mortgage); or
-- (b) Any registered hen; or
-- (c) Any estate or interest claimed by any person who had lodged a caveat to protect such estate or interest; or
-- (d) Any Proclamation taking the land or any part of it; or
-- (e) Any restriction or other matter in respect of which any memorial may have been registered in the old register; or
-- (f) Any encumbrance upon or other dealing with any mortgage, lease, easement, or *profit à prendre* registered on or before the said date.
+- (a) any charge created otherwise than by a registered mortgage (not including a sub-mortgage); or
+- (b) any registered lien; or
+- (c) any caveat lodged to protect any estate or interest; or
+- (d) any Proclamation taking the land or any part of it; or
+- (e) any restriction or other matter in respect of which any memorial may have been registered in the old register; or
+- (f) any encumbrance upon or other dealing with any mortgage, lease, easement, or *profit à prendre* registered on or before the said date.
 
-(2) Any person claiming the benefit of any such charge, lien, estate or interest, encumbrance, or other dealing as is referred to in the last preceding subsection may re-register such charge or hen in the manner provided for the registration of the same in the old register, or may lodge a caveat or a new caveat to protect such charge, Hen, estate or interest, or encumbrance, or other dealing. Upon the expiration of the time limited by the said subsection every such charge or Hen in respect of which a memorial has not been entered on the new register by the Registrar, or that has not been re-registered, or in respect of which a caveat has not been lodged, and every caveat lodged to protect an interest in respect of which a new caveat has not been lodged, shall, as against any person thereafter becoming a registered proprietor *bona fide* and for value, be deemed never to have been registered or lodged, as the case may be.
+(2) Any person claiming the benefit of any such charge, lien, estate or interest, encumbrance, or other dealing as is referred to in the last preceding subsection may re-register such charge or lien in the manner provided for the registration of the same in the old register, or may lodge a caveat or a new caveat to protect such charge, lien, estate or interest, or encumbrance, or other dealing. Upon the expiration of the time limited by the said subsection every such charge or lien in respect of which a memorial has not been entered on the new register by the Registrar, or that has not been re-registered, or in respect of which a caveat has not been lodged, and every caveat lodged to protect an interest in respect of which a new caveat has not been lodged, shall, as against any person who within the time limited as aforesaid or at any time thereafter becomes a registered proprietor bona fide and for value, be deemed never to have been registered or lodged, as the case may be.
 
-(3) If the Registrar is satisfied, upon such evidence as may seem to him to be sufficient, that the land comprised in any certificate of title or dealt with by any other instrument referred to in the last preceding section was not on the said date subject to any such charge, lien, estate or interest, encumbrance, or other dealing as is mentioned in subsection one of this section, the Registrar may endorse upon the copy prepared and authenticated, or upon the new certificate of title issued, as respectively provided for in the last preceding section, a memorandum to the effect that it is conclusive as to such matters, or as to any one or more of them, and it shall thereupon be conclusive accordingly.
+(3) If the Registrar is satisfied, upon such evidence as may seem to him to be sufficient, that the land comprised in any certificate of title or dealt with by any other instrument referred to in the last preceding section was not on the said date subject to any such charge, lien, estate or interest, encumbrance, or other dealing as is mentioned in subsection (1), the Registrar may endorse upon the copy prepared and authenticated, or upon the new certificate of title issued, as respectively provided for in the last preceding section, a memorandum to the effect that it is conclusive as to such matters, or as to any 1 or more of them, and it shall thereupon be conclusive accordingly.
 
-### Provisions applicable where Registered Instruments and Outstanding Duplicates destroyed
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(c): replaced, on 22 December 1933, by [section 9](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214781) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+- Section 5(2): amended, on 22 December 1933, by [section 10](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214782) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+
+</details>
+
+### Provisions applicable where registered instruments and outstanding duplicates destroyed
 
 <a id="DLM209818"></a>
 
-#### 6 Where outstanding copy of certificate of title destroyed new certificate may be issued on application of registered proprietor or mortgagee.
+#### 6 Where outstanding copy of certificate of title destroyed new certificate may be issued on application of registered proprietor or mortgagee
 
-(1) Any person claiming to have been on the said date the registered proprietor, or a mortgagee under a registered mortgage, of an estate of freehold, evidenced by any certificate of title, in any land, if he knows or believes that such certificate of title was destroyed, may make application to the Registrar, in the form in the Schedule to this Act or in such other form as may be prescribed, for the issue of a new certificate of title for such land. Such application shall have endorsed thereon or shall be accompanied by a plan of the land of which the applicant claims to have been the registered proprietor or mortgagee, and shall include a statement of the registered encumbrances, Hens, and interests, statutory and other charges, restrictions, and caveats to which, within the knowledge or belief of the applicant, the land was subject; and the statements contained in such application shah be verified by the statutory declaration of the applicant. The plan shall be as full and accurate as the circumstances of each case will permit without the making of a new survey of the land.
+(1) Any person claiming to have been on the said date the registered proprietor, or a mortgagee under a registered mortgage, of an estate of freehold, evidenced by any certificate of title, in any land, if he knows or believes that such certificate of title was destroyed, may make application to the Registrar, in the form in the [Schedule](#DLM209863) or in such other form as may be prescribed, for the issue of a new certificate of title for such land. Such application shall have endorsed thereon or shall be accompanied by a plan of the land of which the applicant claims to have been the registered proprietor or mortgagee, and shall include a statement of the registered encumbrances, liens, and interests, statutory and other charges, restrictions, and caveats to which, within the knowledge or belief of the applicant, the land was subject; and the statements contained in such application shall be verified by the statutory declaration of the applicant. The plan shall be as full and accurate as the circumstances of each case will permit without the making of a new survey of the land.
 
 (2) The Registrar, if he is satisfied, after the making of such inquiries and the sending of such notices, if any, as he may deem necessary or advisable, that the certificate of title was destroyed, and that the applicant was the registered proprietor or a mortgagee as aforesaid, may issue a new certificate of title for the land the subject of the application.
 
 <a id="DLM209819"></a>
 
-#### 7 Memorandum of interests admitted by proprietor or mortgagee.
+#### 7 Memorandum of interests admitted by proprietor or mortgagee
 
-(1) The Registrar shall endorse on every such new certificate of title a memorandum setting forth the encumbrances, hens, and interests, statutory and other charges, restrictions, and caveats to which the land appears to him to be subject.
+(1) The Registrar shall endorse on every such new certificate of title a memorandum setting forth the encumbrances, liens, and interests, statutory and other charges, restrictions, and caveats to which the land appears to him to be subject.
 
 (2) In any case in which it seems to him proper so to do, the Registrar may at any time cancel any such memorandum, or he may add to or amend the statements contained in any such memorandum, by a further memorandum:
 
-Provided that in any case where by any such addition or amendment it is shown that any interest in the land is subject to any further encumbrance, Hen, interest, charge, restriction, or caveat, the Registrar shall forthwith send by registered letter to every registered proprietor adversely affected by such addition or amendment a notice that such addition or amendment has been made.
+provided that in any case where by any such addition or amendment it is shown that any interest in the land is subject to any further encumbrance, lien, interest, charge, restriction, or caveat, the Registrar shall forthwith send by registered letter to every registered proprietor adversely affected by such addition or amendment a notice that such addition or amendment has been made.
 
-(3) Every such memorandum shall be *prima facie* proof of the existence of the estates or interests or of the matters referred to in it.
+(3) Every such memorandum shall be prima facie proof of the existence of the estates or interests or of the matters referred to in it.
 
 <a id="DLM209820"></a>
 
-#### 8 Where outstanding copy of certificate of title destroyed Registrar may issue new one.
+#### 8 Where outstanding copy of certificate of title destroyed Registrar may issue new one
 
 The Registrar, in any case where he knows or believes that the certificate of title for any land was destroyed, may, if it seems to him proper so to do, of his own motion or at the instance of any person claiming an estate or interest in the land, issue a new certificate of title for such land. The provisions of the last preceding section shall, with the necessary modifications, apply to every such certificate of title.
 
-### Interim Certificates of Title
+### Interim certificates of title
 
 <a id="DLM209822"></a>
 
-#### 9 “Interim” certificate of title.
+#### 9 Interim certificate of title
 
-Every certificate of title issued pursuant to section six or section eight of this Act shall have endorsed thereon a memorandum to the effect that it is an interim certificate of title.
+Every certificate of title issued pursuant to [section 6](#DLM209818) or [section 8](#DLM209820) shall have endorsed thereon a memorandum to the effect that it is an interim certificate of title.
 
 <a id="DLM209823"></a>
 
-#### 10 Effect of interim certificate of title.
+#### 10 Effect of interim certificate of title
 
-(1) Except as provided in the next succeeding subsection, or in section eleven or section twelve of this Act, an interim certificate of title shall not be conclusive.
+(1) Except as provided in the next succeeding subsection, or in [section 11](#DLM209824) or [section 12](#DLM209828), an interim certificate of title shall not be conclusive.
 
-(2) The Registrar may at any time, on such evidence as seems to him to be sufficient, endorse upon an interim certificate of title a memorandum to the effect that it is conclusive as to all estates and interests evidenced thereby, or that it is conclusive as to any one or more of such estates and interests, or that it is conclusive as to the description and delineation of the land comprised therein, and the said certificate of title shall thereupon be conclusive according to the tenor of such memorandum.
+(2) The Registrar may at any time, on such evidence as seems to him to be sufficient, endorse upon an interim certificate of title a memorandum to the effect that it is conclusive as to all estates and interests evidenced thereby, or that it is conclusive as to any 1 or more of such estates and interests, or that it is conclusive as to the description and delineation of the land comprised therein, and the said certificate of title shall thereupon be conclusive according to the tenor of such memorandum.
 
 (3) Any certificate of title issued in substitution for an interim certificate of title or issued for any part of the land comprised in an interim certificate shall be an interim certificate, with respect to which the provisions of the last preceding subsection shall apply.
 
 <a id="DLM209824"></a>
 
-#### 11 Application to make interim certificate conclusive.
+#### 11 Application to make interim certificate conclusive
 
 (1) The registered proprietor, or a mortgagee, of land comprised in an interim certificate of title may at any time make application in writing to the Registrar, to endorse upon such certificate a memorandum that it is conclusive. Such application shall be accompanied by such evidence as may be necessary to establish, without reasonable doubt, the ownership of the land comprised in the certificate of title, and the encumbrances, liens, interests, charges, and restrictions (if any) to which the land is subject.
 
@@ -146,45 +195,68 @@ Every certificate of title issued pursuant to section six or section eight of th
 
 (3) If the Registrar is satisfied with any such evidence or further evidence, he shall endorse upon the interim certificate of title a memorandum as provided for by the last preceding section.
 
-(4) If the Registrar is not satisfied with such evidence or further evidence, he may, at the expense of the applicant, publish notice of the application once in the *Gazette* and twice at an interval of not less than two weeks in some newspaper or newspapers published and circulating in the district. Such notice shall limit and appoint a time, not less than one month from the date of the last publication thereof, within which any person claiming to have been the registered proprietor of, or claiming to be entitled to the benefit of any encumbrance, lien, or interest upon or in, the land may present for registration an appropriate instrument, in the same manner as if the old register had not been destroyed, for the purpose of re-evidencing such encumbrance, lien, or interest, or may lodge a caveat in Form L in the Second Schedule to the principal Act to protect the same, whether such encumbrance, lien, or interest was registered in the old register or not.
+(4) If the Registrar is not satisfied with such evidence or further evidence, he may, at the expense of the applicant, publish notice of the application once in the *Gazette* and twice at an interval of not less than 2 weeks in some newspaper or newspapers published and circulating in the district. Such notice shall limit and appoint a time, not less than the prescribed period, within which any person claiming to have been the registered proprietor of, or claiming to be entitled to the benefit of any encumbrance, lien, or interest upon or in, the land may present for registration an appropriate instrument, in the same manner as if the old register had not been destroyed, for the purpose of re-evidencing such encumbrance, lien, or interest, or may lodge a caveat in the form required by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act to protect the same, whether such encumbrance, lien, or interest was registered in the old register or not.
 
 (5) After the expiration of the time limited in any such notice, the Registrar shall, unless in his opinion there is good and sufficient reason to the contrary, endorse upon the interim certificate of title for the land referred to in such notice a memorandum to the effect that it is conclusive, or that it is conclusive except as to the description and delineation of the land comprised therein, as to him shall seem proper in the circumstances, and the certificate of title shall thereupon be conclusive according to the tenor of such memorandum; but subject, nevertheless, to the rights, if any, of any person who shall theretofore have lodged a caveat.
 
 (6) The Registrar may at any time thereafter, if he is reasonably satisfied that the interim certificate correctly sets forth the description and delineation of the land comprised therein, endorse a further memorandum to the effect that such certificate of title is conclusive as to the description and delineation of the land, and the certificate shall thereupon be conclusive according to the tenor of such memorandum.
 
+<details><summary>Amendment history</summary>
+
+- Section 11(4): amended, on 17 May 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
+- Section 11(4): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+
+</details>
+
 <a id="DLM209828"></a>
 
-#### 12 Interim certificates of title to become conclusive after six years.
+#### 12 Interim certificates of title to become conclusive after 6 years
 
-Every interim certificate shall, after the expiration of six years from the date of its issue, be conclusive as to all matters except the description and delineation of the land comprised therein, whether or not the Registrar has endorsed thereon a memorandum to that effect. For the purposes of this section, in cases where an interim certificate has been issued in substitution for an interim certificate or in respect of part of the land comprised in a former interim certificate, the period of six years aforesaid shall begin to run on the date of the issue of the original interim certificate.
+Every interim certificate shall, after the expiration of 6 years from the date of its issue, be conclusive as to all matters except the description and delineation of the land comprised therein, whether or not the Registrar has endorsed thereon a memorandum to that effect. For the purposes of this section, in cases when an interim certificate has been issued in substitution for an interim certificate or in respect of part of the land comprised in a former interim certificate, the period of 6 years aforesaid shall begin to run on the date of the issue of the original interim certificate.
 
-### Leasehold Interests in Crown Lands or other Lands administered by the Hawke’s Bay Land Board
+### Leasehold interests in Crown lands or other lands administered by the Hawke's Bay Land Board
 
 <a id="DLM209830"></a>
 
-#### 13 Where outstanding copy of lease or license lost or destroyed.
+#### 13 Where outstanding copy of lease or licence lost or destroyed
 
-(1) Where, with respect to Crown lands or other lands administered by the Hawke’s Bay Land Board, a lease or license a duplicate of which was embodied in the old register as a folium thereof has been destroyed, the Commissioner of Crown Lands for the Hawke’s Bay Land District shall, on application by the lessee or licensee or by a mortgagee, prepare and execute and shall present for registration a new lease or license of the land for the unexpired residue of the term, and subject to the terms and conditions, as nearly as they can be ascertained, of the destroyed lease or license. The Registrar shall thereupon register such new lease or license in the new register in the manner in which the destroyed lease or license was registered. Every lease or license issued under this section shall have endorsed thereon a memorandum to the effect that it is an interim lease or license.
+(1) Where, with respect to Crown land or other land administered by the Commissioner of Crown Lands (appointed under section 12A(1) of the Survey Act 1986), a lease or licence a duplicate of which was embodied in the old register as a folium has been cancelled, the Commissioner shall, on application by the lessee or licensee or by a mortgagee, prepare and execute and shall present for registration a new lease or licence of the land for the unexpired residue of the term, and subject to the terms and conditions, as nearly as they can be ascertained, of the destroyed lease or licence. The Registrar shall thereupon register such new lease or licence in the new register in the manner in which the destroyed lease or licence was registered. Every lease or licence issued under this section shall have endorsed thereon a memorandum to the effect that it is an interim lease or licence.
 
-(2) The provisions of sections seven, nine, ten, eleven, and twelve of this Act shall apply, with the necessary modifications, to every interim lease or license issued under this section in the same manner as they apply to interim certificates of title.
+(2) The provisions of [sections 7](#DLM209819), [9](#DLM209822), [10](#DLM209823), [11](#DLM209824), and [12](#DLM209828) shall apply, with the necessary modifications, to every interim lease or licence issued under this section in the same manner as they apply to interim certificates of title.
 
-### Other Interests
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
+
+### Other interests
 
 <a id="DLM209833"></a>
 
-#### 14 Establishing interests other than freeholds and certain leaseholds.
+#### 14 Establishing interests other than freeholds and certain leaseholds
 
-(1) Any person claiming to have been the registered proprietor on the said date of any estate or interest in or of any charge or lien upon any land, other than an estate of freehold in respect of which a certificate of title existed on the said date, or other than a leasehold interest under a lease or license embodied in the old register as a folium thereof, and knowing or believing that the instrument under which he claims has been destroyed may, without payment of any fee, lodge a caveat in Form L in the Second Schedule to the principal Act to protect such estate or interest, charge, or hen. Every such caveat shall operate to preserve for all purposes the priority of the estate or interest, charge, or lien to protect which such caveat was lodged:
+(1) Any person claiming to have been the registered proprietor on the said date of any estate or interest in or of any charge or lien upon any land, other than an estate of freehold in respect of which a certificate of title existed on the said date, or other than a leasehold interest under a lease or licence embodied in the old register as a folium thereof, and knowing or believing that the instrument under which he claims has been destroyed may, without payment of any fee, lodge a caveat in the form required by [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act to protect such estate or interest, charge, or lien. Every such caveat shall operate to preserve for all purposes the priority of the estate or interest, charge, or lien to protect which such caveat was lodged:
 
-Provided that where pursuant to this section a caveat affecting the land comprised in any certificate of title or in any lease or license is lodged at any time after an interim certificate of title or an interim lease or license comprising such land has been made or has become conclusive, in accordance with the foregoing provisions of this Act, such caveat shall not operate to affect any estate or interest in such land that may have been acquired for valuable consideration, without notice of the estate or interest, charge, or lien of the caveator, after the date when such interim certificate, or interim lease or license, was made or became conclusive as aforesaid.
+provided that where pursuant to this section a caveat affecting the land comprised in any certificate of title or in any lease or licence is lodged at any time after an interim certificate of title or an interim lease or licence comprising such land has been made or has become conclusive, in accordance with the foregoing provisions of this Act, such caveat shall not operate to affect any estate or interest in such land that may have been acquired for valuable consideration, without notice of the estate or interest, charge, or lien of the caveator:
 
-(2) Upon the registration of an instrument for the purpose of evidencing any such estate or interest, charge, or hen, such caveat shall be deemed to have lapsed.
+provided also that in the case of the land comprised in any certificate of title or other instrument to which [section 5](#DLM209814) applies, a caveat lodged in accordance with this section shall not affect the estate or interest of a registered proprietor whose right or interest is protected by subsection (2) of that section.
+
+(2) Upon the registration of an instrument for the purpose of evidencing any such estate or interest, charge, or lien, such caveat shall be deemed to have lapsed.
 
 (3) No such caveat shall prevent the registration of any instrument in which, or by endorsement on which, the rights of the caveator are admitted. The consent of the caveator to the registration of any such instrument shall not be necessary.
 
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 17 May 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
+- Section 14(1) first proviso: amended, on 22 December 1933, by [section 11(a)](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214783) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+- Section 14(1) second proviso: inserted, on 22 December 1933, by [section 11(b)](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214783) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+
+</details>
+
 <a id="DLM209837"></a>
 
-#### 15 Registered proprietor bound to execute new instruments where originals destroyed.
+#### 15 Registered proprietor bound to execute new instruments where originals destroyed
 
 (1) Every proprietor whose estate or interest is subject to an encumbrance, lien, or interest acquired under or by virtue of an instrument that was destroyed, upon being requested so to do by the person who was on the said date the proprietor of such encumbrance, lien, or interest, or by the successor in title of such person, shall be bound, in the same manner as if he had contracted so to do, but without cost to himself, to execute an appropriate instrument having as nearly as possible the same effect, after registration, as the destroyed instrument had.
 
@@ -192,110 +264,161 @@ Provided that where pursuant to this section a caveat affecting the land compris
 
 (3) Notwithstanding anything to the contrary in the principal Act, every new instrument executed and registered to replace a destroyed instrument shall have the same priority over any other instrument as the destroyed instrument had, notwithstanding that such new instrument may be registered subsequently to the registration of such other instrument. Where a new instrument has such priority the Registrar shall add to the memorial of such new instrument a memorandum indicating the priority.
 
-### Native Freehold Land
+### Maori freehold land
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 <a id="DLM209839"></a>
 
-#### 16 Partition orders of Native freehold land.
+#### 16 Partition orders of Maori freehold land
 
-(1) Notwithstanding anything to the contrary in the Native Land Act, 1909, or in any other Act, the Registrar shall not be bound to register any partition order affecting any Native freehold land or any other land that is or was subject to the jurisdiction of the Native Land Court, or to register any other order having the effect of vesting in any person an estate of freehold in any such land, unless and until he is reasonably satisfied either—
+(1) Notwithstanding anything to the contrary in the Native Land Act 1909, or in any other Act, the Registrar shall not be bound to register any partition order affecting any Maori freehold land or any other land that is or was subject to the jurisdiction of the Native Land Court, or to register any other order having the effect of vesting in any person an estate of freehold in any such land, unless and until he is reasonably satisfied either—
 
-- (a) That on the said date there was no interest of any kind and no caveat registered in the old register or under the Deeds Registration Act, 1908, as the case may be, affecting the land comprised in such partition order or other order; or
-- (b) That every such interest or caveat has been re-registered or otherwise protected in accordance with the provisions of this Act.
+- (a) that on the said date there was no interest of any kind and no caveat registered in the old register or under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may be, affecting the land comprised in such partition order or other order; or
+- (b) that every such interest or caveat has been re-registered or otherwise protected in accordance with the provisions of this Act.
 
-(2) For the purposes of this section the expression “Native free hold land” has the same meaning as in the Native Land Act, 1909.
+(2) For the purposes of this section the expression **Maori freehold land** has the same meaning as in the Native Land Act 1909.
+
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 16(1): amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 16(2) : amended, on 27 November 1947, pursuant to [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+
+</details>
 
 ### Miscellaneous
 
 <a id="DLM209845"></a>
 
-#### 17 Power to compel production of instruments, &c.
+#### 17 Power to compel production of instruments, etc
 
 (1) In addition to the powers conferred on him by the principal Act, the Registrar may, in respect of land in the district, exercise all or any of the powers conferred by the following provisions of this section.
 
-(2) He may require any person having in his possession or under his control any grant, certificate, or other instrument of title, or any plan, search notes, report on title, or other written or printed document evidencing or tending to evidence in any manner the boundaries, extent, or position of, or the state of the title to, or the encumbrances upon, any parcel of land in the district, to produce the same within a reasonable time to be fixed by a notice requiring such production and indicating the particular documents or kind of documents required, and to deposit the same in the Land Registry Office in Napier for such time as may be necessary to enable the Registrar to examine or make copies of the same.
+(2) He may require any person having in his possession or under his control any grant, certificate, or other instrument of title, or any plan, search notes, report on title, or other written or printed document evidencing or tending to evidence in any manner the boundaries, extent, or position of, or the state of the title to, or the encumbrances upon, any parcel of land in the district, to produce the same within a reasonable time to be fixed by a notice requiring such production and indicating the particular documents or kind of documents required, and to deposit the same in any land registry office for such time as may be necessary to enable the Registrar to examine or make copies of the same.
 
 (3) He may make such copies or records of, or such extracts from, any such plans or documents as he thinks fit.
 
-(4) He may require any person of any of the classes hereinafter mentioned to give any information, explanation, or evidence, in writing upon oath or otherwise, concerning the subject-matter of such application, title, or claim, or, except in the case of a solicitor or agent acting as hereinafter mentioned, to attend before him at the Land Registry Office in Napier and give such information, explanation, or evidence orally upon oath or otherwise. The classes of persons herein referred to are the following:—
+(4) He may require any person of any of the classes hereinafter mentioned to give any information, explanation, or evidence, in writing upon oath or otherwise, concerning the subject matter of such application, title, or claim, or, except in the case of a solicitor or agent acting as hereinafter mentioned, to attend before him at any land registry office and give such information, explanation, or evidence orally upon oath or otherwise. The classes of persons herein referred to are the following:
 
-- (a) Any person making an application under the provisions of this Act; or
-- (b) Any person being, or claiming to be entitled as, a registered proprietor on the old register; or
-- (c) Any person claiming to become the registered proprietor of any estate or interest in any land in the district; or
-- (d) Any person being the solicitor or agent of, and acting on behalf of, any of the aforesaid persons.
+- (a) any person making an application under the provisions of this Act; or
+- (b) any person being, or claiming to be entitled as, a registered proprietor on the old register; or
+- (c) any person claiming to become the registered proprietor of any estate or interest in any land in the district; or
+- (d) any person being the solicitor or agent of, and acting on behalf of, any of the aforesaid persons.
+
+(5) If the proprietor of any easement, or *profit à prendre*, or other encumbrance which had been registered, neglects to furnish such particulars of his easement, or *profit à prendre*, or other encumbrance, as the Registrar may require by notice in writing, directed to the usual or last known address of such proprietor, the Registrar may, at his discretion, at any time after the expiration of the prescribed period, remove any entry of such easement, *profit à prendre*, or other encumbrance from the register, or from any certificate of title, or other outstanding duplicate of the register, by marking the memorial thereof in the register with the words “Removed.—See K No . . . (\[*date*\]) . . . Registrar”, and a like entry shall be made or noted on every servient title or tenement against which the easement or *profit à prendre*, or encumbrance has been registered. From the date of such removal being noted by the Registrar such easement, or *profit à prendre*, or encumbrance shall cease and determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 17 May 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
+- Section 17(4): amended, on 17 May 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
+- Section 17(5): inserted, on 22 December 1933, by [section 12](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214784) of the Land Transfer (Hawke's Bay) Amendment Act 1933 (1933 No 39).
+- Section 17(5): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 17(5): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
 
 <a id="DLM209851"></a>
 
-#### 18 Penalty for not producing documents or attending to give information.
+#### 18 Penalty for not producing documents or attending to give information
 
-If upon a requisition in writing made by the Registrar for any purpose mentioned in the last preceding section any person without reasonable cause refuses or neglects to comply with such requisition, he shall be liable to the penalties provided for by section one hundred and eighty-four of the principal Act.
+If upon a requisition in writing made by the Registrar for any purpose mentioned in the last preceding section any person without reasonable cause refuses or neglects to comply with such requisition, he shall be liable to the penalties provided for by [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
 
 <a id="DLM209854"></a>
 
-#### 19 Instruments may be lodged although relative folium of register not reconstructed.
+#### 19 Instruments may be lodged although relative folium of register not reconstructed
 
-Until a folium of the new register is made in respect of any parcel of land the Registrar shall accept for registration or lodgment every instrument or document relating to such parcel of land that appears to be in order and that could have been registered or lodged if the old register had not been destroyed. He shall file and index every such instrument or document, and upon the making of a folium of the new register for such parcel of land he shall deal in the usual manner with all such instruments or documents that are then found to be in order affecting such parcel of land, in such a manner as to preserve their relative priorities in accordance with the provisions of the principal Act and of this Act.
+Until a folium of the new register is made in respect of any parcel of land the Registrar shall accept for registration or lodgement every instrument or document relating to such parcel of land that appears to be in order and that could have been registered or lodged if the old register had not been destroyed. He shall file and index every such instrument or document, and upon the making of a folium of the new register for such parcel of land he shall deal in the usual manner with all such instruments or documents that are then found to be in order affecting such parcel of land, in such a manner as to preserve their relative priorities in accordance with the provisions of the principal Act and of this Act.
 
 <a id="DLM209855"></a>
 
-#### 20 Providing for copies of plans to be filed, without fees.
+#### 20 Providing for copies of plans to be filed, without fees
 
 (1) The Registrar may acquire and file as records of his office such plans or copies of plans as shall appear to him to be desirable as evidencing or tending to evidence the boundaries of any land in the district comprised in any certificate of title or in any destroyed deposited plan, and no fee shall be payable for the checking or deposit of any such plan or copy of plan.
 
 (2) The provisions of this section shall extend and apply to plans of surveys made since the said date for the purpose of replacing deposited plans that were destroyed, or for the purpose only of fixing the boundaries of the land comprised in any certificate of title existing on the said date.
 
-(3) Except in the case of plans referred to in subsection two of this section, the Registrar shall endorse on every plan or copy of plan filed as aforesaid a memorandum showing from whom the plan or copy was acquired, and, if possible and necessary, by whom and under whose authority it was made.
+(3) Except in the case of plans referred to in subsection (2), the Registrar shall endorse on every plan or copy of plan filed as aforesaid a memorandum showing from whom the plan or copy was acquired, and, if possible and necessary, by whom and under whose authority it was made.
 
 <a id="DLM209856"></a>
 
-#### 21 Conditions as to compensation for mistake of Registrar.
+#### 21 Conditions as to compensation for mistake of Registrar
 
 (1) No person having or claiming any estate or interest in or any charge or lien upon any land who had notice by personal service or otherwise, or was aware of any proposed act of the Registrar, shall be entitled to commence any action for the recovery of damages under the provisions of the principal Act in respect of any loss he may have sustained by reason of such act of the Registrar unless, within a reasonable time after receiving such notice or becoming aware of such proposed act, he has taken the appropriate steps in accordance with the provisions of this Act or the principal Act to protect his estate or interest, charge, or lien.
 
-(2) No person shall be entitled to commence any action for the recovery of damages under the provisions of the principal Act in respect of any loss he may have sustained by reason of an interim certificate of title or interim lease or license becoming or being made conclusive as against any estate or interest, charge, or lien he may have had in or over the land comprised in such certificate of title, lease, or license unless action to recover the same is commenced within six years from the date when such certificate of title or such lease or license has become or been made conclusive:
+(2) No person shall be entitled to commence any action for the recovery of damages under the provisions of the principal Act in respect of any loss he may have sustained by reason of an interim certificate of title or interim lease or licence becoming or being made conclusive as against any estate or interest, charge, or lien he may have had in or over the land comprised in such certificate of title, lease, or licence unless action to recover the same is commenced within 6 years from the date when such certificate of title or such lease or licence has become or been made conclusive:
 
-Provided that any person being under the disability of infancy, unsoundness of mind, or absence from New Zealand may bring any action as aforesaid after the expiration of the aforesaid period of six years but within three years from the date on which such disability ceases.
+provided that any person being under the disability of infancy, unsoundness of mind, or absence from New Zealand may bring any action as aforesaid after the expiration of the aforesaid period of 6 years but within 3 years from the date on which such disability ceases.
 
 <a id="DLM209857"></a>
 
-#### 22 No fee for certificate of title or for provisional lease or mortgage issued in lieu of destroyed one.
+#### 22 No fee for certificate of title or for provisional lease or mortgage issued in lieu of destroyed one
 
-No fee shall be payable to any District Land Registrar for a provisional or new certificate of title or for a provisional lease or license or mortgage of any land, wheresoever situated, issued in lieu of a destroyed certificate of title, lease, license, or mortgage, and it shall not be necessary for any District Land Registrar to advertise notice of his intention to issue any such certificate, lease, license, or mortgage if he is reasonably satisfied that the certificate, lease, license, or mortgage in lieu of which it is to be issued was destroyed by the earthquake:
+No fee shall be payable to the Registrar for a provisional or new certificate of title or for a provisional lease or licence or mortgage of any land, wheresoever situated, issued in lieu of a destroyed certificate of title, lease, licence, or mortgage, and it shall not be necessary for the Registrar to advertise notice of his intention to issue any such certificate, lease, licence, or mortgage if he is reasonably satisfied that the certificate, lease, licence, or mortgage in lieu of which it is to be issued was destroyed by the earthquake:
 
-Provided that nothing in this section shall affect the liability of any person to pay any fee outstanding and unpaid in respect of any destroyed certificate of title or other instrument.
+provided that nothing in this section shall affect the liability of any person to pay any fee outstanding and unpaid in respect of any destroyed certificate of title or other instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+
+</details>
 
 <a id="DLM209859"></a>
 
-#### 23 Exemption from stamp duty and fees.
+#### 23 Exemption from stamp duty and fees
 
-The following instruments shall be exempt from stamp duty or registration fees, as the case may be, namely:—
+The following instruments shall be exempt from stamp duty or registration fees, as the case may be, namely:
 
-- (a) Every instrument executed or registered in substitution for a registered instrument that has been destroyed, if the Registrar is satisfied that such new instrument is substantially to the same effect as the destroyed instrument:
-- (b) Every affidavit or statutory declaration required by this Act, or required by the Registrar for the purposes of this Act:
-- (c) Every statutory declaration made by a licensed surveyor in respect of any survey plan made for the purpose only of replacing a deposited plan that was destroyed by the earthquake, or for the purpose only of fixing the boundaries of the land comprised in any certificate of title existing on the said date:
-- (d) Every caveat lodged under the provisions of this Act, and every withdrawal of any such caveat.
+- (a) every instrument executed or registered in substitution for a registered instrument that has been destroyed, if the Registrar is satisfied that such new instrument is substantially to the same effect as the destroyed instrument:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) every caveat lodged under the provisions of this Act, and every withdrawal of any such caveat.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(b): repealed, on 1 December 1953, by section 7(2) of the Stamp Duties Amendment Act 1953 (1953 No 54).
+- Section 23(c): repealed, on 1 December 1953, by section 7(2) of the Stamp Duties Amendment Act 1953 (1953 No 54).
+
+</details>
 
 <a id="DLM209861"></a>
 
-#### 24 Registrations may be effected in City of Wellington.
+#### 24 Registrations may be effected in City of Wellington
 
-All acts of registration and other acts required to be done for the purposes of this Act may be as effectively done in the City of Wellington as in the district.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 17 May 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209863"></a>
 
-## Schedule Application for Interim Certificate
+## Schedule Application for interim certificate
 
-Section 6.
+[s 6](#DLM209818)
 
-<a id="LMS1483619"></a>
+<a id="DLM4381108"></a>
 
-### *Application*.
+### Application
 
-I, \[*Name, address, and occupation*\], being the person who was on the 3rd day of February, 1931, registered as the proprietor \[or mortgagee\] of an estate in fee-simple in the land described in the declaration hereunder written, do hereby apply under the provisions of the Land Transfer (Hawke’s Bay) Act, 1931, for the issue of an interim certificate of title for the said land in my name \[or in the name of *(insert name, occupation, and address of owner entitled to certificate)*, who was the registered proprietor in fee-simple on the said date\].
+I, \[*name, address, and occupation*\], being the person who was on 3 February 1931 registered as the proprietor (*or* mortgagee) of an estate in fee simple in the land described in the declaration hereunder written, do hereby apply under the provisions of the Land Transfer (Hawke's Bay) Act 1931 for the issue of an interim certificate of title for the said land in my name (*or* in the name of \[*name, occupation, and address of owner entitled to certificate*\], who was the registered proprietor in fee simple on the said date):
 
-Dated this  \_\_\_\_  day of  \_\_\_\_ , 193  \_\_\_\_ .
+Date:
 
-\[*Signature*.\]
+\[*Signature*\]
 
 Witness:
 
@@ -303,37 +426,60 @@ Occupation:
 
 Address:
 
-Declaration.
+###### Declaration
 
-I, The above-named \[*Insert name in full*\], do hereby solemnly and sincerely declare—
+I, the above-named \[*name in full*\], do hereby solemnly and sincerely declare—
 
-- (1) That the outstanding duplicate of the certificate of title for all  \_\_\_\_  parcel\[s\] of land situated in the Borough \[Town District, County, *or as the case may be*\] of  \_\_\_\_ , containing  \_\_\_\_  acres  \_\_\_\_  roods  \_\_\_\_  perches, more or less, being Section Number  \_\_\_\_  \[Allotment  \_\_\_\_ , on Deposited Plan  \_\_\_\_ , *or other sufficient description*\]: as the same is delineated on the plan endorsed on or annexed hereto, was destroyed by or in consequence of the earthquake that occurred in the Hawke’s Bay district on the 3rd day of February, 1931.
-- (2) That on the said date the registered proprietor of an estate in fee-simple in the land above described was  \_\_\_\_ .
-- (3) That as full particulars as I am able to furnish of all registered encumbrances, liens, and interests, statutory or other charges, restrictions, and caveats that I know or believe to have affected the land above described on the said 3rd day of February, 1931, are truly set forth in the First Schedule hereto.
-- (4) That set forth in the Second Schedule or annexed hereto is such evidence in support of my application as I am able to furnish or refer to.
+- (1) That the outstanding duplicate of the certificate of title for all \[*specify*\] parcel(s) of land situated in the Borough (Town District, County, or as the case may be) of \[*specify*\], containing \[*number*\] acres \[*number*\] roods \[*number*\] perches, more or less, being Section Number \[*number*\] Allotment \[*specify*\], on Deposited Plan \[*number*\], \[*or other sufficient description*\]: as the same is delineated on the plan endorsed on or annexed hereto, was destroyed by or in consequence of the earthquake that occurred in the Hawke's Bay district on 3 February 1931.
+- (2) That on the said date the registered proprietor of an estate in fee simple in the land above described was \[*specify*\].
+- (3) That as full particulars as I am able to furnish of all registered encumbrances, liens, and interests, statutory or other charges, restrictions, and caveats that I know or believe to have affected the land above described on the said 3 February 1931 are truly set forth in Schedule 1.
+- (4) That set forth in Schedule 2 or annexed hereto is such evidence in support of my application as I am able to furnish or refer to.
 
-And I make this solemn declaration, conscientiously believing the same to be true, and by virtue of the Justices of the Peace Act, 1927.
+And I make this solemn declaration, conscientiously believing the same to be true, and by virtue of the Justices of the Peace Act 1927.
 
-Declared at  \_\_\_\_ , this  \_\_\_\_
+Declared at \[*place*\], this \[*date*\], before me—
 
-day of  \_\_\_\_ , 193  \_\_\_\_ , before me—
+\[*Signature*\]
 
-Justice of the Peace \[Solicitor, *or* Notary Public\].
+Justice of the Peace
 
-\[*Signature*.\]
+(Solicitor, *or* Notary Public)
 
-<a id="LMS1483620"></a>
+###### Schedule 1—encumbrances, etc, to which the land is subject
 
-### *First Schedule.—Encumbrances, &c., to which the Land is subject*.
-
-| Number (if known). | Nature of Encumbrance, &c. | Names, Occupations, and Addresses of Parties. | Amounts of Charges secured, Interest payable, Rent payable, and Dates of Payment, &c. (if known). |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| **Number (if known)** | **Nature of encumbrance, etc** | **Names, occupations and addresses of parties** | **Amounts of charges secured, interest payable, rent payable, and dates of payment, etc (if known)** |
 |  |  |  |  |
 
-<a id="LMS1483621"></a>
+###### Schedule 2
 
-### *Second Schedule*.
+\[*Here mention search notes, reports on title, Registrar's minutes, rate demands, valuation certificates, or other evidence in support of the application, and state whether annexed hereto or only referred to*.\]
 
-(Here mention search notes, reports on title, Registrar’s minutes, rate demands, valuation certificates, or other evidence in support of the application, and state whether annexed hereto or only referred to.)
+(**Note**—A plan to be endorsed or annexed, as full and accurate as the case will permit without making a new survey. Distances to be shown in links. Commencing point to be fixed by reference to some known position such as a street corner, or original section or allotment boundary.)
 
-\[Note.—A plan to be endorsed or annexed, as full and accurate as the case will permit without making a new survey. Distances to be shown in links. Commencing-point to be fixed by reference to some known position such as a street corner, or original section or allotment boundary.\]
+**Notes**
+
+### 1 General
+
+This is an eprint of the Land Transfer (Hawke's Bay) Act 1931. The eprint incorporates all the amendments to the Act as at 17 May 2005. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 February 1931.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transfer Amendment Act 2005 (2005 No 58): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md)
+
+Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
+
+Land Transfer (Automation) Amendment Act 1998 (1998 No 123): section 43(3)
+
+Stamp Duties Amendment Act 1953 (1953 No 54): section 7(2)
+
+Maori Purposes Act 1947 (1947 No 59): [section 2](../1947/59-maori-purposes-act-1947.md#DLM245843)
+
+[Land Transfer (Hawke's Bay) Amendment Act 1933](../1933/39-land-transfer-hawkes-bay-amendment-act-1933.md#DLM214755) (1933 No 39)
