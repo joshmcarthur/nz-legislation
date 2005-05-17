@@ -9,193 +9,233 @@ assent: "1947-11-27"
 
 # Patriotic and Canteen Funds Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/1947-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2005-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 May 2005
 
 **Assent:** 27 November 1947
 
-An Act to make Provision for the Administration and Control of Moneys raised for Patriotic Purposes and of the Accumulated Profits and Surplus Property of the Canteen Board and for Matters incidental thereto.
+**Commencement:** see section 1
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the New Zealand Defence Force.
+
+An Act to make provision for the administration and control of moneys raised for patriotic purposes and of the accumulated profits and surplus property of the Canteen Board and for matters incidental thereto
 
 <a id="DLM246649"></a>
 
-#### 1 Short Title and commencement.
+#### 1 Short Title and commencement
 
-This Act may be cited as the Patriotic and Canteen Funds Act, 1947, and shall come into force on the first day of May, nineteen hundred and forty-eight.
+This Act may be cited as the Patriotic and Canteen Funds Act 1947 and shall come into force on 1 May 1948.
 
 <a id="DLM246650"></a>
 
-#### 2 Interpretation.
-
-**Serial number 1980/194 1941, No. 25 1945, No. 2**
+#### 2 Interpretation
 
 In this Act, unless the context otherwise requires,—
 
-“Board” means the New Zealand Patriotic Fund Board or the Canteen Fund Board as the case may be:
+**Council** means a Provincial Patriotic Council constituted under this Act, and in relation to any provincial district means the Council for that district
 
-“Canteen Fund” means the Canteen Fund established under this Act:
+**discharged serviceman** means a serviceman who, whether before or after the passing of this Act, has ceased to serve as a serviceman
 
-“Council” means a Provincial Patriotic Council constituted under this Act, and in relation to any provincial district means the Council for that district:
+**financial year** means a year ending on 30 September
 
-“Discharged serviceman” means a serviceman who, whether before or after the passing of this Act, has ceased to serve as a serviceman:
+**Funds** means the Patriotic and Canteen Funds established under this Act
 
-“Financial year” means a year ending on the thirtieth day of September:
+**Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
-“Minister” means the Minister of Internal Affairs:
+**patriotic purpose** means any purpose for which the Patriotic and Canteen Funds or any Provincial Fund may be used under this Act
 
-“New Zealand Fund” means the New Zealand Patriotic Fund established under this Act:
+**provincial district** means a provincial patriotic district under this Act
 
-“Patriotic purpose” means any purpose for which the New Zealand Fund or the Canteen Fund or any Provincial Fund may be used under this Act:
+**Provincial Fund** means a Provincial Patriotic Fund established under this Act
 
-“Provincial district” means a provincial patriotic district under this Act:
+**Regulations** means the Patriotic Purposes Emergency Regulations 1939
 
-“Provincial Fund” means a Provincial Patriotic Fund established under this Act:
+**serviceman** means a serviceman within the meaning of Part 1 of the Rehabilitation Act 1941; and includes—
 
-“The Regulations” means the Patriotic Purposes Emergency Regulations 1939:
+- (a) any person who, by reason of service rendered while he was ordinarily resident outside New Zealand, would have been such a serviceman if he had then been ordinarily resident in New Zealand; and
+- (b) any person who, by reason of service rendered (while he was ordinarily resident in New Zealand or elsewhere) in any war before the Second World War in which His Majesty was engaged, would have been such a serviceman if that service had been rendered during the Second World War and if he had then been ordinarily resident in New Zealand; and
+- (c) any person who, by reason of service rendered (while he was ordinarily resident in New Zealand or elsewhere) as a member of the naval, military, or air forces of New Zealand or any other part of the Commonwealth during any emergency, whether arising out of the obligations undertaken by New Zealand or that other part of the Commonwealth in the Charter of the United Nations or otherwise, would have been such a serviceman if that service had been rendered during the Second World War and if he had then been ordinarily resident in New Zealand. If any question arises as to whether service rendered as aforesaid was rendered during an emergency for the purposes of this paragraph, that question shall be decided by the Minister
 
-“Serviceman” means a serviceman within the meaning of Part I of the Rehabilitation Act, 1941; and includes any person who, by reason of service rendered while he was ordinarily resident outside New Zealand, would have been such a serviceman if he had then been ordinarily resident in New Zealand:
+**the War** means the Second World War; and expressions relating to the duration or termination thereof have the same meaning as in section 16 of the Finance Act 1945.
 
-“The War” means the Second World War; and expressions relating to the duration or termination thereof have the same meaning as in section sixteen of the Finance Act, 1945.
+<details><summary>Amendment history</summary>
+
+- Section 2 **Board**: repealed, on 17 May 2005, by [section 3(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348915) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 2 **Canteen Fund**: repealed, on 1 October 1987, by [section 2(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100571) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 2 **Funds**: inserted, on 1 October 1987, by [section 2(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100571) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 2 **Minister**: replaced, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 2 **New Zealand Fund**: repealed, on 1 October 1987, by [section 2(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100571) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 2 **patriotic purpose**: replaced, on 1 October 1987, by [section 2(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100571) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 2 **serviceman**: replaced, on 26 October 1956, by section 2(1) of the Patriotic and Canteen Funds Amendment Act 1956 (1956 No 93).
+- Section 2 **serviceman** paragraph (c): amended, on 17 May 2005, by [section 3(2)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348915) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 2 **serviceman** paragraph (c): amended, on 23 November 1967, by section 2 of the Patriotic and Canteen Funds Amendment Act 1967 (1967 No 107).
+
+</details>
 
 <a id="DLM246691"></a>
 
-## Part I The New Zealand Patriotic Fund Board
+## Part 1 Patriotic and Canteen Funds Board
+
+<details><summary>Amendment history</summary>
+
+- Part 1: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM246693"></a>
 
-#### 3 Incorporation of New Zealand Patriotic Fund Board.
+#### 3 Incorporation of Patriotic and Canteen Funds Board
 
-There is hereby constituted for the purposes of this Act a body corporate under the name of The New Zealand Patriotic Fund Board, having perpetual succession and a common seal, and being capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
+<details><summary>Amendment history</summary>
+
+- Section 3: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246696"></a>
 
-#### 4 Membership of the Board.
+#### 4 Membership of Board
 
-(1) The Board shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) The Governor-General:
-- (b) The Under-Secretary of Internal Affairs:
-- (c) One member appointed by the Minister on the nomination of each Council to represent that Council:
-- (d) Three discharged servicemen appointed by the Minister on the nomination of the New Zealand Returned Services Association to represent that Association:
-- (e) One discharged serviceman appointed by the Minister on the nomination of the Second New Zealand Expeditionary Force Association to represent that Association:
-- (f) Three discharged servicemen appointed by the Minister on the nomination of the New Zealand Homeservicemen’s Association to represent that Association:
-- (g) One discharged serviceman appointed by the Minister on the nomination of the Air Force Association to represent that Association:
-- (h) One discharged serviceman appointed by the Minister on the joint nomination of the Ex-Royal Naval Men’s Association and the Merchant Service Guild to represent that Association and that Guild:
-- (i) Five other members appointed by the Minister on the nomination of the Board.
+- Section 4: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-(2) In the absence from any meeting of the Board of the Under-Secretary of Internal Affairs, any member of his Department authorized by him in that behalf may attend that meeting in his stead, and while so attending shall be deemed to be a member of the Board. The fact that any person so attends shall be sufficient evidence of his authority so to do.
+</details>
 
-(3) Except as otherwise provided in this Act, every appointed member of the Board shall be appointed for a period of three years commencing on the first day of October in the year of his appointment, but he shall be eligible for reappointment.
-
-(4) The appointment of members of the Board to replace members due to retire in any year shall be made not later than the thirtieth day of September in that year:
-
-Provided that nothing in this subsection shall be deemed to render invalid any appointment made after that date.
-
-(5) The first-appointed members of the Board may be appointed at any time after the passing of this Act and shall come into office at the commencement of this Act or on the date of appointment whichever is the later. For the purposes of this subsection nominations under paragraphs (c) and (i) of subsection one of this section may be made before the commencement of this Act by a Provincial Patriotic Council constituted under the Regulations or by the National Patriotic Fund Board constituted under the Regulations, as the case may require.
+*\[Repealed\]*
 
 <a id="DLM246908"></a>
 
-#### 5 Chairman and Deputy Chairman.
+#### 5 Chairman and Deputy Chairman
 
-(1) The Governor-General shall be the Chairman of the Board.
+<details><summary>Amendment history</summary>
 
-(2) At the first meeting of the Board held after the commencement of this Act, and at the first meeting of the Board held after the first day of October in the year nineteen hundred and forty-eight, and in each succeeding financial year the Board shall appoint a Deputy Chairman.
+- Section 5: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-(3) Any person appointed as the Deputy Chairman shall hold office, while he continues to be a member of the Board, until the appointment of his successor in accordance with this section, and may be reappointed.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246912"></a>
 
-#### 6 Functions of the Board.
+#### 6 Functions of Board
 
-The functions of the Board shall be to administer the New Zealand Fund in accordance with the provisions of this Act to the end that the moneys of that Fund shall be expended to the best advantage for—
+<details><summary>Amendment history</summary>
 
-- (a) The relief, assistance, and support of discharged servicemen who may be suffering from disablement or sickness (whether attributable to war service or otherwise), or out of employment, or otherwise in need, and of the dependants of any such discharged serviceman:
-- (b) The relief, assistance, and support of the dependants of any deceased serviceman or discharged serviceman:
-- (c) Such other purposes as the Minister may from time to time prescribe by notice published in the *Gazette*.
+- Section 6: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246915"></a>
 
-#### 7 Powers of the Board.
+#### 7 Powers of Board
 
-The Board shall have the following powers:—
+<details><summary>Amendment history</summary>
 
-- (a) To expend any moneys that may be received by it from any source for any of the purposes specified in section six of this Act in such manner as it thinks fit:
+- Section 7: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-  Provided that all benefactions at any time vested in or enjoyed by the Board with a declaration of trust, or as an endowment for the promotion of any particular purpose, and any trust affecting any property which before the commencement of this Act was vested in the National Patriotic Fund Board shall be strictly applied by the Board accordingly:
+</details>
 
-- (b) To make grants to any Council either generally or particularly for any of the purposes specified in section six of this Act:
-- (c) To appoint committees of such persons (whether members of the Board or not) as it thinks fit, and to delegate to them such functions as it may determine, and to authorize any such committee to co-opt as members thereof persons who are not members of the Board:
-- (d) To acquire, either by purchase, gift, or otherwise, any land, interest in land, or chattels:
-- (e) To improve any land acquired by the Board and to erect, improve, alter, extend, equip, furnish, repair and maintain any buildings on any such land:
-- (f) To establish institutions on any land for any of the purposes specified in section six of this Act and to maintain those institutions:
-- (g) To grant loans, with or without interest, out of moneys of the Fund for any of the purposes specified in section six of this Act:
-- (h) To expend any moneys and generally to take any action for any purpose that in its opinion is ancillary to its principal functions as defined in section six of this Act:
-- (i) To sell or otherwise dispose of any property of the Board that is not required to carry out any of the purposes specified in section six of this Act.
+*\[Repealed\]*
 
 <a id="DLM246918"></a>
 
-#### 8 Officers of the Board.
+#### 8 Officers of Board
 
-(1) There shall be appointed as officers of the Public Service a Secretary of the Board, who shall also be the Secretary of the Canteen Fund Board constituted under this Act, and such other officers as may be deemed necessary to assist the Secretary in the efficient carrying out of the functions of each Board under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The Board may appoint a Treasurer and such other officers and servants, other than the Secretary and members of the staff of the Secretary of the Board, as it deems necessary for the efficient carrying out of its functions under this Act.
+- Section 8: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-(3) The salaries of the Secretary and of the other officers of the Board appointed as officers of the Public Service, the cost of reasonable office accommodation for the Board, and the reasonable administrative expenses of the Board shall be paid out of moneys appropriated by Parliament for the purpose. If any question arises as to the reasonableness of the cost of office accommodation or of administrative expenses, that question shall be decided by the Minister of Finance, whose decision shall be final.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246923"></a>
 
-#### 9 Vesting property in the Board.
+#### 9 Vesting property in Board
 
-(1) All real and personal property which immediately before the commencement of this Act is vested in the National Patriotic Fund Board established under the Regulations, shall by force of this Act, and without conveyance, transfer, or assignment, be deemed to be vested in the New Zealand Patriotic Fund Board for the estate and interest of the National Patriotic Fund Board therein, subject to all liabilities, charges, obligations, and trusts affecting the same.
+<details><summary>Amendment history</summary>
 
-(2) On the commencement of this Act all the contracts, debts, and liabilities of the National Patriotic Fund Board shall become the contracts, debts, and liabilities of the New Zealand Patriotic Fund Board.
+- Section 9: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-(3) The District Land Registrar shall, on written application under the seal of the New Zealand Patriotic Fund Board, register that Board as proprietor of any estates or interests in land registered under the Land Transfer Act, 1915, and vested in the Board by virtue of this Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246927"></a>
 
-#### 10 New Zealand Patriotic Fund established.
+#### 10 Patriotic and Canteen Funds established
 
-(1) There is hereby established a fund, to be called the New Zealand Patriotic Fund (hereinafter referred to as the New Zealand Fund), which shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) All moneys which immediately before the commencement of this Act formed part of the National Patriotic Fund established under the Regulations:
-- (b) All moneys that may be contributed to the New Zealand Fund or that may otherwise be lawfully payable into that Fund:
-- (c) All moneys received by the Board from the sale or other disposal of any property of the Board:
-- (d) All accumulations of moneys belonging to that Fund.
+- Section 10: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-(2) All moneys which, if this section had not been passed, would have been payable into the National Patriotic Fund shall be paid into the New Zealand Fund.
+</details>
 
-(3) All moneys belonging to the New Zealand Fund shall be paid into an account at the Reserve Bank of New Zealand to be called the New Zealand Patriotic Fund Account.
+*\[Repealed\]*
 
-(4) No moneys shall be paid out of the New Zealand Patriotic Fund Account except pursuant to a resolution of the Board:
+<a id="DLM246935"></a>
 
-Provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn on the New Zealand Patriotic Fund Account has been authorized by a resolution of the Board.
+#### 10A Patriotic and Canteen Funds Account
 
-(5) Moneys belonging to the New Zealand Fund may be paid out of the New Zealand Patriotic Fund Account into any one or more subsidiary accounts established from time to time at the discretion of the Board at the Reserve Bank of New Zealand under such appropriate names as the Board may approve or determine.
+<details><summary>Amendment history</summary>
 
-(6) The New Zealand Patriotic Fund Account shall be operated on only by cheque signed by the Treasurer of the New Zealand Fund duly appointed by the Board and countersigned by two of such members of the Board as the Board appoints for the purpose.
+- Section 10A: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
-(7) Every subsidiary account may be operated on by such officer or officers of the Board as the Board may from time to time appoint in that behalf, and the Board may from time to time by resolution authorize in general terms the purposes for which that subsidiary account may be used:
+</details>
 
-Provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn upon a subsidiary account is within the authority of a resolution of the Board authorizing operations upon that account.
+*\[Repealed\]*
+
+<a id="DLM246940"></a>
+
+#### 10B Board may establish subsidiary accounts
+
+<details><summary>Amendment history</summary>
+
+- Section 10B: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM246946"></a>
+
+#### 10C Trustees of war funds may transfer funds to Board
+
+<details><summary>Amendment history</summary>
+
+- Section 10C: repealed, on 17 May 2005, by [section 4](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348916) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246951"></a>
 
-## Part II Provincial Patriotic Councils
+## Part 2 Provincial Patriotic Councils
 
-### Provincial Districts
+### Provincial districts
 
 <a id="DLM246953"></a>
 
-#### 11 Provincial districts.
+#### 11 Provincial districts
 
-For the purposes of this Act New Zealand shall be divided into provincial districts with the names specified in the First Schedule to this Act and with such boundaries as are specified in that behalf by the Minister by notice published in the *Gazette*.
+For the purposes of this Act New Zealand shall be divided into provincial districts with the names specified in [Schedule 1](#DLM247518) and with such boundaries as are specified in that behalf by the Minister by notice published in the *Gazette*.
 
 <a id="DLM246954"></a>
 
-#### 12 Union of provincial districts.
+#### 12 Union of provincial districts
 
-(1) The Minister may from time to time, by notice published in the *Gazette*, declare any two or more provincial districts to be united and to form one provincial district.
+(1) The Minister may from time to time, by notice published in the *Gazette*, declare any 2 or more provincial districts to be united and to form 1 provincial district.
 
 (2) Every notice given under this section shall specify the name and boundaries of the new district and the date from which the new district is constituted.
 
@@ -203,7 +243,7 @@ For the purposes of this Act New Zealand shall be divided into provincial distri
 
 <a id="DLM246955"></a>
 
-#### 13 Alteration of boundaries of districts.
+#### 13 Alteration of boundaries of districts
 
 (1) The Minister may from time to time, by notice published in the *Gazette*, alter and redefine the boundaries of any provincial district by the inclusion therein or the exclusion therefrom of any area.
 
@@ -211,133 +251,153 @@ For the purposes of this Act New Zealand shall be divided into provincial distri
 
 <a id="DLM246956"></a>
 
-#### 14 Regulations may provide for consequential adjustments.
+#### 14 Regulations may provide for consequential adjustments
 
-Regulations made under this Act may provide for all necessary financial and other adjustments consequential on the constitution of new provincial districts under section twelve of this Act or on the alteration of the boundaries of provincial districts under section thirteen of this Act.
+Regulations made under this Act may provide for all necessary financial and other adjustments consequential on the constitution of new provincial districts under [section 12](#DLM246954) or on the alteration of the boundaries of provincial districts under [section 13](#DLM246955).
 
 ### Provincial Patriotic Councils
 
 <a id="DLM246958"></a>
 
-#### 15 Incorporation of Provincial Patriotic Councils.
+#### 15 Incorporation of Provincial Patriotic Councils
 
-There is hereby constituted for the purposes of this Act, for each provincial district a Provincial Patriotic Council, which shall be a body corporate under the name of the \[*Name of district*\] Provincial Patriotic Council, having perpetual succession and a common seal, and being capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
+There is hereby constituted for the purposes of this Act, for each provincial district a Provincial Patriotic Council, which shall be a body corporate under the name of the \[*name of district*\] Provincial Patriotic Council, having perpetual succession and a common seal, and being capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
 
 <a id="DLM246959"></a>
 
-#### 16 First-members of Council.
+#### 16 First members of Council
 
-The first members of the Council shall consist of those persons who were members of the Provincial Patriotic Council established under the Regulations for the provincial district concerned immediately before the commencement of this Act. Those members shall remain members of the Council until their successors are appointed under rules made pursuant to this Act and shall be eligible for reappointment.
+<details><summary>Amendment history</summary>
+
+- Section 16: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246961"></a>
 
-#### 17 Constitution of Council.
+#### 17 Constitution of Council
 
 (1) The Council shall be constituted in such manner as may be prescribed by rules made under this section:
 
-Provided that the Council shall include one or more discharged servicemen appointed to represent the discharged servicemen’s organizations in that district.
+provided that the Council shall include 1 or more discharged servicemen appointed to represent the discharged servicemen's organisations in that district.
 
-(2) The Council shall not later than the first day of August, nineteen hundred and forty-eight, prepare and submit to the Minister for his approval rules defining the constitution of the Council, which shall make provision for:—
+(2) The Council shall not later than 1 August 1948 prepare and submit to the Minister for his approval rules defining the constitution of the Council, which shall make provision for—
 
-- (a) The number of members of the Council and the qualifications for membership:
-- (b) The procedure for the nomination and appointment of members:
-- (c) The procedure for the vacation of office of members of the Council:
-- (d) The procedure for the election and appointment of and the vacation of office of a Chairman and a Deputy Chairman of the Council:
-- (e) The procedure for the setting up of Welfare Committees in the provincial district, the appointment and vacation of office of the members of those committees and the powers, functions, duties, and regulation of proceedings of those committees:
-- (f) Such other matters as the Minister may require.
+- (a) the number of members of the Council and the qualifications for membership:
+- (b) the procedure for the nomination and appointment of members:
+- (c) the procedure for the vacation of office of members of the Council:
+- (d) the procedure for the election and appointment of and the vacation of office of a Chairman and a Deputy Chairman of the Council:
+- (e) the procedure for the setting up of Welfare Committees in the provincial district, the appointment and vacation of office of the members of those committees and the powers, functions, duties, and regulation of proceedings of those committees:
+- (f) such other matters as the Minister may require.
 
-(3) The Council may from time, to time vary, revoke, or add to any of its rules made under this section.
+(3) The Council may from time to time vary, revoke, or add to any of its rules made under this section.
 
 (4) No such rules and no such variation, revocation, or addition shall come into force until approved by the Minister, who, before approving the same, may require the Council to make such amendments therein or additions thereto as he thinks fit.
 
-(5) If the Council fails to comply with any of the provisions of this section, the Minister may make such rules as he thinks fit in respect of any of the matters specified in subsection two hereof and all rules so made shall have effect as if they had been made by the Council under this section and approved by the Minister.
+(5) If the Council fails to comply with any of the provisions of this section, the Minister may make such rules as he thinks fit in respect of any of the matters specified in subsection (2) and all rules so made shall have effect as if they had been made by the Council under this section and approved by the Minister.
 
-(6) The rules of the Council made under the Regulations and in force immediately before the commencement of this Act shall, so far as they provide for any of the matters specified in subsection two hereof, enure for the purposes of this section until they are revoked or superseded by rules made under this section.
+(6) The rules of the Council made under the Regulations and in force immediately before the commencement of this Act shall, so far as they provide for any of the matters specified in subsection (2), enure for the purposes of this section until they are revoked or superseded by rules made under this section.
 
 <a id="DLM246962"></a>
 
-#### 18 Rules of new Provincial Councils.
+#### 18 Rules of new provincial Councils
 
-Every new Council formed by the union of two or more provincial districts shall, within three months after the holding of the first meeting of the new Council, prepare and submit to the Minister for his approval rules defining the constitution of that new Council which shall make provision for all the matters specified in section seventeen of this Act and all the provisions of that section shall, so far as applicable and with any necessary modifications, apply to the new Council as if it were a Provincial Patriotic Council constituted under section fifteen of this Act.
+Every new Council formed by the union of 2 or more provincial districts shall, within 3 months after the holding of the first meeting of the new Council, prepare and submit to the Minister for his approval rules defining the constitution of that new Council which shall make provision for all the matters specified in [section 17](#DLM246961) and all the provisions of that section shall, so far as applicable and with any necessary modifications, apply to the new Council as if it were a Provincial Patriotic Council constituted under [section 15](#DLM246958).
 
 <a id="DLM246963"></a>
 
-#### 19 Functions of Council.
+#### 19 Functions of Council
 
 The functions of the Council shall be to administer the Provincial Fund for the provincial district in accordance with the provisions of this Act to the end that the moneys of the Provincial Fund shall be expended to the best advantage for—
 
-- (a) The relief, assistance and support of discharged servicemen for the time being residing in the provincial district who may be suffering from disablement or sickness (whether attributable to war service or otherwise), or out of employment, or otherwise in need, and of the dependants of any such discharged serviceman:
-- (b) The relief, assistance and support of the dependants for the time being residing in the provincial district of any deceased serviceman or discharged serviceman:
-- (c) Such other purposes as the Minister may from time to time prescribe by notice published in the *Gazette*.
+- (a) the relief, assistance and support of discharged servicemen for the time being residing in the provincial district who may be suffering from disablement or sickness (whether attributable to war service or otherwise), or out of employment, or otherwise in need, and of the dependants of any such discharged serviceman:
+- (b) the relief, assistance and support of the dependants for the time being residing in the provincial district of any deceased serviceman or discharged serviceman:
+- (c) such other purposes as the Minister may from time to time prescribe by notice published in the *Gazette*.
 
 <a id="DLM246964"></a>
 
-#### 20 Powers of Council.
+#### 20 Powers of Council
 
-The Council shall have the following powers:—
+The Council shall have the following powers:
 
-- (a) To expend any moneys that may be received by it from any source for any of the purposes specified in section nineteen of this Act in such manner as it thinks fit:
+- (a) to expend any moneys that may be received by it from any source for any of the purposes specified in [section 19](#DLM246963) in such manner as it thinks fit:
 
-  Provided that all benefactions at any time vested in or enjoyed by the Council with a declaration of trust, or as an endowment for the promotion of any particular purposes, and any trust affecting any property which prior to the commencement of this Act was vested in a Provincial Patriotic Council constituted under the Regulations shall be strictly applied by the Council accordingly:
+  provided that all benefactions at any time vested in or enjoyed by the Council with a declaration of trust, or as an endowment for the promotion of any particular purposes, and any trust affecting any property which prior to the commencement of this Act was vested in a Provincial Patriotic Council constituted under the Regulations shall be strictly applied by the Council accordingly:
 
-- (b) To make grants to any Welfare Committee set up in the provincial district either generally or particularly for any of the purposes specified in section nineteen of this Act:
-- (c) To appoint Welfare Committees in accordance with the rules of the Council in that regard and to delegate to those committees either generally or particularly such functions as the Council may determine:
-- (d) To appoint other committees of such persons (whether members of the Council or not) as it thinks fit, and to delegate to them such functions as it may determine; and to authorize any such other committee to co-opt as members thereof persons who are not members of the Council:
-- (e) To acquire either by purchase, gift, or otherwise, any land, interest in land, or chattels:
-- (f) To improve any land acquired by the Council and to erect, improve, alter, extend, equip, furnish, repair, and maintain any buildings on such land:
-- (g) To grant loans, with or without interest, out of moneys of its Provincial Fund for any of the purposes specified in section nineteen of this Act:
-- (h) To make payments out of its Provincial Fund to the Board to be applied by the Board for any of the purposes specified in section six of this Act.
+- (b) to make grants to any Welfare Committee set up in the provincial district either generally or particularly for any of the purposes specified in [section 19](#DLM246963):
+- (c) to appoint Welfare Committees in accordance with the rules of the Council in that regard and to delegate to those committees either generally or particularly such functions as the Council may determine:
+- (d) to appoint other committees of such persons (whether members of the Council or not) as it thinks fit, and to delegate to them such functions as it may determine; and to authorise any such other committee to co-opt as members thereof persons who are not members of the Council:
+- (e) to acquire either by purchase, gift, or otherwise, any land, interest in land, or chattels:
+- (f) to improve any land acquired by the Council and to erect, improve, alter, extend, equip, furnish, repair, and maintain any buildings on such land:
+- (g) to grant loans, with or without interest, out of moneys of its Provincial Fund for any of the purposes specified in [section 19](#DLM246963):
+- (h) to make payments out of its Provincial Fund to the Board to be applied by the Board for any of the purposes specified in [section 6](#DLM246912).
 
 <a id="DLM246965"></a>
 
-#### 21 Officers of Council.
+#### 21 Officers of Council
 
 The Council may appoint such officers and other servants as it deems necessary for the efficient carrying out of its functions under this Act and may pay them such remuneration as it thinks fit.
 
 <a id="DLM246966"></a>
 
-#### 22 Vesting property in Council.
+#### 22 Vesting property in Council
 
 (1) All real and personal property which immediately before the commencement of this Act is vested in a Provincial Patriotic Council constituted under the Regulations shall by force of this Act, and without conveyance, transfer, or assignment be deemed to be vested in the Council for that provincial district constituted under this Act for the estate and interest of that Provincial Patriotic Council therein, subject to all liabilities, charges, obligations, and trusts affecting the same.
 
 (2) On the commencement of this Act all the contracts, debts, and liabilities of the Provincial Patriotic Council constituted under the Regulations shall become the contracts, debts, and liabilities of the Council constituted under this Act.
 
-(3) The District Land Registrar shall, on written application under the seal of the Council, register the Council as proprietor of any estates or interests in land registered under the Land Transfer Act, 1915, and vested in the Council by virtue of this Act.
+(3) The District Land Registrar shall, on written application under the seal of the Council, register the Council as proprietor of any estates or interests in land registered under the Land Transfer Act 1915 and vested in the Council by virtue of this Act.
 
 <a id="DLM246968"></a>
 
-#### 23 Provincial Patriotic Funds established.
+#### 23 Provincial Patriotic Funds established
 
-(1) There is hereby established for the purposes of this Act, for each provincial district, a fund to be called the \[*Name of district*\] Provincial Patriotic Fund, which shall consist of—
+(1) There is hereby established for the purposes of this Act, for each provincial district, a fund to be called the \[*name of district*\] Provincial Patriotic Fund, which shall consist of—
 
-- (a) All moneys which immediately before the commencement of this Act formed part of the Provincial Patriotic Fund of that district:
-- (b) All moneys that may be contributed to that Provincial Fund or that otherwise be lawfully payable into that Fund:
-- (c) All moneys received by the Council from the sale or other disposal of any property of the Council:
-- (d) All accumulations of moneys belonging to the Provincial Fund.
+- (a) all moneys which immediately before the commencement of this Act formed part of the Provincial Patriotic Fund of that district:
+- (b) all moneys that may be contributed to that Provincial Fund or that otherwise be lawfully payable into that Fund:
+- (c) all moneys received by the Council from the sale or other disposal of any property of the Council:
+- (d) all accumulations of moneys belonging to the Provincial Fund.
 
 (2) All moneys which, if this section had not been passed, would have been payable into any Provincial Patriotic Fund under the Regulations shall be paid into the Provincial Fund under this Act of the provincial district concerned.
 
-(3) All moneys belonging to the Provincial Fund shall be paid into such bank within the meaning of the Banking Act, 1908, as the. Council may determine to the credit of an account to be known as the \[*Name of district*\] Provincial Patriotic Fund Account.
+(3) All moneys belonging to the Provincial Fund shall be paid into such bank within the meaning of the Banking Act 1908 as the Council may determine to the credit of an account to be known as the \[*name of district*\] Provincial Patriotic Fund Account.
 
-(4) No moneys shall be paid out of any such Account except pursuant to a resolution of the Council:
+(4) No moneys shall be paid out of any such account except pursuant to a resolution of the Council or of a committee authorised for the purpose by the Council:
 
-Provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn on any such Account has been authorized by a resolution of the Council.
+provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn on any such account has been authorised by a resolution of the Council or of such a committee:
 
-(5) Moneys belonging to any Provincial Fund may be paid out of any such Account into any one or more subsidiary accounts established from time to time at the discretion of the Council at the branch of the bank where the principal account is kept under such appropriate names as the Council may approve or determine.
+provided that every payment authorised by a resolution of a committee under this subsection shall be submitted for approval at the next ordinary meeting of the Council.
 
-(6) Each Provincial Patriotic Fund Account shall be operated on only by cheque signed by the Treasurer of the Fund duly appointed by the Council and countersigned by two of such members of the Council as the Council appoints for the purpose.
+(5) Moneys belonging to any Provincial Fund may be paid out of any such account into any 1 or more subsidiary accounts established from time to time at the discretion of the Council at any trading bank under such appropriate names as the Council may approve or determine.
 
-(7) Every subsidiary account may be operated on by such officer or officers of the Council as the Council may from time to time appoint in that behalf, and the Council may by resolution authorize in general terms the purposes for which that subsidiary account may be used:
+(6) Each Provincial Patriotic Fund Account shall be operated on only by cheque or other instrument (not being a promissory note or bill) signed by the Treasurer of the Fund duly appointed by the Council or, in his absence, by such other person as the Council may appoint, and countersigned in each case by one of such members of the Council as the Council appoints for the purpose.
 
-Provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn upon a subsidiary account is within the authority of a resolution of the Council authorizing operations upon that account.
+(7) Every subsidiary account may be operated on by such person or persons as the Council may from time to time appoint in that behalf, and the Council may by resolution authorise in general terms the purposes for which that subsidiary account may be used:
+
+provided that no bank or payee or other person shall be concerned to inquire whether any cheque or other instrument drawn upon a subsidiary account is within the authority of a resolution of the Council authorising operations upon that account.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(4): amended, on 27 November 1970, by section 2(1)(a) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
+- Section 23(4) first proviso: amended, on 27 November 1970, by section 2(1)(b) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
+- Section 23(4) second proviso: inserted, on 27 November 1970, by section 2(2) of the Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97).
+- Section 23(5): amended, on 1 December 1950, by section 4(3) of the Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64).
+- Section 23(6): replaced, on 21 November 1973, by section 2(3) of the Patriotic and Canteen Funds Amendment Act 1973 (1973 No 84).
+- Section 23(7): amended, on 1 December 1950, by section 4(4) of the Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64).
+- Section 23(7) proviso: amended, on 21 November 1973, by section 2(4) of the Patriotic and Canteen Funds Amendment Act 1973 (1973 No 84).
+
+</details>
 
 <a id="DLM246974"></a>
 
-#### 24 Welfare Committees.
+#### 24 Welfare Committees
 
 (1) The Council may from time to time set up in any part of its district a Welfare Committee for the purpose of supervising and assisting in the more efficient performance of the functions of the Council in that locality.
 
-(2) The procedure for the appointment and vacation of office of the members of those committees and the powers, functions, duties, and regulation of the proceedings of those committees shall be such as the Council may determine, subject to the provisions of this Act and of any rules in that behalf made under section seventeen of this Act.
+(2) The procedure for the appointment and vacation of office of the members of those committees and the powers, functions, duties, and regulation of the proceedings of those committees shall be such as the Council may determine, subject to the provisions of this Act and of any rules in that behalf made under [section 17](#DLM246961).
 
 (3) Any Welfare Committee may from time to time appoint a suitable person to be the secretary and treasurer of that Committee and may at any time revoke any such appointment. Any person so appointed may be paid such honorarium or remuneration and allowances as the Council may determine.
 
@@ -347,271 +407,428 @@ Provided that no bank or payee or other person shall be concerned to inquire whe
 
 <a id="DLM246975"></a>
 
-## Part III The Canteen Fund Board
+## Part 3 The Canteen Fund Board
+
+<details><summary>Amendment history</summary>
+
+- Part 3: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
 
 <a id="DLM246976"></a>
 
-#### 25 Incorporation of Canteen Fund Board.
+#### 25 Incorporation of Canteen Fund Board
 
-There is hereby constituted for the purposes of this Act a body corporate under the name of the Canteen Fund Board, having perpetual succession and a common seal, and being capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
+<details><summary>Amendment history</summary>
+
+- Section 25: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246978"></a>
 
-#### 26 Membership of the Board.
+#### 26 Membership of the Board
 
-(1) The Board shall consist of those persons for the time being appointed as members of the New Zealand Patriotic Fund Board to represent the discharged servicemen’s organizations specified in section four of this Act. Those persons shall be members of the Canteen Fund Board without any further appointment.
+<details><summary>Amendment history</summary>
 
-(2) Every member of the Canteen Fund Board shall hold office only while he is a member of the New Zealand Patriotic Fund Board as representing one of the said organizations.
+- Section 26: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
-(3) The first members of the Board shall come into office at the commencement of this Act or on the date of appointment as members of the New Zealand Patriotic Fund Board whichever is the later.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246981"></a>
 
-#### 27 Chairman and Deputy Chairman.
+#### 27 Chairman and Deputy Chairman
 
-(1) At the first meeting of the Board held after the commencement of this Act, and at the first meeting of the Board held after the first day of October in the year nineteen hundred and forty-eight, and in each succeeding financial year the Board shall appoint a Chairman and a Deputy Chairman.
+<details><summary>Amendment history</summary>
 
-(2) Any person appointed as the Chairman or Deputy Chairman shall hold office, while he continues to be a member of the Board, until the appointment of his successor in accordance with this section, and may be reappointed.
+- Section 27: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246983"></a>
 
-#### 28 Functions of the Board.
+#### 28 Functions of the Board
 
-The functions of the Board shall be to administer the Canteen Fund in accordance with the provisions of this Act to the end that the moneys of that Fund shall be expended to the best advantage for—
+<details><summary>Amendment history</summary>
 
-- (a) The relief, assistance, and support of discharged servicemen who may be suffering from disablement or sickness (whether attributable to war service or otherwise), or out of employment, or otherwise in need, and of the dependants of any such discharged serviceman:
-- (b) The relief, assistance, and support of the dependants of any deceased serviceman or discharged serviceman:
-- (c) Such other purposes as the Minister may from time to time prescribe by notice published in the *Gazette*.
+- Section 28: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246985"></a>
 
-#### 29 Powers of the Board.
+#### 29 Powers of the Board
 
-The Board shall have the following powers:—
+<details><summary>Amendment history</summary>
 
-- (a) To expend any moneys that may be received by it from any source for any of the purposes specified in section twenty-eight of this Act in such manner as it thinks fit:
+- Section 29: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
-  Provided that all benefactions at any time vested in or enjoyed by the Board with a declaration of trust, or as an endowment for the promotion of any particular purpose shall be strictly applied by the Board accordingly:
+</details>
 
-- (b) To appoint committees of such persons (whether members of the Board or not) as it thinks fit, and to delegate to them such functions as it may determine, and to authorize any such committee to co-opt as members thereof persons who are not members of the Board:
-- (c) To acquire, either by purchase, gift, or otherwise, any land, interest in land, or chattels:
-- (d) To improve any land acquired by the Board and to erect, improve, alter, extend, equip, furnish, repair, and maintain any buildings on any such land:
-- (e) To establish institutions on any land for any of the purposes specified in section twenty-eight of this Act and to maintain those institutions:
-- (f) To grant loans, with or without interest, out of moneys of the Fund for any of the purposes specified in section twenty-eight of this Act:
-- (g) To expend any moneys and generally to take any action for any purpose that in its opinion is ancillary to its principal functions as defined in section twenty-eight of this Act:
-- (h) To sell or otherwise dispose of any property of the Board that is not required to carry out any of the purposes specified in section twenty-eight of this Act.
+*\[Repealed\]*
 
 <a id="DLM246987"></a>
 
-#### 30 Officers of the Board.
+#### 30 Officers of the Board
 
-(1) The Board may appoint a Treasurer and such other officers and servants, other than the Secretary and members of the staff of the Secretary of the Board, as it deems necessary for the efficient carrying-out of its functions under this Act.
+<details><summary>Amendment history</summary>
 
-(2) The cost of reasonable office accommodation for the Board, and the reasonable administrative expenses of the Board shall be paid out of moneys appropriated by Parliament for the purpose. If any question arises as to the reasonableness of the cost of office accommodation or of administrative expenses, that question shall be decided by the Minister of Finance, whose decision shall be final.
+- Section 30: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM246991"></a>
 
-#### 31 Canteen Fund established.
+#### 31 Canteen Fund established
 
-**Serial number 1939/242**
+<details><summary>Amendment history</summary>
 
-(1) There is hereby established a fund, to be called the Canteen Fund, which shall consist of—
+- Section 31: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
 
-- (a) All moneys which the Canteen Board constituted under the Defence Canteen Emergency Regulations 1939 shall pay to the Canteen Fund Board out of accumulated profits arising from the operations of the Canteen Board.
-- (b) All moneys that may be contributed to the Fund or that may otherwise be lawfully payable into that Fund:
-- (c) All moneys received by the Board from the sale or other disposal of any property of the Board:
-- (d) All accumulations of moneys belonging to that Fund.
+</details>
 
-(2) All moneys belonging to the Canteen Fund shall be paid into an account at the Reserve Bank of New Zealand to be called the Canteen Fund Account.
-
-(3) No moneys shall be paid out of the Canteen Fund Account except pursuant to a resolution of the Board:
-
-Provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn on the Canteen Fund Account has been authorized by a resolution of the Board.
-
-(4) Moneys belonging to the Canteen Fund may be paid out of the Canteen Fund Account into any one or more subsidiary accounts established from time to time at the discretion of the Board at the Reserve Bank of New Zealand under such appropriate names as the Board may approve or determine.
-
-(5) The Canteen Fund Account shall be operated on only by cheque signed by the Treasurer of the Fund duly appointed by the Board and countersigned by two of such members of the Board as the Board appoints for the purpose.
-
-(6) Every subsidiary account may be operated on by such officer or officers of the Board as the Board may from time to time appoint in that behalf, and the Board may from time to time by resolution authorize in general terms the purposes for which that subsidiary account may be used:
-
-Provided that no bank or payee or other person shall be concerned to inquire whether any cheque drawn upon a subsidiary account is within the authority of a resolution of the Board authorizing operations upon that account.
+*\[Repealed\]*
 
 <a id="DLM247200"></a>
 
-#### 32 Canteen Board may pay surplus profits to Fund and transfer property to Canteen Fund Board.
+#### 32 Canteen Board may pay surplus profits to Fund and transfer property to Canteen Fund Board
 
-**Serial number 1939/242**
+<details><summary>Amendment history</summary>
 
-It shall be lawful for the Canteen Board constituted under the Defence Canteen Emergency Regulations 1939 to pay into the Canteen Fund established under this Act so much of the accumulated profits arising from the operations of that Board as it thinks fit and to transfer to the Canteen Fund Board established under this Act any real or personal property vested in the Canteen Board.
+- Section 32: repealed, on 1 October 1987, by [section 5(4)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM247202"></a>
 
-## Part IV General Provisions
+## Part 4 General provisions
 
 <a id="DLM247203"></a>
 
-#### 33 Extraordinary vacancies.
+#### 33 Extraordinary vacancies
 
-(1) Any member appointed to either Board or to any Council may at any time resign his office by writing addressed to the Minister.
+(1) Any member appointed to any Council may at any time resign his office by writing addressed to the Minister.
 
-(2) If any appointed member of the New Zealand Patriotic Fund Board or of any Council dies, or resigns his office, or becomes incapable in the opinion of the Minister of acting as a member, the vacancy shall as soon as practicable thereafter be filled by the appointment of a new member in the manner in which the vacating member was appointed.
+(2) If any appointed member of any Council dies, or resigns his office, or becomes incapable in the opinion of the Minister of acting as a member, the vacancy shall as soon as practicable thereafter be filled by the appointment of a new member in the manner in which the vacating member was appointed.
 
 (3) Any person appointed to fill a vacancy under this section shall hold office only for the remainder of the term for which his predecessor was appointed.
 
-(4) Notwithstanding anything to the contrary in this Act, every member of either Board or of any Council, unless he sooner vacates his office, shall continue in office until his successor comes into office.
+(4) Notwithstanding anything to the contrary in this Act, every member of any Council, unless he sooner vacates his office, shall continue in office until his successor comes into office.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 17 May 2005, by [section 5(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348917) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 33(2): amended, on 17 May 2005, by [section 5(2)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348917) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 33(2): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 33(4): amended, on 17 May 2005, by [section 5(3)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348917) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247210"></a>
 
-#### 34 Meetings.
+#### 34 Meetings
 
-(1) Meetings of each Board and of each Council shall be held at such times and places as it determines, but each Board and each Council shall meet at least once in each financial year.
+(1) Meetings of each Council shall be held at such times and places as it determines, but each Council shall meet at least once in each financial year.
 
-(2) The Minister may at any time call a special meeting of either Board or of any Council and any three members of either Board or of a Council may at any time by notice in writing request the Minister to call a special meeting of that Board or of that Council and thereupon the Minister shall call a special meeting to be held not later than one month after the day on which he receives the notice.
+(2) The Minister may at any time call a special meeting of any Council and any 3 members of a Council may at any time by notice in writing request the Minister to call a special meeting of that Council and thereupon the Minister shall call a special meeting to be held not later than 1 month after the day on which he receives the notice.
 
-(3) All members for the time being in New Zealand shall be given at least seven clear days’ notice in writing of any meeting. Every such notice shall be sent by post and addressed to the member at his last known place of abode or business in New Zealand, and shall be deemed to have been received when it would in the ordinary course of post be delivered.
+(3) All members for the time being in New Zealand shall be given at least 7 clear days' notice in writing of any meeting. Every such notice shall be sent by post and addressed to the member at his last known place of abode or business in New Zealand, and shall be deemed to have been received when it would in the ordinary course of post be delivered.
 
-(4) At any meeting of a Board or of a Council not less than one-half of the members shall form a quorum.
+(4) At any meeting of a Council not less than one-half of the members shall form a quorum.
 
-(5) All questions before the Board or Council shall be decided by a majority of the valid votes recorded thereon.
+(5) All questions before the Council shall be decided by a majority of the valid votes recorded thereon.
 
-(6) The Chairman shall preside at all meetings of the Board or Council at which he is present.
+(6) The Chairman shall preside at all meetings of the Council at which he is present.
 
-(7) In the absence of the Chairman from any such meeting, the Deputy Chairman, if present, shall preside In the absence from any such meeting of both the Chairman and the Deputy Chairman, the members present shall appoint one of their number to be the Chairman of that meeting.
+(7) In the absence of the Chairman from any such meeting, the Deputy Chairman, if present, shall preside. In the absence from any such meeting of both the Chairman and the Deputy Chairman, the members present shall appoint 1 of their number to be the Chairman of that meeting.
 
-(8) At every meeting the Chairman shall have a deliberative vote, and, in case of an equality of votes, shall also have a easting vote.
+(8) At every meeting the Chairman shall have a deliberative vote, and, in case of an equality of votes, shall also have a casting vote.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 17 May 2005, by [section 6(1)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(1): amended, on 17 May 2005, by [section 6(1)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(2): amended, on 17 May 2005, by [section 6(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(2): amended, on 17 May 2005, by [section 6(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(4): amended, on 17 May 2005, by [section 6(3)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(5): amended, on 17 May 2005, by [section 6(4)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 34(6): amended, on 17 May 2005, by [section 6(5)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348918) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247221"></a>
 
-#### 35 Additional powers of each Board and each Council.
+#### 35 Additional powers of each Council: superannuation
 
-The Board and each Council shall, in addition to any other powers conferred on it by any other provisions of this Act, have the following powers:—
+(1) Each Council shall, in addition to any other powers conferred on it by any other provisions of this Act, have the following powers:
 
-- (a) To join with the National War Funds Council constituted under the War Funds Act, 1915, or with any Society incorporated under the provisions of that Act in the exercise of any of the powers of the Board or Council if in the opinion of the Board or Council any of the purposes specified in section six, or section nineteen, or section twenty-eight of this Act, as the case may be, can thereby be more effectively or more conveniently attained:
-- (b) In making any payments authorized by this Act to impose in its discretion such conditions as it thinks fit for the purpose of ensuring that the moneys are expended only for the purpose specified, and to the best advantage:
-- (c) To borrow moneys from time to time on the security of any property of the Board or Council.
+- (a) to join with the National War Funds Council constituted under the War Funds Act 1915 or with any Society incorporated under the provisions of that Act in the exercise of any of the powers of the Council if in the opinion of the Council any of the purposes specified in [section 6](#DLM246912) or [section 19](#DLM246963) of this Act, as the case may be, can thereby be more effectively or more conveniently attained:
+- (b) in making any payments authorised by this Act to impose in its discretion such conditions as it thinks fit for the purpose of ensuring that the moneys are expended only for the purpose specified, and to the best advantage:
+- (c) to borrow moneys from time to time on the security of any property of the Council.
+
+(2) *\[Repealed\]*
+
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 35 heading: replaced, on 17 May 2005, by [section 7(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348919) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 35(1): amended, on 17 May 2005, by [section 7(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348919) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 35(1)(a): amended, on 17 May 2005, by [section 7(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348919) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 35(1)(a): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 35(1)(c): amended, on 17 May 2005, by [section 7(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348919) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 35(2): repealed, on 17 May 2005, by [section 7(3)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348919) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 35(3): repealed, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
 
 <a id="DLM247231"></a>
 
-#### 36 Unauthorized expenditure.
+#### 36 Unauthorised expenditure
 
-Each Board and each Council may, in any financial year, expend out of its general fund for purposes not authorized by this or any other Act, any sum or sums not amounting in the whole to more than fifty pounds.
+Each Council may, in any financial year, expend out of its general fund for purposes not authorised by this or any other Act, any sum or sums not amounting in the whole to more than $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 36: amended, on 17 May 2005, by [section 8](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348920) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 36: amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
 
 <a id="DLM247234"></a>
 
-#### 37 Contracts of either Board or of any Council.
+#### 37 Contracts of any Council
 
-(1) Any contract which, if made between private persons, must be by deed shall, when made by either Board or by any Council, be in writing under the common seal of the Board or Council.
+(1) Any contract which, if made between private persons, must be by deed shall, when made by any Council, be in writing under the common seal of the Council.
 
-(2) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, when made by either Board or by any Council, be in writing signed by any person acting on behalf of and under the express or implied authority of the Board or Council.
+(2) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, when made by any Council, be in writing signed by any person acting on behalf of and under the express or implied authority of the Council.
 
-(3) Any contract which, if made between private persons, may be made orally without writing may, when made by either Board or by any Council, be made orally without writing by any person acting on behalf of and under the express or implied authority of the Board or Council, but no oral contract shall be made for any sum exceeding twenty pounds.
+(3) Any contract which, if made between private persons, may be made orally without writing may, when made by any Council, be made orally without writing by any person acting on behalf of and under the express or implied authority of the Council, but no oral contract shall be made for any sum exceeding $40.
 
-(4) The common seal of either Board or of any Council shall not be affixed to any document except pursuant to a resolution of the Board or Council, and the execution of any document so sealed shall be attested by two members of the Board or Council as the case may be.
+(4) The common seal of any Council shall not be affixed to any document except pursuant to a resolution of the Council, or of a committee of the Council authorised for that purpose by the Council either generally or with respect to any specified document or class of documents, and the execution of any document so sealed shall be attested by 2 members of the Council or committee, as the case may be:
+
+provided that no person shall be concerned to inquire whether the execution of any document attested by 2 members of any such committee is within an authority granted under this subsection to the committee by the Council, as the case may be, to execute documents on its behalf.
+
+<details><summary>Amendment history</summary>
+
+- Section 37 heading: amended, on 17 May 2005, by [section 9(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(1): amended, on 17 May 2005, by [section 9(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(1): amended, on 17 May 2005, by [section 9(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(2): amended, on 17 May 2005, by [section 9(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(2): amended, on 17 May 2005, by [section 9(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(3): amended, on 17 May 2005, by [section 9(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(3): amended, on 17 May 2005, by [section 9(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(4): replaced, on 5 November 1953, by section 2 of the Patriotic and Canteen Funds Amendment Act 1953 (1953 No 37).
+- Section 37(4): amended, on 17 May 2005, by [section 9(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(4): amended, on 17 May 2005, by [section 9(3)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(4): amended, on 17 May 2005, by [section 9(3)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 37(4) proviso: amended, on 17 May 2005, by [section 9(3)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348921) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247242"></a>
 
-#### 38 Vesting, management, and investment of property.
+#### 38 Vesting, management, and investment of property
 
-(1) All land, interests in land, and chattels purchased with money belonging to the New Zealand Fund, or to the Canteen Fund, or to any Provincial Fund or acquired in any manner by either Board or by any Council shall be vested in the appropriate Board or Council as the case may be.
+(1) All land, interests in land, and chattels purchased with money belonging to the Funds or to any Provincial Fund or acquired in any manner by any Council shall be vested in the appropriate Council, as the case may be.
 
-(2) Each Board and each Council may from time to time appoint such person or body of persons (whether incorporated or not) as it thinks fit, being in the opinion of the Board or Council specially qualified for the purpose, to manage, carry on, or maintain any property or institution or to expend any moneys or apply any personal property on behalf of the Board or Council on such terms and conditions as may be agreed upon by the Board or Council and that person or body.
+(2) Each Council may from time to time appoint such person or body of persons (whether incorporated or not) as it thinks fit, being in the opinion of the Council specially qualified for the purpose, to manage, carry on, or maintain any property or institution or to expend any moneys or apply any personal property on behalf of the Council on such terms and conditions as may be agreed upon by the Council and that person or body.
 
-(3) Subject to the terms of any trust or endowment affecting the same, all moneys belonging to any Fund and not immediately required for expenditure by the Board or Council concerned may from time to time be invested in such securities (being securities in which, for the time being, trust moneys may lawfully be invested under the provisions of the Trustee Act, 1908) in such manner and for such periods as the Board or Council may decide.
+(3) Subject to the terms of any trust or endowment affecting the same, all money belonging to the Funds or any Provincial Fund and not immediately required for expenditure by the Council concerned may be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): replaced, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 38(1): amended, on 17 May 2005, by [section 10(1)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 38(1): amended, on 17 May 2005, by [section 10(1)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 38(2): amended, on 17 May 2005, by [section 10(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 38(2): amended, on 17 May 2005, by [section 10(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 38(3): replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 38(3): amended, on 17 May 2005, by [section 10(3)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247253"></a>
 
-#### 39 Travelling-expenses of members of Boards and Councils.
+#### 39 Travelling expenses of members of Councils
 
-**Serial number 1941/149**
+There shall be paid out of the appropriate Provincial Fund to the members of each Council travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the members of each Council were members of a statutory Board within the meaning of that Act.
 
-The members of each Board (other than the Governor-General, the Under-Secretary of Internal Affairs and the person authorized by him to attend any meeting of the Board in his stead), and the members of each Council, shall be paid out of the New Zealand Fund or out of the Canteen Fund or out of the appropriate Provincial Fund travelling allowances and expenses in accordance with the Travelling-allowance Regulations 1941, at such rates as may from time to time be approved by the Minister of Finance.
+<details><summary>Amendment history</summary>
+
+- Section 39: replaced, on 1 April 1952, by [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
+- Section 39 heading: amended, on 17 May 2005, by [section 11(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348923) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 39: amended, on 17 May 2005, by [section 11(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348923) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 39: amended, on 17 May 2005, by [section 11(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348923) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247259"></a>
 
-#### 40 Accounts.
+#### 40 Accounts
 
-(1) Each Board and each Council shall keep full and correct accounts of all moneys received and expended by it, and the accounts shall be audited by the Audit Office, which for that purpose shall have all powers that it has under the Public Revenues Act, 1926, in respect of public moneys and the audit of local authorities’ accounts.
+(1) Each Council must keep full and correct accounts of all money received and expended by it.
 
-(2) Each Board and each Council shall, as soon as possible after the end of any financial year, cause its accounts for that year to be balanced, and full and true statements and accounts of all the moneys received and expended by it in that year and of its assets and liabilities at the end of that year, to be prepared and submitted to the Audit Office.
+(1A) Each person or body of persons authorised to expend any moneys or apply any property on behalf of any Council under subsection (2) of [section 38](#DLM247242) shall keep full and correct accounts of all such moneys or property received and expended or applied by him or it, and the accounts shall be audited by the Auditor-General or by an auditor appointed for the purpose by the Auditor-General, in the same manner as if those moneys and that property were the money and property of a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001.
+
+(2) Each Council shall, as soon as possible after the end of any financial year, cause its accounts for that year to be balanced, and full and true statements and accounts of all the moneys received and expended by it in that year and of its assets and liabilities at the end of that year, to be prepared and submitted to the Auditor-General.
+
+(3) Each Council is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is their auditor.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): replaced, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 40(1): amended, on 17 May 2005, by [section 12(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348924) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 40(1A): inserted, on 1 December 1950, by section 6 of the Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64).
+- Section 40(1A): amended, on 17 May 2005, by [section 12(2)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348924) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 40(1A): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 40(1A): amended, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 40(2): amended, on 17 May 2005, by [section 12(3)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348924) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 40(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 40(3): inserted, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 40(3): amended, on 17 May 2005, by [section 12(4)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348924) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247271"></a>
 
-#### 41 Annual Report to the Minister.
+#### 41 Annual report to Minister
 
-(1) Each Board and each Council shall, not later than the thirty-first day of December in each year, furnish to the Minister a report of its proceedings and operations for the preceding financial year, together with a copy of its accounts for that year certified by the Audit Office.
+<details><summary>Amendment history</summary>
 
-(2) A copy of the report and of the accounts so certified shall be laid before Parliament within twenty-eight days after the receipt thereof by the Minister if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the commencement of the next ensuing session.
+- Section 41: repealed, on 17 May 2005, by [section 13](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348925) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM247275"></a>
 
-#### 42 Investigation of administration and accounts of Canteen Board and Provincial Councils.
+#### 42 Investigation of administration and accounts of provincial Councils
 
-(1) The Minister may at any time cause an investigation of the administration and accounts of the Canteen Board, or of any Council, or of any Welfare Committee, or of any agent of the Board or Council appointed under section thirty-eight of this Act, or of the Canteen Fund, or of any Provincial Fund to be made by any person appointed by the Minister for that purpose.
+(1) The Minister may at any time cause an investigation of the administration and accounts of any Council, or of any Welfare Committee, or of any agent of the Council appointed under [section 38](#DLM247242), or of the Funds, or of any Provincial Fund to be made by any person appointed by the Minister for that purpose.
 
 (2) When any such investigation has been directed by the Minister it shall be the duty of all persons affected to afford to the person so appointed full information on all matters relating to the investigation, and to produce to him all such books, papers, accounts, and other documents as may be necessary for him to make the investigation; and every person who makes default in so doing, or who in any manner obstructs the investigation, or deceives, or attempts to deceive the person so appointed commits an offence against this Act.
 
-(3) If, on considering the report of the investigation, the Minister is of the opinion that any person has been guilty of a breach of trust or negligence or other culpability, he may apply to a Stipendiary Magistrate for an order directing that the costs and expenses of the investigation, according to the scale for the time being in force for the audit of local authorities’ accounts under the Public Revenues Act, 1926, or any part of such costs and expenses, be paid by that person to the Minister, and any order made on any such application shall be enforceable as a judgment of the Magistrate’s Court. Any such order may be made against two or more persons so as to impose a joint and several liability upon them.
+(3) If, on considering the report of the investigation, the Minister is of the opinion that any person has been guilty of a breach of trust or negligence or other culpability, he may apply to a District Court Judge for an order directing that the costs and expenses of the investigation, or any part of such costs and expenses, be paid by that person to the Minister, and any order made on any such application shall be enforceable as a judgment of the District Court. Any such order may be made against 2 or more persons so as to impose a joint and several liability upon them.
+
+<details><summary>Amendment history</summary>
+
+- Section 42 heading: amended, on 17 May 2005, by [section 14(1)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348926) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 42(1): amended, on 17 May 2005, by [section 14(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348926) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 42(1): amended, on 17 May 2005, by [section 14(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348926) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 42(1): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 42(3): amended, on 1 July 2001, by [section 53](../2001/10-public-audit-act-2001.md#DLM88957) of the Public Audit Act 2001 (2001 No 10).
+- Section 42(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM247282"></a>
 
-#### 43 Rules.
+#### 43 Rules
 
-(1) Each Board and each Council may from time to time by resolution, make rules not inconsistent with this Act and, in the case of any Council, not inconsistent with any rules made under section seventeen of this Act, for all or any of the following purposes, namely:—
+(1) Each Council may from time to time by resolution, make rules not inconsistent with this Act and, in the case of any Council, not inconsistent with any rules made under [section 17](#DLM246961), for all or any of the following purposes, namely:
 
-- (a) Regulating its proceedings and the conduct of its meetings:
-- (b) Providing for the custody of its property and the use of its common seal:
-- (c) Prescribing the duties of its officers and other servants:
-- (d) Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Board or Council.
+- (a) regulating its proceedings and the conduct of its meetings:
+- (b) providing for the custody of its property and the use of its common seal:
+- (c) prescribing the duties of its officers and other servants:
+- (d) such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Council.
 
-(2) Notice of every resolution proposed to be submitted to any meeting of either Board or of any Council for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Board or Council for the time being in New Zealand not less than fourteen clear days before the day fixed for the meeting, by sending the same to him by post addressed to him at his last known place of abode or business in New Zealand, and shall be deemed to have been received when it would in the ordinary course of post be delivered.
+(2) Notice of every resolution proposed to be submitted to any meeting of any Council for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Council for the time being in New Zealand not less than 14 clear days before the day fixed for the meeting, by sending the same to him by post addressed to him at his last known place of abode or business in New Zealand, and shall be deemed to have been received when it would in the ordinary course of post be delivered.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 17 May 2005, by [section 15(1)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348927) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(1)(d): amended, on 17 May 2005, by [section 15(1)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348927) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(2): amended, on 17 May 2005, by [section 15(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348927) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 43(2): amended, on 17 May 2005, by [section 15(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348927) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247289"></a>
 
-#### 44 Authority to make contributions for patriotic purposes.
+#### 44 Authority to make contributions for patriotic purposes
 
-(1) Any local authority or other public body, any corporation sole, any company or other incorporated body, any unincorporated body of persons, any trustee or trustees (including any statutory trustee or trustees or board of trustees), or any other person may, unless expressly prohibited by any Act, or by any instrument of trust, make to the New Zealand Patriotic Fund Board or to any Council, and the Board or the Council may accept donations or gifts of real or personal property for patriotic purposes.
+(1) Any local authority or other public body, any corporation sole, any company or other incorporated body, any unincorporated body of persons, any trustee or trustees (including any statutory trustee or trustees or board of trustees), or any other person may, unless expressly prohibited by any Act, or by any instrument of trust, make to any Council, and the Council may accept donations or gifts of real or personal property for patriotic purposes.
 
-(2) Notwithstanding anything to the contrary in the Savings-banks Act, 1908, the trustees of any savings-bank may from time to time, with the consent first obtained of the Minister of Finance, make contributions to the New Zealand Fund or to any Provincial Fund for patriotic purposes.
+(2) *\[Repealed\]*
 
-**Ibid., Vol. V, p. 415**
+(3) For the purposes of this section, **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(3) For the purposes of this section the term “local authority” means a local authority within the meaning of the Local Government Loans Board Act, 1926, whether by virtue of section two of that Act or of any Order in Council thereunder, or by virtue of any other Act; and includes such other public bodies as are from time to time declared by the Governor-General in Council to be local authorities for the purposes of this section.
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 17 May 2005, by [section 16](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348928) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 44(1): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 44(2): repealed, on 1 April 1949, by section 39(1) of the Trustee Savings Banks Act 1948 (1948 No 62).
+- Section 44(3): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM247294"></a>
 
-#### 45 Exemptions from stamp duty, gift duty, and death duties.
+#### 45 Exemptions from stamp duty, gift duty, and death duties
 
-**Ibid., Vol. VII, p. 452 Ibid., p. 376 Ibid., p. 356**
+<details><summary>Amendment history</summary>
 
-(1) No stamp duty shall be payable on any cheque or receipt issued or given by or on behalf of either Board or any Council or Welfare Committee.
+- Section 45: repealed, on 1 January 1972, pursuant to [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
 
-(2) No gift duty shall be payable on a gift made to either Board or to any Council for any patriotic purpose, and no such gift shall be included in the dutiable estate of the donor, notwithstanding that he may die within three years after having made the gift.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM247298"></a>
+
+#### 45A Local authorities may exempt Boards and Councils from rates
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: repealed, on 1 April 1968, by section 177(1) of the Rating Act 1967 (1967 No 123).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM247500"></a>
 
-#### 46 Council to have sole authority in its district.
+#### 46 Council to have sole authority in its district
 
-(1) Every Council shall with respect to its provincial district, have—
+Every Council shall with respect to its provincial district, have—
 
-- (a) The sole power to expend or apply, by itself or by any person or body appointed by it as agent in that behalf, the moneys forming part of the Provincial Fund of that provincial district, or other personal property acquired by it or on its behalf for patriotic purposes:
-- (b) The sole power to regulate and control the activities of all Welfare Committees, and other committees of that Council, and all authorized agents for the expenditure or application of moneys or other personal property, and to prohibit any particular activity from being carried on by any such Welfare Committee, or other committee, or authorized agent:
-- (c) Generally the power to do all things necessary for the effective carrying out of patriotic purposes and the administration of the Provincial Fund:
+- (a) the sole power to expend or apply, by itself or by any person or body appointed by it as agent in that behalf, the moneys forming part of the Provincial Fund of that provincial district, or other personal property acquired by it or on its behalf for patriotic purposes:
+- (b) the sole power to regulate and control the activities of all Welfare Committees, and other committees of that Council, and all authorised agents for the expenditure or application of moneys or other personal property, and to prohibit any particular activity from being carried on by any such Welfare Committee, or other committee, or authorised agent:
+- (c) generally the power to do all things necessary for the effective carrying out of patriotic purposes and the administration of the Fund.
 
-  Provided, however, that nothing in this section shall operate in any way to limit either Board in its powers, duties, and functions with respect to the New Zealand Fund or the Canteen Fund as the case may be.
+<details><summary>Amendment history</summary>
+
+- Section 46(c): replaced, on 17 May 2005, by [section 17](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348929) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+
+</details>
 
 <a id="DLM247503"></a>
 
-#### 47 Raising of money for patriotic purposes.
+#### 47 Raising of money for patriotic purposes
 
-(1) It shall not be lawful without the prior consent of the Minister for any person or body of persons, other than the New Zealand Patriotic Fund Board, or a Council, or a Welfare Committee, or other committee of that Board or of a Council, or the duly authorized agents of that Board, or of a Council, or of a Welfare Committee or other committee, to raise money or to take up collections in money or goods for any patriotic purpose, or to solicit gifts in money or goods or in any way to hold himself or themselves out as willing to receive such gifts for any such purpose.
+(1) It shall not be lawful without the prior consent of the Minister for any person or body of persons, other than a Council, or a Welfare Committee, or other committee of a Council, or the duly authorised agents of a Council, or of a Welfare Committee or other committee, to raise money or to take up collections in money or goods for any patriotic purpose, or to solicit gifts in money or goods or in any way to hold himself or themselves out as willing to receive such gifts for any such purpose.
 
 (2) Every person who commits a breach of any of the provisions of the last preceding subsection commits an offence against this Act.
 
-(3) If any person raises money or receives goods in breach of the provisions of subsection one of this section, those moneys and the value of those goods may be recovered by the Minister, or by any person authorized in that behalf by the Minister, from the person by whom they were so received as if those moneys and the value of those goods were a debt owing jointly and severally by all the defendants in the proceedings, and any sums so recovered by the Minister shall be paid by him to the New Zealand Patriotic Fund Board or to any Council or Councils in such shares and proportions as the Minister thinks fit.
+(3) If any person raises money or receives goods in breach of the provisions of subsection (1), those moneys and the value of those goods may be recovered by the Minister, or by any person authorised in that behalf by the Minister, from the person by whom they were so received as if those moneys and the value of those goods were a debt owing jointly and severally by all the defendants in the proceedings, and any sums so recovered by the Minister shall be paid by him to any Council or Councils in such shares and proportions as the Minister thinks fit.
 
-(4) The Minister may from time to time, by public notice, prohibit the raising or collecting whether by means of public appeal or otherwise howsoever, of any moneys or goods for any specified purpose, not being a patriotic purpose, or the soliciting by any such means of gifts in money or goods for any specified purpose, not being a patriotic purpose, by any specified society, association, or body of persons, whether incorporated or not, if in the opinion of the Minister the public or any section of the public is likely to be misled into believing that it is or will be contributing to an authorized appeal for patriotic purposes.
+(4) The Minister may from time to time, by public notice, prohibit the raising or collecting whether by means of public appeal or otherwise howsoever, of any moneys or goods for any specified purpose, not being a patriotic purpose, or the soliciting by any such means of gifts in money or goods for any specified purpose, not being a patriotic purpose, by any specified society, association, or body of persons, whether incorporated or not, if in the opinion of the Minister the public or any section of the public is likely to be misled into believing that it is or will be contributing to an authorised appeal for patriotic purposes.
 
-(5) For the purposes of this section the expression “public notice” means a notice published in the *Gazette* or in any newspaper circulating in the locality in which the matter of the notice arises or to which it relates.
+(5) For the purposes of this section the expression **public notice** means a notice published in the *Gazette* or in any newspaper circulating in the locality in which the matter of the notice arises or to which it relates.
 
 (6) Every notice given under this section shall take effect when it is published, or at such later time as may be specified in that behalf in the notice.
 
@@ -619,39 +836,58 @@ The members of each Board (other than the Governor-General, the Under-Secretary 
 
 (8) While any notice given under this section remains in force it shall not be lawful for any society, association, or other body of persons specified in the notice to raise or collect or solicit gifts of money or goods by any means whatsoever for any purpose so specified, or to continue by any such means to raise or collect or solicit gifts of money or goods for that purpose.
 
-(9) For the purposes of this section the Minister, or any person authorized by him in that behalf, may from time to time require any society, association, or body of persons, whether incorporated or not, to furnish such information and particulars, and to produce such books, accounts, papers, and other documents, relating to its constitution, proceedings, and activities as the Minister or such authorized person thinks fit.
+(9) For the purposes of this section the Minister, or any person authorised by him in that behalf, may from time to time require any society, association, or body of persons, whether incorporated or not, to furnish such information and particulars, and to produce such books, accounts, papers, and other documents, relating to its constitution, proceedings, and activities as the Minister or such authorised person thinks fit.
 
-(10) If any society, association, or body of persons fails or refuses to conform to any requirement of the Minister or any authorized person under the last preceding subsection, every officer and every member of the committee or other governing body thereof commits an offence against this Act.
+(10) If any society, association, or body of persons fails or refuses to conform to any requirement of the Minister or any authorised person under the last preceding subsection, every officer and every member of the committee or other governing body thereof commits an offence against this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1): amended, on 17 May 2005, by [section 18(1)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348930) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(1): amended, on 17 May 2005, by [section 18(1)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348930) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(1): amended, on 17 May 2005, by [section 18(1)(c)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348930) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(1): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 47(3): amended, on 17 May 2005, by [section 18(2)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348930) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 47(3): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
 
 <a id="DLM247511"></a>
 
-#### 48 Saving existing functions of ex-servicemen’s organizations.
+#### 48 Saving existing functions of ex-servicemen's organisations
 
-Nothing contained in sections forty-six and forty-seven of this Act shall operate in any way to limit the New Zealand Returned Services Association or any provincial Returned Services Association, or the New Zealand Homeservicemen’s Association, or the Second New Zealand Expeditionary Force Association, or the Air Force Association, or the Ex-Royal Naval Men’s Association, or the Merchant Service Guild in the powers, duties, and functions of those Associations or of that Guild or to render unlawful any appeal for funds or collection of money or goods by any such Association or Guild for any of its purposes or functions.
+Nothing contained in [sections 46](#DLM247500) and [47](#DLM247503) shall operate in any way to limit the New Zealand Returned Services Association or any provincial Returned Services Association, or the New Zealand Homeservicemen's Association, or the Second New Zealand Expeditionary Force Association, or the Air Force Association, or the Ex-Royal Naval Men's Association, or the Merchant Service Guild in the powers, duties, and functions of those Associations or of that Guild or to render unlawful any appeal for funds or collection of money or goods by any such Association or Guild for any of its purposes or functions.
 
 <a id="DLM247512"></a>
 
-#### 49 Penalties.
+#### 49 Penalties
 
-(1) If any moneys belonging to the New Zealand Fund or to the Canteen Fund or to any Provincial Fund or any property vested in either Board or in any Council have been expended, applied, or used for any unauthorized purpose, those moneys or the value of that property may be recovered to the use of the Fund, or of the Board, or Council to which they lawfully belong by the Minister, or by any person authorized in that behalf by the Minister, from the person or body by whom they were so expended, applied, or used as if those moneys or that value were a debt owing jointly and severally by all the defendants in the proceedings.
+(1) If any moneys belonging to the Funds or to any Provincial Fund or any property vested in any Council have been expended, applied, or used for any unauthorised purpose, those moneys or the value of that property may be recovered to the use of the appropriate fund or Council to which they lawfully belong by the Minister, or by any person authorised in that behalf by the Minister, from the person or body by whom they were so expended, applied, or used as if those moneys or that value were a debt owing jointly and severally by all the defendants in the proceedings.
 
-(2) Every person who expends, or applies, or authorizes, or joins in authorizing, the expenditure or application of any such moneys or other property for any unauthorized purpose commits an offence against this Act.
+(2) Every person who expends, or applies, or authorises, or joins in authorising, the expenditure or application of any such moneys or other property for any unauthorised purpose commits an offence against this Act.
 
-(3) Every person who commits any breach of the provisions of this Act, or of any order or direction of any person authorized under this Act to make or give that order or direction, or who, for the benefit of himself or any other person makes any misleading statement to or otherwise misleads or attempts to mislead any person duly acting for any purpose under this Act, commits an offence against this Act.
+(3) Every person who commits any breach of the provisions of this Act, or of any order or direction of any person authorised under this Act to make or give that order or direction, or who, for the benefit of himself or any other person makes any misleading statement to or otherwise misleads or attempts to mislead any person duly acting for any purpose under this Act, commits an offence against this Act.
 
-(4) Every person who commits an offence against this Act shall be liable on summary conviction to a fine not exceeding fifty pounds, and, where the offence is a continuing one, to a further fine not exceeding five pounds for every day during which the offence continues.
+(4) Every person who commits an offence against this Act shall be liable on summary conviction to a fine not exceeding $100, and, where the offence is a continuing one, to a further fine not exceeding $10 for every day during which the offence continues.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1): amended, on 17 May 2005, by [section 19(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348931) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 49(1): amended, on 17 May 2005, by [section 19(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348931) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 49(1): amended, on 1 October 1987, by [section 5(1)](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100574) of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+
+</details>
 
 <a id="DLM247516"></a>
 
-#### 50 Regulations.
+#### 50 Regulations
 
 The Governor-General may by Order in Council make regulations making provision for all matters deemed necessary for the due administration of, and for giving full effect to, the provisions of this Act.
 
 <a id="DLM247517"></a>
 
-#### 51 Revocation of Emergency Regulations and savings.
+#### 51 Revocation of Emergency Regulations and savings
 
-(1) The regulations specified in the Second Schedule to this Act are hereby revoked.
+(1) The regulations specified in [Schedule 2](#DLM247520) are hereby revoked.
 
 (2) All provincial districts, provincial Councils appointments, orders, approvals, rules, notices defining or amending the boundaries of provincial districts or constituting new provincial districts, and other acts of authority that originated under or for the purposes of the Regulations, and are subsisting or in force at the commencement of this Act, shall enure for the purposes of this Act as if they had originated under this Act and accordingly shall, where necessary, be deemed to have so originated.
 
@@ -659,36 +895,130 @@ The Governor-General may by Order in Council make regulations making provision f
 
 (4) The revocation of the said regulations shall not affect the liability of any person for any offence in relation thereto, and proceedings for any such offence may be taken as if it were an offence against the corresponding provisions of this Act.
 
-**SCHEDULES**
+<a id="DLM247518"></a>
 
-<a id="LMS1048210"></a>
+## Schedule 1 Provincial districts
 
-## FIRST SCHEDULE
+[s 11](#DLM246953)
 
-Section 11
-
-|  |  |
-| --- | --- |
 | Northland | Wellington |
+| --- | --- |
 | Auckland | Marlborough |
 | Waikato | Nelson |
 | Bay of Plenty | Westland |
 | East Coast | Canterbury |
-| Hawke’s Bay | Otago |
-| Taranaki | Southland. |
+| Hawke's Bay | Otago |
+| Taranaki | Southland |
 
-<a id="LMS1048211"></a>
+<a id="DLM247520"></a>
 
-## SECOND SCHEDULE Regulations revoked
+## Schedule 2 Regulations revoked
 
-Section 51
+[s 51](#DLM247517)
 
-| Serial Number. | Title of Regulations. |
-| --- | --- |
-| 1939/194 | Patriotic Purposes Emergency Regulations 1939. |
-| 1939/237 | Patriotic Purposes Emergency Regulations 1939, Amendment No. 1. |
-| 1939/254 | Patriotic Purposes Emergency Regulations 1939, Amendment No. 2. |
-| 1940/74 | Patriotic Purposes Emergency Regulations 1939, Amendment No. 3. |
-| 1940/295 | Patriotic Purposes Emergency Regulations 1939, Amendment No. 4. |
-| 1942/318 | Patriotic Purposes Emergency Regulations 1939, Amendment No. 6. |
-| 1944/104 | Patriotic Purposes Emergency Regulations 1939, Amendment No. 7. |
+<a id="DLM4150800"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939 (SR 1939/194)
+
+<a id="DLM4150801"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939, Amendment No 1 (SR 1939/237)
+
+<a id="DLM4150802"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939, Amendment No 2 (SR 1939/254)
+
+<a id="DLM4150803"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939, Amendment No 3 (SR 1940/74)
+
+<a id="DLM4150804"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939, Amendment No 4 (SR 1940/295)
+
+<a id="DLM4150805"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939, Amendment No 6 (SR 1942/318)
+
+<a id="DLM4150806"></a>
+
+#### Patriotic Purposes Emergency Regulations 1939, Amendment No 7 (SR 1944/104)
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Patriotic and Canteen Funds Act 1947. The reprint incorporates all the amendments to the Act as at 17 May 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Patriotic and Canteen Funds Amendment Act 2005](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348909) (2005 No 65)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
+
+Archives, Culture, and Heritage Reform Act 2000 (2000 No 32): [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196)
+
+Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
+
+[Patriotic and Canteen Funds Amendment Act 1987](../1987/4-patriotic-and-canteen-funds-amendment-act-1987.md#DLM100565) (1987 No 4)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Patriotic and Canteen Funds Amendment Act 1973 (1973 No 84)
+
+Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
+
+Patriotic and Canteen Funds Amendment Act 1970 (1970 No 97)
+
+Rating Act 1967 (1967 No 123): section 177(1)
+
+Patriotic and Canteen Funds Amendment Act 1967 (1967 No 107)
+
+Patriotic and Canteen Funds Amendment Act 1956 (1956 No 93)
+
+Patriotic and Canteen Funds Amendment Act 1953 (1953 No 37)
+
+Fees and Travelling Allowances Act 1951 (1951 No 79): [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982)
+
+Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64)
+
+Trustee Savings Banks Act 1948 (1948 No 62): section 39(1)
