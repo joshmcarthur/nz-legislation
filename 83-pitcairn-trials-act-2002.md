@@ -2,20 +2,26 @@
 title: "Pitcairn Trials Act 2002"
 work: "act/public/2002/83"
 number: "2002 No 83"
-assent: "2002-12-24"
+assent: "2002-12-18"
 ---
 
 <a id="DLM169864"></a>
 
 # Pitcairn Trials Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/83-pitcairn-trials-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/83/en/2002-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/83-pitcairn-trials-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/83-pitcairn-trials-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/83/en/2005-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 June 2005
 
 **Assent:** 24 December 2002
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 <a id="DLM169868"></a>
 
@@ -35,11 +41,17 @@ This Act is the Pitcairn Trials Act 2002.
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
+<details><summary>Amendment history</summary>
+
+- Section 2: Pitcairn Trials Act 2002 brought into force, on 14 March 2003, by the [Pitcairn Trials Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/11-pitcairn-trials-act-commencement-order-2003.md#DLM181804) (SR 2003/11).
+
+</details>
+
 <a id="DLM169872"></a>
 
 #### 3 Purpose of this Act
 
-(1) The purpose of this Act is to make provision to implement in New Zealand law New Zealand’s obligations under the Agreement.
+(1) The purpose of this Act is to make provision to implement in New Zealand law New Zealand's obligations under the Agreement.
 
 (2) To that end, this Act provides—
 
@@ -52,7 +64,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Agreement** means the Agreement between the Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland concerning Trials under Pitcairn Law in New Zealand and Related Matters dated 11 October 2002, a copy of which is set out in Schedule 1
+**Agreement** means the Agreement between the Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland concerning Trials under Pitcairn Law in New Zealand and Related Matters dated 11 October 2002, a copy of which is set out in [Schedule 1](#DLM170817)
 
 **community-based sentence**—
 
@@ -63,18 +75,18 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 **country** includes any State, territory, province, or other part of a country
 
-**Director of Mental Health** means the person holding or acting in that office under section 91 of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+**Director of Mental Health** means the person holding or acting in that office under [section 91](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263825) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-**enforcement order** means an order under section 58 requiring a Pitcairn sentence or hospital order to be enforced in New Zealand
+**enforcement order** means an order under [section 58](#DLM170803) requiring a Pitcairn sentence or hospital order to be enforced in New Zealand
 
 **Governor**—
 
 - (a) means the Governor of Pitcairn; and
 - (b) includes a person lawfully performing the functions of the office of Governor, under section 4(3) of the Pitcairn Order 1970 (United Kingdom)
 
-**hospital** means a hospital as defined in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+**hospital** means a hospital as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-**hospital order** means an order (other than an order or warrant of a kind referred to in section 46 or section 47)—
+**hospital order** means an order (other than an order or warrant of a kind referred to in [section 46](#DLM170285) or [section 47](#DLM170286))—
 
 - (a) that is made by a Pitcairn Court in the exercise of its criminal jurisdiction in a Pitcairn trial in New Zealand; and
 - (b) that is made after a person is—
@@ -86,16 +98,16 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 **Pitcairn** means the Islands of Pitcairn, Henderson, Ducie, and Oeno
 
-**Pitcairn accused or accused**—
+**Pitcairn accused** or **accused**—
 
 - (a) means a person against whom a formal charge has been signed (either before or after the entry into force of the Agreement) by a Pitcairn Magistrate under section 17(3) of the Justice Ordinance (Pitcairn); but
 - (b) does not include a Pitcairn offender, a person subject to a hospital order, or a person who has been acquitted of, or discharged without conviction in relation to, the offence or offences with which he or she has been charged
 
 **Pitcairn Court** means any of the following:
 
-- (a) the Magistrate’s Court established by section 10(1) of the Judicature (Courts) Ordinance (Pitcairn):
+- (a) the Magistrate's Court established by section 10(1) of the Judicature (Courts) Ordinance (Pitcairn):
 - (b) the Supreme Court of Pitcairn, Henderson, Ducie, and Oeno Islands continued by section 3 of the Judicature (Courts) Ordinance (Pitcairn):
-- (c) the Pitcairn Court of Appeal established by article 3 of the Pitcairn Court of Appeal Order 2000 (United Kingdom)
+- (c) the Pitcairn Court of Appeal established by Article 3 of the Pitcairn Court of Appeal Order 2000 (United Kingdom)
 
 **Pitcairn defence counsel** means a barrister or solicitor who—
 
@@ -104,7 +116,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 **Pitcairn Magistrate** means a person appointed to that office by the Governor under section 11(1) and (4) of the Judicature (Courts) Ordinance (Pitcairn)
 
-**Pitcairn offender or offender** means a person convicted of an offence or offences in a Pitcairn trial in New Zealand
+**Pitcairn offender** or **offender** means a person convicted of an offence or offences in a Pitcairn trial in New Zealand
 
 **Pitcairn Prosecutor**—
 
@@ -120,15 +132,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 **Pitcairn trial** means—
 
 - (a) a specified investigations trial; or
-- (b) a trial that is not a specified investigations trial but that the Minister has allowed to take place in New Zealand, by granting a request under section 6
+- (b) a trial that is not a specified investigations trial but that the Minister has allowed to take place in New Zealand, by granting a request under [section 6](#DLM170227)
 
 **Pitcairn witness** means a person required or expected to give evidence in a Pitcairn trial in New Zealand
 
-**premises,** in relation to a Pitcairn Court, means the buildings and land (including installations and facilities) in New Zealand occupied and used by that Court from time to time for the purposes of a Pitcairn trial
+**premises**, in relation to a Pitcairn Court, means the buildings and land (including installations and facilities) in New Zealand occupied and used by that Court from time to time for the purposes of a Pitcairn trial
 
-**prison** means a penal institution as defined in section 2(1) of the Penal Institutions Act 1954
+**prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
-**Registrar,** in relation to a Pitcairn Court,—
+**Registrar**, in relation to a Pitcairn Court,—
 
 - (a) means the person appointed by the Governor as the Registrar of that Court; and
 - (b) includes a person appointed by the Governor as a Deputy Registrar of that Court
@@ -143,9 +155,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 - (a) that were conducted by the Kent Police during and between 1999 and 2001; and
 - (b) that relate to allegations of sexual offending on Pitcairn
 
-**trial** has the meaning given to it by section 5.
+**trial** has the meaning given to it by [section 5](#DLM170225).
 
 (2) A reference in this Act to a Minister of the Crown (for example, to the Attorney-General or to the Minister of Immigration) is a reference to that Minister of the Crown in right of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **prison**: substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
 
 <a id="DLM170225"></a>
 
@@ -172,7 +190,7 @@ In this Act, unless the context otherwise requires, **trial** means the trial or
 
 (2) The request must be made in writing.
 
-(3) The Minister must notify the Governor of the Minister’s decision to grant or to decline the request.
+(3) The Minister must notify the Governor of the Minister's decision to grant or to decline the request.
 
 (4) Before deciding whether to grant or to decline the request, the Minister must consult with the Attorney-General, the Minister of Corrections, the Minister for Courts, the Minister of Foreign Affairs and Trade, the Minister of Immigration, and the Minister of Police.
 
@@ -196,7 +214,7 @@ This Act binds the Crown.
 
 If the Agreement or this Act confers a power, or imposes a duty or function, on New Zealand, then the power, duty, or function may be exercised or performed on behalf of the Government of New Zealand by the Attorney-General unless the Agreement or this Act provides otherwise.
 
-2000 No 26 s 7
+2000 No 26 [s 7](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64141)
 
 ### Entry to and removal from New Zealand
 
@@ -206,30 +224,30 @@ If the Agreement or this Act confers a power, or imposes a duty or function, on 
 
 (1) If this section applies to a person,—
 
-- (a) the Minister (as defined in section 2(1) of the Immigration Act 1987) or a visa officer may, if he or she thinks fit, issue a limited purpose visa to the person under the Immigration Act 1987; or
-- (b) the Minister (as so defined) or appropriate immigration officer may, if he or she thinks fit, grant a limited purpose permit (or a further limited purpose permit) to the person under the Immigration Act 1987.
+- (a) the Minister (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987) or a visa officer may, if he or she thinks fit, issue a limited purpose visa to the person under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
+- (b) the Minister (as so defined) or appropriate immigration officer may, if he or she thinks fit, grant a limited purpose permit (or a further limited purpose permit) to the person under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
 
 (2) This section applies to a person only if—
 
-- (a) the person is a person specified in section 11; and
+- (a) the person is a person specified in [section 11](#DLM170233); and
 - (b) the person is coming to, or is in, New Zealand; and
-- (c) the person is not a New Zealand citizen, a person exempt under the Immigration Act 1987 from the requirement to hold a permit, or a person who already holds a permit granted under that Act (other than a permit granted in accordance with subsection (1)(b)); and
-- (d) the person’s presence in New Zealand is or will be necessary or desirable in connection with a purpose specified in section 12.
+- (c) the person is not a New Zealand citizen, a person exempt under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) from the requirement to hold a permit, or a person who already holds a permit granted under that Act (other than a permit granted in accordance with subsection (1)(b)); and
+- (d) the person's presence in New Zealand is or will be necessary or desirable in connection with a purpose specified in [section 12](#DLM170234).
 
-(3) This section applies whether or not the person concerned applies for, or consents to the issuing or granting of, the visa or permit, and despite anything to the contrary in any provision of the Immigration Act 1987 that relates to—
+(3) This section applies whether or not the person concerned applies for, or consents to the issuing or granting of, the visa or permit, and despite anything to the contrary in any provision of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) that relates to—
 
 - (a) the issuing of limited purpose visas; or
 - (b) the granting of limited purpose permits.
 
-(4) The issue of a visa, or grant of a permit, under this section and the Immigration Act 1987 does not affect the application of that Act to the person concerned.
+(4) The issue of a visa, or grant of a permit, under this section and the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) does not affect the application of that Act to the person concerned.
 
-(5) Subsection (4) is subject to subsection (3) and section 13.
+(5) Subsection (4) is subject to subsection (3) and [section 13](#DLM170235).
 
 <a id="DLM170233"></a>
 
 #### 11 Persons referred to in section 10(2)(a)
 
-The persons referred to in section 10(2)(a) are—
+The persons referred to in [section 10(2)(a)](#DLM170232) are—
 
 - (a) a Pitcairn accused or Pitcairn offender or person subject to a hospital order:
 - (b) a Pitcairn witness:
@@ -241,28 +259,28 @@ The persons referred to in section 10(2)(a) are—
 
 #### 12 Purposes referred to in section 10(2)(d)
 
-The purposes referred to in section 10(2)(d) are—
+The purposes referred to in [section 10(2)(d)](#DLM170232) are—
 
 - (a) the conduct of a Pitcairn trial that is to be conducted, or is being conducted, by a Pitcairn Court sitting in New Zealand:
-- (b) the making of decisions under Part 3 about whether there should be made or granted a request for the enforcement in New Zealand of a Pitcairn sentence imposed on the person or a hospital order made in respect of the person:
-- (c) the making of arrangements for the person’s immediate removal from New Zealand if, under Part 3, there has been made a decision not to make, or not to grant, a request for the enforcement in New Zealand of a Pitcairn sentence imposed on the person or a hospital order made in respect of the person:
-- (d) the enforcement of the person’s Pitcairn sentence or hospital order, and with arrangements being made for the person’s removal from New Zealand once that sentence or order has been enforced if, under Part 3, that sentence or order is to be enforced in New Zealand.
+- (b) the making of decisions under [Part 3](#DLM170298) about whether there should be made or granted a request for the enforcement in New Zealand of a Pitcairn sentence imposed on the person or a hospital order made in respect of the person:
+- (c) the making of arrangements for the person's immediate removal from New Zealand if, under [Part 3](#DLM170298), there has been made a decision not to make, or not to grant, a request for the enforcement in New Zealand of a Pitcairn sentence imposed on the person or a hospital order made in respect of the person:
+- (d) the enforcement of the person's Pitcairn sentence or hospital order, and with arrangements being made for the person's removal from New Zealand once that sentence or order has been enforced if, under [Part 3](#DLM170298), that sentence or order is to be enforced in New Zealand.
 
 <a id="DLM170235"></a>
 
 #### 13 Expiry or revocation of limited purpose permits may be effective immediately upon giving or service of notice
 
-(1) This section applies to the holder of a limited purpose permit (or further limited purpose permit) granted in accordance with section 10 if—
+(1) This section applies to the holder of a limited purpose permit (or further limited purpose permit) granted in accordance with [section 10](#DLM170232) if—
 
-- (a) an immigration officer is, under section 34C(3) of the Immigration Act 1987 (as applied by section 10 of this Act), to give the holder a notice specifying an expiry date for the permit that is a date earlier than the latest date on which the permit will expire; or
-- (b) the permit is to be revoked under section 33(1) of the Immigration Act 1987 (as applied by section 34E(a) of that Act and by section 10 of this Act).
+- (a) an immigration officer is, under [section 34C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (as applied by [section 10](#DLM170232) of this Act), to give the holder a notice specifying an expiry date for the permit that is a date earlier than the latest date on which the permit will expire; or
+- (b) the permit is to be revoked under [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (as applied by [section 34E(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act and by [section 10](#DLM170232) of this Act).
 
-(2) In the situation in subsection (1)(a), the notice specifying an earlier expiry date for the permit may, despite section 34C(3)(a) of that Act, specify an earlier expiry date that is a date (for example, the date upon which the notice is given to the holder) sooner than 14 days after the notice is given to the holder.
+(2) In the situation in subsection (1)(a), the notice specifying an earlier expiry date for the permit may, despite [section 34C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, specify an earlier expiry date that is a date (for example, the date upon which the notice is given to the holder) sooner than 14 days after the notice is given to the holder.
 
-(3) In the situation in subsection (1)(b), the holder may be treated, for the purposes of section 33(2)(b) of that Act, as if he or she were a person to whom section 33(4) of that Act applies and, if the holder is treated in that way,—
+(3) In the situation in subsection (1)(b), the holder may be treated, for the purposes of [section 33(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act, as if he or she were a person to whom section 33(4) of that Act applies and, if the holder is treated in that way,—
 
-- (a) the notice of the revocation given under section 33(1) of that Act must notify the holder that the revocation is effective immediately upon service of the notice; and
-- (b) the revocation becomes effective immediately upon service of the notice under section 33(1) of that Act.
+- (a) the notice of the revocation given under [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act must notify the holder that the revocation is effective immediately upon service of the notice; and
+- (b) the revocation becomes effective immediately upon service of the notice under [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of that Act.
 
 ### Relationship with certain Acts
 
@@ -272,16 +290,16 @@ The purposes referred to in section 10(2)(d) are—
 
 (1) Nothing in this Act limits or affects the general use or application of the following Acts:
 
-- (a) Extradition Act 1999:
-- (b) Immigration Act 1987:
-- (c) Mutual Assistance in Criminal Matters Act 1992.
+- (a) [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627):
+- (b) [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
+- (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
-(2) However, the use or application of those Acts is in certain circumstances extended or affected by sections 10 to 13, 35 and 36, and 52 to 54, and Schedule 2.
+(2) However, the use or application of those Acts is in certain circumstances extended or affected by [sections 10 to 13](#DLM170232), [35](#DLM170266) and [36](#DLM170267), and [52 to 54](#DLM170292), and [Schedule 2](#DLM170853).
 
-(3) Without limiting the generality of subsections (1) and (2), nothing in sections 35 and 36 and Schedule 2—
+(3) Without limiting the generality of subsections (1) and (2), nothing in [sections 35](#DLM170266) and [36](#DLM170267) and [Schedule 2](#DLM170853)—
 
-- (a) affects the use or application of Part 3 of the Extradition Act 1999 in relation to a surrender to which those provisions of this Act do not apply (for example, in relation to the surrender of a Pitcairn accused in respect of an offence to be tried by a Pitcairn Court in a Pitcairn trial outside New Zealand); or
-- (b) prevents the United Kingdom of Great Britain and Northern Ireland, or Pitcairn, or any other part or parts of the United Kingdom of Great Britain and Northern Ireland from being declared under that Act to be a designated country, or prevents Part 4 of that Act from being applied to any of those countries.
+- (a) affects the use or application of [Part 3](../1999/55-extradition-act-1999.md#DLM26201) of the Extradition Act 1999 in relation to a surrender to which those provisions of this Act do not apply (for example, in relation to the surrender of a Pitcairn accused in respect of an offence to be tried by a Pitcairn Court in a Pitcairn trial outside New Zealand); or
+- (b) prevents the United Kingdom of Great Britain and Northern Ireland, or Pitcairn, or any other part or parts of the United Kingdom of Great Britain and Northern Ireland from being declared under that Act to be a designated country, or prevents [Part 4](../1999/55-extradition-act-1999.md#DLM26265) of that Act from being applied to any of those countries.
 
 ### Regulations
 
@@ -306,7 +324,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 Pitcairn Courts may sit in New Zealand for the purpose of exercising or performing their functions and powers under Pitcairn law in relation to any Pitcairn trial.
 
-2000 No 26 s 167
+2000 No 26 [s 167](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64997)
 
 <a id="DLM170243"></a>
 
@@ -322,9 +340,9 @@ Pitcairn Courts may sit in New Zealand for the purpose of exercising or performi
 
 (3) Subsection (1) does not prevent proceedings being brought and dealt with in a New Zealand court in accordance with the following sections:
 
-- (a) sections 31 to 34 (which relate to transfer and detention of overseas Pitcairn accused):
-- (b) sections 35 and 36 (which relate to the surrender of Pitcairn accused in New Zealand):
-- (c) sections 39 to 45 (which relate to Pitcairn Court bail).
+- (a) [sections 31 to 34](#DLM170261) (which relate to transfer and detention of overseas Pitcairn accused):
+- (b) [sections 35](#DLM170266) and [36](#DLM170267) (which relate to the surrender of Pitcairn accused in New Zealand):
+- (c) [sections 39 to 45](#DLM170272) (which relate to Pitcairn Court bail).
 
 <a id="DLM170244"></a>
 
@@ -334,33 +352,33 @@ Pitcairn Courts may sit in New Zealand for the purpose of exercising or performi
 
 (2) In particular, none of the following may be brought or made in a New Zealand court in respect of a judgment, order, determination, or step of a Pitcairn Court given, made, or taken at a sitting of that Pitcairn Court in New Zealand:
 
-- (a) any judicial review (whether by way of an application for review under Part I of the Judicature Amendment Act 1972 or otherwise):
+- (a) any judicial review (whether by way of an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise):
 - (b) an application for, or for relief in the nature of, a declaration, declaratory judgment, or injunction:
-- (c) an application for, or for relief in the nature of, a writ of habeas corpus (as that term is defined in section 3 of the Habeas Corpus Act 2001):
+- (c) an application for, or for relief in the nature of, a writ of habeas corpus (as that term is defined in [section 3](../2001/31-habeas-corpus-act-2001.md#DLM91760) of the Habeas Corpus Act 2001):
 - (d) an appeal (for example, against a Pitcairn sentence or hospital order, or the conviction or charge to which it relates).
 
 (3) No person may, under New Zealand law, apply to a person or authority other than a court for review of, or lodge a complaint about, or seek an investigation of, an aspect of a Pitcairn trial in New Zealand.
 
 (4) In particular, no person may seek, under New Zealand law, the exercise of the prerogative of mercy in relation to a conviction, order, or sentence (as the case may be) of a Pitcairn Court entered, made, or imposed in a Pitcairn trial in New Zealand.
 
-1908 No 89 s 56N; 2000 No 26 s 170
+1908 No 89 [s 56N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 2000 No 26 [s 170](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65500)
 
 <a id="DLM170245"></a>
 
 #### 19 Extent of bar to proceedings in section 18
 
-(1) Nothing in section 18 prevents proceedings or applications or appeals of the kind referred to in section 18(2) from being brought or made in a Pitcairn Court, in accordance with Pitcairn law and practice, and in respect of the conduct of a Pitcairn trial by a Pitcairn Court sitting in New Zealand.
+(1) Nothing in [section 18](#DLM170244) prevents proceedings or applications or appeals of the kind referred to in section 18(2) from being brought or made in a Pitcairn Court, in accordance with Pitcairn law and practice, and in respect of the conduct of a Pitcairn trial by a Pitcairn Court sitting in New Zealand.
 
-(2) Nothing in section 18 prevents proceedings or applications or appeals of the kind referred to in section 18(2) from being brought or made in a New Zealand court, in accordance with New Zealand law, and in respect of decisions or actions—
+(2) Nothing in [section 18](#DLM170244) prevents proceedings or applications or appeals of the kind referred to in section 18(2) from being brought or made in a New Zealand court, in accordance with New Zealand law, and in respect of decisions or actions—
 
 - (a) that are made or taken by the Attorney-General or the Minister or a New Zealand court or a New Zealand Judge or a member of the New Zealand Police or another New Zealand official; and
-- (b) that are made or taken under any of sections 31 to 34 (which relate to transfer and detention of overseas Pitcairn accused) and sections 35 and 36 (which relate to the surrender of a Pitcairn accused in New Zealand) and sections 39 to 45 (which relate to Pitcairn Court bail).
+- (b) that are made or taken under any of [sections 31 to 34](#DLM170261) (which relate to transfer and detention of overseas Pitcairn accused) and [sections 35](#DLM170266) and [36](#DLM170267) (which relate to the surrender of a Pitcairn accused in New Zealand) and [sections 39 to 45](#DLM170272) (which relate to Pitcairn Court bail).
 
-(3) Nothing in section 18 prevents a person or authority other than a court from reviewing, or considering a complaint about, or investigating, under New Zealand law, a decision or action referred to in subsection (2) of this section.
+(3) Nothing in [section 18](#DLM170244) prevents a person or authority other than a court from reviewing, or considering a complaint about, or investigating, under New Zealand law, a decision or action referred to in subsection (2) of this section.
 
-(4) Nothing in section 18 prevents reviews, complaints, or investigations of the kind referred to in section 18(4) from being applied for, lodged, or sought, in accordance with Pitcairn law and practice, in relation to an aspect of a Pitcairn trial in New Zealand.
+(4) Nothing in [section 18](#DLM170244) prevents reviews, complaints, or investigations of the kind referred to in section 18(4) from being applied for, lodged, or sought, in accordance with Pitcairn law and practice, in relation to an aspect of a Pitcairn trial in New Zealand.
 
-(5) Nothing in section 18 prevents a person from seeking, under Pitcairn law, the exercise of the prerogative of mercy in relation to a conviction, order, or sentence (as the case may be) of a Pitcairn Court entered, made, or imposed in a Pitcairn trial in New Zealand.
+(5) Nothing in [section 18](#DLM170244) prevents a person from seeking, under Pitcairn law, the exercise of the prerogative of mercy in relation to a conviction, order, or sentence (as the case may be) of a Pitcairn Court entered, made, or imposed in a Pitcairn trial in New Zealand.
 
 (6) This section is for the avoidance of doubt.
 
@@ -379,42 +397,42 @@ Pitcairn Courts may sit in New Zealand for the purpose of exercising or performi
 
 (4) In undertaking an activity referred to in subsection (3)(b), a Pitcairn Court may be represented by the Registrar.
 
-2000 No 26 s 168
+2000 No 26 [s 168](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64998)
 
 ### Premises in New Zealand of Pitcairn Courts
 
 <a id="DLM170248"></a>
 
-#### 21 Pitcairn Court’s premises under control of Pitcairn Court
+#### 21 Pitcairn Court's premises under control of Pitcairn Court
 
-(1) A Pitcairn Court’s premises are under the control and authority of that Pitcairn Court.
+(1) A Pitcairn Court's premises are under the control and authority of that Pitcairn Court.
 
-(2) Nothing in New Zealand law prevents a Pitcairn Court from expelling or excluding from that Pitcairn Court’s premises in accordance with Pitcairn law and practice a person or persons whose presence is not, in that Pitcairn Court’s opinion, conducive to the maintenance of order or the conduct of a trial.
+(2) Nothing in New Zealand law prevents a Pitcairn Court from expelling or excluding from that Pitcairn Court's premises in accordance with Pitcairn law and practice a person or persons whose presence is not, in that Pitcairn Court's opinion, conducive to the maintenance of order or the conduct of a trial.
 
 (3) Subsection (2) does not limit subsection (1).
 
 <a id="DLM170249"></a>
 
-#### 22 Inviolability of Pitcairn Court’s premises and records
+#### 22 Inviolability of Pitcairn Court's premises and records
 
 (1) The following enjoy the like inviolability as is accorded in respect of official premises, archives, documents, and materials, of a diplomatic mission:
 
-- (a) a Pitcairn Court’s premises; and
+- (a) a Pitcairn Court's premises; and
 - (b) archives in New Zealand of a Pitcairn Court that is or has been sitting in New Zealand; and
 - (c) documents or materials in New Zealand that are made available to, or that belong to, or that are or have been used by, a Pitcairn Court that is or has been sitting in New Zealand.
 
-(2) New Zealand authorities must not enter a Pitcairn Court’s premises to perform any of their official duties except—
+(2) New Zealand authorities must not enter a Pitcairn Court's premises to perform any of their official duties except—
 
 - (a) with the express consent, or at the request, of—
   - (i) the Registrar; or
   - (ii) an official designated by the Registrar; or
-- (b) as provided in section 23.
+- (b) as provided in [section 23](#DLM170250).
 
 (3) Subsection (2) does not limit subsection (1).
 
 (4) However, nothing in this section prevents a Pitcairn Court from waiving in a particular case its right to inviolability under subsection (1), if in the particular case that right can be waived without prejudice to the purposes for which it is accorded.
 
-SR 1983/195 cl 5; SR 2000/247 cl 7
+SR 1983/195 [cl 5](../../../secondary-legislation/pco-drafted/1983/195-diplomatic-privileges-common-fund-for-commodities-order-1983.md#DLM89823); SR 2000/247 [cl 7](../../../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md#DLM13834)
 
 <a id="DLM170250"></a>
 
@@ -422,25 +440,25 @@ SR 1983/195 cl 5; SR 2000/247 cl 7
 
 (1) The Registrar or an official designated by the Registrar may ask for the assistance of a member of the New Zealand Police if that assistance is reasonably necessary in order—
 
-- (a) to preserve law and order within, or in the immediate vicinity of, a Pitcairn Court’s premises; or
-- (b) to remove a person from a Pitcairn Court’s premises.
+- (a) to preserve law and order within, or in the immediate vicinity of, a Pitcairn Court's premises; or
+- (b) to remove a person from a Pitcairn Court's premises.
 
-(2) Nothing in this section or section 22 prevents the appropriate New Zealand authorities from entering a Pitcairn Court’s premises without the express consent of the Registrar or of an official designated by the Registrar if,—
+(2) Nothing in this section or [section 22](#DLM170249) prevents the appropriate New Zealand authorities from entering a Pitcairn Court's premises without the express consent of the Registrar or of an official designated by the Registrar if,—
 
 - (a) an emergency requiring prompt protective action occurs on those premises, or those authorities believe on reasonable grounds that an emergency of that kind has occurred, is occurring, or is about to occur; and
 - (b) it is not practicable in the particular circumstances for either the Registrar or an official designated by the Registrar to be reached in time.
 
-(3) If a request is made under subsection (1) or entry without express permission is permitted under subsection (2), the member of the police or appropriate New Zealand authority may provide assistance and, in doing so, has all the powers and protections that a member of the police or appropriate New Zealand authority would have in relation to any other incident of that kind that occurs in New Zealand territory.
+(3) If a request is made under subsection (1) or entry without express permission is permitted under subsection (2), the member of the Police or appropriate New Zealand authority may provide assistance and, in doing so, has all the powers and protections that a member of the Police or appropriate New Zealand authority would have in relation to any other incident of that kind that occurs in New Zealand territory.
 
 <a id="DLM170251"></a>
 
 #### 24 Emergencies requiring prompt protective action
 
-(1) This section gives, for the purposes of section 23(2)(a), examples of an emergency requiring prompt protective action.
+(1) This section gives, for the purposes of [section 23(2)(a)](#DLM170250), examples of an emergency requiring prompt protective action.
 
 (2) One example of that kind is an earthquake, fire, flood, hurricane, landslide, or release of a hazardous substance, that has caused, is causing, or threatens to cause,—
 
-- (a) serious damage to the Pitcairn Court’s premises; or
+- (a) serious damage to the Pitcairn Court's premises; or
 - (b) the death of, or serious bodily injury to, a person on those premises.
 
 (3) Another example of that kind is the suspected commission on those premises, or outside those premises by a person who was freshly pursued onto those premises, of an offence against New Zealand law if—
@@ -450,13 +468,13 @@ SR 1983/195 cl 5; SR 2000/247 cl 7
 
 <a id="DLM170252"></a>
 
-#### 25 New Zealand law generally applicable to Pitcairn Court’s premises
+#### 25 New Zealand law generally applicable to Pitcairn Court's premises
 
-(1) New Zealand law applies in relation to and within a Pitcairn Court’s premises, except as provided in sections 17 and 21.
+(1) New Zealand law applies in relation to and within a Pitcairn Court's premises, except as provided in [sections 17](#DLM170243) and [21](#DLM170248).
 
-(2) To avoid doubt, nothing in sections 16 to 24 affects New Zealand courts’ jurisdiction in relation to an incident—
+(2) To avoid doubt, nothing in [sections 16 to 24](#DLM170242) affects New Zealand courts' jurisdiction in relation to an incident—
 
-- (a) that occurs within a Pitcairn Court’s premises; and
+- (a) that occurs within a Pitcairn Court's premises; and
 - (b) that amounts to an offence against New Zealand law.
 
 ### Immunities and exemptions of Pitcairn Courts
@@ -474,7 +492,7 @@ SR 1983/195 cl 5; SR 2000/247 cl 7
 
 (3) If a Pitcairn Court grants a waiver referred to in subsection (2), a separate waiver of immunity is required before a judgment may be executed against that Pitcairn Court or against property, funds, or assets of that Pitcairn Court.
 
-SR 1983/195 cl 4; SR 2000/247 cl 6
+SR 1983/195 [cl 4](../../../secondary-legislation/pco-drafted/1983/195-diplomatic-privileges-common-fund-for-commodities-order-1983.md#DLM89822); SR 2000/247 [cl 6](../../../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md#DLM13833)
 
 <a id="DLM170255"></a>
 
@@ -486,7 +504,7 @@ SR 1983/195 cl 4; SR 2000/247 cl 6
 
 (3) The exemption in subsection (2) is subject to compliance with any conditions the Minister of Customs determines for the protection of the revenue.
 
-SR 2000/247 cis 9, 10
+SR 2000/247 [cls 9](../../../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md#DLM13836), [10](../../../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md#DLM13837)
 
 ### Immunities of Judges and officials of Pitcairn Courts, of Pitcairn Prosecutor, and of Pitcairn defence counsel
 
@@ -494,7 +512,7 @@ SR 2000/247 cis 9, 10
 
 #### 28 Immunities of Judges and officials of Pitcairn Courts and of Pitcairn Prosecutor
 
-(1) Each of the following persons has immunity from suit and legal process in New Zealand in respect of things done or omitted to be done by the person in the course of the exercise or performance of the person’s official functions relating to a Pitcairn trial in New Zealand:
+(1) Each of the following persons has immunity from suit and legal process in New Zealand in respect of things done or omitted to be done by the person in the course of the exercise or performance of the person's official functions relating to a Pitcairn trial in New Zealand:
 
 - (a) a Pitcairn Magistrate:
 - (b) a Judge of a Pitcairn Court:
@@ -504,11 +522,11 @@ SR 2000/247 cis 9, 10
 
 (2) However, nothing in this section prevents the Governor from waiving in a particular case the immunity under subsection (1), if in the particular case that immunity can be waived without prejudice to the purposes for which it is accorded.
 
-(3) If it is not waived as referred to in subsection (2), the immunity under subsection (1) continues after the person ceases to hold the office concerned, and after termination of the Agreement, in respect of things done or omitted to be done by the person in the course of the exercise or performance of the person’s official functions relating to a Pitcairn trial in New Zealand.
+(3) If it is not waived as referred to in subsection (2), the immunity under subsection (1) continues after the person ceases to hold the office concerned, and after termination of the Agreement, in respect of things done or omitted to be done by the person in the course of the exercise or performance of the person's official functions relating to a Pitcairn trial in New Zealand.
 
 (4) To avoid doubt, immunities under this section are accorded in the interests of the Pitcairn Courts, and in particular for the independent exercise or performance in a Pitcairn trial in New Zealand of the official functions of the persons specified in subsection (1)(a) to (e), and not for the personal benefit of those persons themselves.
 
-SR 1959/61 cl 2; SR 2000/196 cl 14
+SR 1959/61 [cl 2](../../../secondary-legislation/pco-drafted/1959/61-diplomatic-privileges-international-court-of-justice-order-1959.md#DLM13610); SR 2000/196 [cl 14](../../../secondary-legislation/pco-drafted/2000/196-diplomatic-privileges-wto-order-2000.md#DLM9129)
 
 <a id="DLM170258"></a>
 
@@ -524,7 +542,7 @@ SR 1959/61 cl 2; SR 2000/196 cl 14
 
 (5) This section does not limit or affect the application of any disciplinary rules that may apply to a Pitcairn defence counsel.
 
-SR 1959/61 cl 3(1)(b)
+SR 1959/61 [cl 3(1)(b)](../../../secondary-legislation/pco-drafted/1959/61-diplomatic-privileges-international-court-of-justice-order-1959.md#DLM13612)
 
 <a id="DLM170259"></a>
 
@@ -532,8 +550,8 @@ SR 1959/61 cl 3(1)(b)
 
 (1) A paper or document is inviolable in New Zealand if the paper or document is part of, or associated with, the performance in a Pitcairn trial in New Zealand of—
 
-- (a) the Pitcairn Prosecutor’s official functions; or
-- (b) a Pitcairn defence counsel’s functions.
+- (a) the Pitcairn Prosecutor's official functions; or
+- (b) a Pitcairn defence counsel's functions.
 
 (2) However, nothing in this section prevents the right to inviolability under subsection (1) from being waived in a particular case, if in the particular case that right can be waived without prejudice to the purposes for which it is accorded,—
 
@@ -542,15 +560,15 @@ SR 1959/61 cl 3(1)(b)
 
 (3) Nothing in this section limits or affects the application in a Pitcairn trial in New Zealand of Pitcairn law relating to documents (for example, relating to the production or disclosure of documents).
 
-SR 1959/61 cl 3(1)(a)
+SR 1959/61 [cl 3(1)(a)](../../../secondary-legislation/pco-drafted/1959/61-diplomatic-privileges-international-court-of-justice-order-1959.md#DLM13612)
 
 ### Transfer and detention of overseas Pitcairn accused
 
 <a id="DLM170261"></a>
 
-#### 31 Request for transfer of overseas Pitcairn accused to Pitcairn Court’s premises
+#### 31 Request for transfer of overseas Pitcairn accused to Pitcairn Court's premises
 
-(1) A Pitcairn accused may come to New Zealand from another country and be transported through New Zealand territory to a Pitcairn Court’s premises in order that he or she may appear before the Pitcairn Court in relation to a Pitcairn trial 1 or more aspects of which are to take place in New Zealand.
+(1) A Pitcairn accused may come to New Zealand from another country and be transported through New Zealand territory to a Pitcairn Court's premises in order that he or she may appear before the Pitcairn Court in relation to a Pitcairn trial 1 or more aspects of which are to take place in New Zealand.
 
 (2) The accused must not enter New Zealand and be transported through New Zealand territory under subsection (1) unless—
 
@@ -567,15 +585,15 @@ SR 1959/61 cl 3(1)(a)
 (5) If the Minister grants the request, the Minister must make any arrangements that may be necessary to facilitate, in accordance with this Act,—
 
 - (a) the entry of the accused to New Zealand; and
-- (b) the transportation of the accused through New Zealand territory to the Pitcairn Court’s premises.
+- (b) the transportation of the accused through New Zealand territory to the Pitcairn Court's premises.
 
-2000 No 26 s 136
+2000 No 26 [s 136](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64952)
 
 <a id="DLM170262"></a>
 
-#### 32 Procedure for transfer of overseas Pitcairn accused to Pitcairn Court’s premises
+#### 32 Procedure for transfer of overseas Pitcairn accused to Pitcairn Court's premises
 
-If a request is granted under section 31, the Pitcairn accused concerned must, immediately after his or her arrival in New Zealand, be transferred in custody to a Pitcairn Court’s premises by any of the following:
+If a request is granted under [section 31](#DLM170261), the Pitcairn accused concerned must, immediately after his or her arrival in New Zealand, be transferred in custody to a Pitcairn Court's premises by any of the following:
 
 - (a) any person holding the accused in custody under Pitcairn law immediately before the arrival of the accused in New Zealand:
 - (b) 1 or more members of the New Zealand Police.
@@ -584,29 +602,29 @@ If a request is granted under section 31, the Pitcairn accused concerned must, i
 
 #### 33 Delay in bringing Pitcairn accused before Pitcairn Court
 
-(1) If it is not practicable to transfer the Pitcairn accused to a Pitcairn Court’s premises under section 32 immediately after his or her arrival in New Zealand, then he or she may, with no further authority than this subsection, be held in custody for a period not exceeding 24 hours either,—
+(1) If it is not practicable to transfer the Pitcairn accused to a Pitcairn Court's premises under [section 32](#DLM170262) immediately after his or her arrival in New Zealand, then he or she may, with no further authority than this subsection, be held in custody for a period not exceeding 24 hours either,—
 
 - (a) at the place of arrival, by any 1 or more persons holding the accused in custody immediately before the arrival of the accused in New Zealand; or
-- (b) in police custody, by any 1 or more members of the New Zealand Police.
+- (b) in Police custody, by any 1 or more members of the New Zealand Police.
 
-(2) If it appears to a member of the New Zealand Police that the transfer to a Pitcairn Court’s premises is unlikely to take place within the 24-hour period referred to in subsection (1), an application must be made under subsection (3).
+(2) If it appears to a member of the New Zealand Police that the transfer to a Pitcairn Court's premises is unlikely to take place within the 24-hour period referred to in subsection (1), an application must be made under subsection (3).
 
-(3) A New Zealand District Court may, on an application for the purpose in writing by a member of the New Zealand Police, order that the accused be held in custody in a New Zealand prison for a reasonable period exceeding 24 hours that the District Court considers necessary to facilitate the transfer of the accused to a Pitcairn Court’s premises.
+(3) A New Zealand District Court may, on an application for the purpose in writing by a member of the New Zealand Police, order that the accused be held in custody in a New Zealand prison for a reasonable period exceeding 24 hours that the District Court considers necessary to facilitate the transfer of the accused to a Pitcairn Court's premises.
 
 <a id="DLM170264"></a>
 
 #### 34 Protection for overseas Pitcairn accused
 
-(1) A Pitcairn accused who comes to New Zealand under a request granted under section 31 must not be detained, prosecuted, or punished for an offence that is alleged to have been, or that was, committed against New Zealand law before his or her arrival in New Zealand under the request.
+(1) A Pitcairn accused who comes to New Zealand under a request granted under [section 31](#DLM170261) must not be detained, prosecuted, or punished for an offence that is alleged to have been, or that was, committed against New Zealand law before his or her arrival in New Zealand under the request.
 
 (2) Subsection (1) does not apply to an accused who—
 
-- (a) has left New Zealand and then returns otherwise than under the same or a later request under section 31; or
+- (a) has left New Zealand and then returns otherwise than under the same or a later request under [section 31](#DLM170261); or
 - (b) being obliged to leave New Zealand, has had the opportunity to leave, but has remained in, New Zealand.
 
-(3) To avoid doubt, nothing in this section applies to an accused if, when the Minister receives a request under section 31 in respect of the accused, section 35 applies in respect of the accused.
+(3) To avoid doubt, nothing in this section applies to an accused if, when the Minister receives a request under [section 31](#DLM170261) in respect of the accused, [section 35](#DLM170266) applies in respect of the accused.
 
-1992 No 86 s 17
+1992 No 86 [s 17](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274063)
 
 ### Surrender of Pitcairn accused in New Zealand
 
@@ -614,53 +632,53 @@ If a request is granted under section 31, the Pitcairn accused concerned must, i
 
 #### 35 Surrender of Pitcairn accused in New Zealand
 
-(1) In relation to the surrender of a Pitcairn accused (being a person who is, or is suspected of being, in New Zealand, or on his or her way to New Zealand) in respect of an offence to be tried by a Pitcairn Court according to Pitcairn law in a Pitcairn trial at the Pitcairn Court’s premises, the provisions of the Extradition Act 1999 (except those of Part 3, but including those of any relevant regulations made under that Act) apply—
+(1) In relation to the surrender of a Pitcairn accused (being a person who is, or is suspected of being, in New Zealand, or on his or her way to New Zealand) in respect of an offence to be tried by a Pitcairn Court according to Pitcairn law in a Pitcairn trial at the Pitcairn Court's premises, the provisions of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) (except those of [Part 3](../1999/55-extradition-act-1999.md#DLM26201), but including those of any relevant regulations made under that Act) apply—
 
 - (a) as if Pitcairn were a designated country under that Act (and, for the purposes of this paragraph, it does not matter whether or not the United Kingdom of Great Britain and Northern Ireland, or Pitcairn, or any other part or parts of the United Kingdom of Great Britain and Northern Ireland become a designated country under that Act); and
 - (b) as if the accused would, if surrendered in relation to the offence, be transported out of New Zealand to be dealt with according to Pitcairn law.
 
-(2) However, those provisions apply subject to all necessary modifications (for example, subject to those in Schedule 2).
+(2) However, those provisions apply subject to all necessary modifications (for example, subject to those in [Schedule 2](#DLM170853)).
 
-(3) Despite subsection (1), and without limiting subsection (2), in proceedings under the provisions of the Extradition Act 1999 that are applied by this section,—
+(3) Despite subsection (1), and without limiting subsection (2), in proceedings under the provisions of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) that are applied by this section,—
 
-- (a) the court cannot make a determination under section 45(4) of that Act, but may, under section 48(4) of that Act and in the situations referred to in that subsection, refer the case to the Minister under section 48(5) of that Act; and
-- (b) the court is not required to refer New Zealand citizens’ cases to the Minister under section 48(1)(a) of that Act.
+- (a) the court cannot make a determination under [section 45(4)](../1999/55-extradition-act-1999.md#DLM26286) of that Act, but may, under [section 48(4)](../1999/55-extradition-act-1999.md#DLM26292) of that Act and in the situations referred to in that subsection, refer the case to the Minister under section 48(5) of that Act; and
+- (b) the court is not required to refer New Zealand citizens' cases to the Minister under [section 48(1)(a)](../1999/55-extradition-act-1999.md#DLM26292) of that Act.
 
-(4) To avoid doubt, nothing in this section or section 36 or Schedule 2 prevents an accused from appearing voluntarily before a Pitcairn Court at the Pitcairn Court’s premises if no proceedings (being proceedings under the provisions of the Extradition Act 1999 that are applied by this section) have been commenced in respect of the accused.
+(4) To avoid doubt, nothing in this section or [section 36](#DLM170267) or [Schedule 2](#DLM170853) prevents an accused from appearing voluntarily before a Pitcairn Court at the Pitcairn Court's premises if no proceedings (being proceedings under the provisions of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) that are applied by this section) have been commenced in respect of the accused.
 
 <a id="DLM170267"></a>
 
-#### 36 Transfer to Pitcairn Court’s premises of Pitcairn accused who is to be surrendered by New Zealand
+#### 36 Transfer to Pitcairn Court's premises of Pitcairn accused who is to be surrendered by New Zealand
 
 (1) In the situation stated in subsection (2), the accused—
 
-- (a) must be promptly surrendered in relation to the offence (referred to in section 35(1)) for which surrender is sought; and
-- (b) must be promptly transferred in custody to a Pitcairn Court’s premises for the purposes of the Pitcairn trial referred to in section 35(1) by the officer referred to in section 67(c) of the Extradition Act 1999 (as applied by section 35 of this Act).
+- (a) must be promptly surrendered in relation to the offence (referred to in [section 35(1)](#DLM170266)) for which surrender is sought; and
+- (b) must be promptly transferred in custody to a Pitcairn Court's premises for the purposes of the Pitcairn trial referred to in [section 35(1)](#DLM170266) by the officer referred to in [section 67(c)](../1999/55-extradition-act-1999.md#DLM26744) of the Extradition Act 1999 (as applied by section 35 of this Act).
 
-(2) The situation referred to in subsection (1) is that, in proceedings under the provisions of the Extradition Act 1999 that are applied by section 35 of this Act,—
+(2) The situation referred to in subsection (1) is that, in proceedings under the provisions of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) that are applied by [section 35](#DLM170266) of this Act,—
 
-- (a) the court or the Minister makes a surrender order or a temporary surrender order in relation to a Pitcairn accused and in relation to the offence (referred to in section 35(1)) for which surrender is sought; and
+- (a) the court or the Minister makes a surrender order or a temporary surrender order in relation to a Pitcairn accused and in relation to the offence (referred to in [section 35(1)](#DLM170266)) for which surrender is sought; and
 - (b) that order takes effect.
 
-(3) Nothing in this section prevents an accused surrendered under a temporary surrender order from being returned to detention in a prison in New Zealand in respect of a sentence of imprisonment imposed for an offence against the law of New Zealand, in accordance with undertakings given by Pitcairn under section 54(4)(b)(ii) of the Extradition Act 1999 (as applied by section 35 of this Act).
+(3) Nothing in this section prevents an accused surrendered under a temporary surrender order from being returned to detention in a prison in New Zealand in respect of a sentence of imprisonment imposed for an offence against the law of New Zealand, in accordance with undertakings given by Pitcairn under [section 54(4)(b)(ii)](../1999/55-extradition-act-1999.md#DLM26710) of the Extradition Act 1999 (as applied by [section 35](#DLM170266) of this Act).
 
-(4) If, because of a surrender order under section 55(1) of the Extradition Act 1999 (as applied by section 35 of this Act), the accused is surrendered to serve a sentence that was imposed as a result of his or her having been temporarily surrendered to Pitcairn, the sentence may be served in New Zealand in accordance with an enforcement order under Part 3 of this Act.
+(4) If, because of a surrender order under [section 55(1)](../1999/55-extradition-act-1999.md#DLM26714) of the Extradition Act 1999 (as applied by [section 35](#DLM170266) of this Act), the accused is surrendered to serve a sentence that was imposed as a result of his or her having been temporarily surrendered to Pitcairn, the sentence may be served in New Zealand in accordance with an enforcement order under [Part 3](#DLM170298) of this Act.
 
-### Detention in Court’s premises and remand in custody in prison
+### Detention in Court's premises and remand in custody in prison
 
 <a id="DLM170269"></a>
 
-#### 37 Detention in Pitcairn Court’s premises
+#### 37 Detention in Pitcairn Court's premises
 
-(1) No person may be detained in a Pitcairn Court’s premises except—
+(1) No person may be detained in a Pitcairn Court's premises except—
 
 - (a) a Pitcairn accused, or Pitcairn offender, or person subject to a hospital order, who is present in those premises in relation to a Pitcairn trial:
-- (b) any of the following persons in respect of whom the Pitcairn Court makes an order for detention in the Pitcairn Court’s premises:
+- (b) any of the following persons in respect of whom the Pitcairn Court makes an order for detention in the Pitcairn Court's premises:
   - (i) a witness in the course of giving evidence:
-  - (ii) a person who may have committed a contempt of Court, or an offence against Pitcairn law, within the Pitcairn Court’s premises:
-  - (iii) a person found guilty summarily of a contempt of Court.
+  - (ii) a person who may have committed a contempt of court, or an offence against Pitcairn law, within the Pitcairn Court's premises:
+  - (iii) a person found guilty summarily of a contempt of court.
 
-(2) Pitcairn law applies to the detention in the Pitcairn Court’s premises of a person specified in subsection (1)(a) or (b).
+(2) Pitcairn law applies to the detention in the Pitcairn Court's premises of a person specified in subsection (1)(a) or (b).
 
 (3) Detention referred to in this section must be only detention that is reasonably necessary to allow the Pitcairn trial concerned to be conducted on the particular day concerned.
 
@@ -674,7 +692,7 @@ If a request is granted under section 31, the Pitcairn accused concerned must, i
 
 (2) This section applies to a Pitcairn accused if a Pitcairn Court sitting in New Zealand makes an order (or issues a warrant) requiring that the accused be remanded in custody that is not—
 
-- (a) custody in the Pitcairn Court’s premises; or
+- (a) custody in the Pitcairn Court's premises; or
 - (b) custody in a hospital or other similar institution.
 
 (3) The order (or warrant) is sufficient authority for the detention of the accused in a prison for the period (being a period not exceeding 28 days after the making of the order (or the issuing of the warrant)) specified in the order (or warrant).
@@ -684,9 +702,9 @@ If a request is granted under section 31, the Pitcairn accused concerned must, i
 (5) If this section applies to an accused,—
 
 - (a) the order (or warrant) has effect as if it were an order (or warrant) of a New Zealand court remanding the accused in custody for an offence against the law of New Zealand; and
-- (b) New Zealand law applies to the accused while he or she is liable to be detained under the order (or warrant), except as provided in section 18.
+- (b) New Zealand law applies to the accused while he or she is liable to be detained under the order (or warrant), except as provided in [section 18](#DLM170244).
 
-2000 No 26 s 171(2), (3)
+2000 No 26 [s 171(2), (3)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65501)
 
 ### Pitcairn Court bail
 
@@ -694,7 +712,7 @@ If a request is granted under section 31, the Pitcairn accused concerned must, i
 
 #### 39 Interpretation
 
-In this section and sections 40 to 45,—
+In this section and [sections 40 to 45](#DLM170277),—
 
 **Pitcairn accused** or **accused** includes a Pitcairn offender who is remanded on bail pending sentencing by a Pitcairn Court
 
@@ -709,22 +727,22 @@ In this section and sections 40 to 45,—
 
 #### 40 Endorsed Pitcairn Court bail order has effect in New Zealand
 
-(1) A Pitcairn Court bail order that is endorsed under section 41 has effect in New Zealand according to its terms (for example, for the period (if any) specified in the order) as if it were an order made by a New Zealand District Court.
+(1) A Pitcairn Court bail order that is endorsed under [section 41](#DLM170278) has effect in New Zealand according to its terms (for example, for the period (if any) specified in the order) as if it were an order made by a New Zealand District Court.
 
-(2) Despite subsection (1), the only New Zealand laws relating to bail that apply to a Pitcairn Court bail order that is endorsed under section 41 are sections 39 to 45 of this Act, and therefore nothing in the Bail Act 2000, or in any other New Zealand law relating to bail, applies to an order of that kind.
+(2) Despite subsection (1), the only New Zealand laws relating to bail that apply to a Pitcairn Court bail order that is endorsed under [section 41](#DLM170278) are [sections 39 to 45](#DLM170272) of this Act, and therefore nothing in the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379), or in any other New Zealand law relating to bail, applies to an order of that kind.
 
 (3) A member of the New Zealand Police must notify the Pitcairn Prosecutor without delay if—
 
 - (a) a Pitcairn accused who is required to do so fails to report to the New Zealand Police in accordance with an endorsed Pitcairn Court bail order; or
 - (b) it comes to the attention of a member of the New Zealand Police that a Pitcairn accused has breached any other bail condition to which he or she is subject.
 
-1992 No 86 s 57(1)
+1992 No 86 [s 57(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478)
 
 <a id="DLM170278"></a>
 
 #### 41 Pitcairn Court bail orders may be endorsed in New Zealand
 
-(1) A Pitcairn Court bail order relating to the release on bail of a Pitcairn accused is enforceable in New Zealand (in accordance with Pitcairn law and sections 39 to 45) if—
+(1) A Pitcairn Court bail order relating to the release on bail of a Pitcairn accused is enforceable in New Zealand (in accordance with Pitcairn law and [sections 39 to 45](#DLM170272)) if—
 
 - (a) the Registrar of the Pitcairn Court notifies a New Zealand District Court Judge or a Registrar of a New Zealand District Court of the making of the order and presents him or her with a copy of the order; and
 - (b) he or she endorses the order under this section.
@@ -738,23 +756,29 @@ In this section and sections 40 to 45,—
   - (iv) either is in force, or will be in force once endorsed; and
 - (b) that the accused has accepted the bail conditions.
 
-(3) An endorsement under this section must be in the form set out in Schedule 3 or, if the form in Schedule 3 is replaced by a form prescribed by regulations made under section 15, in that replacement form, except to the extent that any variation is required to fit the circumstances of a particular case.
+(3) An endorsement under this section must be in the form set out in [Schedule 3](#DLM170866) or, if the form in Schedule 3 is replaced by a form prescribed by regulations made under [section 15](#DLM170239), in that replacement form, except to the extent that any variation is required to fit the circumstances of a particular case.
 
 (4) If a Pitcairn Court bail order is endorsed under this section by a New Zealand District Court Judge or a Registrar of a New Zealand District Court, the Registrar of that New Zealand District Court must—
 
 - (a) notify the Pitcairn Court that made the order; and
-- (b) arrange for a copy of the endorsed order to be sent to the police station nearest to where the accused is to reside or to which the accused is to report; and
-- (c) if the accused is in custody in a New Zealand prison, to the Superintendent of that prison.
+- (b) arrange for a copy of the endorsed order to be sent to the Police station nearest to where the accused is to reside or to which the accused is to report; and
+- (c) if the accused is in custody in a New Zealand prison, to the manager of that prison.
 
-1999 No 55 s 41
+1999 No 55 [s 41](../1999/55-extradition-act-1999.md#DLM26273)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(4)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
 
 <a id="DLM170280"></a>
 
 #### 42 Further provisions on endorsement of bail orders
 
-(1) A Pitcairn Court bail order may be endorsed under section 41 even though the terms or effects of the order differ (for example, in relation to the content of the bail conditions or in relation to the duration of the order) from those of a bail order that is likely to be made in the particular circumstances by a New Zealand court in a corresponding New Zealand case.
+(1) A Pitcairn Court bail order may be endorsed under [section 41](#DLM170278) even though the terms or effects of the order differ (for example, in relation to the content of the bail conditions or in relation to the duration of the order) from those of a bail order that is likely to be made in the particular circumstances by a New Zealand court in a corresponding New Zealand case.
 
-(2) Two or more Pitcairn court bail orders may be endorsed under section 41 in relation to the same accused at different times during 1 or more Pitcairn trials.
+(2) Two or more Pitcairn Court bail orders may be endorsed under [section 41](#DLM170278) in relation to the same accused at different times during 1 or more Pitcairn trials.
 
 (3) This section is for the avoidance of doubt.
 
@@ -762,9 +786,9 @@ In this section and sections 40 to 45,—
 
 #### 43 Procedure where Pitcairn Court issues arrest warrant
 
-(1) If a Pitcairn Court issues a warrant for the arrest of a Pitcairn accused to whom an endorsed Pitcairn Court bail order relates, the Pitcairn Court’s arrest warrant may be executed in New Zealand by a member of the New Zealand Police (according to its terms and without the need for the warrant itself to be separately endorsed) as if it were an arrest warrant issued by a New Zealand court.
+(1) If a Pitcairn Court issues a warrant for the arrest of a Pitcairn accused to whom an endorsed Pitcairn Court bail order relates, the Pitcairn Court's arrest warrant may be executed in New Zealand by a member of the New Zealand Police (according to its terms and without the need for the warrant itself to be separately endorsed) as if it were an arrest warrant issued by a New Zealand court.
 
-(2) An accused who is arrested under the Pitcairn Court’s arrest warrant must be brought before the Pitcairn Court at the Pitcairn Court’s premises as soon as possible.
+(2) An accused who is arrested under the Pitcairn Court's arrest warrant must be brought before the Pitcairn Court at the Pitcairn Court's premises as soon as possible.
 
 (3) To avoid doubt, in relation to the arrest of an accused under this section, the member of the New Zealand Police has all the powers and protections that he or she would have under New Zealand law in relation to the execution of a New Zealand arrest warrant.
 
@@ -772,27 +796,27 @@ In this section and sections 40 to 45,—
 
 #### 44 Arrest without warrant of Pitcairn accused on bail
 
-(1) A member of the New Zealand Police may arrest without warrant in New Zealand a Pitcairn accused released on bail by order of a Pitcairn Court if the Pitcairn Court bail order concerned has been endorsed under section 41 and the member of the New Zealand Police believes on reasonable grounds—
+(1) A member of the New Zealand Police may arrest without warrant in New Zealand a Pitcairn accused released on bail by order of a Pitcairn Court if the Pitcairn Court bail order concerned has been endorsed under [section 41](#DLM170278) and the member of the New Zealand Police believes on reasonable grounds—
 
 - (a) that the accused has absconded, or is about to abscond, for the purpose of evading justice; or
 - (b) that the accused has contravened or failed to comply with any condition of bail.
 
-(2) An accused who is arrested under subsection (1) must be brought before the Pitcairn Court at the Pitcairn Court’s premises as soon as possible.
+(2) An accused who is arrested under subsection (1) must be brought before the Pitcairn Court at the Pitcairn Court's premises as soon as possible.
 
-(3) To avoid doubt, in relation to the arrest of an accused under this section, the member of the New Zealand Police has the same powers and protections as he or she would have under New Zealand law in relation to the arrest without warrant of a defendant under section 35 of the Bail Act 2000.
+(3) To avoid doubt, in relation to the arrest of an accused under this section, the member of the New Zealand Police has the same powers and protections as he or she would have under New Zealand law in relation to the arrest without warrant of a defendant under [section 35](../2000/38-bail-act-2000.md#DLM68957) of the Bail Act 2000.
 
-2000 No 38 ss 35, 58
+2000 No 38 [ss 35](../2000/38-bail-act-2000.md#DLM68957), [58](../2000/38-bail-act-2000.md#DLM69601)
 
 <a id="DLM170283"></a>
 
 #### 45 Delay in bringing Pitcairn accused before Pitcairn Court in New Zealand
 
-(1) If it is not practicable to bring the Pitcairn accused referred to in section 43(2) or section 44(2) before the Pitcairn Court in New Zealand immediately following arrest, he or she must instead be brought before a New Zealand District Court Judge as soon as possible.
+(1) If it is not practicable to bring the Pitcairn accused referred to in [section 43(2)](#DLM170281) or [section 44(2)](#DLM170282) before the Pitcairn Court in New Zealand immediately following arrest, he or she must instead be brought before a New Zealand District Court Judge as soon as possible.
 
-(2) A Judge before whom a person is brought under subsection (1) must order that the person be transferred to the Pitcairn Court’s premises as soon as practicable, and must make any other orders relating to the person’s detention pending or during transfer that may be necessary in the circumstances, if the Judge is satisfied—
+(2) A Judge before whom a person is brought under subsection (1) must order that the person be transferred to the Pitcairn Court's premises as soon as practicable, and must make any other orders relating to the person's detention pending or during transfer that may be necessary in the circumstances, if the Judge is satisfied—
 
-- (a) that the person is an accused to whom a Pitcairn Court bail order endorsed under section 41 relates; and
-- (b) if (and only if) the person was arrested under section 44(1), that the person,—
+- (a) that the person is an accused to whom a Pitcairn Court bail order endorsed under [section 41](#DLM170278) relates; and
+- (b) if (and only if) the person was arrested under [section 44(1)](#DLM170282), that the person,—
   - (i) had absconded, or was about to abscond, for the purpose of evading justice, when he or she was arrested; or
   - (ii) has contravened or failed to comply with any condition of bail.
 
@@ -815,8 +839,8 @@ In this section and sections 40 to 45,—
 
 (4) If this section applies to an accused or offender,—
 
-- (a) the order (or warrant) has effect as if it were an order under section 121(2)(b)(ii) of the Criminal Justice Act 1985; and
-- (b) New Zealand law applies to the accused or offender while he or she is liable to be detained under the order (or warrant), except as provided in section 18.
+- (a) the order (or warrant) has effect as if it were an order under [section 121(2)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
+- (b) New Zealand law applies to the accused or offender while he or she is liable to be detained under the order (or warrant), except as provided in [section 18](#DLM170244).
 
 <a id="DLM170286"></a>
 
@@ -832,8 +856,8 @@ In this section and sections 40 to 45,—
 
 (5) If this section applies to an accused,—
 
-- (a) the order (or warrant) has effect as if it were an order under section 121(11) of the Criminal Justice Act 1985; and
-- (b) New Zealand law applies to the accused while he or she is liable to be detained under the order (or warrant), except as provided in section 18.
+- (a) the order (or warrant) has effect as if it were an order under [section 121(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
+- (b) New Zealand law applies to the accused while he or she is liable to be detained under the order (or warrant), except as provided in [section 18](#DLM170244).
 
 ### Pitcairn witnesses
 
@@ -848,52 +872,52 @@ In this section and sections 40 to 45,—
 (3) The Attorney-General may grant the request if satisfied—
 
 - (a) that the request relates to a Pitcairn trial; and
-- (b) that the Pitcairn witness’s attendance is sought for the purposes of giving evidence at that trial.
+- (b) that the Pitcairn witness's attendance is sought for the purposes of giving evidence at that trial.
 
 (4) If, by granting the request under subsection (3), the Attorney-General gives authority to proceed, he or she—
 
 - (a) may give the authority subject to any conditions he or she thinks fit; and
 - (b) must make any arrangements that may be necessary to facilitate, in accordance with this Act, the entry of the Pitcairn witness to New Zealand.
 
-1992 No 86 s 12
+1992 No 86 [s 12](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274056)
 
 <a id="DLM170289"></a>
 
 #### 49 Request for transfer and detention of foreign prisoners
 
-(1) This section applies to a Pitcairn witness who is a prisoner in another country and whose attendance is sought before a Pitcairn Court in New Zealand (in this section and sections 50 and 51 called a **foreign prisoner**).
+(1) This section applies to a Pitcairn witness who is a prisoner in another country and whose attendance is sought before a Pitcairn Court in New Zealand (in this section and [sections 50](#DLM170290) and [51](#DLM170291) called a **foreign prisoner**).
 
 (2) The Governor may request that, for the purposes of giving evidence in a Pitcairn trial, a foreign prisoner—
 
-- (a) be allowed to come to New Zealand from another country and be transported through New Zealand territory to a Pitcairn Court’s premises; and
+- (a) be allowed to come to New Zealand from another country and be transported through New Zealand territory to a Pitcairn Court's premises; and
 - (b) be held in a New Zealand prison while in New Zealand.
 
 (3) The Attorney-General may grant the request if satisfied—
 
 - (a) that the request relates to a Pitcairn trial; and
-- (b) that the foreign prisoner’s attendance is sought for the purposes of giving evidence at that trial.
+- (b) that the foreign prisoner's attendance is sought for the purposes of giving evidence at that trial.
 
 (4) If, by granting the request under subsection (3), the Attorney-General gives authority to proceed, he or she—
 
 - (a) may give the authority subject to any conditions he or she thinks fit; and
 - (b) must make any arrangements that may be necessary to facilitate, in accordance with this Act,—
   - (i) the entry of the foreign prisoner to New Zealand; and
-  - (ii) the transportation of the foreign prisoner through New Zealand territory to the Pitcairn Court’s premises.
+  - (ii) the transportation of the foreign prisoner through New Zealand territory to the Pitcairn Court's premises.
 
-1992 No 86 s 12
+1992 No 86 [s 12](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274056)
 
 <a id="DLM170290"></a>
 
 #### 50 Custody of foreign prisoner
 
-(1) A foreign prisoner who is in New Zealand under section 49 must, while in New Zealand, be kept in such custody in a prison as the Minister directs in writing.
+(1) A foreign prisoner who is in New Zealand under [section 49](#DLM170289) must, while in New Zealand, be kept in such custody in a prison as the Minister directs in writing.
 
 (2) A direction under subsection (1) in respect of a foreign prisoner is sufficient authority for the detention of that foreign prisoner in accordance with the terms of that direction.
 
-(3) If, under subsection (1), a foreign prisoner in New Zealand under section 49 is directed to be detained in a prison,—
+(3) If, under subsection (1), a foreign prisoner in New Zealand under [section 49](#DLM170289) is directed to be detained in a prison,—
 
 - (a) the direction has effect as if it were an order of a New Zealand court remanding the foreign prisoner in custody for an offence against the law of New Zealand; and
-- (b) New Zealand law applies to the foreign prisoner while he or she is liable to be detained in a prison under the direction, except as provided in section 18.
+- (b) New Zealand law applies to the foreign prisoner while he or she is liable to be detained in a prison under the direction, except as provided in [section 18](#DLM170244).
 
 (4) The Minister must direct that a foreign prisoner must be released from custody if he or she is being held in custody under a direction under subsection (1) and the Governor requests that the foreign prisoner be released from custody.
 
@@ -901,18 +925,18 @@ In this section and sections 40 to 45,—
 
 (6) A direction under subsection (4) has effect 48 hours after it is given.
 
-(7) The Minister must make any arrangements that may be necessary to facilitate, in accordance with this Act, the foreign prisoner’s transfer to the Pitcairn Court’s premises and between a prison and the Pitcairn Court’s premises.
+(7) The Minister must make any arrangements that may be necessary to facilitate, in accordance with this Act, the foreign prisoner's transfer to the Pitcairn Court's premises and between a prison and the Pitcairn Court's premises.
 
-1992 No 86 ss 15(1)–(3), 16
+1992 No 86 [ss 15(1)–(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274059), [16](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274062)
 
 <a id="DLM170291"></a>
 
 #### 51 Protections for overseas Pitcairn witnesses
 
-(1) A person who is an overseas Pitcairn witness (whether a foreign prisoner or not) and who comes to New Zealand under a request under section 48 or section 49—
+(1) A person who is an overseas Pitcairn witness (whether a foreign prisoner or not) and who comes to New Zealand under a request under [section 48](#DLM170288) or [section 49](#DLM170289)—
 
-- (a) must not be detained, prosecuted, or punished while in New Zealand for an offence against New Zealand law that is alleged to have been, or that was, committed before the person’s arrival in New Zealand under the request; and
-- (b) must not be subjected to any civil proceedings in New Zealand in respect of an act or omission that is alleged to have occurred, or that occurred, before the person’s arrival in New Zealand under the request, being civil proceedings to which the person could not be subjected if he or she were not in New Zealand; and
+- (a) must not be detained, prosecuted, or punished while in New Zealand for an offence against New Zealand law that is alleged to have been, or that was, committed before the person's arrival in New Zealand under the request; and
+- (b) must not be subjected to any civil proceedings in New Zealand in respect of an act or omission that is alleged to have occurred, or that occurred, before the person's arrival in New Zealand under the request, being civil proceedings to which the person could not be subjected if he or she were not in New Zealand; and
 - (c) must not be subjected to any measure under New Zealand law that may affect the giving of evidence by the person in a Pitcairn trial freely and independently.
 
 (2) Subsection (1) does not apply to a Pitcairn witness who—
@@ -920,27 +944,27 @@ In this section and sections 40 to 45,—
 - (a) has left New Zealand and then returns otherwise than under the same or a later request relating to a Pitcairn trial; or
 - (b) has had the opportunity to leave, but has remained in, New Zealand.
 
-(3) To avoid doubt, nothing in this section applies to a Pitcairn witness who is present in New Zealand when the Attorney-General receives a request under section 52 in respect of that Pitcairn witness.
+(3) To avoid doubt, nothing in this section applies to a Pitcairn witness who is present in New Zealand when the Attorney-General receives a request under [section 52](#DLM170292) in respect of that Pitcairn witness.
 
-1992 No 86 s 17
+1992 No 86 [s 17](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274063)
 
 <a id="DLM170292"></a>
 
-#### 52 Request for person in New Zealand to attend at Pitcairn Court’s premises and give evidence
+#### 52 Request for person in New Zealand to attend at Pitcairn Court's premises and give evidence
 
 (1) This section applies to a Pitcairn witness who is present in New Zealand, whether he or she is at large in New Zealand or in custody in a New Zealand prison in relation to an offence against New Zealand law or an offence against Pitcairn law.
 
-(2) If the Governor requests that the Pitcairn witness attend before a Pitcairn Court at the Pitcairn Court’s premises and give evidence in a Pitcairn trial,—
+(2) If the Governor requests that the Pitcairn witness attend before a Pitcairn Court at the Pitcairn Court's premises and give evidence in a Pitcairn trial,—
 
-- (a) the request must be dealt with under Part III of the Mutual Assistance in Criminal Matters Act 1992; and
-- (b) sections 31 to 38 and 40 to 42 of that Act apply with all necessary modifications as if the request related to the giving of evidence in a court that is a court of a foreign country and that is not sitting in New Zealand.
+- (a) the request must be dealt with under [Part 3](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274075) of the Mutual Assistance in Criminal Matters Act 1992; and
+- (b) [sections 31 to 38](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274415) and [40 to 42](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274444) of that Act apply with all necessary modifications as if the request related to the giving of evidence in a court that is a court of a foreign country and that is not sitting in New Zealand.
 
 (3) The Attorney-General may seek from the Governor—
 
-- (a) an undertaking that, while a Pitcairn witness who is a New Zealand prisoner is present in the Pitcairn Court’s premises, that prisoner will not be released from custody without the prior consent in writing of the Attorney-General:
+- (a) an undertaking that, while a Pitcairn witness who is a New Zealand prisoner is present in the Pitcairn Court's premises, that prisoner will not be released from custody without the prior consent in writing of the Attorney-General:
 - (b) an undertaking as to any other matters that the Attorney-General thinks appropriate in the circumstances.
 
-1992 No 86 s 39(d), (e)
+1992 No 86 [s 39(d), (e)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274442)
 
 ### Other assistance in relation to Pitcairn trial
 
@@ -948,12 +972,12 @@ In this section and sections 40 to 45,—
 
 #### 53 Requests for other assistance also to be dealt with under Mutual Assistance in Criminal Matters Act 1992
 
-(1) If Pitcairn seeks assistance from New Zealand in relation to a Pitcairn trial that is not assistance of the kind referred to in section 52,—
+(1) If Pitcairn seeks assistance from New Zealand in relation to a Pitcairn trial that is not assistance of the kind referred to in [section 52](#DLM170292),—
 
 - (a) a request for that assistance may be made by the Governor to the Attorney-General; and
-- (b) the request must be dealt with under the Mutual Assistance in Criminal Matters Act 1992.
+- (b) the request must be dealt with under the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
-(2) For the purposes of subsection (1)(b), the Mutual Assistance in Criminal Matters Act 1992 applies with all necessary modifications (for example, taking into account that it may be necessary to make arrangements for evidence to be sent only to a Pitcairn Court’s premises, and not to a foreign country).
+(2) For the purposes of subsection (1)(b), the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) applies with all necessary modifications (for example, taking into account that it may be necessary to make arrangements for evidence to be sent only to a Pitcairn Court's premises, and not to a foreign country).
 
 ### Requests from third countries relating to certain overseas persons
 
@@ -968,8 +992,8 @@ In this section and sections 40 to 45,—
 
 (2) The person may be extradited from New Zealand to another country, or involved in the provision of assistance to another country, under either of the following Acts only with the prior consent in writing of the Governor:
 
-- (a) Extradition Act 1999:
-- (b) Mutual Assistance in Criminal Matters Act 1992.
+- (a) [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627):
+- (b) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
 (3) In subsection (2), **another country** does not include Pitcairn.
 
@@ -1003,7 +1027,7 @@ In this section and sections 40 to 45,—
 
 (2) The Minister may seek from the Governor any information of the kind referred to in Article 18(4) of the Agreement.
 
-(3) The Minister may propose conditions of enforcement (as described in section 57) on which the Minister will agree to enforce a sentence or order, in which case the Minister must advise the Governor, in writing, of the proposed conditions.
+(3) The Minister may propose conditions of enforcement (as described in [section 57](#DLM170802)) on which the Minister will agree to enforce a sentence or order, in which case the Minister must advise the Governor, in writing, of the proposed conditions.
 
 (4) The Minister may agree to enforce a Pitcairn sentence or hospital order in New Zealand only if satisfied that—
 
@@ -1012,7 +1036,7 @@ In this section and sections 40 to 45,—
 - (c) the Governor consents to any conditions of enforcement proposed by the Minister; and
 - (d) it is appropriate in all the circumstances that the Minister agrees to enforce the sentence or order.
 
-(5) The consent referred to in subsection (4)(b) may, if the Governor or the Minister considers it necessary in view of the person’s age, or physical or mental condition, be given by a person acting on behalf of the person.
+(5) The consent referred to in subsection (4)(b) may, if the Governor or the Minister considers it necessary in view of the person's age, or physical or mental condition, be given by a person acting on behalf of the person.
 
 <a id="DLM170802"></a>
 
@@ -1049,7 +1073,7 @@ In this section and sections 40 to 45,—
 
 - (a) set out any applicable conditions of enforcement; and
 - (b) state whether or not the person is a New Zealand citizen; and
-- (c) if regulations made under section 15 prescribe a form for enforcement orders, be in that form.
+- (c) if regulations made under [section 15](#DLM170239) prescribe a form for enforcement orders, be in that form.
 
 (5) The date of the enforcement order is the date specified in the order.
 
@@ -1057,7 +1081,7 @@ In this section and sections 40 to 45,—
 
 #### 59 Notification that enforcement order will not be made
 
-If any of the following occurs, the Minister must immediately give notice to the people listed in section 58(3)(a) to (e) that an enforcement order will not be made in respect of a particular Pitcairn sentence or hospital order:
+If any of the following occurs, the Minister must immediately give notice to the people listed in [section 58(3)(a) to (e)](#DLM170803) that an enforcement order will not be made in respect of a particular Pitcairn sentence or hospital order:
 
 - (a) the Minister is advised by the Governor that an enforcement order will not be sought in relation to the sentence or order:
 - (b) the Minister declines a request to enforce a Pitcairn sentence or hospital order:
@@ -1069,7 +1093,7 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 #### 60 Status of offender between sentencing and decision on enforcement order
 
-(1) When a Pitcairn offender is sentenced by a Pitcairn Court, the offender must be detained in custody, for the period determined under subsection (4) or subsection (5), as if he or she were remanded in custody between conviction and sentence; and New Zealand law applies to the offender, except as provided in section 18.
+(1) When a Pitcairn offender is sentenced by a Pitcairn Court, the offender must be detained in custody, for the period determined under subsection (4) or subsection (5), as if he or she were remanded in custody between conviction and sentence; and New Zealand law applies to the offender, except as provided in [section 18](#DLM170244).
 
 (2) The Pitcairn warrant of commitment, supervision order, or community work order (as the case may be) relating to the sentence is sufficient authority for the detention under this section of the offender who is subject to the sentence.
 
@@ -1094,18 +1118,18 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 #### 61 Status of person subject to hospital order between making of order and decision on enforcement order
 
-(1) When a Pitcairn Court makes a hospital order in relation to a person, the person must be detained in a hospital as if the person were a special patient (as defined in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992) who,—
+(1) When a Pitcairn Court makes a hospital order in relation to a person, the person must be detained in a hospital as if the person were a special patient (as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992) who,—
 
-- (a) in the case of a person who has been found by the Pitcairn Court to be unfit to plead, is subject to an order under section 115(1)(a) of the Criminal Justice Act 1985, having been found to be under disability (as defined in section 108(1) of that Act); or
-- (b) in the case of a person who has been acquitted by the Pitcairn Court on the grounds of insanity, is subject to an order under section 115(1)(b) of the Criminal Justice Act 1985.
+- (a) in the case of a person who has been found by the Pitcairn Court to be unfit to plead, is subject to an order under [section 115(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, having been found to be under disability (as defined in [section 108(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of that Act); or
+- (b) in the case of a person who has been acquitted by the Pitcairn Court on the grounds of insanity, is subject to an order under [section 115(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
 
-(2) New Zealand law applies to a person detained under this section, except as provided in section 18.
+(2) New Zealand law applies to a person detained under this section, except as provided in [section 18](#DLM170244).
 
 (3) The hospital order made by the Pitcairn Court is sufficient authority for the detention of the person under this section as a special patient.
 
 (4) A person who is subject to a hospital order may not be detained under this section beyond whichever of the following dates first applies:
 
-- (a) the date on which the Director of Mental Health receives notice under section 59 that an enforcement order will not be made:
+- (a) the date on which the Director of Mental Health receives notice under [section 59](#DLM170804) that an enforcement order will not be made:
 - (b) 28 days after the order was made, unless the Director of Mental Health is advised that a request for enforcement has been made, in which case paragraph (c) applies:
 - (c) 3 months after the order was made unless, before that date,—
   - (i) an enforcement order is made with respect to the order (in which case the offender ceases to be detained under this section and commences detention under the enforcement order instead); or
@@ -1124,21 +1148,21 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 #### 62 Detention and removal if enforcement order will not be made
 
-(1) If the Minister gives notice under section 59 that an enforcement order will not be made in respect of a particular Pitcairn sentence or hospital order, the Minister may make an order under this section in respect of the person who is subject to the sentence or order.
+(1) If the Minister gives notice under [section 59](#DLM170804) that an enforcement order will not be made in respect of a particular Pitcairn sentence or hospital order, the Minister may make an order under this section in respect of the person who is subject to the sentence or order.
 
 (2) An order under this section is an order—
 
 - (a) for the continued detention, for up to 28 days, of a person who is detained at the time the order is made; or
-- (b) in respect of a person who is at large under an order made under section 60(3) at the time the order is made, for the cancellation of that order, for the return of the person to detention, and for his or her subsequent detention for up to 28 days.
+- (b) in respect of a person who is at large under an order made under [section 60(3)](#DLM170806) at the time the order is made, for the cancellation of that order, for the return of the person to detention, and for his or her subsequent detention for up to 28 days.
 
-(3) With respect to a person referred to in subsection (2)(b), the Minister may issue a notice for the person’s apprehension; and after the notice is issued any member of the New Zealand Police may, whether or not the member has possession of the notice, apprehend the person for the purpose of returning him or her to detention.
+(3) With respect to a person referred to in subsection (2)(b), the Minister may issue a notice for the person's apprehension; and after the notice is issued any member of the New Zealand Police may, whether or not the member has possession of the notice, apprehend the person for the purpose of returning him or her to detention.
 
-(4) New Zealand law applies to a person detained under this section, except as provided in section 18.
+(4) New Zealand law applies to a person detained under this section, except as provided in [section 18](#DLM170244).
 
 (5) No person may be detained under an order made under this section for more than 28 days, but the person may be released before the expiry of 28 days if, upon release, the person is taken into the custody of—
 
 - (a) a member of the New Zealand Police or an **authorised person** (being a person who is authorised by the Governor to take custody of the person), for the purpose of removing the detained person from New Zealand; or
-- (b) a person who is exercising powers under the Immigration Act 1987 or any other enactment.
+- (b) a person who is exercising powers under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or any other enactment.
 
 (6) An order under this section also authorises any member of the New Zealand Police or any authorised person to do all or any of the following in respect of a person who is subject to an order under this section:
 
@@ -1146,7 +1170,7 @@ If any of the following occurs, the Minister must immediately give notice to the
 - (b) hold the person in custody at the point of departure pending removal from New Zealand:
 - (c) escort the person out of New Zealand.
 
-(7) Without limiting subsections (2) to (6), the Minister must make any arrangements that may be necessary to facilitate the removal from New Zealand (other than under the Immigration Act 1987) of a person whose Pitcairn sentence or hospital order is not to be enforced in New Zealand.
+(7) Without limiting subsections (2) to (6), the Minister must make any arrangements that may be necessary to facilitate the removal from New Zealand (other than under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)) of a person whose Pitcairn sentence or hospital order is not to be enforced in New Zealand.
 
 ### Enforcing Pitcairn sentences and hospital orders
 
@@ -1159,17 +1183,17 @@ If any of the following occurs, the Minister must immediately give notice to the
 - (a) an enforcement order for the enforcement of a sentence of imprisonment has effect in New Zealand as a New Zealand warrant of commitment for imprisonment for the term specified by the Pitcairn Court and, if applicable, as a New Zealand order for minimum period of imprisonment for the period specified by the Pitcairn Court:
 - (b) an enforcement order for the enforcement of a sentence of supervision has effect in New Zealand as a New Zealand order for sentence of supervision for the period specified by the Pitcairn Court:
 - (c) an enforcement order for the enforcement of a sentence of community work has effect in New Zealand as a New Zealand order for sentence of community work for the number of hours specified by the Pitcairn Court:
-- (d) an enforcement order in respect of a person who has been found unfit to plead has effect in New Zealand as if the person were subject to an order under section 115(1)(a) of the Criminal Justice Act 1985, having been found to be under disability (as defined in section 108(1) of that Act):
-- (e) an enforcement order in respect of a person who has been found not guilty on the grounds of insanity has effect in New Zealand as an order made under section 115(1)(b) of the Criminal Justice Act 1985.
+- (d) an enforcement order in respect of a person who has been found unfit to plead has effect in New Zealand as if the person were subject to an order under [section 115(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, having been found to be under disability (as defined in [section 108(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of that Act):
+- (e) an enforcement order in respect of a person who has been found not guilty on the grounds of insanity has effect in New Zealand as an order made under [section 115(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
 
-(2) Every Pitcairn sentence and hospital order to which an enforcement order relates must be enforced as far as possible as if the sentence or order, along with any conditions or directions associated with it, had been imposed or made by a New Zealand court, subject only to any modifications required by this Act or the conditions of enforcement (as provided in section 57).
+(2) Every Pitcairn sentence and hospital order to which an enforcement order relates must be enforced as far as possible as if the sentence or order, along with any conditions or directions associated with it, had been imposed or made by a New Zealand court, subject only to any modifications required by this Act or the conditions of enforcement (as provided in [section 57](#DLM170802)).
 
-(3) Despite subsection (1)(b), if an application is made under section 54(1) or (2) of the Sentencing Act 2002 for the variation or cancellation of a sentence of supervision, the New Zealand court may exercise its powers under section 54(3)(a) of that Act, but, if the court considers that the exercise of powers under section 54(3)(b) or (c) of that Act would be appropriate, it must—
+(3) Despite subsection (1)(b), if an application is made under [section 54(1) or (2)](9-sentencing-act-2002.md#DLM136028) of the Sentencing Act 2002 for the variation or cancellation of a sentence of supervision, the New Zealand court may exercise its powers under section 54(3)(a) of that Act, but, if the court considers that the exercise of powers under section 54(3)(b) or (c) of that Act would be appropriate, it must—
 
 - (a) refer the matter to the Pitcairn Court for determination; and
 - (b) suspend the sentence pending the decision of that Court and any necessary amendment or cancellation of the relevant enforcement order.
 
-(4) Despite subsection (1)(c), if an application is made under section 68(1) or (2) of the Sentencing Act 2002 for the variation or cancellation of a sentence of community work, the New Zealand court may not exercise its powers under section 68(3) of that Act, but must—
+(4) Despite subsection (1)(c), if an application is made under [section 68(1) or (2)](9-sentencing-act-2002.md#DLM136064) of the Sentencing Act 2002 for the variation or cancellation of a sentence of community work, the New Zealand court may not exercise its powers under section 68(3) of that Act, but must—
 
 - (a) refer the matter to the Pitcairn Court for determination; and
 - (b) suspend the sentence pending the decision of that Court and any necessary amendment or cancellation of the relevant enforcement order.
@@ -1180,21 +1204,21 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 (1) The law of New Zealand applies to every person who is subject to an enforcement order as if the person were serving a sentence imposed by a New Zealand court, or were subject to an order made by a New Zealand court (as the case may be).
 
-(2) Subsection (1) is subject to sections 18 and 63(3) and (4), and to subsections (3), (5), and (6) of this section.
+(2) Subsection (1) is subject to [sections 18](#DLM170244) and [63(3) and (4)](#DLM170812), and to subsections (3), (5), and (6) of this section.
 
 (3) A Pitcairn offender or person subject to a hospital order may be removed from New Zealand to another country under either of the following Acts only with the prior consent in writing of the Governor:
 
-- (a) Extradition Act 1999:
-- (b) Mutual Assistance in Criminal Matters Act 1992.
+- (a) [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627):
+- (b) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056).
 
-(4) For the avoidance of doubt, if a Pitcairn offender, while subject to an enforcement order, is sentenced in a New Zealand court for a New Zealand offence, the Pitcairn sentence that is the subject of the enforcement order is for all purposes to be treated as if it were a New Zealand sentence, and the Sentencing Act 2002 and the Parole Act 2002 apply accordingly.
+(4) For the avoidance of doubt, if a Pitcairn offender, while subject to an enforcement order, is sentenced in a New Zealand court for a New Zealand offence, the Pitcairn sentence that is the subject of the enforcement order is for all purposes to be treated as if it were a New Zealand sentence, and the [Sentencing Act 2002](9-sentencing-act-2002.md#DLM135341) and the [Parole Act 2002](10-parole-act-2002.md#DLM137631) apply accordingly.
 
-(5) For the purpose of determining, under the Parole Act 2002, how much of a sentence an offender has served, the following types of detention that occur before an enforcement order is made, along with the types of detention referred to in section 91 of that Act, are pre-sentence detention:
+(5) For the purpose of determining, under the [Parole Act 2002](10-parole-act-2002.md#DLM137631), how much of a sentence an offender has served, the following types of detention that occur before an enforcement order is made, along with the types of detention referred to in [section 91](10-parole-act-2002.md#DLM139346) of that Act, are pre-sentence detention:
 
 - (a) detention overseas during any step in the Pitcairn trial of the offender, or in any associated extradition proceedings, as evidenced by a certificate, signed by the Governor, showing the number of days of that detention:
-- (b) detention in a prison or hospital in New Zealand pursuant to a provision of this Act, if that detention is not, or may not be, already treated as pre-sentence detention under the Parole Act 2002.
+- (b) detention in a prison or hospital in New Zealand pursuant to a provision of this Act, if that detention is not, or may not be, already treated as pre-sentence detention under the [Parole Act 2002](10-parole-act-2002.md#DLM137631).
 
-(6) Subsection (5) applies, with all necessary modifications, for the purpose of determining the maximum period of detention (as described in section 116 of the Criminal Justice Act 1985) of a person who is subject to a hospital order, having been found by a Pitcairn Court to be unfit to plead.
+(6) Subsection (5) applies, with all necessary modifications, for the purpose of determining the maximum period of detention (as described in [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985) of a person who is subject to a hospital order, having been found by a Pitcairn Court to be unfit to plead.
 
 <a id="DLM170814"></a>
 
@@ -1224,18 +1248,18 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 #### 66 Expiry of enforcement orders
 
-(1) An enforcement order in respect of an offender who is subject to a sentence of imprisonment expires on the date after the offender’s release on which any release conditions to which he or she is subject cease to apply, unless subsection (5) applies.
+(1) An enforcement order in respect of an offender who is subject to a sentence of imprisonment expires on the date after the offender's release on which any release conditions to which he or she is subject cease to apply, unless subsection (5) applies.
 
 (2) An enforcement order in respect of an offender who is subject to a community-based sentence expires on the date specified by a probation officer in a notice to the chief executive of the Department of Corrections that identifies the date on which the offender has completed the community-based sentence.
 
 (3) An enforcement order in respect of a person who is subject to a hospital order expires,—
 
-- (a) in the case of a person who was found by a Pitcairn Court to be unfit to plead, when the Attorney-General directs, under section 116 of the Criminal Justice Act 1985, that the person either be brought before the appropriate court or be held as a patient, rather than as a special patient:
-- (b) in the case of a person who was acquitted on the grounds of insanity, when the person is discharged under section 117 of the Criminal Justice Act 1985 or a direction is given under that section for the person to be held as a patient, rather than as a special patient.
+- (a) in the case of a person who was found by a Pitcairn Court to be unfit to plead, when the Attorney-General directs, under [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, that the person either be brought before the appropriate court or be held as a patient, rather than as a special patient:
+- (b) in the case of a person who was acquitted on the grounds of insanity, when the person is discharged under [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or a direction is given under that section for the person to be held as a patient, rather than as a special patient.
 
-(4) The fact that a person is still subject to an enforcement order does not, of itself, give the person a right to remain in New Zealand, and the person may be required under the Immigration Act 1987 to leave New Zealand even if he or she is still subject to release conditions.
+(4) The fact that a person is still subject to an enforcement order does not, of itself, give the person a right to remain in New Zealand, and the person may be required under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to leave New Zealand even if he or she is still subject to release conditions.
 
-(5) If a person who is subject to an enforcement order is required under the Immigration Act 1987 to leave New Zealand, then, despite anything in this section, the enforcement order expires on the date that the person leaves the country as required under the Immigration Act 1987.
+(5) If a person who is subject to an enforcement order is required under the Immigration Act 1987 to leave New Zealand, then, despite anything in this section, the enforcement order expires on the date that the person leaves the country as required under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
 
 <a id="DLM170816"></a>
 
@@ -1245,11 +1269,11 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 (2) The chief executive of the Department of Corrections must, as soon as practicable, advise the chief executive of the Department of Labour of—
 
-- (a) the key dates and non-parole period (as determined under, and in accordance with, section 88 of the Parole Act 2002) of an overseas person who is subject to a sentence of imprisonment, and of any changes to those dates or that period; and
+- (a) the key dates and non-parole period (as determined under, and in accordance with, [section 88](10-parole-act-2002.md#DLM139342) of the Parole Act 2002) of an overseas person who is subject to a sentence of imprisonment, and of any changes to those dates or that period; and
 - (b) the actual or expected date on which an overseas person who is detained in prison or on home detention is or will be released from detention; and
 - (c) the actual or expected date on which an overseas person who is subject to a community-based sentence finishes or will finish his or her sentence.
 
-(3) With respect to an overseas person who is subject to a sentence of imprisonment, the chief executive of the Department of Labour is deemed to be included in the list in section 43(2) of the Parole Act 2002 (which lists various people who must receive notice of impending Parole Board hearings).
+(3) With respect to an overseas person who is subject to a sentence of imprisonment, the chief executive of the Department of Labour is deemed to be included in the list in [section 43(2)](10-parole-act-2002.md#DLM138835) of the Parole Act 2002 (which lists various people who must receive notice of impending Parole Board hearings).
 
 (4) The person who is in charge of a hospital in which an overseas person is detained must give notice to the chief executive of the Department of Labour, as soon as practicable, of the date on which the overseas person ceases, or will cease, to be a special patient.
 
@@ -1257,17 +1281,56 @@ If any of the following occurs, the Minister must immediately give notice to the
 
 ## Schedule 1 Agreement
 
-s 4(1)
+[s 4(1)](#DLM169873)
 
-\[*This table is not part of the Agreement and is included for convenience*\]
+<a id="DLM2440207"></a>
+
+##### Agreement between the Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland concerning Trials under Pitcairn Law in New Zealand and Related Matters
+
+|  |
+| --- |
+| **Contents** |
+| \[*This table is not part of the Agreement and is included for convenience*\] |
+
+| **Article**<br>**No** |  | **Page**<br>**No** |
+| --- | --- | --- |
+| 1 | Definitions | 52 |
+| 2 | Purpose and Scope of the Agreement | 55 |
+| 3 | The Pitcairn Court | 55 |
+| 4 | Juridical Personality of the Pitcairn Court | 56 |
+| 5 | Inviolability of the premises of the Pitcairn Court | 56 |
+| 6 | Law and Authority on the Premises of the Pitcairn Court | 57 |
+| 7 | Protection of the Premises of the Pitcairn Court | 57 |
+| 8 | Immunity of the Pitcairn Court | 57 |
+| 9 | Inviolability of Archives and Documents of the Pitcairn Court and Pitcairn Prosecutor | 58 |
+| 10 | Exemption from Taxes and Duties | 58 |
+| 11 | Communications | 58 |
+| 12 | Essential Services for the Premises of the Pitcairn Court | 59 |
+| 13 | Emblem, Markings, and Flag | 59 |
+| 14 | Immunities | 59 |
+| 15 | Defence Counsel | 60 |
+| 16 | The Accused | 60 |
+| 17 | Remand in Custody or on Bail | 62 |
+| 18 | Enforcement of Sentences | 62 |
+| 19 | Application of Article 18 | 65 |
+| 20 | Witnesses | 66 |
+| 21 | Co-operation with the Competent Authorities | 67 |
+| 22 | Notification | 67 |
+| 23 | Entry into and Exit from the Host Country | 67 |
+| 24 | Costs and Indemnity | 68 |
+| 25 | Legal Co-operation | 69 |
+| 26 | Subsidiary Arrangements | 69 |
+| 27 | Settlement of Disputes | 70 |
+| 28 | Final Provisions | 70 |
+|  |  |  |
 
 The Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland,
 
 Have agreed as follows:
 
-<a id="LMS1236016"></a>
+<a id="DLM2430603"></a>
 
-#### Article 1 Definitions
+### Article 1 Definitions
 
 For the purposes of this Agreement, the following definitions shall apply:
 
@@ -1284,14 +1347,14 @@ For the purposes of this Agreement, the following definitions shall apply:
 - (g) “host country” means New Zealand;
 - (h) “Islands” means the Islands of Pitcairn, Henderson, Ducie, and Oeno;
 - (i) “Magistrate” means any person appointed to that office by the Governor pursuant to section 11(1) and (4) of the Judicature (Courts) Ordinance 1999 (Pitcairn);
-- (j) “Magistrate’s Court” means the Court established by section 10(1) of the Judicature (Courts) Ordinance 1999 (Pitcairn);
+- (j) “Magistrate's Court” means the Court established by section 10(1) of the Judicature (Courts) Ordinance 1999 (Pitcairn);
 - (k) “offender” means a prisoner, or a prisoner who is on parole or subject to release conditions, or a person who is subject to a community-based sentence;
 - (l) “Parties” means the Government of New Zealand and the Government of the United Kingdom of Great Britain and Northern Ireland;
 - (m) “Pitcairn Court” means any of the following:
-  - (i) the Magistrate’s Court;
+  - (i) the Magistrate's Court;
   - (ii) the Supreme Court; and
   - (iii) the Pitcairn Court of Appeal;
-- (n) “Pitcairn Court of Appeal” means the Pitcairn Court of Appeal established by article 3 of the Pitcairn Court of Appeal Order 2000 (United Kingdom);
+- (n) “Pitcairn Court of Appeal” means the Pitcairn Court of Appeal established by Article 3 of the Pitcairn Court of Appeal Order 2000 (United Kingdom);
 - (o) “premises of the Pitcairn Court” means the buildings and land (including installations and facilities) in the host country occupied and used by the Pitcairn Court from time to time for the purpose of any trial;
 - (p) “prisoner” means a person who is required to be detained in a prison or in a hospital or other institution pursuant to a sentence imposed by, or by virtue of an order made by, the Pitcairn Court in the course of the exercise of its criminal jurisdiction;
 - (q) “prison sentence”
@@ -1300,7 +1363,7 @@ For the purposes of this Agreement, the following definitions shall apply:
 - (r) “Public Prosecutor”
   - (i) means the person appointed by the Governor to be the Public Prosecutor for the Islands; and
   - (ii) includes any person lawfully exercising or performing the functions or powers of the Public Prosecutor;
-- (s) “Registrar”, in relation to the Magistrate’s Court, Supreme Court, or Pitcairn Court of Appeal,
+- (s) “Registrar”, in relation to the Magistrate's Court, Supreme Court, or Pitcairn Court of Appeal,
   - (i) means the person appointed by the Governor as the Registrar of that Court; and
   - (ii) includes any person appointed by the Governor as a Deputy Registrar of that Court;
 - (t) “sentence” means a prison sentence or a community-based sentence;
@@ -1314,9 +1377,9 @@ For the purposes of this Agreement, the following definitions shall apply:
   - (vi) any other associated matters;
 - (w) “witness” means a person required or expected to give evidence in the trial of an accused.
 
-<a id="LMS1236017"></a>
+<a id="DLM2430604"></a>
 
-#### Article 2 Purpose and Scope of the Agreement
+### Article 2 Purpose and Scope of the Agreement
 
 - (1) This Agreement provides for-
   - (a) the sitting and proper functioning of the Pitcairn Court in New Zealand for the purposes of any trial; and
@@ -1325,108 +1388,104 @@ For the purposes of this Agreement, the following definitions shall apply:
   - (a) any trial arising from investigations into allegations of sexual offending on the Islands, conducted by the Kent Police from 1999 to 2001; and
   - (b) any other trial that the Government, from time to time, agrees to host after being requested to do so by the Governor.
 
-<a id="LMS1236018"></a>
+<a id="DLM2430605"></a>
 
-#### Article 3 The Pitcairn Court
+### Article 3 The Pitcairn Court
 
 - (1) The Government undertakes to host the Pitcairn Court for the sole purpose, and for the duration, of any trial in New Zealand. For this purpose the Government shall permit the Pitcairn Court to sit in New Zealand in the premises of the Pitcairn Court.
 - (2) The jurisdiction of the Pitcairn Court is limited to any trial.
 - (3) The Government shall also permit the detention of the accused for the purposes of the trial within the premises of the Pitcairn Court in accordance with Pitcairn law and practice. The enforcement of all other sanctions involving the deprivation of liberty of persons within those premises is not permitted, except in so far as the Pitcairn Court orders or authorises:
   - (a) the temporary detention of witnesses transferred in custody to the premises of the Pitcairn Court;
   - (b) the temporary detention of witnesses in the course of their evidence;
-  - (c) the temporary detention of persons who may have committed offences within the premises of the Pitcairn Court, including contempt of Court; and
-  - (d) the imprisonment of persons found guilty summarily of contempt of Court.
+  - (c) the temporary detention of persons who may have committed offences within the premises of the Pitcairn Court, including contempt of court; and
+  - (d) the imprisonment of persons found guilty summarily of contempt of court.
 - (4) The conduct of any trial by the Pitcairn Court shall be exempt and immune from judicial or other challenge in the host country.
-- (5) The Governor shall consult with the Government before appointing to the Pitcairn Court a New Zealand judge who holds a current warrant.
+- (5) The Governor shall consult with the Government before appointing to the Pitcairn Court a New Zealand Judge who holds a current warrant.
 
-<a id="LMS1236019"></a>
+<a id="DLM2430606"></a>
 
-#### Article 4 Juridical Personality of the Pitcairn Court
+### Article 4 Juridical Personality of the Pitcairn Court
 
-- (1) The Pitcairn Court shall possess in the host country full juridical personality. This shall, in particular, include the capacity—
+- (1) The Pitcairn Court shall possess in the host country full juridical personality. This shall, in particular, include the capacity -
   - (a) to enter into contracts;
   - (b) to acquire and dispose of real and personal property of every kind;
   - (c) to institute legal proceedings; and
   - (d) to enter into subsidiary arrangements with the Government as envisaged in Article 26.
 - (2) For the purposes of this Article, the Pitcairn Court shall be represented by the Registrar of the Court concerned.
 
-<a id="LMS1236020"></a>
+<a id="DLM2430607"></a>
 
-#### Article 5 Inviolability of the premises of the Pitcairn Court
+### Article 5 Inviolability of the premises of the Pitcairn Court
 
 - (1) The premises of the Pitcairn Court shall be inviolable.
 - (2) The competent authorities shall not enter the premises of the Pitcairn Court to perform any official duty, except with the express consent of, or at the request of, the Registrar of the Court concerned or an official designated by that Registrar. Judicial actions and the service or execution of legal process, including the seizure of private property, shall not be enforced on the premises of the Pitcairn Court except with the consent of, and in accordance with conditions approved by, the Registrar of the Court concerned.
 - (3) In case of fire or other emergency requiring prompt protective action, or in the event that the competent authorities have reasonable cause to believe that such an emergency has occurred or is about to occur, on the premises of the Pitcairn Court, the consent of the Registrar of the Court concerned, or an official designated by that Registrar to any necessary entry into the premises of the Pitcairn Court shall be presumed if neither of them could be reached in time.
 - (4) The Pitcairn Court may expel or exclude from the premises of the Pitcairn Court persons whose presence is not considered by the Pitcairn Court to be conducive to the maintenance of order or the conduct of any trial.
 
-<a id="LMS1236021"></a>
+<a id="DLM2430608"></a>
 
-#### Article 6 Law and Authority on the Premises of the Pitcairn Court
+### Article 6 Law and Authority on the Premises of the Pitcairn Court
 
 - (1) The premises of the Pitcairn Court shall be under the control and authority of the Pitcairn Court, as provided in this Agreement.
 - (2) Except as otherwise provided in this Agreement, the laws of the host country shall apply within the premises of the Pitcairn Court.
 
-<a id="LMS1236022"></a>
+<a id="DLM2430609"></a>
 
-#### Article 7 Protection of the Premises of the Pitcairn Court
+### Article 7 Protection of the Premises of the Pitcairn Court
 
 The Registrar of the Court concerned may request the assistance of the New Zealand Police if that assistance is reasonably necessary in order to preserve law and order within the premises of the Pitcairn Court or in the immediate vicinity of the premises, or to remove a person from those premises.
 
-<a id="LMS1236023"></a>
+<a id="DLM2430610"></a>
 
-#### Article 8 Immunity of the Pitcairn Court
+### Article 8 Immunity of the Pitcairn Court
 
 The Pitcairn Court, its property, funds, and assets, wherever located in the host country and by whomsoever held, shall enjoy immunity from every form of legal process, except insofar as, in any particular case, the Pitcairn Court has expressly waived its immunity. Waiver of immunity from jurisdiction shall not be held to imply waiver of immunity in respect of execution of any judgment, for which a separate waiver shall be necessary.
 
-<a id="LMS1236024"></a>
+<a id="DLM2430611"></a>
 
-#### Article 9 Inviolability of Archives and Documents of the Pitcairn Court and Pitcairn Prosecutor
+### Article 9 Inviolability of Archives and Documents of the Pitcairn Court and Pitcairn Prosecutor
 
 - (1) The archives of the Pitcairn Court and, in general, all documents and materials made available to, belonging to, or used by the Court, wherever located in the host country and by whomsoever held, shall be inviolable.
 - (2) The Public Prosecutor shall be accorded inviolability of all documents relating to the performance in New Zealand of his or her functions as Prosecutor.
 
-<a id="LMS1236025"></a>
+<a id="DLM2430612"></a>
 
-#### Article 10 Exemption from Taxes and Duties
+### Article 10 Exemption from Taxes and Duties
 
 - (1) Within the scope of its official functions, the Pitcairn Court, its assets, income and other property, shall be exempt from income tax.
 - (2) The Pitcairn Court shall be exempt from all duties and taxes in respect of the import of goods, including publications and motor vehicles, to New Zealand, the import of which by the Pitcairn Court is necessary for the exercise of its official activities.
 - (3) Goods acquired or imported under paragraph (2) shall not be sold, given away, or otherwise disposed of, except in accordance with conditions agreed on with the Government.
 
-<a id="LMS1236026"></a>
+<a id="DLM2430613"></a>
 
-#### Article 11 Communications
+### Article 11 Communications
 
 - (1) The Pitcairn Court shall be permitted to communicate as necessary for the performance of its functions, free from interference by the Government.
 - (2) For the fulfilment of its purposes, the Pitcairn Court shall have the right to publish freely and without restrictions within the host country.
 
-<a id="LMS1236028"></a>
+<a id="DLM2430614"></a>
 
-#### Article 12 Essential Services for the Premises of the Pitcairn Court
-
-(1) *\[Blank\]*
-
-(2) *\[Blank\]*
+### Article 12 Essential Services for the Premises of the Pitcairn Court
 
 - (1) In case of force majeure resulting in a complete or partial disruption of essential services required for the functioning of the Pitcairn Court, the Pitcairn Court shall be accorded the same priority for restoration of those services as is given to the courts of the host country.
 - (2) Any works relating to the essential services required for the functioning of the Pitcairn Court shall be carried out only with the consent of the Registrar of the Court concerned.
 
-<a id="LMS1236029"></a>
+<a id="DLM2430615"></a>
 
-#### Article 13 Emblem, Markings, and Flag
+### Article 13 Emblem, Markings, and Flag
 
 The Pitcairn Court shall be entitled to display on its premises its emblem and markings, as well as the appropriate flag.
 
-<a id="LMS1236030"></a>
+<a id="DLM2430616"></a>
 
-#### Article 14 Immunities
+### Article 14 Immunities
 
 - (1) The Judges, the Magistrates, the Registrar, the Public Prosecutor, and officials of the Pitcairn Court shall enjoy immunity from criminal and civil jurisdiction in respect of words spoken or written and other acts performed by them in their official capacity. Such immunity shall continue to be accorded to them after termination of their official position in respect of activities carried out on behalf of the Pitcairn Court.
 - (2) The immunities are accorded to the Judges, the Magistrates, the Registrar, the Public Prosecutor, and officials of the Pitcairn Court, in the interest of the Pitcairn Court, and not for the personal benefit of the persons themselves. The right to waive the immunity in any case where it can be waived without prejudice to the purposes for which it is accorded shall vest in the Governor.
 
-<a id="LMS1236031"></a>
+<a id="DLM2430617"></a>
 
-#### Article 15 Defence Counsel
+### Article 15 Defence Counsel
 
 - (1) Defence counsel acting for an accused or for an offender shall not be subjected by the host country to any measure which may affect the free and independent performance of their functions under Pitcairn law.
 - (2) In particular -
@@ -1437,9 +1496,9 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
 - (5) Paragraph (2) shall apply also to persons directly assisting defence counsel.
 - (6) This Article shall be without prejudice to such disciplinary rules as may be applicable to defence counsel.
 
-<a id="LMS1236032"></a>
+<a id="DLM2430618"></a>
 
-#### Article 16 The Accused
+### Article 16 The Accused
 
 - (1) Following a request by the Governor, the Government shall facilitate the transfer through the territory of the host country of an accused in transit from another country to the premises of the Pitcairn Court.
 - (2) An accused already present in the host country shall, in accordance with the relevant law and arrangements, be transferred to the premises of the Pitcairn Court for the purposes of any trial.
@@ -1452,18 +1511,18 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
   - (c) in any of the situations specified in Article 18(13) (which relates to departure following the enforcement of certain sentences in New Zealand); or
   - (d) on being sentenced by the Pitcairn Court where that sentence is not to be served in New Zealand.
 
-<a id="LMS1236033"></a>
+<a id="DLM2430619"></a>
 
-#### Article 17 Remand in Custody or on Bail
+### Article 17 Remand in Custody or on Bail
 
 - (1) The Government shall recognise, and permit the enforcement, in accordance with New Zealand law, by competent authorities in the host country of orders made in any trial by the Pitcairn Court that relate to the remand in custody or on bail of an accused.
 - (2) Where the Pitcairn Court remands an accused in custody in a New Zealand prison while so remanded the accused shall be subject to the laws and practice of the host country relating to detention of prisoners.
 - (3) In deciding whether to release an accused on bail in New Zealand the Pitcairn Court shall, in addition to any relevant factors under Pitcairn law, also have regard to the considerations that a New Zealand court would take into account in a case of a similar nature, including whether there is a risk that the accused may interfere with witnesses or other evidence in New Zealand and whether there is a risk that the accused may offend against New Zealand law while on bail. The Pitcairn Court shall not impose any bail conditions on a person released on bail in New Zealand that could not have been imposed under New Zealand law.
 - (4) The Registrar shall notify the competent authorities of the host country of orders made in any trial by the Pitcairn Court that relate to the remand in custody or on bail of an accused.
 
-<a id="LMS1236034"></a>
+<a id="DLM2430620"></a>
 
-#### Article 18 Enforcement of Sentences
+### Article 18 Enforcement of Sentences
 
 - (1) A sentence imposed on an offender by the Pitcairn Court in a trial to which this Agreement applies may, in accordance with this Article, be enforced in New Zealand.
 - (2) A request for enforcement of a sentence may be made by the Governor and shall be communicated through diplomatic channels. The Government may invite the Governor to make such a request. The Government shall decide whether or not to grant the request and may, in its sole discretion, refuse the request or may grant the request subject to conditions. The Government shall inform the Governor of its decision through diplomatic channels.
@@ -1476,7 +1535,7 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
     - (ii) the length of time already served by the offender (if any);
     - (iii) information on the behaviour of the offender which may be relevant for parole determinations and any credits to which the offender is entitled, including on account of pre-trial confinement or other reasons.
 - (4) The Governor shall, as far as possible, provide the Government with any other relevant information, documents or statements, including any psychiatric reports, pre-sentence reports, sentencing notes, and victim impact statements, before or when making a request for enforcement. The Government may seek further information from the Governor before deciding whether or not to grant the request.
-- (5) A request for enforcement may not be granted unless the offender gives free and informed consent to the enforcement of the sentence in New Zealand in full knowledge of its legal consequences. Where, in view of the offender’s age or physical or mental condition either Party considers it necessary, the offender’s consent may be given by a person entitled to act on the offender’s behalf. The Government shall be given the opportunity to verify that the consent of the offender has been given in accordance with this paragraph.
+- (5) A request for enforcement may not be granted unless the offender gives free and informed consent to the enforcement of the sentence in New Zealand in full knowledge of its legal consequences. Where, in view of the offender's age or physical or mental condition either Party considers it necessary, the offender's consent may be given by a person entitled to act on the offender's behalf. The Government shall be given the opportunity to verify that the consent of the offender has been given in accordance with this paragraph.
 - (6) If a request is granted, the Government shall, if required under the law of the host country, convert the sentence in accordance with that law. When converting the sentence the Government -
   - (a) shall be bound by the findings as to the facts insofar as they appear explicitly or implicitly from the judgment or memorandum of the Pitcairn Court;
   - (b) may not convert a sanction involving deprivation of liberty to a pecuniary sanction nor to a community-based sentence;
@@ -1496,55 +1555,55 @@ The Pitcairn Court shall be entitled to display on its premises its emblem and m
   - (b) in the case of a person detained in a hospital or other institution under an order of the Pitcairn Court but to whom paragraph (a) does not apply, when that person ceases to be liable to be subject to that order or to be detained in the hospital or other institution, whichever is the earlier;
   - (c) in the case of a community-based sentence, on the completion of that sentence.
 
-<a id="LMS1236035"></a>
+<a id="DLM2430621"></a>
 
-#### Article 19 Application of Article 18
+### Article 19 Application of Article 18
 
 - (1) Article 18 shall not apply if, when giving its agreement to host a trial to which Article 2(2)(b) relates, the Government notifies the Governor that it will not contemplate enforcing any sentence that the Pitcairn Court might impose in such a trial.
 - (2) Nothing in this Article limits the discretion of the Government to refuse a request under Article 18(2) where no notification is given under this Article at the time that agreement to host the trial is given.
 
-<a id="LMS1236036"></a>
+<a id="DLM2430622"></a>
 
-#### Article 20 Witnesses
+### Article 20 Witnesses
 
 - (1) The Government shall permit the entry into New Zealand of witnesses for the sole purpose of attending the trial.
 - (2) The Government shall facilitate the transfer through the territory of the host country of any witness, including a witness in custody, in transit from another country to the premises of the Pitcairn Court.
 - (3) Where a witness is required to be held in custody the Government shall facilitate, in accordance with any relevant arrangements, the transfer of the witness through the territory of the host country between the Pitcairn Court and a New Zealand prison.
-- (4) A witness in custody in a New Zealand prison while so detained shall be subject to the laws and practice of the host country relating to detention of prisoners
+- (4) A witness in custody in a New Zealand prison while so detained shall be subject to the laws and practice of the host country relating to detention of prisoners.
 - (5) The Government shall facilitate the protection of any witness in accordance with its law.
 - (6) The Government shall not exercise its criminal jurisdiction over a witness to whom paragraph (2) refers in respect of conduct or convictions prior to the arrival of the witness in the host country for the purposes of attending the trial. The immunity shall cease when any witness, being obliged to leave the territory of the host country, has not done so or, having left it, has returned, unless such return is required for the purposes of any trial.
 - (7) Without prejudice to paragraph (5), a witness shall not be subjected by the host country to any measure which may affect the witness giving evidence freely and independently.
 
-<a id="LMS1236037"></a>
+<a id="DLM2430623"></a>
 
-#### Article 21 Co-operation with the Competent Authorities
+### Article 21 Co-operation with the Competent Authorities
 
 - (1) Without prejudice to their immunities accorded under this Agreement, it is the duty of all persons enjoying such immunities to respect the laws of the host country. In performing their official functions they shall also refrain from interfering in the internal affairs of the host country.
 - (2) The Pitcairn Court shall co-operate at all times with the competent authorities to facilitate the proper administration of justice, and prevent any abuse of the immunities and facilities accorded under this Agreement.
 - (3) The Pitcairn Court shall observe security directives issued by competent authorities of the host country.
 
-<a id="LMS1236038"></a>
+<a id="DLM2430624"></a>
 
-#### Article 22 Notification
+### Article 22 Notification
 
 The Registrar of the Court concerned shall notify the Government of the names and status of persons referred to in this Agreement, other than members of the public, and of any change in their status. The provisions of this Agreement shall apply to a person of that kind only if the Government has received notification from that Registrar in respect of the person.
 
-<a id="LMS1236039"></a>
+<a id="DLM2430625"></a>
 
-#### Article 23 Entry into and Exit from the Host Country
+### Article 23 Entry into and Exit from the Host Country
 
 All persons notified by the Registrar of the Court concerned to the Government in accordance with Article 22 shall have the right of facilitated entry into and exit from the host country, as necessary for the purposes of any trial. Visas or permits, where required, shall be granted free of charge and as promptly as possible. The same facilities shall be accorded to persons accompanying witnesses for the purposes of any trial, provided that each such person has been notified by the Registrar of the Court concerned to the Government.
 
-<a id="LMS1236040"></a>
+<a id="DLM2430626"></a>
 
-#### Article 24 Costs and Indemnity
+### Article 24 Costs and Indemnity
 
 - (1) The Government of the United Kingdom shall bear all costs incurred by the host country relating to -
   - (a) the establishment and sitting of the Pitcairn Court in New Zealand;
   - (b) the carrying out in New Zealand of orders of the Pitcairn Court made in the course of, or relating to, a trial, as contemplated by this Agreement; and
   - (c) the serving or enforcement in New Zealand of any sentence imposed by the Pitcairn Court, as contemplated by this Agreement.
 - (2) The costs referred to in paragraph (1) include but are not limited to -
-  - (a) the use of the time of serving members of the New Zealand Judiciary who have been appointed as judges of the Pitcairn Court;
+  - (a) the use of the time of serving members of the New Zealand Judiciary who have been appointed as Judges of the Pitcairn Court;
   - (b) costs incurred by the New Zealand Police;
   - (c) the use of time of employees, contractors, or agents of the Department of Corrections, applied to the business of the Pitcairn Court;
   - (d) the costs associated with the detention of accused or witnesses in a New Zealand prison in relation to the trial; and the transporting of those prisoners to and from the premises of the Pitcairn Court;
@@ -1556,27 +1615,27 @@ All persons notified by the Registrar of the Court concerned to the Government i
 - (5) On a date to be determined by agreement the Government of the United Kingdom and the Government of New Zealand shall agree a final accounting and shall make any balancing payment that may be required.
 - (6) The Government of the United Kingdom and the Government of New Zealand shall make appropriate arrangements for the indemnification of the latter in respect of any legal challenges brought relating to matters arising out of this Agreement.
 
-<a id="LMS1236041"></a>
+<a id="DLM2430627"></a>
 
-#### Article 25 Legal Co-operation
+### Article 25 Legal Co-operation
 
 Nothing in this Agreement shall prejudice the application of treaties or other arrangements that provide for legal co-operation in criminal matters, including extradition, except in so far as otherwise provided in this Agreement.
 
-<a id="LMS1236042"></a>
+<a id="DLM2430628"></a>
 
-#### Article 26 Subsidiary Arrangements
+### Article 26 Subsidiary Arrangements
 
 The Registrar of the Court concerned and a designated representative of the Government may make subsidiary arrangements with a view to the practical application of this Agreement.
 
-<a id="LMS1236043"></a>
+<a id="DLM2430629"></a>
 
-#### Article 27 Settlement of Disputes
+### Article 27 Settlement of Disputes
 
 Any dispute relating to the interpretation or application of this Agreement shall be resolved by consultation and negotiation between the Parties.
 
-<a id="LMS1236045"></a>
+<a id="DLM2430630"></a>
 
-#### Article 28 Final Provisions
+### Article 28 Final Provisions
 
 - (1) The Parties shall notify each other when their respective requirements for entry into force have been completed. This Agreement shall enter into force on the date that the later notification is received.
 - (2) This Agreement may be terminated following the completion of all trials referred to in Article 2(2)(a) by either Party by giving notice to the other through the diplomatic channel. The Agreement shall cease to be in force one month after the date of receipt of such notice.
@@ -1594,71 +1653,166 @@ DONE in duplicate at Wellington on this 11th day of October 2002.
 |  |  |
 | --- | --- |
 | For the Government of New Zealand: | For the Government of the United Kingdom of Great Britain and Northern Ireland: |
+|  |  |
 | Phil Goff | Richard Fell |
 
 <a id="DLM170853"></a>
 
 ## Schedule 2 Modifications to provisions of Extradition Act 1999 applied by section 35 of this Act
 
-ss 14(2), (3), 35(2), (4)
+[ss 14(2), (3)](#DLM170237), [35(2), (4)](#DLM170266)
 
-- (1) Section 41 must be read—
-  - (a) as if in the heading there were inserted, after the word **“issued”**, the words **“by Pitcairn Court sitting in New Zealand or”;** and
-  - (b) as if in subsection (1) there were inserted, after the word “issued”, the words “by a Pitcairn Court sitting in New Zealand or issued”.
-- (2) Section 42 must be read as if in subsection (1)(a) there were inserted, after the word “issued”, the words “by a Pitcairn Court sitting in New Zealand or”.
-- (3) Section 45 must be read as if in subsection (2) for the words “subsections (3) and (4)” there were substituted the expression “subsection (3)”.
-- (4) Section 54 must be read—
-  - (a) as if in subsection (4)(b)(i) and (iii) for the words “the extradition country” there were substituted the words “a Pitcairn Court’s premises”; and
-  - (b) as if in subsection (4)(b)(ii) for the words “New Zealand” there were substituted the words “detention in a penal institution in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand”; and
-  - (c) as if in subsection (7) for the words “the extradition country” there were substituted the words “custody in connection with the request”; and
-  - (d) as if in subsection (7) there were inserted, after the words “New Zealand”, the words “in respect of the sentence of imprisonment imposed for the offence against the law of New Zealand”.
-- (5) Section 55 must be read—
-  - (a) as if in subsection (1)(b) for the words “New Zealand” there were substituted the words “detention in a penal institution in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand”; and
-  - (b) as if in subsection (1)(c) there were inserted, after the words “New Zealand”, the words “in respect of the sentence of imprisonment imposed for the offence against the law of New Zealand”.
-- (6) Section 57 must be read as if in subsection (1) for the words “conveyed out of New Zealand” there were substituted the words “conveyed to a Pitcairn Court’s premises”.
-- (7) Section 58 must be read as if in subsection (2) for the words “conveyed out of New Zealand” there were substituted the words “conveyed to a Pitcairn Court’s premises”.
-- (8) Section 59 must be read—
-  - (a) as if in the heading there were inserted, after the word “**Part**”, the words “**(as applied by section 35 of Pitcairn Trials Act 2002)**”; and
-  - (b) as if for the words “or under any enactment repealed by this Act” there were substituted the words “(as applied by section 35 of the Pitcairn Trials Act 2002)”; and
-  - (c) as if there were inserted, after the words “under this Act” in both places where they occur, the words “(as so applied)”.
-- (9) Section 67 must be read as if in paragraph (d) for the words “transport the person out of New Zealand as soon as practicable to the extradition country” there were substituted the words “transport the Pitcairn accused promptly to a Pitcairn Court’s premises”.
-- (10) The words of forms prescribed for the purposes of the Act must be read as if they reflected, or must be adapted so that they reflect, the modifications required by this schedule, as well as any other necessary modifications.
+<a id="DLM170854"></a>
+
+#### 1
+
+[Section 41](../1999/55-extradition-act-1999.md#DLM26273) must be read—
+
+- (a) as if in the heading there were inserted, after the word “**issued**”, the words “**by Pitcairn Court sitting in New Zealand or**”; and
+- (b) as if in subsection (1) there were inserted, after the word “issued”, the words “by a Pitcairn Court sitting in New Zealand or issued”.
+
+<a id="DLM170855"></a>
+
+#### 2
+
+[Section 42](../1999/55-extradition-act-1999.md#DLM26275) must be read as if in subsection (1)(a) there were inserted, after the word “issued”, the words “by a Pitcairn Court sitting in New Zealand or”.
+
+<a id="DLM170856"></a>
+
+#### 3
+
+[Section 45](../1999/55-extradition-act-1999.md#DLM26286) must be read as if in subsection (2) for the words “subsections (3) and (4)” there were substituted the expression “subsection (3)”.
+
+<a id="DLM170857"></a>
+
+#### 4
+
+[Section 54](../1999/55-extradition-act-1999.md#DLM26710) must be read—
+
+- (a) as if in subsection (4)(b)(i) and (iii) for the words “the extradition country” there were substituted the words “a Pitcairn Court's premises”; and
+- (b) as if in subsection (4)(b)(ii) for the words “New Zealand” there were substituted the words “detention in a prison in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand”; and
+- (c) as if in subsection (7) for the words “the extradition country” there were substituted the words “custody in connection with the request”; and
+- (d) as if in subsection (7) there were inserted, after the words “New Zealand”, the words “in respect of the sentence of imprisonment imposed for the offence against the law of New Zealand”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
+<a id="DLM170859"></a>
+
+#### 5
+
+[Section 55](../1999/55-extradition-act-1999.md#DLM26714) must be read—
+
+- (a) as if in subsection (1)(b) for the words “New Zealand” there were substituted the words “detention in a prison in New Zealand in respect of the sentence of imprisonment imposed for an offence against the law of New Zealand”; and
+- (b) as if in subsection (1)(c) there were inserted, after the words “New Zealand”, the words “in respect of the sentence of imprisonment imposed for the offence against the law of New Zealand”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
+<a id="DLM170861"></a>
+
+#### 6
+
+[Section 57](../1999/55-extradition-act-1999.md#DLM26718) must be read as if in subsection (1) for the words “conveyed out of New Zealand” there were substituted the words “conveyed to a Pitcairn Court's premises”.
+
+<a id="DLM170862"></a>
+
+#### 7
+
+[Section 58](../1999/55-extradition-act-1999.md#DLM26721) must be read as if in subsection (2) for the words “conveyed out of New Zealand” there were substituted the words “conveyed to a Pitcairn Court's premises”.
+
+<a id="DLM170863"></a>
+
+#### 8
+
+[Section 59](../1999/55-extradition-act-1999.md#DLM26723) must be read—
+
+- (a) as if in the heading there were inserted, after the word “**Part**”, the words “**(as applied by** **section 35 of Pitcairn Trials Act 2002)**”; and
+- (b) as if for the words “or under any enactment repealed by this Act” there were substituted the words “(as applied by section 35 of the Pitcairn Trials Act 2002)”; and
+- (c) as if there were inserted, after the words “under this Act” in both places where they occur, the words “(as so applied)”.
+
+<a id="DLM170864"></a>
+
+#### 9
+
+[Section 67](../1999/55-extradition-act-1999.md#DLM26744) must be read as if in paragraph (d) for the words “transport the person out of New Zealand as soon as practicable to the extradition country” there were substituted the words “transport the Pitcairn accused promptly to a Pitcairn Court's premises”.
+
+<a id="DLM170865"></a>
+
+#### 10
+
+The words of forms prescribed for the purposes of the Act must be read as if they reflected, or must be adapted so that they reflect, the modifications required by this schedule, as well as any other necessary modifications.
 
 <a id="DLM170866"></a>
 
 ## Schedule 3 Form of endorsement of Pitcairn Court bail order
 
-s 41(3)
+[s 41(3)](#DLM170278)
 
-To every member of the New Zealand Police
+**To** every member of the New Zealand Police
 
-I, \[*name of Judge* (*or Registrar*)\], New Zealand District Court Judge (*or* Registrar), authorise the enforcement in New Zealand of the bail order of a Pitcairn Court on which this endorsement appears, including (without limitation), in the event of a breach of the terms of the order,—
+I, \[*name of Judge (or Registrar)*\], New Zealand District Court Judge (*or* Registrar), authorise the enforcement in New Zealand of the bail order of a Pitcairn Court on which this endorsement appears, including (without limitation), in the event of a breach of the terms of the order,—
 
 - (a) the arrest of \[*full name*\], being the person named in the order,—
   - (i) under an arrest warrant issued by that Pitcairn Court; or
-  - (ii) under section 44 of the Pitcairn Trials Act 2002 (which allows arrest in New Zealand without warrant in certain circumstances); and
-- (b) \[*full name*\] being brought before that Pitcairn Court in New Zealand as soon as possible to be further dealt with in accordance with the applicable law, in accordance with section 43(2) (*or* section 44(2)) of that Act.
+  - (ii) under [section 44](#DLM170282) of the Pitcairn Trials Act 2002 (which allows arrest in New Zealand without warrant in certain circumstances); and
+- (b) \[*full name*\] being brought before that Pitcairn Court in New Zealand as soon as possible to be further dealt with in accordance with the applicable law, in accordance with [section 43(2)](#DLM170281) (*or* [section 44(2)](#DLM170282)) of that Act.
 
 Dated: \[*date*\].
 
-\_\_\_\_
+\_\_\_\_ <br>New Zealand District Court Judge<br>(*or* New Zealand District Court Registrar)
 
-New Zealand District Court Judge (*or* New Zealand District Court Registrar)
+**Notes**
 
-**Legislative history**
+### 1 General
 
-14 October 2002 Introduction (Bill 7–1)
+This is a reprint of the Pitcairn Trials Act 2002. The reprint incorporates all the amendments to the Act as at 1 June 2005, as specified in the list of amendments at the end of these notes.
 
-17 October 2002 First reading and referral to Foreign Affairs, Defence and Trade Committee
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-26 November 2002 Reported from Foreign Affairs, Defence and Trade Committee (Bill 7–2)
+### 2 Status of reprints
 
-10 December 2002 Second reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-11, 12 December 2002 Committee of the whole House
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-17 December 2002 Third reading
+### 3 How reprints are prepared
 
-24 December 2002 Royal assent
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-This Act is administered in the Ministry of Foreign Affairs and Trade.
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+[Pitcairn Trials Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/11-pitcairn-trials-act-commencement-order-2003.md#DLM181804) (SR 2003/11)
