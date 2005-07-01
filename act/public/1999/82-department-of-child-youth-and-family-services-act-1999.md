@@ -9,17 +9,25 @@ assent: "1999-07-23"
 
 # Department of Child, Youth and Family Services Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/82/en/1999-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/82/en/2005-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2005
 
 **Assent:** 23 July 1999
 
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Social Development.
+
 An Act—
 
-- (a) To provide for the transfer of staff and resources from the Department of Social Welfare to the new Department of Child, Youth and Family Services; and
-- (b) To facilitate the transfer of the administration of the Children, Young Persons, and Their Families Act 1989 and functions under certain other enactments; and
-- (c) To amend related enactments and to provide for related matters
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- (a) to provide for the transfer of staff and resources from the Department of Social Welfare to the new Department of Child, Youth and Family Services; and
+- (b) to facilitate the transfer of the administration of the Children, Young Persons, and Their Families Act 1989 and functions under certain other enactments; and
+- (c) to amend related enactments and to provide for related matters
 
 <a id="DLM31277"></a>
 
@@ -37,7 +45,7 @@ The name of the Department of Child, Youth and Family Services is, in the Maori 
 
 <a id="DLM31279"></a>
 
-## Part 1 Preliminary Provisions and Transfer of Employees
+## Part 1 Preliminary provisions and transfer of employees
 
 <a id="DLM31280"></a>
 
@@ -45,69 +53,77 @@ The name of the Department of Child, Youth and Family Services is, in the Maori 
 
 In this Act, unless the context otherwise requires,—
 
-“Chief executive” means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
+**chief executive** means, subject to any enactment, the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-“Contract” includes a licence:
+**contract** includes a licence
 
-“Designated party” means any of the following:
+**designated party** means any of the following:
 
-- (a) A Minister of the Crown, in his or her capacity as the Minister responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
-- (b) The Director-General of Social Welfare, in his or her capacity as a person with functions under, or connected with the administration of,—
-  - (i) The Adoption Act 1955; or
-  - (ii) The Guardianship Act 1968; or
-  - (iii) The Disabled Persons Community Welfare Act 1975; or
-  - (iv) The Adult Adoption Information Act 1985; or
-  - (v) The Protection of Personal and Property Rights Act 1988; or
-  - (vi) The Children, Young Persons, and Their Families Act 1989; or
-  - (vii) The Adoption (Intercountry) Act 1997:
-- (c) A Social Worker employed by the Department of Social Welfare, in his or her capacity as a person with functions connected with—
-  - (i) The Adoption Act 1955; or
-  - (ii) The Guardianship Act 1968; or
-  - (iii) The Adult Adoption Information Act 1985; or
-  - (iv) The Protection of Personal and Property Rights Act 1988; or
-  - (v) The Children, Young Persons, and Their Families Act 1989:
+- (a) a Minister of the Crown, in his or her capacity as the Minister responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (b) the Director-General of Social Welfare, in his or her capacity as a person with functions under, or connected with the administration of,—
+  - (i) the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660); or
+  - (ii) the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232); or
+  - (iii) the [Disabled Persons Community Welfare Act 1975](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789); or
+  - (iv) the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512); or
+  - (v) the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+  - (vi) the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+  - (vii) the [Adoption (Intercountry) Act 1997](../1997/109-adoption-intercountry-act-1997.md#DLM422493):
+- (c) a Social Worker employed by the Department of Social Welfare, in his or her capacity as a person with functions connected with—
+  - (i) the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660); or
+  - (ii) the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232); or
+  - (iii) the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512); or
+  - (iv) the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+  - (v) the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-“Designated successor” means,—
+**designated successor** means,—
 
-- (a) In relation to a person specified in paragraph (a) of the definition of the term “designated party”, the responsible Minister:
-- (b) In relation to the person specified in paragraph (b) of the definition of the term “designated party”, the chief executive of the responsible department:
-- (c) In relation to a person specified in paragraph (c) of the definition of the term “designated party”, an appropriate Social Worker employed by the responsible department:
+- (a) in relation to a person specified in paragraph (a) of the definition of the term designated party, the responsible Minister:
+- (b) in relation to the person specified in paragraph (b) of the definition of the term designated party, the chief executive of the responsible department:
+- (c) in relation to a person specified in paragraph (c) of the definition of the term designated party, an appropriate Social Worker employed by the responsible department
 
-“Designated unit” means any of the following units of the Department of Social Welfare:
+**designated unit** means any of the following units of the Department of Social Welfare:
 
-- (a) The Children, Young Persons and Their Families Agency:
-- (b) The Children, Young Persons and Their Families Service (formerly called the New Zealand Children and Young Persons Service):
-- (c) The New Zealand Community Funding Agency:
+- (a) the Children, Young Persons and Their Families Agency:
+- (b) the Children, Young Persons and Their Families Service (formerly called the New Zealand Children and Young Persons Service):
+- (c) the New Zealand Community Funding Agency
 
-“Premises” includes land:
+**premises** includes land
 
-“Responsible department” means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
+**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-“Responsible Minister” means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
+**responsible Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-“Specified right of appeal” means any of the following:
+**specified right of appeal** means any of the following:
 
-- (a) A right of appeal under section 12 or section 13A or section 20 of the Adoption Act 1955; or
-- (b) A right of appeal under section 31 or section 31B of the Guardianship Act 1968; or
-- (c) A right of appeal under section 341 or section 342 or section 347 of the Children, Young Persons, and Their Families Act 1989; or
-- (d) A right of appeal under section 20 of the Adoption (Intercountry) Act 1997:
+- (a) a right of appeal under [section 12](../1955/93-adoption-act-1955.md#DLM293166) or [section 13A](../1955/93-adoption-act-1955.md#DLM293181) or [section 20](../1955/93-adoption-act-1955.md#DLM293308) of the Adoption Act 1955; or
+- (b) a right of appeal under [section 143](../2004/90-care-of-children-act-2004.md#DLM317976) or [section 145](../2004/90-care-of-children-act-2004.md#DLM317978) of the Care of Children Act 2004; or
+- (c) a right of appeal under [section 341](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154066) or [section 342](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154069) or [section 347](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154082) of the Children, Young Persons, and Their Families Act 1989; or
+- (d) a right of appeal under [section 20](../1997/109-adoption-intercountry-act-1997.md#DLM423046) of the Adoption (Intercountry) Act 1997
 
-“Specified right of review” means a right of review under section 21 of the Disabled Persons Community Welfare Act 1975:
+**specified right of review** means a right of review under [section 21](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437074) of the Disabled Persons Community Welfare Act 1975
 
-“Transferred employee” means any employee of the Department of Social Welfare who transfers (in circumstances to which section 61A of the State Sector Act 1988 applies) to the responsible department.
+**transferred employee** means any employee of the Department of Social Welfare who transfers (in circumstances to which [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies) to the responsible department.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **designated party** paragraph (b)(ii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 3 **designated party** paragraph (c)(ii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 3 **specified right of appeal** paragraph (b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+
+</details>
 
 <a id="DLM31405"></a>
 
 #### 4 Application of employment contracts
 
-(1) This section and sections 5 and 6 apply to any transferred employee.
+(1) This section and [sections 5](#DLM31406) and [6](#DLM31407) apply to any transferred employee.
 
-(2) Unless a transferred employee’s employment contract otherwise provides and subject to subsection (3), the transferred employee’s employment contract continues to apply to that employee, on and from the date the employee transfers to the responsible department, on the same terms and conditions (including the period of the contract)—
+(2) Unless a transferred employee's employment contract otherwise provides and subject to subsection (3), the transferred employee's employment contract continues to apply to that employee, on and from the date the employee transfers to the responsible department, on the same terms and conditions (including the period of the contract)—
 
-- (a) As if it were a contract that had been made in respect of the responsible department; and
-- (b) As if it were binding on both that employee and on the chief executive of the responsible department, and on any other party to that contract.
+- (a) as if it were a contract that had been made in respect of the responsible department; and
+- (b) as if it were binding on both that employee and on the chief executive of the responsible department, and on any other party to that contract.
 
-(3) If there is a change to an employee’s duties or location arising out of his or her transfer to the responsible department, the conditions of employment of that employee may be varied by agreement to reflect that change but the conditions of employment (as so varied) must be no less favourable than those that the employee was entitled to receive under the employment contract applying to the employee at the date of the transfer.
+(3) If there is a change to an employee's duties or location arising out of his or her transfer to the responsible department, the conditions of employment of that employee may be varied by agreement to reflect that change but the conditions of employment (as so varied) must be no less favourable than those that the employee was entitled to receive under the employment contract applying to the employee at the date of the transfer.
 
 (4) Subsections (2) and (3) continue to apply to the conditions of employment of each transferred employee to whom this section applies until such time as any of the conditions of employment that apply under the employment contract applying to that employee at the date of the transfer are subsequently varied (otherwise than for the purpose referred to in subsection (3)).
 
@@ -119,7 +135,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Employment to be continuous
 
-For the purposes of any provisions of a transferred employee’s employment contract relating to continuity of service, that employee’s transfer from the Department of Social Welfare to the responsible department is insufficient by itself to break his or her employment.
+For the purposes of any provisions of a transferred employee's employment contract relating to continuity of service, that employee's transfer from the Department of Social Welfare to the responsible department is insufficient by itself to break his or her employment.
 
 <a id="DLM31407"></a>
 
@@ -127,12 +143,12 @@ For the purposes of any provisions of a transferred employee’s employment cont
 
 No transferred employee is entitled to receive any compensation for redundancy or any severance payment because—
 
-- (a) The position held by that employee in the Department of Social Welfare has ceased to exist; or
-- (b) He or she has ceased by virtue of his or her transfer to be an employee of the Department of Social Welfare.
+- (a) the position held by that employee in the Department of Social Welfare has ceased to exist; or
+- (b) he or she has ceased by virtue of his or her transfer to be an employee of the Department of Social Welfare.
 
 <a id="DLM31408"></a>
 
-## Part 2 Transfer of Obligations and Functions, and Other Matters
+## Part 2 Transfer of obligations and functions, and other matters
 
 <a id="DLM31409"></a>
 
@@ -152,9 +168,9 @@ No transferred employee is entitled to receive any compensation for redundancy o
 
 (2) If, before the commencement of this Act, any person was entitled, or claimed to be entitled, to issue any proceedings, apply for or exercise any right of review, or to exercise any right of appeal, referred to in subsection (1),—
 
-- (a) That person may, after the commencement of this Act, commence the proceedings, review, or appeal as if the designated successor were the appropriate person in respect of whom the proceedings, review, or appeal relates; and
-- (b) The provisions of subsection (1) apply to any such proceedings, review, or appeal commenced under paragraph (a) as if they had been commenced prior to the commencement of this Act; and
-- (c) No such proceedings, review, or appeal may be commenced in respect of any person other than the designated successor.
+- (a) that person may, after the commencement of this Act, commence the proceedings, review, or appeal as if the designated successor were the appropriate person in respect of whom the proceedings, review, or appeal relates; and
+- (b) the provisions of subsection (1) apply to any such proceedings, review, or appeal commenced under paragraph (a) as if they had been commenced prior to the commencement of this Act; and
+- (c) no such proceedings, review, or appeal may be commenced in respect of any person other than the designated successor.
 
 <a id="DLM31411"></a>
 
@@ -162,8 +178,8 @@ No transferred employee is entitled to receive any compensation for redundancy o
 
 All names, brands, stamps, logos, emblems, marks, forms, and other representations or documents that were, immediately before the date of commencement of this Act, in use by the Department of Social Welfare for the purposes of 1 or more of the designated units—
 
-- (a) Continue to have effect in relation to anything done before that date; and
-- (b) May continue to be used, and are to have effect, for the purposes of the functions, duties, and powers of the responsible Minister, the responsible department, or the chief executive of the responsible department under the Children, Young Persons, and Their Families Act 1989 or other appropriate enactment.
+- (a) continue to have effect in relation to anything done before that date; and
+- (b) may continue to be used, and are to have effect, for the purposes of the functions, duties, and powers of the responsible Minister, the responsible department, or the chief executive of the responsible department under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or other appropriate enactment.
 
 <a id="DLM31412"></a>
 
@@ -171,8 +187,8 @@ All names, brands, stamps, logos, emblems, marks, forms, and other representatio
 
 Nothing in this Act affects the appointment of any person as—
 
-- (a) A member of a Care and Protection Resource Panel under section 428 of the Children, Young Persons, and Their Families Act 1989; or
-- (b) A member of a grievance panel under regulation 29 of the Children, Young Persons, and Their Families (Residential Care) Regulations 1996.
+- (a) a member of a Care and Protection Resource Panel under [section 428](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155036) of the Children, Young Persons, and Their Families Act 1989; or
+- (b) a member of a grievance panel under [regulation 29](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226433) of the Children, Young Persons, and Their Families (Residential Care) Regulations 1996.
 
 <a id="DLM31413"></a>
 
@@ -182,19 +198,25 @@ Nothing in this Act affects the appointment of any person as—
 
 (2) Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to 1 or more of the designated units, is a reference to the chief executive of the responsible department.
 
-(3) Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to his or her functions, duties, or powers under the Children, Young Persons, and Their Families Act 1989, is a reference to the chief executive of the responsible department.
+(3) Every reference to the Director-General of Social Welfare (or the chief executive of the Department of Social Welfare), when used in relation to his or her functions, duties, or powers under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), is a reference to the chief executive of the responsible department.
 
 (4) Every reference to any designated unit, where the unit is referred to in its own right and the reference does not apply to other units of the Department of Social Welfare, is a reference to the responsible department.
 
 (5) Unless the context otherwise requires, when used in relation to the following enactments, every reference to the Department of Social Welfare is a reference to the responsible department:
 
-- (a) The Adoption Act 1955:
-- (b) The Guardianship Act 1968:
-- (c) The Adult Adoption Information Act 1985:
-- (d) The Children, Young Persons, and Their Families Act 1989:
-- (e) The Adoption (Intercountry) Act 1997.
+- (a) the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
+- (b) the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
+- (c) the [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512):
+- (d) the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (e) the [Adoption (Intercountry) Act 1997](../1997/109-adoption-intercountry-act-1997.md#DLM422493).
 
 (6) Unless the context otherwise requires, every reference to a Social Worker employed in the Department of Social Welfare, when used in relation to any enactment, is a reference to a Social Worker employed by the responsible department.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(5)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+
+</details>
 
 <a id="DLM31415"></a>
 
@@ -202,16 +224,16 @@ Nothing in this Act affects the appointment of any person as—
 
 (1) The Director-General of Social Welfare may transfer to the chief executive specified responsibilities for the administration of a contract or lease or any specified benefit, or specified burden, of a contract or lease if—
 
-- (a) The Director-General, or the Department of Social Welfare, or the Crown acting by or through the Director-General or the department, is a party to the contract or lease; and
-- (b) The contract or lease is in force at the commencement of this Act; and
-- (c) The contract or lease relates—
-  - (i) To the functions of the unit of the Department of Social Welfare called the Children, Young Persons and Their Families Agency; and
-  - (ii) To the functions of any other unit of the Department of Social Welfare, or to the functions of another department, or to both.
+- (a) the Director-General, or the Department of Social Welfare, or the Crown acting by or through the Director-General or the department, is a party to the contract or lease; and
+- (b) the contract or lease is in force at the commencement of this Act; and
+- (c) the contract or lease relates—
+  - (i) to the functions of the unit of the Department of Social Welfare called the Children, Young Persons and Their Families Agency; and
+  - (ii) to the functions of any other unit of the Department of Social Welfare, or to the functions of another department, or to both.
 
 (2) A transfer may be made under subsection (1) only if—
 
-- (a) The chief executive agrees to the transfer; and
-- (b) A notice in writing of the transfer is delivered to the chief executive, and to every other party to the contract or lease.
+- (a) the chief executive agrees to the transfer; and
+- (b) a notice in writing of the transfer is delivered to the chief executive, and to every other party to the contract or lease.
 
 (3) A transfer made under subsection (1) is binding on every party to the contract or lease.
 
@@ -219,112 +241,227 @@ Nothing in this Act affects the appointment of any person as—
 
 #### 13 Amendments to other enactments
 
-The enactments specified in the Schedule are amended in the manner indicated in that schedule.
+The enactments specified in the [Schedule](#DLM31418) are amended in the manner indicated in that schedule.
 
 <a id="DLM31417"></a>
 
 #### 14 Consequential repeals
 
-The following enactments are consequentially repealed:
-
-- (a) Sections 23(4)(a), 27(3)(a), and 30(a) to (c) of the Department of Social Welfare Act 1971:
-- (b) Sections 35(1)(a) to (c) and 36(1)(a) and (4)(a) of the Social Welfare (Transitional Provisions) Act 1990.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM31418"></a>
 
-## Schedule Enactments Amended
+## Schedule Enactments amended
 
-Section 13
+[s 13](#DLM31416)
 
-<a id="LMS1223642"></a>
+<a id="DLM2219605"></a>
 
-## Part 1 Amendments to Acts
+### Part 1 Amendments to Acts
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1955, No. 93—The Adoption Act 1955 (R.S. Vol. 1, p. 35) | By inserting in section 2, after the definition of the term “adoption order”, the following definition:<br>“‘Chief executive’ means the chief executive of the Department:”. |
-| By inserting in section 2, after the definition of the term “Court”, the following definition:<br>“‘Department’ means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:”. |  |
-| By repealing the definition of the term “Director-General” in section 2. |  |
-| By omitting from the definition of the term “Social Worker” in section 2 the words “of Social Welfare” wherever they appear. |  |
-| By omitting from the definition of the term “Social Worker” in section 2, and also from sections 7, 8, 9, and 26, the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| 1964, No. 32—The Family Benefits (Home Ownership) Act 1964 (R.S. Vol. 16, p. 139) | By omitting from section 3(h) the words “Director-General of Social Welfare”, and substituting the words “chief executive”. |
-| 1964, No. 136—The Social Security Act 1964 (R.S. Vol. 32, p. 625) | By omitting from section 47 the words “Director-General of Social Welfare” wherever they appear, and substituting in each case the words “chief executive of the Department of Social Welfare”. |
-| By omitting from section 47(7) the words “Director-General”, and substituting the words “chief executive of that department”. |  |
-| 1968, No. 63—The Guardianship Act 1968 (R.S. Vol. 38, p. 613) | By inserting in section 2(1), after the definition of the term “certified copy”, the following definition:<br>“‘Chief executive’ means the chief executive of the Department:”. |
-| By inserting in section 2(1), after the definition of the term “Court”, the following definition:<br>“‘Department’ means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:”. |  |
-| By repealing the definition of the term “Director-General” in section 2(1). |  |
-| By omitting from the definition of the term “Social Worker” in section 2 the words “of Social Welfare”. |  |
-| By omitting from sections 10B, 10C, 25, and 29 the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| 1974, No. 66—The Local Government Act 1974 (R.S. Vol. 25, p. 1) | By omitting from the proviso to section 331(2) the words “Director-General of Social Welfare”, and substituting the words “Director of Land Transport Safety”. |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 35, p. 469) | By inserting in Part 1 of the First Schedule, after the item relating to the Crown Law Office, the following item:<br>“The Department of Child, Youth and Family Services.” |
-| 1975, No. 122—The Disabled Persons Community Welfare Act 1975 (R.S. Vol. 26, p. 143) | By repealing the definition of the term “department” in section 2. |
-| By repealing the definition of the term “Director-General” in section 2, and substituting the following definition:<br>“‘Director-General’,—<br>- (“(a) In, or in relation to, Parts II and 2A, means the Director-General of Health:<br>- (“(b) In, or in relation to, Parts III and IV, means the chief executive of the Department for the time being responsible for the administration of the Social Security Act 1964:<br>- (“(c) Otherwise, as appropriate, means that Director-General, or that chief executive, or both:”. |  |
-| By repealing the definition of the term “Minister” in section 2, and substituting the following definition:<br>“‘Minister’, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions:”. |  |
-| By omitting from section 2 the word “purchaser” wherever it appears, and substituting in each case the word “funder”. |  |
-| By repealing the definition of the term “purchase agreement” in section 2. |  |
-| By inserting, after the definition of the term “review officer” in section 2, the following definition:<br>“‘Service agreement’ has the meaning given to it by section 22 of the Health and Disability Services Act 1993:”. |  |
-| By repealing section 3, and substituting the following section:<br>#### “3 Administration<br>(1) This Act is administered as follows:<br>- (“(a) Parts II and 2A are administered in the Ministry of Health:<br>- (“(b) The rest of this Act is administered in the Department for the time being responsible for the administration of the Social Security Act 1964.<br>(“(2) The Director-General, under the general direction and control of the Minister—<br>- (“(a) Carries out the administration of provisions of this Act; and<br>- (“(b) Exercises all the powers conferred on the Director-General by this Act.” |  |
-| By repealing section 22(1)(a). |  |
-| By omitting from section 22(3) the words “Director of Social Welfare for the district in which the institution is situated”, and substituting the words “Director-General”. |  |
-| By omitting from sections 25A, 25C, and 25D the words “purchase agreement” wherever they appear, and substituting in each case the words “service agreement”. |  |
-| 1976, No. 143—The Alcoholic Liquor Advisory Council Act 1976 (R.S. Vol. 26, p. 1) | By repealing paragraph (d) of section 3(2), and substituting the following paragraph:<br>- (“(d) The chief executive of the department for the time being responsible for the administration of the Department of Social Welfare Act 1971, or any other officer of that department nominated by the chief executive.” |
-| By omitting from section 6(2) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Department of Social Welfare Act 1971”. |  |
-| By omitting from section 6(2) the words “Department of Social Welfare”, and substituting the word “department”. |  |
-| 1980, No. 94—The Family Proceedings Act 1980 (R.S. Vol. 28, p. 545) | By omitting from paragraph (a) of the definition of the term “Social Worker” in section 2 the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| 1983, No. 46—The Civil Defence Act 1983 | By omitting from section 19(2)(m) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Department of Social Welfare Act 1971”. |
-| 1985, No. 120—The Criminal Justice Act 1985 | By repealing paragraph (b) of the proviso to section 142(4), and substituting the following paragraph:<br>- (“(b) The court may remand the person in the custody of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989, if,—<br>- (“(i) In its opinion, it is desirable to do so by reason of special circumstances; and<br>- (“(ii) It is satisfied that the chief executive is able and willing to keep the person in custody in accordance with this section.” |
-| By omitting from section 142(5), (5A), (5B), and (5C), and also from section 142A(1), the words “Director-General of Social Welfare” wherever they appear, and substituting in each case the words “chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |  |
-| 1985, No. 127—The Adult Adoption Information Act 1985 | By inserting in section 2, after the definition of the term “birth parent”, the following definition:<br>“‘Chief executive’ means the chief executive of the Department:”. |
-| By repealing the definition of the term “Department” in section 2, and substituting the following definition:<br>“‘Department’ means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:”. |  |
-| By repealing the definition of the term “Director-General” in section 2. |  |
-| By omitting from the definition of the term “Social Worker” in section 2 the words “of Social Welfare”. |  |
-| By omitting from sections 5, 8, 9, 11, 12, and 12A the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| 1987, No. 74—The Immigration Act 1987 (R.S. Vol. 33, p. 163) | By omitting from sections 59, 62, 128, 128B, and 141B (as inserted or amended by the Immigration Amendment Act 1999) the words “Director-General of Social Welfare” wherever they appear, and substituting in each case the words “chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| 1987, No. 106—The Social Security Amendment Act 1987 (R.S. Vol. 32, p. 834) | By omitting from section 2(4) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| 1988, No. 4—The Protection of Personal and Property Rights Act 1988 | By omitting from the definition of the term “Social Worker” in section 2 the words “Department of Social Welfare”, and substituting the words “department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| 1989, No. 24—The Children, Young Persons, and Their Families Act 1989 | By inserting, after the definition of the term “Care and Protection Resource Panel”, the following definition:<br>“‘Chief executive’ means, subject to any enactment, the person holding office as the chief executive of the Department:”. |
-| By repealing the definition of the term “Department” in section 2(1), and substituting the following definition:<br>“‘Department’ means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:”. |  |
-| By repealing the definition of the term “Director-General” in section 2(1). |  |
-| By repealing the definition of the term “Minister” in section 2(1), and substituting the following definition:<br>“‘Minister’ means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act:”. |  |
-| By repealing the definition of the term “psychiatric hospital” in section 2(1), and substituting the following definition:<br>“‘Psychiatric hospital’ means a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992:”. |  |
-| By omitting from paragraph (c)(ii) of the definition of the term “residence” in section 2(1) the words “or a licensed institution under the Mental Health Act 1969”. |  |
-| By repealing paragraph (c)(iii) of the definition of the term “residence”. |  |
-| By repealing the definition of the term “social welfare district” or “district” in section 2(1). |  |
-| By omitting from the definition of the term “Social Worker” in section 2(1) the words “of Social Welfare”. |  |
-| By omitting from sections 2, 7, 34, 39, 40, 42, 43, 44, 45, 47, 48, 53, 57, 70, 78, 79, 81, 82, 84, 86, 91, 93, 94, 98, 100, 101, 103, 104, 105, 110, 111, 112, 113, 119, 121, 126, 128, 129, 132, 139, 140, 147, 152, 154, 178, 186, 191, 205, 234, 235, 236, 238, 239, 242, 251, 252, 258, 268, 269, 283, 285, 286, 298, 304, 305, 306, 307, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 335, 343, 350, 358, 361, 362, 363, 364, 365, 366, 367, 369, 370, 371, 372, 376, 377, 378, 384, 387, 388, 389, 390, 391, 394, 396, 397, 398, 399, 400, 401, 403, 404, 405, 406, 407, 408, 409, 423, 425, 427, 428, 429, 431, 446, and 447 the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| By omitting from section 14(2)(c)(iii) the words “Hospital Board”, and substituting the words “hospital and health service within the meaning of the Health and Disability Services Act 1993”. |  |
-| By repealing subparagraph (v) of section 14(2)(c), and substituting the following subparagraph:<br>- (“(v) A psychiatric hospital.” |  |
-| By omitting from sections 104(2)(a), 343, 350, 360(1), and 395 the words “Director of Social Welfare for the District” wherever they appear, and substituting in each case the words “principal manager of the Department for the area”. |  |
-| By omitting from section 152(1)(c) the words “Director of the Social Welfare District”, and substituting the words “principal manager of the Department for the area”. |  |
-| By omitting from section 266(1) the word “District”. |  |
-| By omitting from section 356(2) the words “Director of Social Welfare of the district”, and substituting the words “principal manager of the Department for the area”. |  |
-| By omitting from section 360(2), (3), and (4) the words “the Director” wherever they appear, and substituting in each case the words “that principal manager”. |  |
-| By omitting from sections 373(1)(i), 378(1)(e), and 381(1) the word “Director” wherever it appears, and substituting in each case the word “manager”. |  |
-| By repealing sections 457 to 467. |  |
-| By repealing sections 468 and 469. |  |
-| 1989, No. 80—The Education Act 1989 (R.S. Vol. 34, p. 17) | By repealing section 18A, and substituting the following section:<br>#### “18A Recommendation that student should attend particular school<br>(“(1) The Secretary may, on the recommendation of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989, direct the Board of a state school to enrol at the school any person under 18; and in that case the Board must do so.<br>(“(2) No direction may be given under subsection (1) unless the Secretary has taken all reasonable steps to consult—<br>- (“(a) The person’s parents; and<br>- (“(b) The Board of the school concerned; and<br>- (“(c) The chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989, and any other person or organisation that, in the Secretary’s opinion, may be interested in, or able to advise on or help with, the person’s education or welfare.<br>(“(3) A direction under subsection (1) of this section overrides section 11M of this Act and section 5 of the Education Amendment Act 1991.” |
-| By omitting from section 22(3), and also from paragraph (c) of the definition of the term “special institution” in section 92(1), the words “Director-General of Social Welfare”, and substituting in each case the words “chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |  |
-| By repealing section 22A, and substituting the following section:<br>#### “22A Secretary may exempt from enrolment persons placed in residence or programme under Children, Young Persons, and Their Families Act 1989<br>(“(1) On an application from the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989, the Secretary may, by a certificate given to the chief executive of that department, exempt a person from the requirements of section 20 if satisfied that the requirements set out in subsection (2) have been met.<br>(“(2) The requirements referred to in subsection (1) are that the person—<br>- (“(a) Has been placed—<br>- (“(i) In a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989; or<br>- (“(ii) In a residential programme instituted by, and operated under contract with, the chief executive of that department where the person would otherwise be in a residence established under section 364 of that Act; and<br>- (“(b) Will receive education services appropriate to the person’s needs.<br>(“(3) The Secretary may at any time revoke a certificate granted under subsection (1)—<br>- (“(a) On notification by the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989 that the person exempted has been released from a residence other than for a temporary period; or<br>- (“(b) If the Secretary is no longer satisfied that the person exempted meets the requirements of subsection (2); or<br>- (“(c) At the request of the chief executive of that department and if satisfied that an exemption from section 20 is no longer required.<br>(“(4) A certificate under subsection (1) continues in force until revoked under this section.” |  |
-| 1991, No. 142—The Child Support Act 1991 | By omitting from section 8(3)(a) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| 1994, No. 164—The Income Tax Act 1994 | By omitting from section CC 1(1)(a)(ii) the words “Social Security Commission”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964”. |
-| By repealing the definition of the term “Social Security Commission” in section OB 1. |  |
-| 1995, No. 16—The Births, Deaths, and Marriages Registration Act 1995 | By omitting from section 21(2)(d) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| 1995, No. 55—The Criminal Investigations (Blood Samples) Act 1995 | By omitting from section 46(1) the words “Director-General of Social Welfare”, and substituting the words “chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| 1997, No. 109—The Adoption (Intercountry) Act 1997 | By inserting in section 2, before the definition of the term “Contracting State”, the following definition:<br>“‘Chief executive’ means the chief executive of the department:”. |
-| By inserting in section 2, after the definition of the term “Convention”, the following definition:<br>“‘Department’ means the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:”. |  |
-| By repealing the definition of the term “Director-General” in section 2. |  |
-| By omitting from sections 5, 7, 15, 16, 17, 18, 19, 20, 21, 22, and 23 the words “Director-General” wherever they appear, and substituting in each case the words “chief executive”. |  |
-| By omitting from section 22 the words “Department of Social Welfare” wherever they appear, and substituting in each case the word “department”. |  |
-| 1998, No. 96—The Employment Services and Integrated Support (Integrated Administration) Act 1998 | By adding to section 10, the following subsection:<br>(“(5) Despite subsection (1), every reference in a reciprocal social security agreement in respect of which an Order in Council made under section 19 of the Social Welfare (Transitional Provisions) Act 1990 is in force to the Director-General of Social Welfare or to the Director-General, is to be read as a reference to the chief executive of the department for the time being responsible for the administration of the Department of Social Welfare Act 1971.” |
+<a id="DLM2219606"></a>
 
-<a id="LMS1223644"></a>
+#### Adoption Act 1955 (1955 No 93) (RS Vol 1, p 35)
 
-## Part 2 Amendments to Regulations
+*Amendment(s) incorporated in the [Act(s)](../1955/93-adoption-act-1955.md#DLM292660).*
 
-| Title of Regulation | Amendment |
-| --- | --- |
-| The Protection of Personal and Property Rights Rules 1988 (S.R. 1988/213) | By omitting from forms PPPR.7, PPPR.10, and PPPR.12 in the First Schedule the words “within the meaning of the Department of Social Welfare Act 1971”, and substituting in each case the words “employed by the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989”. |
-| The Children, Young Persons, and Their Families Rules 1989 (S.R. 1989/295) | By omitting from rule 39(a) the words “Director of Social Welfare for the district”, and substituting the words “principal manager of the Department for the area”. |
-| The State Sector Order 1999 (S.R. 1999/117) | By omitting from clause 2 the word “Whanau”, and substituting the word “Family”. |
+<a id="DLM2219607"></a>
 
-This Act is administered in the Department of Social Welfare.
+#### Adoption (Intercountry) Act 1997 (1997 No 109)
+
+*Amendment(s) incorporated in the [Act(s)](../1997/109-adoption-intercountry-act-1997.md#DLM422493).*
+
+<a id="DLM2219608"></a>
+
+#### Adult Adoption Information Act 1985 (1985 No 127)
+
+*Amendment(s) incorporated in the [Act(s)](../1985/127-adult-adoption-information-act-1985.md#DLM80512).*
+
+<a id="DLM2219609"></a>
+
+#### Alcoholic Liquor Advisory Council Act 1976 (1976 No 143) (RS Vol 26, p 1)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md)*.
+
+<a id="DLM2219610"></a>
+
+#### Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).*
+
+<a id="DLM2219611"></a>
+
+#### Child Support Act 1991 (1991 No 142)
+
+*Amendment(s) incorporated in the [Act(s)](../1991/142-child-support-act-1991.md#DLM253150).*
+
+<a id="DLM2219612"></a>
+
+#### Children, Young Persons, and their Families Act 1989 (1989 No 24)
+
+*Amendment(s) incorporated in the [Act(s)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).*
+
+<a id="DLM2219613"></a>
+
+#### Civil Defence Act 1983 (1983 No 46)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2219614"></a>
+
+#### Criminal Investigations (Blood Samples) Act 1995 (1995 No 55)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2219615"></a>
+
+#### Criminal Justice Act 1985 (1985 No 120)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).*
+
+<a id="DLM2219616"></a>
+
+#### Disabled Persons Community Welfare Act 1975 (1975 No 122) (RS Vol 26, p 143)
+
+*Amendment(s) incorporated in the [Act(s)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789).*
+
+<a id="DLM2219617"></a>
+
+#### Education Act 1989 (1989 No 80) (RS Vol 34, p 17)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).*
+
+<a id="DLM2219618"></a>
+
+#### Employment Services and Integrated Support (Integrated Administration) Act 1998 (1998 No 96)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md).*
+
+<a id="DLM2219619"></a>
+
+#### Family Benefits (Home Ownership) Act 1964 (1964 No 32) (RS Vol 16, p 139)
+
+*Amendment(s) incorporated in the [Act(s)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688).*
+
+<a id="DLM2219620"></a>
+
+#### Family Proceedings Act 1980 (1980 No 94) (RS Vol 28, p 545)
+
+*Amendment(s) incorporated in the [Act(s)](../1980/94-family-proceedings-act-1980.md#DLM39728).*
+
+<a id="DLM2219621"></a>
+
+#### Guardianship Act 1968 (1968 No 63) (RS Vol 38, p 613)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2219622"></a>
+
+#### Immigration Act 1987 (1987 No 74) (RS Vol 33, p 163)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
+
+<a id="DLM2219623"></a>
+
+#### Income Tax Act 1994 (1994 No 164)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md).*
+
+<a id="DLM2219624"></a>
+
+#### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
+
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM420447).*
+
+<a id="DLM2219625"></a>
+
+#### Ombudsmen Act 1975 (1975 No 9) (RS Vol 35, p 469)
+
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431205)*.
+
+<a id="DLM2219626"></a>
+
+#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
+
+*Amendment(s) incorporated in the [Act(s)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533).*
+
+<a id="DLM2219627"></a>
+
+#### Social Security Act 1964 (1964 No 136) (RS Vol 32, p 625)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
+
+<a id="DLM2219628"></a>
+
+#### Social Security Amendment Act 1987 (1987 No 106) (RS Vol 32, p 834)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md).*
+
+<a id="DLM2219629"></a>
+
+### Part 2 Amendments to regulations
+
+<a id="DLM2219630"></a>
+
+#### Children, Young Persons, and Their Families Rules 1989 (SR 1989/295)
+
+*Amendment(s) incorporated in the [rules](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132452).*
+
+<a id="DLM2219631"></a>
+
+#### Protection of Personal and Property Rights Rules 1988 (SR 1988/213)
+
+*Amendment(s) incorporated in the rules.*
+
+<a id="DLM2219632"></a>
+
+#### State Sector Order 1999 (SR 1999/117)
+
+*Amendment(s) incorporated in the [order(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/117-state-sector-order-1999.md).*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Department of Child, Youth and Family Services Act 1999. The reprint incorporates all the amendments to the Act as at 1 July 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
