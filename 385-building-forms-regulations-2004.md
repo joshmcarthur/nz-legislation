@@ -1,0 +1,1748 @@
+---
+title: "Building (Forms) Regulations 2004"
+work: "secondary-legislation/pco-drafted/2004/385"
+number: "SR 2004/385"
+made: "2004-11-08"
+gazetted: "2004-11-11"
+---
+
+<a id="DLM296471"></a>
+
+# Building (Forms) Regulations 2004
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/385/en/2005-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 July 2005
+
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 8th day of November 2004
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Building and Housing.
+
+Pursuant to [section 402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building Issues, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM296475"></a>
+
+#### 1 Title
+
+These regulations are the Building (Forms) Regulations 2004.
+
+<a id="DLM296476"></a>
+
+#### 2 Commencement
+
+(1) These regulations (except [regulations 5](#DLM296484) and [8](#DLM296492) and Part 2 of the Schedule) come into force on 30 November 2004.
+
+(2) [Regulations 5](#DLM296484) and [8](#DLM296492) and Part 2 of the Schedule come into force on 31 March 2005.
+
+<a id="DLM296477"></a>
+
+#### 3 Interpretation
+
+(1) In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)
+
+**form** means a form set out in the [Schedule](#DLM296493).
+
+(2) A reference to a numbered form in these regulations is a reference to that form set out in the [Schedule](#DLM296493).
+
+### Forms
+
+<a id="DLM296483"></a>
+
+#### 4 Form of agreement between residential property developer and purchaser
+
+An agreement between a residential property developer and a purchaser of a household unit under [section 364(2)](../../../act/public/2004/72-building-act-2004.md#DLM309007) of the Act (which relates to a transfer without a code compliance certificate) must be in [form 1](#DLM1904104).
+
+<a id="DLM296484"></a>
+
+#### 5 Other forms
+
+The forms specified in the first column of the following table must be used in respect of the matters specified in the third column:
+
+| **Form** | **Relevant section(s) of Act** | **Matter** |
+| --- | --- | --- |
+| [2](#DLM1903235) | [33](../../../act/public/2004/72-building-act-2004.md#DLM306364), [45](../../../act/public/2004/72-building-act-2004.md#DLM306381) | Application for project information memorandum and/or building consent |
+| [3](#DLM1904106) | [36](../../../act/public/2004/72-building-act-2004.md#DLM306371) | Development contribution notice |
+| [4](#DLM1904107) | [37](../../../act/public/2004/72-building-act-2004.md#DLM306372) | Certificate attached to project information memorandum |
+| [5](#DLM1904108) | [51](../../../act/public/2004/72-building-act-2004.md#DLM306387) | Building consent |
+| [6](#DLM1904109) | [92](../../../act/public/2004/72-building-act-2004.md#DLM306849) | Application for code compliance certificate |
+| [7](#DLM1904110) | [95](../../../act/public/2004/72-building-act-2004.md#DLM306852) | Code compliance certificate |
+| [8](#DLM1904111) | [97](../../../act/public/2004/72-building-act-2004.md#DLM306856) | Application for certificate of acceptance |
+| [9](#DLM1904112) | [99](../../../act/public/2004/72-building-act-2004.md#DLM306858) | Certificate of acceptance |
+| [10](#DLM1904113) | [105](../../../act/public/2004/72-building-act-2004.md#DLM306866) | Compliance schedule statement |
+| [11](#DLM1904114) | [106](../../../act/public/2004/72-building-act-2004.md#DLM306867) | Application for amendment to compliance schedule |
+| [12](#DLM1904115) | [108](../../../act/public/2004/72-building-act-2004.md#DLM306870) | Warrant of fitness |
+| [12A](#DLM1904116) | 108 | Certificate of compliance with inspection, maintenance, and reporting procedures |
+| [13](#DLM1904117) | [164](../../../act/public/2004/72-building-act-2004.md#DLM307354), [165](../../../act/public/2004/72-building-act-2004.md#DLM307355) | Notice to fix |
+| [14](#DLM1904118) | [178](../../../act/public/2004/72-building-act-2004.md#DLM307376) | Application for determination |
+| [15](#DLM1904119) | [363A(1)](../../../act/public/2004/72-building-act-2004.md#DLM309001) | Application for certificate for public use |
+| [16](#DLM1904120) | 363A(3) | Certificate for public use |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 table item 12A: inserted, on 31 March 2005, by [regulation 3](../2005/31-building-forms-amendment-regulations-2005.md#DLM313957) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Regulation 5 table item 15: added, on 21 July 2005, by [regulation 3](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334360) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Regulation 5 table item 16: added, on 21 July 2005, by [regulation 3](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334360) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+
+</details>
+
+### General provisions on forms
+
+<a id="DLM296489"></a>
+
+#### 6 Use of forms
+
+(1) [Form 1](#DLM1904104) may not contain any differences from the form that is prescribed.
+
+(2) Use of any other form is not invalid only because it contains minor differences from a form prescribed by these regulations as long as the form that is used—
+
+- (a) has the same effect as the prescribed form and is not misleading; and
+- (b) contains all the information required by the prescribed form and the information is in the same order as appears on the prescribed form.
+
+<a id="DLM296490"></a>
+
+#### 7 Forms must be accompanied by documents required by forms
+
+(1) A form must be accompanied by a document that is required to be attached to the form.
+
+(2) The document referred to in subclause (1) is part of the form.
+
+### Revocation
+
+<a id="DLM296492"></a>
+
+#### 8 Revocation
+
+(1) The [Building Regulations 1992](../1992/150-building-regulations-1992.md#DLM162569) (SR 1992/150) are revoked.
+
+(2) However, despite the revocation of the [Building Regulations 1992](../1992/150-building-regulations-1992.md#DLM162569),—
+
+- (a) [regulation 3](../1992/150-building-regulations-1992.md#DLM162574) and [Schedule 1](../1992/150-building-regulations-1992.md#DLM162576) of those regulations continue in force; and
+- (b) so much of [regulation 4](../1992/150-building-regulations-1992.md#DLM1937420) and [Schedule 2](../1992/150-building-regulations-1992.md#DLM1977192) of those regulations as relate to forms 16 (application for approval as an individual building certifier) and 17 (application for approval as a corporate building certifier) continue in force and apply for the purposes of [section 441](../../../act/public/2004/72-building-act-2004.md#DLM309327) of the Act until 31 May 2006.
+
+<a id="DLM296493"></a>
+
+## Schedule Forms
+
+[rr 4](#DLM296483), [5](#DLM296484)
+
+<a id="DLM1904103"></a>
+
+###### Part 1 Agreement between residential property developer and purchaser
+
+<a id="DLM1904104"></a>
+
+### 1 Agreement between residential property developer and purchaser
+
+[Section 364(2)](../../../act/public/2004/72-building-act-2004.md#DLM309007), Building Act 2004
+
+|  |
+| --- |
+|  |
+|  |
+| **Information for purchasers**<br>- (1) Signing this form is optional.<br>- (2) You should take independent legal advice before signing this form.<br>- (3) Before signing this form, you should consider—<br>- (a) the effect that the absence of a code compliance certificate for the household unit may have on you; for example,—<br>- (i) will you be able to insure the household unit?<br>- (ii) will you be able to draw down mortgage finance for the purchase of the household unit?<br>- (iii) will you be able to sell the household unit?<br>- (b) whether you (instead of the developer) will have to pay a development contribution to obtain the code compliance certificate; and<br>- (c) the extent of the work required to obtain the code compliance certificate.<br>- (4) If you sign this form, then you must apply for a code compliance certificate for the household unit as soon as practicable after all building work to be carried out under the building consent for the household has been completed. |
+|  |
+|  |
+
+This agreement is made on \[*insert date*\]
+
+This agreement is made between—
+
+\[*insert full name and address*\]
+
+(**residential property developer**)
+
+and
+
+\[*insert full name and address*\]
+
+(**purchaser**)
+
+(together the **parties**)
+
+The residential property developer and the purchaser have entered or intend to enter into a contract for the sale and purchase of \[*insert street address of household unit*\] (**household unit**) dated \[*insert date of contract, if any*\] (**contract**).
+
+###### Background
+
+As at the date of this agreement, a building consent has been granted in relation to the household unit but a code compliance certificate has not been issued.
+
+[Section 364(1)](../../../act/public/2004/72-building-act-2004.md#DLM309007) of the Building Act 2004 (**Act**) provides that a residential property developer commits an offence if that developer completes a sale of the household unit or allows the purchaser into possession of the household unit before a code compliance certificate has been issued for the household unit, unless the parties enter into an agreement in accordance with section 364(2) of the Act.
+
+The parties wish to enter into this agreement under [section 364(2)](../../../act/public/2004/72-building-act-2004.md#DLM309007) of the Act to enable the residential property developer to complete a sale of the household unit or to allow the purchaser of the household unit to enter into possession of the household unit before a code compliance certificate has been issued in relation to the household unit.
+
+###### Agreement
+
+- (1) In consideration of entering into the contract, the parties agree that the residential property developer may, before a code compliance certificate has been issued in relation to the household unit,—
+  - (\*(a) complete the sale of the household unit:
+  - (\*(b) allow the purchaser to enter into possession of the household unit.
+- (2) If there is any conflict between this agreement and the contract, the provisions of this agreement prevail.
+
+|  |  |  |
+| --- | --- | --- |
+| Signed by the residential<br>property developer in the<br>presence of | ) <br>)<br>) | \_\_\_\_ |
+| Signature of residential<br>property developer |  |  |
+|  |  |  |
+| \_\_\_\_ |  |  |
+| Witness signature |  |  |
+| \_\_\_\_ |  |  |
+| Full name |  |  |
+| \_\_\_\_ |  |  |
+| Address |  |  |
+| \_\_\_\_ |  |  |
+| Occupation |  |  |
+| Signed by the purchaser<br>in the presence of | ) <br>) | \_\_\_\_ |
+| Signature of purchaser |  |  |
+|  |  |  |
+| \_\_\_\_ |  |  |
+| Witness signature |  |  |
+| \_\_\_\_ |  |  |
+| Full name |  |  |
+| \_\_\_\_ |  |  |
+| Address |  |  |
+| \_\_\_\_ |  |  |
+| Occupation |  |  |
+
+\*Delete if inapplicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 form 1: amended, on 21 July 2005, by [regulation 4](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334362) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+
+</details>
+
+<a id="DLM1903235"></a>
+
+###### Part 2 Other forms
+
+<a id="DLM1904105"></a>
+
+### 2 Application for project information memorandum and/or building consent
+
+[Section 33](../../../act/public/2004/72-building-act-2004.md#DLM306364) or [section 45](../../../act/public/2004/72-building-act-2004.md#DLM306381), Building Act 2004
+
+###### The building
+
+Street address of building: \[*for structures that do not have a street address, state the nearest street intersection and the distance and direction from that intersection*\]
+
+Legal description of land where building is located: \[*state legal description as at the date of application and, if the land is proposed to be subdivided, include details of relevant lot numbers and subdivision consent*\]
+
+Building name:
+
+Location of building within site/block number: \[*include nearest street access*\]
+
+Number of levels: \[*include ground level and any levels below ground*\]
+
+Level/unit number:
+
+Area: \[*total floor area; indicate area affected by the building work if less than the total area*\]
+
+Current, lawfully established, use: \[*include number of occupants per level and per use if more than 1*\]
+
+Year first constructed:
+
+###### The owner
+
+Name of owner: \[*include preferred form of address, eg, Mr, Miss, Dr, if an individual*\]
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+The following evidence of ownership is attached to this application: \[*copy of certificate of title, lease, agreement for sale and purchase, or other document showing full name of legal owner(s) of the building*\]
+
+###### †Agent
+
+†Name of agent: \[*only required if application is being made on behalf of the owner*\]
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+Relationship to owner: \[*state details of the authorisation from the owner to make the application on the owner’s behalf*\]
+
+First point of contact for communications with the council/building consent authority: \[*state full name, mailing address, phone number(s), facsimile number(s) and email address(es)*‡\]
+
+###### Application
+
+I request that you issue a †project information memorandum/†project information memorandum and building consent/†building consent for the building work described in this application.
+
+Signature of †owner/†agent on behalf of and with the authority of the owner:
+
+Date:
+
+|  |
+| --- |
+|  |
+| *space for council use* |
+|  |
+
+###### The project
+
+Description of the building work:
+
+Will the building work result in a change of use of the building?
+
+†Yes/†No
+
+†If Yes, provide details of the new use:
+
+Intended life of the building if less than 50 years:  \_\_\_\_  years
+
+List building consents previously issued for this project (if any):
+
+Estimated value of the building work on which the building levy will be calculated (including goods and services tax): $ \[*state estimated value as defined in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004*\]
+
+###### §Project information memorandum
+
+The following matters are involved in the project:
+
+†Subdivision
+
+†Alterations to land contours
+
+†New or altered connections to public utilities
+
+†New or altered locations and/or external dimensions of buildings
+
+†New or altered access for vehicles
+
+†Building work over or adjacent to any road or public place
+
+†Disposal of stormwater and wastewater
+
+†Building work over any existing drains or sewers or in close proximity to wells or water mains
+
+†Other matters known to the applicant that may require authorisations from the territorial authority: \[*specify*\]
+
+###### ║Building consent
+
+¶The following plans and specifications are attached to this application:
+
+The building work will comply with the [building code](../1992/150-building-regulations-1992.md#DLM162576) as follows:
+
+| **Clause** | **Means of compliance** | **Waiver/modification required** |
+| --- | --- | --- |
+| \[*list relevant clause numbers of [building code](../1992/150-building-regulations-1992.md#DLM162576)*\] | \[*refer to the relevant compliance document(s) or detail of alternative solution in the plans and specifications*\] | \[*state nature of waiver or modification of [building code](../1992/150-building-regulations-1992.md#DLM162576) required*\] |
+
+###### ║Compliance schedule
+
+†The specified systems for the building are as follows: \[*specified systems are defined in regulations*\]
+
+†The following specified systems are being altered, added to, or removed in the course of the building work:
+
+†There are no specified systems in the building.
+
+###### †Attachments
+
+The following documents are attached to this application:
+
+†Plans and specifications \[*list*\]
+
+†Project information memorandum
+
+†Development contribution notice
+
+†Certificate attached to project information memorandum
+
+\*Delete if the applicant is an individual.
+
+†Delete if inapplicable.
+
+‡Contact details must be in New Zealand.
+
+§Delete this section if this is an application for a building consent only.
+
+║Delete this section if this is an application for a project information memorandum only.
+
+¶All plans and specifications must meet the minimum requirements set out in the regulations or required by the building consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(a)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+- Schedule Part 2 form 2: amended, on 31 March 2005, by [regulation 4(1)(b)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM1904106"></a>
+
+### 3 Development contribution notice
+
+[Section 36](../../../act/public/2004/72-building-act-2004.md#DLM306371), Building Act 2004
+
+**To:** \[*name and address of owner*\]
+
+A code compliance certificate for the building work referred to in the attached project information memorandum will not be issued until a development contribution of $ \_\_\_\_  is paid. The development contribution must be paid to \[*name of territorial authority and address of place/s where payment can be made*\].
+
+If the development contribution is not paid,—
+
+- (a) the Council may, under [section 208(b)](../../../act/public/2002/84-local-government-act-2002.md#DLM173850) of the Local Government Act 2002, withhold the code compliance certificate that would be issued under [section 95](../../../act/public/2004/72-building-act-2004.md#DLM306852) of the Building Act 2004:
+- (b) the building consent authority, under [section 94(4)](../../../act/public/2004/72-building-act-2004.md#DLM306851) of the Building Act 2004, must refuse to issue a code compliance certificate for the building work until it has received—
+  - (i) evidence that the development contribution has been paid or made by the owner to the Council; or
+  - (ii) a copy of a written agreement between the owner and the Council that the code compliance certificate may be issued:
+- (c) the Council may, under [section 208(d)](../../../act/public/2002/84-local-government-act-2002.md#DLM173850) of the Local Government Act 2002, register the development contribution under the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) as a charge on the title of the land in respect of which the development contribution was required.
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of Council*\]
+
+Date:
+
+<a id="DLM1904107"></a>
+
+### 4 Certificate attached to project information memorandum
+
+[Section 37](../../../act/public/2004/72-building-act-2004.md#DLM306372), Building Act 2004
+
+###### Restrictions on commencing building work under the Resource Management Act 1991
+
+The building work referred to in the attached project information memorandum is also required to have the following resource consents under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264):
+
+\[*list resource consents required*\]
+
+As these resource consents will or may materially affect the building work to which the attached project information memorandum relates, until they have been granted \*no building work may proceed/\*building work may only proceed to the extent stated below:
+
+Failure to comply with the requirements of this notice may result in legal action being taken against you under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of Council*\]
+
+Date:
+
+\*Delete if inapplicable.
+
+<a id="DLM1904108"></a>
+
+### 5 Building consent
+
+[Section 51](../../../act/public/2004/72-building-act-2004.md#DLM306387), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+###### The owner
+
+Name of owner:
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+First point of contact for communications with the building consent authority: \[*state full name, mailing address, and any phone number(s), facsimile number(s), and email address(es)*†\]
+
+###### Building work
+
+The following building work is authorised by this building consent:
+
+This building consent is issued under [section 51](../../../act/public/2004/72-building-act-2004.md#DLM306387) of the Building Act 2004. This building consent does not relieve the owner of the building (or proposed building) of any duty or responsibility under any other Act relating to or affecting the building (or proposed building). This building consent also does not permit the construction, alteration, demolition, or removal of the building (or proposed building) if that construction, alteration, demolition, or removal would be in breach of any other Act.
+
+‡This building consent is subject to the following conditions:
+
+- (§(a) the building must be altered, removed, or demolished on or before the end of \[*insert number*\] years from the date of issue of this consent (being the specified intended life of the building); and
+- (‡(b) \[*state any other conditions*\]
+
+###### Compliance schedule
+
+A compliance schedule ‡is/‡is not required for the building.
+
+‡The compliance schedule must contain the following specified systems and comply with the performance standards for those systems required by the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*list required systems*\]
+
+###### ‡Attachments
+
+Copies of the following documents are attached to this building consent:
+
+‡Project information memorandum number  \_\_\_\_
+
+‡Development contribution notice
+
+‡Certificate attached to project information memorandum
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of building consent authority*\]
+
+Date:
+
+\*Delete if the applicant is an individual.
+
+†Contact details must be in New Zealand.
+
+‡Delete if inapplicable.
+
+§Delete if the building is intended to have a life of 50 years or more.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 5: amended, on 31 March 2005, by [regulation 4(2)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM1904109"></a>
+
+### 6 Application for code compliance certificate
+
+[Section 92](../../../act/public/2004/72-building-act-2004.md#DLM306849), Building Act 2004
+
+###### The building consent
+
+Building consent number:
+
+Issued by: \[*name of building consent authority that granted building consent*\]
+
+###### \*The owner
+
+Name of owner: \[*include preferred form of address, eg, Mr, Miss, Dr, if an individual*\]
+
+†Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+The following evidence of ownership is attached to this application: \[*copy of certificate of title, lease, agreement for sale and purchase, or other document showing full name of legal owner(s) of the building*\]
+
+###### ‡Agent
+
+Name of agent: \[*only required if application is being made on behalf of the owner*\]
+
+§Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+Relationship to owner: \[*state details of authorisation from the owner to make the application on the owner’s behalf*\]
+
+First point of contact for communications with the building consent authority: \[*state full name, mailing address, phone number(s), facsimile number(s) and email address(es)*║\]
+
+###### Application
+
+All building work to be carried out under the above building consent was completed on \[*insert date*\]
+
+The personnel who carried out the building work are as follows: \[*list names, addresses, phone numbers, and (where relevant) registration numbers*\]
+
+The following specified systems are contained on the compliance schedule for the building and, in the opinion of the personnel who installed them, are capable of performing to the performance standards set out in the building consent:
+
+\[*list specified systems*\]
+
+I request that you issue a code compliance certificate for this work under [section 95](../../../act/public/2004/72-building-act-2004.md#DLM306852) of the Building Act 2004.
+
+The code compliance certificate should be sent to: \[*state which address, and whether owner or agent*\]
+
+Signature of ¶owner/¶agent on behalf of and with the authority of the owner:
+
+Name of person signing:
+
+Date:
+
+###### Attachments
+
+The following documents are attached to this application:
+
+¶Certificates from the personnel who carried out the work
+
+¶Certificates that relate to the energy work
+
+¶Evidence that specified systems are capable of performing to the performance standards set out in the building consent
+
+\*Delete this section if details have not changed from the building consent.
+
+†Delete if owner is an individual.
+
+‡Delete this section if the application is not being made on behalf of the owner.
+
+§Delete if the agent is an individual.
+
+║Contact details must be in New Zealand.
+
+¶Delete if inapplicable.
+
+<a id="DLM1904110"></a>
+
+### 7 Code compliance certificate
+
+[Section 95](../../../act/public/2004/72-building-act-2004.md#DLM306852), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+Current, lawfully established, use: \[*include number of occupants per level and per use if more than 1*\]
+
+Year first constructed:
+
+###### The owner
+
+Name of owner:
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+First point of contact for communications with the building consent authority: \[*state full name, mailing address, phone number(s), facsimile number(s), and email address(es)*†\]
+
+###### Building work
+
+Building consent number:
+
+Issued by: \[*name of building consent authority that issued the building consent*\]
+
+###### Code compliance
+
+The building consent authority named below is satisfied, on reasonable grounds, that—
+
+- (a) the building work complies with the building consent; and
+- (‡(b) the specified systems in the building are capable of performing to the performance standards set out in the building consent.
+
+###### ‡Attachment
+
+‡Compliance schedule
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of building consent authority*\]
+
+Date:
+
+\*Delete if the applicant is an individual.
+
+†Contact details must be in New Zealand.
+
+‡Delete if inapplicable.
+
+<a id="DLM1904111"></a>
+
+### 8 Application for certificate of acceptance
+
+[Section 97](../../../act/public/2004/72-building-act-2004.md#DLM306856), Building Act 2004
+
+###### The building
+
+Street address of building: \[*for structures that do not have a street address, state the nearest street intersection and the distance and direction from that intersection*\]
+
+Legal description of land where building is located: \[*state legal description as at the date of application and, if the land is proposed to be subdivided, include details of relevant lot numbers and subdivision consent*\]
+
+Building name:
+
+Location of building within site/block number: \[*include nearest street access*\]
+
+Number of levels: \[*include ground level and any levels below ground*\]
+
+Level/unit number:
+
+Area: \[*total floor area—indicate area affected by the building work if less than the total area*\]
+
+Current, lawfully established, use: \[*include number of occupants per level and per use if more than 1. If use was changed by the building work this application relates to, state previous use.*\]
+
+Year first constructed:
+
+###### The owner
+
+Name of owner: \[*include preferred form of address, eg, Mr, Miss, Dr, if an individual*\]
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+The following evidence of ownership is attached to this application: \[*copy of certificate of title, lease, agreement for sale and purchase, or other document showing full name of legal owner(s) of the building*\]
+
+###### †Agent
+
+Name of agent: \[*only required if application is being made on behalf of the owner*\]
+
+‡Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+Relationship to owner: \[*state details of authorisation from owner to make the application on the owner’s behalf*\]
+
+First point of contact for communications with the council: \[*state full name, mailing address, phone number(s), facsimile number(s) and email address(es)*§\]
+
+###### Application
+
+I request that you issue a certificate of acceptance for the building work described in this application.
+
+Signature of ║owner/║agent on behalf of and with the authority of the owner:
+
+Date:
+
+|  |
+| --- |
+|  |
+| *space for council use* |
+|  |
+
+###### Building work
+
+Description of the building work:
+
+Date building work carried out:
+
+The personnel who carried out the building work are as follows: \[*list names, addresses, phone numbers, and (where relevant) registration numbers*\]
+
+Did the building work result in a change of use of the building?
+
+║Yes/║No
+
+║If Yes, provide details of the new use:
+
+Intended life of the building if 50 years or less:  \_\_\_\_  years
+
+List building consents previously issued for this project (if any):
+
+¶Estimated value of the building work on which building levy will be calculated (including goods and services tax): $ \[*state estimated value as defined in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004*\]
+
+\*\*The following plans and specifications are attached to this application:
+
+Reasons why a certificate of acceptance is required:
+
+║The owner, or the owner’s predecessor in title, carried out building work for which a building consent was required, but a building consent was not obtained because: \[*explain in detail*\]
+
+║A building consent could not practicably be obtained in advance because the building work had to be carried out urgently: \[*delete one of the following*\]
+
+- (║(a) for the purpose of saving or protecting life or health or preventing serious damage to property as follows: \[*explain in detail*\]
+- (║(b) in order to ensure that a specified system was maintained in a safe condition or made safe as follows: \[*explain in detail*\]
+
+║The building consent authority that granted the building consent is unable or refuses to issue a code compliance certificate in relation to the building work, and no other building consent authority will agree to issue a code compliance certificate for the building work: \[*state details of name of building consent authority and building consent granted*\]
+
+###### Compliance schedule
+
+║The specified systems for the building are as follows: \[*specified systems are defined in regulations*\]
+
+║The following specified systems were altered, added to, or removed in the course of the building work:
+
+║There are no specified systems in the building.
+
+###### Attachments
+
+The following are attached to this application:
+
+║Project information memorandum
+
+║Plans and specifications
+
+║Certificates from personnel who carried out the building work
+
+║Energy work certificate
+
+\*Delete if the applicant is an individual.
+
+†Delete this section if the application is not being made on behalf of the owner.
+
+‡Delete if the agent is an individual.
+
+§Contact details must be in New Zealand.
+
+║Delete if inapplicable.
+
+¶Delete if inapplicable, only applies if an application for a certificate of acceptance is made under [section 96(1)(a)](../../../act/public/2004/72-building-act-2004.md#DLM306854) of the Building Act 2004.
+
+\*\*All plans and specifications must meet the minimum requirements set out in the regulations or any other requirements of the building consent authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 8: amended, on 31 March 2005, by [regulation 4(3)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM1904112"></a>
+
+### 9 Certificate of acceptance
+
+[Section 99](../../../act/public/2004/72-building-act-2004.md#DLM306858), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+###### The owner
+
+Name of owner:
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+First point of contact for communications with the council: \[*state full name, mailing address, phone number(s), facsimile number(s) and email address(es)*†\]
+
+###### Acceptance of compliance
+
+The territorial authority named below is satisfied, to the best of its knowledge and belief and on reasonable grounds, that, insofar as it can ascertain, the building work described below complies with the [building code](../1992/150-building-regulations-1992.md#DLM162576):
+
+‡The territorial authority was only able to inspect the following parts of the building work and this certificate is qualified as follows:
+
+Nothing in this certificate limits the requirement that a person must not carry out building work except in accordance with a building consent, nor does it relieve any person from the requirement to obtain a building consent for building work.
+
+###### ‡Attachments
+
+‡Compliance schedule
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of territorial authority*\]
+
+Date:
+
+\*Delete if the owner is an individual.
+
+†Contact details must be in New Zealand.
+
+‡Delete if inapplicable.
+
+<a id="DLM1904113"></a>
+
+### 10 Compliance schedule statement
+
+[Section 105](../../../act/public/2004/72-building-act-2004.md#DLM306866), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+Current, lawfully established, use:
+
+Year first constructed:
+
+###### The owner
+
+Name of owner:
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+###### Specified systems
+
+The following specified systems are covered by the compliance schedule for this building:
+
+The compliance schedule is kept at:
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of territorial authority*\]
+
+Date:
+
+This statement is valid for 12 months after the date stated above.
+
+\*Delete if the owner is an individual.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 10: amended, on 31 March 2005, by [regulation 4(4)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM1904114"></a>
+
+### 11 Application for amendment to compliance schedule
+
+[Section 106](../../../act/public/2004/72-building-act-2004.md#DLM306867), Building Act 2004
+
+###### The building
+
+Street address of building: \[*for structures that do not have a street address, state the nearest street intersection and the distance and direction from that intersection*\]
+
+Legal description of land where building is located: \[*state legal description as at the date of application, and if the land is proposed to be subdivided, include details of relevant lot numbers and subdivision consent*\]
+
+Building name:
+
+Location of building within site/block number: \[*include nearest street access*\]
+
+Level/unit number:
+
+Current, lawfully established, use: \[*include number of occupants per level and per use if more than 1*\]
+
+###### The owner
+
+Name of owner: \[*include preferred form of address, eg, Mr, Miss, Dr, if an individual*\]
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+Evidence of ownership: \[*copy of certificate of title, lease, agreement for sale and purchase, or other document showing full name of legal owner(s) of the building*\]
+
+###### †Agent
+
+Name of agent: \[*only required if application is being made on behalf of the owner*\]
+
+‡Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+Relationship with owner: \[*state details of authorisation from owner to make the application on the owner’s behalf*\]
+
+First point of contact for communications with the council: \[*state full name, mailing address, phone number(s), facsimile number(s) and email address(es)*§\]
+
+###### Application
+
+I request that the compliance schedule for the above building be amended as follows:
+
+|  |  |  |
+| --- | --- | --- |
+| **Specified system** | **Amendment** | **Reason** |
+|  |  | \[*state why amendment is required to ensure that the specified system meets the performance standards*\] |
+
+###### Attachments
+
+Copy of existing compliance schedule
+
+Signature of ║owner/║agent on behalf of, and with the authority of, the owner:
+
+Date:
+
+\*Delete if the owner is an individual.
+
+†Delete this section if the application is not being made on behalf of the owner.
+
+‡Delete if the agent is an individual.
+
+§Contact details must be in New Zealand.
+
+║Delete if inapplicable.
+
+<a id="DLM1904115"></a>
+
+### 12 Warrant of fitness
+
+[Section 108](../../../act/public/2004/72-building-act-2004.md#DLM306870), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+Current, lawfully established, use: \[*include number of occupants per level and per use if more than 1*\]
+
+Year first constructed:
+
+Intended life of the building if 50 years or less:  \_\_\_\_  years
+
+Highest fire hazard category for building use: \[*state number*\]
+
+###### The owner
+
+Name of owner:
+
+\*Contact person:
+
+Mailing address:
+
+Street address/registered office:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Website:
+
+###### ‡Agent
+
+Name of agent: \[*only required if warrant is being supplied on behalf of the owner*\]
+
+§Contact person:
+
+Mailing address:
+
+Phone number:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Relationship to owner: \[*state details of authorisation from the owner to supply the warrant on the owner’s behalf*\].
+
+###### Warrant
+
+†The maximum number of occupants that can safely use this building is:
+
+The inspection, maintenance, and reporting procedures of the compliance schedule for the above building have been fully complied with during the 12 months prior to the date stated below.
+
+The compliance schedule is kept at:
+
+###### Attachments
+
+†Certificates relating to inspections, maintenance, and reporting
+
+†Recommendations for amendments to the compliance schedule
+
+Signature of †owner/†agent on behalf of and with the authority of the owner:
+
+Date:
+
+\*Delete if the owner is an individual.
+
+†Delete if inapplicable.
+
+‡Delete this section if the warrant is not being supplied on behalf of the owner.
+
+§Delete if the agent is an individual.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 12: amended, on 21 July 2005, by [regulation 5(1)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule Part 2 form 12: amended, on 21 July 2005, by [regulation 5(2)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule Part 2 form 12: amended, on 21 July 2005, by [regulation 5(3)](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334363) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+
+</details>
+
+<a id="DLM1904116"></a>
+
+### 12A Certificate of compliance with inspection, maintenance, and reporting procedures
+
+[Section 108(3)(c)](../../../act/public/2004/72-building-act-2004.md#DLM306870), Building Act 2004
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+###### The owner
+
+Name of owner:
+
+\*Contact person:
+
+Mailing address:
+
+Street address:
+
+†Registered office:
+
+###### Compliance
+
+The inspection, maintenance, and reporting procedures of the compliance schedule have been fully complied with during the 12 months prior to the date stated below in relation to the following specified system/s:
+
+\[*state specified system(s)*\].
+
+Signature of licensed building practitioner:
+
+\*Delete if applicant is individual.
+
+†Delete if inapplicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 12A: inserted, on 31 March 2005, by [regulation 4(5)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM1904117"></a>
+
+### 13 Notice to fix
+
+[Sections 164](../../../act/public/2004/72-building-act-2004.md#DLM307354) and [165](../../../act/public/2004/72-building-act-2004.md#DLM307355), Building Act 2004
+
+**To:** \[*name and address of owner*\]
+
+**\*And to:** \[*name and address of person carrying out or supervising the building work*\]
+
+###### The building
+
+Street address of building:
+
+Legal description of land where building is located:
+
+Building name:
+
+Location of building within site/block number:
+
+Level/unit number:
+
+###### Particulars of contravention or non-compliance
+
+\[*Insert details of failure or error with reference to any relevant building consent*\]
+
+To remedy the contravention or non-compliance you must: \[*state any building work that must be carried out and whether a certificate of acceptance must be applied for*\]
+
+This notice must be complied with by: \[*date or time frame*\]
+
+###### Further particulars
+
+\*You must contact the \[*state whether the persons to whom the notice is given must contact the territorial authority for the district within which the building is situated, the regional authority for the region within which the building is situated, or both*\] on completion of the required building work.
+
+\*All building work must cease immediately until the authority that issued this notice is satisfied that you are able and willing to resume operations in compliance with the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) and regulations under that Act.
+
+\*The following building work must cease immediately until the authority that issued this notice is satisfied that you are able and willing to resume operations in compliance with the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) and regulations under that Act: \[*insert details of building work*\]
+
+If you do not comply with this notice you commit an offence under [section 168](../../../act/public/2004/72-building-act-2004.md#DLM307362) of the Building Act 2004 and may be liable to a fine of up to $200,000 and a further fine of up to $20,000 for each day or part of a day that you fail to comply with this notice.
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of territorial authority*\]
+
+Date:
+
+\*Delete if inapplicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 13: amended, on 14 April 2005, by [section 15(2)](../../../act/public/2005/31-building-amendment-act-2005.md#DLM340866) of the Building Amendment Act 2005 (2005 No 31).
+
+</details>
+
+<a id="DLM1904118"></a>
+
+### 14 Application for determination
+
+[Section 178](../../../act/public/2004/72-building-act-2004.md#DLM307376), Building Act 2004
+
+###### Applicant
+
+Name: \[*include preferred form of address, eg, Mr, Miss, Dr, if an individual*\]
+
+\*Contact person:
+
+Mailing address:
+
+Phone number:
+
+Landline:
+
+Mobile:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+The applicant is:
+
+†The owner of the building
+
+†The territorial authority of the district in which the building is located
+
+†The building consent authority responsible for consenting to the building work
+
+†The licensed building practitioner concerned with the relevant building work
+
+†The owner of other property (as defined in [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004) affected by the building work \[*include details of the property so affected: street address and legal description and the provision of the [building code](../1992/150-building-regulations-1992.md#DLM162576) that requires the property to be protected*\]
+
+†The regional authority of the region in which the dam is located
+
+†A person who has a direct interest in the matter for determination if the matter for determination relates to the provision of access and facilities for persons with disabilities \[*state the nature of the direct interest*\]
+
+†A person or organisation who or that has a right or obligation under any other Act to give written notice to a territorial authority about Building Act matters \[*state details of the relevant right or obligation*\]
+
+###### Other parties
+
+The other parties to this application are \[*state names and mailing addresses*\]:
+
+†The owner of the building
+
+†The territorial authority of the district in which the building is located
+
+†The building consent authority responsible for consenting to the building work
+
+†The licensed building practitioner concerned with the relevant building work
+
+†The regional authority of the region in which the dam is located
+
+†A person or organisation who or that has a right or obligation under any other Act to give written notice to a territorial authority about Building Act matters \[*give details of the relevant right or obligation*\]
+
+Copies of this application have been sent to all the above-named parties.
+
+###### The †building/†dam
+
+Street address: \[*for structures that do not have a street address, state the nearest street intersection and the distance and direction from that intersection*\]
+
+Legal description of land where †building/†dam is located: \[*state legal description as at the date of application and, if the land is proposed to be subdivided, include details of relevant lot numbers and subdivision consent*\]
+
+†Building/†Dam name:
+
+Current, lawfully established, use: \[*include number of occupants per level and per use if more than 1*\]
+
+Year first constructed:
+
+###### Matter for determination
+
+I apply for a determination in relation to the following matter/s: \[*include, for each applicable item, all relevant details, including any reasons given by the building consent authority, territorial authority, or regional authority for its decision*\]
+
+- (†(a) Whether the following building work complies with the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*state details of the building work*\]
+- (†(b) The decision of the \[*name of building consent authority*\] to—
+  - (†(i) †issue/†refuse to issue a †building consent/†code compliance certificate/†compliance schedule for the following building work: \[*state details of the building work*\]
+  - (†(ii) refuse to allow an extension of the period during which the following building work must be commenced before the building consent lapses: \[*state details of the building work*\]
+  - (†(iii) issue a notice to fix for the following building work: \[*state details of the building work*\]
+  - (†(iv) refuse to allow an extension of the period during which it must decide whether to issue a code compliance certificate for the following building work: \[*state details of the building work*\]
+  - (†(v) amend a †building consent/†notice to fix/†code compliance certificate for the following building work: \[*state details of the building work*\]
+  - (†(vi) †impose a condition/†amend a condition on a †notice to fix/†compliance schedule for the following building work: \[*state details of the building work*\]
+- (†(c) The decision of \[*name of territorial authority*\] to—
+  - (†(i) †grant/†refuse an application for a waiver or modification of the [building code](../1992/150-building-regulations-1992.md#DLM162576) for the following building work: \[*state details of the building work*\]
+  - (†(ii) †issue/†refuse to issue a certificate of acceptance for the following building work: \[*state details of the building work*\]
+  - (†(iii) amend the compliance schedule for the building in the following manner: \[*state details of the building work*\]
+  - (†(iiia) †issue/†refuse to issue/a certificate for public use for the following †premises/†part of premises \[*state details of the premises or part of premises*\]
+  - (†(iv) †issue/†amend/†impose a condition on a notice to fix for the following building work: \[*state details of the building work*\]
+- (†(d) \[*Name of territorial authority*\]’s exercise of its power to require the following building work as the result of an alteration to or change of use of the building: \[*state details of the building work*\]
+- (†(e) The issue of a certificate under [section 224(f)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991 by the \[*name of territorial authority*\] that the building complies or will comply with the [building code](../1992/150-building-regulations-1992.md#DLM162576): \[*state details of the subdivision and the effect it will have on the building*\]
+- (†(f) \[*Name of territorial authority*\]’s †exercise of/†failure to exercise its power to deal with a †dangerous/†earthquake-prone/†insanitary building as follows: \[*state details of the building work*\]
+- (†(g) \[*Name of regional authority*\]’s †exercise of/†failure to exercise its powers in relation to the dam as follows: \[*state details of the building work*\].
+
+###### †Related applications
+
+The following applications have been made and are related to this application \[*give date of application and name of applicant*\]
+
+###### Hearing
+
+†I request that the chief executive hold a hearing on this application so that I may speak and present evidence.
+
+†I wish to give written/spoken evidence in te reo Māori.
+
+###### Attachments
+
+The following documents are attached to this application: \[*list plans, specifications, other documents, and correspondence provided in support of this application*\]
+
+Signed by the applicant:
+
+‡Name and position (print):
+
+Date:
+
+\*Delete if the applicant is an individual.
+
+†Delete if inapplicable.
+
+‡Only required if applicant is not an individual and application is signed by an authorised officer or agent of the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 14: amended, on 21 July 2005, by [regulation 6](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334365) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+- Schedule Part 2 form 14: amended, on 31 March 2005, by [regulation 4(6)](../2005/31-building-forms-amendment-regulations-2005.md#DLM313959) of the Building (Forms) Amendment Regulations 2005 (SR 2005/31).
+
+</details>
+
+<a id="DLM1904119"></a>
+
+### 15 Application for certificate for public use
+
+[Section 363A](../../../act/public/2004/72-building-act-2004.md#DLM309001), Building Act 2004
+
+###### \*Premises/\*Part of premises
+
+Description of \*premises/\*part of premises for which certificate is sought: \[*identify the building in which the premises or part of the premises are located and describe those premises or that part of the premises. If appropriate, provide plans or diagrams that clearly delineate the premises or part of the premises.*\]
+
+###### Building work affecting \*premises/\*part of premises
+
+Building \*consent number/\*consent numbers:
+
+Issued by: \[*name of building consent authority that issued the building consent*\]
+
+###### The applicant (person who owns, occupies, or controls premises)
+
+Name of applicant: \[*include preferred form of address, eg, Mr, Miss, Dr, if an individual*\]
+
+†Contact person:
+
+Mailing address:
+
+Phone number:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+The applicant is the person who \*owns/\*occupies/\*controls the premises.
+
+The following evidence of the applicant’s status as \*owner/\*occupier/\*person in control is attached to this application: \[*eg, copy of certificate of title, lease, agreement for sale and purchase, licence, or property management agreement, being a document that shows the full name of the applicant*\]
+
+‡The owner’s name and address is: \[*state owner’s name and address*\]
+
+###### §Agent
+
+Name of agent: \[*only required if application is being made on behalf of the owner, occupier, or person in control of premises*\]
+
+║Contact person:
+
+Mailing address:
+
+Phone number:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+Relationship to \*owner/\*occupier/\*person in control of the premises: \[*state details of authorisation from the \*owner/\*occupier/\*person in control of premises to make the application on the person’s behalf*\]
+
+###### Application
+
+I confirm that no code compliance certificate has been issued for the building work.
+
+It is intended to permit members of the public to use the \*premises/\*part of the premises described above for the following purposes and in the following circumstances: \[*describe purposes and circumstances*\]
+
+Members of the public can use the \*premises/\*part of the premises described above safely because: \[*state reasons for statement, and include any precautions taken to protect the public, information on any specified systems in the premises or part of the premises, and the management of any special risks (eg, means of escape from fire) on site (provide information in attachments, if necessary)*\]
+
+The personnel who carry out the building work are as follows: \[*if known, list names, addresses, phone numbers, and (where relevant) registration numbers*\]
+
+I request that you issue, under [section 363A(2)](../../../act/public/2004/72-building-act-2004.md#DLM309001) of the Building Act 2004, a certificate for public use for the premises or the part of the premises described above.
+
+Signature of \*owner/\*occupier/\*person in control of premises/\*agent on behalf of, and with the authority of, the \*owner/\*occupier/\*person:
+
+Name of person signing:
+
+Date:
+
+|  |
+| --- |
+|  |
+| *space for council use* |
+|  |
+
+###### Attachments
+
+The following documents are attached to this application:
+
+\*Evidence of applicant’s status
+
+\*Plans and diagrams showing the premises or part of the premises described above
+
+\*Documentation relevant to the safety of the \*premises/\*part of the premises (eg, an engineer’s report, certificates concerning specified systems)
+
+\*Delete if inapplicable.
+
+†Delete if owner/occupier/person in control is an individual.
+
+‡Delete if the applicant is the owner.
+
+§Delete this section if the application is not being made on behalf of the owner/occupier/person in control.
+
+║Delete if the agent is an individual.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 15: added, on 21 July 2005, by [regulation 7](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334366) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+
+</details>
+
+<a id="DLM1904120"></a>
+
+### 16 Certificate for public use
+
+[Section 363A](../../../act/public/2004/72-building-act-2004.md#DLM309001), Building Act 2004
+
+###### \*Premises/\*Part of premises
+
+Description of \*premises/\*part of premises for which certificate is issued: \[*identify the building in which the premises or part of the premises are located and describe those premises or that part of the premises. If appropriate, refer to plans or diagrams that clearly delineate the premises or part of the premises.*\]
+
+###### Building work affecting \*premises/\*part of premises
+
+Building \*consent number/\*consent numbers:
+
+Issued by: \[*name of building consent authority that issued the building consent*\]
+
+###### The applicant (person who owns, occupies, or controls premises)
+
+Name and description of applicant: \[*state whether applicant owns, occupies, or controls the premises*\]
+
+†Contact person:
+
+Mailing address:
+
+Phone number:
+
+Daytime:
+
+After hours:
+
+Facsimile number:
+
+Email address:
+
+###### Public use of \*premises/\*part of premises
+
+The territorial authority named below, being satisfied on reasonable grounds, in relation to the building work described above, that members of the public can safely use the \*premises/\*part of the premises described above, issues under [section 363A(2)](../../../act/public/2004/72-building-act-2004.md#DLM309001) of the Building Act 2004 this certificate for public use in respect of \*those premises/\*that part of the premises. \*This certificate is subject to the following conditions: \[*state conditions*\]
+
+Nothing in this certificate limits the duty of the owner to apply for a code compliance certificate, nor does it relieve any person from compliance with any other legislative requirement.
+
+###### \*Attachments
+
+The following documents are attached to this application:
+
+\*Plans and diagrams showing the premises or part of the premises in respect of which the certificate is issued
+
+\*Any other documentation the territorial authority considers relevant to the territorial authority’s certificate
+
+Signature:
+
+Position:
+
+On behalf of: \[*name of territorial authority*\]
+
+Date:
+
+\*Delete if inapplicable.
+
+†Delete if applicant is an individual.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 form 16: added, on 21 July 2005, by [regulation 7](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334366) of the Building (Forms) Amendment Regulations (No 2) 2005 (SR 2005/170).
+
+</details>
+
+Diane Morcom,<br>Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 11 November 2004.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Building (Forms) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 21 July 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building (Forms) Amendment Regulations (No 2) 2005](../2005/170-building-forms-amendment-regulations-no-2-2005.md#DLM334353) (SR 2005/170)
+
+Building Amendment Act 2005 (2005 No 31): [section 15(2)](../../../act/public/2005/31-building-amendment-act-2005.md#DLM340866)
+
+[Building (Forms) Amendment Regulations 2005](../2005/31-building-forms-amendment-regulations-2005.md#DLM313950) (SR 2005/31)
