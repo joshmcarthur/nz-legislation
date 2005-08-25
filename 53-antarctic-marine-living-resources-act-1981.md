@@ -9,13 +9,21 @@ assent: "1981-10-20"
 
 # Antarctic Marine Living Resources Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/53-antarctic-marine-living-resources-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/53-antarctic-marine-living-resources-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/53-antarctic-marine-living-resources-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/53/en/1981-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/53-antarctic-marine-living-resources-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/53-antarctic-marine-living-resources-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/53-antarctic-marine-living-resources-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/53/en/2005-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 August 2005
 
 **Assent:** 20 October 1981
 
-An Act to give effect to the Convention on the Conservation of Antarctic Marine Living Resources
+**Commencement:** 1 January 1982
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
+
+An Act to give effect to the Convention on the Conservation of Antarctic Marine Living Resources
 
 <a id="DLM52833"></a>
 
@@ -23,12 +31,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Antarctic Marine Living Resources Act 1981.
 
-(2) This Act shall come into force on the 1st day of January 1982.
+(2) This Act shall come into force on 1 January 1982.
 
 (3) The provisions of this Act shall apply in respect of—
 
-- (a) Any matter or thing done, to be done, or omitted to be done within New Zealand or New Zealand fisheries waters:
-- (b) Any act or omission occurring on any New Zealand ship or aircraft, or by any New Zealand citizen, wherever that ship or aircraft or person may be.
+- (a) any matter or thing done, to be done, or omitted to be done within New Zealand or New Zealand fisheries waters:
+- (b) any act or omission occurring on any New Zealand ship or aircraft, or by any New Zealand citizen, wherever that ship or aircraft or person may be.
 
 <a id="DLM52834"></a>
 
@@ -36,43 +44,63 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Aircraft” has the same meaning as in the Civil Aviation Act 1964:
+**aircraft** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
-“Another Contracting Party” means a contracting party to the Convention other than New Zealand:
+**another contracting party** means a contracting party to the Convention other than New Zealand
 
-“Antarctic Convergence” has the meaning given to it by Article I of the Convention:
+**Antarctic Convergence** has the meaning given to it by Article I of the Convention
 
-“Conservation measures” means measures for the conservation of Antarctic marine living resources that are adopted from time to time by the Commission for the Conservation of Antarctic Marine Living Resources under Article IX of the Convention:
+**conservation measures** means measures for the conservation of Antarctic marine living resources that are adopted from time to time by the Commission for the Conservation of Antarctic Marine Living Resources under Article IX of the Convention
 
-“Convention” means the Convention on the Conservation of Antarctic Marine Living Resources that was opened for signature at Canberra on 1 August 1980, a copy of the English text of which is set out in the First Schedule to this Act:
+**Convention** means the Convention on the Conservation of Antarctic Marine Living Resources that was opened for signature at Canberra on 1 August 1980, a copy of the English text of which is set out in [Schedule 1](#DLM53009)
 
-“Convention Area” means the area south of the Antarctic Convergence:
+**Convention Area** means the area south of the Antarctic Convergence
 
-“Hovercraft” has the same meaning as in the Hovercraft Act 1971:
+**hovercraft** means a machine designed to be supported in the atmosphere, wholly or partly by air expelled from the machine to form a cushion extending beneath the machine to the surface of any ground, water, or other portion of the earth's surface
 
-“Inspector of Sea Fishing” means any person appointed or declared to have been appointed as such under section 4 of the Fisheries Act 1908:
+**inspector** means a person who is a high seas fishery inspector by virtue of [section 113Q](../1996/88-fisheries-act-1996.md#DLM397362) of the Fisheries Act 1996
 
-“Marine organism” means any organism in the Convention Area that belongs to any species of living organisms that are found in the Convention Area:
+**marine organism** means any organism in the Convention Area that belongs to any species of living organisms that are found in the Convention Area
 
-“Minister” means the Minister of Fisheries; and includes any person authorised by the Minister to exercise all or any of his powers under this Act:
+**Minister** means the Minister of Fisheries; and includes any person authorised by the Minister to exercise all or any of his powers under this Act
 
-“New Zealand” includes the Ross Dependency:
+**New Zealand** includes the Ross Dependency
 
-“New Zealand fisheries waters” has the same meaning as in section 2(1) of the Fisheries Act 1908:
+**New Zealand fisheries waters** has the same meaning as in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996
 
-“New Zealand ship” has the same meaning as in the Shipping and Seamen Act 1952:
+**New Zealand national** means—
 
-“Permit” means a permit issued under this Act:
+- (a) a New Zealand citizen; or
+- (b) an individual who is ordinarily resident in New Zealand, as defined in [section 6(2) and (3)](../2005/82-overseas-investment-act-2005.md#DLM356891) of the Overseas Investment Act 2005; or
+- (c) a body corporate established by or under New Zealand law
 
-“Take” includes—
+**New Zealand ship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
-- (a) To take, catch, kill, injure, attract, poison, tranquilise, herd, harass, disturb, or possess:
-- (b) To brand, tag, mark, or do any similar thing:
-- (c) To attempt to do any act specified in paragraph (a) or paragraph (b) of this definition:
+**permit** means a permit issued under this Act
 
-“Vessel” means any ship, boat, steamer, lighter, launch, raft, barge, punt, or ferry boat; and includes every description of vessel, whether used in navigation or in any way kept or used as a hulk or storeship or for any other purpose.
+**take** includes—
+
+- (a) to take, catch, kill, injure, attract, poison, tranquilise, herd, harass, disturb, or possess:
+- (b) to brand, tag, mark, or do any similar thing:
+- (c) to attempt to do any act specified in paragraph (a) or paragraph (b)
+
+**vessel** means any ship, boat, steamer, lighter, launch, raft, barge, punt, or ferry boat; and includes every description of vessel, whether used in navigation or in any way kept or used as a hulk or storeship or for any other purpose.
 
 (2) Terms and expressions used in this Act but defined in the Convention shall, unless the context otherwise requires, have the same meaning as in the Convention.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **aircraft**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **hovercraft**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) **inspector**: inserted, on 1 May 2001, by [section 2(2)](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42385) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 2(1) **inspector of sea fishing**: repealed, on 1 May 2001, by [section 2(2)](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42385) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 2(1) **New Zealand fisheries waters**: amended, on 1 May 2001, by [section 2(1)](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42385) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 2(1) **New Zealand national**: inserted, on 1 May 2001, by [section 2(3)](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42385) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 2(1) **New Zealand national** paragraph (b): substituted, on 19 December 2002, by [section 3](../2002/56-antarctic-marine-living-resources-amendment-act-2002.md#DLM167828) of the Antarctic Marine Living Resources Amendment Act 2002 (2002 No 56).
+- Section 2(1) **New Zealand national** paragraph (b): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) **New Zealand ship**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
+
+</details>
 
 <a id="DLM52883"></a>
 
@@ -94,23 +122,23 @@ Subject to this Act, no person shall in the Convention Area take any marine orga
 
 (2) In considering any application for a permit, the Minister shall have regard to—
 
-- (a) The need to conserve marine organisms in accordance with the Convention:
-- (b) The object and principles of the Convention:
+- (a) the need to conserve marine organisms in accordance with the Convention:
+- (b) the object and principles of the Convention.
 
 (3) The Minister may attach to any permit such conditions as he thinks fit, including conditions relating to—
 
-- (a) The taking of marine organisms solely for the purposes of research:
-- (b) The designation of the quantity of any species of marine organisms which may be taken in the Convention Area:
-- (c) The designation of regions and subregions in the Convention Area:
-- (d) The designation of the quantity of any species of marine organisms which may be taken from the populations of regions and subregions:
-- (e) The designation of protected species of marine organisms:
-- (f) The designation of the size, age, and, as appropriate, sex of the species of marine organisms which may be taken:
-- (g) The designation of open and closed seasons for taking marine organisms:
-- (h) The designation of the opening and closing of areas, regions or subregions for purposes of scientific study or conservation, including special areas for protection and scientific study:
-- (i) The regulation of the effort employed and methods of taking (including the vessels, gear, and equipment to be used):
-- (j) The implementation of any system or interim arrangement relating to observation and inspection established under Article XXIV of the Convention:
-- (k) The taking of any other conservation measures:
-- (l) The records that are to be kept and the data that is to be collected by the permit holder in relation to activities conducted under the permit, and any information which is to be supplied to the Minister.
+- (a) the taking of marine organisms solely for the purposes of research:
+- (b) the designation of the quantity of any species of marine organisms which may be taken in the Convention Area:
+- (c) the designation of regions and subregions in the Convention Area:
+- (d) the designation of the quantity of any species of marine organisms which may be taken from the populations of regions and subregions:
+- (e) the designation of protected species of marine organisms:
+- (f) the designation of the size, age, and, as appropriate, sex of the species of marine organisms which may be taken:
+- (g) the designation of open and closed seasons for taking marine organisms:
+- (h) the designation of the opening and closing of areas, regions or subregions for purposes of scientific study or conservation, including special areas for protection and scientific study:
+- (i) the regulation of the effort employed and methods of taking (including the vessels, gear, and equipment to be used):
+- (j) the implementation of any system or interim arrangement relating to observation and inspection established under Article XXIV of the Convention:
+- (k) the taking of any other conservation measures:
+- (l) the records that are to be kept and the data that is to be collected by the permit holder in relation to activities conducted under the permit, and any information which is to be supplied to the Minister.
 
 (4) Any permit may be revoked or suspended, and the conditions attached to it amended, at any time by the Minister.
 
@@ -132,71 +160,72 @@ Subject to this Act, no person shall in the Convention Area take any marine orga
 
 #### 7 Offence to take marine organism without permit
 
-(1) Subject to subsection (2) of this section, every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $10,000 who, in the Convention Area, takes any marine organism otherwise than under or pursuant to this Act or a permit.
+(1) Subject to subsection (2), every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $250,000 who, in the Convention Area, takes any marine organism otherwise than under or pursuant to this Act or a permit.
 
 (2) No offence is committed against this Act by reason of any act or omission by a person—
 
-- (a) To the extent that the act or omission is authorised under or pursuant to any enactment other than this Act; or
-- (b) In the case of an act or omission by any person who is not a New Zealand citizen (otherwise than on board a New Zealand ship or aircraft), to the extent that the act or omission is authorised, whether expressly or impliedly, by another Contracting Party.
+- (a) to the extent that the act or omission is authorised under or pursuant to any enactment other than this Act; or
+- (b) in the case of an act or omission by any person who is not a New Zealand national (otherwise than on board a New Zealand ship or aircraft), to the extent that the act or omission is authorised, whether expressly or impliedly, by another contracting party.
 
-(3) Upon the conviction of any person for an offence against subsection (1) of this section, any marine organism unlawfully taken, and all vessels, vehicles, aircraft, hovercraft, gear, nets, tackle, equipment, and apparatus used in respect of the commission of the offence shall be forfeit to the Crown, and shall be disposed of as the Minister thinks fit.
+(3) Upon the conviction of any person for an offence against subsection (1), any marine organism unlawfully taken, and all vessels, vehicles, aircraft, hovercraft, gear, nets, tackle, equipment, and apparatus used in respect of the commission of the offence shall be forfeit to the Crown, and shall be disposed of as the Minister thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 27 September 2001, by [section 3](../2001/53-antarctic-marine-living-resources-amendment-act-2001.md#DLM110938) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
+- Section 7(2)(b): amended, on 1 May 2001, by [section 3](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42390) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+
+</details>
 
 <a id="DLM52890"></a>
 
-#### 8 Inspectors and Special Inspectors
+#### 8 Inspectors and special inspectors
 
-(1) Every Inspector of Sea Fishing, and every constable, shall be an Inspector for the purposes of this Act.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this Act, the Minister may from time to time appoint any person to be an Inspector or, upon the nomination of the Commission for the Conservation of Antarctic Marine Living Resources (as established under Article VII of the Convention), to be a Special Inspector. Such Inspectors or Special Inspectors shall be appointed on such terms and conditions as may be approved by the Minister; but if any person so appointed is a full-time officer or employee of the State services he shall not be entitled to any additional remuneration in respect of his appointment under this subsection.
+- Section 8: repealed, on 1 May 2001, by [section 4](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42391) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
 
-(3) Every person appointed under subsection (2) of this section shall be appointed for such term as the Minister thinks fit, and may be reappointed.
+</details>
 
-(4) Any person appointed under subsection (2) of this section may at any time have his appointment terminated at the discretion of the Minister, or may at any time resign his office by writing addressed to the Minister.
-
-(5) Any person appointed under subsection (2) of this section shall, on the expiration of the term of his appointment or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Minister his warrant of appointment.
-
-(6) No person appointed under subsection (2) of this section shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the State Services Act 1962 or the Government Superannuation Fund Act 1956.
-
-(7) Every person declared to be an Inspector under subsection (1) of this section shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that an Inspector of Sea Fishing has in relation to supervising, administering, and enforcing the provisions of Part I and Part III of the Fisheries Act 1908.
-
-(8) Every Inspector or Special Inspector appointed under subsection (2) of this section shall have such duties and may exercise such powers in relation to marine organisms as the Minister may direct, being powers of no greater extent than those exercised by a fishery officer pursuant to the Fisheries Act 1908.
-
-(9) Every Inspector (except a constable) shall be issued with a warrant showing the Inspector’s authority to exercise any powers conferred on him pursuant to this section.
-
-(10) The production by any Inspector of any warrant issued under this section or section 4 of the Fisheries Act 1908 or any evidence that the Inspector is a constable shall, until the contrary is proved, be sufficient authority for any such Inspector to do anything authorised by subsection (7) or subsection (8) of this section.
+*\[Repealed\]*
 
 <a id="DLM52893"></a>
 
 #### 9 Powers of search
 
-(1) Subject to this Act and notwithstanding anything to the contrary in the Fisheries Act 1908, every Inspector who has reason to believe or suspect that a breach of this Act or of any regulation made under it has been or is being committed, may stop, enter, inspect, and examine any vehicle, vessel, aircraft, or hovercraft.
+(1) Subject to this Act and notwithstanding anything to the contrary in the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), every inspector who has reason to believe or suspect that a breach of this Act or of any regulation made under it has been or is being committed, may stop, enter, inspect, and examine any vehicle, vessel, aircraft, or hovercraft.
 
-(2) An Inspector shall not enter, inspect, or examine any aircraft or hovercraft unless he is accompanied by the pilot in command, or the owner, or a representative or agent of the owner, of the aircraft or hovercraft.
+(2) An inspector shall not enter, inspect, or examine any aircraft or hovercraft unless he is accompanied by the pilot in command, or the owner, or a representative or agent of the owner, of the aircraft or hovercraft.
 
-(3) An Inspector shall, before entering on any vehicle, vessel, aircraft, or hovercraft, produce his warrant of appointment or other evidence that he is an Inspector if asked to do so by the person in actual charge of the vehicle, vessel, aircraft, or hovercraft.
+(3) An inspector shall, before entering on any vehicle, vessel, aircraft, or hovercraft, produce his warrant of appointment or other evidence that he is an inspector if asked to do so by the person in actual charge of the vehicle, vessel, aircraft, or hovercraft.
 
-(4) Every Inspector may, in the course of any search under this section, open (by force if necessary) any container, package, or receptacle, or seize and take away anything which he has reason to believe will be evidence of a breach of the provisions of this Act or of any regulation made under it.
+(4) Every inspector may, in the course of any search under this section, open (by force if necessary) any container, package, or receptacle, or seize and take away anything which he has reason to believe will be evidence of a breach of the provisions of this Act or of any regulation made under it.
 
 (5) Every person in or about any vehicle or vessel inspected under the provisions of this Act, and the pilot in command and the owner and every agent or representative of the owner of any aircraft or hovercraft so inspected, shall—
 
-- (a) Facilitate the entry, inspection, and examination by an Inspector:
-- (b) Facilitate the removal of any container, package, receptacle, or thing.
+- (a) facilitate the entry, inspection, and examination by an inspector:
+- (b) facilitate the removal of any container, package, receptacle, or thing.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 1 May 2001, by [section 5](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42392) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+
+</details>
 
 <a id="DLM52896"></a>
 
-#### 10 Inspectors, etc., protected from proceedings
+#### 10 Inspectors, etc, protected from proceedings
 
-No action or proceedings shall be brought against the Crown, or any Inspector, or any person acting under the instructions of an Inspector, in respect of any thing done or undertaken for the purpose of carrying out the provisions of this Act or any regulations made under it where the Crown or those persons have acted in good faith and with reasonable care.
+No action or proceedings shall be brought against the Crown, or any inspector, or any person acting under the instructions of an inspector, in respect of any thing done or undertaken for the purpose of carrying out the provisions of this Act or any regulations made under it where the Crown or those persons have acted in good faith and with reasonable care.
 
 <a id="DLM52897"></a>
 
-#### 11 Programmes, etc., relating to marine organisms
+#### 11 Programmes, etc, relating to marine organisms
 
 The Minister may make arrangements for, or co-operate with any government, organisation, or person in—
 
-- (a) The formulation and implementation of programmes; and
-- (b) The carrying out of research; and
-- (c) The dissemination of information—
+- (a) the formulation and implementation of programmes; and
+- (b) the carrying out of research; and
+- (c) the dissemination of information—
 
 relating to the conservation of marine organisms.
 
@@ -206,12 +235,12 @@ relating to the conservation of marine organisms.
 
 (1) The Minister may give a certificate stating—
 
-- (a) That, at a time specified in the certificate, a vessel specified in the certificate was, or was not, a New Zealand ship:
-- (b) That an area specified in the certificate is in the Convention Area, or is in a part of the Convention Area:
-- (c) That, at a time specified in the certificate, an area specified in the certificate was part of New Zealand fisheries waters:
-- (d) That, at a time specified in the certificate, a person specified in the certificate was, or was not, the holder of a permit authorising the person, in the Convention Area, or in that part of the Convention Area specified in the certificate, to take marine organisms of a kind or kinds specified in the certificate.
+- (a) that, at a time specified in the certificate, a vessel specified in the certificate was, or was not, a New Zealand ship:
+- (b) that an area specified in the certificate is in the Convention Area, or is in a part of the Convention Area:
+- (c) that, at a time specified in the certificate, an area specified in the certificate was part of New Zealand fisheries waters:
+- (d) that, at a time specified in the certificate, a person specified in the certificate was, or was not, the holder of a permit authorising the person, in the Convention Area, or in that part of the Convention Area specified in the certificate, to take marine organisms of a kind or kinds specified in the certificate.
 
-(2) A person giving a certificate under paragraph (1)(d) of this section that a person was, at a time specified in the certificate, the holder of a permit may, in the certificate, certify that the conditions specified in the certificate were the conditions to which the permit was subject at the time so specified.
+(2) A person giving a certificate under paragraph (1)(d) that a person was, at a time specified in the certificate, the holder of a permit may, in the certificate, certify that the conditions specified in the certificate were the conditions to which the permit was subject at the time so specified.
 
 (3) In any proceedings for an offence against this Act, a certificate given under this section is prima facie evidence of the matters specified in the certificate.
 
@@ -223,16 +252,25 @@ relating to the conservation of marine organisms.
 
 (1) Every person commits an offence against this Act who—
 
-- (a) Acts in contravention of or fails to comply in any respect with any notice, direction, restriction, requirement, or condition given, made, or imposed under this Act or any regulations made under it; or
-- (b) Wilfully makes any false or misleading statement or any material omission in any communication with or application or return to the Minister, or to any duly authorised officer performing his functions in pursuance of this Act (including any Inspector or Special Inspector); or
-- (c) Refuses or fails to furnish any return or information or particulars required by the Minister, or any duly authorised officer performing his functions in pursuance of this Act (including any Inspector or Special Inspector).
+- (a) acts in contravention of or fails to comply in any respect with any notice, direction, restriction, requirement, or condition given, made, or imposed under this Act or any regulations made under it; or
+- (b) wilfully makes any false or misleading statement or any material omission in any communication with or application or return to the Minister, or to any duly authorised officer performing his functions in pursuance of this Act (including any inspector); or
+- (c) refuses or fails to furnish any return or information or particulars required by the Minister, or any duly authorised officer performing his functions in pursuance of this Act (including any inspector).
 
 (2) Every person commits an offence against this Act who, except under the authority of any enactment, places or leaves any structure or trap or chemical or other substance in any place where a marine organism is or is likely to be and which injures or harms, or is likely to injure or harm, any marine organism.
 
 (3) Every person who commits an offence against this Act for which no penalty is provided otherwise than in this section is liable on summary conviction to a fine not exceeding—
 
-- (a) In the case of an offence against subsection (2) of this section, $5,000; and
-- (b) In any other case, $1,000.
+- (a) in the case of an offence against subsection (2), $100,000; and
+- (b) in any other case, $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(b): amended, on 1 May 2001, by [section 6](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42393) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 13(1)(c): amended, on 1 May 2001, by [section 6](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42393) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+- Section 13(3)(a): amended, on 27 September 2001, by [section 4(a)](../2001/53-antarctic-marine-living-resources-amendment-act-2001.md#DLM110939) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
+- Section 13(3)(b): amended, on 27 September 2001, by [section 4(b)](../2001/53-antarctic-marine-living-resources-amendment-act-2001.md#DLM110939) of the Antarctic Marine Living Resources Amendment Act 2001 (2001 No 53).
+
+</details>
 
 <a id="DLM53003"></a>
 
@@ -240,14 +278,14 @@ relating to the conservation of marine organisms.
 
 Where any person is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves—
 
-- (a) That the act or omission constituting the offence took place in circumstances of stress or emergency and was necessary for the preservation, protection, or maintenance of human life:
-- (b) Where paragraph (a) of this section does not apply and the act or omission was done by the holder of a permit, that the act or omission was unavoidable in the course of taking action in accordance with the permit or was reasonably necessary to avoid damage to equipment used in taking action in accordance with the permit.
+- (a) that the act or omission constituting the offence took place in circumstances of stress or emergency and was necessary for the preservation, protection, or maintenance of human life:
+- (b) where paragraph (a) does not apply and the act or omission was done by the holder of a permit, that the act or omission was unavoidable in the course of taking action in accordance with the permit or was reasonably necessary to avoid damage to equipment used in taking action in accordance with the permit.
 
 <a id="DLM53004"></a>
 
-#### 15 Liability for causing Inspector to incur expense
+#### 15 Liability for causing inspector to incur expense
 
-Where any person causes an Inspector to incur any expense that he would not otherwise have incurred, by failing to comply with or acting in contravention of any provision of this Act or any regulations made under it, or by failing to comply with or acting in contravention of any order or direction or requirement or conditions reasonably and properly given or imposed in accordance with this Act or any such regulations, that person shall, upon conviction, reimburse the Crown for the amount of any such expense that is, in the opinion of the convicting Court, reasonably and properly incurred, and that amount shall be recoverable from that person in like manner as a fine.
+Where any person causes an inspector to incur any expense that he would not otherwise have incurred, by failing to comply with or acting in contravention of any provision of this Act or any regulations made under it, or by failing to comply with or acting in contravention of any order or direction or requirement or conditions reasonably and properly given or imposed in accordance with this Act or any such regulations, that person shall, upon conviction, reimburse the Crown for the amount of any such expense that is, in the opinion of the convicting court, reasonably and properly incurred, and that amount shall be recoverable from that person in like manner as a fine.
 
 <a id="DLM53005"></a>
 
@@ -255,10 +293,17 @@ Where any person causes an Inspector to incur any expense that he would not othe
 
 Nothing in this Act shall derogate from the provisions of—
 
-- (a) The Territorial Sea and Exclusive Economic Zone Act 1977:
-- (b) The Marine Mammals Protection Act 1978:
-- (c) Regulations made under the Antarctica Act 1960 relating to Antarctic flora and fauna:
-- (d) The Ross Dependency Whaling Regulations, 1929, as published in the *Gazette* on the 31st day of October 1929 at pages 2747 and 2748.
+- (a) the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578):
+- (b) the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
+- (c) [Part 4](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343259) of the Antarctica (Environmental Protection) Act 1994:
+- (d) the Ross Dependency Whaling Regulations 1929, as published in the *Gazette* on 31 October 1929, at pages 2747 and 2748.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(a): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 16(c): substituted, on 23 January 1998, by [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623) of the Antarctica (Environmental Protection) Act 1994 (1994 No 119).
+
+</details>
 
 <a id="DLM53007"></a>
 
@@ -266,19 +311,29 @@ Nothing in this Act shall derogate from the provisions of—
 
 The Governor-General may, from time to time by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Providing for functions and powers to be conferred, and duties to be imposed, upon Inspectors and Special Inspectors:
-- (b) Prescribing forms of applications and of permits required for the purposes of this Act:
-- (c) Prescribing the amount of any deposit or fees to be paid in respect of any application made under this Act, and in respect of the granting of any permit:
-- (d) Giving effect to the terms of any international agreement to which New Zealand is a party:
-- (e) Giving effect to any conservation measures and to any proposals for the conduct of international and national programmes of research formulated by the Scientific Committee for the Conservation of Antarctic Marine Living Resources established under the Convention:
-- (f) Providing for the implementation of any system or interim arrangement relating to observation and inspection established under Article XXIV of the Convention:
-- (g) Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+- (a) providing for functions and powers to be conferred, and duties to be imposed, upon inspectors:
+- (b) prescribing forms of applications and of permits required for the purposes of this Act:
+- (c) prescribing the amount of any deposit or fees to be paid in respect of any application made under this Act, and in respect of the granting of any permit:
+- (d) giving effect to the terms of any international agreement to which New Zealand is a party:
+- (e) giving effect to any conservation measures and to any proposals for the conduct of international and national programmes of research formulated by the Scientific Committee for the Conservation of Antarctic Marine Living Resources established under the Convention:
+- (f) providing for the implementation of any system or interim arrangement relating to observation and inspection established under Article XXIV of the Convention:
+- (g) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(a): amended, on 1 May 2001, by [section 7](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42394) of the Antarctic Marine Living Resources Amendment Act 1999 (1999 No 104).
+
+</details>
 
 <a id="DLM53009"></a>
 
-## Schedule CONVENTION ON THE CONSERVATION OF ANTARCTIC MARINE LIVING RESOURCES
+## Schedule
 
-Section 2
+[s 2](#DLM52834)
+
+<a id="DLM53010"></a>
+
+## Convention on the Conservation of Antarctic Marine Living Resources
 
 The Contracting Parties,
 
@@ -304,40 +359,35 @@ The Contracting Parties,
 
 *Have agreed* as follows:
 
-<a id="LMS1169059"></a>
+<a id="DLM3253429"></a>
 
-#### ARTICLE I
+### Article I
 
-- (1.) This Convention applies to the Antarctic marine living resources of the area south of 60° South latitude and to the Antarctic marine living resources of the area between that latitude and the Antarctic Convergence which form part of the Antarctic marine ecosystem.
+- (1.) This Convention applies to the Antarctic marine living resources of the area south of 60º South latitude and to the Antarctic marine living resources of the area between that latitude and the Antarctic Convergence which form part of the Antarctic marine ecosystem.
 - (2.) Antarctic marine living resources means the populations of fin fish, molluscs, crustaceans and all other species of living organisms, including birds, found south of the Antarctic Convergence.
 - (3.) The Antarctic marine ecosystem means the complex of relationships of Antarctic marine living resources with each other and with their physical environment.
-- (4.) The Antarctic Convergence shall be deemed to be a line joining the following points along parallels of latitude and meridians of longitude:
+- (4.) The Antarctic Convergence shall be deemed to be a line joining the following points along parallels of latitude and meridians of longitude: 50ºS, 0º; 50ºS, 30ºE; 45ºS, 30ºE; 45ºS, 80ºE; 55ºS, 80ºE; 55ºS, 150ºE; 60ºS, 150ºE; 60ºS, 50ºW; 50ºS, 50ºW; 50ºS, 0º.
 
-  50°S, 0°; 50°S, 30°E; 45°S, 30°E; 45°S, 80°E; 55°S, 80°E; 55°S, 150°E; 60°S, 150°E; 60°S, 50°W; 50°S, 50°W; 50°S, 0°.
+<a id="DLM3253430"></a>
 
-<a id="LMS1169060"></a>
-
-#### ARTICLE II
+### Article II
 
 - (1.) The objective of this Convention is the conservation of Antarctic marine living resources.
 - (2.) For the purposes of this Convention, the term “conservation” includes rational use.
 - (3.) Any harvesting and associated activities in the area to which this Convention applies shall be conducted in accordance with the provisions of this Convention and with the following principles of conservation:
   - (a) prevention of decrease in the size of any harvested population to levels below those which ensure its stable recruitment. For this purpose its size should not be allowed to fall below a level close to that which ensures the greatest net annual increment;
-  - (b) maintenance of the ecological relationships between harvested, dependent and related populations of Antarctic marine living resources and the restoration of depleted populations to the levels defined in sub-paragraph (a) above;
-
-    and
-
+  - (b) maintenance of the ecological relationships between harvested, dependent and related populations of Antarctic marine living resources and the restoration of depleted populations to the levels defined in sub-paragraph (a) above; and
   - (c) prevention of changes or minimization of the risk of changes in the marine ecosystem which are not potentially reversible over 2 or 3 decades, taking into account the state of available knowledge of the direct and indirect impact of harvesting, the effect of the introduction of alien species, the effects of associated activities on the marine ecosystem and of the effects of environmental changes, with the aim of making possible the sustained conservation of Antarctic marine living resources.
 
-<a id="LMS1169061"></a>
+<a id="DLM3253431"></a>
 
-#### ARTICLE III
+### Article III
 
 The Contracting Parties, whether or not they are Parties to the Antarctic Treaty, agree that they will not engage in any activities in the Antarctic Treaty area contrary to the principles and purposes of that Treaty and that, in their relations with each other, they are bound by the obligations contained in Articles I and V of the Antarctic Treaty.
 
-<a id="LMS1169062"></a>
+<a id="DLM3253432"></a>
 
-#### ARTICLE IV
+### Article IV
 
 - (1.) With respect to the Antarctic Treaty area, all Contracting Parties, whether or not they are Parties to the Antarctic Treaty, are bound by Articles IV and VI of the Antarctic Treaty in their relations with each other.
 - (2.) Nothing in this Convention and no acts or activities taking place while the present Convention is in force shall:
@@ -346,23 +396,23 @@ The Contracting Parties, whether or not they are Parties to the Antarctic Treaty
   - (c) be interpreted as prejudicing the position of any Contracting Party as regards its recognition or non-recognition of any such right, claim or basis of claim;
   - (d) affect the provision of Article IV, paragraph 2, of the Antarctic Treaty that no new claim, or enlargement of an existing claim, to territorial sovereignty in Antarctica shall be asserted while the Antarctic Treaty is in force.
 
-<a id="LMS1169063"></a>
+<a id="DLM3253433"></a>
 
-#### ARTICLE V
+### Article V
 
 - (1.) The Contracting Parties which are not Parties to the Antarctic Treaty acknowledge the special obligations and responsibilities of the Antarctic Treaty Consultative Parties for the protection and preservation of the environment of the Antarctic Treaty area.
 - (2.) The Contracting Parties which are not Parties to the Antarctic Treaty agree that, in their activities in the Antarctic Treaty area, they will observe as and when appropriate the Agreed Measures for the Conservation of Antarctic Fauna and Flora and such other measures as have been recommended by the Antarctic Treaty Consultative Parties in fulfilment of their responsibility for the protection of the Antarctic environment from all forms of harmful human interference.
 - (3.) For the purposes of this Convention, “Antarctic Treaty Consultative Parties” means the Contracting Parties to the Antarctic Treaty whose Representatives participate in meetings under Article IX of the Antarctic Treaty.
 
-<a id="LMS1169064"></a>
+<a id="DLM3253434"></a>
 
-#### ARTICLE VI
+### Article VI
 
 Nothing in this Convention shall derogate from the rights and obligations of Contracting Parties under the International Convention for the Regulation of Whaling and the Convention for the Conservation of Antarctic Seals.
 
-<a id="LMS1169065"></a>
+<a id="DLM3253435"></a>
 
-#### ARTICLE VII
+### Article VII
 
 - (1.) The Contracting Parties hereby establish and agree to maintain the Commission for the Conservation of Antarctic Marine Living Resources (hereinafter referred to as “the Commission”).
 - (2.) Membership in the Commission shall be as follows:
@@ -372,15 +422,15 @@ Nothing in this Convention shall derogate from the rights and obligations of Con
   - (d) a Contracting Party seeking to participate in the work of the Commission pursuant to sub-paragraphs (b) and (c) above shall notify the Depositary of the basis upon which it seeks to become a Member of the Commission and of its willingness to accept conservation measures in force. The Depositary shall communicate to each Member of the Commission such notification and accompanying information. Within 2 months of receipt of such communication from the Depositary, any Member of the Commission may request that a special meeting of the Commission be held to consider the matter. Upon receipt of such request, the Depositary shall call such a meeting. If there is no request for a meeting, the Contracting Party submitting the notification shall be deemed to have satisfied the requirements for Commission Membership.
 - (3.) Each Member of the Commission shall be represented by one representative who may be accompanied by alternate representatives and advisers.
 
-<a id="LMS1169066"></a>
+<a id="DLM3253436"></a>
 
-#### ARTICLE VIII
+### Article VIII
 
 The Commission shall have legal personality and shall enjoy in the territory of each of the States Parties such legal capacity as may be necessary to perform its function and achieve the purposes of this Convention. The privileges and immunities to be enjoyed by the Commission and its staff in the territory of a State Party shall be determined by agreement between the Commission and the State Party concerned.
 
-<a id="LMS1169067"></a>
+<a id="DLM3253437"></a>
 
-#### ARTICLE IX
+### Article IX
 
 - (1.) The function of the Commission shall be to give effect to the objective and principles set out in Article II of this Convention. To this end, it shall:
   - (a) facilitate research into and comprehensive studies of Antarctic marine living resources and of the Antarctic marine ecosystem;
@@ -410,31 +460,31 @@ The Commission shall have legal personality and shall enjoy in the territory of 
   - (c) if a Member of the Commission, within 90 days following the notification specified in sub-paragraph (a), notifies the Commission that it is unable to accept the conservation measure, in whole or in part, the measure shall not, to the extent stated, be binding upon that Member of the Commission;
   - (d) in the event that any Member of the Commission invokes the procedure set forth in sub-paragraph (c) above, the Commission shall meet at the request of any Member of the Commission to review the conservation measure. At the time of such meeting and within 30 days following the meeting, any Member of the Commission shall have the right to declare that it is no longer able to accept the conservation measure, in which case the Member shall no longer be bound by such measure.
 
-<a id="LMS1169068"></a>
+<a id="DLM3253438"></a>
 
-#### ARTICLE X
+### Article X
 
 - (1.) The Commission shall draw the attention of any State which is not a Party to this Convention to any activity undertaken by its nationals or vessels which, in the opinion of the Commission, affects the implementation of the objective of this Convention.
 - (2.) The Commission shall draw the attention of all Contracting Parties to any activity which, in the opinion of the Commission, affects the implementation by a Contracting Party of the objective of this Convention or the compliance by that Contracting Party with its obligations under this Convention.
 
-<a id="LMS1169069"></a>
+<a id="DLM3253439"></a>
 
-#### ARTICLE XI
+### Article XI
 
 The Commission shall seek to co-operate with Contracting Parties which may exercise jurisdiction in marine areas adjacent to the area to which this Convention applies in respect of the conservation of any stock or stocks of associated species which occur both within those areas and the area to which this Convention applies, with a view to harmonizing the conservation measures adopted in respect of such stocks.
 
-<a id="LMS1169070"></a>
+<a id="DLM3253440"></a>
 
-#### ARTICLE XII
+### Article XII
 
 - (1.) Decisions of the Commission on matters of substance shall be taken by consensus. The question of whether a matter is one of substance shall be treated as a matter of substance.
 - (2.) Decisions on matters other than those referred to in paragraph 1 above shall be taken by a simple majority of the Members of the Commission present and voting.
 - (3.) In Commission consideration of any item requiring a decision, it shall be made clear whether a regional economic integration organization will participate in the taking of the decision and, if so, whether any of its member States will also participate. The number of Contracting Parties so participating shall not exceed the number of member States of the regional economic integration organization which are Members of the Commission.
 - (4.) In the taking of decisions pursuant to this Article, a regional economic integration organization shall have only one vote.
 
-<a id="LMS1169071"></a>
+<a id="DLM3253441"></a>
 
-#### ARTICLE XIII
+### Article XIII
 
 - (1.) The headquarters of the Commission shall be established at Hobart, Tasmania, Australia.
 - (2.) The Commission shall hold a regular annual meeting. Other meetings shall also be held at the request of one-third of its members and as otherwise provided in this Convention. The first meeting of the Commission shall be held within 3 months of the entry into force of this Convention, provided that among the Contracting Parties there are at least 2 States conducting harvesting activities within the area to which this Convention applies. The first meeting shall, in any event, be held within one year of the entry into force of this Convention. The Depositary shall consult with the signatory States regarding the first Commission meeting, taking into account that a broad representation of such States is necessary for the effective operation of the Commission.
@@ -443,17 +493,17 @@ The Commission shall seek to co-operate with Contracting Parties which may exerc
 - (5.) The Commission shall adopt and amend as necessary the rules of procedure for the conduct of its meetings, except with respect to the matters dealt with in Article XII of this Convention.
 - (6.) The Commission may establish such subsidiary bodies as are necessary for the performance of its functions.
 
-<a id="LMS1169072"></a>
+<a id="DLM3253442"></a>
 
-#### ARTICLE XIV
+### Article XIV
 
 - (1.) The Contracting Parties hereby establish the Scientific Committee for the Conservation of Antarctic Marine Living Resources (hereinafter referred to as “the Scientific Committee”) which shall be a consultative body to the Commission. The Scientific Committee shall normally meet at the headquarters of the Commission unless the Scientific Committee decides otherwise.
 - (2.) Each Member of the Commission shall be a member of the Scientific Committee and shall appoint a representative with suitable scientific qualifications who may be accompanied by other experts and advisers.
 - (3.) The Scientific Committee may seek the advice of other scientists and experts as may be required on an ad hoc basis.
 
-<a id="LMS1169073"></a>
+<a id="DLM3253443"></a>
 
-#### ARTICLE XV
+### Article XV
 
 - (1.) The Scientific Committee shall provide a forum for consultation and co-operation concerning the collection, study and exchange of information with respect to the marine living resources to which this Convention applies. It shall encourage and promote co-operation in the field of scientific research in order to extend knowledge of the marine living resources of the Antarctic marine ecosystem.
 - (2.) The Scientific Committee shall conduct such activities as the Commission may direct in pursuance of the objective of this Convention and shall:
@@ -465,31 +515,31 @@ The Commission shall seek to co-operate with Contracting Parties which may exerc
   - (f) formulate proposals for the conduct of international and national programs of research into Antarctic marine living resources.
 - (3.) In carrying out its functions, the Scientific Committee shall have regard to the work of other relevant technical and scientific organizations and to the scientific activities conducted within the framework of the Antarctic Treaty.
 
-<a id="LMS1169074"></a>
+<a id="DLM3253444"></a>
 
-#### ARTICLE XVI
+### Article XVI
 
 - (1.) The first meeting of the Scientific Committee shall be held within 3 months of the first meeting of the Commission. The Scientific Committee shall meet thereafter as often as may be necessary to fulfil its functions.
 - (2.) The Scientific Committee shall adopt and amend as necessary its rules of procedure. The rules and any amendments thereto shall be approved by the Commission. The rules shall include procedures for the presentation of minority reports.
 - (3.) The Scientific Committee may establish, with the approval of the Commission, such subsidiary bodies as are necessary for the performance of its functions.
 
-<a id="LMS1169075"></a>
+<a id="DLM3253445"></a>
 
-#### ARTICLE XVII
+### Article XVII
 
 - (1.) The Commission shall appoint an Executive Secretary to serve the Commission and Scientific Committee according to such procedures and on such terms and conditions as the Commission may determine. His term of office shall be for 4 years and he shall be eligible for reappointment.
 - (2.) The Commission shall authorize such staff establishment for the Secretariat as may be necessary and the Executive Secretary shall appoint, direct and supervise such staff according to such rules and procedures and on such terms and conditions as the Commission may determine.
 - (3.) The Executive Secretary and Secretariat shall perform the functions entrusted to them by the Commission.
 
-<a id="LMS1169076"></a>
+<a id="DLM3253446"></a>
 
-#### ARTICLE XVIII
+### Article XVIII
 
-The official languages of the Commission and of the Scientific Committee shall be English, French, Russian and Spanish.
+- (1.) The official languages of the Commission and of the Scientific Committee shall be English, French, Russian and Spanish.
 
-<a id="LMS1169077"></a>
+<a id="DLM3253447"></a>
 
-#### ARTICLE XIX
+### Article XIX
 
 - (1.) At each annual meeting, the Commission shall adopt by consensus its budget and the budget of the Scientific Committee.
 - (2.) A draft budget for the Commission and the Scientific Committee and any subsidiary bodies shall be prepared by the Executive Secretary and submitted to the Members of the Commission at least 60 days before the annual meeting of the Commission.
@@ -498,41 +548,41 @@ The official languages of the Commission and of the Scientific Committee shall b
 - (5.) Each Member of the Commission shall meet its own expenses arising from attendance at meetings of the Commission and of the Scientific Committee.
 - (6.) A Member of the Commission that fails to pay its contributions for 2 consecutive years shall not, during the period of its default, have the right to participate in the taking of decisions in the Commission.
 
-<a id="LMS1169078"></a>
+<a id="DLM3253448"></a>
 
-#### ARTICLE XX
+### Article XX
 
 - (1.) The Members of the Commission shall, to the greatest extent possible, provide annually to the Commission and to the Scientific Committee such statistical, biological and other data and information as the Commission and Scientific Committee may require in the exercise of their functions.
 - (2.) The Members of the Commission shall provide, in the manner and at such intervals as may be prescribed, information about their harvesting activities, including fishing areas and vessels, so as to enable reliable catch and effort statistics to be compiled.
 - (3.) The Members of the Commission shall provide to the Commission at such intervals as may be prescribed information on steps taken to implement the conservation measures adopted by the Commission.
 - (4.) The Members of the Commission agree that in any of their harvesting activities, advantage shall be taken of opportunities to collect data needed to assess the impact of harvesting.
 
-<a id="LMS1169079"></a>
+<a id="DLM3253449"></a>
 
-#### ARTICLE XXI
+### Article XXI
 
 - (1.) Each Contracting Party shall take appropriate measures within its competence to ensure compliance with the provisions of this Convention and with conservation measures adopted by the Commission to which the Party is bound in accordance with Article IX of this Convention.
 - (2.) Each Contracting Party shall transmit to the Commission information on measures taken pursuant to paragraph 1 above, including the imposition of sanctions for any violation.
 
-<a id="LMS1169080"></a>
+<a id="DLM3253450"></a>
 
-#### ARTICLE XXII
+### Article XXII
 
 - (1.) Each Contracting Party undertakes to exert appropriate efforts, consistent with the Charter of the United Nations, to the end that no one engages in any activity contrary to the objective of this Convention.
 - (2.) Each Contracting Party shall notify the Commission of any such activity which comes to its attention.
 
-<a id="LMS1169081"></a>
+<a id="DLM3253451"></a>
 
-#### ARTICLE XXIII
+### Article XXIII
 
 - (1.) The Commission and the Scientific Committee shall co-operate with the Antarctic Treaty Consultative Parties on matters falling within the competence of the latter.
 - (2.) The Commission and the Scientific Committee shall co-operate, as appropriate, with the Food and Agriculture Organisation of the United Nations and with other Specialised Agencies.
 - (3.) The Commission and the Scientific Committee shall seek to develop co-operative working relationships, as appropriate, with inter-governmental and non-governmental organizations which could contribute to their work, including the Scientific Committee on Antarctic Research, the Scientific Committee on Oceanic Research and the International Whaling Commission.
 - (4.) The Commission may enter into agreements with the organizations referred to in this Article and with other organizations as may be appropriate. The Commission and the Scientific Committee may invite such organizations to send observers to their meetings and to meetings of their subsidiary bodies.
 
-<a id="LMS1169082"></a>
+<a id="DLM3253452"></a>
 
-#### ARTICLE XXIV
+### Article XXIV
 
 - (1.) In order to promote the objective and ensure observance of the provisions of this Convention, the Contracting Parties agree that a system of observation and inspection shall be established.
 - (2.) The system of observation and inspection shall be elaborated by the Commission on the basis of the following principles:
@@ -541,82 +591,82 @@ The official languages of the Commission and of the Scientific Committee shall b
   - (c) designated observers and inspectors shall remain subject to the jurisdiction of the Contracting Party of which they are nationals. They shall report to the Member of the Commission by which they have been designated which in turn shall report to the Commission.
 - (3.) Pending the establishment of the system of observation and inspection, the Members of the Commission shall seek to establish interim arrangements to designate observers and inspectors and such designated observers and inspectors shall be entitled to carry out inspections in accordance with the principles set out in paragraph 2 above.
 
-<a id="LMS1169083"></a>
+<a id="DLM3253453"></a>
 
-#### ARTICLE XXV
+### Article XXV
 
 - (1.) If any dispute arises between 2 or more of the Contracting Parties concerning the interpretation or application of this Convention, those Contracting Parties shall consult among themselves with a view to having the dispute resolved by negotiation, inquiry, mediation, conciliation, arbitration, judicial settlement or other peaceful means of their own choice.
 - (2.) Any dispute of this character not so resolved shall, with the consent in each case of all Parties to the dispute, be referred for settlement to the International Court of Justice or to arbitration; but failure to reach agreement on reference to the International Court or to arbitration shall not absolve Parties to the dispute from the responsibility of continuing to seek to resolve it by any of the various peaceful means referred to in paragraph 1 above.
 - (3.) In cases where the dispute is referred to arbitration, the arbitral tribunal shall be constituted as provided in the Annex to this Convention.
 
-<a id="LMS1169084"></a>
+<a id="DLM3253454"></a>
 
-#### ARTICLE XXVI
+### Article XXVI
 
 - (1.) This Convention shall be open for signature at Canberra from 1 August to 31 December 1980 by the States participating in the Conference on the Conservation of Antarctic Marine Living Resources held at Canberra from 7 to 20 May 1980.
 - (2.) The States which so sign will be the original signatory States of the Convention.
 
-<a id="LMS1169085"></a>
+<a id="DLM3253455"></a>
 
-#### ARTICLE XXVII
+### Article XXVII
 
 - (1.) This Convention is subject to ratification, acceptance or approval by signatory States.
 - (2.) Instruments of ratification, acceptance or approval shall be deposited with the Government of Australia, hereby designated as the Depositary.
 
-<a id="LMS1169086"></a>
+<a id="DLM3253456"></a>
 
-#### ARTICLE XXVIII
+### Article XXVIII
 
 - (1.) This Convention shall enter into force on the thirtieth day following the date of deposit of the eighth instrument of ratification, acceptance or approval by States referred to in paragraph 1 of Article XXVI of this Convention.
 - (2.) With respect to each State or regional economic integration organization which subsequent to the date of entry into force of this Convention deposits an instrument of ratification, acceptance, approval or accession, the Convention shall enter into force on the thirtieth day following such deposit.
 
-<a id="LMS1169087"></a>
+<a id="DLM3253457"></a>
 
-#### ARTICLE XXIX
+### Article XXIX
 
 - (1.) This Convention shall be open for accession by any State interested in research or harvesting activities in relation to the marine living resources to which this Convention applies.
 - (2.) This Convention shall be open for accession by regional economic integration organizations constituted by sovereign States which include among their members one or more States Members of the Commission and to which the States members of the organization have transferred, in whole or in part, competences with regard to the matters covered by this Convention. The accession of such regional economic integration organizations shall be the subject of consultations among Members of the Commission.
 
-<a id="LMS1169088"></a>
+<a id="DLM3253458"></a>
 
-#### ARTICLE XXX
+### Article XXX
 
 - (1.) This Convention may be amended at any time.
 - (2.) If one-third of the Members of the Commission request a meeting to discuss a proposed amendment the Depositary shall call such a meeting.
 - (3.) An amendment shall enter into force when the Depositary has received instruments of ratification, acceptance or approval thereof from all the Members of the Commission.
 - (4.) Such amendment shall thereafter enter into force as to any other Contracting Party when notice of ratification, acceptance or approval by it has been received by the Depositary. Any such Contracting Party from which no such notice has been received within a period of one year from the date of entry into force of the amendment in accordance with paragraph 3 above shall be deemed to have withdrawn from this Convention.
 
-<a id="LMS1169089"></a>
+<a id="DLM3253459"></a>
 
-#### ARTICLE XXXI
+### Article XXXI
 
 - (1.) Any Contracting Party may withdraw from this Convention on 30 June of any year, by giving written notice not later than 1 January of the same year to the Depositary, which, upon receipt of such a notice, shall communicate it forthwith to the other Contracting Parties.
 - (2.) Any other Contracting Party may, within 60 days of the receipt of a copy of such a notice from the Depositary, give written notice of withdrawal to the Depositary in which case the Convention shall cease to be in force on 30 June of the same year with respect to the Contracting Party giving such notice.
 - (3.) Withdrawal from this Convention by any Member of the Commission shall not affect its financial obligations under this Convention.
 
-<a id="LMS1169090"></a>
+<a id="DLM3253460"></a>
 
-#### ARTICLE XXXII
+### Article XXXII
 
 The Depositary shall notify all Contracting Parties of the following:
 
 - (a) signatures of this Convention and the deposit of instruments of ratification, acceptance, approval or accession;
 - (b) the date of entry into force of this Convention and of any amendment thereto.
 
-<a id="LMS1169091"></a>
+<a id="DLM3253461"></a>
 
-#### ARTICLE XXXIII
+### Article XXXIII
 
 - (1.) This Convention, of which the English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Government of Australia which shall transmit duly certified copies thereof to all signatory and acceding Parties.
 - (2.) This Convention shall be registered by the Depositary pursuant to Article 102 of the Charter of the United Nations.
 
-  Drawn up at Canberra this twentieth day of May 1980.
+Drawn up at Canberra this twentieth day of May 1980.
 
-In witness whereof the undersigned, being duly authorized, have signed this Convention.
+IN WITNESS WHEREOF the undersigned, being duly authorized, have signed this Convention.
 
-<a id="LMS1169092"></a>
+<a id="DLM3253462"></a>
 
-#### ANNEX FOR AN ARBITRAL TRIBUNAL
+### Annex for an arbitral tribunal
 
 - (1.) The arbitral tribunal referred to in paragraph 3 of Article XXV shall be composed of 3 arbitrators who shall be appointed as follows:
   - (a) The Party commencing proceedings shall communicate the name of an arbitrator to the other Party which, in turn, within a period of 40 days following such notification, shall communicate the name of the second arbitrator. The Parties shall, within a period of 60 days following the appointment of the second arbitrator, appoint the third arbitrator, who shall not be a national of either Party and shall not be of the same nationality as either of the first 2 arbitrators. The third arbitrator shall preside over the tribunal.
@@ -627,4 +677,61 @@ In witness whereof the undersigned, being duly authorized, have signed this Conv
 - (5.) The award of the arbitral tribunal shall be final and binding on all Parties to the dispute and on any Party which intervenes in the proceedings and shall be complied with without delay. The arbitral tribunal shall interpret the award at the request of one of the Parties to the dispute or of any intervening Party.
 - (6.) Unless the arbitral tribunal determines otherwise because of the particular circumstances of the case, the expenses of the tribunal, including the remuneration of its members, shall be borne by the Parties to the dispute in equal shares.
 
-This Act is administered in the Ministry of Foreign Affairs.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Antarctic Marine Living Resources Act 1981. The reprint incorporates all the amendments to the Act as at 25 August 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Overseas Investment Act 2005 (2005 No 82): [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540)
+
+[Antarctic Marine Living Resources Amendment Act 2002](../2002/56-antarctic-marine-living-resources-amendment-act-2002.md#DLM167822) (2002 No 56)
+
+[Antarctic Marine Living Resources Amendment Act 2001](../2001/53-antarctic-marine-living-resources-amendment-act-2001.md#DLM110932) (2001 No 53)
+
+[Antarctic Marine Living Resources Amendment Act 1999](../1999/104-antarctic-marine-living-resources-amendment-act-1999.md#DLM42378) (1999 No 104)
+
+Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+
+Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
+
+Maritime Transport Act 1994 (1994 No 104): [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920)
