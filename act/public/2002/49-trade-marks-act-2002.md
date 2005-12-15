@@ -9,13 +9,19 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2002-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2005-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 December 2005
 
 **Assent:** 4 December 2002
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 <a id="DLM164243"></a>
 
@@ -31,9 +37,15 @@ This Act is the Trade Marks Act 2002.
 
 #### 2 Commencement
 
-(1) This Act (except sections 177 to 180, 199, and 200) comes into force on a date to be appointed by the Governor-General by Order in Council.
+(1) This Act (except [sections 177 to 180](#DLM165215), [199](#DLM165253), and [200](#DLM165254)) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-(2) Sections 177 to 180, 199, and 200 come into force on the day after the date on which this Act receives the Royal assent.
+(2) [Sections 177 to 180](#DLM165215), [199](#DLM165253), and [200](#DLM165254) come into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): Trade Marks Act 2002 (except sections 177–180, 199, and 200) brought into force, on 20 August 2003, by the [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+
+</details>
 
 <a id="DLM164247"></a>
 
@@ -43,9 +55,9 @@ The purposes of this Act are to—
 
 - (a) more clearly define the scope of rights protected by registered trade marks; and
 - (b) simplify procedures for registering a trade mark in order to reduce costs to applicants and to reduce business compliance costs generally; and
-- (c) address Maori concerns relating to the registration of trade marks that contain a Maori sign, including imagery and text; and
+- (c) address Māori concerns relating to the registration of trade marks that contain a Māori sign, including imagery and text; and
 - (d) deter counterfeit activity in relation to registered trade marks in New Zealand; and
-- (e) ensure that New Zealand’s trade mark regime takes account of international developments.
+- (e) ensure that New Zealand's trade mark regime takes account of international developments.
 
 <a id="DLM164248"></a>
 
@@ -54,11 +66,11 @@ The purposes of this Act are to—
 In this Act,—
 
 - (a) this Part deals with preliminary matters, including interpretation and the application of this Act to the Crown:
-- (b) the main rights attaching to a registered trade mark (for example, the exclusive right to use the registered trade mark) are set out in section 10:
-- (c) when a trade mark is registrable is set out in section 13. Other provisions relating to the registrability of trade marks are set out in sections 14 to 30:
-- (d) the process for registering a trade mark is contained in Part 3:
-- (e) remedies and offence provisions relating to the infringement of a registered trade mark, border protection measures concerning an infringing sign that is applied to goods in an overseas country, and general provisions about legal proceedings and appeals under this Act, are set out in Part 4:
-- (f) Part 5 contains provisions about the Commissioner, the register of trade marks, and an advisory committee that has the function of advising the Commissioner whether the proposed registration of a trade mark that is, or appears to be, derivative of a Maori sign, including imagery and text, is offensive to Maori.
+- (b) the main rights attaching to a registered trade mark (for example, the exclusive right to use the registered trade mark) are set out in [section 10](#DLM164449):
+- (c) when a trade mark is registrable is set out in [section 13](#DLM164454). Other provisions relating to the registrability of trade marks are set out in [sections 14 to 30](#DLM164455):
+- (d) the process for registering a trade mark is contained in [Part 3](#DLM164484):
+- (e) remedies and offence provisions relating to the infringement of a registered trade mark, border protection measures concerning an infringing sign that is applied to goods in an overseas country, and general provisions about legal proceedings and appeals under this Act, are set out in [Part 4](#DLM164674):
+- (f) [Part 5](#DLM165210) contains provisions about the Commissioner, the register of trade marks, and an advisory committee that has the function of advising the Commissioner whether the proposed registration of a trade mark that is, or appears to be, derivative of a Māori sign, including imagery and text, is offensive to Māori.
 
 <a id="DLM164249"></a>
 
@@ -68,16 +80,16 @@ In this Act,—
 
 **Act** includes regulations made under this Act
 
-**actual date of registration** means the date entered on the register by the Commissioner under section 51(a)
+**actual date of registration** means the date entered on the register by the Commissioner under [section 51(a)](#DLM164618)
 
-**advisory committee** means the advisory committee appointed under section 177
+**advisory committee** means the advisory committee appointed under [section 177](#DLM165215)
 
-**applicant—**
+**applicant**—
 
 - (a) means a person who has applied for the registration of a trade mark; and
-- (b) includes the assignee of an application, if the assignment has been effected under section 82
+- (b) includes the assignee of an application, if the assignment has been effected under [section 82](#DLM164665)
 
-**application—**
+**application**—
 
 - (a) means an application for the registration of a trade mark; and
 - (b) includes an application for the registration of a series of trade marks
@@ -91,9 +103,9 @@ In this Act,—
   - (i) goods certified by any person in respect of origin, material, mode of manufacture, quality, accuracy, or other characteristic from goods not so certified; or
   - (ii) services certified by any person in respect of quality, accuracy, performance, or other characteristic from services not so certified
 
-**chief executive** has the meaning set out in section 135
+**chief executive** has the meaning set out in [section 135](#DLM165046)
 
-**claimant** has the meaning set out in section 135
+**claimant** has the meaning set out in [section 135](#DLM165046)
 
 **collective association** means a body (whether incorporated or not) that has or is able to have members, and is—
 
@@ -105,7 +117,7 @@ In this Act,—
 - (a) being represented graphically; and
 - (b) distinguishing the goods or services of members of the collective association that is the owner of the sign from those of persons who are not members of the collective association
 
-**Commissioner—**
+**Commissioner**—
 
 - (a) means the Commissioner of Trade Marks; and
 - (b) to avoid doubt, includes an Assistant Commissioner of Trade Marks
@@ -117,18 +129,18 @@ In this Act,—
 - (c) use in relation to services to be provided within New Zealand:
 - (d) use in relation to goods to be exported to any market outside New Zealand
 
-**control of the Customs** has the meaning set out in section 135
+**control of the Customs** has the meaning set out in [section 135](#DLM165046)
 
-**convention country**, in any provision of this Act, means an entity for the time being declared by an order under section 200 to be a convention country for the purposes of that provision
+**convention country**, in any provision of this Act, means an entity for the time being declared by an order under [section 200](#DLM165254) to be a convention country for the purposes of that provision
 
 **convention country application** means an application for the registration of a trade mark that is made in a convention country (whether before or after it became a convention country) and that is, in accordance with the—
 
-- (a) terms of a treaty between 2 or more convention countries, equivalent to an application made in any 1 of those convention countries; or
+- (a) terms of a treaty between 2 or more convention countries, equivalent to an application made in any one of those convention countries; or
 - (b) law of any convention country, equivalent to an application made in that convention country
 
-**Court** means the High Court
+**court** means the High Court
 
-**customs officer** has the meaning set out in section 135
+**Customs officer** has the meaning set out in [section 135](#DLM165046)
 
 **deceased owner**—
 
@@ -137,17 +149,17 @@ In this Act,—
 
 **deemed date of registration** means,—
 
-- (a) in the case of a trade mark to which section 36 applies, the date of the application in the convention country (subject to any enactment relating to international arrangements):
+- (a) in the case of a trade mark to which [section 36](#DLM164497) applies, the date of the application in the convention country (subject to any enactment relating to international arrangements):
 - (b) in any other case, the date of the application
 
-**geographical indication** has the same meaning as in section 2(1) of the Geographical Indications Act 1994
+**geographical indication** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
 
-**infringing goods,** in relation to a registered trade mark, are goods that bear, or goods the packaging of which bears, a sign that is identical with or similar to the registered trade mark and—
+**infringing goods**, in relation to a registered trade mark, are goods that bear, or goods the packaging of which bears, a sign that is identical with or similar to the registered trade mark and—
 
 - (a) the application of the sign to the goods or their packaging is an infringement of the registered trade mark; or
 - (b) the sign has been used in relation to the goods or their packaging in a way that infringes the registered trade mark
 
-**infringing material,** in relation to a registered trade mark, means material that bears a sign that is identical with or similar to the registered trade mark and either the sign is—
+**infringing material**, in relation to a registered trade mark, means material that bears a sign that is identical with or similar to the registered trade mark and either the sign is—
 
 - (a) used for labelling or packaging goods, as a business paper, or for advertising goods or services, in a way that infringes the registered trade mark; or
 - (b) intended to be used in a way that would infringe the registered trade mark
@@ -157,7 +169,7 @@ In this Act,—
 - (a) specifically designed or adapted for making copies of a sign that is identical or similar to the registered trade mark; and
 - (b) in the possession, custody, or control of a person who knows or has reason to believe that the object has been or is to be used to produce infringing goods or material
 
-**infringing sign** has the meaning set out in section 135
+**infringing sign** has the meaning set out in [section 135](#DLM165046)
 
 **licensee**, in relation to a trade mark, means a person who is for the time being registered as a licensee of the trade mark in respect of any of the goods or services for which the trade mark is registered or who is a registered user of the trade mark under the Trade Marks Act 1953
 
@@ -180,9 +192,9 @@ In this Act,—
 - (a) of a trade mark by a licensee of the trade mark in relation to any goods or services—
   - (i) with which the licensee is connected in the course of trade; and
   - (ii) in respect of which the trade mark is registered; and
-- (b) that complies with any conditions to which the licensee’s registration is subject
+- (b) that complies with any conditions to which the licensee's registration is subject
 
-**protected geographical indication** means a geographical indication that is entered on the Register of Protected Geographical Indications established under section 8 of the Geographical Indications Act 1994
+**protected geographical indication** means a geographical indication that is entered on the Register of Protected Geographical Indications established under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
 
 **qualified person**, in relation to a deceased owner, means a person who satisfies the Commissioner—
 
@@ -190,11 +202,11 @@ In this Act,—
 - (b) that probate of the will of the deceased owner or letters of administration in his or her estate have not been granted or resealed in New Zealand:
 - (c) that the interests of the creditors of the deceased owner, and of all persons beneficially interested under his or her will or on his or her intestacy, will be adequately safeguarded if the Commissioner registers the qualified person as the owner of the trade mark
 
-**register** means the register of trade marks kept under section 181
+**register** means the register of trade marks kept under [section 181](#DLM165221)
 
 **registered trade mark** means a trade mark that is on the register
 
-**regulations** means, except in sections 54 to 56, 63, 79, and 80, regulations in force under this Act
+**regulations** means, except in [sections 54 to 56](#DLM164622), [63](#DLM164636), [79](#DLM164661), and [80](#DLM164662), regulations in force under this Act
 
 **series of trade marks** means a number of trade marks for the same goods or description of goods or the same services or description of services (as the case may be) that—
 
@@ -212,16 +224,16 @@ In this Act,—
 
 **specification** means the goods or services specified on the application for the registration of the trade mark in relation to which the registered trade mark is to be used or is proposed to be used
 
-**specified goods** has the same meaning as in section 2(1) of the Geographical Indications Act 1994
+**specified goods** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md) of the Geographical Indications Act 1994
 
 **trade mark**—
 
 - (a) means any sign capable of—
   - (i) being represented graphically; and
-  - (ii) distinguishing the goods or services of 1 person from those of another person; and
+  - (ii) distinguishing the goods or services of one person from those of another person; and
 - (b) includes,—
-  - (i) except in sections 83 to 87, a certification trade mark; and
-  - (ii) except in sections 83 to 87, a collective trade mark
+  - (i) except in [sections 83 to 87](#DLM164667), a certification trade mark; and
+  - (ii) except in [sections 83 to 87](#DLM164667), a collective trade mark
 
 **transmission** means transmission by operation of law, devolution on the personal representative of a deceased person, and any other mode of transfer that is not assignment
 
@@ -229,11 +241,11 @@ In this Act,—
 
 **working day** means a day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 - (c) a day in the period that commences with 25 December in any year and,—
-  - (i) except in section 171, ends with 2 January in the following year; or
-  - (ii) in section 171, ends with 15 January in the following year; and
+  - (i) except in [section 171](#DLM165206), ends with 2 January in the following year; or
+  - (ii) in [section 171](#DLM165206), ends with 15 January in the following year; and
 - (d) if 1 January in any year falls on a Friday, the following Monday; and
 - (e) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
 
@@ -290,7 +302,7 @@ This Act binds the Crown.
 
 ## Part 2 Registrability of trade marks
 
-<a id="DLM164486"></a>
+<a id="DLM164445"></a>
 
 ### Subpart 1 Preliminary
 
@@ -330,11 +342,11 @@ This Act binds the Crown.
 
 #### 11 Additional matters that relate to rights attaching to registered trade marks
 
-Subject to section 100, the rights referred to in section 10—
+Subject to [section 100](#DLM164697), the rights referred to in [section 10](#DLM164449)—
 
 - (a) are subject to any conditions entered on the register in relation to the registered trade mark; and
 - (b) accrue from the deemed date of registration of the trade mark; and
-- (c) are conferred in respect of each of the registered trade mark’s component parts that are registered as separate trade marks; and
+- (c) are conferred in respect of each of the registered trade mark's component parts that are registered as separate trade marks; and
 - (d) are to be exercised by joint owners, if any, of the registered trade mark as if they were the rights of a single person.
 
 1953 No 66 ss 28(1), 79(1)
@@ -345,13 +357,13 @@ Subject to section 100, the rights referred to in section 10—
 
 #### 12 Rights that attach to application
 
-(1) An applicant may assign or transmit the applicant’s application (whether made before or after the commencement of this Act).
+(1) An applicant may assign or transmit the applicant's application (whether made before or after the commencement of this Act).
 
 (2) An application for registration of a trade mark is personal property.
 
 (3) Equities in respect of an application for registration of a trade mark may be enforced in the same way as equities in respect of any other personal property.
 
-### Registrability of trade marks: general
+### Registrability of trade marks: General
 
 <a id="DLM164454"></a>
 
@@ -387,9 +399,9 @@ A collective trade mark may be registered in the name of a collective associatio
 
 <a id="DLM164457"></a>
 
-#### 16 Commissioner’s preliminary advice regarding distinctive character of trade mark
+#### 16 Commissioner's preliminary advice regarding distinctive character of trade mark
 
-(1) The Commissioner must, if required by a person who proposes to apply for the registration of a trade mark, advise the person whether, in the Commissioner’s opinion, the trade mark has a distinctive character.
+(1) The Commissioner must, if required by a person who proposes to apply for the registration of a trade mark, advise the person whether, in the Commissioner's opinion, the trade mark has a distinctive character.
 
 (2) A person who is advised under subsection (1) that a trade mark has a distinctive character is entitled to be repaid any fee that the person paid on the filing of the application if,—
 
@@ -402,23 +414,29 @@ A collective trade mark may be registered in the name of a collective associatio
 
 <a id="DLM164458"></a>
 
-### Subpart 2 Absolute grounds for not registeringtrade mark
+### Subpart 2 Absolute grounds for not registering trade mark
 
 <a id="DLM164459"></a>
 
 #### 17 Absolute grounds for not registering trade mark: general
 
-(1) The Commissioner must not do any of the following things:
+(1) The Commissioner must not register as a trade mark or part of a trade mark any matter—
 
-- (a) register as a trade mark or part of a trade mark any matter the use of which would be likely to deceive or cause confusion:
-- (b) register a trade mark or part of a trade mark if—
-  - (i) its use is contrary to New Zealand law or would otherwise be disentitled to protection in any court:
-  - (ii) the Commissioner considers that its use or registration would be likely to offend a significant section of the community, including Maori:
-  - (iii) the application for the registration of the trade mark is made in bad faith.
+- (a) the use of which would be likely to deceive or cause confusion; or
+- (b) the use of which is contrary to New Zealand law or would otherwise be disentitled to protection in any court; or
+- (c) the use or registration of which would, in the opinion of the Commissioner, be likely to offend a significant section of the community, including Māori.
 
-(2) Despite subsection (1)(b)(i), the Commissioner may register a trade mark even if use of the trade mark is restricted or prohibited under the Smoke-free Environments Act 1990.
+(2) The Commissioner must not register a trade mark if the application is made in bad faith.
+
+(3) Despite subsection (1)(b), the Commissioner may register a trade mark even if use of the trade mark is restricted or prohibited under the [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190).
 
 1953 No 66 s 16
+
+<details><summary>Amendment history</summary>
+
+- Section 17: substituted, on 15 December 2005, by [section 3](../2005/116-trade-marks-amendment-act-2005.md#DLM362636) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 ### Registrability of non-distinctive trade marks
 
@@ -430,18 +448,24 @@ A collective trade mark may be registered in the name of a collective associatio
 
 - (a) a sign that is not a trade mark:
 - (b) a trade mark that has no distinctive character:
-- (c) a trade mark (unless the trade mark is a certification trade mark) that consists only of signs or indications that may serve, in trade, to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production of goods or of rendering of services, or other characteristics of goods or services:
+- (c) a trade mark that consists only of signs or indications that may serve, in trade, to designate the kind, quality, quantity, intended purpose, value, geographical origin, time of production of goods or of rendering of services, or other characteristics of goods or services:
 - (d) a trade mark that consists only of signs or indications that have become customary in the current language or in the bona fide and established practices of trade.
 
 (2) The Commissioner must not refuse to register a trade mark under subsection (1)(b), (c), or (d) if, before the date of application for registration, as a result of either the use made of it or of any other circumstances, the trade mark has acquired a distinctive character.
 
 Trade Marks Act 1998 s 7(1)–(3) (Singapore)
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(c): amended, on 15 December 2005, by [section 4](../2005/116-trade-marks-amendment-act-2005.md#DLM362638) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
+
 <a id="DLM164464"></a>
 
 #### 19 Relevance of colour to distinctive character of trade mark
 
-(1) In determining the distinctive character of a trade mark, the Commissioner or the Court, as the case may be, must consider whether or not the trade mark is, or is to be, limited in whole or in part to 1 or more specified colours.
+(1) In determining the distinctive character of a trade mark, the Commissioner or the court, as the case may be, must consider whether or not the trade mark is, or is to be, limited in whole or in part to 1 or more specified colours.
 
 (2) A trade mark that is, or is to be, registered without limitation of colour is, or will be, registered for all colours.
 
@@ -482,18 +506,18 @@ The Commissioner may register a trade mark that contains the words “copyright�
 
 1953 No 66 s 18(1)(a)
 
-### Registrability of trade mark that contains person’s name
+### Registrability of trade mark that contains person's name
 
 <a id="DLM164471"></a>
 
-#### 23 Registrability of trade mark that contains person’s name
+#### 23 Registrability of trade mark that contains person's name
 
-If a person applies for registration of a sign as a trade mark and the sign contains the name or representation of a person, the Commissioner may require the written consent of-
+If a person applies for registration of a sign as a trade mark and the sign contains the name or representation of a person, the Commissioner may require the written consent of—
 
 - (a) that person unless the person died 10 years or more before the making of the application; or
-- (b) the person’s legal representative if—
+- (b) the person's legal representative if—
   - (i) the person died within 10 years before the making of the application; or
-  - (ii) the Commissioner thinks the person’s consent cannot for any other reason be obtained.
+  - (ii) the Commissioner thinks the person's consent cannot for any other reason be obtained.
 
 1953 No 66 s 19(2)
 
@@ -511,15 +535,24 @@ The Commissioner must not register a trade mark that contains a representation o
 
 #### 25 Registrability of identical or similar trade mark
 
-(1) The Commissioner must not register a trade mark **(trade mark A)** in respect of any goods or services if—
+(1) The Commissioner must not register a trade mark (**trade mark A**) in respect of any goods or services if—
 
-- (a) it is identical to a trade mark **(trade mark B)** that belongs to a different owner and that is registered, or has priority under section 34, in respect of the same goods or services; or
-- (b) it is similar to a trade mark **(trade mark C)** that belongs to a different owner and that is registered, or has priority under section 34, in respect of the same goods or services or goods or services that are similar to those goods or services, and its use is likely to deceive or confuse; or
-- (c) it is, or an essential element of it is, identical or similar to, or a translation of, a trade mark that is well known in New Zealand **(trade mark D)**, whether through advertising or otherwise, in respect of those goods or services or similar goods or services or any other goods or services if the use of trade mark A would be taken as indicating a connection in the course of trade between those other goods or services and the owner of trade mark D, and would be likely to prejudice the interests of the owner.
+- (a) it is identical to a trade mark (**trade mark B**) belonging to a different owner and that is registered, or has priority under [section 34](#DLM164494) or [section 36](#DLM164497),—
+  - (i) in respect of the same goods or services; or
+  - (ii) in respect of goods or services that are similar to those goods and services, and its use is likely to deceive or confuse; or
+- (b) it is similar to a trade mark (**trade mark C**) that belongs to a different owner and that is registered, or has priority under [section 34](#DLM164494) or [section 36](#DLM164497), in respect of the same goods or services or goods or services that are similar to those goods or services, and its use is likely to deceive or confuse; or
+- (c) it is, or an essential element of it is, identical or similar to, or a translation of, a trade mark that is well known in New Zealand (**trade mark D**), whether through advertising or otherwise, in respect of those goods or services or similar goods or services or any other goods or services if the use of trade mark A would be taken as indicating a connection in the course of trade between those other goods or services and the owner of trade mark D, and would be likely to prejudice the interests of the owner.
 
-(2) Section 26 overrides subsection (1).
+(2) [Section 26](#DLM164478) overrides subsection (1).
 
 1953 No 66 s 17(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(a): substituted, on 15 December 2005, by [section 5(1)](../2005/116-trade-marks-amendment-act-2005.md#DLM362639) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 25(1)(b): amended, on 15 December 2005, by [section 5(2)](../2005/116-trade-marks-amendment-act-2005.md#DLM362639) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164478"></a>
 
@@ -528,7 +561,7 @@ The Commissioner must not register a trade mark that contains a representation o
 The Commissioner must register trade mark A if—
 
 - (a) the owner of trade mark B, trade mark C, or trade mark D (as the case may require) consents to the registration of trade mark A; or
-- (b) the Commissioner or the Court, as the case may be, considers that a case of honest concurrent use exists, or other special circumstances exist, that, in the opinion of the Court or the Commissioner, makes it proper for the trade mark to be registered subject to any conditions that the Court or the Commissioner may impose.
+- (b) the Commissioner or the court, as the case may be, considers that a case of honest concurrent use exists, or other special circumstances exist, that, in the opinion of the court or the Commissioner, makes it proper for the trade mark to be registered subject to any conditions that the court or the Commissioner may impose.
 
 1953 No 66 s 17(5)
 
@@ -540,7 +573,7 @@ The Commissioner must register trade mark A if—
 
 (1) If a person applies for registration of a sign as a trade mark and the sign includes a representation of the flag, armorial bearing, insignia, orders of chivalry, or decorations of any entity, the Commissioner may require that the applicant obtain the written consent of the person who appears to the Commissioner to be entitled to consent to the registration and use of the sign as a trade mark.
 
-(2) Subsection (1) does not apply if section 28 or section 29 applies.
+(2) Subsection (1) does not apply if [section 28](#DLM164481) or [section 29](#DLM164482) applies.
 
 1953 No 66 s 19(1)
 
@@ -576,11 +609,11 @@ Trade Marks Act 1998 s 57 (Singapore)
 
 #### 30 When emblems, etc, are protected under Paris Convention or TRIPS Agreement
 
-For the purposes of sections 28 and 29, the State emblems (other than the national flag) of, or the official signs or hallmarks adopted by, a convention country, or the emblems, abbreviations, or names, of an international organisation, as the case may be, are protected under the Paris Convention or the TRIPS Agreement only if, or to the extent that,—
+For the purposes of [sections 28](#DLM164481) and [29](#DLM164482), the State emblems (other than the national flag) of, or the official signs or hallmarks adopted by, a convention country, or the emblems, abbreviations, or names, of an international organisation, as the case may be, are protected under the Paris Convention or the TRIPS Agreement only if, or to the extent that,—
 
-- (a) the country or the organisation concerned has notified New Zealand in accordance with Article *6ter* (3) of the Paris Convention, or under that Article as applied by the TRIPS Agreement, that it desires to protect the State emblem, official sign, or hallmark, or the emblem, abbreviation, or name, as the case may be; and
+- (a) the country or the organisation concerned has notified New Zealand in accordance with Article 6*ter* (3) of the Paris Convention, or under that Article as applied by the TRIPS Agreement, that it desires to protect the State emblem, official sign, or hallmark, or the emblem, abbreviation, or name, as the case may be; and
 - (b) the notification remains in force; and
-- (c) New Zealand has not objected to it in accordance with Article *6ter* (4) of the Paris Convention, or under that Article as applied by the TRIPS Agreement, or any such objection has been withdrawn.
+- (c) New Zealand has not objected to it in accordance with Article 6*ter* (4) of the Paris Convention, or under that Article as applied by the TRIPS Agreement, or any such objection has been withdrawn.
 
 Trade Marks Act 1998 s 58 (Singapore)
 
@@ -588,7 +621,9 @@ Trade Marks Act 1998 s 58 (Singapore)
 
 ## Part 3 Process for obtaining registration of trade mark and other matters
 
-<a id="LMS1235035"></a>
+![Image](49-trade-marks-act-2002/tradept3.jpg)
+
+<a id="DLM164486"></a>
 
 ### Subpart 1 Preliminary
 
@@ -612,7 +647,7 @@ Trade Marks Act 1998 s 6 (Singapore)
 
 #### 32 Application: how made
 
-(1) A person may, on payment of the prescribed fee (if any), apply in the prescribed manner (if any) for the registration of a trade mark or series of trade marks used or proposed to be used in respect of the following:
+(1) A person claiming to be the owner of a trade mark or series of trade marks may, on payment of the prescribed fee (if any), apply in the prescribed manner (if any) for the registration of the trade mark or series of trade marks used or proposed to be used in respect of the following:
 
 - (a) particular goods or services within 1 or more classes:
 - (b) particular goods and services within 1 or more classes.
@@ -620,6 +655,12 @@ Trade Marks Act 1998 s 6 (Singapore)
 (2) The Commissioner must not register a trade mark in respect of all of the goods and services included in a class, or a large variety of goods or services, unless the specification is justified by the use or intended use of the sign.
 
 1953 No 66 ss 7, 20; Trade Marks Act 1998 ss 5, 17(1) (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): substituted, on 15 December 2005, by [section 6](../2005/116-trade-marks-amendment-act-2005.md#DLM362640) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164492"></a>
 
@@ -640,20 +681,26 @@ Two or more persons may make a joint application if either or any of those perso
 (2) If different persons separately apply for the registration of trade marks that are identical or similar to each other and that are in respect of identical or similar goods or services and their applications are received at the same time by the Commissioner,—
 
 - (a) each application has equal priority and may proceed; and
-- (b) the Commissioner must notify each applicant of each other’s application.
+- (b) the Commissioner must notify each applicant of each other's application.
 
 (3) For the purposes of subsection (2), 2 or more applications that are received on the same day are to be treated as if they had been received at the same time.
 
-(4) Section 36 overrides this section.
+(4) [Section 36](#DLM164497) overrides this section.
 
 <a id="DLM164495"></a>
 
-#### 35 Commissioner’s requirements in relation to applications without priority
+#### 35 Commissioner's requirements in relation to applications without priority
 
 The Commissioner must—
 
-- (a) inform each applicant whose application does not have priority over all other applications under section 34(1), or does not have equal priority under section 34(2), of the applicant’s order of priority; and
+- (a) inform each applicant whose application does not have priority over all other applications under [section 34(1)](#DLM164494) or under [section 36](#DLM164497), or does not have equal priority under [section 34(2)](#DLM164494), of the applicant's order of priority; and
 - (b) determine, according to its order of priority, each application.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(a): amended, on 15 December 2005, by [section 7](../2005/116-trade-marks-amendment-act-2005.md#DLM362641) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164497"></a>
 
@@ -678,15 +725,21 @@ The Commissioner must—
 (2) An application may also be altered, at the request of the applicant, by correcting only—
 
 - (a) the name or address of the applicant; or
-- (b) an error or omission that, in the Commissioner’s opinion, does not materially alter the meaning or scope of the application.
+- (b) an error or omission if, in the Commissioner's opinion, the correction of the error or omission does not materially alter the meaning or scope of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2)(b): substituted, on 15 December 2005, by [section 8](../2005/116-trade-marks-amendment-act-2005.md#DLM362642) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164601"></a>
 
-#### 38 When Commissioner or Court may amend application
+#### 38 When Commissioner or court may amend application
 
-(1) The Commissioner or the Court, as the case may be, may at any time (whether before or after acceptance) correct any error in connection with the application.
+(1) The Commissioner or the court, as the case may be, may at any time (whether before or after acceptance) correct any error in connection with the application.
 
-(2) Section 37(2)(b) overrides subsection (1).
+(2) [Section 37(2)(b)](#DLM164499) overrides subsection (1).
 
 1953 No 66 s 26(7)
 
@@ -710,10 +763,10 @@ The Commissioner must, subject to any conditions the Commissioner thinks fit, ac
 
 #### 41 Applicant must be notified of non-complying application
 
-If the Commissioner considers that an application does not comply with the requirements of this Act, the Commissioner must
+If the Commissioner considers that an application does not comply with the requirements of this Act, the Commissioner must—
 
 - (a) inform the applicant; and
-- (b) give the applicant an opportunity to respond, or to amend the application by correcting only those matters set out in section 37, within the time specified by the Commissioner.
+- (b) give the applicant an opportunity to respond, or to amend the application by correcting only those matters set out in [section 37](#DLM164499), within the time specified by the Commissioner.
 
 <a id="DLM164606"></a>
 
@@ -722,12 +775,12 @@ If the Commissioner considers that an application does not comply with the requi
 (1) The Commissioner may revoke the acceptance of an application before the trade mark to which the application relates is registered if the Commissioner is satisfied that—
 
 - (a) the application was accepted because of an error or omission made by the Commissioner; or
-- (b) another application that relates to the trade mark has priority under section 36.
+- (b) another application that relates to the trade mark has priority under [section 36](#DLM164497).
 
 (2) If the Commissioner revokes the acceptance of an application,—
 
 - (a) the application is to be treated as if it had not been accepted; and
-- (b) section 39 again applies to the application.
+- (b) [section 39](#DLM164603) again applies to the application.
 
 Trade Marks Act 1998 s 16(1)(a), (2) (Singapore)
 
@@ -743,7 +796,7 @@ The Commissioner must reject an application if, within the time specified by the
 
 #### 44 Abandonment of application
 
-(1) If, within the time specified by the Commissioner, the applicant has not responded to a notification under section 41, the Commissioner must treat the application as abandoned.
+(1) If, within the time specified by the Commissioner, the applicant has not responded to a notification under [section 41](#DLM164605), the Commissioner must treat the application as abandoned.
 
 (2) The Commissioner must not treat an application as abandoned under subsection (1) if the application is awaiting the outcome of—
 
@@ -754,7 +807,7 @@ The Commissioner must reject an application if, within the time specified by the
 
 #### 45 Applicant must be notified of grounds, etc, of conditional acceptance or rejection of application
 
-The Commissioner must, if required to do so by an applicant, state in writing the grounds for the Commissioner’s decision and the materials used in arriving at the decision.
+The Commissioner must, if required to do so by an applicant, state in writing the grounds for the Commissioner's decision and the materials used in arriving at the decision.
 
 1953 No 66 s 26(4)
 
@@ -786,7 +839,7 @@ Trade Marks Act 1998 s 13(1) (Singapore)
 
 <a id="DLM164614"></a>
 
-#### 48 Applicant’s counter-statement
+#### 48 Applicant's counter-statement
 
 (1) An applicant to whom a notice of opposition has been sent must, within the prescribed time, send to the Commissioner a counter-statement of the grounds on which the applicant relies for his or her application.
 
@@ -798,7 +851,7 @@ Trade Marks Act 1998 s 13(1) (Singapore)
 
 <a id="DLM164615"></a>
 
-#### 49 Commissioner’s determination on opposition
+#### 49 Commissioner's determination on opposition
 
 The Commissioner must—
 
@@ -819,7 +872,7 @@ The Commissioner must—
 (1) Subject to subsection (2), the Commissioner must register a trade mark if the Commissioner has accepted the application for its registration and—
 
 - (a) either—
-  - (i) no notice of opposition is given in accordance with section 47; or
+  - (i) no notice of opposition is given in accordance with [section 47](#DLM164613); or
   - (ii) all opposition proceedings are withdrawn or decided in favour of allowing registration of the trade mark; and
 - (b) the Commissioner does not intend to revoke the acceptance of the application.
 
@@ -829,7 +882,7 @@ Trade Marks Act 1998 s 15(1) (Singapore)
 
 <a id="DLM164618"></a>
 
-#### 51 Commissioner’s requirements on registration
+#### 51 Commissioner's requirements on registration
 
 On the registration of a trade mark, the Commissioner must—
 
@@ -848,7 +901,7 @@ On the registration of a trade mark, the Commissioner must—
 
 (2) Every qualified person who is registered under this section as the owner of a trade mark must hold it subject to all existing interests and equities affecting it.
 
-(3) Nothing in section 70 or section 73 of the Administration Act 1969 limits this section.
+(3) Nothing in [section 70](../1969/52-administration-act-1969.md#DLM393092) or [section 73](../1969/52-administration-act-1969.md#DLM393097) of the Administration Act 1969 limits this section.
 
 1953 No 66 s 58
 
@@ -872,7 +925,7 @@ The Commissioner may issue a further certificate of registration if—
 
 #### 54 When regulations that govern use of certification trade mark must be provided
 
-Before the Commissioner makes a decision on an application for the registration of a certification trade mark, the applicant must provide the Commissioner with draft regulations that govern the use of the certification trade mark for the Commissioner’s approval.
+Before the Commissioner makes a decision on an application for the registration of a certification trade mark, the applicant must provide the Commissioner with draft regulations that govern the use of the certification trade mark for the Commissioner's approval.
 
 1953 No 66 s 49(2)
 
@@ -880,9 +933,9 @@ Before the Commissioner makes a decision on an application for the registration 
 
 #### 55 Consideration of application for registration of certification trade mark
 
-(1) When the Commissioner or the Court deals with an application for the registration of a certification trade mark, the Commissioner or the Court, as the case may be, must consider—
+(1) When the Commissioner or the court deals with an application for the registration of a certification trade mark, the Commissioner or the court, as the case may be, must consider—
 
-- (a) the matters that are relevant to an application under section 32; and
+- (a) the matters that are relevant to an application under [section 32](#DLM164490); and
 - (b) whether or not the certification trade mark should indicate that it is such a trade mark; and
 - (c) whether the applicant is competent to certify the goods or services in respect of which the certification trade mark is to be registered; and
 - (d) whether the draft regulations are satisfactory in terms of subsection (2); and
@@ -893,7 +946,7 @@ Before the Commissioner makes a decision on an application for the registration 
 - (a) must contain provisions that relate to when the owner is—
   - (i) to certify goods or services; and
   - (ii) to authorise the use of the trade mark; and
-- (b) must contain, or may contain, any other provisions that the Commissioner requires or permits (as the case may be) to be inserted in them (for example, a right of appeal to the Commissioner against the owner’s refusal to certify goods or services or to authorise the use of the trade mark in accordance with the regulations).
+- (b) must contain, or may contain, any other provisions that the Commissioner requires or permits (as the case may be) to be inserted in them (for example, a right of appeal to the Commissioner against the owner's refusal to certify goods or services or to authorise the use of the trade mark in accordance with the regulations).
 
 1953 No 66 s 49(5)
 
@@ -927,7 +980,7 @@ Trade Marks Act 1998 s 18 (Singapore)
 
 #### 58 Renewal of registration
 
-The registration of a trade mark may be renewed in accordance with section 59 for further periods of 10 years.
+The registration of a trade mark may be renewed in accordance with [section 59](#DLM164630) for further periods of 10 years.
 
 <a id="DLM164630"></a>
 
@@ -939,9 +992,9 @@ The registration of a trade mark may be renewed in accordance with section 59 fo
 
 - (a) date on which the registration of the trade mark will expire; and
 - (b) conditions as to the payment of fees or otherwise on which a renewal of registration may be obtained; and
-- (c) removal of the registration, subject to any conditions specified by the Commissioner as to the trade mark’s restoration to the register if, at the expiration of the period of 10 years, the conditions referred to in paragraph (b) have not been complied with.
+- (c) removal of the registration, subject to any conditions specified by the Commissioner as to the trade mark's restoration to the register if, at the expiration of the period of 10 years, the conditions referred to in paragraph (b) have not been complied with.
 
-(3) The Commissioner must remove the trade mark from the register, subject to any conditions specified by the Commissioner as to the trade mark’s restoration to the register, if, at the expiration of the period of 10 years,—
+(3) The Commissioner must remove the trade mark from the register, subject to any conditions specified by the Commissioner as to the trade mark's restoration to the register, if, at the expiration of the period of 10 years,—
 
 - (a) notification of the date of expiry has been sent under subsection (2)(a); and
 - (b) the conditions referred to in subsection (2)(b) have not been complied with.
@@ -977,7 +1030,7 @@ Trade Marks Act 1998 s 21(1) (Singapore)
 
 #### 62 Cancellation or alteration of registration of trade mark for breach of condition
 
-The Commissioner or the Court, as the case may be, may, on the application of an aggrieved person or on the Commissioner’s own motion, make an order that cancels or alters the registration of a trade mark on the ground of failure to comply with a condition entered on the register in relation to the trade mark.
+The Commissioner or the court, as the case may be, may, on the application of an aggrieved person or on the Commissioner's own motion, make an order that cancels or alters the registration of a trade mark on the ground of failure to comply with a condition entered on the register in relation to the trade mark.
 
 1953 No 66 s 42
 
@@ -985,7 +1038,7 @@ The Commissioner or the Court, as the case may be, may, on the application of an
 
 #### 63 Cancellation or alteration of registration of certification trade mark
 
-The Commissioner may, on the application of an aggrieved person or on the Commissioner’s own motion, require that any entry in the register that relates to a certification trade mark be cancelled or altered, or that the deposited regulations be altered, on any of the following grounds:
+The Commissioner may, on the application of an aggrieved person or on the Commissioner's own motion, require that any entry in the register that relates to a certification trade mark be cancelled or altered, or that the deposited regulations be altered, on any of the following grounds:
 
 - (a) that the owner is no longer competent to certify any goods or services in respect of which the certification trade mark is registered:
 - (b) that the owner has not complied with the deposited regulations:
@@ -998,7 +1051,7 @@ The Commissioner may, on the application of an aggrieved person or on the Commis
 
 #### 64 Cancellation or alteration of registration of collective trade mark
 
-The Commissioner may, on the application of an aggrieved person or on the Commissioner’s own motion, require an entry in the register that relates to a collective trade mark to be cancelled or altered on any of the following grounds:
+The Commissioner may, on the application of an aggrieved person or on the Commissioner's own motion, require an entry in the register that relates to a collective trade mark to be cancelled or altered on any of the following grounds:
 
 - (a) that the collective association concerned is an unlawful association under any enactment; or
 - (b) that the collective association concerned no longer exists; or
@@ -1012,9 +1065,9 @@ The Commissioner may, on the application of an aggrieved person or on the Commis
 
 #### 65 Application for revocation of registration of trade mark
 
-(1) An aggrieved person may apply to the Commissioner or the Court for the revocation of the registration of a trade mark.
+(1) An aggrieved person may apply to the Commissioner or the court for the revocation of the registration of a trade mark.
 
-(2) The Commissioner or the Court may refuse any application for the revocation of the registration of a trade mark that is vexatious.
+(2) The Commissioner or the court may refuse any application for the revocation of the registration of a trade mark that is vexatious.
 
 Trade Marks Act 1998 s 22(6) (Singapore)
 
@@ -1031,7 +1084,7 @@ Trade Marks Act 1998 s 22(6) (Singapore)
   - (i) the article or substance was formerly manufactured under a patent or the service was formerly a patented process; and
   - (ii) a period of 2 years or more has elapsed since the expiry of the patent; and
   - (iii) the word is or the words are the only practicable name or description of the article, substance, or service:
-- (e) that, in consequence of the trade mark’s use by the owner or with the owner’s consent in relation to the goods or services in respect of which the trade mark is registered, the trade mark is likely to deceive or confuse the public, for instance as to the nature, quality, or geographical origin of those goods or services.
+- (e) that, in consequence of the trade mark's use by the owner or with the owner's consent in relation to the goods or services in respect of which the trade mark is registered, the trade mark is likely to deceive or confuse the public, for instance as to the nature, quality, or geographical origin of those goods or services.
 
 (2) However, despite subsection (1), a trade mark may not be revoked for its non-use if its non-use is due to special circumstances that are outside the control of the owner of the trade mark.
 
@@ -1045,10 +1098,16 @@ Trade Marks Act 1998 s 22(6) (Singapore)
 
 #### 67 Onus of proof for revocation of registration of trade mark for non-use
 
-If an owner or a licensee intends to oppose an application for the revocation of the registration of a trade mark under section 66(1)(a) or (b), the owner or the licensee must, within the period specified by the Commissioner or the Court,—
+If an owner or a licensee intends to oppose an application for the revocation of the registration of a trade mark under [section 66(1)(a)](#DLM164640) or (b), the owner or the licensee must, within the period specified by the Commissioner or the court,—
 
-- (a) provide proof of the use of the trade mark if the grounds in section 66(1)(a) or (b) form the basis for the application; and
-- (b) raise the special circumstances that justify the non-use of the trade mark if section 66(2) applies.
+- (a) provide proof of the use of the trade mark if the grounds in [section 66(1)(a) or (b)](#DLM164640) form the basis for the application; or
+- (b) raise the special circumstances that justify the non-use of the trade mark if [section 66(2)](#DLM164640) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(a): amended, on 15 December 2005, by [section 9](../2005/116-trade-marks-amendment-act-2005.md#DLM362643) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164643"></a>
 
@@ -1059,7 +1118,7 @@ If an owner or a licensee intends to oppose an application for the revocation of
 (2) If the registration of a trade mark is revoked to any extent, the rights of the owner, to that extent, cease on—
 
 - (a) the date of the application for revocation of the registration of the trade mark; or
-- (b) if the Commissioner or the Court is satisfied that the grounds for revocation of the registration of the trade mark existed at an earlier date, that date.
+- (b) if the Commissioner or the court is satisfied that the grounds for revocation of the registration of the trade mark existed at an earlier date, that date.
 
 Trade Marks Act 1998 s 22(7), (8) (Singapore)
 
@@ -1075,16 +1134,16 @@ The owner of a trade mark may disclaim any right to the exclusive use of any par
 
 #### 70 Disclaimer of trade mark as condition of not revoking its registration
 
-If the grounds specified in section 66(1)(c) or (d) exist, the Commissioner or the Court may, as a condition of the registration of a trade mark not being revoked, require the owner of the trade mark to disclaim any right to the exclusive use of a word or words in relation to any goods or services.
+If the grounds specified in [section 66(1)(c) or (d)](#DLM164640) exist, the Commissioner or the court may, as a condition of the registration of a trade mark not being revoked, require the owner of the trade mark to disclaim any right to the exclusive use of a word or words in relation to any goods or services.
 
 <a id="DLM164647"></a>
 
 #### 71 Disclaimer of trade mark for public interest reasons
 
-If, in determining whether a trade mark is to be registered or is to remain on the register, the Commissioner or the Court considers that there are public interest reasons for doing so, the Commissioner or the Court may require, as a condition of its being on the register, that the owner—
+If, in determining whether a trade mark is to be registered or is to remain on the register, the Commissioner or the court considers that there are public interest reasons for doing so, the Commissioner or the court may require, as a condition of its being on the register, that the owner—
 
 - (a) disclaims any right to the exclusive use of any part of the trade mark; or
-- (b) makes any other disclaimer that the Commissioner or the Court considers necessary for the purpose of defining the owner’s rights under the registration.
+- (b) makes any other disclaimer that the Commissioner or the court considers necessary for the purpose of defining the owner's rights under the registration.
 
 <a id="DLM164648"></a>
 
@@ -1098,11 +1157,11 @@ A disclaimer on the register affects only those rights of the owner of a trade m
 
 #### 73 Invalidity of registration of trade mark
 
-(1) The Commissioner or the Court may, on the application of an aggrieved person (which includes a person who is culturally aggrieved), declare that the registration of a trade mark is invalid to the extent that the trade mark was not registrable under Part 2 at the deemed date of its registration.
+(1) The Commissioner or the court may, on the application of an aggrieved person (which includes a person who is culturally aggrieved), declare that the registration of a trade mark is invalid to the extent that the trade mark was not registrable under [Part 2](#DLM164444) at the deemed date of its registration.
 
-(2) Despite subsection (1), the registration of a trade mark that has acquired a distinctive character after its registration must not be declared invalid even though the trade mark was not registrable under section 18(1)(b), (c), or (d) at the deemed date of its registration.
+(2) Despite subsection (1), the registration of a trade mark that has acquired a distinctive character after its registration must not be declared invalid even though the trade mark was not registrable under [section 18(1)(b), (c), or (d)](#DLM164462) at the deemed date of its registration.
 
-(3) The Commissioner or the Court, as the case may be, may refuse any application for a declaration of invalidity that is vexatious.
+(3) The Commissioner or the court, as the case may be, may refuse any application for a declaration of invalidity that is vexatious.
 
 <a id="DLM164651"></a>
 
@@ -1119,11 +1178,17 @@ A disclaimer on the register affects only those rights of the owner of a trade m
 
 #### 75 Presumption of validity of registration of trade mark
 
-The registration of a trade mark is, after the expiration of 7 years from the deemed date of registration, deemed to be valid unless-
+The registration of a trade mark is, after the expiration of 7 years from the deemed date of registration, deemed to be valid unless—
 
 - (a) the registration was obtained by fraud; or
-- (b) the trade mark should not have been registered on any of the grounds set out in section 17(1); or
-- (c) the registration may be revoked on any of the grounds set out in section 66.
+- (b) the trade mark should not have been registered on any of the grounds set out in [section 17(1) or (2)](#DLM164459); or
+- (c) the registration may be revoked on any of the grounds set out in [section 66](#DLM164640).
+
+<details><summary>Amendment history</summary>
+
+- Section 75(b): amended, on 15 December 2005, by [section 10](../2005/116-trade-marks-amendment-act-2005.md#DLM362644) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 ### Rectification of register
 
@@ -1133,11 +1198,11 @@ The registration of a trade mark is, after the expiration of 7 years from the de
 
 (1) A person who has an interest may apply for the rectification of an error or omission in the register.
 
-(2) An application for rectification of the register may be made either to the Commissioner or to the Court.
+(2) An application for rectification of the register may be made either to the Commissioner or to the court.
 
 (3) An application for rectification of the register may not be made in respect of a matter that affects the validity of the registration of a trade mark.
 
-(4) The effect of the rectification of the register is that the error or omission concerned is to be treated as if it had never existed unless the Commissioner or the Court directs otherwise.
+(4) The effect of the rectification of the register is that the error or omission concerned is to be treated as if it had never existed unless the Commissioner or the court directs otherwise.
 
 Trade Marks Act 1998 s 67 (Singapore)
 
@@ -1159,7 +1224,7 @@ The owner of a registered trade mark may not alter the registered trade mark aft
 
 After the actual date of registration of a trade mark, the Commissioner may,—
 
-- (a) at the request of the owner or licensee of the trade mark, as the case may be, allow the owner’s or licensee’s name or address to be altered on the register:
+- (a) at the request of the owner or licensee of the trade mark, as the case may be, allow the owner's or licensee's name or address to be altered on the register:
 - (b) at the request of the owner, strike out any goods or services, or classes of goods or services, from those in respect of which the trade mark is registered:
 - (c) at the request of the owner, enter a memorandum that relates to the trade mark that does not in any way extend the rights given by the existing registration of the trade mark.
 
@@ -1171,7 +1236,7 @@ After the actual date of registration of a trade mark, the Commissioner may,—
 
 (1) The Commissioner may, on the application of the owner of a registered certification trade mark, alter the regulations that govern the use of the certification trade mark.
 
-(2) The owner of a registered certification trade mark who has applied under subsection (1) must provide the Commissioner with a draft of the altered regulations for the Commissioner’s approval.
+(2) The owner of a registered certification trade mark who has applied under subsection (1) must provide the Commissioner with a draft of the altered regulations for the Commissioner's approval.
 
 1953 No 66 s 51(1)
 
@@ -1189,11 +1254,11 @@ After the actual date of registration of a trade mark, the Commissioner may,—
 
 <a id="DLM164664"></a>
 
-#### 81 Commissioner’s certificate that relates to certain assignments or transmissions
+#### 81 Commissioner's certificate that relates to certain assignments or transmissions
 
 The Commissioner may, if requested by—
 
-- (a) an applicant, issue a certificate that states whether or not the proposed assignment or transmission of the applicant’s application is likely to deceive or confuse; or
+- (a) an applicant, issue a certificate that states whether or not the proposed assignment or transmission of the applicant's application is likely to deceive or confuse; or
 - (b) the owner of a registered trade mark, issue a certificate that states whether or not the proposed assignment or transmission of the trade mark is likely to deceive or confuse.
 
 <a id="DLM164665"></a>
@@ -1204,16 +1269,16 @@ The Commissioner may, if requested by—
 
 (2) A person to whom title to the trade mark is assigned or transmitted must apply to the Commissioner—
 
-- (a) for registration of the person’s title if assignment or transmission is after the actual date of registration; or
+- (a) for registration of the person's title if assignment or transmission is after the actual date of registration; or
 - (b) to change the name of the applicant on the application if assignment or transmission is before the actual date of registration.
 
-(3) In the case of assignments or transmissions after the actual date of registration, the Commissioner, on proof of the person’s title,—
+(3) In the case of assignments or transmissions after the actual date of registration, the Commissioner, on proof of the person's title,—
 
 - (a) must register the person as the owner of the trade mark in relation to the goods or services in respect of which the assignment or transmission has effect; and
 - (b) may issue a replacement certificate of registration in the name of the new owner; and
 - (c) must cause any assignment, transmission, or other document produced in evidence of title, or a copy of those documents, to be filed for public record.
 
-(4) In the case of applications, the Commissioner must, on proof of the person’s title, change the name of the applicant on the application and cause any assignment, transmission, or other document produced in evidence of title, or a copy of those documents, to be filed for public record.
+(4) In the case of applications, the Commissioner must, on proof of the person's title, change the name of the applicant on the application and cause any assignment, transmission, or other document produced in evidence of title, or a copy of those documents, to be filed for public record.
 
 1953 No 66 s 34(1)
 
@@ -1223,23 +1288,32 @@ The Commissioner may, if requested by—
 
 #### 83 Application for registration of licensee
 
-(1) A person who is not the owner of a trade mark may, with or without conditions, be registered as a licensee of the trade mark in relation to any of the goods or services in respect of which the trade mark is registered.
+(1) A person who is not the owner of a trade mark may, with or without conditions, be registered as licensee of the trade mark in respect of—
+
+- (a) any of the goods or services for which the trade mark is registered; or
+- (b) if the trade mark is not registered but an application has been made, any of the goods or services to which the application relates.
 
 (2) If a person proposes to be registered as a licensee of a trade mark,—
 
 - (a) the owner and the proposed licensee must apply to the Commissioner in the prescribed manner; and
-- (b) the owner, or some person authorised to act on the owner’s behalf and approved by the Commissioner, must make a statutory declaration that the person proposing to be registered as a licensee of a trade mark is entitled to be registered as a licensee; and
+- (b) the owner, or some person authorised to act on the owner's behalf and approved by the Commissioner, must make a statutory declaration that the person proposing to be registered as a licensee of a trade mark is entitled to be registered as a licensee; and
 - (c) the owner must give the Commissioner the statutory declaration.
 
 (3) The Commissioner must file the statutory declaration for public record.
 
 1953 No 66 s 37(4)
 
+<details><summary>Amendment history</summary>
+
+- Section 83(1): substituted, on 15 December 2005, by [section 11](../2005/116-trade-marks-amendment-act-2005.md#DLM362645) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
+
 <a id="DLM164669"></a>
 
 #### 84 Registration of licensee
 
-If the owner and the proposed licensee of a trade mark have complied with section 83(2), the Commissioner must register the proposed licensee as licensee of the trade mark in respect of any goods or services to which the application under that subsection relates.
+If the owner and the proposed licensee of a trade mark have complied with [section 83(2)](#DLM164667), the Commissioner must register the proposed licensee as licensee of the trade mark in respect of any goods or services to which the application under that subsection relates.
 
 1953 No 66 s 37(5)
 
@@ -1263,11 +1337,14 @@ The registration of a person as a licensee may be altered by the Commissioner as
 
 #### 87 Cancellation of registration of licensee
 
-(1) The registration of a person as a licensee of a trade mark must be cancelled by the Commissioner if the trade mark is no longer registered.
+(1) The Commissioner must cancel the registration of a person as a licensee of a trade mark—
+
+- (a) in the case of registration as a licensee under [section 83(1)(a)](#DLM164667), if the trade mark is no longer registered; or
+- (b) in the case of registration as a licensee under [section 83(1)(b)](#DLM164667), if the application is withdrawn, abandoned, or rejected.
 
 (2) The registration of a person as a licensee of a trade mark may be cancelled by the Commissioner—
 
-- (a) if the Commissioner receives no advice within the time specified by the Commissioner that the relationship between the owner and the licensee of the trade mark described in section 83(1) is current; or
+- (a) if the Commissioner receives no advice within the time specified by the Commissioner that the relationship between the owner and the licensee of the trade mark described in [section 83(1)](#DLM164667) is current; or
 - (b) on the written application in the prescribed manner of the owner or the licensee of the trade mark; or
 - (c) on the written application of any person on any of the following grounds:
   - (i) that the licensee has used the trade mark in a way that—
@@ -1278,6 +1355,12 @@ The registration of a person as a licensee may be altered by the Commissioner as
   - (iii) that the registration should not have been effected having regard to rights vested in the applicant by virtue of a contract in the performance of which the applicant is interested.
 
 1953 No 66 s 37(8), (10)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): substituted, on 15 December 2005, by [section 12](../2005/116-trade-marks-amendment-act-2005.md#DLM362646) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164674"></a>
 
@@ -1296,8 +1379,8 @@ The registration of a person as a licensee may be altered by the Commissioner as
 Nothing in this Act affects—
 
 - (a) the law relating to passing off; or
-- (b) rights under the Fair Trading Act 1986; or
-- (c) rights under the Geographical Indications Act 1994.
+- (b) rights under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
+- (c) rights under the [Geographical Indications Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md).
 
 1953 No 66 s 6; Trade Marks Act 1998 s 4(2) (Singapore)
 
@@ -1311,14 +1394,20 @@ Nothing in this Act affects—
 
 - (a) identical with the registered trade mark in relation to any goods or services in respect of which the trade mark is registered; or
 - (b) identical with the registered trade mark in relation to any goods or services that are similar to any goods or services in respect of which the trade mark is registered, if that use would be likely to deceive or confuse; or
-- (c) similar to the registered trade mark in relation to any goods or services that are identical with or similar to any goods or services in respect of which the trade mark is registered if that use would be likely to deceive or confuse; or
+- (c) similar to the registered trade mark in relation to any goods or services that are identical with or similar to any goods or services in respect of which the trade mark is registered, if that use would be likely to deceive or confuse; or
 - (d) identical with or similar to the registered trade mark in relation to any goods or services that are not similar to the goods or services in respect of which the trade mark is registered where the trade mark is well known in New Zealand and the use of the sign takes unfair advantage of, or is detrimental to, the distinctive character or the repute of the mark.
 
 (2) Subsection (1) applies only if the sign is used in such a manner as to render the use of the sign as likely to be taken as being use as a trade mark.
 
-(3) Sections 92 to 98 override this section.
+(3) [Sections 92 to 98](#DLM164684) override this section.
 
 1953 No 66 s 8(1A)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1)(c): amended, on 15 December 2005, by [section 13](../2005/116-trade-marks-amendment-act-2005.md#DLM362647) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM164681"></a>
 
@@ -1382,8 +1471,8 @@ A registered trade mark is not infringed by the use of the registered trade mark
 
 A person does not infringe a registered trade mark if, in accordance with honest practices in industrial or commercial matters, the person uses—
 
-- (a) the person’s name or the name of the person’s place of business; or
-- (b) the name of the person’s predecessor in business or the name of the person’s predecessor’s place of business; or
+- (a) the person's name or the name of the person's place of business; or
+- (b) the name of the person's predecessor in business or the name of the person's predecessor's place of business; or
 - (c) a sign to indicate—
   - (i) the kind, quality, quantity, intended purpose, value, geographical origin, or other characteristic of goods or services; or
   - (ii) the time of production of goods or of the rendering of services.
@@ -1394,16 +1483,16 @@ A person does not infringe a registered trade mark if, in accordance with honest
 
 #### 96 No infringement for certain continuous use of unregistered trade mark
 
-(1) A registered trade mark **(trade mark A)** is not infringed by the use of an unregistered trade mark **(trade mark B)** if—
+(1) A registered trade mark (**trade mark A**) is not infringed by the use of an unregistered trade mark (**trade mark B**) if—
 
 - (a) trade mark B is identical with or similar to trade mark A and is used in relation to any goods or services that are identical with or similar to any goods or services in respect of which trade mark A is registered; and
-- (b) trade mark B has been continuously used by the owner or the owner’s predecessor in title and used in relation to those goods or services in the course of trade before, whichever is the earlier of,—
+- (b) trade mark B has been continuously used by the owner or the owner's predecessor in title and used in relation to those goods or services in the course of trade before, whichever is the earlier of,—
   - (i) the date of application in New Zealand for the registration of trade mark A; or
   - (ii) the date that the owner first used trade mark A.
 
 (2) Nothing in this Act entitles the owner of a registered trade mark to—
 
-- (a) interfere with or restrain the use by any person of a trade mark identical or similar to it in relation to goods or services in relation to which that person or the owner’s predecessor in title had continuously used that trade mark from a date prior to the commencement of the Trade Marks Amendment Act 1994 if, before that date, the use of that trade mark by that person did not infringe the right to the use of the first-mentioned trade mark given by the registration; or
+- (a) interfere with or restrain the use by any person of a trade mark identical or similar to it in relation to goods or services in relation to which that person or the owner's predecessor in title had continuously used that trade mark from a date prior to the commencement of the Trade Marks Amendment Act 1994 if, before that date, the use of that trade mark by that person did not infringe the right to the use of the first-mentioned trade mark given by the registration; or
 - (b) object (if use is proved) to that person being put on the register for that identical or similar trade mark in respect of those goods or services or similar goods or services.
 
 1953 No 66 s 11; Trade Marks Act 1998 s 28(2) (Singapore)
@@ -1426,13 +1515,25 @@ A trade mark registered—
 
 1953 No 66 ss 8(3), 46E
 
+<a id="DLM164692"></a>
+
+#### 97A Exhaustion of rights conferred by registered trade mark
+
+A registered trade mark is not infringed by the use of the trade mark (including use for the purpose of advertising) in relation to goods that have been put on the market anywhere in the world under that trade mark by the owner or with his or her express or implied consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 97A: inserted, on 31 October 2003, by [section 5](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220360) of the Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111).
+
+</details>
+
 <a id="DLM164694"></a>
 
 #### 98 When owner or licensee consents to use of registered trade mark
 
-(1) For the purposes of section 97(a), the owner or licensee is deemed to have consented to the use of a trade mark if a person with whom the owner or licensee has an arrangement that relates to the use of the trade mark by the owner or licensee has consented to its use (whether or not that consent is subject to any conditions).
+(1) For the purposes of [section 97(a)](#DLM164691), the owner or licensee is deemed to have consented to the use of a trade mark if a person with whom the owner or licensee has an arrangement that relates to the use of the trade mark by the owner or licensee has consented to its use (whether or not that consent is subject to any conditions).
 
-(2) Subsection (1) applies only to the use of a trade mark in relation to a medicine that is imported by the Crown under section 32A of the Medicines Act 1981.
+(2) Subsection (1) applies only to the use of a trade mark in relation to a medicine that is imported by the Crown under [section 32A](../1981/118-medicines-act-1981.md#DLM55435) of the Medicines Act 1981.
 
 1953 No 66 s 8(3A)
 
@@ -1452,7 +1553,7 @@ No person may bring proceedings to prevent, or to recover damages for, the infri
 
 The owner of a registered trade mark may bring proceedings for infringement of the registered trade mark if,—
 
-- (a) in the case of a registered trade mark the application for registration of which has priority under section 36, the infringement occurred on or after the date of application in New Zealand for registration of the trade mark; or
+- (a) in the case of a registered trade mark the application for registration of which has priority under [section 36](#DLM164497), the infringement occurred on or after the date of application in New Zealand for registration of the trade mark; or
 - (b) in the case of every other registered trade mark, the infringement occurred on or after the deemed date of registration of the trade mark.
 
 ### Who may apply for relief for infringement of registered trade mark
@@ -1461,7 +1562,7 @@ The owner of a registered trade mark may bring proceedings for infringement of t
 
 #### 101 Who may apply for relief for infringement of registered trade mark
 
-The owner of a registered trade mark, or, in the case of a collective trade mark, 1 or more members of a collective association acting on its behalf, may apply to the Court for relief if the trade mark is infringed.
+The owner of a registered trade mark, or, in the case of a collective trade mark, 1 or more members of a collective association acting on its behalf, may apply to the court for relief if the trade mark is infringed.
 
 <a id="DLM165000"></a>
 
@@ -1475,7 +1576,7 @@ Subject to agreement between the parties, a licensee of a registered trade mark 
 
 #### 103 Consequences of owner of registered trade mark not bringing proceedings
 
-If the owner of a registered trade mark refuses or neglects to bring proceedings within 2 months after the licensee requested the owner to bring the proceedings, the licensee may commence proceedings for infringement in the licensee’s own name as if the licensee were the owner.
+If the owner of a registered trade mark refuses or neglects to bring proceedings within 2 months after the licensee requested the owner to bring the proceedings, the licensee may commence proceedings for infringement in the licensee's own name as if the licensee were the owner.
 
 1953 No 66 s 37(3)
 
@@ -1483,7 +1584,7 @@ If the owner of a registered trade mark refuses or neglects to bring proceedings
 
 #### 104 Consequences of licensee commencing proceedings
 
-If the licensee commences proceedings under section 103,—
+If the licensee commences proceedings under [section 103](#DLM165001),—
 
 - (a) the owner becomes a defendant in the proceedings; but
 - (b) the owner is not liable for any costs unless the owner defends the proceedings.
@@ -1496,16 +1597,16 @@ If the licensee commences proceedings under section 103,—
 
 #### 105 Unjustified proceedings
 
-(1) If a person brings proceedings alleging an infringement of a registered trade mark, the Court may, on the application of any person against whom the proceedings are brought,—
+(1) If a person brings proceedings alleging an infringement of a registered trade mark, the court may, on the application of any person against whom the proceedings are brought,—
 
 - (a) make a declaration that the bringing of proceedings is unjustified:
 - (b) make an order for the payment of damages for any loss suffered by the person against whom the proceedings are brought.
 
-(2) The Court must not grant relief under this section if the person who brings the proceedings proves that the acts in respect of which proceedings are brought constituted, or would have constituted if they had been done, an infringement of the trade mark concerned.
+(2) The court must not grant relief under this section if the person who brings the proceedings proves that the acts in respect of which proceedings are brought constituted, or would have constituted if they had been done, an infringement of the trade mark concerned.
 
 (3) Nothing in this section makes a barrister or solicitor of the High Court of New Zealand liable to any proceedings under this section in respect of any act done in his or her professional capacity on behalf of a client.
 
-1994 No 143 s 130
+1994 No 143 [s 130](../1994/143-copyright-act-1994.md#DLM346600)
 
 ### Types of relief available for infringement
 
@@ -1513,9 +1614,9 @@ If the licensee commences proceedings under section 103,—
 
 #### 106 Types of relief available for infringement of registered trade mark
 
-If an application is made to the Court for relief, the relief that the Court may grant includes—
+If an application is made to the court for relief, the relief that the court may grant includes—
 
-- (a) an injunction on any terms that the Court thinks fit:
+- (a) an injunction on any terms that the court thinks fit:
 - (b) either damages or an account of profits.
 
 Trade Marks Act 1998 s 31(2) (Singapore)
@@ -1532,12 +1633,12 @@ In claiming damages for infringement of a collective trade mark, the collective 
 
 #### 108 Order for erasure, etc, of offending sign
 
-(1) If a person has infringed the exclusive right to use a registered trade mark, the Court may make an order that requires the person—
+(1) If a person has infringed the exclusive right to use a registered trade mark, the court may make an order that requires the person—
 
-- (a) to erase, remove, or obliterate the offending sign from any infringing goods, infringing material, or infringing object in the person’s possession, custody, or control; or
+- (a) to erase, remove, or obliterate the offending sign from any infringing goods, infringing material, or infringing object in the person's possession, custody, or control; or
 - (b) if it is not reasonably practicable to erase, remove, or obliterate the offending sign, to destroy the infringing goods, infringing material, or infringing object.
 
-(2) If an order under subsection (1) is not complied with, or it appears to the Court likely that the order would not be complied with, the Court may order that the infringing goods, infringing material, or infringing object be delivered to any person whom the Court may direct—
+(2) If an order under subsection (1) is not complied with, or it appears to the court likely that the order would not be complied with, the court may order that the infringing goods, infringing material, or infringing object be delivered to any person whom the court may direct—
 
 - (a) to erase, remove, or obliterate the offending sign from the infringing goods, infringing material, or infringing object; or
 - (b) if it is not reasonably practicable to erase, remove, or obliterate, the offending sign, to destroy the infringing goods, infringing material, or infringing object.
@@ -1550,19 +1651,19 @@ Trade Marks Act 1998 s 32 (Singapore)
 
 #### 109 Order for delivery up of infringing goods, infringing material, or infringing object
 
-(1) The Court may order any infringing goods, infringing material, or infringing object in the possession of any person or before the Court to be delivered up to the owner of the registered trade mark or any other person that the Court thinks fit.
+(1) The court may order any infringing goods, infringing material, or infringing object in the possession of any person or before the court to be delivered up to the owner of the registered trade mark or any other person that the court thinks fit.
 
 (2) No order may be made under this section unless—
 
-- (a) the Court makes an order under section 110; or
-- (b) it appears to the Court that there are grounds for making an order under that section.
+- (a) the court makes an order under [section 110](#DLM165011); or
+- (b) it appears to the court that there are grounds for making an order under that section.
 
-(3) A person to whom any infringing goods, infringing material, or infringing object is delivered up under an order made under this section must, if an order under section 110 is not made, retain them pending—
+(3) A person to whom any infringing goods, infringing material, or infringing object is delivered up under an order made under this section must, if an order under [section 110](#DLM165011) is not made, retain them pending—
 
 - (a) the making of an order under that section; or
 - (b) the decision not to make an order under that section.
 
-(4) Nothing in this section affects any other power of the Court.
+(4) Nothing in this section affects any other power of the court.
 
 Trade Marks Act 1998 s 33 (Singapore)
 
@@ -1570,16 +1671,16 @@ Trade Marks Act 1998 s 33 (Singapore)
 
 #### 110 Order for disposal of infringing goods, infringing material, or infringing object
 
-An application may be made to the Court for an order that the infringing goods, infringing material, or infringing object delivered up under an order made under section 109 must be—
+An application may be made to the court for an order that the infringing goods, infringing material, or infringing object delivered up under an order made under [section 109](#DLM165010) must be—
 
-- (a) forfeited to the owner of the registered trade mark or any other person that the Court thinks fit; or
-- (b) destroyed or otherwise dealt with as the Court thinks fit.
+- (a) forfeited to the owner of the registered trade mark or any other person that the court thinks fit; or
+- (b) destroyed or otherwise dealt with as the court thinks fit.
 
 <a id="DLM165012"></a>
 
-#### 111 Matters to be considered by Court
+#### 111 Matters to be considered by court
 
-In considering what order, if any, should be made under section 110, the Court must consider—
+In considering what order, if any, should be made under [section 110](#DLM165011), the court must consider—
 
 - (a) whether other remedies available for infringement of the exclusive right to use the registered trade mark would be adequate to compensate, or protect the interests of,—
   - (i) the owner of the registered trade mark:
@@ -1592,13 +1693,13 @@ In considering what order, if any, should be made under section 110, the Court m
 
 #### 112 Directions for service
 
-The Court must issue directions for the service of notice on every person who has an interest in the infringing goods, infringing material, or infringing object to which an application under section 110 relates.
+The court must issue directions for the service of notice on every person who has an interest in the infringing goods, infringing material, or infringing object to which an application under [section 110](#DLM165011) relates.
 
 <a id="DLM165014"></a>
 
 #### 113 Rights of persons with interest in infringing goods, infringing material, or infringing object
 
-Every person who has an interest in the infringing goods, infringing material, or infringing object to which an application under section 110 relates is entitled to—
+Every person who has an interest in the infringing goods, infringing material, or infringing object to which an application under [section 110](#DLM165011) relates is entitled to—
 
 - (a) appear in proceedings for an order under that section, whether or not the person is served with notice; and
 - (b) appeal against any order made, whether or not the person appears in the proceedings.
@@ -1607,7 +1708,7 @@ Every person who has an interest in the infringing goods, infringing material, o
 
 #### 114 When order under section 110 takes effect
 
-An order made under section 110 takes effect either—
+An order made under [section 110](#DLM165011) takes effect either—
 
 - (a) at the end of the period within which notice of an appeal may be given; or
 - (b) on the final determination or abandonment of the proceedings on appeal.
@@ -1616,7 +1717,7 @@ An order made under section 110 takes effect either—
 
 #### 115 Miscellaneous court order if more than 1 person interested in infringing goods, infringing material, or infringing object
 
-If more than 1 person is interested in the infringing goods, infringing material, or infringing object to which an application under section 110 relates, the Court may—
+If more than 1 person is interested in the infringing goods, infringing material, or infringing object to which an application under [section 110](#DLM165011) relates, the court may—
 
 - (a) direct that the infringing goods, infringing material, or infringing object be sold, or otherwise dealt with, and the proceeds divided; and
 - (b) make any other order that it thinks fit.
@@ -1625,7 +1726,7 @@ If more than 1 person is interested in the infringing goods, infringing material
 
 #### 116 Position where no order made under section 110
 
-If the Court decides that no order should be made under section 110, the person in whose possession, custody, or control the infringing goods, infringing material, or infringing objects were before being delivered up is entitled to their return.
+If the court decides that no order should be made under [section 110](#DLM165011), the person in whose possession, custody, or control the infringing goods, infringing material, or infringing objects were before being delivered up is entitled to their return.
 
 <a id="DLM165018"></a>
 
@@ -1637,33 +1738,33 @@ If the Court decides that no order should be made under section 110, the person 
 
 #### 117 When criminal proceedings may be commenced
 
-(1) No proceeding may be commenced for any offence against any of sections 120 to 124 that was committed before the actual date of registration of the trade mark concerned.
+(1) No proceeding may be commenced for any offence against any of [sections 120 to 124](#DLM165024) that was committed before the actual date of registration of the trade mark concerned.
 
-(2) Despite section 14 of the Summary Proceedings Act 1957, an information for an offence against any of sections 120 to 124 may be laid at any time within 3 years after the time when the matter of the information arose.
+(2) Despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the Summary Proceedings Act 1957, an information for an offence against any of [sections 120 to 124](#DLM165024) may be laid at any time within 3 years after the time when the matter of the information arose.
 
 <a id="DLM165021"></a>
 
 #### 118 Application of Criminal Justice Act 1985
 
-If a person is convicted of an offence against any of sections 120 to 124 in circumstances where that offence involves the making of profit or gain,—
+If a person is convicted of an offence against any of [sections 120 to 124](#DLM165024) in circumstances where that offence involves the making of profit or gain,—
 
-- (a) that offence is deemed to have caused a loss of property for the purposes of section 22(1)(b) of the Criminal Justice Act 1985; and
+- (a) that offence is deemed to have caused a loss of property for the purposes of [section 22(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985; and
 - (b) the provisions of that Act that relate to the imposition of the sentence of reparation apply accordingly.
 
-1994 No 143 s 131(6)
+1994 No 143 [s 131(6)](../1994/143-copyright-act-1994.md#DLM346602)
 
 <a id="DLM165022"></a>
 
 #### 119 Liability of officers of body corporate
 
-If a body corporate is convicted of an offence against any of sections 120 to 124, every director and every person concerned in the management of the body corporate is guilty of the offence if it is proved—
+If a body corporate is convicted of an offence against any of [sections 120 to 124](#DLM165024), every director and every person concerned in the management of the body corporate is guilty of the offence if it is proved—
 
 - (a) that the act that constituted the offence took place with his or her authority, permission, or consent; and
 - (b) that he or she—
   - (i) knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
   - (ii) failed to take all reasonable steps to prevent or stop it.
 
-1994 No 143 s 133
+1994 No 143 [s 133](../1994/143-copyright-act-1994.md#DLM346611)
 
 ### Offences and penalties
 
@@ -1686,17 +1787,17 @@ Trade Marks Act 1998 s 46 (Singapore)
 
 (1) Every person commits an offence who falsely applies a registered trade mark to goods or services.
 
-(2) For the purposes of this section and section 124, a person falsely applies a registered trade mark to goods or services if —
+(2) For the purposes of this section and [section 124](#DLM165032), a person falsely applies a registered trade mark to goods or services if,—
 
 - (a) without the consent of the owner of the registered trade mark, the person knowingly applies the trade mark or a sign that the person knows is likely to be mistaken for that trade mark to the goods or services; and
 - (b) in the case of an application to goods, the person knows the goods are not the genuine goods of the owner or licensee of the registered trade mark.
 
-(3) For the purposes of this section and section 124, a trade mark is applied to goods or services if—
+(3) For the purposes of this section and [section 124](#DLM165032), a trade mark is applied to goods or services if—
 
 - (a) the trade mark is used in a sign or an advertisement including a televised advertisement or an invoice, wine list, catalogue, business letter, business paper, price list, or other commercial document; and
 - (b) the goods are delivered, or services provided, as the case may be, to a person in accordance with a request or order made by reference to the trade mark as so used.
 
-(4) For the purposes of this section and section 124, a sign is applied to goods or services if the sign—
+(4) For the purposes of this section and [section 124](#DLM165032), a sign is applied to goods or services if the sign—
 
 - (a) is applied to the goods themselves; or
 - (b) is applied to a covering, label, reel, or thing in or with which the goods are sold or exposed or had in possession for a purpose of trade or manufacture; or
@@ -1714,7 +1815,7 @@ Trade Marks Act 1998 s 47 (Singapore)
 
 #### 122 Offence to make object for making copies of registered trade mark, etc
 
-Every person commits an offence who makes an object specifically designed or adapted for making copies of a registered trade mark or a sign that is likely to be mistaken for a trade mark with intent that the object be used for, or in the course of, committing an offence against section 120 or section 121.
+Every person commits an offence who makes an object specifically designed or adapted for making copies of a registered trade mark or a sign that is likely to be mistaken for a trade mark with intent that the object be used for, or in the course of, committing an offence against [section 120](#DLM165024) or [section 121](#DLM165025).
 
 <a id="DLM165031"></a>
 
@@ -1722,8 +1823,8 @@ Every person commits an offence who makes an object specifically designed or ada
 
 Every person commits an offence who, without lawful authority or excuse,—
 
-- (a) has in the person’s possession, custody, or control, an object specifically designed or adapted for making copies of a registered trade mark or a sign that is likely to be mistaken for that trade mark; and
-- (b) intends the object to be used for, or in the course of, committing an offence against section 120 or section 121.
+- (a) has in the person's possession, custody, or control, an object specifically designed or adapted for making copies of a registered trade mark or a sign that is likely to be mistaken for that trade mark; and
+- (b) intends the object to be used for, or in the course of, committing an offence against [section 120](#DLM165024) or [section 121](#DLM165025).
 
 <a id="DLM165032"></a>
 
@@ -1733,7 +1834,7 @@ Every person commits an offence who—
 
 - (a) imports into New Zealand for the purpose of trade or manufacture any goods to which that person knows a registered trade mark is falsely applied; or
 - (b) sells or exposes for sale any goods to which that person knows a registered trade mark is falsely applied; or
-- (c) has in the person’s possession for the purpose of trade or manufacture any goods to which that person knows a registered trade mark is falsely applied.
+- (c) has in the person's possession for the purpose of trade or manufacture any goods to which that person knows a registered trade mark is falsely applied.
 
 Trade Marks Act 1998 s 49 (Singapore)
 
@@ -1743,10 +1844,10 @@ Trade Marks Act 1998 s 49 (Singapore)
 
 Every person who is convicted of an offence against—
 
-- (a) section 120 or section 121 or section 122 or section 123 is liable on conviction to—
+- (a) [section 120](#DLM165024) or [section 121](#DLM165025) or [section 122](#DLM165030) or [section 123](#DLM165031) is liable on conviction to—
   - (i) a fine not exceeding $10,000 for each of the goods or services to which the offence relates, but not exceeding $150,000 in respect of the same transaction; or
   - (ii) imprisonment for a term not exceeding 5 years; or
-- (b) section 124 is liable on conviction to—
+- (b) [section 124](#DLM165032) is liable on conviction to—
   - (i) a fine not exceeding $150,000; or
   - (ii) imprisonment for a term not exceeding 5 years.
 
@@ -1756,14 +1857,14 @@ Every person who is convicted of an offence against—
 
 #### 126 Order for delivery up in criminal proceedings
 
-The Court before which proceedings are brought against a person for an offence against any of sections 122 to 124 may order that goods or an object be delivered up to the owner of the registered trade mark or to any other person that the Court may direct if it is satisfied that, at the time of the defendant’s arrest or charge,—
+The court before which proceedings are brought against a person for an offence against any of [sections 122 to 124](#DLM165030) may order that goods or an object be delivered up to the owner of the registered trade mark or to any other person that the court may direct if it is satisfied that, at the time of the defendant's arrest or charge,—
 
-- (a) the defendant had in the defendant’s possession, custody, or control in the course of trade, goods to which—
+- (a) the defendant had in the defendant's possession, custody, or control in the course of trade, goods to which—
   - (i) the registered trade mark that has been counterfeited has been applied; or
   - (ii) a trade mark or sign that is similar to the registered trade mark so as to be likely to deceive or confuse has been falsely applied; or
-- (b) the defendant had in the defendant’s possession, custody, or control an object specifically designed or adapted for counterfeiting a particular trade mark, knowing that the object had been or was to be used to counterfeit trade marks for use in the course of trade.
+- (b) the defendant had in the defendant's possession, custody, or control an object specifically designed or adapted for counterfeiting a particular trade mark, knowing that the object had been or was to be used to counterfeit trade marks for use in the course of trade.
 
-1994 No 143 s 132(1)
+1994 No 143 [s 132(1)](../1994/143-copyright-act-1994.md#DLM346610)
 
 <a id="DLM165036"></a>
 
@@ -1771,60 +1872,60 @@ The Court before which proceedings are brought against a person for an offence a
 
 (1) An order may—
 
-- (a) be made under section 126 by the Court of its own motion or on the application of the prosecution; and
+- (a) be made under [section 126](#DLM165035) by the court of its own motion or on the application of the prosecution; and
 - (b) be made whether or not the person is convicted of the offence; but
-- (c) not be made if it appears to the Court unlikely that an order will be made under section 128.
+- (c) not be made if it appears to the court unlikely that an order will be made under [section 128](#DLM165037).
 
-(2) A person to whom goods or an object is delivered up under an order made under section 126 must retain the goods or object pending the making of an order or the decision not to make an order under section 128.
+(2) A person to whom goods or an object is delivered up under an order made under [section 126](#DLM165035) must retain the goods or object pending the making of an order or the decision not to make an order under [section 128](#DLM165037).
 
-1994 No 143 s 132(2), (4)
+1994 No 143 [s 132(2), (4)](../1994/143-copyright-act-1994.md#DLM346610)
 
 <a id="DLM165037"></a>
 
 #### 128 Order for disposal of goods or other object ordered to be delivered up
 
-An application may be made to the Court for an order that the goods or object delivered up under an order made under section 126 must be—
+An application may be made to the court for an order that the goods or object delivered up under an order made under [section 126](#DLM165035) must be—
 
 - (a) forfeited to the owner of the registered trade mark; or
-- (b) destroyed or otherwise dealt with as the Court thinks fit.
+- (b) destroyed or otherwise dealt with as the court thinks fit.
 
-1994 No 143 s 134(1)
+1994 No 143 [s 134(1)](../1994/143-copyright-act-1994.md#DLM346615)
 
 <a id="DLM165038"></a>
 
-#### 129 Matters to be considered by Court
+#### 129 Matters to be considered by court
 
-In considering what order, if any, should be made under section 128, the Court must consider—
+In considering what order, if any, should be made under [section 128](#DLM165037), the court must consider—
 
 - (a) whether other remedies available in proceedings for counterfeiting or falsely using a registered trade mark would be adequate to compensate, or protect the interests of, the owner of the registered trade mark; and
 - (b) the need to ensure that no infringing goods are disposed of in a manner that would adversely affect the owner of the registered trade mark.
 
-1994 No 143 s 134(2)
+1994 No 143 [s 134(2)](../1994/143-copyright-act-1994.md#DLM346615)
 
 <a id="DLM165039"></a>
 
 #### 130 Directions for service
 
-The Court must issue directions for the service of notice on every person who has an interest in the goods or other object to which an application under section 128 relates.
+The court must issue directions for the service of notice on every person who has an interest in the goods or other object to which an application under [section 128](#DLM165037) relates.
 
-1994 No 143 s 134(3)
+1994 No 143 [s 134(3)](../1994/143-copyright-act-1994.md#DLM346615)
 
 <a id="DLM165040"></a>
 
 #### 131 Rights of persons with interest in goods or other object
 
-Every person who has an interest in the goods or other object to which an application under section 128 relates is entitled to—
+Every person who has an interest in the goods or other object to which an application under [section 128](#DLM165037) relates is entitled to—
 
 - (a) appear in proceedings for an order under that section, whether or not that person is served with notice; and
 - (b) appeal against any order made, whether or not that person appears in the proceedings.
 
-1994 No 143 s 134(4)
+1994 No 143 [s 134(4)](../1994/143-copyright-act-1994.md#DLM346615)
 
 <a id="DLM165041"></a>
 
 #### 132 When order under section 128 takes effect
 
-An order made under section 128 takes effect either—
+An order made under [section 128](#DLM165037) takes effect either—
 
 - (a) at the end of the period within which notice of an appeal may be given; or
 - (b) on the final determination or abandonment of the proceedings on appeal (if notice of the appeal is given before the end of that period).
@@ -1833,20 +1934,20 @@ An order made under section 128 takes effect either—
 
 #### 133 Miscellaneous court orders if more than 1 person interested in goods or other object
 
-If more than 1 person is interested in the goods or other object to which an application under section 128 relates, the Court may—
+If more than 1 person is interested in the goods or other object to which an application under [section 128](#DLM165037) relates, the court may—
 
 - (a) direct that the goods or object be sold, or otherwise dealt with, and the proceeds divided; and
 - (b) make any other order as it thinks fit.
 
-1994 No 143 s 134(5)
+1994 No 143 [s 134(5)](../1994/143-copyright-act-1994.md#DLM346615)
 
 <a id="DLM165043"></a>
 
 #### 134 Position where no order made under section 128
 
-If the Court decides that no order should be made under section 128, the person in whose possession, custody, or control the goods or other object was before being delivered up is entitled to its return.
+If the court decides that no order should be made under [section 128](#DLM165037), the person in whose possession, custody, or control the goods or other object was before being delivered up is entitled to its return.
 
-1994 No 143 s 134(6)
+1994 No 143 [s 134(6)](../1994/143-copyright-act-1994.md#DLM346615)
 
 <a id="DLM165044"></a>
 
@@ -1858,19 +1959,19 @@ If the Court decides that no order should be made under section 128, the person 
 
 #### 135 Interpretation
 
-In this subpart and section 204, unless the context otherwise requires,—
+In this subpart and [section 204](#DLM165260), unless the context otherwise requires,—
 
-**chief executive** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**chief executive** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**claimant** means a person who gives a notice under section 137
+**claimant** means a person who gives a notice under [section 137](#DLM165059)
 
-**control of the Customs** has the same meaning as in section 20 of the Customs and Excise Act 1996
+**control of the Customs** has the same meaning as in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **infringing sign** means a sign that is—
 
-- (a) identical with a trade mark in respect of which a notice has been given under section 137 and is used on or in physical relation to goods that are identical with goods in respect of which the trade mark is registered; or
+- (a) identical with a trade mark in respect of which a notice has been given under [section 137](#DLM165059) and is used on or in physical relation to goods that are identical with goods in respect of which the trade mark is registered; or
 - (b) identical with such a trade mark and is used on or in physical relation to goods that are similar to goods in respect of which the trade mark is registered, if that use would be likely to deceive or confuse; or
 - (c) similar to such a trade mark and is used on or in physical relation to goods that are identical with or similar to goods in respect of which the trade mark is registered, if such use would be likely to deceive or confuse.
 
@@ -1880,7 +1981,7 @@ In this subpart and section 204, unless the context otherwise requires,—
 
 #### 136 Application of sections 137 to 141
 
-Nothing in sections 137 to 141 applies in relation to any infringing sign that has been applied to goods in an overseas country by or with the licence of the owner of the registered trade mark to which the infringing sign relates.
+Nothing in [sections 137 to 141](#DLM165059) applies in relation to any infringing sign that has been applied to goods in an overseas country by or with the licence of the owner of the registered trade mark to which the infringing sign relates.
 
 1953 No 66 s 54B(5)
 
@@ -1899,7 +2000,7 @@ A person who is the owner of a registered trade mark may give a notice in writin
 
 #### 138 Contents of notice
 
-(1) A notice under section 137 must—
+(1) A notice under [section 137](#DLM165059) must—
 
 - (a) contain particulars in support of the request as may be prescribed; and
 - (b) specify the period for which the notice is to be in force.
@@ -1915,7 +2016,7 @@ A person who is the owner of a registered trade mark may give a notice in writin
 
 #### 139 Chief executive must accept or decline notice
 
-The chief executive must, in relation to any notice given under section 137,—
+The chief executive must, in relation to any notice given under [section 137](#DLM165059),—
 
 - (a) either—
   - (i) accept the notice if the claimant and the notice given by the claimant comply with the requirements of this section and any regulations; or
@@ -1928,10 +2029,10 @@ The chief executive must, in relation to any notice given under section 137,—
 
 #### 140 Duration of accepted notice
 
-A notice accepted under section 139 remains in force for the period specified in the notice unless—
+A notice accepted under [section 139](#DLM165061) remains in force for the period specified in the notice unless—
 
 - (a) it is revoked by the claimant by notice in writing; or
-- (b) the Court orders, in proceedings under section 153, that the notice be discharged.
+- (b) the court orders, in proceedings under [section 153](#DLM165079), that the notice be discharged.
 
 1953 No 66 s 54B(4)
 
@@ -1939,7 +2040,7 @@ A notice accepted under section 139 remains in force for the period specified in
 
 #### 141 Licensee may require notice
 
-(1) Subject to agreement between a licensee of a registered trade mark and the owner of the trade mark, a licensee is entitled to require the owner to give notice under section 137 in relation to the trade mark.
+(1) Subject to agreement between a licensee of a registered trade mark and the owner of the trade mark, a licensee is entitled to require the owner to give notice under [section 137](#DLM165059) in relation to the trade mark.
 
 (2) If the owner refuses or neglects to do so within 2 months of being so required, the licensee may give notice under that subsection as if he or she were the owner.
 
@@ -1951,7 +2052,7 @@ A notice accepted under section 139 remains in force for the period specified in
 
 #### 142 Application of sections 143 to 146
 
-Nothing in sections 143 to 146 applies to goods that have been imported for private and domestic use.
+Nothing in [sections 143 to 146](#DLM165066) applies to goods that have been imported for private and domestic use.
 
 1953 No 66 s 54C(4)
 
@@ -1961,7 +2062,7 @@ Nothing in sections 143 to 146 applies to goods that have been imported for priv
 
 The chief executive may conduct an investigation in order to establish whether or not the goods appear to be goods to which the notice relates if—
 
-- (a) a notice that has been accepted under section 139 is in force; and
+- (a) a notice that has been accepted under [section 139](#DLM165061) is in force; and
 - (b) the chief executive considers that any imported goods that are in the control of Customs may be goods to which the notice relates.
 
 1953 No 66 s 54C(1)
@@ -1970,7 +2071,7 @@ The chief executive may conduct an investigation in order to establish whether o
 
 #### 144 Claimant to provide information for investigation
 
-For the purpose of an investigation under section 143, the chief executive may require the claimant or any other person appearing to the chief executive to have an interest in the goods to provide, within 10 working days of being required to do so, any information required by the chief executive.
+For the purpose of an investigation under [section 143](#DLM165066), the chief executive may require the claimant or any other person appearing to the chief executive to have an interest in the goods to provide, within 10 working days of being required to do so, any information required by the chief executive.
 
 1953 No 66 s 54C(2)
 
@@ -1978,21 +2079,21 @@ For the purpose of an investigation under section 143, the chief executive may r
 
 #### 145 Limitations on requirement to supply information
 
-(1) The chief executive must not require any person to provide any information under section 144 unless the chief executive considers that the information is reasonably necessary for the purpose of an investigation under section 143.
+(1) The chief executive must not require any person to provide any information under [section 144](#DLM165067) unless the chief executive considers that the information is reasonably necessary for the purpose of an investigation under [section 143](#DLM165066).
 
-(2) Every person who is required to provide information under section 144 has the same privileges in relation to the giving of the information as witnesses have in any court.
+(2) Every person who is required to provide information under [section 144](#DLM165067) has the same privileges in relation to the giving of the information as witnesses have in any court.
 
-(3) If a person refuses or fails to provide information required by the chief executive under section 144, the chief executive may, subject to subsection (2), take that refusal or failure into account in forming any opinion under section 143 or in making any determination under section 146.
+(3) If a person refuses or fails to provide information required by the chief executive under [section 144](#DLM165067), the chief executive may, subject to subsection (2), take that refusal or failure into account in forming any opinion under [section 143](#DLM165066) or in making any determination under [section 146](#DLM165070).
 
 1953 No 66 s 54D
 
-### Chief executive’s determination
+### Chief executive's determination
 
 <a id="DLM165070"></a>
 
-#### 146 Chief executive’s determination
+#### 146 Chief executive's determination
 
-Whether or not the chief executive conducts an investigation, he or she must, within a reasonable period of forming an opinion under section 143, make a determination whether or not the goods appear to be goods to which the notice relates.
+Whether or not the chief executive conducts an investigation, he or she must, within a reasonable period of forming an opinion under [section 143](#DLM165066), make a determination whether or not the goods appear to be goods to which the notice relates.
 
 1953 No 66 s 54C(3)
 
@@ -2000,7 +2101,7 @@ Whether or not the chief executive conducts an investigation, he or she must, wi
 
 #### 147 Notice of determination
 
-If the chief executive makes a determination under section 146, the chief executive must, within any period that may be reasonably necessary to effect service, cause written notice of the determination to be served on—
+If the chief executive makes a determination under [section 146](#DLM165070), the chief executive must, within any period that may be reasonably necessary to effect service, cause written notice of the determination to be served on—
 
 - (a) the claimant; and
 - (b) any other person appearing to the chief executive to have an interest in the goods.
@@ -2011,7 +2112,7 @@ If the chief executive makes a determination under section 146, the chief execut
 
 #### 148 Consequences of failure to serve notice
 
-The detention of any goods under section 149 is not rendered illegal by a failure to serve notice under section 147.
+The detention of any goods under [section 149](#DLM165074) is not rendered illegal by a failure to serve notice under [section 147](#DLM165071).
 
 1953 No 66 s 54E(3)
 
@@ -2021,15 +2122,15 @@ The detention of any goods under section 149 is not rendered illegal by a failur
 
 #### 149 Detention of goods bearing infringing sign
 
-(1) If the chief executive considers that any imported goods that are in the control of the Customs may be goods to which a notice accepted under section 139 relates, those goods must be detained in the custody of the chief executive or any customs officer until—
+(1) If the chief executive considers that any imported goods that are in the control of the Customs may be goods to which a notice accepted under [section 139](#DLM165061) relates, those goods must be detained in the custody of the chief executive or any Customs officer until—
 
-- (a) the chief executive is served with an order made in proceedings under section 152 that the notice be discharged; or
-- (b) the chief executive is served with an order made in proceedings under section 152 that the goods be released; or
-- (c) any proceedings under section 153 in respect of those goods (including any appeal) are determined by a decision that the goods are not goods on or in physical relation to which an infringing sign is used that have been imported other than for private and domestic use; or
-- (d) any proceedings under section 153 in respect of those goods, including any appeal, are abandoned; or
-- (e) 10 working days have elapsed since notice was served under section 147 and the chief executive has not been served with notice of proceedings brought under section 153 by a person other than the importer or consignee.
+- (a) the chief executive is served with an order made in proceedings under [section 152](#DLM165078) that the notice be discharged; or
+- (b) the chief executive is served with an order made in proceedings under [section 152](#DLM165078) that the goods be released; or
+- (c) any proceedings under [section 153](#DLM165079) in respect of those goods (including any appeal) are determined by a decision that the goods are not goods on or in physical relation to which an infringing sign is used that have been imported other than for private and domestic use; or
+- (d) any proceedings under [section 153](#DLM165079) in respect of those goods, including any appeal, are abandoned; or
+- (e) 10 working days have elapsed since notice was served under [section 147](#DLM165071) and the chief executive has not been served with notice of proceedings brought under [section 153](#DLM165079) by a person other than the importer or consignee.
 
-(2) Subject to section 150, on the occurrence of any of the matters specified in subsection (1)(a) to (e), the goods must be released to the person entitled to them.
+(2) Subject to [section 150](#DLM165075), on the occurrence of any of the matters specified in subsection (1)(a) to (e), the goods must be released to the person entitled to them.
 
 (3) The chief executive may, in any particular case, extend the period referred to in subsection (1)(e) to 20 working days if he or she considers it appropriate to do so in all the circumstances.
 
@@ -2039,7 +2140,7 @@ The detention of any goods under section 149 is not rendered illegal by a failur
 
 #### 150 When detained goods may be released
 
-The chief executive or any customs officer must release any goods under section 149 if—
+The chief executive or any Customs officer must release any goods under [section 149](#DLM165074) if—
 
 - (a) every legal requirement as to importation of the goods is satisfied; and
 - (b) every requirement made under any regulations that require the deposit of a security to be satisfied; and
@@ -2051,7 +2152,7 @@ The chief executive or any customs officer must release any goods under section 
 
 #### 151 Forfeiture of goods by consent
 
-(1) If goods have been detained in the custody of the chief executive or a customs officer, the importer or consignee of the goods may, by notice in writing to the chief executive, consent to the goods being forfeited to the Crown.
+(1) If goods have been detained in the custody of the chief executive or a Customs officer, the importer or consignee of the goods may, by notice in writing to the chief executive, consent to the goods being forfeited to the Crown.
 
 (2) On the giving of a notice under subsection (1), the goods are forfeited to the Crown.
 
@@ -2063,10 +2164,10 @@ The chief executive or any customs officer must release any goods under section 
 
 #### 152 Application for various orders relating to goods bearing infringing sign
 
-The Court may, on an application by any person, make an order that—
+The court may, on an application by any person, make an order that—
 
-- (a) a notice accepted under section 139 be discharged; or
-- (b) goods detained under section 149 be released.
+- (a) a notice accepted under [section 139](#DLM165061) be discharged; or
+- (b) goods detained under [section 149](#DLM165074) be released.
 
 1953 No 66 s 54G(1), (2)
 
@@ -2074,15 +2175,15 @@ The Court may, on an application by any person, make an order that—
 
 #### 153 Proceedings to determine whether goods bear infringing sign
 
-(1) The Court may, on an application by any person, make a decision whether or not goods to which a determination under section 146 relates are goods on, or in physical relation to, which an infringing sign is used that have been imported other than for private and domestic use.
+(1) The court may, on an application by any person, make a decision whether or not goods to which a determination under [section 146](#DLM165070) relates are goods on, or in physical relation to, which an infringing sign is used that have been imported other than for private and domestic use.
 
 (2) Notice of proceedings under subsection (1) must be served on the chief executive.
 
 (3) In proceedings under subsection (1),—
 
-- (a) the Court must issue directions as to the service of notice on every person who has an interest in goods to which the proceedings relate; and
+- (a) the court must issue directions as to the service of notice on every person who has an interest in goods to which the proceedings relate; and
 - (b) a person who is served a notice is entitled to—
-  - (i) appear in those proceedings, whether or not the person was served with notice under section 147; and
+  - (i) appear in those proceedings, whether or not the person was served with notice under [section 147](#DLM165071); and
   - (ii) appeal against any order made in those proceedings, whether or not the person appeared in the proceedings.
 
 (4) An order made in proceedings under subsection (1) takes effect—
@@ -2094,25 +2195,25 @@ The Court may, on an application by any person, make an order that—
 
 <a id="DLM165080"></a>
 
-#### 154 Powers of Court
+#### 154 Powers of court
 
-(1) If, in proceedings under section 153, the Court decides that any goods that are the subject of a determination made under section 146 are goods on or in physical relation to which an infringing sign is used, that have been imported other than for private and domestic use, the Court must make an order that the goods be—
+(1) If, in proceedings under [section 153](#DLM165079), the court decides that any goods that are the subject of a determination made under [section 146](#DLM165070) are goods on or in physical relation to which an infringing sign is used, that have been imported other than for private and domestic use, the court must make an order that the goods be—
 
 - (a) forfeited to the Crown; or
 - (b) destroyed; or
-- (c) otherwise dealt with as the Court thinks fit.
+- (c) otherwise dealt with as the court thinks fit.
 
-(2) In considering what order should be made under subsection (1), the Court must consider—
+(2) In considering what order should be made under subsection (1), the court must consider—
 
 - (a) whether other remedies available in proceedings for infringement of a registered trade mark would be adequate to compensate, and to protect the interests of, the claimant; and
 - (b) the need to ensure that no goods on or in physical relation to which an infringing sign is used are disposed of in a manner that would adversely affect the claimant.
 
-(3) If more than 1 person is interested in goods, the Court may—
+(3) If more than 1 person is interested in goods, the court may—
 
 - (a) direct that the goods be sold or otherwise dealt with, and the proceeds divided; and
 - (b) make any other order it thinks fit.
 
-(4) If, in proceedings under section 153, the Court decides that goods to which a determination under section 146 relates are not goods on or in physical relation to which an infringing sign is used, that have been imported other than for private and domestic use, the Court may make an order that a person who is a party to the proceedings pay compensation in such amount as the Court thinks fit to the importer, consignee, or the owner of goods.
+(4) If, in proceedings under [section 153](#DLM165079), the court decides that goods to which a determination under [section 146](#DLM165070) relates are not goods on or in physical relation to which an infringing sign is used, that have been imported other than for private and domestic use, the court may make an order that a person who is a party to the proceedings pay compensation in such amount as the court thinks fit to the importer, consignee, or the owner of goods.
 
 1953 No 66 s 54I
 
@@ -2122,34 +2223,34 @@ The Court may, on an application by any person, make an order that—
 
 #### 155 Inspection of goods
 
-(1) The chief executive or a customs officer must permit a person who claims to have an interest in goods or proceedings to which section 143 or section 153 applies to inspect the goods if the chief executive or customs officer has, in his or her possession, goods to which any of the following apply:
+(1) The chief executive or a Customs officer must permit a person who claims to have an interest in goods or proceedings to which [section 143](#DLM165066) or [section 153](#DLM165079) applies to inspect the goods if the chief executive or Customs officer has, in his or her possession, goods to which any of the following apply:
 
-- (a) a notice given under section 137:
-- (b) an investigation under section 143:
-- (c) proceedings under section 153.
+- (a) a notice given under [section 137](#DLM165059):
+- (b) an investigation under [section 143](#DLM165066):
+- (c) proceedings under [section 153](#DLM165079).
 
 (2) A person who claims to have an interest in goods may—
 
 - (a) inspect the goods during normal office hours; or
-- (b) with the approval of the chief executive or customs officer, remove the goods or a sample of the goods to a place, for a specified period, and on any conditions specified by the chief executive or customs officer for the purpose of inspecting them.
+- (b) with the approval of the chief executive or Customs officer, remove the goods or a sample of the goods to a place, for a specified period, and on any conditions specified by the chief executive or Customs officer for the purpose of inspecting them.
 
-(3) Any person who wishes to inspect any goods under this section must give the chief executive or customs officer not less than 72 hours notice of his or her intention to inspect those goods, or any lesser notice period specified by the chief executive or customs officer for that purpose.
+(3) Any person who wishes to inspect any goods under this section must give the chief executive or Customs officer not less than 72 hours notice of his or her intention to inspect those goods, or any lesser notice period specified by the chief executive or Customs officer for that purpose.
 
 1953 No 66 s 54J
 
-### Delegation of chief executive’s powers, duties, and functions
+### Delegation of chief executive's powers, duties, and functions
 
 <a id="DLM165084"></a>
 
-#### 156 Delegation of chief executive’s powers, duties, and functions
+#### 156 Delegation of chief executive's powers, duties, and functions
 
-(1) With the written consent of the Minister of Customs, the chief executive may, from time to time, either generally or particularly, by writing under his or her hand, delegate to a customs officer all or any of the powers, duties, and functions conferred or imposed on the chief executive by or under this Act.
+(1) With the written consent of the Minister of Customs, the chief executive may, from time to time, either generally or particularly, by writing under his or her hand, delegate to a Customs officer all or any of the powers, duties, and functions conferred or imposed on the chief executive by or under this Act.
 
 (2) No delegation under subsection (1) includes the power to delegate under that subsection.
 
 (3) Subject to any general or special directions given, or conditions imposed, from time to time by the Minister of Customs or the chief executive, as the case may be, the officer to whom any powers are delegated may exercise those powers in the same manner and with the same effect as if they had been conferred on him or her directly by this Act and not by delegation.
 
-(4) Every customs officer who appears to act under a delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+(4) Every Customs officer who appears to act under a delegation under this section is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
 
 (5) A delegation under this section—
 
@@ -2163,26 +2264,26 @@ The Court may, on an application by any person, make an order that—
 
 #### 157 Protection of persons acting under authority of Act
 
-(1) The Crown, the chief executive, or any customs officer is not under any criminal or civil liability in respect of anything done or omitted to be done for the purposes of any of sections 146 to 156 or any regulations made for the purposes of those sections.
+(1) The Crown, the chief executive, or any Customs officer is not under any criminal or civil liability in respect of anything done or omitted to be done for the purposes of any of [sections 146 to 156](#DLM165070) or any regulations made for the purposes of those sections.
 
-(2) Subsection (1) does not apply if the Crown, the chief executive, or the customs officer has acted in bad faith.
+(2) Subsection (1) does not apply if the Crown, the chief executive, or the Customs officer has acted in bad faith.
 
-<a id="DLM165230"></a>
+<a id="DLM165086"></a>
 
 ### Subpart 4 Miscellaneous
 
-### Application to Commissioner or Court?
+### Application to Commissioner or court?
 
 <a id="DLM165088"></a>
 
-#### 158 Application to Commissioner or Court?
+#### 158 Application to Commissioner or court?
 
-A person who may apply either to the Commissioner or the Court for a determination under this Act—
+A person who may apply either to the Commissioner or the court for a determination under this Act—
 
-- (a) must, if an action concerning the trade mark in question is pending, apply to the Court:
+- (a) must, if an action concerning the trade mark in question is pending, apply to the court:
 - (b) may, in any other case, apply to the Commissioner who may,—
   - (i) after hearing the parties, determine the question between them; or
-  - (ii) at any stage of the proceedings, refer the application to the Court.
+  - (ii) at any stage of the proceedings, refer the application to the court.
 
 1953 No 66 s 67
 
@@ -2190,23 +2291,23 @@ A person who may apply either to the Commissioner or the Court for a determinati
 
 <a id="DLM165090"></a>
 
-#### 159 Commissioner’s appearance in certain proceedings
+#### 159 Commissioner's appearance in certain proceedings
 
 (1) In any legal proceedings in which the relief sought includes alteration or rectification of the register, or alteration, revocation, or invalidity of a registered trade mark, the Commissioner—
 
 - (a) has the right to appear and be heard; and
-- (b) must appear if directed by the Court.
+- (b) must appear if directed by the court.
 
-(2) Instead of appearing in person, the Commissioner may, unless otherwise directed by the Court, give the Court a written statement—
+(2) Instead of appearing in person, the Commissioner may, unless otherwise directed by the court, give the court a written statement—
 
-- (a) of the following particulars that are within the Commissioner’s knowledge:
+- (a) of the following particulars that are within the Commissioner's knowledge:
   - (i) the issues:
   - (ii) the grounds of any decision given by him or her:
   - (iii) the practice of the Patent Office in similar cases:
   - (iv) any other matters that are relevant to the issues; and
 - (b) that is signed by the Commissioner.
 
-(3) The Commissioner’s written statement forms part of the evidence in the proceeding.
+(3) The Commissioner's written statement forms part of the evidence in the proceeding.
 
 1953 No 66 s 64
 
@@ -2223,13 +2324,13 @@ A person who may apply either to the Commissioner or the Court for a determinati
 - (a) take oral evidence instead of, or in addition to, evidence by affidavit or declaration; or
 - (b) permit a deponent or declarant to be cross-examined on his or her affidavit or declaration.
 
-(3) Any such statutory declaration may, in the case of appeal, be used before the Court instead of evidence by affidavit, and, if so used, has all the incidents and consequences of evidence by affidavit.
+(3) Any such statutory declaration may, in the case of appeal, be used before the court instead of evidence by affidavit, and, if so used, has all the incidents and consequences of evidence by affidavit.
 
 (4) In any proceeding under this Act before the Commissioner, the Commissioner may administer oaths to any witness, and may in the prescribed manner require the attendance of any witness and discovery and production of documents.
 
-(5) Any evidence given on oath before the Commissioner is deemed to be given in a judicial proceeding for the purposes of sections 108 and 109 of the Crimes Act 1961.
+(5) Any evidence given on oath before the Commissioner is deemed to be given in a judicial proceeding for the purposes of [sections 108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961.
 
-(6) Section 111 of the Crimes Act 1961 applies to every affidavit and statutory declaration made for the purposes of this Act.
+(6) [Section 111](../1961/43-crimes-act-1961.md#DLM328799) of the Crimes Act 1961 applies to every affidavit and statutory declaration made for the purposes of this Act.
 
 1953 No 66 s 68
 
@@ -2239,13 +2340,19 @@ A person who may apply either to the Commissioner or the Court for a determinati
 
 (1) A certificate signed by the Commissioner that certifies that any entry that he or she is authorised by or under this Act to make has or has not been made, or that any other thing that he or she is so authorised to do has or has not been done, is prima facie evidence of the certified matters.
 
-(2) A copy of, or extract from, a registered document particulars of which have been entered in any device or facility referred to in section 165(2) certified to be a true copy or extract by the Commissioner is admissible in evidence in legal proceedings to the same extent as the original document.
+(2) A copy of, or extract from, a registered document particulars of which have been entered in any device or facility referred to in [section 181(2)](#DLM165221) certified to be a true copy or extract by the Commissioner is admissible in evidence in legal proceedings to the same extent as the original document.
 
 (3) A person may, on payment of any fees that are prescribed, require the Commissioner to give or certify a copy of any entry in the register.
 
 (4) The notification in the prescribed manner of the doing, exercise, or performance of an act, power, function, or duty that the Commissioner is directed, authorised, or empowered to do under this Act or otherwise by law is prima facie evidence that it was lawfully done, exercised, or performed.
 
 1953 No 66 s 69
+
+<details><summary>Amendment history</summary>
+
+- Section 161(2): amended, on 15 December 2005, by [section 14](../2005/116-trade-marks-amendment-act-2005.md#DLM362648) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM165095"></a>
 
@@ -2259,10 +2366,10 @@ In all legal proceedings that relate to a registered trade mark the fact that a 
 
 #### 163 Appeal against decision of Commissioner that relates to assignments and transmissions
 
-A document or instrument in respect of which no entry has been made in the register must not be admitted in evidence in a Court as proof of the title to a trade mark—
+A document or instrument in respect of which no entry has been made in the register must not be admitted in evidence in a court as proof of the title to a trade mark—
 
-- (a) except for the purposes of an application under section 76 or of an appeal under section 170; or
-- (b) unless the Court otherwise directs.
+- (a) except for the purposes of an application under [section 76](#DLM164655) or of an appeal under [section 170](#DLM165205); or
+- (b) unless the court otherwise directs.
 
 1953 No 66 s 34
 
@@ -2270,7 +2377,7 @@ A document or instrument in respect of which no entry has been made in the regis
 
 #### 164 Trade usage must be considered
 
-In an action or proceeding relating to a trade mark or trade name, the Court or the Commissioner, as the case may be, must admit evidence of—
+In an action or proceeding relating to a trade mark or trade name, the court or the Commissioner, as the case may be, must admit evidence of—
 
 - (a) the usages of the trade concerned; and
 - (b) any relevant trade mark or trade name or get-up legitimately used by other persons.
@@ -2281,12 +2388,12 @@ In an action or proceeding relating to a trade mark or trade name, the Court or 
 
 #### 165 Certificate of validity
 
-(1) In a legal proceeding in which the validity of the registration of a registered trade mark comes into question, the Court may certify a decision that is in favour of the owner of the trade mark.
+(1) In a legal proceeding in which the validity of the registration of a registered trade mark comes into question, the court may certify a decision that is in favour of the owner of the trade mark.
 
 (2) The owner of a registered trade mark who obtains a final order or judgment in his or her favour in a later legal proceeding in which the validity of the registration of the trade mark comes into question again is entitled to his or her full costs, charges, and expenses as between solicitor and client if—
 
-- (a) the Court has already certified a decision in favour of the owner under subsection (1); and
-- (b) the Court does not certify in the later proceeding that the owner is not entitled to those costs, charges, and expenses.
+- (a) the court has already certified a decision in favour of the owner under subsection (1); and
+- (b) the court does not certify in the later proceeding that the owner is not entitled to those costs, charges, and expenses.
 
 1953 No 66 s 61
 
@@ -2303,8 +2410,8 @@ In an action or proceeding relating to a trade mark or trade name, the Court or 
 
 (2) An order under subsection (1) may be—
 
-- (a) entered as a judgment of the Court; and
-- (b) with the leave of the Court, may be enforced accordingly.
+- (a) entered as a judgment of the court; and
+- (b) with the leave of the court, may be enforced accordingly.
 
 1953 No 66 s 62(1)
 
@@ -2312,9 +2419,9 @@ In an action or proceeding relating to a trade mark or trade name, the Court or 
 
 #### 167 Security for costs
 
-(1) If a party to any legal proceedings under this Act does not reside, and does not carry on business, in New Zealand, the Commissioner or the Court, as the case may be, may require the person to give security for the costs of the proceedings.
+(1) If a party to any legal proceedings under this Act does not reside, and does not carry on business, in New Zealand, the Commissioner or the court, as the case may be, may require the person to give security for the costs of the proceedings.
 
-(2) If the person does not comply with subsection (1), the Commissioner or the Court may treat the proceedings as abandoned by the person and determine the matter accordingly.
+(2) If the person does not comply with subsection (1), the Commissioner or the court may treat the proceedings as abandoned by the person and determine the matter accordingly.
 
 1953 No 66 s 62(2)
 
@@ -2322,15 +2429,15 @@ In an action or proceeding relating to a trade mark or trade name, the Court or 
 
 #### 168 No costs on appeal against refusal to certify or to authorise use
 
-Despite section 167, the Commissioner does not have any jurisdiction to award costs to or against any party on an appeal to the Commissioner against a refusal of the owner of a certification trade mark to certify goods or services or to authorise the use of the trade mark.
+Despite [section 167](#DLM165201), the Commissioner does not have any jurisdiction to award costs to or against any party on an appeal to the Commissioner against a refusal of the owner of a certification trade mark to certify goods or services or to authorise the use of the trade mark.
 
 1953 No 66 s 53
 
 <a id="DLM165203"></a>
 
-#### 169 Costs of Commissioner in proceedings before Court
+#### 169 Costs of Commissioner in proceedings before court
 
-In all Court proceedings under this Act, the Commissioner’s costs are in the discretion of the Court.
+In all court proceedings under this Act, the Commissioner's costs are in the discretion of the court.
 
 1953 No 66 s 63
 
@@ -2338,15 +2445,15 @@ In all Court proceedings under this Act, the Commissioner’s costs are in the d
 
 <a id="DLM165205"></a>
 
-#### 170 Appeals in relation to Commissioner’s decisions
+#### 170 Appeals in relation to Commissioner's decisions
 
-A person who is aggrieved by a decision of the Commissioner under this Act may appeal to the Court.
+A person who is aggrieved by a decision of the Commissioner under this Act may appeal to the court.
 
 <a id="DLM165206"></a>
 
 #### 171 Notice of appeal
 
-Notice of an appeal under section 170 must be filed in the Court and served on the Commissioner within 20 working days after the day on which the decision appealed against was given.
+Notice of an appeal under [section 170](#DLM165205) must be filed in the court and served on the Commissioner within 20 working days after the day on which the decision appealed against was given.
 
 1953 No 66 s 66(2)
 
@@ -2354,14 +2461,14 @@ Notice of an appeal under section 170 must be filed in the Court and served on t
 
 #### 172 Hearing of appeal
 
-(1) On an appeal, the Court must hear the parties and the Commissioner.
+(1) On an appeal, the court must hear the parties and the Commissioner.
 
-(2) Appeals must be heard only on the materials stated by the Commissioner unless a party, either in the manner prescribed or by special leave of the Court, brings forward further material for the consideration of the Court.
+(2) Appeals must be heard only on the materials stated by the Commissioner unless a party, either in the manner prescribed or by special leave of the court, brings forward further material for the consideration of the court.
 
 (3) In the case of an appeal against the acceptance of an application or the registration of a trade mark,—
 
-- (a) no further grounds of objection are permitted by the opponent or the Commissioner, other than those stated by the opponent, except by leave of the Court; and
-- (b) if further grounds of objection are permitted, the applicant’s application may be withdrawn without payment of the costs of the opponent on giving notice as prescribed.
+- (a) no further grounds of objection are permitted by the opponent or the Commissioner, other than those stated by the opponent, except by leave of the court; and
+- (b) if further grounds of objection are permitted, the applicant's application may be withdrawn without payment of the costs of the opponent on giving notice as prescribed.
 
 1953 No 66 s 27(6)–(10)
 
@@ -2369,9 +2476,9 @@ Notice of an appeal under section 170 must be filed in the Court and served on t
 
 #### 173 Determination of appeals
 
-In determining an appeal, the Court may do any of the following things:
+In determining an appeal, the court may do any of the following things:
 
-- (a) confirm, modify, or reverse the Commissioner’s decision or any part of it:
+- (a) confirm, modify, or reverse the Commissioner's decision or any part of it:
 - (b) exercise any of the powers that could have been exercised by the Commissioner in relation to the matter to which the appeal relates:
 - (c) in the case of an appeal against the registration of a trade mark, permit the trade mark proposed to be registered to be modified in any manner that does not substantially affect its identity. However, in any such case, the trade mark as so modified must be advertised in the prescribed manner before being registered.
 
@@ -2379,7 +2486,7 @@ In determining an appeal, the Court may do any of the following things:
 
 #### 174 Provisions pending determination of appeal
 
-The decision to which an appeal under this Act relates remains in full force pending the determination of the appeal unless the Court otherwise orders.
+The decision to which an appeal under this Act relates remains in full force pending the determination of the appeal unless the court otherwise orders.
 
 <a id="DLM165210"></a>
 
@@ -2395,9 +2502,9 @@ The decision to which an appeal under this Act relates remains in full force pen
 
 (1) There must be—
 
-- (a) a Commissioner of Trade Marks who must be appointed under the State Sector Act 1988; and
-- (b) as many Assistant Commissioners of Trade Marks as may be necessary for the purposes of this Act, each of whom must be appointed under the State Sector Act 1988; and
-- (c) other officers and employees that may be necessary for the purposes of this Act, each of whom must be appointed under the State Sector Act 1988.
+- (a) a Commissioner of Trade Marks who must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (b) as many Assistant Commissioners of Trade Marks as may be necessary for the purposes of this Act, each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (c) other officers and employees that may be necessary for the purposes of this Act, each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 (2) Subject to the control of the Commissioner, an Assistant Commissioner has and may exercise the powers, duties, and functions of the Commissioner under this Act.
 
@@ -2407,9 +2514,9 @@ The decision to which an appeal under this Act relates remains in full force pen
 
 <a id="DLM165213"></a>
 
-#### 176 Hearing before exercise of Commissioner’s discretion
+#### 176 Hearing before exercise of Commissioner's discretion
 
-The Commissioner must not exercise any of the Commissioner’s discretionary or other powers under this Act or any regulations made under this Act adversely to any person without (if required to do so within the prescribed time) giving the person an opportunity of being heard.
+The Commissioner must not exercise any of the Commissioner's discretionary or other powers under this Act or any regulations made under this Act adversely to any person without (if required to do so within the prescribed time) giving the person an opportunity of being heard.
 
 1953 No 66 s 56
 
@@ -2429,15 +2536,15 @@ The Commissioner must not exercise any of the Commissioner’s discretionary or 
 
 #### 178 Function of advisory committee
 
-The function of the advisory committee is to advise the Commissioner whether the proposed use or registration of a trade mark that is, or appears to be, derivative of a Maori sign, including text and imagery, is, or is likely to be, offensive to Maori.
+The function of the advisory committee is to advise the Commissioner whether the proposed use or registration of a trade mark that is, or appears to be, derivative of a Māori sign, including text and imagery, is, or is likely to be, offensive to Māori.
 
 <a id="DLM165217"></a>
 
 #### 179 Membership of advisory committee
 
-(1) The Commissioner may, at any time, appoint or discharge a member of the advisory committee and, if the Commissioner thinks fit, appoint another member in a discharged member’s place.
+(1) The Commissioner may, at any time, appoint or discharge a member of the advisory committee and, if the Commissioner thinks fit, appoint another member in a discharged member's place.
 
-(2) A person must not be appointed as a member of the advisory committee unless, in the opinion of the Commissioner, the person is qualified for appointment, having regard to that person’s knowledge of te ao Maori (Maori worldview) and tikanga Maori (Maori protocol and culture).
+(2) A person must not be appointed as a member of the advisory committee unless, in the opinion of the Commissioner, the person is qualified for appointment, having regard to that person's knowledge of te ao Māori (Māori worldview) and tikanga Māori (Māori protocol and culture).
 
 (3) A member of the advisory committee may resign office by notice in writing to the Commissioner.
 
@@ -2475,7 +2582,7 @@ Subject to any direction given by the Commissioner, the advisory committee may r
 The register must contain the following:
 
 - (a) all registered trade marks with the names and addresses of their owners:
-- (b) the actual date of registration and the deemed date of registration and the date of application in New Zealand, if any:
+- (b) the actual date of registration, the deemed date of registration, and the date of application in New Zealand:
 - (c) assignments and transmissions:
 - (d) the names and addresses of all licensees:
 - (e) disclaimers:
@@ -2483,6 +2590,12 @@ The register must contain the following:
 - (g) any other prescribed matters relating to registered trade marks.
 
 1953 No 66 s 5(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 182(b): substituted, on 15 December 2005, by [section 15](../2005/116-trade-marks-amendment-act-2005.md#DLM362649) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM165224"></a>
 
@@ -2541,7 +2654,7 @@ No notice of any trust may be entered in the register, and the Commissioner is n
 
 1953 No 66 s 71
 
-<a id="LMS1235050"></a>
+<a id="DLM165230"></a>
 
 ### Subpart 4 Miscellaneous
 
@@ -2576,7 +2689,7 @@ No person is entitled to compensation from the Crown in respect of any diminutio
 
 #### 189 Closing of Patent Office at short notice
 
-(1) Despite section 188, the Commissioner may, without giving notice of the closure of the Patent Office in the prescribed manner, declare the Patent Office closed for the transaction of business if,—
+(1) Despite [section 188](#DLM165234), the Commissioner may, without giving notice of the closure of the Patent Office in the prescribed manner, declare the Patent Office closed for the transaction of business if,—
 
 - (a) because of an emergency or other temporary circumstances, the Commissioner is satisfied that it is or will be necessary or desirable to close the Patent Office on any day; and
 - (b) it is not practicable to give notice of the closure in the prescribed manner.
@@ -2593,7 +2706,7 @@ No person is entitled to compensation from the Crown in respect of any diminutio
 
 #### 190 Recognition of agents
 
-(1) Anything that must be done by or to a person under this Act, in relation to a trade mark, may be done by or to the person’s expressly authorised agent.
+(1) Anything that must be done by or to a person under this Act, in relation to a trade mark, may be done by or to the person's expressly authorised agent.
 
 (2) Subsection (1) applies only if the agent is not a prescribed class of person.
 
@@ -2607,11 +2720,11 @@ No person is entitled to compensation from the Crown in respect of any diminutio
 
 (2) The relevant persons referred to in subsection (1) are—
 
-- (a) the person’s guardian:
-- (b) the person’s statutory administrator, if any:
-- (c) a person appointed by the Court who has jurisdiction in respect of the person’s property.
+- (a) the person's guardian:
+- (b) the person's statutory administrator, if any:
+- (c) a person appointed by the court who has jurisdiction in respect of the person's property.
 
-(3) An appointment may be made by the Court for the purposes of this section on the application of—
+(3) An appointment may be made by the court for the purposes of this section on the application of—
 
 - (a) any person acting on behalf of a person who is not 18 years or over or is incapable of making a declaration or doing anything required or permitted by or under this Act; or
 - (b) any other person interested in the making of the declaration or the doing of the thing.
@@ -2626,10 +2739,10 @@ No person is entitled to compensation from the Crown in respect of any diminutio
 
 (1) This section applies to the following applications:
 
-- (a) application for cancellation or alteration under section 62:
-- (b) application for revocation under section 65:
-- (c) application for a declaration of invalidity under section 73:
-- (d) application for rectification of register under section 76.
+- (a) application for cancellation or alteration under [section 62](#DLM164635):
+- (b) application for revocation under [section 65](#DLM164639):
+- (c) application for a declaration of invalidity under [section 73](#DLM164650):
+- (d) application for rectification of register under [section 76](#DLM164655).
 
 (2) An application referred to in subsection (1) may proceed in the name of any person other than the applicant if,—
 
@@ -2640,14 +2753,20 @@ No person is entitled to compensation from the Crown in respect of any diminutio
 
 <a id="DLM165241"></a>
 
-#### 193 Substitution of person other than applicant on notice of opposition
+#### 193 Substitution of person other than opponent on notice of opposition
 
-A notice of opposition to an application under section 47 may proceed in the name of any other person if,—
+A notice of opposition to an application under [section 47](#DLM164613) may proceed in the name of any other person if,—
 
 - (a) after the person has given notice, the right or interest on which that person relied to give notice becomes vested in another person; and
 - (b) that other person—
   - (i) notifies the Commissioner, in writing, that the right or interest is vested in him or her; and
   - (ii) does not withdraw the opposition.
+
+<details><summary>Amendment history</summary>
+
+- Section 193 heading: amended, on 15 December 2005, by [section 16](../2005/116-trade-marks-amendment-act-2005.md#DLM362650) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 ### Amendment of other documents
 
@@ -2655,7 +2774,7 @@ A notice of opposition to an application under section 47 may proceed in the nam
 
 #### 194 Amendment of documents other than application
 
-The Commissioner may, at the written request of the person who has made an application (other than an application for the registration of a trade mark), or filed a notice or other document for the purposes of this Act, or, at the written request of the person’s agent, amend the application, notice or document,—
+The Commissioner may, at the written request of the person who has made an application (other than an application for the registration of a trade mark), or filed a notice or other document for the purposes of this Act, or, at the written request of the person's agent, amend the application, notice or document,—
 
 - (a) to correct a clerical error or an obvious mistake; or
 - (b) if the Commissioner is of the opinion that it is fair and reasonable in all the circumstances of the case to do so.
@@ -2678,7 +2797,7 @@ The Commissioner may, at the written request of the person who has made an appli
 
 #### 196 Application of section 197
 
-Section 197 does not apply to—
+[Section 197](#DLM165249) does not apply to—
 
 - (a) notices or other documents served or given in any proceedings in a court:
 - (b) notices or other documents served or given in accordance with another procedure specified in this Act.
@@ -2689,11 +2808,11 @@ Section 197 does not apply to—
 
 (1) A notice or any other document that is required or authorised by this Act to be served on or given to a person may be served or given by—
 
-- (a) delivering it to the person or the person’s agent; or
-- (b) leaving it at the person’s or the person’s agent’s usual or last known residence or business; or
-- (c) posting it in a letter addressed to the person or the person’s agent by name at that residence or business address.
+- (a) delivering it to the person or the person's agent; or
+- (b) leaving it at the person's or the person's agent's usual or last known residence or business; or
+- (c) posting it in a letter addressed to the person or the person's agent by name at that residence or business address.
 
-(2) If the person is deceased, a notice or other document may be served on or given to the person’s personal representative.
+(2) If the person is deceased, a notice or other document may be served on or given to the person's personal representative.
 
 (3) If a notice or other document is sent to any person by post, it is deemed to have been delivered to that person at the time when the letter would in the ordinary course of post be delivered and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
 
@@ -2703,7 +2822,7 @@ Section 197 does not apply to—
 
 #### 198 Annual report by Commissioner of Patents
 
-The Commissioner of Patents must, in his or her annual report with respect to the operation of the Patents Act 1953, include a report with respect to the operation of this Act as if it formed a part of or was included in that Act.
+The Commissioner of Patents must, in his or her annual report with respect to the operation of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), include a report with respect to the operation of this Act as if it formed a part of or was included in that Act.
 
 1953 No 66 s 83
 
@@ -2740,12 +2859,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (i) requiring a person to give security or an indemnity of an amount, subject to any conditions determined by the chief executive:
   - (ii) providing for exceptions to any requirement to give security or an indemnity imposed by any regulations made under subparagraph (i):
   - (iii) providing for the disposition of any security given under any regulations made under subparagraph (i):
-  - (iv) prescribing how goods that are forfeited to the Crown under section 151 or section 154 are to be disposed of:
+  - (iv) prescribing how goods that are forfeited to the Crown under [section 151](#DLM165076) or [section 154](#DLM165080) are to be disposed of:
 
 **Proceedings**
 
 - (f) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of proceedings under this Act, including—
-  - (i) providing for the payment of witnesses’ expenses:
+  - (i) providing for the payment of witnesses' expenses:
   - (ii) imposing fines not exceeding $1,000 for the failure or refusal of a person to attend and give evidence:
 
 **Register**
@@ -2792,7 +2911,7 @@ For the purpose of giving effect to an international agreement or arrangement to
 
 #### 201 Acts amended
 
-The Acts specified in the Schedule are amended in the manner indicated in that schedule.
+The Acts specified in the [Schedule](#DLM165269) are amended in the manner indicated in that schedule.
 
 ### Transitional and savings provisions
 
@@ -2802,7 +2921,7 @@ The Acts specified in the Schedule are amended in the manner indicated in that s
 
 (1) The Trade Marks Act 1953 (1953 No 66) is repealed.
 
-(2) Despite the repeal of the Trade Marks Act 1953 by subsection (1), the Prohibited Marks Order 1961 (SR 1961/120) and the Prohibited Marks Order 1982 (SR 1982/127)—
+(2) Despite the repeal of the Trade Marks Act 1953 by subsection (1), the [Prohibited Marks Order 1961](../../../secondary-legislation/pco-drafted/1961/120-prohibited-marks-order-1961.md#DLM15734) (SR 1961/120) and the [Prohibited Marks Order 1982](../../../secondary-legislation/pco-drafted/1982/127-prohibited-marks-order-1982.md#DLM82309) (SR 1982/127)—
 
 - (a) continue in force as if that Act had not been repealed; and
 - (b) may be amended or revoked in the same manner in which they could have been amended or revoked under that Act.
@@ -2819,7 +2938,7 @@ The Acts specified in the Schedule are amended in the manner indicated in that s
 
 (2) This section does not apply to applications in respect of defensive trade marks.
 
-(3) Subsection (1)(a) does not apply in respect of an assignment or transmission of an application for the registration of a trade mark under section 12.
+(3) Subsection (1)(a) does not apply in respect of an assignment or transmission of an application for the registration of a trade mark under [section 12](#DLM164452).
 
 <a id="DLM165260"></a>
 
@@ -2827,8 +2946,8 @@ The Acts specified in the Schedule are amended in the manner indicated in that s
 
 If, before the commencement of this Act, an owner of a registered trade mark gave a notice to the chief executive under section 54B of the Trade Marks Act 1953,—
 
-- (a) that notice is to be treated as if it were a notice given under section 137 of this Act; and
-- (b) subpart 3 of Part 4 of this Act applies accordingly in respect of that notice.
+- (a) that notice is to be treated as if it were a notice given under [section 137](#DLM165059) of this Act; and
+- (b) subpart 3 of [Part 4](#DLM164674) of this Act applies accordingly in respect of that notice.
 
 <a id="DLM165261"></a>
 
@@ -2840,13 +2959,19 @@ The Commissioner must refund any fee paid in respect of a pending application fo
 
 #### 206 Certificate of validity of contested registration
 
-A certificate of validity of registration given under section 61 of the Trade Marks Act 1953 has effect as if given under section 165(2) of this Act.
+A certificate of validity of registration given under section 61 of the Trade Marks Act 1953 has effect as if given under [section 165(1)](#DLM165098) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 206: amended, on 15 December 2005, by [section 17](../2005/116-trade-marks-amendment-act-2005.md#DLM362651) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM165264"></a>
 
 #### 207 Orders in Council relating to convention countries under Trade Marks Act 1953
 
-An Order in Council made under section 72 of the Trade Marks Act 1953 has effect as if it had been made under section 200 of this Act.
+An Order in Council made under section 72 of the Trade Marks Act 1953 has effect as if it had been made under [section 200](#DLM165254) of this Act.
 
 <a id="DLM165265"></a>
 
@@ -2854,21 +2979,32 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 (1) Except as provided in subsection (2), nothing in this Act invalidates the original registration of a trade mark that, immediately before the commencement of this Act, was valid.
 
-(2) However, subsection (1) does not apply to the extent that a registered trade mark referred to in that subsection is declared to be invalid under section 74.
+(2) However, subsection (1) does not apply to the extent that a registered trade mark referred to in that subsection is declared to be invalid under [section 73](#DLM164650).
 
 (3) A trade mark that was registered under the Trade Marks Act 1953, including a defensive trade mark, and that, immediately before the commencement of this Act, was valid—
 
 - (a) is deemed to be registered under this Act as a trade mark, whether registered in Part A or Part B of the register; and
 - (b) retains its original date of registration; and
-- (c) retains its existing registration period, under the Trade Marks Act 1953, of 7 or 14 years, as the case may be, but, at the expiration of that registration period, section 58 applies.
+- (c) retains its existing registration period, under the Trade Marks Act 1953, of 7 or 14 years, as the case may be, but, at the expiration of that registration period, [section 58](#DLM164629) applies.
 
-(4) A trade mark that was registered under the Trade Marks Act 1953, other than a defensive trade mark, within the period of 5 years before the coming into force of this Act, cannot be revoked under section 66(1)(a) until 5 years after its actual date of registration.
+(4) A trade mark that was registered under the Trade Marks Act 1953, other than a defensive trade mark, within the period of 5 years before the coming into force of this Act, cannot be revoked under [section 66(1)(a)](#DLM164640) until 5 years after its actual date of registration.
 
-(5) A trade mark that was registered under the Trade Marks Act 1953, other than a defensive trade mark, before the period of 5 years before the coming into force of this Act, cannot be revoked under section 66(1)(b) if use of the trade mark has been suspended for an uninterrupted period of 5 years and the use was suspended before the commencement of this Act.
+(5) For the purposes of [section 66(1)(b)](#DLM164640), the uninterrupted period of suspension of use is 5 years (not 3) if all the following apply:
 
-(6) A trade mark that was registered under the Trade Marks Act 1953, other than a defensive trade mark, may be revoked under section 66(1)(a) or (b) after the periods specified in subsections (4) and (5) have elapsed.
+- (a) the trade mark was registered under the Trade Marks Act 1953; and
+- (b) the trade mark is not a defensive trade mark; and
+- (c) the uninterrupted period of suspension of use began within the period of 5 years before this Act came into force.
 
-(7) A trade mark that was registered as a defensive trade mark under the Trade Marks Act 1953 cannot be revoked under section 66(1)(a) or (b) until 3 years after the coming into force of this Act.
+(6) A trade mark that was registered under the Trade Marks Act 1953, other than a defensive trade mark, may be revoked under [section 66(1)(a) or (b)](#DLM164640) after the periods specified in subsections (4) and (5) have elapsed.
+
+(7) A trade mark that was registered as a defensive trade mark under the Trade Marks Act 1953 cannot be revoked under [section 66(1)(a) or (b)](#DLM164640) until 3 years after the coming into force of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 208(2): amended, on 22 October 2003, by [section 3](../2003/100-trade-marks-amendment-act-2003.md#DLM218849) of the Trade Marks Amendment Act 2003 (2003 No 100).
+- Section 208(5): substituted, on 15 December 2005, by [section 18](../2005/116-trade-marks-amendment-act-2005.md#DLM362652) of the Trade Marks Amendment Act 2005 (2005 No 116).
+
+</details>
 
 <a id="DLM165268"></a>
 
@@ -2884,153 +3020,147 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 ## Schedule Acts amended
 
-s 201
+[s 201](#DLM165256)
 
-<a id="LMS1235051"></a>
+<a id="DLM2440706"></a>
 
 #### Administration Act 1969 (1969 No 52)
 
-Omit from section 67(1) the words “section 58 of the Trade Marks Act 1953” and substitute the words “section 52 of the Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](../1969/52-administration-act-1969.md#DLM392629).*
 
-<a id="LMS1235052"></a>
+<a id="DLM2440707"></a>
 
 #### Animal Remedies Act 1967 (1967 No 51)
 
-Omit from section 66 the words “Trade Marks Act 1953” and substitute the words “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the Act(s).*
 
-<a id="LMS1235053"></a>
+<a id="DLM165272"></a>
 
 #### Commerce Act 1986 (1986 No 5)
 
-Repeal section 45(2)(c) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1986/5-commerce-act-1986.md#DLM88410).*
 
-> - (“(c) the Trade Marks Act 2002; or”.
-
-Omit from section 45(3)(c) the words “section 26 of the Trade Marks Act 1953” and substitute the words “section 32 of the Trade Marks Act 2002”.
-
-<a id="LMS1235057"></a>
+<a id="DLM165273"></a>
 
 #### Copyright Act 1994 (1994 No 143)
 
-Omit from section 131(5) the word “summary”.
+*Amendment(s) incorporated in the [Act(s)](../1994/143-copyright-act-1994.md#DLM346602).*
 
-Omit from section 131(5)(a) and (b) the expression “3 months” and substitute the expression “5 years”.
-
-Insert, after section 131:
-
-> #### “131A Time for laying information
->
-> Despite section 14 of the Summary Proceedings Act 1957, an information in respect of an offence against section 131 may be laid at any time within 3 years of the time when the matter of the information arose.”
-
-Insert, after section 133:
-
-> #### 133A Evidence in certain proceedings
->
-> (“(1) In proceedings for an offence against section 131, whether by way of a hearing in the first instance or by way of appeal or otherwise, the court may receive an affidavit as evidence of the existence and ownership of copyright.
->
-> (“(2) A party to the proceedings may apply to the court to require a person whose evidence has been given by affidavit to attend the proceedings for the purposes of cross-examination; and the court may make an order accordingly.”
-
-Repeal paragraph (c)(ii) of the definition of **pirated copy** in section 135.
-
-Insert, after section 141:
-
-> #### “141A Forfeiture of goods by consent
->
-> If any pirated copies have been detained in the custody of the Chief Executive or any customs officer, the importer or consignee of the copies may, by notice in writing to the Chief Executive, consent to the copies being forfeited to the Crown and, on the giving of such notice, the copies will be forfeited to the Crown.”
-
-<a id="LMS1235058"></a>
+<a id="DLM165277"></a>
 
 #### Crown Proceedings Act 1950 (1950 No 54)
 
-Omit from section 7(1) the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](../1950/54-crown-proceedings-act-1950.md#DLM261925).*
 
-<a id="LMS1235059"></a>
+<a id="DLM165278"></a>
 
 #### Disputes Tribunals Act 1988 (1988 No 110)
 
-Omit from the definition of **intellectual property** in section 2 the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the Act(s).*
 
-<a id="LMS1235060"></a>
+<a id="DLM165279"></a>
 
 #### Fair Trading Act 1986 (1986 No 121)
 
-Omit from the definition of **trade mark** in section 16(3) the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](../1986/121-fair-trading-act-1986.md#DLM96923).*
 
-<a id="LMS1235061"></a>
+<a id="DLM165280"></a>
 
 #### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
-Omit from paragraph (g) of the definition of **registering authority** in section 2 the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51363).*
 
-Repeal section 12(4)(b) and substitute:
-
-> - (“(b) section 24 of the Trade Marks Act 2002 (which relates to the representation in trade marks of Her Majesty or any members of the Royal Family).”
-
-<a id="LMS1235062"></a>
+<a id="DLM165281"></a>
 
 #### Geographical Indications Act 1994 (1994 No 125)
 
-Omit from section 5(2)(c) the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md).*
 
-<a id="LMS1235063"></a>
+<a id="DLM165282"></a>
 
 #### Pesticides Act 1979 (1979 No 26)
 
-Omit from section 75 the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the Act(s).*
 
-<a id="LMS1235065"></a>
+<a id="DLM165283"></a>
 
 #### Privacy Act 1993 (1993 No 28)
 
-Add to Part I of the Second Schedule:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
-> |  |  |
-> | --- | --- |
-> | Trade Marks Act 2002 | Section 181 |
-> | Patents Act 1953 | Sections 83 and 84 |
-> | Designs Act 1953 | Sections 25 and 27 |
-
-<a id="LMS1235066"></a>
+<a id="DLM165285"></a>
 
 #### Public Works Act 1981 (1981 No 35)
 
-Omit from the definition of **intellectual property** in section 2 the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426).*
 
-<a id="LMS1235067"></a>
+<a id="DLM165286"></a>
 
 #### Smoke-free Environment Act 1990 (1990 No 108)
 
-Omit from the definition of **trade mark** in section 2 the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the Act(s).*
 
-<a id="LMS1235068"></a>
+<a id="DLM165287"></a>
 
 #### Standards Act 1988 (1988 No 5)
 
-Omit from section 10(2)(f) the expression “Trade Marks Act 1953” and substitute the expression “Trade Marks Act 2002”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md).*
 
-<a id="LMS1235070"></a>
+<a id="DLM165288"></a>
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-Insert in Part II of the First Schedule in the appropriate columns and in their appropriate alphabetical order:
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314314).*
 
-> |  |  |  |
-> | --- | --- | --- |
-> | Copyright Act 1994 | 131 | Offences relating to making or dealing with infringing objects |
-> | Trade Marks Act 2002 | 120 to 124 | Offences relating to counterfeiting or falsely using registered trade marks. |
+**Notes**
 
-Omit from Part II of the First Schedule the item relating to the Trade Marks Act 1953.
+### 1 General
 
-**Legislative history**
+This is a reprint of the Trade Marks Act 2002. The reprint incorporates all the amendments to the Act as at 15 December 2005, as specified in the list of amendments at the end of these notes.
 
-26 June 2001 Introduction (Bill 142-1)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-1 August 2001 First reading and referral to Commerce Committee
+### 2 Status of reprints
 
-1 March 2002 Reported from Commerce Committee (Bill 142–2)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-19 November 2002 Second reading, Committee of the whole House, third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-4 December 2002 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered in the Ministry of Economic Development.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Trade Marks Amendment Act 2005](../2005/116-trade-marks-amendment-act-2005.md#DLM362630) (2005 No 116)
+
+Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111): [section 5](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220360)
+
+[Trade Marks Amendment Act 2003](../2003/100-trade-marks-amendment-act-2003.md#DLM218843)(2003 No 100)
+
+[Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188)
