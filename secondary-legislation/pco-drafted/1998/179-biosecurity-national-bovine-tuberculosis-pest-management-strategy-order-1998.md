@@ -1,0 +1,710 @@
+---
+title: "Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998"
+work: "secondary-legislation/pco-drafted/1998/179"
+number: "SR 1998/179"
+made: "1998-06-29"
+gazetted: "1998-06-30"
+---
+
+<a id="DLM251983"></a>
+
+# Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2005-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 December 2005
+
+Michael Hardie Boys, Governor-General
+
+**Order in Council**
+
+At Wellington this 29th day of June 1998
+
+Present:<br>The Right Hon Jenny Shipley presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This order is administered by the Ministry of Agriculture and Forestry.
+
+Pursuant to [section 68](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315704) of the Biosecurity Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the recommendation of the Minister of Agriculture, makes the following order.
+
+**Order**
+
+<a id="DLM251987"></a>
+
+#### 1 Title and commencement
+
+(1) This order may be cited as the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998.
+
+(2) This order comes into force on 1 July 1998.
+
+<a id="DLM251988"></a>
+
+#### 2 Interpretation
+
+(1) In this order, unless the context otherwise requires,—
+
+**accredited person** means a person accredited under [section 103(7)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act
+
+**Act** means the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)
+
+**approved**,—
+
+- (a) in relation to a test for bovine tuberculosis, means approved by a chief technical officer:
+- (b) in relation to a diagnostic laboratory, means approved by a chief technical officer
+
+**authorised person** means a person, appointed under [section 103(1)(b)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316059) of the Act for the purposes of the strategy
+
+**Board** means the Animal Health Board (Incorporated)
+
+**breakdown** means changing a herd’s status from uninfected herd to infected herd
+
+**cattle** means any animal of the artiodactyla Bovidae
+
+**chief technical officer** means a chief technical officer appointed under [section 101(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316050) of the Act
+
+**common costs** means the administrative costs of the strategy; and includes costs of information, education, research and development, and advice and assistance in relation to bovine tuberculosis
+
+**disease control** means any action taken for the purpose of—
+
+- (a) identifying and monitoring the distribution of bovine tuberculosis in domesticated animals or farmed animals; or
+- (b) preventing the spread of bovine tuberculosis between domesticated animals or farmed animals; or
+- (c) eradicating bovine tuberculosis from domesticated animals or farmed animals
+
+**herd** means a group of cattle or deer, or cattle and deer that is—
+
+- (a) managed as 1 unit; or
+- (b) kept within the same enclosure or behind the same fence
+
+**herd of origin** means the herd with which a cattle beast or a deer is, for the time being, grazing
+
+**infected herd** means a herd that includes, or has included, 1 or more animals—
+
+- (a) that has reacted positively to an approved test for bovine tuberculosis; or
+- (b) that exhibits gross bovine tuberculosis lesions; or
+- (c) from which a tissue specimen has been taken, and histopathology or a culture analysis based on that tissue demonstrates the presence of bovine tuberculosis;—
+
+and, in respect of that herd, the information available from the subsequent testing or the subsequent inspection of carcasses of animals is not sufficient to exclude the likelihood that bovine tuberculosis remains in animals within the herd
+
+**person in charge**, in relation to an animal, includes a person who has the animal in his or her possession or custody, or under his or her care, control, or supervision
+
+**strategy** means the National Bovine Tuberculosis Pest Management Strategy made by this order
+
+**test** means a procedure to establish the presence or absence of bovine tuberculosis, carried out on—
+
+- (a) any animal; or
+- (b) any blood or serum sample taken from any animal; or
+- (c) any tissue sample taken from any animal
+
+**tuberculosis vector free area** means an area classified by the Board as an area where vectors are not present, or if present do not have the potential to infect herds
+
+**tuberculosis vector risk area** means an area classified by the Board as an area where vectors are present and have the potential to infect herds
+
+**vector** means an animal that is not kept within an enclosure or behind a fence and that is known or suspected by the Board to be capable of harbouring the pest
+
+**vector control** means any action taken for the purpose of—
+
+- (a) preventing the spread of bovine tuberculosis between vectors; or
+- (b) preventing the spread of bovine tuberculosis from vectors to domesticated or farmed animals; or
+- (c) eradicating bovine tuberculosis from vectors
+
+**veterinarian** means a person registered as a veterinarian or a specialist under the [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md#DLM363858).
+
+(2) Unless the context otherwise requires, terms and expressions that are not defined in this order but that are defined in the Act have the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1) **breakdown**: inserted, on 30 September 2004, by [clause 3(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **herd**: substituted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **herd of origin**: inserted, on 30 September 2004, by [clause 3(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **person in charge**: inserted, on 30 September 2004, by [clause 3(3)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **test**: inserted, on 30 September 2004, by [clause 3(4)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283061) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 2(1) **veterinarian**: amended, on 22 December 2005, by [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
+
+</details>
+
+<a id="DLM252637"></a>
+
+#### 3 National Bovine Tuberculosis Pest Management Strategy
+
+This order makes the National Bovine Tuberculosis Pest Management Strategy.
+
+<a id="DLM252638"></a>
+
+#### 4 Pest
+
+The organism *Mycobacterium bovis*, the cause of the disease of bovine tuberculosis, is the pest to be managed in accordance with the strategy.
+
+<a id="DLM252639"></a>
+
+#### 5 Objectives of strategy
+
+(1) The primary objective of the strategy is to reduce, by 30 June 2013, the tuberculosis annual period prevalence rate to 0.2% or less (no more than 2 infected herds to every 1 000 uninfected herds).
+
+(2) The progress objectives of the strategy are to—
+
+- (a) prevent, from 1 July 2004, the establishment of infected vector populations within tuberculosis vector free areas:
+- (b) increase, by 30 June 2006, the area in which the annual period prevalence rate of infected herds is 0.2% or less (no more than 2 infected herds to every 1 000 uninfected herds) to at least 226 000 sq km:
+- (c) reduce, by 30 June 2009, the mean annual number of infected vector-related breakdowns in tuberculosis vector risk areas to a rate of 1.2% or less (no more than 12 breakdowns to every 1 000 uninfected herds).
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: substituted, on 30 September 2004, by [clause 4](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283072) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252641"></a>
+
+#### 5A Principal measures to implement strategy
+
+The principal measures to be taken to implement the strategy are—
+
+- (a) the detection of bovine tuberculosis by testing herds and vectors for bovine tuberculosis:
+- (b) the slaughter of domestic animals suspected of being infected with bovine tuberculosis:
+- (c) the management of vector populations in tuberculosis vector risk areas and in buffer control zones associated with those areas:
+- (d) the controls on the movement of cattle and deer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5A: inserted, on 30 September 2004, by [clause 5](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283074) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252643"></a>
+
+#### 6 Management agency
+
+The management agency responsible for implementing the strategy is the Animal Health Board (Incorporated).
+
+<a id="DLM252644"></a>
+
+#### 7 Term of strategy
+
+The strategy remains in force until 30 June 2013.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: substituted, on 30 September 2004, by [clause 6](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283076) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252646"></a>
+
+#### 8 Powers used to implement the strategy
+
+(1) The powers conferred on an authorised person by [sections 106](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316077), [109](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316083), [111](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316300), [113](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316306), [114](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316307), [118](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316318), [119](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316319), [121](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316321), [121A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316325), [122](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316331), [123](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316333), and [130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act may be used by an authorised person, appointed for the purposes of the strategy, to implement the strategy.
+
+(2) The powers conferred on a management agency by [sections 128](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316345) and [131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act may be used by the management agency to implement the strategy.
+
+(3) The power in [section 114A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316309) of the Act may be used to implement the strategy.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(1): amended, on 30 September 2004, by [clause 7](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283078) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252648"></a>
+
+#### 9 Strategy rules
+
+[Clauses 10 to 17A](#DLM252650) contain the strategy rules.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: substituted, on 30 September 2004, by [clause 8](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283079) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252650"></a>
+
+#### 10 Obligation to notify Board of place where herd is kept
+
+(1) Every person who owns or is in charge of a herd must notify the Board or an authorised person of the place where the herd is, for the time being, kept.
+
+(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<a id="DLM252651"></a>
+
+#### 11 Obligation to provide facilities and assistance for restraint of animals
+
+(1) Every person who owns or is in charge of a herd that is required to be tested for the presence or absence of bovine tuberculosis, must provide sufficient facilities and assistance for holding, handling, and restraint of the cattle or deer to enable the tests to be safely carried out and identification to be safely applied in accordance with [clause 12](#DLM252652).
+
+(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<a id="DLM252652"></a>
+
+#### 12 Identification of animals with bovine tuberculosis
+
+(1) If an animal has tested positive for bovine tuberculosis, or is to be moved from an infected herd, an ear tag or other identification may be applied to the animal.
+
+(2) Only an inspector, authorised person, or accredited person may remove, alter, or deface an ear tag or other identification applied in accordance with subclause (1), unless—
+
+- (a) an inspector or authorised person has given written permission for another person to do so; or
+- (b) an accredited person has given written confirmation that the animal has tested negative for bovine tuberculosis.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12: substituted, on 30 September 2004, by [clause 9](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283081) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252654"></a>
+
+#### 12A Identification of cattle and deer for testing
+
+(1) When directed to do so by an inspector or authorised person, the owner or person in charge of a herd must identify, in the manner directed, any member of that herd that is required to be tested.
+
+(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12A: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252656"></a>
+
+#### 12B Declarations
+
+(1) A cattle beast or deer aged 30 days or more that is being moved must be accompanied throughout the movement by a declaration that complies with [clause 12C](#DLM252658).
+
+(2) The owner of the animal to be moved, or any person acting with the authority of the owner, is responsible for the preparation of the declaration, and must—
+
+- (a) give the declaration to the person in charge of the animal during the movement; and
+- (b) inform the person in charge of the requirements of subclause (3).
+
+(3) The person in charge must, during the period of his or her charge, ensure that the declaration is—
+
+- (a) immediately accessible at all times during the movement; and
+- (b) provided for inspection when requested by any person; and
+- (c) if the person in charge changes during the movement, given to the person to whom charge is transferred, together with instructions on the requirements of this subclause; and
+- (d) given to the person to whom the animal is being delivered on completion of the movement.
+
+(4) If the movement involves more than 1 animal, a single declaration, identifying all the animals being moved, may be used.
+
+(5) If the movement involves more than 1 animal, and the group of animals is divided or redivided during the movement, the person in charge at the time of the division or redivision must ensure that—
+
+- (a) the declaration is copied; and
+- (b) the requirements of subclause (3) are complied with in relation to any animals that the person remains in charge of; and
+- (c) the requirements of subclause (3)(c) are complied with in relation to the animals that are transferred to the charge of another person.
+
+(6) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12B: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252658"></a>
+
+#### 12C Form and content of declarations
+
+(1) A declaration required under [clause 12B](#DLM252656) must—
+
+- (a) be in a form approved by the Board; and
+- (b) be completed, signed, and dated by—
+  - (i) the owner of the cattle beast or deer to which it relates; or
+  - (ii) a person acting with the authority of the owner; and
+- (c) include—
+  - (i) the name and address of the person completing, signing, and dating the form:
+  - (ii) the herd identification number of the herd from which the animal is being moved as given to that herd in accordance with an identification system approved under the [Biosecurity (Animal Identification Systems) Regulations 1999](../1999/125-biosecurity-animal-identification-systems-regulations-1999.md#DLM284288):
+  - (iii) the species or class of the animal (examples include hind, dairy cow, heifer, and beef bull):
+  - (iv) information on whether the animal was born at the place or establishment from which it is being moved:
+  - (v) if the animal was not born at the place or establishment from which it is being moved, information on whether the animal has been managed or kept at that place or establishment for 60 days or more:
+  - (vi) if the animal was not born at the place or establishment from which it is being moved and has not been managed or kept at that place or establishment for 60 days or more, information on whether there is a declaration under [clause 12B](#DLM252656) that relates to a movement of the animal in the previous 60 days:
+  - (vii) the bovine tuberculosis status, if any, assigned by the Board to the animal’s herd of origin:
+  - (viii) information on whether the animal has been tested while at the place or establishment from which it is being moved:
+  - (ix) the date of the latest test carried out on the animal:
+  - (x) the date of the latest test carried out on the animal’s herd of origin:
+  - (xi) information on whether bovine tuberculosis was detected in any animal as a result of a test carried out under subparagraph (ix) or subparagraph (x):
+  - (xii) information on whether the animal has ever been vaccinated against Johne’s disease:
+  - (xiii) information on whether the animal’s herd of origin is subject to movement control under the Act:
+  - (xiv) information on whether the animal is being moved from a place or establishment that is within a controlled area declared under [section 131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act:
+  - (xv) if the animal is being moved from a place or establishment that is within a controlled area declared under [section 131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act, information on whether the animal has been tested during the 60 days before the movement.
+
+(2) Subclause (1)(c)(xv) does not apply if the animal is being moved directly to a place of slaughter.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12C: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252660"></a>
+
+#### 12D Retention of declarations
+
+(1) The owner of an animal to which the declaration required under [clause 12B](#DLM252656) refers must retain a copy of the declaration that he or she completed for 6 months from the date of signing.
+
+(2) On completion of the movement, the person to whom the animal is delivered must retain the accompanying declaration, or a copy of the declaration, for—
+
+- (a) 6 months from the date of receipt of the animal; or
+- (b) the period, if greater than 6 months, during which the person is in charge of the animal.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12D: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252662"></a>
+
+#### 12E Sales
+
+(1) A person who offers a cattle beast or deer for sale must, immediately prior to or at the time of sale, clearly announce or display for a reasonable period at the place where the animal is being offered for sale—
+
+- (a) the bovine tuberculosis status of the animal; and
+- (b) the date of the animal’s last bovine tuberculosis test; and
+- (c) whether that animal has been moved to the place of sale from a place or establishment that is within a controlled area declared under [section 131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act.
+
+(2) A person who offers a cattle beast or deer for sale must make any declaration required for that animal under [clause 12B](#DLM252656) available for inspection by persons attending the place where the animal is being offered for sale.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12E: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252664"></a>
+
+#### 12F Meaning of movement
+
+(1) For the purposes of [clauses 12B to 12D](#DLM252656), **movement** means the relocation of an animal.
+
+(2) A movement—
+
+- (a) begins when the animal is removed from its herd of origin, or other place or establishment at which it is being kept; and
+- (b) ends when the animal is delivered to its final destination.
+
+(3) Despite subclauses (1) and (2), no declaration is required if the sole purpose of the movement is to relocate an animal from one part of a property to another part of the same property.
+
+(4) Subclause (3) does not apply if the movement—
+
+- (a) results in the animal changing its herd of origin; or
+- (b) involves the animal moving within or from a controlled area declared under [section 131](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316356) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12F: inserted, on 30 September 2004, by [clause 10](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283083) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252667"></a>
+
+#### 13 Restrictions on testing and treatment of animals
+
+(1) Unless the approval of a chief technical officer is first obtained, no person may—
+
+- (a) apply a test, other than an approved test:
+- (b) vaccinate an animal against bovine tuberculosis:
+- (c) medicate an animal for bovine tuberculosis, either therapeutically or prophylactically:
+- (d) medicate or otherwise treat or vaccinate a cattle beast or deer for the purpose of enhancing, repressing, or altering an animal’s response to bovine tuberculosis or to a test.
+
+(2) Only an inspector, authorised person, or accredited person may apply a test to a cattle beast or deer.
+
+(3) Subclause (2) does not apply to—
+
+- (a) a veterinarian acting in the ordinary course of his or her profession when diagnosing the cause of illness in an animal; or
+- (b) a person who is being taught veterinary science at undergraduate level, when acting under the supervision of an authorised person or an accredited person; or
+- (c) a person conducting a test on any blood, serum, or tissue in an approved diagnostic laboratory.
+
+(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: substituted, on 30 September 2004, by [clause 11](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283091) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252669"></a>
+
+#### 14 Obligation of veterinarians and other persons to submit specimens for investigation
+
+(1) This clause applies to any person who—
+
+- (a) is a veterinarian:
+- (b) is in charge of an animal disease diagnostic laboratory:
+- (c) operates an animal product business within the meaning of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) where (under a risk management programme registered under [Part 2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of that Act or a regulated control scheme imposed under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of that Act) mammals are slaughtered, dressed, or processed for human or animal consumption:
+- (d) operates deer slaughtering premises, a packing house, or a slaughterhouse:
+- (e) operates premises required to be licensed under section 20 of the Meat Act 1981.
+
+(2) A person to whom this clause applies who, in the course of his or her business, suspects the presence of bovine tuberculosis in the carcass or viscera of a mammal must—
+
+- (a) collect affected tissue specimens from the carcass or viscera; and
+- (b) submit those specimens to an approved diagnostic laboratory in a manner that ensures the specimens are suitable for pathological and bacteriological investigation.
+
+(3) In this clause, the terms **deer slaughtering premises**, **packing house**, and **slaughterhouse** have the same meanings as in section 2(1) of the Meat Act 1981.
+
+(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: substituted, on 30 September 2004, by [clause 12](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283093) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252676"></a>
+
+#### 14A Obligation of persons performing ante- and post-mortem examinations to submit specimens for investigation
+
+(1) This clause applies to any person who performs ante- or post-mortem examinations at—
+
+- (a) the premises of an animal product business within the meaning of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) where (under a risk management programme registered under [Part 2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of that Act or a regulated control scheme imposed under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of that Act) mammals are slaughtered, dressed, or processed for human or animal consumption; or
+- (b) deer slaughtering premises, a packing house, or a slaughterhouse; or
+- (c) premises required to be licensed under section 20 of the Meat Act 1981.
+
+(2) A person to whom this clause applies who suspects the presence of bovine tuberculosis in the carcass or viscera of a mammal must—
+
+- (a) collect tissue specimens from the carcass or viscera; and
+- (b) submit those specimens, in a manner that ensures the specimens are suitable for pathological and bacteriological investigation, to—
+  - (i) the person in charge of verifying compliance with ante- and post-mortem examination procedures at the premises; or
+  - (ii) if the premises do not have such a verifier, to an approved diagnostic laboratory; and
+- (c) keep records of the specimens in a form approved by the Board.
+
+(3) In this clause, the terms **deer slaughtering premises**, **packing house**, and **slaughterhouse** have the same meanings as in section 2(1) of the Meat Act 1981.
+
+(4) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14A: inserted, on 30 September 2004, by [clause 13](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283098) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252681"></a>
+
+#### 14B Obligation of persons in charge of verifying compliance with ante- and post-mortem examination procedures
+
+(1) A person in charge of verifying compliance with ante- and post-mortem examination procedures to whom specimens are submitted in accordance with [clause 14A](#DLM252676) must—
+
+- (a) submit those specimens to an approved diagnostic laboratory in a manner that ensures the specimens are suitable for pathological and bacteriological investigation; and
+- (b) keep records of the specimens in a form approved by the Board.
+
+(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14B: inserted, on 30 September 2004, by [clause 13](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283098) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252683"></a>
+
+#### 15 Obligation of laboratories to provide results
+
+(1) If a tissue specimen is sent to a laboratory in accordance with [clause 14](#DLM252669), [14A](#DLM252676), or [14B](#DLM252681), the laboratory must provide the Board with the results of the investigation and the name of the person who collected the sample.
+
+(2) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15: substituted, on 30 September 2004, by [clause 14](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283604) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252685"></a>
+
+#### 16 Obligation to supply information
+
+(1) This clause applies to—
+
+- (a) a veterinarian:
+- (b) a person who owns or occupies land on which a herd is farmed or kept:
+- (c) the owner or person in charge of a herd:
+- (d) a stock agent:
+- (e) a person in charge of a sale yard:
+- (f) a person in charge of a business for transporting cattle or deer:
+- (g) a person in charge of an animal disease diagnostic laboratory:
+- (h) a person in charge of premises required to be licensed under Part 3 of the Meat Act 1981:
+- (i) a person in charge of a milk station (within the meaning of section 2 of the Dairy Industry Act 1952):
+- (j) an operator of a risk management programme registered under [Part 2](../../../act/public/1999/93-animal-products-act-1999.md#DLM34308) of the Animal Products Act 1999:
+- (k) a person subject to the requirements of a regulated control scheme made under [Part 3](../../../act/public/1999/93-animal-products-act-1999.md#DLM34388) of the Animal Products Act 1999:
+- (l) a person listed (or deemed by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 to be listed) as a homekill or recreational catch service provider under [Part 6](../../../act/public/1999/93-animal-products-act-1999.md#DLM34877) of the Animal Products Act 1999.
+
+(2) The Board, or an authorised person, may require any person to whom this clause applies to provide information held by that person, if the Board or authorised person reasonably believes that that information is necessary for monitoring—
+
+- (a) the distribution of the pest; or
+- (b) changes in the composition of a herd; or
+- (c) the location of cattle or deer.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(1)(j): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Clause 16(1)(k): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Clause 16(1)(l): added, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Clause 16(2): substituted, on 30 September 2004, by [clause 15](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283606) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252688"></a>
+
+#### 17 Obligation to report suspected presence of bovine tuberculosis to Board
+
+(1) Every person who, in the course of their business or occupation or in the course of hunting (whether recreational or as a business), encounters an animal which that person suspects may harbour bovine tuberculosis must report the possible presence of bovine tuberculosis in that animal to the Board or an authorised person.
+
+(2) The obligation in subclause (1) does not apply if that person has reasonable grounds to believe that the Board is aware of the possible presence of bovine tuberculosis in that animal.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<a id="DLM252689"></a>
+
+#### 17A Release of pigs into wild state
+
+(1) No person may release a pig into a wild state.
+
+(2) This clause does not apply if the pig—
+
+- (a) is—
+  - (i) a wild animal, as defined in [section 2(1)](../../../act/public/1977/111-wild-animal-control-act-1977.md#DLM16628) of the Wild Animal Control Act 1977; and
+  - (ii) released on land that is administered under any of the Acts listed in [Schedule 1](../../../act/public/1987/65-conservation-act-1987.md#DLM107200) of the Conservation Act 1987; or
+- (b) is released by the Board for research purposes.
+
+(3) A breach of this rule, without reasonable excuse, is an offence under [section 154(q)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316713) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17A: inserted, on 30 September 2004, by [clause 16](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283607) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252691"></a>
+
+#### 18 Compensation
+
+(1) Compensation under [section 86](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315785) of the Act and this strategy is payable only in respect of any head of cattle—
+
+- (a) slaughtered in compliance with a direction given under the Act, after the animal has tested positive to an approved test for bovine tuberculosis:
+- (b) slaughtered, where slaughter is the only permitted or practicable option for that animal following the imposition of restrictions on the movement of its herd under [section 130](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316351) of the Act.
+
+(2) The amount of compensation payable is 65% of—
+
+- (a) the fair market value of that animal on the date of the direction for slaughter referred to in subclause (1)(a), or the date of slaughter referred to in subclause (1)(b), assuming the animal did not have bovine tuberculosis; or
+- (b) the maximum value of that animal—
+  - (i) determined by such organisation as is recognised by the responsible Minister as an appropriate representative of the dairy industry in the case of a beast raised for dairy farming; or
+  - (ii) determined by the New Zealand Meat Board (as established under the Meat Board Act 1997) in the case of a beast raised for beef,—
+
+whichever is the lesser.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18(2)(b)(i): substituted, on 16 October 2001, by [section 165(5)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM110110) of the Dairy Industry Restructuring Act 2001 (2001 No 51).
+
+</details>
+
+<a id="DLM252693"></a>
+
+#### 19 Funding of strategies
+
+The implementation of the strategy is to be funded by payments from the following sources:
+
+- (a) subject to [section 92](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315798) of the Act, by a levy under [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Act on all cattle beasts slaughtered where that cattle beast weighs more than 27 kilograms dressed weight:
+- (b) by payments made by Dairy Insight Incorporated in accordance with the funding agreement, dated 24 November 2003, between the Board and Dairy Insight Incorporated (or any agreement that replaces that agreement):
+- (c) by payments made by deer farmers in accordance with regulations made under the Act:
+- (d) by payments made by cattle farmers in accordance with regulations made under the Act:
+- (e) by payments made by the Game Industry Board (established under the Game Industry Board Regulations 1985) in accordance with the funding agreement, dated 15 December 2003, between the Board and the Game Industry Board (or any agreement that replaces that agreement):
+- (f) by a payment made at the discretion of the Crown:
+- (g) by a payment made at the discretion of each regional council:
+- (h) subject to [section 92](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315798) of the Act, by a levy under [section 90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the Act on persons within a region.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19(b): substituted, on 30 September 2004, by [clause 17(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 19(e): substituted, on 30 September 2004, by [clause 17(2)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252697"></a>
+
+#### 20 Application of funds
+
+The funds from the sources specified in [clause 19](#DLM252693) must be applied for the purposes of the strategy as follows:
+
+- (a) disease control activities relating to cattle may be funded by payments from the sources specified in [clause 19(a), (b), and (d)](#DLM252693):
+- (b) disease control activities relating to deer may be funded by payments from the sources specified in [clause 19(c) and (e)](#DLM252693):
+- (c) vector control activities may be funded by payments from the sources specified in [clause 19(a), (b), (e), (f), (g), and (h)](#DLM252693):
+- (d) common costs may be funded by payments from the sources specified in [clause 19(a), (b), (e), (f), (g), and (h)](#DLM252693).
+
+<details><summary>Amendment history</summary>
+
+- Clause 20: amended, on 30 September 2004, by [clause 18](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283610) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+
+</details>
+
+<a id="DLM252699"></a>
+
+#### 21 Actions that may be taken by local authorities
+
+Every regional council may carry out vector control activities and may contribute funds towards the costs of vector control activities and the common costs of the strategy.
+
+Marie Shroff,<br>Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in the *Gazette*: 30 June 1998.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998. The reprint incorporates all the amendments to the order as at 22 December 2005, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Veterinarians Act 2005 (2005 No 126): [section 105](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364675)
+
+[Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283054) (SR 2004/271)
+
+Dairy Industry Restructuring Act 2001 (2001 No 51): [section 165(5)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM110110)
+
+Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
