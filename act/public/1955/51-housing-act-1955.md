@@ -9,493 +9,561 @@ assent: "1955-10-21"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/1955-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2006-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2006
 
 **Assent:** 21 October 1955
 
-An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the General Assembly relating to State housing.
+**Commencement:** 21 October 1955
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Building and Housing.
+
+An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the Parliament of New Zealand relating to State housing
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
+
+</details>
 
 <a id="DLM291044"></a>
 
-#### 1 Short Title.
+#### 1 Short title
 
 This Act may be cited as the Housing Act 1955.
 
 <a id="DLM291045"></a>
 
-#### 2 Interpretation.
-
-**1919, No. 32, s 2 (reprint of Statutes, Vol. III, p. 798) 1940, No. 14, s. 2 1953, No. 115, s. 14**
+#### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Board” means the Board of Management of the Corporation:
+**acquisition** or **acquire**, in relation to any land, includes the taking or setting apart of the land under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), and its vesting pursuant to any Act, and its purchase, leasing, or acquisition in any other manner whatsoever
 
-“Corporation” means the State Advances Corporation of New Zealand:
+**Corporation** means Housing New Zealand Corporation
 
-“Dwelling” means any building or part of a building that is suitable for residential accommodation of any kind; and includes every garage, shed, and other building used in connection therewith; but does not include the land appurtenant to a dwelling:
+**district** means a district of a local authority
 
-“Local authority” means a Borough Council, Town Council, County Council, or Road Board:
+**dwelling** means any building or part of a building that is suitable for residential accommodation of any kind; and includes every garage, shed, and other building used in connection therewith; but does not include the land appurtenant to a dwelling
 
-“Minister” means the Minister of Housing:
+**local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-“Owner”, in relation to any land in respect of which there is registered an easement certificate issued under section twenty-five of this Act, means the person (including the Crown) for the time being entitled to the rack rent thereof or who would be so entitled if the land were let at a rack rent; and does not include the Crown in any case where any agreement for sale or licence to occupy under section sixteen or section seventeen of this Act is for the time being in force in respect of the land:
+**Minister** means the Minister of Housing
 
-“Pipe line” means any system of pipes for the passage or disposal of water or storm water or sewage; and includes a septic tank system and a communal water supply system:
+**owner**, in relation to any land in respect of which there is registered an easement certificate issued under [section 25](#DLM291318), means the person (including the Crown) for the time being entitled to the rack rent thereof or who would be so entitled if the land were let at a rack rent; and does not include the Crown in any case where any agreement for sale or licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) is for the time being in force in respect of the land
 
-“State housing land” means land that is for the time being held or set apart for State housing purposes; and includes land that at any material date was held or set apart for the purposes of Part I of the Housing Act 1919:
+**pipeline** means any system of pipes for the passage or disposal of water or storm water or sewage; and includes a septic tank system and a communal water supply system
 
-**See Reprint of Statutes, Vol. III, p. 798**
+**State housing land** means land that is for the time being held or set apart for State housing purposes; and includes land that at any material date was held or set apart for the purposes of Part 1 of the Housing Act 1919
 
-“State housing purposes” means the erection, acquisition, or holding of dwellings and ancillary commercial buildings by the Crown under this Act for disposal by way of sale, lease, or tenancy; and includes the acquisition of land by the Crown—
+**State housing purposes** means the erection, acquisition, or holding of dwellings and ancillary commercial buildings by the Crown under this Act for disposal by way of sale, lease, or tenancy; and includes the acquisition of land by the Crown—
 
-- (a) As sites for dwellings and ancillary commercial buildings:
-- (b) For schemes of development and subdivision into sites for dwellings:
-- (c) For motorways, roads, streets, access ways, service lanes, reserves, pumping stations, drainage and water works, river and flood protection works, and other works upon or for the benefit of the land so acquired or the occupiers thereof:
-
-“Acquisition” or “acquire”, in relation to any land, includes the taking or setting apart of the land under the Public Works Act 1928, and its vesting pursuant to any Act, and its purchase, leasing, or acquisition in any other manner whatsoever:
+- (a) as sites for dwellings and ancillary commercial buildings:
+- (b) for schemes of development and subdivision into sites for dwellings:
+- (c) for motorways, roads, streets, access ways, service lanes, reserves, pumping stations, drainage and water works, river and flood protection works, and other works upon or for the benefit of the land so acquired or the occupiers thereof.
 
 Reference to any motorway, road, street, access way, or service lane shall be deemed to include every carriage way, cycle track, bridge, culvert, kerb, drain, channel, footway, crossing, fence, barricade, entrance thereto, exit therefrom, or other thing belonging thereto, or lying upon the line or within the limits of the land having that status.
 
-**See Reprint of Statutes, Vol. VII, p. 622**
+(2) While an agreement for sale under [section 16](#DLM291099) remains in force in respect of any land, the land shall be deemed not to be State housing land. If any such agreement is rescinded, the land (if then belonging to the Crown) shall thereupon be deemed to be State housing land.
 
-(2) While an agreement for sale under section sixteen of this Act remains in force in respect of any land, the land shall be deemed not to be State housing land. If any such agreement is rescinded, the land (if then belonging to the Crown) shall thereupon be deemed to be State housing land.
+1919 No 32 s 2; 1940 No 14 s 2; 1953 No 115 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **acquisition** or **acquire**: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+- Section 2(1) **Board**: repealed, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 2(1) **Corporation**: replaced, on 14 October 1974, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 (1974 No 19).
+- Section 2(1) **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) **district**: inserted, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM3596000"></a>
 
-## Part I State Houses
+## Part 1 State houses
 
 <a id="DLM291076"></a>
 
-#### 3 Powers of Minister in relation to State housing.
+#### 3 Powers of Minister in relation to State housing
 
 The Minister may from time to time determine either generally or in any particular case what land or classes of land may be acquired for State housing purposes and the general scheme of development thereof, the number and classes of dwellings and ancillary commercial buildings to be constructed, and any other matters of State housing policy.
 
+<a id="DLM291077"></a>
+
+#### 3A Relationship to Resource Management Act 1991
+
+Nothing in this Part shall derogate from any of the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
+
 <a id="DLM291079"></a>
 
-#### 4 Crown land may be set apart for State housing purposes.
+#### 4 Crown land may be set apart for State housing purposes
 
-**1919, No. 32, s. 9 1948, No. 64**
+(1) The Minister of Lands may from time to time, by notice in the *Gazette*, set apart as State housing land any Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(1) The Minister of Lands may from time to time, by notice in the *Gazette*, set apart as State housing land any Crown land within the meaning of the Land Act 1948.
+(2) All land which immediately before the commencement of this Act was held or set apart for the purposes of Part 1 of the Housing Act 1919 shall be deemed to be State housing land at the commencement of this Act.
 
-**See Reprint of Statutes, Vol. III, p. 798**
-
-(2) All land which immediately before the commencement of this Act was held or set apart for the purposes of Part I of the Housing Act 1919 shall be deemed to be State housing land at the commencement of this Act.
+1919 No 32 s 9
 
 <a id="DLM291080"></a>
 
-#### 5 Power to take land for State housing purposes.
+#### 5 Power to take land for State housing purposes
 
-**1936, No. 58, s. 32**
+The Governor-General may take under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) any land required for State housing purposes:
 
-The Governor-General may take under the Public Works Act 1928 any land required for State housing purposes:
+provided that no Maori land shall be taken for State housing purposes without the consent of the Minister of Maori Affairs.
 
-Provided that no Maori land shall be taken for State housing purposes without the consent of the Minister of Maori Affairs.
+1936 No 58 [s 32](../1936/58-statutes-amendment-act-1936.md#DLM221380)
 
-**See Reprint of Statutes, Vol. VII, p. 622**
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
+
+</details>
 
 <a id="DLM291081"></a>
 
-#### 6 Power to purchase land, dwellings, etc., for State housing purposes.
+#### 6 Power to purchase land, dwellings, etc, for State housing purposes
 
-**1919, No. 32, s. 10 1920, No. 49, s. 2 1943, No. 3, s. 2(4)**
+(1) There may from time to time be purchased or taken on lease, out of money appropriated by Parliament for the purpose or (subject to any direction of the Minister) out of money received by the Corporation under subsection (1) of [section 32](#DLM291330), such land, dwellings, buildings, and chattels as may be required for State housing purposes.
 
-(1) There may from time to time be purchased or taken on lease, out of money appropriated by Parliament for the purpose or (subject to any direction of the Minister) out of money received by the Corporation under subsection one of section thirty-two of this Act, such land, dwellings, buildings, and chattels as may be required for State housing purposes.
+(2) Any lease which is taken as aforesaid may be for such term of years, at such rent, and on such terms and conditions as to payment of rent, renewals, compensation for improvements, purchase of outstanding interests of the lessor, and other matters, as may be determined by the Minister or by the Corporation subject to his direction.
 
-(2) Any lease which is taken as aforesaid may be for such term of years, at such rent, and on such terms and conditions as to payment of rent, renewals, compensation for improvements, purchase of outstanding interests of the lessor, and other matters, as may be determined by the Minister or by the Board subject to his direction.
+1919 No 32 s 10; 1920 No 49 s 2; 1943 No 3 s 2(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291082"></a>
 
-#### 7 Land, etc., to be acquired in name of Crown.
-
-**1936, No. 12, s. 21**
+#### 7 Land, etc, to be acquired in name of Crown
 
 All land, dwellings, buildings, and chattels acquired as aforesaid for State housing purposes shall be acquired in the name and on behalf of the Crown.
 
+1936 No 12 s 21
+
 <a id="DLM291083"></a>
 
-#### 8 Development of State housing land.
+#### 8 Development of State housing land
 
 The cost of doing all or any of the following may be paid or contributed to out of money appropriated by Parliament for the purpose, namely:
 
-- (a) Surveying and subdividing any State housing land:
-- (b) Developing any State housing land as sites for all types of buildings which are desirable for the general residential development of the area:
-- (c) Laying out and constructing works upon or for the benefit of any State housing land or the occupiers thereof, including motorways, roads, streets, access ways, service lanes, reserves, pumping stations, drainage and water works, and river and flood protection works.
+- (a) surveying and subdividing any State housing land:
+- (b) developing any State housing land as sites for all types of buildings which are desirable for the general residential development of the area:
+- (c) laying out and constructing works upon or for the benefit of any State housing land or the occupiers thereof, including motorways, roads, streets, access ways, service lanes, reserves, pumping stations, drainage and water works, and river and flood protection works.
 
 <a id="DLM291084"></a>
 
-#### 9 Power to erect and repair dwellings.
-
-**1919, No. 32, s. 11 1943, No. 3 s. 2(4)**
+#### 9 Power to erect and repair dwellings
 
 (1) The Minister, from time to time out of money appropriated by Parliament for the purpose, may cause dwellings and ancillary commercial buildings to be erected for State housing purposes on any State housing land, and may cause any dwelling or building on any such land to be demolished or rebuilt.
 
-(2) The Minister or the Board may from time to time alter, enlarge, repair, or otherwise improve any dwelling or building on any State housing land.
+(2) The Minister or the Corporation may from time to time alter, enlarge, repair, or otherwise improve any dwelling or building on any State housing land.
+
+1919 No 32 s 11; 1943 No 3 s 2(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291085"></a>
 
-#### 10 Access ways and service lanes.
+#### 10 Access ways and service lanes
 
-**1940, No. 14, s. 6 1948, No. 39**
+<details><summary>Amendment history</summary>
 
-(1) Where the Minister desires that any access way or service lane be laid out or constructed in a borough or town district pursuant to this Part of this Act, it shall not be necessary for the laying out and construction of the access way or service lane to be authorized by the Borough Council or Town Council under section four of the Public Works Amendment Act 1948.
+- Section 10: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
-(2) Where any Order in Council is made under section eleven of this Act in respect of any access way or service lane, the access way or service lane shall be deemed to be declared to be an access way or service lane, as the case may be, under section three of the Public Works Amendment Act 1948.
+</details>
 
-(3) Subject to the provisions of this section, Part I of the Public Works Amendment Act 1948 shall apply to every access way and service lane laid out or constructed under this Part of this Act.
-
-(4) The Public Works Amendment Act 1948 is hereby amended—
-
-- (a) By omitting from the definition of the term “access way” in subsection one of section two the words “except the Housing Amendment Act 1940”:
-- (b) By repealing subsection three of section two.
-
-**1953, No. 93**
-
-(5) Section eleven of the Land Subdivision in Counties Amendment Act 1953 is hereby consequentially amended by repealing paragraph (*b*) of subsection five.
+*\[Repealed\]*
 
 <a id="DLM291088"></a>
 
-#### 11 Vesting of roads, streets, etc.
+#### 11 Vesting of roads, streets, etc
 
-**1940, No. 14, ss. 5, 6**
+(1) The Governor-General may, by Order in Council published in the *Gazette*, declare that any road, street, access way, or service lane, laid out or constructed under this Part within a district shall be vested in the territorial authority of the district and be under the control and management of that authority, and thereupon the road, street, access way, or service lane and the soil thereof and all materials of which it is composed shall be deemed to be vested in the authority in fee simple.
 
-(1) The Governor-General may, by Order in Council published in the *Gazette*, declare that any street, access way, or service lane laid out or constructed under this Part of this Act within a borough or town district shall be vested in the Corporation of the borough or town district and be under the control and management of the Council of the borough or town district, and thereupon the street, access way, or service lane, and the soil thereof, and all materials of which it is composed, shall be deemed to be vested in that Corporation in fee simple, and the Council shall have the control and management of the street, access way, or service lane, and shall have power to alter, maintain, and repair it in accordance with this section.
+(2) Subject to the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but notwithstanding anything to the contrary in the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) or the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), it shall be lawful for any local authority to consent under section 29 of the Public Works Amendment Act 1948 to the proclaiming of any land as a road or street of a width less than 12 metres if the land is State housing land or if the road or street is required to provide access to any State housing land or land subject to an agreement for sale or licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) of this Act.
 
-**1953, No. 91**
+<details><summary>Amendment history</summary>
 
-(2) The Governor-General may, by Order in Council published in the *Gazette*, declare that any road, access way, or service lane laid out or constructed under this Part of this Act in any district not being a borough or town district shall be under the control and management of the local authority having control of roads in the district, and thereupon that local authority shall have the control and management of the road, access way, or service lane accordingly, and shall have power to alter, maintain, and repair it in accordance with this section; but the road, access way, or service lane and the soil thereof, and all materials of which it is composed shall continue to be vested in the Crown.
+- Section 11: replaced, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 11(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 11(2): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 
-**See Reprint of Statutes, Vol. VII, p. 622**
-
-**1954, No. 76 1948, No. 39**
-
-(3) Subject to the provisions of the Town and Country Planning Act 1953, but notwithstanding anything to the contrary in the Public Works Act 1928, the Municipal Corporations Act 1954, or any other Act, it shall be lawful for any local authority to consent under section twenty-nine of the Public Works Amendment Act 1948 to the proclaiming of any land as a street of a width less than sixty-six feet but not less than forty feet if the land is State housing land or if the street is required to provide access to any State housing land or land subject to an agreement for sale or licence to occupy under section sixteen or section seventeen of this Act.
-
-(4) Where any Order in Council under this section relates to the whole or any part of the land comprised in any certificate of title, a copy of the Order in Council shall be registered without fee in the District Land Registry Office; and, in the case of an Order in Council under subsection one of this section, the certificate of title shall be cancelled wholly or so far as it relates to that part of the land, as the case may require.
+</details>
 
 <a id="DLM291092"></a>
 
-#### 12 Building line restrictions.
+#### 12 Building line restrictions
 
-(1) The Board or the Minister may from time to time, by notice registered in accordance with this section against the title of the land intended to be affected, impose on any State housing land, or (where an agreement with the purchaser of the land so permits) on any land which is the subject of an agreement for sale or licence to occupy under section sixteen or section seventeen of this Act that is for the time being in force, a building line restriction restricting the use of that part of the land adjoining any road or street by prohibiting the erection thereon of any building—
+<details><summary>Amendment history</summary>
 
-- (a) Within a specified distance from one of the side lines of the road or street or from the middle line of the road or street; or
-- (b) Between a specified line and one of the side lines of the road or street.
+- Section 12: repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
-(2) Any such building line restriction may at any time, by like notice so registered, be revoked or amended by the Board or by the Minister:
+</details>
 
-Provided that, if a building line restriction is amended under this subsection so as to make it more onerous in respect of any land which is not for the time being State housing land without agreement of the owner of the land, the amendment shall, to the extent to which the restriction is made more onerous, be deemed to be the establishment of a public work affecting the land and the provisions of Part III of the Public Works Act 1928 shall apply accordingly:
-
-Provided also that in assessing any compensation the Land Valuation Court shall take into consideration the necessity for or advantage of amending the building line restriction, and the betterment accruing to the whole of the property of the owner so affected, and any such betterment shall be a set off against the compensation claimed.
-
-**See Reprint of Statutes, Vol. VII, p. 622**
-
-(3) Any such notice may be signed by the Board or the Minister or by an employee in the Government service authorized by the Board or the Minister, and shall describe the building line restriction and be accompanied by or refer to a plan which is available for inspection at the office of the District Land Registrar for the district where the land is situated and which indicates approximately the land that is subject to the restriction. In any case where the notice relates to an agreement for sale under section sixteen of this Act, it shall not be necessary for the District Land Registrar to inquire whether an agreement with the purchaser of the land is in force and permits the imposition of the building line restriction.
-
-(4) Upon any such notice imposing, revoking, or amending any building line restriction (together with a registration fee of one pound) being lodged with the District Land Registrar or Registrar of Deeds for the district in which the land is situated, he shall deposit the notice in his office and register it against the title to all land indicated in the notice as affected thereby.
-
-(5) While any notice imposing a building line restriction remains registered as aforesaid, the restriction shall be deemed to be imposed by an Order in Council for the purposes of the following enactments, which shall apply accordingly:
-
-**See Reprint of Statutes, Vol. VII, p. 622**
-
-**1948, No. 39**
-
-- (a) Subsection three C of section one hundred and twenty-eight of the Public Works Act 1928 (as set out in section twenty-five of the Public Works Amendment Act 1948):
-- (b) Section one hundred and thirty-two of the Public Works Act 1928.
-
-(6) While any notice imposing a building line restriction remains registered as aforesaid, the building line restriction shall be deemed to be a registered encumbrance for the purposes of subsection nine of section eighteen of this Act, and the provisions of that subsection shall apply accordingly.
-
-(7) For the purposes of this section the terms “road” and “street” include a proposed road or street, as the case may be, and also include any land which in the opinion of the Board may be used for the purposes of a road or street.
+*\[Repealed\]*
 
 <a id="DLM291094"></a>
 
-#### 13 Procedure for declaring certain drains to be public drains, and for setting apart State housing land as a reserve.
+#### 13 Procedure for declaring certain drains to be public drains, and for setting apart State housing land as a reserve
 
-**1954, No. 76**
+(1) *\[Repealed\]*
 
-(1) Subsection two of section two hundred and twenty-eight of the Municipal Corporations Act 1954 is hereby amended by omitting the words “by the Minister of Works or by the Board of Management of the State Advances Corporation of New Zealand for the purposes of Part I of the Housing Act 1919”, and substituting the words “for State housing purposes under the Housing Act 1955”.
+(2) *Amendment(s) incorporated in the [Act(s)](../1948/64-land-act-1948.md#DLM250585).*
 
-**1948, No. 64 1954, No. 37**
+<details><summary>Amendment history</summary>
 
-(2) Subsection one a of section one hundred and sixty-seven of the Land Act 1948, as set out in subsection two of section two of the Land Amendment Act 1954, is hereby amended by omitting the words “Minister of Works, any land set apart for the purposes of Part I of the Housing Act 1919”, and substituting the words “Minister of Housing, any land held for State housing purposes under the Housing Act 1955”.
+- Section 13(1): repealed, on 1 April 1980, by [section 9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673) of the Local Government Amendment Act 1979 (1979 No 59).
+
+</details>
 
 <a id="DLM291096"></a>
 
-#### 14 Power to hold and dispose of shares in company formed to erect flats.
+#### 14 Power to hold and dispose of shares in company formed to erect flats
 
-The Board may from time to time, upon such terms as it thinks fit, acquire, hold, and dispose of shares and other rights in any company or organization formed with the object of acquiring State housing land for the purpose of erecting thereon living accommodation comprising two or more separate flats or apartments or with the object of purchasing State housing land on which such living accommodation has been erected.
+The Corporation may from time to time, upon such terms as it thinks fit, acquire, hold, and dispose of shares and other rights in any company or organization formed with the object of acquiring State housing land for the purpose of erecting thereon living accommodation comprising 2 or more separate flats or apartments or with the object of purchasing State housing land on which such living accommodation has been erected.
 
-### Disposal of State Housing Land
+<details><summary>Amendment history</summary>
+
+- Section 14: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
+
+### Disposal of State housing land
 
 <a id="DLM291098"></a>
 
-#### 15 Disposal of State housing land by sale or lease.
+#### 15 Disposal of State housing land by sale or lease
 
-**1919, No. 32, ss. 12, 25 1937, No. 20, s. 6**
+Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by the Corporation.
 
-Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by the Board.
+1919 No 32 ss 12, 25; 1937 No 20 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291099"></a>
 
-#### 16 Sale of State housing land.
+#### 16 Sale of State housing land
 
-**1950, No. 93, s. 23**
+(1) Subject to any direction of the Minister, any State housing land may be sold for cash or under an agreement for sale in such manner, at such price, and on such terms and conditions as the Corporation thinks fit.
 
-(1) Subject to any direction of the Minister, any State housing land may be sold for cash or under an agreement for sale in such manner, at such price, and on such terms and conditions as the Board thinks fit.
+(2) Without limiting the power of the Corporation to fix the selling price or the terms and conditions of sale in connection with any such sale, it is hereby declared that the Corporation may—
 
-(2) Without limiting the power of the Board to fix the selling price or the terms and conditions of sale in connection with any such sale, it is hereby declared that the Board may—
+- (a) allow discount at such rate as it thinks fit on any money so paid in excess of a minimum deposit, and on any principal money paid in respect of the selling price in excess of the payments of principal for the time being due in respect of the sale:
+- (b) allow the remission of the whole or any part of the unpaid balance of the selling price on the death of the purchaser or of any other specified person whom the Corporation considers to be the wage earner of the purchaser's household before the purchaser or specified person attains an age to be fixed by the Corporation in consideration of a payment of such amount, or of an increase of the selling price by such amount, as the Corporation may determine:
+- (c) make the sale conditional on the land not being sold within a specified period fixed by the Corporation without the land being offered to the Crown at a price to be agreed upon or determined by arbitration:
+- (d) make the sale conditional on the purchaser remaining the sole owner of the land for a specified period fixed by the Corporation, and on the purchaser residing and making his home in a dwelling erected on the land and not parting with the possession of it during that period; and may permit these conditions to be fulfilled, in the event of the purchaser's death, by a specified member of the purchaser's household approved by the Corporation either at the time of sale or subsequently:
+- (e) allow a reduction of the rate of interest on the whole or any part of the purchase price, and a remission of interest on such part of the purchase price as the Corporation thinks fit, while the terms and conditions of the sale or any specified terms and conditions are being fulfilled:
+- (f) allow a remission of part of the purchase price if the terms and conditions of the sale or any specified terms and conditions are complied with for such period as may be fixed by the Corporation:
+- (g) accept as security for any part of the purchase price a mortgage in favour of the Crown.
 
-- (a) Allow discount at such rate as it thinks fit on any money so paid in excess of a minimum deposit, and on any principal money paid in respect of the selling price in excess of the payments of principal for the time being due in respect of the sale:
-- (b) Allow the remission of the whole or any part of the unpaid balance of the selling price on the death of the purchaser or of any other specified person whom the Board considers to be the wage earner of the purchaser’s household before the purchaser or specified person attains an age to be fixed by the Board in consideration of a payment of such amount, or of an increase of the selling price by such amount, as the Board may determine:
-- (c) Make the sale conditional on the land not being sold within a specified period fixed by the Board without the land being offered to the Crown at a price to be agreed upon or determined by arbitration:
-- (d) Make the sale conditional on the purchaser remaining the sole owner of the land for a specified period fixed by the Board, and on the purchaser residing and making his home in a dwelling erected on the land and not parting with the possession of it during that period; and may permit these conditions to be fulfilled, in the event of the purchaser’s death, by a specified member of the purchaser’s household approved by the Board either at the time of sale or subsequently:
-- (e) Allow a reduction of the rate of interest on the whole or any part of the purchase price, and a remission of interest on such part of the purchase price as the Board thinks fit, while the terms and conditions of the sale or any specified terms and conditions are being fulfilled:
-- (f) Allow a remission of part of the purchase price if the terms and conditions of the sale or any specified terms and conditions are complied with for such period as may be fixed by the Board.
+1950 No 93 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)(c): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)(d): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)(e): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)(f): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 16(2)(g): inserted, on 23 December 1980, by section 2 of the Housing Amendment Act 1980 (1980 No 114).
+
+</details>
 
 <a id="DLM291301"></a>
 
-#### 17 Licences to occupy.
+#### 17 Licences to occupy
 
-**1950, No. 93, s. 24See Reprint of Statutes, Vol. III, p. 7981952, No. 52**
+Where any State housing land has been sold (whether before or after the commencement of this Act) and at the date of the sale the land had a dwelling thereon, then, if after all principal, interest, and other money payable in consequence of the sale have been paid in full the Corporation is unable to confer on the purchaser a title to the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) on account of roads not having been dedicated, surveys not having been completed, or any other reason, the Corporation may issue to the purchaser a licence to occupy the land in such form as the Corporation thinks fit.
 
-Where any State housing land has been sold (whether before or after the commencement of this Act) and at the date of the sale the land had a dwelling thereon, then, if after all principal, interest, and other money payable in consequence of the sale have been paid in full the Board is unable to confer on the purchaser a title to the land under the Land Transfer Act 1952 on account of roads not having been dedicated, surveys not having been completed, or any other reason, the Board may issue to the purchaser a licence to occupy the land in such form as the Board thinks fit.
+1950 No 93 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291302"></a>
 
-#### 18 Registration of agreements and licences.
+#### 18 Registration of agreements and licences
 
-**1950, No. 93, s. 25**
+(1) Notwithstanding anything to the contrary in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), an agreement for sale or a licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) may be registered under the Land Transfer Act 1952 by constituting it a folium of the register book; and the same registration fee shall be payable on any such agreement or licence as on a memorandum of lease.
 
-(1) Notwithstanding anything to the contrary in the Land Transfer Act 1952, an agreement for sale or a licence to occupy under section sixteen or section seventeen of this Act may be registered under the Land Transfer Act 1952 by constituting it a folium of the register book; and the same registration fee shall be payable on any such agreement or licence as on a memorandum of lease.
+(2) Any such agreement or licence may describe the land comprised therein by reference to the plan thereof held by the Corporation as well as by any other mode of description; and, where a copy of that plan is deposited in the Land Registry Office of the district where the land is situated or a plan of the land is endorsed on the agreement or licence, the District Land Registrar for that district shall register the agreement or licence notwithstanding that a plan of the land has not been deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
-**1952, No. 52**
+(3) Where a plan of the land in any such agreement or licence has not been deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, he may, after constituting the agreement or licence a folium of the register book, endorse thereupon the words “Limited as to parcels”; and where a registered agreement or registered licence is so endorsed it shall have the same effect as if it were registered against a certificate of title limited as to parcels under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
 
-(2) Any such agreement or licence may describe the land comprised therein by reference to the plan thereof held by the Corporation as well as by any other mode of description; and, where a copy of that plan is deposited in the Land Registry Office of the district where the land is situated or a plan of the land is endorsed on the agreement or licence, the District Land Registrar for that district shall register the agreement or licence notwithstanding that a plan of the land has not been deposited as required by the District Land Registrar under section one hundred and sixty-seven of the Land Transfer Act 1952.
+(4) Where a plan is deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in respect of the land comprised in any such agreement or licence which is limited as to parcels, the District Land Registrar shall, if necessary, without payment of any further fee, correct the description of the land by making an appropriate endorsement on the folium of the register book constituted by the agreement or licence and shall endorse that folium to show that the agreement or licence is no longer limited as to parcels.
 
-(3) Where a plan of the land in any such agreement or licence has not been deposited as required by the District Land Registrar under section one hundred and sixty-seven of the Land Transfer Act 1952, he may, after constituting the agreement or licence a folium of the register book, endorse thereupon the words “Limited as to parcels”; and where a registered agreement or registered licence is so endorsed it shall have the same effect as if it were registered against a certificate of title limited as to parcels under Part XII of the Land Transfer Act 1952.
-
-(4) Where a plan is deposited as required by the District Land Registrar under section one hundred and sixty-seven of the Land Transfer Act 1952 in respect of the land comprised in any such agreement or licence which is limited as to parcels, the District Land Registrar shall, if necessary, without payment of any further fee, correct the description of the land by making an appropriate endorsement on the folium of the register book constituted by the agreement or licence and shall endorse that folium to show that the agreement or licence is no longer limited as to parcels.
-
-(5) Where any such agreement or licence has been registered as aforesaid (whether before or after the commencement of this Act), every transfer, mortgage, lease, transmission, and other disposition of the land comprised therein may be registered in the same manner, subject to any modifications prescribed by any regulations made under this section, and subject to the provisions of section thirty-seven of this Act, as a similar transfer, mortgage, lease, transmission, or disposition of a registered lease.
+(5) Where any such agreement or licence has been registered as aforesaid (whether before or after the commencement of this Act), every transfer, mortgage, lease, transmission, and other disposition of the land comprised therein may be registered in the same manner, subject to any modifications prescribed by any regulations made under this section, and subject to the provisions of [section 37](#DLM291349), as a similar transfer, mortgage, lease, transmission, or disposition of a registered lease.
 
 (6) The same fee shall be payable on the registration of any transfer, mortgage, lease, transmission, or other disposition of the land comprised in any such agreement or licence, as on the registration of a similar transfer, mortgage, lease, transmission, or other disposition of an estate in fee simple in land.
 
 (7) The covenants, conditions, and restrictions contained or implied in any such agreement or licence registered under this section, and the amount of or allocation of the purchase price or the rate or rates of interest payable thereon, may from time to time be varied by a memorandum of variation thereof signed by the Corporation and the purchaser or licensee for the time being and registered in a form approved by the District Land Registrar. The same registration fee shall be payable on any such memorandum of variation as on a memorandum of extension of a lease. If the land affected by the memorandum of variation is at the time of registration thereof subject to any mortgage, then, except where that mortgage is in favour of the Corporation, the memorandum shall not be binding on the mortgagee unless he has consented thereto in writing upon the memorandum.
 
-(8) Where the Board lawfully rescinds or the purchaser surrenders or partially surrenders any such agreement or licence which has been registered under this section, the Board may send a notice of rescission or surrender to the District Land Registrar, who, without further notice or inquiry and without fee, shall enter a memorial thereof upon the register.
+(8) Where the Corporation lawfully rescinds or the purchaser surrenders or partially surrenders any such agreement or licence which has been registered under this section, the Corporation may send a notice of rescission or surrender to the District Land Registrar, who, without further notice or inquiry and without fee, shall enter a memorial thereof upon the register.
 
-**1952, No. 52**
+(9) Where the purchaser's estate or interest under any such registered agreement or under any such registered licence is subject to any registered encumbrance, lien, or other interest, the District Land Registrar, before issuing a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in respect of the land, shall make all entries necessary to record on the certificate of title every existing registered encumbrance, lien, and interest, in the order of their registered priority; and the purchaser's estate or interest in the land shall be subject to every such encumbrance, lien, and interest as if it had been created in respect of that estate.
 
-(9) Where the purchaser’s estate or interest under any such registered agreement or under any such registered licence is subject to any registered encumbrance, lien, or other interest, the District Land Registrar, before issuing a certificate of title under the Land Transfer Act 1952 in respect of the land, shall make all entries necessary to record on the certificate of title every existing registered encumbrance, lien, and interest, in the order of their registered priority; and the purchaser’s estate or interest in the land shall be subject to every such encumbrance, lien, and interest as if it had been created in respect of that estate.
+1950 No 93 s 25
+
+<details><summary>Amendment history</summary>
+
+- Section 18(8): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291303"></a>
 
-#### 19 Leases and tenancies.
+#### 19 Leases and tenancies
 
-**1919, No. 32, s. 24 1920, No. 49, s. 3**
+Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) and to any general directions of the Minister, every lease or tenancy granted by the Corporation of State housing land shall be on such terms, at such rent, and otherwise as the Corporation may stipulate.
 
-(1) Any lease or tenancy granted by the Board of any State housing land may be on such terms, at such rent, and otherwise as the Board (subject to the general direction of the Minister) thinks fit.
+<details><summary>Amendment history</summary>
 
-(2) Every lease or tenancy granted by the Board shall be in writing, and shall have no effect unless it is in writing.
+- Section 19: replaced, on 1 February 1987, by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
 
-**1955, No. 50**
+</details>
 
-(3) The provisions of section forty-four of the Tenancy Act 1955 shall not apply in respect of State housing land or dwellings thereon.
+<a id="DLM291305"></a>
 
-(4) Notwithstanding anything to the contrary in the Rating Act 1925 or any other Act, the tenant of a dwelling and the land appurtenant thereto let under this Part of this Act shall be deemed not to be an occupier thereof for the purposes of the Rating Act 1925.
+#### 19A Special provisions applying to rent payable under leases and tenancies of State housing land
 
-**See Reprint of Statutes, Vol. VII, p. 977**
+(1) Notwithstanding anything in this Act, the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), any other enactment, or rule of law, for the purposes of determining the rent payable under a lease or tenancy granted by the Corporation in respect of State housing land, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358) and whether or not the land or the lease or tenancy has been vested in Housing New Zealand Limited pursuant to the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427),—
+
+- (a) no term or condition shall be taken to be implied in the lease or tenancy, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358), limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined:
+- (b) no effect shall be given to any representation made by or on behalf of the Corporation, whether before or after the commencement of the [Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358), limiting the rent payable or increases in the rent payable to an amount that is less than the amount stated in or determined under the lease or tenancy agreement or otherwise determined by the Tenancy Tribunal, as the case may be, by reason or on account of any decision, direction, or policy of the Crown to require payment of an amount that is less than the amount so stated or determined.
+
+(2) Nothing in subsection (1) shall be taken as imposing any liability on the Crown or the Corporation to pay compensation to any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 18 August 1992, by [section 2(1)](../1992/77-housing-amendment-act-1992.md#DLM270364) of the Housing Amendment Act 1992 (1992 No 77).
+- Section 19A(1): amended, on 1 July 2006, by [section 5(2)(a)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+
+</details>
 
 <a id="DLM291308"></a>
 
-#### 20 Power to adjust rents.
+#### 20 Power to adjust rents
 
-(1) Notwithstanding anything to the contrary in the Tenancy Act 1955, the Board may at any time and from time to time, if in its discretion it thinks fit, make an assessment fixing the rent payable in respect of any dwellinghouse within the meaning of the Tenancy Act 1955 and the State housing land appurtenant thereto (hereafter in this section referred to as a dwellinghouse), except a dwellinghouse held on a lease or tenancy which is granted for a fixed term exceeding one month at a specified rent payable during that term:
+<details><summary>Amendment history</summary>
 
-Provided that this subsection shall apply to a dwellinghouse held on any such lease or tenancy after the expiration of the fixed term.
+- Section 20: repealed, on 1 February 1987, by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
 
-(2) The rent so assessed in respect of any dwellinghouse may exceed the basic rent of that dwellinghouse, but shall not exceed what, in the opinion of the Board, would be the fair rent of that dwellinghouse if it were fixed under the provisions of the Tenancy Act 1955.
+</details>
 
-(3) Every assessment made under this section shall be in writing signed by any person acting for or on behalf of and under the express or implied authority of the Board, and shall specify a date, being not less than one month after the date of the assessment, on which the assessment will take effect unless before that date an application to a Magistrate’s Court to fix the fair rent of the dwellinghouse under the provisions of the Tenancy Act 1955 is made by or on behalf of the tenant or occupier of the dwellinghouse.
-
-(4) A copy of every assessment made under this section shall, forthwith after it is made, be served by—
-
-- (a) Delivering it to the person or any one of the persons affected by it or to any person appearing to be the occupier of the dwellinghouse; or
-- (b) Sending it by post in a registered letter addressed to the person or any one of the persons, whether by name or description, affected by it either at the dwellinghouse or at his last known place of abode or business in New Zealand; and the receipt of the Post Office for a registered letter so addressed shall be conclusive evidence of the service thereof under this paragraph.
-
-**1955, No. 50**
-
-(5) If an application to the Court to fix the fair rent of the dwellinghouse under the provisions of the Tenancy Act 1955 is not made by or on behalf of the tenant or occupier before the date specified in that behalf in any assessment under this section, or if any such application made before that date is withdrawn or dismissed, the assessment shall take effect on that date and the rent specified therein shall be deemed to be the rent lawfully payable in respect of the dwellinghouse and shall be recoverable from the tenant or occupier accordingly.
-
-(6) The Board may from time to time vary or at any time cancel any assessment made under this section, and a copy of every such cancellation or variation shall be served as aforesaid:
-
-Provided that where the Board desires to vary an assessment to the detriment of the person affected it shall cancel the assessment and make a fresh assessment.
-
-(7) No assessment shall be invalid or defective because any person named therein is no longer a tenant or occupier of the dwellinghouse, or is deceased, or because the notice is addressed to the tenant or the occupier without naming him, so long as the dwellinghouse affected by the notice is so described as reasonably to identify it.
-
-(8) Except as expressly provided in this section, nothing in this section shall deprive any tenant within the meaning of the Tenancy Act 1955 of any right, power, privilege, or other benefit to which he may be entitled under that Act.
-
-**1943, No. 15**
-
-(9) Nothing in section fourteen of the Finance Act (No. 3) 1943 shall prevent or be deemed ever to have prevented the Board from varying the rent payable in respect of any lease or tenancy which was in existence while that section was in force.
-
-(10) The Board shall not be prevented or be deemed ever to have been prevented from varying the rent payable in respect of any lease or tenancy of State housing land (whether granted before or after the commencement of this Act) by reason only of the fact that there is an express or implied agreement that the lease or tenancy shall not be terminated by the Board except upon the ground that the conditions of the lease or tenancy (whether as to the payment of rent or otherwise) have not been complied with.
-
-(11) Section fourteen of the Finance Act (No. 3) 1943 is hereby repealed.
-
-(12) This section shall come into force on the first day of January nineteen hundred and fifty-eight.
+*\[Repealed\]*
 
 <a id="DLM291310"></a>
 
-#### 21 Power of Board to require information, and to terminate sales and leases where false information is furnished.
+#### 21 Power of Corporation to require information, and to terminate sales and leases where false information is furnished
 
-(1) The Board may require any applicant for the purchase, lease, or tenancy of any State housing land on which any dwelling or other building is erected, or the wife or husband of that applicant,—
+(1) The Corporation may require any applicant for the purchase, lease, or tenancy of any State housing land on which any dwelling or other building is erected, or the wife, husband, civil union partner, or de facto partner of that applicant,—
 
-- (a) To furnish such information as the Board may specify as to the means and circumstances of the applicant and of the wife or husband of the applicant:
-- (b) To verify any such information by statutory declaration.
+- (a) to furnish such information as the Corporation may specify as to the means and circumstances of the applicant and of the wife, husband, civil union partner, or de facto partner of the applicant:
+- (b) to verify any such information by statutory declaration.
 
-**See Reprint of Statutes, Vol. II, pp. 442, 222**
+(2) If any such applicant is convicted under section 302 of the Justices of the Peace Act 1927, or under section 133 of the Crimes Act 1908, of an offence in respect of any statutory declaration made for the purposes of this section, the Corporation may thereupon terminate any lease or tenancy or rescind any agreement for sale which it has granted to or entered into with the applicant either alone or together with any other person in respect of any State housing land, and may recover possession of the land to which the lease, tenancy, or agreement relates, notwithstanding anything to the contrary in the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
 
-**1955, No. 50**
+<details><summary>Amendment history</summary>
 
-(2) If any such applicant is convicted under section three hundred and two of the Justices of the Peace Act 1927, or under section one hundred and thirty-three of the Crimes Act 1908, of an offence in respect of any statutory declaration made for the purposes of this section, the Board may thereupon terminate any lease or tenancy or rescind any agreement for sale which it has granted to or entered into with the applicant either alone or together with any other person in respect of any State housing land, and may recover possession of the land to which the lease, tenancy, or agreement relates, notwithstanding anything to the contrary in the Tenancy Act 1955.
+- Section 21 heading: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21(1): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 21(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 21(1)(a): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 21(2): amended, on 1 February 1987, by [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
+- Section 21(2): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291314"></a>
 
-#### 22 Acceptance of money after giving of notice rescinding agreement for sale.
+#### 22 Acceptance of money after giving of notice rescinding agreement for sale
 
-Where any notice rescinding an agreement for sale under this Part of this Act has been given upon default under the agreement—
+Where any notice rescinding an agreement for sale under this Part has been given upon default under the agreement—
 
-- (a) The acceptance by or on behalf of the Corporation of any money payable under the agreement shall not of itself constitute evidence of a new agreement or operate as a waiver of the notice; and
-- (b) It shall not be necessary for the Board to wait any further period or give any other notice or make any further demand, any rule of law or equity to the contrary notwithstanding.
+- (a) the acceptance by or on behalf of the Corporation of any money payable under the agreement shall not of itself constitute evidence of a new agreement or operate as a waiver of the notice; and
+- (b) it shall not be necessary for the Corporation to wait any further period or give any other notice or make any further demand, any rule of law or equity to the contrary notwithstanding.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291315"></a>
 
-#### 23 Recovery of possession of land.
+#### 23 Recovery of possession of land
 
-**1952, No. 52See Reprint of Statutes, Vol. III, p. 798**
+(1) Notwithstanding anything to the contrary in [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 or in any other Act, where the Corporation lawfully rescinds an agreement for sale granted under this Part, the purchaser and all persons claiming through the purchaser shall forthwith vacate the land and yield up possession thereof to the Corporation:
 
-(1) Notwithstanding anything to the contrary in section sixty-three of the Land Transfer Act 1952 or in any other Act, where the Board lawfully rescinds an agreement for sale granted under this Part of this Act, the purchaser and all persons claiming through the purchaser shall forthwith vacate the land and yield up possession thereof to the Corporation:
+provided that this subsection shall not apply to persons who claim by virtue of an instrument approved by the Corporation and who have complied with all the terms and conditions of that approval.
 
-Provided that this subsection shall not apply to persons who claim by virtue of an instrument approved by the Board and who have complied with all the terms and conditions of that approval.
+(2) In any action for possession of State housing land, a certificate by a person purporting to be the manager of any branch of the Corporation as to the value of the land, and as to whether any lease or tenancy has been granted in writing in respect of the land, and as to whether the land is State housing land, or as to any of those matters, shall, in the absence of proof to the contrary, be sufficient evidence in respect of the matter or matters so certified.
 
-(2) In any action for possession of State housing land, a certificate by a person purporting to be the Manager of any Branch of the Corporation as to the value of the land, and as to whether any lease or tenancy has been granted in writing in respect of the land, and as to whether the land is State housing land, or as to any of those matters, shall, in the absence of proof to the contrary, be sufficient evidence in respect of the matter or matters so certified.
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 23(1) proviso: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 ### Easements
 
 <a id="DLM291317"></a>
 
-#### 24 Power to grant easements, etc.
+#### 24 Power to grant easements, etc
 
-**1940, No. 14, s. 9 1943, No. 3, s. 2(4)**
+The Corporation may from time to time grant any easement, right of way, right of occupation, or any other right or privilege or concession in, upon, over, or under any State housing land.
 
-The Board may from time to time grant any easement, right of way, right of occupation, or any other right or privilege or concession in, upon, over, or under any State housing land.
+1940 No 14 s 9; 1943 No 3 s 2(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291318"></a>
 
-#### 25 Corporation may issue easement certificates.
+#### 25 Corporation may issue easement certificates
 
-**1953, No. 115, s. 15**
+Subject to the provisions of this Part, the Corporation may issue the following classes of easement certificates:
 
-Subject to the provisions of this Part of this Act, the Corporation may issue the following classes of easement certificates:
+- (a) pipeline certificates:
+- (b) right of way certificates:
+- (c) party wall certificates.
 
-- (a) Pipe line certificates:
-- (b) Right of way certificates:
-- (c) Party wall certificates.
+1953 No 115 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
 <a id="DLM291319"></a>
 
-#### 26 Pipe line certificates.
+#### 26 Pipeline certificates
 
-**1953, No. 115, s. 16**
+(1) The Corporation may at any time issue a pipeline certificate in any case where,—
 
-(1) The Corporation may at any time issue a pipe line certificate in any case where,—
+- (a) any pipeline has been constructed by the Crown over or through land all or part of which, at the time of the construction, was State housing land; and
+- (b) the pipeline passes over or through more than 1 parcel of land or land which (in the opinion of the Corporation) is intended for subdivision into more than 1 parcel; and
+- (c) 1 or more of the parcels of land has been or is intended to be disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
-- (a) Any pipe line has been constructed by the Crown over or through land all or part of which, at the time of the construction, was State housing land; and
-- (b) The pipe line passes over or through more than one parcel of land or land which (in the opinion of the Board) is intended for subdivision into more than one parcel; and
-- (c) One or more of the parcels of land has been or is intended to be disposed of by way of sale under this Part of this Act or under the provisions of any corresponding former enactment.
+(2) In addition to its powers under subsection (1), the Corporation may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
 
-(2) In addition to its powers under subsection one of this section, the Corporation may at any time issue a pipe line certificate in any case where a section of the pipe line referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
+- (a) the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the District Land Registrar or the Registrar of Deeds; or
+- (b) the right to construct the pipeline was reserved at the time of the disposal of the land by the Crown; or
+- (c) the pipeline was constructed on the land while it belonged to the Crown.
 
-- (a) The consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the District Land Registrar or the Registrar of Deeds; or
-- (b) The right to construct the pipe line was reserved at the time of the disposal of the land by the Crown; or
-- (c) The pipe line was constructed on the land while it belonged to the Crown.
+(3) Every such pipeline certificate shall—
 
-(3) Every such pipe line certificate shall—
+- (a) be executed by the Corporation:
+- (b) specify the land over or through which the pipeline passes and the several parcels of land which are served or (in the opinion of the Corporation) are intended to be served by the pipeline:
+- (c) specify the nature of the pipeline:
+- (d) have endorsed thereon or refer to a diagram showing the several parcels of land served or (in the opinion of the Corporation) intended to be served by the pipeline, and the land over or through which the pipeline has been constructed.
 
-- (a) Be executed by the Corporation:
-- (b) Specify the land over or through which the pipe line passes and the several parcels of land which are served or (in the opinion of the Board) are intended to be served by the pipe line:
-- (c) Specify the nature of the pipe line:
-- (d) Have endorsed thereon or refer to a diagram showing the several parcels of land served or (in the opinion of the Board) intended to be served by the pipe line, and the land over or through which the pipe line has been constructed.
+(4) While any pipeline certificate remains registered in accordance with [section 29](#DLM291322) against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
 
-(4) While any pipe line certificate remains registered in accordance with section twenty-nine of this Act against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
+- (a) the owner for the time being of every parcel of land specified in the certificate as being served or intended to be served by the pipeline shall have a right to the free and uninterrupted use of the pipeline; and a right, for himself and his servants and agents, after giving reasonable notice, to enter upon any land shown in the certificate as land over or through which the pipeline passes and (so far as is reasonably necessary for the purpose) on other land to which the certificate relates for the purpose of relaying or effecting necessary repairs to the pipeline, subject to the restoration as nearly as is reasonably possible of the surface of the land to its former condition:
+- (b) the owner for the time being of any land specified in the certificate as being land over or through which the pipeline passes shall afford to the persons specified in paragraph (a) the full and free exercise of the rights specified in that paragraph in respect of that land:
+- (c) the owner for the time being of each parcel of land specified in the certificate as being served or intended to be served by the pipeline may require and enforce reasonable contribution from all or any other such owners in respect of the cost of executing, providing, and doing all necessary relaying of or repairs to the pipeline, and all things required in respect of the pipeline by any local authority having statutory powers in respect thereof:
 
-- (a) The owner for the time being of every parcel of land specified in the certificate as being served or intended to be served by the pipe line shall have a right to the free and uninterrupted use of the pipe line; and a right, for himself and his servants and agents, after giving reasonable notice, to enter upon any land shown in the certificate as land over or through which the pipe line passes and (so far as is reasonably necessary for the purpose) on other land to which the certificate relates for the purpose of relaying or effecting necessary repairs to the pipe line, subject to the restoration as nearly as is reasonably possible of the surface of the land to its former condition:
-- (b) The owner for the time being of any land specified in the certificate as being land over or through which the pipe line passes shall afford to the persons specified in paragraph (*a*) of this subsection the full and free exercise of the rights specified in that paragraph in respect of that land:
-- (c) The owner for the time being of each parcel of land specified in the certificate as being served or intended to be served by the pipe line may require and enforce reasonable contribution from all or any other such owners in respect of the cost of executing, providing, and doing all necessary relaying of or repairs to the pipe line, and all things required in respect of the pipe line by any local authority having statutory powers in respect thereof:
+  provided that, where relaying or repairs are rendered necessary by the act or default of any 1 or more of the owners, he or they shall bear the whole cost thereof.
 
-  Provided that, where relaying or repairs are rendered necessary by the act or default of any one or more of the owners, he or they shall bear the whole cost thereof.
+(5) Where it is not practicable to show the true course of any pipeline in any pipeline certificate, its position shall be indicated as nearly as possible in the certificate; and, until the contrary is proved, the course so indicated shall be deemed to be the true course. No action shall lie against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any pipeline certificate registered under this Part not indicating the true course of any pipeline referred to therein.
 
-**1952, No. 52**
+1953 No 115 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
-(5) Where it is not practicable to show the true course of any pipe line in any pipe line certificate, its position shall be indicated as nearly as possible in the certificate; and, until the contrary is proved, the course so indicated shall be deemed to be the true course. No action shall lie against the Crown under Part XI of the Land Transfer Act 1952 by reason of any pipe line certificate registered under this Part of this Act not indicating the true course of any pipe line referred to therein.
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(3)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(3)(d): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291320"></a>
 
-#### 27 Right of way certificates.
-
-**1953, No. 115, s. 17**
+#### 27 Right of way certificates
 
 (1) The Corporation may at any time issue a right of way certificate in any case where,—
 
-- (a) In the opinion of the Board, any right of way for the use of pedestrians or vehicles from any legally created road or street or from any land used as a road or street to any parcel or parcels of land which was State housing land when the right of way came into existence passes over other land which was State housing land when the right of way came into existence; and
-- (b) After the right of way came into existence, one or more of the parcels of land has been disposed of by way of sale under this Part of this Act or under the provisions of any corresponding former enactment.
+- (a) in the opinion of the Corporation, any right of way for the use of pedestrians or vehicles from any legally created road or street or from any land used as a road or street to any parcel or parcels of land which was State housing land when the right of way came into existence passes over other land which was State housing land when the right of way came into existence; and
+- (b) after the right of way came into existence, 1 or more of the parcels of land has been disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
 (2) Every such right of way certificate shall—
 
-- (a) Be executed by the Corporation:
-- (b) Specify the several parcels of land served by the right of way and the land over which the right of way exists:
-- (c) Have endorsed thereon or refer to a diagram showing the several parcels of land served by the right of way and the land over which the right of way exists.
+- (a) be executed by the Corporation:
+- (b) specify the several parcels of land served by the right of way and the land over which the right of way exists:
+- (c) have endorsed thereon or refer to a diagram showing the several parcels of land served by the right of way and the land over which the right of way exists.
 
-(3) While any right of way certificate remains registered in accordance with section twenty-nine of this Act against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
+(3) While any right of way certificate remains registered in accordance with [section 29](#DLM291322) against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
 
-- (a) The owner for the time being of any parcel of land specified in the certificate as being served by the right of way shall have the full and free right and liberty for himself, his tenants, agents, workmen, licensees, and invitees (in common with all other persons having the like right) from time to time and at all times by day or night to pass and repass over the land specified in the certificate as land over which the right of way exists with or without domestic animals of any kind and, where practicable, with vehicles and implements of any kind:
-- (b) The owner for the time being of any land specified in the certificate as being land over which the right of way exists shall afford to the persons specified in paragraph (*a*) of this subsection the full and free exercise of the rights specified in paragraph (*a*) of this subsection in respect of that land:
-- (c) The owner for the time being of any parcel of land specified in the certificate as being served by the right of way may require and enforce reasonable contribution from all or any other such owners in respect of the cost of executing, providing, and doing all or any of the things necessary for the proper maintenance or reconstruction of the right of way or lawfully required in respect thereof by any local authority having jurisdiction in the matter.
+- (a) the owner for the time being of any parcel of land specified in the certificate as being served by the right of way shall have the full and free right and liberty for himself, his tenants, agents, workmen, licensees, and invitees (in common with all other persons having the like right) from time to time and at all times by day or night to pass and repass over the land specified in the certificate as land over which the right of way exists with or without domestic animals of any kind and, where practicable, with vehicles and implements of any kind:
+- (b) the owner for the time being of any land specified in the certificate as being land over which the right of way exists shall afford to the persons specified in paragraph (a) the full and free exercise of the rights specified in paragraph (a) in respect of that land:
+- (c) the owner for the time being of any parcel of land specified in the certificate as being served by the right of way may require and enforce reasonable contribution from all or any other such owners in respect of the cost of executing, providing, and doing all or any of the things necessary for the proper maintenance or reconstruction of the right of way or lawfully required in respect thereof by any local authority having jurisdiction in the matter.
+
+1953 No 115 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1)(a): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291321"></a>
 
-#### 28 Party wall certificates.
-
-**1953, No. 115, s. 18**
+#### 28 Party wall certificates
 
 (1) The Corporation may at any time issue a party wall certificate in respect of a party wall in any building if—
 
-- (a) The building was erected or acquired for State housing purposes; and
-- (b) The party wall separates two or more separate dwellings within the building; and
-- (c) One or more of the separate dwellings have been disposed of by way of sale under this Part of this Act or under the provisions of any corresponding former enactment.
+- (a) the building was erected or acquired for State housing purposes; and
+- (b) the party wall separates 2 or more separate dwellings within the building; and
+- (c) 1 or more of the separate dwellings have been disposed of by way of sale under this Part or under the provisions of any corresponding former enactment.
 
 (2) Every such party wall certificate shall—
 
-- (a) Be executed by the Corporation:
-- (b) Specify the party wall to which the certificate relates, the land which is the site of the wall, the separate dwellings of which the party wall forms part, and the land appurtenant to those dwellings:
-- (c) Specify the dwelling or dwellings which have been disposed of by way of sale under this Part of this Act or under the provisions of any corresponding former enactment:
-- (d) Have endorsed thereon or refer to a diagram showing the party wall, dwellings, and land specified in the certificate.
+- (a) be executed by the Corporation:
+- (b) specify the party wall to which the certificate relates, the land which is the site of the wall, the separate dwellings of which the party wall forms part, and the land appurtenant to those dwellings:
+- (c) specify the dwelling or dwellings which have been disposed of by way of sale under this Part or under the provisions of any corresponding former enactment:
+- (d) have endorsed thereon or refer to a diagram showing the party wall, dwellings, and land specified in the certificate.
 
-(3) While any party wall certificate remains registered in accordance with section twenty-nine of this Act against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
+(3) While any party wall certificate remains registered in accordance with [section 29](#DLM291322) against the titles to the land to which the certificate relates, unless the certificate otherwise provides, the following provisions shall apply:
 
-- (a) The owner for the time being of any land on which any part of the party wall forming part of his dwelling is situated shall have the full, free, and uninterrupted right to the use and enjoyment for the purposes of a party wall of any other land shown in the certificate as part of the site of the party wall, and of the portion of the party wall erected on that land:
-- (b) The maintenance, repair, and reinstatement of the part of any party wall which separates any two dwellings shall be borne and done at the joint expense of the owners of the land on which those dwellings are situated, unless any such work has been rendered necessary by the act or default of either of those owners alone, in which event the owner responsible or in default shall bear the whole cost thereof:
-- (c) No owner of any land on which part of any party wall is situated shall, without the consent of the owner of every piece of land on which any other part of the party wall is situated, make any addition to the party wall or impose any additional weight upon it or otherwise expose it to risk of damage.
+- (a) the owner for the time being of any land on which any part of the party wall forming part of his dwelling is situated shall have the full, free, and uninterrupted right to the use and enjoyment for the purposes of a party wall of any other land shown in the certificate as part of the site of the party wall, and of the portion of the party wall erected on that land:
+- (b) the maintenance, repair, and reinstatement of the part of any party wall which separates any 2 dwellings shall be borne and done at the joint expense of the owners of the land on which those dwellings are situated, unless any such work has been rendered necessary by the act or default of either of those owners alone, in which event the owner responsible or in default shall bear the whole cost thereof:
+- (c) no owner of any land on which part of any party wall is situated shall, without the consent of the owner of every piece of land on which any other part of the party wall is situated, make any addition to the party wall or impose any additional weight upon it or otherwise expose it to risk of damage.
+
+1953 No 115 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
 <a id="DLM291322"></a>
 
-#### 29 Registration of easement certificates.
-
-**1953, No. 115, s. 19**
+#### 29 Registration of easement certificates
 
 (1) Any easement certificate issued by the Corporation as aforesaid shall upon presentation for registration be registered by the District Land Registrar or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby; and shall be so registered without production of the duplicate certificate of title or other document of title relating to the land if the Corporation is unable to produce the same. An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
 
@@ -503,328 +571,490 @@ Subject to the provisions of this Part of this Act, the Corporation may issue th
 
 (3) Any easement certificate may be varied, or may be cancelled in respect of all or any of the land indicated in the certificate as affected thereby,—
 
-- (a) By the issue by the Corporation of a further similar certificate specifying the manner in which the easement certificate is to be varied or the extent to which the certificate is to be cancelled:
+- (a) by the issue by the Corporation of a further similar certificate specifying the manner in which the easement certificate is to be varied or the extent to which the certificate is to be cancelled:
 
-  Provided that an easement certificate shall not be varied under this paragraph so as to make it more onerous in respect of any land which is not for the time being State housing land:
+  provided that an easement certificate shall not be varied under this paragraph so as to make it more onerous in respect of any land which is not for the time being State housing land:
 
-- (b) By consent of the owners for the time being of all the land against the title to which the certificate is for the time being registered:
-- (c) By order of the Supreme Court made, subject to section thirty of this Act, on application to the Supreme Court in that behalf.
+- (b) by consent of the owners for the time being of all the land against the title to which the certificate is for the time being registered:
+- (c) by order of the High Court made, subject to [section 30](#DLM291326), on application to the High Court in that behalf.
 
-(4) Any certificate, consent, or order to which subsection three of this section relates shall, upon presentation for registration, be registered by the Registrar as if it were an easement certificate.
+(4) Any certificate, consent, or order to which subsection (3) relates shall, upon presentation for registration, be registered by the Registrar as if it were an easement certificate.
 
-(5) A registration fee of one pound shall be payable on any certificate, consent, or order which may be registered under this section.
+(5) A registration fee of 1 pound shall be payable on any certificate, consent, or order which may be registered under this section.
 
-**1954, No. 76**
+(6) Notwithstanding any rule of law or enactment to the contrary, any easement certificate registered under this section shall be deemed to be binding on any prior or subsequent mortgagee of any of the land or of any interest in any of the land affected by the certificate, and no consent under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or otherwise shall be necessary to the issue or registration thereof.
 
-(6) Notwithstanding any rule of law or enactment to the contrary, any easement certificate registered under this section shall be deemed to be binding on any prior or subsequent mortgagee of any of the land or of any interest in any of the land affected by the certificate, and no consent under the Municipal Corporations Act 1954 or otherwise shall be necessary to the issue or registration thereof.
-
-(7) Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding fifty pounds.
+(7) Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on summary conviction to a fine not exceeding 50 pounds.
 
 (8) The Registrar shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
 
-**1952, No. 52**
+(9) No person shall have any claim against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any omission, mistake, or misfeasance of any person other than the Registrar or his officers or clerks in relation to the registration of a certificate under this section.
 
-(9) No person shall have any claim against the Crown under Part XI of the Land Transfer Act 1952 by reason of any omission, mistake, or misfeasance of any person other than the Registrar or his officers or clerks in relation to the registration of a certificate under this section.
+1953 No 115 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(3)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 29(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM291326"></a>
 
-#### 30 Easement certificate to be evidence of compliance with Act.
+#### 30 Easement certificate to be evidence of compliance with Act
 
-**1953, No. 115, s. 19(6)**
+The issue by the Corporation of any certificate which may be registered under [section 29](#DLM291322) shall,—
 
-The issue by the Corporation of any certificate which may be registered under section twenty-nine of this Act shall,—
+- (a) before the expiration of 12 years from the date of the registration of the certificate under this section, be sufficient evidence in the absence of proof to the contrary that the requirements of this Part in respect of the certificate have been complied with:
+- (b) after the expiration of 12 years from that date, be conclusive evidence that those requirements have been complied with.
 
-- (a) Before the expiration of twelve years from the date of the registration of the certificate under this section, be sufficient evidence in the absence of proof to the contrary that the requirements of this Part of this Act in respect of the certificate have been complied with:
-- (b) After the expiration of twelve years from that date, be conclusive evidence that those requirements have been complied with.
+1953 No 115 [s 19(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
 <a id="DLM291327"></a>
 
-## Part II Accounts and Miscellaneous
+## Part 2 Accounts and miscellaneous
 
 ### Accounts
 
 <a id="DLM291329"></a>
 
-#### 31 Abolition of Housing Account.
+#### 31 Abolition of Housing Account
 
-**1936, No. 12**
+(1) The Housing Account established under section 17 of the State Advances Corporation Act 1936 is hereby abolished.
 
-(1) The Housing Account established under section seventeen of the State Advances Corporation Act 1936 is hereby abolished.
-
-(2) The enactments specified in the First Schedule to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+(2) The enactments specified in [Schedule 1](#DLM291361) are hereby consequentially amended in the manner indicated in that schedule.
 
 <a id="DLM291330"></a>
 
-#### 32 Payments to be made to and by the Corporation.
+#### 32 Payments to be made to and by the Corporation
 
 (1) All amounts payable to the Crown in respect of land, dwellings, buildings, and chattels administered by the Corporation under this Act, and all amounts which if this Act had not been passed would have been payable into the Housing Account, shall be paid to the Corporation.
 
-(2) The Corporation shall pay out of the money received pursuant to subsection one of this section—
+(2) The Corporation shall pay out of the money received pursuant to subsection (1)—
 
-- (a) All necessary expenses which it has to pay for repairing, renovating, rebuilding, and improving any such land, dwellings, buildings, and chattels and keeping them in a fit and proper state:
-- (b) All amounts required for the acquisition of land, dwellings, buildings, and chattels by the Board pursuant to Part I of this Act and for the repair, alteration, enlargement, or improvement thereof:
+- (a) all necessary expenses which it has to pay for repairing, renovating, rebuilding, and improving any such land, dwellings, buildings, and chattels and keeping them in a fit and proper state:
+- (b) all amounts required for the acquisition of land, dwellings, buildings, and chattels by the Corporation pursuant to Part 1 and for the repair, alteration, enlargement, or improvement thereof:
+- (c) interest and other charges on the capital liability to the Crown in respect of the land and buildings administered by the Corporation:
+- (d) all expenses of or incidental to the administration of this Act, including such remuneration to the Corporation in respect of the administration of this Act as may from time to time be approved by the Minister of Finance:
+- (e) the amount of any loans or payments which under the provisions of any other Act would have been payable out of the Housing Account if this Act had not been passed.
 
-**1953, No. 74**
+(3) The Corporation shall make such provision as it thinks fit for the depreciation of assets, insurances, reserves, and for such other matters as are in its opinion necessary.
 
-- (c) Interest and other charges on the capital liability to the Consolidated Fund under the provisions of subsection five of section fourteen of the New Zealand Loans Act 1953 in respect of the land and buildings administered by the Corporation:
-- (d) All expenses of or incidental to the administration of this Act, including such remuneration to the Corporation in respect of the administration of this Act as may from time to time be approved by the Minister of Finance:
-- (e) The amount of any loans or payments which under the provisions of any other Act would have been payable out of the Housing Account if this Act had not been passed.
+(4) Any money required to carry out works authorized under Part 1 may be paid out of money appropriated by Parliament for the purpose.
 
-(3) The Board shall make such provision as it thinks fit for the depreciation of assets, insurances, reserves, and for such other matters as are in its opinion necessary.
+(5) Any money required by the Corporation for the purposes of this Act or for the purposes of any other Act directing that money may be paid or loans made for the purposes of housing may be paid by the Minister of Finance to the Corporation out of public money appropriated by Parliament for the purpose.
 
-(4) Any money required to carry out works authorized under Part I of this Act may be paid out of money appropriated by Parliament for the purpose.
+<details><summary>Amendment history</summary>
 
-(5) Any money required by the Board for the purposes of this Act or for the purposes of any other Act directing that money may be paid or loans made for purposes of housing may be paid by the Minister of Finance to the Corporation without further appropriation than this section out of the National Development Loans Account. When any such payment is made, the authority of the Minister of Finance to borrow money under section eleven of the New Zealand Loans Act 1953 shall be deemed to be extended as if the money so paid had been duly transferred from the National Development Loans Account to another fund or account as mentioned in that section.
+- Section 32(2)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 32(2)(c): amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 32(3): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 32(5): replaced, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM291337"></a>
 
-#### 33 Board to pay money not required for housing purposes to Loans Redemption Account.
+#### 33 Corporation to pay money not required for housing purposes to Crown Bank Account
 
-Where the Board is of the opinion that the amount of money held by it on behalf of the Crown is in excess of the amount reasonably required to meet expenditure under section thirty-two of this Act, it shall pay the amount of the excess to the Public Account to be credited to the Loans Redemption Account.
+Where the Corporation is of the opinion that the amount of money held by it on behalf of the Crown is in excess of the amount reasonably required to meet expenditure under [section 32](#DLM291330), it shall pay the amount of the excess to a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 33 heading: amended, on 1 July 1989, pursuant to [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 33 heading: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 33: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 33: amended, on 1 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
+- Section 33: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+
+</details>
 
 <a id="DLM291339"></a>
 
-#### 34 Annual report.
+#### 34 Annual report
 
-**1919, No. 32, s. 35**
+(1) As soon as practicable after the end of each financial year ending with 30 June, a statement of financial position, a statement of financial performance, and such other statements as may be necessary to show fully the financial results and position (duly audited by the Auditor-General), together with a report on the operations for the financial year in respect of all land, dwellings, buildings, and chattels subject to this Act and under the administration of the Corporation, shall be submitted to the Minister.
 
-(1) As soon as practicable after the end of each financial year ending with the thirty-first day of March, a balance sheet, profit and loss account, and such other statements as may be necessary to show fully the financial results and position (duly audited by the Audit Office), together with a report on the operations for the financial year in respect of all land, dwellings, buildings, and chattels subject to this Act and under the administration of the Corporation, shall be submitted to the Minister.
+(2) A copy of the statement of financial position, statement of financial performance, statements, and report shall be laid before Parliament within 28 days after the date on which they are furnished to the Minister if Parliament is then in session, and, if not, shall be laid before Parliament within 28 days after the date of the commencement of the next ensuing session.
 
-(2) A copy of the balance sheet, account, statements, and report shall be laid before Parliament within twenty-eight days after the date on which they are furnished to the Minister if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the date of the commencement of the next ensuing session.
+1919 No 32 s 35
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 34(1): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 34(1): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 34(1): amended (with effect on 31 March 1989), on 18 August 1992, by [section 38](../1992/76-housing-restructuring-act-1992.md#DLM269648) of the Housing Restructuring Act 1992 (1992 No 76).
+- Section 34(2): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 34(2): amended, on 1 October 1997, pursuant to [section 6(2)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+
+</details>
 
 ### Miscellaneous
 
 <a id="DLM291342"></a>
 
-#### 35 Stamp duty.
+#### 35 Stamp duty
 
-**1919, No. 32, s. 31 1946, No. 41, s. 11**
+<details><summary>Amendment history</summary>
 
-No stamp duty shall be payable on any agreement for sale, lease, licence to occupy, or other instrument or document executed or made for the purposes of the provisions of Part I of this Act or of the provisions of any corresponding former enactment or for the purposes of any regulation made for giving full effect to those provisions or for the due administration thereof:
+- Section 35: repealed, on 1 January 1972, by [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
 
-Provided that, where any land has been purchased or otherwise acquired by any person under Part I of this Act or under the provisions of any corresponding former enactment, nothing in this section shall exempt from payment of stamp duty any conveyance, transfer, assignment, lease, mortgage, or other instrument or document relating to that land executed thereafter by the purchaser or by any other person.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM291344"></a>
 
-#### 36 Execution of documents.
-
-**1919, No. 32, ss. 32, 33 1940, No. 14, s. 10 1947, No. 60, s. 23 1950, No. 93, s. 26**
+#### 36 Execution of documents
 
 (1) Any deed or document required to be executed on behalf of the Crown for the purposes of this Act may be executed on behalf of the Crown by the Corporation, or by the Minister, or by any person authorized by the Minister in that behalf either generally or in respect of any specified deed or document or of any specified class or classes of deeds or documents.
 
-(2) The Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land. Every such transfer shall bear a certificate by the Corporation as to the date of possession fixed in respect of that sale by the relevant agreement for sale:
+(2) The Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land.
 
-Provided that no such certificate shall be necessary in any case where the transfer bears a certificate by the Corporation to the effect that either—
-
-- (a) There was no dwelling on the land at the date of the sale; or
-- (b) Every dwelling on the land at the date of the sale was completely erected before the first day of January, nineteen hundred and thirty-six.
-
-**1952, No. 58**
-
-(3) For the purposes of section nineteen of the Public Works Amendment Act 1952, any request made by the Corporation to any District Land Registrar shall have the same effect as a like request made by the Minister of Works.
+(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by the Corporation to any District Land Registrar shall have the same effect as a like request made by the Minister of Lands.
 
 (4) Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any memorandum of transfer to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
 
-**Reprinted 1954, p. 1367**
-
 (5) For the purposes of the Fencing Act 1908, the occupier of any State housing land shall be deemed to include the Corporation and the Minister; and no person shall be concerned to inquire into the validity of any notice purporting to be signed by or on behalf of the Corporation or the Minister.
+
+1919 No 32 ss 32, 33; 1940 No 14 s 10; 1947 No 60 [s 23](../1947/60-statutes-amendment-act-1947.md#DLM246280); 1950 No 93 s 26
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): amended, on 8 December 1971, by [section 2(a)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
+- Section 36(2) proviso: repealed, on 8 December 1971, by [section 2(b)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
+- Section 36(3): replaced, on 1 April 1988, by section 2 of the Housing Amendment Act 1988 (1988 No 66).
+
+</details>
 
 <a id="DLM291349"></a>
 
-#### 37 Restrictions on registration of instruments executed within seven years after purchase.
+#### 37 Restriction on registration of instruments
 
-**1950, No. 93, s. 25(5)**
+No District Land Registrar shall register any instrument that purports to transfer, lease, or in any other way dispose in whole or in part of the purchaser's interest in any agreement registered under [section 18](#DLM291302) or under the provisions of any corresponding former enactment, unless—
 
-(1) No District Land Registrar shall register any instrument which purports to transfer, mortgage, lease, or in any other way dispose in whole or in part of the purchaser’s interest in any agreement or licence registered under section eighteen of this Act or under the provisions of any corresponding former enactment, or in the land to which any such agreement or licence relates, or in any certificate of title for an estate in fee simple issued in place of any such agreement or licence or pursuant to a memorandum of transfer executed under subsection two of section thirty-six of this Act, unless—
+- (a) the instrument is in favour of the Crown or the Corporation, or the Crown or the Corporation is a party to the instrument; or
+- (b) the instrument is an application to register the settlement of the land as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254); or
+- (c) the instrument is a disposition by way of mortgage; or
+- (d) the consent of the Corporation is endorsed on the instrument.
 
-- (a) The instrument is in favour of the Crown or the Corporation, or the Crown or the Corporation is a party to the instrument; or
+<details><summary>Amendment history</summary>
 
-**1950, No. 43**
+- Section 37: replaced, on 8 December 1971, by [section 3(1)](../1971/101-housing-amendment-act-1971.md#DLM405336) of the Housing Amendment Act 1971 (1971 No 101).
 
-- (b) The instrument is an application to register the land as a joint family home under the Joint Family Homes Act 1950; or
-- (c) The instrument is executed more than seven years after the date of possession fixed by the agreement or licence; or
-- (d) The consent of the Corporation is endorsed on the instrument; or
-- (e) The Corporation certifies that all dwellings upon the land at the date of possession fixed by the agreement or licence were completely erected before the first day of January, nineteen hundred and thirty-six, or that there was no dwelling on the land at the said date of possession; or
-- (f) The Corporation has registered a certificate under subsection three of this section in respect of the land to which the instrument relates.
-
-(2) Every District Land Registrar shall require that every agreement for sale or licence to occupy registered under section eighteen of this Act, shall have endorsed thereon a memorandum stating that all instruments to which subsection one of this section applies are subject to the restrictions imposed by that subsection for a period of seven years after the date of possession fixed by the agreement or licence and specified in the memorandum; and shall endorse a like memorandum on every certificate of title issued instead of any such agreement or licence or pursuant to a memorandum of transfer executed under subsection two of section thirty-six of this Act:
-
-Provided that no such memorandum shall be endorsed on—
-
-- (a) Any such agreement for sale, licence, or certificate of title, if a period of more than seven years from the said date of possession has elapsed, or the Corporation has registered a certificate under subsection three of this section in respect of the land; or
-- (b) Any certificate of title issued pursuant to any such memorandum of transfer, if the transfer bears the certificate of the Corporation that every dwelling upon the land at the said date of possession was completely erected before the first day of January, nineteen hundred and thirty-six, or that there was no dwelling upon the land at the said date of possession.
-
-(3) Where a memorandum relating to the restrictions imposed by this section or by the corresponding provisions of any former enactment has been entered (whether before or after the commencement of this Act), or is required to be entered, upon any agreement for sale, licence, or certificate of title, the Corporation may at any time before the date of the expiry of the restrictions register without fee a certificate that the restrictions are no longer applicable, and thereupon the Registrar shall note the register accordingly and the restrictions shall cease.
+</details>
 
 <a id="DLM291351"></a>
 
-#### 38 Cancellation of restrictions imposed under former legislation on freehold titles in respect of dwellings.
+#### 38 Cancellation of restrictions imposed under former legislation on freehold titles in respect of dwellings
 
-**1925, No. 7, s. 2 1936, No. 12**
+The District Land Registrar for the land registration district in which is situated any land acquired under the Housing Act 1919 or the Workers' Dwellings Act 1910 or any former Workers' Dwellings Act, on presentation to him of any certificate of title issued pursuant to any such Act and having thereon any endorsement or memorial or any restriction or limitation imposed by virtue of the provisions of any such Act or of section 22 of the State Advances Corporation Act 1936, shall, without requiring the payment of any fee, cancel the endorsement or memorial:
 
-The District Land Registrar for the land registration district in which is situated any land acquired under the Housing Act 1919 or the Workers’ Dwellings Act 1910 or any former Workers’ Dwellings Act, on presentation to him of any certificate of title issued pursuant to any such Act and having thereon any endorsement or memorial or any restriction or limitation imposed by virtue of the provisions of any such Act or of section twenty-two of the State Advances Corporation Act 1936, shall, without requiring the payment of any fee, cancel the endorsement or memorial:
+provided that an easement certificate under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md) of the Finance Act (No 2) 1953, shall not be so cancelled unless the Corporation so requests.
 
-**1950, No. 93 1953, No. 115**
+1925 No 7 s 2
 
-Provided that an endorsement or memorial relating to the restrictions imposed by section twenty-five of the Finance Act 1950, or an easement certificate under Part II of the Finance Act (No. 2) 1953, shall not be so cancelled unless the Corporation so requests.
+<details><summary>Amendment history</summary>
+
+- Section 38 proviso: amended, on 8 December 1971, by [section 3(2)](../1971/101-housing-amendment-act-1971.md#DLM405336) of the Housing Amendment Act 1971 (1971 No 101).
+
+</details>
 
 <a id="DLM291353"></a>
 
-#### 39 Corporation agent of the Crown.
-
-**1940, No. 14, s. 11**
+#### 39 Corporation agent of the Crown
 
 In respect of the exercise of its functions under this Act the Corporation shall be deemed to be and always to have been the agent of the Crown, and shall be entitled accordingly to all the privileges which the Crown enjoys. The Corporation shall answer and act in its own name in respect of all such matters.
 
+1940 No 14 s 11
+
 <a id="DLM291354"></a>
 
-#### 40 Regulations.
-
-**1919, No. 32, s. 34**
+#### 40 Regulations
 
 (1) The Governor-General may from time to time, by Order in Council, make all such regulations as in his opinion may be necessary or expedient for giving full effect to the provisions of this Act and for the due administration thereof.
 
 (2) Without limiting the general power hereinbefore conferred, regulations may be made under this section for all or any of the following purposes:
 
-- (a) Prescribing the terms and conditions of agreements for sale of State housing land, including conditions for the rescission of any such agreement:
-- (b) Prescribing the conditions subject to which State housing land or buildings thereon may be let or leased:
-- (c) Prescribing fees payable on applications for land or buildings under Part I of this Act:
-- (d) Prescribing or regulating the mode of registration of instruments under section eighteen of this Act:
+- (a) prescribing the terms and conditions of agreements for sale of State housing land, including conditions for the rescission of any such agreement:
+- (b) prescribing the conditions subject to which State housing land or buildings thereon may be let or leased:
+- (c) prescribing fees payable on applications for land or buildings under Part 1:
+- (d) prescribing or regulating the mode of registration of instruments under [section 18](#DLM291302):
+- (e) empowering the Crown to acquire or construct dwellings for the employees of any Pest Destruction Board constituted under the Agricultural Pest Destruction Act 1967; and prescribing the terms upon which the Crown may sell or lease the dwellings to Pest Destruction Boards, and the terms upon which the provisions of section 17 of the Public Works Amendment Act 1948 may be applied in respect of any such dwelling, and in what circumstances that dwelling may not become a fixture or pass with the land but remain the property of the owner thereof:
+- (f) generally for giving effect to the provisions of this Act.
 
-**1955, No. 28 1948, No. 39**
+(3) *\[Repealed\]*
 
-- (e) Empowering the Crown to acquire or construct dwellings for the employees of any Rabbit Board constituted under the Rabbits Act 1955; and prescribing the terms upon which the Crown may sell or lease the dwellings to Rabbit Boards, and the terms upon which the provisions of section seventeen of the Public Works Amendment Act 1948 may be applied in respect of any such dwelling, and in what circumstances that dwelling may not become a fixture or pass with the land but remain the property of the owner thereof:
-- (f) Generally for giving effect to the provisions of this Act.
+1919 No 32 s 34
 
-(3) All regulations made under this section shall be laid before Parliament within twenty-eight days after the date of the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within twenty-eight days after the date of the commencement of the next ensuing session.
+<details><summary>Amendment history</summary>
+
+- Section 40(2)(e): amended, on 1 April 1968, pursuant to section 126(1) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(2)(e): amended, on 1 April 1968, pursuant to section 126(6) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
+- Section 40(3): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
+
+</details>
 
 <a id="DLM291358"></a>
 
-#### 41 Consequential amendments.
+#### 41 Consequential amendments
 
-**1943, No. 3**
+(1) *\[Repealed\]*
 
-(1) The Ministry of Works Act 1943 is hereby amended—
+(2) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/45-finance-act-no-2-1945.md)*.
 
-- (a) By omitting from subsection two of section two the words “including the erection of dwellings and other works undertaken for the purposes of Part I of the Housing Act 1919. The Minister shall also be charged with the administration of such of the provisions of the Housing Act 1919 and its amendments as relate to the setting apart, reservation, acquisition, development, or improvement of any land for the purposes of Part I of that Act or to any work undertaken for the purposes of the said Part I”:
-- (b) By repealing subsections three and four of section two:
-- (c) By repealing the Schedule.
+(3) Every reference in any other enactment or document to land set apart or held for the purposes of Part 1 of the Housing Act 1919 shall be read as a reference to State housing land under the Housing Act 1955; and every other reference in any enactment or document to the purposes of Part 1 of the Housing Act 1919 shall be read as a reference to State housing purposes under the Housing Act 1955.
 
-**1945, No. 45**
+<details><summary>Amendment history</summary>
 
-(2) Section thirty of the Finance Act (No. 2) 1945 is hereby amended by omitting from subsection four the words “for the purposes of Part I of the Housing Act 1919”, and substituting the words “as State housing land under the Housing Act 1955”.
+- Section 41(1): repealed, on 21 November 1973, by section 3(4) of the Public Works Amendment Act 1973 (1973 No 44).
 
-(3) Every reference in any other enactment or document to land set apart or held for the purposes of Part I of the Housing Act 1919 shall be read as a reference to State housing land under the Housing Act 1955; and every other reference in any enactment or document to the purposes of Part I of the Housing Act 1919 shall be read as a reference to State housing purposes under the Housing Act 1955.
+</details>
 
 <a id="DLM291360"></a>
 
-#### 42 Repeals and savings.
+#### 42 Repeals and savings
 
-(1) The enactments specified in the Second Schedule to this Act are hereby repealed.
-
-**See Reprint of Statutes, Vol VIII, p. 568**
+(1) The enactments specified in [Schedule 2](#DLM291362) are hereby repealed.
 
 (2) Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
 
-**SCHEDULES**
+<a id="DLM291361"></a>
 
-<a id="LMS1098294"></a>
+## Schedule 1 Amendments consequential on abolition of Housing Account
 
-## FIRST SCHEDULE Amendments Consequential on Abolition of Housing Account
+[s 31(2)](#DLM291329)
 
-Section 31(2)
+<a id="DLM4690418"></a>
 
-| Enactment Amended | Nature of Amendment |
-| --- | --- |
-| 1936, No. 16— |  |
-| The Finance Act 1936 | By omitting from section 35 the words “the funds of the Corporation or out of the Housing Account”, and substituting the words “money received by the Corporation under subsection one of section thirty-two of the Housing Act 1955, or out of the other funds of the Corporation”. |
-| 1939, No. 32— |  |
-| The Rural Housing Act 1939 | By omitting from section 9 the words “the Housing Account”, and substituting the words “money received by the Corporation under subsection one of section thirty-two of the Housing Act 1955”. |
-| 1940, No. 23— |  |
-| The Termites Act 1940 | By omitting from section 17(1), from section 19(1), and also from section 20 the words “the Housing Account”, and substituting in each case the words “money received by the Corporation under subsection one of section thirty-two of the Housing Act 1955”. |
-| 1946, No. 41— |  |
-| The Finance Act (No. 2) 1946 | By omitting from section 25(1) the words “the Housing Account”, and substituting the words “money received by the Corporation under subsection one of section thirty-two of the Housing Act 1955”; also by omitting from section 25(3) the words “Housing Account”, and substituting the words “money of the Corporation”. |
-| 1953, No. 73— |  |
-| The Public Revenues Act 1953 | By repealing section 72(*f*). |
+#### Finance Act 1936 (1936 No 16)
 
-<a id="LMS1098295"></a>
+*Amendment(s) incorporated in the Act(s)*.
 
-## SECOND SCHEDULE Enactments Repealed
+<a id="DLM4690419"></a>
 
-Section 42(1)
+#### Finance Act (No 2) 1946 (1946 No 41)
 
-1919, No. 32—
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/41-finance-act-no-2-1946.md)*.
 
-The Housing Act 1919. (Reprint of Statutes, Vol. III, p. 798.)
+<a id="DLM4690420"></a>
 
-1920, No. 49—
+#### Public Revenues Act 1953 (1953 No 73)
 
-The Housing Amendment Act 1920. (Reprint of Statutes, Vol. III, p. 814; Vol. IV, p. 1046.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1921–22, No. 60—
+<a id="DLM4690421"></a>
 
-The Housing Amendment Act 1921–22. (Reprint of Statutes, Vol. III, p. 818; Vol. IV, p. 1048.)
+#### Rural Housing Act 1939 (1939 No 32)
 
-1925, No. 7—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Housing Amendment Act 1925. (Reprint of Statutes, Vol. III, p. 820.)
+<a id="DLM4690422"></a>
 
-1936, No. 12—
+#### Termites Act 1940 (1940 No 23)
 
-The State Advances Corporation Act 1936: Part IV.
+*Amendment(s) incorporated in the Act(s)*.
 
-1936, No. 58—
+<a id="DLM291362"></a>
 
-The Statutes Amendment Act 1936: Section 32.
+## Schedule 2 Enactments repealed
 
-1937, No. 17—
+[s 42(1)](#DLM291360)
 
-The Finance Act 1937: So much of the First Schedule as relates to the Housing Act 1919.
+<a id="DLM3596008"></a>
 
-1937, No. 20—
+#### Finance Act 1937 (1937 No 17)
 
-The State Advances Corporation Amendment Act 1937: Sections 4 to 7 and the Schedule.
+*Amendment(s) incorporated in the Act(s)*.
 
-1940, No. 14—
+<a id="DLM3596011"></a>
 
-The Housing Amendment Act 1940.
+#### Finance Act (No 3) 1943 (1943 No 15)
 
-1943, No. 15—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Finance Act (No. 3) 1943: Section 14(3).
+<a id="DLM3596012"></a>
 
-1946, No. 41—
+#### Finance Act (No 2) 1946 (1946 No 41)
 
-The Finance Act (No. 2) 1946: Sections 11 and 33.
+*Amendment(s) incorporated in the Act(s)*.
 
-1947, No. 60—
+<a id="DLM3596014"></a>
 
-The Statutes Amendment Act 1947: Section 23.
+#### Finance Act 1948 (1948 No 35)
 
-1948, No. 35—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Finance Act 1948: So much of the Schedule as relates to the State Advances Corporation Act 1936.
+<a id="DLM3596015"></a>
 
-1950, No. 93—
+#### Finance Act 1950 (1950 No 93)
 
-The Finance Act 1950: Part II.
+*Amendment(s) incorporated in the Act(s)*.
 
-1952, No. 78—
+<a id="DLM3596019"></a>
 
-The Harbours Amendment Act 1952: Section 11(3).
+#### Finance Act (No 2) 1953 (1953 No 115)
 
-1953, No. 54—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Stamp Duties Amendment Act 1953: So much of the Schedule as relates to the Housing Act 1919.
+<a id="DLM3596016"></a>
 
-1953, No. 74—
+#### Harbours Amendment Act 1952 (1952 No 78)
 
-The New Zealand Loans Act 1953: So much of the Schedule as relates to the Housing Act 1919 and the State Advances Corporation Act 1936.
+*Amendment(s) incorporated in the Act(s)*.
 
-1953, No. 115—
+<a id="DLM3596002"></a>
 
-The Finance Act (No. 2) 1953: Part II.
+#### Housing Act 1919 (1919 No 32)
 
-1954, No. 37—
+<a id="DLM3596003"></a>
 
-The Land Amendment Act 1954: Section 2(3).
+#### Housing Amendment Act 1920 (1920 No 49)
+
+<a id="DLM3596004"></a>
+
+#### Housing Amendment Act 1921–22 (1921–22 No 60)
+
+<a id="DLM3596005"></a>
+
+#### Housing Amendment Act 1925 (1925 No 7)
+
+<a id="DLM3596010"></a>
+
+#### Housing Amendment Act 1940 (1940 No 14)
+
+<a id="DLM3596020"></a>
+
+#### Land Amendment Act 1954 (1954 No 37)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM3596018"></a>
+
+#### New Zealand Loans Act 1953 (1953 No 74)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM3596017"></a>
+
+#### Stamp Duties Amendment Act 1953 (1953 No 54)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM3596006"></a>
+
+#### State Advances Corporation Act 1936 (1936 No 12)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM3596009"></a>
+
+#### State Advances Corporation Amendment Act 1937 (1937 No 20)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM3596007"></a>
+
+#### Statutes Amendment Act 1936 (1936 No 58)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+<a id="DLM3596013"></a>
+
+#### Statutes Amendment Act 1947 (1947 No 60)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Housing Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2006, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [section 5(2)(a)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
+
+Public Audit Act 2001 (2001 No 10): [section 52](../2001/10-public-audit-act-2001.md#DLM88956)
+
+Financial Reporting Amendment Act 1997 (1997 No 17): [section 6](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
+
+[Housing Amendment Act 1992](../1992/77-housing-amendment-act-1992.md#DLM270358) (1992 No 77)
+
+Housing Restructuring Act 1992 (1992 No 76): [section 38](../1992/76-housing-restructuring-act-1992.md#DLM269648)
+
+Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942), [86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+
+Housing Amendment Act 1988 (1988 No 66)
+
+Residential Tenancies Act 1986 (1986 No 120): [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427)
+
+Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
+
+Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
+
+Housing Amendment Act 1980 (1980 No 114)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Local Government Amendment Act 1979 (1979 No 59): [sections 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672), [9(1)](../1979/59-local-government-amendment-act-1979.md#DLM34673)
+
+Housing Corporation Act 1974 (1974 No 19): [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
+
+Public Works Amendment Act 1973 (1973 No 44): section 3(4)
+
+[Housing Amendment Act 1971](../1971/101-housing-amendment-act-1971.md#DLM405329) (1971 No 101)
+
+Stamp and Cheque Duties Act 1971 (1971 No 51): [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040)
+
+Agricultural Pests Destruction Act 1967 (1967 No 147): section 126(1), (6)
+
+State Advances Corporation Act (1965 No 47): [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
