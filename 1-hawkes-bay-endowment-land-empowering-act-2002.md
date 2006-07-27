@@ -9,19 +9,23 @@ assent: "2002-03-30"
 
 # Hawke's Bay Endowment Land Empowering Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/local/2002/1/en/2002-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2002/1-hawkes-bay-endowment-land-empowering-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/local/2002/1/en/2006-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 July 2006
 
 **Assent:** 30 March 2002
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 <a id="DLM86602"></a>
 
 #### 1 Title
 
-This Act is the Hawke’s Bay Endowment Land Empowering Act 2002.
+This Act is the Hawke's Bay Endowment Land Empowering Act 2002.
 
 <a id="DLM86603"></a>
 
@@ -35,15 +39,22 @@ This Act comes into force on the day on which it receives the Royal assent.
 
 The purpose of this Act is—
 
-- (a) to provide that certain land vested in the Hawke’s Bay Regional Council and the Napier City Council can be sold free from endowments; and
+- (a) to provide that certain land vested in the Hawke's Bay Regional Council and the Napier City Council can be sold free from endowments; and
 - (b) to provide that the Councils must hold and use all money received in relation to the land for the improvement, protection, management, or use of—
   - (i) Napier harbour; or
-  - (ii) the coastal marine area in the Councils’ region or district; but
+  - (ii) the coastal marine area in the Councils' region or district; but
 - (c) to provide that—
-  - (i) all money received by the Councils from the sale of the land on or after the commencement of this Act may be used for any purpose specified in their annual plans adopted, for the time being, under section 223D of the Local Government Act 1974; and
-  - (ii) one-half of all money (excluding any money referred to in subparagraph (i)) received by the Councils in relation to the land before 1 July 2003 may be used for specific regional or district projects specified in the Councils’ annual plans adopted for the time being, under section 223D of the Local Government Act 1974; and
+  - (i) all money received by the Councils from the sale of the land on or after the commencement of this Act may be used for any purpose specified in their long-term council community plans in force under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872); and
+  - (ii) one-half of all money (excluding any money referred to in subparagraph (i)) received by the Councils in relation to the land before 1 July 2003 may be used for specific regional or district projects specified in the Councils' long-term council community plans in force under the [Local Government Act 2002](../../public/2002/84-local-government-act-2002.md#DLM170872); and
 - (d) to clarify the terms and conditions on which the Councils may sell the land; and
 - (e) to provide for the valuation of the land to be sold by the Councils.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(c)(i): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 3(c)(ii): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM86606"></a>
 
@@ -53,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 **land**—
 
-- (a) means the land described in Schedule 1; and
+- (a) means the land described in [Schedule 1](#DLM86625); and
 - (b) in relation to an owner, means the parcels of land of which the owner is the registered proprietor; and
 - (c) includes part of the land and an interest in the land
 
@@ -61,13 +72,13 @@ In this Act, unless the context otherwise requires,—
 
 **Napier harbour**—
 
-- (a) means the area of tidal waters enclosed by the arc of a circle of a radius of 3.5 nautical miles based on East Pier light at 39°28.77'S and 176°53.74'E; and
+- (a) means the area of tidal waters enclosed by the arc of a circle of a radius of 3.5 nautical miles based on East Pier light at 39°28.77′S and 176°53.74′E; and
 - (b) includes—
   - (i) the foreshore of the tidal waters referred to in paragraph (a); and
   - (ii) the inner harbour; and
   - (iii) the Ahuriri estuary
 
-**owner** means the Hawke’s Bay Regional Council or the Napier City Council, as the case may require
+**owner** means the Hawke's Bay Regional Council or the Napier City Council, as the case may require
 
 **Registrar** means the Registrar-General of Land.
 
@@ -77,17 +88,24 @@ In this Act, unless the context otherwise requires,—
 
 (1) The land is no longer reserved and set aside for the use, benefit, and endowment of the Napier Harbour Board.
 
-(2) The land is no longer subject to the trusts, reservations, and restrictions imposed by the enactments specified in Schedule 2.
+(2) The land is no longer subject to the trusts, reservations, and restrictions imposed by the enactments specified in [Schedule 2](#DLM86630).
 
 (3) An owner holds and must use all money received in relation to the land for the improvement, protection, management, or use of—
 
 - (a) Napier harbour; or
-- (b) the coastal marine area (as defined in section 2(1) of the Resource Management Act 1991) in the district or region of the owner.
+- (b) the coastal marine area (as defined in [section 2(1)](../../public/1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) in the district or region of the owner.
 
 (4) However, an owner holds and may use—
 
-- (a) all money received from the sale of the land on or after the commencement of this Act for any purpose specified in the owner’s annual plan adopted, for the time being, under section 223D of the Local Government Act 1974; and
-- (b) one-half of all money (excluding any money referred to in paragraph (a)) received in relation to land before 1 July 2003 for specific regional or district projects specified in the owner’s annual plan adopted, for the time being, under section 223D of the Local Government Act 1974.
+- (a) all money received from the sale of the land on or after the commencement of this Act for any purpose specified in the owner's long-term council community plan in force under [section 93](../../public/2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002; and
+- (b) one-half of all money (excluding any money referred to in paragraph (a)) received in relation to land before 1 July 2003 for specific regional or district projects specified in the owner's long-term council community plan in force under [section 93](../../public/2002/84-local-government-act-2002.md#DLM172344) of the Local Government Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4)(a): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(4)(b): amended, on 1 July 2003, by [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+
+</details>
 
 <a id="DLM86619"></a>
 
@@ -103,7 +121,7 @@ In this Act, unless the context otherwise requires,—
 
 (3) Whether a building is one to which subsection (2)(a) or (b) or (c) applies is a matter for the opinion of the owner whose decision is final.
 
-(4) If a purchaser of the fee simple estate in the land is the lessee of the land, the purchaser must (at the purchaser’s cost and to the satisfaction of the owner) arrange for the leasehold interest to be extinguished.
+(4) If a purchaser of the fee simple estate in the land is the lessee of the land, the purchaser must (at the purchaser's cost and to the satisfaction of the owner) arrange for the leasehold interest to be extinguished.
 
 (5) A nomination by a lessee under subsection (2), must be—
 
@@ -114,24 +132,24 @@ In this Act, unless the context otherwise requires,—
 
 #### 7 Terms and conditions of sale
 
-(1) For the purposes of section 6(1), the terms and conditions of sale may include—
+(1) For the purposes of [section 6(1)](#DLM86619), the terms and conditions of sale may include—
 
 - (a) a condition for securing all or part of the purchase price by a mortgage back from the purchaser to the owner; or
 - (b) a condition for the deferred purchase of the land with the rental paid by the purchaser being applied to all or part of the purchase price.
 
-(2) This section does not limit section 6(1).
+(2) This section does not limit [section 6(1)](#DLM86619).
 
 <a id="DLM86621"></a>
 
 #### 8 Valuation of land for purposes of sale
 
-(1) If section 6(2) applies to a proposed sale of land and the lessee is not satisfied with the price sought by the owner, the owner must, if requested to do so by the lessee, have the land valued.
+(1) If [section 6(2)](#DLM86619) applies to a proposed sale of land and the lessee is not satisfied with the price sought by the owner, the owner must, if requested to do so by the lessee, have the land valued.
 
-(2) The land must be valued on the basis of the owner’s interest in the land as lessor.
+(2) The land must be valued on the basis of the owner's interest in the land as lessor.
 
 (3) If, after the land has been valued, the owner and lessee cannot agree on the purchase price, the owner and lessee must agree to submit the valuation of the land to arbitration.
 
-(4) The Arbitration Act 1996 applies to an arbitration under subsection (3) subject to the following provisions:
+(4) The [Arbitration Act 1996](../../public/1996/99-arbitration-act-1996.md#DLM403276) applies to an arbitration under subsection (3) subject to the following provisions:
 
 - (a) the owner and lessee must appoint a single arbitrator, if they can agree on a single arbitrator:
 - (b) the owner and lessee must each appoint an arbitrator, if they cannot agree on a single arbitrator:
@@ -148,14 +166,14 @@ In this Act, unless the context otherwise requires,—
 (3) An instrument complies with this subsection if the instrument—
 
 - (a) relates to land held by an owner; and
-- (b) contains a recital that section 5 applies to the land; and
+- (b) contains a recital that [section 5](#DLM86617) applies to the land; and
 - (c) is executed or appears to be executed by the owner of the land.
 
 <a id="DLM86623"></a>
 
 #### 10 Power to amend Schedule 1
 
-(1) The Governor-General may, by Order in Council, amend Schedule 1 for the purpose of—
+(1) The Governor-General may, by Order in Council, amend [Schedule 1](#DLM86625) for the purpose of—
 
 - (a) correcting any misdescription or error in that schedule:
 - (b) adding details of any land which have been omitted in error.
@@ -175,15 +193,15 @@ The following Acts are repealed:
 
 - (a) Napier Harbour Board Act (1874 No 36):
 - (b) Napier Harbour Board Act (1876 No 92):
-- (c) Hawke’s Bay Harbour Board Empowering Act (1989 No 3) (L).
+- (c) Hawke's Bay Harbour Board Empowering Act (1989 No 3 (L)).
 
 <a id="DLM86625"></a>
 
 ## Schedule 1 Description of land
 
-s 4
+[s 4](#DLM86606)
 
-| Legal description | Certificate of title |
+| **Legal description** | **Certificate of title** |
 | --- | --- |
 | LOT 466 & 467 DP 9059 | 150/81 |
 | LOT 499 DP 2451 | 158/43 |
@@ -193,7 +211,7 @@ s 4
 | LOT 120 & 132 DP 9950 | 178/33 |
 | LOT 3 & 73 DP 10182 | 195/31 |
 | LOT 12, 13, 18 & 19 DP 7872 | 200/31 |
-| LOT 2 DP 3976 | 54/215 |
+| LOT 2 DP3976 | 54/215 |
 | LOT 11 DP 3976 | 54/216 |
 | LOT 13 DP 3976 | 54/218 |
 | LOT 14 DP 3976 | 54/219 |
@@ -301,7 +319,7 @@ s 4
 | LOT 197 DP 11149 | B1/1222 |
 | LOT 198 DP 11149 | B1/1223 |
 | LOT 276, 277, 278, 279 & 285 DP 10775 | B2/1134 |
-| LOT 153,154,155 & 156 DP 10775 | B2/1137 |
+| LOT 153, 154, 155 & 156 DP 10775 | B2/1137 |
 | LOTS 25, 26, 27 & 28 DP 6055 | B2/1227 |
 | LOT 21 DP 11103 | B2/1260 |
 | LOT 22 DP 11103 | B2/1261 |
@@ -445,7 +463,7 @@ s 4
 | LOT 284 DP 11194 | B3/96 |
 | LOT 285 DP 11194 | B3/97 |
 | LOT 2 DP 11332 | B3/998 |
-| LOT 3 & 4 DP 11332 | B3/999 |
+| LOT 3 & 4 DP11332 | B3/999 |
 | LOT 410 DP 11432 | B4/1122 |
 | LOT 414 DP 11432 | B4/1124 |
 | LOT 415 DP 11432 | B4/1125 |
@@ -535,7 +553,7 @@ s 4
 | LOT 63 DP 10513 | C1/1356 |
 | LOT 64 DP 10513 | C1/1357 |
 | LOT 65 DP 10513 | C1/1358 |
-| LOT451 DP 11559 | C1/1461 |
+| LOT 451 DP 11559 | C1/1461 |
 | LOT 452 DP 11559 | C1/1462 |
 | LOT 455 DP 11559 | C1/1463 |
 | LOT 459 DP 11559 | C1/1464 |
@@ -861,7 +879,7 @@ s 4
 | LOT 218 DP 11967 | D1/91 |
 | PT LOT 234 DP 6421 | D2/1079 |
 | LOT 33 DP 10513 | D2/1140 |
-| LOT 35 DP 10513 | D 2/1141 |
+| LOT 35 DP 10513 | D2/1141 |
 | LOT 36 DP 10513 | D2/1142 |
 | LOT 49 DP 10513 | D2/1143 |
 | LOT 50 DP 10513 | D2/1144 |
@@ -899,8 +917,8 @@ s 4
 | LOT 2 DP 12414 | D3/341 |
 | LOT 3 DP 12414 | D3/342 |
 | LOT 4 DP 12414 | D3/343 |
-| LOT 1 DP 12480 | D3/457 |
-| LOT 1 DP 12447 | D3/555 |
+| LOT 1 DP12480 | D3/457 |
+| LOT 1 DP12447 | D3/555 |
 | LOT 76 DP 10912 | D3/586 |
 | LOT 77 DP 10912 | D3/587 |
 | LOT 78 DP 10912 | D3/588 |
@@ -951,6 +969,7 @@ s 4
 | LOT 167 DP 12548 | D4/1519 |
 | LOT 174 DP 12548 | D4/1522 |
 | LOT 175 DP 12548 | D4/1523 |
+| LOT 2 DP 12573 | D4/86 |
 | PT LOT 1 DP 8638 | D4/181 |
 | LOT 180 & 181 DP 11967 | D4/192 |
 | LOT 2 DP 8638 | D4/260 |
@@ -990,7 +1009,7 @@ s 4
 | LOT 46 DP 12517 | D4/978 |
 | LOT 47 DP 12517 | D4/979 |
 | LOT 2 DP 12737 | E1/134 |
-| LOT 3 DP 12737 | E1135 |
+| LOT 3 DP 12737 | E1/135 |
 | LOT 1 DP 12638 | E1/141 |
 | PART LOT 109 DP 6598 | E1/142 |
 | LOT 27 DP 10513 | E1/239 |
@@ -1619,7 +1638,7 @@ s 4
 | LOT 105A DP 12809 | K1/1199 |
 | LOT 2 DP 17336 | K1/154 |
 | LOT 2 DP 17250 | K1/990 |
-| PT LOT 2 DP 14906 | Kl/991 |
+| PT LOT 2 DP 14906 | K1/991 |
 | LOT 2 DP 17736 | K2/1114 |
 | LOT 1 DP 18081 | K3/1066 |
 | LOT 1 DP 17937 | K3/944 |
@@ -1643,44 +1662,85 @@ s 4
 | LOT 1 DP 27523 & SEC 1 SO 10871 | W4/25 |
 | LOT 1 DP 27817 | W4/901 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 27 July 2006, by [clause 4](../../../secondary-legislation/pco-drafted/2006/165-hawkes-bay-endowment-land-empowering-act-schedule-1-order-2006.md#DLM390369) of the Hawke's Bay Endowment Land Empowering Act (Schedule 1) Order 2006 (SR 2006/165).
+
+</details>
+
 <a id="DLM86630"></a>
 
 ## Schedule 2 Enactments containing trusts, reservations, and restrictions applying to Napier Harbour Board land
 
-s 5
+[s 5](#DLM86617)
 
 Napier Harbour Board Act 1874
 
 Napier Harbour Board Act 1876
 
-Napier Harbour Board Amendment and Endowment Improvement Act 1887
+[Napier Harbour Board Amendment and Endowment Improvement Act 1887](../1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md#DLM20301)
 
-Napier Harbour Board Amendment and Endowment Improvement Act 1899
+[Napier Harbour Board Amendment and Endowment Improvement Act 1899](../1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md#DLM25860)
 
-Napier Harbour Board Amendment and Endowment Improvement Act 1912
+[Napier Harbour Board Amendment and Endowment Improvement Act 1912](../1912/31-napier-harbour-board-amendment-and-endowment-improvement-act-1912.md#DLM38746)
 
 Napier Harbour Board Empowering and Vesting Act 1917
 
 Napier Harbour Board and Napier High School Empowering Act 1918
 
-Napier Harbour Board Empowering Act 1932–33
+[Napier Harbour Board Empowering Act 1932–33](../1932/7-napier-harbour-board-empowering-act-193233.md#DLM48552)
 
-Napier Harbour Board and Napier Borough Enabling Act 1936
+[Napier Harbour Board and Napier Borough Enabling Act 1936](../1936/4-napier-harbour-board-and-napier-borough-enabling-act-1936.md#DLM49847)
 
-Local Government Act 1974: section 230
+Local Government Act 1974: [section 230](../../public/1974/66-local-government-act-1974.md#DLM419734)
 
-Hawke’s Bay Harbour Board Empowering Act 1989.
+Hawke's Bay Harbour Board Empowering Act 1989.
 
-**Legislative history**
+**Notes**
 
-9 November 2000 Introduction (Bill 82–1)
+### 1 General
 
-22 November 2000 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Hawke's Bay Endowment Land Empowering Act 2002. The reprint incorporates all the amendments to the Act as at 27 July 2006, as specified in the list of amendments at the end of these notes.
 
-27 February 2002 Reported from Local Government and Environment Committee (Bill 82–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-13 March 2002 Second reading
+### 2 Status of reprints
 
-27 March 2002 Committee of the whole House, third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-30 March 2002 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Hawke's Bay Endowment Land Empowering Act (Schedule 1) Order 2006](../../../secondary-legislation/pco-drafted/2006/165-hawkes-bay-endowment-land-empowering-act-schedule-1-order-2006.md#DLM390359) (SR 2006/165)
+
+Local Government Act 2002 (2002 No 84): [section 262](../../public/2002/84-local-government-act-2002.md#DLM174088)
