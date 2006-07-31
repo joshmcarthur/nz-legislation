@@ -10,7 +10,7 @@ gazetted: "2006-08-03"
 
 # Dog Control (National Dog Control Information Database Levy) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/209/en/2006-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/209/en/2006-07-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Silvia Cartwright, Governor-General
 
@@ -93,10 +93,7 @@ This order comes into force on 30 September 2006.
 
 (4) Forty-five percent of the costs must be apportioned among all territorial authorities using the following calculation to determine each territorial authority’s apportionment:
 
-|  |  |
-| --- | --- |
-| a × | b |
-| c |  |
+a × b ÷ c
 
 where—
 
@@ -106,10 +103,7 @@ where—
 
 (5) Forty-five percent of the costs must be apportioned among all territorial authorities using the following calculation to determine each territorial authority’s apportionment:
 
-|  |  |
-| --- | --- |
-| d × | e |
-| f |  |
+d × e ÷ f
 
 where—
 
