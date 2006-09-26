@@ -9,13 +9,27 @@ assent: "1972-10-20"
 
 # Testing Laboratory Registration Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/36/en/1972-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/36-testing-laboratory-registration-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/36/en/2006-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 September 2006
 
 **Assent:** 20 October 1972
 
-An Act to make provision for the registration of testing laboratories and for that purpose to provide for the establishment of a Testing Laboratory Registration Council and to define the powers and functions of the Council.
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
+
+Title
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 26 September 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+
+</details>
 
 <a id="DLM407096"></a>
 
@@ -23,7 +37,19 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Testing Laboratory Registration Act 1972.
 
-(2) This Act shall come into force on the 1st day of January 1973.
+(2) This Act shall come into force on 1 January 1973.
+
+<a id="DLM407097"></a>
+
+#### 1A Purpose
+
+The purpose of this Act is to provide for the development and maintenance of good conformity assessment practice in New Zealand that is consistent with international practice and facilitates trade.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 26 September 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+
+</details>
 
 <a id="DLM407099"></a>
 
@@ -31,13 +57,38 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 In this Act, unless the context otherwise requires,—
 
-“Council” means the Testing Laboratory Registration Council established under this Act:
+**conformity assessment bodies** include testing laboratories, inspection bodies, and certification bodies; and **conformity assessment** is the activity undertaken by conformity assessment bodies
 
-“Minister” means the Minister of Science:
+**Council** means the Testing Laboratory Registration Council established under this Act
 
-“Testing” means determining, in whole or in part, the composition or physical properties of a substance or product, calibrating a piece of equipment, or determining the ability of any substance, product, or piece of equipment to satisfy particular requirements; and “test” has a corresponding meaning:
+**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“Testing laboratory” includes the equipment, facilities, staff, records, procedures, and places used in testing.
+**registration** includes accreditation and other recognition
+
+**testing** means determining, in whole or in part, the composition or physical properties of a substance or product, calibrating a piece of equipment, or determining the ability of any substance, product, or piece of equipment to satisfy particular requirements; and **test** has a corresponding meaning
+
+**testing laboratory** includes the equipment, facilities, staff, records, procedures, and places used in testing.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **conformity assessment bodies**: inserted, on 26 September 2006, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 2 **industrial design**: repealed, on 26 September 2006, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 2 **Minister**: replaced, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
+- Section 2 **registration**: inserted, on 26 September 2006, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+
+</details>
+
+<a id="DLM407521"></a>
+
+#### 2A Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 26 September 2006, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+
+</details>
 
 ### Testing Laboratory Registration Council
 
@@ -47,274 +98,366 @@ In this Act, unless the context otherwise requires,—
 
 (1) There is hereby established for the purposes of this Act a Council, to be known as the Testing Laboratory Registration Council.
 
-(2) The Council shall be a body corporate having perpetual succession and a common seal, and with power to acquire, hold, and dispose of real and personal property, to sue and to be sued, and to do and suffer all such other acts and things as bodies corporate may lawfully do and suffer.
+(2) The Council is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Council except to the extent that this Act expressly provides otherwise.
+
+(4) The members of the Council are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(3): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM407527"></a>
 
 #### 4 Membership of Council
 
-(1) The Council shall consist of—
+(1) The Council consists of 9 members of whom—
 
-- (a) Two members, being persons with a knowledge of testing procedures, to be appointed by the Minister, one of whom shall be appointed as Chairman:
-- (b) Three members to be appointed by the Minister on the nomination of the New Zealand Manufacturers’ Federation Incorporated:
-- (c) One member to be appointed by the Minister on the nomination of the Standards Council established under the Standards Act 1965:
-- (d) The Director-General of the Department of Scientific and Industrial Research:
-- (e) The Secretary of Industries and Commerce:
-- (f) The Secretary of the Government Stores Board.
+- (a) 5 members must be appointed by the Minister under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004; and
+- (b) 4 members must be appointed by the Council itself.
 
-(2) No appointed member shall, by reason of his membership of the Council, be deemed to be employed in the service of the Crown for the purposes of the State Services Act 1962 or of the Superannuation Act 1956.
+(2) In exercising the power of appointment, the Minister shall have regard to—
+
+- (a) nominations put forward by persons or bodies involved or interested in the development and use of conformity assessment:
+- (b) the nominees' knowledge of, and experience in management, and knowledge and experience of conformity assessment.
+
+(3) *\[Repealed\]*
+
+(4) *\[Repealed\]*
+
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 1 January 1989, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
+- Section 4(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(2)(a): amended, on 26 September 2006, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 4(2)(b): amended, on 26 September 2006, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 4(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM407535"></a>
 
 #### 5 Term of office of members
 
-(1) Except as otherwise provided by this Act, the appointed members of the Council shall be appointed for a term not exceeding 3 years but may from time to time be reappointed.
+<details><summary>Amendment history</summary>
 
-(2) Unless he sooner vacates his office under section 6 of this Act, every appointed member shall continue in office until his successor is appointed, notwithstanding that the term for which the member was appointed may have expired.
+- Section 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407537"></a>
 
 #### 6 Extraordinary vacancies
 
-(1) Any appointed member may at any time be removed from office by the Minister for disability, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister, or may at any time resign his office by writing addressed to the Minister.
+<details><summary>Amendment history</summary>
 
-(2) If any appointed member dies, or resigns, or is removed from office, his office shall become vacant and the vacancy so created shall as soon as practicable be filled in the same manner in which the appointment to the vacant office was originally made. Every person so appointed shall be appointed for the residue of the term for which his predecessor was appointed.
+- Section 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The powers of the Council shall not be affected by any vacancy in its membership.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407540"></a>
 
 #### 7 Representation of absent members
 
-(1) If any member of the Council appointed under paragraph (a) of subsection (1) of section 4 of this Act is incapacitated by illness, absence, or other sufficient cause from performing the duties of his office, that member may appoint another person, approved by the Minister in that behalf, to act as his deputy during his incapacity:
+<details><summary>Amendment history</summary>
 
-Provided that any person appointed by the Chairman of the Council shall be appointed to act as his deputy as a member of the Council and not as Chairman of the Council.
+- Section 7: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) If any member of the Council appointed under paragraph (b) or paragraph (c) of subsection (1) of section 4 of this Act is incapacitated by illness, absence, or sufficient cause from performing the duties of his office, the body that nominated that member may nominate another person whom the Chairman of the Council may authorise to act as the deputy of the member during his incapacity.
+</details>
 
-(3) Any person who is a member of the Council by virtue of being an officer of a department of State may authorise an appropriate senior officer of the department to act as his deputy and to attend any meeting of the Council in his place or to do any act which that member may do by virtue of his membership of the Council.
-
-(4) Any deputy appointed or authorised under this section shall, while he acts as such, be deemed to be a member of the Council.
-
-(5) No appointment or authorisation of a deputy, and no acts done by him as such, and no acts done by the Council while any deputy is acting as such, shall be questioned in any proceedings on the grounds that the occasion for his appointment or authorisation had not arisen or had ceased.
+*\[Repealed\]*
 
 <a id="DLM407545"></a>
 
 #### 8 Deputy Chairman
 
-(1) The Council shall, at its first meeting and from time to time thereafter, elect one of its appointed members to be Deputy Chairman to hold office as such for the term of his appointment as a member.
+<details><summary>Amendment history</summary>
 
-(2) The Deputy Chairman shall have and may exercise and perform all the powers and duties of the Chairman—
+- Section 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-- (a) With the consent of the Chairman, at any time during the temporary absence of the Chairman:
-- (b) Without his consent, at any time while the Chairman is incapacitated or prevented by illness or other cause from performing the duties of his office:
-- (c) While there is any vacancy in the office of the Chairman.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407547"></a>
 
 #### 9 Meetings of the Council
 
-(1) The first meeting of the Council shall be held at a time and place to be appointed by the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Subsequent meetings of the Council shall be held at such times and places as the Council or the Chairman from time to time appoints:
+- Section 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-Provided that the Council shall meet at least once in every year.
+</details>
 
-(3) The Chairman may at any time call a special meeting of the Council, and shall call a special meeting of the Council at any time when requested to do so in writing by any 3 members of the Council.
-
-(4) At any meeting of the Council a quorum shall consist of 5 members of the Council.
-
-(5) The Chairman shall preside at every meeting of the Council at which he is present. In the absence of the Chairman the Deputy Chairman shall preside. In the absence from any meeting of both the Chairman and the Deputy Chairman the members present shall appoint one of their number to preside at the meeting.
-
-(6) At any meeting of the Council the person presiding shall have a deliberative vote and shall also have a casting vote.
-
-(7) All questions before the Council at any meeting shall be decided by a majority of the valid votes recorded thereon.
-
-(8) Save as expressly provided by this Act, the Council may regulate the procedure of its meetings.
+*\[Repealed\]*
 
 <a id="DLM407549"></a>
 
 #### 10 Executive committee
 
-(1) The Council may from time to time, by resolution, appoint or discharge or alter or continue or reconstitute an executive committee.
+<details><summary>Amendment history</summary>
 
-(2) The executive committee shall consist of not less than 4 members, and every member of the committee shall be a member of the Council.
+- Section 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The Council may delegate to the executive committee such of its powers and functions as it thinks fit, and, subject to any general or special directions attached by the Council, those powers and functions may be performed and exercised by the committee with the same effect as if they had been conferred directly by this section and not by delegation.
+</details>
 
-(4) The executive committee purporting to act under any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation, in the absence of proof to the contrary.
-
-(5) Every delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power or function by the Council.
-
-(6) Until any delegation under this section is revoked it shall continue in force according to its tenor, notwithstanding any change in the membership of the Council or of the executive committee.
-
-(7) Subject to any directions given by the Council, the executive committee may regulate its own procedure.
+*\[Repealed\]*
 
 <a id="DLM407551"></a>
 
 #### 11 Special committees
 
-(1) The Council may from time to time, by resolution, appoint or discharge or alter or continue or reconstitute special committees to advise the Council on such matters as are referred to them by the Council.
+<details><summary>Amendment history</summary>
 
-(2) Any person may be appointed to be a member of a special committee notwithstanding that he is not a member of the Council.
+- Section 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Subject to any directions given by the Council, a special committee may regulate its own procedure.
+</details>
 
-### Functions and Powers
+*\[Repealed\]*
+
+### Functions and powers
 
 <a id="DLM407554"></a>
 
 #### 12 Functions of the Council
 
-The general functions of the Council shall be to promote the development and maintenance of good laboratory practice in testing and to establish and maintain a scheme for the registration of testing laboratories in respect of which application is made for registration and which comply with that practice.
+The general functions of the Council are—
+
+- (a) to promote the development and maintenance of good practice in conformity assessment; and to establish and maintain a registration scheme for conformity assessment bodies (except for certification bodies) that comply with that practice; and
+- (b) to develop and maintain international recognition and acceptance of the Council's registration scheme; and to maintain appropriate international relationships consistent with the Council's functions under this section; and
+- (c) if the Council chooses, to provide certification services; and
+- (d) to perform any other functions that the Minister may direct the Council to perform in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 26 September 2006, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+
+</details>
 
 <a id="DLM407558"></a>
 
 #### 13 Powers of the Council
 
-(1) The Council shall have all such powers as may be reasonably necessary or expedient to enable it to carry out its functions.
+(1) *\[Repealed\]*
 
-(2) Without limiting the generality of the powers of the Council under subsection (1) of this section it may—
+(2) Without limiting the generality of the powers of the Council under [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004, it may—
 
-- (a) Provide for the registration of testing laboratories in respect of which application is made for registration and which, in the opinion of the Council, comply with the requirements prescribed by the Council, subject to such conditions, including the period of registration, as it thinks fit:
-- (b) Provide for the revocation of the registration of a testing laboratory, after consideration of any submissions made on behalf of the testing laboratory, for failing to comply with all or any of the requirements or conditions prescribed by the Council on the registration of the testing laboratory:
-- (c) Require, in respect of every testing laboratory registered under this Act, the institution and maintenance, to the satisfaction of the Council, of control of the tests for which the testing laboratory is registered, and the maintenance of such records as, in the opinion of the Council, are necessary to establish that such control is maintained:
-- (d) Authorise the endorsement, in the name of the Council, of test documents issued in respect of tests made by a registered testing laboratory, being tests for which the testing laboratory is registered:
-- (e) Co-operate with persons, associations, or organisations engaged in the production of goods in New Zealand and with the Standards Association of New Zealand with the object of maintaining and improving the quality of such goods by the use of testing procedures approved by the Council:
-- (f) Co-operate with any person, association, or organisation outside New Zealand having similar functions or objects, with a view to furthering the functions of the Council:
-- (g) Become a member of or affiliate to any international body concerned with similar functions or objects:
-- (h) Establish and maintain libraries and other sources of information for reference in respect of matters relating to the functions of the Council:
-- (i) Collect and disseminate information relating to the testing of goods, including the publication of reports, pamphlets, books, journals, and other publications:
-- (j) Provide advisory and other services in respect of the testing of goods:
-- (k) Promote research in respect of the methods of testing goods:
-- (l) Promote the development of the testing of goods and its acceptance by producers of goods:
-- (m) Charge fees in respect of the registration of testing laboratories and of any other services rendered:
-- (n) Solicit and accept for the purposes of the Council any money, land, or other property from any person, organisation, local authority, or public body by way of grant, subsidy, donation, gift, subscription, or otherwise; and extend to any person, organisation, local authority, or public body, from whom it accepts any money, land, or other property as aforesaid, such concessions or benefits as it thinks fit:
-- (o) Carry out such other powers and duties as are conferred on it by this Act or otherwise.
+- (a) provide for the registration of conformity assessment bodies (except for certification bodies) that apply for registration and that, in the opinion of the Council, comply with the requirements prescribed by the Council, subject to any conditions, including the period of registration, as the Council thinks fit:
+- (b) provide for the revocation of the registration of a conformity assessment body registered under this Act, after consideration of any submissions made on its behalf, for failing to comply with all or any of the requirements or conditions prescribed by the Council on registration:
+- (c) require, for every conformity assessment body registered under this Act, the institution and maintenance, to the satisfaction of the Council, of control of the services for which the conformity assessment body is registered, and the maintenance of any records that, in the opinion of the Council, are necessary to establish that control is maintained:
+- (d) authorise the endorsement, in the name of the Council, of conformity assessment documents issued for services that are services—
+  - (i) offered by a conformity assessment body registered under this Act; and
+  - (ii) for which the body is registered:
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
+- (h) co-operate with persons, associations, or organisations engaged in the production of goods in New Zealand with the object of maintaining and improving the quality of such goods by the use of conformity assessment practices approved by the Council:
+- (i) co-operate with any person, association, or organisation outside New Zealand having similar functions or objects, with a view to furthering the functions of the Council:
+- (j) become a member of or affiliate to any international body concerned with similar functions or objects:
+- (k) establish and maintain libraries and other sources of information for reference in respect of matters relating to the functions of the Council:
+- (l) collect and disseminate information relating to conformity assessment, including the publication of reports, pamphlets, books, journals, and other publications:
+- (m) provide advisory and other services in respect of conformity assessment:
+- (n) promote research into the methods of conformity assessment:
+- (o) promote the development of the testing of goods and its acceptance by producers of goods:
+- (p) solicit and accept for the purposes of the Council any money, land, or other property from any person, organisation, local authority, or public body by way of grant, subsidy, donation, gift, subscription, or otherwise; and extend to any person, organisation, local authority, or public body, from whom it accepts any money, land, or other property as aforesaid, such concessions or benefits as it thinks fit:
+- (q) *\[Repealed\]*
+- (r) *\[Repealed\]*
+- (s) *\[Repealed\]*
+- (t) *\[Repealed\]*
+- (u) establish training centres, laboratories, consultancies, and other establishments considered necessary for the efficient exercise of its functions:
+- (v) charge fees in respect of the registration under this Act and of any other services rendered:
+- (w) carry out such other powers and duties as are conferred on it by this Act or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 10 December 1988, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
+- Section 13(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 13(2)(a): replaced, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(b): replaced, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(c): replaced, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(d): replaced, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(e): repealed, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(f): repealed, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(g): repealed, on 26 September 2006, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(h): amended, on 26 September 2006, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(l): replaced, on 26 September 2006, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(m): replaced, on 26 September 2006, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(n): replaced, on 26 September 2006, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(q): repealed, on 26 September 2006, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(r): repealed, on 26 September 2006, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(s): repealed, on 26 September 2006, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(t): repealed, on 26 September 2006, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)(u): amended, on 26 September 2006, by [section 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+
+</details>
 
 <a id="DLM407570"></a>
 
 #### 14 Powers of Council with respect to property
 
-(1) With the approval of the Minister, the Council may, out of its funds, purchase, take on lease, or otherwise acquire such land or buildings or parts of buildings as, in the opinion of the Council, are necessary for the performance of its functions, and may sell or exchange any such property, and may pay or receive any money by way of equality of exchange.
+(1) *\[Repealed\]*
 
-(2) The Council may, out of its funds, purchase, take on lease, hire, or otherwise acquire such plant, machinery, or equipment as, in the opinion of the Council, is necessary for the performance of its functions, and may dispose of any such property when it is no longer required.
+(2) *\[Repealed\]*
 
-(3) Nothing in this section shall authorise the sale or exchange of any land granted by the Crown or by any Act as an endowment to the Council.
+(3) Nothing in this Act or any other Act shall authorise the sale or exchange of any land granted by the Crown or by any Act as an endowment to the Council.
 
-(4) Any land held by the Council in trust for a special purpose may, with the consent of the Minister, be sold or exchanged under this section, notwithstanding the terms of the trust; but the proceeds of any such sale, and the land or money obtained by any such exchange, shall be subject to the same or similar trusts, so far as may be, as the land so disposed of.
+(4) Any land held by the Council in trust for a special purpose may be sold or exchanged, notwithstanding the terms of the trust; but the proceeds of any such sale, and the land or money obtained by any such exchange, shall be subject to the same or similar trusts, so far as may be, as the land so disposed of.
 
-(5) The Council may grant leases of any land vested in it for such period and generally upon such terms and conditions as the Council considers necessary or expedient:
+(5) *\[Repealed\]*
 
-Provided that no lease shall be granted for a term exceeding 10 years without the consent in writing of the Minister.
+<details><summary>Amendment history</summary>
+
+- Section 14(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 14(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 14(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 14(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 14(4): amended, on 10 December 1988, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
+- Section 14(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM407578"></a>
 
 #### 15 Staff of the Council
 
-(1) The Council may from time to time appoint such officers and employees, including acting or temporary or casual officers and employees, as it thinks necessary for the efficient exercise of its powers and functions, and may at any time remove any officer or employee from his office or employment.
+<details><summary>Amendment history</summary>
 
-(2) Officers and employees of the Council shall be paid such salaries and allowances (within scales fixed by the Council in agreement with the State Services Commission) as the Council from time to time determines.
+- Section 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Before any officer or employee entrusted by the Council with the custody or control of money by virtue of his office or employment enters on the duties of his office, the Council shall take sufficient security for the faithful execution of his office or employment.
+</details>
 
-(4) Any person in the service of the Crown may be appointed to be an officer or employee of the Council, but no such person shall be entitled to hold office concurrently as an officer or employee of the Council and as a servant of the Crown except—
+*\[Repealed\]*
 
-- (a) In the case of a person subject to Part III of the State Services Act 1962, with the consent of the State Services Commission; and
-- (b) In any other case, with the consent of the Minister of the Crown to whose control he is subject.
-
-(5) The Council shall out of its funds subsidise or contribute to the National Provident Fund or any other fund or scheme established with the approval of the Minister of Finance for the purpose of providing superannuation or retiring allowances for its officers and employees.
-
-(6) Notwithstanding the provisions of any enactment or any rule of law, no member of the Council shall be deemed to be an officer or employee of the Council.
-
-### Financial Provisions
+### Financial provisions
 
 <a id="DLM407586"></a>
 
 #### 16 Funds of the Council
 
-The funds of the Council shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) Any money appropriated by Parliament for the purposes of the Council and approved for payment by the Minister of Finance:
-- (b) All money paid to the Council by way of grants, subsidies, donations, gifts, fees, subscriptions, rent, interest, and royalties:
-- (c) All money derived from the sale of any property held by or on behalf of the Council:
-- (d) All other money and property lawfully received by the Council for its purposes:
-- (e) All accumulations of income derived from any such money or property.
+- Section 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407588"></a>
 
 #### 17 Investment of funds
 
-Subject to the terms of any trust or endowment, any money belonging to the Council and available for investment may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+<details><summary>Amendment history</summary>
+
+- Section 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407590"></a>
 
 #### 18 Borrowing powers
 
-With the prior consent in writing of the Minister of Finance, the Council may borrow money from the Crown or any corporation or person; and (for the purpose of securing any money so borrowed) may mortgage, charge, or pledge any right, title, estate, or interest in any of its property.
+<details><summary>Amendment history</summary>
+
+- Section 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407593"></a>
 
 #### 19 Money to be banked
 
-(1) All money received by the Council, or by any officer or employee of the Council, or by any person authorised to receive money on behalf of the Council, shall, as soon as practicable after its receipt by any of them, be paid into such bank account or bank accounts as the Council from time to time determines.
+<details><summary>Amendment history</summary>
 
-(2) No money shall be withdrawn from any account of the Council except by cheque or other instrument (not being a promissory note or bill) signed by a person authorised by the Council in that behalf and countersigned by another person so authorised:
+- Section 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-Provided that it shall be lawful, with the prior consent in writing of the Audit Office and subject to such conditions as the Audit Office prescribes, for any money to be paid by the Council by cheque bearing facsimiles of the signatures of the persons so authorised to sign cheques, and every cheque bearing those facsimiles shall be deemed to have been duly signed in accordance with this subsection.
+</details>
 
-(3) Every payment of money by the Council shall be authorised by a prior resolution of the Council or shall be submitted to the Council for authorisation at its next ordinary meeting.
-
-(4) The Council may from time to time authorise the opening and operation of an imprest account which may be held jointly in the names of and be operated on by 2 persons approved by the Council in that behalf, or may, with the express approval in writing of the Audit Office but not otherwise, be in the sole name of and operated on by one such person so approved.
-
-(5) The Council shall from time to time by resolution fix the maximum amount that may be held at any time in the imprest account, not exceeding $200 in any case where the account may be operated on by one person acting alone, and not exceeding such amount as the Audit Office may approve in any other case.
-
-(6) Money in the imprest account shall be available only for the payment of salaries and wages and emergency expenditure. A statement of all payments made from the imprest account shall be submitted to the Council for its approval at its next ordinary meeting.
+*\[Repealed\]*
 
 <a id="DLM407595"></a>
 
 #### 20 Accounts
 
-(1) The Council shall keep full and correct accounts of all money received and expended by it, and the accounts shall be audited by the Audit Office, which for that purpose shall have and may exercise all the powers that it has under the Public Revenues Act 1953 in respect of public money and the audit of the accounts of local authorities.
+<details><summary>Amendment history</summary>
 
-(2) The Council shall, as soon as practicable after the end of each financial year ending with the 31st day of March, cause to be prepared a balance sheet and full and true statements and accounts of all of its income and expenditure in that year.
+- Section 20: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM407700"></a>
+
+#### 20A Crown entity
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407703"></a>
 
 #### 21 Exemption from taxes
 
-(1) The Council shall be exempt from the payment of land tax and income tax.
+(1) The Council shall be exempt from the payment of income tax.
 
-(2) The Third Schedule to the Payroll Tax Act 1970 is hereby amended by inserting, after item 41, the following item:
+(2) *\[Repealed\]*
 
-> #### “41a
->
-> The Testing Laboratory Registration Council.”
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(2): repealed, on 1 October 1973, by [section 2(2)(a)](../1973/21-payroll-tax-repeal-act-1973.md#DLM409759) of the Payroll Tax Repeal Act 1973 (1973 No 21).
+
+</details>
 
 <a id="DLM407706"></a>
 
 #### 22 Members not personally liable
 
-(1) No member of the Council or of any committee appointed by the Council shall be personally liable for any act done or default made by the Council or the committee in good faith in the course of the operations of the Council or of the committee.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting the provision of subsection (1) of this section, in any proceedings against any such member in respect of any such act or default alleged to be not in good faith as aforesaid, the member shall not be personally liable if he shows—
+- Section 22: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-- (a) Where the act or default was pursuant to a resolution passed at a meeting of the Council or of the committee of which he was a member, that he was not present when the resolution was passed, or that he voted against it; or
-- (b) Where the act or default was not pursuant to such a resolution, that it occurred without his knowledge, or, if within his knowledge, that it occurred against his protest made at or before the time when it occurred.
+</details>
 
-(3) For the purposes of this section, any such member may at any meeting demand a poll on any proposal before the meeting and require that his vote be recorded thereon, and the person presiding at the meeting shall record the vote accordingly.
+*\[Repealed\]*
 
 <a id="DLM407708"></a>
 
 #### 23 Fees and travelling allowances
 
-(1) The Council is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+<details><summary>Amendment history</summary>
 
-(2) There may be paid to members of the Council and of any committee appointed by the Council, out of the funds of the Council, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- Section 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407710"></a>
 
-#### 24 Contributions to the Council’s funds
+#### 24 Contributions to the Council's funds
 
 For the purpose of providing funds for the exercise of the functions of the Council, any local authority or public body may, without further authority than this section, make grants out of its general funds to the Council for such amount as it thinks fit.
 
@@ -322,51 +465,59 @@ For the purpose of providing funds for the exercise of the functions of the Coun
 
 #### 25 Insurance of members
 
-(1) The Council may from time to time enter into contracts of insurance insuring members of the Council or of any committee appointed by the Council against loss from personal accident arising out of and in the course of the exercise of their powers and duties as members and pay the premium payable in respect of any such contracts.
+<details><summary>Amendment history</summary>
 
-(2) This section shall continue to apply until Part III of the Accident Compensation Act 1972 comes into force, and shall then expire.
+- Section 25: expired, on 1 April 1974, by section 25(2).
 
-### Miscellaneous Provisions
+</details>
+
+*\[Expired\]*
+
+### Miscellaneous provisions
 
 <a id="DLM407714"></a>
 
 #### 26 Annual report
 
-(1) The Council shall furnish to the Minister a report of its proceedings and operations for each financial year, together with a copy of its audited accounts for that year, as soon as practicable after those accounts have been audited by the Audit Office.
+<details><summary>Amendment history</summary>
 
-(2) A copy of the report and the audited accounts shall be laid before Parliament as soon as practicable after their receipt by the Minister.
+- Section 26: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407717"></a>
 
-#### 27 Departments of State to provide services, etc.
+#### 27 Departments of State to provide services, etc
 
-(1) The Crown may from time to time, at the request of the Council, enter into contracts or arrangements for the execution or provision by any department of State of any work or service for the Council, or for the supply to the Council of any goods, stores, or equipment, upon such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
 
-(2) Where at any time during the period ending on the 31st day of March 1974 the Council has not sufficient staff for the purpose of enabling it to exercise all or any of its powers and functions, the Department of Scientific and Industrial Research may provide such staff and services as may be necessary for that purpose.
+- Section 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM407719"></a>
 
 #### 28 Contracts of Council and members
 
-(1) Part II of the First Schedule to the Public Bodies Contracts Act 1959 is hereby amended by inserting in its appropriate alphabetical order the following item:
+<details><summary>Amendment history</summary>
 
-> “The Testing Laboratory Registration Council
->
-> 1972, No. 36—The Testing Laboratory Registration Act 1972.”
+- Section 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) Part II of the First Schedule to the Local Authorities (Members’ Interests) Act 1968 is hereby amended by inserting in its appropriate alphabetical order the following item:
+</details>
 
-> “The Testing Laboratory Registration Council
->
-> 1972, No. 36—The Testing Laboratory Registration Act 1972.”
+*\[Repealed\]*
 
 <a id="DLM407721"></a>
 
-#### 29 Restriction on use of words “Testing Laboratory Registration” in certain circumstances
+#### 29 Restriction on use of words Testing Laboratory Registration in certain circumstances
 
 (1) Except with the consent of the Governor-General in Council, no association or person, whether a body corporate or not, shall exercise its functions under a name which contains the words “Testing Laboratory Registration” or any abbreviation of these words.
 
-(2) Where any Act provides for the registration of any association of persons, the registering authority may refuse registration, if, in its opinion, the use of the name by which the association desires to be registered is prohibited by subsection (1) of this section.
+(2) Where any Act provides for the registration of any association of persons, the registering authority may refuse registration, if, in its opinion, the use of the name by which the association desires to be registered is prohibited by subsection (1).
 
 (3) The provisions of this section shall, with any necessary modifications, apply to a person carrying on business under any name or style other than his own.
 
@@ -382,4 +533,59 @@ For the purpose of providing funds for the exercise of the functions of the Coun
 
 (2) Every person who commits an offence against this Act for which no specific penalty is provided elsewhere than in this section, shall be liable on summary conviction to a fine not exceeding $200 and, in the case of a continuing offence, to a further fine not exceeding $10 for every day on which the offence is continued.
 
-This Act is administered in the Department of Scientific and Industrial Research.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Testing Laboratory Registration Act 1972. The reprint incorporates all the amendments to the Act as at 26 September 2006, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Testing Laboratory Registration Amendment Act 2006 (2006 No 45)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Foundation for Research, Science, and Technology Act 1990 (1990 No 72): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md)
+
+Testing Laboratory Registration Amendment Act 1988 (1988 No 167)
+
+Payroll Tax Repeal Act 1973 (1973 No 21): [section 2(2)(a)](../1973/21-payroll-tax-repeal-act-1973.md#DLM409759)
+
+Testing Laboratory Registration Act 1972: [section 25(2)](#DLM407711)
