@@ -9,37 +9,37 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2003-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2006-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 October 2006
 
 **Assent:** 7 May 2003
 
 **Commencement:** see section 2
 
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by Te Puni Kōkiri.
+
 <a id="DLM193698"></a>
 
 ## Preamble
 
-He kōrero Whakatahi
+#### He kōrero whakataki
 
-(1) I roto i tana Pūrongo mō *Te Reo Māori* (WAI 11) ka whakatauhia e te Rūnanga Whakamana i te Tiriti o Waitangi e whai mana ana te Tiriti o Waitangi ki te whakapūmau wāhi noho tahitanga mō nga iwi e rua ki Aotearoa. Ka whakatau te Rūnanga, he iho matua taketake te reo Māori nō ngā tikanga Māori, ā, me noho tonu mai hei taonga tūturu. Ka puta hoki te whakapae a te Rūnanga mēnā ka taea nga mātāpono me ngā whāinga whānui te whakatutuki ki te kore e kitea he ahurewa tōtika mō te reo Māori. I whakatauhia anō hoki e te Rūnanga he here tā te Tiriti kia kaha ake te ūtanga o te Karauna ki te tiaki i te reo Māori. Ka whakaae te Karauna ki ēnei whakatau:
-
-(2) I te whiu ā-ture, ko te whakatau a te Komiti ā-Ture a te Kaunihera Piriwiri i te marama o Hakihea 1993 *(Kaunihera Māori v Te Toa Ture Tianara* \[1994\] 1 NZLR 513) tōna otinga, ka whakaae te Karauna he here mutunga kore tā ngā mātāpono o te Tiriti o Waitangi ki te pīkau kia pūmau tonu te manaaki i te reo Māori mā te whakamahia o ngā mahi pāpāho reo irirangi, whakaata irirangi anō hoki:
-
-(3) I roto i tērā whiu ā-ture ka whakatakotoria e te Karauna tāna kaupapa takawā e hāngai ana, i tua atu i ētahi atu āhuatanga, ki te whanaketanga o tētahi ratonga whakaata irirangi Māori motuhake. Ko te Aratuku Whakaata Irirangi Māori tētahi otinga nui o te kaupapa i kōkiritia hei tiaki, hei whakatairanga i te reo Māori i runga whakaata irirangi:
-
-(4) Ko te tikanga mā te whakatūranga o te Aratuku Whakaata Irirangi e whai wāhi maru ai te reo Māori me nga tikanga Māori, ā, e whai mana ai, e kaha ake ai te whakatairanga kia tutuki ai te whakaū a te Karauna ki te tiaki ki te whakatairanga anō hoki i te reo Māori me ngā tikanga Māori mā roto i ngā mahi pāpāho:
+- (1) I roto i tana Pūrongo mō *Te Reo Maori* (WAI 11) ka whakatauhia e te Rūnanga Whakamana i te Tiriti o Waitangi e whai mana ana te Tiriti o Waitangi ki te whakapūmau wāhi noho tahitanga mō ngā iwi e rua ki Aotearoa. Ka whakatau te Rūnanga, he iho matua taketake te reo Māori nō ngā tikanga Māori, ā, me noho tonu mai hei taonga tūturu. Ka puta hoki te whakapae a te Rūnanga mēnā ka taea ngā mātāpono me ngā whāinga whānui te whakatutuki ki te kore e kitea he ahurewa tōtika mō te reo Māori. I whakatauhia anō hoki e te Rūnanga he here tā te Tiriti kia kaha ake te ūtanga o te Karauna ki te tiaki i te reo Māori. Ka whakaae te Karauna ki ēnei whakatau:
+- (2) I te whiu ā-ture, ko te whakatau a te Komiti ā-Ture a te Kaunihera Piriwiri i te marama o Hakihea 1993 (*Kaunihera Māori v Te Toa Ture Tianara* \[1994\] 1 NZLR 513) tōna otinga, ka whakaae te Karauna he here mutunga kore tā ngā mātāpono o te Tiriti o Waitangi ki te pīkau kia pūmau tonu te manaaki i te reo Māori mā te whakamahia o ngā mahi pāpāho reo irirangi, whakaata irirangi anō hoki:
+- (3) I roto i tēra whiu ā-ture ka whakatakotoria e te Karauna tāna kaupapa takawā e hāngai ana, i tua atu i ētahi atu āhuatanga, ki te whanaketanga o tētahi ratonga whakaata irirangi Māori motuhake. Ko te Aratuku Whakaata Irirangi Māori tētahi otinga nui o te kaupapa i kōkiritia hei tiaki, hei whakatairanga i te reo Māori i runga whakaata irirangi:
+- (4) Ko te tikanga mā te whakatūranga o te Aratuku Whakaata Irirangi e whai wāhi maru ai te reo Māori me ngā tikanga Māori, ā, e whai mana ai, e kaha ake ai te whakatairanga kia tutuki ai te whakaū a te Karauna ki te tiaki ki te whakatairanga anō hoki i te reo Māori me ngā tikanga Māori mā roto i ngā mahi pāpāho.
 
 #### Background in English
 
-(1) In its *Te Reo Maori Report* (Wai 11), the Waitangi Tribunal found that the Treaty of Waitangi was directed to ensuring a place for 2 peoples in New Zealand. The Tribunal found that the Māori language is an essential part of Māori culture and must be regarded as a taonga, a valued possession. The Tribunal questioned whether the principles and broad objectives of the Treaty of Waitangi could be achieved without a recognised place for the Māori language. The Tribunal found that the Crown is obliged by the Treaty to take active steps to protect the Māori language. The Crown accepted these findings:
-
-(2) In the litigation that culminated in the decision of the Judicial Committee of the Privy Council in December 1993 (*New Zealand Maori Council* v *Attorney General* \[1994\] 1 NZLR 513), the Crown accepted that the principles of the Treaty of Waitangi impose a continuing obligation to take such steps as are reasonable to assist in the preservation of te reo Māori by the use of both radio and television broadcasting:
-
-(3) In that litigation, the Crown outlined a time frame relating to, among other things, the development of special purpose Māori television. The Māori Television Service is a key result of the policy developed for protecting and promoting te reo Māori on television:
-
-(4) The establishment of the Māori Television Service in which te reo Māori me ngā tikanga Māori have a secure place and are recognised and actively promoted is intended to contribute to meeting the Crown’s commitment to the protection and promotion of te reo Māori me ngā tikanga Māori through broadcasting:
-
-The Parliament of New Zealand therefore enacts as follows:
+- (1) In its *Te Reo Maori Report* (Wai 11), the Waitangi Tribunal found that the Treaty of Waitangi was directed to ensuring a place for 2 peoples in New Zealand. The Tribunal found that the Māori language is an essential part of Māori culture and must be regarded as a taonga, a valued possession. The Tribunal questioned whether the principles and broad objectives of the Treaty of Waitangi could be achieved without a recognised place for the Māori language. The Tribunal found that the Crown is obliged by the Treaty to take active steps to protect the Māori language. The Crown accepted these findings:
+- (2) In the litigation that culminated in the decision of the Judicial Committee of the Privy Council in December 1993 (*New Zealand Maori Council v Attorney General* \[1994\] 1 NZLR 513), the Crown accepted that the principles of the Treaty of Waitangi impose a continuing obligation to take such steps as are reasonable to assist in the preservation of te reo Māori by the use of both radio and television broadcasting:
+- (3) In that litigation, the Crown outlined a time frame relating to, among other things, the development of special purpose Māori television. The Māori Television Service is a key result of the policy developed for protecting and promoting te reo Māori on television:
+- (4) The establishment of the Māori Television Service in which te reo Māori me ngā tikanga Māori have a secure place and are recognised and actively promoted is intended to contribute to meeting the Crown's commitment to the protection and promotion of te reo Māori me ngā tikanga Māori through broadcasting.
 
 <a id="DLM194301"></a>
 
@@ -73,8 +73,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 In recognition that the Crown and Māori together have an obligation under the Treaty of Waitangi to preserve, protect, and promote te reo Māori, the purpose of this Act is to provide for—
 
 - (a) the establishment and the functions, duties, and powers of the Service and Te Pūtahi Paoho:
-- (b) the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me nga tikanga Māori:
-- (c) a process to safeguard the UHF right, for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori, if, in performing its functions set out in section 8, the Service does not require the right, or ceases to use the spectrum licences created for its use under that right, or wishes to transfer the right or spectrum licences created under it to a third party other than Te Pūtahi Paoho:
+- (b) the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ngā tikanga Māori:
+- (c) a process to safeguard the UHF right, for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori, if, in performing its functions set out in [section 8](#DLM194345), the Service does not require the right, or ceases to use the spectrum licences created for its use under that right, or wishes to transfer the right or spectrum licences created under it to a third party other than Te Pūtahi Paoho:
 - (d) the framework of accountability for the Service:
 - (e) the termination of Te Reo Māori Television Trust (Te Awhiorangi):
 - (f) the transfer to the Service of the establishment arrangements undertaken during the transition period.
@@ -91,34 +91,34 @@ This Act binds the Crown.
 
 (1) This section is a guide to the general scheme and effect of this Act.
 
-(2) Part 1 has 3 subparts, as follows:
+(2) [Part 1](#DLM194302) has 3 subparts, as follows:
 
-- (a) subpart 1 contains the preliminary provisions for the commencement of the Act, states its purpose, and defines certain terms:
-- (b) subpart 2 contains key provisions about the establishment of the Service, its governing body, and its functions and powers, and provides for its independence in certain respects, and for the protection of certain names:
-- (c) subpart 3 contains provisions that establish Te Pūtahi Paoho, provide for its membership, functions, and powers, for the joint responsibilities of the chairperson of Te Pūtahi Paoho and the responsible Ministers, and for the resolution of disputes between Te Pūtahi Paoho and the responsible Ministers.
+- (a) [subpart 1](#DLM194303) contains the preliminary provisions for the commencement of the Act, states its purpose, and defines certain terms:
+- (b) [subpart 2](#DLM194341) contains key provisions about the establishment of the Service, its governing body, and its functions and powers, and provides for its independence in certain respects, and for the protection of certain names:
+- (c) [subpart 3](#DLM194349) contains provisions that establish Te Pūtahi Paoho, provide for its membership, functions, and powers, for the joint responsibilities of the chairperson of Te Pūtahi Paoho and the responsible Ministers, and for the resolution of disputes between Te Pūtahi Paoho and the responsible Ministers.
 
-(3) Part 2 has 4 subparts, as follows:
+(3) [Part 2](#DLM194357) has 4 subparts, as follows:
 
-- (a) subpart 1 provides for the appointment of the governing body of the Service and the board of directors, sets out the duties of directors, and provides for the transfer of the UHF right to the Service:
-- (b) subpart 2 sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori if specified circumstances arise:
-- (c) subpart 3 sets out the accountability framework for the Service:
-- (d) subpart 4 provides the basis on which the Service may form, or acquire an interest in, a related entity.
+- (a) [subpart 1](#DLM194358) provides for the appointment of the governing body of the Service and the board of directors, sets out the duties of directors, and provides for the transfer of the UHF right to the Service:
+- (b) [subpart 2](#DLM194365) sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori if specified circumstances arise:
+- (c) [subpart 3](#DLM194371) sets out the accountability framework for the Service:
+- (d) [subpart 4](#DLM194520) provides the basis on which the Service may form, or acquire an interest in, a related entity.
 
-(4) Part 3 has 4 subparts, as follows:
+(4) [Part 3](#DLM194524) has 4 subparts, as follows:
 
-- (a) subpart 1 provides for the termination of Te Reo Māori Television Trust (Te Awhiorangi):
-- (b) subpart 2 provides for decisions made and actions taken in relation to establishment arrangements in the transition period to be treated as though made or taken under this Act:
-- (c) subpart 3 provides for the review of this Act by the Minister of Māori Affairs:
-- (d) subpart 4 sets out amendments to the Ombudsmen Act 1975, the Official Information Act 1982, the Broadcasting Act 1989, and the Public Audit Act 2001.
+- (a) [subpart 1](#DLM194548) provides for the termination of Te Reo Māori Television Trust (Te Awhiorangi):
+- (b) [subpart 2](#DLM194553) provides for decisions made and actions taken in relation to establishment arrangements in the transition period to be treated as though made or taken under this Act:
+- (c) [subpart 3](#DLM194558) provides for the review of this Act by the Minister of Māori Affairs:
+- (d) [subpart 4](#DLM194560) sets out amendments to the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364), and the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540).
 
 (5) There are 2 schedules, as follows:
 
-- (a) Schedule 1 lists the organisations that may appoint representatives to Te Pūtahi Paoho, sets out certain procedures for Te Pūtahi Paoho, and provides procedures for dispute resolution:
-- (b) Schedule 2 sets out provisions for,—
-  - (i) in Part 1, the criteria to be taken into account in appointing the directors of the Service:
-  - (ii) in Part 2, the qualification and term of office of directors and the method of their appointment, disclosure of directors’ conflicts of interest, removal of directors from office or their resignation, procedure for board meetings, directors’ remuneration, immunity of directors, delegations by directors and the chief executive, and provisions relating to information:
-  - (iii) in Part 3, provisions on aspects of the Service’s financial governance and its power to contract:
-  - (iv) in Part 4, the appointment of the chief executive and the employment of staff.
+- (a) [Schedule 1](#DLM194565) lists the organisations that may appoint representatives to Te Pūtahi Paoho, sets out certain procedures for Te Pūtahi Paoho, and provides procedures for dispute resolution:
+- (b) [Schedule 2](#DLM194593) sets out provisions for,—
+  - (i) in [Part 1](#DLM194302), the criteria to be taken into account in appointing the directors of the Service:
+  - (ii) in [Part 2](#DLM194357), the qualification and term of office of directors and the method of their appointment, disclosure of directors' conflicts of interest, removal of directors from office or their resignation, procedure for board meetings, directors' remuneration, immunity of directors, delegations by directors and the chief executive, and provisions relating to information:
+  - (iii) in [Part 3](#DLM194524), provisions on aspects of the Service's financial governance and its power to contract:
+  - (iv) in [Part 4](#DLM194951), the appointment of the chief executive and the employment of staff.
 
 <a id="DLM194308"></a>
 
@@ -126,7 +126,7 @@ This Act binds the Crown.
 
 In this Act, unless the context otherwise requires,—
 
-**annual report** means the accountability document, the contents of which are prescribed in section 41
+**annual report** means the accountability document, the contents of which are prescribed in [section 41](#DLM194515)
 
 **board** means the board of directors of the Service
 
@@ -138,28 +138,28 @@ In this Act, unless the context otherwise requires,—
 
 **ngā tikanga Māori**, for the purposes of this Act, means Māori customary values and practices
 
-**output agreement** means the accountability document, the purpose of which is stated in section 37
+**output agreement** means the accountability document, the purpose of which is stated in [section 37](#DLM194510)
 
-**prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with section 29(1)(g)), as having the largest number of viewers for its particular target audiences
+**prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with [section 29(1)(g)](#DLM194399)), as having the largest number of viewers for its particular target audiences
 
-**related entity** means an entity referred to in section 45
+**related entity** means an entity referred to in [section 45](#DLM194521)
 
 **responsible Ministers** means the Minister of Māori Affairs and the Minister of Finance, acting jointly
 
-**Service** means the Māori Television Service established as a statutory corporation by section 7
+**Service** means the Māori Television Service established as a statutory corporation by [section 7](#DLM194343)
 
-**statement of intent** means the accountability document, the purpose of which is stated in section 27
+**statement of intent** means the accountability document, the purpose of which is stated in [section 27](#DLM194396)
 
-**subsidiary** means a subsidiary of the Service within the meaning of section 2 of the Financial Reporting Act 1993
+**subsidiary** means a subsidiary of the Service within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
-**Te Pūtahi Paoho** means the Māori Television Electoral College established by section 12
+**Te Pūtahi Paoho** means the Māori Television Electoral College established by [section 12](#DLM194350)
 
 **te reo Māori** means the Māori language
 
-**UHF right** means an ultra high frequency management right (including any successive management right) that is recorded in the Register of Radio Frequencies under the Radiocommunications Act 1989-
+**UHF right** means an ultra high frequency management right (including any successive management right) that is recorded in the Register of Radio Frequencies under the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575)—
 
 - (a) for a 32 MHz range of frequencies within the limits of 494 and 806 MHz; and
-- (b) for an overall period of 10 years from the date when that right is transferred to the Service under section 21.
+- (b) for an overall period of 10 years from the date when that right is transferred to the Service under [section 21](#DLM194367).
 
 <a id="DLM194341"></a>
 
@@ -175,7 +175,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Service is a body corporate with perpetual succession.
 
-(3) The governing body of the Service is the board of directors, consisting of 7 directors appointed in accordance with section 19.
+(3) The governing body of the Service is the board of directors, consisting of 7 directors appointed in accordance with [section 19](#DLM194362).
 
 ### Key provisions about Māori Television Service
 
@@ -183,7 +183,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 8 Functions of Service
 
-(1) The principal function of the Service is to promote te reo Māori me ngā tikanga Māori through the provision of a high quality, cost-effective Māori television service, in both Māori and English, that informs, educates, and entertains a broad viewing audience, and, in doing so, enriches New Zealand’s society, culture, and heritage.
+(1) The principal function of the Service is to promote te reo Māori me ngā tikanga Māori through the provision of a high quality, cost-effective Māori television service, in both Māori and English, that informs, educates, and entertains a broad viewing audience, and, in doing so, enriches New Zealand's society, culture, and heritage.
 
 (2) The Service must also—
 
@@ -258,29 +258,29 @@ In this Act, unless the context otherwise requires,—
 
 #### 13 Membership of Te Pūtahi Paoho
 
-(1) Each of the organisations listed in Part 1 of Schedule 1 may appoint 1 representative to be a member of Te Pūtahi Paoho.
+(1) Each of the organisations listed in [Part 1](#DLM194566) of Schedule 1 may appoint 1 representative to be a member of Te Pūtahi Paoho.
 
-(2) The chairperson of Te Pūtahi Paoho must notify the chief executive of Te Puni Kōkiri in writing —
+(2) The chairperson of Te Pūtahi Paoho must notify the chief executive of Te Puni Kōkiri in writing—
 
 - (a) of the names of the members of Te Pūtahi Paoho at the commencement day, and the organisation that each person represents; and
 - (b) of any changes in the membership of Te Pūtahi Paoho.
 
-(3) Part 2 of Schedule 1 applies to Te Pūtahi Paoho and its members.
+(3) [Part 2](#DLM194568) of Schedule 1 applies to Te Pūtahi Paoho and its members.
 
 <a id="DLM194352"></a>
 
 #### 14 Change in composition of Te Pūtahi Paoho
 
-(1) The Governor-General may, by Order in Council, amend Part 1 of Schedule 1 by adding or removing the name of an organisation.
+(1) The Governor-General may, by Order in Council, amend [Part 1](#DLM194566) of Schedule 1 by adding or removing the name of an organisation.
 
 (2) An Order in Council may be made only on the recommendation of the Minister of Māori Affairs.
 
-(3) The Minister of Māori Affairs may make a recommendation only at the request of, or with the consent of, the chairperson of Te Pūtahi Paoho authorised by a resolution of Te Pūtahi Paoho.
+(3) The Minister of Maori Affairs may make a recommendation only at the request of, or with the consent of, the chairperson of Te Pūtahi Paoho authorised by a resolution of Te Pūtahi Paoho.
 
 (4) Te Pūtahi Paoho must not pass a resolution in relation to—
 
-- (a) an organisation whose name is to be added to Part 1 of Schedule 1 unless Te Pūtahi Paoho is satisfied that it is an organisation that has a role in promoting te reo Māori:
-- (b) an organisation whose name is to be omitted from Part 1 of Schedule 1 unless—
+- (a) an organisation whose name is to be added to [Part 1](#DLM194566) of Schedule 1 unless Te Pūtahi Paoho is satisfied that it is an organisation that has a role in promoting te reo Māori:
+- (b) an organisation whose name is to be omitted from [Part 1](#DLM194566) of Schedule 1 unless—
   - (i) the organisation wishes to withdraw from Te Pūtahi Paoho; or
   - (ii) Te Pūtahi Paoho is satisfied that the organisation no longer has a role in promoting te reo Māori.
 
@@ -290,11 +290,11 @@ In this Act, unless the context otherwise requires,—
 
 The functions of Te Pūtahi Paoho are—
 
-- (a) to appoint 4 of the 7 directors of the Service in accordance with section 19(a) and, if necessary, remove any of those 4 directors in accordance with clause 11 of Schedule 2; and
-- (b) to provide direction to the chairperson of Te Pūtahi Paoho in the performance and exercise of his or her functions and powers under section 16; and
-- (c) to consider the need to increase or decrease the number of organisations represented on Te Pūtahi Paoho for the purpose of section 14, and to pass resolutions as necessary for that purpose; and
-- (d) to receive the accountability documents prepared by the board under subpart 3 of Part 2; and
-- (e) to safeguard the UHF right in accordance with section 23.
+- (a) to appoint 4 of the 7 directors of the Service in accordance with [section 19(a)](#DLM194362) and, if necessary, remove any of those 4 directors in accordance with [clause 11](#DLM194912) of Schedule 2; and
+- (b) to provide direction to the chairperson of Te Pūtahi Paoho in the performance and exercise of his or her functions and powers under [section 16](#DLM194354); and
+- (c) to consider the need to increase or decrease the number of organisations represented on Te Pūtahi Paoho for the purpose of [section 14](#DLM194352), and to pass resolutions as necessary for that purpose; and
+- (d) to receive the accountability documents prepared by the board under subpart 3 of [Part 2](#DLM194357); and
+- (e) to safeguard the UHF right in accordance with [section 23](#DLM194369).
 
 <a id="DLM194354"></a>
 
@@ -302,14 +302,14 @@ The functions of Te Pūtahi Paoho are—
 
 (1) The responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
 
-- (a) must appoint 1 director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with clause 5 of Schedule 2; and
+- (a) must appoint 1 director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with [clause 5](#DLM194903) of Schedule 2; and
 - (b) must determine the remuneration and other benefits for—
-  - (i) the board in accordance with clauses 21 and 22 of Schedule 2; and
-  - (ii) the governing body of a subsidiary of the Service in accordance with section 47; and
-- (c) must approve the statement of intent prepared by the board under subpart 3 of Part 2; and
-- (d) may direct the board to amend the statement of intent in respect of 1 or more specified items in accordance with section 34; and
+  - (i) the board in accordance with [clauses 21](#DLM194926) and [22](#DLM194927) of Schedule 2; and
+  - (ii) the governing body of a subsidiary of the Service in accordance with [section 47](#DLM194523); and
+- (c) must approve the statement of intent prepared by the board under subpart 3 of [Part 2](#DLM194357); and
+- (d) may direct the board to amend the statement of intent in respect of 1 or more specified items in accordance with [section 34](#DLM194506); and
 - (e) subject to subsection (2), may review the performance of the Service; and
-- (f) may consent to the reappointment of a director for more than 2 terms, in accordance with clause 3(1) of Schedule 2; and
+- (f) may consent to the reappointment of a director for more than 2 terms, in accordance with [clause 3(1)](#DLM194900) of Schedule 2; and
 - (g) must perform any other functions or duties required by this Act.
 
 (2) For the purpose of carrying out a review of the Service, the responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
@@ -317,7 +317,7 @@ The functions of Te Pūtahi Paoho are—
 - (a) must give notice in writing to the Service of their intention to conduct a review; and
 - (b) may require any information from the Service relating to its operation and activities that is relevant to that review.
 
-(3) Clause 29 of Schedule 2 applies to a requirement under subsection (2)(b).
+(3) [Clause 29](#DLM194943) of Schedule 2 applies to a requirement under subsection (2)(b).
 
 ### Dispute resolution
 
@@ -325,9 +325,9 @@ The functions of Te Pūtahi Paoho are—
 
 #### 17 Resolution of disagreement between the responsible Ministers and the chairperson of Te Pūtahi Paoho
 
-(1) If the responsible Ministers and the chairperson of Te Pūtahi Paoho are unable to agree on a matter for which their joint determination is required under section 16, they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with clauses 13 and 14 of Schedule 1.
+(1) If the responsible Ministers and the chairperson of Te Pūtahi Paoho are unable to agree on a matter for which their joint determination is required under [section 16](#DLM194354), they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with [clauses 13](#DLM194585) and [14](#DLM194586) of Schedule 1.
 
-(2) Clauses 15 to 20 of Schedule 1 apply to the process of mediation commenced under this section.
+(2) [Clauses 15 to 20](#DLM194587) of Schedule 1 apply to the process of mediation commenced under this section.
 
 <a id="DLM194357"></a>
 
@@ -349,7 +349,7 @@ The functions of Te Pūtahi Paoho are—
 
 (3) The board has all the powers necessary for carrying out its functions and duties under this Act.
 
-(4) Schedule 2 applies to the board, the directors, and the administration of the Service.
+(4) [Schedule 2](#DLM194593) applies to the board, the directors, and the administration of the Service.
 
 ### Appointment of board of directors
 
@@ -364,7 +364,7 @@ The functions of Te Pūtahi Paoho are—
 
 (2) In making their respective appointments under this section, the responsible Ministers and Te Pūtahi Paoho may appoint a person as a director of the board only if, in their respective opinions, the person has the appropriate skills and experience to assist the Service to perform its functions.
 
-(3) The skills and experience referred to in subsection (2) include (but are not limited to) the criteria set out in Part 1 of Schedule 2.
+(3) The skills and experience referred to in subsection (2) include (but are not limited to) the criteria set out in [Part 1](#DLM194594) of Schedule 2.
 
 ### Duties of directors
 
@@ -380,7 +380,7 @@ A director of the board, when acting as a director, and the board acting collect
   - (i) the nature of the activities of the Service; and
   - (ii) the nature of the action or decision taken by the director; and
   - (iii) the position of the director and the nature of the responsibilities undertaken by him or her; and
-- (d) act in accordance with clause 7 of Schedule 2 (which governs directors’ conflicts of interest); and
+- (d) act in accordance with [clause 7](#DLM194907) of Schedule 2 (which governs directors' conflicts of interest); and
 - (e) not act as a representative of, or promote the views of, any particular person, organisation, or political party; and
 - (f) ensure that the Service—
   - (i) acts within its statutory functions; and
@@ -415,33 +415,33 @@ A director of the board, when acting as a director, and the board acting collect
 
 #### 22 Use of UHF right by Service
 
-As soon as reasonably practicable after the transfer of the UHF right from the Crown to the Service under section 21, the Service must, in performing its functions set out in section 8, decide whether to create for its use spectrum licences under the UHF right.
+As soon as reasonably practicable after the transfer of the UHF right from the Crown to the Service under [section 21](#DLM194367), the Service must, in performing its functions set out in [section 8](#DLM194345), decide whether to create for its use spectrum licences under the UHF right.
 
 <a id="DLM194369"></a>
 
 #### 23 Transfer of UHF right and spectrum licences by Service
 
-(1) If the Service does not require the UHF right transferred by the Crown under section 21, it must transfer the UHF right to Te Pūtahi Paoho.
+(1) If the Service does not require the UHF right transferred by the Crown under [section 21](#DLM194367), it must transfer the UHF right to Te Pūtahi Paoho.
 
-(2) If the Service ceases to use the spectrum licences created for its use under the UHF right in accordance with section 22, it must cancel the spectrum licences.
+(2) If the Service ceases to use the spectrum licences created for its use under the UHF right in accordance with [section 22](#DLM194368), it must cancel the spectrum licences.
 
 (3) If the Service proposes to transfer the UHF right to a third party, or to create spectrum licences for, or to transfer spectrum licences to, a third party (other than Te Pūtahi Paoho), it must—
 
 - (a) prepare and present to Te Pūtahi Paoho a business plan on the proposal; and
 - (b) obtain the agreement of Te Pūtahi Paoho to the proposed transfer.
 
-(4) In subsection (3), **business plan** means a plan stating how a proposal referred to in that subsection would fulfil the Service’s functions set out in section 8, and the terms and conditions of that transfer.
+(4) In subsection (3), **business plan** means a plan stating how a proposal referred to in that subsection would fulfil the Service's functions set out in [section 8](#DLM194345), and the terms and conditions of that transfer.
 
 <a id="DLM194370"></a>
 
 #### 24 Role of Te Pūtahi Paoho in relation to UHF right
 
-(1) If the Service transfers the UHF right to Te Pūtahi Paoho under section 23(1), Te Pūtahi Paoho must, in consultation with the responsible Ministers, transfer the UHF right—
+(1) If the Service transfers the UHF right to Te Pūtahi Paoho under [section 23(1)](#DLM194369), Te Pūtahi Paoho must, in consultation with the responsible Ministers, transfer the UHF right—
 
 - (a) to an appropriate television broadcaster, to be used for the purpose of promoting and protecting te reo Māori me ngā tikanga Māori; or
-- (b) to the Crown, to be used in fulfilling the functions set out in section 8.
+- (b) to the Crown, to be used in fulfilling the functions set out in [section 8](#DLM194345).
 
-(2) If the Service proposes to transfer the UHF right to a third party, or to create spectrum licences for, or to transfer spectrum licences to, a third party under section 23(3), Te Pūtahi Paoho must, before agreeing to the proposal,—
+(2) If the Service proposes to transfer the UHF right to a third party, or to create spectrum licences for, or to transfer spectrum licences to, a third party under [section 23(3)](#DLM194369), Te Pūtahi Paoho must, before agreeing to the proposal,—
 
 - (a) consult with the responsible Ministers; and
 - (b) have regard to the fact that the UHF right was provided to the Service to use for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori.
@@ -458,11 +458,11 @@ In this subpart, unless the context otherwise requires,—
 
 **class of outputs** means a grouping of similar outputs
 
-**effective date** means the date on which a statement of intent or any amendment takes effect in accordance with section 32 or section 36 respectively
+**effective date** means the date on which a statement of intent or any amendment takes effect in accordance with [section 32](#DLM194503) or [section 36](#DLM194508) respectively
 
-**financial report** means the report referred to in section 43
+**financial report** means the report referred to in [section 43](#DLM194518)
 
-**generally accepted accounting practice** has the same meaning it has in section 3 of the Financial Reporting Act 1993
+**generally accepted accounting practice** has the same meaning it has in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993
 
 **group** means a group comprising the Service and its subsidiaries
 
@@ -473,11 +473,11 @@ In this subpart, unless the context otherwise requires,—
 - (a) the goods and services provided or to be provided by the Service in fulfilment of its functions under this Act; but
 - (b) does not include services produced for purchase or consumption solely within the Service
 
-**statement of output objectives** means part of the statement of intent referred to in section 29(1)(h)
+**statement of output objectives** means part of the statement of intent referred to in [section 29(1)(h)](#DLM194399)
 
-**statement of responsibility** means the accountability document described in section 42
+**statement of responsibility** means the accountability document described in [section 42](#DLM194517)
 
-**statement of service performance** means part of the annual report referred to in section 41(1)(c).
+**statement of service performance** means part of the annual report referred to in [section 41(1)(c)](#DLM194515).
 
 ### Key provisions on accountability of Service
 
@@ -493,15 +493,15 @@ In this subpart, unless the context otherwise requires,—
 
 (2) The responsible Ministers must present to the House of Representatives—
 
-- (a) the annual statement of intent (and any amendments provided for under section 34); and
+- (a) the annual statement of intent (and any amendments provided for under [section 34](#DLM194506)); and
 - (b) the annual report.
 
 (3) The Crown must not incur any liability to the Service or expend any money for the use of the Service under an appropriation by Parliament unless—
 
 - (a) a final statement of intent has been presented to the House of Representatives by the responsible Ministers; and
-- (b) the responsible Ministers have agreed to the output agreement prepared by the board on behalf of the Service under section 38 and the output agreement has been made final under section 40(1).
+- (b) the responsible Ministers have agreed to the output agreement prepared by the board on behalf of the Service under [section 38](#DLM194511) and the output agreement has been made final under [section 40(1)](#DLM194513).
 
-### Key document of accountability: statement of intent
+### Key document of accountability: Statement of intent
 
 <a id="DLM194396"></a>
 
@@ -519,7 +519,7 @@ The purpose of a statement of intent is to promote the accountability of the Ser
 
 #### 28 Obligation to prepare statement of intent
 
-(1) The Service must, in accordance with section 31, prepare a statement of intent that—
+(1) The Service must, in accordance with [section 31](#DLM194502), prepare a statement of intent that—
 
 - (a) relates to at least—
   - (i) the next financial year; and
@@ -597,7 +597,7 @@ The statement of intent must identify and state the matters on which the Service
 
 (5) The statement of intent is final when it has been signed in accordance with subsection (4).
 
-(6) The responsible Ministers must present the statement of intent (and any amendments made under section 34) to the House of Representatives as soon as practicable after it becomes final.
+(6) The responsible Ministers must present the statement of intent (and any amendments made under [section 34](#DLM194506)) to the House of Representatives as soon as practicable after it becomes final.
 
 (7) The responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board must endeavour to finalise the statement of intent in time for it to be presented to the House of Representatives before the beginning of the financial year to which it relates.
 
@@ -607,7 +607,7 @@ The statement of intent must identify and state the matters on which the Service
 
 A statement of intent is effective—
 
-- (a) from the date on which it becomes final under section 31; and
+- (a) from the date on which it becomes final under [section 31](#DLM194502); and
 - (b) until a new statement of intent takes effect in accordance with the Act (even if that date is outside the financial year to which it relates).
 
 ### Amendments to statement of intent
@@ -616,7 +616,7 @@ A statement of intent is effective—
 
 #### 33 When statement of intent may be amended
 
-After a statement of intent becomes final under section 31, it may only be amended if an obligation arises to make a mandatory amendment under section 34.
+After a statement of intent becomes final under [section 31](#DLM194502), it may only be amended if an obligation arises to make a mandatory amendment under [section 34](#DLM194506).
 
 <a id="DLM194506"></a>
 
@@ -641,7 +641,7 @@ After a statement of intent becomes final under section 31, it may only be amend
 
 #### 35 Amendments must be presented to House of Representatives
 
-An amendment made under section 34 must be presented to the House of Representatives by the responsible Ministers as soon as practicable after the amendment has been made.
+An amendment made under [section 34](#DLM194506) must be presented to the House of Representatives by the responsible Ministers as soon as practicable after the amendment has been made.
 
 <a id="DLM194508"></a>
 
@@ -649,10 +649,10 @@ An amendment made under section 34 must be presented to the House of Representat
 
 An amendment is effective,—
 
-- (a) if made under section 34(2), on the day when it is signed by the responsible Ministers and the chairperson of Te Pūtahi Paoho, and by the chairperson of the board, on behalf of the board; and
-- (b) if notified under section 34(3), on the day when it is signed by the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+- (a) if made under [section 34(2)](#DLM194506), on the day when it is signed by the responsible Ministers and the chairperson of Te Pūtahi Paoho, and by the chairperson of the board, on behalf of the board; and
+- (b) if notified under [section 34(3)](#DLM194506), on the day when it is signed by the responsible Ministers and the chairperson of Te Pūtahi Paoho.
 
-### Key document of accountability: output agreement
+### Key document of accountability: Output agreement
 
 <a id="DLM194510"></a>
 
@@ -688,7 +688,7 @@ The purpose of an output agreement is—
 - (a) a clear description of the outputs to be produced under the agreement; and
 - (b) an explanation of the conditions under which the Service will be paid for its outputs; and
 - (c) a description of the delivery standards that the board has agreed to meet; and
-- (d) the amount to be set aside for the operating costs of Te Pūtahi Paoho under clauses 11 and 12 of Schedule 1.
+- (d) the amount to be set aside for the operating costs of Te Pūtahi Paoho under [clauses 11](#DLM194581) and [12](#DLM194583) of Schedule 1.
 
 (3) The output agreement must include any other relevant information, such as the purpose for which the outputs are required, that may assist the board and the responsible Ministers to interpret and implement the output agreement.
 
@@ -697,7 +697,7 @@ The purpose of an output agreement is—
 (5) The amount specified under subsection (2)(d) must be—
 
 - (a) determined in consultation with the chairperson of Te Pūtahi Paoho; and
-- (b) sufficient to meet the costs of the matters provided for in clauses 11 and 12 of Schedule 1.
+- (b) sufficient to meet the costs of the matters provided for in [clauses 11](#DLM194581) and [12](#DLM194583) of Schedule 1.
 
 <a id="DLM194513"></a>
 
@@ -708,9 +708,9 @@ The purpose of an output agreement is—
 - (a) the responsible Ministers; and
 - (b) by the chairperson on behalf of the board.
 
-(2) The board must endeavour to complete, and the responsible Ministers to agree to, the output agreement in a timely manner to permit the payment of the funds appropriated by Parliament to the Service in accordance with section 26(3).
+(2) The board must endeavour to complete, and the responsible Ministers to agree to, the output agreement in a timely manner to permit the payment of the funds appropriated by Parliament to the Service in accordance with [section 26(3)](#DLM194394).
 
-### Key document of accountability: annual report
+### Key document of accountability: Annual report
 
 <a id="DLM194515"></a>
 
@@ -721,7 +721,7 @@ The purpose of an output agreement is—
 - (a) a report on the operations of the Service (and of its subsidiaries); and
 - (b) a comparison between the actual amounts in the financial report and the amounts in the prospective financial information contained in the statement of intent; and
 - (c) a financial report prepared in accordance with generally accepted accounting practice that includes a statement of service performance reporting on the classes of outputs actually produced during the financial year against the forecast classes of outputs specified in the statement of output objectives; and
-- (d) a statement of responsibility prepared in accordance with section 42; and
+- (d) a statement of responsibility prepared in accordance with [section 42](#DLM194517); and
 - (e) the audit report.
 
 (2) The annual report must also include—
@@ -757,7 +757,7 @@ The purpose of an output agreement is—
 
 (1) The board must, not later that 90 days after the end of the financial year, prepare and send to the Auditor-General the financial report—
 
-- (a) containing the information required by section 41(1)(c); and
+- (a) containing the information required by [section 41(1)(c)](#DLM194515); and
 - (b) signed and dated by the chairperson on behalf of the board.
 
 (2) The Auditor-General must, within 30 days of receiving the financial report, return it to the Service, together with the audit report.
@@ -819,13 +819,13 @@ The Service and any subsidiary of the Service must ensure that the subsidiary—
 
 #### 48 Interpretation
 
-In subparts 1 and 2 of this Part, unless the context otherwise requires,—
+In [subparts 1](#DLM194548) and [2](#DLM194357) of this Part, unless the context otherwise requires,—
 
 **appointed representatives** means the persons appointed by organisations to constitute the Electoral College
 
 **assets** means any real or personal property of any kind, whether tangible or intangible, corporeal or incorporeal, whether or not subject to rights, and wherever situated
 
-**Deed of Trust** means the deed creating Te Reo Māori Television Trust (Te Awhiorangi) as a charitable trust that was incorporated under the Charitable Trusts Act 1957 on 10 September 1999
+**Deed of Trust** means the deed creating Te Reo Māori Television Trust (Te Awhiorangi) as a charitable trust that was incorporated under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) on 10 September 1999
 
 **Electoral College** means the Electoral College set up under the Deed of Trust
 
@@ -861,7 +861,7 @@ On and from the commencement day, under this section,—
 - (d) the assets and liabilities of the Trust vest in the Service, freed of all trusts affecting those assets and liabilities; and
 - (e) the purchase agreement made between the Trust and the Minister of Communications acting for and on behalf of Her Majesty the Queen on 26 November 1999 is cancelled; and
 - (f) money payable to the Trust becomes payable to the Service; and
-- (g) a representative appointed to the Electoral College by an organisation listed in Part 1 of Schedule 1 becomes a member of Te Pūtahi Paoho.
+- (g) a representative appointed to the Electoral College by an organisation listed in [Part 1](#DLM194566) of Schedule 1 becomes a member of Te Pūtahi Paoho.
 
 <a id="DLM194551"></a>
 
@@ -898,13 +898,13 @@ The Service must prepare the final audited financial report of the Trust within 
 
 (3) Subject to subsection (4), on and from the commencement day, a decision, recommendation, action, appointment, undertaking, or transaction referred to in subsection (2) is treated as if it had been made, taken, or entered into under this Act.
 
-(4) As soon as reasonably practicable after the commencement day, any draft statement of intent and output agreement prepared by the establishment board during the transition period must be confirmed and made final in accordance with section 31 or section 40 respectively, as the case may be.
+(4) As soon as reasonably practicable after the commencement day, any draft statement of intent and output agreement prepared by the establishment board during the transition period must be confirmed and made final in accordance with [section 31](#DLM194502) or [section 40](#DLM194513) respectively, as the case may be.
 
 <a id="DLM194555"></a>
 
 #### 53 Transition from establishment board
 
-As soon as reasonably practicable after the commencement day, Te Pūtahi Paoho and the responsible Ministers must appoint the directors of the Service in accordance with section 19.
+As soon as reasonably practicable after the commencement day, Te Pūtahi Paoho and the responsible Ministers must appoint the directors of the Service in accordance with [section 19](#DLM194362).
 
 <a id="DLM194556"></a>
 
@@ -912,7 +912,7 @@ As soon as reasonably practicable after the commencement day, Te Pūtahi Paoho a
 
 (1) On the commencement day, each person employed by, or on behalf of, the establishment Service for the transition period, or who is under contract as an agent of, or consultant to, the establishment Service for the transition period, becomes an employee, agent, or consultant, as the case may be, of the Service.
 
-(2) For the purpose of every enactment, law, determination, contract, or agreement relating to the employment of persons by or on behalf of the establishment Service, a person’s agreement or contract of employment must be treated as having been unbroken and the period of employment with the establishment Service must be treated as a period of employment with the Service.
+(2) For the purpose of every enactment, law, determination, contract, or agreement relating to the employment of persons by or on behalf of the establishment Service, a person's agreement or contract of employment must be treated as having been unbroken and the period of employment with the establishment Service must be treated as a period of employment with the Service.
 
 (3) A person who becomes an employee of the Service under this section is not entitled to receive any payment or other benefit by reason only of ceasing to be an employee of the establishment Service.
 
@@ -947,39 +947,35 @@ On the commencement day, the assets and liabilities (if any) of the establishmen
 
 #### 57 Amendment to Ombudsmen Act 1975
 
-The Ombudsmen Act 1975 is amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the item “Māori Television Service and every subsidiary of the Māori Television Service (if any).”
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431296)*.
 
 <a id="DLM194562"></a>
 
 #### 58 Amendment to Official Information Act 1982
 
-The Official Information Act 1982 is amended by inserting in the First Schedule, in its appropriate alphabetical order, the item “Māori Television Service and every subsidiary of the Māori Television Service (if any)”.
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM65921)*.
 
 <a id="DLM194563"></a>
 
 #### 59 Amendment to Broadcasting Act 1989
 
-Section 53E of the Broadcasting Act 1989 is amended by adding the word and “and” also by adding the following paragraph:
-
-> - (“(f) the needs and preferences of—
->   - (“(i) children participating in te reo Māori immersion education; and
->   - (“(ii) all persons learning te reo Māori.”
+*Amendment(s) incorporated in the [Act(s)](../1989/25-broadcasting-act-1989.md#DLM158067)*.
 
 <a id="DLM194564"></a>
 
 #### 60 Amendment to Public Audit Act 2001
 
-The Public Audit Act 2001 is amended by inserting in Part 1 of Schedule 2, in its appropriate alphabetical order, the item “Māori Television Service”.
+*Amendment(s) incorporated in the [Act(s)](../2001/10-public-audit-act-2001.md#DLM88987)*.
 
 <a id="DLM194565"></a>
 
 ## Schedule 1 Provisions relating to Te Pūtahi Paoho
 
-ss 13, 14, 17, 49
+[ss 13](#DLM194351), [14](#DLM194352), [17](#DLM194356), [49](#DLM194550)
 
 <a id="DLM194566"></a>
 
-## Part 1 Organisations that may appoint members of Te Pūtahi Paoho
+### Part 1 Organisations that may appoint members of Te Pūtahi Paoho
 
 <a id="DLM194567"></a>
 
@@ -996,12 +992,12 @@ The following organisations, which have a role in promoting te reo Māori, are e
 - (g) Kawea Te Rongo:
 - (h) New Zealand Māori Council:
 - (i) National Māori Congress:
-- (j) Māori Women’s Welfare League:
+- (j) Māori Women's Welfare League:
 - (k) Ngā Kaiwhakapumau i te Reo Māori.
 
 <a id="DLM194568"></a>
 
-## Part 2 Te Pūtahi Paoho procedures
+### Part 2 Te Pūtahi Paoho procedures
 
 <a id="DLM194569"></a>
 
@@ -1009,13 +1005,15 @@ The following organisations, which have a role in promoting te reo Māori, are e
 
 Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
-### Chairperson and deputy chairperson of Te Pūtahi Paoho
+<a id="DLM2329901"></a>
+
+##### Chairperson and deputy chairperson of Te Pūtahi Paoho
 
 <a id="DLM194571"></a>
 
 #### 3 Chairperson and deputy chairperson of Te Pūtahi Paoho
 
-(1) Te Pūtahi Paoho must elect 1 of its members as its chairperson and another member as its deputy chairperson.
+(1) Te Pūtahi Paoho must elect one of its members as its chairperson and another member as its deputy chairperson.
 
 (2) The chairperson of Te Pūtahi Paoho (and the deputy chairperson, when acting as the chairperson) must at all times, act with the authority of Te Pūtahi Paoho and in accordance with its directions.
 
@@ -1025,7 +1023,9 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (5) No person may, at the same time, hold the office of both chairperson and deputy chairperson of Te Pūtahi Paoho.
 
-### Conduct of meetings
+<a id="DLM2329902"></a>
+
+##### Conduct of meetings
 
 <a id="DLM194573"></a>
 
@@ -1033,7 +1033,7 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (1) Te Pūtahi Paoho may hold meetings as necessary for the efficient performance of its functions.
 
-(2) The chairperson of Te Pūtahi Paoho must determine the date, time, and place of each meeting of Te Pūtahi Paoho, and must give not less than 7 working days’ written notice to members of—
+(2) The chairperson of Te Pūtahi Paoho must determine the date, time, and place of each meeting of Te Pūtahi Paoho, and must give not less than 7 working days' written notice to members of—
 
 - (a) the date, time, and place of the meeting; and
 - (b) the agenda for the meeting.
@@ -1073,7 +1073,7 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 (2) If the chairperson is not present,—
 
 - (a) the deputy chairperson, if present, must preside; or
-- (b) if the deputy chairperson is not present, the members present must elect 1 of their number to be the chairperson of the meeting.
+- (b) if the deputy chairperson is not present, the members present must elect one of their number to be the chairperson of the meeting.
 
 (3) A record must be kept in the minute book of all decisions taken and business transacted at every meeting, signed by the chairperson of the meeting.
 
@@ -1100,22 +1100,24 @@ Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
 
 (1) Despite a vacancy in its membership, Te Pūtahi Paoho may perform its functions, provided there is a quorum.
 
-(2) If subclause (1) applies, Te Pūtahi Paoho may, even if the quorum is not present, request an organisation listed in clause 1 that has no representative on Te Pūtahi Paoho to appoint a representative.
+(2) If subclause (1) applies, Te Pūtahi Paoho may, even if the quorum is not present, request an organisation listed in [clause 1](#DLM194567) that has no representative on Te Pūtahi Paoho to appoint a representative.
 
-(3) The decisions and transactions of Te Pūtahi Paoho are not affected if a member’s appointment is defective.
+(3) The decisions and transactions of Te Pūtahi Paoho are not affected if a member's appointment is defective.
 
 <a id="DLM194579"></a>
 
 #### 10 Change in membership of Te Pūtahi Paoho
 
-In determining whether to give consent under section 14 to a recommendation of the Minister of Māori Affairs to add the name of an organisation to the list in clause 1, or to remove a name of an organisation from that list, Te Pūtahi Paoho must—
+In determining whether to give consent under [section 14](#DLM194352) to a recommendation of the Minister of Māori Affairs to add the name of an organisation to the list in [clause 1](#DLM194567), or to remove a name of an organisation from that list, Te Pūtahi Paoho must—
 
 - (a) make that determination by resolution—
   - (i) moved by not less than 3 members; and
   - (ii) approved by not less than 75% of all members; and
 - (b) be satisfied that an organisation whose name is added to the list is an organisation that has a role in promoting te reo Māori.
 
-### Remuneration for members
+<a id="DLM2329903"></a>
+
+##### Remuneration for members
 
 <a id="DLM194581"></a>
 
@@ -1126,51 +1128,55 @@ The members of Te Pūtahi Paoho are entitled to receive—
 - (a) remuneration determined by the responsible Ministers, in accordance with the fees framework for members of statutory and other bodies; and
 - (b) payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of Te Pūtahi Paoho.
 
-### Funding for Te Pūtahi Paoho
+<a id="DLM2329904"></a>
+
+##### Funding for Te Pūtahi Paoho
 
 <a id="DLM194583"></a>
 
 #### 12 Funds for Te Pūtahi Paoho
 
-The operating costs of Te Pūtahi Paoho (including the costs incurred under clause 11 and the costs of administrative support for Te Pūtahi Paoho and the chairperson) must be met from money—
+The operating costs of Te Pūtahi Paoho (including the costs incurred under [clause 11](#DLM194581) and the costs of administrative support for Te Pūtahi Paoho and the chairperson) must be met from money—
 
 - (a) appropriated by Parliament for the purposes of this Act; and
 - (b) administered by the chief executive of Te Puni Kōkiri.
 
-### Dispute resolution
+<a id="DLM2329905"></a>
+
+##### Dispute resolution
 
 <a id="DLM194585"></a>
 
 #### 13 Disputes may be mediated
 
-(1) For the purposes of this clause and clauses 14 to 20, the **parties** are the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+(1) For the purposes of this clause and [clauses 14 to 20](#DLM194586), the **parties** are the responsible Ministers and the chairperson of Te Pūtahi Paoho.
 
-(2) This clause and clauses 14 to 20 apply if the responsible Ministers and the chairperson of Te Pūtahi Paoho are unable to agree in respect of any of the following matters:
+(2) This clause and [clauses 14 to 20](#DLM194586) apply if the responsible Ministers and the chairperson of Te Pūtahi Paoho are unable to agree in respect of any of the following matters:
 
 - (a) the persons to be appointed as the chairperson and the deputy chairperson of the board:
 - (b) whether and when to seek information from, and review the performance of, the Service:
-- (c) determination or approval of the remuneration and allowances for directors under clause 21 or clause 22 of Schedule 2:
-- (d) finalisation of a statement of intent under section 31:
-- (e) directing amendments to a statement of intent under section 34(1)(a).
+- (c) determination or approval of the remuneration and allowances for directors under [clause 21](#DLM194926) or [clause 22](#DLM194927) of Schedule 2:
+- (d) finalisation of a statement of intent under [section 31](#DLM194502):
+- (e) directing amendments to a statement of intent under [section 34(1)(a)](#DLM194506).
 
 (3) In the event of a dispute, either party may give notice that it wishes to submit the dispute to mediation.
 
-(4) Clauses 14 to 20 apply to both parties.
+(4) [Clauses 14 to 20](#DLM194586) apply to both parties.
 
 <a id="DLM194586"></a>
 
 #### 14 Appointment of mediator
 
-(1) If notice is given under clause 13(3), the parties must, within 10 days of notice being given, either—
+(1) If notice is given under [clause 13(3)](#DLM194585), the parties must, within 10 days of notice being given, either—
 
 - (a) appoint a mediator by agreement; or
-- (b) ask the President of the Arbitrators’ and Mediators’ Institute of New Zealand Incorporated to appoint a mediator.
+- (b) ask the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated to appoint a mediator.
 
-(2) If subclause (1)(b) applies, the President of the Arbitrators’ and Mediators’ Institute of New Zealand Incorporated must, as soon as practicable, appoint a mediator.
+(2) If subclause (1)(b) applies, the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated must, as soon as practicable, appoint a mediator.
 
 (3) The person appointed under subclause (1)(a) or subclause (2) must, as soon as reasonably practicable, convene a mediation conference with the parties.
 
-(4) The mediator’s appointment ends if—
+(4) The mediator's appointment ends if—
 
 - (a) the parties to the dispute—
   - (i) resolve it by agreement; or
@@ -1190,7 +1196,7 @@ Every conference organised by a mediator of the parties to a dispute must be hel
 
 #### 16 Conference must be held in private
 
-Except as provided in clause 18, only the parties to a dispute and the mediator may attend a conference organised by the mediator.
+Except as provided in [clause 18](#DLM194590), only the parties to a dispute and the mediator may attend a conference organised by the mediator.
 
 <a id="DLM194589"></a>
 
@@ -1212,7 +1218,7 @@ Each party to a dispute, and every representative of a party allowed by the medi
 
 (2) A mediator may, on his or her own initiative, seek and receive any evidence, and make any investigations and inquiries, that the mediator thinks desirable to resolve a dispute.
 
-(3) No evidence is admissible in a court or before a person acting judicially of any statement, information, or admission disclosed to any person in the course of a mediation conference convened under clause 14(3).
+(3) No evidence is admissible in a court or before a person acting judicially of any statement, information, or admission disclosed to any person in the course of a mediation conference convened under [clause 14(3)](#DLM194586).
 
 <a id="DLM194592"></a>
 
@@ -1220,7 +1226,7 @@ Each party to a dispute, and every representative of a party allowed by the medi
 
 (1) A mediator must be paid remuneration (by way of fees and allowances) as agreed to by the parties to the dispute.
 
-(2) If the parties to a dispute cannot agree on the mediator’s remuneration, the President of the Arbitrators’ and Mediators’ Institute of New Zealand Incorporated (or a person authorised by the President to do so), as the case may be, must—
+(2) If the parties to a dispute cannot agree on the mediator's remuneration, the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated (or a person authorised by the President to do so), as the case may be, must—
 
 - (a) fix an amount or several amounts that must be paid to the mediator as remuneration; and
 - (b) specify the amount (if any) that each party must pay.
@@ -1231,11 +1237,11 @@ Each party to a dispute, and every representative of a party allowed by the medi
 
 ## Schedule 2 Provisions relating to appointment of directors and terms of holding office on board
 
-ss 15, 16, 18
+[ss 15](#DLM194353), [16](#DLM194354), [18](#DLM194360)
 
 <a id="DLM194594"></a>
 
-## Part 1 Criteria to be taken into account when directors of Service are appointed
+### Part 1 Criteria to be taken into account when directors of Service are appointed
 
 <a id="DLM194595"></a>
 
@@ -1246,7 +1252,7 @@ The criteria of governance experience and key competencies that must be taken in
 **Governance experience**
 
 - (a) practical or professional commercial or business experience:
-- (b) broadcasting or programme production.
+- (b) broadcasting or programme production:
 
 **Key competencies**
 
@@ -1264,7 +1270,7 @@ The criteria of governance experience and key competencies that must be taken in
 
 <a id="DLM194596"></a>
 
-## Part 2 Further provisions relating to appointments to and procedures of board, and for administration of Service
+### Part 2 Further provisions relating to appointments to and procedures of board, and for administration of Service
 
 <a id="DLM194597"></a>
 
@@ -1275,12 +1281,20 @@ The criteria of governance experience and key competencies that must be taken in
 (2) The following persons are disqualified from being a director:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under section 382, section 383, or section 385 of the Companies Act 1993:
-- (c) a person who is subject to a property order made under section 10, section 11, section 12, section 30, or section 31 of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under section 32 of that Act:
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) a person who is subject to a property order made under [section 10](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [section 11](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [section 12](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
 - (d) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person:
-- (e) a person who has failed to disclose all interests in accordance with clause 4(4)(a).
+- (e) a person who has failed to disclose all interests in accordance with [clause 4(4)(a)](#DLM194901).
 
-### Term of appointment of directors
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(2)(b): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+
+</details>
+
+<a id="DLM2329907"></a>
+
+##### Term of appointment of directors
 
 <a id="DLM194900"></a>
 
@@ -1288,14 +1302,14 @@ The criteria of governance experience and key competencies that must be taken in
 
 (1) A director—
 
-- (a) holds office for a term not exceeding 3 years, or any shorter term stated in the notice of appointment given under clause 4; and
+- (a) holds office for a term not exceeding 3 years, or any shorter term stated in the notice of appointment given under [clause 4](#DLM194901); and
 - (b) may be reappointed for 1 further term; but
 - (c) may not be reappointed for more than 2 continuous terms except with the joint consent of the responsible Ministers and chairperson of Te Pūtahi Paoho.
 
-(2) Subject to clause 11 or clause 12, on the expiry of a term of office, a director continues in office until—
+(2) Subject to [clause 11](#DLM194912) or [clause 12](#DLM194913), on the expiry of a term of office, a director continues in office until—
 
 - (a) the director is reappointed; or
-- (b) the director’s successor is appointed; or
+- (b) the director's successor is appointed; or
 - (c) the director is informed in writing by the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be, that the director is not to be reappointed and that no successor is to be appointed.
 
 (3) A copy of any notice given under this clause must be provided to the Service.
@@ -1317,24 +1331,26 @@ The criteria of governance experience and key competencies that must be taken in
 (4) Before a person can be appointed, he or she must—
 
 - (a) disclose to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be,—
-  - (i) the interests the person would have to disclose under clause 7 if he or she were a director; and
+  - (i) the interests the person would have to disclose under [clause 7](#DLM194907) if he or she were a director; and
   - (ii) any other interests or relationships that might give rise to those interests; and
-  - (iii) any other matters that, if they were known or occurred while he or she were a director, would be likely to result in that person’s removal from office under clause 11; and
-- (b) certify in writing to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be, that he or she is not disqualified from being a director under clause 2; and
+  - (iii) any other matters that, if they were known or occurred while he or she were a director, would be likely to result in that person's removal from office under [clause 11](#DLM194912); and
+- (b) certify in writing to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be, that he or she is not disqualified from being a director under [clause 2](#DLM194597); and
 - (c) accept the appointment in writing to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be.
 
 (5) The lawful acts of a person as a director are valid, even if—
 
-- (a) the person’s appointment was defective; or
+- (a) the person's appointment was defective; or
 - (b) the person was not qualified for appointment.
 
-### Appointment of chairperson and deputy chairperson of board
+<a id="DLM2329908"></a>
+
+##### Appointment of chairperson and deputy chairperson of board
 
 <a id="DLM194903"></a>
 
 #### 5 Appointment of chairperson and deputy chairperson of board
 
-(1) Subject to subclause (2), the responsible Ministers and the chairperson of Te Pūtahi Paoho acting jointly must appoint 1 of the directors to be the chairperson of the board and 1 to be the deputy chairperson.
+(1) Subject to subclause (2), the responsible Ministers and the chairperson of Te Pūtahi Paoho acting jointly must appoint one of the directors to be the chairperson of the board and one to be the deputy chairperson.
 
 (2) If the person appointed to be the chairperson is—
 
@@ -1351,7 +1367,9 @@ The criteria of governance experience and key competencies that must be taken in
 
 (5) If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions and duties or to exercise his or her powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
 
-### Conflict of interest of directors
+<a id="DLM2329909"></a>
+
+##### Conflict of interest of directors
 
 <a id="DLM194905"></a>
 
@@ -1362,7 +1380,7 @@ The criteria of governance experience and key competencies that must be taken in
 - (a) is a party to, or will derive a material financial benefit from, the transaction or matter; or
 - (b) has a material financial interest in another party to the transaction, or in a person to whom the matter relates; or
 - (c) is a director, officer, member, or trustee of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
-- (d) is the parent, child, spouse, or partner of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
+- (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or a person who will or may derive a material financial benefit from, the transaction or matter; or
 - (e) is otherwise directly or indirectly materially interested in the transaction or matter.
 
 (2) The transactions or matters relevant to subclause (1) include—
@@ -1370,17 +1388,23 @@ The criteria of governance experience and key competencies that must be taken in
 - (a) the performance of a function or exercise of a power by the Service:
 - (b) a negotiation, arrangement, agreement, or contract made or entered into, or proposed to be made or entered into, by the Service.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(1)(d): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
 <a id="DLM194907"></a>
 
 #### 7 Obligation to disclose interest
 
-A director who is interested in a transaction, or proposed transaction of, or other matter relating to the Service must disclose the nature of the interest in accordance with clause 8 as soon as practicable after the director becomes aware, or should have been aware, that he or she is interested.
+A director who is interested in a transaction, or proposed transaction of, or other matter relating to the Service must disclose the nature of the interest in accordance with [clause 8](#DLM194908) as soon as practicable after the director becomes aware, or should have been aware, that he or she is interested.
 
 <a id="DLM194908"></a>
 
 #### 8 Method of disclosure
 
-A director required to disclose an interest under clause 7 must make the disclosure—
+A director required to disclose an interest under [clause 7](#DLM194907) must make the disclosure—
 
 - (a) to the chairperson of the board; and
 - (b) if the director is the chairperson, to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
@@ -1398,14 +1422,16 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 #### 10 Effect of non-compliance
 
-(1) If a director fails to comply with the obligation to disclose an interest under clause 7, the validity of the arrangement, agreement, or contract made or entered into by the Service is not affected.
+(1) If a director fails to comply with the obligation to disclose an interest under [clause 7](#DLM194907), the validity of the arrangement, agreement, or contract made or entered into by the Service is not affected.
 
 (2) The chairperson of the board must,—
 
 - (a) as soon as practicable after becoming aware of a failure, report to the responsible Ministers and the chairperson of Te Pūtahi Paoho any failure by directors (including that of the chairperson or the deputy chairperson) to disclose an interest in accordance with this Act; and
 - (b) record any failure in the annual report of the Service.
 
-### Removal and resignation of directors
+<a id="DLM2329911"></a>
+
+##### Removal and resignation of directors
 
 <a id="DLM194912"></a>
 
@@ -1415,10 +1441,10 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 (2) The reasons referred to in subclause (1) include (without limitation)—
 
-- (a) the factors relevant to disqualification under clause 2; or
+- (a) the factors relevant to disqualification under [clause 2](#DLM194597); or
 - (b) 1 or more of the following circumstances:
   - (i) the director has brought the Service into disrepute:
-  - (ii) the director has failed to comply with directors’ duties under section 20:
+  - (ii) the director has failed to comply with directors' duties under [section 20](#DLM194364):
   - (iii) the director has become a bankrupt:
   - (iv) the director has acted with financial impropriety:
   - (v) the director has been unable to perform the functions of office:
@@ -1426,7 +1452,7 @@ A director who is interested in a transaction or proposed transaction of, or oth
   - (vii) the director has failed to attend 3 consecutive meetings of the board, without giving prior notice of his or her inability to attend:
   - (viii) the director has failed to disclose, without reasonable excuse, as soon as possible after the relevant facts become known to the director, an interest in a matter being considered or about to be considered by the board.
 
-(3) Despite subclause (2), a director of the Service or of a subsidiary must not be removed for a reason relating to the matters set out in section 10(1)(a) to (d).
+(3) Despite subclause (2), a director of the Service or of a subsidiary must not be removed for a reason relating to the matters set out in [section 10(1)(a) to (d)](#DLM194347).
 
 (4) Before removing a director from office, the responsible Ministers or Te Pūtahi Paoho, as the case may be, must give the director a reasonable opportunity to make submissions or be heard on the proposal to remove him or her.
 
@@ -1448,7 +1474,9 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 A director is not entitled to compensation or other payment or benefit if he or she ceases for any reason to hold office as a director.
 
-### Vacancies in board’s membership
+<a id="DLM2329912"></a>
+
+##### Vacancies in board's membership
 
 <a id="DLM194916"></a>
 
@@ -1470,9 +1498,11 @@ A director ceases to hold office if that person—
 (2) A director appointed under subclause (1) must be appointed in accordance with this Act, and may be appointed either—
 
 - (a) for the balance of the term for which the vacating director was appointed; or
-- (b) for a new term, as provided for under clause 3(1).
+- (b) for a new term, as provided for under [clause 3(1)](#DLM194900).
 
-### Procedure for meetings of board
+<a id="DLM2329913"></a>
+
+##### Procedure for meetings of board
 
 <a id="DLM194919"></a>
 
@@ -1480,13 +1510,15 @@ A director ceases to hold office if that person—
 
 Except as otherwise provided in this Act, the board may regulate its own procedures.
 
-### Meetings
+<a id="DLM2329914"></a>
+
+##### Meetings
 
 <a id="DLM194921"></a>
 
 #### 17 Times and places of meetings
 
-(1) The board or the chairperson must appoint the dates, times, and places for meetings of the board, and give not less than 5 working days’ written notice to directors of—
+(1) The board or the chairperson must appoint the dates, times, and places for meetings of the board, and give not less than 5 working days' written notice to directors of—
 
 - (a) the date, time, and place of each meeting; and
 - (b) the agenda for the meeting.
@@ -1512,7 +1544,7 @@ Except as otherwise provided in this Act, the board may regulate its own procedu
 (2) If the chairperson is absent, the deputy chairperson must preside, and if the deputy chairperson is also absent,—
 
 - (a) and another director has been given delegated authority to act as the chairperson, that director must preside; and
-- (b) in any other case, the directors present must elect 1 of their number to be the chairperson for the meeting.
+- (b) in any other case, the directors present must elect one of their number to be the chairperson for the meeting.
 
 (3) The person acting under subclause (2)(a), or the person elected under subclause (2)(b), has and may exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
 
@@ -1528,7 +1560,9 @@ Except as otherwise provided in this Act, the board may regulate its own procedu
 
 (3) The director presiding at the meeting has a deliberative vote and, in the case of an equality of votes, also has a casting vote.
 
-### Directors’ remuneration and allowances
+<a id="DLM2329915"></a>
+
+##### Directors' remuneration and allowances
 
 <a id="DLM194926"></a>
 
@@ -1547,13 +1581,15 @@ Except as otherwise provided in this Act, the board may regulate its own procedu
 
 A director is entitled to receive, from the funds of the Service, payment of reimbursing allowances or actual and reasonable expenses incurred in the performance of his or her duties as a director.
 
-### Protection from liability for directors and employees
+<a id="DLM2329916"></a>
+
+##### Protection from liability for directors and employees
 
 <a id="DLM194929"></a>
 
 #### 23 Interpretation
 
-In clauses 24 and 25,—
+In [clauses 24](#DLM194936) and [25](#DLM194937),—
 
 **director** includes a former director
 
@@ -1581,7 +1617,9 @@ The Service may indemnify a director or employee for costs incurred by him or he
 - (a) that relates to acts or omissions by him or her in good faith in the performance or intended performance of the functions of the Service; and
 - (b) in which judgment is given in his or her favour or in which he or she is acquitted or that is discontinued.
 
-### Delegation by board
+<a id="DLM2329917"></a>
+
+##### Delegation by board
 
 <a id="DLM194939"></a>
 
@@ -1600,7 +1638,7 @@ The Service may indemnify a director or employee for costs incurred by him or he
   - (ii) 1 director appointed by Te Pūtahi Paoho; and
 - (b) may include any other person that the board thinks fit.
 
-(3) The board may delegate the authority of the chairperson to a deputy chairperson for the purpose of clause 19(2)(b).
+(3) The board may delegate the authority of the chairperson to a deputy chairperson for the purpose of [clause 19(2)(b)](#DLM194923).
 
 (4) The board must not delegate—
 
@@ -1625,7 +1663,9 @@ The Service may indemnify a director or employee for costs incurred by him or he
 - (b) continues in force according to the terms of the delegation until it is revoked; but
 - (c) does not prevent the board from performing the function or exercising the power.
 
-### Provisions relating to information held by or provided to Service
+<a id="DLM2329918"></a>
+
+##### Provisions relating to information held by or provided to Service
 
 <a id="DLM194942"></a>
 
@@ -1645,10 +1685,10 @@ The Service may indemnify a director or employee for costs incurred by him or he
 
 #### 29 Provision of information for purpose of review
 
-The Service must, as soon as reasonably practicable, supply information required jointly in writing by the responsible Ministers and the chairperson of Te Pūtahi Paoho under section 16(2)(b)—
+The Service must, as soon as reasonably practicable, supply information required jointly in writing by the responsible Ministers and the chairperson of Te Pūtahi Paoho under [section 16(2)(b)](#DLM194354)—
 
 - (a) relating to the operation and activities of the Service; and
-- (b) that is reasonably required for the exercise of the power under section 16(1)(e).
+- (b) that is reasonably required for the exercise of the power under [section 16(1)(e)](#DLM194354).
 
 <a id="DLM194944"></a>
 
@@ -1657,8 +1697,8 @@ The Service must, as soon as reasonably practicable, supply information required
 (1) A director, when acting as a director, may rely on reports, statements, financial data, and other information prepared or supplied, and on professional or expert advice given, by any of the following persons:
 
 - (a) an employee of the Service whom the director believes on reasonable grounds is reliable and competent in relation to the matters concerned; or
-- (b) a professional adviser or expert in relation to matters that the director believes on reasonable grounds are within the person’s professional or expert competence; or
-- (c) any other director, or a committee, of the board on which the director did not serve in relation to matters within the director’s or committee’s designated authority; or
+- (b) a professional adviser or expert in relation to matters that the director believes on reasonable grounds are within the person's professional or expert competence; or
+- (c) any other director, or a committee, of the board on which the director did not serve in relation to matters within the director's or committee's designated authority; or
 - (d) the Crown.
 
 (2) Subclause (1) applies to a director only if the director—
@@ -1669,7 +1709,7 @@ The Service must, as soon as reasonably practicable, supply information required
 
 <a id="DLM194945"></a>
 
-## Part 3 Financial provisions
+### Part 3 Financial provisions
 
 <a id="DLM194946"></a>
 
@@ -1677,7 +1717,7 @@ The Service must, as soon as reasonably practicable, supply information required
 
 (1) The Service must have 1 or more bank accounts, as necessary for the exercise of its powers and the performance of its functions and duties,—
 
-- (a) at any registered bank (within the meaning of the Reserve Bank of New Zealand Act 1989); and
+- (a) at any registered bank (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)); and
 - (b) with the approval of the Minister of Finance, at any bank outside New Zealand.
 
 (2) All money received by the Service, or for or on its behalf by a director of the board or an employee, must be paid into a bank account of the Service as soon as practicable after that money has been received.
@@ -1712,7 +1752,9 @@ The Service must not, without the prior written permission of the Minister of Fi
 - (e) enter into or offer a guarantee; or
 - (f) amend the terms of a guarantee.
 
-### Contracting
+<a id="DLM2329920"></a>
+
+##### Contracting
 
 <a id="DLM194950"></a>
 
@@ -1740,9 +1782,11 @@ The Service must not, without the prior written permission of the Minister of Fi
 
 <a id="DLM194951"></a>
 
-## Part 4 Employment provisions
+### Part 4 Employment provisions
 
-### Chief executive of Service
+<a id="DLM2329921"></a>
+
+##### Chief executive of Service
 
 <a id="DLM194953"></a>
 
@@ -1755,7 +1799,7 @@ The Service must not, without the prior written permission of the Minister of Fi
 (3) In appointing a chief executive, the board must—
 
 - (a) act independently; and
-- (b) be satisfied that the proposed appointee has disclosed the interests that he or she would, if he or she were a director, have to disclose at that time under clause 7; and
+- (b) be satisfied that the proposed appointee has disclosed the interests that he or she would, if he or she were a director, have to disclose at that time under [clause 7](#DLM194907); and
 - (c) determine the terms and conditions of employment for the chief executive that are not provided for in this Act, including remuneration and allowances.
 
 (4) In determining or amending the terms and conditions of employment of the chief executive, the board must—
@@ -1805,9 +1849,11 @@ The chief executive is responsible to the board for the efficient and effective 
 - (a) his or her functions, duties, or powers; and
 - (b) any functions, duties, or powers delegated to the chief executive by the board, subject to the consent of the board.
 
-(2) Clause 27 applies to a delegation by the chief executive.
+(2) [Clause 27](#DLM194940) applies to a delegation by the chief executive.
 
-### Personnel
+<a id="DLM2329922"></a>
+
+##### Personnel
 
 <a id="DLM194959"></a>
 
@@ -1832,7 +1878,7 @@ The Service must, if it employs personnel,—
 
 #### 42 Meaning of good employer
 
-(1) For the purposes of clause 41, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+(1) For the purposes of [clause 41](#DLM194960), a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
 - (a) good and safe working conditions; and
 - (b) an equal employment opportunities programme; and
@@ -1848,20 +1894,51 @@ The Service must, if it employs personnel,—
 
 (2) For the purposes of the Act an **equal employment opportunities programme** is a programme aimed at identifying and eliminating all aspects of policies, procedures and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
 
-**Legislative history**
+**Notes**
 
-20 November 2001 Introduction (Bill 171–1)
+### 1 General
 
-5 December 2001 First reading and referral to Māori Affairs Committee
+This is a reprint of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003. The reprint incorporates all the amendments to the Act as at 25 October 2006, as specified in the list of amendments at the end of these notes.
 
-7 May 2002 Reported from Māori Affairs Committee (Bill 171–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-8 April 2003 Second reading
+### 2 Status of reprints
 
-9, 10, 29 April 2003 Committee of whole House (Bill 171–3)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-6 May 2003 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-7 May 2003 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered in Te Puni Kōkiri.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
