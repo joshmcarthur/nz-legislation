@@ -9,13 +9,19 @@ assent: "2002-05-31"
 
 # Chartered Professional Engineers of New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2002-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2006-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 October 2006
 
 **Assent:** 31 May 2002
 
 **Commencement:** see section 2
 
-The parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Building and Housing .
 
 <a id="DLM144384"></a>
 
@@ -31,7 +37,7 @@ This Act is the Chartered Professional Engineers of New Zealand Act 2002.
 
 #### 2 Commencement
 
-Except as provided in sections 73 to 77, this Act comes into force on 1 July 2002.
+Except as provided in [sections 73 to 77](#DLM145123), this Act comes into force on 1 July 2002.
 
 <a id="DLM144387"></a>
 
@@ -52,13 +58,13 @@ In this Act, unless the context otherwise requires,—
 
 **board** means the members of the Council who number not less than the required quorum acting together as a board
 
-**chartered professional engineer** has the meaning set out in section 6
+**chartered professional engineer** has the meaning set out in [section 6](#DLM144826)
 
-**commencement date** has the meaning set out in section 66
+**commencement date** has the meaning set out in [section 66](#DLM145109)
 
-**Council** means the Chartered Professional Engineers Council established by section 44
+**Council** means the Chartered Professional Engineers Council established by [section 44](#DLM144881)
 
-**CPEng standards** has the meaning set out in section 40
+**CPEng standards** has the meaning set out in [section 40](#DLM144872)
 
 **decision** includes an order
 
@@ -71,21 +77,21 @@ In this Act, unless the context otherwise requires,—
 
 **Engineers Registration Board** means the board constituted under section 3 of the Engineers Registration Act 1924
 
-**establishment period** has the meaning set out in section 66
+**establishment period** has the meaning set out in [section 66](#DLM145109)
 
-**financial year**, in relation to the Council, has the meaning set out in section 61
+**financial year**, in relation to the Council, has the meaning set out in [section 61](#DLM145100)
 
 **member** means a member of the Council
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**registered** means registered under section 8
+**registered** means registered under [section 8](#DLM144830)
 
 **Registration Authority** means the Institution of Professional Engineers of New Zealand Incorporated
 
-**rules** means the rules referred to in section 40 and (in the case of a rule containing a CPEng standard) approved by the Council under section 41
+**rules** means the rules referred to in [section 40](#DLM144872) and (in the case of a rule containing a CPEng standard) approved by the Council under [section 41](#DLM144877)
 
-**transitional period** has the meaning set out in section 66.
+**transitional period** has the meaning set out in [section 66](#DLM145109).
 
 <a id="DLM144823"></a>
 
@@ -146,7 +152,7 @@ The Registration Authority must register a person if he or she—
 
 (3) A registration certificate is in force for the year or years (or part of them) for which it is issued.
 
-(4) However, a person’s registration certificate is immediately cancelled if the person’s registration is removed.
+(4) However, a person's registration certificate is immediately cancelled if the person's registration is removed.
 
 (5) If a person does not hold a current registration certificate for more than 12 months, his or her registration may be removed, unless—
 
@@ -159,7 +165,7 @@ The Registration Authority must register a person if he or she—
 
 (1) The Registration Authority may decline to register a person or to issue a registration certificate if the applicable charge is not paid.
 
-(2) If a charge payable by a person for registration or a registration certificate remains unpaid for 90 days or more, the Registration Authority may place the person’s registration in abeyance until the person pays the charge and, if he or she does not do so within 12 months, remove his or her registration.
+(2) If a charge payable by a person for registration or a registration certificate remains unpaid for 90 days or more, the Registration Authority may place the person's registration in abeyance until the person pays the charge and, if he or she does not do so within 12 months, remove his or her registration.
 
 <a id="DLM144833"></a>
 
@@ -169,47 +175,47 @@ The Registration Authority must register a person if he or she—
 
 (2) If the Registration Authority determines that the person does not meet those minimum standards, it must—
 
-- (a) remove the person’s registration; or
-- (b) suspend the person’s registration until the person satisfies the Authority that he or she meets those minimum standards and, if he or she does not do so within 12 months, remove his or her registration.
+- (a) remove the person's registration; or
+- (b) suspend the person's registration until the person satisfies the Authority that he or she meets those minimum standards and, if he or she does not do so within 12 months, remove his or her registration.
 
 <a id="DLM144834"></a>
 
 #### 12 Removal from register
 
-(1) The Registration Authority may remove a person’s registration only—
+(1) The Registration Authority may remove a person's registration only—
 
 - (a) if the person dies; or
 - (b) if the person, by written notice, requires the Registration Authority to remove his or her registration; or
-- (c) in accordance with section 9 (issue and term of registration certificate); or
-- (d) in accordance with section 10 (registration charges); or
-- (e) in accordance with section 11 (chartered professional engineer to meet minimum standards for continued registration); or
-- (f) in accordance with section 22 (disciplinary penalties); or
-- (g) in accordance with section 23 (non-payment of fines or costs).
+- (c) in accordance with [section 9](#DLM144831) (issue and term of registration certificate); or
+- (d) in accordance with [section 10](#DLM144832) (registration charges); or
+- (e) in accordance with [section 11](#DLM144833) (chartered professional engineer to meet minimum standards for continued registration); or
+- (f) in accordance with [section 22](#DLM144847) (disciplinary penalties); or
+- (g) in accordance with [section 23](#DLM144850) (non-payment of fines or costs).
 
-(2) The Registration Authority must comply with the applicable procedures under section 25 before removing a registration.
+(2) The Registration Authority must comply with the applicable procedures under [section 25](#DLM144853) before removing a registration.
 
 <a id="DLM144835"></a>
 
 #### 13 Suspension from register
 
-(1) The Registration Authority may suspend a person’s registration only in accordance with—
+(1) The Registration Authority may suspend a person's registration only in accordance with—
 
-- (a) section 11 (chartered professional engineer to meet minimum standards for continued registration); or
-- (b) section 22 (disciplinary penalties); or
-- (c) section 23 (non-payment of fines or costs).
+- (a) [section 11](#DLM144833) (chartered professional engineer to meet minimum standards for continued registration); or
+- (b) [section 22](#DLM144847) (disciplinary penalties); or
+- (c) [section 23](#DLM144850) (non-payment of fines or costs).
 
-(2) The Registration Authority must comply with the applicable procedures under section 25 before suspending a registration.
+(2) The Registration Authority must comply with the applicable procedures under [section 25](#DLM144853) before suspending a registration.
 
 <a id="DLM144836"></a>
 
 #### 14 Placing registration in abeyance
 
-(1) The Registration Authority may place a person’s registration in abeyance only—
+(1) The Registration Authority may place a person's registration in abeyance only—
 
 - (a) if the person, by written notice, requires it (and then for the period required, subject to the rules); or
-- (b) in accordance with section 10 (registration charges).
+- (b) in accordance with [section 10](#DLM144832) (registration charges).
 
-(2) The Registration Authority must comply with the applicable procedures under section 25 before placing a registration in abeyance.
+(2) The Registration Authority must comply with the applicable procedures under [section 25](#DLM144853) before placing a registration in abeyance.
 
 <a id="DLM144837"></a>
 
@@ -217,7 +223,7 @@ The Registration Authority must register a person if he or she—
 
 (1) A person is not a chartered professional engineer for the purposes of this Act, and accordingly must not use that title, for the period for which his or her registration is suspended or placed in abeyance.
 
-(2) At the end of the period of suspension or abeyance, the person’s registration is immediately revived (unless it has been removed) and, if the person’s registration certificate has expired, the Registration Authority may issue a registration certificate to him or her under section 9(2).
+(2) At the end of the period of suspension or abeyance, the person's registration is immediately revived (unless it has been removed) and, if the person's registration certificate has expired, the Registration Authority may issue a registration certificate to him or her under [section 9(2)](#DLM144831).
 
 ### Register of chartered professional engineers
 
@@ -230,7 +236,7 @@ The Registration Authority must register a person if he or she—
 (2) The purpose of the register is—
 
 - (a) to enable members of the public to—
-  - (i) know who is a chartered professional engineer and what is the status and relevant history of the person’s registration; and
+  - (i) know who is a chartered professional engineer and what is the status and relevant history of the person's registration; and
   - (ii) select a suitable engineer from a list of chartered professional engineers; and
   - (iii) (if the chartered professional engineer has consented) know how to contact a chartered professional engineer; and
   - (iv) know which chartered professional engineers have been disciplined within the last 3 years; and
@@ -254,14 +260,14 @@ The register may be kept in the manner that the Registration Authority thinks fi
 
 - (a) the name of the person; and
 - (b) if the person consents, address details (including the electronic address if applicable) of the person; and
-- (c) the following matters on the status and history of the person’s registration:
+- (c) the following matters on the status and history of the person's registration:
   - (i) the date on which the person was registered; and
   - (ii) the period for which the most recent registration certificate was issued; and
   - (iii) any order made on a disciplinary matter in the last 3 years; and
   - (iv) any other current suspension or placing of registration in abeyance, the ground under this Act for the suspension or abeyance (eg, whether for non-payment of registration charges, required by the registered person, or on another ground), its period, and any conditions for its termination; and
 - (d) any other information that the Registration Authority considers necessary or desirable for the purpose of the register.
 
-(2) The Registration Authority may publicly notify in the register an order made on a disciplinary matter, a suspension, or an abeyance (other than an abeyance required by the registered person) only if the person has not exercised his or her rights of appeal under sections 35 and 38 within the applicable time limit or has unsuccessfully exhausted his or her rights of appeal under those sections.
+(2) The Registration Authority may publicly notify in the register an order made on a disciplinary matter, a suspension, or an abeyance (other than an abeyance required by the registered person) only if the person has not exercised his or her rights of appeal under [sections 35](#DLM144865) and [38](#DLM144868) within the applicable time limit or has unsuccessfully exhausted his or her rights of appeal under those sections.
 
 <a id="DLM144842"></a>
 
@@ -282,15 +288,23 @@ The Registration Authority must—
 
 (2) The Registration Authority must, as soon as practicable after receiving a complaint, investigate the complaint and determine whether or not to proceed with it.
 
+(2A) If the Registration Authority determines not to proceed with a complaint because the matter relates to a building practitioner who is licensed under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the Registration Authority must refer the complaint to the Registrar of Licensed Building Practitioners appointed under that Act.
+
 (3) A complaint or inquiry, and any decision on the complaint or inquiry, may relate to a person who is no longer a chartered professional engineer, but who was a chartered professional engineer at the time of the relevant conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2A): inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+
+</details>
 
 <a id="DLM144846"></a>
 
 #### 21 Grounds for discipline of chartered professional engineers
 
-(1) The Registration Authority may (in relation to a matter raised by a complaint or by its own inquiries) make an order referred to in section 22 if it is satisfied that a chartered professional engineer—
+(1) The Registration Authority may (in relation to a matter raised by a complaint or by its own inquiries) make an order referred to in [section 22](#DLM144847) if it is satisfied that a chartered professional engineer—
 
-- (a) has been convicted, whether before or after he or she became registered, by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 6 months or more if, in the Authority’s opinion, the commission of the offence reflects adversely on the person’s fitness to practise engineering; or
+- (a) has been convicted, whether before or after he or she became registered, by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 6 months or more if, in the Authority's opinion, the commission of the offence reflects adversely on the person's fitness to practise engineering; or
 - (b) has breached the code of ethics contained in the rules; or
 - (c) has performed engineering services in a negligent or incompetent manner; or
 - (d) has, for the purpose of obtaining registration or a registration certificate (either for himself or herself or for any other person),—
@@ -300,16 +314,16 @@ The Registration Authority must—
 
 (2) The Registration Authority may make the order whether or not the person is still a chartered professional engineer.
 
-(3) The Registration Authority must comply with the applicable procedures under section 25 before making an order.
+(3) The Registration Authority must comply with the applicable procedures under [section 25](#DLM144853) before making an order.
 
 <a id="DLM144847"></a>
 
 #### 22 Disciplinary penalties
 
-(1) In any case to which section 21 applies, the Registration Authority may order that—
+(1) In any case to which [section 21](#DLM144846) applies, the Registration Authority may order that—
 
-- (a) the person’s registration be removed, and that the person may not apply for re-registration before the expiry of a specified period:
-- (b) the person’s registration be suspended for a period of no more than 12 months or until the person meets specified conditions relating to the registration (but, in any case, not for a period of more than 12 months):
+- (a) the person's registration be removed, and that the person may not apply for re-registration before the expiry of a specified period:
+- (b) the person's registration be suspended for a period of no more than 12 months or until the person meets specified conditions relating to the registration (but, in any case, not for a period of more than 12 months):
 - (c) the person be censured:
 - (d) the person must pay a fine not exceeding $5,000.
 
@@ -317,18 +331,33 @@ The Registration Authority must—
 
 (3) No fine may be imposed under subsection (1)(d) in relation to an act or omission that constitutes an offence for which the person has been convicted by a court.
 
-(4) In any case to which section 21 applies, the Registration Authority may order that the person must pay costs and expenses of, and incidental to, the inquiry by the Authority.
+(4) In any case to which [section 21](#DLM144846) applies, the Registration Authority may order that the person must pay costs and expenses of, and incidental to, the inquiry by the Authority.
 
-(5) In addition to notifying the order in the register, the Registration Authority may publicly notify an order in any other way it thinks fit, but only if the person has not exercised his or her rights of appeal under sections 35 and 38 within the applicable time limit or has unsuccessfully exhausted his or her rights of appeal under those sections.
+(5) In addition to notifying the order in the register, the Registration Authority—
+
+- (a) must notify the Registrar of Licensed Building Practitioners appointed under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) of the order and the reasons for it; and
+- (b) may publicly notify the order in any other way that it thinks fit.
+
+(6) Subsection (5) applies only if—
+
+- (a) the person has not exercised his or her rights of appeal under [sections 35](#DLM144865) and [38](#DLM144868) within the applicable time limit; or
+- (b) has unsuccessfully exhausted his or her rights of appeal under those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(5): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 22(6): added, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+
+</details>
 
 <a id="DLM144850"></a>
 
 #### 23 Non-payment of fines or costs
 
-If money payable by a person under section 22(1)(d) or section 22(4) remains unpaid for 60 days or more, the Registration Authority may—
+If money payable by a person under [section 22(1)(d) or section 22(4)](#DLM144847) remains unpaid for 60 days or more, the Registration Authority may—
 
-- (a) remove the person’s registration; or
-- (b) suspend the person’s registration until the person pays the fine and, if he or she does not do so within 12 months, remove his or her registration.
+- (a) remove the person's registration; or
+- (b) suspend the person's registration until the person pays the fine and, if he or she does not do so within 12 months, remove his or her registration.
 
 ### Decision-making functions and general procedure of decision authorities under this Part
 
@@ -352,7 +381,7 @@ In the performance and exercise of its decision-making functions and powers unde
 - (a) give written notice of, and reasons for, its decision to any person to whom the decision relates; and
 - (b) observe the rules of natural justice; and
 - (c) in the case of the Registration Authority, comply with any applicable procedures under the rules; and
-- (d) in the case of the Council, comply with any regulations made under section 65.
+- (d) in the case of the Council, comply with any regulations made under [section 65](#DLM145107).
 
 <a id="DLM144854"></a>
 
@@ -371,13 +400,13 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 - (a) receive evidence on oath (and for that purpose a member of the governing body of the decision authority or an employee of the decision authority may administer an oath):
 - (b) permit a person appearing as a witness before it to give evidence by tendering a written statement and verifying that statement by oath, statutory declaration, or otherwise.
 
-(2) A hearing before a decision authority on a disciplinary matter is a judicial proceeding for the purposes of sections 108 and 109 of the Crimes Act 1961.
+(2) A hearing before a decision authority on a disciplinary matter is a judicial proceeding for the purposes of [sections 108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961.
 
 <a id="DLM144857"></a>
 
 #### 28 District Court may authorise Registration Authority or Council to summon witnesses on disciplinary matters
 
-(1) A District Court Judge may, on the application of a decision authority or the person to whom the proceedings relate, give a certificate authorising the decision authority to issue a summons under section 29.
+(1) A District Court Judge may, on the application of a decision authority or the person to whom the proceedings relate, give a certificate authorising the decision authority to issue a summons under [section 29](#DLM144858).
 
 (2) A District Court Judge must not give a certificate under subsection (1) unless satisfied that—
 
@@ -388,7 +417,7 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 
 #### 29 Issuing of summons by Registration Authority or Council
 
-(1) A decision authority must, on production of a certificate referred to in section 28, issue a summons to a person requiring that person to attend a hearing before the decision authority and to do all or any of the following matters:
+(1) A decision authority must, on production of a certificate referred to in [section 28](#DLM144857), issue a summons to a person requiring that person to attend a hearing before the decision authority and to do all or any of the following matters:
 
 - (a) give evidence:
 - (b) give evidence under oath:
@@ -398,7 +427,7 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 
 - (a) the date and time when, and the place where, the person must attend; and
 - (b) the documents, things, or information that the person is required to bring and produce to the decision authority; and
-- (c) the entitlement to be tendered or paid a sum in respect of witnesses’ fees, allowances, and expenses; and
+- (c) the entitlement to be tendered or paid a sum in respect of witnesses' fees, allowances, and expenses; and
 - (d) the penalty for failing to attend.
 
 (3) A decision authority may require that any documents, things, or information produced under this section be verified by oath, statutory declaration, or otherwise.
@@ -410,7 +439,7 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 (1) A summons may be served—
 
 - (a) by delivering it personally to the person summoned; or
-- (b) by posting it to the person summoned at that person’s usual place of residence.
+- (b) by posting it to the person summoned at that person's usual place of residence.
 
 (2) A summons must,—
 
@@ -421,9 +450,9 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 
 <a id="DLM144860"></a>
 
-#### 31 Witnesses’ fees, allowances, and expenses
+#### 31 Witnesses' fees, allowances, and expenses
 
-(1) A witness appearing before a decision authority under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed for the time being by regulations under the Summary Proceedings Act 1957.
+(1) A witness appearing before a decision authority under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed for the time being by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
@@ -431,7 +460,7 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 
 #### 32 Failure to comply with summons
 
-(1) A person summoned under section 29 commits an offence if he or she, without sufficient cause,—
+(1) A person summoned under [section 29](#DLM144858) commits an offence if he or she, without sufficient cause,—
 
 - (a) fails to attend in accordance with the summons; or
 - (b) does not give evidence when required to do so; or
@@ -441,7 +470,7 @@ Except as otherwise provided in this Act, a decision authority may regulate its 
 
 (2) A person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
 
-(3) A person must not be convicted of an offence under this section if witnesses’ fees, allowances, and expenses to which the person is entitled under section 31 have not been paid or tendered to him or her.
+(3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under [section 31](#DLM144860) have not been paid or tendered to him or her.
 
 <a id="DLM144862"></a>
 
@@ -487,13 +516,13 @@ Subject to the order of the Council or District Court (as the case may be), ever
 
 #### 37 Hearing and determination of appeal
 
-(1) Every appeal under section 35 must be heard as soon as practicable after the appeal is lodged.
+(1) Every appeal under [section 35](#DLM144865) must be heard as soon as practicable after the appeal is lodged.
 
-(2) An appeal to the Council is a rehearing and must be conducted in accordance with any regulations made under section 65.
+(2) An appeal to the Council is a rehearing and must be conducted in accordance with any regulations made under [section 65](#DLM145107).
 
 (3) Unless the Council otherwise directs, on the rehearing, the record of the evidence adduced at the hearing before the Registration Authority must be placed before the Council, and it is not permissible to recall witnesses who gave evidence before the Registration Authority or to call other witnesses.
 
-(4) An appeal to a District Court is a rehearing and must be conducted in accordance with the rules under section 122 of the District Courts Act 1947.
+(4) An appeal to a District Court is a rehearing and must be conducted in accordance with the rules under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
 
 (5) The Council or District Court, as the case may be, may—
 
@@ -514,7 +543,7 @@ Subject to the order of the Council or District Court (as the case may be), ever
 
 (2) Subject to subsection (3), every appeal under this section must be heard and determined by the High Court in accordance with rules of court.
 
-(3) The provisions of Part IV of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they relate to appeals by way of case stated on questions of law only, apply, so far as they are applicable and with all necessary modifications, to every appeal under this section.
+(3) The provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), so far as they relate to appeals by way of case stated on questions of law only, apply, so far as they are applicable and with all necessary modifications, to every appeal under this section.
 
 <a id="DLM144869"></a>
 
@@ -529,18 +558,18 @@ Subject to the order of the Council or District Court (as the case may be), ever
 The functions of the Registration Authority under this Act are to—
 
 - (a) make, and always have, rules relating to chartered professional engineers that are prepared and approved in accordance with this Part:
-- (b) register persons, issue registration certificates, assess continued registration, and carry out the other functions relating to registration in accordance with Part 2:
-- (c) keep and maintain the register and carry out the other functions relating to the register in accordance with Part 2:
-- (d) receive, investigate, and hear complaints about, inquire into the conduct of, and discipline, chartered professional engineers in accordance with Part 2.
+- (b) register persons, issue registration certificates, assess continued registration, and carry out the other functions relating to registration in accordance with [Part 2](#DLM144824):
+- (c) keep and maintain the register and carry out the other functions relating to the register in accordance with [Part 2](#DLM144824):
+- (d) receive, investigate, and hear complaints about, inquire into the conduct of, and discipline, chartered professional engineers in accordance with [Part 2](#DLM144824).
 
 <a id="DLM144872"></a>
 
 #### 40 Rules relating to chartered professional engineers
 
-(1) The Registration Authority must make, and always have, rules containing the following minimum standards (**CPEng standards**) approved by the Council under section 41:
+(1) The Registration Authority must make, and always have, rules containing the following minimum standards (**CPEng standards**) approved by the Council under [section 41](#DLM144877):
 
-- (a) minimum standards of competence (including standards relating to knowledge and skills) in professional engineering that must be met for registration; and
-- (b) minimum standards for demonstrating current competence in professional engineering that must be met for continued registration, and for the frequency at which assessments of current competence must be carried out; and
+- (a) minimum standards of competence (including standards relating to knowledge and skills) in professional engineering that must be met for each class of registration; and
+- (b) minimum standards for demonstrating current competence in professional engineering that must be met for continued registration in each class, and for the frequency at which assessments of current competence must be carried out; and
 - (c) a code of minimum standards of ethical conduct for chartered professional engineers.
 
 (2) The Registration Authority must also make, and always have, rules that govern all of the following matters:
@@ -548,7 +577,11 @@ The functions of the Registration Authority under this Act are to—
 **Title of chartered professional engineer**
 
 - (a) the form of words, initials, and abbreviations that may be used to represent a person as a chartered professional engineer (without limiting any others that may be used consistently with this Act):
-- (b) the form of words, initials, and abbreviations that must be used if the title “chartered professional engineer” (or words, initials, or abbreviations of that title to which section 7(1)(b) applies) is used in representing qualifications or titles awarded by overseas agencies that are similar to New Zealand professional engineering qualifications or titles:
+- (b) the form of words, initials, and abbreviations that must be used if the title “chartered professional engineer” (or words, initials, or abbreviations of that title to which [section 7(1)(b)](#DLM144828) applies) is used in representing qualifications or titles awarded by overseas agencies that are similar to New Zealand professional engineering qualifications or titles:
+
+**Classes of registration of chartered professional engineers**
+
+- (ba) classes of registration of chartered professional engineers under this Act:
 
 **Registration of chartered professional engineers**
 
@@ -572,10 +605,19 @@ The functions of the Registration Authority under this Act are to—
 
 (3) In addition, the Registration Authority may also make any other rules that—
 
-- (a) are necessary or desirable to govern the practice and procedure of the Registration Authority’s functions under this Act; or
+- (a) are necessary or desirable to govern the practice and procedure of the Registration Authority's functions under this Act; or
 - (b) the Registration Authority considers to be desirable in the interests of natural justice.
 
 (4) The rules must be consistent with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1)(a): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 40(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 40(2)(ba) heading: inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 40(2)(ba): inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+
+</details>
 
 <a id="DLM144877"></a>
 
@@ -585,7 +627,7 @@ The functions of the Registration Authority under this Act are to—
 
 - (a) ensure that the proposed rule is consistent with the purposes of this Act; and
 - (b) consult with engineers and any persons that it reasonably considers to be representative of other persons or classes of persons affected by the proposed rule; and
-- (c) take into account international best practice and New Zealand’s international obligations.
+- (c) take into account international best practice and New Zealand's international obligations.
 
 (2) The Registration Authority must not make a rule containing a CPEng standard unless the proposed rule is first approved by the Council under this section.
 
@@ -600,7 +642,7 @@ The functions of the Registration Authority under this Act are to—
 
 #### 42 Application of Regulations (Disallowance) Act 1989 and Acts and Regulations Publication Act 1989 to rules
 
-The rules are regulations for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
+The rules are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 <a id="DLM144879"></a>
 
@@ -634,9 +676,9 @@ An organisation called the Chartered Professional Engineers Council is establish
 
 The functions of the Council are to—
 
-- (a) review and, if the proposed rules meet the applicable requirements, approve proposed rules containing CPEng standards in accordance with section 41:
-- (b) hear appeals from decisions of the Registration Authority in accordance with Part 2:
-- (c) review and report to the Minister on the performance and exercise of the Registration Authority’s and the Council’s respective functions and powers under this Act in accordance with this Part.
+- (a) review and, if the proposed rules meet the applicable requirements, approve proposed rules containing CPEng standards in accordance with [section 41](#DLM144877):
+- (b) hear appeals from decisions of the Registration Authority in accordance with [Part 2](#DLM144824):
+- (c) review and report to the Minister on the performance and exercise of the Registration Authority's and the Council's respective functions and powers under this Act in accordance with this Part.
 
 <a id="DLM144883"></a>
 
@@ -667,7 +709,7 @@ The Council must exercise its powers only for the purpose of performing its func
 
 #### 49 Composition of board
 
-The Council’s board must have at least 6, but no more than 8, members appointed by the Governor-General on the recommendation of the Minister.
+The Council's board must have at least 6, but no more than 8, members appointed by the Governor-General on the recommendation of the Minister.
 
 <a id="DLM144887"></a>
 
@@ -690,7 +732,7 @@ The Council’s board must have at least 6, but no more than 8, members appointe
 
 #### 51 Further provisions as to Council and its board in Schedule 1
 
-Schedule 1 applies to the Council and its board.
+[Schedule 1](#DLM145128) applies to the Council and its board.
 
 ### Reporting by Registration Authority and Council
 
@@ -713,9 +755,9 @@ Schedule 1 applies to the Council and its board.
 
 #### 53 Council to provide annual performance reports on Registration Authority to Minister
 
-(1) The Council must, as soon as practicable after a report is provided to it under section 52, give to the Minister that report and its own report on the operations of the Registration Authority during the 12-month period of the Authority’s report.
+(1) The Council must, as soon as practicable after a report is provided to it under [section 52](#DLM144890), give to the Minister that report and its own report on the operations of the Registration Authority during the 12-month period of the Authority's report.
 
-(2) The Council’s report must include an assessment of the Registration Authority’s performance and exercise of its functions and powers under this Act during that 12-month period.
+(2) The Council's report must include an assessment of the Registration Authority's performance and exercise of its functions and powers under this Act during that 12-month period.
 
 <a id="DLM144892"></a>
 
@@ -725,17 +767,17 @@ Schedule 1 applies to the Council and its board.
 
 (2) The report must contain the following information and reports in respect of the financial year to which it relates:
 
-- (a) a report on its operations, including the information that is necessary to enable an informed assessment to be made of the Council’s performance and exercise of its functions and powers under this Act during the financial year; and
-- (b) annual financial statements and a statement of responsibility for them prepared in accordance with section 55; and
-- (c) the auditor’s report in accordance with section 56.
+- (a) a report on its operations, including the information that is necessary to enable an informed assessment to be made of the Council's performance and exercise of its functions and powers under this Act during the financial year; and
+- (b) annual financial statements and a statement of responsibility for them prepared in accordance with [section 55](#DLM144893); and
+- (c) the auditor's report in accordance with [section 56](#DLM144894).
 
-(3) The annual report must be dated and signed on behalf of the Council’s board by 2 members.
+(3) The annual report must be dated and signed on behalf of the Council's board by 2 members.
 
 <a id="DLM144893"></a>
 
 #### 55 Annual financial statements and statement of responsibility
 
-(1) The Council must prepare its annual financial statements with respect to the affairs of the Council for each financial year in accordance with generally accepted accounting practice (within the meaning of section 3 of the Financial Reporting Act 1993, applied as if the Council were a reporting entity).
+(1) The Council must prepare its annual financial statements with respect to the affairs of the Council for each financial year in accordance with generally accepted accounting practice (within the meaning of [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, applied as if the Council were a reporting entity).
 
 (2) The annual financial statements must contain—
 
@@ -751,14 +793,14 @@ Schedule 1 applies to the Council and its board.
 
 (3) The statement of responsibility for the financial statements must—
 
-- (a) contain a statement of the board’s responsibility for the preparation of the annual financial statements and the judgements in them; and
-- (b) contain a statement of the board’s responsibility for establishing and maintaining a system of internal control that is designed to provide reasonable assurance as to the integrity and reliability of financial reporting.
+- (a) contain a statement of the board's responsibility for the preparation of the annual financial statements and the judgements in them; and
+- (b) contain a statement of the board's responsibility for establishing and maintaining a system of internal control that is designed to provide reasonable assurance as to the integrity and reliability of financial reporting.
 
 <a id="DLM144894"></a>
 
 #### 56 Audit
 
-(1) The Council must, within 90 days after the end of each financial year, submit the report on operations, the annual financial statements, and the statement of responsibility required under section 54(2)(a) and (b) to the Auditor-General for audit.
+(1) The Council must, within 90 days after the end of each financial year, submit the report on operations, the annual financial statements, and the statement of responsibility required under [section 54(2)(a) and (b)](#DLM144892) to the Auditor-General for audit.
 
 (2) The Auditor-General must audit those documents, and provide an audit report on them to the Council, within 30 days after receiving them.
 
@@ -772,7 +814,7 @@ The Council must provide the annual report to the Minister as soon as practicabl
 
 #### 58 Council to publish reports
 
-(1) As soon as practicable after giving a report to the Minister under section 53 or section 57, the Council must—
+(1) As soon as practicable after giving a report to the Minister under [section 53](#DLM144891) or [section 57](#DLM144895), the Council must—
 
 - (a) publicly notify that the report has been given to the Minister and where copies of the report may be inspected and purchased; and
 - (b) make copies of the report available to the public at the place set out in the public notification, on request, for inspection free of charge and for purchase at a reasonable cost of providing the copy.
@@ -783,7 +825,7 @@ The Council must provide the annual report to the Minister as soon as practicabl
 
 #### 59 Annual reports to be presented to House of Representatives
 
-The Minister must present a copy of each report given to him or her under sections 53 and 57 to the House of Representatives no later than 10 parliamentary working days after the date on which the Minister receives that report.
+The Minister must present a copy of each report given to him or her under [sections 53](#DLM144891) and [57](#DLM144895) to the House of Representatives no later than 10 parliamentary working days after the date on which the Minister receives that report.
 
 <a id="DLM144899"></a>
 
@@ -793,10 +835,10 @@ The Minister must present a copy of each report given to him or her under sectio
 
 (2) However, a request may be refused if—
 
-- (a) withholding the information is necessary to protect the privacy of any person (whether or not a natural person or a deceased natural person) and there would, under the Official Information Act 1982, be good reason for withholding the information if—
-  - (i) the request had been made under section 12 of that Act; and
-  - (ii) section 9(2)(a) of that Act applied to all persons, whether natural persons or not; and
-  - (iii) the need to protect the privacy of any person is not outweighed by the Minister’s need to have the information in order to discharge the Minister’s ministerial duties; or
+- (a) withholding the information is necessary to protect the privacy of any person (whether or not a natural person or a deceased natural person) and there would, under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), be good reason for withholding the information if—
+  - (i) the request had been made under [section 12](../1982/156-official-information-act-1982.md#DLM65382) of that Act; and
+  - (ii) [section 9(2)(a)](../1982/156-official-information-act-1982.md#DLM65371) of that Act applied to all persons, whether natural persons or not; and
+  - (iii) the need to protect the privacy of any person is not outweighed by the Minister's need to have the information in order to discharge the Minister's ministerial duties; or
 - (b) the information relates to a particular matter in respect of which the Council or any person appointed or employed by the Council is required to act judicially.
 
 <a id="DLM145100"></a>
@@ -828,7 +870,7 @@ The financial year of the Council ends on 30 June or on any other date determine
 
 #### 63 Payment and application of charges, fines, and other money
 
-(1) All charges, fines, and other money payable by a person under this Act (other than the levy payable under section 64)—
+(1) All charges, fines, and other money payable by a person under this Act (other than the levy payable under [section 64](#DLM145106))—
 
 - (a) are payable to the Registration Authority:
 - (b) are recoverable as a debt due to the Registration Authority from that person, whether or not he or she remains a chartered professional engineer:
@@ -840,7 +882,7 @@ The financial year of the Council ends on 30 June or on any other date determine
 
 #### 64 Annual levy to be paid by Registration Authority to Council
 
-(1) The Registration Authority must pay to the Council, in each financial year to which the regulations apply, a levy of the amount stated in, or calculated in accordance with, regulations made under section 65 for the performance of the Council’s functions under this Act.
+(1) The Registration Authority must pay to the Council, in each financial year to which the regulations apply, a levy of the amount stated in, or calculated in accordance with, regulations made under [section 65](#DLM145107) for the performance of the Council's functions under this Act.
 
 (2) The Minister must, before recommending the making of regulations,—
 
@@ -857,7 +899,7 @@ The financial year of the Council ends on 30 June or on any other date determine
 
 The Governor-General may, by Order in Council made on the recommendation of the Minister given after consultation with the Council, make regulations for all or any of the following purposes:
 
-- (a) providing for the levy under section 64 and its payment:
+- (a) providing for the levy under [section 64](#DLM145106) and its payment:
 - (b) prescribing rules for the conduct of appeals under this Act by the Council:
 - (c) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
@@ -887,10 +929,10 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 (2) A member holds office under subsection (1) until—
 
-- (a) a member is appointed under Schedule 1 in place of the person; or
-- (b) the person resigns as a member under Schedule 1; or
-- (c) the person is removed from office under Schedule 1; or
-- (d) in any other case, the date on which the Engineers Registration Board is dissolved under section 74.
+- (a) a member is appointed under [Schedule 1](#DLM145128) in place of the person; or
+- (b) the person resigns as a member under [Schedule 1](#DLM145128); or
+- (c) the person is removed from office under [Schedule 1](#DLM145128); or
+- (d) in any other case, the date on which the Engineers Registration Board is dissolved under [section 74](#DLM145124).
 
 <a id="DLM145115"></a>
 
@@ -902,13 +944,7 @@ The Engineers Registration Board must pay to the Council an amount of $65,000 as
 
 #### 69 Related amendments to other Acts
 
-(1) The Ombudsmen Act 1975 (1975 No 9) is amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:
-
-> Chartered Professional Engineers Council and every subsidiary of the Chartered Professional Engineers Council.
-
-(2) Schedule 2 of the Public Audit Act 2001 (2001 No 10) is amended by inserting, in its appropriate alphabetical order, the following item:
-
-> Chartered Professional Engineers Council.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Transitional and consequential provisions relating to establishment of register of chartered professional engineers
 
@@ -916,7 +952,7 @@ The Engineers Registration Board must pay to the Council an amount of $65,000 as
 
 #### 70 Rules must be made and provided to Council before 1 November 2002
 
-The Registration Authority must, in accordance with Part 3, make the rules referred to in section 40(2), and prepare and provide the proposed rules containing the CPEng standards to the Council for its approval under section 41, before 1 November 2002.
+The Registration Authority must, in accordance with [Part 3](#DLM144869), make the rules referred to in [section 40(2)](#DLM144872), and prepare and provide the proposed rules containing the CPEng standards to the Council for its approval under [section 41](#DLM144877), before 1 November 2002.
 
 <a id="DLM145119"></a>
 
@@ -928,11 +964,7 @@ Despite the rest of this Act, the Registration Authority must not register any p
 
 #### 72 Related amendment to Privacy Act 1993 at end of establishment period
 
-On the end of the establishment period, Part I of the Second Schedule of the Privacy Act 1993 (1993 No 28) is amended by adding the following item:
-
-> |  |  |
-> | --- | --- |
-> | Chartered Professional Engineers of New Zealand Act 2002 | sections 16 to 19. |
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
 ### Transitional and consequential provisions relating to ending of title of registered engineer
 
@@ -961,9 +993,7 @@ On the end of the transitional period,—
 
 (2) On the end of the transitional period, the Engineers Registration Regulations 1999 (SR 1999/129) are revoked.
 
-(3) On the end of the transitional period, the First Schedule of the Fees and Travelling Allowances Act 1951 (1951 No 79) is consequentially amended by omitting the item relating to the Engineers Registration Board.
-
-(4) On the end of the transitional period, Schedule 2 of the Public Audit Act 2001 (2001 No 10) is amended by omitting the item relating to the Engineers Registration Board.
+(3), (4) *Amendment(s) incorporated in the Act(s).*
 
 (5) Despite subsection (1), the Engineers Registration Act 1924 continues to apply in respect of any court action commenced under it before it is repealed under this section.
 
@@ -971,7 +1001,7 @@ On the end of the transitional period,—
 
 #### 76 Other enactments amended at end of transitional period
 
-On the end of the transitional period, the enactments specified in Schedule 2 are amended in the manner indicated in that schedule.
+On the end of the transitional period, the enactments specified in [Schedule 2](#DLM145192) are amended in the manner indicated in that schedule.
 
 <a id="DLM145127"></a>
 
@@ -988,7 +1018,7 @@ On the end of the transitional period, the enactments specified in Schedule 2 ar
 
 ## Schedule 1 Further provisions applying to Council and its board
 
-s 51
+[s 51](#DLM144888)
 
 ### Appointment, term, resignation, and removal of members
 
@@ -1001,7 +1031,7 @@ s 51
 (2) The notice of appointment must—
 
 - (a) state the date on which the appointment takes effect; and
-- (b) be given only after the person to be appointed has consented in writing to being a member, certified in writing that he or she is not disqualified from being a member, and disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under clauses 13 to 16 at the time of the certificate.
+- (b) be given only after the person to be appointed has consented in writing to being a member, certified in writing that he or she is not disqualified from being a member, and disclosed to the Minister all interests that the person would, if he or she were a member, have to disclose under [clauses 13 to 16](#DLM145145) at the time of the certificate.
 
 <a id="DLM145131"></a>
 
@@ -1010,11 +1040,17 @@ s 51
 The following persons are disqualified from being a member:
 
 - (a) a person who is an undischarged bankrupt:
-- (b) a person who is prohibited from being a member or promoter of, or being concerned or taking part in the management of, a company under section 382, 383, or 385 of the Companies Act 1993:
-- (c) a person who is subject to a property order made under section 10, 11, 12, 30, or 31 of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under section 32 of that Act:
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) a person who is subject to a property order made under [section 10](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583), [11](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126585), [12](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988, or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
 - (d) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon or served the sentence or otherwise suffered the penalty imposed on the person:
-- (e) a person who has failed to disclose all interests under clause 1:
+- (e) a person who has failed to disclose all interests under [clause 1](#DLM145130):
 - (f) a person who is not a natural person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(b): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
+
+</details>
 
 <a id="DLM145133"></a>
 
@@ -1026,10 +1062,10 @@ The following persons are disqualified from being a member:
 - (b) may be reappointed; and
 - (c) continues in office despite the expiry of his or her term of office until—
   - (i) the member is reappointed; or
-  - (ii) the member’s successor is appointed; or
+  - (ii) the member's successor is appointed; or
   - (iii) the Governor-General informs the member by written notice (with a copy to the Council) that the member is not to be reappointed and no successor is to be appointed.
 
-(2) This section is subject to clause 8.
+(2) This section is subject to [clause 8](#DLM145138).
 
 <a id="DLM145134"></a>
 
@@ -1043,7 +1079,7 @@ A person appointed as a member may hold that office concurrently with any other 
 
 The acts of a person as a member are valid even if—
 
-- (a) the person’s appointment was defective; or
+- (a) the person's appointment was defective; or
 - (b) the person is not qualified for appointment.
 
 <a id="DLM145136"></a>
@@ -1060,8 +1096,8 @@ The acts of a person as a member are valid even if—
 
 (1) The Governor-General may, on the advice of the Minister given after consultation with the Attorney-General, remove a member from office by written notice to the member (with a copy to the Council) at any time for any of the following reasons proved to the satisfaction of the Governor-General:
 
-- (a) breach of the member’s duties or the board’s collective duties under this schedule; or
-- (b) failure or inability to perform, or inadequate performance of, the member’s duties and responsibilities as a member; or
+- (a) breach of the member's duties or the board's collective duties under this schedule; or
+- (b) failure or inability to perform, or inadequate performance of, the member's duties and responsibilities as a member; or
 - (c) misconduct by the member; or
 - (d) any other just cause.
 
@@ -1077,9 +1113,9 @@ The acts of a person as a member are valid even if—
 
 A member ceases to hold office if he or she—
 
-- (a) resigns in accordance with clause 6; or
-- (b) is removed from office in accordance with clause 7 or any other enactment; or
-- (c) becomes disqualified from being a member under clause 2; or
+- (a) resigns in accordance with [clause 6](#DLM145136); or
+- (b) is removed from office in accordance with [clause 7](#DLM145137) or any other enactment; or
+- (c) becomes disqualified from being a member under [clause 2](#DLM145131); or
 - (d) otherwise ceases to hold office in accordance with any enactment.
 
 ### Duties of members
@@ -1090,12 +1126,12 @@ A member ceases to hold office if he or she—
 
 (1) A member is accountable to the Minister for performing his or her duties and responsibilities as a member.
 
-(2) If the board breaches any of its duties under clause 11,—
+(2) If the board breaches any of its duties under [clause 11](#DLM145142),—
 
 - (a) each member of that board is accountable to the Minister for the breach; and
 - (b) that breach justifies all or any of the members being removed from office.
 
-(3) The duties of members and the board under this schedule are duties owed only to the Minister (in the case of duties under clause 11) and only to the Minister and the Council (in the case of all other duties), and do not provide any ground of action for any other person.
+(3) The duties of members and the board under this schedule are duties owed only to the Minister (in the case of duties under [clause 11](#DLM145142)) and only to the Minister and the Council (in the case of all other duties), and do not provide any ground of action for any other person.
 
 <a id="DLM145141"></a>
 
@@ -1115,7 +1151,7 @@ A member, when acting as a member, must act—
 The board must—
 
 - (a) not contravene, or cause the Council or any subsidiary of the Council to contravene, this Act; and
-- (b) ensure that the Council, and endeavour to ensure that any subsidiary of the Council, acts in a manner consistent with the objectives and functions of the Council, and with the Council’s current statement of intent; and
+- (b) ensure that the Council, and endeavour to ensure that any subsidiary of the Council, acts in a manner consistent with the objectives and functions of the Council, and with the Council's current statement of intent; and
 - (c) ensure that the Council, and endeavour to ensure that any subsidiary of the Council, performs its functions efficiently and effectively and in a manner consistent with the spirit of service to the public; and
 - (d) ensure that the Council, and endeavour to ensure that any subsidiary of the Council, operates in a financially responsible manner and, for this purpose, endeavour to ensure that it—
   - (i) endeavours to maintain its long-term financial viability; and
@@ -1130,8 +1166,8 @@ The board must—
 (1) A member, when acting as a member, may rely on reports, statements, financial data, and other information prepared or supplied, and on professional or expert advice given, by any of the following persons:
 
 - (a) an employee of the Council whom the member believes on reasonable grounds to be reliable and competent in relation to the matters concerned:
-- (b) a professional adviser or expert in relation to matters that the member believes on reasonable grounds to be within the person’s professional or expert competence:
-- (c) any other member or committee of the board upon which the member did not serve in relation to matters within the member’s or committee’s designated authority.
+- (b) a professional adviser or expert in relation to matters that the member believes on reasonable grounds to be within the person's professional or expert competence:
+- (c) any other member or committee of the board upon which the member did not serve in relation to matters within the member's or committee's designated authority.
 
 (2) A member, when acting as a member, may rely on reports, statements, financial data, and other information supplied by the Minister.
 
@@ -1161,13 +1197,13 @@ The board must—
 
 #### 14 Obligation to disclose interest
 
-A member who is interested in a transaction or proposed transaction of, or other matter relating to, the Council must disclose the nature of the interest in accordance with clause 15 as soon as practicable after the member becomes aware that he or she is interested.
+A member who is interested in a transaction or proposed transaction of, or other matter relating to, the Council must disclose the nature of the interest in accordance with [clause 15](#DLM145148) as soon as practicable after the member becomes aware that he or she is interested.
 
 <a id="DLM145148"></a>
 
 #### 15 Method of disclosure of interest
 
-(1) If clause 14 applies, the member must disclose the details listed in subclause (2) in an interests register and to—
+(1) If [clause 14](#DLM145147) applies, the member must disclose the details listed in subclause (2) in an interests register and to—
 
 - (a) the chairperson or, if there is no chairperson, the deputy chairperson; or
 - (b) if the member concerned is the chairperson or the positions of the chairperson and deputy chairperson are vacant, the Minister.
@@ -1197,7 +1233,7 @@ A member who is interested in a transaction or proposed transaction of, or other
 - (a) for the purposes of the Council; or
 - (b) as required or permitted by law; or
 - (c) in accordance with subclause (2); or
-- (d) in complying with clauses 14 and 15.
+- (d) in complying with [clauses 14](#DLM145147) and [15](#DLM145148).
 
 (2) A member may disclose, make use of, or act on the information if—
 
@@ -1212,11 +1248,11 @@ A member who is interested in a transaction or proposed transaction of, or other
 
 Neither the Council nor a member, employee, or agent of the Council is liable for any act or omission done, in good faith, in the pursuance or intended pursuance and exercise of the functions and powers of the Council.
 
-### Members’ remuneration and allowances
+### Members' remuneration and allowances
 
 <a id="DLM145155"></a>
 
-#### 19 Members’ remuneration and allowances
+#### 19 Members' remuneration and allowances
 
 A member is entitled to receive, from the funds of the Council, remuneration and allowances for services as a member in accordance with the framework determined by the Government from time to time for the classification and remuneration of members of statutory and other bodies.
 
@@ -1260,7 +1296,7 @@ The chairperson and the deputy chairperson each holds that office from the date 
 
 <a id="DLM145161"></a>
 
-#### 24 Exercise of chairperson’s functions, duties, and powers during vacancy
+#### 24 Exercise of chairperson's functions, duties, and powers during vacancy
 
 If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions, duties, and powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
 
@@ -1278,7 +1314,7 @@ Except as otherwise provided in this Act, the members may regulate their own pro
 
 (1) The board or the chairperson must appoint the dates, times, and places for meetings of the board, and give notice of those meetings to each member not present when the appointment is made.
 
-(2) The chairperson or any 2 members may call a special meeting of the board by giving at least 7 days’ notice of the special meeting, and of the business to be transacted at the meeting, to each member for the time being in New Zealand.
+(2) The chairperson or any 2 members may call a special meeting of the board by giving at least 7 days' notice of the special meeting, and of the business to be transacted at the meeting, to each member for the time being in New Zealand.
 
 (3) No business other than that specified in a notice of special meeting may be transacted at a special meeting.
 
@@ -1290,7 +1326,7 @@ Notice of a meeting—
 
 - (a) must be written, and state the date, time, and place of the meeting; and
 - (b) may be given by post, delivery, or electronic transmission; and
-- (c) must be sent to the member’s last known address in New Zealand.
+- (c) must be sent to the member's last known address in New Zealand.
 
 <a id="DLM145166"></a>
 
@@ -1354,14 +1390,14 @@ The board may, by resolution and written notice to a member, to an employee, or 
 
 #### 34 Effect of delegation
 
-(1) If any functions or powers are delegated under clause 33, the delegate—
+(1) If any functions or powers are delegated under [clause 33](#DLM145172), the delegate—
 
 - (a) may, unless the delegation provides otherwise, perform the function or exercise the power in the same manner, subject to the same restrictions and duties, and with the same effect as if the delegate were the Council or the board; and
 - (b) may delegate the function or power only if approved by the Minister.
 
 (2) A delegate who purports to perform a function or exercise a power under a delegation is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of that delegation.
 
-(3) A delegation under clause 33—
+(3) A delegation under [clause 33](#DLM145172)—
 
 - (a) may be revoked at will by resolution of the board and written notice to the delegate; but
 - (b) does not prevent the Council or board from performing the function or exercising the power.
@@ -1377,11 +1413,11 @@ The board may, by resolution and written notice to a member, to an employee, or 
 (2) An obligation that, if entered into by an individual, is required to be by deed may be entered into on behalf of the Council in writing, signed under the name of the Council, by—
 
 - (a) 2 or more of its members; or
-- (b) 1 or more attorneys appointed by the Council in accordance with clause 36.
+- (b) 1 or more attorneys appointed by the Council in accordance with [clause 36](#DLM145176).
 
-(3) An obligation that, if entered into by an individual, is required to be in writing may be entered into on behalf of the Council in writing by a person acting under the Council’s express or implied authority.
+(3) An obligation that, if entered into by an individual, is required to be in writing may be entered into on behalf of the Council in writing by a person acting under the Council's express or implied authority.
 
-(4) An obligation that, if entered into by an individual, is not required to be in writing may be entered into on behalf of the Council in writing or orally by a person acting under the Council’s express or implied authority.
+(4) An obligation that, if entered into by an individual, is not required to be in writing may be entered into on behalf of the Council in writing or orally by a person acting under the Council's express or implied authority.
 
 (5) This clause applies to a contract or other obligation—
 
@@ -1392,7 +1428,7 @@ The board may, by resolution and written notice to a member, to an employee, or 
 
 #### 36 Attorneys
 
-(1) The Council may, by an instrument in writing executed in accordance with clause 35(2), appoint a person as its attorney either generally or in relation to a specified matter.
+(1) The Council may, by an instrument in writing executed in accordance with [clause 35(2)](#DLM145175), appoint a person as its attorney either generally or in relation to a specified matter.
 
 (2) An act of the attorney in accordance with the instrument binds the Council.
 
@@ -1435,7 +1471,7 @@ The board may, by resolution and written notice to a member, to an employee, or 
 
 #### 39 Application of Acts to members and employees
 
-No person is, by reason only of that person’s appointment as a member of, or employment by, the Council, deemed to be employed in the State services for the purposes of the State Sector Act 1988 or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
+No person is, by reason only of that person's appointment as a member of, or employment by, the Council, deemed to be employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 ### Financial provisions
 
@@ -1453,7 +1489,7 @@ The funds of the Council consist of—
 
 #### 41 Bank accounts
 
-(1) The Council must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the Reserve Bank of New Zealand Act 1989).
+(1) The Council must establish, maintain, and operate 1 or more bank accounts at 1 or more registered banks (within the meaning of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
 
 (2) All money received by the Council must be paid into that bank account or 1 of those bank accounts as soon as practicable after it has been received.
 
@@ -1463,7 +1499,13 @@ The funds of the Council consist of—
 
 #### 42 Investment of money
 
-Any money that belongs to the Council and that is not immediately required may be invested only in accordance with section 25 of the Public Finance Act 1989 (applied as if the Council were a Crown entity).
+Any money that belongs to the Council and that is not immediately required may be invested subject to the restrictions in [section 161](../2004/115-crown-entities-act-2004.md#DLM330566) of the Crown Entities Act 2004 (applied as if the Council were a Crown entity).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 42: amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
 
 <a id="DLM145188"></a>
 
@@ -1475,7 +1517,7 @@ The Council must not borrow from any person, or amend the terms of any borrowing
 
 #### 44 Auditor-General to be auditor of Council
 
-The Council is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+The Council is a public entity as defined in [section 4](../2001/10-public-audit-act-2001.md#DLM88548) of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 ### Subsidiaries
 
@@ -1489,157 +1531,171 @@ The Council must not form, or acquire shares in, any body corporate except as ap
 
 ## Schedule 2 Enactments amended
 
-s 76
+[s 76](#DLM145126)
 
 <a id="DLM2408515"></a>
 
 ### Part 1 Acts amended
 
-<a id="LMS1233566"></a>
+<a id="DLM2408516"></a>
 
 #### Auckland Metropolitan Drainage Act 1960 (1960 No 15 (L))
 
-Repeal section 26(3).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/15-auckland-metropolitan-drainage-act-1960.md).*
 
-<a id="LMS1233569"></a>
+<a id="DLM2408517"></a>
 
 #### Electricity Act 1992 (1992 No 122)
 
-Repeal the definition of **qualified engineer** in section 2(1) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1992/122-electricity-act-1992.md#DLM281866).*
 
-> “**qualified engineer** means a person who, by reason of qualifications in electrical engineering,—
->
-> - (“(a) is registered under the Engineering Associates Act 1961 and was so registered immediately before 1 April 1993; or
-> - (“(b) was registered under the Engineers Registration Act 1924 immediately before 1 April 1993 and was also so registered immediately before the end of the transitional period (as defined in section 4 of the Chartered Professional Engineers of New Zealand Act 2002)”.
-
-<a id="LMS1233570"></a>
+<a id="DLM2408518"></a>
 
 #### Fire Service Act 1975 (1975 No 42)
 
-Omit from section 48(6)(c)(ii)(A) the words “an engineer registered under the Engineers Registration Act 1924,” and substitute the words “an engineer with qualifications suitable for the purposes of this Act,”.
+*Amendment(s) incorporated in the Act(s).*
 
-Repeal section 91.
-
-<a id="LMS1233571"></a>
+<a id="DLM2408519"></a>
 
 #### Hutt Valley Drainage Act 1967 (1967 No 3 (L))
 
-Repeal section 21(5).
+*Amendment(s) incorporated in the [Act(s)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65074).*
 
-<a id="LMS1233572"></a>
+<a id="DLM2408520"></a>
 
 #### North Shore Drainage Act 1963 (1963 No 15 (L))
 
-Repeal section 21(3).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1963/15-north-shore-drainage-act-1963.md).*
 
-<a id="LMS1233573"></a>
+<a id="DLM2408521"></a>
 
 #### Public Works Act 1981 (1981 No 35)
 
-Omit from section 169(4) the words “registered engineer” and substitute the word “person”.
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM45426).*
 
-Omit from section 170(3) the words “registered engineer” and substitute the word “person”.
-
-<a id="LMS1233574"></a>
+<a id="DLM2408522"></a>
 
 #### Securities Act 1978 (1978 No 103)
 
-Repeal item 6 of the Second Schedule and substitute:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).*
 
-> (“6) A qualification entitling the holder to practise the profession of engineering in New Zealand (which qualification may consist of membership of the Institution of Professional Engineers of New Zealand Incorporated and require the holder to comply with the applicable rules of the Institution).”
-
-<a id="LMS1233575"></a>
+<a id="DLM2408523"></a>
 
 #### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
-Repeal section 80(4).
+*Amendment(s) incorporated in the [Act(s)](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).*
 
-<a id="LMS1233576"></a>
+<a id="DLM2408524"></a>
 
 #### Transit New Zealand Act 1989 (1989 No 75)
 
-Omit from section 76(4) the words “registered engineer” and substitute the word “person”.
+*Amendment(s) incorporated in the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173368).*
 
-Omit from section 77(3) the words “registered engineer” and substitute the word “person”.
-
-<a id="LMS1233577"></a>
+<a id="DLM2408525"></a>
 
 #### Wellington Regional Water Board Act 1972 (1972 No 3 (L))
 
-Repeal section 22(3).
+*Amendment(s) incorporated in the [Act(s)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70083).*
 
 <a id="DLM2412600"></a>
 
 ### Part 2 Regulations amended
 
-<a id="LMS1233580"></a>
+<a id="DLM2412601"></a>
 
 #### Amusement Devices Regulations 1978 (SR 1978/294)
 
-Repeal the definition of **engineer** in regulation 2(1) and substitute:
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md#DLM64229).*
 
-> “**engineer** means a chartered professional engineer (as defined in section 6 of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in mechanical engineering”.
-
-Omit from form 2 in the First Schedule the words “an engineer registered under the Engineers Registration Act 1924 holding a current annual practising certificate issued under that Act,” and substitute the words “a chartered professional engineer (as defined in section 6 of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in mechanical engineering,”.
-
-<a id="LMS1233581"></a>
+<a id="DLM2412602"></a>
 
 #### Electricity Regulations 1997 (SR 1997/60)
 
-Omit from regulation 62(3)(b)(ii) the words “registered under the Engineers Registration Act 1924 or the Engineering Associates Act 1961” and substitute the words “who is a competent engineer”.
+*Amendment(s) incorporated in the regulations.*
 
-<a id="LMS1233582"></a>
+<a id="DLM2412603"></a>
 
-#### Fire Engineers’ Qualification Notice 1983 (SR 1983/79)
+#### Fire Engineers' Qualification Notice 1983 (SR 1983/79)
 
-Revoke this notice.
+*Amendment(s) incorporated in the notice(s).*
 
-<a id="LMS1233583"></a>
+<a id="DLM2412604"></a>
 
 #### Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999 (SR 1999/128)
 
-Omit from regulation 9(3)(b) the words “registered engineer” and substitute the words “chartered professional engineer (as defined in section 6 of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in mechanical engineering”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284468).*
 
-<a id="LMS1233584"></a>
+<a id="DLM2412605"></a>
 
 #### Health and Safety in Employment Regulations 1995 (SR 1995/167)
 
-Repeal the definition of **registered engineer** in regulation 2.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202256).*
 
-Omit from regulation 20(2)(c)(ii) the words “registered engineer” and substitute the words “chartered professional engineer (as defined in section 6 of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in mechanical engineering”.
-
-<a id="LMS1233585"></a>
+<a id="DLM2412606"></a>
 
 #### Heavy Motor Vehicle Regulations 1974 (SR 1974/218)
 
-Omit from regulation 11(4) the words “an engineer (who is either registered under the Engineers Registration Act 1924 or is the holder of a certificate of recognition issued by the Engineers Registration Board)” and substitute the words “a chartered professional engineer”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44715).*
 
-Omit from regulation 12(2)(a) the words “registered engineer” and substitute the words “chartered professional engineer”.
-
-<a id="LMS1233586"></a>
+<a id="DLM2412607"></a>
 
 #### Surveyors Professional Regulations 1977 (SR 1977/290)
 
-Omit from the definition of **registered civil engineer** in regulation 2 the words “a person registered as a civil engineer under the Engineers Registration Act 1924” and substitute the words “a chartered professional engineer (as defined in section 6 of the Chartered Professional Engineers of New Zealand Act 2002) with a qualification in civil engineering”.
+*Amendment(s) incorporated in the regulations.*
 
-<a id="LMS1233587"></a>
+<a id="DLM2412608"></a>
 
 #### Water Supplies Protection Regulations 1961 (SR 1961/86)
 
-Omit from the definition of **engineer** in regulation 2(1) the words “is registered as an engineer under the Engineers Registration Act 1924 or holds a certificate of recognition issued by the Engineers Registration Board constituted under that Act” and substitute the words “is a chartered professional engineer”.
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1961/86-water-supplies-protection-regulations-1961.md).*
 
-**Legislative history**
+**Notes**
 
-2000-05-11 Introduction (Bill 25–1)
+### 1 General
 
-2000-05-24 First reading and referral to Commerce Committee
+This is a reprint of the Chartered Professional Engineers of New Zealand Act 2002. The reprint incorporates all the amendments to the Act as at 25 October 2006, as specified in the list of amendments at the end of these notes.
 
-2001-08-24 Reported from Commerce Committee (Bill 25–2)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2002-05-15 Second reading
+### 2 Status of reprints
 
-2002-05-29 Committee of the whole House, third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2002-05-31 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-This Act is administered in the Ministry of Economic Development.
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
+
+Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
