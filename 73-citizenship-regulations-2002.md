@@ -1,0 +1,437 @@
+---
+title: "Citizenship Regulations 2002"
+work: "secondary-legislation/pco-drafted/2002/73"
+number: "SR 2002/73"
+made: "2002-03-18"
+gazetted: "2002-03-21"
+---
+
+<a id="DLM116636"></a>
+
+# Citizenship Regulations 2002
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/73/en/2006-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 November 2006
+
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 18th day of March 2002
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Internal Affairs.
+
+Pursuant to [section 28](../../../act/public/1977/61-citizenship-act-1977.md#DLM444029) of the Citizenship Act 1977, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM116640"></a>
+
+#### 1 Title
+
+These regulations are the Citizenship Regulations 2002.
+
+<a id="DLM116641"></a>
+
+#### 2 Commencement
+
+These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
+
+<a id="DLM116642"></a>
+
+#### 3 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683)
+
+**citizenship** means the status of New Zealand citizenship; and **citizen** has a corresponding meaning
+
+**Department** means the Department of Internal Affairs
+
+**Secretary** means the Secretary for Internal Affairs.
+
+### Applications for and certificates of citizenship
+
+<a id="DLM116653"></a>
+
+#### 4 Application for grant of citizenship
+
+An application for the grant of citizenship under [section 8](../../../act/public/1977/61-citizenship-act-1977.md#DLM443855) or [section 8A](../../../act/public/1977/61-citizenship-act-1977.md#DLM443861) or [section 9](../../../act/public/1977/61-citizenship-act-1977.md#DLM443867) or [section 10](../../../act/public/1977/61-citizenship-act-1977.md#DLM443876) of the Act must—
+
+- (a) be in the form provided by the Secretary; and
+- (b) be accompanied by the prescribed fee; and
+- (c) be lodged with an office of the Department.
+
+<a id="DLM116654"></a>
+
+#### 5 Certificates evidencing grant of citizenship
+
+A certificate issued under [section 12](../../../act/public/1977/61-citizenship-act-1977.md#DLM443880) of the Act attesting to the grant of citizenship to any person must be in the form for the time being prescribed by the Minister.
+
+<a id="DLM116655"></a>
+
+#### 6 Evidentiary certificate of citizenship
+
+An application under [section 21](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of the Act for a certificate to the effect that a person is a citizen must—
+
+- (a) be made in the form provided by the Secretary and addressed to the Secretary:
+- (b) be accompanied by the prescribed fee (if any):
+- (c) be lodged with an office of the Department.
+
+### Oath of allegiance
+
+<a id="DLM116657"></a>
+
+#### 7 Taking of oath of allegiance
+
+(1) The oath of allegiance set out in [Schedule 1](../../../act/public/1977/61-citizenship-act-1977.md#DLM444038) of the Act, or an affirmation to the same effect, may be taken—
+
+- (a) in New Zealand, before a District Court Judge, a solicitor of the High Court of New Zealand, a Justice of the Peace, a member of Parliament, the mayor or deputy mayor of a territorial authority, the chairperson or deputy chairperson of a regional council, or the Secretary:
+- (b) in any island of Tokelau, before the person elected as the Faipule for that island:
+- (c) in any other country, before a New Zealand representative or such other British overseas representative as is authorised for the purpose by the Minister.
+
+(2) In any country in which there is no New Zealand or British overseas representative, the oath of allegiance or an affirmation to the same effect may be taken before—
+
+- (a) any other Commonwealth representative; or
+- (b) a Judge; or
+- (c) a person who is authorised by the law of that country to administer oaths; or
+- (d) a person who is authorised for that purpose by the Minister.
+
+(3) Where the Minister makes a grant of citizenship conditional on the applicant taking the oath of allegiance or making an affirmation to the same effect,—
+
+- (a) the Secretary must advise the applicant in writing of the requirement; and
+- (b) the oath must be taken or the affirmation made within 1 year of the date of that letter; and
+- (c) if the oath is not taken or the affirmation is not made within that time or within any further time that the Minister may allow, the grant of citizenship lapses.
+
+### Renunciation and deprivation of citizenship
+
+<a id="DLM116659"></a>
+
+#### 8 Declarations of renunciation of citizenship
+
+(1) A declaration of renunciation of citizenship under [section 15](../../../act/public/1977/61-citizenship-act-1977.md#DLM443886) of the Act must be subscribed in duplicate in the form provided by the Secretary.
+
+(2) A declaration of renunciation of citizenship may be made—
+
+- (a) in New Zealand, before a District Court Judge or the Secretary:
+- (b) in any other country, before a New Zealand representative or any other British overseas representative authorised for the purpose by the Minister.
+
+(3) In any country in which there is no New Zealand or British overseas representative, a declaration of renunciation of citizenship may be made before—
+
+- (a) any other Commonwealth representative; or
+- (b) a Judge; or
+- (c) a person who is authorised by the law of that country to administer oaths; or
+- (d) a person who is authorised for the purpose by the Minister.
+
+(4) Both copies of a declaration of renunciation of citizenship must—
+
+- (a) be transmitted by the person making it, or by the person before whom it is made, to the Department:
+- (b) be accompanied by the prescribed fee (if any).
+
+(5) Unless the Minister declines to register the declaration pursuant to [section 15(3)](../../../act/public/1977/61-citizenship-act-1977.md#DLM443886) of the Act, the Minister must cause one copy to be officially noted as having been registered. That copy must be returned to the declarant, and the other copy must be filed in the Department.
+
+(6) The person who has renounced citizenship, or any other person having in their possession or control any certificate to the effect that the person who has renounced citizenship is a citizen, or a New Zealand passport or emergency travel document in the name of that person or in which the name of that person appears, must deliver up the certificate or passport or emergency travel document to the Secretary.
+
+<a id="DLM116660"></a>
+
+#### 9 Deprivation of citizenship
+
+A person who has been deprived of citizenship under [section 16](../../../act/public/1977/61-citizenship-act-1977.md#DLM443889) or [section 17](../../../act/public/1977/61-citizenship-act-1977.md#DLM443892) of the Act, or any other person having in their possession or control a certificate to the effect that the person who has been deprived of citizenship is a citizen, or a New Zealand passport or emergency travel document in the name of that person or in which the name of that person appears, must deliver up the certificate or passport or emergency travel document to the Secretary.
+
+<a id="DLM116661"></a>
+
+#### 10 Giving notice relating to deprivation of citizenship
+
+A notice by the Minister under [section 19](../../../act/public/1977/61-citizenship-act-1977.md#DLM443897) of the Act of the Minister's intention to deprive a person of citizenship must be given to the person concerned or sent to the person at his or her last known address.
+
+### Registers
+
+<a id="DLM116663"></a>
+
+#### 11 Register of citizenship by descent
+
+(1) There must be set up and maintained within the Department a register of citizenship by descent.
+
+(2) The purpose of the register is to provide a record of persons who have registered their citizenship by descent status.
+
+(3) A person who wishes to have his or her birth, or the birth of any other person, registered for the purposes of [section 7(2)](../../../act/public/1977/61-citizenship-act-1977.md#DLM443848) of the Act may apply to the Secretary on the form provided by the Secretary.
+
+(3A) The application may be lodged with any office of the Department, or with any New Zealand representative, and must be accompanied by the prescribed fee (if any).
+
+(3B) On being satisfied of the relevant person's entitlement to be registered for the purposes of [section 7(2)](../../../act/public/1977/61-citizenship-act-1977.md#DLM443848) of the Act, the Secretary must cause an appropriate entry of the matter to be inserted in the register of citizenship by descent.
+
+(4) If a person registered as a citizen by descent has renounced or been deprived of citizenship, the Secretary must cause an appropriate entry of the matter to be inserted in the register.
+
+(5) The Secretary may remove the name of a person from the register if satisfied that the person's name was registered as a result of—
+
+- (a) fraud; or
+- (b) false representation; or
+- (c) wilful concealment of relevant information; or
+- (d) administrative error.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): substituted, on 16 November 2006, by [regulation 4](../2006/324-citizenship-amendment-regulations-2006.md#DLM413814) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Regulation 11(2): substituted, on 16 November 2006, by [regulation 4](../2006/324-citizenship-amendment-regulations-2006.md#DLM413814) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Regulation 11(3): substituted, on 16 November 2006, by [regulation 4](../2006/324-citizenship-amendment-regulations-2006.md#DLM413814) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Regulation 11(3A): inserted, on 16 November 2006, by [regulation 4](../2006/324-citizenship-amendment-regulations-2006.md#DLM413814) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Regulation 11(3B): inserted, on 16 November 2006, by [regulation 4](../2006/324-citizenship-amendment-regulations-2006.md#DLM413814) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+
+</details>
+
+<a id="DLM116666"></a>
+
+#### 12 Register of persons granted citizenship
+
+(1) There must be set up and maintained within the Department a register of persons who are granted citizenship.
+
+(1A) The purpose of the register is to provide a record of persons who have acquired citizenship by grant.
+
+(2) If a person registered as having been granted citizenship has renounced or been deprived of citizenship, the Secretary must cause an appropriate entry of the matter to be inserted in the register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1A): inserted, on 16 November 2006, by [regulation 5](../2006/324-citizenship-amendment-regulations-2006.md#DLM413815) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+
+</details>
+
+<a id="DLM116668"></a>
+
+#### 13 Registers of persons renouncing or deprived of citizenship
+
+(1) There must be set up and maintained within the Department—
+
+- (a) a register of persons who have renounced citizenship; and
+- (b) a register of persons who have been deprived of citizenship.
+
+(1A) The purpose of the registers is, respectively,—
+
+- (a) to provide a record of persons who have renounced citizenship:
+- (b) to provide a record of persons who have been deprived of citizenship.
+
+(2) If a citizen has renounced or been deprived of citizenship, the Secretary must cause an appropriate entry of the matter to be inserted in the appropriate register.
+
+(3) A certified copy of any such entry to the effect that a person has renounced or been deprived of citizenship is sufficient evidence, without proof of the signature and in the absence of proof to the contrary, of the facts stated in the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1A): inserted, on 16 November 2006, by [regulation 6](../2006/324-citizenship-amendment-regulations-2006.md#DLM413816) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+
+</details>
+
+<a id="DLM116670"></a>
+
+#### 14 Maintenance of registers
+
+(1) Subject to the direction of the Minister, the Secretary is responsible for keeping and maintaining the registers referred to in [regulations 11 to 13](#DLM116663).
+
+(2) The registers may be kept—
+
+- (a) in the form of duplicates of certificates; or
+- (b) in writing; or
+- (c) in the form of information stored by electronic means that is readily retrievable; or
+- (d) a combination of those methods.
+
+<a id="DLM116671"></a>
+
+#### 15 Public access to registers
+
+(1) Except as provided in subclause (2), information from a register referred to in [regulations 11 to 13](#DLM116663) (a **citizenship register**) may be disclosed—
+
+- (a) only in respect of a named individual; and
+- (b) only on request, in a manner specified by the Secretary, by—
+  - (i) the individual concerned; or
+  - (ii) a person who has the authorisation of the named individual; or
+  - (iii) a person who needs confirmation of the citizenship status of a parent or grandparent to establish a claim to citizenship; or
+  - (iv) a person who satisfies the Secretary that he or she requires the information for a genuine and proper purpose that is related to the purpose of the relevant register.
+
+(2) Despite subclause (1), information from a citizenship register may be disclosed for any of the following purposes:
+
+- (a) to avoid prejudice to the maintenance of the law by a public sector agency:
+- (b) for the exercise of security-related functions of the New Zealand Security Intelligence Service:
+- (c) for the conduct of any proceedings before any court or tribunal:
+- (d) for statistical or research purposes where the information will not be published in a form that could reasonably be expected to identify any individual concerned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: substituted, on 16 November 2006, by [regulation 7](../2006/324-citizenship-amendment-regulations-2006.md#DLM413817) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+
+</details>
+
+<a id="DLM116674"></a>
+
+#### 16 Restriction of access to register entries in certain cases
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 16 November 2006, by [regulation 8](../2006/324-citizenship-amendment-regulations-2006.md#DLM413820) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+
+</details>
+
+*\[Revoked\]*
+
+### Miscellaneous provisions
+
+<a id="DLM116677"></a>
+
+#### 17 Fees
+
+(1) The fees set out in the [Schedule](#DLM116689) are payable in respect of the matters specified in that schedule.
+
+(2) The fees are inclusive of goods and services tax (where applicable).
+
+<a id="DLM116678"></a>
+
+#### 18 Fee for grant of citizenship not payable by certain immigrant children
+
+(1) Despite anything to the contrary in these regulations, no fee is payable in respect of an application for a grant of citizenship under the Act that—
+
+- (a) is made by a person who can show, to the satisfaction of the Secretary, that he or she was an immigrant child and not a refugee child; and
+- (b) is made in respect of the person himself or herself; and
+- (c) is made after 13 November 1995.
+
+(2) No person may make more than 1 application free of charge under this regulation.
+
+(3) In this regulation,—
+
+**immigrant child** means a child who, before attaining the age of 18 years, came to New Zealand from Great Britain between 1 January 1949 and 31 December 1954 in accordance with an arrangement between the Government of New Zealand and his or her parents or guardian that the child would live in New Zealand subject to the provisions of Part 1 of the Child Welfare Amendment Act 1948; but does not include any person who came to New Zealand accompanied by and in the charge of his or her parent or any of his or her relatives
+
+**refugee child** means a child who came to New Zealand as an immigrant pursuant to an arrangement made for that purpose between the Government of New Zealand and the International Refugee Organisation.
+
+<a id="DLM116683"></a>
+
+#### 18A Refund for withdrawal of application for grant of citizenship in certain cases
+
+(1) Where a person who has applied for a grant of citizenship withdraws that application before completion of its initial processing, the person is entitled to a refund of—
+
+- (a) $310, in the case of a person who has paid the fee set out in item 1 or item 3 of the [Schedule](#DLM116689):
+- (b) $155, in the case of a person who has paid the fee set out in item 2 or item 4 of the [Schedule](#DLM116689).
+
+(2) No refund is payable if the person withdraws the application after completion of its initial processing.
+
+(3) For the purposes of this regulation, initial processing of an application is treated as completed once—
+
+- (a) an employee of the Department has given written notification to the applicant of the option to withdraw the application; and
+- (b) the applicant has responded to that written notification.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18A: inserted, on 16 November 2006, by [regulation 9](../2006/324-citizenship-amendment-regulations-2006.md#DLM413821) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Regulation 18A(1)(a): amended, on 16 November 2006, by [regulation 4(a)](../2006/341-citizenship-amendment-regulations-no-2-2006.md#DLM415695) of the Citizenship Amendment Regulations (No 2) 2006 (SR 2006/341).
+- Regulation 18A(1)(b): amended, on 16 November 2006, by [regulation 4(b)](../2006/341-citizenship-amendment-regulations-no-2-2006.md#DLM415695) of the Citizenship Amendment Regulations (No 2) 2006 (SR 2006/341).
+
+</details>
+
+<a id="DLM116687"></a>
+
+#### 19 Offences
+
+Every person who knowingly fails to deliver up any document in contravention of [regulation 8(6)](#DLM116659) or [regulation 9](#DLM116660) commits an offence and is liable on summary conviction to a fine not exceeding $200.
+
+<a id="DLM116688"></a>
+
+#### 20 Revocation
+
+The Citizenship Regulations 1978 (SR 1978/181) are revoked.
+
+<a id="DLM116689"></a>
+
+## Schedule Fees
+
+[r 17](#DLM116677)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: substituted, on 1 September 2003, by [regulation 3](../2003/158-citizenship-amendment-regulations-2003.md#DLM196697) of the Citizenship Amendment Regulations 2003 (SR 2003/158).
+
+</details>
+
+| **No** | **Matter** | **Fee**<br>**($)** |
+| --- | --- | --- |
+| 1 | Application for grant of citizenship under [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683) (other than to child under the age of 16 years) | 460 |
+| 2 | Application for grant of citizenship under [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md#DLM443683) for child under the age of 16 years | 230 |
+| 3 | Application for grant of citizenship under [section 7(1)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of Citizenship (Western Samoa) Act 1982 (other than to child under the age of 16 years) | 460 |
+| 4 | Application for grant of citizenship under [section 7(1)](../../../act/public/1982/11-citizenship-western-samoa-act-1982.md#DLM59027) of Citizenship (Western Samoa) Act 1982 for child under the age of 16 years | 230 |
+| 5 | Application under [section 21(1)](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of Citizenship Act 1977 for a certificate confirming that an applicant is a New Zealand citizen— |  |
+|  | - (a) if the applicant's New Zealand citizenship has previously been granted, registered, or confirmed | 110 |
+|  | - (b) if the applicant's New Zealand citizenship has not previously been granted, registered, or confirmed | 200 |
+| 6 | Application under [section 21(1)](../../../act/public/1977/61-citizenship-act-1977.md#DLM444003) of Citizenship Act 1977 for certificate confirming that an applicant is not a New Zealand citizen | 110 |
+| 6A | Application for written confirmation of citizenship status of another person (if authorised by [regulation 15](#DLM116671)) | 110 |
+| 7 | Application for registration of persons born outside New Zealand (if application made in New Zealand) (citizenship by descent) | 200 |
+| 8 | Application for registration of persons born outside New Zealand (if application made outside New Zealand) (citizenship by descent) | 200 |
+| 9 | Application for replacement certificate of citizenship | 110 |
+| 10 | Application for registration of declaration of renunciation of citizenship (overseas or in New Zealand) | 390 |
+| 11 | Provision of printout or copy of entry in register in respect of a named person (if authorised by [regulation 15](#DLM116671)) | 26 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule item 5: substituted, on 16 November 2006, by [regulation 10(1)](../2006/324-citizenship-amendment-regulations-2006.md#DLM413823) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Schedule item 6A: inserted, on 16 November 2006, by [regulation 10(2)](../2006/324-citizenship-amendment-regulations-2006.md#DLM413823) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+- Schedule item 11: added, on 16 November 2006, by [regulation 10(3)](../2006/324-citizenship-amendment-regulations-2006.md#DLM413823) of the Citizenship Amendment Regulations 2006 (SR 2006/324).
+
+</details>
+
+Marie Shroff,<br>Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 21 March 2002.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Citizenship Regulations 2002. The reprint incorporates all the amendments to the regulations as at 16 November 2006, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Citizenship Amendment Regulations (No 2) 2006](../2006/341-citizenship-amendment-regulations-no-2-2006.md#DLM415686) (SR 2006/341)
+
+[Citizenship Amendment Regulations 2006](../2006/324-citizenship-amendment-regulations-2006.md#DLM413805) (SR 2006/324)
+
+[Citizenship Amendment Regulations 2003](../2003/158-citizenship-amendment-regulations-2003.md#DLM196690) (SR 2003/158)
