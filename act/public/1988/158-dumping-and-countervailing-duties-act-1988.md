@@ -9,13 +9,21 @@ assent: "1988-11-29"
 
 # Dumping and Countervailing Duties Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/1988-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2006-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 November 2006
 
 **Assent:** 29 November 1988
 
-An Act to provide for the imposition of dumping and countervailing duties
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
+
+An Act to provide for the imposition of dumping and countervailing duties
 
 <a id="DLM137952"></a>
 
@@ -23,13 +31,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Dumping and Countervailing Duties Act 1988.
 
-(2) This Act shall come into force on the 1st day of December 1988.
+(2) This Act shall come into force on 1 December 1988.
 
 <a id="DLM137953"></a>
 
 #### 2 Application
 
-This Act shall apply to investigations initiated under section 10 of this Act on or after the commencement of this Act.
+This Act shall apply to investigations initiated under [section 10](#DLM138333) on or after the commencement of this Act.
 
 <a id="DLM137954"></a>
 
@@ -37,215 +45,316 @@ This Act shall apply to investigations initiated under section 10 of this Act on
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Collector” has the meaning given to it in section 2(1) of the Customs Act 1966:
+**Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-“Dumping”, in relation to goods, means the situation where the export price of goods imported into New Zealand or intended to be imported into New Zealand is less than the normal value of the goods as determined in accordance with the provisions of this Act, and “dumped” shall have a corresponding meaning:
+**day**, except in [sections 14(2)](#DLM138348), [17](#DLM138371), and [17B(4)](#DLM138386), means any day of the week other than a day in the period beginning with 25 December in any year and ending with 15 January in the following year
 
-“Exporter” has the meaning given to it in section 2(1) of the Customs Act 1966:
+**dumping**, in relation to goods, means the situation where the export price of goods imported into New Zealand or intended to be imported into New Zealand is less than the normal value of the goods as determined in accordance with the provisions of this Act, and **dumped** has a corresponding meaning
 
-“Goods” means all kinds of movable personal property, including animals:
+**exporter** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-“Importer” has the meaning given to it in section 2(1) of the Customs Act 1966:
+**goods** means all kinds of movable personal property, including animals
 
-“Industry”, in relation to any goods, means—
+**foreign country** means any country other than New Zealand
 
-- (a) The New Zealand producers of like goods:
-- (b) Such New Zealand producers of like goods whose collective output constitutes a major proportion of the New Zealand production of like goods,—
+**foreign government** means—
 
-  but does not include importers of those goods:
+- (a) the Government of a foreign country:
+- (b) a provincial, State, municipal, local, or regional Government or authority of a foreign country:
+- (c) a body that exercises authority for an association of foreign countries:
+- (d) a person, agency, or institution acting for, or on behalf of, a Government or body referred to in paragraph (a) or paragraph (b) or paragraph (c)
 
-“Like goods”, in relation to any goods, means—
+**importer** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-- (a) Other goods that are like those goods in all respects; or
-- (b) In the absence of such goods, other goods which have characteristics closely resembling those other goods:
+**like goods**, in relation to any goods, means—
 
-“Minister” means the Minister of Commerce:
+- (a) other goods that are like those goods in all respects; or
+- (b) in the absence of goods referred to in paragraph (a), goods which have characteristics closely resembling those goods
 
-“Secretary” means the Secretary of Commerce:
+**Minister** means the Minister of Commerce
 
-“Shipment” has the meaning given to it in section 2(1) of the Tariff Act 1988:
+**Secretary** means the chief executive of the Ministry of Economic Development
 
-“Subsidised goods” means—
+**shipment** has the meaning given to it in [section 2(1)](155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988
 
-- (a) Goods in respect of the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of which a subsidy has been or will be paid, granted, authorised, or otherwise provided, directly or indirectly, by the Government of a country other than New Zealand:
-- (b) Goods in respect of the transportation of which there has been or will be paid, granted, authorised, or otherwise provided, directly or indirectly, any reduction or remission of freight:
+**specific subsidy** means a subsidy that is specific to an enterprise or industry, or a group of enterprises or industries, within the jurisdiction of a foreign government
 
-“Subsidy” includes any financial or other commercial benefit that has accrued or will accrue, directly or indirectly, to persons engaged in the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of goods, as a result of any scheme, programme, practice, or thing done, provided, or implemented by the Government of a country other than New Zealand and also includes any reduction or remission of freight; but does not include the amount of any duty or internal tax imposed on goods by the Government of the country of origin or country of export from which the goods, because of their exportation from the country of export or country of origin, have been exempted or have been or will be relieved by means of refund or drawback.
+**subsidised goods** means goods in respect of the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of which a specific subsidy has been or will be paid, granted, authorised, or otherwise provided, directly or indirectly, by a foreign government
 
-(2) For the purposes of this Act, a purchase or sale of goods shall not be treated as an arms-length transaction if—
+**subsidy** includes any financial or other commercial benefit that has accrued or will accrue, directly or indirectly, to persons engaged in the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of goods, as a result of any scheme, programme, practice, or thing done, provided, or implemented by a foreign government; but does not include the amount of any duty or internal tax imposed on goods by the Government of the country of origin or country of export from which the goods, because of their exportation from the country of export or country of origin, have been exempted or have been or will be relieved by means of refund or drawback
 
-- (a) There is any consideration payable for or in respect of the goods other than their price; or
-- (b) The price is influenced by a commercial or other relationship between the buyer, or an associate of the buyer, and the seller, or an associate of the seller; or
-- (c) In the opinion of the Minister, the buyer, or an associate of the buyer, will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price.
+**Tariff** has the meaning given to it in [section 2](155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988
 
-(3) Where goods are imported into New Zealand and are purchased by the importer from the exporter (whether before or after exportation) for a particular price and the Minister is satisfied, after having regard to—
+**WTO Agreement** means the Agreement establishing the World Trade Organization adopted at Marrakesh on 15 April 1994.
 
-- (a) The amount of the price paid or to be paid for the goods by the importer; and
-- (b) Such other amounts as the Minister determines to be costs necessarily incurred in the importation and sale of the goods; and
-- (c) The likelihood that the amounts referred to in paragraph (a) and paragraph (b) of this subsection will be able to be recovered within a reasonable time; and
-- (d) Such other matters as the Minister considers relevant,—
+(2) For the purposes of this Act, a purchase or sale of goods shall not be treated as an arm's length transaction if—
 
-that the importer, whether directly or through an associate, sells those goods in New Zealand (whether in the condition in which they were imported or otherwise) at a loss, the Minister may deem the sale of those goods as indicating that the importer or an associate of the importer will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price for the purposes of subsection (2)(c) of this section.
+- (a) there is any consideration payable for or in respect of the goods other than their price; or
+- (b) the price is influenced by a relationship between the buyer, or a related person, and the seller, or a related person; or
+- (c) in the opinion of the Secretary, the buyer, or a person related to the buyer, will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price.
 
-(4) For the purposes of this Act, persons shall be deemed to be associates of each other only if—
+(3) Where goods are imported into New Zealand and are purchased by the importer from the exporter (whether before or after exportation) for a particular price and the Secretary is satisfied, after having regard to—
 
-- (a) They are officers or directors of one another’s businesses; or
-- (b) They are legally recognised partners in business; or
-- (c) They are employer and employee; or
-- (d) Any person directly or indirectly owns, controls, or holds 5 percent or more of the outstanding voting stock or shares of both of them; or
-- (e) One of them directly or indirectly controls the other; or
-- (f) Both of them are directly or indirectly controlled by a third person; or
-- (g) Together they directly or indirectly control a third person; or
-- (h) They are members of the same family.
+- (a) the amount of the price paid or to be paid for the goods by the importer; and
+- (b) such other amounts as the Secretary determines to be costs necessarily incurred in the importation and sale of the goods; and
+- (c) the likelihood that the amounts referred to in paragraph (a) and paragraph (b) will be able to be recovered within a reasonable time; and
+- (d) such other matters as the Secretary considers relevant,—
 
-(5) For the purposes of subsection (4)(h) of this section, persons shall be deemed to be members of the same family if—
+that the importer, whether directly or through a related person, sells those goods in New Zealand (whether in the condition in which they were imported or otherwise) at a loss, the Secretary may treat the sale of those goods as indicating that the importer or a related person will, directly or indirectly, be reimbursed, be compensated, or otherwise receive a benefit for, or in respect of, the whole or any part of the price for the purposes of subsection (2)(c).
 
-- (a) They are connected by blood relationship within the fourth degree of relationship; or
-- (b) They are married to one another or if one is married to a person who is within the fourth degree of relationship to the other; or
-- (c) One has been adopted as the child of the other or as a child of a person who is within the third degree of relationship to the other.
+(4) For the purposes of this Act, a person shall be deemed to be related to another person if—
+
+- (a) one of them directly or indirectly controls the other (within the meaning of subsection (5)); or
+- (b) both of them are directly or indirectly controlled by a third person (within that meaning); or
+- (c) together they directly or indirectly control a third person (within that meaning).
+
+(5) For the purposes of subsection (4), a person controls another person if the first-mentioned person is in a position, whether legally or operationally, to exercise restraint or direction over the other person.
 
 (6) For the purposes of this Act, where, during the exportation of goods to New Zealand, the goods pass in transit from a country through another country, that other country shall be disregarded in ascertaining the country of export of the goods.
 
-(7) For the purposes of this Act, the term “reduction or remission of freight” means the situation where, by reason of any circumstances, including the granting of rebates, refunds, or other allowances, goods exported to New Zealand have been carried, whether within the country of export for the purpose of exporting the goods to New Zealand or from the country of export to New Zealand or both, freight free, or the amount of freight paid or payable in respect of the carriage of the goods is less than the normal freight in relation to the goods.
+<details><summary>Amendment history</summary>
 
-(8) For the purposes of this Act, the term “normal freight”, in relation to goods exported to New Zealand, means—
+- Section 3: substituted, on 1 January 1995, by section 2 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 3(1) **collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **day**: inserted, on 22 November 2006 (not applying to investigations initiated before this date), by [section 4(1)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392191) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 3(1) **exporter**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **importer**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **Secretary**: substituted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
-- (a) The amount of freight that would have been payable in respect of the carriage of the goods within the country of export for the purpose of exporting the goods from that country to New Zealand if the rate of freight applicable to that carriage were a rate determined by the Minister to be the appropriate rate in respect of that carriage having regard to the ruling rates of freight (if any), at the time of that carriage, in respect of the carriage of like goods, and to any other matter that the Minister considers relevant; or
-- (b) The amount of freight that would have been payable in respect of the carriage of the goods from the country of export to New Zealand if the rate of freight applicable to that carriage were a rate determined by the Minister to be the appropriate rate in respect of that carriage having regard to the ruling rates of freight (if any), at the date of exportation of the goods, in respect of the carriage of like goods by sea or, if like goods are regularly carried by aircraft, by aircraft, and to any other matter that the Minister considers relevant; or
-- (c) The aggregate of the amount of freight referred to in paragraph (a) of this subsection and the amount of freight referred to in paragraph (b) of this subsection,—
+</details>
 
-as the case may be.
+<a id="DLM138303"></a>
 
-<a id="DLM7501301"></a>
+#### 3A Meaning of industry
+
+For the purposes of this Act, the term **industry**, in relation to any goods, means—
+
+- (a) the New Zealand producers of like goods; or
+- (b) such New Zealand producers of like goods whose collective output constitutes a major proportion of the New Zealand production of like goods.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: substituted, on 1 January 1995, by section 3 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138306"></a>
+
+#### 3B Meaning of goods of Australian origin
+
+For the purposes of this Act, **goods of Australian origin** means goods falling within the classes of goods for the time being entitled to be entered under the Tariff at the rates and exemptions provided for Australia, or, if no rates or exemptions are provided in relation to particular goods for Australia, that would be entitled to be entered under the Tariff if rates and exemptions were provided in relation to those particular goods.
+
+<details><summary>Amendment history</summary>
+
+- Section 3B: inserted, on 1 July 1990, by section 4 of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+
+</details>
+
+<a id="DLM138309"></a>
+
+#### 3BA Meaning of goods of Singaporean origin
+
+For the purposes of this Act, **goods of Singaporean origin** means goods falling within the classes of goods for the time being entitled to be entered under the Tariff at the rates and exemptions provided for Singapore, or, if no rates or exemptions are provided in relation to particular goods for Singapore, that would be entitled to be entered under the Tariff if rates and exemptions were provided in relation to those particular goods.
+
+<details><summary>Amendment history</summary>
+
+- Section 3BA: inserted, on 1 January 2001, by [section 4](../2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md#DLM84925) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+
+</details>
+
+<a id="DLM138312"></a>
+
+#### 3C Act to bind the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 3C: inserted, on 1 July 1990, by [section 5](../1990/43-dumping-and-countervailing-duties-amendment-act-1990.md#DLM210915) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+
+</details>
+
+<a id="DLM138314"></a>
+
+#### 3D Enforcement of Act
+
+(1) The enforcement and collection of duties payable under this Act shall be a function of the Customs.
+
+(2) [Parts 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply to the enforcement, collection, and payment of duties payable under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3D: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+<a id="DLM138316"></a>
 
 #### 4 Export price
 
 (1) Subject to this section, for the purposes of this Act, the export price of any goods imported or intended to be imported into New Zealand which have been purchased by the importer from the exporter shall be—
 
-- (a) Where the purchase of the goods by the importer was an arms length transaction, the price paid or payable for the goods by the importer other than any part of that price that represents—
-  - (i) Costs, charges, and expenses incurred in preparing the goods for shipment to New Zealand that are additional to those costs, charges, and expenses generally incurred on sales for home consumption; and
-  - (ii) Any other costs, charges, and expenses resulting from the exportation of the goods, or arising after their shipment from the country of export; or
-- (b) Where the purchase of the goods by the importer was not an arms length transaction, and the goods are subsequently sold by the importer in the condition in which they were imported to a person who is not an associate of the importer, the price at which the goods were sold by the importer to that person less the sum of the following amounts:
-  - (i) The amount of any duties and taxes imposed under any Act; and
-  - (ii) The amount of any costs, charges, or expenses arising in relation to the goods after exportation; and
-  - (iii) The amount of the profit, if any, on the sale by the importer or, where the Minister so directs, an amount calculated in accordance with such rate as the Minister specifies as the rate of profit on the sale by the importer having regard to the rate of profit that would normally be realised on sales of goods of the same general category by the importer where such sales exist.
+- (a) where the purchase of the goods by the importer was an arm's length transaction, the price paid or payable for the goods by the importer other than any part of that price that represents—
+  - (i) costs, charges, and expenses incurred in preparing the goods for shipment to New Zealand that are additional to those costs, charges, and expenses generally incurred on sales for home consumption; and
+  - (ii) any other costs, charges, and expenses resulting from the exportation of the goods, or arising after their shipment from the country of export; or
+- (b) where the purchase of the goods by the importer was not an arm's length transaction, and the goods are subsequently sold by the importer in the condition in which they were imported to a person who is not related to the importer, the price at which the goods were sold by the importer to that person less the sum of the following amounts:
+  - (i) the amount of any duties and taxes imposed under any Act; and
+  - (ii) the amount of any costs, charges, or expenses arising in relation to the goods after exportation; and
+  - (iii) the amount of the profit, if any, on the sale by the importer or, where the Secretary so directs, an amount calculated in accordance with such rate as the Secretary determines as the rate of profit on the sale by the importer having regard to the rate of profit that would normally be realised on sales of goods of the same category by the importer where such sales exist; or
+- (c) where the purchase of the goods by the importer was not an arm's length transaction, and the goods are subsequently sold by the importer in a condition different from the condition in which they were imported, a reasonable price determined by the Secretary in the circumstances of the case.
 
 (2) Where—
 
-- (a) Goods are or are to be shipped to New Zealand on consignment and there is no known purchaser in New Zealand for the goods; or
-- (b) There is no exporter’s sale price or no price at which the importer or a person not associated with the importer, has purchased or agreed to purchase the goods,—
+- (a) goods are or are to be shipped to New Zealand on consignment and there is no known purchaser in New Zealand for the goods; or
+- (b) there is no exporter's sale price or no price at which the importer or a person not related to the importer, has purchased or agreed to purchase the goods,—
 
-the export price, for the purposes of this Act, shall be determined in such manner as the Minister considers appropriate having regard to all the circumstances of the exportation.
+the export price, for the purposes of this Act, shall be determined in such manner as the Secretary considers appropriate having regard to all the circumstances of the exportation.
 
-<a id="DLM7501309"></a>
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(a): amended, on 1 January 1995, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(1)(b): substituted, on 1 January 1995, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(1)(c): added, on 1 January 1995, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(2): amended, on 1 January 1995, by section 4(3)(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 4(2)(b): amended, on 1 January 1995, by section 4(3)(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138321"></a>
 
 #### 5 Normal value
 
-(1) Subject to this section, for the purposes of this Act, the normal value of any goods imported or intended to be imported into New Zealand shall be the price paid for like goods sold in the ordinary course of trade for home consumption in the country of export in sales that are arms length transactions by the exporter or, if like goods are not so sold by the exporter, by other sellers of like goods.
+(1) Subject to this section, for the purposes of this Act, the normal value of any goods imported or intended to be imported into New Zealand shall be the price paid for like goods sold in the ordinary course of trade for home consumption in the country of export in sales that are arm's length transactions by the exporter or, if like goods are not so sold by the exporter, by other sellers of like goods.
 
-(2) Where the Minister is satisfied that—
+(2) Where the Secretary is satisfied that the normal value of goods imported or intended to be imported into New Zealand cannot be determined under subsection (1) because—
 
-- (a) The normal value of goods imported or intended to be imported into New Zealand cannot be determined under subsection (1) of this section because—
-  - (i) There is an absence of sales that would be relevant for the purpose of determining a price under that subsection; or
-  - (ii) The situation in the relevant market is such that sales in that market that would otherwise be relevant for the purpose of determining a price under subsection (1) of this section are not suitable for use in determining such a price; or
-- (b) Like goods are not sold in the ordinary course of trade for home consumption in the country of export in sales that are arms length transactions by the exporter and it is not practicable to obtain within a reasonable time information in relation to sales by other sellers of like goods that would be relevant for the purpose of determining a price under subsection (1) of this section,—
+- (a) there is an absence of sales that would be relevant for the purpose of determining a price under that subsection; or
+- (b) the situation in the relevant market is such that sales in that market that would otherwise be relevant for the purpose of determining a price under subsection (1) are not suitable for use in determining such a price; or
+- (c) like goods are not sold in the ordinary course of trade for home consumption in the country of export in sales that are arm's length transactions by the exporter and it is not practicable to obtain within a reasonable time information in relation to sales by other sellers of like goods that would be relevant for the purpose of determining a price under subsection (1),—
 
-  the normal value for the purposes of this Act shall be the sum of—
+the Secretary may determine that the normal value, for the purposes of this Act, shall be either—
 
-- (c) Such amount as determined by the Minister to be the cost of production or manufacture of the goods in the country of export; and
-- (d) On the assumption that the goods, instead of being exported, had been sold for home consumption in the ordinary course of trade in the country of export—
-  - (i) Such amounts as the Minister determines would be reasonable amounts for administrative and selling costs, delivery charges, and other charges incurred in the sale; and
-  - (ii) An amount calculated in accordance with such rate as the Minister determines would be the rate of profit on that sale having regard to the rate of profit normally realised on sales of goods of the same general category in the domestic market of the country of export of the goods where such sales exist:
+- (d) the sum of—
+  - (i) such amount as is determined by the Secretary to be the cost of production or manufacture of the goods in the country of export; and
+  - (ii) on the assumption that the goods, instead of being exported, had been sold for home consumption in the ordinary course of trade in the country of export,—
+    - (A) such amounts as the Secretary determines would be reasonable amounts for administrative and selling costs, delivery charges, and other charges incurred in the sale; and
+    - (B) an amount calculated in accordance with such rate as the Secretary determines would be the rate of profit on that sale having regard to the rate of profit normally realised on sales of goods (where such sales exist) of the same general category in the domestic market of the country of export of the goods; or
+- (e) the price that is representative of the price paid for similar quantities of like goods sold at arm's length in the ordinary course of trade in the country of export for export to a third country.
 
-Provided that the Minister may, in the Minister’s discretion, determine that the normal value for the purposes of this Act, shall be the price that, by reason of the quantity of goods, being like goods sold at arms length in the ordinary course of trade in the country of export for export to a third country, is representative of the price paid in such sales of those goods and may be the highest price paid for such like goods.
+(3) Where the normal value of goods imported or intended to be imported into New Zealand is the price paid for like goods, in order to effect a fair comparison for the purposes of this Act, the normal value and the export price shall be compared by the Secretary—
 
-(3) Subject to subsection (6) and subsection (7) of this section, where the Minister is satisfied that it is inappropriate to ascertain the normal value of goods in accordance with the foregoing provisions of this section by reason that the Government of the country of export—
+- (a) at the same level of trade; and
+- (b) in respect of sales made at as nearly as possible the same time; and
+- (c) with due allowances made as appropriate for any differences in terms and conditions of sales, levels of trade, taxation, quantities, and physical characteristics, and any other differences that affect price comparability.
 
-- (a) Has a monopoly, or substantial monopoly, of the trade of the country; and
-- (b) Determines or substantially influences the domestic price of goods in that country,—
+(4) Where the normal value of goods exported to New Zealand is to be ascertained in accordance with subsection (2), the Secretary shall make such adjustments as are necessary to ensure that the normal value so ascertained is properly comparable with the export price of those goods.
 
-  the normal value of the goods for the purposes of this Act shall be a value ascertained in accordance with whichever of the following paragraphs the Minister determines is appropriate and reasonable in the circumstances of the case:
+(5) Where—
 
-- (c) A value equal to the price of like goods produced or manufactured in a third country determined by the Minister and sold for home consumption in the ordinary course of trade in that third country, being sales that are arms length transactions:
-- (d) A value equal to the price that, by reason of the quantity of goods, being like goods produced or manufactured in a third country determined by the Minister and sold for export from that country to another country in the ordinary course of trade, is representative of the price paid in such sales of the like goods, and may be the highest price paid for the like goods:
-- (e) A value equal to the sum of the following amounts ascertained in respect of like goods produced or manufactured in a third country determined by the Minister and sold for home consumption in the ordinary course of trade in that country:
-  - (i) Such amount as the Minister determines to be the cost of production or manufacture of the like goods in that country:
-  - (ii) Such amounts as the Minister determines to be reasonable amounts for administrative and selling costs, delivery charges, and other costs or charges necessarily incurred in selling the like goods:
-  - (iii) An amount calculated in accordance with such rate as the Minister determines is to be regarded as the rate of profit on the sale of the like goods, having regard to the rate of profit normally realised on sales of goods of the same general category in the relevant market where such sales exist:
-- (f) Where the Minister determines that neither paragraph (c) nor paragraph (d) nor paragraph (e) of this subsection provide an adequate basis for determination of normal value, the Minister shall determine the normal value for the purposes of this subsection on the basis of a value equal to the price payable for like goods produced or manufactured in New Zealand and sold for home consumption in the ordinary course of trade in New Zealand in sales that are arms length transactions duly adjusted, if necessary, to reflect reasonable profits.
+- (a) the actual country of export of goods imported or intended to be imported into New Zealand is not the country of origin of the goods; and
+- (b) the Secretary is of the opinion that the normal value of the goods should be ascertained for the purposes of this Act as if the country of origin were the country of export,—
 
-(4) Where the normal value of goods imported or intended to be imported into New Zealand is the price paid for like goods, in order to effect a fair comparison the normal value and the export price shall be compared by the Minister—
+the Secretary may direct that the normal value of the goods shall be so ascertained.
 
-- (a) At the same level of trade; and
-- (b) In respect of sales made at as nearly as possible the same time; and
-- (c) With due allowances made as appropriate for any differences in terms and conditions of sales, differences in taxation, and any other differences which affect price comparability.
+(6) Where the Secretary is satisfied, in relation to goods imported or intended to be imported into New Zealand, that—
 
-(5) Where the normal value of goods exported to New Zealand is to be ascertained in accordance with subsection (2)(c) and (d) or subsection (3)(e) of this section, the Minister shall make such adjustments as are necessary to ensure that the normal value so ascertained is properly comparable with the export price of those goods.
+- (a) the price paid for like goods—
+  - (i) sold for home consumption in the country of export in sales that are arm's length transactions; or
+  - (ii) sold in the country of export to a third country in sales that are arm's length transactions,—
 
-(6) Where—
+  is, and has been for an extended period of time and in respect of a substantial quantity of like goods, less than the sum of—
 
-- (a) The actual country of export of goods imported or intended to be imported into New Zealand is not the country of origin of the goods; and
-- (b) The Minister is of the opinion that the normal value of the goods should be ascertained for the purposes of this Act as if the country of origin were the country of export,—
-
-the Minister may direct that the normal value of the goods shall be so ascertained.
-
-(7) Where the Minister is satisfied, in relation to goods imported or intended to be imported into New Zealand that—
-
-- (a) The price paid for like goods—
-  - (i) Sold for home consumption in the country of export in sales that are arms length transactions; or
-  - (ii) Sold in the country of export to a third country in sales that are arms length transactions,— is, and has been for an extended period of time and in respect of a substantial quantity of like goods, less than the sum of—
-  - (iii) Such amount as the Minister determines to be the cost of production or manufacture of the like goods in the country of export; and
-  - (iv) Such amounts as the Minister determines to be reasonable amounts for administrative and selling costs, delivery charges and other charges necessarily incurred in the sale of the like goods by the seller of the goods; and
-- (b) It is likely that the seller of those like goods will not be able to fully recover the amounts referred to in subparagraphs (iii) and (iv) of paragraph (a) of this subsection within a reasonable period of time,—
+  - (iii) such amount as the Secretary determines to be the cost of production or manufacture of the like goods in the country of export; and
+  - (iv) such amounts as the Secretary determines to be reasonable amounts for administrative and selling costs, delivery charges, and other charges necessarily incurred in the sale of the like goods by the seller of the goods; and
+- (b) it is likely that the seller of those like goods will not be able to fully recover the amounts referred to in subparagraphs (iii) and (iv) of paragraph (a) within a reasonable period of time,—
 
 the price so paid for those like goods shall be deemed not to have been paid in the ordinary course of trade.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: substituted, on 1 January 1995, by section 5 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
 
 <a id="DLM138323"></a>
 
 #### 6 Export price and normal value
 
-(1) Where the Minister is satisfied that sufficient information has not been furnished or is not available to enable the export price of goods to be ascertained under section 4 of this Act, or the normal value of goods to be ascertained under section 5 of this Act, the normal value or export price, as the case may be, shall be such amount as is determined by the Minister having regard to all available information.
+(1) Where the Secretary is satisfied that sufficient information has not been furnished or is not available to enable the export price of goods to be ascertained under [section 4](#DLM138316), or the normal value of goods to be ascertained under [section 5](#DLM138321), the normal value or export price, as the case may be, shall be such amount as is determined by the Secretary having regard to all available information.
 
-(2) For the purposes of subsection (1) of this section, the Minister may disregard any information that the Minister considers to be unreliable.
+(2) For the purposes of subsection (1), the Secretary may disregard any information that the Secretary considers to be unreliable.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 1 January 1995, by section 6 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 6(2): amended, on 1 January 1995, by section 6 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
 
 <a id="DLM138325"></a>
 
 #### 7 Amount of subsidy
 
-(1) In this Act the expression “amount of the subsidy”, in relation to any subsidised goods, means the amount of the subsidy on the goods determined in such manner as the Minister specifies.
+(1) In this Act, the expression **amount of the subsidy**, in relation to any subsidised goods, means the amount determined by the Secretary as being the benefit conferred on the recipient of the subsidy.
 
-(2) In determining the amount of the subsidy the following amounts shall be deducted:
+(2) For the purposes of subsection (1),—
 
-- (a) Any application fee, or other costs necessarily incurred in order to qualify for, or to receive the benefit of, the subsidy:
-- (b) Any export taxes, duties, or other charges levied on the export of the goods to New Zealand specifically intended to offset the subsidy.
+- (a) the provision of equity capital by a foreign government shall not be regarded as conferring a benefit, unless the investment decision in relation to the provision of that equity capital can be regarded as inconsistent with the usual investment practice (including for the provision of risk capital) of private investors in the territory of the exporting country:
+- (b) the provision of a loan by a foreign government shall not be regarded as conferring a benefit, unless the amount that the recipient of the loan pays under the loan is less than the amount that the recipient would pay under a comparable commercial loan that the recipient could obtain on the market, in which case, the benefit to the recipient shall be deemed to be the difference between those amounts:
+- (c) the provision of a loan guarantee by a foreign government shall not be regarded as conferring a benefit, unless the amount that the recipient of the loan pays under the government guaranteed loan is less than the amount that the recipient would pay under a comparable commercial loan that was not so guaranteed, in which case, the benefit to the recipient shall be deemed to be the difference between those amounts:
+- (d) the provision of goods or services, or the purchase of goods, by a foreign government shall not be regarded as conferring a benefit, unless the goods or services are provided for less than adequate remuneration within the meaning of subsection (4), or the goods are purchased for more than adequate remuneration, as the case may be.
 
-(3) Where the Minister is satisfied that it is inappropriate to ascertain the amount of a subsidy except in accordance with this section by reason that the Government of the country of export—
+(3) For the purposes of subsection (1), the following amounts shall not be included in the amount of the subsidy:
 
-- (a) Has a monopoly, or substantial monopoly, of the trade of the country; or
-- (b) Determines or substantially influences the domestic price of goods in that country,—
+- (a) any application fee or other fees or costs necessarily incurred in order to qualify for, or to receive the benefit of, the subsidy:
+- (b) any export taxes, duties, or other charges levied on the export of the goods to New Zealand that are specifically intended to offset the subsidy.
 
-the Minister may, for the purposes of this Act determine the amount of that subsidy on the basis that the normal value of the goods is such value as is ascertained in accordance with section 5(3) of this Act.
+(4) For the purposes of subsection (2)(d), adequate remuneration shall be determined in relation to prevailing market conditions in the country concerned for the goods or services, taking into account price, quality, availability, marketability, transportation, and other conditions of the provision or purchase.
 
-(4) Where the Minister is satisfied that sufficient information has not been furnished or is not available to enable the amount of the subsidy to be ascertained for the purposes of this Act, the amount of the subsidy shall be such amount as is determined by the Minister having regard to all available information.
+(5) Where the Secretary is satisfied that sufficient information has not been furnished or is not available to enable the amount of the subsidy to be ascertained for the purposes of this Act, the amount of the subsidy shall be such amount as is determined by the Secretary having regard to all available information that the Secretary considers to be reliable.
 
-<a id="DLM7494728"></a>
+<details><summary>Amendment history</summary>
 
-#### 8 Material injury to industry
+- Section 7: substituted, on 1 January 1995, by section 7 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
 
-(1) In determining, for the purposes of this Act, whether or not any material injury to an industry has been or is being caused or is threatened or whether or not the establishment of an industry has been or is being materially retarded by means of the dumping or the subsidising of goods imported or intended to be imported into New Zealand from another country, the Minister shall examine—
+</details>
 
-- (a) The volume of the dumped or subsidised imports; and
-- (b) The effect of the dumped or subsidised imports on prices in the New Zealand market for like goods; and
-- (c) The consequent impact of the dumped or subsidised imports on the relevant New Zealand industry.
+<a id="DLM138327"></a>
 
-(2) Without limiting the generality of subsection (1) of this section, and without limiting the matters the Minister may consider, the Minister shall have regard to the following matters:
+#### 8 Material injury
 
-- (a) The extent to which there has been or is likely to be a significant increase in the volume of dumped or subsidised imports of the goods either in absolute terms or in relation to production or consumption in New Zealand; and
-- (b) The extent to which the effect of the dumped or subsidised imports is or is likely significantly to depress prices for the goods in New Zealand or significantly to prevent price increases for the goods which otherwise would have occurred; and
-- (c) The economic impact of the dumped or subsidised imports on the industry including—
-  - (i) Actual and potential decline in output, sales, market share, profits, productivity, return on investments, and utilisation of production capacity; and
-  - (ii) Factors affecting domestic prices; and
-  - (iii) Actual and potential effects on cash flow, inventories, employment, wages, growth, ability to raise capital, and investments.
+(1) In determining for the purposes of this Act whether or not any material injury to an industry has been or is being caused or is threatened or whether or not the establishment of an industry has been or is being materially retarded by means of the dumping or subsidisation of goods imported or intended to be imported into New Zealand from another country, the Secretary shall examine—
+
+- (a) the volume of imports of the dumped or subsidised goods; and
+- (b) the effect of the dumped or subsidised goods on prices in New Zealand for like goods; and
+- (c) the consequent impact of the dumped or subsidised goods on the relevant New Zealand industry.
+
+(2) Without limiting the generality of subsection (1), and without limiting the matters that the Secretary may consider, the Secretary shall have regard to the following matters:
+
+- (a) the extent to which there has been or is likely to be a significant increase in the volume of imports of dumped or subsidised goods either in absolute terms or in relation to production or consumption in New Zealand:
+- (b) the extent to which the prices of the dumped or subsidised goods represent significant price undercutting in relation to prices in New Zealand (at the relevant level of trade) for like goods of New Zealand producers:
+- (c) the extent to which the effect of the dumped or subsidised goods is or is likely significantly to depress prices for like goods of New Zealand producers or significantly to prevent price increases for those goods that otherwise would have been likely to have occurred:
+- (d) the economic impact of the dumped or subsidised goods on the industry, including—
+  - (i) actual and potential decline in output, sales, market share, profits, productivity, return on investments, and utilisation of production capacity; and
+  - (ii) factors affecting domestic prices; and
+  - (iii) the magnitude of the margin of dumping; and
+  - (iv) actual and potential effects on cash flow, inventories, employment, wages, growth, ability to raise capital, and investments:
+- (e) factors other than the dumped or subsidised goods that have injured, or are injuring, the industry, including—
+  - (i) the volume and prices of goods that are not sold at dumped prices or that are not subsidised; and
+  - (ii) contraction in demand or changes in the patterns of consumption; and
+  - (iii) restrictive trade practices of, and competition between, overseas and New Zealand producers; and
+  - (iv) developments in technology; and
+  - (v) the export performance and productivity of the New Zealand producers:
+- (f) the nature and extent of importations of dumped or subsidised goods by New Zealand producers of like goods, including the value, quantity, frequency, and purpose of any such importations.
+
+(3) For the purposes of this section, the Secretary may disregard any information that the Secretary considers to be unreliable.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: substituted, on 1 January 1995, by section 8 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
 
 <a id="DLM138329"></a>
 
@@ -253,213 +362,507 @@ the Minister may, for the purposes of this Act determine the amount of that subs
 
 For the purposes of this Act, reference to a notice means a notice—
 
-- (a) Specifying the reasons for the giving of the notice; and
-- (b) Given to—
-  - (i) The Government or Governments of the country or countries of the export of goods to which the notice relates; and
-  - (ii) Exporters and importers known by the Secretary to have an interest in those goods; and
-  - (iii) The complainant in relation to those goods; and
-  - (iv) Where the Minister is taking action under section 18 of this Act, the Government of the third country on behalf of whom the Minister is taking action; and
-- (c) Published in the *Gazette*.
+- (a) containing a brief summary of the reasons for the giving of the notice; and
+- (b) given to—
+  - (i) the Government or Governments of the country or countries of the export of goods to which the notice relates; and
+  - (ii) exporters and importers known by the Secretary to have an interest in those goods; and
+  - (iii) the applicant in relation to those goods; and
+  - (iv) where the Minister or the Secretary is taking action under [section 18](#DLM138388), the Government of the third country on behalf of whom the Minister or the Secretary is taking action; and
+- (c) published in the *Gazette*.
 
-<a id="DLM7494746"></a>
+<details><summary>Amendment history</summary>
+
+- Section 9(a): substituted, on 1 July 1990, by [section 6](../1990/43-dumping-and-countervailing-duties-amendment-act-1990.md#DLM210916) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+- Section 9(b)(iii): amended, on 1 January 1995, by section 9(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 9(b)(iv): amended, on 1 January 1995, by section 9(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138333"></a>
 
 #### 10 Initiation and subsequent investigation
 
-(1) Subject to subsection (6) of this section, the Secretary may, on receipt of a complaint from the industry, initiate an investigation to determine both the existence and effect of any alleged dumping or subsidising of any goods on being satisfied that sufficient evidence has been provided that—
+(1) Subject to this section, on receipt of a properly documented application made by or on behalf of New Zealand producers of like goods and on being satisfied that sufficient evidence has been provided that—
 
-- (a) The goods imported or intended to be imported into New Zealand are being dumped or subsidised; and
-- (b) By reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded.
+- (a) goods imported or intended to be imported into New Zealand are being dumped or subsidised; and
+- (b) by reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded,—
 
-(2) Where the Secretary initiates an investigation, pursuant to subsection (1) of this section, in respect of the dumping or subsidising of goods, notice of the initiation of the investigation shall be given.
+the Secretary may initiate an investigation to determine both the existence and the effect of any alleged dumping or subsidisation of any goods.
 
-(3) Upon the initiation of an investigation by the Secretary pursuant to subsection (1) of this section and thereafter during the course of the investigation, evidence of the dumping or subsidisation and of the material injury to an industry shall be considered simultaneously.
+(2) For the purposes of this section, a properly documented application must include:
 
-(4) The Secretary after initiating an investigation pursuant to subsection (1) of this section, shall ensure that all interested parties to the investigation are given reasonable opportunity—
+- (a) evidence of—
+  - (i) dumping or subsidisation, as the case may be; and
+  - (ii) injury to the industry; and
+  - (iii) a causal link between the alleged dumping or subsidisation and the alleged injury; and
+- (b) such information as is reasonably available to the applicant in relation to the following:
+  - (i) the names of the New Zealand producers making the application:
+  - (ii) the names of all other known New Zealand producers of like goods:
+  - (iii) a description of the volume and value of the domestic production of like goods, both by the producers referred to in subparagraph (i) and by the producers referred to in subparagraph (ii):
+  - (iv) a complete description of the allegedly dumped or subsidised goods:
+  - (v) the names of the countries of origin or export of the allegedly dumped or subsidised goods:
+  - (vi) the name of each known exporter or overseas producer of allegedly dumped or subsidised goods:
+  - (vii) the names of persons known to be importing the allegedly dumped or subsidised goods:
+  - (viii) in the case of subsidised goods, the existence, amount, and nature of the subsidy:
+  - (ix) normal values of the allegedly dumped goods when destined for consumption in the domestic markets of the countries of origin or export (or, where appropriate, either the prices at which the goods are sold from the countries of origin for export to third countries, or the prices based on a constructed value):
+  - (x) the export prices of the allegedly dumped or subsidised goods (or, where appropriate, the prices at which the goods are first resold in arm's length transactions in New Zealand):
+  - (xi) the import volumes into New Zealand of the allegedly dumped or subsidised goods:
+  - (xii) the effects that the imports of the allegedly dumped or subsidised goods have had, or will have, on prices of like goods in New Zealand:
+  - (xiii) the consequent impact of those imports on the industry:
+  - (xiv) relevant factors affecting the industry that may have a bearing on the information required under subparagraphs (xii) and (xiii).
 
-- (a) To present in writing all evidence relevant to the investigation, and, upon justification being shown, to present such evidence orally:
-- (b) Subject to the Official Information Act 1982, to have access to all non-confidential information relevant to the presentation of their case and that is used by the Secretary in the investigation, and to prepare representations on the basis of this information:
-- (c) On request being made, to meet those parties with adverse interests in order to present opposing views.
+(3) An investigation shall not be initiated under this section unless the Secretary is satisfied that the collective output of those New Zealand producers who have, in writing, expressed support for the application constitutes—
 
-(5) The Secretary may request parties who have provided confidential information to furnish—
+- (a) 25% or more of the total New Zealand production of like goods produced for domestic consumption (assessed during the most recent representative period, being not less than 6 months); and
+- (b) more than 50% of the total production of like goods produced for domestic consumption (as so assessed) by those New Zealand producers who have, in writing, expressed support for or opposition to the application.
 
-- (a) A non-confidential summary of the information; or
-- (b) If it is claimed that the information is not susceptible of such summary, a statement of the reasons why such summary is not possible,—
+(4) Where the Secretary initiates an investigation, pursuant to subsection (1), in respect of the existence and effect of any alleged dumping or subsidisation of goods, notice of the initiation of the investigation shall be given.
+
+(5) Upon the initiation of an investigation by the Secretary pursuant to subsection (1) and thereafter during the course of the investigation, evidence of the dumping or subsidisation and of the material injury to an industry shall be considered simultaneously.
+
+(6) The Secretary, after initiating an investigation pursuant to subsection (1), shall ensure that all interested parties to the investigation are given reasonable opportunity—
+
+- (a) to present in writing all evidence relevant to the investigation, and, upon justification being shown, to present such evidence orally:
+- (b) unless the information may be withheld under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), to have access to all non-confidential information relevant to the presentation of their case and that is used by the Secretary in the investigation, and to prepare representations on the basis of that information:
+- (c) on request being made, to meet those parties with adverse interests in order to present opposing views.
+
+(7) Where a party has submitted information to the Secretary, and has shown good cause for the Secretary to believe—
+
+- (a) that the information would be of significant competitive advantage to a competitor of, or the disclosure of the information would otherwise have a significant adverse effect upon,—
+  - (i) the party who submitted the information; or
+  - (ii) the party from whom the information was acquired by the party who submitted the information; or
+  - (iii) any party to whom the information relates; or
+- (b) that the information otherwise should be treated as confidential,—
+
+the Secretary shall not disclose the information without the express permission of any such party that would be adversely affected by its release.
+
+(8) The Secretary may request parties who have provided confidential information to furnish—
+
+- (a) a non-confidential summary of the information; or
+- (b) if it is claimed that the information is not susceptible of such summary, a statement of the reasons why such summary is not possible,—
 
 and the Secretary may disregard any information for which the party submitting it fails to provide either a satisfactory summary or satisfactory reason why such summary cannot be provided.
 
-(6) As soon as possible after the Secretary accepts a request from the industry concerned for initiation of an investigation into the subsidisation of any goods, and in any event before the initiation of such an investigation, the Government or Governments of the country or countries of export of the goods which are the subject of the complaint shall be given a reasonable opportunity for consultations with the aim of clarifying the situation as to the matters referred to in subsection (1) of this section and arriving at a mutually agreed solution.
+(9) Before initiating an investigation under subsection (1), the Secretary shall—
 
-<a id="DLM7494766"></a>
+- (a) notify the Government or Governments of the country or countries of export of the goods that are the subject of the proposed investigation; and
+- (b) in the case of an application for the investigation into the subsidisation of any goods, give that Government or those Governments a reasonable opportunity for consultations with the aim of clarifying the situation and arriving at a mutually agreed solution.
+
+(10) Nothing in this section shall authorise the Secretary to initiate an investigation in relation to any alleged dumping of goods of Australian origin.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: substituted, on 1 January 1995, by section 10 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138336"></a>
+
+#### 10A Notice to parties to investigation
+
+(1) Subject to subsection (2), within 150 days after the initiation of an investigation under [section 10](#DLM138333), the Secretary shall give to the parties to the investigation referred to in [section 9(b)](#DLM138329) written advice of the essential facts and conclusions that will likely form the basis for any final determination to be made under [section 13](#DLM138346).
+
+(2) Nothing in subsection (1) limits the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or [section 10(7)](#DLM138333) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 1 January 1995, by section 11 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138338"></a>
 
 #### 11 Termination of investigations
 
-(1) Where the Minister, at any time before making a final determination of dumping or subsidising, or the Secretary, at any time before a preliminary determination of dumping or subsidising is made by the Minister, is satisfied in respect of some or all of the goods under investigation, that—
+(1) Where the Minister, at any time before making a final determination under [section 13](#DLM138346), is satisfied in respect of some or all of the goods under investigation, that—
 
-- (a) There is insufficient evidence of dumping or subsidising to justify proceeding with the investigation; or
-- (b) There is insufficient evidence that material injury to a New Zealand industry has been or is being caused or is threatened or the establishment of a New Zealand industry has been or is being materially retarded by means of the subsidising or dumping of the goods—
+- (a) there is insufficient evidence of dumping or subsidisation to justify proceeding with the investigation; or
+- (b) there is insufficient evidence that material injury to a New Zealand industry has been or is being caused or is threatened or the establishment of a New Zealand industry has been or is being materially retarded by means of the dumping or subsidisation of the goods; or
+- (c) in the case of subsidisation, the imposition of a countervailing duty in respect of those goods would be inconsistent with New Zealand's obligations as a party to the WTO Agreement; or
+- (d) the application for the investigation has been withdrawn in writing by those New Zealand producers by or on whose behalf the application was made; or
+- (e) New Zealand producers who previously expressed support for the application for the investigation have withdrawn that support in writing to such an extent that, by reason of [section 10(3)](#DLM138333), the investigation could not have been initiated,—
 
-  the Minister or as the case may be, the Secretary shall—
+the Minister shall—
 
-- (c) Terminate the investigation with respect to those goods; and
-- (d) Give notice of such termination.
+- (f) terminate the investigation with respect to those goods; and
+- (g) give notice of such termination.
 
-(2) Where—
+(2) For the purposes of subsection (1)(a), evidence of dumping or subsidisation shall be insufficient where,—
 
-- (a) Any investigation is terminated under subsection (1) of this section, and it is subsequently ascertained that information supplied affecting the investigation was incorrect or did not disclose material facts, and that the information is of such nature as materially to affect the decision to terminate the investigation; or
-- (b) Any investigation is terminated pursuant to an undertaking given by the Government of the country of export or by an exporter, as the case may be, under section 15(1) of this Act and that Government or that exporter violates that undertaking,—
+- (a) in the case of dumping, the margin of dumping is,—
+  - (i) in the case of goods of Singaporean origin, less than 5% (expressed as a percentage of the export price); or
+  - (ii) in the case of goods of any other origin, less than 2% (expressed as a percentage of the export price); or
+- (b) in the case of subsidisation, the amount of the subsidy is less than 1% of the value of the goods at the time of import; or
+- (c) in the case of either dumping or subsidisation, the volume of imports of dumped or subsidised goods, expressed as a percentage of total imports of like goods into New Zealand, is negligible, having regard to New Zealand's obligations as a party to the WTO Agreement.
+
+(2A) For the purposes of subsection (2)(c), in applying Article 5.8 of the Agreement on the Implementation of Article VI of the General Agreement on Tariffs and Trade 1994, annexed to the WTO Agreement, in relation to goods of Singaporean origin,—
+
+- (a) the first reference in Article 5.8 to “3 per cent” must be read as a reference to “5 per cent”; and
+- (b) accordingly, if the volume of goods of Singaporean origin dumped is found to account for less than 5% of the total imports of like goods into New Zealand, the volume of goods dumped must normally be regarded as negligible.
+
+(3) Where—
+
+- (a) any investigation is terminated under subsection (1), and it is subsequently ascertained that information supplied affecting the investigation was incorrect or did not disclose material facts, and that the information is of such nature as materially to affect the decision to terminate the investigation; or
+- (b) any investigation is terminated pursuant to an undertaking given by the Government of the country of export or by an exporter, as the case may be, under [section 15(1)](#DLM138358) and that Government or that exporter violates that undertaking,—
 
 the Secretary may initiate a further investigation and all the provisions of this Act shall have effect accordingly.
 
-(3) Notice shall be given of the re-opening of any investigation under subsection (2) of this section.
+(4) Notice shall be given of the initiation of every further investigation under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 11: substituted, on 1 January 1995, by section 12 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 11(2)(a): substituted, on 1 January 2001, by [section 5(1)](../2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md#DLM84928) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+- Section 11(2A): inserted, on 1 January 2001, by [section 5(2)](../2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md#DLM84928) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+
+</details>
 
 <a id="DLM138343"></a>
 
 #### 12 Preliminary determination
 
-(1) Except where the investigation has been terminated pursuant to section 11 of this Act, within 60 days after an investigation has been initiated by the Secretary pursuant to section 10 of this Act, the Minister shall make a preliminary determination, on the basis of the information made available during the investigation, if the Minister has reasonable cause to believe, in relation to the importation or intended importation into New Zealand of goods, that they are goods in respect of which the Minister may direct the imposition of an anti dumping or countervailing duty in accordance with section 14 of this Act.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding subsection (1) of this section where the Minister declares that by reason of—
+- Section 12: repealed, on 1 January 1995, by section 13 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
 
-- (a) The complexity or novelty of the issues presented by the investigation; or
-- (b) The variety of goods or number of persons involved in the investigation; or
-- (c) The difficulty of obtaining satisfactory evidence in the investigation; or
-- (d) Any other circumstances specified in the notice that, in the opinion of the Minister, make it unusually difficult for the Minister to make the preliminary determination referred to in subsection (1) of this section within 60 days—
+</details>
 
-that preliminary determination may be made within 90 days from the date of the initiation of the investigation.
+*\[Repealed\]*
 
-(3) Where the preliminary determination has been made by the Minister, the Secretary shall continue the investigation and proceed to a final determination in accordance with sections 13 and 14 of this Act, and the Minister may impose provisional duties in accordance with section 16 of this Act.
-
-(4) The Minister’s preliminary determination shall be given by notice.
-
-<a id="DLM7496163"></a>
+<a id="DLM138346"></a>
 
 #### 13 Final determination
 
-(1) Subject to section 11 of this Act, within 90 days after the making of a preliminary determination by the Minister in accordance with section 12 of this Act, the Minister shall make a final determination as to whether or not, in relation to the importation or intended importation of goods into New Zealand, they are goods in respect of which the Minister may impose an anti dumping or countervailing duty in accordance with section 14 of this Act.
+(1) Subject to [section 11](#DLM138338), within 180 days after the initiation of an investigation under [section 10](#DLM138333) (but not less than 30 days after the provision of information in accordance with [section 10A](#DLM138336)), the Minister shall make a final determination as to whether or not, in relation to the importation or intended importation of goods into New Zealand,—
 
-(2) The final determination of the Minister shall be given by notice.
+- (a) the goods are being dumped or subsidised; and
+- (b) by reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded.
 
-(3) Where, pursuant to subsection (1) of this section, a final determination in respect of any goods has been made by the Minister prior to the importation of the goods, the Minister may revise the export price of the goods or the amount of freight paid or payable on the transport of the goods within such time after the date of importation of those goods as the Minister considers necessary for that purpose having regard to all the circumstances, and may make such changes to that final determination as the Minister considers necessary to take account of that revision.
+(2) Notice of the final determination of the Minister shall be given as soon as practicable after it is made.
 
-<a id="DLM7494503"></a>
+<details><summary>Amendment history</summary>
+
+- Section 13: substituted, on 1 January 1995, by section 14 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138348"></a>
 
 #### 14 Anti-dumping and countervailing duties
 
-(1) Where the Minister, having made a determination under section 12 or section 13 of this Act, is satisfied in relation to the importation into New Zealand of goods that—
+(1) At any time after the Minister makes a final determination under [section 13(1)](#DLM138346) in relation to goods, the Minister may give notice of the rate or amount of duty determined under subsection (4) of this section (which notice may be given simultaneously with, or at any time after, the notice given under section 13(2)) and there shall, with effect on and from the applicable date referred to in [section 17](#DLM138371), [17A](#DLM138384), or [17B](#DLM138386), be imposed,—
 
-- (a) The goods are being dumped or subsidised; and
-- (b) By reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded,—
+- (a) in respect of those goods that are dumped, a duty to be known as anti-dumping duty:
+- (b) in respect of those goods that are subsidised, a duty to be known as countervailing duty.
 
-  the Minister may by a notice given pursuant to section 13 of this Act state that this section applies to those goods, and—
+(2) Anti-dumping duty or countervailing duty, as the case may be, imposed under subsection (1), shall be collected and paid on the demand of the Customs on and from the day after the date on which the notice under subsection (1) is published in the *Gazette*.
 
-- (c) There shall be charged, collected, and paid on demand of the Collector on those goods that are dumped, a special duty to be known as anti dumping duty; and
-- (d) There shall be charged, collected, and paid on demand of the Collector on those goods that are subsidised, a special duty to be known as countervailing duty.
+(3) Notwithstanding subsection (1)(b), no countervailing duty may be imposed under this section if to do so would be inconsistent with New Zealand's obligations as a party to the WTO Agreement.
 
-(2) The anti dumping duty or countervailing duty in the case of goods to which this section applies shall be a rate or amount determined by the Minister—
+(4) The anti-dumping duty or countervailing duty in the case of goods to which this section applies shall be a rate or amount determined by the Minister,—
 
-- (a) In the case of dumped goods, not exceeding the difference between the export price of the goods and their normal value; and
-- (b) In the case of subsidised goods, not exceeding the amount of subsidy on the goods.
+- (a) in the case of dumped goods, not exceeding the difference between the export price of the goods and their normal value; and
+- (b) in the case of subsidised goods, not exceeding the amount of the subsidy on the goods.
 
-(3) In exercising the discretion under subsection (2) of this section, the Minister shall have regard to the desirability of ensuring that the amount of anti dumping or countervailing duty in respect of these goods is not greater than is necessary to prevent the material injury or a re-occurrence of the material injury or to remove the threat of material injury to an industry or the material retardation to the establishment of an industry, as the case may require.
+(5) In exercising the discretion under subsection (4), the Minister shall have regard to the desirability of ensuring that the amount of anti-dumping or countervailing duty in respect of those goods is not greater than is necessary to prevent the material injury or a recurrence of the material injury or to remove the threat of material injury to an industry or the material retardation to the establishment of an industry, as the case may require.
 
-(4) The Minister may, by notice, revoke in whole or in part any notice imposing anti dumping duty or countervailing duty, and upon such revocation the dumping duty or countervailing duty imposed by that notice or by that part of the notice to which the revocation relates shall cease to be payable.
+(6) The Secretary may initiate a reassessment of any rate or amount of anti-dumping or countervailing duty determined under subsection (4), including any elements of any formula used to establish such a rate or amount,—
 
-(5) The Minister shall review the need for the continued imposition of the anti dumping duty or countervailing duty where warranted on the Minister’s own initiative, or if an interested party so requests and so submits positive evidence substantiating the need for review.
+- (a) on the initiative of the Secretary; or
+- (b) where a request for a reassessment is submitted to the Secretary by an interested party who submits evidence justifying the need for a reassessment; or
+- (c) following the completion of a review carried out under subsection (8)—
 
-(6) An anti dumping or a countervailing duty imposed pursuant to this section shall remain in force only so long as and to the extent necessary to counteract the injurious effects of the dumping or subsidisation.
+and the Minister may determine a new rate or amount in accordance with subsection (4), and, in that event, shall give notice of the new rate or amount.
 
-<a id="DLM7494788"></a>
+(7) The Minister may, by notice, terminate, in whole or in part, the imposition of any anti-dumping or countervailing duty imposed under this section, with effect from the date specified in the notice, which date may be prior to the date of the notice.
+
+(8) The Secretary may, on his or her own initiative, and shall, where requested to do so by an interested party that submits positive evidence justifying the need for a review, initiate a review of the imposition of anti-dumping duty or countervailing duty in relation to goods and shall complete that review within 180 days of its initiation.
+
+(9) Anti-dumping duty or countervailing duty applying to any goods shall cease to be payable on those goods from the date that is the specified period after—
+
+- (a) the date of the final determination made under [section 13](#DLM138346) in relation to those goods; or
+- (b) the date of notice of any reassessment of duty given under subsection (6), following a review carried out under subsection (8),—
+
+whichever is the later, unless, at that date, the goods are subject to review under subsection (8).
+
+(9A) In subsection (9), **specified period** means,—
+
+- (a) in the case of goods of Singaporean origin, 3 years; and
+- (b) in the case of goods of any other origin, 5 years.
+
+(10) Without limiting the ability of the Minister to require refunds in other circumstances, where a reassessment under subsection (6) results in a lower duty being imposed on any goods, the Minister may require the Customs to refund, with effect from the date of initiation of the reassessment (or, in the case of a reassessment carried out under paragraph (c) of that subsection, from the date of initiation of the review referred to in that paragraph), the difference between the duty paid and the lower duty.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: substituted, on 1 January 1995, by section 15 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 14(1): amended, on 22 November 2006, by [section 5](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392194) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+- Section 14(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 14(9): amended, on 1 January 2001, by [section 6(1)](../2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md#DLM84929) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+- Section 14(9A): inserted, on 1 January 2001, by [section 6(2)](../2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md#DLM84929) of the New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95).
+- Section 14(10): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+<a id="DLM138358"></a>
 
 #### 15 Price undertakings
 
-(1) Where, in relation to the exportation of any consignment of goods to New Zealand, the Secretary has initiated an investigation pursuant to section 10 of this Act, the Minister may terminate consideration of that consignment if the Minister is given and accepts an undertaking by the Government of the country of export or by the exporter of the goods that the Government or the exporter, as the case may be, will so conduct future export trade to New Zealand of like goods to the goods in the consignment to avoid causing or threatening material injury to an industry or materially retarding the establishment of an industry.
+(1) Subject to subsection (1A), where, in relation to the exportation of any consignment of goods to New Zealand, the Secretary has initiated an investigation pursuant to [section 10](#DLM138333), the Minister may terminate consideration of that consignment if the Minister is given and accepts an undertaking by the Government of the country of export or by the exporter of the goods that the Government or the exporter, as the case may be, will so conduct future export trade to New Zealand of like goods to the goods in the consignment to avoid causing or threatening material injury to an industry or materially retarding the establishment of an industry.
 
-(2) The price increases in an undertaking accepted by the Minister shall not exceed the difference between the export price of the goods and their normal value or the amount of subsidisation, as the case may be.
+(1A) Before accepting any undertaking given under subsection (1), the Minister must have reasonable cause to believe, in relation to the importation or intended importation of goods into New Zealand, that—
+
+- (a) the goods are being dumped or subsidised; and
+- (b) by reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded.
+
+(2) Any price increases in an undertaking accepted by the Minister shall not exceed the difference between the export price of the goods and their normal value or the amount of subsidisation, as the case may be.
 
 (3) The Minister may be given and accept any amendment to an undertaking because of altered circumstances.
 
-(4) If the Minister accepts an undertaking, the investigation of the extent of injury to an industry shall nevertheless be completed if the Government of the country of export or the exporter, as the case may be, so desires.
+(4) If the Minister accepts an undertaking, the investigation of the extent of injury to an industry shall nevertheless be completed if the Minister or the Government of the country of export or the exporter, as the case may be, so desires.
 
-(5) If an investigation referred to in subsection (4) of this section is completed and no determination of material injury, threat thereof, or material retardation to the establishment of an industry is made, the undertaking shall automatically lapse, except in cases where a determination of no threat of injury is attributable to a significant degree to the existence of the undertaking, in which case the Minister may require that the undertaking be maintained for such reasonable period as the Minister may determine.
+(5) If an investigation referred to in subsection (4) is completed and no determination of material injury, threat thereof, or material retardation to the establishment of an industry is made, the undertaking shall automatically lapse, except in cases where a determination of no threat of injury is attributable to a significant degree to the existence of the undertaking, in which case the Minister may require that the undertaking be maintained for such reasonable period as the Minister may determine.
 
 (6) The Minister may require any party from whom undertakings have been accepted to provide information relevant to the fulfilment of the undertaking.
 
-(7) The Minister shall review the need for the continuation of an undertaking where warranted on the Minister’s own initiative, or if an interested party so requests and submits positive evidence substantiating the need for review.
+(7) The Secretary may, on his or her own initiative, and shall, where requested to do so by an interested party that submits positive evidence justifying the need for a review, initiate a review of any undertaking given and accepted under this section and shall complete that review within 180 days of its initiation.
 
-(8) Undertakings shall remain in force only so long and to the extent necessary to counteract the injurious effects of the dumping or subsidisation.
+(8) Any undertaking given and accepted under this section shall automatically lapse from the date that is the later of 5 years after—
 
-(9) If an investigation is terminated in accordance with subsection (1) of this section, notice of the termination shall be given.
+- (a) the date of the acceptance of the undertaking; or
+- (b) where a review carried out under subsection (7) has been completed and the undertaking continued in the same or a modified form, the date of the initiation of that review—
 
-<a id="DLM7494795"></a>
+unless, at that date, the undertaking is subject to review under subsection (7).
+
+(9) If an investigation is terminated in accordance with subsection (1), notice of the termination shall be given.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 1 January 1995, by section 16(1) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 15(1A): inserted, on 1 January 1995, by section 16(2) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 15(2): amended, on 1 July 1990, by [section 11(1)](../1990/43-dumping-and-countervailing-duties-amendment-act-1990.md#DLM210925) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+- Section 15(4): amended, on 1 July 1990, by [section 11(2)](../1990/43-dumping-and-countervailing-duties-amendment-act-1990.md#DLM210925) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+- Section 15(7): substituted, on 1 January 1995, by section 16(3) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 15(8): substituted, on 1 January 1995, by section 16(3) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
+
+<a id="DLM138364"></a>
 
 #### 16 Provisional measures
 
-(1) Where the Minister has made a preliminary determination pursuant to section 12 of this Act, the Minister may by notice give a provisional direction that payment of duty in respect of those goods shall be secured in accordance with Part IX of the Customs Act 1966:
+(1) If, at any time after 60 days from the date on which an investigation has been initiated by the Secretary under [section 10](#DLM138333) (not being an investigation that has been terminated under [section 11](#DLM138338)),—
 
-Provided that—
+- (a) the Minister has reasonable cause to believe, in relation to the importation or intended importation of goods into New Zealand, that—
+  - (i) the goods are being dumped or subsidised; and
+  - (ii) by reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded; and
+- (b) the Minister is satisfied that action under this section is necessary to prevent material injury being caused during the period of investigation,—
 
-- (a) The rate or amount of such duty to be secured shall not exceed the difference between the export price of the goods and their normal value or the amount of subsidisation, as the case may be, which has been determined by the Minister pursuant to section 12 of this Act; and
-- (b) The Minister is satisfied such action is necessary to prevent material injury being caused during the period of investigation.
+the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods shall be secured in accordance with [sections 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, except that the rate or amount of duty to be secured shall not exceed the difference between the export price of the goods and their normal value, or the amount of the subsidy, as the case may be.
 
-(2) A provisional direction imposed under subsection (1) of this section shall in all cases cease to have effect following the final determination made by the Minister pursuant to section 13 of this Act.
+(2) Notwithstanding subsection (1), at any time after the Secretary has initiated an investigation under [section 11(3)(b)](#DLM138338), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with [sections 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-(3) When any provisional direction given under subsection (1) of this section ceases to have effect any security given pursuant to the provisional direction shall be released, except to the extent that duty is payable pursuant to a direction given under section 14 of this Act.
+(3) A provisional direction given under subsection (1) or subsection (2) shall in all cases cease to have effect following the final determination made by the Minister pursuant to [section 13](#DLM138346).
 
-(4) Where the amount of dumping duty or countervailing duty imposed pursuant to a provisional direction under subsection (1) of this section exceeds the amount of duty payable pursuant to a direction given under section 14 of this Act, the amount of the excess shall be remitted by the Minister.
+(4) When a provisional direction given under subsection (1) or subsection (2) ceases to have effect, any security given pursuant to the provisional direction shall be released, except to the extent that duties are payable on goods imported prior to the direction ceasing to have effect.
 
-(5) Where the amount of dumping duty or countervailing duty imposed pursuant to a provisional direction under subsection (1) of this section is less than the amount of duty payable pursuant to a direction given under section 14 of this Act, the amount of the difference shall not be collected on those importations subject to the provisional direction.
+(5) Where the amount of anti-dumping duty or countervailing duty imposed pursuant to a provisional direction under subsection (1) or subsection (2) exceeds the amount of duty determined under [section 14(4)](#DLM138348), the amount of the excess shall be remitted by the Customs if so required by the Minister.
 
-<a id="DLM7494800"></a>
+(6) Where the amount of anti-dumping duty or countervailing duty imposed pursuant to a provisional direction under subsection (1) or subsection (2) is less than the amount of duty determined under [section 14(4)](#DLM138348), the amount of the difference shall not be collected on those importations subject to the provisional direction.
 
-#### 17 Retrospective measures
+<details><summary>Amendment history</summary>
 
-(1) Anti dumping duty and countervailing duty, and provisional measures, shall only be applied to goods which are entered for home consumption after the decision taken by the Minister in section 14 or, as the case may be, section 16 of this Act came into force, except as provided by this section.
+- Section 16: substituted, on 1 January 1995, by section 17 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 16(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 16(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 16(5): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
-(2) Where a final determination of material injury to an industry (but not of a threat thereof or of material retardation to the establishment of an industry) is made by the Minister, or in the case of a final determination of threat of material injury where the effect of the dumped or subsidised goods would, in the absence of provisional measures, have led to a finding of material injury, anti dumping duty or countervailing duty, as the case may require, may be levied retrospectively for the period for which the provisional measures, if any, have been applied.
+</details>
 
-(3) Where the Minister determines—
+<a id="DLM138371"></a>
 
-- (a) In respect of dumped goods—
-  - (i) Either that there is a history of dumping causing material injury or that the importer was or should have been aware that the goods were dumped and that such dumping would cause injury; or
-  - (ii) That the material injury is caused by substantial dumped imports of a product in a relatively short period to such an extent that in order to preclude it recurring the Minister is of the opinion that it appears necessary to levy a dumping duty retrospectively:
-- (b) In the case of subsidised goods, in critical circumstances, where the Minister determines that material injury which is difficult to repair is caused by massive imports, in a relatively short period, of goods benefiting from export subsidies paid or bestowed inconsistently with the provisions of the General Agreement on Tariffs and Trade and the Agreement on the Interpretation and Application of Articles VI, XVI, and XXIII of the General Agreement on Tariffs and Trade, and where it is deemed necessary, in order to preclude the recurrence of such material injury it is necessary to impose a countervailing duty retrospectively,—
+#### 17 Date on and from which duty payable
 
-the Minister may levy an anti dumping or countervailing duty, as the case may be, on goods which were entered for home consumption not more than 90 days prior to the date of the application of provisional measures.
+The date on and from which anti-dumping duty or countervailing duty is payable or must be secured is—
 
-(4) Where the Government of the country of export or the exporter, as the case may be, from whom the Minister has accepted an undertaking pursuant to section 15 of this Act violates the undertaking and the Minister, in accordance with section 16 of this Act, levies provisional duties, anti dumping duty or countervailing duty may be levied in accordance with section 14 of this Act on goods entered for home consumption not more than 90 days before the application of the provisional measures, except that such retrospective duty shall not apply to goods that have been entered for home consumption before the date of the violation of the undertaking by the Government of the country of export or the exporter, as the case may be.
+- (a) for a provisional direction under [section 16(1) or (2)](#DLM138364), the day after the date of that direction:
+- (b) for a final determination under [section 13(1)](#DLM138346),—
+  - (i) the day after the date of that determination; or
+  - (ii) a specified day after the day in subparagraph (i):
+- (c) for a reassessment determination under [section 14(6)](#DLM138348),—
+  - (i) the day after the date of that reassessment determination; or
+  - (ii) a specified day after the day in subparagraph (i).
 
-<a id="DLM7494539"></a>
+<details><summary>Amendment history</summary>
+
+- Section 17: substituted, on 22 November 2006, by [section 6(1)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+
+</details>
+
+<a id="DLM138384"></a>
+
+#### 17A Duty may be levied retrospectively to cover period of provisional measures if certain conditions met
+
+(1) This section applies if the Minister makes a provisional direction and later makes a final determination on the grounds of—
+
+- (a) material injury to an industry; or
+- (b) a threat of material injury where there would have been material injury if there had not been provisional measures.
+
+(2) The Minister may impose anti-dumping duty or countervailing duty retrospectively for all or part of the period covered by the earlier provisional direction.
+
+(3) This section overrides [section 17](#DLM138371) if this section's conditions are met.
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 22 November 2006, by [section 6(1)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+
+</details>
+
+<a id="DLM138386"></a>
+
+#### 17B Duty may be levied retrospectively to cover period of up to 60 days before provisional measures if certain conditions met
+
+(1) This section applies if the Minister determines that it is necessary to impose retrospective anti-dumping duty or countervailing duty to preclude recurrence of material injury and the Minister determines either of the following:
+
+- (a) for dumped goods,—
+  - (i) either that—
+    - (A) there is a history of dumping causing material injury; or
+    - (B) the importer was or should have been aware that the goods were dumped and that the dumping would cause material injury; and
+  - (ii) material injury has been caused by substantial dumped imports of the goods in a relatively short period; or
+- (b) for subsidised goods, critical circumstances apply and there have been massive imports in a relatively short period of goods that—
+  - (i) benefit from export subsidies paid or bestowed inconsistently with the WTO Agreement; and
+  - (ii) have caused material injury that is difficult to repair.
+
+(2) The Minister may impose duty retrospectively for all or part of the 60-day period before the application of the provisional direction.
+
+(3) If the exporter or the Government of the country of export violates an undertaking under [section 15](#DLM138358) and then the Minister gives a provisional direction under [section 16](#DLM138364), the Minister may impose duty retrospectively for all or part of the 60-day period before the application of the provisional direction.
+
+(4) If the period in subsection (2) or (3) includes a day in the period beginning with 25 December in any year and ending with 15 January in the following year, duties can be collected for each day that falls—
+
+- (a) in the period beginning with 25 December in any year and ending with 15 January in the following year; and
+- (b) in the period in subsection (2) or (3).
+
+(5) No retrospective duty may be imposed under subsection (3) before the date of the violation of the undertaking
+
+(6) This section overrides [section 17](#DLM138371) if this section's conditions are met.
+
+<details><summary>Amendment history</summary>
+
+- Section 17B: inserted, on 22 November 2006, by [section 6(1)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392195) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+
+</details>
+
+<a id="DLM138388"></a>
 
 #### 18 Third country anti-dumping and countervailing duties
 
-Where the Minister is satisfied that, in relation to the importation into New Zealand of goods produced or manufactured in another country, that—
+Where the Government of a third country advises the Secretary that—
 
-- (a) The goods are or have been dumped or subsidised; and
-- (b) By reason thereof material injury to a domestic industry of a third country has been or is being caused or is threatened or the establishment of a domestic industry of a third country has been or is being materially retarded,—
+- (a) goods imported or intended to be imported into New Zealand—
+  - (i) were produced or manufactured in another country; and
+  - (ii) have been dumped or subsidised; and
+- (b) by reason of the dumping or subsidisation,—
+  - (i) material injury to a domestic industry of a third country (being a country other than New Zealand and other than the country in which the goods were produced or manufactured) has been or is being caused or is threatened; or
+  - (ii) the establishment of a domestic industry of such a country has been or is being materially retarded,—
 
-the Minister may, if requested by the Government of the third country to do so, by notice declare that the foregoing provisions of this Act shall, with all necessary modifications, apply with respect to the effect of those goods on that third country’s domestic industry in the same manner as they apply with respect to the effect of those goods on a New Zealand industry, and the Minister may impose antidumping duty accordingly.
+the provisions of this Act (including, without limitation, [sections 10](#DLM138333), [11](#DLM138338), [14](#DLM138348), [15](#DLM138358), [16](#DLM138364), [17](#DLM138371), [17A](#DLM138384), and [17B](#DLM138386)) shall, with all necessary modifications, apply with respect to the effect of those goods on that third country's domestic industry in the same manner as they apply with respect to the effect of those goods on a New Zealand industry.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: substituted, on 1 January 1995, by section 19 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 18: amended, on 22 November 2006, by [section 7](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392199) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
+
+</details>
 
 <a id="DLM138392"></a>
 
 #### 19 Savings
 
-(1) Any investigation initiated under section 186H of the Customs Act 1966 (as inserted by section 2(1) of the Customs Amendment Act (No. 3) 1987) shall be continued, completed, determined, and enforced as if Part VA of the Customs Act 1966 (as so inserted) were still in force.
+(1) Any investigation initiated under section 186H of the Customs Act 1966 (as inserted by section 2(1) of the Customs Amendment Act (No 3) 1987) shall be continued, completed, determined, and enforced as if Part 5A of the Customs Act 1966 (as so inserted) were still in force.
 
-(2) Any investigation initiated under section 186A of the Customs Act 1966 (as inserted by section 11 of the Customs Acts Amendment Act (No. 2) 1983) shall be continued, completed, determined, and enforced as if Part VA of the Customs Act 1966 (as so inserted) were still in force.
+(2) Any investigation initiated under section 186A of the Customs Act 1966 (as inserted by section 11 of the Customs Acts Amendment Act (No 2) 1983) shall be continued, completed, determined, and enforced as if Part 5A of the Customs Act 1966 (as so inserted) were still in force.
 
-(3) Notwithstanding subsections (1) and (2) of this section, any review, revocation or revision, as the case may be, pursuant to—
+(3) Notwithstanding subsections (1) and (2), any review, revocation or revision, as the case may be, pursuant to—
 
-- (a) Section 186K(3), section 186L(4) or (5), or section 186M(7) of the Customs Act 1966 (as inserted by section 2(1) of the Customs Amendment Act (No. 3) 1987); or
-- (b) Section 186A(9) or section 186D(6) of the Customs Act 1966 (as inserted by section 11 of the Customs Acts Amendment Act (No. 2) 1983),—
+- (a) section 186K(3), section 186L(4) or (5), or section 186M(7) of the Customs Act 1966 (as inserted by section 2(1) of the Customs Amendment Act (No 3) 1987); or
+- (b) section 186A(9) or section 186D(6) of the Customs Act 1966 (as inserted by section 11 of the Customs Acts Amendment Act (No 2) 1983),—
 
 shall be carried out by the Minister of Commerce.
+
+(4) Anti-dumping duty or countervailing duty charged on goods pursuant to section 186L of the Customs Act 1966 (as inserted by section 2(1) of the Customs Amendment Act (No 3) 1987) and dumping duty imposed on goods pursuant to section 186A of the Customs Act 1966 (as inserted by section 11 of the Customs Acts Amendment Act (No 2) 1983) may, from time to time, be reassessed in accordance with [section 14(6)](#DLM138348) as if the rate or the amount of that duty had been determined under section 14(4).
+
+<details><summary>Amendment history</summary>
+
+- Section 19(4): added, on 1 July 1990, by [section 15](../1990/43-dumping-and-countervailing-duties-amendment-act-1990.md#DLM210932) of the Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43).
+- Section 19(4): amended, on 1 January 1995, by section 20(a) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 19(4): amended, on 1 January 1995, by section 20(b) of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+
+</details>
 
 <a id="DLM138395"></a>
 
 #### 20 Consequential amendments
 
-(1) The Customs Act 1966 is hereby amended by repealing Part VA.
+<details><summary>Amendment history</summary>
 
-(2) The Customs Amendment Act (No. 3) 1987 is hereby repealed.
+- Section 20: repealed, on 1 October 1996, by [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
-This Act is administered in the Ministry of Commerce.
+</details>
+
+*\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Dumping and Countervailing Duties Act 1988. The reprint incorporates all the amendments to the Act as at 22 November 2006, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Dumping and Countervailing Duties Amendment Act 2006](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392184) (2006 No 63)
+
+New Zealand/Singapore Closer Economic Partnership Act 2000 (2000 No 95): [Part 1](../2000/95-new-zealand-singapore-closer-economic-partnership-act-2000.md#DLM84923)
+
+Ministry of Economic Development Act 2000 (2000 No 28): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md)
+
+Customs and Excise Act 1996 (1996 No 27): [sections 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131)
+
+Dumping and Countervailing Duties Amendment Act 1990 (1990 No 43)
