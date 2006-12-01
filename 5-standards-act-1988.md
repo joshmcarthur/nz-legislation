@@ -9,13 +9,21 @@ assent: "1988-03-12"
 
 # Standards Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/5-standards-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/5-standards-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/5/en/1988-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/5-standards-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/5-standards-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/5/en/2006-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2006
 
 **Assent:** 12 March 1988
 
-An Act to consolidate and amend the law relating to standards; and to repeal the Standards Act 1965
+**Commencement:** see section 1(2)
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
+
+An Act to consolidate and amend the law relating to standards; and to repeal the Standards Act 1965
 
 <a id="DLM128143"></a>
 
@@ -23,7 +31,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Standards Act 1988.
 
-(2) This Act shall come into force on the 1st day of July 1988.
+(2) This Act shall come into force on 1 July 1988.
 
 <a id="DLM128144"></a>
 
@@ -31,35 +39,53 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Council” means the Standards Council continued in existence under section 3 of this Act:
+**Council** means the Standards Council continued in existence under [section 3](#DLM128174)
 
-“Financial year” means a period of 12 months ending with the 31st day of March:
+**goods** includes products, substances, or things of any kind
 
-“Goods” includes products, substances, or things of any kind:
+**mark** includes a device, brand, heading, label, ticket, name, signature, word, letter, numeral, or combination thereof
 
-“Mark” includes a device, brand, heading, label, ticket, name, signature, word, letter, numeral, or combination thereof:
+**Minister** means the Minister of Commerce
 
-“Minister” means the Minister of Trade and Industry:
+**New Zealand Standard** means a standard promulgated by the Council as a New Zealand Standard under this Act or as a standard specification under the Standards Act 1965
 
-“New Zealand Standard” means a standard promulgated by the Council as a New Zealand Standard under this Act or as a standard specification under the Standards Act 1965:
+**services** includes rights, benefits, privileges, or facilities of any kind
 
-“Services” includes rights, benefits, privileges, or facilities of any kind:
+**specification** means a description of, or instruction, requirement, statement, or principle relating to, goods, services, processes, or practices by reference to their nature, quality, design, finish, performance, strength, purity, composition, contents, quantity, dimensions, weight, grade, durability, origin, age or other characteristics, and includes—
 
-“Specification” means a description of goods, services, processes, or practices by reference to their nature, quality, design, finish, performance, strength, purity, composition, contents, quantity, dimensions, weight, grade, durability, origin, age or other characteristics, and includes—
+- (a) a description of goods by reference to a mark on the goods:
+- (b) a model form of bylaws:
+- (c) a code of practice:
+- (d) a glossary of terms:
+- (e) definitions or symbols
 
-- (a) A description of goods by reference to a mark on the goods:
-- (b) A model form of bylaws:
-- (c) A code of practice:
-- (d) A glossary of terms:
-- (e) Definitions or symbols:
+**standard** means a specification relating to goods, services, processes, or practices approved or adopted by the Council or another standards organisation, and includes modifications to any such specification
 
-“Standard” means a specification relating to goods, services, processes, or practices approved or adopted by the Council or another standards organisation, and includes modifications to any such specification:
+**standard mark** means a mark adopted by the Council in relation to any goods, services, processes, or practices to identify those goods, services, processes, or practices as conforming to a standard
 
-“Standard mark” means a mark adopted by the Council in relation to any goods, services, processes, or practices to identify those goods, services, processes, or practices as conforming to a standard:
+**standards organisation** means an international, national, or regional organisation with functions similar to those of the Council.
 
-“Standards organisation” means an international, national, or regional organisation with functions similar to those of the Council.
+1965 No 59 s 2; [1979 No 59](../1979/59-local-government-amendment-act-1979.md#DLM34653) [s 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
 
-1965, No. 59, s. 2; 1979, No. 59, s. 8(3)
+<details><summary>Amendment history</summary>
+
+- Section 2 **financial year**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 **Minister**: substituted, on 1 December 1988, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
+- Section 2 **specification**: amended, on 26 September 2006, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+
+</details>
+
+<a id="DLM128171"></a>
+
+#### 2A Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 26 September 2006, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+
+</details>
 
 ### Standards Council
 
@@ -69,18 +95,23 @@ In this Act, unless the context otherwise requires,—
 
 (1) There shall continue to be a body known as the Standards Council.
 
-(2) The Council shall be a body corporate with perpetual succession and a common seal.
+(2) The Council is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-(3) The Council shall be capable of—
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Council except to the extent that this Act expressly provides otherwise.
 
-- (a) Acquiring, holding, and disposing of real and personal property:
-- (b) Entering into contracts:
-- (c) Suing and being sued:
-- (d) Doing and suffering all such acts and things as bodies corporate may do and suffer.
+(3A) Members of the Council are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 (4) The Council is hereby declared to be the same body corporate as the body corporate of the same name existing immediately before the commencement of this Act under the Standards Act 1965.
 
-1965, No. 59, s. 3
+1965 No 59 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 3(3A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM128177"></a>
 
@@ -88,130 +119,99 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Council shall consist of not more than 12 members of whom—
 
-- (a) Not more than 2 shall be persons appointed by the Minister:
-- (b) Not more than 8 shall be persons appointed by the Minister in accordance with subsection (2) or subsection (4) of this section:
-- (c) Not more than 2 shall be persons appointed by the Council itself.
+- (a) not more than 4 shall be persons appointed by the Minister:
+- (b) not more than 8 shall be persons appointed by the Minister in accordance with subsection (2) or subsection (4).
+- (c) *\[Repealed\]*
 
-(2) In appointing members under subsection (1)(b) of this section, the Minister shall include—
+(2) When appointing members under subsection (1)(b), the Minister must appoint from nominations made by nominating bodies as set out in regulations made under [section 26](#DLM128746).
 
-- (a) Not more than 3 persons selected from nominations made by the following bodies, each of which may nominate 1 person:
-  - (i) The New Zealand Institute of Architects Incorporated:
-  - (ii) The New Zealand Institute of Chemistry Incorporated:
-  - (iii) The Institution of Professional Engineers of New Zealand Incorporated:
-  - (iv) The Federated Farmers of New Zealand Incorporated:
-  - (v) The New Zealand Manufacturers’ Federation Incorporated:
-  - (vi) The New Zealand Master Builders’ Federation Incorporated:
-- (b) Not more than 1 person selected from nominations made by the following bodies, each of which may nominate 1 person:
-  - (i) The Electrical Supply Authorities Association of New Zealand:
-  - (ii) The New Zealand Local Government Association Incorporated:
-- (c) Not more than 1 person selected from nominations made by the following bodies, each of which may nominate 1 person:
-  - (i) The New Zealand Chambers of Commerce Incorporated:
-  - (ii) The New Zealand Retailers’ Federation Incorporated:
-- (d) Not more than 1 person selected from nominations made by the following bodies, each of which may nominate 1 person:
-  - (i) The Vice-Chancellors’ Committee established under section 46 of the Universities Act 1961:
-  - (ii) The Technical Institutes Association of New Zealand:
-- (e) Not more than 1 person selected from nominations made by the following bodies, each of which may nominate 1 person:
-  - (i) The National Council of Women of New Zealand Incorporated:
-  - (ii) The Dominion Federation of Country Women’s Institutes Incorporated:
-  - (iii) The Women’s Division of the Federated Farmers of New Zealand Incorporated:
-- (f) Not more than 1 person selected from nominations made by the following bodies, each of which may nominate 1 person:
-  - (i) The Consumers Institute of New Zealand:
-  - (ii) The central organisation of workers as defined in section 2(1) of the Labour Relations Act 1987.
+(3) Nothing in subsection (2) shall be construed as preventing any 2 or more of the bodies specified in the regulations from agreeing on a joint nomination.
 
-(3) Nothing in subsection (2) of this section shall be construed as preventing any 2 or more of the bodies specified in paragraph (a), paragraph (b), paragraph (c), paragraph (d), paragraph (e), or paragraph (f) of that subsection from agreeing on a joint nomination.
-
-(4) If insufficient nominations have been submitted to the Minister under subsection (2) of this section within a period specified by the Minister, the Minister, to the extent of the insufficiency, may appoint any person or persons to be a member or members of the Council without nomination.
+(4) If insufficient nominations have been submitted to the Minister under subsection (2) within a period specified by the Minister, the Minister, to the extent of the insufficiency, may appoint any person or persons to be a member or members of the Council without nomination.
 
 (5) In appointing members of the Council, the Minister shall have regard to—
 
-- (a) Their knowledge of and experience in management; and
-- (b) Their knowledge of and experience in the development and use of standards.
+- (a) their knowledge of and experience in management; and
+- (b) their knowledge of and experience in the development and use of standards.
 
-(6) The council shall not appoint a person to its membership unless it considers that the person has knowledge and experience that will be of advantage to the Council in the performance of its functions.
+(6) *\[Repealed\]*
 
-(7) The members of the Council holding office as such immediately before the commencement of this Act shall be deemed to have vacated their offices on the commencement of this Act, but shall, subject to this Act, be eligible for appointment under this Act.
+(7) *\[Repealed\]*
 
-1965, No. 59, s. 4; 1972, No. 103, s. 2
+1965 No 59 s 4; 1972 No 103 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(1)(c): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(2): substituted, on 1 December 2006, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 4(3): amended, on 1 December 2006, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 4(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(7): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM128189"></a>
 
 #### 5 Term of office of members
 
-(1) Each member of the Council shall be appointed for such term not exceeding 3 years as the Minister or the Council, as the case may be, shall specify in the instrument appointing the member.
+<details><summary>Amendment history</summary>
 
-(2) Each member of the Council may be reappointed from time to time.
+- Section 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Where the term of office of a member of the Council appointed by the Minister expires, that member, unless sooner vacating or removed from office under section 6 of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+</details>
 
-- (a) That member is reappointed; or
-- (b) A successor to that member is appointed; or
-- (c) That member is informed in writing by the Minister that that member is not to be reappointed and that a successor to that member is not to be appointed.
-
-1965, No. 59, s. 5
+*\[Repealed\]*
 
 <a id="DLM128191"></a>
 
 #### 6 Vacation of office
 
-(1) Any member of the Council may at any time be removed from office by the Minister for disability, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Any member of the Council may at any time resign from office by writing addressed to the Minister.
+- Section 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The powers of the Council shall not be affected by any vacancy in its membership.
+</details>
 
-1965, No. 59, s. 7
+*\[Repealed\]*
 
 <a id="DLM128194"></a>
 
 #### 7 Chairperson and Deputy Chairperson
 
-(1) The Minister shall appoint one of the members of the Council to be Chairperson of the Council.
+<details><summary>Amendment history</summary>
 
-(2) The Council shall elect one of its members to be Deputy Chairperson for such period, not exceeding 2 years, as the Council decides.
+- Section 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The Deputy Chairperson shall hold office as such until the Deputy Chairperson’s successor is elected or the Deputy Chairperson sooner ceases to be a member of the Council.
+</details>
 
-(4) if a vacancy occurs in the office of Deputy Chairperson before the expiration of the period for which the Deputy Chairperson has been elected, the Council shall, at its first meeting after the vacancy occurs, elect some other member of the Council to be Deputy Chairperson.
-
-(5) Subject to this Act, the Deputy Chairperson shall have and may exercise all the powers and duties of the Chairperson during the Chairperson’s absence or incapacity or while there is a vacancy in the office of Chairperson.
-
-(6) No acts done by a person holding office as Deputy Chairperson of the Council in that person’s capacity as such deputy, and no acts done by the Council while a Deputy Chairperson is acting as such deputy, shall in any proceedings be questioned on the ground that the occasion for the Deputy Chairperson so acting had not arisen or had ceased.
-
-1965, No. 59, s. 10
+*\[Repealed\]*
 
 <a id="DLM128196"></a>
 
 #### 8 Meetings of Council
 
-(1) Meetings of the Council shall be held at such times and places as the Council or the Chairperson appoints.
+<details><summary>Amendment history</summary>
 
-(2) At any meeting of the Council the quorum shall be half the members if the total membership is even and a majority of the members if the total membership is odd.
+- Section 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The Chairperson shall preside at all meetings of the Council at which the Chairperson is present and, in the absence of the Chairperson, the Deputy Chairperson shall preside.
+</details>
 
-(4) In the absence of the Chairperson and the Deputy Chairperson from a meeting, the members present shall appoint one of their number to be Chairperson for the purposes of that meeting.
-
-(5) No acts done by a Chairperson appointed under subsection (4) of this section shall in any proceedings be questioned on the ground that the occasion for so acting had not arisen or had ceased.
-
-(6) All questions arising at a meeting of the Council shall be decided by a majority of votes of the members present and voting ana the presiding member shall, in the event of an equality of votes, have a casting vote.
-
-(7) A resolution in writing signed, or assented to by letter, facsimile, telegram, cable, or telex message, by all the members of the Council shall be as valid and effective as if it had been passed at a meeting of the Council duly called and constituted.
-
-(8) Subject to this Act, the Council may regulate its own procedure.
-
-1965, No. 59, s. 11
+*\[Repealed\]*
 
 <a id="DLM128198"></a>
 
 #### 9 Remuneration and travelling allowances
 
-(1) The Council is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+<details><summary>Amendment history</summary>
 
-(2) The members of the Council shall be paid (out of the Council’s funds) remuneration by way of fees, salary or allowances, and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+- Section 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-1965, No. 59, s. 38
+</details>
 
-### Functions and Powers of Council
+*\[Repealed\]*
+
+### Functions and powers of Council
 
 <a id="DLM128701"></a>
 
@@ -219,182 +219,221 @@ In this Act, unless the context otherwise requires,—
 
 (1) The primary functions of the Council shall be to develop standards and to promote, encourage, and facilitate the use of standards in New Zealand with the object of—
 
-- (a) Improving the quality of goods or services, having regard to economy in their production or supply; or
-- (b) Promoting standardisation in industry, trade, or commerce; or
-- (c) Encouraging and facilitating industrial development, trade, or commerce; or
-- (d) Promoting public or occupational safety, health, or welfare.
+- (a) improving the quality of goods or services, having regard to economy in their production or supply; or
+- (b) promoting standardisation in industry, trade, or commerce; or
+- (c) encouraging and facilitating industrial development, trade, or commerce; or
+- (d) promoting public or occupational safety, health, or welfare; or
+- (e) minimising environmental risks; or
+- (f) promoting social responsibility.
 
-(2) Without limiting the effect of subsection (1) of this section, the Council’s functions shall include the following:
+(2) Without limiting the effect of subsection (1), the Council's functions shall include the following:
 
-- (a) To prepare draft standards and, when satisfactory to the Council, to approve and promulgate them as New Zealand standards:
-- (b) To examine standards of other standards organisations and, if the Council considers it appropriate, to adopt and promulgate them (with or without modification) as New Zealand standards or to endorse them as suitable for use in New Zealand:
-- (c) To examine New Zealand standards and, if the Council considers it appropriate, to revoke them or approve and promulgate standards to replace or modify them:
-- (d) To undertake and promote research and educational work in connection with the development and use of standards:
-- (e) To adopt and regulate the use of standard marks in relation to goods, services, processes, or practices:
-- (f) To register under the Trade Marks Act 1953 as certification trade marks standard marks adopted by the Council:
-- (g) To co-operate with other standards organisations and organisations or persons with similar or related functions with a view to furthering the functions of the Council, and to become a member of or affiliate to any such organisation as the Council considers appropriate:
-- (h) To co-operate and promote New Zealand’s participation in the preparation of international standards and in their promulgation:
-- (i) To perform any other functions conferred on it by or under this or any other enactment.
+- (a) to prepare draft standards and, when satisfactory to the Council, to approve and promulgate them as New Zealand standards:
+- (b) to examine standards of other standards organisations and, if the Council considers it appropriate, to adopt and promulgate them (with or without modification) as New Zealand standards or to endorse them as suitable for use in New Zealand:
+- (c) to examine New Zealand standards and, if the Council considers it appropriate, to revoke them or approve and promulgate standards to replace or modify them:
+- (ca) to recommend specifications other than standards:
+- (d) to undertake and promote research and educational work in connection with the development and use of standards and other specifications:
+- (e) to adopt and regulate the use of standard marks in relation to goods, services, processes, or practices:
+- (f) to register under the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) as certification trade marks standard marks adopted by the Council:
+- (g) to co-operate with other standards organisations and organisations or persons with similar or related functions with a view to furthering the functions of the Council, and to become a member of or affiliate to any such organisation as the Council considers appropriate:
+- (h) to co-operate and promote New Zealand's participation in the preparation of international standards and other specifications and in their promulgation:
+- (i) to perform any other functions conferred on it by or under this or any other enactment or that the Minister may direct it to perform in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
-(3) The Council shall, as part of its processes leading to the approval, adoption, endorsement, or revocation of standards, invite public comment and consult and co-operate with Government and local government bodies, persons engaged in industry, trade, and commerce, consumer groups, and other persons with a view to ensuring as far as reasonably practicable that the Council’s decisions with respect to the approval, adoption, endorsement, or revocation of any standard are supported by the bodies and persons having an interest in the standard.
+(3) The Council shall, as part of its processes leading to the approval, adoption, endorsement, or revocation of standards, invite public comment and consult and co-operate with Government and local government bodies, persons engaged in industry, trade, and commerce, consumer groups, and other persons with a view to ensuring as far as reasonably practicable that the Council's decisions with respect to the approval, adoption, endorsement, or revocation of any standard are supported by the bodies and persons having an interest in the standard.
 
 (4) If any New Zealand standard is cited in any Act or regulation, the Council shall not amend, revise, revoke, or replace that standard except with the approval of the Minister who is for the time being charged with the administration of the Act or regulation.
 
-1965, No. 59, ss. 16, 17
+1965 No 59 ss 16, 17
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1)(d): amended, on 26 September 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(1)(e): added, on 26 September 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(1)(f): added, on 26 September 2006, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)(ca): inserted, on 26 September 2006, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)(d): amended, on 26 September 2006, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)(f): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
+- Section 10(2)(h): amended, on 26 September 2006, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+- Section 10(2)(i): amended, on 26 September 2006, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+
+</details>
 
 <a id="DLM128709"></a>
 
-#### 11 Powers of Council
+#### 11 Additional powers of Council
 
-(1) The Council shall have all powers that are reasonably necessary or expedient to enable it to perform its functions.
+(1) The Council may make grants or advances of money, on any conditions that it thinks fit, or pay any fee or subscription, to any organisation or person with similar or related functions or carrying out work related to that of the Council.
 
-(2) Without limiting the effect of subsection (1) of this section, the Council may—
+(2) This section does not limit [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
-- (a) Purchase, take on lease, hire, or otherwise acquire any real or personal property, or any interest in any real or personal property:
-- (b) Improve, manage, develop, sell, lease, hire, or otherwise deal with or dispose of any real or personal property, or any interest in any real or personal property, vested in the Council:
-- (c) Accept for the purposes of the Council money, land, or other property provided by any organisation or person by way of grant, subsidy, donation, gift, fee, subscription, or otherwise:
-- (d) Make grants or advances of money, on such conditions as it thinks fit, or pay any fee or subscription, to any organisation or person with similar or related functions or carrying out work related to that of the Council.
+<details><summary>Amendment history</summary>
 
-1965, No. 59, ss. 17(1), (2)(j), 19, 20(1), 21, 22
+- Section 11: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM128711"></a>
 
 #### 12 Officers and employees of Council
 
-(1) Subject to this section, the Council may from time to time appoint such officers and employees (including officers and employees on secondment from other organisations and acting, temporary, or casual officers and employees) as it thinks necessary for the efficient performance and exercise of its functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) Subject to subsection (3) of this section and any contract of service, the Council may at any time terminate or suspend the employment of an officer or employee appointed under this section.
+- Section 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The officers and employees of the Council shall be employed on such terms and conditions of employment and shall be paid such salaries and allowances as the Council from time to time determines after consultation with the State Services Commission.
+</details>
 
-(4) Any determination tinder subsection (3) of this section shall take effect on such date (whether the date of the determination or any earlier or later date) as may be specified in the determination, or, if no date is so specified, on the date of the determination.
-
-1965, No. 59, s. 18(1)–(3)
+*\[Repealed\]*
 
 <a id="DLM128714"></a>
 
 #### 13 Superannuation and retiring allowances
 
-(1) For the purpose of providing superannuation or retiring allowances for its officers or employees, the Council may from time to time pay sums of money by way of subsidy into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme.
+(1) For the purpose of providing superannuation or retiring allowances for its officers or employees, the Council may from time to time pay sums of money by way of subsidy into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy.
 
-(2) Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Council, is a contributor to the Government Superannuation Fund under Part II or Part IIa of the Government Superannuation Fund Act 1956 shall be deemed for the purposes of that Act to be employed in the Government service so long as the person continues to be an officer or employee of the Council, and that Act shall apply to the person in all respects as if service as such an officer or employee were Government service.
+(2) Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Council, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 shall be deemed for the purposes of that Act to be employed in the Government service so long as the person continues to be an officer or employee of the Council, and that Act shall apply to the person in all respects as if service as such an officer or employee were Government service.
 
-(3) For the purposes of the Government Superannuation Fund Act 1956, the Council shall be the controlling authority in relation to any officer or employee to whom that Act applies by virtue of subsection (2) of this section.
+(3) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the Council shall be the controlling authority in relation to any officer or employee to whom that Act applies by virtue of subsection (2).
 
-(4) Subject to the Government Superannuation Fund Act 1956, nothing in subsection (2) of this section shall entitle any person to whom that subsection applies to become a contributor to the Government Superannuation Fund after ceasing to be a contributor to that fund.
+(4) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subsection (2) shall entitle any person to whom that subsection applies to become a contributor to the Government Superannuation Fund after ceasing to be a contributor to that fund.
 
-1965, No. 59, s. 18(4)
+1965 No 59 s 18(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM128716"></a>
 
-#### 14 Personal liability of members, etc.
+#### 14 Personal liability of members, etc
 
-(1) This section applies to—
+<details><summary>Amendment history</summary>
 
-- (a) Every member of the Council; and
-- (b) Every officer and employee of the Council; and
-- (c) Every member of a committee appointed, by resolution of the Council, to advise the Council on the exercise of the Council’s functions under section 10(2)(a) to (c) of this Act.
+- Section 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) No person to whom this section applies shall be personally liable for any liability of the Council or for any act done or omitted to be done by the Council or by any such committee or by any person to whom this section applies in good faith in pursuance or intended pursuance of the functions or powers of the Council.
+</details>
 
-1965, No. 59, s. 37
+*\[Repealed\]*
 
-### Financial Provisions
+### Financial provisions
 
 <a id="DLM128719"></a>
 
 #### 15 Funds and resources of Council
 
-(1) The funds and resources of the Council shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) Any money appropriated by Parliament and paid to the Council for the purposes of the Council:
-- (b) All money and property provided to the Council by way of grants, subsidies, donations, gifts, fees, and subscriptions:
-- (c) All money derived from the sale, lease, or hire of property held by or on behalf of the Council:
-- (d) All other money and property lawfully received by the Council for the purposes of the Council:
-- (e) All accumulations of income derived from any such property or money.
+- Section 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(2) The Council may expend its funds as provided in this Act or for any purpose reasonably necessary for or incidental to the performance of its functions.
+</details>
 
-(3) The council may, in any financial year, expend out of its funds for purposes not authorised by this or any other Act a sum or sums totalling not more than $5,000.
-
-1965, No. 59, ss. 31, 39
+*\[Repealed\]*
 
 <a id="DLM128721"></a>
 
 #### 16 Bank accounts
 
-(1) For the purposes of this Act the Council shall maintain, at any bank, bank accounts into which shall be paid all money received by the Council.
+<details><summary>Amendment history</summary>
 
-(2) The Council may from time to time open at the bank or banks at which its accounts are kept, or at any branch or agency of the bank or banks, such subsidiary accounts as the Council thinks necessary for the performance and exercise of its functions and powers.
+- Section 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) Every account under this section shall be operated upon only by cheque or other instrument (not being a bill or promissory note) signed by such person or persons as may from time to time be authorised by the Council for that purpose.
+</details>
 
-1965, No. 59, s. 34(1)
+*\[Repealed\]*
 
 <a id="DLM128723"></a>
 
 #### 17 Investment and borrowing
 
-(1) The Council may invest any of its money not immediately required by it for its operations.
+<details><summary>Amendment history</summary>
 
-(2) The Council may borrow money and mortgage or charge any of its real or personal property.
+- Section 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-1965, No. 59, ss. 32, 33
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM128725"></a>
 
-#### 18 Local authorities and public bodies may contribute to Council’s funds
+#### 18 Local authorities and public bodies may contribute to Council's funds
 
 For the purpose of providing funds for the performance of the functions of the Council, any local authority or public body may from time to time make grants out of its general funds to the Council of such amounts as it thinks fit.
 
-1965, No. 59, s. 40
+1965 No 59 s 40
 
 <a id="DLM128726"></a>
 
 #### 19 Accounts
 
-(1) The Council shall keep full and correct accounts of till money received and expended by it.
+<details><summary>Amendment history</summary>
 
-(2) Within 3 months after the end of each financial year, the Council shall cause to be prepared full and true statements and accounts of all its income and expenditure in that year and of its assets and liabilities at the end of that year.
+- Section 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) The statements and accounts shall be audited by the Audit Office which, for that purpose, shall have the same powers as it has under the Public Finance Act 1977 in respect of public money and stores and the audit of local authorities’ accounts.
+</details>
 
-1965, No. 59, s. 35
+*\[Repealed\]*
+
+<a id="DLM128729"></a>
+
+#### 19A Crown entity
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM128732"></a>
 
 #### 20 Exemption from taxation
 
-The Council shall be exempt from land tax and income tax.
+The Council shall be exempt from income tax.
 
-1965, No. 59, s. 36
+1965 No 59 s 36
 
-### Annual Report
+<details><summary>Amendment history</summary>
+
+- Section 20: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+### Annual report
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM128736"></a>
 
 #### 21 Annual report
 
-(1) As soon as practicable after the end of each financial year the Council shall deliver to the Minister a report of its operations during that year together with a copy of its duly audited accounts for that year and the report of the Audit Office on those accounts.
+<details><summary>Amendment history</summary>
 
-(2) A copy of the annual report and of the accounts of the Council together with a copy of the report of the Audit Office on those accounts shall be laid before the House of Representatives as soon as practicable after their receipt by the Minister.
+- Section 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-1965, No. 59, s. 42
+</details>
 
-### New Zealand Standards and Other Acts, Regulations, and Bylaws
+*\[Repealed\]*
+
+### New Zealand standards and other Acts, regulations, and bylaws
 
 <a id="DLM128740"></a>
 
-#### 22 Regulations, etc., may be made by referring to or incorporating New Zealand standards
+#### 22 Regulations, etc, may be made by referring to or incorporating New Zealand standards
 
 (1) Where regulations or bylaws may be made under any Act prescribing, defining, or making other provision in relation to goods, services, processes, or practices of any kind, any such regulation or bylaw may be made by referring to or incorporating in whole or in part, and with or without modification, any New Zealand standard relating to goods, services, processes, or practices of that kind.
 
 (2) Where a bylaw is made or proposed to be made by referring to a New Zealand standard,—
 
-- (a) No resolution making the bylaw and no copy of the bylaw shall be deemed to be complete unless it has attached to it a copy of the standard or the part of the standard referred to (together with any text that the standard or part incorporates by reference) and states or shows any modification made to it by the person or body making the bylaw:
-- (b) The object or purport of the bylaw shall be deemed to be sufficiently stated for the purposes of any enactment requiring that public notice be given of it if the notice refers to the standard by the title and number given to it by the Council and, in the case of a bylaw referring to part only of a standard, states the number and heading of the part referred to.
+- (a) no resolution making the bylaw and no copy of the bylaw shall be deemed to be complete unless it has attached to it a copy of the standard or the part of the standard referred to (together with any text that the standard or part incorporates by reference) and states or shows any modification made to it by the person or body making the bylaw:
+- (b) the object or purport of the bylaw shall be deemed to be sufficiently stated for the purposes of any enactment requiring that public notice be given of it if the notice refers to the standard by the title and number given to it by the Council and, in the case of a bylaw referring to part only of a standard, states the number and heading of the part referred to.
 
-1965, No. 59, ss. 26, 27
+1965 No 59 ss 26, 27
 
 <a id="DLM128741"></a>
 
@@ -402,15 +441,15 @@ The Council shall be exempt from land tax and income tax.
 
 A New Zealand standard may (without prejudice to any other mode of citation) be cited in an Act, regulation, or bylaw by the title and number given to it by the Council, and any such citation shall (unless the context otherwise requires) be deemed to include and refer to the latest New Zealand standard with that citation (together with any modifications to it) promulgated by the Council before the Act was passed or the regulation or bylaw made.
 
-1965, No. 59, s. 28(1)
+1965 No 59 s 28(1)
 
 <a id="DLM128742"></a>
 
-#### 24 References to New Zealand standards in other Acts, etc.
+#### 24 References to New Zealand standards in other Acts, etc
 
 A reference in any other Act or in a regulation or bylaw to a standard, standard specification, or New Zealand standard declared or promulgated by the Council whether under this Act or the Standards Act 1965 shall be deemed to be a reference to a New Zealand standard within the meaning of this Act.
 
-### Proof of New Zealand Standards
+### Proof of New Zealand standards
 
 <a id="DLM128744"></a>
 
@@ -420,73 +459,161 @@ A reference in any other Act or in a regulation or bylaw to a standard, standard
 
 (2) Without affecting any other method of proof, the production in any proceedings of a copy of a specification purporting to be a New Zealand standard shall be sufficient evidence thereof in the absence of proof to the contrary.
 
-1965, No. 59, ss. 23(5), 28(2)
+1965 No 59 ss 23(5), 28(2)
 
-### Amendments and Repeals
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 26 September 2006, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+
+</details>
 
 <a id="DLM128746"></a>
 
-#### 26 Amendments to Testing Laboratory Registration Act 1972
+#### 26 Regulations
 
-(1) Section 4(1)(c) of the Testing Laboratory Registration Act 1972 is hereby repealed.
+The Governor-General may, by Order in Council, make regulations that provide for the way in which nominations and appointments may be made under [section 4(2)](#DLM128177).
 
-(2) Section 7(2) of the Testing Laboratory Registration Act 1972 is hereby amended—
+<details><summary>Amendment history</summary>
 
-- (a) By omitting the words “paragraph (b) or paragraph (c) of subsection (1) of section 4”, and substituting the words “section 4(1)(b)”:
-- (b) By omitting the words “body that nominated that member”, and substituting the words “New Zealand Manufacturers’ Federation Incorporated”.
+- Section 26: substituted, on 26 September 2006, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) of the Standards Amendment Act 2006 (2006 No 44).
+
+</details>
+
+### Amendments and repeals
 
 <a id="DLM128750"></a>
 
 #### 27 Amendment to Higher Salaries Commission Act 1977
 
-Part I of the First Schedule to the Higher Salaries Commission Act 1977 (as substituted by section 3 of the Higher Salaries Commission Amendment Act 1980) is hereby amended by omitting the reference to the Standards Council.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM128752"></a>
 
 #### 28 Amendment to Flags, Emblems, and Names Protection Act 1981
 
-The Third Schedule to the Flags, Emblems, and Names Protection Act 1981 is hereby amended by omitting the item relating to the Standards Act 1965.
+<details><summary>Amendment history</summary>
+
+- Section 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM128754"></a>
 
-#### 29 Consequential Amendment to Local Authorities (Members’ Interests) Act 1968
+#### 29 Consequential amendment to Local Authorities (Members' Interests) Act 1968
 
-Part II of the First Schedule to the Local Authorities (Members’ Interests) Act 1968 is hereby amended by omitting the item relating to the Standards Council, and substituting the following item:
+<details><summary>Amendment history</summary>
 
-> “The Standards Council
->
-> 1988, No. 5—The Standards Act 1988.”
+- Section 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM128756"></a>
 
 #### 30 Consequential amendment to Public Bodies Contracts Act 1959
 
-Part II of the First Schedule to the Public Bodies Contracts Act 1959 (as amended by section 46(1) of the Standards Act 1965) is hereby amended by omitting the item relating to the Standards Council, and substituting the following item:
+<details><summary>Amendment history</summary>
 
-> “The Standards Council
->
-> 1988, No. 5—The Standards Act 1988.”
+- Section 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM128758"></a>
 
 #### 31 Repeals
 
-The enactments specified in the Schedule to this Act are hereby repealed.
+The enactments specified in the [Schedule](#DLM128759) are hereby repealed.
 
 <a id="DLM128759"></a>
 
-## Schedule Enactments Repealed
+## Schedule Enactments repealed
 
-Section 31
+[s 31](#DLM128758)
 
-1965, No. 59—The Standards Act 1965.
+<a id="DLM2865733"></a>
 
-1969, No. 106—The Standards Amendment Act 1969.
+#### Local Government Amendment Act 1979 (1979 No 59) (RS Vol 5, p 683)
 
-1972, No. 103—The Standards Amendment Act 1972.
+*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34653).*
 
-1979, No. 59—The Local Government Amendment Act 1979: So much of Part III of the Third Schedule as relates to the Standards Act 1965 (R.S. Vol. 5, p. 683).
+<a id="DLM2865730"></a>
 
-1981, No. 93—The Standards Amendment Act 1981.
+#### Standards Act 1965 (1965 No 59)
 
-This Act is administered in the Department of Trade and Industry.
+<a id="DLM2865731"></a>
+
+#### Standards Amendment Act 1969 (1969 No 106)
+
+<a id="DLM2865732"></a>
+
+#### Standards Amendment Act 1972 (1972 No 103)
+
+<a id="DLM2865734"></a>
+
+#### Standards Amendment Act 1981 (1981 No 93)
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Standards Act 1988. The reprint incorporates all the amendments to the Act as at 1 December 2006, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Standards Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) (2006 No 44)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
+
+Trade and Industry Act Repeal Act 1988 (1988 No 156): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md)
