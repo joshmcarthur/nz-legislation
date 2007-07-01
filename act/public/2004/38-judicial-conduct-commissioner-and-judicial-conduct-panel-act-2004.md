@@ -9,13 +9,19 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2004-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2007-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2007
 
 **Assent:** 19 May 2004
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM293556"></a>
 
@@ -29,13 +35,19 @@ This Act is the Judicial Conduct Commissioner and Judicial Conduct Panel Act 200
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions and different purposes.
 
+<details><summary>Amendment history</summary>
+
+- Section 2: Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 brought into force, on 1 August 2005, by the [Judicial Conduct Commissioner and Judicial Conduct Panel Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md#DLM334327) (SR 2005/167).
+
+</details>
+
 ### Preliminary provisions
 
 <a id="DLM293559"></a>
 
 #### 3 Overview of process
 
-(1) A diagrammatic overview of the process established by this Act is set out in Schedule 1.
+(1) A diagrammatic overview of the process established by this Act is set out in [Schedule 1](#DLM293719).
 
 (2) The diagram is intended as a guide only.
 
@@ -55,12 +67,19 @@ The purpose of this Act is to enhance public confidence in, and to protect the i
 
 In this Act, unless the context otherwise requires,—
 
-**complaint or complaint about a Judge**—
+**complaint** or **complaint about a Judge**—
 
-- (a) means a complaint under section 11 about the conduct of a Judge; and
+- (a) means a complaint under [section 11](#DLM293592) about the conduct of a Judge; and
 - (b) includes—
-  - (i) a referral made under section 12(2) by the Attorney-General; and
-  - (ii) a complaint initiated under section 12(3) by the Commissioner
+  - (i) a referral made under [section 12(2)](#DLM293593) by the Attorney-General; and
+  - (ii) a complaint initiated under [section 12(3)](#DLM293593) by the Commissioner
+
+**coroner** means a person who is not a District Court Judge, but holds office as the chief coroner or acting chief coroner, or as a coroner or relief coroner, under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+
+**District Court Judge** includes a District Court Judge who—
+
+- (a) holds office as the chief coroner or acting chief coroner, or as a relief coroner, under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056), or is (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) a coroner by virtue of holding office as a District Court Judge; and
+- (b) is exercising the judicial authority conferred on a coroner by the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **Head of Bench** means,—
 
@@ -71,7 +90,8 @@ In this Act, unless the context otherwise requires,—
 - (e) in relation to the Courts Martial Appeal Court, the Chief Justice:
 - (f) in relation to a District Court, the Chief District Court Judge:
 - (g) in relation to the Environment Court, the Principal Environment Judge:
-- (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court
+- (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
+- (i) in relation to a coroner, the chief coroner
 
 **Judge**—
 
@@ -83,13 +103,25 @@ In this Act, unless the context otherwise requires,—
   - (v) a Judge of the Courts Martial Appeal Court; or
   - (vi) a District Court Judge; or
   - (vii) a Judge of the Environment Court; or
-  - (viii) a Judge of the Maori Land Court; and
+  - (viii) a Judge of the Maori Land Court; or
+  - (ix) a coroner; and
 - (b) includes a person who holds office as a temporary Judge, temporary Associate Judge, or acting Judge of any of those courts; but
 - (c) does not include a retired Judge or a former Judge
 
-**Judicial Conduct Commissioner or Commissioner** means a Judicial Conduct Commissioner appointed under section 7
+**Judicial Conduct Commissioner** or **Commissioner** means a Judicial Conduct Commissioner appointed under [section 7](#DLM293587)
 
-**Judicial Conduct Panel** or **Panel** means a Judicial Conduct Panel appointed under section 21(1).
+**Judicial Conduct Panel** or **Panel** means a Judicial Conduct Panel appointed under [section 21(1)](#DLM293704).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **coroner**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **District Court Judge**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Head of Bench** paragraph (h): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Head of Bench** paragraph (i): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Judge** paragraph (a)(viii): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Judge** paragraph (a)(ix): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+
+</details>
 
 <a id="DLM293585"></a>
 
@@ -109,9 +141,9 @@ This Act binds the Crown.
 
 (3) Before a recommendation may be made under subsection (2), the Attorney-General must consult the Chief Justice about the proposed appointment and must advise the House of Representatives that the Chief Justice has been consulted.
 
-(4) A person is not to be regarded as being employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 solely because of his or her appointment as the Commissioner.
+(4) A person is not to be regarded as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) solely because of his or her appointment as the Commissioner.
 
-1988 No 2 s 4; Judicial Officers Act 1986 s 5 (NSW)
+1988 No 2 [s 4](../1988/2-police-complaints-authority-act-1988.md#DLM126236); Judicial Officers Act 1986 s 5 (NSW)
 
 <a id="DLM293588"></a>
 
@@ -147,19 +179,19 @@ Part 1 of Schedule 2 applies in relation to the Commissioner.
 
 #### 11 Which complaints must be dealt with
 
-(1) The Commissioner must receive and deal with every complaint made under this section about the conduct of a Judge regardless of whether the subject matter of the complaint arises in the exercise of the Judge’s judicial duties or otherwise.
+(1) The Commissioner must receive and deal with every complaint made under this section about the conduct of a Judge regardless of whether the subject matter of the complaint arises in the exercise of the Judge's judicial duties or otherwise.
 
 (2) The Commissioner must receive and deal with a complaint even though the subject matter of the complaint constitutes or may constitute a criminal offence (whether or not dealt with, or being dealt with, by a court).
 
 (3) The Commissioner must deal with a complaint by—
 
-- (a) taking the steps set out in section 14; and
-- (b) conducting a preliminary examination under section 15; and
-- (c) taking any other appropriate steps set out in sections 16 to 19.
+- (a) taking the steps set out in [section 14](#DLM293595); and
+- (b) conducting a preliminary examination under [section 15](#DLM293596); and
+- (c) taking any other appropriate steps set out in [sections 16 to 19](#DLM293597).
 
-(4) If different persons make separate complaints about the same matter, the Commissioner may deal with those complaints together under sections 14 to 19.
+(4) If different persons make separate complaints about the same matter, the Commissioner may deal with those complaints together under [sections 14 to 19](#DLM293595).
 
-(5) This section is subject to section 34.
+(5) This section is subject to [section 34](#DLM293717).
 
 Judicial Officers Act 1986 s 15 (NSW)
 
@@ -167,13 +199,13 @@ Judicial Officers Act 1986 s 15 (NSW)
 
 #### 12 Who may complain
 
-(1) Any person may make a complaint under section 11 about the conduct of a Judge.
+(1) Any person may make a complaint under [section 11](#DLM293592) about the conduct of a Judge.
 
 (2) The Attorney-General may refer to the Commissioner any matter or matters concerning the conduct of a Judge.
 
 (3) The Commissioner may, on his or her own initiative, treat as a complaint any matter or matters concerning the conduct of a Judge.
 
-(4) The power conferred by subsection (3) includes (without limitation) the power to treat as a single complaint under sections 14 to 19 different complaints about, or a series of matters concerning the conduct of, the same Judge even if the Commissioner has previously dealt with any of those complaints or matters.
+(4) The power conferred by subsection (3) includes (without limitation) the power to treat as a single complaint under [sections 14 to 19](#DLM293595) different complaints about, or a series of matters concerning the conduct of, the same Judge even if the Commissioner has previously dealt with any of those complaints or matters.
 
 Judicial Officers Act 1986 ss 15, 16 (NSW)
 
@@ -224,9 +256,9 @@ Judicial Officers Act 1986 s 17 (NSW)
 (1) The Commissioner must conduct a preliminary examination of each complaint and form an opinion as to whether—
 
 - (a) the subject matter of the complaint, if substantiated, could warrant consideration of the removal of the Judge from office; or
-- (b) there are any grounds for dismissing the complaint under section 16(1).
+- (b) there are any grounds for dismissing the complaint under [section 16(1)](#DLM293597).
 
-(2) In the course of the preliminary examination, the Commissioner may seek the Judge’s response to the complaint.
+(2) In the course of the preliminary examination, the Commissioner may seek the Judge's response to the complaint.
 
 (3) In conducting a preliminary examination, the Commissioner must act in accordance with the principles of natural justice.
 
@@ -236,11 +268,11 @@ Judicial Officers Act 1986 s 17 (NSW)
 - (b) obtain any court documents (including, for example, the transcript of a hearing) that are relevant to an inquiry under paragraph (a):
 - (c) consult the Head of Bench.
 
-(5) Having completed the preliminary examination and formed the opinion required by subsection (1), the Commissioner must take 1 of the following steps:
+(5) Having completed the preliminary examination and formed the opinion required by subsection (1), the Commissioner must take one of the following steps:
 
-- (a) dismiss the complaint (section 16); or
-- (b) refer the complaint to the Head of Bench (section 17); or
-- (c) recommend that the Attorney-General appoint a Judicial Conduct Panel to inquire into any matter or matters concerning the conduct of a Judge (section 18).
+- (a) dismiss the complaint ([section 16](#DLM293597)); or
+- (b) refer the complaint to the Head of Bench ([section 17](#DLM293598)); or
+- (c) recommend that the Attorney-General appoint a Judicial Conduct Panel to inquire into any matter or matters concerning the conduct of a Judge ([section 18](#DLM293700)).
 
 Judicial Officers Act 1986 s 18 (NSW)
 
@@ -250,15 +282,15 @@ Judicial Officers Act 1986 s 18 (NSW)
 
 (1) The Commissioner must dismiss the complaint if he or she is of the opinion that—
 
-- (a) the complaint is not within the Commissioner’s jurisdiction; or
+- (a) the complaint is not within the Commissioner's jurisdiction; or
 - (b) the complaint has no bearing on judicial functions or judicial duties; or
-- (c) the requirements of sections 12 and 13 have not been met; or
+- (c) the requirements of [sections 12](#DLM293593) and [13](#DLM293594) have not been met; or
 - (d) the complaint is frivolous, vexatious, or not in good faith; or
 - (e) the subject matter of the complaint is trivial; or
 - (f) the complaint is about a judicial decision, or other judicial function, that is or was subject to a right of appeal or right to apply for judicial review; or
 - (g) the person who is the subject of the complaint is no longer a Judge; or
 - (h) the subject matter of the complaint was considered before the commencement of this section by the Head of Bench or the Judicial Complaints Lay Observer; or
-- (i) he or she has previously considered the subject matter of the complaint, and there are no grounds to justify taking any steps under section 17 or section 18.
+- (i) he or she has previously considered the subject matter of the complaint, and there are no grounds to justify taking any steps under [section 17](#DLM293598) or [section 18](#DLM293700).
 
 (2) If the Commissioner dismisses a complaint under this section, he or she must give the complainant and the Judge who is the subject of the complaint written notification stating—
 
@@ -269,7 +301,7 @@ Judicial Officers Act 1986 s 20 (NSW)
 
 <a id="DLM293598"></a>
 
-#### 17 Commissioner’s power to refer complaints to Head of Bench
+#### 17 Commissioner's power to refer complaints to Head of Bench
 
 (1) The Commissioner must refer a complaint to the Head of Bench unless the Commissioner—
 
@@ -278,11 +310,19 @@ Judicial Officers Act 1986 s 20 (NSW)
 
 (2) If the Commissioner refers a complaint to the Head of Bench, the Commissioner must advise the complainant and the Judge who is the subject of the complaint of that action.
 
+(3) This section is subject to [section 113(2)](../2006/38-coroners-act-2006.md#DLM377865) of the Coroners Act 2006 (which relates to complaints about the chief coroner).
+
 Judicial Officers Act 1986 s 21 (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(3): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+
+</details>
 
 <a id="DLM293700"></a>
 
-#### 18 Commissioner’s power to recommend that Attorney-General appoint Judicial Conduct Panel
+#### 18 Commissioner's power to recommend that Attorney-General appoint Judicial Conduct Panel
 
 (1) The Commissioner may recommend to the Attorney-General that he or she appoint a Judicial Conduct Panel to inquire into any matter or matters concerning the alleged conduct of a Judge if the Commissioner is of the opinion that—
 
@@ -297,7 +337,7 @@ Judicial Officers Act 1986 s 22 (NSW)
 
 <a id="DLM293701"></a>
 
-#### 19 Commissioner’s duty of confidentiality
+#### 19 Commissioner's duty of confidentiality
 
 (1) The Commissioner and every person employed in the office of the Commissioner—
 
@@ -306,12 +346,12 @@ Judicial Officers Act 1986 s 22 (NSW)
 
 (2) The Commissioner and every person employed in the office of the Commissioner—
 
-- (a) are officers of a department for the purposes of sections 78 and 78A of the Crimes Act 1961 and section 20A of the Summary Offences Act 1981:
-- (b) are officials for the purposes of sections 105 and 105A of the Crimes Act 1961.
+- (a) are officers of a department for the purposes of [sections 78](../1961/43-crimes-act-1961.md#DLM328526) and [78A](../1961/43-crimes-act-1961.md#DLM328528) of the Crimes Act 1961 and [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981:
+- (b) are officials for the purposes of [sections 105](../1961/43-crimes-act-1961.md#DLM328753) and 105A of the Crimes Act 1961.
 
-(3) Nothing in information privacy principle 6 (which relates to access to personal information and is defined in section 6 of the Privacy Act 1993) applies in respect of any information held by the office of the Commissioner that relates to any investigation conducted by the Commissioner under this Act, other than any document (as defined in section 2(1) of the Privacy Act 1993) that came into existence before the commencement of that investigation.
+(3) Nothing in information privacy principle 6 (which relates to access to personal information and is defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) applies in respect of any information held by the office of the Commissioner that relates to any investigation conducted by the Commissioner under this Act, other than any document (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) that came into existence before the commencement of that investigation.
 
-1988 No 2 s 32
+1988 No 2 [s 32](../1988/2-police-complaints-authority-act-1988.md#DLM126508)
 
 <a id="DLM293702"></a>
 
@@ -320,11 +360,11 @@ Judicial Officers Act 1986 s 22 (NSW)
 (1) If the Commissioner recommends that a Judicial Conduct Panel be appointed,—
 
 - (a) the Attorney-General is entitled to request the relevant files kept by the Commissioner; and
-- (b) the Commissioner must, on the Attorney-General’s request, make the files available to the Attorney-General.
+- (b) the Commissioner must, on the Attorney-General's request, make the files available to the Attorney-General.
 
 (2) If a Judicial Conduct Panel is appointed,—
 
-- (a) the special counsel appointed under section 28 and the counsel representing the Judge to whom the Panel’s inquiry relates are each entitled to request the relevant files kept by the Commissioner; and
+- (a) the special counsel appointed under [section 28](#DLM293711) and the counsel representing the Judge to whom the Panel's inquiry relates are each entitled to request the relevant files kept by the Commissioner; and
 - (b) the Commissioner must, on the request of either counsel, make the files available to that counsel.
 
 ### Judicial Conduct Panel
@@ -333,7 +373,7 @@ Judicial Officers Act 1986 s 22 (NSW)
 
 #### 21 Appointment of Judicial Conduct Panel
 
-(1) The Attorney-General may, at any time, appoint a Judicial Conduct Panel to inquire into, and report on, any matter or matters concerning the conduct of a Judge that have been the subject of a recommendation by the Commissioner under section 18.
+(1) The Attorney-General may, at any time, appoint a Judicial Conduct Panel to inquire into, and report on, any matter or matters concerning the conduct of a Judge that have been the subject of a recommendation by the Commissioner under [section 18](#DLM293700).
 
 (2) Before appointing a Panel, the Attorney-General must consult the Chief Justice about the proposed membership of the Panel, but the Attorney-General need not consult the Chief Justice about whether a Panel should be appointed.
 
@@ -369,7 +409,7 @@ Judicial Officers Act 1986 s 22 (NSW)
 If a member of a Judicial Conduct Panel is for any reason unable to continue as a member,—
 
 - (a) the chairperson must dissolve the Panel and notify the Attorney-General of the dissolution; and
-- (b) the Attorney-General must, under section 21(1), appoint a new Panel.
+- (b) the Attorney-General must, under [section 21(1)](#DLM293704), appoint a new Panel.
 
 <a id="DLM293707"></a>
 
@@ -381,7 +421,7 @@ If a member of a Judicial Conduct Panel is for any reason unable to continue as 
 
 (3) The Panel may also inquire into, and report on, any other matters concerning the conduct of the Judge that arise in the course of its dealing with the referral from the Attorney-General.
 
-(4) The Panel must give the Attorney-General a report in accordance with section 32.
+(4) The Panel must give the Attorney-General a report in accordance with [section 32](#DLM293715).
 
 Judicial Officers Act 1986 ss 14, 31 (NSW)
 
@@ -395,9 +435,9 @@ Part 2 of Schedule 2 applies in relation to Judicial Conduct Panels.
 
 #### 26 Power of Panel to conduct hearings and inquiries
 
-(1) For the purpose of performing its functions and duties, a Judicial Conduct Panel has and may exercise the same powers as are conferred on Commissions of Inquiry by sections 4 and 4B to 8 of the Commissions of Inquiry Act 1908.
+(1) For the purpose of performing its functions and duties, a Judicial Conduct Panel has and may exercise the same powers as are conferred on Commissions of Inquiry by [sections 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) and [4B to 8](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) of the Commissions of Inquiry Act 1908.
 
-(2) Sections 4 and 4B to 9 of the Commissions of Inquiry Act 1908 apply to all persons involved in any capacity in any hearing or inquiry under this section as if it were an inquiry conducted by a Commission under that Act.
+(2) [Sections 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) and [4B to 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) of the Commissions of Inquiry Act 1908 apply to all persons involved in any capacity in any hearing or inquiry under this section as if it were an inquiry conducted by a Commission under that Act.
 
 (3) The Panel must act in accordance with the principles of natural justice.
 
@@ -409,9 +449,9 @@ Judicial Officers Act 1986 s 23 (NSW)
 
 (1) The Judge who is the subject of an inquiry by a Judicial Conduct Panel is entitled to appear and be heard at the hearing and to be represented by counsel.
 
-(2) The Judge’s reasonable costs of representation in respect of the inquiry must be met by the office of the Commissioner.
+(2) The Judge's reasonable costs of representation in respect of the inquiry must be met by the office of the Commissioner.
 
-(3) The special counsel appointed under section 28 is entitled to appear and be heard at the hearing.
+(3) The special counsel appointed under [section 28](#DLM293711) is entitled to appear and be heard at the hearing.
 
 (4) With the consent of the Panel, any other person may appear at the hearing and may be represented by counsel.
 
@@ -453,7 +493,7 @@ Judicial Officers Act 1986 s 24 (NSW)
 (2) An order made under subsection (1) continues in force—
 
 - (a) until the time specified in the order; or
-- (b) if no time is specified in the order, until revoked under subsection (3) or section 31.
+- (b) if no time is specified in the order, until revoked under subsection (3) or [section 31](#DLM293714).
 
 (3) Any person may, at any time, apply to a Panel for an order revoking, in whole or in part, an order made by it under subsection (1), and the Panel may grant or refuse the application as the Panel thinks fit.
 
@@ -466,7 +506,7 @@ Judicial Officers Act 1986 s 24 (NSW)
 - (a) in the case of an individual, to a fine not exceeding $3,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-1993 No 82 s 107
+1993 No 82 [s 107](../1993/82-human-rights-act-1993.md#DLM305413)
 
 <a id="DLM293714"></a>
 
@@ -474,24 +514,24 @@ Judicial Officers Act 1986 s 24 (NSW)
 
 (1) Any person may appeal to the Court of Appeal against—
 
-- (a) any order made under section 29(2)(a) by a Judicial Conduct Panel to hold a hearing or part of a hearing in private:
-- (b) the refusal of a Panel to make any order under section 29(2)(a):
-- (c) any order made under section 30(1) or (3) by a Panel:
-- (d) the refusal of a Panel to make any order under section 30(1) or (3).
+- (a) any order made under [section 29(2)(a)](#DLM293712) by a Judicial Conduct Panel to hold a hearing or part of a hearing in private:
+- (b) the refusal of a Panel to make any order under [section 29(2)(a)](#DLM293712):
+- (c) any order made under [section 30(1) or (3)](#DLM293713) by a Panel:
+- (d) the refusal of a Panel to make any order under [section 30(1) or (3)](#DLM293713).
 
-(2) An application made under section 30(4) for the revocation, in whole or in part, of an order made by a Panel under section 30(1) must be—
+(2) An application made under [section 30(4)](#DLM293713) for the revocation, in whole or in part, of an order made by a Panel under [section 30(1)](#DLM293713) must be—
 
-- (a) made as if it were an appeal against an order made under section 30(1); and
+- (a) made as if it were an appeal against an order made under [section 30(1)](#DLM293713); and
 - (b) treated as an appeal under subsection (1).
 
 (3) The appeal must be—
 
 - (a) by way of rehearing; and
-- (b) made within the time, in the form, and in the manner prescribed by rules of Court made under section 51C of the Judicature Act 1908.
+- (b) made within the time, in the form, and in the manner prescribed by rules of court made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
 
 (4) For the purposes of the appeal, the Court of Appeal has all the powers of a Panel and may make any orders it thinks fit.
 
-(5) However, the Court must not make an order revoking, in whole or in part, an order made under section 30(1) if the Panel was functioning at the time the appeal was lodged and the appellant could have applied to the Panel for an order to the same effect under section 30(3).
+(5) However, the court must not make an order revoking, in whole or in part, an order made under [section 30(1)](#DLM293713) if the Panel was functioning at the time the appeal was lodged and the appellant could have applied to the Panel for an order to the same effect under [section 30(3)](#DLM293713).
 
 <a id="DLM293715"></a>
 
@@ -501,9 +541,9 @@ Judicial Officers Act 1986 s 24 (NSW)
 
 (2) The report must set out—
 
-- (a) the Panel’s findings of fact; and
-- (b) the Panel’s opinion as to whether consideration of removal of the Judge is justified; and
-- (c) the reasons for the Panel’s conclusion.
+- (a) the Panel's findings of fact; and
+- (b) the Panel's opinion as to whether consideration of removal of the Judge is justified; and
+- (c) the reasons for the Panel's conclusion.
 
 Judicial Officers Act 1986 s 29 (NSW)
 
@@ -515,49 +555,42 @@ Judicial Officers Act 1986 s 29 (NSW)
 
 (2) A Judge must not be removed from office unless a Judicial Conduct Panel has reported to the Attorney-General that it is of the opinion that consideration of the removal of the Judge is justified.
 
-(3) Subsection (2) is subject to section 34.
+(3) Subsection (2) is subject to [section 34](#DLM293717).
 
 <a id="DLM293717"></a>
 
-#### 34 Attorney-General’s power to take steps independently of this Act if Judge convicted of serious offence
+#### 34 Attorney-General's power to take steps independently of this Act if Judge convicted of serious offence
 
 (1) This section applies if a Judge is convicted of a criminal offence punishable by imprisonment for 2 or more years.
 
 (2) If this section applies,—
 
-- (a) the Attorney-General may, but is not required to, refer the matter to the Commissioner under section 12(2):
+- (a) the Attorney-General may, but is not required to, refer the matter to the Commissioner under [section 12(2)](#DLM293593):
 - (b) the Attorney-General may take steps independently of this Act to initiate the removal of the Judge from office.
 
-(3) If this section applies and the Attorney-General takes steps independently of this Act to initiate the removal of the Judge from office, the provisions of sections 7 to 33 cease to apply in relation to the matter.
+(3) If this section applies and the Attorney-General takes steps independently of this Act to initiate the removal of the Judge from office, the provisions of [sections 7 to 33](#DLM293587) cease to apply in relation to the matter.
 
-(4) The Commissioner and a Judicial Conduct Panel have jurisdiction under this Act in relation to a matter to which this section applies only if the Attorney-General refers the matter to the Commissioner under section 12(2).
+(4) The Commissioner and a Judicial Conduct Panel have jurisdiction under this Act in relation to a matter to which this section applies only if the Attorney-General refers the matter to the Commissioner under [section 12(2)](#DLM293593).
 
 <a id="DLM293718"></a>
 
 #### 35 Official Information Act 1982 amended
 
-(1) Section 2(1) of the Official Information Act 1982 is amended by adding to the definition of **official information** the following paragraph:
-
-> - (“(1) does not include any evidence, submissions, or other information given or made to—
->   - (“(i) the Judicial Conduct Commissioner, or a Judicial Conduct Panel, in relation to any matter under the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004; or
->   - (“(ii) the Judicial Complaints Lay Observer”.
-> - (2) Section 2(6) of the Official Information Act 1982 is amended by adding the word “; or” and also by adding the following paragraphs:
->   - (“(f) the Judicial Conduct Commissioner or a Judicial Conduct Panel under the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004; or
->   - (“(g) the Judicial Complaints Lay Observer.”
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM64790).*
 
 <a id="DLM293719"></a>
 
 ## Schedule 1 Overview of process for Judicial Conduct Commissioner and Judicial Conduct Panel
 
-s 3
+[s 3](#DLM293559)
 
-![Image](38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004/2004_no_38_judicial_conduct_commissioner_and_judicial_conduct_panel_act_2004_fig1.jpg)
+![Image](38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004/judicialsch1.jpg)
 
 <a id="DLM293721"></a>
 
 ## Schedule 2 Provisions relating to Judicial Conduct Commissioner and members of Judicial Conduct Panel
 
-ss 10, 25
+[ss 10](#DLM293590), [25](#DLM293708)
 
 <a id="DLM1806208"></a>
 
@@ -567,11 +600,11 @@ ss 10, 25
 
 #### 1 Term of office of Commissioner
 
-(1) A person holds office as the Judicial Conduct Commissioner for a term (which must be not less than 2 years and not more than 5 years) that the Governor-General, on the recommendation of the House of Representatives, specifies in the person’s appointment.
+(1) A person holds office as the Judicial Conduct Commissioner for a term (which must be not less than 2 years and not more than 5 years) that the Governor-General, on the recommendation of the House of Representatives, specifies in the person's appointment.
 
 (2) A person may be reappointed as the Commissioner.
 
-(3) The Commissioner, unless he or she sooner vacates office by death, resignation, removal, or failure to be confirmed in office, continues to hold office, even though the term for which he or she was appointed may have expired, until 1 of the following occurs:
+(3) The Commissioner, unless he or she sooner vacates office by death, resignation, removal, or failure to be confirmed in office, continues to hold office, even though the term for which he or she was appointed may have expired, until one of the following occurs:
 
 - (a) the Commissioner is reappointed; or
 - (b) a successor is appointed.
@@ -612,16 +645,16 @@ The Governor-General, on an address from the House of Representatives, may remov
 
 (2) No proceedings, civil or criminal, lie against any person to whom this section applies for anything he or she may do or report or say in the course of the exercise or intended exercise of his or her duties under this Act, unless it is shown that he or she acted in bad faith.
 
-(3) No person to whom this clause applies is required to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his or her knowledge in the exercise of his or her functions.
+(3) No person to whom this clause applies is required to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to his or her knowledge in the exercise of his or her functions.
 
 (4) Nothing in subclause (2) or subclause (3) applies in respect of proceedings for—
 
-- (a) an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961 or against section 20A of the Summary Offences Act 1981; or
-- (b) the offence of attempting or conspiring to commit an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961 or against section 20A of the Summary Offences Act 1981.
+- (a) an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981; or
+- (b) the offence of attempting or conspiring to commit an offence against [section 78](../1961/43-crimes-act-1961.md#DLM328526) or [section 78A(1)](../1961/43-crimes-act-1961.md#DLM328528) or [section 105](../1961/43-crimes-act-1961.md#DLM328753) or [section 105A](../1961/43-crimes-act-1961.md#DLM328755) or [section 105B](../1961/43-crimes-act-1961.md#DLM328758) of the Crimes Act 1961 or against [section 20A](../1981/113-summary-offences-act-1981.md#DLM53565) of the Summary Offences Act 1981.
 
-(5) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by, or proceedings before, the Commissioner under this Act is privileged in the same manner as if the inquiry or proceedings were proceedings in a Court.
+(5) Anything said or any information supplied or any document or thing produced by any person in the course of any inquiry by, or proceedings before, the Commissioner under this Act is privileged in the same manner as if the inquiry or proceedings were proceedings in a court.
 
-(6) For the purposes of clause 3 of Part II of the First Schedule of the Defamation Act 1992, any report made by the Commissioner under this Act is deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+(6) For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by the Commissioner under this Act is deemed to be an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
 
 <a id="DLM293727"></a>
 
@@ -629,7 +662,7 @@ The Governor-General, on an address from the House of Representatives, may remov
 
 (1) The Commissioner must be paid the remuneration and allowances that the Remuneration Authority determines.
 
-(2) The Commissioner is entitled to receive from the funds of the Commissioner’s office the actual and reasonable costs for travelling and other expenses that relate to the performance of his or her duties and responsibilities as the Commissioner.
+(2) The Commissioner is entitled to receive from the funds of the Commissioner's office the actual and reasonable costs for travelling and other expenses that relate to the performance of his or her duties and responsibilities as the Commissioner.
 
 <a id="DLM293728"></a>
 
@@ -651,10 +684,10 @@ The Commissioner has the staff and administrative support that is provided by th
 (2) The Commissioner must not delegate—
 
 - (a) the power of delegation in subclause (1); or
-- (b) the power in section 15 to conduct a preliminary examination; or
-- (c) the power in section 16 to dismiss a complaint; or
-- (d) the power in section 17 to refer a complaint to the Head of Bench; or
-- (e) the power in section 18 to recommend that the Attorney-General appoint a Judicial Conduct Panel.
+- (b) the power in [section 15](#DLM293596) to conduct a preliminary examination; or
+- (c) the power in [section 16](#DLM293597) to dismiss a complaint; or
+- (d) the power in [section 17](#DLM293598) to refer a complaint to the Head of Bench; or
+- (e) the power in [section 18](#DLM293700) to recommend that the Attorney-General appoint a Judicial Conduct Panel.
 
 (3) A person to whom any functions or powers are delegated under subclause (1) may carry out those functions or exercise those powers in the same manner and with the same effect as if they had been conferred on the person directly by this Act and not by delegation.
 
@@ -675,10 +708,10 @@ The Commissioner has the staff and administrative support that is provided by th
 
 #### 8 Funds of Commissioner
 
-The funds of the Commissioner’s office consist of—
+The funds of the Commissioner's office consist of—
 
-- (a) money appropriated by Parliament for the purposes of the Commissioner and paid to the administering department for the purposes of the Commissioner’s office:
-- (b) other money lawfully received by the Commissioner for the purposes of the Commissioner’s office.
+- (a) money appropriated by Parliament for the purposes of the Commissioner and paid to the administering department for the purposes of the Commissioner's office:
+- (b) other money lawfully received by the Commissioner for the purposes of the Commissioner's office.
 
 <a id="DLM293731"></a>
 
@@ -704,13 +737,13 @@ The funds of the Commissioner’s office consist of—
 
 ## Part 2 Judicial Conduct Panel
 
-### Administrative provisions
+### *Administrative provisions*
 
 <a id="DLM293735"></a>
 
 #### 11 Members protected
 
-Clause 4, with the necessary modifications, applies in relation to a member of a Judicial Conduct Panel.
+[Clause 4](#DLM293726), with the necessary modifications, applies in relation to a member of a Judicial Conduct Panel.
 
 <a id="DLM293736"></a>
 
@@ -718,7 +751,7 @@ Clause 4, with the necessary modifications, applies in relation to a member of a
 
 (1) The members of a Judicial Conduct Panel (other than a Judge) must be paid the remuneration and allowances that the Remuneration Authority determines.
 
-(2) The members of the Panel (other than a Judge) are entitled to receive from the department referred to in clause 13 the actual and reasonable costs for travelling and other expenses that relate to the performance of their duties and responsibilities.
+(2) The members of the Panel (other than a Judge) are entitled to receive from the department referred to in [clause 13](#DLM293737) the actual and reasonable costs for travelling and other expenses that relate to the performance of their duties and responsibilities.
 
 (3) The Remuneration Authority may (without limitation)—
 
@@ -731,7 +764,7 @@ Clause 4, with the necessary modifications, applies in relation to a member of a
 
 A Judicial Conduct Panel has the staff and administrative support that is provided by the chief executive of the department within which the Commissioner is located.
 
-### Procedure for meetings of Panel
+### *Procedure for meetings of Panel*
 
 <a id="DLM293739"></a>
 
@@ -761,7 +794,7 @@ A decision supported by a majority of the votes cast at a meeting of a Judicial 
 
 #### 18 Minutes
 
-A Judicial Conduct Panel must cause full and accurate minutes to be kept of the proceedings of each meeting of the Panel.
+A Judicial Conduct Panel. must cause full and accurate minutes to be kept of the proceedings of each meeting of the Panel.
 
 <a id="DLM293744"></a>
 
@@ -769,12 +802,51 @@ A Judicial Conduct Panel must cause full and accurate minutes to be kept of the 
 
 The Chairperson may call the first meeting of a Judicial Conduct Panel held in relation to a matter in any manner that the Chairperson thinks fit.
 
-**Legislative history**
+**Notes**
 
-12 May 2004 Divided from Judicial Matters Bill (Bill 71–2) as Bill 71–3A
+### 1 General
 
-13 May 2004 Third reading
+This is a reprint of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2007, as specified in the list of amendments at the end of these notes.
 
-19 May 2004 Royal assent
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This Act is administered in the Ministry of Justice.
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Coroners Act 2006 (2006 No 38): [section 145](../2006/38-coroners-act-2006.md#DLM378302)
+
+[Judicial Conduct Commissioner and Judicial Conduct Panel Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md#DLM334327) (SR 2005/167)
