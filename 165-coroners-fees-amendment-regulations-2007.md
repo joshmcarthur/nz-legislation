@@ -10,9 +10,21 @@ gazetted: "2007-06-21"
 
 # Coroners (Fees) Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/165/en/2007-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/165-coroners-fees-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/165/en/2007-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2007
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Coroners (Fees) Amendment Regulations 2007: revoked, on 1 July 2007, pursuant to [regulation 7(1)](166-coroners-pathologists-fees-regulations-2007.md#DLM440433) of the Coroners (Pathologists Fees) Regulations 2007 (SR 2007/166).
+
+</details>
 
 <a id="DLM440400"></a>
 
@@ -106,6 +118,26 @@ The items affected are shown in the following table:
 
 The [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) (the **new Act**), which comes into force on 1 July 2007, provides a new coronial system for investigations of deaths. The [Coroners (Pathologists Fees) Regulations 2007](166-coroners-pathologists-fees-regulations-2007.md#DLM440415) (made under the new Act) will revoke the principal regulations on 1 July 2007. Despite that, provision is made in the new Act to enable coroners appointed under the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) to continue in office to complete cases opened under that Act. Coroners undertaking the work necessary to complete those cases will, if paid by fee, be paid under the principal regulations as amended by these regulations or, if paid by salary, be paid under [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) of the Coroners Regulations 1989.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 21 June 2007.
+
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Coroners (Fees) Amendment Regulations 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Coroners (Pathologists Fees) Regulations 2007 (SR 2007/166): [regulation 7(1)](166-coroners-pathologists-fees-regulations-2007.md#DLM440433)
