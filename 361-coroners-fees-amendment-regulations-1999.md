@@ -10,9 +10,19 @@ gazetted: "1999-10-14"
 
 # Coroners (Fees) Amendment Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/361/en/1999-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/361-coroners-fees-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/361/en/2007-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Department for Courts and the Ministry of Justice.
+**Version as at:** 1 July 2007
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Coroners (Fees) Amendment Regulations 1999: revoked, on 1 July 2007, pursuant to [regulation 7(1)](../2007/166-coroners-pathologists-fees-regulations-2007.md#DLM440433) of the Coroners (Pathologists Fees) Regulations 2007 (SR 2007/166).
+
+</details>
 
 PURSUANT to [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) of the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
@@ -82,6 +92,20 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 19 November 1999, increase the fees payable to coroners for inquests and related services. The regulations also amend [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/66-coroners-fees-regulations-1992.md) of the Coroners (Fees) Regulations 1992 to allow fees to be calculated on the basis of half-hour periods rather than 1 hour periods.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 14 October 1999.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Coroners (Pathologists Fees) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Coroners (Pathologists Fees) Regulations 2007 (SR 2007/166): [regulation 7(1)](../2007/166-coroners-pathologists-fees-regulations-2007.md#DLM440433)
