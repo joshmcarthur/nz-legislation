@@ -9,9 +9,17 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2004-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2007-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 August 2007
 
 **Assent:** 24 August 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered in the Ministry of Economic Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -48,10 +56,6 @@ This Act is the Building Act 2004.
 (2) The rest of this Act comes into force on 31 March 2005 (except sections [45(1)(e)](#DLM306381) and [45(2) to 45(4)](#DLM306381) and [84 to 89](#DLM306834)).
 
 (3) Sections [45(1)(e)](#DLM306381) and [45(2) to 45(4)](#DLM306381) and [84 to 89](#DLM306834) come into force on 30 November 2009.
-
-2007-11-30
-
-[section 45(1)(e)](#DLM306381) [section 45(2) to 45(4)](#DLM306381) [section 84](#DLM306834) [section 85](#DLM306835) [section 86](#DLM306839) [section 87](#DLM306840) [section 88](#DLM306841) [section 89](#DLM306843)
 
 ### Purpose and principles
 
@@ -7450,7 +7454,7 @@ The enactments specified in Schedule [4](#DLM309388) are amended in the manner i
   - (iii) the building control provisions of the Act (for example, the provisions relating to building consents, code compliance certificates, and compliance schedules) come into force; and
 - (d) between 30 November 2004 and 31 May 2006, persons who held an approval as a building certifier under the former Act may apply to be registered as a building consent authority under section [191](#DLM307390); and
 - (e) between 30 November 2004 and 31 May 2006, territorial authorities and regional authorities must apply to be registered under section [191](#DLM307390); and
-- (f) on and after 30 November 2007, only building consent authorities that are registered under section [191](#DLM307390) may perform functions relating to building control; and
+- (f) on and after the date specified in [section 450(3)(b)(ii)](#DLM309336), only building consent authorities that are registered under section [191](#DLM307390) may perform functions relating to building control; and
 - (g) on 30 November 2009,—
   - (i) the requirement that restricted building work must be carried out or supervised by a licensed building practitioner comes into force; and
   - (ii) the transitional period ends.
@@ -7459,6 +7463,7 @@ The enactments specified in Schedule [4](#DLM309388) are amended in the manner i
 
 <details><summary>Amendment history</summary>
 
+- Section 416(1)(f): amended, on 29 August 2007, by [section 5(3)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
 - Subsection (1)(f) was amended, as from 14 April 2005, by section [3(8)](../2005/31-building-amendment-act-2005.md#DLM340844) Building Amendment Act 2005 (2005 No 31) by omitting the words “or territorial authorities”.
 
 </details>
@@ -7855,23 +7860,51 @@ A territorial authority or a regional authority must, by 31 May 2006, apply to b
 
 <a id="DLM309336"></a>
 
-#### 450 Territorial authority may act as building consent authority during transition to this Act
+#### 450 When territorial authority may and must act as building consent authority during transition to this Act
 
 (1) A territorial authority may, during the period specified in subsection [(3)](#DLM309336), act as a building consent authority (including in relation to a dam) even though the territorial authority has yet to be registered under section [191](#DLM307390).
 
-(2) If a territorial authority acts as a building consent authority under subsection [(1)](#DLM309336),—
-
-- (a) the territorial authority must be taken to have all the functions, duties, and powers of a building consent authority under this Act; and
-- (b) this Act applies with all necessary modifications.
+(2) *\[Repealed\]*
 
 (3) The period is the period that—
 
 - (a) begins on the date of commencement of Part [2](#DLM306332); and
 - (b) ends on the earlier of—
   - (i) the date on which an application for registration by the territorial authority under section [191](#DLM307390) is granted or refused; or
-  - (ii) 30 November 2007.
+  - (ii) 30 June 2008
+
+(3A) A territorial authority that is registered under [section 191](#DLM307390) must, until the time specified in subsection (3B), act as a building consent authority in relation to a dam within the territorial authority's district.
+
+(3B) The time is the earlier of the following:
+
+- (a) the close of the day before the date specified in subsection (3)(b)(ii); and
+- (b) the time at which the regional authority whose region includes the territorial authority's district—
+  - (i) is registered under [section 191](#DLM307390); or
+  - (ii) transfers its functions as a building consent authority in relation to dams in that district to another regional authority, under [subpart 4](#DLM307895) of Part 3 of this Act or [subpart 2](../2002/84-local-government-act-2002.md#DLM171832) of Part 3 of the Local Government Act 2002.
+
+(3C) If a territorial authority acts as a building consent authority under subsection (1) or (3A),—
+
+- (a) the territorial authority must be taken to have all the functions, duties, and powers of a building consent authority under this Act; and
+- (b) this Act applies with all necessary modifications.
+
+(3D) The Governor-General may, by Order in Council, before the date specified in subsection (3)(b)(ii), specify a later date in substitution for that date.
+
+(3E) An order under subsection (3D) is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
 
 (4) This section overrides sections [14](#DLM306330) and [193](#DLM307395).
+
+<details><summary>Amendment history</summary>
+
+- Section 450 heading: amended, on 29 August 2007, by [section 5(4)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
+- Section 450(2): repealed, on 29 August 2007, by [section 5(5)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the  Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
+- Section 450(3)(b)(ii): amended, on 29 August 2007, by [section 5(1)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Building (Consent Authorities) Amendment Act 2007 (2007 No 34).
+- Section 450(3A): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
+- Section 450(3B): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
+- Section 450(3C): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
+- Section 450(3D): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
+- Section 450(3E): added, on 29 August 2007, by [section 5(2)](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967903) of the Privacy Amendment Act (No 2) 2007 (2007 No 34).
+
+</details>
 
 ### Review of building code
 
@@ -8916,16 +8949,16 @@ Revoke the definition of **building consent** in regulation [2](../../../seconda
 
 > **building consent** has the meaning given by section 7 of the Building Act 2004
 
-**Legislative history**
+**Notes**
 
-28 August 2003 Introduction (Bill 78–1)
+### 1 General
 
-4 September 2003 First reading and referral to Government Administration Committee
+This is an eprint of the Building Act 2004. It incorporates all the amendments to the Building Act 2004 as at 29 August 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 28 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-6 July 2004 Reported from Government Administration Committee (Bill 78–2)
+### 2 About this eprint
 
-3 August 2004 Second reading
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
-10, 11 August 2004 Committee of the whole House (Bill 78–3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-12 August 2004 Third reading
+[Building (Consent Authorities) Amendment Act 2007](../2007/34-building-consent-authorities-amendment-act-2007.md#DLM967895) (2007 No 34)
