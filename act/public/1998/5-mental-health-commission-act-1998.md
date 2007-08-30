@@ -9,16 +9,27 @@ assent: "1998-03-27"
 
 # Mental Health Commission Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/5/en/1998-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/5-mental-health-commission-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/5/en/2007-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 August 2007
 
 **Assent:** 27 March 1998
 
-An Act to establish a Mental Health Commission—
+**Commencement:** see section 1(2)
 
-- (a) To ensure the implementation of the national mental health strategy; and
-- (b) By carrying out that task, to improve services that affect people with mental illness and to improve outcomes for people with mental illness and their families and caregivers
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Health.
+
+Title
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 30 August 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+
+</details>
 
 <a id="DLM424119"></a>
 
@@ -34,34 +45,46 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Commission” means the Mental Health Commission established by section 5:
+**Commission** means the Mental Health Commission established by [section 5](#DLM424149)
 
-“Family” includes whanau, hapu, iwi, and family group:
+**district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-“Minister” means the Minister of Health:
+**family** includes whanau, hapu, iwi, and family group
 
-“Ministry” means the Ministry of Health:
+**Minister** means the Minister of Health
 
-“National mental health strategy”—
+**Ministry** means the Ministry of Health
 
-- (a) Means the strategic directions for the mental health services of New Zealand described in—
-  - (i) The document entitled “Looking Forward—Strategic Directions for the Mental Health Services published” by the Ministry in June 1994; and
-  - (ii) The document entitled “Moving Forward—The National Mental Health Plan for More and Better Services” published by the Ministry in July 1997; and
-- (b) Includes every variation of, or addition to, those strategic directions approved by the Minister and published under section 3(1)(b):
+**national mental health strategy**—
 
-“Provider” means a provider of services that affect people with mental illness:
+- (a) means the strategic directions for the mental health services of New Zealand described in—
+  - (i) the document entitled “Looking Forward—Strategic Directions for the Mental Health Services” published by the Ministry in June 1994; and
+  - (ii) the document entitled “Moving Forward—The National Mental Health Plan for More and Better Services” published by the Ministry in July 1997; and
+- (b) includes every variation of, or addition to, those strategic directions approved by the Minister and published under [section 3(1)(b)](#DLM424146)
 
-“Regional health authority” has the meaning given to it by section 2 of the Health and Disability Services Act 1993:
+**provider** means a provider of services that affect people with mental illness
 
-“Year” means a period of 12 months commencing on 1 July and ending with 30 June.
+**stakeholder** includes—
 
-(2) In section 6(1)(c), the reference to all those involved in the care and treatment of people with mental illness and their families and caregivers includes (without limitation)—
+- (a) the Ministry; and
+- (b) district health boards; and
+- (c) mental health service funders; and
+- (d) providers; and
+- (e) people with mental illnesses, and their families and caregivers; and
+- (f) groups representing the interests of people with mental illness and their families and caregivers
 
-- (a) The Ministry; and
-- (b) Regional health authorities; and
-- (c) Providers; and
-- (d) People with mental illness and their families and caregivers; and
-- (e) Groups representing the interests of people with mental illness and their families and caregivers.
+**year** means a period of 12 months commencing on 1 July and ending with 30 June.
+
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **Health Funding Authority**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **stakeholder**: inserted, on 30 August 2007, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+- Section 2(2): repealed, on 30 August 2007, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+
+</details>
 
 <a id="DLM424146"></a>
 
@@ -69,8 +92,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) The Minister may from time to time—
 
-- (a) Approve a variation of the national mental health strategy or an addition to it; and
-- (b) Give permission for the publication by the Ministry of a document that describes the variation or addition.
+- (a) approve a variation of the national mental health strategy or an addition to it; and
+- (b) give permission for the publication by the Ministry of a document that describes the variation or addition.
 
 (2) On the publication of a document under subsection (1)(b), the variation or addition described is included in the national mental health strategy.
 
@@ -80,282 +103,435 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 This Act binds the Crown.
 
-### Establishment and Functions of Mental Health Commission
+### Establishment and functions of Mental Health Commission
 
 <a id="DLM424149"></a>
 
 #### 5 Establishment of Commission
 
-There is established a Commission to be called the Mental Health Commission.
+(1) There is established a Commission to be called the Mental Health Commission.
+
+(2) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM424151"></a>
 
 #### 6 Functions of Commission
 
-(1) The functions of the Commission are—
+The functions of the Commission are—
 
-- (a) To report to the Minister, from time to time or at intervals agreed between the Minister and the Commission, on the implementation of the national mental health strategy; and
-- (b) To report to and advise the Minister, when requested by the Minister, on any matter relating to the implementation of the national mental health strategy specified by the Minister in the request; and
-- (c) To work with all those involved in the care and treatment of people with mental illness and their families and caregivers—
-  - (i) To promote better understanding, by the community, of mental illness; and
-  - (ii) To reduce the stigma associated with mental illness and the prejudice shown to people with mental illness and their families and caregivers; and
-  - (iii) To eliminate discrimination on the ground of mental illness against people with mental illness and their families and caregivers; and
-- (d) To promote employment in the mental health field as a desirable career choice; and
-- (e) To work with all those involved in training for employment in the mental health field—
-  - (i) To promote the provision of training opportunities of an appropriate range and quality; and
-  - (ii) To promote the obtaining and maintaining, by people employed in the mental health field, of skills of an appropriate range and quality.
+- (a) to act as an advocate for the interests of people with mental illness and their families generally (rather than for individuals or groups), while taking into account the interests of other stakeholders; and
+- (b) to promote and facilitate collaboration and communication about mental health issues among—
+  - (i) stakeholders and representatives in the mental health, government, academic, and community sectors; and
+  - (ii) members of the general public; and
+- (c) to work, independently and with others,—
+  - (i) to promote better understanding of mental illness by the community; and
+  - (ii) to reduce the stigma associated with mental illness and prejudice shown towards people with mental illness and their families and caregivers; and
+  - (iii) to eliminate inappropriate discrimination on the ground of mental illness against people with mental illness and their families and caregivers; and
+- (d) to monitor, and to report to and advise the Minister on, any matter relating to the implementation of the national mental health strategy—
+  - (i) at intervals agreed between the Minister and the Commission; and
+  - (ii) when otherwise requested by the Minister; and
+  - (iii) from time to time, as the Commission thinks fit; and
+- (e) to stimulate and support policy-makers and the funders and providers of mental health services in developing integrated, effective, and efficient methods or systems of providing care that meet the needs of their communities; and
+- (f) to stimulate and undertake research into any matter relevant to mental illness.
 
-(2) The Commission must ensure—
+<details><summary>Amendment history</summary>
 
-- (a) That each report under subsection (1)(a) covers one, some, or all of the matters described in subsection (3); and
-- (b) That every year it presents at least one report under subsection (1)(a) on each of the matters described in subsection (3).
+- Section 6: substituted, on 30 August 2007, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
 
-(3) The matters referred to in subsection (2) are—
+</details>
 
-- (a) The extent to which—
-  - (i) The Ministry has exercised leadership in the implementation of the national mental health strategy by way of its performance of the tasks described in paragraphs (b) to (g):
-  - (ii) Regional health authorities have exercised leadership in the implementation of the national mental health strategy by way of their performance of the tasks described in paragraphs (e) to (g):
-- (b) The extent to which the Ministry has established, through negotiations with regional health authorities, specific targets and milestones for each of the strategic directions in the national mental health strategy:
-- (c) The Ministry’s performance in—
-  - (i) Measuring delivery by regional health authorities, with respect to each of the strategic directions in the national mental health strategy, against the targets and milestones; and
-  - (ii) Responding to any failures by regional health authorities to meet the targets and milestones:
-- (d) The Ministry’s performance in measuring progress by regional health authorities towards clearly communicating to providers, people with mental illness and their families and caregivers, and communities—
-  - (i) The changes needed in order to implement the national mental health strategy; and
-  - (ii) The roles to be played and the responsibilities to be undertaken by those providers, people with mental illness and their families and caregivers, and communities:
-- (e) The progress made by the Ministry and regional health authorities in promoting co-ordination and collaboration among providers to ensure that services that affect people with mental illness are provided consistently and effectively:
-- (f) The extent to which the Ministry, every regional health authority, and every other government agency that has responsibilities in relation to the delivery of services that affect people with mental illness and their families and caregivers is implementing the national mental health strategy—
-  - (i) Through the provision of services directly by it; or
-  - (ii) Through the standards it sets for the provision of services by parties which it funds to provide those services or from which it purchases services:
-- (g) The effectiveness of systems put in place by the Ministry and regional health authorities to ensure—
-  - (i) That Government funding for mental health services is not diverted to other purposes; and
-  - (ii) That Government expenditure on mental health services has demonstrable effects.
-
-### Other Matters Relating to Mental Health Commission
+### Other matters relating to Mental Health Commission
 
 <a id="DLM424156"></a>
 
 #### 7 Annual report
 
-(1) The Commission must, as soon as practicable after the end of each year, furnish to the Minister a report on its performance of its functions in that year.
+<details><summary>Amendment history</summary>
 
-(2) The Minister must present a copy of each such report to the House of Representatives in accordance with section 44a of the Public Finance Act 1989.
+- Section 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424158"></a>
 
 #### 8 Powers of Commission
 
-The Commission has all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+<details><summary>Amendment history</summary>
+
+- Section 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424160"></a>
 
 #### 9 Membership of Commission
 
-(1) The Commission consists of 3 members, who are appointed by the Minister, and of whom one must be appointed as Chairperson.
+(1) The Commission consists of 3 members.
 
-(2) Any person appointed as a member of the Commission or as its Chairperson may hold that office concurrently with any other office, subject to the Minister being satisfied that holding offices concurrently will not involve the person in a conflict of interest.
+(2) Members of the Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM424163"></a>
 
-#### 10 Term of office of members of Commission
+#### 10 Term of office of member of Commission to cease when Act expires, or earlier
 
-Every member of the Commission is appointed for a term that expires at the time at which this Act expires.
+When this Act expires, the term of office of every member of the Commission who has not ceased to hold office before that time expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: substituted, on 30 August 2007, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+
+</details>
 
 <a id="DLM424166"></a>
 
 #### 11 Further provisions applying in respect of Commission
 
-The provisions set out in Schedule 1 apply in respect of the Commission.
+The provisions set out in [Schedule 1](#DLM424177) apply in respect of the Commission.
 
 <a id="DLM424167"></a>
 
 #### 12 Advisory committee
 
-The Minister may, at the request of the Commission, appoint under section 46 of the Health and Disability Services Act 1993 an advisory committee to provide advice to the Commission in relation to the functions of the Commission set out in section 6.
+The Minister may, at the request of the Commission, appoint under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 an advisory committee to provide advice to the Commission in relation to the functions of the Commission set out in [section 6](#DLM424151).
 
-### Miscellaneous Provisions
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+</details>
+
+### Miscellaneous provisions
 
 <a id="DLM424170"></a>
 
 #### 13 Expiry and repeal of Act
 
-(1) This Act expires—
+(1) This Act expires at 5 pm on 31 August 2015.
 
-- (a) At 5 pm on 30 August 2001; or
-- (b) At such earlier time as is appointed by the Governor-General by Order in Council on the recommendation of the Minister.
-
-(2) The Minister must not make a recommendation under subsection (1)(b) unless the Minister is satisfied, whether by way of advice from the Commission or otherwise, that the national mental health strategy has been implemented.
+(2) *\[Repealed\]*
 
 (3) At the expiry of this Act—
 
-- (a) The Commission ceases to exist; and
-- (b) All assets and liabilities of the Commission become assets and liabilities of the Crown; and
-- (c) Employment contracts between the Commission and any person are terminated and no compensation is payable except as provided in the relevant employment contract.
+- (a) the Commission ceases to exist; and
+- (b) all assets and liabilities of the Commission become assets and liabilities of the Crown; and
+- (c) employment contracts between the Commission and any person are terminated and no compensation is payable except as provided in the relevant employment contract.
 
 (4) This Act is repealed at the time at which it expires.
+
+2015-08-31
+
+[Mental Health Commission Act 1998](#DLM424113)
+
+This Act expires at 5 pm on 31 August 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): substituted, on 1 January 2001, by [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 13(1): amended, on 30 August 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+- Section 13(2): repealed, on 30 August 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) of the Mental Health Commission Amendment Act 2007 (2007 No 30).
+
+</details>
 
 <a id="DLM424176"></a>
 
 #### 14 Amendments to other enactments
 
-The enactments specified in Schedule 2 are amended in the manner indicated in that schedule.
-
-**SCHEDULES**
+The enactments specified in [Schedule 2](#DLM424405) are amended in the manner indicated in that schedule.
 
 <a id="DLM424177"></a>
 
-## Schedule 1 Provisions Applying in Respect of Mental Health Commission
+## Schedule 1 Provisions applying in respect of Mental Health Commission
 
-Section 11
+[s 11](#DLM424166)
 
 <a id="DLM424178"></a>
 
 #### 1 Delegation of functions or powers by Commission
 
-(1) The Commission may from time to time delegate, either generally or particularly, to any of its members any of its functions or powers.
+<details><summary>Amendment history</summary>
 
-(2) Every delegation under this clause must be in writing.
+- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) No delegation under this clause may include the power to delegate under this clause.
+</details>
 
-(4) Subject to any general or special directions given or conditions imposed by the Commission, the person to whom any functions or powers are delegated under this clause may exercise those functions or powers in the same manner and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
-
-(5) Every member of the Commission purporting to act under any delegation under this clause is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
-
-(6) No such delegation affects or prevents the exercise of any function or power by the Commission, and no such delegation affects the responsibility of the Commission for the actions of any person acting under the delegation.
-
-(7) Every delegation under this clause to 1 or 2 members of the Commission has effect even though, under clause 4, the quorum necessary for the transaction of business at a meeting of the Commission is 2 members.
+*\[Repealed\]*
 
 <a id="DLM424180"></a>
 
 #### 2 Members not personally liable
 
-No member of the Commission is personally liable for any act or default done or made by the Commission or by any member of the Commission in good faith in pursuance of the functions of the Commission.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424182"></a>
 
 #### 3 Extraordinary vacancies
 
-(1) Any member of the Commission may at any time be removed from office by the Minister for conflict of interest, disability affecting performance of duty, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Any member of the Commission may at any time resign his or her office by giving written notice to that effect to the Minister.
+- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) If any member of the Commission dies, or resigns, or is removed from office, the vacancy created is deemed to be an extraordinary vacancy.
+</details>
 
-(4) An extraordinary vacancy may be filled by the appointment of a person by the Minister.
-
-(5) Every person appointed to fill an extraordinary vacancy is appointed for the residue of the term for which the vacating member was appointed.
-
-(6) The powers of the Commission are not affected by any vacancy in its membership.
+*\[Repealed\]*
 
 <a id="DLM424184"></a>
 
 #### 4 Meetings
 
-(1) Meetings of the Commission are held at such times and places as the Commission or the Chairperson from time to time appoints.
+<details><summary>Amendment history</summary>
 
-(2) At any meeting of the Commission the quorum necessary for the transaction of business is 2 members.
+- Schedule 1 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-(3) At all meetings of the Commission the Chairperson presides if he or she is present.
+</details>
 
-(4) All questions arising at any meeting are decided by a majority of the votes cast by the members present.
-
-(5) At any meeting the Chairperson has a deliberative vote and, in the case of an equality of votes, also has a casting vote.
-
-(6) A resolution in writing signed or assented to by letter, or by facsimile transmission or any other electronic means, by all members of the Commission, is as valid and effectual as if it had been passed at a meeting of the Commission duly called and constituted.
-
-(7) Subject to this Act, the Commission may regulate its procedure in such manner as it thinks fit.
+*\[Repealed\]*
 
 <a id="DLM424186"></a>
 
 #### 5 Remuneration and travelling allowances
 
-The members of the Commission are paid such fees, salaries, and allowances, and such travelling allowances and expenses, as the Minister from time to time determines.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424188"></a>
 
 #### 6 Employees
 
-The Commission may appoint such employees, including employees on secondment from other organisations, as it thinks necessary for the efficient performance of its functions.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424190"></a>
 
 #### 7 Personnel policy
 
-(1) The Commission must operate a personnel policy that complies with the principle of being a good employer.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this clause, a “good employer” is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- Schedule 1 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
-- (a) Good and safe working conditions; and
-- (b) An equal employment opportunities programme; and
-- (c) The impartial selection of suitably qualified persons for appointment; and
-- (d) Recognition of—
-  - (i) The aims and aspirations of Maori people; and
-  - (ii) The employment requirements of Maori people; and
-  - (iii) The need for substantial involvement of Maori people as employees of the employer operating the personnel policy; and
-- (e) Opportunities for the enhancement of the abilities of individual employees; and
-- (f) Recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-- (g) Recognition of the employment requirements of women; and
-- (h) Recognition of the employment requirements of persons with disabilities.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424192"></a>
 
 #### 8 Choice of procedure
 
-Where the circumstances giving rise to a personal grievance by a person employed by the Commission are also such that that person would be entitled to make a complaint under the Human Rights Act 1993, or to exercise a right of review or appeal, that person may take one, but no more than one, of the following steps:
+<details><summary>Amendment history</summary>
 
-- (a) The person may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under the relevant employment contract:
-- (b) The person may make, in relation to those circumstances, a complaint under the Human Rights Act 1993:
-- (c) The person may exercise the right of review or appeal.
+- Schedule 1 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424194"></a>
 
 #### 9 Application of certain Acts to members and employees
 
-No person is deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason of that person’s appointment as a member of the Commission or by reason only of that person s. employment under clause 6.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424196"></a>
 
 #### 10 Superannuation or retiring allowances
 
-(1) For the purposes of providing superannuation or retiring allowances for any member or employee of the Commission, the Chairperson of the Commission may, out of the funds of the Commission, make payments to or subsidise any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+(1) For the purposes of providing superannuation or retiring allowances for any member of the Commission, the Chairperson of the Commission may, out of the funds of the Commission, make payments to or subsidise any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
 
-(2) Despite anything in this Act, any person who, immediately before being appointed as a member or, as the case may be, becoming an employee of the Commission, is a contributor to the Government Superannuation Fund under Part II or Part IIA of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to be a member of the Commission or, as the case may be, to be an employee of the Commission; and that Act applies to that person in all respects as if that person’s service as a member or, as the case may be, as an employee, were Government service.
+(2) Despite anything in this Act, any person who, immediately before being appointed as a member or, as the case may be, becoming an employee of the Commission, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to be a member of the Commission or, as the case may be, to be an employee of the Commission; and that Act applies to that person in all respects as if that person's service as a member or, as the case may be, as an employee, were Government service.
 
-(3) Subject to the Government Superannuation Fund Act 1956, nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subclause (2) entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who is a member or, as the case may be, an employee of the Commission and (in any such case) is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person, means the Chairperson of the Commission.
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who is a member or, as the case may be, an employee of the Commission and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Chairperson of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM424199"></a>
 
 #### 11 Funds of Commission
 
-The funds of the Commission consist of—
+<details><summary>Amendment history</summary>
 
-- (a) Any money appropriated by Parliament for the purposes of the Commission and paid to the Commission for the purposes of the Commission:
-- (b) All other money lawfully received by the Commission for the purposes of the Commission:
-- (c) All accumulations of income derived from any such money.
+- Schedule 1 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424401"></a>
 
-#### 12 Audit Office to be auditor of accounts and financial statements
+#### 12 Auditor-General to be auditor of accounts and financial statements
 
-The Audit Office audits the accounts and financial statements of the Commission.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424403"></a>
 
 #### 13 Commission to be Crown entity
 
-The Commission is a Crown entity for the purposes of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM424405"></a>
 
-## Schedule 2 Enactments Amended
+## Schedule 2 Enactments amended
 
-Section 14
+[s 14](#DLM424176)
 
-| Enactment | Amendment |
-| --- | --- |
-| 1982, No. 156—The Official Information Act 1982 (R.S. Vol. 21, p. 579) | By inserting in the First Schedule, in its appropriate alphabetical order, the following item:<br>“Mental Health Commission”. |
-| 1989, No. 44—The Public Finance Act 1989 (R.S. Vol. 33, p. 419) | By inserting in the Fourth and Fifth Schedules (as added by section 41 of the Public Finance Amendment Act 1992), in its appropriate alphabetical order, the following item:<br>“Mental Health Commission”. |
+<a id="DLM2131203"></a>
 
-This Act is administered in the Ministry of Health.
+#### Official Information Act 1982 (1982 No 156) (RS Vol 21 p 579)
+
+*Amendment(s) incorporated in the [Act(s)](../1982/156-official-information-act-1982.md#DLM65921).*
+
+<a id="DLM2131204"></a>
+
+#### Public Finance Act 1989 (1989 No 44) (RS Vol 33, p 419)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+**Mental Health Commission Amendment Act 2007**
+
+2007-08-17
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Mental Health Commission Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md).
+
+#### 2 Commencement
+
+This Act comes into force on 30 August 2007.
+
+## Part 2 Transitional provisions
+
+#### 9 Office of members of Commission
+
+(1) This section applies to a person who, immediately before the commencement of this Act, held office as a member of the Commission.
+
+(2) After the commencement of this Act, a person to whom this section applies holds office for the shorter of the following periods:
+
+- (a) 6 months from that commencement:
+- (b) a term determined by the Minister.
+
+(3) Despite subsection (2), a person may be reappointed after the expiry of the term of office determined in accordance with that subsection.
+
+(4) Except as provided in this section and section 10, the Crown Entities Act 2004 applies to all members of the Commission.
+
+(5) This section overrides section 10 of the principal Act.
+
+#### 10 Superannuation, retiring allowances, and compensation for loss of office
+
+(1) Despite section 9 of this Act, clause 10 of Schedule 1 of the principal Act continues to have the effect, if any, in relation to a person to whom section 9 applies, as if that section had not been enacted.
+
+(2) No person to whom section 9 applies is entitled to compensation for loss of office other than as provided under this section.
+
+#### 11 Reports under repealed section 6(1)(a)
+
+Reports that, but for the repeal of the former section 6 of the principal Act, would have been required to be presented in the year in which this Act comes into force need not be presented.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Mental Health Commission Act 1998. The reprint incorporates all the amendments to the Act as at 30 August 2007, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Mental Health Commission Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/30-mental-health-commission-amendment-act-2007.md) (2007 No 30)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): [sections 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
