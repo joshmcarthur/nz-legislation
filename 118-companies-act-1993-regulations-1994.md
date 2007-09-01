@@ -1,0 +1,1729 @@
+---
+title: "Companies Act 1993 Regulations 1994"
+work: "secondary-legislation/pco-drafted/1994/118"
+number: "SR 1994/118"
+made: "1994-06-13"
+gazetted: "1994-06-16"
+---
+
+<a id="DLM190577"></a>
+
+# Companies Act 1993 Regulations 1994
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2007-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2007
+
+Catherine A Tizard, Governor-General
+
+**Order in Council**
+
+At Wellington this 13th day of June 1994
+
+Present:<br>The Right Hon D C McKinnon presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development.
+
+Pursuant to [sections 372](../../../act/public/1993/105-companies-act-1993.md#DLM323228) and [395](../../../act/public/1993/105-companies-act-1993.md#DLM323281) of the Companies Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
+
+<a id="DLM190581"></a>
+
+#### 1 Title and commencement
+
+(1) These regulations may be cited as the Companies Act 1993 Regulations 1994.
+
+(2) These regulations shall come into force on 1 July 1994.
+
+<a id="DLM190582"></a>
+
+#### 2 Interpretation
+
+(1) In these regulations, unless the context otherwise requires,—
+
+**the Act** means the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)
+
+**Commonwealth representative** means any Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, Head of Mission, Consular Officer, Pro-consul, Trade Commissioner, and includes any person lawfully acting for any such officer, and also includes the diplomatic secretary on the staff of any such Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, or Head of Mission.
+
+(2) Unless the context otherwise requires, words or expressions in these regulations have the same meaning as in the Act.
+
+<a id="DLM190587"></a>
+
+#### 3 Office hours
+
+The office of each District Registrar shall be open to the public for the transaction of business on every working day, during such hours as the Registrar of Companies fixes from time to time, either generally or in any particular case.
+
+<a id="DLM190588"></a>
+
+#### 4 Forms
+
+(1) The forms set out in [Schedule 1](#DLM190808) must be used for the purposes of the Act, and the particulars contained in those forms are prescribed as the particulars required under the Act.
+
+(2) If a prescribed form continues on 2 or more pages the following heading must appear at the top of each of those pages:
+
+|  |  |
+| --- | --- |
+|  |  |
+| Name of company\*/ proposed company\* | Company No\*/name reservation No\* |
+|  |  |
+|  |  |
+| \*Delete if inapplicable. |  |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: substituted, on 1 February 2005, by [regulation 3](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM306198) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190591"></a>
+
+#### 4A Prescribed matters relating to exemption for overseas companies from providing information, notice of information, or documents in certain circumstances
+
+(1) The Commonwealth of Australia is a prescribed country for the purposes of [section 343A](../../../act/public/1993/105-companies-act-1993.md#DLM322881) of the Act.
+
+(2) The following classes of information or documents are prescribed for the purposes of [section 343A](../../../act/public/1993/105-companies-act-1993.md#DLM322881) of the Act:
+
+- (a) in relation to an application for registration of an overseas company on the overseas register—
+  - (i) the full legal names and residential addresses of the directors of the overseas company:
+  - (ii) a copy of the instrument constituting or defining the constitution of the overseas company:
+  - (iii) documents that evidence the incorporation of the overseas company:
+- (b) in any other case—
+  - (i) information and documents relating to an alteration to the instrument constituting or defining the constitution of an overseas company:
+  - (ii) information relating to a director of an overseas company ceasing to hold office or the appointment of a new director:
+  - (iii) information relating to a change of name or residential address of a director of an overseas company:
+  - (iv) information relating to the names and residential addresses of the directors of an overseas company (whether in relation to [form 17](#DLM190863) or [18](#DLM190869) in [Schedule 1](#DLM190808)).
+
+(3) Despite subclause (2), if a director signs a form, the director is still required to specify his or her full name under the signature.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 1 September 2007, by [regulation 4](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435251) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190593"></a>
+
+#### 5 Fees
+
+(1) Subject to subclause (2), the fees set out in Part 1 of Schedule 2  shall be payable to the Registrar in respect of the matters to which they relate.
+
+(2) The fee set out in [Schedule 2](#DLM190880) for inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any document that constitutes part of the New Zealand register or the overseas register shall be payable on and after 1 January 1995.
+
+(3) The fees prescribed by subclause (1) are inclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+<a id="DLM190594"></a>
+
+#### 6 Penalties for failure to deliver documents to Registrar within prescribed time
+
+(1) Subject to subclause (2), the amounts specified in Part 2 of Schedule 2 shall be payable by way of penalty for failure to deliver a document to the Registrar within the time prescribed by the Act.
+
+(2) If any document is delivered to the Registrar after the time specified in the Act in respect of the document, and the Registrar is satisfied that the omission to deliver the document within the time limit was accidental or due to inadvertence, or that it is just and equitable to do so, he or she may remit wholly or partly the fee payable in respect of the late delivery of the document.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2): amended, on 1 April 1996, by regulation 2 of the Companies Act 1993 Regulations 1994, Amendment No 1 (SR 1996/34).
+
+</details>
+
+<a id="DLM190596"></a>
+
+#### 7 General requirements for documents
+
+(1) All documents prepared to be registered or to be delivered, sent, or forwarded to the Registrar must be legible.
+
+(2) If a document is required to be signed,—
+
+- (a) the signature must be an original signature; and
+- (b) the name of the signatory must be legibly typed, printed, stamped, or written below the original signature.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: substituted, on 1 February 2005, by [regulation 4](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307601) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190598"></a>
+
+#### 7A Email address must be provided if application for registration of company or annual return is registered, delivered, sent, or forwarded using online service
+
+(1) If an application for the registration of a company is registered, delivered, sent, or forwarded to the Registrar using an online service,—
+
+- (a) an email address for communication with the person who registers, delivers, sends, or forwards the application to the Registrar must be provided with the application; and
+- (b) an email address for communication with the company must be provided with the application.
+
+(2) If an annual return for a company is registered, delivered, sent, or forwarded to the Registrar using an online service,—
+
+- (a) an email address for communication with the person who registers, delivers, sends, or forwards the annual return to the Registrar must be provided with the annual return; and
+- (b) an email address for communication with the company must be provided with the annual return.
+
+(3) In this regulation, **online service** means a service provided by, or on behalf of, the Registrar that allows documents to be registered, delivered, sent, or forwarded to the Registrar by means of the Internet.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 February 2005, by [regulation 4](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307601) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190801"></a>
+
+#### 8 Reservation of names
+
+(1) The reservation of the name of a company that is proposed to register or in respect of a proposed change of the name of an existing company, as the case may be, does not give the applicant or any proposed or existing company in respect of which the application is made any proprietary right or interest in the name.
+
+(2) At the same time as the Registrar issues a notice reserving a name the Registrar must advise the applicant in writing that the reservation of name does not give the applicant or any proposed or existing company in respect of which the application is made any proprietary right or interest in the name.
+
+<a id="DLM190802"></a>
+
+#### 9 Translations
+
+(1) A translation into the English language of any document evidencing incorporation of a company or an overseas company or of any instrument constituting or defining the constitution of a company or an overseas company, or any other document to be delivered to the Registrar for registration under the Act, shall be certified to be a correct translation by the person who made the translation—
+
+- (a) if the translation is made outside New Zealand and outside any part of the Commonwealth, before:
+  - (i) a Commonwealth representative; or
+  - (ii) a person whom a Commonwealth representative certifies to be known to him or her as competent to translate it into the English language:
+- (b) if the translation is made outside New Zealand but in any part of the Commonwealth, before a person having authority to administer an oath in that part of the Commonwealth:
+- (c) if the translation is made in New Zealand, before a solicitor of the High Court of New Zealand, or any other person authorised to administer an oath in New Zealand.
+
+(2) The Registrar may permit translations which are not certified in accordance with the above requirements to be delivered to him or her upon such conditions as he or she thinks fit.
+
+(3) For the purposes of this regulation, **certified** includes verification by the person who made the translation before any of the persons described in paragraphs (a) to (c) of subclause (1) in the manner (if any) prescribed by the law of the country where the translation is made for the verification of documents.
+
+<a id="DLM190804"></a>
+
+#### 10 Australia prescribed for purposes of prohibition orders that disqualify person from being director
+
+The Commonwealth of Australia is a prescribed country for the purposes of [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: added, on 18 June 2007, by [regulation 5](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435253) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190806"></a>
+
+#### 11 Requirements for preparation of concise annual reports
+
+Every concise annual report for a company must, for the purposes of [sections 209 to 209B](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Act,—
+
+- (a) be in writing; and
+- (b) be dated; and
+- (c) be signed on behalf of the board by 2 directors of the company or, if the company has only 1 director, by that director; and
+- (d) describe, so far as the board believes is material for the shareholders to have an appreciation of the state of the company's affairs and will not be harmful to the business of the company or of any of its subsidiaries, any change during the accounting period in—
+  - (i) the nature of the business of the company or any of its subsidiaries; or
+  - (ii) the classes of business in which the company has an interest, whether as a shareholder of another company or otherwise; and
+- (e) comply with [section 209(5) and (6)](../../../act/public/1993/105-companies-act-1993.md#DLM321107) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: added, on 18 June 2007, by [regulation 5](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435253) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190808"></a>
+
+## Schedule 1 Forms
+
+[r 4](#DLM190588)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190812"></a>
+
+### 1 Application for registration of company
+
+[Section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111), Companies Act 1993
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |  |
+|  |  |  |
+| Name of proposed company |  | Name reservation No |
+|  |  |  |
+|  | Proposed company No |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Address of registered office |  | \[*This must be a physical address in New Zealand and must not be a PO Box or Private Bag address.*\] |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Address for service |  | \[*This must be a physical address in New Zealand and must not be a PO Box or Private Bag address.*\] |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Postal address to which communications from the Registrar may be sent |  |  |
+|  |  |  |
+| Email \[*optional*\] |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+| **Directors** |  |  |
+| The following persons are the directors of the proposed company: |  |  |
+|  |  |  |
+| **Full legal name\*** | **Residential address** | **Email address**<br>\[*optional*\] |
+|  |  |  |
+| \*Please give first name(s) followed by surname in BLOCK letters. |  |  |
+|  |  |  |
+| **Share parcels** |  |  |
+| The following persons are the shareholders of the proposed company: |  |  |
+|  |  |  |
+| **Full legal name\*** | **Address†** | **Number of shares** \[*please indicate if shares are held jointly*.\] |
+|  |  |  |
+| \*In the case of a natural person, please give first name(s) followed by surname in BLOCK letters. |  |  |
+| †In the case of a natural person, please give residential address. In the case of a body corporate, please give the address of its registered office or, if it does not have a registered office, of its principal place of business. |  |  |
+|  |  |  |
+| Total number of shares: |  |  |
+|  |  |  |
+| The following documents accompany this form: |  |  |
+| - 1 The notice of name reservation.<br>- 2 If the company has a constitution, a document certified by at least 1 applicant as the company's constitution.<br>- 3 The consent and certificate of every director. \[*Please use form 2 for this purpose*.\]<br>- 4 The consent of every shareholder. \[*Please use form 3 for this purpose*.\]<br>- 5 The written authority of the agent that signed the form of consent referred to in paragraph 4 above. \[*Delete if inapplicable*.\] |  |  |
+| Signature of applicant: |  |  |
+| Date: |  |  |
+| Full legal name of applicant: |  |  |
+| Address of applicant: |  |  |
+| \[*If there is more than 1 applicant, each must sign and provide full legal name and address in the prescribed format*.\] |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190816"></a>
+
+### 2 Consent and certificate of director or directors of proposed company
+
+[Section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111), Companies Act 1993
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If there is more than 1 director, attach a separate sheet or sheets with the consent and certificate of the additional director or directors set out in the prescribed format.*\] |  |  |
+|  |  |  |
+| Name of proposed company |  | Name reservation No |
+|  |  |  |
+|  | Proposed company No |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| Director's first name(s) | Director's surname |
+| \[*Please ensure your full legal name is provided—initials are not allowed*.\] |  |
+| \[*Please read the disqualification details below.*\] |  |
+| I consent to be a director of the above proposed company and certify that I am not disqualified from being appointed or holding office as a director of a company. |  |
+|  |  |
+| Signature |  |
+| Name of signatory |  |
+|  |  |
+| Director's residential address |  |
+|  |  |
+| **Disqualification details** |  |
+| Please ensure that you are not disqualified from being a director of this company before signing this consent form. <br>A person cannot be a director of a company if he or she is any of the following: |  |
+| - under 18 years of age; or<br>- an undischarged bankrupt; or<br>- prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions. This includes (but is not limited to) people who have been convicted of a crime involving dishonesty in the last 5 years or have been prohibited from managing a company by the Registrar of Companies. It also includes people who have been prohibited from being a director or promoter of, or being concerned or taking part in the management of, an overseas company under an order made, or notice given, under the law of a prescribed overseas jurisdiction in accordance with [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993; or<br>- subject to a property order under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988; or<br>- not eligible because of requirements contained in the company's constitution (if any). |  |
+| A person who is not a natural person cannot be a director of a company. |  |
+| For more information refer to [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993. |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  |  |  |
+|  |  | \*Optional. |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 2: amended, on 18 June 2007, by [regulation 6](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435256) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190820"></a>
+
+### 3 Consent of shareholder or shareholders of proposed company
+
+[Section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111), Companies Act 1993
+
+|  |  |  |
+| --- | --- | --- |
+| \[*If there is more than 1 shareholder, attach a separate sheet or sheets with the consent of the additional shareholder or shareholders set out in the prescribed format. If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |  |
+|  |  |  |
+| Name of proposed company |  | Name reservation No |
+|  |  |  |
+|  | Proposed company No |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Shareholder's full legal name |  |  |
+|  |  |  |
+|  | **Number of shares** | **Class of shares** |
+|  |  |  |
+|  |  |  |
+| The person named above consents to being a shareholder of the above proposed company and to taking the class and number of shares specified. |  |  |
+|  |  |  |
+| Signature<br> \_\_\_\_ <br>Name of signatory |  |  |
+|  |  |  |
+| Shareholder's address details |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| **Important information** |  |  |
+| - Initials of the person's name are not allowed. Full legal names must be provided.<br>- If the shareholder is a natural person, please give a residential address. If the shareholder is a body corporate, please give the address of its registered office or, if it does not have a registered office, the address of its principal place of business.<br>- A postal address, private bag address, or document exchange address is not permitted for the shareholder's address.<br>- If shares are held jointly by 2 or more persons, the consent of each of those persons must be provided in the prescribed format.<br>- If this consent form has been signed by an agent, it must be accompanied by the instrument authorising the agent to sign it. |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190823"></a>
+
+### 4 Application for reservation of company name
+
+[Section 22(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320125), Companies Act 1993
+
+|  |
+| --- |
+|  |
+| Proposed company name |
+| \[*Please ensure that the information provided on this form is legible.*\] |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Type of company <br>\[*please tick one of the boxes*.\] | New Zealand company | Overseas company |
+|  |  |  |
+| Signature of applicant: |  |  |
+| Date: |  |  |
+| Full legal name of applicant: |  |  |
+|  |  |  |
+|  |  |  |
+| **Important information** |  |  |
+| The Registrar of Companies must not reserve a name—<br>- the use of which would contravene an enactment; or<br>- that is identical or almost identical to the name of another company; or<br>- that is identical or almost identical to a name that has already been reserved and that is still available for registration; or<br>- that, in the opinion of the Registrar, is offensive. |  |  |
+| The Registrar will advise the applicant by written notice as to whether or not the Registrar has reserved the name. If the name has been reserved, then, unless the reservation is sooner revoked by the Registrar, the name is available for registration of a company with that name or on a change of name for 20 working days after the date stated in the notice. |  |  |
+| A company name reservation does not provide any proprietary rights or interests in the name. |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190825"></a>
+
+### 5 Application to change name of company
+
+[Section 23(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320127), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Existing name of company | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| Proposed name of company | Name reservation No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| \[*This application must be made by a director of the company with the approval of its board or by a person authorised by the company's constitution.*\] |  |
+| This application is accompanied by the notice reserving the proposed name of the company. |  |
+| Signature of director/authorised person: |  |
+| Date: |  |
+| Full legal name of director/authorised person: |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190827"></a>
+
+### 6 Notice of adoption, alteration, or revocation of constitution
+
+[Section 32(3)](../../../act/public/1993/105-companies-act-1993.md#DLM320138), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+| The abovenamed company has— |  |  |
+| \[*Place a tick in the appropriate box.*\] |  |  |
+|  |  |  |
+|  | adopted a constitution | Date\* |
+|  |  |  |
+|  | altered its constitution | Date\* |
+|  |  |  |
+|  | revoked its constitution | Date\* |
+|  |  |  |
+|  | revoked its previous<br>constitution and adopted the<br> attached new constitution | Date\* |
+|  |  |  |
+| \*Please insert the date on which the company adopted, altered, or revoked its constitution (as the case may be). |  |  |
+| A copy of the constitution as adopted/†alteration to the constitution† is attached to this notice. |  |  |
+| †Delete if inapplicable. |  |  |
+| Signature of director/authorised person: |  |  |
+| Date: |  |  |
+| Full legal name of director/authorised person: |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190829"></a>
+
+### 7 Notice of issue of shares under section 41(b)/\* section 42/\* section 107(2)\* and of approval for issue of shares under section 44(1)\*
+
+[Section 43(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320157), [section 44(3)](../../../act/public/1993/105-companies-act-1993.md#DLM320159), Companies Act 1993
+
+|  |  |
+| --- | --- |
+| \*Delete if inapplicable. |  |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |
+| --- | --- |
+| **Issue of shares** |  |
+|  | Shares prior to this issue \_\_\_\_ (a) |
+| Set out in the table below are particulars of the issue of shares by the above company. |  |
+|  |  |
+| **Date of issue** | **Number of shares** |
+|  |  |
+| Total shares issued in this issue \_\_\_\_ (b) |  |
+| Total company shares (a + b = c) \_\_\_\_ (c) |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+| **Approval** |  |  |
+| \[*Complete only if shares cannot be issued by reason of any limitation or restriction in the company's constitution. See [section 44](../../../act/public/1993/105-companies-act-1993.md#DLM320159) of the Companies Act 1993 for more information.*\] |  |  |
+| Set out in the table below are the particulars of the approval by shareholders to the issue of shares by the above company. |  |  |
+|  |  |  |
+|  |  |  |
+| **Number of shares** | **Terms of approval of issue (if any)** | **Date of approval** |
+|  |  |  |
+| Signature of director/authorised person: |  |  |
+| Date: |  |  |
+| Full legal name of director/authorised person: |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 7: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190832"></a>
+
+### 8 Notice of purchase or acquisition by company of own shares
+
+[Section 58(3)](../../../act/public/1993/105-companies-act-1993.md#DLM320179), Companies Act 1993
+
+|  |  |
+| --- | --- |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Set out in the table below are particulars of the purchase or acquisition by the above company of its own shares. |  |  |  |  |
+|  |  |  |  |  |
+| **Name of person(s) from whom shares purchased or acquired** | **Number of shares purchased or acquired** |  | **Date of purchase or acquisition** |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  | Cancelled shares \[*tick if applicable*\] |  |  |
+|  |  |  |  |  |
+|  |  | Treasury stock \[*tick if applicable*\] |  |  |
+|  |  |  |  |  |
+| Total number of company shares after cancellation |  |  |  | \_\_\_\_ |
+|  |  |  |  |  |
+| Signature of director/authorised person: |  |  |  |  |
+| Date: |  |  |  |  |
+| Full legal name of director/authorised person: |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 8: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190835"></a>
+
+### 9 Consent and certificate of director
+
+[Section 152](../../../act/public/1993/105-companies-act-1993.md#DLM320694), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| Director's first name(s) | Director's surname |
+| \[*Please ensure your full legal name is provided—initials are not allowed.*\] |  |
+| \[*Please read the disqualification details below.*\] |  |
+| I consent to be a director of the above company and certify that I am not disqualified from being appointed or holding office as a director of a company. |  |
+|  |  |
+| Signature |  |
+| Name of signatory |  |
+|  |  |
+| Date of<br>appointment |  |
+|  |  |
+| Director's residential address |  |
+|  |  |
+|  |  |
+| **Disqualification details** |  |
+| Please ensure that you are not disqualified from being a director of this company before signing this consent form. |  |
+| A person cannot be a director of a company if he or she is any of the following: |  |
+| - under 18 years of age; or<br>- an undischarged bankrupt; or<br>- prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions. This includes (but is not limited to) people who have been convicted of a crime involving dishonesty in the last 5 years or have been prohibited from managing a company by the Registrar of Companies. It also includes people who have been prohibited from being a director or promoter of, or being concerned or taking part in the management of, an overseas company under an order made, or notice given, under the law of a prescribed overseas jurisdiction in accordance with [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993; or<br>- subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or<br>- not eligible because of requirements contained in the company's constitution (if any). |  |
+| A person who is not a natural person cannot be a director of a company. |  |
+| For more information refer to [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993. |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 9: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 9: amended, on 18 June 2007, by [regulation 7](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435257) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190839"></a>
+
+### 10 Notice of change of directors and particulars of directors
+
+[Section 159(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320802), Companies Act 1993
+
+|  |  |
+| --- | --- |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **\*Director(s) ceasing to hold office** |  |  |  |
+| \[*Please provide director's full legal name.*\] |  |  |  |
+|  |  |  |  |
+| **First name(s)** | **Surname** | **Residential address** | **Date on which director ceased to hold office** |
+|  |  |  |  |
+| \*Complete only if applicable. |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **\*Appointment of new director(s)** |  |  |  |  |
+| \[*Please provide director's full legal name.*\] |  |  |  |  |
+| **First name(s)** | **Surname** | **Residential address** | **Email** \[*optional*\] | **Date of appointment** |
+|  |  |  |  |  |
+| \[*In the case of the appointment of a new director, the consent and certificate of the new director must be attached to this form. Please use form 9 for this purpose.*\] |  |  |  |  |
+| \*Complete only if applicable. |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+|  |  |
+| --- | --- |
+| **\*Change of name or residential address of director** |  |
+| \[*Attach separate sheets for multiple entries.*\] |  |
+|  |  |
+| Director's surname | Former surname \* |
+|  |  |
+| First name(s) | Former first name(s)\* |
+|  |  |
+| Residential address | Former residential address\* |
+|  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| Date of change |  |  |  |
+|  | Day | Month | Year |
+| \*Complete only if applicable. |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |
+| --- | --- |
+| Set out below are the names and residential addresses of every person who is a director of the company from the date of this notice. |  |
+| **Full legal name\*** | **Residential address** |
+|  |  |
+| \*Please give first name(s) followed by surname in BLOCK letters. |  |
+| Signature of director/authorised person: |  |
+| Dated: |  |
+| Full legal name of director/authorised person: |  |
+| \[*This form cannot be signed by a resigned director.*\] |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 10: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190843"></a>
+
+### 11 Notice of change of registered office or of address for service
+
+[Sections 187(2)](../../../act/public/1993/105-companies-act-1993.md#DLM320859) and [193(2)](../../../act/public/1993/105-companies-act-1993.md#DLM320869), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |
+| --- |
+|  |
+| Address of new registered office<br>\[*if applicable*\] |
+|  |
+| The change in the registered office of the company takes effect on |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+|  |  |  |
+| Day | Month | Year |
+
+|  |
+| --- |
+|  |
+| New address for service<br>\[*if applicable*\] |
+|  |
+| The change in the address for service of the company takes effect on |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+|  |  |  |
+| Day | Month | Year |
+
+|  |
+| --- |
+| **Important Information** |
+| - Refer to sections 186 to 193 of the Companies Act 1993.<br>- A company must have a registered office and an address for service in New Zealand.<br>- The address for service may be the company's registered office or another place, but it must not be a postal centre or document exchange address.<br>- If the registered office or the address for service is at the offices of any firm of chartered accountants, barristers and solicitors, or any other person, you must state that the company's registered office or its address for service is at the offices of that firm or person and also state the particulars of the location in any building of those offices.<br>- If the registered office or the address for service is not at the offices of any such firm or person but is located in a building occupied by persons other than the company, you must state the particulars of its location in the building. |
+| **Note:** The change in registered office or the change in address for service takes effect on a date stated in this notice not being a date that is earlier than 5 working days after this notice is registered. |
+|  |
+|  |
+
+|  |
+| --- |
+|  |
+| Postal address to which communications from the Registrar may be sent<br> \_\_\_\_ <br>Email \[*optional*\] |
+| Signature of director/authorised person: |
+| Date: |
+| Full legal name of director/authorised person: |
+|  |
+|  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 11: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190846"></a>
+
+### 12 Annual return
+
+[Section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131), Companies Act 1993
+
+|  |  |
+| --- | --- |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format.*\] |  |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| **Address for communication** <br>\[*This is the postal address to which communications from the Registrar will usually be sent.*\] | **Current address** | **Updated address** |
+|  |  |  |
+|  |  |  |
+| **Email reminder**<br> \[*To receive a reminder by email instead of by paper, provide your email address here.*\] | Email address |  |
+|  |  |  |
+|  |  |  |
+| **Mobile telephone number**<br> \[*To receive a text message as well as an email reminder, provide your mobile telephone number here.*\] | Mobile telephone number\* |  |
+|  | \* The costs of the message will be charged to your mobile telephone. |  |
+|  |  |  |
+|  |  |  |
+| **Address of registered office**<br> \[*This address must be a physical address and not a PO Box, Private Bag, or document exchange address.*\] | **Current address** | **Updated address** |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| **Address for service** \[*This address must be a physical address and not a PO Box, Private Bag, or document exchange address.*\] | **Current address** | **Updated address** |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |
+| --- | --- |
+| **Company directors** |  |
+| **Full legal name** | **Residential address** |
+|  |  |
+|  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| **Share parcels** | Total number of shares issued |
+| \[*Please give in the table below the names and addresses of, and the number of shares held by, the persons holding the 10 largest numbers of shares. If the company is not a party to a listing agreement with a registered exchange, please give the names and addresses of, and the number of shares held by, the other shareholders of the company on a separate sheet or sheets set out in the prescribed manner.*\] |  |
+|  |  |
+
+|  |
+| --- |
+|  |
+| \[*Please tick the box if the company has more than 10 share parcels.*\] |
+|  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| **Number of shares in share parcel** | **Full legal name(s) of shareholder(s)** | **Address(es) of shareholder(s)\*** |
+|  |  |  |
+|  |  |  |
+| \*If the shareholder is a natural person, please give a residential address. If the shareholder is a body corporate, please give the address of its registered office or, if it does not have a registered office, the address of its principal place of business. |  |  |
+| **Note:** If the trustees of a trust (for example, a family trust) are not incorporated under the Charitable Trusts Act 1957 or another Act, the names of all the trustees must be shown and the shares recorded as being jointly held by them. |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+| **Auditor and annual meeting** | Specify the date of the last annual meeting or resolution in lieu of a meeting. |  |  |  |  |
+|  |  | Date |  | Month | Year |
+|  |  |  |  |  |  |
+|  | Did the shareholders pass a unanimous resolution not to appoint an auditor for the current year? | Yes | No |  |  |
+|  |  |  |  |  |  |
+|  | If you answered yes to the question above, specify the date of the resolution. |  |  |  |  |
+|  |  | Date |  | Month | Year |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+| **Date of annual return** | \[*This is the date within the month that your return is due to be filed.*\] |  |  |  |  |
+|  |  | Date |  | Month | Year |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+| **Authorised signature** |  |  |  |  |  |
+| I certify that the particulars contained in this annual return are correct. |  |  |  |  |  |
+| Name of director/authorised person: |  |  |  |  |  |
+| Signature of director/authorised person: |  |  |  |  |  |
+| Details of person filing this return |  |  |  |  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| **Name and postal address** | **Other details** |
+|  | Telephone<br> \_\_\_\_ <br>Email \[*optional*\]<br> \_\_\_\_ <br>Facsimile |
+|  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 12: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190850"></a>
+
+### 13 Consent and certificate of director or directors of amalgamated or proposed company
+
+[Section 223(f)](../../../act/public/1993/105-companies-act-1993.md#DLM321151), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Name of amalgamated/\* proposed\* company | Company No |
+|  |  |
+| \*Delete if inapplicable. |  |
+|  |  |
+|  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| Director's first name(s) | Director's surname |
+| \[*Please ensure your full legal name is provided—initials are not allowed.*\] |  |
+| \[*Please read the disqualification details below.*\] |  |
+| I consent to be a director of the above amalgamated/\*proposed\* company and certify that I am not disqualified from being appointed or holding office as a director of a company. |  |
+| \*Delete if inapplicable. |  |
+|  |  |
+| Signature |  |
+| Name of signatory |  |
+|  |  |
+| Date signed |  |
+|  |  |
+| Director's residential address |  |
+|  |  |
+| **Disqualification details** |  |
+| Please ensure that you are not disqualified from being a director of this company before signing this consent form. |  |
+| A person cannot be a director of a company if he or she is any of the following: |  |
+| - under 18 years of age; or<br>- an undischarged bankrupt; or<br>- prohibited from being a director or promoter of, or being concerned or taking part in the management of, a company under any statutory provisions. This includes (but is not limited to) people who have been convicted of a crime involving dishonesty in the last 5 years or have been prohibited from managing a company by the Registrar of Companies. It also includes people who have been prohibited from being a director or promoter of, or being concerned or taking part in the management of, an overseas company under an order made, or notice given, under the law of a prescribed overseas jurisdiction in accordance with [section 151(2)(eb)](../../../act/public/1993/105-companies-act-1993.md#DLM320690) of the Companies Act 1993; or<br>- subject to a property order under [section 30](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or<br>- not eligible because of requirements contained in the company's constitution (if any). |  |
+| A person who is not a natural person cannot be a director of a company. |  |
+| For more information, refer to [sections 151](../../../act/public/1993/105-companies-act-1993.md#DLM320690) and [382 to 385](../../../act/public/1993/105-companies-act-1993.md#DLM323249) of the Companies Act 1993. |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 13: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 13: amended, on 18 June 2007, by [regulation 8](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435258) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190854"></a>
+
+### 14 Request to remove company from register
+
+[Section 318(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM322827), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| I, \[*full name*\], being a shareholder authorised by special resolution of the above company to make this application/\* a director authorised by the board of the above company to make this application/\* a person required or permitted by the constitution to make this application\*, request that the above company be removed from the register. |  |
+| The grounds on which this request is made are— |  |
+| - \* The company has ceased to carry on business, has discharged in full its liabilities to all its known creditors, and has distributed its surplus assets in accordance with its constitution and the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569). |  |
+| ***or*** |  |
+| - \* The company has no surplus assets after paying its debts in full or in part, and no creditor has applied to the court under [section 241](../../../act/public/1993/105-companies-act-1993.md#DLM321678) of the Companies Act 1993 for an order putting the company into liquidation. |  |
+| The following documents accompany this request: |  |
+| - 1 A written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the company being removed from the New Zealand register.<br>- 2 A copy of the special resolution of shareholders under [section 318(1)(d)(i)](../../../act/public/1993/105-companies-act-1993.md#DLM322827) of the Companies Act 1993.\* |  |
+| Signature of shareholder/\* director/\* authorised person\*: |  |
+| Date: |  |
+| Full legal name of shareholder/\* director/\* authorised person\*: |  |
+| \*Delete if inapplicable. |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 14: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190856"></a>
+
+### 15 Notice of change of name of overseas company
+
+[Section 334(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322866), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Registered name of overseas company | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| The above company has changed its name to— |  |
+|  |  |
+| New name of company | Name reservation No |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| Effective date |  |  |  |
+|  | Day | Month | Year |
+| **Note:** this is the date of change in the country of incorporation. |  |  |  |
+| This notice is accompanied by the notice reserving the name of the company. |  |  |  |
+| Signature of director/authorised person: |  |  |  |
+| Date: |  |  |  |
+| Full legal name of director/authorised person: |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 15: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190858"></a>
+
+### 16 Application for registration of overseas company on overseas register
+
+[Section 336(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322868), Companies Act 1993
+
+|  |  |
+| --- | --- |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format. If the company is incorporated in Australia, see [section 343A](../../../act/public/1993/105-companies-act-1993.md#DLM322881) of the Act and [regulation 4A](#DLM190591)*.\] |  |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| Country in which company incorporated |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| Date on which company commenced carrying on business in New Zealand |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  | Day | Month | Year |
+| Contact name and address for communication | Full name<br> \_\_\_\_ <br>Address<br> \_\_\_\_ <br>Email \[*optional*\] |  |  |
+| Full address of the place of business in New Zealand of the overseas company or, if the overseas company has more than 1 place of business in New Zealand, the full address of its principal place of business in New Zealand |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+| **Directors** |  |  |
+| The following persons are the directors of the company at the date of this application: |  |  |
+|  |  |  |
+| **Full legal name\*** | **Residential address** | **Email address**<br>\[*optional*\] |
+|  |  |  |
+| \*Please give first name(s) followed by surname in BLOCK letters. |  |  |
+| **Persons authorised to accept service** |  |  |
+| The following person/\* persons\* resident/\* incorporated\* in New Zealand is/\* are\* authorised to accept service in New Zealand of documents on behalf of the company: |  |  |
+| \*Delete if inapplicable. |  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| **Full legal name\*** | **Address†** |
+|  |  |
+| \*In the case of a natural person, please give first name(s) followed by surname in BLOCK letters. |  |
+| †This address must be a physical address in New Zealand and not a PO Box or Private Bag address. |  |
+| The following documents accompany this application: |  |
+| - 1 Any document that evidences the incorporation of the company.<br>- 2 A copy of the instrument constituting or defining the constitution of the company.<br>- 3 The notice of name reservation.<br>- 4 If the documents referred to in 1 and 2 above are not in English, a translation of the documents certified in accordance with the Companies Act 1993 Regulations 1994. |  |
+| Signed by or on behalf of the overseas company: |  |
+| Date: |  |
+| Full legal name of signatory: |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 16: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 16: amended, on 1 September 2007, by [regulation 9](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435259) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190863"></a>
+
+### 17 Notice of alteration of constitution of overseas company, change in directors, change in place of business, or change in persons authorised to accept service
+
+[Section 339(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322872), Companies Act 1993
+
+|  |  |
+| --- | --- |
+| \[*If there is insufficient space on the form to supply the information required, attach a separate sheet containing the information set out in the prescribed format. If the company is incorporated in Australia, see [section 343A](../../../act/public/1993/105-companies-act-1993.md#DLM322881) of the Act and [regulation 4A](#DLM190591)*.\] |  |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| **Alteration to constitution of overseas company** |  |
+| \[*Complete only if applicable.*\] |  |
+| The instrument constituting/\* defining the constitution of\* the above company was altered on |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  | Day | Month | Year |
+| A copy of the document by which the alteration was made is attached. |  |  |  |
+| \*Delete if inapplicable. |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |
+| --- | --- |
+| **Change in address of place of business or principal place of business of overseas company** |  |
+| \[*Complete only if applicable.*\] |  |
+|  |  |
+| New address of place of business or principal place of business in New Zealand | Address |
+|  |  |
+|  |  |
+| **Address for communication** |  |
+| \[*Please complete if the overseas company has a new address for communications from the Registrar.*\] |  |
+|  |  |
+|  |  |
+| New address for communications | Address<br> \_\_\_\_ <br>Email \[*optional*\] |
+|  |  |
+|  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Change in director's details** |  |  |  |
+| \[*Complete only if applicable.*\] |  |  |  |
+| **Director(s) ceasing to hold office** \[*Please provide director's full legal name.*\] |  |  |  |
+|  |  |  |  |
+| **First name(s)** | **Surname** | **Residential address** | **Date on which director ceased to hold office** |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Appointment of new director(s)** \[*Please provide director's full legal name.*\] |  |  |  |  |
+|  |  |  |  |  |
+| **First name(s)** | **Surname** | **Residential address** | **Email** \[*optional*\] | **Date of appointment** |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+|  |  |
+| --- | --- |
+| **Change of name or residential address of director** |  |
+| \[*Attach separate sheet in the prescribed format for multiple entries.*\] |  |
+|  |  |
+| Director's surname | Former surname\* |
+|  |  |
+| First name(s) | Former first name(s)\* |
+|  |  |
+|  |  |
+| Residential address | Former residential address\* |
+|  | \*Complete only if applicable. |
+|  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Effective date of change of name or of residential address |  |  |  |
+|  |  |  |  |
+|  | Day | Month | Year |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |
+| --- | --- |
+| Set out below is a full list of the current directors of the company (including new appointments) at the date this notice is signed. |  |
+| **Full legal name** | **Residential address** |
+|  |  |
+|  |  |
+
+|  |  |
+| --- | --- |
+|  |  |
+| **Change in persons authorised to accept service in New Zealand of documents on behalf of overseas company** |  |
+| \[*Complete only if applicable.*\] |  |
+|  |  |
+| **Person ceasing to be authorised to accept service** | **Appointment of person authorised to accept service** |
+| Full name<br> \_\_\_\_ <br> \_\_\_\_ <br>Address\*<br> \_\_\_\_ <br> \_\_\_\_ <br>Date authorisation ceased | Full name<br> \_\_\_\_ <br> \_\_\_\_ <br>Address\*<br> \_\_\_\_ <br> \_\_\_\_ <br>Date appointed<br> \_\_\_\_ <br>Email \[*optional*\] |
+| \*In the case of a natural person, give a residential address. In the case of a body corporate, please give the address of its registered office or, if it does not have a registered office, the address of its principal place of business. |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| **Details of any other persons authorised to accept service in New Zealand of documents on behalf of the overseas company at the date on which this notice is signed** |  |  |
+|  |  |  |
+| **Full legal name** | **Address\*** | **Email**<br>\[*optional*\] |
+|  |  |  |
+|  |  |  |
+| \*In the case of a natural person, please give a residential address. In the case of a body corporate, please give the address of its registered office or, if it does not have a registered office, the address of its principal place of business. |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Signature of director/authorised person: |  |  |
+| Date: |  |  |
+| Full legal name of director/authorised person: |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 17: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 17: amended, on 1 September 2007, by [regulation 10](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435260) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190869"></a>
+
+### 18 Annual return of overseas company
+
+[Section 340(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322876), Companies Act 1993
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Company name |  | Company No |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Date of annual return |  |  |
+|  |  |  |
+| Address of place of business or principal place of business in New Zealand |  |  |
+|  |  |  |
+| Person authorised to accept service in New Zealand of documents on behalf of the company | Full name<br> \_\_\_\_ <br>Address |  |
+| \[*If more than 1 person is authorised to accept service in New Zealand, information about only 1 of those persons must be provided.*\] |  |  |
+|  |  |  |
+| Address for communications | Address<br> \_\_\_\_ <br> \_\_\_\_ <br>Email \[*optional*\] |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| **Directors** |  |  |
+|  |  |  |
+| **Full legal name** | **Residential address** | **Email**<br>\[*optional*\] |
+|  |  |  |
+|  |  |  |
+| \[*If the company is incorporated in Australia, see [section 343A](../../../act/public/1993/105-companies-act-1993.md#DLM322881) of the Act and [regulation 4A](#DLM190591).*\] |  |  |
+| The information on the overseas register in respect of the above company is correct at the date of this return. |  |  |
+| Signature of director/authorised person: |  |  |
+| Date: |  |  |
+| Full legal name of director/authorised person: |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 18: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+- Schedule 1 form 18: amended, on 1 September 2007, by [regulation 11](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435261) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="DLM190873"></a>
+
+### 19 Notice by overseas company of intention to cease to carry on business in New Zealand
+
+[Section 341(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM322877), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| The above company will cease to carry on business in New Zealand on |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  | Day | Month | Year |
+|  |  |  |  |
+| Public notice under [section 341(1)(a)](../../../act/public/1993/105-companies-act-1993.md#DLM322877) of the Companies Act 1993 of the intention of the above company to cease to carry on business in New Zealand was given on |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  | Day | Month | Year |
+| **Note:** Public notice (under section 341(1)(a) of the Act) of the company's intention to cease carrying on business in New Zealand must have been given at least 3 months before this notice is given to the Registrar. |  |  |  |
+| Signature of director/authorised person: |  |  |  |
+| Date: |  |  |  |
+| Full legal name of director/authorised person: |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 19: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190875"></a>
+
+### 20 Application by overseas company to register as company
+
+[Section 345(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322886), Companies Act 1993
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Company name |  | Company No\* |
+|  |  |  |
+|  | \*If the company is registered on the overseas register. |  |
+|  |  |  |
+|  |  |  |
+| Country in which company incorporated |  |  |
+|  |  |  |
+|  |  |  |
+| The following documents must accompany this application: |  |  |
+| - 1 A certified copy of the certificate of incorporation of the overseas company or any other similar document that evidences the incorporation of the overseas company.<br>- 2 A certified copy of the documents defining the constitution of the overseas company.<br>- 3 A statutory declaration by a director or authorised person that the overseas company is not prevented from being registered as a company under the Companies Act 1993 by either section 346 or section 347 of that Act.<br>- 4 A completed application to register a company under the Companies Act 1993.<br>- 5 If any document referred to above is not in English, a translation of the document certified in accordance with the Companies Act 1993 Regulations 1994. |  |  |
+| Signature of director: |  |  |
+| Date: |  |  |
+| Full legal name of director: |  |  |
+|  |  |  |
+|  |  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 20: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190877"></a>
+
+### 21 Application for removal from New Zealand register
+
+[Section 351](../../../act/public/1993/105-companies-act-1993.md#DLM322893), Companies Act 1993
+
+|  |  |
+| --- | --- |
+|  |  |
+| Company name | Company No |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+| Country or part of country under the law of which the company is incorporated |  |
+|  |  |
+|  |  |
+| The following documents must accompany this application: |  |
+| - 1 A copy of the special resolution approving the making of this application.<br>- 2 A copy of the public notice that complies with section 353 of the Companies Act 1993 and particulars of its publication.<br>- 3 A statutory declaration by a director of the company that—<br>- (a) the company is not in liquidation and, to the best of his or her knowledge, an application under section 241 of the Companies Act 1993 has not been made to put the company into liquidation:<br>- (b) no receiver or manager has been appointed in relation to any of the property of the company:<br>- (c) the company has not entered into a compromise with its creditors or a class of creditors under Part 14 of the Companies Act 1993, and that no such compromise has been proposed in relation to the property of the company:<br>- (d) the court has not approved a compromise under Part 15 of the Companies Act 1993 in relation to the company and, to the best of his or her knowledge, an application to the court to approve such a compromise has not been made:<br>- (e) the company would, immediately before it is removed from the register, satisfy the solvency test.<br>- 4 Written notice from the Commissioner of Inland Revenue stating that the Commissioner has no objection to the company being removed from the New Zealand register.<br>- 5 A copy of the certificate of incorporation of the company or a similar document that evidences its incorporation under the law in force in, or in any part of, the other country.<br>- 6 If any document referred to in paragraph 5 above is not in English, a translation of the document certified in accordance with the Companies Act 1993 Regulations 1994. |  |
+| Signature of director/authorised person: |  |
+| Date: |  |
+| Full name of director/authorised person: |  |
+|  |  |
+|  |  |
+
+|  |  |  |
+| --- | --- | --- |
+|  |  |  |
+| Completed by |  | Email\* |
+|  |  |  |
+|  | Telephone |  |
+| Address |  |  |
+|  | Facsimile |  |
+|  | \*Optional. |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 21: substituted, on 1 February 2005, by [regulation 5](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM307604) of the Companies Act 1993 Amendment Regulations (No 2) 2004 (SR 2004/453).
+
+</details>
+
+<a id="DLM190880"></a>
+
+## Schedule 2
+
+[rr 5](#DLM190593), [6](#DLM190594)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 1 January 2002, by [regulation 3](../2001/361-companies-act-1993-amendment-regulations-2001.md#DLM94527) of the Companies Act 1993 Amendment Regulations 2001 (SR 2001/361).
+
+</details>
+
+<a id="DLM2299600"></a>
+
+## Part Table of fees payable to Registrar of Companies
+
+|  |  |  |
+| --- | --- | --- |
+| For an application to register a company under [section 12(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320111) of the Act |  | $250 (or $150 if application is lodged by electronic means) |
+| For an application to reserve the name of a company under [section 22(1)](../../../act/public/1993/105-companies-act-1993.md#DLM320125) of the Act |  | $25 (or $10 if application is lodged by electronic means) |
+| For registration of an annual return under [section 214(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321131) of the Act |  | $30 (or nil if return is lodged by electronic means) |
+| For registration of documents to effect an amalgamation under [section 223](../../../act/public/1993/105-companies-act-1993.md#DLM321151) of the Act |  | $300 |
+| For an application to restore a company to the New Zealand register under [section 328](../../../act/public/1993/105-companies-act-1993.md#DLM322855) of the Act |  | $200 |
+| For an application to register an overseas company under [section 336(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322868) of the Act |  | $100 |
+| For registration of an annual return by an overseas company under [section 340(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322876) of the Act |  | $30 |
+| For inspection under [section 363(1)](../../../act/public/1993/105-companies-act-1993.md#DLM323211) of the Act of any number of documents contained in a single file that is part of the New Zealand register or the overseas register |  | $10 (but no fee if inspection is carried out by electronic means) |
+| For certification of a copy of or extract from any document |  | $25 |
+| For a copy of, or extract from, a document that is part of the New Zealand register or the overseas register, in addition to any fee for certifying the copy or extract,— |  |  |
+| (a) | if a photocopy is made by a member of the public using a photocopy machine provided for public use, for each A4 sheet | $0.20 |
+| (b) | if a photocopy is made by the Registrar, for each A4 sheet | $1 |
+| For any other electronic search |  | $5 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: amended, on 1 July 2007, by [regulation 4(1)](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437833) of the Companies Act 1993 Amendment Regulations (No 2) 2007 (SR 2007/135).
+- Schedule 2 Part 1: amended, on 1 July 2007, by [regulation 4(2)](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437833) of the Companies Act 1993 Amendment Regulations (No 2) 2007 (SR 2007/135).
+- Schedule 2 Part 1: amended, on 1 July 2004, by [regulation 3(a)](../2004/132-companies-act-1993-amendment-regulations-2004.md#DLM257852) of the Companies Act 1993 Amendment Regulations 2004 (SR 2004/132).
+
+</details>
+
+<a id="DLM2299601"></a>
+
+## Part Amounts payable to Registrar of Companies by way of penalty for failure to deliver documents within prescribed time
+
+|  |  |  |
+| --- | --- | --- |
+| For the delivery of a document after the time specified in the Act in respect of that document (whether or not any other fee is payable and in addition to any other fee payable)— |  |  |
+| (a) | if delivered not later than 25 working days after the time prescribed | $25 |
+| (b) | if delivered more than 25 working days after the time prescribed | $100 |
+
+Marie Shroff,<br>Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+
+Date of notification in *Gazette*: 16 June 1994.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Companies Act 1993 Regulations 1994. The reprint incorporates all the amendments to the regulations as at 1 September 2007, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Companies Act 1993 Amendment Regulations (No 2) 2007](../2007/135-companies-act-1993-amendment-regulations-no-2-2007.md#DLM437824) (SR 2007/135)
+
+[Companies Act 1993 Amendment Regulations 2007](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435242) (SR 2007/107)
+
+[Companies Act 1993 Amendment Regulations (No 2) 2004](../2004/453-companies-act-1993-amendment-regulations-no-2-2004.md#DLM306191) (SR 2004/453)
+
+[Companies Act 1993 Amendment Regulations 2004](../2004/132-companies-act-1993-amendment-regulations-2004.md#DLM257845) (SR 2004/132)
+
+[Companies Act 1993 Amendment Regulations 2001](../2001/361-companies-act-1993-amendment-regulations-2001.md#DLM94520) (SR 2001/361)
+
+Companies Act 1993 Regulations 1994, Amendment No 1 (SR 1996/34)
