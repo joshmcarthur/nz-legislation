@@ -9,7 +9,7 @@ assent: "1989-12-19"
 
 # Ministry of Energy (Abolition) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/1989-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 19 December 1989
 
@@ -23,11 +23,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 This Act may be cited as the Ministry of Energy (Abolition) Act 1989.
 
-(2) Except as provided in section 3(4) of this Act, this Act shall come into force on the 2nd day of January 1990.
+(2) Except as provided in section [3(4)](#DLM194765) of this Act, this Act shall come into force on the 2nd day of January 1990.
 
 <a id="DLM194759"></a>
 
-## Part I Abolition of Ministry of Energy
+## Part 1 Abolition of Ministry of Energy
 
 <a id="DLM194760"></a>
 
@@ -35,9 +35,9 @@ This Act may be cited as the Ministry of Energy (Abolition) Act 1989.
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“Responsible department of State” means, subject to any enactment, any department of State that has, with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part of this Act applies:
+**Responsible department of State** means, subject to any enactment, any department of State that has, with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part of this Act applies
 
-“Responsible Minister of the Crown” means, subject to any enactment, any Minister of the Crown who has, under the authority of any warrant or with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part of this Act applies.
+**Responsible Minister of the Crown** means, subject to any enactment, any Minister of the Crown who has, under the authority of any warrant or with the authority of the Prime Minister, assumed responsibility for a function or matter to which any provision of this Part of this Act applies.
 
 <a id="DLM194765"></a>
 
@@ -45,9 +45,9 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (1) The Ministry of Energy is hereby abolished.
 
-(2) The State Sector Act 1988 is hereby amended by omitting from the First Schedule (as substituted by section 28(1) of the State Sector Amendment Act (No. 2) 1989) the words “Ministry of Energy”.
+(2) The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is hereby amended by omitting from Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (as substituted by section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the [State Sector Amendment Act (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)) the words “Ministry of Energy”.
 
-(3) The Ombudsmen Act 1975 is hereby amended by omitting from the First Schedule the words “Ministry of Energy”.
+(3) The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) is hereby amended by omitting from Schedule [1](../1975/9-ombudsmen-act-1975.md#DLM431204) the words “Ministry of Energy”.
 
 (4) This section shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
 
@@ -65,29 +65,29 @@ Unless in any case the context otherwise requires, and subject to the provisions
 
 #### 5 Consequential amendments
 
-The enactments specified in the First Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in Schedule [1](#DLM195059) to this Act are hereby amended in the manner indicated in that Schedule.
 
 <a id="DLM194768"></a>
 
 #### 6 Repeals
 
-The enactments specified in the Second Schedule to this Act are hereby repealed.
+The enactments specified in Schedule [2](#DLM195086) to this Act are hereby repealed.
 
 <a id="DLM194769"></a>
 
 #### 7 Consequential amendments to regulations
 
-(1) The regulations specified in the Third Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The regulations specified in Schedule [3](#DLM195087) to this Act are hereby amended in the manner indicated in that Schedule.
 
-(2) The amendment by this section of the regulations specified in the Third Schedule to this Act shall be without prejudice to any power of amending or revoking those regulations.
+(2) The amendment by this section of the regulations specified in Schedule [3](#DLM195087) to this Act shall be without prejudice to any power of amending or revoking those regulations.
 
-(3) The Governor-General may from time to time, by Order in Council, consequentially revoke the Third Schedule to this Act or any part of that Schedule.
+(3) The Governor-General may from time to time, by Order in Council, consequentially revoke Schedule [3](#DLM195087) to this Act or any part of that Schedule.
 
 <a id="DLM194770"></a>
 
 #### 8 Revocations
 
-The Orders specified in the Fourth Schedule to this Act are hereby revoked.
+The Orders specified in Schedule [4](#DLM195095) to this Act are hereby revoked.
 
 ### Savings
 
@@ -95,13 +95,13 @@ The Orders specified in the Fourth Schedule to this Act are hereby revoked.
 
 #### 9 Delegation of powers by Minister or Secretary
 
-Every delegation under section 9 or section 10 of the Ministry of Energy Act 1977 that was in force immediately before the commencement of this section shall continue to have effect according to its tenor as if it had been made on that commencement under section 28 or section 41 of the State Sector Act 1988.
+Every delegation under section 9 or section 10 of the Ministry of Energy Act 1977 that was in force immediately before the commencement of this section shall continue to have effect according to its tenor as if it had been made on that commencement under section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
 <a id="DLM194773"></a>
 
 #### 10 Existing proceedings
 
-Where, before the commencement of section 3 of this Act, the Ministry of Energy or any officer of the Ministry of Energy in relation to the conduct of the affairs of that Ministry, has—
+Where, before the commencement of section [3](#DLM194765) of this Act, the Ministry of Energy or any officer of the Ministry of Energy in relation to the conduct of the affairs of that Ministry, has—
 
 - (a) Become a party to any proceedings whatever; or
 - (b) Initiated any action under the authority of any statutory provision formerly administered by the Minister of Energy,—
@@ -110,37 +110,37 @@ such action or proceedings may be continued, completed, and enforced by or again
 
 <a id="DLM194774"></a>
 
-#### 11 Existing consents, licences, permits, approvals, or remissions, etc.
+#### 11 Existing consents, licences, permits, approvals, or remissions, etc
 
 Any consent, licence, permit, approval, or remission, given or granted by the Minister of Energy or the Secretary of Energy and in force immediately before the commencement of this section shall, unless its terms or the context otherwise requires, continue in force until amended, transferred, modified, or revoked by the responsible Minister or the chief executive of the responsible department of State.
 
 <a id="DLM194775"></a>
 
-## Part II Function of Minister in Relation to Price Control
+## Part 2 Function of Minister in relation to price control
 
 <a id="DLM194776"></a>
 
 #### 12 Interpretation
 
-In this Part of this Act, and in Parts III and IV of this Act, unless the context otherwise requires,—
+In this Part of this Act, and in Parts [3](#DLM194793) and [4](#DLM195051) of this Act, unless the context otherwise requires,—
 
-“Energy” means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, water, or any other fuel or any other source whatsoever:
+**Energy** means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, water, or any other fuel or any other source whatsoever
 
-“Distribution” includes sale:
+**Distribution** includes sale
 
-“Mineral” has the same meaning as it has in section 5(1) of the Mining Act 1971:
+**Mineral** has the same meaning as it has in section 5(1) of the Mining Act 1971
 
-“Minister” means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“Ministry” means, subject to any enactment, the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:
+**Ministry** means, subject to any enactment, the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“Secretary” means the chief executive of the Ministry.
+**Secretary** means the chief executive of the Ministry.
 
 <a id="DLM194789"></a>
 
-#### 13 Control of prices
+#### 13 Control of goods or services
 
-(1) The Minister shall exercise and perform, in relation to the prices of goods and services of the classes specified in subsection (2) of this section, all the powers and duties conferred on the Minister of Commerce under sections 53 and 54 of the Commerce Act 1986.
+(1) The Minister shall exercise and perform, in relation to goods and services of the classes specified in subsection [(2)](#DLM194789) of this section, all the powers and duties conferred on the Minister of Commerce under sections [53](../1986/5-commerce-act-1986.md#DLM88438), [54](../1986/5-commerce-act-1986.md#DLM88440) and [56](../1986/5-commerce-act-1986.md#DLM88446) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622).
 
 (2) This section applies to goods of the following classes:
 
@@ -148,217 +148,151 @@ In this Part of this Act, and in Parts III and IV of this Act, unless the contex
 - (b) Any other goods being kinds, forms, or sources of energy, or products from sources of energy, that the Governor-General may from time to time, by Order in Council, declare to be goods to which this section applies:
 - (c) Any services relating to matters concerning energy that the Governor-General may from time to time, by Order in Council, declare to be services to which this section applies.
 
-1977, No. 33, s. 12; 1986, No. 5, s. 110(1)
+1977 No 33 s 12; [1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [110(1)](../1986/5-commerce-act-1986.md#DLM89982)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 26 May 2001, by section [27(5)](../2001/32-commerce-amendment-act-2001.md#DLM92713) Commerce Amendment Act 2001 (2001 No 32) by substituting the expression “sections 53, 54 and 56 of the Commerce Act 1986” for the expression “sections 53 and 54 of the Commerce Act 1986”. *See* section [26](../2001/32-commerce-amendment-act-2001.md#DLM92712) of that Act as to nothing in that Act: (a) enabling any proceedings to be brought that were barred before 26 May 2001; or (b) affecting any proceedings commenced before 26 May 2001.
+- The heading to section 13 was amended, as from 18 October 2004, by section [12(1)](../2004/82-commerce-amendment-act-no-2-2004.md#DLM315515) Commerce Amendment Act (No 2) 2004 (2004 No 82) by substituting the words “goods or services” for the word “prices”.
+- Subsection (1) was amended, as from 18 October 2004, by section [12(2)](../2004/82-commerce-amendment-act-no-2-2004.md#DLM315515) Commerce Amendment Act (No 2) 2004 (2004 No 82) by omitting the words “the prices of”.
+
+</details>
 
 <a id="DLM194793"></a>
 
-## Part III Levies
+## Part 3 Levies
 
 <a id="DLM194794"></a>
 
 #### 14 Purpose of levies
 
-Levies recovered under this Part of this Act shall be applied only for the purposes of meeting the reasonable costs and expenses of—
+(1) Levies recovered under this Part, except levies recovered under section [24](#DLM195028), must be applied only for the purposes of meeting the reasonable costs and expenses of—
 
-- (a) The inspection, monitoring, and related services to which they relate and matters incidental thereto, being services and matters that are carried out by the Ministry under any Act; and
-- (b) The recovery of those levies.
+- (a) the inspection, monitoring, and related services to which they relate and matters incidental to those services, being—
+  - (i) services carried out by the Ministry under any Act or related arbitration services; or
+  - (ii) services carried out by the Department of Building and Housing under any Act or related arbitration services; or
+  - (iii) services carried out by the Department of Labour under any Act or related arbitration services; and
+- (b) the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry or by the Department of Labour; and
+- (c) the dissemination by the Ministry of information to assist consumers to choose, and alternate, between competing electricity retailers (as defined in section [2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)); and
+- (d) the recovery of those levies.
 
-1977, No. 33, s. 15FA; 1989, No. 28, s. 2
+(2) Levies recovered under section [24](#DLM195028) must be applied only for the purposes of meeting the reasonable costs and expenses of—
+
+- (a) the inspection, monitoring, and related services to which they relate and matters incidental to those services, being services carried out by the Ministry under any Act or related arbitration services; and
+- (b) the dissemination of information concerning safety in relation to the industries to which the levies relate by the Ministry; and
+- (c) the recovery of those levies.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (aa) was inserted, as from 1 July 1998, by section [2](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427283) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68). *See* section [7](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427289) of that Act as to the validation of past expenditure of levy revenues. See section [8](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427290) of that Act as to payments into the Crown Bank Account.
+- Section 14 was substituted, as from 12 December 2000, by section [3](../2000/72-ministry-of-energy-abolition-amendment-act-2000.md#DLM77728) Ministry of Energy (Abolition) Amendment Act 2000 (2000 No 72).
+- Paragraph (ba) was inserted, as from 8 August 2001, by section [3](../2001/43-ministry-of-energy-abolition-amendment-act-2001.md#DLM98374) Ministry of Energy (Abolition) Amendment Act 2001 (2001 No 43).
+- Section 14 was substituted, as from 5 December 2006, by section [4](../2006/73-ministry-of-energy-abolition-amendment-act-2006.md#DLM396773) Ministry of Energy (Abolition) Amendment Act 2006 (2006 No 73).
+
+</details>
 
 <a id="DLM194799"></a>
 
 #### 15 Levies payable by owners of coal mines
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Coal Mines Act 1979 have the meanings so defined.
+<details><summary>Amendment history</summary>
 
-(2) The owner of every coal mine (including every coal mine worked by the Coal Corporation of New Zealand Limited), wherever it is situated and whether or not a coal mining licence is held in respect of it, shall—
+- Subsection (2) was amended, as from 24 October 1997, by clause [3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277) by substituting the words “Solid Energy New Zealand Limited” for the words “Coal Corporation of New Zealand Limited”.
+- In subsection (5) the expression “$250” was substituted, as from 1 October 1991, for the expression “$1,500”, the expression “$16,500” was substituted, as from 1 October 1991, for the expression “$15,000”, and the expression “$22,000” was substituted, as from 1 October 1991, for the expression “$20,000”, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-- (a) On or before the 31st day of January and the 31st day of July in each year, supply the Secretary with a true and accurate return of the quantity of all coal from the mine that has been sold or agreed to be sold during the immediately preceding period of 6 months ended with the 31st day of December or the 30th day of June, as the case may be; and
-- (b) Pay to the Secretary, either at the same time as supplying the return or at such other time as may be prescribed, the levy calculated in accordance with this section.
+</details>
 
-(3) Subject to subsection (5) of this section, the levy payable on all coal (other than peat) that has been sold or agreed to be sold within the relevant six-monthly period shall be as follows:
-
-- (a) In respect of coal sold or agreed to be sold from an opencast coal mine, 20 cents per complete tonne or such lesser amount per complete tonne as may be prescribed:
-- (b) In respect of coal sold or agreed to be sold from an underground coal mine, 30 cents per complete tonne or such lesser amount per complete tonne as may be prescribed.
-
-(4) The levy payable on all peat that has been sold or agreed to be sold shall be 30 cents per complete cubic metre or such lesser amount per complete cubic metre as may be prescribed.
-
-(5) The six-monthly levy payable under this section in respect of any one coal mine (other than a mine that produces only peat) shall be not less than $1,500 and not more than,—
-
-- (a) In respect of coal sold or agreed to be sold from an opencast coal mine, $15,000:
-- (b) In respect of coal sold or agreed to be sold from an underground coal mine, $20,000:
-- (c) In respect of any six-monthly period during which no coal was sold or agreed to be sold, $1,500.
-
-(6) If any owner of a coal mine fails to supply a return under this section by the required date, the Secretary may—
-
-- (a) If no return was received, or no levy or the minimum levy was payable, in respect of the six-monthly period immediately preceding the period in respect of which a return has not been received, assess the levy payable at such amount as the Secretary considers appropriate, not exceeding the appropriate maximum amount set out in subsection (5) of this section; or
-- (b) In any other case, assess the levy payable on the basis that the amount of coal sold or agreed to be sold is the same as the amount sold or agreed to be sold during the six-monthly period immediately preceding the period in respect of which a return has not been received,—
-
-and issue a default assessment to the coal mine owner, and recover from that owner the amount of the levy so assessed together with any penalty payable under section 28 of this Act.
-
-(7) If the owner of a coal mine, after the issue of a default assessment under subsection (6) of this section, supplies the Secretary with a return of coal sold or agreed to be sold during the period in respect of which the default assessment was issued, the Secretary, if he or she thinks fit, may cancel the default assessment and issue a new assessment based on the supplied return, which shall include any penalty payable under section 28 of this Act based on the new assessment.
-
-1977, No. 33, s. 15G; 1987, No. 97, s. 3(1); 1989, No. 28, s. 3(1)
+*\[Repealed\]*
 
 <a id="DLM195003"></a>
 
 #### 16 Levies payable by owners of mineral mines
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Mining Act 1971 have the meanings so defined.
+<details><summary>Amendment history</summary>
 
-(2) On or before the 31st day of January and the 31st day of July in each year, the owner of every mine, wherever it is situated and whether or not a mining licence is held in respect of it, shall—
+- In subsection (4)(a) and (b) the expression “$6,600” was substituted, as from 1 October 1991, for the expression “$6,000”, and the expression “$16,500” was substituted, as from 1 October 1991, for the expression “$15,000” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-- (a) Supply the Secretary with a true and accurate return of all minerals that have been sold or agreed to be sold during the immediately preceding period of 6 months ended with the 31st day of December or the 30th day of June, as the case may be, together with correct details of the mine area; and
-- (b) Pay to the Secretary, either at the same time as supplying the return or at such other time as may be prescribed, the levy calculated in accordance with this section.
+</details>
 
-(3) Subject to subsection (4) of this section, the levy payable under this section shall be as follows:
-
-- (a) Where the mine yields or is intended to yield gold or silver, the greater of—
-  - (i) $290 per kilogram of fine gold or gold equivalent of silver sold or agreed to be sold or such lesser rate per kilogram as may be prescribed; or
-  - (ii) $20.50 per hectare or part of a hectare of the mine area or such lesser rate as may be prescribed:
-- (b) Where the mine yields or is intended to yield minerals other than gold and silver, $20.50 per hectare or part of a hectare of the mine area or such lesser rate as may be prescribed.
-
-(4) The six-monthly levy payable under this section in respect of any one mine shall be not less than $250 and not more than—
-
-- (a) Where minerals other than gold and silver have been sold or agreed to be sold during the relevant six-monthly period, $6,000, or such lesser amount as may be prescribed:
-- (b) Where gold or silver has been sold or agreed to be sold during the relevant six-monthly period, $15,000, or such lesser amount as may be prescribed:
-- (c) Where no minerals have been sold or agreed to be sold during the relevant six-monthly period, $250.
-
-(5) If any owner of a mine fails to supply a return under this section by the required date, the Secretary may—
-
-- (a) If no return was received, or no levy or the minimum levy was payable, in respect of the six-monthly period immediately preceding the period in respect of which a return has not been received, assess the levy payable at such amount as the Secretary considers appropriate, not exceeding the appropriate maximum amount set out in subsection (4) of this section; or
-- (b) In any other case—
-  - (i) Where the mine yields or is intended to yield gold or silver, assess the levy payable on the basis that the amount of gold or silver sold or agreed to be sold is the same as the amount sold or agreed to be sold during the six-monthly period immediately preceding the period in respect of which a return has not been received, or on the basis of the mine area; or
-  - (ii) Where the mine yields or is intended to yield minerals other than gold or silver, assess the levy payable as equivalent to the levy payable in respect of the six-monthly period immediately preceding the period in respect of which a return has not been received,—
-
-and issue a default assessment to the mine owner, and recover from that owner the amount of the levy so assessed together with any penalty payable under section 28 of this Act.
-
-(6) If the owner of a mine, after the issue of a default assessment under subsection (5) of this section, supplies the Secretary with a return in accordance with this section, the Secretary, if he or she thinks fit, may cancel the default assessment and issue a new assessment based on the supplied return, which shall include any penalty payable under section 28 of this Act based on the new assessment.
-
-(7) In this section, “mine area” means,—
-
-- (a) Where a mining licence is held in respect of one or more mines, the area comprised in the licence:
-- (b) Where a mining licence is not held in respect of the mine, the area occupied by the mine and any surrounding area used for mining and associated purposes as determined by the Secretary.
-
-(8) Nothing in this section shall require any person to pay a levy in respect of any mine where minerals are extracted from the mine by using hand methods or a suction dredge the engine of which is rated at not more than 10 kilowatts and the suction pipe of which is not greater than 150 millimetres in diameter.
-
-(9) Where—
-
-- (a) A mine owner, during any six-monthly period to which this section applies, sells or agrees to sell any gold or silver; and
-- (b) The mine which yielded the gold or silver also yields or is capable of yielding any other mineral,—
-
-the levy payable under this section shall be assessed separately in respect of the gold or silver and the other mineral, and the mine owner shall be required to pay only whichever of those levies is the greater.
-
-1977, No. 33, s. 15H; 1987, No. 97, s. 3(1); 1989, No. 28, s. 4(1)
+*\[Repealed\]*
 
 <a id="DLM195006"></a>
 
 #### 17 Levy payable by holders of prospecting licences
 
-(1) In this section “prospecting licence” means a prospecting licence under the Mining Act 1971 or a coal prospecting licence under the Coal Mines Act 1979.
+<details><summary>Amendment history</summary>
 
-(2) On or before the 31st day of January and the 31st day of July in each year, every holder of a prospecting licence shall pay to the Secretary, in respect of each prospecting licence held, a levy of $1,000, or such lesser amount as may be prescribed, for the immediately preceding period of 6 months ended with the 31st day of December or the 30th day of June, as the case may be, if the prospecting licence was in force during all of that period.
+- Subsection (2) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-1977, No. 33, s. 15HA; 1987, No. 97, s. 3(1); 1989, No. 28, s. 5(1)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM195009"></a>
 
 #### 18 Levies payable by occupiers of quarries
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Quarries and Tunnels Act 1982 shall have the meanings so defined.
+<details><summary>Amendment history</summary>
 
-(2) The occupier of every quarry, wherever it is situated, shall—
+- In subsection (4) the expression “$3,300” was substituted, as from 1 October 1991, for the expression “$3,000” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-- (a) On or before the 31st day of January and the 31st day of July in each year, supply the Secretary with a true and accurate return of all material that has been extracted from the quarry during the immediately preceding period of 6 months ended with the 31st day of December or the 30th day of June, as the case may be; and
-- (b) Pay to the Secretary, either at the same time as supplying the return or at such other time as may be prescribed, the levy calculated in accordance with this section.
+</details>
 
-(3) Subject to subsection (4) of this section, the levy payable on all material extracted from the quarry within the relevant six-monthly period shall be 10 cents per complete tonne or such lesser amount per complete tonne as may be prescribed.
-
-(4) The six-monthly levy payable under this section in respect of any one quarry shall be not less than $250 and not more than $3,000, or such lesser amount as may be prescribed, or, if no material has been extracted from the quarry during the relevant six-monthly period, not more than $250.
-
-(5) If any owner of a quarry fails to supply a return under this section by the required date, the Secretary may—
-
-- (a) If no return was received, or no levy or the minimum levy was payable, in respect of the six-monthly period immediately preceding the period in respect of which a return has not been received, assess the levy payable at such amount as the Secretary considers appropriate, not exceeding the maximum amount set out in subsection (4) of this section; or
-- (b) In any other case, assess the levy payable as equivalent to the levy payable in respect of the six-monthly period immediately preceding the period in respect of which a return has not been received,—
-
-and issue a default assessment to the quarry owner, and recover from that owner the amount of the levy so assessed together with any penalty payable under section 28 of this Act.
-
-(6) If the owner of a quarry, after the issue of a default assessment under subsection (5) of this section, supplies the Secretary with a return in accordance with this section, the Secretary, if he or she thinks fit, may cancel the default assessment and issue a new assessment based on the supplied return, which shall include any penalty payable under section 28 of this Act based on the new assessment.
-
-1977, No. 33, s. 15I; 1987, No. 97, s. 3(1); 1989, No. 28, s. 6(1)
+*\[Repealed\]*
 
 <a id="DLM195012"></a>
 
 #### 19 Levies payable by occupiers of tunnels
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Quarries and Tunnels Act 1982 shall have the meanings so defined.
+<details><summary>Amendment history</summary>
 
-(2) The occupier of every tunnel, wherever it is situated, shall—
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-- (a) On or before the 31st day of January and the 31st day of July in each year, supply the Secretary with a true and accurate return of the quantity of excavation of the tunnel during the immediately preceding period of 6 months ended with the 30th day of June or the 31st day of December, as the case may be; and
-- (b) Pay to the Secretary, either at the same time as supplying the return or at such other time as may be prescribed, the levy calculated in accordance with this section.
+</details>
 
-(3) The levy payable on all such excavation within the relevant six-monthly period shall be $5 per complete cubic metre or such lesser amount per complete cubic metre as may be prescribed.
-
-(4) If the occupier of any tunnel fails to supply a return under this section by the required date, the Secretary may,—
-
-- (a) If no return was received, or no levy was payable, in respect of the six-monthly period immediately preceding the period in respect of which a return has not been received, assess the levy payable at such amount as the Secretary considers appropriate; or
-- (b) In any other case, assess the levy payable as equivalent to the levy payable in respect of the six-monthly period immediately preceding the period in respect of which a return had not been received,—
-
-and issue a default assessment to the occupier of the tunnel, and recover from that occupier the amount of the levy so assessed together with any penalty payable under section 28 of this Act.
-
-(5) If the occupier of a tunnel, after the issue of a default assessment under subsection (4) of this section, supplies the Secretary with a return in accordance with this section, the Secretary, if he or she thinks fit, may cancel the default assessment and issue a new assessment based on the supplied return, which shall include any penalty payable under section 28 of this Act based on the new assessment.
-
-1977, No. 33, s. 15IA; 1989, No. 28, s. 7(1)
+*\[Repealed\]*
 
 <a id="DLM195014"></a>
 
-#### 20 Levies payable by users of geothermal energy
+#### 20 Levies payable by owners of geothermal energy
 
-(1) In this section—
+<details><summary>Amendment history</summary>
 
-- (a) “User” includes every person who taps, takes, uses, or applies geothermal energy; and
-- (b) Unless the context otherwise requires, expressions defined in the Geothermal Energy Act 1953 or in the Geothermal Energy Regulations 1981 shall have the meanings so defined.
+- Subsections (1) and (2) were substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- In subsection (3) the words “owner to whom subsection (2) of this section applies” were substituted, as from 1 October 1991, for the word “user”, and the words “from which geothermal energy is used” were omitted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- In subsections (5), (6), and (8) the word “owner” was substituted, as from 1 October 1991, for the word “user” wherever it occurs, and in subsection (8) the word “owners” was substituted, as from 1 October 1991, for the word “users” in both places where it occurs, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-(2) Every user of geothermal energy shall pay to the Secretary, within 30 days after receipt of an invoice from the Secretary, an annual levy as provided by this section.
+</details>
 
-(3) The amount of the annual levy payable by each user shall be $2,000 in respect of each single bore from which geothermal energy is used or such lesser amount as may be calculated by the Secretary in accordance with any prescribed formula.
-
-(4) The annual levy under this section shall be payable on or before the 31st day of July of the year to which it relates.
-
-(5) Notwithstanding the provisions of subsections (2) and (4) of this section, the Secretary, if satisfied that any user would be caused hardship if required to pay the annual levy in a single payment, may agree to accept payments in such number of instalments and at such intervals as the Secretary considers appropriate.
-
-(6) Where the Secretary agrees to accept payment of a levy by instalments, the Secretary shall give written notification to the user of the amounts of the instalments and the dates on or before which they are payable, and shall send an invoice to the user in respect of each instalment.
-
-(7) Section 28 of this Act shall apply in respect of each instalment payable under subsection (6) of this section.
-
-(8) If there are 2 or more users of any bore, each user shall be jointly and severally liable with the other user or users to pay the levy under this section in respect of the bore.
-
-1977, No. 33, s. 15IB; 1989, No. 28, s. 7(1)
+*\[Repealed\]*
 
 <a id="DLM195019"></a>
 
 #### 21 Levies payable by holders of pipeline authorisations
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Petroleum Act 1937 or in the Petroleum Pipelines Regulations 1984 shall have the meanings so defined.
+<details><summary>Amendment history</summary>
 
-(2) Every holder of a pipeline authorisation shall pay to the Secretary, within 30 days after receipt of an invoice from the Secretary, a six-monthly levy as provided by this section.
+- In subsection (2) the words “owner of a pipeline” were substituted, as from 1 October 1991, for the words “holder of a pipeline authorisation” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- In subsection (3) the word “owner” was substituted, as from 1 October 1991, for the word “holder” and the words “pipeline authorisation … the pipeline” were substituted, as from 1 October 1991, for the word “authorisation” by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Subsection (5) was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-(3) The amount of the six-monthly levy payable by each holder shall be $80,000 in respect of each authorisation or such lesser amount as may be calculated by the Secretary in accordance with any prescribed formula.
+</details>
 
-(4) The six-monthly levy under this section shall be payable on or before the 31st day of January or the 31st day of July, as the case may be, of the period of 6 months to which it relates.
-
-(5) If any single pipeline authorisation is held by 2 or more holders, each holder shall be jointly and severally liable with the other holder or holders to pay the levy under this section in respect of the authorisation.
-
-1977, No. 33, s. 15IC; 1989, No. 28, s. 7(1)
+*\[Repealed\]*
 
 <a id="DLM195024"></a>
 
 #### 22 Electricity levies
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Electricity Act 1968 shall have the meanings so defined.
+(1) In this section, unless the context otherwise requires, expressions defined in the Electricity Act 1992 shall have the meanings so defined.
 
-(2) Not later than 30 days after the last days of March, June, September, and December in each year, every person or body who or which generates electricity for safe (including the Electricity Corporation of New Zealand Limited) shall supply the Secretary with a true and accurate return of all electricity sold from such generation during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section:
+(2) Not later than 30 days after the last days of March, June, September, and December in each year, every person or body who or which generates electricity for sale (including the Electricity Corporation of New Zealand Limited) shall supply the Secretary with a true and accurate return of all electricity sold from such generation during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section:
 
 Provided that any person or body who or which has sold from such generation less than 500 megawatt hours of electricity during any such period need not supply a return nor pay any levy.
 
@@ -366,29 +300,42 @@ Provided that any person or body who or which has sold from such generation less
 
 (4) All electricity measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made in such manner and by the use of such methods as may be approved by the Secretary.
 
-1977, No. 33, s. 15J; 1987, No. 97, s. 3(1); 1988, No. 134, s. 2
+1977 No 33 s 15J; 1987 No 97 s 3(1); 1988 No 134 s 2
+
+<details><summary>Amendment history</summary>
+
+- In subsection (1) the expression “Electricity Act 1992” was substituted, as from 18 December 1992, for the expression “Electricity Act 1968” by section [178(2)](../1992/122-electricity-act-1992.md#DLM284146) Electricity Act 1992 (1992 No 122).
+
+</details>
 
 <a id="DLM195026"></a>
 
 #### 23 Gas levies
 
-(1) In this section, unless the context otherwise requires, expressions defined in the Gas Act 1982 shall have the meanings so defined.
+(1) In this section, unless the context otherwise requires, expressions defined in the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) shall have the meanings so defined.
 
 (2) Nothing in this section shall apply to gas sold for use as a feedstock or for the generation of electricity or to liquefied petroleum gas.
 
 (3) Not later than 30 days after the last days of March, June, September, and December in each year—
 
-- (a) Every person or body who or which sells piped gas to a franchise holder; and
-- (b) Every person or body who or which sells piped gas directly to a consumer otherwise than pursuant to a franchise, whether authorised to do so under the Gas Act 1982 or any other Act; and
-- (c) Every franchise holder who sells piped gas which is not subject to a levy pursuant to paragraph (a) or paragraph (b) of this subsection—
+- (a) Every person or body who or which sells piped gas to a gas retailer (whether or not that gas retailer is also a gas wholesaler); and
+- (b) Every gas retailer who sells piped gas which is not subject to a levy pursuant to paragraph [(a)](#DLM195026) of this subsection—
 
 shall supply the Secretary with true and accurate returns of the energy content of all such gas that has been so sold during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section.
 
-(4) The levy payable on all piped gas that has been so sold during the said periods of 3 months shall be 2 cents for each complete gigajoule or such lesser amount for each complete gigajoule as may be prescribed.
+(4) Notwithstanding anything in subsection [(3)](#DLM195026) of this section, any person or body who or which has sold, during any period referred to in that subsection in respect of which a levy would, apart from this subsection, be payable under this section by that person or body, less than 10,000 gigajoules of gas need not supply a return, nor pay any levy, in respect of that period.
 
-(5) All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made by the use of methods approved by the Chief Inspecting Engineer.
+(5) The levy payable on all piped gas that has been so sold during the said periods of 3 months shall be 2 cents for each complete gigajoule or such lesser amount for each complete gigajoule as may be prescribed.
 
-1977, No. 33, s. 15K; 1987, No. 97, s. 3(1); 1988, No. 134, s. 3
+(6) All gas measurements made for the purpose of supplying a return and calculating the levy payable under this section shall be made by the use of methods approved by the Secretary.
+
+1977 No 33 s 15K; 1987 No 97 s 3(1); 1988 No 134 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 23 was substituted, as from 1 April 1993, by section [58(2)](../1992/124-gas-act-1992.md#DLM286566) Gas Act 1992 (1992 No 124).
+
+</details>
 
 <a id="DLM195028"></a>
 
@@ -396,36 +343,56 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 (1) In this section—
 
-“Diesel” means a refined petroleum distillate having a viscosity and distillation range intermediate between those of kerosene and light lubricating oil, whether or not it contains additives, intended for use as a fuel in internal combustion engines ignited by compression:
+**Diesel** means a refined petroleum distillate having a viscosity and distillation range intermediate between those of kerosene and light lubricating oil, whether or not it contains additives, intended for use as a fuel in internal combustion engines ignited by compression
 
-“Petrol” means a refined petroleum distillate normally boiling within the limits of 15 degrees Celsius to 220 degrees Celsius, whether or not it contains additives, intended for use as a fuel in spark-ignition internal combustion engines.
+**Petrol** means a refined petroleum distillate normally boiling within the limits of 15 degrees Celsius to 220 degrees Celsius, whether or not it contains additives, intended for use as a fuel in spark-ignition internal combustion engines.
 
-(2) Not later than 30 days after the last days of March, June, September, and December in each year, every person or body who or which is in the business of supplying diesel or petrol by way of wholesale sale shall supply the Secretary with true and accurate returns of all diesel and petrol that has been sold by that person or body (including diesel and petrol sold otherwise than by way of wholesale) during the immediately preceding period of 3 months ended with the said last days of March, June, September, and December, respectively, together with the levy calculated in accordance with this section.
+(2) A levy of 0.025 of a cent, or such lesser amount as may be prescribed, is payable under this section for each complete litre of petrol or diesel sold for use in New Zealand.
 
-(3) The levy payable on all diesel and petrol that has been so sold (whether by way of wholesale or otherwise) during the said periods of 3 months shall be 0.025 of a cent for each complete litre.
+(3) Not later than 30 days after the last days of March, June, September, and December in each year, every person who is in the business of supplying petrol or diesel in New Zealand by way of wholesale or retail sale must—
+
+- (a) supply the Secretary with true and accurate returns of all petrol and diesel—
+  - (i) in respect of which no previous supplier has paid or is liable to pay the levy; and
+  - (ii) that has been sold by the person during the immediately preceding period of 3 months ending with those last days of March, June, September, and December; and
+- (b) pay to the Secretary the levy calculated under subsection [(2)](#DLM195028) on the petrol or diesel so sold.
+
+(3A) A nil return need not be supplied under subsection [(3)](#DLM195028).
 
 (4) Nothing in this section shall apply to diesel or petrol sold for export.
 
-1977, No. 33, s. 1; 1988, No. 134, s. 4; 1989, No. 28, s. 8(1), (2)
+1977 No 33 s 15KA; 1988 No 134 s 4; 1989 No 28 s 8(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 1 July 1998, by section [4](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427285) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68) by inserting the words “or such lesser amount for each complete litre as may be prescribed”.
+- Subsections (2) and (3) were substituted, and subsection (3A) was inserted, as from 1 January 2001, and with application in respect of the levy payable on petrol or diesel sold on or after that date, by section [4](../2000/72-ministry-of-energy-abolition-amendment-act-2000.md#DLM77730) Ministry of Energy (Abolition) Amendment Act 2000 (2000 No 72).
+
+</details>
 
 <a id="DLM195035"></a>
 
 #### 25 Supplementary levies
 
-(1) A supplementary levy calculated at the rate of $300 per hour, or such lesser rate as may be prescribed, shall be payable in respect of any extraordinary inspection of any coal mine, mineral mine, quarry, tunnel, geothermal bore, or operation to which a prospecting licence relates that is carried out by the Ministry under any Act.
+<details><summary>Amendment history</summary>
 
-(2) The levy payable under subsection (1) of this section shall be payable, within 30 days of receipt of an invoice from the Secretary, by the owner of the mine, the occupier of the quarry or tunnel, the person owning or controlling the bore, or the holder of the prospecting licence, as the case may be.
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
 
-(3) The Secretary may from time to time, by notice in the *Gazette*, specify the number of inspections of each class of mine, quarry, tunnel, geothermal bore, or other operation that is expected to be conducted by the Ministry in any year.
+</details>
 
-(4) Nothing in this section shall limit or affect the manner in which any person may carry out such an inspection or exercise any function or power under any Act.
+*\[Repealed\]*
 
-(5) For the purposes of this section, an inspection is an extraordinary inspection if, in the opinion of the Secretary,—
+<a id="DLM195037"></a>
 
-- (a) The inspection is additional to the level of inspection normally required for such a mine, quarry, tunnel, geothermal bore, or operation, as the case may be; and
-- (b) The inspection is conducted as a result of any act or omission by the person liable to pay the levy under subsection (1) of this section or any person acting on behalf of the person liable to pay the levy.
+#### 25A Administration charge
 
-1977, No. 33, s. 15KB; 1989, No. 28, s. 9
+<details><summary>Amendment history</summary>
+
+- Section 25A was substituted, as from 28 September 1993, for the former section (as inserted by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69)) by section 2 Ministry of Energy (Abolition) Amendment Act 1993 (1993 No 140).
+- Sections 15 to 21, 25, and 25A were repealed, as from 1 July 1998, by section [3](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427284) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM195040"></a>
 
@@ -435,18 +402,24 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 (2) Before deciding to grant or not to grant a rebate under this section, the Secretary shall have regard to—
 
-- (a) Section 14 of this Act; and
+- (a) Section [14](#DLM194794) of this Act; and
 - (b) The number of inspections of the operation concerned that were carried out during the period in respect of which the levy was paid or is payable.
 
-1977, No. 33, s. 15KC; 1989, No. 28, s. 9
+1977 No 33 s 15KC; 1989 No 28 s 9
 
 <a id="DLM195041"></a>
 
 #### 27 Due dates for payment
 
-Every levy payable under any of the provisions of sections 15 to 24 of this Act shall be due and payable on the date specified in that behalf in the section under which the levy is payable.
+Every levy payable under any of the provisions of sections [22](#DLM195024), [23](#DLM195026), and [24](#DLM195028) of this Act shall be due and payable on the date specified in that behalf in the section under which the levy is payable.
 
-1977, No. 33, s. 15M; 1989, No. 28, s. 10(2)
+1977 No 33 s 15M; 1989 No 28 s 10(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 27 was amended, as from 1 July 1998, by section [5](../1998/68-ministry-of-energy-abolition-amendment-act-1998.md#DLM427286) Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68) by substituting the expression “22, 23, and 24” for the expression “15 to 24”.
+
+</details>
 
 <a id="DLM195043"></a>
 
@@ -454,7 +427,7 @@ Every levy payable under any of the provisions of sections 15 to 24 of this Act 
 
 If any levy is not paid on or before the date on which it is payable, the person liable to pay it shall pay to the Secretary an additional amount equal to 10 percent of the unpaid amount.
 
-1977, No. 33, s. 15N; 1987, No. 97, s. 3(1)
+1977 No 33 S 15N; 1987 No 97 s 3(1)
 
 <a id="DLM195044"></a>
 
@@ -462,15 +435,19 @@ If any levy is not paid on or before the date on which it is payable, the person
 
 All money payable to the Secretary under this Part of this Act shall be deemed to be payable to the Crown, and may be recovered from the person liable to pay it as a debt due to the Crown.
 
-1977, No. 33, s. 15O; 1987, No. 97, s. 3(1)
+1977 No 33 s 15O; 1987 No 97 s 3(1)
 
 <a id="DLM195045"></a>
 
-#### 30 Payment into Crown Bank Account
+#### 30 Payment into Departmental Bank Account
 
-All money received by the Secretary under this Part of this Act shall be paid into the Crown Bank Account.
+All money received by the Secretary under this Part of this Act shall be paid into the Departmental Bank Account of the responsible department of State.
 
-1977, No. 33, s. 15P; 1987, No. 97, s. 3(1)
+<details><summary>Amendment history</summary>
+
+- Section 30 was substituted, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+
+</details>
 
 <a id="DLM195047"></a>
 
@@ -478,18 +455,18 @@ All money received by the Secretary under this Part of this Act shall be paid in
 
 (1) For the purpose of obtaining any information that may be required by the Secretary for the purposes of this Part of this Act, any person specifically or generally authorised in writing in that behalf by the Secretary may, from time to time—
 
-- (a) Subject to subsection (3) of this section, at any reasonable time enter any land, building, or place, other than a dwellinghouse:
+- (a) Subject to subsection [(3)](#DLM195047) of this section, at any reasonable time enter any land, building, or place, other than a dwellinghouse:
 - (b) Inspect and examine any property and any books, accounts, vouchers, records, or documents:
-- (c) Require any person to produce any books, accounts, vouchers, records, or documents in that person’s possession or under that person’s control, and allow copies of or extracts from any such books, accounts, vouchers, records, or documents to be made or taken:
+- (c) Require any person to produce any books, accounts, vouchers, records, or documents in that person's possession or under that person's control, and allow copies of or extracts from any such books, accounts, vouchers, records, or documents to be made or taken:
 - (d) Require any person to furnish any information or particulars that may be required by the Secretary.
 
 (2) Every such written authorisation shall contain—
 
 - (a) A reference to this section; and
 - (b) The full name of the authorised person; and
-- (c) A statement of the powers conferred on the authorized person by subsection (1) of this section.
+- (c) A statement of the powers conferred on the authorised person by subsection [(1)](#DLM195047) of this section.
 
-(3) Every person exercising any power of entry under subsection (1) of this section shall be in possession of the appropriate written authorisation, and evidence of identity, and shall produce them to the occupier of the land, building, or place—
+(3) Every person exercising any power of entry under subsection [(1)](#DLM195047) of this section shall be in possession of the appropriate written authorisation, and evidence of identity, and shall produce them to the occupier of the land, building, or place—
 
 - (a) If practicable, on first entering the land, building, or place; and
 - (b) Whenever subsequently reasonably required to do so by the occupier.
@@ -498,57 +475,57 @@ All money received by the Secretary under this Part of this Act shall be paid in
 
 - (a) The production to any authorised person of any books, accounts, vouchers, records, or documents; and
 - (b) The furnishing to any authorised person of any information or particulars; and
-- (c) The answering of questions put by any authorized person—
+- (c) The answering of questions put by any authorised person—
 
 under this section as witnesses have in Courts of law.
 
-1977, No. 33, s. 15Q; 1987, No. 97, s. 3(1)
+1977 No 33 s 15Q; 1987 No 97 s 3(1)
 
 <a id="DLM195048"></a>
 
-#### 32 Offence to make incorrect statement, etc.
+#### 32 Offence to make incorrect statement, etc
 
 (1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who—
 
-- (a) Makes any statement knowing that it is both incorrect and material in any information or particulars furnished (whether in writing or not) under section 31 of this Act; or
+- (a) Makes any statement knowing that it is both incorrect and material in any information or particulars furnished (whether in writing or not) under section [31](#DLM195047) of this Act; or
 - (b) Knowingly makes any material omission from any information or particulars so furnished; or
-- (c) Resists, obstructs, deceives or attempts to deceive, any person who is exercising or attempting to exercise any power or function under section 31 of this Act; or
-- (d) Refuses or fails without reasonable excuse to comply with any requirement made under paragraph (c) or paragraph (d) of section 31(1) of this Act.
+- (c) Resists, obstructs, deceives or attempts to deceive, any person who is exercising or attempting to exercise any power or function under section [31](#DLM195047) of this Act; or
+- (d) Refuses or fails without reasonable excuse to comply with any requirement made under paragraph [(c)](#DLM195047) or paragraph [(d)](#DLM195047) of section [31(1)](#DLM195047) of this Act.
 
-(2) Any offence against this section committed by any employee or agent in the course of employment or agency shall be deemed to have been also committed by the employee’s or agent’s employer or principal if it is proved that the act or omission constituting the offence occurred with the employer’s or principal’s authority, permission, or consent.
+(2) Any offence against this section committed by any employee or agent in the course of employment or agency shall be deemed to have been also committed by the employee's or agent's employer or principal if it is proved that the act or omission constituting the offence occurred with the employer's or principal's authority, permission, or consent.
 
-1977, No. 33, s. 15R; 1987, No. 97, s. 3(1)
+1977 No 33 s 15R; 1987 No 97 s 3(1)
 
 <a id="DLM195049"></a>
 
-#### 33 Rates of levies, etc., may be prescribed
+#### 33 Rates of levies, etc, may be prescribed
 
-(1) Without limiting the general power to make regulations conferred by section 35 of this Act but subject to subsection (2) of this section, regulations may be made under that section prescribing amounts or rates of levies, or formulas for calculating levies, lower than the amounts or rates set out in this Part of this Act.
+(1) Without limiting the general power to make regulations conferred by section [35](#DLM195052) of this Act but subject to subsection [(2)](#DLM195049) of this section, regulations may be made under that section prescribing amounts or rates of levies, or formulas for calculating levies, lower than the amounts or rates set out in this Part of this Act.
 
 (2) No such lower amount or rate, or formula, shall be prescribed unless the Minister has consulted those persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
 
-1977, No. 33, s. 15S; 1989, No. 28, s. 11
+1977 No 33 s 15S; 1989 No 28 s 11
 
 <a id="DLM195050"></a>
 
 #### 34 Amount of goods and services tax excluded
 
-It is hereby declared that the levies payable under this Part of this Act are exclusive of goods and services tax under the Goods and Services Tax Act 1985.
+It is hereby declared that the levies payable under this Part of this Act are exclusive of goods and services tax under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
-1977, No. 33, s. 15T; 1989, No. 28, s. 12
+1977 No 33 s 15T; 1989 No 28 s 12
 
 <a id="DLM195051"></a>
 
-## Part IV Miscellaneous Provisions
+## Part 4 Miscellaneous provisions
 
 <a id="DLM195052"></a>
 
 #### 35 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) Requiring specified classes of users or intending users of energy or of sources of energy to supply to the Secretary prescribed information as to—
-  - (i) The lands, forms, and sources of energy used or to be used by them; and
+  - (i) The kinds, forms, and sources of energy used or to be used by them; and
   - (ii) The purposes for which they are so used or to be used; and
   - (iii) The means by which they are so used or to be used; and
   - (iv) Changes or proposed changes in the kinds, forms, or sources of energy so used or to be used, or in the quantities so used or to be used:
@@ -556,10 +533,28 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (c) Prescribing specifications to which refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
 - (d) Requiring persons who sell refined petroleum products to consumers to display or provide information as to the price, quality, quantity, or nature of such refined petroleum products:
 - (e) Prescribing standards or specifications for fuel tank inlets on motor vehicles:
-- (f) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000:
+- (f) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
 - (g) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-1977, No. 33, s. 28
+(2) The following may be incorporated by reference into a regulation made under subsection [(1)](#DLM195052):
+
+- (a) Standards, procedures, or test methods of international organisations:
+- (b) Any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the regulation.
+
+(3) Any material incorporated in a regulation by reference under subsection [(2)](#DLM195052) is part of the regulation; and, unless otherwise provided in the regulations, every amendment made by the person or organisation originating the material is part of the regulation.
+
+(4) The Secretary must make copies of all material and any amendments incorporated in regulations by reference under subsections [(2)](#DLM195052) and [(3)](#DLM195052) available for inspection, free of charge, at the head office of the Ministry.
+
+(5) Any material incorporated by reference has no effect until it is made available for inspection in accordance with subsection [(4)](#DLM195052).
+
+1977 No 33 s 28
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (f) was amended, as from 28 July 1997, by section [2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50) by substituting the expression “$10,000” for the expression “$1,000”.
+- Subsections (2) to (5) were inserted, as from 7 May 1999, by section [2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
+
+</details>
 
 <a id="DLM195055"></a>
 
@@ -567,7 +562,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (1) The Minister may, from time to time, by notice in writing to any person engaged in the importation, distribution, or refining of petroleum, or the distribution of refined petroleum products, require that person to supply to the Minister, by a date specified in the notice, such information in relation to the price of petroleum or refined petroleum products, either in New Zealand or elsewhere, or such particulars with respect to the importation or distribution of refined petroleum products, as the Minister shall specify in the notice.
 
-(2) All information and all particulars required by a notice under subsection (1) of this section shall be furnished in such form as the Minister may require and, if the Minister so requires, shall be certified by the person supplying the same as being correct to the best of that person’s knowledge and belief.
+(2) All information and all particulars required by a notice under subsection [(1)](#DLM195055) of this section shall be furnished in such form as the Minister may require and, if the Minister so requires, shall be certified by the person supplying the same as being correct to the best of that person's knowledge and belief.
 
 <a id="DLM195056"></a>
 
@@ -575,11 +570,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (1) Every person commits an offence against this Act who, without sufficient reason (the proof whereof shall be on that person),—
 
-- (a) Fails to furnish, within the time specified in a notice given to that person under section 36(1) of this Act, the information or particulars required by that notice; or
-- (b) Furnishes, in response to a notice given to that person under section 36(1) of this Act, any information or particulars that to that person’s knowledge is false or misleading in any material particular; or
-- (c) Refuses or fails to furnish to the Minister any information or particulars in the form in which it is required by a notice under section 36(1) of this Act.
+- (a) Fails to furnish, within the time specified in a notice given to that person under section [36(1)](#DLM195055) of this Act, the information or particulars required by that notice; or
+- (b) Furnishes, in response to a notice given to that person under section [36(1)](#DLM195055) of this Act, any information or particulars that to that person's knowledge is false or misleading in any material particular; or
+- (c) Refuses or fails to furnish to the Minister any information or particulars in the form in which it is required by a notice under section [36(1)](#DLM195055) of this Act.
 
-(2) Every person who commits an offence against subsection (1) of this section shall be liable on summary conviction to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
+(2) Every person who commits an offence against subsection [(1)](#DLM195056) of this section shall be liable on summary conviction to a fine not exceeding $2,000 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued.
 
 <a id="DLM195057"></a>
 
@@ -593,128 +588,88 @@ After the commencement of this section, all regulations made under the Ministry 
 
 Notwithstanding the repeal of the Ministry of Energy Act 1977 effected by this Act, any levies that are, immediately before the commencement of this section, payable to the Secretary of Energy, shall from the commencement of this section, become payable to the Secretary as if they were payable under this Act.
 
-**SCHEDULES**
+<a id="DLM195059"></a>
 
-<a id="LMS1479709"></a>
+## Schedule 1 Enactments amended
 
-## FIRST SCHEDULE Enactments Amended
-
-Section 5
+Section [5](#DLM194767)
 
 | Title of Act | Amendment |
 | --- | --- |
-| 1925, No. 38—The Electric Power Boards Act 1925(Reprinted, 1976, Vol. 4, p. 3465) | By repealing the definition of the term “Minister” in section 2(1) (as substituted by section 18(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 82(qa) (as inserted by section 8 of the Electric Power Boards Amendment Act 1979) the words “of Energy”. |  |
-| 1930, No. 42—The Electrical Supply Authorities Association Act 1930(Reprinted, 1976, Vol. 5, p. 3569) | By inserting in section 2, after the definition of the term “Board”, the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 11(e)(i) (as inserted by section 18(1) of the Ministry of Energy Act 1977) the words “the Minister of Energy”, and substituting the words “any Minister of the Crown”. |  |
-| 1936, No. 25—The Southland Electric Power Supply Act 1936 (R.S. Vol. 11, p. 381) | By omitting from section 8(2)(e) (as amended by section 18(1) of the Ministry of Energy Act 1977) and from section 8(3) (as amended by section 18(1) of the Ministry of Energy Act 1977) the words “Minister of Energy”, and substituting in each case the words “Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act”. |
-| 1987, No. 27—The Petroleum Act 1937 (R.S. Vol. 7, p. 649) | By repealing the definition of the term “Minister” in section 2(1) (as substituted by section 25 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing the definition of the term “Secretary” in section 2(1) (as substituted by section 25 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from sections 29(4), 30(4), and 32(3) (in each case as amended by section 25 of the Ministry of Energy Act 1977) the words “of Energy”. |  |
-| By omitting from sections 56(4) (as substituted by section 13 of the Petroleum Amendment Act 1982) and 56(5) (as inserted by section 13 of the Petroleum Amendment Act 1982) the words “of Energy”. |  |
-| 1945, No. 41—The Atomic Energy Act 1945 (R.S. Vol. 1, p. 189) | By repealing the definition of the term “Minister” in section 2 (as substituted by section 24 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By inserting in section 2, after the definition of the term “Prescribed substance”, the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from sections 4(1), 4A (2), 4B (3), and 16 (as amended in each case by section 24 of the Ministry of Energy Act 1977) the words “of Energy”. |  |
-| 1950, No. 93—The Finance Act 1950 (R.S. Vol. 11, p. 387) | By repealing the definition of the term “Minister” in section 42(1) (as substituted by section 18(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| 1953, No. 102—The Geothermal Energy Act 1953(Reprinted, 1975, Vol. 3, p. 2019) | By repealing the definition of the term “Minister” in section 2 (as substituted by section 22 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 8(1) (as amended by section 22 of the Ministry of Energy Act 1977 and as further amended by section 2(1) of the Geothermal Energy Amendment Act 1988) the words “, the Minister of Energy and the Minister of Trade and Industry”, and substituting the words “and the Minister”. |  |
-| By omitting from section 16A(1) (as inserted by section 22 of the Ministry of Energy Act 1977), section 16A(2) (as so inserted), section 17(3) (as amended by section 22 of the Ministry of Energy Act 1977) the words “of Energy”. |  |
-| 1959, No. 32—The Construction Act 1959 (R.S. Vol. 23, p. 227) | By omitting from the proviso to section 3(6) (as substituted by section 84 of the Quarries and Tunnels Act 1982) the words “, acting with the concurrence of the Minister of Energy,”. |
-| 1959, No. 46—The Electric Linemen Act 1959(Reprinted, 1976, Vol. 4, p. 3445) | By repealing the definition of the term “Minister” in section 2 (as substituted by section 18(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing the definition of the term “Ministry”’ in section 2 (as inserted by section 18(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Ministry' means, subject to any enactment, the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| 1959, No. 100—The Iron and Steel Industry Act 1959 (R.S. Vol. 9, p. 187) | By repealing the definition of the term “Minister” in section 2 (as substituted by section 23 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 7A(1), (2), and (5) (as inserted by section 4 of the Iron and Steel Industry Amendment Act 1965, and as amended by section 23 of the Ministry of Energy Act 1977) the words “of Energy”. |  |
-| 1963, No. 23—The Manapouri-Te Anau Development Act 1963 (R.S. Vol. 16, p. 389) | By repealing the definition of the term “Minister in section 2 (as amended by section 18(3)(a) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing section 4A(3) (as amended by section 65(1) of the Conservation Act 1987), and substituting the following subsection:<br>(“(3) Details of any departure from the operating guidelines shall be reported as soon as practicable to the Minister and the Minister of Conservation, and shall be included in the annual report of the department of State for the time being responsible for the administration of this Act made under section 30 of the State Sector Act 1988.” |  |
-| By omitting from section 7 (as amended by section 18(3)(a) of the Ministry of Energy Act 1977) the words “of Energy”. |  |
-| 1968, No. 125—The Electricity Act 1968 (R.S. Vol. 6, P. 271) | By repealing the definition of the term “Minister” in section 2 (as substituted by section 17(2) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing the definition of the term “Ministry’ in section 2 (as inserted by section 17(2) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Ministry' means, subject to any enactment, the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By repealing the definition of the term “Secretary” in section 2(1) (as inserted by section 20(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act”. |  |
-| 1971, No. 25—The Mining Act 1971 (R.S. Vol. 17, p. 355) | By repealing the definition of the term “Minister” in section 5(1) (as substituted by section 28 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing the definition of the term “Secretary” in section 5(1) (as substituted by section 23 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from the proviso to section 26(4) (as inserted by section 65(1) of the Conservation Act 1987) and from the proviso to section 26(5) (as inserted by section 65(1) of the Conservation Act 1987) the words “of Energy”. |  |
-| By inserting, after section 240, the following section:<br>#### “240a Delegation of powers by Minister<br>Notwithstanding anything in section 28 of the State Sector Act 1988, the Minister may not delegate any power conferred on the Minister by Part III of this Act, or by any of sections 128, 129, and 145 of this Act.” |  |
-| 1976, No. 69—The Plumbers, Gasfitters, and Drainlayers Act 1976 | By omitting from section 57(2A) (as substituted by section 8 of the Plumbers, Gasfitters, and Drainlayers Amendment Act 1980) the words “Secretary of Energy”, and substituting the words “chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Gas Act 1982”. |
-| 1976, No. 71—The Energy Resources Levy Act 1976 | By repealing the definition of the term “Secretary” in section 2(1) (as inserted by section 20(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from sections 36(1) and 37(1)(a) (as amended in each case by section 20(1) of the Ministry of Energy Act 1977) the words “of Energy”. |  |
-| 1976, No. 155—The International Energy Agreement Act 1976 | By repealing the definition of the term “Minister” in section 2 (as substituted by section 25 of the Ministry of Energy Act 1977), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown for the time being responsible for the administration of this Act:”. |
-| 1979, No. 21—The Coal Mines Act 1979 | By repealing the definition of the term “Minister” in section 2(1), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing the definition of the term “Secretary” in section 2(1), and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from sections 21(4), 106(1), 106(4), 110A (as inserted by section 2 of the Coal Mines Amendment Act 1983), 200, 204(4), 205(4), and 266(d) the words “of Energy”. |  |
-| By omitting from section 210(2)(a) the words “Deputy Secretary of Energy”, and substituting the word “Secretary”. |  |
-| 1979, No. 139—The Electrical Registration Act 1979 | By repealing the definition of the term “Minister” in section 2, and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By inserting in section 2, after the definition of the term “Registrar”, the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from sections 3(2), (3), and (4), 38(4), 39(4), 40(1) and (6), 41(1), 42, and 47(1)(b) the words “of Energy”. |  |
-| By repealing paragraph (a) of section 4(2), and substituting the following paragraph:<br>(“(a) One person, being an employee of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act, appointed by the Minister for the purpose, who shall be Chairman:”. |  |
-| By omitting from section 5(1) the words “Deputy Secretary of Energy, Electricity Division”, and substituting the words “person appointed under section 4(2)(e) of this Act”. |  |
-| By omitting from section 8(5) the words “of the Ministry of Energy”. |  |
-| 1981, No. 12—The Petroleum Demand Restraint Act 1981 | By repealing the definition of the term “Minister” in section 2, and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By inserting in section 2, after the definition of the term “Production”, the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from section 4(1)(f) the words “of Energy”. |  |
-| 1982, No. 18—The Quarries and Tunnels Act 1982 | By repealing the definition of the term “Deputy Secretary” in section 3. |
-| By repealing the definition of the term “Minister” in section 3, and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By inserting in section 3, after the definition of the term “Prescribed”, the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| By omitting from sections 4(3), 5(3), 40(2), 40(5), 40(6), 40(7), 40(8), 40(11), 69(3), 70(2), 70(5), 70(6), 70(7), 70(8), 70(11), 74(5), 74(6), 75(1), and 80(1) the words “Deputy Secretary”, and substituting in each case the word “Secretary” |  |
-| 1982, No. 27—The Gas Act 1982 | By repealing the definition of the term “Minister” in section 2(1), and substituting the following definition:<br>“'Minister' means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By repealing the definition of the term “Secretary” in section 2(1), and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |  |
-| 1987, No. 88—The Official Information Amendment Act 1987 | By omitting so much of the Third Schedule as relates to section 28(2) and (3) of the Ministry of Energy Act 1977. |
-| 1989, No. 44—The Public Finance Act 1989 | By omitting so much of the First Schedule as relates to the Ministry of Energy Act 1977. |
+| 1925, No 38-The Electric Power Boards Act 1925 (Reprinted, 1976, Vol 4, p 3465) | By omitting from section 82(qa) (as inserted by section 8 of the Electric Power Boards Amendment Act 1979) the words **of Energy**. |
+|  |  |
+| 1945, No 41-The [Atomic Energy Act 1945](../1945/41-atomic-energy-act-1945.md#DLM239212) (RS Vol 1, p 189) | By repealing the definition of the term **Minister** in section [2](../1945/41-atomic-energy-act-1945.md#DLM239218) (as substituted by section 24 of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By inserting in section 2, after the definition of the term **Prescribed substance**, the following definition:<br>**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act |
+|  |  |
+| 1950, No 93-The Finance Act 1950 (RS Vol 11, p 387) | By repealing the definition of the term **Minister** in section 42(1) (as substituted by section 18(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>. |
+|  |  |
+| 1963, No 23-The [Manapouri-Te Anau Development Act 1963](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348211) (RS Vol 16, p 389) | By repealing the definition of the term **Minister** in section [2](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348219) (as amended by section 18(3)(a) of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By repealing section [4A(3)](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348242) (as amended by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)), and substituting the following subsection:<br>(3) Details of any departure from the operating guidelines shall be reported as soon as practicable to the Minister and the Minister of Conservation, and shall be included in the annual report of the department of State for the time being responsible for the administration of this Act made under section 30 of the State Sector Act 1988<br>.<br>By omitting from section [7](../1963/23-manapouri-te-anau-development-act-1963.md#DLM348254) (as amended by section 18(3)(a) of the Ministry of Energy Act 1977) the words “of Energy”. |
+|  |  |
+| 1976, No 71-The [Energy Resources Levy Act 1976](../1976/71-energy-resources-levy-act-1976.md#DLM439694) | By repealing the definition of the term **Secretary** in section [2(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439800) (as inserted by section 20(1) of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section s [36(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439941) and [37(1)(a)](../1976/71-energy-resources-levy-act-1976.md#DLM439944) (as amended in each case by section 20(1) of the Ministry of Energy Act 1977) the words “of Energy”. |
+| 1976, No 155-The [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509) | By repealing the definition of the term **Minister** in section [2](../1976/155-international-energy-agreement-act-1976.md#DLM440515) (as substituted by section 25 of the Ministry of Energy Act 1977), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown for the time being responsible for the administration of this Act<br>. |
+|  |  |
+| 1981, No 12-The [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) | By repealing the definition of the term **Minister** in section 2, and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By inserting in section 2, after the definition of the term **Production**, the following definition:<br>**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section [4(1)(f)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) the words “of Energy”. |
+|  |  |
+| 1987, No 88-The [Official Information Amendment Act 1987](../1987/8-official-information-amendment-act-1987.md#DLM101320) | By omitting so much of Schedule [3](../1987/8-official-information-amendment-act-1987.md#DLM101358) as relates to section 28(2) and (3) of the Ministry of Energy Act 1977. |
+| 1989, No 44-The [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808) | By omitting so much of Schedule [1](44-public-finance-act-1989.md#DLM163182) as relates to the Ministry of Energy Act 1977. |
 
-<a id="LMS1479710"></a>
+<details><summary>Amendment history</summary>
 
-## SECOND SCHEDULE Repeals
+- In this Schedule, items relating to the following Acts have been omitted:
+- Section 2(1) Electric Power Boards Act 1925 (1925 No 38), as from 8 August 1990, by section 12(2)(d) Electric Power Boards Amendment Act 1990 (1990 No 94).
+- The Electrical Supply Authorities Association Act 1930 (1930 No 42) by section 10 Electricity Supply Association Amendment Act 1987 (1987 No 137) (impliedly).
+- The Petroleum Act 1937 (1937 No 27), the Geothermal Energy Act 1953 (1953 No 102), the Construction Act 1959 (1959 No 32) (impliedly), the Mining Act 1971 (1971 No 25), the Coal Mines Act 1979 (1979 No 21), and the Quarries and Tunnels Act 1982 (1982 No 18), as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
+- Southland Electric Power Supply Act 1936, as from 30 June 1994, by section [36(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/147-southland-electricity-act-1993.md) Southland Electricity Act 1993 (1993 No 147). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/111-southland-electricity-act-commencement-order-1994.md) [Southland Electricity Act Commencement Order 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/111-southland-electricity-act-commencement-order-1994.md) (SR 1994/111).
+- Sections 4, 4A and 4B Atomic Energy Act 1945 (1945 No 41) and the Iron and Steel Industry Act 1959 (1959 No 100), as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69).
+- The Electric Linemen Act 1959 (1959 No 46), the Electricity Act 1968 (1968 No 125), and the Electrical Registration Act 1979 (1979 No 139), as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
+- The Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69), as from 1 April 1993, by section 23(c) Plumbers, Gasfitters, and Drainlayers Amendment Act 1992 (1992 No 125).
+- The Gas Act 1982 (1982 No 18), as from 1 April 1993, by section [58(2)](../1992/124-gas-act-1992.md#DLM286566) Gas Act 1992 (1992 No 124).
 
-Section 6
+</details>
 
-1977, No. 33—The Ministry of Energy Act 1977. (R.S. Vol. 21, p. 517.)
+<a id="DLM195086"></a>
 
-1981, No. 78—The Ministry of Energy Amendment Act 1981. (R.S. Vol. 21, p. 553.)
+## Schedule 2 Repeals
 
-1983, No. 81—The Ministry of Energy Amendment Act 1983. (R.S. Vol. 21, p. 553.)
+Section [6](#DLM194768)
 
-1985, No. 196—The Ministry of Energy Amendment Act 1985. (R.S. Vol. 21, p. 554.)
+- 1977, No 33—The Ministry of Energy Act 1977. (RS Vol 21, p 517.)
+- 1981, No 78—The Ministry of Energy Amendment Act 1981. (RS Vol 21, p 553.)
+- 1983, No 81—The Ministry of Energy Amendment Act 1983. (RS Vol 21, p 553.)
+- 1985, No 196—The Ministry of Energy Amendment Act 1985. (RS Vol 21, p 554.)
+- 1987, No 97—The Ministry of Energy Amendment Act 1987. (RS Vol 21, p 554.)
+- 1988, No 134—The Ministry of Energy Amendment Act 1988.
+- 1989, No 28—The Ministry of Energy Amendment Act 1989
 
-1987, No. 97—The Ministry of Energy Amendment Act 1987. (R.S. Vol. 21, p. 554.)
+<a id="DLM195087"></a>
 
-1988, No. 134—The Ministry of Energy Amendment Act 1988.
-
-1989, No. 28—The Ministry of Energy Amendment Act 1989.
-
-<a id="LMS1479713"></a>
-
-## THIRD SCHEDULE Consequential Amendments to Regulations
+## Schedule 3 Consequential amendments to regulations
 
 Section 7(1)
 
 | Title | Amendment |
 | --- | --- |
-| The Geothermal Energy Regulations 1961 (S.R. 1961/124) | By revoking the definition in regulation 2(1) of the term “Secretary”, and substituting the following definition:<br>“'Secretary' means the chief executive of the department of State for the time being responsible for the administration of the Act:”. |
-| The Mining (Safety) Regulations 1973 (S.R. 1973/82) | By omitting from regulation 3(4) the words “, Ministry of Energy, Wellington”. |
-| The Electrical Wiring Regulations 1976 (S.R. 1976/38) | By revoking the definition in regulation 2(1) of the term “Secretary”. |
-| By omitting from regulations 5(2)(b) and 10(6) the words “Ministry of Energy”, and substituting in each case the word “Secretary”. |  |
-| The Petroleum Regulations 1978 (S.R. 1978/255) | By omitting from regulations 5(1), 6, 7(1), and 18(1) the words “Ministry of Energy”, and substituting in each case the words “department of State for the time being responsible for the administration of the Act”. |
-| The Electrical Wiring Regulations 1976, Amendment No. 1 (S.R. 1979/184) | By revoking regulation 2(2). |
-| The Coal Mines (Electrical) Regulations 1980 (S.R. 1980/51) | By omitting from regulation 6(3) the words “New Zealand Electricity Division of the Ministry of Energy”, and substituting the word “Secretary”. |
-| The Electrical Registration Regulations 1980 (S.R. 1980/225) | By omitting from regulations 27(1), 27(3), and 54 the words “Secretary of Energy”, and substituting in each case the word “Secretary”. |
-| By omitting from regulation 57 the words “Ministry of Energy”, and substituting the word “Secretary”. |  |
-| The Mining Regulations 1981 (S.R. 1981/347) | By revoking regulation 29(1)(c), and substituting the following paragraph: “(c) The Secretary:”. |
-| The Quarries Regulations 1983 (S.R. 1983/39) | By omitting from regulation 3(4) the words “, Ministry of Energy, Wellington”. |
-| The Tunnels Regulations 1983 (S.R. 1983/40) | By omitting from regulation 3(4) the words, “Ministry of Energy, Wellington”. |
-| By omitting from regulation 109(1) the words “of Energy”. |  |
-| The Electrical Supply Regulations 1984 (S.R. 1984/167) | By revoking the definitions in regulation 2(1) of the terms “Minister” and “Secretary”. |
-| The Coal Mines (Opencast Coal Mines) Regulations 1986 (S.R. 1986/277) | By omitting from regulations 14(5), 14(6), and 25(1)(b) the words “Ministry of Energy”, and substituting in each case the word “Secretary”. |
-| By omitting from regulation 3(4) the words “, Mines Division, Ministry of Energy, Wellington”. |  |
-| The Ministry of Energy (Petroleum Products Specifications) Regulations 1988 (S.R. 1988/303) | By omitting from regulation 6(a) the words “of Energy”. |
+| The [Geothermal Energy Regulations 1961](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15784) (SR 1961/124) | By revoking the definition in regulation [2(1)](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15790) of the term **Secretary**, and substituting the following definition:<br>**Secretary** means the chief executive of the department of State for the time being responsible for the administration of the Act<br>. |
+|  |  |
+| The Electrical Wiring Regulations 1976 (SR 1976/38) | By revoking the definition in regulation 2(1) of the term **Secretary**.<br>By omitting from regulations 5(2)(b) and 10(6) the words “Ministry of Energy”, and substituting in each case the word “Secretary” |
+|  |  |
+| The Ministry of Energy (Petroleum Products Specifications) Regulations 1988 (SR 1988/303) | By omitting from regulation 6(a) the words **of Energy**. |
 
-<a id="LMS1479715"></a>
+<details><summary>Amendment history</summary>
 
-## FOURTH SCHEDULE Orders Revoked
+- In this Schedule, items relating to the following have been omitted:
+- The Coal Mines (Electrical) Regulations 1980 (SR 1980/51), the Coal Mines (Opencast Coal Mines) Regulations 1986 (SR 1986/277), the Mining (Safety) Regulations 1973 (SR 1973/82), the Quarries Regulations 1983 (SR 1983/39) (impliedly), and the Tunnels Regulations 1983 (SR 1983/40) (impliedly), as from 1 April 1993, by section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) Health and Safety in Employment Act 1992 (1992 No 96).
+- The Electrical Wiring Regulations 1976 (SR 1976/38), the Electrical Registration Regulations 1980 (SR 1980/225), and the Electrical Supply Regulations 1984 (SR 1984/167), as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
+- The Petroleum Regulations 1978 (SR 1978/255) and the Mining Regulations 1981 (SR 1981/347) (both impliedly), as from 1 October 1991, by sections [121](../1991/70-crown-minerals-act-1991.md#DLM247364) and [120(2)](../1991/70-crown-minerals-act-1991.md#DLM247363) respectively Crown Minerals Act 1991 (1991 No 70).
 
-Section 8
+</details>
+
+<a id="DLM195095"></a>
+
+## Schedule 4 Orders revoked
+
+Section [8](#DLM194770)
 
 | Title | Statutory Regulations Serial Number |
 | --- | --- |
 | The Ministry of Energy Act Commencement Order 1978 | 1978/66 |
-| The Ministry of Energy Act Commencement Order (No. 2) 1978 | 1978/83 |
-
-This Act is administered in the Ministry of Commerce.
+| The Ministry of Energy Act Commencement Order (No 2) 1978 | 1978/83 |
