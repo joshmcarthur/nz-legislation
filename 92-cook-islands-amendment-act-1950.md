@@ -9,296 +9,290 @@ assent: "1950-12-01"
 
 # Cook Islands Amendment Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/92-cook-islands-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/92-cook-islands-amendment-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/92-cook-islands-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/92/en/1950-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/92-cook-islands-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/92-cook-islands-amendment-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/92-cook-islands-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/92/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 December 1950
 
-An Act to Amend the Cook Islands Act, 1915.
+This Act is administered in the Ministry of Foreign Affairs and Trade.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to amend the Cook Islands Act 1915
 
 <a id="DLM263615"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Cook Islands Amendment Act, 1950, and shall be read together with and deemed part of the Cook Islands Act, 1915 (hereinafter referred to as the principal Act).
+This Act may be cited as the Cook Islands Amendment Act 1950, and shall be read together with and deemed part of the [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593) (hereinafter referred to as the principal Act).
 
 <a id="DLM263616"></a>
 
-## Part I Native Antiquities
+## Part 1 Native Antiquities
 
 <a id="DLM263617"></a>
 
-#### 2 Interpretation.
+#### 2 Interpretation
 
-In this Part of this Act the expression “Native antiquities” includes Native relics, articles manufactured with ancient Native tools and according to Native methods, and all other articles or things of historical or scientific value or interest and relating to the Cook Islands, but does not include any botanical or mineral collections or specimens.
+In this Part of this Act the expression **Native antiquities** includes Native relics, articles manufactured with ancient Native tools and according to Native methods, and all other articles or things of historical or scientific value or interest and relating to the Cook Islands, but does not include any botanical or mineral collections or specimens.
 
 <a id="DLM263619"></a>
 
-#### 3 Minister may acquire Native antiquities.
+#### 3 High Commissioner may acquire Native antiquities
 
-The Minister may acquire on behalf of His Majesty for the benefit of the people of the Cook Islands such Native antiquities as he deems expedient, and may provide for the safe custody of the same.
+The High Commissioner may acquire on behalf of Her Majesty for the benefit of the people of the Cook Islands such Native antiquities as he thinks expedient, and may provide for their safe custody.
+
+<details><summary>Amendment history</summary>
+
+- The original section 3 was amended, as from 7 June 1965, by section 3 Cook Islands Amendment Act 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 3 was substituted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
 
 <a id="DLM263622"></a>
 
-#### 4 Native antiquities to be offered for sale before exportation.
+#### 4 Native antiquities to be offered for sale before exportation
 
-It shall not be lawful to remove from the Cook Islands any Native antiquities without first offering the same for sale to the Minister on behalf of His Majesty for the benefit of the people of the Cook Islands.
+It shall not be lawful to remove from the Cook Islands any Native antiquities without first offering them for sale to the High Commissioner on behalf of Her Majesty for the benefit of the people of the Cook Islands.
+
+<details><summary>Amendment history</summary>
+
+- The original section 4 was amended, as from 7 June 1965, by section 3 Cook Islands Amendment Act 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 4 was substituted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
 
 <a id="DLM263625"></a>
 
-#### 5 Power to detain Native antiquities attempted to be exported.
+#### 5 Power to detain Native antiquities attempted to be exported
 
 It shall be the duty of all constables and officers of Customs to seize and detain any Native antiquities attempted to be removed from the Cook Islands contrary to the provisions of this Part of this Act.
 
 <a id="DLM263626"></a>
 
-#### 6 Exporting Native antiquities without permission.
+#### 6 Exporting Native antiquities without permission
 
-(1) Every person who, without the express permission in writing of the Minister, exports from the Cook Islands any Native antiquities commits an offence, and shall be liable to a fine not exceeding one hundred pounds.
+(1) Every person who, without the express permission in writing of the High Commissioner, exports from the Cook Islands any Native antiquities commits an offence, and shall be liable to a fine not exceeding $200.
 
-(2) Notice of the intention to export any Native antiquities shall be given by the exporter to the Collector or other proper officer of Customs at least twenty-four hours before shipment.
+(2) Notice of the intention to export any Native antiquities shall be given by the exporter to the Collector or other proper officer of Customs at least 24 hours before shipment.
 
-(3) Any Native antiquities entered for export contrary to this Part of this Act shall be deemed to be forfeited, and shall vest in His Majesty for the benefit of the people of the Cook Islands:
+(3) Any Native antiquities entered for export contrary to this Part of this Act shall be deemed to be forfeited, and shall vest in Her Majesty for the benefit of the people of the Cook Islands:
 
-Provided that the Minister may, after inquiry, cancel the forfeiture if he thinks fit.
+Provided that the High Commissioner may, after inquiry, cancel the forfeiture if he thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by substituting the words “Niue or, without the consent of the High Commissioner, exports from the Cook Islands other than Niue” for the words “the Cook Islands”.
+- Subsection (1) was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “the High Commissioner, exports from the Cook Islands” for the words “Minister, exports from Niue or, without the consent of the High Commissioner, exports from the Cook Islands other than Niue”.
+- The original proviso to subsection (3) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1).
+- The proviso to subsection (3) was substituted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
 
 <a id="DLM263631"></a>
 
-#### 7 Power to remove antiquities in certain cases.
+#### 7 Power to remove antiquities in certain cases
 
-Nothing in this Part of this Act shall be deemed to prevent any person who has offered any Native antiquities for sale as provided by section four hereof from removing those Native antiquities from the Cook Islands, if he has previously obtained the permission in writing of the Minister.
+Nothing in this Part of this Act shall be deemed to prevent any person who has offered any Native antiquities for sale as provided by section [4](#DLM263622) of this Act from removing those Native antiquities from the Cook Islands, if he has previously obtained the permission in writing of the High Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- The original section 7 was amended, as from 7 June 1965, by section 3 Cook Islands Amendment Act 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 7 was substituted, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
 
 <a id="DLM263634"></a>
 
-#### 8 Right to copy of antiquities intended to be exported.
+#### 8 Right to copy of antiquities intended to be exported
 
-(1) On any application for permission to export any Native antiquities the Minister may, if he thinks fit, make it a condition of the granting of the application that the owner thereof allows them to be copied, by photography, cast, or otherwise, in such manner and by such person as the Minister directs.
+(1) On any application for permission to export any Native antiquities the High Commissioner may, if he thinks fit, make it a condition of the granting of the application that the owner thereof allows them to be copied, by photography, cast, or otherwise, in such manner and by such person as the High Commissioner directs.
 
-(2) Every such copy shall be the property of His Majesty for the benefit of the people of the Cook Islands.
+(2) Every such copy shall be the property of Her Majesty for the benefit of the people of the Cook Islands.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by substituting the words “or, as the case may be, the High Commissioner may, if he thinks fit” for the words “may, if he thinks fit”.
+- Subsection (1) was further amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by substituting the words “Minister, or as the case may be, the High Commissioner directs” for the words “Minister directs”.
+- Subsection (1) was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “the High Commissioner may, if he thinks fit” for the words “the Minister or, as the case may be, the High Commissioner may, if he thinks fit”.
+- Subsection (1) was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “the High Commissioner directs” for the words “the Minister or, as the case may be, the High Commissioner directs”.
+
+</details>
 
 <a id="DLM263639"></a>
 
-#### 9 Minister to decide what articles come under this Part.
+#### 9 High Commissioner to decide what articles come under this Part
 
-In case any dispute arises as to whether any article or thing comes within the scope of this Part of this Act, that dispute shall be determined by the Minister, whose decision thereon shall be final.
+In case any dispute arises as to whether any article or thing comes within the scope of this Part of this Act, that dispute shall be determined by the High Commissioner, whose decision thereon shall be final.
+
+<details><summary>Amendment history</summary>
+
+- Section 9 was amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by inserting the words “in the case of an article in Niue, and by the High Commissioner in any other case”.
+- Section 9 was further amended, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39) by substituting the words “the High Commissioner” for the words “the Minister in the case of an article in Niue, and by the High Commissioner in any other case”.
+
+</details>
 
 <a id="DLM263642"></a>
 
-#### 10 Regulations.
+#### 10
 
-The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:—
+<details><summary>Amendment history</summary>
 
-- (a) Prescribing the duties and powers of constables and officers of Customs in enforcing the provisions of this Part of this Act:
-- (b) Prescribing penalties for the breach of any such regulation:
-- (c) Prescribing anything required for the more effectual carrying out of the provisions of this Part of this Act.
+- Section 10 was repealed, as from 1 January 1967, by section [2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/39-cook-islands-amendment-act-1966.md) Cook Islands Amendment Act 1966 (1966 No 39).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM263644"></a>
 
-## Part II Miscellaneous Amendments of Principal Act
+## Part 2 Miscellaneous Amendments of Principal Act
 
 <a id="DLM263645"></a>
 
-#### 11 Land owned by descendants of Natives to be Native freehold land.
+#### 11
 
-(1) Section two of the principal Act is hereby amended as follows:—
-
-- (a) By inserting in the definition of the term “Native freehold land”, after the words “owned by a Native”, the words “or a descendant of a Native”:
-- (b) By repealing the proviso to that definition.
+(1) This subsection amended the definition of the term **Native freehold land** in s [2](../1915/40-cook-islands-act-1915.md#DLM182101) of the principal Act.
 
 (2) All land which or an undivided share in which on the passing of this Act is beneficially vested in fee simple in a descendant of a Native who has derived his title thereto by intestate succession shall be deemed as from the passing of this Act to be Native freehold land:
 
 Provided that nothing in this subsection shall affect the rights of any person under any alienation, lease, or mortgage or other charge, encumbrance, or disposition in existence on the passing of this Act.
 
-(3) The enactments specified in the First Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+(3) The enactments specified in Schedule [1](#DLM263661) to this Act are hereby amended in the manner indicated in that Schedule.
 
 <a id="DLM263646"></a>
 
-#### 12 Seditious offences.
+#### 12
 
-The principal Act is hereby amended by inserting after section one hundred and seventy-seven, the following new section:—
+<details><summary>Amendment history</summary>
 
-> #### “177a
->
-> (“(1) A seditious intention is an intention to excite disaffection against His Majesty, or against the Parliament or Government of New Zealand, or against the Government of the Cook Islands, or to excite such hostility or ill will between different classes of the inhabitants of the Cook Islands as may be injurious to the public welfare, or to incite, encourage, or procure lawlessness, violence, or disorder in the Cook Islands, or to procure otherwise than by lawful means the alteration of any matter affecting the laws, government, or constitution of the Cook Islands:
->
-> “Provided that no one shall be deemed to have a seditious intention only because he intends in good faith—
->
-> - (”(a) To show that His Majesty has been misled or mistaken in his measures; or
-> - (“(b) To point out errors or defects in the Parliament or Government of New Zealand or in the Government of the Cook Islands; or to incite the inhabitants of the Cook Islands to attempt to procure by lawful means the alteration of any matter affecting the laws, government, or constitution of the Cook Islands; or
-> - (“(c) To point out, with a view to their removal, matters producing or having a tendency to produce hostility or ill will between different classes of the inhabitants of the Cook Islands.
->
-> (“(2) Seditious words are words expressive of a seditious intention.
->
-> (“(3) A seditious libel is a libel expressive of a seditious intention.
->
-> (“(4) A seditious conspiracy is an agreement between two or more persons to carry into execution a seditious intention.
->
-> (“(5) Every person is liable to two years’ imprisonment who speaks any seditious words, or publishes a seditious libel, or is a party to a seditious conspiracy.”
+- Section 12 was repealed, as from 27 November 1970, by section 2(2)(c) Cook Islands Amendment Act 1970 (1970 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM263648"></a>
 
-#### 13 Section. 241a of principal Act amended.
+#### 13
 
-**1948, No. 25**
+<details><summary>Amendment history</summary>
 
-Section two hundred and forty-one a of the principal Act (as enacted by section two of the Cook Islands Amendment Act (No. 2), 1948) is hereby amended by adding the following subsection as subsection two thereof:—
+- Section 13 was repealed, as from 25 October 1957, by section [90(2)](../1957/103-cook-islands-amendment-act-1957.md#DLM316997) Cook Islands Amendment Act 1957 (1957 No 103).
 
-> (“(2) For the purposes of this section the term ‘night’ means the time commencing on the expiration of the first half hour after sunset and concluding at the beginning of the last hour before sunrise.”
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM263650"></a>
 
-#### 14 Additional offences for which persons may be arrested without warrant.
+#### 14
 
-Section two hundred and eighty-one of the principal Act is hereby amended by inserting in subsection one, after the words “escape from lawful custody”, the words “resisting a constable in the execution of his office, using profane, indecent, or obscene language,”.
+<details><summary>Amendment history</summary>
+
+- Section 14 was repealed, as from 27 November 1970, by section 2(2)(c) Cook Islands Amendment Act 1970 (1970 No 56).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM263652"></a>
 
-#### 15 Section 344 of principal Act amended.
-
-Section three hundred and forty-four of the principal Act is hereby amended by omitting the words “New Zealand”, and substituting the words “the Cook Islands”.
+#### 15
 
 <a id="DLM263653"></a>
 
-#### 16 Amendment of orders after title ascertained.
-
-The principal Act is hereby amended by inserting, after section three hundred and ninety, the following section:—
-
-> #### “390a
->
-> (“(1) Where through any mistake, error, or omission whether of fact or of law however arising, and whether of the party applying to amend or not, the Native Land Court or the Native Appellate Court by its order has in effect done or left undone something which it did not actually intend to do or leave undone, or something which it would not but for that mistake, error, or omission have done or left undone, or where the Native Land Court or the Native Appellate Court has decided any point of law erroneously, the Chief Judge may, upon the application in writing of any person alleging that he is affected by the mistake, error, omission, or erroneous decision in point of law, make such order in the matter for the purpose of remedying the same or the effect of the same respectively as the nature of the case may require; and for any such purpose may, if he deems it necessary or expedient, amend, vary, or cancel any order made by the Native Land Court or the Native Appellate Court, or revoke any decision or intended decision of either of those Courts.
->
-> (“(2) Any order made by the Chief Judge upon any such proceedings amending, varying, or cancelling any prior order shall be subject to appeal in the same manner as any final order of the Native Land Court, but there shall be no appeal against the refusal to make any such order.
->
-> (“(3) The Chief Judge may refer any such application to the Native Land Court for inquiry and report, and he may act upon that report or otherwise deal with the application without holding formal sittings or hearing the parties in open Court.
->
-> (“(4) The Chief Judge may require any applicant to deposit such sum of money within such time as he thinks fit as security for costs, and, unless that deposit is so made, may summarily dismiss the application. The Chief Judge shall have power to allow costs to any person opposing the application.
->
-> (“(5) Any order of amendment, variation, or cancellation shall take effect (subject to appeal) as from the making thereof; but no such amendment, variation, or cancellation of any order made by the Chief Judge hereunder shall take away or affect any right or interest acquired for value and in good faith under any instrument of alienation executed before the making of the order of amendment, variation, or cancellation, but the instrument may be perfected and confirmed as if no such order had been made by the Chief Judge. Any such alienation shall thereafter enure for the benefit of the person eventually found by the Chief Judge’s order to be entitled to the share or interest affected, and all unpaid or accruing purchase money, rent, royalties, or other proceeds of the alienation, as well as any compensation payable, shall be recoverable accordingly. Any *bona fide* payment made in faith of the order amended, varied, or cancelled shall not be deemed to be invalid because the order was so amended, varied, or cancelled.
->
-> (“(6) Where an application has been lodged under this section, the Native Land Court may, for the purpose of protecting the property in dispute, grant an order prohibiting dealings with the share or interest affected by the application pending the result of the application, and any dealings in contravention of the order shall be deemed to be void:
->
-> “Provided that nothing in this subsection shall prevent the confirmation or registration of an alienation effected by an instrument executed before the granting of the order.
->
-> (“(7) All consequential amendments required to be made by reason of the Chief Judge’s order in any order, record, or document made, issued, or kept by the Native Land Court may be made by any Judge of the Court.
->
-> (“(8) This section shall extend and apply (with the exception hereinafter mentioned) to orders, whether made before or after the commencement of this section, save that in all cases where an order is dated more than five years previously to the receipt of the application under this section the Chief Judge shall first obtain the consent of the Governor-General in Council before making any order hereunder. The Chief Judge shall nevertheless have full power without that consent to dismiss any such application or to refer it to the Native Land Court for inquiry and report.
->
-> **1946, No. 30**
->
-> (“(9) The Chief Judge shall dismiss all applications (if any) which have already formed the subject of proceedings under section thirty-two of the Cook Islands Amendment Act, 1946, unless the Governor-General in Council expressly consents to the Chief Judge exercising jurisdiction under this section in any such matter.
->
-> (“(10) This section shall not apply to any order made upon investigation of title or partition save with regard to the relative interests defined thereunder, but the provisions of this subsection shall not prevent the making of any necessary consequential amendments with regard to partition orders.”
+#### 16
 
 <a id="DLM263654"></a>
 
-#### 17 Defining high water mark.
-
-Section four hundred and nineteen of the principal Act is hereby amended by adding the following subsection as subsection two thereof:—
-
-> (“(2) For the purposes of this section and of section four hundred and twenty-eight of this Act, the term ‘high water mark’ means the line of medium high tide between the spring and neap tides.”
+#### 17
 
 <a id="DLM263655"></a>
 
-#### 18 Provisions as to certain applications for adoption.
+#### 18
 
-Notwithstanding anything in paragraph (*a*) *of* section four hundred and sixty-one of the principal Act, but subject in each case to the provisions of paragraphs (*b*), (*c*), and *(d) of* that section, the Native Land Court may make an order of adoption on any application for adoption which has been filed with the Registrar at Niue at any time before the passing of this Act but not disposed of at the passing of this Act, or which is filed with the said Registrar before the expiration of six months after the passing of this Act, if the Court is satisfied that at the time when the application was filed the child to be adopted was under the age of fifteen years.
+<details><summary>Amendment history</summary>
+
+- Section 18 was repealed, as from 25 October 1957, by section [91(2)](../1957/103-cook-islands-amendment-act-1957.md#DLM316999) Cook Islands Amendment Act 1957 (1957 No 103).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM263657"></a>
 
-#### 19 Validating lease of Aitutaki Aerodrome to the Crown.
+#### 19 Validating lease of Aitutaki Aerodrome to the Crown
 
-Whereas the land described in the Second Schedule to this Act (in this section referred to as the said land) and commonly known as the Aitutaki Aerodrome is Native freehold land: And whereas the said land is at the passing of this Act in the occupation of the Crown upon the terms of an oral agreement to lease entered into by representatives of the Native owners as lessors and on behalf of the Crown as lessees: And whereas no written lease of the said land has been signed and, having regard to the large number of Native owners having an interest in the said land, it is not practicable for a written lease thereof to be signed by all the Natives having an interest therein: And whereas it is expedient that the oral agreement to lease be validated as if it had been reduced to writing and signed by all persons having an interest in the said land: Be it therefore enacted as follows:—
+Whereas the land described in the Schedule [2](#DLM263664) to this Act (in this section referred to as the said land) and commonly known as the Aitutaki Aerodrome is Native freehold land: And whereas the said land is at the passing of this Act in the occupation of the Crown upon the terms of an oral agreement to lease entered into by representatives of the Native owners as lessors and on behalf of the Crown as lessees:
 
-The land described in the Second Schedule to this Act shall be deemed to be and to have at all times been validly and effectually leased by the owners thereof for themselves, their heirs, and successors to the Minister of Island Territories for and in the name of His Majesty (in this section referred to as the Crown) upon and subject to the following terms:—
+And whereas no written lease of the said land has been signed and, having regard to the large number of Native owners having an interest in the said land, it is not practicable for a written lease thereof to be signed by all the Natives having an interest therein: And whereas it is expedient that the oral agreement to lease be validated as if it had been reduced to writing and signed by all persons having an interest in the said land: Be it therefore enacted as follows:
 
-- (a) The lease shall be deemed to have been granted on the ninth day of September, nineteen hundred and forty-two:
-- (b) The lease shall be for a term of thirty years from the said date with a perpetual right of renewal for further successive periods of thirty years each:
-- (c) The annual rent payable to the persons entitled during the first term of the lease shall be ten shillings for every acre of the said land:
-- (d) If the Crown desires to obtain a renewal of the lease pursuant to paragraph (*b*) hereof, the Crown shall, not later than six months before the expiration of the first term or as the case may be, the subsisting renewal term of the lease, obtain at the expense of the Crown a revaluation of the said land for the purpose of assessing the annual rent to be paid during the term of the renewal lease:
-- (e) Subject to the next succeeding paragraph, the annual rent to be paid during the currency of each renewal term of the lease shall be five per cent of the unimproved value of the said land as determined on the revaluation made pursuant to the last preceding paragraph, but shall not be less than ten shillings for every acre of the said land:
-- (f) In the event of any dispute between the Crown and any person entitled to a share of the annual rent as to the unimproved value of the said land for the purposes of ascertaining the rent payable during the currency of any renewal of the said lease, the High Court shall, on the application of the Minister or of the Resident Commissioner of Rarotonga or of any person so entitled made not later than six months after the commencement of the renewal term, determine the unimproved value of the said land for the purposes of the renewal term:
+The land described in the Schedule [2](#DLM263664) to this Act shall be deemed to be and to have at all times been validly and effectually leased by the owners thereof for themselves, their heirs, and successors to the Minister of Foreign Affairs for and in the name of Her Majesty (in this section referred to as the Crown) upon and subject to the following terms:
+
+- (a) The lease shall be deemed to have been granted on the 9th day of September 1942:
+- (b) The lease shall be for a term of 30 years from the said date with a perpetual right of renewal for further successive period of 30 years each:
+- (c) The annual rent payable to the persons entitled during the first term of the lease shall be $1 for every acre of the said land:
+- (d) If the Crown desires to obtain a renewal of the lease pursuant to paragraph [(b)](#DLM263657) hereof, the Crown shall not later than 6 months before the expiration of the first term or, as the case may be, the subsisting renewal term of the lease, obtain at the expense of the Crown a revaluation of the said land for the purpose of assessing the annual rent to be paid during the term of the renewal lease:
+- (e) Subject to the next succeeding paragraph, the annual rent to be paid during the currency of each renewal term of the lease shall be 5 percent of the unimproved value of the said land as determined on the revaluation made pursuant to the last preceding paragraph, but shall not be less than $1 for every acre of the said land:
+- (f) In the event of any dispute between the Crown and any person entitled to a share of the annual rent as to the unimproved value of the said land for the purposes of ascertaining the rent payable during the currency of any renewal of the said lease, the High Court shall, on the application of the High Commissioner or of any person so entitled made not later than 6 months after the commencement of the renewal term, determine the unimproved value of the said land for the purposes of the renewal term:
 - (g) The Crown shall be entitled at any time to remove all or any improvements effected on the said land during the currency of the lease or of any renewal thereof, and shall be under no liability whatsoever to pay compensation in respect of any improvements so removed.
 
-**SCHEDULES**
+<details><summary>Amendment history</summary>
 
-<a id="LMS1085973"></a>
+- Paragraph (f) was amended, as from 1 April 1959, by section [95(3)](../1957/103-cook-islands-amendment-act-1957.md#DLM317304) Cook Islands Amendment Act 1957 (1957 No 103). See regulation 2 Cook Islands Amendment Act Commencement Order 1959 (SR 1959/62).
+- Paragraph (f) was further amended, as from 7 June 1965, by section 3(2) Cook Islands Amendment Act 1965 (1965 No 1) by substituting the words “the High Commissioner” for the words “the Minister or of the Resident Commissioner of the Cook Islands”.
+- The words “Minister of Island Affairs” were substituted, as from 31 October 1968, for the words “Minister of Island Territories” pursuant to section 8(2) Maori and Island Affairs Department Act 1968 (1968 No 14). These words were in turn substituted, as from 8 November 1974, by the words “Minister of Foreign Affairs” pursuant to section [2(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/80-cook-islands-amendment-act-1974.md) Cook Islands Amendment Act 1974 (1974 No 80).
 
-## FIRST SCHEDULE Consequential Amendments
+</details>
 
-Section 11(3)
+<a id="DLM263661"></a>
 
-| Title of Enactment. | Number of Section Affected. | Nature of Amendment. |
-| --- | --- | --- |
-| 1915, No. 40— |  |  |
-| The Cook Islands Act, | Section 139 | By inserting, after the words “interest of a Native”, the words “or a descendant of a Native”, |
-| 1915 (Reprint of Statutes, Vol. II, p. 658) | Section 409 | By inserting in paragraph (*a*), after the words “between Natives”, the words “or the descendants of Natives”; by inserting in paragraph (*c*), after the words “between Natives”, the words “or the descendants of Natives”; by omitting from paragraph (*d*) the words “any Native”, and substituting the words “any person”. |
-| Section 410 | By inserting in subsection (1), after the words “personal property”, the words “or of the descendants of Natives in any Native land”, |  |
-| Section 436 | By inserting, after the word “Native” wherever it appears, the words “or descendant of a Native”. |  |
-| Section 440 | By omitting from paragraph (*a*) the word “Native”. |  |
-| Section 444 | By inserting, after the words “vested in a Native”, the words “or descendant of a Native”. |  |
-| Section 445 | By inserting in subsection (1), after the words “by a Native”, the words “or descendant of a Native”. |  |
-| Section 446 | By inserting, after the words “by his will”, the words “and the persons entitled on the death of a descendant of a Native to succeed to his interest in Native freehold land,”. |  |
-| Section 447 | By inserting, after the words “of a Native”, and also after the words “that Native”, the words “or descendant of a Native”. |  |
-| Section 448 | By inserting, after the words “death of a Native”, the words “or descendant of a Native”. |  |
-| Section 453 | By inserting, after the words “interest of a Native”, the words “or descendant of a Native”. |  |
-| Section 466 | By inserting in subsection (2), after the words “a Native”, the words “or descendant of a Native”. |  |
-| Section 468 | By inserting, after the words “No Native”, the words “or descendant of a Native”. |  |
-| Section 469 | By inserting in subsection (1), after the words “No Native”, the words “or descendant of a Native”. |  |
-| Section 470 | By inserting, after the words “No Native”, the words “or descendant of a Native”. |  |
-| Section 472 | By inserting, after the words “a Native”, and also after the words “that Native” wherever those words appear, the words “or descendant of a Native”, |  |
-| Section 473 | By inserting, after the words “No Native”, the words “or descendant of a Native”. |  |
-| Section 474 | By inserting, after the words “by a Native”, the words “or descendant of a Native”. |  |
-| Section 475 | By inserting in subsection (1), after the words “by a Native”, and also after the words “that Native”, the words “or descendant of a Native”; by inserting in subsection (2), after the words “signature of the Native”, the words “or descendant of a Native”; by inserting in subsection (3), after the word “Native” wherever it appears, the words “or descendant of a Native”; by adding to subsection (4) the words “or descendant of a Native”; by inserting in subsection (5), after the word “Native” wherever it appears, the words “or descendant of *a* Native”; by inserting in subsection (6), after the words “by a Native”, the words “or descendant of a Native”; by inserting in subsection (7), after the words “by a Native”, and also after the words “that Native”, the words “or descendant of a Native”. |  |
-| Section 476 | By inserting in subsection (1), after the word “Natives”, the words “or descendants of Natives”; by inserting in that subsection, after the words “a Native”, the words “or descendant of a Native”. |  |
-| Section 477 | By inserting, after the words “by a Native”, the words “or descendant of a Native”. |  |
-| Section 478 | By adding to subsection (1) the words “or descendant of a Native”. |  |
-| Section 482 | By omitting from paragraph *(b)* of subsection (2), and also from subsection (3), the word “Natives”, and substituting in each case the word “persons”. |  |
-| Section 491 | By inserting in subsection (1), after the word “Native” where it first appears, the words “or descendant of a Native”. |  |
-| Section 492 | By inserting in subsection (1), after the word “Natives”, the words “or descendants of Natives”. |  |
-| Section 494 | By inserting after the words “(other than customary land)”, the words “or if any descendant of a Native being a person under disability is entitled to any interest in Native free-hold land”. |  |
-| Section 612 | By inserting, after the words “A Native”, the words “or descendant of a Native”, |  |
-| Section 655 | By inserting in subsection (2), after the words “interest of a Native”, the words “or descendant of a Native”. |  |
-| 1945, No. 40— The Statutes Amendment Act, 1945 | Section 13 | By inserting in subsection (3), after the word “Native” where it first appears, the words “or descendant of a Native”; by inserting in subsection (5), after the word “Native” where it first appears, the words “or descendant of *a* Native”. |
-| 1946, No. 30— The Cook Islands Amendment Act, 1946 | Section 39 | By inserting in subsection (1), after the words “personal property”, the words “or to the interests of descendants of Natives in any Native freehold land”. |
+## Schedule 1 Consequential Amendments
 
-<a id="LMS1085975"></a>
+Section [11(3)](#DLM263645)
 
-## SECOND SCHEDULE Description of Land Included in Lease
+<details><summary>Amendment history</summary>
 
-Section 19
+- This Schedule was amended, as from 25 October 1953, by section 12(2) Cook Islands Amendment Act 1963 (1963 No 132) by omitting so much as relates to s 492 of the principal Act.
+- This Schedule was further amended, as from 25 November 1982, by section 2(2) Cook Islands Amendment Act 1982 (1982 No 65) by omitting so much as relates to s 139 of the principal Act and to s 39 Cook Islands Amendment Act 1946 (1946 No 30).
 
-Lands Leased for Aerodrome and Purposes Ancillary Thereto at Vaitupa, Aitutaki, as more Particularly Appearing in Plan Number 47 Signed by the Resident Commissioner of Rarotonga and Deposited in the Office of the Registrar of the High Court of the Cook Islands at Rarotonga
+</details>
 
-| Section No. | Area. |  |  | Coloured. |
+<a id="DLM263664"></a>
+
+## Schedule 2 Description of Land Included in Lease
+
+Section [19](#DLM263657)
+
+Lands Leased for Aerodrome and Purposes Ancillary Thereto at Vaitupa, Aitutaki, as More Particularly Appearing in Plan Number 47 Signed by the Resident Commissioner of Rarotonga and Deposited in the Office of the Registrar of the High Court of the Cook Islands at Rarotonga
+
+| Section No | Area |  |  | Coloured |
 | --- | --- | --- | --- | --- |
-|  | A. | R. | P. |  |
-| 64 | 6 | 1 | 10 | Green. |
-| 63 | 6 | 0 | 2 | Blue. |
-| 8b | 7 | 2 | 37 | Yellow. |
-| 8a | 10 | 1 | 26 | Green. |
-| 62 | 13 | 0 | 34 | Blue. |
-| 61 | 13 | 0 | 28 | Yellow. |
-| 60 | 9 | 1 | 7 | Green. |
-| 59 | 7 | 1 | 33 | Blue. |
+|  | A | R | P |  |
+| 64 | 6 | 1 | 10 | Green |
+| 63 | 6 | 0 | 2 | Blue |
+| 8B | 7 | 2 | 37 | Yellow |
+| 8A | 10 | 1 | 26 | Green |
+| 62 | 13 | 0 | 34 | Blue |
+| 61 | 13 | 0 | 28 | Yellow |
+| 60 | 9 | 1 | 7 | Green |
+| 59 | 7 | 1 | 33 | Blue |
 | 58 | 8 | 0 | 34 | Yellow |
-| 57 | 4 | 2 | 31 | Green. |
-| 56 | 5 | 3 | 23 | Blue. |
-| 7 | 11 | 1 | 12 | Yellow. |
-| 7 | 0 | 0 | 7 | Yellow. |
-| 55 | 28 | 3 | 25 | Green. |
-| 54 | 12 | 1 | 7 | Blue. |
-| 54 | 3 | 0 | 12 | Blue. |
-| 53 | 5 | 1 | 27 | Yellow. |
-| 53 | 2 | 3 | 33 | Yellow. |
-| 53 | 2 | 2 | 36 | Yellow. |
-| 52 | 7 | 0 | 14 | Green. |
-| 52 | 3 | 3 | 32 | Green. |
-| 52 | 0 | 1 | 14 | Green. |
-| 49 | 6 | 0 | 32 | Blue. |
-| 49 | 2 | 3 | 39 | Blue. |
-| 42 | 1 | 2 | 29 | Green. |
-| 41 | 14 | 2 | 31 | Yellow. |
-| 39 | 1 | 0 | 19 | Green. |
-| 39 | 0 | 0 | 2 | Green. |
+| 57 | 4 | 2 | 31 | Green |
+| 56 | 5 | 3 | 23 | Blue |
+| 7 | 11 | 1 | 12 | Yellow |
+| 7 | 0 | 0 | 7 | Yellow |
+| 55 | 28 | 3 | 25 | Green |
+| 54 | 12 | 1 | 7 | Blue |
+| 54 | 3 | 0 | 12 | Blue |
+| 53 | 5 | 1 | 27 | Yellow |
+| 53 | 2 | 3 | 33 | Yellow |
+| 53 | 2 | 2 | 36 | Yellow |
+| 52 | 7 | 0 | 14 | Green |
+| 52 | 3 | 3 | 32 | Green |
+| 52 | 0 | 1 | 14 | Green |
+| 49 | 6 | 0 | 32 | Blue |
+| 49 | 2 | 3 | 39 | Blue |
+| 42 | 1 | 2 | 29 | Green |
+| 41 | 14 | 2 | 31 | Yellow |
+| 39 | 1 | 0 | 19 | Green |
+| 39 | 0 | 0 | 2 | Green |
 | Total | 197 | 0 | 36 |  |
