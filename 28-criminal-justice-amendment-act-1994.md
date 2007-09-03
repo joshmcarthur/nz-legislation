@@ -9,11 +9,13 @@ assent: "1994-07-01"
 
 # Criminal Justice Amendment Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/28-criminal-justice-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/28-criminal-justice-amendment-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/28-criminal-justice-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/28/en/1994-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/28-criminal-justice-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/28-criminal-justice-amendment-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/28-criminal-justice-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 July 1994
 
-An Act to amend the Criminal Justice Act 1985
+This Act is administered in the Department of Justice.
+
+An Act to amend the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,49 +23,70 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Criminal Justice Amendment Act 1994, and shall be read together with and deemed part of the Criminal Justice Act 1985 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the Criminal Justice Amendment Act 1994, and shall be read together with and deemed part of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (hereinafter referred to as the principal Act).
 
 (2) This Act shall be deemed to have come into force on the 1st day of September 1993.
 
 <a id="DLM331044"></a>
 
-#### 2 Discretionary release on parole
+#### 2
 
-Section 89 of the principal Act (as substituted by section 43 of the Criminal Justice Amendment Act 1993) is hereby amended by omitting from subsection (6)(d) the expression “section 47A”, and substituting the expression “section 47”.
+<details><summary>Amendment history</summary>
+
+- Sections 2 to 5 were repealed, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331046"></a>
 
-#### 3 Final release
+#### 3
 
-Section 90 of the principal Act (as so substituted) is hereby amended by omitting from subsection (1) the expression “section 47A”, and substituting the expression “section 47”.
+<details><summary>Amendment history</summary>
+
+- Sections 2 to 5 were repealed, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331048"></a>
 
-#### 4 Jurisdiction of Parole Board to release offenders on parole
+#### 4
 
-Section 97 of the principal Act (as so substituted) is hereby amended by inserting in subsection (9), after the expression “subsection (5)”, the expression “or subsection (6)”.
+<details><summary>Amendment history</summary>
+
+- Sections 2 to 5 were repealed, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331050"></a>
 
-#### 5 Jurisdiction of District Prisons Boards to release offenders on parole
+#### 5
 
-Section 100 of the principal Act (as so substituted) is hereby amended—
+<details><summary>Amendment history</summary>
 
-- (a) By omitting from subsection (8) the expression “subsection (5)”, and substituting the expression “subsection (6)”.
-- (b) By inserting in subsection (9), after the expression “subsection (5)”, the expression “or subsection (6)”.
+- Sections 2 to 5 were repealed, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331052"></a>
 
-#### 6 Wardens
-
-Section 128 of the principal Act (as substituted by section 48 of the Criminal Justice Amendment Act 1993) is hereby amended by repealing subsection (5), and substituting the following subsection:
-
-> (“(5) An officer or employee of the Department of Justice who is engaged at a periodic detention centre and to whom any power is delegated under subsection (4) of this section may, if permitted by that delegation, delegate that power to any other officer or employee of the Department of Justice who is engaged at that centre.”
+#### 6
 
 <a id="DLM331053"></a>
 
 #### 7 Repeal
 
-Section 47(3) of the Criminal Justice Amendment Act 1993 is hereby repealed.
+<details><summary>Amendment history</summary>
 
-This Act is administered in the Department of Justice.
+- Section 7 was repealed, as from 30 June 2002, by section [187](../2002/9-sentencing-act-2002.md#DLM137268) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) Sentencing Act Commencement Order 2002 (SR 2002/176).
+
+</details>
+
+*\[Repealed\]*
