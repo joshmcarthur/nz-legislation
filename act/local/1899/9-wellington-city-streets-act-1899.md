@@ -9,7 +9,7 @@ assent: "1899-10-06"
 
 # Wellington City Streets Act 1899
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1899/9-wellington-city-streets-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1899/9-wellington-city-streets-act-1899.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1899/9-wellington-city-streets-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/local/1899/9/en/1899-10-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1899/9-wellington-city-streets-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1899/9-wellington-city-streets-act-1899.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1899/9-wellington-city-streets-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/local/1899/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 October 1899
 
@@ -21,10 +21,12 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title
 
-The Short Title of this Act is “The Wellington City Streets Act, 1899.”
+The Short Title of this Act is The Wellington City Streets Act 1899.
 
 <a id="DLM25895"></a>
 
-#### 2 Existing private streets may be declared public streets.
+#### 2 Existing private streets may be declared public streets
 
-It shall be lawful for the Council of the City of Wellington, in the manner and subject to the conditions mentioned in section two hundred and sixty-five of “The Municipal Corporations Act, 1886,” to declare any now-existing private street or right-of-way laid out in the City of Wellington, and of whatever width, to be a public street of such city, and thereupon such private street or right-of-way shall become a public street accordingly: Provided that such private street or right-of-way shall have been laid out prior to the date of the coming into force of “The Municipal Corporations Act, 1886.”
+It shall be lawful for the Council of the City of Wellington, in the manner and subject to the conditions mentioned in section two hundred and sixty-five of The Municipal Corporations Act 1886, to declare any now-existing private street or right-of-way laid out in the City of Wellington, and of whatever width, to be a public street of such city, and thereupon such private street or right-of-way shall become a public street accordingly:
+
+Provided that such private street or right-of-way shall have been laid out prior to the date of the coming into force of The Municipal Corporations Act 1886.
