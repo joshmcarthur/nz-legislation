@@ -9,7 +9,7 @@ assent: "1960-10-25"
 
 # Tamaki River Reclamation Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/14-tamaki-river-reclamation-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1960/14-tamaki-river-reclamation-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1960/14-tamaki-river-reclamation-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/local/1960/14/en/1960-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1960/14-tamaki-river-reclamation-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1960/14-tamaki-river-reclamation-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1960/14-tamaki-river-reclamation-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/local/1960/14/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 October 1960
 
@@ -27,7 +27,7 @@ This Act may be cited as the Tamaki River Reclamation Act 1960.
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires, “the Council” means the Otahuhu Borough Council.
+In this Act, unless the context otherwise requires, **the Council** means the Otahuhu Borough Council.
 
 <a id="DLM58541"></a>
 
@@ -39,7 +39,7 @@ This Act shall be deemed to be a special Act within the meaning of the Harbours 
 
 #### 4 Power to reclaim
 
-(1) Subject to the provisions of the Harbours Act 1950, the Health Act 1956, and this Act, the Council may from time to time fill up and reclaim from the sea the land described in the Schedule hereto or any part thereof respectively; and may for that purpose, if it thinks fit, enter into any contract with any person for the execution of all or any works which may be necessary or expedient in or about the filling up or reclamation of such land as aforesaid upon such terms and conditions as may seem to it proper and reasonable.
+(1) Subject to the provisions of the Harbours Act 1950, the [Health Act 1956](../../public/1956/65-health-act-1956.md#DLM305839), and this Act, the Council may from time to time fill up and reclaim from the sea the land described in the Schedule hereto or any part thereof respectively; and may for that purpose, if it thinks fit, enter into any contract with any person for the execution of all or any works which may be necessary or expedient in or about the filling up or reclamation of such land as aforesaid upon such terms and conditions as may seem to it proper and reasonable.
 
 (2) The filling and reclamation of the said land shall be conditional on the Council obtaining the prior consent of the Minister of Marine under the Harbours Act 1950 and to—
 
@@ -68,7 +68,7 @@ Provided that, of the land so vested, a strip of a width of sixty-six feet, or s
 
 #### 6 Reclaimed land to form part of Borough of Otahuhu
 
-(1) On and after the commencement of the reclamations referred to in section 4 of this Act, the land described in the Schedule to this Act shall be deemed to be added to and shall for all purposes form part of the Borough of Otahuhu and the boundaries of that Borough shall be deemed to be extended accordingly.
+(1) On and after the commencement of the reclamations referred to in section [4](#DLM58542) of this Act, the land described in the Schedule to this Act shall be deemed to be added to and shall for all purposes form part of the Borough of Otahuhu and the boundaries of that Borough shall be deemed to be extended accordingly.
 
 (2) For the purposes of this section the Town Clerk to the Council shall forthwith after the commencement of the reclamation send to the Secretary for Internal Affairs a certificate specifying the date on which the reclamation was commenced, and section 26 of the Municipal Corporations Act 1954 shall apply.
 
@@ -76,4 +76,4 @@ Provided that, of the land so vested, a strip of a width of sixty-six feet, or s
 
 ## Schedule
 
-All that area in the North Auckland Land District situated in Block VI, Otahuhu Survey District, and adjacent to the Borough of Otahuhu, containing 33 acres 2 roods, more or less, being the land below mean high-water mark, Tamaki River, adjoining Lot 12, D.P. 39118, and the land in M.D. Plan 10677, and shown edged blue on the plan marked M.D. No. 10834, deposited in the office of the Marine Department at Wellington.
+ALL that area in the North Auckland Land District situated in Block VI, Otahuhu Survey District, and adjacent to the Borough of Otahuhu, containing 33 acres 2 roods, more or less, being the land below mean high-water mark, Tamaki River, adjoining Lot 12, DP 39118, and the land in MD Plan 10677, and shown edged blue on the plan marked MD No 10834, deposited in the office of the Marine Department at Wellington.
