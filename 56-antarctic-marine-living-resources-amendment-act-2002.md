@@ -9,11 +9,9 @@ assent: "2002-12-18"
 
 # Antarctic Marine Living Resources Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/56/en/2002-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/56/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 December 2002
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Antarctic Marine Living Resources Amendment Act 2002.
 
-(2) In this Act, the Antarctic Marine Living Resources Act 1981 is called “the principal Act”.
+(2) In this Act, the [Antarctic Marine Living Resources Act 1981](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52828) is called “the principal Act”.
 
 <a id="DLM167827"></a>
 
@@ -35,14 +33,10 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Interpretation
 
-Section 2(1) of the principal Act is amended by repealing paragraph (b) of the definition of **New Zealand national**, and substituting the following paragraph:
+Section [2(1)](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52834) of the principal Act is amended by repealing paragraph (b) of the definition of **New Zealand national**, and substituting the following paragraph:
 
-> - (“(b) an individual who is ordinarily resident in New Zealand, as defined in section 2(2) and (2A) of the Overseas Investment Act 1973; or”.
+> - (b) an individual who is ordinarily resident in New Zealand, as defined in section 2(2) and (2A) of the Overseas Investment Act 1973; or
 
 **Legislative history**
 
-12 December 2002 Divided from Statutes Amendment Bill (No 2) (Bill 198–2), third reading
-
-18 December 2002 Royal assent
-
-This Act is administered in the Ministry of Foreign Affairs and Trade.
+12 December 2002 Divided from Statutes Amendment Bill (No 2) (Bill 198-2), third reading
