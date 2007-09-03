@@ -1,87 +1,81 @@
 ---
-title: "Tokelau Islands Amendment Act 1969"
+title: "Tokelau Amendment Act 1969"
 work: "act/public/1969/3"
 number: "1969 No 3"
 assent: "1969-07-22"
 ---
 
-<a id="LMS1383120"></a>
+<a id="DLM390636"></a>
 
-# Tokelau Islands Amendment Act 1969
+# Tokelau Amendment Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/3-tokelau-islands-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/3-tokelau-islands-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/3-tokelau-islands-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/3/en/1969-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/3-tokelau-islands-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/3-tokelau-islands-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/3-tokelau-islands-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 22 July 1969
 
-An Act to amend the Tokelau Islands Act 1948
+This Act is administered in the Ministry of Foreign Affairs and Trade.
+
+An Act to amend the [Tokelau Act 1948](../1948/24-tokelau-islands-act-1948.md#DLM247576)
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
-<a id="LMS1383124"></a>
+<a id="DLM390641"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Tokelau Islands Amendment Act 1969, and shall be read together with and deemed part of the Tokelau Islands Act 1948 (hereinafter referred to as the principal Act).
+This Act may be cited as the Tokelau Amendment Act 1969, and shall be read together with and deemed part of the [Tokelau Act 1948](../1948/24-tokelau-islands-act-1948.md#DLM247576) (hereinafter referred to as the principal Act).
 
-<a id="LMS1383125"></a>
+<details><summary>Amendment history</summary>
 
-#### 2 Meaning of “Tokelau Islands”
+- The word “Islands” was omitted from the Short Titles of the Tokelau Act 1948 and the Tokelau Amendment Act 1969 by section [2(3)](../1976/122-tokelau-amendment-act-1976.md#DLM439962) and section [2(2)](../1976/122-tokelau-amendment-act-1976.md#DLM439962) respectively of the Tokelau Amendment Act 1976.
 
-Section 2 of the principal Act is hereby amended by omitting the word “Nukunono”, and substituting the word “Nukunonu”.
+</details>
 
-<a id="LMS1383127"></a>
+<a id="DLM390643"></a>
 
-#### 3 Law of England as in 1840 to be in force in Tokelau Islands
+#### 2
 
-The principal Act is hereby amended by inserting, after section 4, the following section:
+<a id="DLM390644"></a>
 
-> #### “4a
->
-> The law of England as existing on the fourteenth day of January in the year eighteen hundred and forty (being the year in which the Colony of New Zealand was established) shall be in force in the Tokelau Islands, save so far as inconsistent with this Act or inapplicable to the circumstances of the Tokelau Islands:
->
-> “Provided that no Act of the Parliament of England or of Great Britain or of the United Kingdom passed before the said fourteenth day of January in the year eighteen hundred and forty shall be in force in the Tokelau Islands, unless and except so far as it is in force in New Zealand at the commencement of this section.”
+#### 3
 
-<a id="LMS1383129"></a>
+<a id="DLM390645"></a>
 
-#### 4 Common law and equity to be administered concurrently
+#### 4
 
-The principal Act is hereby further amended by inserting, after section 5, the following section:
+<a id="DLM390646"></a>
 
-> #### “5a
->
-> Every Court having jurisdiction in the Tokelau Islands shall within the limits of its jurisdiction administer common law and equity concurrently, and in all cases in which there is a conflict between common law and equity with reference to the same matter the rules of equity shall prevail.”
+#### 5 Meaning of **Commission**
 
-<a id="LMS1383131"></a>
+<details><summary>Amendment history</summary>
 
-#### 5 Meaning of “Commission”
+- Sections 5 and 6 were repealed, as from 1 July 2001, by section [3(1)(b)](../1999/49-tokelau-amendment-act-1999.md#DLM25201) Tokelau Amendment Act 1999 (1999 No 49). *See* section [3(4)](../1999/49-tokelau-amendment-act-1999.md#DLM25201) and [(5)](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of that Act as to the savings provisions. *See* the [Tokelau (Employer for Tokelau Public Service) Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/98-tokelau-employer-for-tokelau-public-service-order-2001.md) (SR 2001/98), which had the effect of bringing sections [3 to 5](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of the Amendment Act into force.
 
-Section 3 of the Tokelau Islands Amendment Act 1967 is hereby amended by inserting, before the definition of the term “employee”, the following definition:
+</details>
 
-> “‘Commission’ means the State Services Commission constituted under the State Services Act 1962:”.
+*\[Repealed\]*
 
-<a id="LMS1383132"></a>
+<a id="DLM390648"></a>
 
 #### 6 Contribution to Government Superannuation Fund
 
-Section 14 of the Tokelau Islands Amendment Act 1967 is hereby amended by inserting, after subsection (4), the following subsection:
+<details><summary>Amendment history</summary>
 
-> (“(4a) Any permanent employee of the New Zealand Government Service who holds positions concurrently in both services and is a contributor to the Fund, shall have the right, pursuant to section 28 of the Superannuation Act 1956, to cease to be a contributor.”
+- Sections 5 and 6 were repealed, as from 1 July 2001, by section [3(1)(b)](../1999/49-tokelau-amendment-act-1999.md#DLM25201) Tokelau Amendment Act 1999 (1999 No 49). *See* section [3(4)](../1999/49-tokelau-amendment-act-1999.md#DLM25201) and [(5)](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of that Act as to the savings provisions. *See* the [Tokelau (Employer for Tokelau Public Service) Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/98-tokelau-employer-for-tokelau-public-service-order-2001.md) (SR 2001/98), which had the effect of bringing sections [3 to 5](../1999/49-tokelau-amendment-act-1999.md#DLM25201) of the Amendment Act into force.
 
-<a id="LMS1383133"></a>
+</details>
+
+<a id="DLM390650"></a>
 
 #### 7 Taking of land for public purposes
 
-Section 24 of the Tokelau Islands Amendment Act 1967 is hereby amended:
+*This section amended sections [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) and [24(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) of the [Tokelau Amendment Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md)*.
 
-- (a) By omitting from subsection (1) the words “The Governor-General may from time to time, by Order in Council”, and substituting the words “The Minister of Island Affairs may from time to time, by Warrant”:
-- (b) By omitting from subsection (1) the words “the order” wherever they occur, and substituting in each case the words “the warrant”:
-- (c) By omitting from subsection (5) the words “Order in Council”, and substituting the words “the Minister, by Warrant”.
-
-<a id="LMS1383134"></a>
+<a id="DLM390651"></a>
 
 #### 8 Legitimacy
 
-(1) Every person, whether born before or after the passing of this Act, and whether born in the Tokelau Islands or not, and whether or not his parents or either of them were domiciled in the Tokelau Islands at the time of his birth, shall for all the purposes of the law of the Tokelau Islands be deemed to be the legitimate child of each of his parents, and all other relationships in respect of that person shall be deemed to be traced through lawful wedlock accordingly.
+(1) Every person, whether born before or after the passing of this Act, and whether born in Tokelau or not, and whether or not his parents or either of them were domiciled in Tokelau at the time of his birth, shall for all the purposes of the law of Tokelau be deemed to be the legitimate child of each of his parents, and all other relationships in respect of that person shall be deemed to be traced through lawful wedlock accordingly.
 
 (2) The provisions of this section—
 
@@ -94,4 +88,8 @@ Section 24 of the Tokelau Islands Amendment Act 1967 is hereby amended:
 
 (5) No action shall lie against any executor or administrator or trustee of the estate of any person who dies after the passing of this Act or the trustee under any instrument executed after the passing of this Act by any person whose relationship to the deceased or to any other person or, as the case may be, to the settlor or to any other person is in any degree traced otherwise than through lawful wedlock, by reason of the executor or administrator or trustee having made any distribution of the estate or trust disregarding the claims of the person so related where at the time of making the distribution the executor, administrator, or trustee had no notice of the relationship of that person to the deceased or the settlor or any other person.
 
-This Act is administered in the Maori and Island Affairs Department.
+<details><summary>Amendment history</summary>
+
+- In subsection (1) the reference to “Tokelau” was substituted for a reference to the “Tokelau Islands” by section [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the Tokelau Amendment Act 1976.
+
+</details>
