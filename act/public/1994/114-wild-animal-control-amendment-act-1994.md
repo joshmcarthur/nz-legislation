@@ -9,11 +9,13 @@ assent: "1994-11-25"
 
 # Wild Animal Control Amendment Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/114-wild-animal-control-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/114-wild-animal-control-amendment-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/114-wild-animal-control-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/114/en/1994-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/114-wild-animal-control-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/114-wild-animal-control-amendment-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/114-wild-animal-control-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/114/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 November 1994
 
-An Act to amend the Wild Animal Control Act 1977
+This Act is administered in the Department of Conservation.
+
+An Act to amend the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,42 +23,25 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title
 
-This Act may be cited as the Wild Animal Control Amendment Act 1994, and shall be read together with and deemed part of the Wild Animal Control Act 1977 (hereinafter referred to as the principal Act).
+This Act may be cited as the Wild Animal Control Amendment Act 1994, and shall be read together with and deemed part of the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) (hereinafter referred to as the principal Act).
 
 <a id="DLM341465"></a>
 
-#### 2 Interpretation
-
-(1) Section 2 of the principal Act is hereby amended by inserting, after the definition of the term “recreation”, the following definitions:
-
-> “‘Regulated deer farm’ means a deer farm regulated under section 12a(2) of this Act; and ‘regulated area’ has a corresponding meaning:
->
-> “‘Safari park’ means a farm where income is derived from wild animals being hunted on the farm:”.
-
-(2) Section 2 of the principal Act is hereby amended by repealing subparagraph (iii) of paragraph (a) of the definition of the term “wild animal”, and substituting the following subparagraph:
-
-> - (“(iii) Any goat that is not—
->   - (“(A) Held behind effective fences or otherwise constrained; and
->   - (“(B) Identified in accordance with an identification system registered under section 3 of the Animal Identification Act 1993 or, if no such system is for the time being in force, in accordance with any provisions having effect by virtue of section 11 of that Act:”.
+#### 2
 
 <a id="DLM341466"></a>
 
-#### 3 Ownership of wild animals
-
-Section 9(2) of the principal Act is hereby amended by omitting the words “branded in accordance with Part V of the Animals Act 1967”, and substituting the words “identified in accordance with an identification system registered under section 3 of the Animal Identification Act 1993 or, if no such system is for the time being in force, in accordance with any provisions having effect by virtue of section 11 of that Act”.
+#### 3
 
 <a id="DLM341467"></a>
 
 #### 4 Keeping of specified wild animals in captivity
 
-(1) Section 12(2) of the principal Act is hereby amended by omitting the words “in Part V of the Animals Act 1967”, and substituting the words “pursuant to section 3 of the Animal Identification Act 1993”.
+(1) *\[Blank\]*
 
-(2) Section 12(11) of the principal Act is hereby amended—
+(2) *\[Blank\]*
 
-- (a) By omitting the words “within any dwellinghouse, garden, or curtilage”:
-- (b) By omitting the word “therein”, and substituting the words “any dwellinghouse, garden, or curtilage”.
-
-(3) Section 12 of the principal Act is hereby amended by repealing subsection (11a) (as inserted by section 3(3) of the Wild Animal Control Amendment Act 1982).
+(3) *\[Blank\]*
 
 (4) Section 3(3) of the Wild Animal Control Amendment Act 1982 is hereby consequentially repealed.
 
@@ -64,111 +49,18 @@ Section 9(2) of the principal Act is hereby amended by omitting the words “bra
 
 #### 5 New sections substituted
 
-(1) The principal Act is hereby amended by repealing section 12a (as inserted by section 5 of the Wild Animal Control Amendment Act 1979), and substituting the following sections:
+(1) *\[Blank\]*
 
-> #### “12a Deer farms
->
-> (“(1) Any person may, without a permit or licence issued under section 12 of this Act, but subject to this section, capture, convey, or keep deer in captivity for the purposes of farming anywhere in New Zealand except—
->
-> - (“(a) On any land where such farming is controlled by or under this Act or any other Act; or
-> - (“(b) Where prohibited pursuant to subsection (2) of this section or any other Act.
->
-> (“(2) Subject to subsection (3) of this section, the Minister may from time to time, by notice in the *Gazette*,—
->
-> - (“(a) Specify those areas or places in which deer farming generally is prohibited:
-> - (“(b) Specify those areas or places in which the farming of any particular species of deer is prohibited:
-> - (“(c) Specify those areas or places in which deer farming generally is permitted:
-> - (“(d) Specify those areas or places in which the farming of any particular species of deer is permitted:
-> - (“(e) Specify the fencing requirements for deer farming generally or for deer farming in any specified areas or places:
-> - (“(f) Regulate deer farming permitted under paragraph (c) or paragraph (d) of this subsection, subject to any provisions prescribed by regulations made under section 40(1)(e) of this Act.
->
-> (“(3) Before giving a notice under subsection (2) of this section, the Minister shall,—
->
-> - (“(a) In any case where the notice does anything specified in any of paragraphs (a) to (d) of that subsection, publicly notify the intention to give the notice; and, in that case, section 49 of the Conservation Act 1987 shall apply with any necessary modifications:
-> - (“(b) In every case, have regard to—
->   - (“(i) Whether feral deer of the same species are already established in the area concerned; and
->   - (“(ii) Whether deer-induced modification of the environment is likely to differ from the modification of the environment caused by introduced animal species that are already present; and
->   - (“(iii) Whether the presence of that species of deer is likely to cause additional control costs.
->
-> (“(4) Where the farming of any deer on any land is regulated under subsection (2) of this section, the occupier of the land shall ensure that the enclosures on the land—
->
-> - (“(a) Are suitable to contain the deer and prevent their escape; and
-> - (“(b) Comply with any specifications prescribed by the Minister under that subsection.
->
-> (“(5) After complying with subsection (4) of this section (in the case of a deer farm in a regulated area), the occupier of the relevant land shall then notify the Director-General of the occupier’s intention to begin keeping deer in captivity on that land, and upon acknowledgment in writing from the Director-General, may begin to do so.
->
-> (“(6) The notice given to the Director-General under subsection (5) of this section shall be in writing, and shall include the following particulars:
->
-> - (“(a) The location, the legal description, and the nature and tenure of the land:
-> - (“(b) The species of deer proposed to be kept on the land:
-> - (“(c) Such other particulars as the Director-General may specify in writing.
->
-> (“(7) For the purposes of section 9(2) of this Act and of subsections (9) to (11) of section 12 of this Act, an acknowledgment in writing given by the Director-General under subsection (5) of this section shall be deemed to be a permit issued under section 12(3)(a) of this Act.
->
-> (“(8) Any deer that—
->
-> - (“(a) Escapes from its enclosure; or
-> - (“(b) Strays while being lawfully captured, conveyed, or held in captivity, for the purposes of farming,—
->
-> shall remain the property of the owner if that deer is identified in accordance with an identification system registered under section 3 of the Animal Identification Act 1993 or, if no such system is for the time being in force, in accordance with any provisions having effect by virtue of section 11 of that Act.
->
-> (“(9) Notwithstanding subsection (8) of this section, the following provisions apply in relation to any deer on Crown-owned land:
->
-> - (“(a) Any person acting in the course of his or her duties as an employee of the Department, and any other person acting pursuant to a special or general authority conferred for the purpose by the Director-General, may hunt and kill the deer and dispose of the deer:
-> - (“(b) No person is required to notify the owner of the deer that it has been killed or disposed of:
-> - (“(c) No person is required to return the deer to the owner:
-> - (“(d) The owner shall not be entitled to receive any compensation by reason only of the hunting, killing, or disposal of the deer under the authority of this subsection.
->
-> (“(10) Every person commits an offence against this Act who, while keeping any deer in captivity on a regulated deer farm for the purposes of farming, fails to maintain the enclosures on the land so as to prevent the escape of the deer or so that the enclosures no longer comply with any prescribed specifications.
->
-> #### “12b Safari parks
->
-> (“(1) No person shall operate a safari park, except pursuant to and in accordance with and under the conditions stated in a permit issued for the purpose by the Director-General.
->
-> (“(2) For the purposes of section 9(2) of this Act and of subsections (9) to (11) of section 12 of this Act, a permit issued under subsection (1) of this section shall be deemed to be a permit issued under section 12(3)(a) of this Act.
->
-> (“(3) The Minister may from time to time, by notice in the *Gazette*, specify those areas or places in which safari parks are prohibited.
->
-> (“(4) Any animal that escapes from its enclosure and strays while being lawfully captured, conveyed, or held in captivity for the purposes of a safari park shall remain the property of the owner if that animal is identified in accordance with an identification system registered under section 3 of the Animal Identification Act 1993 or, if no such system is for the time being in force, in accordance with any provisions having effect by virtue of section 11 of that Act.
->
-> (“(5) Notwithstanding subsection (4) of this section, the following provisions apply in relation to any animal that has escaped from a safari park and is on Crown-owned land:
->
-> - (“(a) Any person acting in the course of his or her duties as an employee of the Department, and any other person acting pursuant to a special or general authority conferred for the purpose by the Director-General, may hunt and kill the animal and dispose of the animal:
-> - (“(b) No person is required to notify the owner of the animal that it has been killed or disposed of:
-> - (“(c) No person is required to return the animal to the owner:
-> - (“(d) The owner shall not be entitled to receive any compensation by reason only of the hunting, killing, or disposal of the animal under the authority of this subsection.
->
-> (“(6) Every person commits an offence against this Act who, while keeping any animal in captivity in a safari park, fails to maintain the enclosures on the land so as to prevent the escape of the animal or so that the enclosures no longer comply with any prescribed specifications.
->
-> #### “12c Powers of Director-General in relation to deer farms and safari parks
->
-> (“(1) Any employee of the Department or of the Ministry of Agriculture and Fisheries, who is authorised for the purpose by the Director-General, may, at any reasonable time, inspect any regulated deer farm or any safari park to ensure that it complies with the requirements prescribed by or under this Act.
->
-> (“(2) The Director-General may recover from the permit holder the following costs in respect of any deer or other wild animal:
->
-> - (“(a) The reasonable costs of any inspection carried out under subsection (1) of this section:
-> - (“(b) The reasonable costs incurred by the Department in controlling any deer or other wild animal that escapes from any regulated deer farm or any safari park.
->
-> (“(3) Where the Director-General is notified of an escape within 48 hours of its occurrence, he or she may waive, in whole or in part, any costs recoverable in that case under subsection (2)(b) of this section.”
-
-(2) The Deer Farming Notice No. 4, 1986 (*Gazette*, 1986, p. 3420) shall, on and from the commencement of this section, be deemed to be a valid notice given by the Minister under section 12a(2) of the principal Act (as substituted by subsection (1) of this section); and, subject to the said section 12a, the said notice may in like manner be amended or revoked.
+(2) The Deer Farming Notice No 4, 1986 (*Gazette*, 1986, p 3420) shall, on and from the commencement of this section, be deemed to be a valid notice given by the Minister under section [12A(2)](../1977/111-wild-animal-control-act-1977.md#DLM17227) of the principal Act (as substituted by subsection [(1)](#DLM341468) of this section); and, subject to the said section [12A](../1977/111-wild-animal-control-act-1977.md#DLM17227), the said notice may in like manner be amended or revoked.
 
 <a id="DLM341469"></a>
 
-#### 6 Repeal
-
-Section 20 of the principal Act is hereby repealed.
+#### 6
 
 <a id="DLM341470"></a>
 
-#### 7 Penalties
-
-Section 39(1) of the principal Act is hereby amended by omitting the expression “\$1,000”, and substituting the expression “\$50,000”.
+#### 7
 
 <a id="DLM341471"></a>
 
-#### 8 Regulations
-
-Section 40(1)(e) of the principal Act is hereby amended by inserting, after the expression “section 12” in both places where it occurs, the expression “or section 12a”.
-
-This Act is administered in the Department of Conservation.
+#### 8
