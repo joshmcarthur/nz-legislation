@@ -9,9 +9,11 @@ assent: "1994-07-01"
 
 # Insurance Intermediaries Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/1994-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 July 1994
+
+This Act is administered in the Department of Justice.
 
 An Act to effect certain reforms in the law governing insurance intermediaries
 
@@ -29,38 +31,38 @@ This Act may be cited as the Insurance Intermediaries Act 1994.
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Arrange”, in relation to contracts of insurance, includes negotiating, soliciting, or procuring any such contract:
+**Arrange**, in relation to contracts of insurance, includes negotiating, soliciting, or procuring any such contract
 
-“Broker”, in relation to an insurer, means a person—
+**Broker**, in relation to an insurer, means a person—
 
-- (a) Who carries on the business of arranging contracts of insurance (whether or not the business is the person’s principal business or is carried on in connection with any other business); and
+- (a) Who carries on the business of arranging contracts of insurance (whether or not the business is the person's principal business or is carried on in connection with any other business); and
 - (b) Who is not the employee of the insurer; and
 - (c) Who is not appointed, under a signed agreement, as the agent for the insurer for the purposes of receiving money due to the insurer from the insured and due to the insured from the insurer:
 
-“Contract of insurance” includes a proposed contract of insurance:
+**Contract of insurance** includes a proposed contract of insurance
 
-“Insurance broking client account” means an account established and maintained in accordance with section 14 of this Act:
+**Insurance broking client account** means an account established and maintained in accordance with section [14](#DLM331875) of this Act
 
-“Insurance intermediary”—
+**Insurance intermediary**—
 
 - (a) Means a person—
   - (i) Who for reward arranges contracts of insurance in New Zealand or elsewhere; and
   - (ii) Who does so as the employee of or agent for one or more insurers or as the agent for the insured; and
 - (b) Includes a broker:
 
-“Insured” means any person who has entered into, or who proposes to enter into, a contract of insurance with an insurer, and includes any person who is entitled to the whole or part of the benefit of the contract of insurance:
+**Insured** means any person who has entered into, or who proposes to enter into, a contract of insurance with an insurer, and includes any person who is entitled to the whole or part of the benefit of the contract of insurance
 
-“Insurer”, in relation to a contract of insurance, means the person by whom or on whose behalf the risk, or a part of the risk, to which the contract relates is accepted:
+**Insurer**, in relation to a contract of insurance, means the person by whom or on whose behalf the risk, or a part of the risk, to which the contract relates is accepted
 
-“Person” includes a body of persons whether incorporated or not:
+**Person** includes a body of persons whether incorporated or not
 
-“Premium” includes an instalment of a premium:
+**Premium** includes an instalment of a premium
 
-“Prescribed” means prescribed by regulations made under section 18 of this Act.
+**Prescribed** means prescribed by regulations made under section [18](#DLM331881) of this Act.
 
 (2) For the purposes of this Act, any person who is appointed, under a signed agreement, as an agent of the insurer shall be deemed, unless the agreement states otherwise, to be appointed, under that agreement, as an agent of the insurer for the purposes of receiving money due to the insurer from the insured and due to the insured from the insurer.
 
-Insurance (Agents and Brokers) Act 1984, s. 9 (Australia)
+Insurance (Agents and Brokers) Act 1984, s 9 (Australia)
 
 <a id="DLM331855"></a>
 
@@ -68,41 +70,45 @@ Insurance (Agents and Brokers) Act 1984, s. 9 (Australia)
 
 This Act shall bind the Crown.
 
-### Payments to Insurance Intermediaries
+<a id="DLM331856"></a>
+
+## Part Payments to insurance intermediaries
 
 <a id="DLM331857"></a>
 
-#### 4 Payment by insured to intermediary to be discharge of insured’s liability to insurer
+#### 4 Payment by insured to intermediary to be discharge of insured's liability to insurer
 
 Any money paid by or on behalf of an insured to an insurance intermediary, whether in respect of a premium or otherwise, under or in relation to any contract of insurance that has been arranged or effected, or that is to be arranged or effected, by the insurance intermediary shall be a discharge, as between the insured and the insurer, of the liability of the insured to pay that money to the insurer.
 
-Insurance (Agents and Brokers) Act 1984, s. 14(1), (2) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 14(1), (2) (Australia)
 
 <a id="DLM331858"></a>
 
-#### 5 Payment by insurer to intermediary not to be discharge of insurer’s liability to insured
+#### 5 Payment by insurer to intermediary not to be discharge of insurer's liability to insured
 
 Any money paid by or on behalf of an insurer to an insurance intermediary, whether in respect of a claim, return of premiums, or otherwise, under or in relation to any contract of insurance shall not discharge the liability of the insurer to pay that money to the insured.
 
-Insurance (Agents and Brokers) Act 1984, s. 14(3) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 14(3) (Australia)
 
 <a id="DLM331859"></a>
 
 #### 6 Prohibition on contracting-out
 
-(1) An agreement, in so far as it purports to modify, restrict, or exclude the operation of section 4 or section 5 of this Act, shall be void.
+(1) An agreement, in so far as it purports to modify, restrict, or exclude the operation of section [4](#DLM331857) or section [5](#DLM331858) of this Act, shall be void.
 
-(2) Subsection (1) of this section does not render void an agreement between an insurance intermediary and an insured in so far as the agreement allows the insurance intermediary to set off, against money payable to the insured, money payable by the insured to the insurance intermediary in respect of premiums.
+(2) Subsection [(1)](#DLM331859) of this section does not render void an agreement between an insurance intermediary and an insured in so far as the agreement allows the insurance intermediary to set off, against money payable to the insured, money payable by the insured to the insurance intermediary in respect of premiums.
 
-Insurance (Agents and Brokers) Act 1984, s. 14(4), (5) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 14(4), (5) (Australia)
 
 <a id="DLM331860"></a>
 
 #### 7 Contracts governed by foreign law
 
-Sections 4 to 6 of this Act have effect despite the proper law of any contract being the law of a country other than New Zealand.
+Sections [4 to 6](#DLM331857) of this Act have effect despite the proper law of any contract being the law of a country other than New Zealand.
 
-### Duties of Brokers in Relation to Premiums
+<a id="DLM331861"></a>
+
+## Part Duties of brokers in relation to premiums
 
 <a id="DLM331862"></a>
 
@@ -113,9 +119,9 @@ Sections 4 to 6 of this Act have effect despite the proper law of any contract b
 - (a) An amount equal to so much of the money as does not exceed the amount of the premium to be paid; or
 - (b) Where the broker has not been informed of, and has not otherwise ascertained, the amount of the premium to be paid, whichever is the smaller amount of—
   - (i) The sum of money so received; or
-  - (ii) 75 percent of the amount fairly estimated by the broker to be the premium that is to be paid or, where the premium is payable in respect of a renewal of a contract of insurance, 75 percent of the previous year’s premium for the risk or of the last instalment of the year’s premium, as the case may be.
+  - (ii) 75 percent of the amount fairly estimated by the broker to be the premium that is to be paid or, where the premium is payable in respect of a renewal of a contract of insurance, 75 percent of the previous year's premium for the risk or of the last instalment of the year's premium, as the case may be.
 
-(2) For the purposes of this section, “relevant period” means—
+(2) For the purposes of this section, **relevant period** means—
 
 - (a) The period of 50 days after the end of the month in which the cover provided by the insurer under the contract commences to have effect; or
 - (b) Where the sum of money is an instalment of a premium, the period of 50 days after the end of the first month to which the instalment relates.
@@ -131,7 +137,7 @@ Sections 4 to 6 of this Act have effect despite the proper law of any contract b
 - (a) In the case of an individual, to a fine not exceeding $5,000:
 - (b) In the case of a body corporate, to a fine not exceeding $10,000.
 
-Insurance (Agents and Brokers) Act 1984, s. 27(1), (2), (4), (6), (12) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 27(1), (2), (4), (6), (12) (Australia)
 
 <a id="DLM331864"></a>
 
@@ -142,19 +148,19 @@ Where—
 - (a) A broker receives money by way of premium in connection with a contract of insurance from or on behalf of an insured; and
 - (b) Another insurance intermediary accepts as agent for an insurer the risk, or a part of the risk, to which the contract relates,—
 
-then, for the purpose of the application of section 8 of this Act to the broker, payment of the premium, or part of the premium, as the case may be, by the broker to the intermediary shall be taken to constitute payment of the premium or part of the premium by the broker to the insurer.
+then, for the purpose of the application of section [8](#DLM331862) of this Act to the broker, payment of the premium, or part of the premium, as the case may be, by the broker to the intermediary shall be taken to constitute payment of the premium or part of the premium by the broker to the insurer.
 
-Insurance (Agents and Brokers) Act 1984, s. 27(7) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 27(7) (Australia)
 
 <a id="DLM331865"></a>
 
 #### 10 Duty to notify insurer if premium not paid
 
-(1) Where the amount of the premium payable in respect of a contract of insurance has not been received by the broker at the expiration of the relevant period within the meaning of section 8(2) of this Act, the broker shall notify the insurer in writing, within 7 days after the day on which the relevant period expired, that the premium has not been received.
+(1) Where the amount of the premium payable in respect of a contract of insurance has not been received by the broker at the expiration of the relevant period within the meaning of section [8(2)](#DLM331862) of this Act, the broker shall notify the insurer in writing, within 7 days after the day on which the relevant period expired, that the premium has not been received.
 
-(2) Subsection (1) of this section shall not apply if the amount of the premium is received by the broker before the broker notifies the insurer in accordance with that subsection.
+(2) Subsection [(1)](#DLM331865) of this section shall not apply if the amount of the premium is received by the broker before the broker notifies the insurer in accordance with that subsection.
 
-Insurance (Agents and Brokers) Act 1984, s. 27(3) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 27(3) (Australia)
 
 <a id="DLM331866"></a>
 
@@ -162,43 +168,45 @@ Insurance (Agents and Brokers) Act 1984, s. 27(3) (Australia)
 
 Where—
 
-- (a) A broker is required to notify an insurer in accordance with section 10 of this Act; and
+- (a) A broker is required to notify an insurer in accordance with section [10](#DLM331865) of this Act; and
 - (b) Another insurance intermediary accepts as agent for the insurer the risk, or a part of the risk, to which the contract relates,—
 
-then, for the purpose of the application of section 10 of this Act to the broker, notification by the broker to the intermediary shall be taken to constitute notification by the broker to the insurer.
+then, for the purpose of the application of section [10](#DLM331865) of this Act to the broker, notification by the broker to the intermediary shall be taken to constitute notification by the broker to the insurer.
 
-Insurance (Agents and Brokers) Act 1984, s. 27(8) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 27(8) (Australia)
 
 <a id="DLM331867"></a>
 
-#### 12 Lloyd’s brokers
+#### 12 Lloyd's brokers
 
 (1) Where—
 
-- (a) A broker is required by any provision of section 8 or section 10 of this Act to pay an amount to, or to notify, an insurer; and
-- (b) Under the contract of insurance concerned, the insurer is an underwriting member of Lloyd’s,—
+- (a) A broker is required by any provision of section [8](#DLM331862) or section [10](#DLM331865) of this Act to pay an amount to, or to notify, an insurer; and
+- (b) Under the contract of insurance concerned, the insurer is an underwriting member of Lloyd's,—
 
-it shall be sufficient compliance with that provision if the broker pays the amount to, or notifies, as the case may be, the Lloyd’s broker concerned.
+it shall be sufficient compliance with that provision if the broker pays the amount to, or notifies, as the case may be, the Lloyd's broker concerned.
 
 (2) In this section,—
 
-“Lloyd’s” means the society of that name incorporated by the Imperial Act known as the Lloyd’s Act 1871:
+**Lloyd's** means the society of that name incorporated by the Imperial Act known as the Lloyd's Act 1871
 
-“Lloyd’s underwriter” means an underwriting member of Lloyd’s.
+**Lloyd's underwriter** means an underwriting member of Lloyd's.
 
-Insurance (Agents and Brokers) Act 1984, s. 27(13), (14) (Australia); Statute Law (Miscellaneous Provisions) Act (No. 2) 1986, Schedule 1 (Australia); Insurance Act 1973, s. 3(1) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 27(13), (14) (Australia); Statute Law (Miscellaneous Provisions) Act (No 2) 1986, Schedule 1 (Australia); Insurance Act 1973, s 3(1) (Australia)
 
-### Duties of Brokers in Relation to Payments Due to Insured
+<a id="DLM331872"></a>
+
+## Part Duties of brokers in relation to payments due to insured
 
 <a id="DLM331873"></a>
 
 #### 13 Duties of broker in relation to payments due to insured
 
-(1) Subject to subsection (2) of this section, where a broker receives money from, or on behalf of, an insurer for payment to, or on behalf of, an insured, the broker shall pay that money to, or on behalf of, the insured within 7 days after the day on which the broker received the money.
+(1) Subject to subsection [(2)](#DLM331873) of this section, where a broker receives money from, or on behalf of, an insurer for payment to, or on behalf of, an insured, the broker shall pay that money to, or on behalf of, the insured within 7 days after the day on which the broker received the money.
 
-(2) Where a broker receives from, or on behalf of, an insurer cheque that is expressed to be payable to a particular insured, the broker shall send that cheque immediately to, or on behalf of, the insured.
+(2) Where a broker receives from, or on behalf of, an insurer a cheque that is expressed to be payable to a particular insured, the broker shall send that cheque immediately to, or on behalf of, the insured.
 
-(3) Nothing in subsection (1) of this section prevents—
+(3) Nothing in subsection [(1)](#DLM331873) of this section prevents—
 
 - (a) An insured from making a contract or arrangement with a broker providing for the broker to pay an amount to or on behalf of the insured before being required to do so by that subsection; or
 - (b) A broker from exercising any legal right available to the broker to deduct from any money payable by the broker to the insured any money payable by the insured to the broker in connection with a contract of insurance.
@@ -208,9 +216,11 @@ Insurance (Agents and Brokers) Act 1984, s. 27(13), (14) (Australia); Statute La
 - (a) In the case of an individual, to a fine not exceeding $5,000:
 - (b) In the case of a body corporate, to a fine not exceeding $10,000.
 
-Insurance (Agents and Brokers) Act 1984, s. 27(10), (11), (12) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 27(10), (11), (12) (Australia)
 
-### Insurance Broking Client Accounts
+<a id="DLM331874"></a>
+
+## Part Insurance broking client accounts
 
 <a id="DLM331875"></a>
 
@@ -226,10 +236,10 @@ Insurance (Agents and Brokers) Act 1984, s. 27(10), (11), (12) (Australia)
 
 - (a) All money received from or on behalf of an insured for or on account of an insurer in connection with a contract of insurance arranged or to be arranged by the broker:
 - (b) All money received from or on behalf of an insurer for or on account of an insured (except any cheque which is expressed to be payable to a particular insured and which is immediately sent to, or on behalf of, the insured):
-- (c) Any money by way of realisation of investments that is to be paid into the account in accordance with section 15 of this Act:
+- (c) Any money by way of realisation of investments that is to be paid into the account in accordance with section [15](#DLM331876) of this Act:
 - (d) Any other money that is required by regulations made under that section to be paid into the account.
 
-(5) Every broker shall ensure that no money is paid out of the broker’s insurance broking client account except—
+(5) Every broker shall ensure that no money is paid out of the broker's insurance broking client account except—
 
 - (a) For making a payment required or authorised by this Act; or
 - (b) For making an investment in accordance with this Act; or
@@ -241,13 +251,13 @@ Insurance (Agents and Brokers) Act 1984, s. 27(10), (11), (12) (Australia)
 - (a) In the case of an individual, to a fine not exceeding $10,000:
 - (b) In the case of a body corporate, to a fine not exceeding $20,000.
 
-Insurance (Agents and Brokers) Act 1984, s. 26(1) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 26(1) (Australia)
 
 <a id="DLM331876"></a>
 
 #### 15 Investment of broking money
 
-(1) Subject to subsection (2) of this section, money in an insurance broking client account may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section 2 of the Securities Act 1978.
+(1) Subject to subsection [(2)](#DLM331876) of this section, money in an insurance broking client account may be invested in accordance with the provisions of The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of The [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
 
 (2) No money paid by or on behalf of an insured by way of premium in connection with a contract of insurance that is to be arranged or effected shall be invested until the risk to which the contract relates is accepted by or on behalf of the insurer.
 
@@ -264,17 +274,19 @@ Insurance (Agents and Brokers) Act 1984, s. 26(1) (Australia)
 - (a) In the case of an individual, to a fine not exceeding $10,000:
 - (b) In the case of a body corporate, to a fine not exceeding $20,000.
 
-Insurance (Agents and Brokers) Act 1984, s. 26(4)–(8) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 26(4)-(8) (Australia)
 
 <a id="DLM331877"></a>
 
-#### 16 Broking money not capable of being attached, etc.
+#### 16 Broking money not capable of being attached, etc
 
-No money that is payable, or that has been paid, into an insurance broking client account in accordance with section 14 or section 15 of this Act, and no property in which any such money has been invested, shall be liable to be attached or taken in execution or made subject to a set-off, charge, or charging order or to any process of a like nature, except at the suit of a person entitled to that money under this Act.
+No money that is payable, or that has been paid, into an insurance broking client account in accordance with section [14](#DLM331875) or section [15](#DLM331876) of this Act, and no property in which any such money has been invested, shall be liable to be attached or taken in execution or made subject to a set-off, charge, or charging order or to any process of a like nature, except at the suit of a person entitled to that money under this Act.
 
-Insurance (Agents and Brokers) Act 1984, s. 26(9), (10) (Australia)
+Insurance (Agents and Brokers) Act 1984, s 26(9), (10) (Australia)
 
-### Distribution of Insurance Broking Client Account Money on Insolvency
+<a id="DLM331878"></a>
+
+## Part Distribution of insurance broking client account money on insolvency
 
 <a id="DLM331879"></a>
 
@@ -283,12 +295,12 @@ Insurance (Agents and Brokers) Act 1984, s. 26(9), (10) (Australia)
 (1) This section applies to and in relation to a broker—
 
 - (a) Who has been adjudged bankrupt; or
-- (b) That is a company to which section 199N(1) of the Companies Act 1955 or section 385(1) of the Companies Act 1993 applies; or
-- (c) Who is deceased and whose estate is being administered under Part XVII of the Insolvency Act 1967; or
-- (d) That is a corporation or an associated person or a subsidiary of a corporation to which an Order in Council made under section 38 of the Corporations (Investigation and Management) Act 1989 applies; or
-- (e) That is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under section 117 of the Reserve Bank of New Zealand Act 1989 applies.
+- (b) That is a company to which section 199N(1) of The Companies Act 1955 or section [385(1)](../1993/105-companies-act-1993.md#DLM323259) of The [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) applies; or
+- (c) Who is deceased and whose estate is being administered under Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of The [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
+- (d) That is a corporation or an associated person or a subsidiary of a corporation to which an Order in Council made under section [38](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144942) of The [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) applies; or
+- (e) That is a registered bank or an associated person of a registered bank or a subsidiary of a registered bank to which an Order in Council made under section [117](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201224) of The [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) applies.
 
-(2) This section applies notwithstanding anything to the contrary contained in the Insolvency Act 1967 or the Companies Act 1955 or the Companies Act 1993.
+(2) This section applies notwithstanding anything to the contrary contained in The [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) or The Companies Act 1955 or The [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (3) Money in an insurance broking client account of a broker, and property in which money has been invested, shall be treated as though it was subject to a trust in favour of the persons entitled to the money or property, as the case may be.
 
@@ -296,18 +308,20 @@ Insurance (Agents and Brokers) Act 1984, s. 26(9), (10) (Australia)
 
 - (a) First, money that has been paid into the account in error shall be withdrawn from the account:
 - (b) Secondly, insureds shall be paid the amounts they are entitled to receive from the money in the account in respect of claims made pursuant to contracts of insurance:
-- (c) Thirdly, insureds shall be paid the amounts (other than amounts to which paragraph (b) of this subsection applies) that they are entitled to receive from the money in the account:
-- (d) Fourthly, after all payments have been made under paragraphs (b) and (c) of this subsection, insurers shall be paid the amounts they are entitled to receive from the money in the account.
+- (c) Thirdly, insureds shall be paid the amounts (other than amounts to which paragraph [(b)](#DLM331879) of this subsection applies) that they are entitled to receive from the money in the account:
+- (d) Fourthly, after all payments have been made under paragraphs [(b)](#DLM331879) and [(c)](#DLM331879) of this subsection, insurers shall be paid the amounts they are entitled to receive from the money in the account.
 
-(5) If the money in the account that is available to make payments required under a particular paragraph (other than paragraph (a)) of subsection (4) of this section are not sufficient to meet those payments in full, the payments required under the paragraph concerned shall be made proportionally.
+(5) If the money in the account that is available to make payments required under a particular paragraph (other than paragraph [(a)](#DLM331879)) of subsection (4) of this section are not sufficient to meet those payments in full, the payments required under the paragraph concerned shall be made proportionally.
 
-(6) All money remaining after all payments have been made under subsection (4) of this section shall be taken to be money payable to the broker.
+(6) All money remaining after all payments have been made under subsection [(4)](#DLM331879) of this section shall be taken to be money payable to the broker.
 
 (7) Nothing in the preceding provisions of this section prevents money in the account being invested in accordance with this Act by a person, other than the broker, who has lawful custody or control of the money.
 
-Insurance (Agents and Brokers) Act 1984, s. 28 (Australia)
+Insurance (Agents and Brokers) Act 1984, s 28 (Australia)
 
-### Miscellaneous Provisions
+<a id="DLM331880"></a>
+
+## Part Miscellaneous provisions
 
 <a id="DLM331881"></a>
 
@@ -331,8 +345,6 @@ This Act shall not apply to or in relation to contracts or proposed contracts of
 
 <a id="DLM331883"></a>
 
-#### 20 Application of section 10 of Insurance Law Reform Act 1977
+#### 20 Application of section [10](../1977/14-insurance-law-reform-act-1977.md#DLM442556) of [Insurance Law Reform Act 1977](../1977/14-insurance-law-reform-act-1977.md#DLM442535)
 
-Nothing in section 10 of the Insurance Law Reform Act 1977 (which deems a representative of an insurer to be the agent of the insurer in certain circumstances) shall limit any provisions of this Act and the provisions of this Act shall prevail in any case where they are in conflict with the provisions of that section.
-
-This Act is administered in the Department of Justice.
+Nothing in section [10](../1977/14-insurance-law-reform-act-1977.md#DLM442556) of The [Insurance Law Reform Act 1977](../1977/14-insurance-law-reform-act-1977.md#DLM442535) (which deems a representative of an insurer to be the agent of the insurer in certain circumstances) shall limit any provisions of this Act and the provisions of this Act shall prevail in any case where they are in conflict with the provisions of that section.
