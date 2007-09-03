@@ -9,9 +9,11 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/1997-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 August 1997
+
+This Act is administered in the Ministry of Economic Development
 
 An Act to provide for the recognition in New Zealand of regulatory standards adopted in Australia regarding goods and occupations
 
@@ -25,7 +27,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (2) This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust)
 
 <a id="DLM410798"></a>
 
@@ -33,27 +35,27 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Applicant” means an individual who gives or, as the case requires, has given a notice under section 19:
+**Applicant** means an individual who gives or, as the case requires, has given a notice under section [19](#DLM411300)
 
-“Australia” means Australia in a geographical sense, and does not include the external territories:
+**Australia** means Australia in a geographical sense, and does not include the external territories
 
-“Australian Act” means the Trans-Tasman Mutual Recognition Act of the Commonwealth:
+**Australian Act** means the Trans-Tasman Mutual Recognition Act of the Commonwealth
 
-“Australian jurisdiction” means a participating jurisdiction, other than New Zealand:
+**Australian jurisdiction** means a participating jurisdiction, other than New Zealand
 
-“Australian Tribunal” means the Administrative Appeals Tribunal established under the Administrative Appeals Tribunal Act 1975 of the Commonwealth:
+**Australian Tribunal** means the Administrative Appeals Tribunal established under the Administrative Appeals Tribunal Act 1975 of the Commonwealth
 
-“Chairperson” means the Chairperson of the Tribunal:
+**Chairperson** means the Chairperson of the Tribunal
 
-“Commonwealth” means the Commonwealth of Australia:
+**Commonwealth** means the Commonwealth of Australia
 
-“Conditions”, in relation to an occupation, means conditions, limitations, or restrictions:
+**Conditions**, in relation to an occupation, means conditions, limitations, or restrictions
 
-“Conference” means a conference to which section 54(1) refers:
+**Conference** means a conference to which section [54(1)](#DLM411342) refers
 
-“Conference chairperson” means the member of the Tribunal nominated under section 54(1):
+**Conference chairperson** means the member of the Tribunal nominated under section [54(1)](#DLM411342)
 
-“Decision”, in relation to a local registration authority, means—
+**Decision**, in relation to a local registration authority, means—
 
 - (a) The grant of registration; or
 - (b) The imposition of conditions on registration; or
@@ -61,15 +63,15 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
 - (d) The refusal to grant registration; or
 - (e) The revocation of a refusal to grant registration:
 
-“Deemed registration” has the meaning given to that term by section 24(2):
+**Deemed registration** has the meaning given to that term by section [24(2)](#DLM411306)
 
-“Equivalent occupation” has the meaning given to that term by section 14:
+**Equivalent occupation** has the meaning given to that term by section [14](#DLM411293)
 
-“Exemption period” means the period of 12 months from the date on which section 81 comes into force:
+**Exemption period** means the period of 12 months from the date on which section [81](#DLM411372) comes into force
 
-“Extended exemption period” means any period specified in regulations made under section 82(1)(a):
+**Extended exemption period** means any period specified in regulations made under section [82(1)(a)](#DLM411373)
 
-“Goods”—
+**Goods**—
 
 - (a) Means goods of any kind; and
 - (b) Includes—
@@ -78,28 +80,28 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
   - (iii) A package containing goods; or
   - (iv) A label attached to goods:
 
-“Grant”, in relation to registration, means grant, issue, or otherwise confer:
+**Grant**, in relation to registration, means grant, issue, or otherwise confer
 
-“Intellectual property”—
+**Intellectual property**—
 
 - (a) Has the meaning provided for in Article 2 of the Convention establishing the World Intellectual Property Organisation done at Stockholm on 14 July 1967 and in the World Trade Organisation Agreement on the Trade Related Aspects of Intellectual Property Rights done at Marrakesh on 15 April 1994; and
 - (b) Includes all intellectual property rights, including (without limitation) rights relating to circuit layouts and semi-conductor chip products, confidential information, copyright, geographical indications, patents, plant varieties, registered designs, registered and unregistered trade marks, and service marks:
 
-“Labelling”, in relation to goods, includes any means by which, at the point of sale, information is attached to goods or is displayed in relation to goods without being attached to them:
+**Labelling**, in relation to goods, includes any means by which, at the point of sale, information is attached to goods or is displayed in relation to goods without being attached to them
 
-“Law relating to quarantine” means any law enacted or made substantially for the purpose of eliminating the risk of entry into, or spread in, New Zealand of—
+**Law relating to quarantine** means any law enacted or made substantially for the purpose of eliminating the risk of entry into, or spread in, New Zealand of—
 
 - (a) Any disease; or
 - (b) Any genetic disorder; or
 - (c) Any pest; or
-- (d) Any organism (within the meaning of the Biosecurity Act 1993) that may—
-  - (i) Cause unwanted harm to natural resources (within the meaning of the Biosecurity Act 1993); or
+- (d) Any organism (within the meaning of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)) that may—
+  - (i) Cause unwanted harm to natural resources (within the meaning of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)); or
   - (ii) Interfere with measures to manage or eradicate any organism that causes unwanted harm to such natural resources; or
-- (e) Any organism (including an entity the subject of an Order in Council made under subsection (3)) that may—
+- (e) Any organism (including an entity the subject of an Order in Council made under subsection [(3)](#DLM410798)) that may—
   - (i) Cause harm to human health; or
   - (ii) Interfere with measures to manage or eradicate any organism that causes harm to human health:
 
-“Local registration authority”,—
+**Local registration authority**,—
 
 - (a) Except in relation to barristers and solicitors,—
   - (i) Means the person in New Zealand having the function conferred by law of registering individuals in connection with their carrying on of a particular occupation in New Zealand; and
@@ -108,22 +110,22 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
   - (i) In relation to admission as a barrister and solicitor, a Registrar or Deputy Registrar of the High Court; and
   - (ii) In relation to the issue of a practising certificate, a District Law Society:
 
-“The Minister” means the Minister of Commerce:
+**The Minister** means the Minister of Commerce
 
-“Ministerial council” means a council of Ministers of participating jurisdictions:
+**Ministerial council** means a council of Ministers of participating jurisdictions
 
-“Occupation”—
+**Occupation**—
 
 - (a) Means a calling, occupation, profession, or trade of any kind that may be carried on only by individuals subject to registration, if registration is wholly or partly dependent on the attainment or possession of some qualification; and
 - (b) Includes a specialisation in any calling, occupation, profession, or trade of a kind described in paragraph (a) in which registration may be granted:
 
-“Panel” means the panel maintained under section 48:
+**Panel** means the panel maintained under section [48](#DLM411334)
 
-“Participating jurisdiction” has the meaning given to that term by section 3:
+**Participating jurisdiction** has the meaning given to that term by section [3](#DLM411275)
 
-“Produce” includes to manufacture, and also includes to harvest or otherwise produce in the course of any form of primary production:
+**Produce** includes to manufacture, and also includes to harvest or otherwise produce in the course of any form of primary production
 
-“Qualification” means—
+**Qualification** means—
 
 - (a) A specific course of education or training; or
 - (b) A specific examination; or
@@ -131,13 +133,13 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
 - (d) A suitable character (including, without limitation, being a fit and proper person); or
 - (e) A specific qualification, other than a qualification referred to in any of paragraphs (a) to (d), relating to fitness to carry on an occupation:
 
-“Registration” has the meaning given to that term by section 4:
+**Registration** has the meaning given to that term by section [4](#DLM411276)
 
-“Requirements”, in relation to goods, means conditions, prohibitions, requirements, or restrictions:
+**Requirements**, in relation to goods, means conditions, prohibitions, requirements, or restrictions
 
-“Review” means a review by the Tribunal under Part 4:
+**Review** means a review by the Tribunal under Part [4](#DLM411325)
 
-“Sell” includes—
+**Sell** includes—
 
 - (a) Have in possession for sale; or
 - (b) Distribute for sale; or
@@ -147,37 +149,37 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 1 and 2 (Aust.)
 - (f) Barter; or
 - (g) Supply by way of exchange, hire, hire purchase, or lease:
 
-“State”—
+**State**—
 
 - (a) Means a State of Australia in relation to which a law corresponding to this Act is in force; and
 - (b) Includes the Australian Capital Territory for so long as there is in force in that Territory a law corresponding to this Act; and
 - (c) Includes the Northern Territory of Australia for so long as there is in force in that Territory a law corresponding to this Act:
 
-“Substantive registration”—
+**Substantive registration**—
 
 - (a) Means registration under the law of a participating jurisdiction; but
 - (b) Does not include deemed registration:
 
-“Trans-Tasman mutual recognition principle in relation to goods” means the principle set out in section 10:
+**Trans-Tasman mutual recognition principle in relation to goods** means the principle set out in section [10](#DLM411288)
 
-“Trans-Tasman mutual recognition principle in relation to occupations” means the principle set out in section 15:
+**Trans-Tasman mutual recognition principle in relation to occupations** means the principle set out in section [15](#DLM411294)
 
-“Tribunal” means the Trans-Tasman Occupations Tribunal established by section 41:
+**Tribunal** means the Trans-Tasman Occupations Tribunal established by section [41](#DLM411326)
 
-“Working day” means any day of the week other than—
+**Working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) A day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-(2) A reference to or citation of any Act in this Act includes the citation of all subsequent enactments passed in amendment or substitution of the Act so referred to or cited, unless it is otherwise manifested by the context. This subsection applies despite anything in the Acts Interpretation Act 1924, but is subject to section 76(1) and (2).
+(2) A reference to or citation of any Act in this Act includes the citation of all subsequent enactments passed in amendment or substitution of the Act so referred to or cited, unless it is otherwise manifested by the context. This subsection applies despite anything in the Acts Interpretation Act 1924, but is subject to section [76(1)](#DLM411366) and [(2)](#DLM411366).
 
-(3) The Governor-General may, from time to time, by Order in Council, declare an entity to be an organism for the purposes of paragraph (e) of the definition of “law relating to quarantine” in subsection (1).
+(3) The Governor-General may, from time to time, by Order in Council, declare an entity to be an organism for the purposes of paragraph (e) of the definition of **law relating to quarantine** in subsection (1).
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 4(1), 6(1) and (2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 4(1), 6(1) and (2) (Aust)
 
 <a id="DLM411275"></a>
 
-#### 3 Meaning of “participating jurisdiction”
+#### 3 Meaning of **participating jurisdiction**
 
 For the purposes of this Act, a participating jurisdiction is—
 
@@ -185,23 +187,23 @@ For the purposes of this Act, a participating jurisdiction is—
 - (b) The Commonwealth, for so long as there is in force in the Commonwealth a law corresponding to this Act; or
 - (c) A State.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 50 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 50 (Aust)
 
 <a id="DLM411276"></a>
 
-#### 4 Meaning of “registration”
+#### 4 Meaning of **registration**
 
-(1) In this Act, “registration” means the admission, approval, certification (including, without limitation, the issue of practising certificates), licensing, registration, or any other form of authorisation, of an individual required by or under law for carrying on an occupation.
+(1) In this Act, **registration** means the admission, approval, certification (including, without limitation, the issue of practising certificates), licensing, registration, or any other form of authorisation, of an individual required by or under law for carrying on an occupation.
 
-(2) If an individual is required by or under law to have more than 1 form of authorisation, as described in subsection (1), to carry on an occupation, “registration” includes each form of authorisation that any relevant local registration authority grants.
+(2) If an individual is required by or under law to have more than 1 form of authorisation, as described in subsection [(1)](#DLM411276), to carry on an occupation, **registration** includes each form of authorisation that any relevant local registration authority grants.
 
-(3) References in this Act to registration mean substantive registration, unless “registration” is qualified in such a way as to indicate another meaning; and “registered” has a corresponding meaning.
+(3) References in this Act to registration mean substantive registration, unless **registration** is qualified in such a way as to indicate another meaning; and **registered** has a corresponding meaning.
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 4(1), 17(2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 4(1), 17(2) (Aust)
 
 <a id="DLM411281"></a>
 
-## Part 1 Preliminary Provisions
+## Part 1 Preliminary provisions
 
 <a id="DLM411282"></a>
 
@@ -211,7 +213,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 4(1), 17(2) (Aust.)
 
 (2) The Trans-Tasman mutual recognition principle in relation to goods, the Trans-Tasman mutual recognition principle in relation to occupations, and the provisions of this Act may be taken into consideration in proceedings of any kind and for any purpose.
 
-Trans-Tasman Mutual Recognition Bill 1996, cis 5(1), 51(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 5(1), 51(1) (Aust)
 
 <a id="DLM411283"></a>
 
@@ -222,9 +224,9 @@ Trans-Tasman Mutual Recognition Bill 1996, cis 5(1), 51(1) (Aust.)
 - (a) No jurisdiction in Australia has passed a law corresponding to this Act and no jurisdiction in Australia is likely to pass a law corresponding to this Act in the near future; or
 - (b) Some or all of the jurisdictions in Australia have passed a law corresponding to this Act but all the jurisdictions in Australia are likely to repeal such laws in the near future.
 
-(2) The Minister must not make a recommendation under subsection (1) without first giving notice in the *Gazette* of his or her intention to do so.
+(2) The Minister must not make a recommendation under subsection [(1)](#DLM411283) without first giving notice in the *Gazette* of his or her intention to do so.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 7(1) and (2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 7(1) and (2) (Aust)
 
 <a id="DLM411284"></a>
 
@@ -232,13 +234,13 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 7(1) and (2) (Aust.)
 
 This Act binds the Crown.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 8 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 8 (Aust)
 
 <a id="DLM411285"></a>
 
 #### 8 Notices
 
-(1) If any provision of Parts 2 to 4 requires or permits a notice to be given to any person, the notice may be given—
+(1) If any provision of Parts [2 to 4](#DLM411286) requires or permits a notice to be given to any person, the notice may be given—
 
 - (a) To an individual,—
   - (i) By personal delivery; or
@@ -248,16 +250,16 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 8 (Aust.)
   - (i) By leaving it at, or posting it to, the principal office of the body corporate; or
   - (ii) By sending it by fax to the last known fax number of the body corporate.
 
-(2) If a notice is personally delivered to any individual under subsection (1), it is deemed to have been given to the individual at the time at which it was delivered.
+(2) If a notice is personally delivered to any individual under subsection [(1)](#DLM411285), it is deemed to have been given to the individual at the time at which it was delivered.
 
-(3) If a notice is left at an address or a principal office under subsection (1), it is deemed to have been given to the person at the time at which it was left.
+(3) If a notice is left at an address or a principal office under subsection [(1)](#DLM411285), it is deemed to have been given to the person at the time at which it was left.
 
-(4) If a notice is posted to any person under subsection (1), it is deemed to have been given to the person at the time at which it would have been delivered in the ordinary course of post; and, in proving posting,—
+(4) If a notice is posted to any person under subsection [(1)](#DLM411285), it is deemed to have been given to the person at the time at which it would have been delivered in the ordinary course of post; and, in proving posting,—
 
 - (a) It is sufficient to prove that the notice was properly addressed; and
 - (b) It is presumed, in the absence of proof to the contrary, that the notice was posted on the day on which it was dated.
 
-(5) If a notice is sent by fax to any person under subsection (1), it is deemed to have been given to the person on the day after the day on which it was sent; and, in proving sending, it is sufficient to prove that a fax machine generated a record of the transmission of the notice to the fax number.
+(5) If a notice is sent by fax to any person under subsection [(1)](#DLM411285), it is deemed to have been given to the person on the day after the day on which it was sent; and, in proving sending, it is sufficient to prove that a fax machine generated a record of the transmission of the notice to the fax number.
 
 <a id="DLM411286"></a>
 
@@ -269,36 +271,36 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 8 (Aust.)
 
 (1) For the purpose of determining where goods are produced for the purposes of this Act, goods are taken to be produced in the place where the most recent step in the process of producing the goods, whether by way of harvesting, packaging, or processing the goods or otherwise, has occurred.
 
-(2) Subsection (1) applies even though—
+(2) Subsection [(1)](#DLM411287) applies even though—
 
 - (a) The process of production may be incomplete; or
 - (b) Some steps in the process have not yet been carried out; or
 - (c) Some steps in the process were carried out elsewhere; or
 - (d) The goods or a component of the goods were imported into Australia.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 53 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 53 (Aust)
 
 <a id="DLM411288"></a>
 
 #### 10 Trans-Tasman mutual recognition principle in relation to goods
 
-(1) The Trans-Tasman mutual recognition principle in relation to goods is that, subject to this Act, goods produced in or imported into an Australian jurisdiction, that may be lawfully sold in the Australian jurisdiction either generally or in particular circumstances may, by virtue of this Act, be sold in New Zealand either generally or in particular circumstances (as the case may be), without the necessity for compliance with any of the requirements relating to sale that are imposed by or under the law of New Zealand and are described in subsection (2).
+(1) The Trans-Tasman mutual recognition principle in relation to goods is that, subject to this Act, goods produced in or imported into an Australian jurisdiction, that may be lawfully sold in the Australian jurisdiction either generally or in particular circumstances may, by virtue of this Act, be sold in New Zealand either generally or in particular circumstances (as the case may be), without the necessity for compliance with any of the requirements relating to sale that are imposed by or under the law of New Zealand and are described in subsection [(2)](#DLM411288).
 
-(2) The requirements referred to in subsection (1) are the following:
+(2) The requirements referred to in subsection [(1)](#DLM411288) are the following:
 
 - (a) A requirement that the goods satisfy standards relating to their composition, performance, production, or quality, or relating to any other aspect of the goods themselves; or
-- (b) A requirement that the goods satisfy standards relating to their age, date stamping, labelling, or relating to any other aspect of the way presented; or
+- (b) A requirement that the goods satisfy standards relating to their age, date stamping, labelling, or packaging, or relating to any other aspect of the way the goods are presented; or
 - (c) A requirement that the goods be inspected, passed, or similarly dealt with in or for the purposes of New Zealand; or
 - (d) A requirement that any step in the production of the goods not occur outside New Zealand; or
 - (e) Any other requirement relating to sale that would prevent or restrict, or would have the effect of preventing or restricting, the sale of the goods in New Zealand.
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 10 and 11 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 10 and 11 (Aust)
 
 <a id="DLM411289"></a>
 
 #### 11 Section 10 not to affect operation of certain laws
 
-(1) Nothing in section 10 affects the operation of any laws of New Zealand that regulate the manner of the sale of goods in New Zealand or the manner in which sellers conduct or are required to conduct their business in New Zealand, by dealing with (without limitation)—
+(1) Nothing in section [10](#DLM411288) affects the operation of any laws of New Zealand that regulate the manner of the sale of goods in New Zealand or the manner in which sellers conduct or are required to conduct their business in New Zealand, by dealing with (without limitation)—
 
 - (a) The contractual aspects of the sale of goods; or
 - (b) The persons to whom goods may or may not be sold; or
@@ -308,18 +310,18 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 10 and 11 (Aust.)
 
 so long as those laws apply equally to goods produced in or imported into New Zealand.
 
-(2) Nothing in section 10 affects the operation of any laws of New Zealand regarding the handling, storage, or transportation of goods within New Zealand, so long as those laws—
+(2) Nothing in section [10](#DLM411288) affects the operation of any laws of New Zealand regarding the handling, storage, or transportation of goods within New Zealand, so long as those laws—
 
 - (a) Apply equally to goods produced in or imported into New Zealand; and
 - (b) Are directed at matters affecting the health and safety of persons in New Zealand or at avoiding, remedying, or mitigating any adverse effects of activities on the environment in New Zealand.
 
-(3) Nothing in section 10 affects the operation of any laws of New Zealand regarding the inspection of goods within New Zealand, so long as those laws—
+(3) Nothing in section [10](#DLM411288) affects the operation of any laws of New Zealand regarding the inspection of goods within New Zealand, so long as those laws—
 
 - (a) Apply equally to goods produced in or imported into New Zealand; and
 - (b) Are directed at matters affecting the health and safety of persons in New Zealand or at avoiding, remedying, or mitigating any adverse effects of activities on the environment in New Zealand; and
 - (c) Do not require the inspection of goods as a prerequisite to the sale of the goods in New Zealand.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 12(2)–(4) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 12(2)-(4) (Aust)
 
 <a id="DLM411290"></a>
 
@@ -330,31 +332,31 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 12(2)–(4) (Aust.)
 - (a) The goods were labelled at the point of sale with a statement to the effect that they were produced in or imported into Australia or a State; and
 - (b) The defendant had no reasonable grounds for suspecting that they were not so produced or imported.
 
-(2) The defence described in subsection (1) is not available if the prosecution proves that the Trans-Tasman mutual recognition principle in relation to goods did not apply in the circumstances of the alleged offence.
+(2) The defence described in subsection [(1)](#DLM411290) is not available if the prosecution proves that the Trans-Tasman mutual recognition principle in relation to goods did not apply in the circumstances of the alleged offence.
 
-(3) Without limiting subsection (2), the defence described in subsection (1) is not available in relation to goods that were labelled at the point of sale with a statement to the effect that they were produced in or imported into Australia if the prosecution proves—
+(3) Without limiting subsection [(2)](#DLM411290), the defence described in subsection [(1)](#DLM411290) is not available in relation to goods that were labelled at the point of sale with a statement to the effect that they were produced in or imported into Australia if the prosecution proves—
 
 - (a) That the goods were not, at the time they were labelled, subject to laws of the Commonwealth relating to the requirements described in the section of the Australian Act dealing with requirements that do not need to be complied with; or
 - (b) That, if the goods were, at the time they were labelled, subject to laws of the Commonwealth relating to the requirements described in the section of the Australian Act dealing with requirements that do not need to be complied with, the Commonwealth was not, at that time, a participating jurisdiction.
 
-(4) Without limiting subsection (2), the defence described in subsection (1) is not available in relation to goods that were labelled at the point of sale with a statement to the effect that they were produced in or imported into a State if the prosecution proves—
+(4) Without limiting subsection [(2)](#DLM411290), the defence described in subsection [(1)](#DLM411290) is not available in relation to goods that were labelled at the point of sale with a statement to the effect that they were produced in or imported into a State if the prosecution proves—
 
 - (a) That the goods were not, at the time they were labelled, subject to laws of the State relating to the requirements described in the section of the Australian Act dealing with requirements that do not need to be complied with; or
 - (b) That, if the goods were, at the time they were labelled, subject to laws of the State relating to the requirements described in the section of the Australian Act dealing with requirements that do not need to be complied with, the State was not, at that time, a participating jurisdiction.
 
 (5) If the goods were labelled at the point of sale with a statement to the effect that they were produced in or imported into Australia,—
 
-- (a) Any relevant presumptions or evidentiary procedures under the law of the Commonwealth are available to the prosecution or defendant in relation to matters sought to be proved by the prosecution under subsection (2) or subsection (3); and
-- (b) Any relevant defences under the law of the Commonwealth are available to the defendant in relation to matters sought to be proved by the prosecution under subsection (2) or subsection (3).
+- (a) Any relevant presumptions or evidentiary procedures under the law of the Commonwealth are available to the prosecution or defendant in relation to matters sought to be proved by the prosecution under subsection [(2)](#DLM411290) or subsection [(3)](#DLM411290); and
+- (b) Any relevant defences under the law of the Commonwealth are available to the defendant in relation to matters sought to be proved by the prosecution under subsection [(2)](#DLM411290) or subsection [(3)](#DLM411290).
 
 (6) If the goods were labelled at the point of sale with a statement to the effect that they were produced in or imported into a State,—
 
-- (a) Any relevant presumptions or evidentiary procedures under the law of the State are available to the prosecution or defendant in relation to matters sought to be proved by the prosecution under subsection (2) or subsection (4); and
-- (b) Any relevant defences under the law of the State are available to the defendant in relation to matters sought to be proved by the prosecution under subsection (2) or subsection (4).
+- (a) Any relevant presumptions or evidentiary procedures under the law of the State are available to the prosecution or defendant in relation to matters sought to be proved by the prosecution under subsection [(2)](#DLM411290) or subsection [(4)](#DLM411290); and
+- (b) Any relevant defences under the law of the State are available to the defendant in relation to matters sought to be proved by the prosecution under subsection [(2)](#DLM411290) or subsection [(4)](#DLM411290).
 
 (7) This section does not affect any defence that is available apart from this section.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 13 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 13 (Aust)
 
 <a id="DLM411291"></a>
 
@@ -362,7 +364,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 13 (Aust.)
 
 Nothing in this Part prevents goods from being sold in New Zealand if (apart from this Act) they comply with the relevant requirements of the law in force in New Zealand.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 14 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 14 (Aust)
 
 <a id="DLM411292"></a>
 
@@ -372,14 +374,14 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 14 (Aust.)
 
 #### 14 Equivalent occupation
 
-(1) For the purposes of this Act, and subject to subsection (2), an occupation for which individuals may be registered in an Australian jurisdiction is taken to be an equivalent occupation to an occupation for which individuals may be registered in New Zealand if the activities authorised to be carried out under each registration are substantially the same.
+(1) For the purposes of this Act, and subject to subsection [(2)](#DLM411293), an occupation for which individuals may be registered in an Australian jurisdiction is taken to be an equivalent occupation to an occupation for which individuals may be registered in New Zealand if the activities authorised to be carried out under each registration are substantially the same.
 
-(2) Subsection (1) is subject to—
+(2) Subsection [(1)](#DLM411293) is subject to—
 
 - (a) The fact that equivalence of occupations between New Zealand and an Australian jurisdiction may be achieved by the imposition of conditions on deemed registration or registration; and
-- (b) Any declaration made and in force under section 30 or section 31.
+- (b) Any declaration made and in force under section [30](#DLM411313) or section [31](#DLM411314).
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 28, 29(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 28, 29(1) (Aust)
 
 <a id="DLM411294"></a>
 
@@ -390,22 +392,22 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 28, 29(1) (Aust.)
 - (a) To be registered in New Zealand for the equivalent occupation; and
 - (b) Pending such registration, to carry on the equivalent occupation in New Zealand.
 
-(2) The entitlement described in subsection (1) arises by virtue of this Act, and no law of New Zealand requiring an individual seeking to carry on that occupation to have any particular qualification before doing so applies to any individual who is registered in an Australian jurisdiction for an occupation and who gives notice to the local registration authority for the equivalent occupation in accordance with section 19.
+(2) The entitlement described in subsection [(1)](#DLM411294) arises by virtue of this Act, and no law of New Zealand requiring an individual seeking to carry on that occupation to have any particular qualification before doing so applies to any individual who is registered in an Australian jurisdiction for an occupation and who gives notice to the local registration authority for the equivalent occupation in accordance with section [19](#DLM411300).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 16(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 16(1) (Aust)
 
 <a id="DLM411295"></a>
 
 #### 16 Section 15 not to affect operation of certain laws
 
-Nothing in section 15 affects the operation of any laws of New Zealand that regulate the manner of carrying on an occupation in New Zealand, so long as those laws—
+Nothing in section [15](#DLM411294) affects the operation of any laws of New Zealand that regulate the manner of carrying on an occupation in New Zealand, so long as those laws—
 
 - (a) Apply equally to all individuals carrying on or seeking to carry on the occupation under the law of New Zealand; and
 - (b) Do not require an individual carrying on or seeking to carry on that occupation under the law of New Zealand to have any particular qualification before doing so.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 16(2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 16(2) (Aust)
 
-### Entitlement to Registration
+### Entitlement to registration
 
 <a id="DLM411297"></a>
 
@@ -413,7 +415,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 16(2) (Aust.)
 
 (1) For all the purposes of the law of New Zealand, every law of New Zealand dealing with registration is deemed to include as a ground of entitlement to registration and renewal of registration, subject to the provisions of this Act, the ground that an individual seeking registration or renewal of registration is registered in an equivalent occupation in an Australian jurisdiction.
 
-(2) An individual to whom registration has been granted on the ground referred to in subsection (1)—
+(2) An individual to whom registration has been granted on the ground referred to in subsection [(1)](#DLM411297)—
 
 - (a) Is entitled to renewal of registration in accordance with the law dealing with registration of that kind; and
 - (b) Is not disentitled to registration or renewal of registration solely because the individual ceases to be registered in an equivalent occupation in an Australian jurisdiction; and
@@ -421,7 +423,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 16(2) (Aust.)
   - (i) Applies equally to all individuals carrying on or seeking to carry on the occupation under the law of New Zealand; and
   - (ii) Does not require an individual carrying on or seeking to carry on that occupation under the law of New Zealand to have any particular qualification before doing so.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 19(1)–(4) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 19(1)-(4) (Aust)
 
 <a id="DLM411298"></a>
 
@@ -429,73 +431,73 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 19(1)–(4) (Aust.)
 
 Residence or domicile in any particular participating jurisdiction is not a prerequisite to, or a factor in, entitlement to the grant, renewal, or continuation of registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 36 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 36 (Aust)
 
-### Procedure for Registration
+### Procedure for registration
 
 <a id="DLM411300"></a>
 
 #### 19 Notification to local registration authority
 
-(1) An individual who is registered in an Australian jurisdiction for an occupation may give a written notice to the local registration authority for the equivalent occupation seeking registration for the equivalent occupation on the ground referred to in section 17(1), in accordance with the Trans-Tasman mutual recognition principle in relation to occupations.
+(1) An individual who is registered in an Australian jurisdiction for an occupation may give a written notice to the local registration authority for the equivalent occupation seeking registration for the equivalent occupation on the ground referred to in section [17(1)](#DLM411297), in accordance with the Trans-Tasman mutual recognition principle in relation to occupations.
 
-(2) A notice referred to in subsection (1) must—
+(2) A notice referred to in subsection [(1)](#DLM411300) must—
 
 - (a) State the occupation for which registration is sought; and
 - (b) State that the applicant is registered for that occupation or an equivalent occupation in an Australian jurisdiction; and
 - (c) State that registration is being sought in accordance with the Trans-Tasman mutual recognition principle in relation to occupations; and
 - (d) Specify all the participating jurisdictions in which the applicant has registration for equivalent occupations and specify the occupations; and
-- (e) State that the applicant is not, in relation to any occupation referred to in paragraph (b) or paragraph (d),—
+- (e) State that the applicant is not, in relation to any occupation referred to in paragraph [(b)](#DLM411300) or paragraph [(d)](#DLM411300),—
   - (i) The subject of any preliminary investigations or action that might lead to disciplinary proceedings in any participating jurisdiction; or
   - (ii) The subject of any disciplinary proceedings in any participating jurisdiction; and
-- (f) State that the applicant’s registration for any occupation referred to in paragraph (b) or paragraph (d) is neither cancelled nor suspended in any participating jurisdiction as a result of disciplinary action; and
-- (g) State that the applicant is not otherwise personally prohibited from carrying on any occupation referred to in paragraph (b) or paragraph (d) in any participating jurisdiction, and is not subject to any special conditions in carrying on any such occupation, as a result of criminal, civil, or disciplinary proceedings in any participating jurisdiction; and
-- (h) Specify any special conditions to which the applicant is subject in carrying on any occupation referred to in paragraph (b) or paragraph (d) in any participating jurisdiction; and
-- (i) Give consent to the making of inquiries of, and the exchange of information with, the authorities of any participating jurisdiction regarding the applicant’s activities in the relevant occupation or occupations or otherwise regarding matters relevant to the notice; and
-- (j) Be accompanied by any fee payable under section 39 or section 40.
+- (f) State that the applicant's registration for any occupation referred to in paragraph [(b)](#DLM411300) or paragraph [(d)](#DLM411300) is neither cancelled nor suspended in any participating jurisdiction as a result of disciplinary action; and
+- (g) State that the applicant is not otherwise personally prohibited from carrying on any occupation referred to in paragraph [(b)](#DLM411300) or paragraph [(d)](#DLM411300) in any participating jurisdiction, and is not subject to any special conditions in carrying on any such occupation, as a result of criminal, civil, or disciplinary proceedings in any participating jurisdiction; and
+- (h) Specify any special conditions to which the applicant is subject in carrying on any occupation referred to in paragraph [(b)](#DLM411300) or paragraph [(d)](#DLM411300) in any participating jurisdiction; and
+- (i) Give consent to the making of inquiries of, and the exchange of information with, the authorities of any participating jurisdiction regarding the applicant's activities in the relevant occupation or occupations or otherwise regarding matters relevant to the notice; and
+- (j) Be accompanied by any fee payable under section [39](#DLM411323) or section [40](#DLM411324).
 
-(3) The applicant must, in relation to a notice referred to in subsection (1),—
+(3) The applicant must, in relation to a notice referred to in subsection [(1)](#DLM411300),—
 
 - (a) Annex to it either—
-  - (i) A document that is either the original or a facsimile copy of the instrument evidencing the applicant’s existing registration; or
-  - (ii) If no such instrument exists, sufficient information to identify the applicant and the applicant’s existing registration; and
-- (b) If a document accompanies a notice under paragraph (a)(i), certify in the notice that the document is either the original or a facsimile copy of the instrument evidencing the applicant’s existing registration; and
+  - (i) A document that is either the original or a facsimile copy of the instrument evidencing the applicant's existing registration; or
+  - (ii) If no such instrument exists, sufficient information to identify the applicant and the applicant's existing registration; and
+- (b) If a document accompanies a notice under paragraph [(a)(i)](#DLM411300), certify in the notice that the document is either the original or a facsimile copy of the instrument evidencing the applicant's existing registration; and
 - (c) Verify the statements and other information in the notice by statutory declaration.
 
-(4) The local registration authority may, at its discretion, permit a notice referred to in subsection (1) to be amended after it is given.
+(4) The local registration authority may, at its discretion, permit a notice referred to in subsection [(1)](#DLM411300) to be amended after it is given.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 18 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 18 (Aust)
 
 <a id="DLM411301"></a>
 
 #### 20 Action following notice
 
-(1) Within the period of 1 month after a notice is given under section 19 the local registration authority must—
+(1) Within the period of 1 month after a notice is given under section [19](#DLM411300) the local registration authority must—
 
-- (a) Grant registration on the ground referred to in section 17(1); or
-- (b) Postpone, under section 21, the grant of registration; or
-- (c) Refuse, under section 22, to grant registration.
+- (a) Grant registration on the ground referred to in section [17(1)](#DLM411297); or
+- (b) Postpone, under section [21](#DLM411302), the grant of registration; or
+- (c) Refuse, under section [22](#DLM411303), to grant registration.
 
-(2) If the local registration authority grants registration under subsection (1)(a), it must decide whether or not to impose conditions on the grant.
+(2) If the local registration authority grants registration under subsection [(1)(a)](#DLM411301), it must decide whether or not to impose conditions on the grant.
 
-(3) A local registration authority may impose conditions under subsection (2)—
+(3) A local registration authority may impose conditions under subsection [(2)](#DLM411301)—
 
 - (a) For the purpose of achieving equivalence of occupations; or
-- (b) For the purpose of imposing on the applicant’s registration in New Zealand a condition that applies to the applicant’s registration in an Australian jurisdiction; or
+- (b) For the purpose of imposing on the applicant's registration in New Zealand a condition that applies to the applicant's registration in an Australian jurisdiction; or
 - (c) For any other purpose relating to the implementation of the Trans-Tasman mutual recognition principle in relation to occupations.
 
-(4) No condition imposed under subsection (3)(c) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
+(4) No condition imposed under subsection [(3)(c)](#DLM411301) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
 
-(5) If the local registration authority does not grant, postpone, or refuse registration within the period of 1 month after a notice is given under section 19, the applicant is entitled, subject to subsection (6), to registration immediately at the end of that period.
+(5) If the local registration authority does not grant, postpone, or refuse registration within the period of 1 month after a notice is given under section [19](#DLM411300), the applicant is entitled, subject to subsection [(6)](#DLM411301), to registration immediately at the end of that period.
 
-(6) If an applicant who is entitled to registration under subsection (5) seeks a grant of registration from the local registration authority, the local registration authority may refuse to grant registration only if—
+(6) If an applicant who is entitled to registration under subsection [(5)](#DLM411301) seeks a grant of registration from the local registration authority, the local registration authority may refuse to grant registration only if—
 
-- (a) Any ground set out in section 22(1) applies; and
-- (b) There are reasonable grounds to believe that there has been an attempt to obtain the applicant’s registration by fraud, whether that fraud was committed by the applicant or any other person.
+- (a) Any ground set out in section [22(1)](#DLM411303) applies; and
+- (b) There are reasonable grounds to believe that there has been an attempt to obtain the applicant's registration by fraud, whether that fraud was committed by the applicant or any other person.
 
 (7) Registration granted under this section has effect as if it had been granted immediately on the giving of the notice.
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 19(2) and (5), 20 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 19(2) and (5), 20 (Aust)
 
 <a id="DLM411302"></a>
 
@@ -503,22 +505,22 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 19(2) and (5), 20 (Aust.)
 
 (1) A local registration authority may postpone the grant of registration if—
 
-- (a) Any of the statements or information in the notice required by section 19 are materially false or misleading; or
-- (b) Any document or information required by section 19 is materially false or misleading; or
-- (c) Any document or information required by section 19 has not been provided; or
+- (a) Any of the statements or information in the notice required by section [19](#DLM411300) are materially false or misleading; or
+- (b) Any document or information required by section [19](#DLM411300) is materially false or misleading; or
+- (c) Any document or information required by section [19](#DLM411300) has not been provided; or
 - (d) The circumstances of the applicant have materially changed since the date of the notice or the date it was given; or
 - (e) The authority determines that the occupation in which registration is sought is not an equivalent occupation.
 
-(2) The local registration authority must not postpone the grant of registration under subsection (1) for longer than a period of 6 months commencing at the conclusion of the period of 1 month referred to in section 20(1).
+(2) The local registration authority must not postpone the grant of registration under subsection [(1)](#DLM411302) for longer than a period of 6 months commencing at the conclusion of the period of 1 month referred to in section [20(1)](#DLM411301).
 
-(3) Within the period of 6 months referred to in subsection (2) the local registration authority must—
+(3) Within the period of 6 months referred to in subsection [(2)](#DLM411302) the local registration authority must—
 
-- (a) Grant registration on the ground referred to in section 17(1); or
-- (b) Refuse, under section 22, to grant registration.
+- (a) Grant registration on the ground referred to in section [17(1)](#DLM411297); or
+- (b) Refuse, under section [22](#DLM411303), to grant registration.
 
-(4) If the local registration authority does not grant or refuse registration within the period of 6 months referred to in subsection (2), the applicant is entitled to registration immediately at the end of that period.
+(4) If the local registration authority does not grant or refuse registration within the period of 6 months referred to in subsection [(2)](#DLM411302), the applicant is entitled to registration immediately at the end of that period.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 21(1)–(3) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 21(1)-(3) (Aust)
 
 <a id="DLM411303"></a>
 
@@ -526,24 +528,24 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 21(1)–(3) (Aust.)
 
 (1) A local registration authority may refuse to grant registration if—
 
-- (a) Any of the statements or information in the notice required by section 19 are materially false or misleading; or
-- (b) Any document or information required by section 19 is materially false or misleading; or
-- (c) Any document or information required by section 19 has not been provided; or
+- (a) Any of the statements or information in the notice required by section [19](#DLM411300) are materially false or misleading; or
+- (b) Any document or information required by section [19](#DLM411300) is materially false or misleading; or
+- (c) Any document or information required by section [19](#DLM411300) has not been provided; or
 - (d) The authority determines—
   - (i) That the occupation in which registration is sought is not an equivalent occupation; and
   - (ii) That equivalence cannot be achieved by the imposition of conditions.
 
-(2) In making a determination under subsection (1)(d), the local registration authority must disregard the power of the Tribunal to make a declaration on the basis of section 30(1)(b).
+(2) In making a determination under subsection [(1)(d)](#DLM411303), the local registration authority must disregard the power of the Tribunal to make a declaration on the basis of section [30(1)(b)](#DLM411313).
 
-(3) A refusal to grant registration on the ground referred to in subsection (1)(d) takes effect at the end of a period that—
+(3) A refusal to grant registration on the ground referred to in subsection [(1)(d)](#DLM411303) takes effect at the end of a period that—
 
-- (a) Is specified in the notice given under section 23(1); and
+- (a) Is specified in the notice given under section [23(1)](#DLM411304); and
 - (b) Is no less than 2 weeks; and
 - (c) Commences on the day on which the notice is deemed to have been given to the applicant.
 
 (4) A local registration authority may revoke a refusal to grant registration at any time before it takes effect.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 22 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 22 (Aust)
 
 <a id="DLM411304"></a>
 
@@ -557,43 +559,43 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 22 (Aust.)
 - (d) The refusal to grant registration; or
 - (e) The revocation of a refusal to grant registration.
 
-(2) A notice given under subsection (1) must, in relation to a decision referred to in any of paragraphs (b) to (d) of subsection (1),—
+(2) A notice given under subsection [(1)](#DLM411304) must, in relation to a decision referred to in any of paragraphs [(b) to (d)](#DLM411304) of subsection (1),—
 
 - (a) Include a statement of the reasons for the decision; and
 - (b) Include a statement to the effect that the applicant may apply for a review of the decision; and
-- (c) Refer to section 35.
+- (c) Refer to section [35](#DLM411319).
 
-(3) Failure to comply with any requirement of subsection (2) does not affect the validity of the decision.
+(3) Failure to comply with any requirement of subsection [(2)](#DLM411304) does not affect the validity of the decision.
 
-Trans-Tasman Mutual Recognition Bill 1996, cis 23, 33(3) and (4) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 23, 33(3) and (4) (Aust)
 
-### Interim Arrangements
+### Interim arrangements
 
 <a id="DLM411306"></a>
 
 #### 24 Deemed registration
 
-(1) Subject to section 26, an applicant is, pending the grant or refusal of registration, entitled to carry on his or her occupation in New Zealand as if the applicant were subject to registration in New Zealand.
+(1) Subject to section [26](#DLM411308), an applicant is, pending the grant or refusal of registration, entitled to carry on his or her occupation in New Zealand as if the applicant were subject to registration in New Zealand.
 
-(2) References in this Act to deemed registration mean the entitlement referred to in subsection (1).
+(2) References in this Act to deemed registration mean the entitlement referred to in subsection [(1)](#DLM411306).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 24(1) and (2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 24(1) and (2) (Aust)
 
 <a id="DLM411307"></a>
 
 #### 25 Imposition of conditions on deemed registration
 
-(1) The local registration authority must decide whether or not to impose conditions on an applicant’s deemed registration.
+(1) The local registration authority must decide whether or not to impose conditions on an applicant's deemed registration.
 
-(2) A local registration authority may impose conditions under subsection (1)—
+(2) A local registration authority may impose conditions under subsection [(1)](#DLM411307)—
 
 - (a) For the purpose of achieving equivalence of occupations; or
-- (b) For the purpose of imposing on the applicant’s deemed registration in New Zealand a condition that applies to the applicant’s registration in an Australian jurisdiction; or
+- (b) For the purpose of imposing on the applicant's deemed registration in New Zealand a condition that applies to the applicant's registration in an Australian jurisdiction; or
 - (c) For any other purpose relating to the implementation of the Trans-Tasman mutual recognition principle in relation to occupations.
 
-(3) No condition imposed under subsection (2)(c) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
+(3) No condition imposed under subsection [(2)(c)](#DLM411307) may be more onerous than a condition that the local registration authority would impose in similar circumstances, having regard to relevant qualifications, if the registration were effected apart from this Act.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 26(5) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 26(5) (Aust)
 
 <a id="DLM411308"></a>
 
@@ -602,19 +604,19 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 26(5) (Aust.)
 (1) An applicant who is subject to deemed registration may carry on his or her occupation as if the applicant were subject to registration, but may do so only—
 
 - (a) Within the limits conferred by the deemed registration; and
-- (b) Subject to any conditions applying to the deemed registration imposed under section 25; and
-- (c) Within the limits conferred by the applicant’s registration in all the Australian jurisdictions in which the applicant is registered; and
-- (d) Subject to any conditions or undertakings applying to the applicant’s registration in all the Australian jurisdictions in which the applicant is registered, unless waived by the local registration authority under subsection (2); and
+- (b) Subject to any conditions applying to the deemed registration imposed under section [25](#DLM411307); and
+- (c) Within the limits conferred by the applicant's registration in all the Australian jurisdictions in which the applicant is registered; and
+- (d) Subject to any conditions or undertakings applying to the applicant's registration in all the Australian jurisdictions in which the applicant is registered, unless waived by the local registration authority under subsection [(2)](#DLM411308); and
 - (e) So long as the applicant complies with any requirement regarding fidelity funds, insurance, or trust accounts, or any other such protection for the public, clients, customers, or others.
 
-(2) The local registration authority may waive any condition or undertaking applying to the applicant’s registration in an Australian jurisdiction if it thinks it appropriate to do so in the circumstances.
+(2) The local registration authority may waive any condition or undertaking applying to the applicant's registration in an Australian jurisdiction if it thinks it appropriate to do so in the circumstances.
 
-(3) Any condition or undertaking applying to an applicant’s registration in an Australian jurisdiction, when applied to the applicant’s deemed registration, is to be construed with any necessary modifications, including the following (if appropriate and so far as practicable):
+(3) Any condition or undertaking applying to an applicant's registration in an Australian jurisdiction, when applied to the applicant's deemed registration, is to be construed with any necessary modifications, including the following (if appropriate and so far as practicable):
 
 - (a) References to the Australian jurisdiction are to be read as references to New Zealand:
 - (b) References to officers or authorities of the Australian jurisdiction are to be read as references to the corresponding officers or authorities of New Zealand.
 
-Trans-Tasman Mutual Recognition Bill 1996, cls 26(1), (2), (3a), (4), 52 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cls 26(1), (2), (3)(a), (4), 52 (Aust)
 
 <a id="DLM411309"></a>
 
@@ -624,7 +626,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cls 26(1), (2), (3a), (4), 52 (Aust.)
 
 (2) References in the law of New Zealand to individuals registered for an occupation in New Zealand (however expressed) extend to applicants who are subject to deemed registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 26(3)(b), (c) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 26(3)(b), (c) (Aust)
 
 <a id="DLM411310"></a>
 
@@ -632,29 +634,29 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 26(3)(b), (c) (Aust.)
 
 (1) Deemed registration ceases if—
 
-- (a) It is cancelled or suspended in accordance with any law of New Zealand applied by section 27; or
+- (a) It is cancelled or suspended in accordance with any law of New Zealand applied by section [27](#DLM411309); or
 - (b) The local registration authority grants registration to an applicant subject to it; or
 - (c) The local registration authority refuses to grant registration to an applicant subject to it; or
 - (d) The local registration authority cancels it at the request of an applicant subject to it; or
-- (e) An applicant subject to it ceases to be subject to registration in every other participating jurisdiction referred to in the notice under paragraph (b) or (d) of section 19(2).
+- (e) An applicant subject to it ceases to be subject to registration in every other participating jurisdiction referred to in the notice under paragraph [(b)](#DLM411300) or [(d)](#DLM411300) of section 19(2).
 
 (2) Deemed registration is not affected by postponement of the grant of registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 25 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 25 (Aust)
 
-### Declarations as to Equivalent Occupations
+### Declarations as to equivalent occupations
 
 <a id="DLM411312"></a>
 
 #### 29 Declarations as to equivalence of occupations
 
-(1) If a declaration made by the Tribunal under section 30 and a declaration made by Ministers under section 31 are inconsistent, the declaration made by Ministers prevails.
+(1) If a declaration made by the Tribunal under section [30](#DLM411313) and a declaration made by Ministers under section [31](#DLM411314) are inconsistent, the declaration made by Ministers prevails.
 
-(2) A declaration made by the Tribunal under section 30 does not affect the registration of any individual already registered, other than the individual to whom the declaration relates.
+(2) A declaration made by the Tribunal under section [30](#DLM411313) does not affect the registration of any individual already registered, other than the individual to whom the declaration relates.
 
-(3) A declaration made by Ministers under section 31 does not affect the registration of any individual already registered.
+(3) A declaration made by Ministers under section [31](#DLM411314) does not affect the registration of any individual already registered.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 29(2) and (3) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 29(2) and (3) (Aust)
 
 <a id="DLM411313"></a>
 
@@ -670,13 +672,13 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 29(2) and (3) (Aust.)
 
 (2) The proper officer of the Tribunal must cause a notice setting out the terms of a declaration under this section to be published promptly in the *Gazette*.
 
-(3) A declaration made on the basis of subsection (1)(b) has effect for no longer than 12 months.
+(3) A declaration made on the basis of subsection [(1)(b)](#DLM411313) has effect for no longer than 12 months.
 
-(4) The local registration authority must promptly give written notice to equivalent authorities in each other participating jurisdiction of a declaration made on the basis of subsection (1)(b).
+(4) The local registration authority must promptly give written notice to equivalent authorities in each other participating jurisdiction of a declaration made on the basis of subsection [(1)(b)](#DLM411313).
 
-(5) The local registration authority must give effect to a declaration made under subsection (1), and must from then on act in conformity with the declaration in relation to other individuals seeking registration.
+(5) The local registration authority must give effect to a declaration made under subsection [(1)](#DLM411313), and must from then on act in conformity with the declaration in relation to other individuals seeking registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 30(2)–(5) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 30(2)-(5) (Aust)
 
 <a id="DLM411314"></a>
 
@@ -685,34 +687,34 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 30(2)–(5) (Aust.)
 (1) The Minister and a Minister from each of 1 or more Australian jurisdictions may jointly declare, by notice in the *Gazette*,—
 
 - (a) That specified occupations are equivalent, and may specify or describe in the notice any conditions that the appropriate local registration authority is to impose to achieve equivalence; or
-- (b) That a notice published under paragraph (a) is amended or revoked.
+- (b) That a notice published under paragraph [(a)](#DLM411314) is amended or revoked.
 
-(2) A declaration made under subsection (1) has effect only in relation to the participating jurisdictions concerned.
+(2) A declaration made under subsection [(1)](#DLM411314) has effect only in relation to the participating jurisdictions concerned.
 
-(3) The appropriate local registration authority must give effect to any declaration made under subsection (1).
+(3) The appropriate local registration authority must give effect to any declaration made under subsection [(1)](#DLM411314).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 31 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 31 (Aust)
 
-### General Provisions
+### General provisions
 
 <a id="DLM411316"></a>
 
 #### 32 Disciplinary action
 
-(1) If an individual’s deemed registration or registration for an occupation in an Australian jurisdiction—
+(1) If an individual's deemed registration or registration for an occupation in an Australian jurisdiction—
 
 - (a) Is cancelled or suspended; or
 - (b) Is subject to a condition—
 
-on disciplinary grounds, or as a result of or in anticipation of criminal, civil, or disciplinary proceedings, then the individual’s deemed registration or registration for the equivalent occupation in New Zealand is affected in the same way.
+on disciplinary grounds, or as a result of or in anticipation of criminal, civil, or disciplinary proceedings, then the individual's deemed registration or registration for the equivalent occupation in New Zealand is affected in the same way.
 
-(2) Despite subsection (1), the local registration authority may reinstate any cancelled or suspended deemed registration or registration or waive any such condition if it thinks it appropriate to do so in the circumstances.
+(2) Despite subsection [(1)](#DLM411316), the local registration authority may reinstate any cancelled or suspended deemed registration or registration or waive any such condition if it thinks it appropriate to do so in the circumstances.
 
 (3) This section extends to registration effected apart from this Act.
 
 (4) This section has effect despite any other provisions of this Act.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 32 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 32 (Aust)
 
 <a id="DLM411317"></a>
 
@@ -722,25 +724,25 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 32 (Aust.)
 
 - (a) The equivalent authority of the other participating jurisdiction notifies the local registration authority that the information is required in connection with—
   - (i) A notice given by an individual seeking registration; or
-  - (ii) An individual’s deemed registration; or
+  - (ii) An individual's deemed registration; or
   - (iii) Actual or possible disciplinary action against the individual; and
 - (b) Either,—
   - (i) If the requirement relates to a notice given by an individual seeking registration, the equivalent authority of the other participating jurisdiction notifies the local registration authority that the individual seeking registration has, in the notice, authorised the furnishing of the information; or
-  - (ii) If the requirement relates to an individual’s deemed registration or actual or possible disciplinary action against the individual, the furnishing of the information does not contravene the Privacy Act 1993.
+  - (ii) If the requirement relates to an individual's deemed registration or actual or possible disciplinary action against the individual, the furnishing of the information does not contravene the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 (2) This section applies notwithstanding any law of New Zealand relating to secrecy or confidentiality.
 
 (3) Nothing in this section affects any obligation or power of a local registration authority to provide information apart from this section.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 37 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 37 (Aust)
 
 <a id="DLM411318"></a>
 
 #### 34 Receiving information
 
-If a local registration authority receives information under a provision of a law of an Australian jurisdiction corresponding to section 33, the information is subject to the Privacy Act 1993 or any other law relating to secrecy or confidentiality to the same extent as it would be if the information had been provided under the law of New Zealand.
+If a local registration authority receives information under a provision of a law of an Australian jurisdiction corresponding to section [33](#DLM411317), the information is subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other law relating to secrecy or confidentiality to the same extent as it would be if the information had been provided under the law of New Zealand.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 38 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 38 (Aust)
 
 <a id="DLM411319"></a>
 
@@ -748,9 +750,9 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 38 (Aust.)
 
 (1) If a local registration authority makes a decision in respect of which an applicant may apply for a review, the applicant may, by notice in writing to the local registration authority, request it to furnish to the applicant a statement in writing setting out the findings on material questions of fact and referring to the evidence or other material on which those findings were based.
 
-(2) If a local registration authority receives a request made under subsection (1) it must, within 20 working days after receiving the request, prepare, and furnish to the applicant, such a statement.
+(2) If a local registration authority receives a request made under subsection [(1)](#DLM411319) it must, within 20 working days after receiving the request, prepare, and furnish to the applicant, such a statement.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 33(3) (Aust.); Administrative Appeals Tribunal Act 1975, s. 28(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 33(3) (Aust); Administrative Appeals Tribunal Act 1975, s 28(1) (Aust)
 
 <a id="DLM411320"></a>
 
@@ -760,9 +762,9 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 33(3) (Aust.); Administrative App
 
 (2) It is the duty of each local registration authority from time to time to prepare and make available guidelines and information regarding the operation of this Part in relation to every occupation for which the authority is responsible.
 
-(3) The first guidelines and information required by subsection (2) must be available within 6 months from the date on which this section comes into force.
+(3) The first guidelines and information required by subsection [(2)](#DLM411320) must be available within 6 months from the date on which this section comes into force.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 39(1)–(3) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 39(1) to (3) (Aust)
 
 <a id="DLM411321"></a>
 
@@ -772,7 +774,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 39(1)–(3) (Aust.)
 
 (2) This section applies to formalities that would otherwise have to be complied with before, at, or after registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 41 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 41 (Aust)
 
 <a id="DLM411322"></a>
 
@@ -780,22 +782,22 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 41 (Aust.)
 
 Nothing in this Act prevents an individual from seeking registration or being registered for an occupation under a law other than this Act.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 42 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 42 (Aust)
 
 <a id="DLM411323"></a>
 
 #### 39 Laws prescribing fees and conditions
 
-(1) In the absence of regulations made under section 40(1)(a),—
+(1) In the absence of regulations made under section [40(1)(a)](#DLM411324),—
 
 - (a) The fee prescribed for registration, in any law dealing with registration for a particular occupation, must be read as the fee for deemed registration for that occupation under this Act; and
 - (b) The fee prescribed for the renewal of registration, in any law dealing with registration for a particular occupation, must be read as the fee for the renewal of registration for that occupation under this Act;—
 
 and, if any law dealing with registration for a particular occupation prescribes more than 1 fee for registration or the renewal of registration, as the case requires, the applicant must pay the lower or the lowest of the fees prescribed.
 
-(2) If an applicant has paid a fee for deemed registration under a law referred to in subsection (1)(a), that applicant is not, despite anything in that law, required to pay a fee for registration under this Act.
+(2) If an applicant has paid a fee for deemed registration under a law referred to in subsection [(1)(a)](#DLM411323), that applicant is not, despite anything in that law, required to pay a fee for registration under this Act.
 
-(3) In the absence of regulations made under section 40(1)(b), any condition in any law dealing with registration for a particular occupation, to the effect that an individual may not carry on the occupation unless a fee has been paid, must, subject to subsection (2), be read as applying to deemed registration or registration or the renewal of registration under this Act.
+(3) In the absence of regulations made under section [40(1)(b)](#DLM411324), any condition in any law dealing with registration for a particular occupation, to the effect that an individual may not carry on the occupation unless a fee has been paid, must, subject to subsection [(2)](#DLM411323), be read as applying to deemed registration or registration or the renewal of registration under this Act.
 
 <a id="DLM411324"></a>
 
@@ -806,11 +808,11 @@ and, if any law dealing with registration for a particular occupation prescribes
 - (a) Prescribing fees in relation to deemed registration or the renewal of registration for a particular occupation under this Act:
 - (b) Providing, as a condition of deemed registration or the renewal of registration for a particular occupation under this Act, that an individual may not carry on the occupation unless a fee has been paid.
 
-(2) No fee prescribed under subsection (1) for deemed registration under this Act may be greater than the fee prescribed for registration (or, if more than 1 fee is prescribed, the higher or highest of those fees) under the law dealing with registration for the particular occupation.
+(2) No fee prescribed under subsection [(1)](#DLM411324) for deemed registration under this Act may be greater than the fee prescribed for registration (or, if more than 1 fee is prescribed, the higher or highest of those fees) under the law dealing with registration for the particular occupation.
 
-(3) No fee prescribed under subsection (1) for the renewal of registration under this Act may be greater than the fee prescribed for the renewal of registration (or, if more than 1 fee is prescribed, the higher or highest of those fees) under the law dealing with registration for the particular occupation.
+(3) No fee prescribed under subsection [(1)](#DLM411324) for the renewal of registration under this Act may be greater than the fee prescribed for the renewal of registration (or, if more than 1 fee is prescribed, the higher or highest of those fees) under the law dealing with registration for the particular occupation.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 40 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 40 (Aust)
 
 <a id="DLM411325"></a>
 
@@ -832,22 +834,22 @@ An applicant may apply to the Tribunal for the review of a decision of a local r
 - (b) Postpone the grant of registration; or
 - (c) Refuse to grant registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 33(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 33(1) (Aust)
 
 <a id="DLM411328"></a>
 
 #### 43 Effect on decision
 
-(1) Subject to subsection (2), every decision of a local registration authority that is the subject of a review continues in force and has effect pending the determination of the review.
+(1) Subject to subsection [(2)](#DLM411328), every decision of a local registration authority that is the subject of a review continues in force and has effect pending the determination of the review.
 
 (2) The Tribunal may, at the request of an applicant who is a party to a review, make an interim order,—
 
 - (a) In relation to a decision to impose conditions on registration, permitting the applicant to carry on the occupation without complying with the conditions; or
-- (b) In relation to a decision to refuse to grant registration, extending the applicant’s deemed registration for a period specified by the Tribunal.
+- (b) In relation to a decision to refuse to grant registration, extending the applicant's deemed registration for a period specified by the Tribunal.
 
-(3) The Tribunal must not make an order under subsection (2) unless the local registration authority whose decision is the subject of the review has been given a reasonable opportunity to make a submission to the Tribunal in relation to the interim order proposed to be made.
+(3) The Tribunal must not make an order under subsection [(2)](#DLM411328) unless the local registration authority whose decision is the subject of the review has been given a reasonable opportunity to make a submission to the Tribunal in relation to the interim order proposed to be made.
 
-(4) The Tribunal may revoke at any time an interim order made under subsection (2).
+(4) The Tribunal may revoke at any time an interim order made under subsection [(2)](#DLM411328).
 
 <a id="DLM411329"></a>
 
@@ -861,9 +863,9 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 33(1) (Aust.)
 - (b) That an individual who is registered in a particular occupation in an Australian jurisdiction is entitled to registration in a particular occupation in New Zealand, subject to conditions specified by the Tribunal for the purpose of achieving equivalence of occupations; or
 - (c) That an individual who is registered in a particular occupation in an Australian jurisdiction is not entitled to registration in a particular occupation in New Zealand.
 
-(3) The local registration authority must give effect to an order made under subsection (2), and must from then on act in conformity with the order in relation to other individuals seeking registration.
+(3) The local registration authority must give effect to an order made under subsection [(2)](#DLM411329), and must from then on act in conformity with the order in relation to other individuals seeking registration.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 30(1) and (5) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 30(1) and (5) (Aust)
 
 <a id="DLM411330"></a>
 
@@ -871,7 +873,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 30(1) and (5) (Aust.)
 
 For the purpose of promoting consistency between decisions made by the Tribunal for the purposes of this Act and the Australian Tribunal for the purposes of the Australian Act, the Tribunal must have regard to decisions made by the Australian Tribunal for the purposes of the Australian Act.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 35(1) and (2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 35(1) and (2) (Aust)
 
 ### Membership
 
@@ -882,30 +884,30 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(1) and (2) (Aust.)
 (1) The members of the Tribunal are—
 
 - (a) The Chairperson; and
-- (b) Subject to subsection (2), 2 other individuals appointed from the panel by the Chairperson for the purposes of each review.
+- (b) Subject to subsection [(2)](#DLM411332), 2 other individuals appointed from the panel by the Chairperson for the purposes of each review.
 
-(2) Instead of making 2 appointments under subsection (1)(b), the Chairperson may, if the Chairperson considers it desirable,—
+(2) Instead of making 2 appointments under subsection [(1)(b)](#DLM411332), the Chairperson may, if the Chairperson considers it desirable,—
 
-- (a) Appoint 1 member of the Tribunal under subsection (1)(b); and
+- (a) Appoint 1 member of the Tribunal under subsection [(1)(b)](#DLM411332); and
 - (b) Appoint, as another member of the Tribunal, a member of the Australian Tribunal, in accordance with arrangements made from time to time between the Chairperson and the President of the Australian Tribunal.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 35(3) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 35(3) (Aust)
 
 <a id="DLM411333"></a>
 
 #### 47 Appointment and term of office of Chairperson
 
-(1) Every individual appointed as the Chairperson must be a barrister or solicitor of the High Court of not less than 7 years’ practice or a District Court Judge.
+(1) Every individual appointed as the Chairperson must be a barrister or solicitor of the High Court of not less than 7 years' practice or a District Court Judge.
 
 (2) Any individual appointed as the Chairperson may hold that office concurrently with any other office held by him or her and may from time to time be reappointed.
 
 (3) The Chairperson is appointed by the Governor-General on the recommendation of the Minister of Justice.
 
-(4) Every individual appointed as the Chairperson holds office for such term, not exceeding 5 years, as the Governor-General on the recommendation of the Minister of Justice specifies in the instrument appointing the Chairperson. This subsection is affected by section 50.
+(4) Every individual appointed as the Chairperson holds office for such term, not exceeding 5 years, as the Governor-General on the recommendation of the Minister of Justice specifies in the instrument appointing the Chairperson. This subsection is affected by section [50](#DLM411336).
 
-(5) The Minister of Justice must consult the Minister before making any recommendation under subsection (3) or subsection (4).
+(5) The Minister of Justice must consult the Minister before making any recommendation under subsection [(3)](#DLM411333) or subsection [(4)](#DLM411333).
 
-(6) If the term for which the Chairperson has been appointed expires, the Chairperson, unless sooner vacating or removed from office under section 50, continues to hold office, by virtue of the appointment for the term that has expired, until—
+(6) If the term for which the Chairperson has been appointed expires, the Chairperson, unless sooner vacating or removed from office under section [50](#DLM411336), continues to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) Any review has concluded; and
 - (b) Either—
@@ -919,7 +921,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(3) (Aust.)
 
 #### 48 Panel
 
-(1) The Minister of Justice must maintain a panel of not more than 15 individuals who may be appointed under section 46(1)(b).
+(1) The Minister of Justice must maintain a panel of not more than 15 individuals who may be appointed under section [46(1)(b)](#DLM411332).
 
 (2) The Minister of Justice must consult the Minister before including any individual on the panel.
 
@@ -927,12 +929,12 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(3) (Aust.)
 
 (4) The name of an individual must be removed from the panel if—
 
-- (a) The individual dies or is, under the Insolvency Act 1967, adjudged bankrupt; or
+- (a) The individual dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt; or
 - (b) The Minister of Justice directs that the name of the individual be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister of Justice; or
-- (c) A period of 5 years has elapsed since the date on which the Minister of Justice last approved the entry of the individual’s name; or
+- (c) A period of 5 years has elapsed since the date on which the Minister of Justice last approved the entry of the individual's name; or
 - (d) The individual requests by writing addressed to the Minister of Justice that his or her name be removed.
 
-(5) If paragraph (c) or paragraph (d) of subsection (4) applies, the name of the individual must not be removed from the panel until any review in respect of which the individual was appointed to the Tribunal has concluded and until any service being performed by the individual on the Australian Tribunal has concluded.
+(5) If paragraph [(c)](#DLM411334) or paragraph [(d)](#DLM411334) of subsection (4) applies, the name of the individual must not be removed from the panel until any review in respect of which the individual was appointed to the Tribunal has concluded and until any service being performed by the individual on the Australian Tribunal has concluded.
 
 <a id="DLM411335"></a>
 
@@ -940,7 +942,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(3) (Aust.)
 
 (1) In any case in which the Chairperson becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the Chairperson deems it not proper or desirable that he or she should adjudicate on any specified matter, the Governor-General, on the recommendation of the Minister of Justice, may appoint a suitable individual to be the Deputy Chairperson and to act for the Chairperson for the period or purpose stated in the appointment.
 
-(2) The Minister of Justice must consult the Minister before making a recommendation under subsection (1).
+(2) The Minister of Justice must consult the Minister before making a recommendation under subsection [(1)](#DLM411335).
 
 (3) No individual may be appointed as the Deputy Chairperson unless he or she is eligible for appointment as the Chairperson.
 
@@ -954,7 +956,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(3) (Aust.)
 
 (1) The Chairperson and any Deputy Chairperson may at any time resign his or her office by delivering a notice in writing to that effect to the Minister of Justice.
 
-(2) The Chairperson and any Deputy Chairperson is deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 1967, adjudged bankrupt.
+(2) The Chairperson and any Deputy Chairperson is deemed to have vacated his or her office if he or she dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
 
 (3) The Chairperson and any Deputy Chairperson may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
@@ -962,13 +964,13 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(3) (Aust.)
 
 #### 51 Remuneration and travelling allowances
 
-(1) The Tribunal is declared to be a statutory board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The Tribunal is declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) Subject to subsection (3), there must be paid to members of the Tribunal remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly.
+(2) Subject to subsection [(3)](#DLM411337), there must be paid to members of the Tribunal remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly.
 
-(3) Subsection (2) does not apply to a District Court Judge who is a member of the Tribunal or to any member appointed under section 46(2)(b).
+(3) Subsection [(2)](#DLM411337) does not apply to a District Court Judge who is a member of the Tribunal or to any member appointed under section [46(2)(b)](#DLM411332).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 35(6) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 35(6) (Aust)
 
 <a id="DLM411338"></a>
 
@@ -976,7 +978,7 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 35(6) (Aust.)
 
 No member of the Tribunal is personally liable for any act done or omitted to be done by the Tribunal or any member of it in good faith in pursuance or intended pursuance of the functions, duties, powers, or authorities of the Tribunal.
 
-### Parties to Review
+### Parties to review
 
 <a id="DLM411340"></a>
 
@@ -1004,7 +1006,7 @@ No member of the Tribunal is personally liable for any act done or omitted to be
   - (i) Identifying the matters in issue between the parties; and
   - (ii) Trying to obtain agreement between the parties on the resolution of those matters,—
 
-the Chairperson may nominate a member of the Tribunal appointed under section 46(1)(b) or section 46(2)(b) to chair the conference.
+  the Chairperson may nominate a member of the Tribunal appointed under section [46(1)(b)](#DLM411332) or section [46(2)(b)](#DLM411332) to chair the conference.
 
 (2) The conference chairperson must give written notice to the parties—
 
@@ -1017,9 +1019,9 @@ the Chairperson may nominate a member of the Tribunal appointed under section 46
 
 #### 55 Procedure at conferences
 
-(1) The conference chairperson may, with the parties’ consent, invite to attend a conference any person whose attendance would in the opinion of the conference chairperson be likely to assist in achieving any purpose for which the conference was called.
+(1) The conference chairperson may, with the parties' consent, invite to attend a conference any person whose attendance would in the opinion of the conference chairperson be likely to assist in achieving any purpose for which the conference was called.
 
-(2) There may be paid to any person attending any conference under subsection (1) fees, allowances, and expenses as if that person were a witness attending before the Tribunal to give evidence under a summons issued on the motion of the Tribunal.
+(2) There may be paid to any person attending any conference under subsection [(1)](#DLM411343) fees, allowances, and expenses as if that person were a witness attending before the Tribunal to give evidence under a summons issued on the motion of the Tribunal.
 
 (3) The conference chairperson may allow the parties or their representatives or any other person invited to attend a conference to participate in the conference by—
 
@@ -1029,29 +1031,29 @@ the Chairperson may nominate a member of the Tribunal appointed under section 46
 
 (4) Any conference may be adjourned from time to time and from place to place.
 
-(5) If the parties reach an agreement in relation to the conduct of the review, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section 44(1), the Tribunal may, if it thinks fit, make such an order.
+(5) If the parties reach an agreement in relation to the conduct of the review, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section [44(1)](#DLM411329), the Tribunal may, if it thinks fit, make such an order.
 
-(6) If the parties reach agreement on the matters in issue, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section 44(2), the Tribunal may, if it thinks fit, make such an order.
+(6) If the parties reach agreement on the matters in issue, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section [44(2)](#DLM411329), the Tribunal may, if it thinks fit, make such an order.
 
 <a id="DLM411344"></a>
 
-#### 56 Conference chairperson’s participation in hearing
+#### 56 Conference chairperson's participation in hearing
 
 If—
 
 - (a) A conference is held; and
 - (b) Either—
-  - (i) The Tribunal makes an order under section 44(1); or
-  - (ii) The Tribunal makes no order under section 44; and
+  - (i) The Tribunal makes an order under section [44(1)](#DLM411329); or
+  - (ii) The Tribunal makes no order under section [44](#DLM411329); and
 - (c) A party objects to the conference chairperson participating in the hearing of the review,—
 
-the Chairperson must appoint another individual under section 46(1)(b) or section 46(2)(b) to replace the conference chairperson on the Tribunal for the purposes of the hearing of the review.
+the Chairperson must appoint another individual under section [46(1)(b)](#DLM411332) or section [46(2)(b)](#DLM411332) to replace the conference chairperson on the Tribunal for the purposes of the hearing of the review.
 
 <a id="DLM411345"></a>
 
 #### 57 Evidence not admissible
 
-No evidence is admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a conference, except, with the parties’ consent, at the hearing of the review.
+No evidence is admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a conference, except, with the parties' consent, at the hearing of the review.
 
 ### Procedure
 
@@ -1059,9 +1061,9 @@ No evidence is admissible in any court, or before any person acting judicially, 
 
 #### 58 Power of Tribunal if parties reach agreement
 
-(1) If, at any stage of a review, the parties reach an agreement in relation to the conduct of the review, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section 44(1), the Tribunal may, if it thinks fit, make such an order.
+(1) If, at any stage of a review, the parties reach an agreement in relation to the conduct of the review, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section [44(1)](#DLM411329), the Tribunal may, if it thinks fit, make such an order.
 
-(2) If, at any stage of a review, the parties reach agreement on the matters in issue, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section 44(2), the Tribunal may, if it thinks fit, make such an order.
+(2) If, at any stage of a review, the parties reach agreement on the matters in issue, and the Tribunal is satisfied that an order recording the terms of the agreement is within its powers under section [44(2)](#DLM411329), the Tribunal may, if it thinks fit, make such an order.
 
 <a id="DLM411348"></a>
 
@@ -1100,7 +1102,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 (6) The Tribunal may make an order prohibiting the publication of any report or description of a review or of any part of a review.
 
-(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, acts in contravention of any order made by the Tribunal under subsection (6).
+(7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who, without reasonable excuse, acts in contravention of any order made by the Tribunal under subsection [(6)](#DLM411350).
 
 (8) Any sitting of the Tribunal may be adjourned from time to time and from place to place.
 
@@ -1108,7 +1110,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 #### 62 Procedure of Tribunal
 
-(1) Any party to a review may appear personally or by the party’s barrister, solicitor, or agent.
+(1) Any party to a review may appear personally or by the party's barrister, solicitor, or agent.
 
 (2) The Tribunal may appoint a barrister or solicitor to appear and be heard in a review as counsel assisting the Tribunal.
 
@@ -1128,7 +1130,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 (3) The Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Tribunal thinks fit, verifying it by oath.
 
-(4) Subject to subsections (1) to (3), the Evidence Act 1908 applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+(4) Subject to subsections [(1) to (3)](#DLM411352), the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
 
 <a id="DLM411353"></a>
 
@@ -1153,24 +1155,24 @@ The Tribunal must conduct any review with as little formality and technicality, 
 (1) A witness summons may be served—
 
 - (a) By delivering it personally to the person summoned; or
-- (b) By posting it by registered letter addressed to the person summoned at that person’s usual place of residence.
+- (b) By posting it by registered letter addressed to the person summoned at that person's usual place of residence.
 
 (2) The summons must,—
 
-- (a) If it is served under subsection (1)(a), be served at least 24 hours before the attendance of the witness is required; or
-- (b) If it is served under subsection (1)(b), be served at least 10 working days before the date on which the attendance of the witness is required.
+- (a) If it is served under subsection [(1)(a)](#DLM411354), be served at least 24 hours before the attendance of the witness is required; or
+- (b) If it is served under subsection [(1)(b)](#DLM411354), be served at least 10 working days before the date on which the attendance of the witness is required.
 
-(3) If the summons is posted by registered letter, it is deemed for the purposes of subsection (2)(b) to have been served at the time when the letter would have been delivered in the ordinary course of post.
+(3) If the summons is posted by registered letter, it is deemed for the purposes of subsection [(2)(b)](#DLM411354) to have been served at the time when the letter would have been delivered in the ordinary course of post.
 
 <a id="DLM411355"></a>
 
-#### 66 Witnesses’ allowances
+#### 66 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence under a summons is entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957, and those regulations apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence under a summons is entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations apply accordingly.
 
-(2) On each occasion on which the Tribunal issues a summons under section 64, the Tribunal, or the individual exercising the power of the Tribunal under section 64(3), must fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, must be paid or tendered to the witness.
+(2) On each occasion on which the Tribunal issues a summons under section [64](#DLM411353), the Tribunal, or the individual exercising the power of the Tribunal under section [64(3)](#DLM411353), must fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, must be paid or tendered to the witness.
 
-(3) The amount fixed under subsection (2) must be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Tribunal or individual, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
+(3) The amount fixed under subsection [(2)](#DLM411355) must be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Tribunal or individual, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
 
 (4) If a party to the review has requested the issue of the witness summons, the fees, allowances, and travelling expenses payable to the witness must be paid by that party.
 
@@ -1194,9 +1196,9 @@ The Tribunal must conduct any review with as little formality and technicality, 
 - (b) Refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the review; or
 - (c) Fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection [(1)](#DLM411357) is liable on summary conviction to a fine not exceeding $1,500.
 
-(3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless there was tendered or paid to that person travelling expenses in accordance with section 66.
+(3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection [(1)](#DLM411357) unless there was tendered or paid to that person travelling expenses in accordance with section [66](#DLM411355).
 
 <a id="DLM411358"></a>
 
@@ -1208,7 +1210,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 - (b) Intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (c) Intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any sitting.
 
-(2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any individual whose behaviour, in that member’s opinion, constitutes an offence against subsection (1), whether or not such individual is charged with the offence; and any member of the Police may take such steps as are reasonably necessary to enforce such an exclusion.
+(2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any individual whose behaviour, in that member's opinion, constitutes an offence against subsection [(1)](#DLM411358), whether or not such individual is charged with the offence; and any member of the Police may take such steps as are reasonably necessary to enforce such an exclusion.
 
 <a id="DLM411359"></a>
 
@@ -1224,7 +1226,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 (1) The Tribunal may, at any time, before or during the hearing or before delivering its decision, on the application of any party to the review or of its own motion, state a case for the opinion of the High Court on any question of law arising in the review.
 
-(2) The Tribunal must give notice to the parties to the review of the Tribunal’s intention to state a case under this section, specifying the registry of the High Court in which the case is to be filed.
+(2) The Tribunal must give notice to the parties to the review of the Tribunal's intention to state a case under this section, specifying the registry of the High Court in which the case is to be filed.
 
 (3) Except when the Tribunal intends to state the case of its own motion, the question must be in the form of a special case to be drawn up by the parties to the review, and, if the parties do not agree, to be settled by the Tribunal.
 
@@ -1238,7 +1240,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 #### 72 Appeal on question of law
 
-(1) If the Tribunal does not give a direction under section 53(2) in relation to an application by a person to be made a party to a review, the person concerned may appeal to the High Court.
+(1) If the Tribunal does not give a direction under section [53(2)](#DLM411340) in relation to an application by a person to be made a party to a review, the person concerned may appeal to the High Court.
 
 (2) If any party to any review is dissatisfied with any decision of the Tribunal as being erroneous in point of law, that party may appeal to the High Court on that question of law.
 
@@ -1252,7 +1254,7 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing a fee to be paid by an applicant making an application under section 42:
+- (a) Prescribing a fee to be paid by an applicant making an application under section [42](#DLM411327):
 - (b) Prescribing the procedure to be followed under this Act in respect of reviews.
 
 <a id="DLM411363"></a>
@@ -1261,21 +1263,21 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 If the Chairperson or an individual whose name is entered on the panel serves as a member of the Australian Tribunal for the purposes of a review under the section of the Australian Act dealing with the review of decisions,—
 
-- (a) The Australian Tribunal is deemed to be a statutory board within the meaning of the Fees and Travelling Allowances Act 1951; and
+- (a) The Australian Tribunal is deemed to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and
 - (b) The Chairperson or individual must be paid—
-  - (i) Remuneration by way of fees, salary, or otherwise in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly; and
+  - (i) Remuneration by way of fees, salary, or otherwise in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly; and
   - (ii) Travelling allowances and travelling expenses in respect of time spent in travelling in the service of the Australian Tribunal, at such rate as the Minister of State Services from time to time approves; and
   - (iii) Such other allowances at such rate as the Minister of State Services from time to time approves.
 
 <a id="DLM411364"></a>
 
-## Part 5 Exclusions and Exemptions
+## Part 5 Exclusions and exemptions
 
 <a id="DLM411365"></a>
 
-#### 75 Meaning of “endorsed”
+#### 75 Meaning of **endorsed**
 
-For the purposes of sections 78(2), 80(2), 82(2), 83(2), 85(2), and 87(2), terms of proposed regulations are endorsed—
+For the purposes of sections [78(2)](#DLM411369), [80(2)](#DLM411371), [82(2)](#DLM411373), [83(2)](#DLM411374), [85(2)](#DLM411376), and [87(2)](#DLM411378), terms of proposed regulations are endorsed—
 
 - (a) By New Zealand, when the Minister has given notice in the *Gazette* of his or her intention to make a recommendation to the Governor-General to make the regulations; and
 - (b) By the Commonwealth, when regulations to the same effect as the proposed regulations have been made by the Commonwealth; and
@@ -1284,101 +1286,101 @@ For the purposes of sections 78(2), 80(2), 82(2), 83(2), 85(2), and 87(2), terms
   - (ii) The Australian Capital Territory, by the Chief Minister of the Territory:
   - (iii) The Northern Territory, by the Administrator of the Territory.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 43 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 43 (Aust)
 
 <a id="DLM411366"></a>
 
 #### 76 Interpretation of Schedules
 
-(1) A reference to a law, in Schedule 1, includes—
+(1) A reference to a law, in Schedule [1](#DLM411384), includes—
 
-- (a) Any amendment to any provision of that law made after section 77 comes into force; or
-- (b) Any provision inserted in that law after section 7 7 comes into force; or
-- (c) Any provision substituted for another provision in that law after section 77 comes into force,—
+- (a) Any amendment to any provision of that law made after section [77](#DLM411368) comes into force; or
+- (b) Any provision inserted in that law after section [77](#DLM411368) comes into force; or
+- (c) Any provision substituted for another provision in that law after section [77](#DLM411368) comes into force,—
 
-if the subject matter of that amendment or provision is described by 1 of the categories in Schedule 1.
+if the subject matter of that amendment or provision is described by 1 of the categories in Schedule [1](#DLM411384).
 
-(2) A reference to a law, in Schedule 2 or Schedule 3, includes—
+(2) A reference to a law, in Schedule [2](#DLM411389) or Schedule [3](#DLM411394), includes—
 
-- (a) Any amendment to any provision of that law made after section 79 or section 81, as the case requires, comes into force; or
-- (b) Any provision inserted in that law after section 79 or section 81, as the case requires, comes into force; or
-- (c) Any provision substituted for another provision in that law after section 79 or section 81, as the case requires, comes into force; or
+- (a) Any amendment to any provision of that law made after section [79](#DLM411370) or section [81](#DLM411372), as the case requires, comes into force; or
+- (b) Any provision inserted in that law after section [79](#DLM411370) or section [81](#DLM411372), as the case requires, comes into force; or
+- (c) Any provision substituted for another provision in that law after section [79](#DLM411370) or section [81](#DLM411372), as the case requires, comes into force; or
 - (d) Any law passed in substitution for that law,—
 
-  if that amendment or provision or law does not increase the scope of the exemption effected by Schedule 2 or Schedule 3, as the case requires, at the date on which section 79 or section 81, as the case requires, comes into force.
+if that amendment or provision or law does not increase the scope of the exemption effected by Schedule [2](#DLM411389) or Schedule [3](#DLM411394), as the case requires, at the date on which section [79](#DLM411370) or section [81](#DLM411372), as the case requires, comes into force.
 
 (3) Despite anything in the Acts Interpretation Act 1924, a reference to an Act in any schedule includes, unless the reference to the Act indicates otherwise,—
 
 - (a) Any rules and regulations made under the Act; and
 - (b) Any order, proclamation, notice, or other statutory instrument made or given under the Act.
 
-(4) In subsection (3), “regulations”—
+(4) In subsection [(3)](#DLM411366), **regulations**—
 
-- (a) Has the same meaning as it has in section 2 of the Acts and Regulations Publication Act 1989; and
-- (b) Includes any instruments that have, under section 6a of the Regulations Act 1936 or section 14 of the Acts and Regulations Publication Act 1989 or any other Act, been printed or published as if they were regulations.
+- (a) Has the same meaning as it has in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md); and
+- (b) Includes any instruments that have, under section 6A of the Regulations Act 1936 or section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) or any other Act, been printed or published as if they were regulations.
 
-(5) A law specified in Schedules 1, 2, or 3, that deals not only with requirements described in section 10(2) relating to the sale of goods but also with the registration of an occupation, is excluded or exempted only to the extent that it deals with requirements described in section 10(2) relating to the sale of goods.
+(5) A law specified in Schedules [1](#DLM411384), [2](#DLM411389), or [3](#DLM411394), that deals not only with requirements described in section [10(2)](#DLM411288) relating to the sale of goods but also with the registration of an occupation, is excluded or exempted only to the extent that it deals with requirements described in section [10(2)](#DLM411288) relating to the sale of goods.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 4(2) and (3) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 4(2) and (3) (Aust)
 
 <a id="DLM411368"></a>
 
 #### 77 Exclusions
 
-This Act does not affect the operation of any law, or any provision of any law, specified or described in a category in Schedule 1.
+This Act does not affect the operation of any law, or any provision of any law, specified or described in a category in Schedule [1](#DLM411384).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 44(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 44(1) (Aust)
 
 <a id="DLM411369"></a>
 
 #### 78 Amendments to Schedule 1
 
-(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 1 by adding another category.
+(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [1](#DLM411384) by adding another category.
 
-(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that all of the then participating jurisdictions have endorsed the terms of the proposed regulations.
+(2) The Minister must not make a recommendation under subsection [(1)](#DLM411369) unless the Minister is satisfied that all of the then participating jurisdictions have endorsed the terms of the proposed regulations.
 
-(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 1 by—
+(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [1](#DLM411384) by—
 
 - (a) Adding another law, or another provision of a law, to any of the categories:
 - (b) Omitting a law from any of the categories and substituting another law, or omitting a provision of a law from any of the categories and substituting another provision of that law:
 - (c) Omitting a category.
 
-(4) The Minister must not make a recommendation under subsection (3) unless the Minister has given notice in the *Gazette* of his or her intention to do so.
+(4) The Minister must not make a recommendation under subsection [(3)](#DLM411369) unless the Minister has given notice in the *Gazette* of his or her intention to do so.
 
-(5) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 1 by omitting a law or a provision of a law.
+(5) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [1](#DLM411384) by omitting a law or a provision of a law.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 44(2)–(4) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 44(2)-(4) (Aust)
 
 <a id="DLM411370"></a>
 
 #### 79 Permanent exemptions
 
-This Act does not affect the operation of any law, or any provision of any law, specified or described in Schedule 2.
+This Act does not affect the operation of any law, or any provision of any law, specified or described in Schedule [2](#DLM411389).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 45(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 45(1) (Aust)
 
 <a id="DLM411371"></a>
 
 #### 80 Amendments to Schedule 2
 
-(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 2 by—
+(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [2](#DLM411389) by—
 
 - (a) Adding another law or another provision of a law:
 - (b) Omitting a law and substituting another law, or omitting a provision of a law and substituting another provision of that law.
 
-(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that all of the then participating jurisdictions have endorsed the terms of the proposed regulations.
+(2) The Minister must not make a recommendation under subsection [(1)](#DLM411371) unless the Minister is satisfied that all of the then participating jurisdictions have endorsed the terms of the proposed regulations.
 
-(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 2 by omitting a law or a provision of a law.
+(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [2](#DLM411389) by omitting a law or a provision of a law.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 45(3), (4), (5)(b) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 45(3), (4), (5)(b) (Aust)
 
 <a id="DLM411372"></a>
 
 #### 81 Special exemptions
 
-This Act does not affect the operation of any law, or any provision of any law, specified or described in Schedule 3 until the expiry of the exemption period or, as the case requires, the extended exemption period relating to that law or that provision.
+This Act does not affect the operation of any law, or any provision of any law, specified or described in Schedule [3](#DLM411394) until the expiry of the exemption period or, as the case requires, the extended exemption period relating to that law or that provision.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 48(1) and (2) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 48(1) and (2) (Aust)
 
 <a id="DLM411373"></a>
 
@@ -1386,52 +1388,52 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 48(1) and (2) (Aust.)
 
 (1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations—
 
-- (a) Extending the exemption period by a period specified in the regulations, being a period of no longer than 12 months at any one time, in relation to any law or any provision of any law specified or described in Schedule 3; or
-- (b) Amending Schedule 3 by omitting any law, or any provision of any law, in relation to which the exemption period or, as the case may be, the extended exemption period, has expired or has otherwise ceased to be of effect.
+- (a) Extending the exemption period by a period specified in the regulations, being a period of no longer than 12 months at any one time, in relation to any law or any provision of any law specified or described in Schedule [3](#DLM411394); or
+- (b) Amending Schedule [3](#DLM411394) by omitting any law, or any provision of any law, in relation to which the exemption period or, as the case may be, the extended exemption period, has expired or has otherwise ceased to be of effect.
 
-(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that no fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations.
+(2) The Minister must not make a recommendation under subsection [(1)](#DLM411373) unless the Minister is satisfied that no fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations.
 
-(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 3 by omitting a law or a provision of a law.
+(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [3](#DLM411394) by omitting a law or a provision of a law.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 48(2)–(5) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 48(2)-(5) (Aust)
 
 <a id="DLM411374"></a>
 
 #### 83 Amendments to Schedules 2 and 3
 
-(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations that amend Schedule 2 by adding to it a law or a provision of a law specified or described in Schedule 3 and amend Schedule 3 by omitting from it that law or that provision of a law.
+(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations that amend Schedule [2](#DLM411389) by adding to it a law or a provision of a law specified or described in Schedule [3](#DLM411394) and amend Schedule [3](#DLM411394) by omitting from it that law or that provision of a law.
 
-(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied either—
+(2) The Minister must not make a recommendation under subsection [(1)](#DLM411374) unless the Minister is satisfied either—
 
 - (a) That all of the then participating jurisdictions have endorsed the terms of the proposed regulations; or
 - (b) That—
   - (i) No fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations; and
-  - (ii) A period of not less than 5 years has elapsed since section 81 came into force.
+  - (ii) A period of not less than 5 years has elapsed since section [81](#DLM411372) came into force.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 45(5)(a) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 45(5)(a) (Aust)
 
 <a id="DLM411375"></a>
 
 #### 84 Exempt occupations
 
-This Act does not apply to any law, or any provision of any law, that relates to any occupation and is specified or described in Schedule 4.
+This Act does not apply to any law, or any provision of any law, that relates to any occupation and is specified or described in Schedule [4](#DLM411701).
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 49(1) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 49(1) (Aust)
 
 <a id="DLM411376"></a>
 
 #### 85 Amendments to Schedule 4
 
-(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 4 by—
+(1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [4](#DLM411701) by—
 
 - (a) Adding another law or another provision of a law:
 - (b) Omitting a law and substituting another law, or omitting a provision of a law and substituting another provision of that law.
 
-(2) The Minister must not make a recommendation under subsection (1) unless the Minister is satisfied that all of the then participating jurisdictions have endorsed the terms of the proposed regulations.
+(2) The Minister must not make a recommendation under subsection [(1)](#DLM411376) unless the Minister is satisfied that all of the then participating jurisdictions have endorsed the terms of the proposed regulations.
 
-(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule 4 by omitting a law or a provision of a law.
+(3) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations amending Schedule [4](#DLM411701) by omitting a law or a provision of a law.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 48(2) to (4) (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 48(2) to (4) (Aust)
 
 <a id="DLM411377"></a>
 
@@ -1439,11 +1441,11 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 48(2) to (4) (Aust.)
 
 (1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations exempting a particular kind of goods or any law, or any provision of any law, relating to a particular kind of goods from the provisions of this Act.
 
-(2) No exemption under regulations made under subsection (1) may exceed the period of 12 months in total, whether the exemption is made in 1 set of regulations or in more than 1 set of regulations.
+(2) No exemption under regulations made under subsection [(1)](#DLM411377) may exceed the period of 12 months in total, whether the exemption is made in 1 set of regulations or in more than 1 set of regulations.
 
-(3) The Minister must not make a recommendation under subsection (1) unless he or she is satisfied that every exemption effected by the regulations is substantially for the purpose of protecting the health and safety of persons in New Zealand or avoiding, remedying, or mitigating any adverse effects of activities on the environment in New Zealand.
+(3) The Minister must not make a recommendation under subsection [(1)](#DLM411377) unless he or she is satisfied that every exemption effected by the regulations is substantially for the purpose of protecting the health and safety of persons in New Zealand or avoiding, remedying, or mitigating any adverse effects of activities on the environment in New Zealand.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 46 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 46 (Aust)
 
 <a id="DLM411378"></a>
 
@@ -1451,15 +1453,15 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 46 (Aust.)
 
 (1) The Governor-General may, from time to time, on the recommendation of the Minister, by Order in Council, make regulations—
 
-- (a) Continuing or reviving the effect of an exemption under section 86:
+- (a) Continuing or reviving the effect of an exemption under section [86](#DLM411377):
 - (b) Discontinuing an exemption continued or revived under this section.
 
-(2) The Minister must not recommend the making of regulations under subsection (1)(a) unless the Minister is satisfied that—
+(2) The Minister must not recommend the making of regulations under subsection [(1)(a)](#DLM411378) unless the Minister is satisfied that—
 
-- (a) An additional period is necessary to enable legislative or other action to be taken to implement a recommendation of a ministerial council made in relation to goods or laws that are the subject of an exemption under section 86; and
+- (a) An additional period is necessary to enable legislative or other action to be taken to implement a recommendation of a ministerial council made in relation to goods or laws that are the subject of an exemption under section [86](#DLM411377); and
 - (b) No fewer than two-thirds of the then participating jurisdictions have endorsed the terms of the proposed regulations.
 
-(3) Regulations made under subsection (1)(a) may continue or revive an exemption—
+(3) Regulations made under subsection [(1)(a)](#DLM411378) may continue or revive an exemption—
 
 - (a) Wholly or partly; and
 - (b) With or without modification.
@@ -1473,9 +1475,9 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 46 (Aust.)
   - (i) Modify the operation of the law while the exemption operates; or
   - (ii) Provide that the exemption does not apply in relation to particular goods if certain standards or conditions are complied with in relation to the goods.
 
-(5) No exemption may be continued or revived under regulations made under subsection (1)(a) for a period exceeding 12 months in total, whether the exemption is continued or revived in 1 set of regulations or in more than 1 set of regulations.
+(5) No exemption may be continued or revived under regulations made under subsection [(1)(a)](#DLM411378) for a period exceeding 12 months in total, whether the exemption is continued or revived in 1 set of regulations or in more than 1 set of regulations.
 
-Trans-Tasman Mutual Recognition Bill 1996, cl. 47 (Aust.)
+Trans-Tasman Mutual Recognition Bill 1996, cl 47 (Aust)
 
 <a id="DLM411379"></a>
 
@@ -1485,71 +1487,69 @@ Trans-Tasman Mutual Recognition Bill 1996, cl. 47 (Aust.)
 
 #### 88 Amendments to Law Practitioners Act 1982
 
-(1) The Law Practitioners Act 1982 is amended by repealing section 44, and substituting the following section:
+(1) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is amended by repealing section [44](#DLM411329), and substituting the following section:
 
-> #### “44 Qualifications
+> #### 44 Qualifications
 >
 > (1) A person is qualified for admission as a barrister and solicitor if he or she is in at least 1 of the categories in this section.
 >
-> (“(2) The first category is persons who—
+> (2) The first category is persons who—
 >
-> - (“(a) Are at least 20 years old; and
-> - (“(b) Have passed, or been credited with passing, the examination in general knowledge and law prescribed by the Council of Legal Education; and
-> - (“(c) Have all the other qualifications for admission (if any) prescribed by the Council of Legal Education.
+> - (a) Are at least 20 years old; and
+> - (b) Have passed, or been credited with passing, the examination in general knowledge and law prescribed by the Council of Legal Education; and
+> - (c) Have all the other qualifications for admission (if any) prescribed by the Council of Legal Education.
 >
-> (“(3) The second category is persons who—
+> (3) The second category is persons who—
 >
-> - (“(a) Are at least 20 years old; and
-> - (“(b) Have been admitted as a barrister, solicitor, advocate, or attorney by a superior court in any other country; and
-> - (“(c) Comply with the conditions, hold the qualifications, and pass the examinations required by the Council of the New Zealand Law Society in consultation with the Council of Legal Education.
+> - (a) Are at least 20 years old; and
+> - (b) Have been admitted as a barrister, solicitor, advocate, or attorney by a superior court in any other country; and
+> - (c) Comply with the conditions, hold the qualifications, and pass the examinations required by the Council of the New Zealand Law Society in consultation with the Council of Legal Education.
 >
-> (“(4) The third category is persons who have been issued with a certificate by a Registrar stating that the candidate has given notice under section 19 of the Trans-Tasman Mutual Recognition Act 1997 to the Registrar acting as a local registration authority under that Act.”
+> (4) The third category is persons who have been issued with a certificate by a Registrar stating that the candidate has given notice under section 19 of the Trans-Tasman Mutual Recognition Act 1997 to the Registrar acting as a local registration authority under that Act.
 
-(2) The Law Practitioners Act 1982 is amended by repealing section 46, and substituting the following section:
+(2) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is amended by repealing section [46](#DLM411332), and substituting the following section:
 
-> #### “46 Admission
+> #### 46 Admission
 >
 > (1) A candidate seeking admission on the ground that he or she is qualified under section 44(2) or section 44(3) must apply to the Court in accordance with this Act and with any rules made under this Act.
 >
-> (“(2) The Court or a Judge must make an order admitting the candidate as a barrister and solicitor of the Court if—
+> (2) The Court or a Judge must make an order admitting the candidate as a barrister and solicitor of the Court if—
 >
-> - (“(a) The Court or Judge is satisfied that the candidate—
->   - (“(i) Is qualified for admission under section 44(2) or section 44(3); and
->   - (“(ii) Is of good character and a fit and proper person to be admitted; and
-> - (“(b) The candidate has taken the following oath:
+> - (a) The Court or Judge is satisfied that the candidate—
+>   - (i) Is qualified for admission under section 44(2) or section 44(3); and
+>   - (ii) Is of good character and a fit and proper person to be admitted; and
+> - (b) The candidate has taken the following oath:
 >
-> ‘I, A.B., swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.’
+>   I, AB, swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.
 >
-> (“(3) A candidate seeking admission on the ground that he or she is qualified under section 44(4) must apply to the Court.
+> (3) A candidate seeking admission on the ground that he or she is qualified under section 44(4) must apply to the Court.
 >
-> (“(4) The Court or a Judge must make an order admitting the candidate as a barrister and solicitor of the Court if the Court or Judge is satisfied that the candidate is qualified for admission under section 44(4).”
+> (4) The Court or a Judge must make an order admitting the candidate as a barrister and solicitor of the Court if the Court or Judge is satisfied that the candidate is qualified for admission under section 44(4).
 
-(3) The Law Practitioners Act 1982 is amended by inserting, after section 51, the following section:
+(3) The [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) is amended by inserting, after section [51](#DLM411337), the following section:
 
-> #### “51A Removal from roll if deemed registration ceases in some circumstances
+> #### 51A Removal from roll if deemed registration ceases in some circumstances
 >
 > (1) The Registrar must remove from the roll the name of a practitioner who—
 >
-> - (“(a) Was admitted under section 46(4); and
-> - (“(b) Had deemed registration under the Trans-Tasman Mutual Recognition Act 1997 at the time he or she was admitted,—
+> - (a) Was admitted under section 46(4); and
+> - (b) Had deemed registration under the Trans-Tasman Mutual Recognition Act 1997 at the time he or she was admitted,—
 >
 > if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section 28(1)(a) or section 28(1)(c) to (e) of that Act.
 >
-> (“(2) The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
+> (2) The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
 >
-> (“(3) The expenses incurred in publishing the notice must be paid by the practitioner.”
-
-**SCHEDULES**
+> (3) The expenses incurred in publishing the notice must be paid by the practitioner.
 
 <a id="DLM411384"></a>
 
 ## Schedule 1 Exclusions
 
-Section 77
+Section [77](#DLM411368)
 
-<a id="LMS1217367"></a>
+<a id="DLM411385"></a>
 
-### Category 1
+###### Category 1
 
 This category concerns laws relating to customs controls and tariffs, to the extent that those laws provide for—
 
@@ -1561,23 +1561,23 @@ and would be affected by the Trans-Tasman mutual recognition principle in relati
 
 The laws specified or described below are excluded from the operation of this Act:
 
-Temporary Safeguard Authorities Act 1987
+[Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)
 
-Dumping and Countervailing Duties Act 1988
+[Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947)
 
-Tariff Act 1988
+[Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
 
-Customs and Excise Act 1996
+[Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-- — Section 54
-- — Any Order in Council made or deemed to have been made under section 54 and in force
-- — First Schedule
+- —Section [54](#DLM411342)
+- —Any Order in Council made or deemed to have been made under section [54](#DLM411342) and in force
+- —Schedule [1](#DLM411384)
 
 Any other provision of the law by or under which goods are prohibited from importation into New Zealand, or the importation of goods into New Zealand is restricted
 
-<a id="LMS1217368"></a>
+<a id="DLM411386"></a>
 
-### Category 2
+###### Category 2
 
 This category concerns laws relating to intellectual property, to the extent that those laws—
 
@@ -1586,45 +1586,43 @@ This category concerns laws relating to intellectual property, to the extent tha
 
 The laws specified or described below are excluded from the operation of this Act:
 
-Designs Act 1953
+[Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070)
 
-Patents Act 1953
+[Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
 Trade Marks Act 1953
 
-Geneva Conventions Act 1958
+[Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001)
 
-Commonwealth Games Symbol Protection Act 1974
+[Commonwealth Games Symbol Protection Act 1974](../1974/23-commonwealth-games-symbol-protection-act-1974.md#DLM412734)
 
-Flags, Emblems, and Names Protection Act 1981
+[Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357)
 
-Plant Variety Rights Act 1981
+[Plant Variety Rights Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
 
-Copyright Act 1994
+[Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
-Geographical Indications Act 1994
+[Geographical Indications Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/125-geographical-indications-act-1994.md)
 
-Layout Designs Act 1994
+[Layout Designs Act 1994](../1994/116-layout-designs-act-1994.md#DLM341480)
 
 Any other enactment, or any rule of law, that provides, directly or indirectly, for the protection of intellectual property rights
 
-<a id="LMS1217369"></a>
+<a id="DLM411387"></a>
 
-### Category 3
+###### Category 3
 
 This category concerns laws relating to international obligations, to the extent that those laws would be affected by the Trans-Tasman mutual recognition principle in relation to goods.
 
 The laws specified or described below are excluded from the operation of this Act:
 
-United Nations Act 1946
+- [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501)
+- [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965)
+- Ozone Layer Protection Act 1990
 
-Trade in Endangered Species Act 1989
+<a id="DLM411388"></a>
 
-Ozone Layer Protection Act 1990
-
-<a id="LMS1217370"></a>
-
-### Category 4
+###### Category 4
 
 This category concerns laws relating to taxation, to the extent that those laws—
 
@@ -1633,91 +1631,110 @@ This category concerns laws relating to taxation, to the extent that those laws�
 
 The laws specified or described below are excluded from the operation of this Act:
 
-Estate and Gift Duties Act 1968
+[Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591)
 
-Gaming Duties Act 1971
+[Gaming Duties Act 1971](../1971/34-gaming-duties-act-1971.md#DLM398477)
 
-Stamp and Cheque Duties Act 1971
+[Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728)
 
-Goods and Services Tax Act 1985
+[Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 <a id="DLM411389"></a>
 
 ## Schedule 2 Permanent Exemptions
 
-Section 79
+Section [79](#DLM411370)
 
-Wildlife Act 1953, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any wildlife (within the meaning of the Wildlife Act 1953)
+- [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any wildlife (within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813))
+- Explosives Act 1957, to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any explosive of the sixth (ammunition) class of the Schedule of the Explosives Act 1957 or the seventh (firework) class of the Schedule of the Explosives Act 1957
+- [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), section [124](../1961/43-crimes-act-1961.md#DLM329038), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any indecent model or object
+- [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any radioactive material (within the meaning of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md))
+- Animal Remedies Act 1967, to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any animal remedy (within the meaning of the Animal Remedies Act 1967)
+- [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any protected New Zealand object (within the meaning of the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115))
+- [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any item for which a dealer's licence, firearms licence, or permit is required under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+- [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)
+- [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), to the extent that it deals with any requirement described in section [10(2)](../2003/51-gambling-act-2003.md#DLM208234) applicable to the sale of a gaming machine within the meaning of that Act
+- Any law relating to quarantine, to the extent that it deals with any requirement described in section [10(2)](#DLM411288) relating to the sale of goods and does not amount to an arbitrary or unjustifiable discrimination or a disguised restriction on trade between Australia and New Zealand
+- Any law that—
+  - (a) Is enacted or made substantially for the purpose of preserving a class of animals or plants from extinction in New Zealand; and
+  - (b) Prohibits or restricts the capture, killing, possession, or sale of animals of that class in New Zealand or the killing, possession, or sale of plants of that class in New Zealand,—
 
-Explosives Act 1957, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any explosive of the sixth (ammunition) class of the Schedule of the Explosives Act 1957 or the seventh (firework) class of the Schedule of the Explosives Act 1957
+  to the extent that it deals with any requirement described in section [10(2)](#DLM411288) relating to the sale of goods
 
-Crimes Act 1961, section 124, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any indecent model or object
+<details><summary>Amendment history</summary>
 
-Radiation Protection Act 1965, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any radioactive material (within the meaning of the Radiation Protection Act 1965)
+- An item relating to the Gaming and Lotteries Act 1977 was repealed, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- The item relating to the Gambling Act 2003 was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- The item relating to the Antiquities Act 1975 was repealed, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
+- The item relating to the Protected Objects Act 1975 was inserted, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
 
-Animal Remedies Act 1967, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any animal remedy (within the meaning of the Animal Remedies Act 1967)
-
-Antiquities Act 1975, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any antiquity (within the meaning of the Antiquities Act 1975)
-
-Gaming and Lotteries Act 1977, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any gaming machine (within the meaning of the Gaming and Lotteries Act 1977)
-
-Arms Act 1983, to the extent that it deals with any requirement described in section 10(2) applicable to the sale of any item for which a dealer’s licence, firearms licence, or permit is required under the Arms Act 1983
-
-Films, Videos, and Publications Classification Act 1993
-
-Any law relating to quarantine, to the extent that it deals with any requirement described in section 10(2) relating to the sale of goods and does not amount to an arbitrary or unjustifiable discrimination or a disguised restriction on trade between Australia and New Zealand
-
-Any law that—
-
-- (a) Is enacted or made substantially for the purpose of preserving a class of animals or plants from extinction in New Zealand; and
-- (b) Prohibits or restricts the capture, killing, possession, or sale of animals of that class in New Zealand or the killing, possession, or sale of plants of that class in New Zealand,—
-
-to the extent that it deals with any requirement described in section 10(2) relating to the sale of goods
+</details>
 
 <a id="DLM411394"></a>
 
-## Schedule 3 Special Exemptions
+## Schedule 3 Special exemptions
 
-Section 81
+Section [81](#DLM411372)
 
-*Laws Relating to Dangerous Goods, Hazardous Substances, and Industrial Chemicals*
+<details><summary>Amendment history</summary>
 
-Until the coming into force of section 150 of the Hazardous Substances and New Organisms Act 1996, laws that will be repealed or revoked on the coming into force of that section, to the extent that those laws deal with any requirement described in section 10(2) relating to the sale of goods
+- Schedule 3 was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “Land Transport Act 1998” for the words “Land Transport Act 1993”.
 
-On the coming into force of section 150 of the Hazardous Substances and New Organisms Act 1996, that Act
+</details>
 
-*Laws Relating to Electromagnetic Compatibility and Radiocommunications Equipment*
+<a id="DLM411396"></a>
 
-Radiocommunications (Radio) Regulations 1993, Part V
+###### Laws relating to dangerous goods, hazardous substances, and industrial chemicals
 
-*Laws Relating to Gas Appliance Standards*
+Until the coming into force of section [150](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), laws that will be repealed or revoked on the coming into force of that section, to the extent that those laws deal with any requirement described in section [10(2)](#DLM411288) relating to the sale of goods
 
-Gas Act 1992
+On the coming into force of section [150](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385161) of the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), that Act
 
-*Laws Relating to Road Vehicles*
+<a id="DLM411397"></a>
 
-Transport Act 1962
+###### Laws relating to electromagnetic compatibility and radiocommunications equipment
 
-Road User Charges Act 1977
+Radiocommunications (Radio) Regulations 1993, Part 5
 
-Transport Services Licensing Act 1989
+<a id="DLM411398"></a>
 
-Land Transport Act 1993
+###### Laws relating to gas appliance standards
 
-*Laws Relating to Therapeutic Goods*
+[Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411)
 
-Misuse of Drugs Act 1975
+<a id="DLM411399"></a>
 
-Medicines Act 1981
+###### Laws relating to road vehicles
 
-Dietary Supplements Regulations 1985
+[Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+[Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md)
+
+[Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+[Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+<a id="DLM411700"></a>
+
+###### Laws relating to therapeutic goods
+
+[Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
+
+[Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)
+
+[Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
 
 <a id="DLM411701"></a>
 
-## Schedule 4 Exempt Laws Relating to Occupations
+## Schedule 4 Exempt laws relating to occupations
 
-Section 84
+Section [84](#DLM411375)
 
-Medical Practitioners Act 1995, to the extent that it deals with registered medical practitioners
+[Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311), to the extent that it deals with health practitioners who are, or are deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of that Act as practitioners of the profession of medicine.
 
-This Act is administered in the Ministry of Commerce.
+<details><summary>Amendment history</summary>
+
+- The item relating to the Health Practitioners Competence Assurance Act 2003 was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- The item relating to the Medical Practitioners Act 1995 was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+
+</details>
