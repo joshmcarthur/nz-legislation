@@ -9,13 +9,15 @@ assent: "1997-10-28"
 
 # National Provident Fund Restructuring Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/1997-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/83-national-provident-fund-restructuring-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/83/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 28 October 1997
 
+This Act is administered by Treasury.
+
 An Act to—
 
-- (a) Amend the National Provident Fund Restructuring Act 1990; and
+- (a) Amend the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563); and
 - (b) Authorise the amendment of the trust deeds for existing schemes for various purposes; and
 - (c) Provide for the establishment of a new scheme or schemes for the purpose of paying pensions; and
 - (d) Provide for the amalgamation of 2 or more of the existing schemes; and
@@ -27,7 +29,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the National Provident Fund Restructuring Amendment Act 1997, and is part of the National Provident Fund Restructuring Act 1990 (“the principal Act”).
+(1) This Act may be cited as the National Provident Fund Restructuring Amendment Act 1997, and is part of the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) (“the principal Act”).
 
 (2) This Act comes into force on the day after the date on which this Act receives the Royal assent.
 
@@ -37,99 +39,55 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Amalgamation proposal” means a draft proposal that has been approved under section 21:
+**Amalgamation proposal** means a draft proposal that has been approved under section [21](#DLM413673)
 
-“Appointed actuary” means the actuary appointed for the time being by the Board:
+**Appointed actuary** means the actuary appointed for the time being by the Board
 
-“Appointed day”, in relation to an amalgamation proposal, means the day that is stated as the appointed day for that proposal in a notice in the *Gazette* given under section 21:
+**Appointed day**, in relation to an amalgamation proposal, means the day that is stated as the appointed day for that proposal in a notice in the *Gazette* given under section [21](#DLM413673)
 
-“Defined benefit scheme” has the same meaning as in the principal Act, and includes the Aircrew Superannuation Scheme:
+**Defined benefit scheme** has the same meaning as in the principal Act, and includes the Aircrew Superannuation Scheme
 
-“Defined contribution scheme” has the same meaning as in the principal Act, and includes the National Superannuation Scheme for Farm Workers:
+**Defined contribution scheme** has the same meaning as in the principal Act, and includes the National Superannuation Scheme for Farm Workers
 
-“Pension” includes an allowance, annuity, or other periodic payment:
+**Pension** includes an allowance, annuity, or other periodic payment
 
-“Pension scheme” means a scheme established under section 17:
+**Pension scheme** means a scheme established under section [17](#DLM413668)
 
-“Reserves” has the same meaning as in section 50(4) of the principal Act:
+**Reserves** has the same meaning as in section [50(4)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226056) of the principal Act
 
-“Total credit” means, in relation to those existing schemes that have separate pension and lump sum sections, each of the pension credit and the lump sum credit, to the effect that each of those will be regarded as a total credit.
+**Total credit** means, in relation to those existing schemes that have separate pension and lump sum sections, each of the pension credit and the lump sum credit, to the effect that each of those will be regarded as a total credit.
 
 <a id="DLM413642"></a>
 
-## Part 1 Amendments to Principal Act
+## Part 1 Amendments to principal Act
 
 <a id="DLM413643"></a>
 
 #### 3 Interpretation
 
-Section 2 of the principal Act is amended by inserting in paragraph (b) of the definition of “existing scheme”, after the words “in accordance with”, the words “its trust deed or”.
+This section amended the definition of **existing scheme** in section [2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225569) of the principal Act.
 
 <a id="DLM413644"></a>
 
 #### 4 New section inserted
 
-The principal Act is amended by inserting, after section 40, the following heading and section:
+This section inserted section [40A](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226029) and the preceding heading of the principal Act.
 
-> ### “Information to be Provided to Board
->
-> #### “40a Information to be provided to Board
->
-> (“(1) Every corporate contributor or other person who is paying or has paid contributions to the Board in respect of an existing scheme, whether on its own behalf or on behalf of its employees or other persons, must ensure that there is provided to the Board (or to such person as the Board may from time to time nominate) at such time or times as are reasonably specified by the Board, such information as the Board may reasonably require of that corporate contributor or other person for the purpose of administering an existing scheme.
->
-> (“(2) The information that the Board may require under subsection (1) may include any or all of the following:
->
-> - (“(a) Reconciliations showing how much has been contributed to that scheme by each employee of the person, and how much has been contributed by the person for each employee:
-> - (“(b) Confirmations from the person that the correct amounts required to be paid to the Board by the person (whether on its own behalf or on behalf of its employees or other persons) have been so paid:
-> - (“(c) Where the scheme is a defined benefit scheme, salary and employment information relating to the employees of the person who are members of that scheme.
->
-> (“(3) The Board must not require a corporate contributor or other person to provide information under this section unless the Board has first advised the person in writing of—
->
-> - (“(a) The provisions of subsection (1); and
-> - (“(b) If a person has been nominated by the Board under subsection (1), the name of that person.”
-
-1956, No. 47, s. 95D; 1995, No. 28, s. 17
+[1956 No 47](../1956/47-superannuation-act-1956.md#DLM446000) s [95D](../1956/47-superannuation-act-1956.md#DLM448020); [1995 No 28](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366224) s [17](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366246)
 
 <a id="DLM413645"></a>
 
 #### 5 Payments to existing schemes
 
-The principal Act is amended by inserting, after section 40a (as inserted by section 4), the following heading and sections:
+This section inserted sections [40B to 40D](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226032) and the preceding heading of the principal Act.
 
-> ### “Payments to Existing Schemes
->
-> #### “40b Timing of payment of contributions to schemes
->
-> Every person who is liable to pay contributions to the Board in respect of an existing scheme (including contributions deducted from remuneration or other money payable to another person, or held on behalf of another person) must pay those contributions to the Board (or to such person as the Board may from time to time nominate) by such time or times as are reasonably specified by the Board in a written notice to the person.
->
-> 1956, No. 47, s. 95a; 1995, No. 28, s. 17
->
-> #### “40c Interest payable on overdue amounts
->
-> (“(1) Every person who is required to pay an amount to the Board in respect of an existing scheme under any law or legally enforceable document or arrangement, and who fails to pay that amount to the Board at the time required by that law, document, or arrangement, must pay, on demand by the Board, interest on that amount at the bill rate for the period from the time payment was due (or the date of commencement of the National Provident Fund Restructuring Amendment Act 1997, whichever is the later) until the time at which the amount is paid.
->
-> (“(2) In this section, the ‘bill rate’ means the rate (expressed as a percentage rate per annum) that is the 3-month bank bill mid rate as determined by the Board from time to time.
->
-> (“(3) The interest must be paid to the Board or, if specified in the demand, to a person nominated by the Board.
->
-> (“(4) The interest must be paid in addition to the overdue amount.
->
-> 1956, No. 47, s. 95b; 1995, No. 28, s. 17
->
-> #### “40d
->
-> Every amount payable by a Person to the Board in respect of an existing scheme under any law or legally enforceable document or arrangement constitutes a debt due by the person to the Board and—
->
-> - (“(a) May be recovered accordingly by the Board; and
-> - (“(b) Following recovery, must be paid into the scheme.”
-
-1956, No. 47, s. 95c; 1995, No. 28, s. 17
+[1956 No 47](../1956/47-superannuation-act-1956.md#DLM446000) s [95C](../1956/47-superannuation-act-1956.md#DLM448017); [1995 No 28](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366224) s [17](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366246)
 
 <a id="DLM413646"></a>
 
-## Part 2 Alterations to Existing Schemes
+## Part 2 Alterations to existing schemes
 
-### Minimum Contributions, Pensions, and Balances
+### Minimum contributions, pensions, and balances
 
 <a id="DLM413648"></a>
 
@@ -139,7 +97,7 @@ The principal Act is amended by inserting, after section 40a (as inserted by sec
 
 (2) The amendment applies only to contributions in respect of any period or periods commencing after the date of the amendment.
 
-(3) This section is subject to section 26 (approval of the Minister).
+(3) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413649"></a>
 
@@ -152,7 +110,7 @@ The principal Act is amended by inserting, after section 40a (as inserted by sec
 
 (2) The amendment applies only in relation to persons who become entitled to a pension on or after the date of the amendment (or who would have become so entitled were it not for the amendment authorised by this section).
 
-(3) This section is subject to section 26 (approval of the Minister).
+(3) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413650"></a>
 
@@ -160,7 +118,7 @@ The principal Act is amended by inserting, after section 40a (as inserted by sec
 
 (1) The Board may amend the trust deed for an existing scheme to provide that members or beneficiaries who became entitled to a pension before the date of the amendment have the option, where their pension entitlement is less than an amount specified by the Board from time to time, of either continuing with their pension or having the value of their pension entitlement, as determined by the appointed actuary, paid to them as a lump sum and ceasing to be a member or beneficiary of the scheme from the date of payment.
 
-(2) This section is subject to section 26 (approval of the Minister).
+(2) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413651"></a>
 
@@ -169,11 +127,11 @@ The principal Act is amended by inserting, after section 40a (as inserted by sec
 (1) The Board may amend the trust deed for a defined contribution scheme to provide that—
 
 - (a) The total credit of a member may not be less than an amount specified by the Board from time to time; and
-- (b) Where the total credit of a member is less than that specified amount, and the member’s total credit is not increased to at least the specified amount within 6 months (or such longer period as may be determined by the Board in any one or more cases) of written notification by the Board to the member of the specified amount, the Board may pay the amount of that total credit to the member who will cease to be a member of the scheme from the date of that payment.
+- (b) Where the total credit of a member is less than that specified amount, and the member's total credit is not increased to at least the specified amount within 6 months (or such longer period as may be determined by the Board in any one or more cases) of written notification by the Board to the member of the specified amount, the Board may pay the amount of that total credit to the member who will cease to be a member of the scheme from the date of that payment.
 
-(2) This section is subject to section 26 (approval of the Minister).
+(2) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
-### Missing Persons
+### Missing persons
 
 <a id="DLM413653"></a>
 
@@ -187,53 +145,53 @@ The principal Act is amended by inserting, after section 40a (as inserted by sec
   - (ii) Future investment returns from that property received after the date of the allocation of that property:
 - (c) To transfer missing persons in the scheme (and property of the scheme allocated to those persons) to any other existing scheme without the need to obtain consents from members or beneficiaries or any other person.
 
-(2) In this section and section 11, “missing person” means any member or beneficiary of an existing scheme from or in respect of whom no contributions are being received, and for whom the Board has no current address.
+(2) In this section and section [11](#DLM413655), **missing person** means any member or beneficiary of an existing scheme from or in respect of whom no contributions are being received, and for whom the Board has no current address.
 
 (3) The expenses that may be deducted under an amendment to a trust deed made under this section are a reasonable amount to cover the costs incurred by the Board in endeavouring to locate the missing person, and confirming and satisfying the liability of the scheme to the person.
 
-(4) For the purposes of subsection (1)(b)(i), and except as otherwise approved in writing by the Minister, a share in the scheme is to be calculated as—
+(4) For the purposes of subsection [(1)(b)(i)](#DLM413653), and except as otherwise approved in writing by the Minister, a share in the scheme is to be calculated as—
 
 - (a) The value of the liabilities (as determined by the appointed actuary) of the scheme to those persons:
-- (b) Plus, in the case of a scheme with positive reserves or an actuarial surplus, an equitable snare of the reserves or surplus (as determined by the Board after receiving advice from the appointed actuary):
+- (b) Plus, in the case of a scheme with positive reserves or an actuarial surplus, an equitable share of the reserves or surplus (as determined by the Board after receiving advice from the appointed actuary):
 - (c) Less, in the case of a scheme with negative reserves or an actuarial deficit, an equitable share of the reserves or deficit (as determined by the Board after receiving advice from the appointed actuary).
 
 (5) An applicable promise or guarantee of a particular or minimum earnings rate for an existing defined contribution scheme is subject, in the case of missing persons, to any power of the Board to deduct the expenses of endeavouring to locate missing persons.
 
-(6) This section does not limit the Board’s power to charge other expenses against an existing scheme, member, or beneficiary.
+(6) This section does not limit the Board's power to charge other expenses against an existing scheme, member, or beneficiary.
 
-(7) This section is subject to section 26 (approval of the Minister).
+(7) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413655"></a>
 
 #### 11 Board may amend trust deeds to extinguish liabilities to missing persons
 
-(1) The Board may amend the trust deed for an existing scheme for the purpose of enabling the Board, subject to subsections (2) and (3), to extinguish the liabilities of an existing scheme to a person who has been a missing person for a period of at least 5 years before the extinguishment of the liabilities.
+(1) The Board may amend the trust deed for an existing scheme for the purpose of enabling the Board, subject to subsections [(2)](#DLM413655) and [(3)](#DLM413655), to extinguish the liabilities of an existing scheme to a person who has been a missing person for a period of at least 5 years before the extinguishment of the liabilities.
 
-(2) No liability may be extinguished under subsection (1)—
+(2) No liability may be extinguished under subsection [(1)](#DLM413655)—
 
 - (a) Until the expiry of 2 years from the date of commencement of this Act; and
 - (b) Unless the Board has used reasonable endeavours to find the current address of the missing person concerned.
 
 (3) If any person establishes to the satisfaction of the Board that a liability of an existing scheme to him or her has been extinguished during the previous 15 years on the ground that he or she was a missing person, the liability is reinstated as if it had never been extinguished.
 
-(4) This section is subject to section 26 (approval of the Minister).
+(4) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
-### 4% Minimum Earnings Rates
+### 4% minimum earnings rates
 
 <a id="DLM413657"></a>
 
 #### 12 Board may amend trust deeds in relation to 4% minimum earnings rates
 
-(1) The Board may amend the trust deed for a denned contribution scheme to—
+(1) The Board may amend the trust deed for a defined contribution scheme to—
 
-- (a) Remove the Board’s obligation to apply on a per annum basis the minimum earnings rate that is required to be credited to a member’s account and that is specified in the trust deed; and
-- (b) Replace that obligation with an obligation to the effect that the average per annum earnings rate credited to a member’s account over the specified period is no less than that minimum earnings rate.
+- (a) Remove the Board's obligation to apply on a per annum basis the minimum earnings rate that is required to be credited to a member's account and that is specified in the trust deed; and
+- (b) Replace that obligation with an obligation to the effect that the average per annum earnings rate credited to a member's account over the specified period is no less than that minimum earnings rate.
 
-(2) In subsection (1)(b), “specified period” means the period from a date determined by the Board (not being earlier than the date of commencement of this Act) to the date of determination of the member’s total credit for the purpose of paying 1 or more of the benefits payable under the scheme.
+(2) In subsection [(1)(b)](#DLM413657), **specified period** means the period from a date determined by the Board (not being earlier than the date of commencement of this Act) to the date of determination of the member's total credit for the purpose of paying 1 or more of the benefits payable under the scheme.
 
-(3) This section is subject to section 26 (approval of the Minister).
+(3) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
-### Charging of Fees for Additional Administration
+### Charging of fees for additional administration
 
 <a id="DLM413660"></a>
 
@@ -242,44 +200,44 @@ The principal Act is amended by inserting, after section 40a (as inserted by sec
 (1) The Board may amend the trust deed for an existing scheme to enable the Board to charge the expenses of any significant additional administration (including legal and actuarial expenses) to an individual member or beneficiary, or group of members or beneficiaries, where—
 
 - (a) That member or beneficiary, or those members or beneficiaries, have involved the Board in significant additional administration; and
-- (b) It would be, in the Board’s opinion, unfair or inequitable to impose the cost of that administration on all members of that scheme.
+- (b) It would be, in the Board's opinion, unfair or inequitable to impose the cost of that administration on all members of that scheme.
 
 (2) The amendment must require the Board, before charging the expense,—
 
 - (a) To give written notice to each member or beneficiary concerned that it intends to charge the expense to that member or beneficiary; and
 - (b) To give the member or beneficiary an opportunity to provide written submissions on the matter to the Board.
 
-(3) A notice under subsection (2) must state an officer or agent of the Board to whom enquiries and complaints about the charging of expenses may be made.
+(3) A notice under subsection [(2)](#DLM413660) must state an officer or agent of the Board to whom enquiries and complaints about the charging of expenses may be made.
 
-(4) An amendment under subsection (1) may provide that the Board may deduct the expenses from the benefits or entitlements, or from earnings credited to the person or persons under the scheme, to which the person or persons are entitled.
+(4) An amendment under subsection [(1)](#DLM413660) may provide that the Board may deduct the expenses from the benefits or entitlements, or from earnings credited to the person or persons under the scheme, to which the person or persons are entitled.
 
 (5) An applicable promise or guarantee of a particular or minimum earnings rate for an existing defined contribution scheme is subject to any power of the Board to deduct expenses under this section.
 
-(6) This section is subject to section 26 (approval of the Minister).
+(6) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
-### Share of Reserves on Payment of Benefit
+### Share of reserves on payment of benefit
 
 <a id="DLM413662"></a>
 
 #### 14 Board may amend trust deeds to provide share of reserves on payment of benefit
 
-(1) The Board may amend the trust deed for a defined contribution scheme to provide that a share of any positive reserves of the scheme will be added to the total credit of a member of the scheme at the date of determination of the member’s total credit for the purpose of paying 1 or more of the benefits payable under the scheme.
+(1) The Board may amend the trust deed for a defined contribution scheme to provide that a share of any positive reserves of the scheme will be added to the total credit of a member of the scheme at the date of determination of the member's total credit for the purpose of paying 1 or more of the benefits payable under the scheme.
 
 (2) The Board may determine, at the time the amendment is made, the class or classes of benefit to which the amendment will apply.
 
-(3) The amendment must provide that the share of reserves to be added to the total credit will be calculated in the same manner as if the member had elected (under the provisions inserted into the trust deed under section 50 of the principal Act) to transfer out of the scheme on the date of determination of the total credit.
+(3) The amendment must provide that the share of reserves to be added to the total credit will be calculated in the same manner as if the member had elected (under the provisions inserted into the trust deed under section [50](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226056) of the principal Act) to transfer out of the scheme on the date of determination of the total credit.
 
-(4) This section is subject to section 26 (approval of the Minister).
+(4) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM413664"></a>
 
 #### 15 Other amendments to trust deeds
 
-(1) The Board may amend the trust deed of an existing scheme if it is necessary or desirable to give effect to, or is consequential upon, amendments authorised by any of sections 6 to 14.
+(1) The Board may amend the trust deed of an existing scheme if it is necessary or desirable to give effect to, or is consequential upon, amendments authorised by any of sections [6 to 14](#DLM413648).
 
-(2) This section is subject to section 26 (approval of the Minister).
+(2) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413665"></a>
 
@@ -289,9 +247,9 @@ No amendment to a trust deed authorised by this Part limits or affects a judgmen
 
 <a id="DLM413666"></a>
 
-## Part 3 Restructuring of Existing Schemes
+## Part 3 Restructuring of existing schemes
 
-### Transfer of Pensioners to New Pension Schemes
+### Transfer of pensioners to new pension schemes
 
 <a id="DLM413668"></a>
 
@@ -301,9 +259,9 @@ No amendment to a trust deed authorised by this Part limits or affects a judgmen
 
 (2) The trust deed for a pension scheme may contain different terms for different classes of beneficiaries.
 
-(3) Each trust deed must specify the matters required to be specified by section 7 of the Superannuation Schemes Act 1989, as appropriate.
+(3) Each trust deed must specify the matters required to be specified by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), as appropriate.
 
-(4) This section is subject to section 26 (approval of the Minister).
+(4) This section is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413669"></a>
 
@@ -311,23 +269,23 @@ No amendment to a trust deed authorised by this Part limits or affects a judgmen
 
 (1) The Board may amend the trust deed for an existing scheme in order to—
 
-- (a) Provide for the Board to transfer to a pension scheme any person receiving, or about to receive, a pension from the existing scheme, and the person’s pension entitlement; and
+- (a) Provide for the Board to transfer to a pension scheme any person receiving, or about to receive, a pension from the existing scheme, and the person's pension entitlement; and
 - (b) Provide for the Board to transfer from the existing scheme to a pension scheme assets to meet the pension entitlements that are so transferred.
 
 (2) The Board must not transfer a person and his or her pension entitlement from an existing scheme to a pension scheme unless the Board is satisfied, after considering the advice of the appointed actuary, that—
 
-- (a) The terms of that person’s pension under the pension scheme are not materially and adversely different from the terms on which that person’s pension would have been paid under the existing scheme; and
+- (a) The terms of that person's pension under the pension scheme are not materially and adversely different from the terms on which that person's pension would have been paid under the existing scheme; and
 - (b) The transfer of assets from the existing scheme to the pension scheme is fair and equitable to that person, all members and beneficiaries of the existing scheme materially affected by the transfer, and all members and beneficiaries of the pension scheme.
 
-(3) Subsection (1) is subject to section 26 (approval of the Minister).
+(3) Subsection [(1)](#DLM413669) is subject to section [26](#DLM413680) (approval of the Minister).
 
 <a id="DLM413670"></a>
 
 #### 19 Provisions applying to new pension schemes
 
-The provisions set out in Schedule 1 apply to a new pension scheme.
+The provisions set out in Schedule [1](#DLM413689) apply to a new pension scheme.
 
-### Amalgamation of 2 or More Existing Schemes
+### Amalgamation of 2 or more existing schemes
 
 <a id="DLM413672"></a>
 
@@ -337,7 +295,7 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 
 - (a) A draft amalgamation proposal for the amalgamation of 2 or more existing schemes; and
 - (b) The proposed trust deed for the new scheme that will result from the amalgamation; and
-- (c) A certificate by the Board stating that, in its opinion, subsections (3) and (4) have been complied with in relation to the amalgamation proposal.
+- (c) A certificate by the Board stating that, in its opinion, subsections [(3)](#DLM413672) and [(4)](#DLM413672) have been complied with in relation to the amalgamation proposal.
 
 (2) The Board must supply to the Minister such additional information relating to a draft amalgamation proposal as the Minister may require at any time.
 
@@ -355,41 +313,41 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 (4) In preparing a draft amalgamation proposal, the Board must ensure that, as far as practicable, the trust deed for the new scheme to be established as a result of the amalgamation proposal—
 
 - (a) Has terms that are not materially and adversely different from the terms in the trust deeds for the existing schemes concerned in so far as those terms affect any member or beneficiary of those schemes; and
-- (b) Specifies the matters required to be specified by section 7 of the Superannuation Schemes Act 1989, as appropriate.
+- (b) Specifies the matters required to be specified by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), as appropriate.
 
-(5) Subsection (4) is subject to subsection (3).
+(5) Subsection [(4)](#DLM413672) is subject to subsection [(3)](#DLM413672).
 
 <a id="DLM413673"></a>
 
 #### 21 Approval of proposal by Minister
 
-(1) The Minister may, by notice in the *Gazette*, approve a draft amalgamation proposal submitted in accordance with section 20.
+(1) The Minister may, by notice in the *Gazette*, approve a draft amalgamation proposal submitted in accordance with section [20](#DLM413672).
 
-(2) Section 26 applies to the giving of approval.
+(2) Section [26](#DLM413680) applies to the giving of approval.
 
 (3) The notice must—
 
 - (a) Identify the draft amalgamation proposal approved, but need not incorporate it in the notice; and
 - (b) State the appointed day for that proposal.
 
-(4) The Regulations (Disallowance) Act 1989 applies to the notice as if it were a regulation within the meaning of that Act.
+(4) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to the notice as if it were a regulation within the meaning of that Act.
 
 <a id="DLM413674"></a>
 
 #### 22 Amendment of proposal
 
-(1) The Minister may, by notice in the *Gazette*, approve an amendment to an amalgamation proposal at any time or times after it has been approved under section 21 (whether before or after the appointed day).
+(1) The Minister may, by notice in the *Gazette*, approve an amendment to an amalgamation proposal at any time or times after it has been approved under section [21](#DLM413673) (whether before or after the appointed day).
 
-(2) Section 26 applies to the giving of approval.
+(2) Section [26](#DLM413680) applies to the giving of approval.
 
-(3) The Board must submit to the Minister a certificate confirming that, in its opinion, the amendment to the amalgamation proposal does not contravene section 20(3) or (4).
+(3) The Board must submit to the Minister a certificate confirming that, in its opinion, the amendment to the amalgamation proposal does not contravene section [20(3)](#DLM413672) or [(4)](#DLM413644).
 
 (4) The notice must—
 
 - (a) Identify the amendment approved, but need not incorporate it in the notice; and
 - (b) State the day on and from which the amendment has effect, which may be the appointed day or any later day.
 
-(5) The Regulations (Disallowance) Act 1989 applies to the notice as if it were a regulation within the meaning of that Act.
+(5) The [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) applies to the notice as if it were a regulation within the meaning of that Act.
 
 <a id="DLM413675"></a>
 
@@ -399,19 +357,19 @@ The provisions set out in Schedule 1 apply to a new pension scheme.
 
 (2) Any documents executed, and all other arrangements made, for the purpose of implementing an amalgamation proposal, become effective as at the appointed day for that proposal.
 
-(3) Any documents executed, and all other arrangements made, for the purpose of implementing an amendment to an amalgamation proposal become effective as at the day stated under section 22(4)(b).
+(3) Any documents executed, and all other arrangements made, for the purpose of implementing an amendment to an amalgamation proposal become effective as at the day stated under section [22(4)(b)](#DLM413674).
 
 <a id="DLM413676"></a>
 
 #### 24 Effect of implementation of amalgamation proposal
 
-The provisions set out in Schedule 2 apply to the implementation of an amalgamation proposal.
+The provisions set out in Schedule [2](#DLM413694) apply to the implementation of an amalgamation proposal.
 
 <a id="DLM413677"></a>
 
-## Part 4 Miscellaneous Provisions
+## Part 4 Miscellaneous provisions
 
-### Procedural Safeguards
+### Procedural safeguards
 
 <a id="DLM413679"></a>
 
@@ -419,12 +377,12 @@ The provisions set out in Schedule 2 apply to the implementation of an amalgamat
 
 (1) The Board must send to each member of an existing scheme in respect of which—
 
-- (a) An amendment to a trust deed is proposed under Part 2 or Part 3; or
-- (b) An amalgamation proposal is proposed under Part 3,—
+- (a) An amendment to a trust deed is proposed under Part [2](#DLM413646) or Part [3](#DLM413666); or
+- (b) An amalgamation proposal is proposed under Part [3](#DLM413666),—
 
 and for whom it has a current address, a notice that explains the amendment or proposal, including a summary of the main differences (if any) between the terms of the trust deed for the existing scheme and the terms of the trust deed as proposed to be amended or for the new scheme, as the case may be.
 
-(2) The notice must be sent at least 28 days before the amendment or proposal is submitted to the Minister under section 26.
+(2) The notice must be sent at least 28 days before the amendment or proposal is submitted to the Minister under section [26](#DLM413680).
 
 <a id="DLM413680"></a>
 
@@ -432,34 +390,34 @@ and for whom it has a current address, a notice that explains the amendment or p
 
 (1) This section applies to—
 
-- (a) An amendment to a trust deed prepared under Part 2 or Part 3; and
-- (b) A trust deed for a new scheme prepared under Part 3; and
-- (c) An amalgamation proposal under Part 3; and
-- (d) An amendment to an amalgamation proposal under Part 3.
+- (a) An amendment to a trust deed prepared under Part [2](#DLM413646) or Part [3](#DLM413666); and
+- (b) A trust deed for a new scheme prepared under Part [3](#DLM413666); and
+- (c) An amalgamation proposal under Part [3](#DLM413666); and
+- (d) An amendment to an amalgamation proposal under Part [3](#DLM413666).
 
 (2) No amendment, deed, or proposal to which this section applies has effect until it has been approved by the Minister.
 
-(3) The Minister must not give approval under subsection (2) unless—
+(3) The Minister must not give approval under subsection [(2)](#DLM413680) unless—
 
-- (a) The Board has supplied to the Minister a certificate stating that, in its opinion, and where appropriate after taking into account the advice of the appointed actuary, the terms of the amendment, deed, or proposal are fair and equitable to the members and benefıciaries of the relevant scheme or schemes taken as a whole; and
+- (a) The Board has supplied to the Minister a certificate stating that, in its opinion, and where appropriate after taking into account the advice of the appointed actuary, the terms of the amendment, deed, or proposal are fair and equitable to the members and beneficiaries of the relevant scheme or schemes taken as a whole; and
 - (b) The Minister is satisfied that the terms of the amendment, deed, or proposal are fair and equitable to the members and beneficiaries of the relevant scheme or schemes taken as a whole; and
 - (c) The Minister is satisfied that the requirements of the section or sections under which the amendment, deed, or proposal is being made have been complied with.
 
-(4) The fair and equitable requirement in subsection (3)(a) and (b) is subject to the provisions of the relevant section or sections under which the amendment, deed, or proposal is made.
+(4) The fair and equitable requirement in subsection [(3)(a)](#DLM413680) and [(b)](#DLM413680) is subject to the provisions of the relevant section or sections under which the amendment, deed, or proposal is made.
 
-(5) The Minister must not approve an amendment to an amalgamation proposal made after the appointed day unless the Minister is satisfied that the amendment is necessary for the purpose of correcting an error in the amalgamation proposal as approved under section 21 or is of a purely technical nature.
+(5) The Minister must not approve an amendment to an amalgamation proposal made after the appointed day unless the Minister is satisfied that the amendment is necessary for the purpose of correcting an error in the amalgamation proposal as approved under section [21](#DLM413673) or is of a purely technical nature.
 
-### Miscellaneous Provisions
+### Miscellaneous provisions
 
 <a id="DLM413682"></a>
 
 #### 27 Consents not required
 
-(1) No consents from a member or beneficiary of an existing scheme, or from any other person or organisation, are required in relation to the making of amendments to a trust deed under Part 2 or Part 3.
+(1) No consents from a member or beneficiary of an existing scheme, or from any other person or organisation, are required in relation to the making of amendments to a trust deed under Part [2](#DLM413646) or Part [3](#DLM413666).
 
 (2) No consents from a member or beneficiary of an existing scheme, or from any other person or organisation, are required in relation to an amalgamation proposal or the transfer of a member or beneficiary from an existing scheme to another scheme as provided for in this Act.
 
-(3) This section applies notwithstanding the Superannuation Schemes Act 1989 or any other enactment or rule of law or a provision of a trust deed for an existing scheme.
+(3) This section applies notwithstanding the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) or any other enactment or rule of law or a provision of a trust deed for an existing scheme.
 
 <a id="DLM413683"></a>
 
@@ -467,21 +425,21 @@ and for whom it has a current address, a notice that explains the amendment or p
 
 A power given to the Board under this Act to do any act or thing is capable of being exercised from time to time, as occasion may require.
 
-1924, No. 11, s. 25(g)
+1924 No 11 s 25(g)
 
 <a id="DLM413684"></a>
 
 #### 29 Certificates given by Board
 
-A certificate required by this Act to be given by the Board to the Minister on a matter on which the Board must obtain the advice of the appointed actuary must be accompanied by a copy of the appointed actuary’s advice.
+A certificate required by this Act to be given by the Board to the Minister on a matter on which the Board must obtain the advice of the appointed actuary must be accompanied by a copy of the appointed actuary's advice.
 
 <a id="DLM413685"></a>
 
 #### 30 Act to prevail over other laws
 
-(1) This Act has effect notwithstanding any provision of the principal Act, the Superannuation Schemes Act 1989, or any other enactment or rule of law.
+(1) This Act has effect notwithstanding any provision of the principal Act, the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), or any other enactment or rule of law.
 
-(2) A provision included in a trust deed or in an amalgamation proposal under this Act has effect, and may be implemented at any time by the Board, notwithstanding any provision of the principal Act, the Superannuation Schemes Act 1989, or any other enactment or rule of law.
+(2) A provision included in a trust deed or in an amalgamation proposal under this Act has effect, and may be implemented at any time by the Board, notwithstanding any provision of the principal Act, the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md), or any other enactment or rule of law.
 
 <a id="DLM413686"></a>
 
@@ -489,96 +447,98 @@ A certificate required by this Act to be given by the Board to the Minister on a
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Providing for the transfer of pensioners to a new pension scheme under Part 3; or
-- (b) Providing for the amalgamation of existing schemes under Part 3; or
+- (a) Providing for the transfer of pensioners to a new pension scheme under Part [3](#DLM413666); or
+- (b) Providing for the amalgamation of existing schemes under Part [3](#DLM413666); or
 - (c) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act, and for its due administration.
 
 <a id="DLM413687"></a>
 
 #### 32 Consequential amendment to Income Tax Act 1994
 
-Section GD8(4)(c)(iii) of the Income Tax Act 1994 is consequentially amended by—
+<details><summary>Amendment history</summary>
 
-- (a) Omitting the word “and” at the end of subsubparagraph (B), and substituting the word “or”; and
-- (b) Adding the following:
-  > - (“(C) The National Provident Fund Restructuring Amendment Act 1997 for the purpose of providing benefits to persons (and relatives, dependants, and nominated beneficiaries of persons) who, immediately prior to becoming members of that superannuation fund, were members of a superannuation fund which satisfied the requirements of either subparagraph (ii) or subsubparagraph (iii) (B); and”.
+- Section 32 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
 
-**SCHEDULES**
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM413689"></a>
 
-## Schedule 1 Provisions Applying to New Pension Schemes
+## Schedule 1 Provisions applying to new pension schemes
 
-Section 19
+Section [19](#DLM413670)
 
-<a id="DLM413696"></a>
+<a id="DLM413690"></a>
 
 #### 1
 
-Notwithstanding any other enactment or rule of law, the provisions of sections 51, 53, 54, 55, 56, and 57 of the principal Act (which relate to management, investment, the Board’s powers and authorities, the Board’s liability, termination, and trust deeds) apply to the trust deed for a pension scheme as if that deed were a trust deed prepared in respect of an existing scheme.
+Notwithstanding any other enactment or rule of law, the provisions of sections [51](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226059), [53](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226061), [54](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226064), [55](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226065), [56](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226067), and [57](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226069) of the principal Act (which relate to management, investment, the Board's powers and authorities, the Board's liability, termination, and trust deeds) apply to the trust deed for a pension scheme as if that deed were a trust deed prepared in respect of an existing scheme.
 
-<a id="DLM413901"></a>
+<a id="DLM413691"></a>
 
 #### 2
 
-A pension scheme is deemed to be an existing scheme for the purposes of sections 16, 31, 38, 59, 60, 64, 65, 67, and 68 and the Fourth Schedule of the principal Act, and for the purposes of this Act.
+A pension scheme is deemed to be an existing scheme for the purposes of sections [16](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225881), [31](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226005), [38](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226022), [59](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226073), [60](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226076), [64](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226082), [65](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226083), [67](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226085), and [68](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226089) and Schedule [4](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226636) of the principal Act, and for the purposes of this Act.
 
-<a id="DLM413902"></a>
+<a id="DLM413692"></a>
 
 #### 3
 
 A pension scheme is deemed to consist of a trust fund for the purposes of—
 
-- (a) The definition of “unclaimed money” in section 2 of the principal Act; and
-- (b) Sections 18, 31, 32, 51, and 64 of the principal Act; and
-- (c) Paragraph (h) of the definition of “unit trust” in section 2 of the Unit Trusts Act 1960.
+- (a) The definition of **unclaimed money** in section [2](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225569) of the principal Act; and
+- (b) Sections [18](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225885), [31](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226005), [32](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226006), [51](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226059), and [64](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226082) of the principal Act; and
+- (c) Paragraph (h) of the definition of **unit trust** in section 2 of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md).
 
-<a id="DLM413903"></a>
+<a id="DLM413693"></a>
 
 #### 4
 
-The trust deed for a pension scheme is deemed to be a trust deed to which section 59 and section 65(1) of the principal Act apply.
+The trust deed for a pension scheme is deemed to be a trust deed to which section [59](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226073) and section [65(1)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226083) of the principal Act apply.
 
 <a id="DLM413694"></a>
 
-## Schedule 2 Effect of Implementation of Amalgamation Proposal
+## Schedule 2 Effect of implementation of amalgamation proposal
 
-Section 24
+Section [24](#DLM413676)
 
-### General Provisions
+<a id="DLM413695"></a>
 
-<a id="LMS1217544"></a>
+###### General provisions
+
+<a id="DLM413696"></a>
 
 #### 1
 
 In this Schedule, in relation to an amalgamation proposal,—
 
-“Existing scheme” means an existing scheme to be amalgamated under the amalgamation proposal:
+**Existing scheme** means an existing scheme to be amalgamated under the amalgamation proposal
 
-“New scheme” means a new scheme established as the result of the amalgamation proposal under this Act.
+**New scheme** means a new scheme established as the result of the amalgamation proposal under this Act.
 
-<a id="LMS1217545"></a>
+<a id="DLM413901"></a>
 
 #### 2
 
 All members and beneficiaries of an existing scheme will, on the appointed day, be transferred to and become members and beneficiaries of the new scheme.
 
-<a id="LMS1217546"></a>
+<a id="DLM413902"></a>
 
 #### 3
 
 All assets and liabilities of the existing scheme will, on the appointed day, vest in the new scheme.
 
-<a id="LMS1217547"></a>
+<a id="DLM413903"></a>
 
 #### 4
 
-Without limiting clause 3, on and from the appointed day in relation to an amalgamation proposal,—
+Without limiting clause [3](#DLM413692), on and from the appointed day in relation to an amalgamation proposal,—
 
 - (a) A reference (whether express or implied) to any of the existing schemes in any Act, or in any regulation, order, or notice made or given under any Act, or in any instrument, register, record, notice, security, document, or communication made, given, passed, registered, or executed before or after the appointed day must be read and construed as a reference to the new scheme:
-- (b) Every contract, agreement, conveyance, deed, lease, licence, security, instrument, undertaking, and notice (whether or not in writing) entered into by, made with, given to or by, or addressed to the Board as trustee of any of the existing schemes (whether alone or with any other person) before the appointed day and subsisting immediately before the appointed day is, to the extent that it was previously binding on and enforceable by, against, or in favour of the Board as such trustee, binding on and enforceable by, against, or in favour of the Board as trustee of the new scheme as folly and effectually in every respect as if, instead of the Board as trustee of the existing scheme, the Board as trustee of the new scheme had been the person by whom it was entered into, with whom it was made, or to or by whom it was given or addressed, as the case may be:
+- (b) Every contract, agreement, conveyance, deed, lease, licence, security, instrument, undertaking, and notice (whether or not in writing) entered into by, made with, given to or by, or addressed to the Board as trustee of any of the existing schemes (whether alone or with any other person) before the appointed day and subsisting immediately before the appointed day is, to the extent that it was previously binding on and enforceable by, against, or in favour of the Board as such trustee, binding on and enforceable by, against, or in favour of the Board as trustee of the new scheme as fully and effectually in every respect as if, instead of the Board as trustee of the existing scheme, the Board as trustee of the new scheme had been the person by whom it was entered into, with whom it was made, or to or by whom it was given or addressed, as the case may be:
 - (c) Any action, arbitration, proceedings, or cause of action that immediately before the appointed day is pending or existing by, against, or in favour of the Board as trustee of any existing scheme or to which the Board as such trustee is a party may be prosecuted, and without amendment of any writ, pleading, or other document, continued and enforced by, against, or in favour of the Board as trustee of the new scheme:
-- (d) Without limiting sections 40 to 40d of the principal Act and paragraph (b) of this subclause, every person (if any) who is a corporate contributor to an existing scheme is, on and after the appointed day,—
+- (d) Without limiting sections [40 to 40D](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226027) of the principal Act and paragraph [(b)](#DLM413903) of this subclause, every person (if any) who is a corporate contributor to an existing scheme is, on and after the appointed day,—
   - (i) Bound by the terms and conditions of the new scheme; and
   - (ii) Liable to pay contributions to the Board in relation to and in accordance with the terms of the new scheme.
 
@@ -604,13 +564,15 @@ Nothing effected or authorised by an amalgamation proposal—
 
 A new scheme is deemed to be an existing scheme for the purposes of the principal Act, and for the purposes of this Act.
 
-### Provisions Relating to Taxes and Duties
+<a id="DLM413906"></a>
+
+###### Provisions relating to taxes and duties
 
 <a id="DLM413907"></a>
 
 #### 7
 
-For the purposes of the Acts specified in the Schedule to the Tax Administration Act 1994 and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge—
+For the purposes of the Acts specified in the [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333) to the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge—
 
 - (a) In relation to property that is—
   - (i) Held by the Board immediately before the appointed day as trustee of an existing scheme; and
@@ -627,11 +589,17 @@ For the purposes of the Acts specified in the Schedule to the Tax Administration
 
 Where property which is vested under an amalgamation proposal in the Board as trustee of a new scheme consists of shares or an interest in shares, those shares are not, by reason of that vesting, to be treated as having ceased to be held by or on behalf of the same persons for the purposes of determining whether—
 
-- (a) Any taxpayer satisfies the requirements of section IF 1(1)(a) of the Income Tax Act 1994; or
-- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IG 1 of the Income Tax Act 1994; or
-- (c) Any debit arises to be recorded in a taxpayer’s imputation credit account, dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 1994;—
+- (a) Any taxpayer satisfies the requirements of section [IF 1(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (b) Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section [IG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md); or
+- (c) Any debit arises to be recorded in a taxpayer's imputation credit account, dividend withholding payment account, or branch equivalent tax account under section [ME 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) or section [MG 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md);—
 
 and, for the purposes of determining the application of those sections in relation to subsequent dealings in those shares, the shares (or interest in the shares) are to be treated as having been acquired by the Board as trustee of the new scheme at the time they were acquired by the Board as trustee of the existing scheme.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” in all places in which they appear.
+
+</details>
 
 <a id="DLM413910"></a>
 
@@ -639,15 +607,19 @@ and, for the purposes of determining the application of those sections in relati
 
 The vesting in accordance with an amalgamation proposal of property or liabilities of the Board as trustee of an existing scheme in the Board as trustee of a new scheme, and any other steps taken to implement that amalgamation proposal,—
 
-- (a) Are not for the purposes of the Income Tax Act 1994 to be treated as or as giving rise to a sale or other disposition, distribution, transfer, or a receipt of any property or liability of the Board in any of its capacities:
-- (b) Are not, for the purposes of the Goods and Services Tax Act 1985, to be treated as a supply of any goods and services:
-- (c) Are not, for the purposes of the Stamp and Cheque Duties Act 1971, to be treated as a conveyance of any property:
-- (d) Are not, for the purposes of the Estate and Gift Duties Act 1968, to be treated as a dutiable gift.
+- (a) Are not for the purposes of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) to be treated as or as giving rise to a sale or other disposition, distribution, transfer, or a receipt of any property or liability of the Board in any of its capacities:
+- (b) Are not, for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), to be treated as a supply of any goods and services:
+- (c) Are not, for the purposes of the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), to be treated as a conveyance of any property:
+- (d) Are not, for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591), to be treated as a dutiable gift.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 <a id="DLM413912"></a>
 
 #### 10
 
-Nothing in clause 8 or clause 9 limits the generality of clause 7.
-
-This Act is administered in the Treasury.
+Nothing in clause [8](#DLM413908) or clause [9](#DLM413910) limits the generality of clause [7](#DLM413907).
