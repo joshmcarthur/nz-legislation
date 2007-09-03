@@ -1,0 +1,2132 @@
+---
+title: "Summary Proceedings Regulations 1958"
+work: "secondary-legislation/pco-drafted/1958/38"
+number: "SR 1958/38"
+gazetted: "1958-03-20"
+---
+
+<a id="DLM11295"></a>
+
+# Summary Proceedings Regulations 1958
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+These regulations are administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Except where otherwise indicated, all references to the “High Court” were substituted for references to the “Supreme Court” by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 and all references to the “District Court” and to a “District Court Judge” were substituted for references to the “Magistrate's Court” and to a “Magistrate” or “Stipendiary Magistrate” by section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979.
+
+</details>
+
+PURSUANT to the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+<a id="DLM11400"></a>
+
+#### 1 Title and commencement
+
+(1) These regulations may be cited as the Summary Proceedings Regulations 1958.
+
+(2) These regulations shall come into force on the 1st day of April 1958.
+
+<a id="DLM11401"></a>
+
+#### 2 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**The Act** means the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+**Court of hearing** means the Court in which proceedings under Part [2](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311185) or Part [5](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313128) of the Act have been taken
+
+**Domestic violence** has the same meaning as in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Domestic violence: this definition was inserted, as from 1 July 1996, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+
+</details>
+
+**Domestic violence offence** means an offence against any enactment (other than the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) in any case where—
+
+- (a) The offence is committed—
+  - (i) By a person against whom a protection order is in force, or in respect of whom proceedings on an application for a protection order are pending, at the time the offence is committed; and
+  - (ii) Against any person who is a protected person (within the meaning of that Act) under that protection order, or whom that application seeks to make a protected person, as the case may be; and
+- (b) The offence consists of or includes conduct that is domestic violence:
+
+<details><summary>Amendment history</summary>
+
+- Domestic violence offence: this definition was inserted, as from 1 July 1996, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+
+</details>
+
+**Examining Court** means the Court or District Court Judge before whom evidence is to be taken under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or section [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579) of the Act, and includes an examining Registrar
+
+**Examining Registrar** means a Registrar before whom evidence is ordered to be taken under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or section [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579) of the Act
+
+**fine**, for the purposes of these regulations (including any prescribed form, has the meaning set out in section [79](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311866) of the Act and, for the avoidance of doubt, includes—
+
+- (a) any amount that is required to be paid under a sentence of reparation; or
+- (b) any amount that is required to be paid under any order of reparation as defined in section [145D](../../../act/public/2002/9-sentencing-act-2002.md#DLM136888) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341).
+
+<details><summary>Amendment history</summary>
+
+- fine: this definition was inserted, as from 10 October 2006, by regulation [4](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407102) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+**Harassment offence** means an offence against—
+
+- (a) Section [8](../../../act/public/1997/92-harassment-act-1997.md#DLM417733) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077); or
+- (b) Any other enactment in any case where the offence—
+  - (i) Is committed by a person against whom a restraining order is in force, or in respect of whom proceedings on an application for a restraining order are pending, at the time the offence is committed; and
+  - (ii) Is committed against a person for whose protection the restraining order was made or has been applied for, as the case may be; and
+  - (iii) Consists of or includes a specified act within the meaning of section [4](../../../act/public/1997/92-harassment-act-1997.md#DLM417726) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077):
+
+<details><summary>Amendment history</summary>
+
+- Harrassment offence: this definition was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64).
+
+</details>
+
+**Hearing** includes preliminary hearing
+
+**Information**, for the purposes of regulations [6 to 14](#DLM11444) hereof, includes a complaint, and **informant** has a corresponding meaning
+
+**Protection order** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and includes any order that is deemed, by section [133(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act, to be a protection order
+
+<details><summary>Amendment history</summary>
+
+- Protection order : this definition was inserted, as from 1 July 1996, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+
+</details>
+
+**Relevant Court**,—
+
+- (a) In relation to an offence against section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or a domestic violence offence, means the Court which made a protection order against the person convicted of the offence; and includes a Court in which an application for a protection order against the offender is pending:
+- (b) In relation to an offence against section [25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077) or an harassment offence, means the Court which made a restraining order against the person convicted of the offence; and includes a Court in which an application for a restraining order against the offender is pending:
+
+<details><summary>Amendment history</summary>
+
+- Relevant Court: this definition was inserted, as from 1 July 1996, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+- Relevant Court: this definition was substituted, as from 1 May 1998, by regulation [2(2)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64).
+
+</details>
+
+**Restraining order** has the same meaning as in section [2](../../../act/public/1997/92-harassment-act-1997.md#DLM417085) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077)
+
+<details><summary>Amendment history</summary>
+
+- Restraining order: this definition was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64).
+
+</details>
+
+Expressions defined in the Act have the meanings so defined.
+
+<a id="DLM11437"></a>
+
+#### 3 Forms
+
+The forms in Schedule [1](#DLM11647), or forms to the like effect, may be used, with or without additional information required for identification or other official purposes included, and with any variations that the circumstances may require, in proceedings under the Act to which those forms refer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 was substituted, as from 30 June 2002, by regulation [3](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134004) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+
+</details>
+
+<a id="DLM11439"></a>
+
+#### 4 Fees, allowances, and expenses
+
+(1) There shall be paid in respect of the several matters specified in Schedule [2](#DLM12129) hereto the respective Court fees set out in that Schedule.
+
+(1A) The fees prescribed by these regulations are inclusive of goods and services tax.
+
+(1B) The Secretary for Justice may permit a person or class of persons to pay any fees due under these regulations in respect of the provision of particulars of a reminder notice that is deemed to have been filed in a Court under section [21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act, in accordance with a credit arrangement.
+
+(2) The fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which the Act applies shall be in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1A) was inserted, as from 1 January 1998, by regulation [2](../1997/322-summary-proceedings-amendment-regulations-1997.md#DLM242656) Summary Proceedings Amendment Regulations 1997 (SR 1997/322).
+- Subclause (1B) was inserted, as from 1 March 2007, by regulation [4](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423955) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
+
+</details>
+
+<a id="DLM11442"></a>
+
+#### 5
+
+<details><summary>Amendment history</summary>
+
+- Section 5 was revoked by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11444"></a>
+
+#### 6 Application for taking evidence
+
+(1) Where under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or section [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579) of the Act an application is made to a District Court Judge before the hearing for the taking of evidence otherwise than at the hearing, the application shall be in form 51 in Schedule [1](#DLM11992) hereto, and shall be filed in duplicate in the Court of hearing.
+
+(2) Where the defendant is the applicant, the Registrar of the Court of hearing shall send a copy of the application to the informant, or, where the informant has taken the proceedings in his capacity as an officer or employee of any Department of State, local authority, or public body, to the office of the Department, local authority, or public body, as the case may be, in or nearest to the place where the Court of hearing is situated; and, where the informant is the applicant, the Registrar shall send a copy of the application to the defendant:
+
+Provided that where the informant or the defendant, as the case may be, is represented in the proceedings by a solicitor, the copy may be sent by the Registrar to that solicitor.
+
+<a id="DLM11445"></a>
+
+#### 7 Order for taking evidence with or without formal hearing
+
+(1) If the District Court Judge is satisfied—
+
+- (a) In the case of an application under section [31(1A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) of the Act, that the defendant consents to the order; and
+- (b) In any other case, that the informant or the defendant, as the case may be, does not oppose the application,—
+
+  he may make an order on the application forthwith.
+
+(2) In any case where the District Court Judge does not make an order under subclause [(1)](#DLM11445) of this regulation, the Registrar of the Court of hearing shall—
+
+- (a) Fix a time for the hearing of the application and notify the parties to attend; or
+- (b) Place the application before the Court at the hearing of the information.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was substituted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116).
+
+</details>
+
+<a id="DLM11447"></a>
+
+#### 8 Form of order
+
+An order for the taking of evidence otherwise than at the hearing shall be in form 52 in Schedule [1](#DLM11994) hereto.
+
+<a id="DLM11448"></a>
+
+#### 9 Order and information to be sent to examining Court
+
+The order and a certified copy of the relevant information shall be sent by the Registrar of the Court of hearing to the Registrar of the examining Court.
+
+<a id="DLM11449"></a>
+
+#### 10 Notice of examination
+
+(1) Immediately upon receiving the order, the Registrar of the examining Court shall appoint a time and place for the examination and shall give notice in form 53 in Schedule [1](#DLM11996) hereto to the informant and to the defendant of the time and place so appointed.
+
+(2) A notice shall be served in the same manner as if it were a summons to a defendant on an information:
+
+Provided that—
+
+- (a) The notice may be served on the informant or the defendant by leaving it at or posting it to his address for service as stated in the order:
+- (b) Where the informant is an officer of any Department of State, local authority, or public body, the notice may be served on the informant by leaving it at or posting it to the office of the Department, local authority, or public body, as the case may be, in or nearest to the place where the Court of hearing or the examining Court is situated:
+
+Provided also that, where the informant or the defendant is represented in the proceedings by a solicitor, it shall be sufficient compliance with this regulation if the notice is left with or posted to that solicitor.
+
+(3) The Registrar of the examining Court shall send a copy of the notice to the Registrar of the Court of hearing.
+
+<a id="DLM11450"></a>
+
+#### 11 Summonses to witnesses
+
+For the purposes of the examination, summonses to witnesses may be issued by any District Court Judge or Community Magistrate or Justice or Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 was amended, as from 1 November 1998, by regulation [2](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261533) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting the words “Community Magistrate or”.
+
+</details>
+
+<a id="DLM11452"></a>
+
+#### 12 Conduct of examination
+
+(1) The examination may take place in Court or in an office of the Court or in any other place appointed by the examining Court; and the parties shall be at liberty to attend the examination with or without counsel or solicitor.
+
+(2) The examination may be adjourned from time to time and from place to place.
+
+(3) The examining Court may administer an oath to each witness who may be examined, cross-examined, and re-examined as at the hearing of an information.
+
+(4) The deposition shall be taken down in writing—
+
+- (a) In the presence of the examining Court; and
+- (b) Not ordinarily by question and answer, but so as to represent as nearly as may be practicable the statements of the witness.
+
+(5) The examining Court may put down or cause to be put down any particular question or answer if there appears to any special reason for doing so, and may put any question to the witness as to the meaning of any answer or as to any matter arising in the course of the examination.
+
+(6) An examining Registrar shall not have power to decide upon the admissibility of any evidence, but, if any evidence is objected to, he shall take down the question and the answer thereto or admit the document, as the case may be, and make a note of the objection on the deposition, and the question of admissibility shall be decided by the Court at the hearing of the information.
+
+(7) If the witness objects to any question put to him before an examining Registrar, the question and the objection shall be taken down in the deposition, and the validity of the objection shall be decided by the Court at the hearing of the information.
+
+(8) Where the examination is before a Registrar and any witness refuses or neglects to attend in answer to a witness summons issued under these regulations, or having attended refuses to be sworn or to answer any lawful question or to produce any document which he is lawfully required to produce, the examination shall be adjourned and the adjourned examination shall be held before a District Court or a District Court Judge, as the case may be, at a time and place to be appointed by the examining Registrar.
+
+<a id="DLM11453"></a>
+
+#### 13 Signature and disposal of depositions
+
+(1) When the examination of a witness has been concluded, the deposition shall be read over to him and each page of it shall be signed by him and by the examining District Court Judge, Community Magistrates, Justices, or Registrar. If the witness refuses to sign his deposition, the examining District Court Judge, Community Magistrates, Justices, or Registrar shall make a note of the refusal on the deposition, and the deposition may be tendered in evidence notwithstanding that it is not signed by the witness.
+
+(2) Forms 54 and 55 in the Schedule [1](#DLM11647) hereto shall be attached to the depositions which, together with any exhibits suitably marked, shall be sent to the Court of hearing.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was amended, as from 1 November 1998, by regulation [3](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261534) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting the words “Community Magistrates,”.
+
+</details>
+
+<a id="DLM11455"></a>
+
+#### 14 Non-appearance of person on whose behalf examination held
+
+If at the time appointed or at any adjournment thereof the person on whose behalf the examination is being held fails to appear, in person or by counsel, or fails to proceed with the examination, the examining Court shall forthwith send to the Court of hearing a certificate in form 56 in Schedule [1](#DLM12103) hereto.
+
+<a id="DLM11456"></a>
+
+#### 15 Safe custody of property
+
+The Court may, in respect of the suspension pursuant to section [138](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313109) of the Act of the operation of any order for the restitution of property and the operation of subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of section 26 of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), or upon any direction given under the said section 138 that that operation be not suspended, give in any special case such direction as it thinks proper to secure the production of property for use at the hearing of the appeal or to ensure its proper custody pending the determination of the appeal.
+
+<a id="DLM11457"></a>
+
+#### 15A Order for detention in psychiatric hospital pending trial
+
+(1) If, under the proviso to section [171(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313552) of the Act, the Court, instead of issuing a warrant, makes an order in form 43A in Schedule [1](#DLM11961) hereto for a person's detention in a psychiatric hospital pending his trial, a copy of the order shall be sent to the Manager of the prison nearest to the place where the trial is to be held.
+
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A was inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 6 (SR 1970/52).
+- Subclause (1) was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Subclause (2) was revoked by regulation 2 Summary Proceedings Regulations 1958, Amendment No 13 (SR 1985/231).
+
+</details>
+
+<a id="DLM11461"></a>
+
+#### 15B Reminder notice for infringement offence
+
+(1) The particulars of a reminder notice referred to in section [21(4)(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act are—
+
+- (a) the number of the reminder notice; and
+- (b) the name and address of the informant; and
+- (c) the full name and full address of the defendant; and
+- (d) details of the alleged infringement offence, including the date, time, place of the offence, the enactment and provision contravened, and the registration number of the vehicle (if any) used in the offence; and
+- (e) the infringement fee, or the amount of the infringement fee remaining unpaid, other fees, and any other penalties specified in respect of the alleged offence; and
+- (f) the name or number (if any) of the officer who issued the infringement notice.
+
+(2) The particulars of a reminder notice referred to in section [21(4)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act are—
+
+- (a) the date and method of service of the infringement notice; and
+- (b) the date and method of service of the reminder notice; and
+- (c) the full address at which the reminder notice was served.
+
+(3) The particulars of a reminder notice referred to in section [21(4)(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act are—
+
+- (a) the defendant's date of birth; and
+- (b) the defendant's gender; and
+- (c) the defendant's occupation; and
+- (d) the defendant's telephone number or numbers; and
+- (e) the defendant's driver licence number (if a vehicle was used in the offence).
+
+(4) The particulars specified in subclause [(3)](#DLM11461) apply only if known.
+
+(5) The particular specified in subclause [(3)(e)](#DLM11461) applies only if relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Paragraph (e) was substituted, as from 1 November 1998, by regulation [4](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261535) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+- Regulation 15B was substituted, as from 1 March 2007, by regulation [5](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407105) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM11466"></a>
+
+#### 15BA Request to Court for certain electronically created records
+
+(1) A computer printout of the particulars of a reminder notice that is deemed to have been filed in a Court under section [21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act may be given to any person who the Registrar is satisfied has a genuine and proper interest in obtaining the printout.
+
+(2) In any case of doubt or difficulty the Registrar may refer the matter to a District Court Judge, whose decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15BA was inserted, as from 1 March 2007, by regulation [5](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423956) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
+
+</details>
+
+<a id="DLM11468"></a>
+
+#### 15C Costs payable by defendant in respect of infringement offence
+
+(1) Where an order is deemed to have been made under section [21(5)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) or [(5A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act against the defendant in respect of an infringement offence, the amount payable by the defendant as costs under the order is $30.
+
+(2) Where a defendant is found guilty of, or pleads guilty to, an infringement offence for which an infringement notice has been issued, the amount that the defendant must be ordered by the Court to pay as costs under section [21(9)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act is $30.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- The original subclause (1) of the previous regulation 15 was amended, as from 5 August 1998, by clause 2(a) Summary Proceedings Amendment Regulations (No 3) 1998 (SR 1998/223) by substituting “$30” for “$15”.
+- The original subclause (1) of the previous regulation 15 was further amended, as from 5 August 1998, by clause 2(b) Summary Proceedings Amendment Regulations (No 3) 1998 (SR 1998/223) by substituting “$30” for “$25”.
+- Subclause (1) of the previous regulation 15 was substituted, as from 1 November 1998, by regulation [5](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261536) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+- Regulation 15C was substituted, as from 1 November 1998, by regulation [3](../1998/329-summary-proceedings-amendment-regulations-no-5-1998.md#DLM263747) Summary Proceedings Amendment Regulations (No 5) 1998 (SR 1998/329).
+- Subclause (1) was amended, as from 1 March 2007, by regulation [6](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423958) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396) by substituting “deemed to have been made under section 21(5) or (5A) of the Act” for “deemed by section 21(5) of the Act to have been made, or is taken under section 21(5A) as having been made,”.
+
+</details>
+
+<a id="DLM11476"></a>
+
+#### 15D Certain Court fees relating to infringement offences payable by local authorities, etc
+
+Notwithstanding the provisions of section [207(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314084) of the Act, the Court fees prescribed in Schedule [2](#DLM12129) hereto for filing a copy of a reminder notice, or providing particulars of a reminder notice that is deemed to have been filed in a Court under section [21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act, in respect of an infringement offence shall be payable where the informant is a local authority or a body or board other than a Department of State.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15D was amended, as from 1 March 2007, by regulation [7](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423959) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396) by inserting “, or providing particulars of a reminder notice that is deemed to have been filed in a Court under section 21(4C) of the Act,” after “reminder notice”.
+
+</details>
+
+<a id="DLM11480"></a>
+
+#### 15E Applications for correction of irregularities in proceedings for infringement offences
+
+Every application by a defendant under section [78B](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311858) of the Act for correction of any irregularity in procedures leading up to an order for the payment of a fine or costs, or both, in respect of an infringement offence must be made by the defendant in form 57 in Schedule [1](#DLM12106) hereto or in a form to the like effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15E was amended, as from 10 October 2006, by regulation [6](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407107) Summary Proceedings Amendment Regulations 2006 (SR 2006/265) by substituting the words “must be” for the words “shall be accompanied by a statutory declaration”.
+
+</details>
+
+<a id="DLM11484"></a>
+
+#### 15F Registrar or bailiff may require defendant to supply statement of means
+
+A Registrar or bailiff may, before entering into an arrangement with a defendant under section [86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or section [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, require the defendant to complete and supply to the Registrar or bailiff a statement of means in a form approved for the purpose by the chief executive of the Department for Courts.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15F was substituted, as from 1 November 1998, by regulation [6](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261538) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+<a id="DLM11488"></a>
+
+#### 15G Arrangement on behalf of defendant of extension of time to pay
+
+(1) A person may, with the consent of the Registrar or a bailiff, enter into an arrangement under section [86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or section [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act on behalf of a defendant who is—
+
+- (a) Under the age of 16 years; or
+- (b) Absent from New Zealand; or
+- (c) Incapable of acting personally because of mental or physical illness or disability.
+
+(2) The Registrar or bailiff must not consent to the arrangement unless the person—
+
+- (a) Satisfies the Registrar or bailiff that the person has a proper interest in, and knowledge of, the defendant's affairs; and
+- (b) Gives the Registrar or bailiff a written statement of the following information:
+  - (i) The person's name and address:
+  - (ii) The person's relationship with the defendant:
+  - (iii) The reason the defendant is not entering into the arrangement personally:
+  - (iv) If the defendant is absent from New Zealand, the date when the defendant is expected to return to New Zealand; and
+- (c) If required by the Registrar or bailiff to do so, completes and supplies to the Registrar or bailiff a written statement of the defendant's means.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15G was substituted, as from 1 November 1998, by regulation [7](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261540) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+<a id="DLM11492"></a>
+
+#### 15H Examination of applicant for extension of time
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15H was revoked, as from 1 November 1998, by regulation [8](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261542) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11496"></a>
+
+#### 15I Criteria for determining whether to enter arrangement for extension of time
+
+(1) A Registrar or bailiff must not enter into an arrangement under section [86](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312217) or section [86A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, and a Registrar must, under section [86A(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312222) of the Act, cancel an arrangement entered into by a bailiff, unless satisfied that it is reasonable for the arrangement to be entered into, having regard to—
+
+- (a) The salary or wages that the defendant is likely to receive:
+- (b) Any other money available to the defendant:
+- (c) The defendant's assets and liabilities:
+- (d) The manner in which the defendant's liabilities have arisen:
+- (e) Any recent disposition of property by the defendant:
+- (f) The money reasonably required to maintain the defendant and any dependents of the defendant:
+- (g) Any provision reasonably required for contingencies:
+- (h) Any other circumstances that the Registrar or bailiff considers relevant.
+
+(2) In fixing any greater time for payment, or the amounts of any instalments, the Registrar or bailiff must have regard to the matters specified in subclause [(1)](#DLM11496), and to the need to secure payment within a reasonable time without inflicting unnecessary hardship on the defendant or any dependents of the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15I was substituted, as from 1 November 1998, by regulation [9](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261543) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+<a id="DLM11499"></a>
+
+#### 15J Notice of decision on application for extension of time
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15J was revoked, as from 1 November 1998, by regulation [10](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261545) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11602"></a>
+
+#### 15K Fee and expenses in respect of enforcement of fine
+
+(1) Subject to the other provisions of this regulation, where default is made in the payment of a fine and in consequence any warrant is issued, any attachment order is made, or any sentence is imposed pursuant to section [83(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311891) or section [87(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312228) or section [88(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312264) of the Act, the fee specified in Schedule [2](#DLM12129) is payable by the defendant in respect of the enforcement of the fine, but no more than one amount shall be payable under this subclause in respect of the enforcement of the same fine.
+
+(2) A Court, District Court Judge, or Registrar, may, if satisfied that it is appropriate to do so in the circumstances, waive the payment by a defendant of the fee under subclause [(1)](#DLM11602) of this regulation.
+
+(3) Where the Court or Judge directing the issue of a warrant of commitment or imposing a sentence pursuant to section [83(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311891) or section [88(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312264) of the Act is satisfied that the defendant does not have the means to pay the fine, the Court or Judge shall waive the payment of the fee under subclause [(1)](#DLM11602) of this regulation in respect of that action.
+
+(4) Where property is seized under a warrant to seize property issued for default in the payment of a fine, the defendant shall be liable to pay, in addition to any fee payable under subclause [(1)](#DLM11602) of this regulation, such amount as the Registrar may certify in respect of expenses reasonably incurred in removing, storing, or auctioning the property.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Subclause (1) was amended by increased the amount from “$55” to “$75” by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 18 (SR 1989/12), from “$50” to “$55” by regulation 2 Summary Proceedings Regulations 1958, Amendment No 17 (SR 1988/37), from “$30” to “$50” by regulation 2 Summary Proceedings Regulations 1958, Amendment No 12 (SR 1984/300), from “$20” to “$30” by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 11 (SR 1981/228), and from “$10” to “$20” by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 9 (SR 1978/195).
+- Subclause (1) was amended by regulation 2 Summary Proceedings Regulations 1958, Amendment No 20 (SR 1992/141) by substituting the value “$90” for the value “$80”, and by regulation 2 Summary Proceedings Regulations 1958, Amendment No 19 (SR 1991/189) by substituting the value “$80” for the value “$75”.
+- Subclause (1) was further amended, as from 1 January 1998, by regulation [3](../1997/322-summary-proceedings-amendment-regulations-1997.md#DLM242657) Summary Proceedings Amendment Regulations 1997 (SR 1997/322) by substituting the value “$100” for the value “$90”.
+- Subclause (1) was amended, as from 1 November 1998, by regulation [11(1)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261546) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by substituting the words “any sentence or deduction notice is imposed or issued under” for the words “or any sentence is imposed pursuant to”.
+- Subclause (1) was amended, as from 10 October 2006, by regulation [7](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407108) Summary Proceedings Amendment Regulations 2006 (SR 2006/265) by substituting the words “the fee specified in Schedule 2 is” for the words “a fee of $100 shall be”.
+- Subclause (2) was amended, as from 1 November 1998, by regulation [11(2)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261546) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “District Court Judge,”, the words “Community Magistrate,”.
+- Subclause (3) was amended, as from 1 November 1998, by regulation [11(3)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261546) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Judge,”, the words “or Community Magistrate”.
+
+</details>
+
+<a id="DLM11611"></a>
+
+#### 15L Orders for sentences of community work
+
+If a defendant is sentenced to community work under section [88(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312264) of the Act, the Registrar must immediately ensure that an order recording the sentence is served personally on the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15L was substituted, as from 30 June 2002, by regulation [4](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134006) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+
+</details>
+
+<a id="DLM11614"></a>
+
+#### 15M Receipt for payment of fine, etc
+
+(1) Subclause [(2)](#DLM11614) applies to a sum levied by or paid to any member of the police or a bailiff under a warrant.
+
+(2) The member of the police or the bailiff who receives any amount in or towards payment of the sum described in subclause [(1)](#DLM11614) must give to the defendant or the person making the payment a receipt for the amount as soon as is reasonably practicable after receiving the amount.
+
+(3) Subclause [(4)](#DLM11614) applies to a sum paid in or towards a Court fee, fine, costs, or other money payable on an information or complaint or on a conviction or order made by a Court.
+
+(4) The following persons must, on receiving any amount in or towards payment of the sum described in subclause [(3)](#DLM11614), give to the defendant or other person making the payment a receipt for the amount as soon as is reasonably practicable after receiving the amount:
+
+- (a) if the amount is paid to the Registrar, the Registrar; or
+- (b) if the amount is paid to a person nominated under section [208(2)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM314087) of the Act, that person.
+
+(5) Subclause [(4)](#DLM11614) does not apply if a receipt has already been given under subclause [(2)](#DLM11614).
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15M was substituted, as from 10 October 2006, by regulation [8](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407109) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM11617"></a>
+
+#### 15N Manager's receipt for prisoner
+
+Where the defendant named in a warrant of commitment is delivered by the bailiff or constable executing the warrant to the Manager of the prison named or described in the warrant, the Manager shall, on receipt of the warrant, give to the bailiff or constable a receipt in form 60 in Schedule [1](#DLM12117) hereto.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15N was amended, as from 30 June 2002, by regulation [5](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134008) Summary Proceedings Amendment Regulations 2002 (SR 2002/182) by omitting the words “or corrective training institution”.
+- The heading to section 15N was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager's” for the word “Superintendent's”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 15N was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” in both places where it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11622"></a>
+
+#### 15O Notice of payment of fine if defendant imprisoned, etc
+
+If a defendant is, for default in the payment of a fine, imprisoned, or subject to a sentence of community work, the Registrar must, immediately on payment of the fine, give to the Manager of the prison or the probation officer supervising the sentence of community work, as the case may be, notice in writing of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Regulation 15O was substituted, as from 30 June 2002, by regulation [6](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134009) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+- Section 15O was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11626"></a>
+
+#### 15P General form of applications
+
+(1) Except as otherwise provided by the Act or authorised by the Court, District Court Judge, Community Magistrate, or Registrar having jurisdiction in respect of the matter, every defendant or other person making any application or claim or seeking any order or other action relating to proceedings under the Act shall, unless some other form is prescribed for the purpose in Schedule [1](#DLM11647) hereto, lodge with the Registrar of the Court in which the proceedings were commenced, or to which they have been transferred, an application in form 61 in Schedule [1](#DLM12123) hereto or in a form to the like effect.
+
+(2) A Registrar with whom an application is lodged as provided by subclause [(1)](#DLM11626) of this regulation shall, unless the order or other action sought by the applicant is made or taken without a hearing, appoint a time and place for the hearing of the application and shall give to the applicant and to any other person who the Registrar considers should be notified, or who a District Court Judge or Community Magistrate directs be notified, notice in form 62 in Schedule [1](#DLM12126) hereto of the receipt of the application and of the time and place appointed for the hearing.
+
+(3) Where a claim under section [96](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312551) of the Act in respect of property seized under a warrant to seize property is made by lodging an application as provided by subclause [(1)](#DLM11626) of this regulation and a summons is issued in respect of the claim in form 32A in Schedule [1](#DLM11904) hereto, no notice is required to be given under subclause [(2)](#DLM11626) of this regulation in relation to the claim.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15B to 15H were substituted, and new regulations 15I to 15P were inserted, as from 1 November 1987, by regulation 2 Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Subclause (1) was amended, as from 1 November 1998, by regulation [12(1)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261547) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “District Court Judge,”, the words “Community Magistrate,”.
+- Subclause (2) was amended, as from 1 November 1998, by regulation [12(2)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261547) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “District Court Judge,”, the words “or Community Magistrate”.
+
+</details>
+
+<a id="DLM11630"></a>
+
+#### 15Q Transmission of criminal record relating to breach of protection or restraining order
+
+(1) Where a defendant is convicted of an offence against section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the Registrar of the Court in which that conviction is entered must, without delay, forward a certified copy of the entry in the Criminal Records relating to that conviction to the Registrar of the relevant Court.
+
+(2) Where a defendant is convicted of an offence against section [25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), the Registrar of the Court in which that conviction is entered must, without delay, forward a certified copy of the entry in the Criminal Records relating to that conviction to the Registrar of the relevant Court.
+
+(3) On receiving the copy, the Registrar of the relevant Court must cause the copy to be placed on the file relating to the applicable proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15Q to 15T were inserted, as from 1 July 1996, by clause 3 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+- Regulations 15Q to 15T were substituted, and regulation 15U was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64).
+
+</details>
+
+<a id="DLM11633"></a>
+
+#### 15R Transmission of criminal record relating to other offences involving domestic violence or harassment
+
+(1) Where a defendant is convicted of a domestic violence offence or of an harassment offence, a District Court Judge or Justice may direct the Registrar of the Court in which that conviction is entered to forward, without delay, a certified copy of the entry in the Criminal Records relating to that conviction to the Registrar of the relevant Court.
+
+(2) Where—
+
+- (a) A defendant is convicted of an offence; and
+- (b) The Registrar of the Court in which that conviction is entered has reason to believe that the offence is a domestic violence offence or an harassment offence,—
+
+the Registrar must, without delay, forward a certified copy of the entry in the Criminal Records relating to that conviction to the Registrar of the relevant Court.
+
+(3) On receiving a copy forwarded under subclause [(1)](#DLM11633) or subclause [(2)](#DLM11633) the Registrar of the relevant Court must cause the copy to be placed on the file relating to the applicable proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15Q to 15T were inserted, as from 1 July 1996, by clause 3 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+- Regulations 15Q to 15T were substituted, and regulation 15U was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64)
+
+</details>
+
+<a id="DLM11636"></a>
+
+#### 15S Result of appeal to be notified to Court receiving copy of criminal record
+
+(1) If,—
+
+- (a) Under regulation [15Q](#DLM11630) or regulation [15R](#DLM11633), a copy of an entry in the Criminal Records relating to a conviction for an offence is forwarded to a relevant Court; and
+- (b) On any appeal,—
+  - (i) That conviction is quashed; or
+  - (ii) The sentence imposed in relation to that offence is varied; and
+- (c) In accordance with section [135(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312963) of the Act, the Registrar makes, in the entry in the Criminal Records relating to that conviction, a note of the decision on appeal,—
+
+the Registrar must, without delay, forward a copy of that note to the Registrar of the relevant Court.
+
+(2) If a copy of a note relating to a conviction is forwarded to the relevant Court under subclause [(1)](#DLM11636), the Registrar of that Court must,—
+
+- (a) Where the conviction has been quashed, remove from the file the copy of the entry relating to that conviction; or
+- (b) In any other case, cause the copy of the note to be placed on the file relating to the applicable proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15Q to 15T were inserted, as from 1 July 1996, by clause 3 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+- Regulations 15Q to 15T were substituted, and regulation 15U was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64)
+
+</details>
+
+<a id="DLM11639"></a>
+
+#### 15T Information about criminal proceedings in domestic violence proceedings
+
+(1) In this regulation, the term **domestic violence proceedings** means an application for a protection order that is pending before a District Court or a Family Court or that a District Court or a Family Court has determined by making a protection order.
+
+(2) This regulation applies where the Court in which domestic violence proceedings have been filed or the Registrar of that Court has reason to believe that the respondent or associated respondent to the domestic violence proceedings is charged with, or has been convicted of—
+
+- (a) A domestic violence offence; or
+- (b) An offence against section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+
+(3) Where this regulation applies, the Registrar of the Court may—
+
+- (a) Consult the Registrar of the Court in which the respondent or associated respondent to the domestic violence proceedings is believed to have been charged with or convicted of an offence specified in subclause [(2)](#DLM11639); and
+- (b) Request that Registrar to supply available information relating to the charge or conviction.
+
+(4) The information that a Registrar may request under subclause [(3)](#DLM11639) includes, where applicable and without limitation,—
+
+- (a) The conditions on which bail has been granted to the defendant:
+- (b) A copy of the entry in the Criminal Records relating to the conviction.
+
+(5) A Registrar to whom a request is made under subclause [(3)](#DLM11639) must, without delay, provide to the requesting Registrar as much of the information requested as the requested Registrar has available to him or her.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15Q to 15T were inserted, as from 1 July 1996, by clause 3 Summary Proceedings Regulations 1958, Amendment No 26 (SR 1996/154).
+- Regulations 15Q to 15T were substituted, and regulation 15U was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64)
+
+</details>
+
+<a id="DLM11643"></a>
+
+#### 15U Information about criminal proceedings in harassment proceedings
+
+(1) In this regulation, the term **harassment proceedings** means an application for a restraining order that is pending before a District Court or that a District Court has determined by making a restraining order.
+
+(2) This regulation applies where the Court in which harassment proceedings have been filed or the Registrar of that Court has reason to believe that the respondent or associated respondent to the harassment proceedings is charged with, or has been convicted of,—
+
+- (a) An harassment offence; or
+- (b) An offence against section [25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077).
+
+(3) Where this regulation applies, the Registrar of the Court may—
+
+- (a) Consult the Registrar of the Court in which the respondent or associated respondent to the harassment proceedings is believed to have been charged with or convicted of an offence specified in subclause [(2)](#DLM11643); and
+- (b) Request that Registrar to supply available information relating to the charge or conviction.
+
+(4) The information that a Registrar may request under subclause [(3)](#DLM11643) includes, where applicable and without limitation,—
+
+- (a) The conditions on which bail has been granted to the defendant:
+- (b) A copy of the entry in the Criminal Records relating to the conviction.
+
+(5) A Registrar to whom a request is made under subclause [(3)](#DLM11643) must, without delay, provide to the requesting Registrar as much of the information requested as the requested Registrar has available to him or her.
+
+<details><summary>Amendment history</summary>
+
+- Regulations 15Q to 15T were substituted, and regulation 15U was inserted, as from 1 May 1998, by regulation [2(1)](../1998/64-summary-proceedings-amendment-regulations-1998.md#DLM246490) Summary Proceedings Amendment Regulations 1998 (SR 1998/64)
+
+</details>
+
+<a id="DLM11646"></a>
+
+#### 16 Revocations
+
+The regulations and orders specified in Schedule [4](#DLM12139) hereto are hereby revoked.
+
+<a id="DLM11647"></a>
+
+## Schedule 1 Forms
+
+Reg [3](#DLM11437)
+
+<a id="DLM11648"></a>
+
+### 3 Summons to defendant
+
+###### Sections [19](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311300) and [147(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313135), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.3_parag.52_gph.53_v2.jpg) To \[Full name\], of \[Address, occupation\]. \[Full name\], of \[Address, occupation\], has stated on oath that (\*he (she) has just cause to suspect, and does suspect, that) you the said \[Full name\] (\*within the space of (6) months last past, namely,) on the day of 19 at \[Here set out the substance of the offence or matter of complaint\] (\*being an offence punishable summarily) (\*being an indictable offence) \[Here add section and statute applicable\] You are summoned to appear on day, the day of 19, at am (pm), at the District Court at , to answer to the information (or complaint). Dated at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar (not being a constable)) \*Delete if inapplicable
+
+<details><summary>Amendment history</summary>
+
+- Form 3 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11651"></a>
+
+### 4
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.4_gph.56_v1.jpg) No /19 Warrant to arrest in summary proceedings (where offence punishable by imprisonment) Section 19(b), Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) ON the day of 19 an information was laid that \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), at on \[Here set out the alleged offence\] being an offence for which the defendant is liable on conviction to a sentence of imprisonment. I am of opinion that a warrant is necessary to compel the attendance of the defendant. (Or Having regard to the gravity of the alleged offence and the circumstances of the case I am of the opinion that a warrant should be issued): AND I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible to answer to the information. Dated at this day of 19 Justice of the Peace or Community Magistrate (or Registrar (not being a constable))
+
+<details><summary>Amendment history</summary>
+
+- Form 4 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11654"></a>
+
+### 5
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.5_gph.59_v1.jpg) No /19 Warrant to arrest in summary proceedings (where issued by a District Court judge) Section 19(1)(c), Summary Proceedings Act 1957 To every constable: (Or to \[Full name\], constable:) ON the day of 19 an information was laid (or a complaint was made) that \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), at on \[Here set out the alleged offence or matter of complaint\]. I am of opinion that there are grounds for the issue of a warrant. AND I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible to answer to the information (complaint). Dated at this day of 19 District Court Judge
+
+<details><summary>Amendment history</summary>
+
+- Form 5 was amended, as from 1 April 1996, by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by substituting the expression “Section 19(1)(c)” for the expression “Section 19(c)”.
+
+</details>
+
+<a id="DLM11657"></a>
+
+### 5A Police summons to defendant
+
+###### Section [19A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311305), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.5a_parag.61_gph.62_v1.jpg) To \[Full name\], of \[Address, occupation\]. YOU have been arrested without warrant. The charge against you is that you the said \[Full name\] \*(within the space of (6) months last past, namely,) on the day of 19 at \[Here set out the substance of the offence\] being a summary offence or an indictable offence that may be dealt with summarily \[Here add section and statute applicable\]. An information in respect of this offence will be laid and filed within 7 days. You are now being released without bail. YOU ARE SUMMONED to appear on day, the day of 19†, at am (pm), at the District Court at , to answer to the charge. Dated at this day of 19 Constable \*Delete if inapplicable. †This day must be not later than 2 months after the date of this summons.
+
+<details><summary>Amendment history</summary>
+
+- Form 5A was inserted by regulation 3(1)(a) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136) and amended by regulation 4(1)(a) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93) by inserting the words “or an indictable offence that may be dealt with summarily”.
+
+</details>
+
+<a id="DLM11660"></a>
+
+### 5B Traffic summons to defendant in relation to breath-alcohol offence
+
+###### Section [19B](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311308), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.5b_parag.64_gph.65_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.5b_parag.64_gph.66_v1.jpg) \[Notes to be included on defendant's copy of summons\] NOTES TO DEFENDANT 1. Failure to appear: Failure to appear at the Court named in this summons at the time and place stated above may result in the issue of a warrant for your arrest. 2. Prosecuting authority: Any enquiries regarding the charge against you should be directed to the prosecuting authority that issued this summons. The prosecuting authority's name and address appear in the box at the bottom of this summons. 3. Legal advice: You should whenever possible obtain legal advice before the day on which you are required to attend court. Seek advice from your own lawyer or from a Citizens Advice Bureau or Legal Advice Centre. 4. Legal aid: If you want a lawyer to act for you but think you cannot afford one you can apply to the Court for legal aid. Do this as soon as possible. If aid is granted the Court will appoint a lawyer to represent you. Apply for legal aid at the District Court. The Registrar will answer any questions you may have.
+
+<details><summary>Amendment history</summary>
+
+- Form 5B was inserted by regulation 3 Summary Proceedings Regulations 1958, Amendment No 18 (SR 1989/12), and amended by regulation 2 Summary Proceedings Regulations 1958, Amendment No 21 (SR 1993/81) by substituting the boxed paragraph beginning “Being a person under 20 years of age, drove”.
+- Form 5B was further amended, as from 1 April 1996, by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by substituting the words “Youth Court” for the words “Children and Young Persons Court”.
+- Form 5B was further amended, as from 1 March 1999, by regulations [2(a)](../1998/450-summary-proceedings-amendment-regulations-no-6-1998.md#DLM270719) Summary Proceedings Amendment Regulations (No 6) 1998 (SR 1998/450) by omitting the words “section 58B of the Transport Act 1962”, and substituting the words “section 69 of the Land Transport Act 1998”. It was further amended by regulation [2(b)](#DLM11401) by omitting the words “section 58(4)(a) of the Transport Act 1962”, and substituting the words “section 77(3)(a) of the Land Transport Act 1998”. It was further amended by regulation [2(c)](#DLM11401) by omitting the words “being a summary offence against section 58(1)(a) of the Transport Act 1962”, and substituting the words “being a summary offence against section 56(1) of the Land Transport Act 1998”. It was further amended by regulation [2(d)](#DLM11401) by omitting the words “being a summary offence against section 58(1)(f) of the Transport Act 1962”, and substituting the words “being a summary offence against section 57(1) of the Land Transport Act 1998”.
+- Form 5B was amended, as from 29 December 2001, by section [14(3)(a)](../../../act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by omitting from Form 5B the first asterisk that appears on the form.
+- Form 5B was further amended, as from 29 December 2001, by section [14(3)(b)](../../../act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by omitting the words “\*The result of that evidential breath test, being a test carried out by means of a conclusive evidential breath-testing device, indicated that the proportion of alcohol in your breath exceeded 600 micrograms of alcohol per litre of breath.”.
+
+</details>
+
+<a id="DLM11668"></a>
+
+### 6 Summons to witness
+
+###### Section [20(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311316) and [(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311316), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.6_parag.69_gph.70_v2.jpg) To \[Full name\], of \[Address, occupation\]. YOU are summoned at the request of the informant (or complainant or defendant) to appear as a witness at the District Court at on day the day of 19 at am (pm) and on such other days as may be directed by the Court to give evidence in respect of a charge (complaint) of (that) \[Here state brief particulars of charge or complaint\] laid (made) by \[Name of informant or complainant\] against \[Name of defendant\]. \*You are required to bring with you and produce \[Specify what is to be produced\]. Dated at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar) \*Delete if inapplicable.
+
+<details><summary>Amendment history</summary>
+
+- Form 6 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11671"></a>
+
+### 7 Warrant for attendance of a witness
+
+###### Section [20(4)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311316), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.7_parag.72_gph.73_v1.jpg) To every constable: (Or To \[Full name\], constable:) I AM satisfied that \[Full name\], of \[Address, occupation\], whose evidence at the hearing is required by the informant (or complainant or defendant) in the case of \[Title of proceedings\], the charge (complaint) being will not attend without being compelled to do so: AND I DIRECT YOU to arrest the said \[Full name of witness\] and bring him to the District Court at on day, the day of 19 at am (pm). Dated at this day of 19 District Court Judge (or Registrar) (This warrant may be issued only by a District Court Judge or a Registrar.) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 7 was amended, as from 1 April 1996, by regulation 2(3) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by inserting the words “or Registrar” and “or a Registrar” after the words “District Court Judge”.
+
+</details>
+
+<a id="DLM11674"></a>
+
+### 7A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.7a_gph.76_v2.jpg) Warrent of commitment of witness Section 20(4A)(a), Summary Proceedings Act 1957 CR No To every constable (or To \[Full name\], constable), and to the Superintendent of the prison at \[Full name\], of \[Address, occupation\] (hereinafter called the witness), a witness in the case of \[Title of proceedings\] for hearing before this Court was arrested pursuant to a warrant issued under section 20(4) of the Summary Proceedings Act 1957 and brought before me. I HEREBY ORDER that the witness be committed to prison to be detained until the hearing of the case and I DIRECT YOU, the said constable(s), to deliver the witness to the prison at and you, the said Superintendant, to receive the witness into your custody and to detain him until day, the day of 19, when you are required to bring him to the District Court at at am (pm), to give his evidence. Dated at this day of 19 District Court Judge \[Back\] CERTIFICATE OF GRANT OF BAIL I hereby certify that I have granted bail to the said subject to the following condition(s): District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Form 7A was inserted by regulation 3(1)(b) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Form 7A was amended, as from 1 August 1987, by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1987/211) by substituting the “Certificate of Grant of Bail” for the “Certificate of Consent to Bail by Court”.
+- Form 7A was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” in both places where it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11679"></a>
+
+### 8
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.8_gph.79_v2.jpg) No/19 Warrent where witness fails to appear Section 38, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) \[Full name\], of \[Address, occupation\], was summoned to give evidence on day, the day of 19, at the District Court at in the case of \[Title of the proceedings\] and failed to appear and has offered no just excuse for his failure. I am (we are) satisfied that the summons was duly served on him and that he was not required to travel more than 10 miles to attend the hearing (or that expenses in accordance with the prescribed scale were tendered to him). I (WE) DIRECT YOU to arrest the said \[Full name of witness\] and bring him to the District Court at on day, the day of 19, at am (pm). Dated at this day of 19 District Court Judge (or Justice(s) of the Peace or Community Magistrate(s)) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 8 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice(s) of the Peace”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM11682"></a>
+
+### 9
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.9_gph.82_v2.jpg) No/19 Warrent of commitment for a witness refusing to give evidence Section 39, Summary Proceedings Act 1957 To every constable (or To \[Full name\], constable), and to the Superintendent of the penal institution at \[Full name\], of \[Address, occupation\] (hereinafter called the witness), a witness in the case of \[Title of the proceedings\] now being heard before this Court, refuses to give evidence (or refuses to be sworn or having been sworn refuses to answer questions concerning the charge) without offering any just excuse for his refusal: I (WE) DIRECT YOU, the said constable(s), to arrest the witness and deliver him to the Superintendent of the penal institution at , and you, the said Superintendent, to receive the witness into your custody and to detain him for days, unless he sooner consents to give evidence (or to be sworn or to answer the questions put to him). AND I (WE) FURTHER DIRECT YOU, the said Superintendent, to bring the witness to the District Court at on day, the earlier time as he consents to give evidence (or to be sworn or to answer the questions put to him). Dated at this day of 19 District Court Judge (or Justice(s) of the Peace or Community Magistrate(s)) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 9 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice(s) of the Peace”, the words “*or* Community Magistrate(s)”.
+- Form 9 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Form 9 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11687"></a>
+
+### 9A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.9a_gph.85_v1.jpg) CR No Notice of prosecution for minor offence Section 20A, Summary Proceedings Act 1957 To: \[Set out name and address of defendant in postal address form\]District Court: Occupation: Date of Birth: \*Driver's Licence No: \*Latest Coupon issued by: TAKE NOTICE that I \[Full name of informant\] of \[Address, capacity in which acting\], allege that you, the above-named \[Full name of defendant\], did, on the day of 19 at commit an offence against \[Here set out section and statute applicable\] in that you \[Here set out brief details of the offence\]. The facts on which I base this allegation are contained in the summary set out below (\* or attached to this notice and signed by me). PENALTY THE maximum penalty for this offence is a fine not exceeding $. \* The mininum penalty expressly provided for the offence is \[Give particulars\]. \*Other consequences of conviction for the offence are \[Give particulars in accordance with section 20A(3)(c) of the Summary Proceedings Act 1957\]. I CERTIFY that I believe that I have just cause for this allegation and that, to the best of my knowledge and belief the summary of the facts and the other particulars relating to the offence or to the defendant, which facts and particulars are set out below (\* or on an attached sheet of paper signed by me), are true and correct. Dated at this day of 19 \[Signature of Informant\] SUMMARY OF FACTS (and other relevant matters) THE facts on which the Informant bases his allegations are as follows: (\* or are set out on the attached sheet of paper headed SUMMARY OF FACTS and signed by the Informant). \[The summary must be sufficient to fully and fairly inform the Defendant of the allegations against him. Particulars of other matters (not being previous convictions) which the Informant considers are relevant to the imposition of a penalty may also be included.\]
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.9a_gph.269_v1.jpg) \* PREVIOUS CONVICTIONS \*Particulars of the defendant's previous convictions are attached. \*Delete if inapplicable. NOTICE TO DEFENDANT OF HIS RIGHTS When writing or making inquiries please quote this number. CR No (1) YOU HAVE BEEN CHARGED WITH AN OFFENCE \*. (2) IF YOU WISH TO DENY THE CHARGE OR TO APPEAR BEFORE THE COURT for that or any other purpose related to the alleged offence you MUST send written advice to that effect to the Registrar, District Court, by the A summons will then be issued requiring you to appear before the Court. (3) IF YOU WISH TO PLEAD GUILTY to the charge you may in writing addressed to the Registrar at the above address, give notice that you plead guilty. In that notice you may— (a) State matters in relation to the offence, which you wish the Court to take into consideration: (b) Make submissions with regard to the appropriate penalty: (c) unless a minimum sentence for the offence is expressly provided for, put forward reasons why you should be discharged without conviction under section 106 of the Sentencing Act 2002. (4) IF YOU DO NOTHING, then, after the date specified in paragraph (2) above, a District Court Judge may deal with you on the basis of the summary of the facts given to you as if you had appeared before the Court and pleaded guilty. (5) PREVIOUS CONVICTIONS: If this notice is accompanied by particulars of any previous convictions against you, the District Court Judge may take these into account in deciding whether or not to impose a penalty, and, if one is imposed, its amount. If you dispute particulars of any conviction you should send written advice to that effect to the Registrar by the date specified in paragraph (2) above. A summons will then be issued. Dated at this day of 19 (Deputy) Registrar
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.9a_gph.270_v1.jpg) \*NOTE—If the offence alleged against you is a speeding offence detected by an approved speed camera, you may have certain defences under section 133 of the Land Transport Act 1998 . You should consult a lawyer immediately for advice about these defences and as to whether they are available to you. NOTE—If you are in doubt consult a solicitor or the Registrar immediately. The office hours of the Court are:
+
+<details><summary>Amendment history</summary>
+
+- Form 9A was inserted by regulation 3(1)(c) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Form 9A, “NOTICE TO DEFENDANT OF HIS RIGHTS”, was amended by regulation [2](#DLM11401) Summary Proceedings Regulations 1958, Amendment No 24 (SR 1993/314), by inserting in (1) the symbol “\*”.
+- Form 9A, the Note marked with the symbol “\*” was inserted by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 24 (SR 1993/314).
+- Form 9A was amended, as from 1 March 1999, by regulation [3](../1998/450-summary-proceedings-amendment-regulations-no-6-1998.md#DLM270720) Summary Proceedings Amendment Regulations (No 6) 1998, by omitting the words “section 41B of the Transport Act 1962”, and substituting the words “section 133 of the Land Transport Act 1998”.
+- Form 9A, paragraph (3)(c) was amended by regulation 4(1) Summary Proceedings Regulations 1958, Amendment No 13 (SR 1985/231), by substituting the words “section 19 of the Criminal Justice Act 1985” for the words “section 42 of the Criminal Justice Act 1954”.
+- Form 9A, subclause (3)(c) was substituted, as from 30 June 2002, by regulation [7(1)](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134011) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+
+</details>
+
+<a id="DLM11697"></a>
+
+### 9B
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.9b_gph.89_v1.jpg) CR No Summons to defendant for a minor offence Section 20A(8), Summary Proceedings Act 1957 To: \[Set out name and address of defendant\]District Court: Occupation: Date of Birth: \*Driver's Licence No: \*Latest Coupon issued by: \[Full name of informant\], of \[Address, capacity in which acting\] has filed a notice of prosecution for a minor offence, signed by him on the day of 19, alleging that you the said \[Full name of defendant\] did on the day of 19 at commit an offence against \[Here set out section and statute applicable\] in that you \[Here set out brief details of the offence\]. The facts on which this allegation is based are contained in the summary of facts set out in, or attached to, the said notice of prosecution. You have indicated that you wish to deny the charge or to appear before the Court for that or another purpose\* or a District Court Judge has directed that this summons be issued\*. You are therefore summoned to appear on day, the day of 19, at am (pm), at the District Court at , to answer to the said notice of prosecution. Dated at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar or Deputy Registrar (not being a constable)) \*Delete if inapplicable
+
+<details><summary>Amendment history</summary>
+
+- Form 9B was inserted by regulation 4(1)(b) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
+- Form 9B was amended, as from 1 November 1998, by regulation 13(a) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11701"></a>
+
+### 10 Reminder notice in respect of infringement offence
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.10_gph.3_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.10_gph.4_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.10_gph.5_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.10_gph.6_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Form 10 was substituted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 5 (SR 1969/275) and was revoked by regulation 4(1)(c) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
+- A new Form 10 was inserted by regulation 3 Summary Proceedings Regulations 1958, Amendment No 11 (SR 1981/228).
+- Form 10 was substituted by regulation 3(1) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311), substituted again by regulation 2 Summary Proceedings Regulations 1958, Amendment No 22 (SR 1993/150), and substituted again, as from 1 November 1993, by regulation 3 Summary Proceedings Regulations 1958, Amendment No 24 (SR 1993/314).
+- Form 10 was further substituted, as from 1 November 1998, by regulation [14(1)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261549) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+- Form 10 was further substituted, as from 1 March 1999, by regulation [4](../1998/450-summary-proceedings-amendment-regulations-no-6-1998.md#DLM270721) Summary Proceedings Amendment Regulations (No 6) 1998 (SR 1998/450).
+- Form 10 was further substituted, as from 1 February 2000, by regulation [2](../1999/360-summary-proceedings-amendment-regulations-1999.md#DLM300096) Summary Proceedings Amendment Regulations 1999 (SR 1999/360).
+- Form 10 was substituted, as from 10 October 2006, by regulation [9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM11713"></a>
+
+### 10A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.10a_gph.97_v4.jpg) CR No Notice of hearing in respect of infringement offence Section 21(6), (7), (8), Summary Proceedings Act 1957 INFORMANT: Name: Address: DEFENDANT: Name:Date of Birth: Address:Sex: Occupation: Driver's Licence No: An infringement notice \[Number of notice\] was inserted on \[Date of issue of notice\] by \[Name or number, if any, of officer who issued notice\] and served on the Defendant on \[Date of service of notice\] by \[Method of service\]. The infringment notice alleges that on the day of 19 at the Defendant committed an offence against \[Here set out enactment and provision applicable\] in that the Defendant \[Here set out details of the offence, including the registration number of any vehicle used in the offence\]. \*The Informant served a reminder notice \[Number of reminder notice\] in respect of the alleged offence on the Defendant on \[Date of service of reminder notice\] by \[Method of service\]. The Defendant by notice in writing signed by the Defendant and delivered to the Informant on \[Date on which notice received by Informant\] requested a hearing in respect of the alleged offence. \*The Defendant did not in that notice admit liability in respect of the alleged offence and accordingly the alleged offence will be heard by the District Court at on the day of 19 at am (pm). \*THE DEFENDANT SHOULD ATTEND THAT COURT AT THAT TIME. \*The Defendant did in that notice admit liability in respect of the alleged offence and accordingly the Defendant's notice is filed with this Notice of Hearing. \*Delete if inapplicable NOTES TO DEFENDANT 1. Failure to attend will result in the case being dealt with in your absence. 2. If the offence is proved, you will be ordered to pay costs in addition to any other penalty imposed. 3. If you are in doubt, you should consult a solicitor or the Registrar immediately. 4. If you change your address, please notify the Registrar immediately.
+
+<details><summary>Amendment history</summary>
+
+- Form 10A was inserted by regulation 3 Summary Proceedings Regulations 1958, Amendment No 11 (SR 1981/228), and substituted by regulation 3(1) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+<a id="DLM11716"></a>
+
+### 11
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.11_gph.101_v3.jpg) No/19 Warrant of commitment on adjournment Section 47, Summary Proceedings Act 1957 To every constable (or To \[Full name\], constable), and to the Superintendent of the penal institution at . THE hearing of a charge of against \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), has been adjourned, and the defendant has been remanded in custody for the period of the adjournment. I (WE) DIRECT YOU, the said constable(s), to deliver the defendant to the penal institution at , and you, the said Superintendent, to receive the defendant into your custody and to detain him until day, the day of 19, when you are required to bring him to the District Court at at am (pm) to answer further to the charge. Dated at this day of 19. District Court Judge (or Justice(s) of the Peace or Community Magistrate(s) or Registrar) \[Back\] CERTIFICATE OF GRANT OF BAIL I (WE) hereby certify that I (we) have granted bail to the said , subject to the following condition(s): District Court Judge (or Justice(s) or Community Magistrate(s) or Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Form 11 was amended by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211) by substituting the “Certificate of grant of bail” for the “Certificate of consent to bail by Court or Justice remanding prisoner”.
+- Form 11 was amended, as from 1 April 1996, by regulation 2(4) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by inserting the words “or Registrar” after the words “or Justice(s) of the Peace” and the words “or Justice(s)”.
+- Form 11 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
+- Form 11 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Form 11 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “prison” for the words “penal institution”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11723"></a>
+
+### 12
+
+<details><summary>Amendment history</summary>
+
+- Forms 12, 12A, 13, and 14 were revoked, as from 1 August 1987, by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11725"></a>
+
+### 12A
+
+<details><summary>Amendment history</summary>
+
+- Forms 12, 12A, 13, and 14 were revoked, as from 1 August 1987, by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11727"></a>
+
+### 13
+
+<details><summary>Amendment history</summary>
+
+- Forms 12, 12A, 13, and 14 were revoked, as from 1 August 1987, by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11729"></a>
+
+### 14
+
+<details><summary>Amendment history</summary>
+
+- Forms 12, 12A, 13, and 14 were revoked, as from 1 August 1987, by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11731"></a>
+
+### 15
+
+<details><summary>Amendment history</summary>
+
+- Form 15 was revoked, as from 4 June 1974, by regulation 3(1)(d) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11733"></a>
+
+### 16
+
+<details><summary>Amendment history</summary>
+
+- Form 16 was substituted by regulation 2(4) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+- Form 16 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+- Form 16 was revoked, as from 1 January 2001, by regulation [3](../2000/249-summary-proceedings-amendment-regulations-2000.md#DLM13887) Summary Proceedings Amendment Regulations 2000 (SR 2000/249).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11737"></a>
+
+### 17
+
+<details><summary>Amendment history</summary>
+
+- Forms 17, 18, 19, and 20 were revoked, as from 1 August 1987, by regulation 2(5) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11739"></a>
+
+### 18
+
+<details><summary>Amendment history</summary>
+
+- Forms 17, 18, 19, and 20 were revoked, as from 1 August 1987, by regulation 2(5) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11741"></a>
+
+### 19
+
+<details><summary>Amendment history</summary>
+
+- Forms 17, 18, 19, and 20 were revoked, as from 1 August 1987, by regulation 2(5) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11743"></a>
+
+### 20
+
+<details><summary>Amendment history</summary>
+
+- Forms 17, 18, 19, and 20 were revoked, as from 1 August 1987, by regulation 2(5) Summary Proceedings Regulations 1958, Amendment No 15 (SR 1987/211).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11745"></a>
+
+### 21
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.21_gph.114_v1.jpg) No/19 Warrant to arrest defendant who does not appear Section 61, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) \[Full name\], of \[Address, occupation\], (hereinafter called the defendant), who is charged with was served with a summons a reasonable time before the day appointed for the hearing. And the defendant has not appeared this day at the hearing. And the offence charged is one in respect of which the defendant is entitled to elect to be tried by a jury (or, if the warrant is issued under para(b) And the defendant is liable on conviction to a sentence of imprisonment.) I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible. Dated at this day of 19. District Court Judge (or Justice(s) of the Peace or Community Magistrate (s) or Registrar) (Alternative form to be used where defendant has been bailed to appear before the Court) To every constable: (Or To \[Full name\], constable:) \[Full name\], of \[Address, occupation\], (hereinafter called the defendant), who is charged with following his arrest was released on bail to attend personally on the day appointed for the hearing. And the defendant did not appear at the hearing. I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible. Dated at this day of 19. District Court Judge (or Justice(s) of the Peace or Community Magistrate(s) or Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Form 21 was amended, as from 1 April 1996, by regulation 2(5) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by inserting the words “or Registrar” after the words “or Justice(s) of the Peace”.
+- Form 21 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice(s) of the Peace”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM11749"></a>
+
+### 21A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.21a_gph.117_v1.jpg) No/19 Warrant to arrest defendant who does not attend personally Section 65, 66, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), is charged with . The defendant is liable on conviction to a sentence of imprisonment and was not personally present at the hearing this day and I (we) think fit to issue a warrant to arrest him or her and bring him or her before a Court) (Or The offence charged is one in respect of which the defendant is entitled to elect to be tried by a jury and, the defendant not being personally present, his or her counsel (solicitor) has at the hearing this day informed the Court that the defendant does not so elect, but I (we) think fit to issue a warrant to arrest the defendant and bring him or her before a Court.) I (WE) DIRECT YOU to arrest the defendant and bring him or her before a District Court (or this Court) as soon as possible. Dated at this day of 19. District Court Judge (or Justice(s) of the Peace or Community Magistrate(s)) or Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Form 21A was inserted by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 23 (SR 1993/252).
+- Form 21A was amended, as from 1 April 1996, by regulation 2(6) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by inserting the words “or Registrar” after the words “or Justice(s) of the Peace”.
+- Form 21A was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice(s) of the Peace”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM11754"></a>
+
+### 22 Criminal records
+
+###### Section [71](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311813), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.22_parag.119_gph.120_v2.jpg) District CourtNo Person chargedHearing Date Prosecutor: \[Set out full address of name and defendant\]Offence \[Give brief particulars\] Adjourned or Remand DatesPlea DECISION District Court Judge
+
+<details><summary>Amendment history</summary>
+
+- Form 22 was substituted by regulation 3(1)(e) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136) and amended by regulation 4(1)(d) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93) by substituting the word “RECORDS” for the words “RECORD BOOK”.
+
+</details>
+
+<a id="DLM11757"></a>
+
+### 23 Warrant to seize property where order for immediate payment of fine has not been complied with
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_396_end_sch_frm.23_gph.3_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 23 was substituted, as from 1 March 2007, by regulation [8](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423960) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
+
+</details>
+
+<a id="DLM11761"></a>
+
+### 24
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.24_gph.130_v2.jpg) CR No Warrant of commitment where order for immediate payment of fine not complied with Section 83(2)(b), Summary Proceedings Act 1957 TO: Every Bailiff or Constable: AND TO: The Superintendent of the Prison at Full Name: Address and Occupation: (hereinafter called the Defendant) was today convicted of by the District Court at and was ordered to pay: Fine \\$ Court costs \\$ Other costs \\$ The Court ordered the Defendant to pay the fine immediately and directed that in default of payment a warrant of commitment be issued for the imprisonment of the Defendant for a period of . The Defendant has failed to comply with the order of the Court. Because of this failure you, the Bailiff or Constable, are directed, unless the total amount stated below is sooner paid, to arrest the Defendant and deliver the Defendant to the Prison at , and you, the said Superintendent, are to receive the Defendant and imprison the Defendant for a period of , or until notified by a Registrar that the total amount stated below has been paid. Amount unpaid\\$ Enforcement fee\\$ Total\\$ Dated at this day of 19. District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 24 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11765"></a>
+
+### 25 Warrant to seize property for unpaid fine
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_396_end_sch_frm.25_gph.4_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 25 was substituted, as from 1 March 2007, by regulation [8](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423960) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
+
+</details>
+
+<a id="DLM11769"></a>
+
+### 26 Attachment order where fine remains unpaid
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.7_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.8_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.9_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.26_gph.10_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 26 was substituted, as from 1 November 1998, by regulation [14(1)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261549) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+- Form 26 was substituted, as from 10 October 2006, by regulation [9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM11777"></a>
+
+### 27 Warrant to arrest defendant for unpaid fine
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.27_gph.11_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 27 was amended, as from 1 November 1998, by regulation [13(d)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by substituting the words “TO: Every Bailiff or Constable” for the words “TO: Every Constable”.
+- Form 27 was substituted, as from 10 October 2006, by regulation [9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM11782"></a>
+
+### 28
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.28_gph.147_v1.jpg) CR No Warrant of commitment where default in payment of fine Section 88(3)(b), Summary Proceedings Act 1957
+
+TO: Every Bailiff or Constable
+
+AND TO: The Manager of the Prison at  \_\_\_\_
+
+|  |  |
+| --- | --- |
+| Full Name: | \_\_\_\_ |
+| Address and |  |
+| Occupation: | \_\_\_\_ |
+|  | \_\_\_\_ |
+
+(hereinafter called the Defendant) was on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  convicted of  \_\_\_\_  by the District Court at  \_\_\_\_  and was ordered to pay: Fine $ \_\_\_\_  Court costs $ \_\_\_\_  Other costs $ \_\_\_\_
+
+The Defendant has made default in the payment of the said sums.
+
+Because of this default a District Court Judge has directed that a warrant of commitment be issued for the imprisonment of the Defendant for a period of  \_\_\_\_ .
+
+Accordingly, you, the Bailiff or Constable, are directed, unless the total amount stated below is sooner paid, to arrest the Defendant and deliver the Defendant to the Prison at  \_\_\_\_ , and you, the said Manager, are to receive the Defendant and imprison the Defendant for a period of  \_\_\_\_ , or until notified by a Registrar that the total amount stated below has been paid.
+
+|  |  |
+| --- | --- |
+| Amount unpaid | $ \_\_\_\_ |
+| Enforcement fee | $ \_\_\_\_ |
+| Total | $ \_\_\_\_ |
+
+Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
+
+|  |
+| --- |
+| \_\_\_\_ |
+| District Court Judge. |
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 28 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11786"></a>
+
+### 29
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 29 was revoked, as from 30 June 2002, by regulation [7(2)](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134011) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11789"></a>
+
+### 30 Order for sentence of community work where default in payment of fine
+
+|  |
+| --- |
+| CR No \_\_\_\_ |
+
+###### Section 88(3)(c), Summary Proceedings Act 1957
+
+|  |  |  |
+| --- | --- | --- |
+| **To** \[*full name*\] of \[*address*\], \[*occupation*\] |  |  |
+| On \[*date*\] you were convicted of \[*specify offence*\] by the District Court at \[*place*\] and were ordered to pay: Fine $\[*specify amount*\], Court costs $\[*specify amount*\], Other costs $\[*specify amount*\]. |  |  |
+| You have made default in the payment of those sums. |  |  |
+| Because of this default a District Court Judge has sentenced you to community work for a period of \[*number*\] hours. |  |  |
+| 1. | You must report to a probation officer in the probation area in which you reside as soon as practicable, and not later than 72 hours, after your sentence of community work is imposed. |  |
+| 2. | During the course of your sentence, you must report to a probation officer at any time you are directed to do so. |  |
+| 3. | You must work as directed by your probation officer until the completion of your sentence. |  |
+| **Notes:** |  |  |
+| In accordance with section [58(1)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136048) and [(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136048) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341),— |  |  |
+| • | if your sentence requires you to perform community work for 200 hours or less, the sentence must be served within 12 months of the date that it commences: |  |
+| • | if your sentence requires you to perform community work for more than 200 hours, the sentence must be served within 24 months of the date that it commences. |  |
+| In accordance with section [60](../../../act/public/2002/9-sentencing-act-2002.md#DLM136050) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), if you move to a new residential address, you must, within 72 hours, notify a probation officer of your new residential address. |  |  |
+| In accordance with section [64(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136054) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), you must not be required to work for more than 10 hours in succession, nor more than 40 hours in a week. |  |  |
+| In accordance with section [67](../../../act/public/2002/9-sentencing-act-2002.md#DLM136061) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), if a probation officer is satisfied that you have a good record of compliance with your sentence, the probation officer may remit up to 10% from the number of hours of community work imposed by the Court. |  |  |
+| Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\] |  |  |
+|  |  | \_\_\_\_ |
+|  |  | Registrar |
+| **Note:** |  |  |
+| If you pay the sum of $ \[*here state the total amount remaining payable by the defendant*\] to the Registrar, you will cease to be subject to this sentence. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 30 was amended, as from 1 April 1996, by regulation 3(7) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by substituting the expressions “10 hours” and “18 hours” for the expressions “9 hours” and “15 hours”.
+- Form 30 was substituted, as from 30 June 2002, by regulation [7(3)](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134011) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+
+</details>
+
+<a id="DLM11793"></a>
+
+### 31
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 31 was revoked, as from 30 June 2002, by regulation [7(4)](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134011) Summary Proceedings Amendment Regulations 2002 (SR 2002/182).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11796"></a>
+
+### 31A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.31a_gph.162_v1.jpg) CR No Order for return where conditions of section 88(3) order not complied with Section 88(9), Summary Proceedings Act 1957 TO: Every Bailiff or Constable Full Name: Address and Occupation: (hereinafter called the Defendant) was on the day of 19 ordered to with the following conditions Should the defendant not comply with those conditions he/she may be arrested and brought before a District Court Judge for the purpose of determining what further action should be taken in respect of the enforcement of the fine. Dated at this day of 19. District Court Judge This order may not be executed by a Constable or Bailiff until such time as the defendant ceases to comply with any of the conditions of the order.
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 31A was inserted by regulation 2(2) Summary Proceedings Regulations 1958, Amendment No 23 (SR 1993/252).
+- Form 31A was amended, as from 1 April 1996, by regulation 3(8) Summary Proceedings Regulations 1958, Amendment No 25 (SR 1996/26) by substituting the words “by a Constable or Bailiff until such time as the defendant ceases to comply with the conditions of the order” for the words “until such time as the Registrar advises the Constable or Bailiff that the Defendant has not complied with the conditions imposed at the time of the order”.
+
+</details>
+
+<a id="DLM11901"></a>
+
+### 32 Notice of property seized under warrant
+
+###### Section [94(4)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312535), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+To: \[*Full name*\]
+
+of \[*Address*\]
+
+You were on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  convicted of  \_\_\_\_  by the District Court at  \_\_\_\_  and were ordered to pay: Fine $ \_\_\_\_  Court costs $ \_\_\_\_  Other costs $ \_\_\_\_ .
+
+You made default in the payment of the said sums and as a result a warrant to seize property was on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  issued against you.
+
+TAKE NOTICE that the property listed below has been seized pursuant to that warrant.
+
+UNLESS the total amount stated below together with any expenses payable in respect of the removal, storage, or auctioning of the property (footnote: You should consult the Registrar to determine the amount of any expenses payable in respect of the removal, storage, or auctioning of the property.) is paid to the Registrar of this Court within seven (7) days after the date of this notice, the property listed may be SOLD AT PUBLIC AUCTION without further notice to you.
+
+YOU ARE DIRECTED to notify the Registrar of this Court within, seven (7) days after the date of this notice, whether the property listed is yours AND to supply the name and address of any other person who has an interest in any of the property.
+
+Any other person having a claim to any of the property seized must make the claim to the Registrar of this Court within seven (7) days after the date of this notice. And such person should, if in doubt, consult a solicitor or the Registrar immediately.
+
+|  |  |
+| --- | --- |
+| Amount unpaid | $ \_\_\_\_ |
+| Enforcement fee | $ \_\_\_\_ |
+| Total (excluding expenses) | $ \_\_\_\_ |
+
+|  |
+| --- |
+| LIST OF PROPERTY SEIZED |
+
+\[*Here describe each item seized, giving identification number if possible*\].
+
+Dated this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ .
+
+|  |
+| --- |
+| \_\_\_\_ |
+| Bailiff, District Court |
+| at  \_\_\_\_ |
+| Constable at |
+| \_\_\_\_ |
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+<a id="DLM11904"></a>
+
+### 32A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.32a_gph.169_v1.jpg) CR No Summons in respect of claim to property seized Section 96(3), Summary Proceedings Act 1957
+
+To: \[*Full name*\]
+
+of \[*Address*\]
+
+You are summoned to appear before a District Court Judge at the District Court at  \_\_\_\_  on the  \_\_\_\_  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ , at  \_\_\_\_  am (pm), for the hearing of a (*or* your) claim in respect of property seized from you (*or* from  \_\_\_\_  of  \_\_\_\_ ) pursuant to a warrant to seize property issued from this Court.
+
+Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
+
+|  |
+| --- |
+| \_\_\_\_ |
+| Registrar |
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted, as from 1 August 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+<a id="DLM11907"></a>
+
+### 32AA
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.32aa_gph.172_v1.jpg) CR No Warrant to arrest defendant to determine defendant's financial ability to pay fine Section 106E(3), Summary Proceedings Act 1957 TO: Every Constable Full Name: Address and Occupation: (hereinafter called the Defendant) was on the day of 19 convicted of by the District Court at and was ordered to pay: Fine \\$ Court costs \\$ Other costs \\$ The Defendant has made default in the payment of the said sums. Because of this default a Judge has directed that the Defendant be brought before a District Court Judge for the purpose of determining the Defendant's financial ability to pay the said sums and whether it is appropriate that a warrant of commitment be issued in respect of the Defendant for non-payment of the fine. Accordingly, you are directed, unless the total amount stated below is sooner paid, to arrest the Defendant and bring the Defendant before a District Court Judge as soon as possible to enable such determination to be made. Amount unpaid\\$ Enforcement fee\\$ Total\\$ Dated at this day of 19. District Court Judge/(Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Forms 23 to 32A were substituted by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 32AA was inserted by regulation 2(3) Summary Proceedings Regulations 1958, Amendment No 23 (SR 1993/252).
+
+</details>
+
+<a id="DLM11911"></a>
+
+### 32B
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11913"></a>
+
+### 32C
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11915"></a>
+
+### 32D
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11917"></a>
+
+### 32E
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11919"></a>
+
+### 32F
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11921"></a>
+
+### 32G
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11923"></a>
+
+### 32H
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11925"></a>
+
+### 32I
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11927"></a>
+
+### 32J
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11929"></a>
+
+### 33
+
+<details><summary>Amendment history</summary>
+
+- Forms 32B to 33 were revoked, as from 1 November 1987, by regulation 3(2) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11931"></a>
+
+### 34
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.34_gph.186_v1.jpg) No/19 Notice of appeal by way of case stated on a question of law only Section 107, Summary Proceedings Act 1957
+
+Title of original proceedings:  \_\_\_\_  *v*  \_\_\_\_
+
+Offence (*or* nature of complaint):  \_\_\_\_
+
+Place where dealt with:  \_\_\_\_
+
+Date of decision:  \_\_\_\_
+
+Sentence (*or* order):  \_\_\_\_
+
+Name and address of appellant:  \_\_\_\_
+
+Name and address of respondent:  \_\_\_\_
+
+- (1.) I, the above-named appellant, hereby give notice that I intend to appeal to the High Court by way of case stated against the above determination as being erroneous in point of law.
+- (2.) I have a (no) solicitor acting for me. (His name and address are:  \_\_\_\_ ).
+- (3.) I (do not) wish to be granted bail.
+
+Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
+
+|  |
+| --- |
+| \_\_\_\_ |
+| Signature of Appellant |
+
+To the Registrar of the District Court at  \_\_\_\_
+
+(This notice must be filed in duplicate.)
+
+|  |
+| --- |
+| \[*Not printed*\] |
+
+<a id="DLM11933"></a>
+
+### 35 Case stated on appeal from determination of District Court
+
+###### Section [107(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312658), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.35_parag.187_gph.188_v1.jpg) In the High Court of New Zealand District Registry In the matter of an appeal from a determination of the District Court at Between , Informant. (Complainant). And , Defendant. THE information (complaint) alleged that \[Here set out the charge or matter of complaint.\] The defendant pleaded not guilty, and after hearing the parties and the evidence adduced by them, on the day of 19, I (we) \[Here state nature of decision\]. The defendant (or informant or complainant) within 14 days after the determination, filed in the office of the District Court at a notice of his intention to appeal by way of case stated for the opinion of this Honourable Court on a question of law only; and I (we) therefore state the following case: It was proved (or admitted) upon the hearing that \[Here state the facts\]. I (we) determined that \[Here state grounds of determination on which appeal is based\]. The question for the opinion of the Court is whether my (our) decision was erroneous in point of law. District Court Judge (or Justice(s) of the Peace or Community Magistrate(s)) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 35 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice(s) of the Peace”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM11936"></a>
+
+### 36
+
+reg [2](#DLM11401)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.36_gph.191_v1.jpg) No/19 Notice of general appeal Section 116, Summary Proceedings Act 1957
+
+Title of original proceedings:  \_\_\_\_  *v*  \_\_\_\_
+
+Offence (*or* nature of complaint):  \_\_\_\_
+
+Place where dealt with:  \_\_\_\_
+
+Date of decision:  \_\_\_\_
+
+Sentence (*or* order):  \_\_\_\_
+
+Name and address of appellant:  \_\_\_\_
+
+Name and address of respondent:  \_\_\_\_
+
+- (1.) I, the above-named appellant, hereby give notice that I intend to appeal to the High Court against my conviction (*or* my sentence, *or* my conviction and sentence, *or* the order made against me, *or* the order made against me and the amount of the order, *or* the amount of the order made against me) on the grounds set out in paragraph 4 below.
+- (2.) I have a (no) solicitor acting for me.
+
+  (His/her name and address are:  \_\_\_\_ ).
+
+- (3.) I (do not) wish to be granted bail.
+- (4.) The grounds of my appeal are: (*Specify*).
+
+|  |
+| --- |
+| *or* |
+
+- (1.) I, the above-named appellant, being the informant in the proceedings referred to above, hereby give notice that I intend to appeal to the High Court against the sentence passed on the conviction of the defendant in those proceedings.
+- (2.) The Solicitor-General has consented to the bringing of this appeal.
+- (3.) The grounds of my appeal are: (*Specify*).
+
+|  |
+| --- |
+| *or* |
+
+- (1.) I, the above-named appellant, having been ordered under section 206 of the Summary Proceedings Act 1957 to be committed to prison (*or* to pay a fine), hereby give notice that I intend to appeal to the High Court against the order made against me.
+- (2.) I have a (no) solicitor acting for me.
+
+  (His/her name and address are:  \_\_\_\_ ).
+
+- (3.) I (do not) wish to be granted bail.
+- (4.) The grounds of my appeal are: (*Specify*).
+
+|  |
+| --- |
+| *or* |
+
+- (1.) I, the above-named appellant, being—
+  - (\*(a) The applicant for an order under section 138(2)(a) (*or* section 138(2)(b) *or* section 140) of the Criminal Justice Act 1985; or
+  - (\*(b) The informant in proceedings in which an application for an order under section 138(2)(a) (*or* section 138(2)(b) *or* section 140) of the Criminal Justice Act 1985 was made,—
+
+hereby give notice that I intend to appeal to the High Court against the District Court's decision in respect of the application.
+
+- (2.) The grounds of my appeal are: (*Specify*).
+
+|  |
+| --- |
+| *or* |
+
+- (1.) I, the above-named appellant, being the defendant (*or* informant) in the proceedings referred to above, hereby give notice that I intend to appeal to the High Court against—
+  - (\*(a) The refusal to grant bail to me:
+  - (\*(b) The granting of bail to the defendant:
+  - (\*(c) The imposition of the following condition of bail: (*State condition of bail imposed*):
+  - (\*(d) The refusal to impose the following condition of bail: (*State condition of bail refused*):
+  - (\*(e) The variation (*or* revocation *or* substitution) of the following condition of bail: (*State condition of bail varied or revoked or substituted*):
+  - (\*(f) The refusal to vary (*or* revoke *or* substitute) the following condition of bail: (*State condition of bail*).
+- (\*2.) I have a (no) solicitor acting for me.
+
+  (His/her name and address are:  \_\_\_\_ ).
+
+- (3.) The grounds of my appeal are: (*Specify*).
+
+Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_
+
+|  |
+| --- |
+| \_\_\_\_ |
+| Signature of Appellant |
+
+To the Registrar of the District Court at  \_\_\_\_
+
+|  |
+| --- |
+| (This notice must be filed in duplicate) |
+| \*Delete if inapplicable |
+
+<details><summary>Amendment history</summary>
+
+- Form 36 was substituted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 20 (SR 1992/70).
+
+</details>
+
+<a id="DLM11939"></a>
+
+### 37
+
+<details><summary>Amendment history</summary>
+
+- Form 37 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+- Form 37 was revoked, as from 1 January 2001, by regulation [3](../2000/249-summary-proceedings-amendment-regulations-2000.md#DLM13887) Summary Proceedings Amendment Regulations 2000 (SR 2000/249).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM11942"></a>
+
+### 38 Notice of abandonment of appeal
+
+###### Section [129](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM312951), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.38_parag.194_gph.195_v1.jpg) To the Registrar, High Court, , and to the Respondent. , Appellant. v , Respondent. I, \[Full name\], having on given to the Registrar of the District Court at notice of my intention to appeal to the High Court against \[Here state determination appealed against\] hereby give you notice that I do not intend to prosecute the appeal and that I abandon all further proceedings thereon as from this date. Dated at this day of 19 Signature: Witness to signature: \[Address\] \[Occupation\]
+
+<a id="DLM11944"></a>
+
+### 39
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.39_gph.197_v1.jpg) No/19 Warrant to arrest defendant who is to be proceeded against by indictment Section 147, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) ON the day of 19 an information was laid that \[Full name\] of \[Address, occupation\] (hereinafter called the defendant), at on \[Here set out alleged offence\]. I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible. Dated at this day of 19. District Court Judge (or Justice of the Peace or Community Magistrate or Registrar (not being a constable))
+
+<details><summary>Amendment history</summary>
+
+- Form 39 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11947"></a>
+
+### 40
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.40_gph.200_v1.jpg) No. /19 Warrant to arrest defendant who does not attend preliminary hearing following summons Section 148, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) ON the day of 19 an information was laid that \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), at on \[Here set out the alleged offence\]. The defendant, having been served with a summons issued against him pursuant to section 147 of the Summary Proceedings Act 1957, did not attend personally this day at o'clock at this Court, being the time and place mentioned in the summons (or being the time and place to which the preliminary hearing was adjourned). I (WE) DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible. Dated at this day of 19 District Court Judge (or Justices of the Peace or Community Magistrates) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 40 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+
+</details>
+
+<a id="DLM11950"></a>
+
+### 41 Depositions of witnesses at preliminary hearing
+
+###### Sections [161](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313196) and [165](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313507), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+THE evidence of \[*Full names of witnesses*\] taken this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  before the District Court at  \_\_\_\_  presided over by  \_\_\_\_  District Court Judge (*or* Justices of the Peace *or* Community Magistrates) in the presence of \[*Full name of defendant*\] who is charged with the offence(s) set out in the attached information(s) follows:
+
+|  |
+| --- |
+| \_\_\_\_ |
+| District Court Judge |
+| (*or* Justices of the Peace *or* Community Magistrates) |
+
+<details><summary>Amendment history</summary>
+
+- Form 41 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+
+</details>
+
+<a id="DLM11952"></a>
+
+### 42 Committal of defendant to the High Court for trial or sentence
+
+###### Section [168](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313513), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.42_parag.205_gph.206_v1.jpg) ON the day of 19, \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), appeared before the District Court at charged with the offence(s) set out in the information(s) numbered to attached hereto. \* The defendant pleaded guilty under section 153A of the Summary Proceedings Act 1957 to the offence(s) set out in the information(s) numbered to attached hereto. \* The written statements numbered 1 to attached hereto were admitted in evidence under section 173A of the Summary Proceedings Act 1957. Pursuant to section 160A of the Summary Proceedings Act 1957 the Court did not consider the evidence. \* The written statements numbered 1 to attached hereto were admitted in evidence under section 173A of the Summary Proceedings Act 1957. After the charge(s) was (were) read to the defendant the \[number\] witnesses whose names are set out in their respective depositions gave on oath in my (our) presence and in the presence of the defendant the evidence set out in the depositions the pages of which are numbered 1 to attached hereto. The defendant (or his counsel, Mr ) was given full opportunity to cross-examine each witness, and any cross-examination is included in the depositions. The evidence of each witness was read over to the witness in the presence of the defendant and each page was then signed by the witness and by me (us). \* The information having been amended the amended charge was read to the defendant immediately after all the evidence for the informant had been given. \* After completion of the evidence the caution set out in section 163(2) of the Summary Proceedings Act 1957 was addressed to the defendant, who answered as follows: \* The statement contained in section 168(1)(a) of the Summary Proceedings Act 1957 was then addressed to the defendant, who answered as follows: The defendant was then committed to the High Court at for sentence\*/trial\* on the charge(s) set out in the information(s) numbered to attached hereto. District Court Judge (or Justices of the Peace or Community Magistrates) \*Delete if inapplicable
+
+<details><summary>Amendment history</summary>
+
+- Form 42 was amended by regulation 4(1) Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116) and substituted by regulation 4(1)(f) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
+- Form 42 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+
+</details>
+
+<a id="DLM11956"></a>
+
+### 43
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.43_gph.209_v2.jpg) No/19 Warrant of commitment of defendant committed for trial or for sentence Section 171, Summary Proceedings Act 1957 To every constable (or To \[Full name\], constable), and to the Superintendent of the prison at AT the preliminary hearing of a charge (charges) against \[Full name\] (hereinafter called the defendant), of , \[Here set out the substance of the charge(s)\] the defendant was, pursuant to the provisions of the Summary Proceedings Act 1957, this day committed by me (us) to the High Court for trial (sentence). I (WE) DIRECT YOU, the said constable(s), to deliver the defendant to the prison at , and you, the said Superintendent, to receive the defendant into your custody and to detain him pending his trial (or his being brought up for sentence). Dated at this day of 19 District Court Judge (or Justice of the Peace) \[Back\] CERTIFICATE OF CONSENT TO BAIL BY COMMITTING DISTRICT COURT JUDGE OR JUSTICES I (WE) hereby certify that I (we) consent to the defendant's being bailed in the sum of with surety (sureties) in the sum of (each) subject to the following condition(s): : District Court Judge (or Justices of the Peace or Community Magistrates) Memorandum for the Superintendent, The within-named is to stand his trial at the High Court at Registrar, District Court //19
+
+<details><summary>Amendment history</summary>
+
+- Form 43 was amended by regulation 4(2) Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116) by substituting the memorandum for the Superintendent.
+- Form 43 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+- Form 43 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11961"></a>
+
+### 43A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.43a_gph.212_v1.jpg) No/19 Order for person's detention in psychiatric hospital pending trial Section 171, Summary Proceedings Act 1957 To every constable (or To \[Full name\], constable), and to the Superintendent of the hospital: AT the preliminary hearing of a charge (or charges) against \[Full name\] (hereinafter called the defendant), of \[Here set out the substance of the charge(s)\] the defendant was, pursuant to the provisions of the Summary Proceedings Act 1957, this day committed by me (us) to the High Court for trial. I am (or WE are) satisfied, on the production of a certificate (or certificates) by 2 medical practitioners, that the defendant is mentally disordered within the meaning of the Mental Health Act 1969 and that his mental condition requires that in his own interest he should be detained in a psychiatric hospital within the meaning of that Act instead of in a prison, and have made an order for his detention pending his trial. I (or WE) direct you, the said constable(s), to deliver the defendant the hospital, and you, the said Superintendent, to receive the defendant into your custody and to detain him pending his trial. Dated at this day of 19 District Court Judge (or Justices of the Peace or Community Magistrates) MEMORANDUM: The defendant is to stand his trial at the High Court at Registrar, District Court //19 \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 43A was inserted, as from 1 April 1970, by regulation 3 Summary Proceedings Regulations 1958, Amendment No 6 (SR 1970/52).
+- Form 43 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+
+</details>
+
+<a id="DLM11965"></a>
+
+### 44
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.44_gph.215_v1.jpg) No/19 Notice of intention to take deposition of witness after defendant's committal for trial Section 178, Summary Proceedings Act 1957 To \[Full name\], of \[Address, occupation\]. In the matter of the prosecution of \[State name of defendant and nature of charge\]. TAKE NOTICE that an order has been made by a District Court Judge, on my application, that the evidence of \[Full name\], of \[Address, occupation\], is to be taken at on day, the day of 19, at am (pm). (\*You are required to attend, and you or your counsel or solicitor may cross-examine the witness.) Dated at this day of 19 Signature of party giving notice \*Delete if notice given by defendant. \[Not printed\]
+
+<a id="DLM11967"></a>
+
+### 45
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.45_gph.217_v1.jpg) CR No: Notice to witness to attend High Court Section 181, Summary Proceedings Act 1957 To \[Full name\], of \[Address, occupation\]. TAKE NOTICE that in the event of \[Full name of defendant\] (hereinafter called the defendant) being committed for trial on a charge of you will be required, as a witness, to attend at the High Court at at such time and on such day or days as are notified to you in writing by a constable. Once the case has begun you will be required to attend from day to day until the hearing of the case is completed or you are sooner released by the Court. If you change your address in the meantime you should notify the Police or the Registrar of the High Court of your new address. If at the conclusion of the preliminary hearing the defendant is discharged this notice will be cancelled and a notice of cancellation will be given to you either by personal delivery or by registered letter addressed to your last-known place of residence. Dated at this day of 19 District Court Judge (or Justices of the Peace or Community Magistrates or Registrar) NOTE—This notice has the same effect as if it were a summons issued out of the High Court. A person who disobeys a witness summons is punishable for contempt of Court.
+
+<details><summary>Amendment history</summary>
+
+- Form 45 (as substituted by regulation 5 Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116)) was substituted, and Form 45A was inserted, by regulation 3(1)(g) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Form 45 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+
+</details>
+
+<a id="DLM11971"></a>
+
+### 45A
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.45a_gph.220_v1.jpg) CR No Notice of cancellation of notice to witness to attend High Court Section 181(6), Summary Proceedings Act 1957 To \[Full name\], of \[Address, occupation\]. TAKE NOTICE— (a) That at the conclusion of the preliminary hearing of a charge of , the defendant, \[Full name of defendant\] was discharged; and (b) That the notice requiring you to attend at the High Court is deemed to be cancelled. YOU are no longer required to attend at the High Court at to give evidence on the charge set out above. Dated at this day of 19 Registrar
+
+<details><summary>Amendment history</summary>
+
+- Form 45 (as substituted by regulation 5 Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116)) was substituted and form 45A was inserted by regulation 3(1)(g) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Form 45A was amended by regulation 4(1)(g) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93) by omitting the words “(which was handed to you at the completion of your evidence)”.
+
+</details>
+
+<a id="DLM11975"></a>
+
+### 46 Warrant for arrest of High Court witness about to leave New Zealand
+
+###### Section [185(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313728), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.46_parag.222_gph.223_v1.jpg) To every constable: (Or To \[Full name\], constable:) \[Full name\], of \[Address, occupation\] (hereinafter called the witness), has been summoned (or has been served with a notice to attend at the High Court) to give evidence in the case of \[Full name\] who was committed to the sittings of the High Court at commencing on for trial on a charge of . I am satisfied on oath that the witness is about to leave New Zealand. I DIRECT YOU to arrest the witness and bring him before a District Court Judge as soon as possible. Dated at this day of 19 District Court Judge (or Justice of the Peace) or Community Magistrate \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 46 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11978"></a>
+
+### 47 Warrant of commitment of High Court witness about to leave New Zealand
+
+###### Section [185(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313728), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.47_parag.225_gph.226_v2.jpg) To every constable (or To \[Full name\], constable), and to the Superintendent of the prison at \[Full name\], of \[Address, occupation\] (hereinafter called the witness), was summoned (or was served with a notice to attend at the High Court) to give evidence at the trial of \[Full name\] who was committed to the sittings of the High Court at commencing on for trial on a charge of I am satisfied that the witness is about to leave New Zealand and that the ends of justice would thereby be defeated. I DIRECT YOU, the said constable(s), to deliver the witness to the prison at , and you, the said Superintendent, to receive the witness into your custody and to detain him until the trial of the said unless he enters into a bond in the sum of with sureties in the sum of each to secure his attendance at the trial. Dated at this day of 19 District Court Judge \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 47 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” in both places where it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM11981"></a>
+
+### 48
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.48_gph.228_v1.jpg) CR No Bond for keeping the peace Section 187, Summary Proceedings Act 1957 \[Full name\], Complainant. \[Full name\], Defendant. COMPLAINT was made by \[Full name of complainant\] against \[Full name of defendant\] that \[Here set out grounds of complaint\]. On an order was made by the District Court at that the defendant enter into a bond as follows to keep the peace: I, \[Full name\], of \[Address, occupation\], the defendant, bind myself to perform the following obligations, to keep the peace towards the complainant and to refrain from doing the act feared by the complainant (or from repeating the conduct complained of) (or from doing the act threatened) for the space of from this date. And I, the defendant, acknowledge myself bound to forfeit to the Crown the sum of $ (and I (we) \[Full name(s), address(es) and occupation(s)\], the surety(ies) acknowledge(s) myself (ourselves) bound to forfeit to the Crown the sum of $ (each)) in the event that the defendant fails to perform any of his obligations under this bond. , Defendant. , Surety (or Sureties). Taken before me at this day of 19 District Court Judge (or Justice of the Peace or Registrar) NOTICE OF BOND Section 187(3), Summary Proceedings Act 1957 To the above-mentioned defendant and to the above-mentioned surety (sureties): TAKE NOTICE that if the defendant fails to keep the peace or to perform any of his other obligations under that bond, then you, the defendant, will forfeit the sum of $ (and you, the surety (sureties), will forfeit the sum of $ (each)).
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.48_gph.334_v1.jpg) Dated at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 48 was substituted by regulation 3(1)(h) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
+- Form 48 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11986"></a>
+
+### 49 Special constable's oath
+
+###### Section [192](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313771), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.49_parag.230_gph.231_v1.jpg) I, \[Full name\], swear that I will well and truly serve our Sovereign Lady the Queen in the office of special constable at and the neighbourhood thereof, without fear or favour, affection or ill will, and that I will to the best of my ability cause the peace to be kept and preserved, and prevent all offences against the persons and properties of Her Majesty's subjects, and that while I continue to hold the said office I will to the best of my skill and knowledge discharge all the duties thereof faithfully according to law. So help me God. worn at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar) \[Not printed\]
+
+<details><summary>Amendment history</summary>
+
+- Form 49 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11989"></a>
+
+### 50
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.50_gph.234_v1.jpg) No/19 Search warrant Section 198, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) I AM satisfied on an application in writing made on oath (or on an application made on oath orally, the grounds for which I have noted in writing) that there is reasonable ground for believing that there is (are) in \[Here describe building, aircraft, ship, carriage, vehicle, box, receptacle, premises, or place\] the following thing(s), \[Here insert description of the things to be searched for\] upon or in respect of which an offence of \[State offence, being an offence punishable by imprisonment\] has been or is suspected of having been committed (or which there is reasonable ground to believe will be evidence as to the commission of an offence of \[State offence, being an offence punishable by imprisonment\]) (or which there is reasonable ground to believe is intended to be used for the purpose of committing an offence of \[State offence, being an offence punishable by imprisonment\]). This is to authorise you at any time or times within one month from the date of this warrant to enter and search the said with such assistants as may be necessary, and if necessary to use force for making entry, whether by breaking open doors or otherwise, and also to break open the box (receptacle) (or any box or receptacle therein or thereon) by force if necessary; and also to seize any thing upon or in respect of which the offence has been or is suspected of having been committed (or any thing which there is reasonable ground to believe will be evidence as to the commission of the offence) (or any thing which there is reasonable ground to believe is intended to be used for the purpose of committing the offence). Dated at this day of 19. District Court Judge (or Justice of the Peace or Community Magistrate or Registrar (not being a constable))
+
+<details><summary>Amendment history</summary>
+
+- Form 50 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM11992"></a>
+
+### 51
+
+reg [6(1)](#DLM11444)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.51_gph.237_v1.jpg) No/19 Application to take evidence Sections 31, 32, and 174, Summary Proceedings Act 1957 \[Full name\], Informant (or Complainant) \[Full name\], Defendant. I, THE above-named defendant (or informant or complainant) hereby apply to the District Court at for an order for the taking of the evidence of (myself and) \[State full name, address, and occupation of any person whose evidence is desired to be taken\] at the District Court at The grounds of my application are: Dated at this day of 19. (Solicitor for) defendant (or informant or complainant) To the Registrar of the District Court at and To the above-named informant (or complainant or defendant). This application is filed by , whose address for service is at
+
+<a id="DLM11994"></a>
+
+### 52
+
+reg [8](#DLM11447)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.52_gph.239_v1.jpg) No/19 Order for taking evidence Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) IT is ordered that the evidence of (the defendant and) , of , on behalf of the defendant (or informant or complainant), whose address for service is at , be taken before the District Court (or the Registrar of the District Court), at (or before , District Court Judge) (and it is further ordered that the hearing of these proceedings be adjourned to the day of 19 at am (pm)). Dated at this day of 19. Registrar To the Registrar of the District Court at
+
+<a id="DLM11996"></a>
+
+### 53
+
+reg [10(1)](#DLM11449)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.53_gph.241_v1.jpg) No/19 Notice of time and place for examination Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) TAKE NOTICE that day, the day of 19, at am (pm), has been appointed as the time and the District Court at as the place for the taking of the evidence of (the defendant and) of Dated at this day of 19 Registrar To the above-named informant (or complainant) and To the above-named defendant and To the Registrar of the District Court at
+
+<a id="DLM11998"></a>
+
+### 54
+
+reg [13(2)](#DLM11453)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.54_gph.243_v1.jpg) No/19 Evidence of witnesses examined otherwise than at hearing Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) EVIDENCE of witnesses taken at the District Court at (being the examining Court) on day, the day of 19, before the undersigned. Examining District Court Judge (or Justice(s) or Registrar appears for the informant (or complainant). appears for the defendant. NOTE—The depositions should be typewritten on separate sheets, which should be attached securely to this form. Commence the evidence of each witness with the words This deponent on his oath says:. Each page must be signed by the witness, and by the examining District Court Judge or Justice(s) or Community Magistrate(s) or Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Form 54 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM12101"></a>
+
+### 55 Sequel to Form 54
+
+reg 13(2)
+
+###### Sections [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612), [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), and [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+
+THE foregoing depositions of  \_\_\_\_ , written on  \_\_\_\_  sheets of paper numbered consecutively 1 to  \_\_\_\_  and now fixed together and signed by me (us), were taken and sworn before me (us) in accordance with the Summary Proceedings Regulations 1958 at  \_\_\_\_  on this  \_\_\_\_  day of  \_\_\_\_  \_\_\_\_  19 \_\_\_\_
+
+|  |
+| --- |
+| \_\_\_\_ |
+| Examining District Court |
+| Judge |
+| (*or* Justice(s) *or* Community Magistrate(s) *or* Registrar) |
+
+<details><summary>Amendment history</summary>
+
+- Form 55 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM12103"></a>
+
+### 56
+
+reg [14](#DLM11455)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.56_gph.249_v1.jpg) No/19 Certificate of non-appearance Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) IT is hereby certified that the order to take the evidence of (the defendant) and was called in Court this day, but the defendant (or informant or complainant) failed to appear (or to proceed with the examination). Dated at this day of 19 Examining District Court Judge (or Justice(s) or Community Magistrate(s) or Registrar)
+
+<details><summary>Amendment history</summary>
+
+- Form 56 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
+
+</details>
+
+<a id="DLM12106"></a>
+
+### 57 Application to correct irregularities in proceedings for
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.57_gph.12_v1.jpg)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.2006_265_end_sch_frm.57_gph.13_v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Forms 57 to 62 were inserted by regulation 3(3) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 57 was substituted, as from 10 October 2006, by regulation [9](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407111) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM12111"></a>
+
+### 58 Notice of time and place for examination
+
+reg [15H(1)](#DLM11492)
+
+<details><summary>Amendment history</summary>
+
+- Forms 57 to 62 were inserted by regulation 3(3) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Forms 58 and 59 were revoked, as from 1 November 1998, by regulation [15](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261550) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+<a id="DLM12114"></a>
+
+### 59 Notice of decision on application for extension of time to pay fine
+
+reg [15J](#DLM11499)
+
+<details><summary>Amendment history</summary>
+
+- Forms 57 to 62 were inserted by regulation 3(3) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Forms 58 and 59 were revoked, as from 1 November 1998, by regulation [15](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292).
+
+</details>
+
+<a id="DLM12117"></a>
+
+### 60
+
+reg [15N](#DLM11617)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.60_gph.257_v2.jpg) CR No Superintendent's receipt for a prisoner Summary Proceedings Act 1957 I CERTIFY that \[Full name of prisoner\] was this day delivered by \[Name of bailiff or constable\] into my custody in this institution, together with a warrant of commitment issued from the District Court at Superintendent, Prison
+
+<details><summary>Amendment history</summary>
+
+- Forms 57 to 62 were inserted by regulation 3(3) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Form 60 was amended, as from 30 June 2002, by regulation [7(5)](../2002/182-summary-proceedings-amendment-regulations-2002.md#DLM134011) Summary Proceedings Amendment Regulations 2002 (SR 2002/182) by omitting the words “(Corrective Training Institution)”.
+- The heading to form 60 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “MANAGER'S” for the word “SUPERINTENDENT'S”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Form 60 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+
+</details>
+
+<a id="DLM12123"></a>
+
+### 61
+
+reg [15P(1)](#DLM11626)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.61_gph.260_v1.jpg) CR No Application (general form) Summary Proceedings Act 1957 TO: The Registrar of the District Court at I, of apply for \[Here state order or other action sought\]. The application is made under \[Here stateenactment and provision authorising order or other action sought\] and relates to \[Here describe proceedings to which application relates, giving CR number if known\]. The grounds for this application are Dated at this day of 19 Signature of Applicant
+
+<details><summary>Amendment history</summary>
+
+- Forms 57 to 62 were inserted by regulation 3(3) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+
+</details>
+
+<a id="DLM12126"></a>
+
+### 62
+
+reg [15P(2)](#DLM11626)
+
+![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.62_gph.263_v1.jpg) CR No Notice of hearing of application Summary Proceedings Act 1957 To: \[Full name\] of \[Address\] TAKE NOTICE: (a) That an application by \[State name of applicant\] relating to \[Describe proceedings\] was received at this Court on the day of 19. A copy of the application is attached to this notice: (b) That the day of 19, at am (pm), has been appointed as the time and the District Court at as the place for the hearing of the application. Dated at this day of 19 Registrar
+
+<details><summary>Amendment history</summary>
+
+- Forms 57 to 62 were inserted by regulation 3(3) Summary Proceedings Regulations 1958, Amendment No 16 (SR\|1987/311).
+
+</details>
+
+<a id="DLM12129"></a>
+
+## Schedule 2 Court fees
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  | $ |
+| (1) | Filing any information or any notice of prosecution \_\_\_\_ |  | 30 |
+| (2) | Filing any copy of a reminder notice in respect of an infringement offence \_\_\_\_ |  | 30 |
+| (2A) | Providing particulars of a reminder notice in respect of an infringement offence where the reminder notice is deemed to have been filed in a Court under section [21(4C)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Act |  | 30 |
+| (3) | Hearing any information or charge \_\_\_\_ |  | 100 |
+| (4) | Copy of proceedings or judgment (other than a copy supplied to a party to the proceedings)— |  |  |
+|  | (a) | Not exceeding 5 pages \_\_\_\_ | 15 |
+|  | (b) | Exceeding 5 pages but not exceeding 50 pages \_\_\_\_ | 30 |
+|  | (c) | Exceeding 50 pages but not exceeding 75 pages \_\_\_\_ | 40 |
+|  | (d) | Exceeding 75 pages \_\_\_\_ | 50 |
+| (5) | Certified copy of entry in criminal records \_\_\_\_ |  | 30 |
+| (6) | Application for removal of disqualification or for partial exemption from disqualification under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) \_\_\_\_ |  | 150 |
+| (7) | For faxing documents at the request of a party (except where documents have to be faxed for operational reasons), $2.00 plus, per page faxed, $1.00 |  |  |
+| (8) | For enforcement of a fine, in accordance with regulation [15K](#DLM11602) |  | 100 |
+| NOTE—<br>- (1) Where under an enactment several offences are charged in 1 information (not being offences charged in the alternative), the fees to be taken are to be assessed as if a separate information had been laid in respect of each offence charged.<br>- (2) The fees prescribed by these regulations are not to be taken in proceedings under the Family Proceedings Act 1980, or in proceedings by way of complaint or in proceedings under Part [5](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313128) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742). |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 was substituted by regulation 3(1) Summary Proceedings Regulations 1958, Amendment No 9 (SR 1978/195), and substituted again by regulation 3 Summary Proceedings Regulations 1958, Amendment No 19 (SR 1991/189), and was amended by regulation 3 Summary Proceedings Regulations 1958, Amendment No 20 (SR 1992/141) by substituting the expression “70” for the expression “60” in item (3), by substituting item (4), and by inserting item (7).
+- Schedule 2 was substituted, as from 1 January 1998, by regulation [4](../1997/322-summary-proceedings-amendment-regulations-1997.md#DLM242658) Summary Proceedings Amendment Regulations 1997 (SR 1997/322).
+- Item 2 was amended, as from 1 July 1998, by regulation [2](../1998/133-summary-proceedings-amendment-regulations-no-2-1998.md#DLM249546) Summary Proceedings Amendment Regulations (No 2) 1998 (SR 1998/133), by substituting “30” for “25”.
+- Item 2A was inserted, as from 1 March 2007, by regulation [9](../2006/396-summary-proceedings-amendment-regulations-no-2-2006.md#DLM423961) Summary Proceedings Amendment Regulations (No 2) 2006 (SR 2006/396).
+- Item 6 was amended, as from 1 July 1998, by regulation [2](../1998/133-summary-proceedings-amendment-regulations-no-2-1998.md#DLM249546) Summary Proceedings Amendment Regulations (No 2) 1998 (SR 1998/133), by substituting “150” for “140”.
+- Item 8 was inserted, as from 10 October 2006, by regulation [10](../2006/265-summary-proceedings-amendment-regulations-2006.md#DLM407112) Summary Proceedings Amendment Regulations 2006 (SR 2006/265).
+
+</details>
+
+<a id="DLM12137"></a>
+
+## Schedule 3
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 was revoked by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM12139"></a>
+
+## Schedule 4 Regulations and orders revoked
+
+Reg [16](#DLM11646)
+
+|  |  |
+| --- | --- |
+| Title | Serial Number |
+| The Summary Penalties Regulations 1940 \_\_\_\_ | 1940/89 |
+| The Justices of the Peace Act Fees Order 1952 \_\_\_\_ | 1952/201 |
+| The Justices of the Peace Regulations 1956 \_\_\_\_ | 1956/164 |
+| The Traffic Offences Order 1957 \_\_\_\_ | 1957/88 |
+
+T J SHERRARD,
+
+Clerk of the Executive Council.
+
+*Certified for the purposes of section 7 of the Regulations Act 1936, this 28 day of March 1980.*
+
+J K McLAY, Attorney-General.
+
+Issued under the authority of the Regulations Act 1936.
+
+Date of notification of principal regulations in *Gazette*: 20 March 1958.
