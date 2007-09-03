@@ -9,7 +9,7 @@ assent: "1988-10-26"
 
 # Hamilton City Council (Gas) Empowering Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/local/1988/6/en/1988-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/local/1988/6/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 October 1988
 
@@ -29,13 +29,13 @@ This Act may be cited as the Hamilton City Council (Gas) Empowering Act 1988.
 
 In this Act, unless the context otherwise requires,—
 
-“Company” means Natural Gas Waikato Limited:
+**Company** means Natural Gas Waikato Limited
 
-“Council” means the Hamilton City Council.
+**Council** means the Hamilton City Council.
 
 <a id="DLM78783"></a>
 
-#### 3 Council may subscribe for shares, etc., in Natural Gas Waikato Limited, etc.
+#### 3 Council may subscribe for shares, etc, in Natural Gas Waikato Limited, etc
 
 (1) The Council may from time to time, either alone or jointly with any other person or persons,—
 
@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Council may sell its gas undertaking to the company, whether or not it holds shares, stock, or interests in the company.
 
-(3) In subsection (2) of this section, the term “gas undertaking” includes all assets of the Council’s gas undertaking, the underground gas reticulation system, all regulating stations and in-service metering pipes, valves, meters for the distribution of gas, and all stock in trade (including spares), appliances, vehicles, traders, plant, fittings (other than fixtures) and office equipment, all assets used in or ancillary to its gas undertaking, its franchise held under the Gas Act 1982 and the interest of the Council under the joint venture agreement between the Council and the Huntly Borough Council dated the 14th day of July 1981; but does not include the electricity undertaking of the Council which was amalgamated with the gas undertaking of the Council by the Hamilton City Gasworks and Electricity Empowering Act 1952.
+(3) In subsection [(2)](#DLM78783) of this section, the term **gas undertaking** includes all assets of the Council's gas undertaking, the underground gas reticulation system, all regulating stations and in-service metering pipes, valves, meters for the distribution of gas, and all stock in trade (including spares), appliances, vehicles, trailers, plant, fittings (other than fixtures) and office equipment, all assets used in or ancillary to its gas undertaking, its franchise held under the Gas Act 1982 and the interest of the Council under the joint venture agreement between the Council and the Huntly Borough Council dated the 14th day of July 1981; but does not include the electricity undertaking of the Council which was amalgamated with the gas undertaking of the Council by the Hamilton City Gasworks and Electricity Empowering Act 1952.
 
 <a id="DLM78785"></a>
 
@@ -54,7 +54,7 @@ If the Council holds any shares, stock, or interests in the company, the Council
 
 <a id="DLM78786"></a>
 
-#### 5 Council may enter into agreements, etc.
+#### 5 Council may enter into agreements, etc
 
 The Council may from time to time enter into and execute agreements, contracts, deeds, and other instruments for the purposes of this Act, and do all other things that are reasonably necessary for those purposes.
 
@@ -70,14 +70,14 @@ The powers conferred on the Council by this Act are in addition to any other pow
 
 (1) If the Council holds any shares, stock, or interests in the company, it shall be the duty of the company to cause annual financial statements in respect of its operations to be prepared as soon as practicable after its annual balance date.
 
-(2) The Council shall ensure that, in respect of every contract or arrangement entered into under this Act, annual financial statements are prepared as soon as practicable after the company’s annual balance date while the contract or arrangement remains in force.
+(2) The Council shall ensure that, in respect of every contract or arrangement entered into under this Act, annual financial statements are prepared as soon as practicable after the company's annual balance date while the contract or arrangement remains in force.
 
-(3) The financial statements prepared pursuant to subsection (1) of this section—
+(3) The financial statements prepared pursuant to subsection [(1)](#DLM78788) of this section—
 
 - (a) Shall be audited by the Audit Office if the company is controlled directly or indirectly by the Council by means of the Council having the right to exercise 50 percent or more of the voting rights attached to its issued share capital or having the right to control 50 percent or more of the votes on the appointment of its directors; and
 - (b) In any other case, shall be audited by either the Audit Office or a member of the New Zealand Society of Accountants, as the members of the company determine.
 
-(4) The financial statements prepared pursuant to subsection (2) of this section in respect of any contract or arrangement entered into by the Council—
+(4) The financial statements prepared pursuant to subsection [(2)](#DLM78788) of this section in respect of any contract or arrangement entered into by the Council—
 
 - (a) Shall be audited by the Audit Office if the terms of the contract or arrangement provide that—
   - (i) The combined value of the financial contributions to the company of parties that are local authorities, public bodies, Government departments, or the Crown is 50 percent or more of the total financial contributions of all the parties; or
@@ -101,7 +101,7 @@ The powers conferred on the Council by this Act are in addition to any other pow
 
 #### 8 Huntly Borough Council may sell interest in gas undertaking
 
-The Huntly Borough Council is hereby empowered to sell, on such terms as it thinks fit, its one-half interest in the joint venture gas undertaking held under an agreement between the Council and the Huntly Borough Council dated the 14th day of July 1981 for the supply of natural gas to consumers in the district of the Huntly Borough Council, including all the underground gas reticulation system, together with all regulating stations and in-service metering, and all the gas general stock in store, and the franchise held in respect of that undertaking under Part II of the Gas Act 1982.
+The Huntly Borough Council is hereby empowered to sell, on such terms as it thinks fit, its one-half interest in the joint venture gas undertaking held under an agreement between the Council and the Huntly Borough Council dated the 14th day of July 1981 for the supply of natural gas to consumers in the district of the Huntly Borough Council, including all the underground gas reticulation system, together with all regulating stations and in-service metering, and all the gas general stock in store, and the franchise held in respect of that undertaking under Part 2 of the Gas Act 1982.
 
 <a id="DLM78790"></a>
 
