@@ -1,0 +1,384 @@
+---
+title: "High Court Fees Regulations 2001"
+work: "secondary-legislation/pco-drafted/2001/310"
+number: "SR 2001/310"
+gazetted: "2001-10-11"
+---
+
+<a id="DLM87818"></a>
+
+# High Court Fees Regulations 2001
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/310/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+These regulations are administered in the Department for Courts.
+
+Pursuant to section [100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<a id="DLM87822"></a>
+
+#### 1 Title
+
+These regulations are the High Court Fees Regulations 2001.
+
+<a id="DLM87823"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 15 October 2001.
+
+<a id="DLM87824"></a>
+
+#### 3 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+**appeal** means an appeal under Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or Part [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules; and appellant has a corresponding meaning
+
+<details><summary>Amendment history</summary>
+
+- appeal: this definition was inserted, as from 24 November 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+
+</details>
+
+**concession rate proceeding** means any of the following proceedings:—
+
+- (a) an appeal to the Court under any enactment; or
+- (b) an application for review under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md); or
+- (c) a proceeding to which Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applies; or
+- (d) an originating application to which Part [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applies; or
+- (e) an application to which Part [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applies; or
+- (f) an application to put a company into liquidation to which Part [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applies.
+
+<details><summary>Amendment history</summary>
+
+- concession rate proceeding: this definition was inserted, as from 1 July 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166).
+
+</details>
+
+**Court** means the High Court
+
+**High Court Rules** means the rules from time to time set out in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act
+
+<details><summary>Amendment history</summary>
+
+- High Court Rules: this definition was inserted, as from 24 November 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+
+</details>
+
+**public law proceeding**
+
+<details><summary>Amendment history</summary>
+
+- public law proceeding: this definition was revoked, as from 1 July 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166).
+
+</details>
+
+**Registrar** means a Registrar of the Court; and includes a Deputy Registrar of the Court.
+
+**setting down date**, in relation to a proceeding on the standard track, means the setting down date determined for the proceeding under rule [434(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules
+
+<details><summary>Amendment history</summary>
+
+- setting down date: this definition was inserted, as from 24 November 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+
+</details>
+
+**standard track** means the standard track within the meaning of rule [426](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules
+
+<details><summary>Amendment history</summary>
+
+- standard track: this definition was inserted, as from 24 November 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+
+</details>
+
+**working day** has the same meaning as in rule [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+
+<details><summary>Amendment history</summary>
+
+- working day: this definition was inserted, as from 24 November 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+
+</details>
+
+<a id="DLM87852"></a>
+
+#### 4 Application
+
+(1) These regulations apply to civil proceedings in the Court.
+
+(2) Nothing in these regulations applies to applications under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 was substituted, as from 1 July 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166).
+
+</details>
+
+<a id="DLM87854"></a>
+
+#### 5 Fees of Court
+
+(1) The fees specified in the [Schedule](#DLM87877) are payable, and must be taken by the proper officer of the Court, in proceedings to which these regulations apply in respect of the matters so specified.
+
+(2) A fee prescribed by subclause [(1)](#DLM87854) in respect of a matter is not payable if another fee is payable in respect of that matter under any Act, regulation, Order in Council, or notice.
+
+(3) No fees other than those specified in the [Schedule](#DLM87877) are payable in the Court in respect of—
+
+- (a) any proceedings in the Court to which these regulations apply; or
+- (b) any caveat.
+
+(4) Subclause [(3)](#DLM87854) is subject to the [Sheriffs' Fees Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/34-sheriffs-fees-regulations-1988.md) and any provision contained in any Act, regulation, Order in Council, or notice that prescribes fees payable in the High Court.
+
+<a id="DLM87855"></a>
+
+#### 6 Power to waive fees
+
+(1) A person (the **applicant**) otherwise responsible for the payment of a fee required in connection with a proceeding or an intended proceeding may apply to a Registrar for a waiver of the fee.
+
+(2) The Registrar may waive the fee payable by the applicant if satisfied,—
+
+- (a) on the basis of 1 of the criteria specified in subclause [(3)](#DLM87855), that the applicant is unable to pay the fee; or
+- (b) that the proceeding,—
+  - (i) on the basis of 1 of the criteria specified in subclause [(4)](#DLM87855), concerns a matter of genuine public interest; and
+  - (ii) is unlikely to be commenced or continued unless the fee is waived.
+
+(3) For the purposes of these regulations, an applicant is unable to pay the fee sought to be waived if—
+
+- (a) the applicant has been granted legal aid in respect of the matter for which the fee is payable; or
+- (b) the applicant has not been granted legal aid in respect of the matter for which the fee is payable and the applicant—
+  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of **income-tested benefit** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
+  - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
+
+(4) For the purposes of these regulations, a proceeding that concerns a matter of genuine public interest is—
+
+- (a) a proceeding that has been or is intended to be commenced to determine a question of law that is of significant interest to the public or to a substantial section of the public; or
+- (b) a proceeding that—
+  - (i) raises issues of significant interest to the public or to a substantial section of the public; and
+  - (ii) has been or is intended to be commenced by an organisation that, by its governing enactment, constitution, or rules, is expressly or by necessary implication required to promote matters in the public interest.
+
+(5) An application under subclause [(1)](#DLM87855) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (3)(b)(ii) was substituted, as from 15 April 2003, by section [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) War Pensions Amendment Act 2003 (2003 No 18).
+- Subclause (3) was substituted, as from 1 July 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166).
+- Subclause (3)(b)(ii) was amended, as from 21 April 2005, by section [9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words “New Zealand Superannuation and Retirement Income Act 2001” for the words “New Zealand Superannuation Act 2001”.
+
+</details>
+
+<a id="DLM87860"></a>
+
+#### 7 Payment of fee may be postponed pending determination of application for waiver or review
+
+(1) A Registrar may, on application by a person who is awaiting the determination of an application under regulation [6(1)](#DLM87855) or section [100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act, postpone the payment of the fee to which the application relates until the date on which the person is notified of the determination.
+
+(2) A Registrar may exercise the power under subclause [(1)](#DLM87860) if satisfied that the person awaiting the determination of his or her application would be prejudiced if the matter to which the fee relates did not proceed before the determination.
+
+(3) An application under subclause [(1)](#DLM87860) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<a id="DLM87861"></a>
+
+#### 8 Recovery of postponed fee
+
+(1) This regulation applies to a fee (the **fee**) that has been postponed under regulation [7](#DLM87860).
+
+(2) If the effect of a determination under regulation [6](#DLM87855) or section [100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act is that the fee is not to be waived, the fee—
+
+- (a) must be paid, without delay, to the Registrar; and
+- (b) is recoverable as a debt due to the Crown in any court of competent jurisdiction.
+
+(3) Following a determination that has the effect referred to in subclause [(2)](#DLM87861), the person responsible for paying the fee may not take a step in the proceeding to which the fee relates unless the fee is paid.
+
+(4) This regulation has effect subject to regulation [7](#DLM87860) during any period that the question of the waiver of the fee is the subject of a pending application under section [100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+
+<a id="DLM87863"></a>
+
+#### 9 Power to refund fees
+
+(1) A Registrar may, on application made to him or her, refund a fee that has already been paid if satisfied that—
+
+- (a) No application, under regulation [6](#DLM87855), for a waiver of the fee was made; and
+- (b) the fee would have been waived, in accordance with regulation [6](#DLM87855), had that application been made; and
+- (c) the criteria that would have justified that waiver still apply at the date of the application for the refund.
+
+(2) An application under subclause [(1)](#DLM87863) must be made in a form approved for the purpose by the chief executive of the Department for Courts unless, in a particular case, the Registrar considers that an application in that form is not necessary.
+
+<a id="DLM87864"></a>
+
+#### 10 Fees payable by liquidators of companies without assets
+
+If the liquidator of a company gives a Registrar a certificate stating that the company has no immediately available assets out of which to pay the full fees for a proceeding or matter relating to the liquidation of the company, no fee (other than sheriffs' fees and the fee referred to in item 1 of the [Schedule](#DLM87877) for an application to put a company into liquidation) is payable in the High Court for that proceeding or matter.
+
+<a id="DLM87865"></a>
+
+#### 11 Payment of fees for determining setting down dates
+
+(1) The plaintiff in a proceeding on the standard track must pay the appropriate fee specified in item 6 of the [Schedule](#DLM87877) by the earlier of the following days:
+
+- (a) the working day before the commencement of the substantive hearing:
+- (b) the thirtieth working day after the setting down date for the proceeding.
+
+(2) Despite subclause [(1)](#DLM87865), the fee ceases to be payable if the Registrar is, before the day by which the fee must be paid, notified that the proceeding has been settled or discontinued or abandoned.
+
+(3) This regulation is subject to regulations [6](#DLM87855) and [7](#DLM87860).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 was substituted, as from 24 November 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+- Subclause (1) was amended, as from 1 July 2004, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166) by substituting “item 6” for “item 5”.
+- Subclause (1)(b) was amended, as from 24 August 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/207-high-court-fees-amendment-regulations-2007.md) High Court Fees Amendment Regulations 2007 (SR 2007/207) by substituting “thirtieth” for “tenth”.
+
+</details>
+
+<a id="DLM87869"></a>
+
+#### 11A Payment of fees for determining hearing dates for appeals
+
+(1) The appellant in an appeal must pay the appropriate fee specified in item 7 of the [Schedule](#DLM87877) by the earlier of the following days:
+
+- (a) the working day before the commencement of the hearing of the appeal:
+- (b) the tenth working day after the day on which the hearing date for the appeal is determined by, or under, a direction of the Court.
+
+(2) Despite subclause [(1)](#DLM87869), the fee ceases to be payable if the Registrar is, before the day by which the fee must be paid, notified that the appeal has been settled or discontinued or abandoned.
+
+(3) This regulation is subject to regulations [6](#DLM87855) and [7](#DLM87860).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A was inserted, as from 24 November 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+- Subclause (1) was amended, as from 1 July 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166) by substituting the expression “item 7” for the expression “item 6”.
+
+</details>
+
+<a id="DLM87872"></a>
+
+#### 12 Hearing fees to be prepaid
+
+(1) The plaintiff, applicant, or appellant (as the case requires) must prepay the appropriate hearing fee specified in item 8 or item 9 of the [Schedule](#DLM87877) not later than the beginning of each half-day (or part of a half-day) of the hearing for which the fee is payable.
+
+(2) If any fee that has been prepaid relates to 1 or more half-days of hearing time that is not in the end required, the Registrar must refund so much of the fee as relates to that hearing time.
+
+(3) If the plaintiff's claim in a proceeding is determined, settled, or discontinued but a counterclaim remains to be heard, the party still requiring the hearing or the continuation of the hearing is responsible for the fee from the time when the plaintiff's claim is determined, settled, or discontinued.
+
+(4) If 2 or more proceedings are to be tried together, hearing fees must be paid in respect of each proceeding unless the Court otherwise directs.
+
+(5) This regulation is subject to regulations [6](#DLM87855) and [7](#DLM87860).
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) to (3) were substituted, as from 24 November 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+- Subclause (1) was amended, as from 1 July 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166) by substituting the words “item 8 or item 9” for the words “item 7 or item 8”.
+
+</details>
+
+<a id="DLM87875"></a>
+
+#### 13 GST included
+
+The fees fixed by these regulations are inclusive of goods and services tax.
+
+<a id="DLM87876"></a>
+
+#### 14 Revocation
+
+(1) The High Court Fees Regulations 1997 (SR 1997/332) are consequentially revoked.
+
+(2) In respect of proceedings commenced before the date on which these regulations come into force, no further fee is payable under the High Court Fees Regulations 1997, and the appropriate fees, if any, set out in the [Schedule](#DLM87877) of these regulations are payable in respect of any step taken on or after that date.
+
+<a id="DLM87877"></a>
+
+## Schedule Fees payable in respect of proceedings in Court
+
+r [5(1)](#DLM87854)
+
+<details><summary>Amendment history</summary>
+
+- Items 5 and 6 were substituted, as from 24 November 2003, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/292-high-court-fees-amendment-regulations-2003.md) High Court Fees Amendment Regulations 2003 (SR 2003/292).
+- This Schedule was substituted, as from 1 July 2004, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/166-high-court-fees-amendment-regulations-2004.md) High Court Fees Amendment Regulations 2004 (SR 2004/166).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+|  |  | $ |
+| 1 | Filing (including sealing where necessary) the original document commencing any proceeding (other than an interlocutory proceeding) to which these regulations apply, unless otherwise provided for,— |  |
+|  | (a) in the case of a concession rate proceeding: | 400 |
+|  | (b) in the case of any other proceeding: | 1,100 |
+|  | For the purposes of this item, the original document commencing any proceeding is— |  |
+|  | (c) in the case of a proceeding commenced by statement of claim, including an application to put a company into liquidation, the statement of claim; and |  |
+|  | (d) in the case of an appeal or cross-appeal, the notice of appeal or other document by which the appeal or cross-appeal is instituted; and |  |
+|  | (e) in every other case (including a proceeding to which Part 4 or Part 4A of the High Court Rules applies), the first document (other than a caveat or an application for directions as to service) filed in the proceeding by the plaintiff that gives to the Court and to the opposite party (if any) particulars of the claim made, or of the order or other relief sought, by the plaintiff. |  |
+| 2 | Filing an interlocutory application (other than an application for summary judgment)— |  |
+|  | (a) if made in a concession rate proceeding: | 200 |
+|  | (b) if made in any other proceeding: | 600 |
+| 3 | Filing— |  |
+|  | (a) a statement of defence; or |  |
+|  | (b) an amended statement of defence; or |  |
+|  | (c) an amended statement of claim; or |  |
+|  | (d) an appearance; or |  |
+|  | (e) a third party notice; or |  |
+|  | (f) a statement of claim between defendants; or |  |
+|  | (g) a statement of defence between defendants: | 90 |
+| 4 | Filing a counterclaim, or statement of defence and counterclaim where both are included in the 1 document— |  |
+|  | (a) in the case of a concession rate proceeding: | 400 |
+|  | (b) in the case of any other proceeding: | 1,100 |
+| 5 | Filing, under rule 141 of the High Court Rules, the first affidavit filed by a party in answer to an affidavit filed in support of an interlocutory application for summary judgment: | 90 |
+| 6 | Determination of setting down date for a proceeding on the standard track (other than an undefended demand for an unliquidated amount)— |  |
+|  | (a) in the case of a concession rate proceeding: | 1,000 |
+|  | (b) in the case of any other proceeding on the standard track: | 2,600 |
+| 7 | Determination of hearing date for appeal: | 1,000 |
+| 8 | Hearing fee for each half-day or part half-day after the first day— |  |
+|  | (a) if required for a concession rate proceeding: | 500 |
+|  | (b) if required for any other proceeding: | 1,300 |
+|  | This item applies, unless otherwise provided, in respect of the hearing of every proceeding, including— |  |
+|  | (c) the hearing of every appeal and every cross-appeal; and |  |
+|  | (d) the hearing of every interlocutory application (other than an interlocutory application for summary judgment in respect of which an affidavit in answer has been filed). |  |
+| 9 | Hearing an interlocutory application for summary judgment in respect of which an affidavit in answer has been filed (fee for each half-day or part of a half-day after the first half-day): | 1,300 |
+| 10 | Sealing the original copy of any judgment, order, rule memorial, certificate, commission, letters of request, or judgment not otherwise provided for: | 40 |
+|  | However, no sealing fee is payable in respect of— |  |
+|  | (a) any order made in interlocutory proceedings; or |  |
+|  | (b) any probate or letters of administration; or |  |
+|  | (c) any order for admission as a barrister and solicitor. |  |
+| 11 | Issue of certified copy of any document or any Registrar's certificate: | 35 |
+| 12 | Filing an application for admission as a barrister and solicitor: | 100 |
+| 13 | Filing an application for probate or letters of administration: | 75 |
+|  | If a fee is paid under this item, no fee is payable in respect of any application for leave to swear death in respect of the testator or other person in respect of whom the grant of administration is sought. |  |
+| 14 | Sealing exemplifications or duplicates (probate or letters of administration) or resealing under section 71 of the Administration Act 1969: | 20 |
+| 15 | Attendance before a Registrar in an inquiry or reference, or an examination of witnesses by a Registrar under an order of the Court: | 365 |
+| 16 | Copy of a judgment (other than a copy supplied to a party to the proceeding)— |  |
+|  | (a) not exceeding 5 pages: | 15 |
+|  | (b) exceeding 5 pages but not exceeding 50 pages: | 30 |
+|  | (c) exceeding 50 pages but not exceeding 75 pages: | 40 |
+|  | (d) exceeding 75 pages: | 50 |
+| 17 | For faxing documents at the request of a party (except if documents have to be faxed for operational reasons): | 2 |
+|  | plus per page faxed: | 1 |
+| 18 | Copy of any document, other than a judgment, per page: | actual and reasonable costs |
+| 19 | Search of Court records (including a search relating to 1 or more files)— |  |
+|  | for each search: | 25 |
+| 20 | Search of a register or file that relates to an application for a grant of administration under the Administration Act 1969 or any corresponding former Act or to proceedings for the recall of any such grant— |  |
+|  | for each file searched: | 40 |
+|  | The fee payable under this item in respect of any file includes the cost of obtaining a copy of any document on that file. |  |
+| 21 | Appointment of Commissioner to take affidavits: | 265 |
+
+Marie Shroff,
+
+Clerk of the Executive Council.
+
+<a id="DLM87882"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 15 October 2001, prescribe new fees for proceedings in the High Court. They incorporate, with modifications, fee increases prescribed by regulations made in May 2001 (High Court Fees Amendment Regulations 2001 (SR 2001/103)), which have not come into force and are now superseded by the current regulations.
+
+The fee increases will not apply to public law proceedings. These are applications for judicial review and also include most appeals from tribunals to the High Court.
+
+The regulations also prescribe the criteria for determining whether court fees may be waived. A person is eligible for a waiver if he or she is not legally aided and depends on an income-tested benefit, or depends wholly on New Zealand superannuation or on a veteran's pension, or if he or she would otherwise suffer undue financial hardship if required to pay the fee. Fees may also be waived in the case of proceedings that concern matters of genuine public interest and that would be unlikely to be commenced or continued without a waiver. For the purposes of the regulations, a proceeding of that nature is one that is to determine a question of law of significant public interest, or one that is brought by a public-interest organisation and that raises issues of significant public interest.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 11 October 2001.
