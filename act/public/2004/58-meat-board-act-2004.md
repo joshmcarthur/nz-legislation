@@ -9,11 +9,9 @@ assent: "2004-07-01"
 
 # Meat Board Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2004-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 July 2004
-
-**Commencement:** Commencement see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -40,9 +38,9 @@ This Act comes into force on 1 July 2004.
 The purpose of this Act is—
 
 - (a) to provide for the New Zealand Meat Board to establish and operate meat export quota management systems and to provide for compliance audits in relation to such systems; and
-- (b) to make provision for the ownership and use of the Board’s assets; and
+- (b) to make provision for the ownership and use of the Board's assets; and
 - (c) to make provision for certain tax consequences in relation to the transfer of funds and other assets between the Board and an industry-good organisation; and
-- (d) to provide for transitional arrangements relating to the transfer of the Board’s industry-good functions to the industry-good organisation.
+- (d) to provide for transitional arrangements relating to the transfer of the Board's industry-good functions to the industry-good organisation.
 
 <a id="DLM301714"></a>
 
@@ -50,15 +48,15 @@ The purpose of this Act is—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**allocation mechanism** means a mechanism established under section 23
+**allocation mechanism** means a mechanism established under section [23](#DLM301796)
 
-**annual general meeting** means a meeting held under section 58(1)
+**annual general meeting** means a meeting held under section [58(1)](#DLM302052)
 
-**authorised person** means a person appointed or authorised by the Board under section 60 to exercise the powers conferred by section 61
+**authorised person** means a person appointed or authorised by the Board under section [60](#DLM302055) to exercise the powers conferred by section [61](#DLM302056)
 
-**Board** means the New Zealand Meat Board established by section 4(1) of the Meat Board Act 1997 and continued in existence by section 6 of this Act
+**Board** means the New Zealand Meat Board established by section 4(1) of the Meat Board Act 1997 and continued in existence by section [6](#DLM301777) of this Act
 
-**board of directors** means directors of the Board constituting a quorum under clause 5(3) of Schedule 2
+**board of directors** means directors of the Board constituting a quorum under clause [5(3)](#DLM302443) of Schedule 2
 
 **director** means a director of the Board
 
@@ -76,12 +74,12 @@ The purpose of this Act is—
 **industry-good organisation**—
 
 - (a) means Meat and Wool New Zealand Limited; and
-- (b) includes any organisation certified by the Minister under subsection (3) as a successor organisation to that company
+- (b) includes any organisation certified by the Minister under subsection [(3)](#DLM301714) as a successor organisation to that company
 
 **industry-selected director** means a director—
 
-- (a) nominated by the industry-good organisation under section 13(2)(a), (b), or (c); or
-- (b) nominated by the industry-good organisation under clause 2(4)(a) of Schedule 2; or
+- (a) nominated by the industry-good organisation under section [13(2)(a)](#DLM301784), [(b)](#DLM301784), or [(c)](#DLM301784); or
+- (b) nominated by the industry-good organisation under clause [2(4)(a)](#DLM302439) of Schedule 2; or
 - (c) elected by livestock farmers or meat processors or exporters under regulations made under this Act; or
 - (d) nominated or appointed under regulations made under this Act by a person other than the Minister
 
@@ -90,22 +88,22 @@ The purpose of this Act is—
 **licensed premises** means—
 
 - (a) a licensed abattoir or licensed export slaughterhouse (within the meaning of the Meat Act 1981):
-- (b) the premises of any animal product business within the meaning of the Animal Products Act 1999 in which livestock are slaughtered under a risk management programme registered under Part 2 of that Act or a regulated control scheme made under Part 3 of that Act
+- (b) the premises of any animal product business within the meaning of the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) in which livestock are slaughtered under a risk management programme registered under Part [2](../1999/93-animal-products-act-1999.md#DLM34308) of that Act or a regulated control scheme made under Part [3](../1999/93-animal-products-act-1999.md#DLM34388) of that Act
 
-**licensee**, in relation to premises of a kind referred to in paragraph (b) of the definition of **licensed premises,** means the operator of the animal product business concerned
+**licensee**, in relation to premises of a kind referred to in paragraph (b) of the definition of **licensed premises**, means the operator of the animal product business concerned
 
 **livestock**—
 
 - (a) means animals that are cattle, goats, or sheep; and
 - (b) includes animals of any other kind that are for the time being declared by the Governor-General by Order in Council to be livestock for the purposes of this Act
 
-**livestock fanner** means person engaged in New Zealand in the business of farming livestock for the purpose of producing meat (whether in conjunction with any other business or not)
+**livestock farmer** means person engaged in New Zealand in the business of farming livestock for the purpose of producing meat (whether in conjunction with any other business or not)
 
 **market** includes any 2 or more markets, any country, and any group of countries
 
 **meat** means the whole or any part of the dressed carcass of any slaughtered livestock
 
-**Meat and Wool New Zealand Limited** means the company that, as at the commencement of this Act, was registered under the Companies Act 1993 as Meat and Wool New Zealand Limited, and includes that company by whatever name it is subsequently known
+**Meat and Wool New Zealand Limited** means the company that, as at the commencement of this Act, was registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) as Meat and Wool New Zealand Limited, and includes that company by whatever name it is subsequently known
 
 **meat industry** includes livestock farmers and persons engaged in the business of meat processing or exporting in New Zealand
 
@@ -113,7 +111,7 @@ The purpose of this Act is—
 
 - (a) meat; or
 - (b) edible offal taken from slaughtered livestock; or
-- (c) an article or substance intended for human consumption (other than a veil or rennet) that is derived wholly or substantially from slaughtered livestock
+- (c) an article or substance intended for human consumption (other than a vell or rennet) that is derived wholly or substantially from slaughtered livestock
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -130,24 +128,24 @@ The purpose of this Act is—
 - (a) a particular consignment of meat product; or
 - (b) a particular quantity of meat product exported or to be exported by a specified person
 
-**quota compliance audit** means a quota compliance audit carried out, or required to be carried out, under section 38
+**quota compliance audit** means a quota compliance audit carried out, or required to be carried out, under section [38](#DLM302022)
 
-**quota management system** means a system that is established by the Board for the allocation of access to a quota market for New Zealand exporters and that provides for compliance with New Zealand’s international treaty obligations in relation to that quota market access
+**quota management system** means a system that is established by the Board for the allocation of access to a quota market for New Zealand exporters and that provides for compliance with New Zealand's international treaty obligations in relation to that quota market access
 
-**quota market** has the meaning given in subsection (2)
+**quota market** has the meaning given in subsection [(2)](#DLM301714)
 
-**registered exporter** means an exporter registered under Part 3
+**registered exporter** means an exporter registered under Part [3](#DLM301793)
 
 **reserves** means all the net assets of the Board other than—
 
-- (a) fees collected under section 55 to meet the costs of exporter registration; and
-- (b) fees collected under section 36 to meet the costs of quota management, except to the extent that they are collected to fund past payments made by the Board that—
+- (a) fees collected under section [55](#DLM302046) to meet the costs of exporter registration; and
+- (b) fees collected under section [36](#DLM302017) to meet the costs of quota management, except to the extent that they are collected to fund past payments made by the Board that—
   - (i) were made in relation to quota management; and
-  - (ii) were not themselves funded from quota fees set under section 36.
+  - (ii) were not themselves funded from quota fees set under section [36](#DLM302017).
 
-(2) A **quota market** exists when authorities responsible for that market have granted or undertaken to grant access to that market at zero or concessional tariff rates for a particular quantity of meat products of any kind imported from New Zealand during any period. The quota market is the market for that quantity of those meat products, and for no other quantity of meat products.
+(2) A quota market exists when authorities responsible for that market have granted or undertaken to grant access to that market at zero or concessional tariff rates for a particular quantity of meat products of any kind imported from New Zealand during any period. The quota market is the market for that quantity of those meat products, and for no other quantity of meat products.
 
-(3) For the purposes of the definition of **industry-good organisation,** the Minister may certify an organisation to be a successor organisation to the company described in that definition if he or she is satisfied that—
+(3) For the purposes of the definition of industry-good organisation, the Minister may certify an organisation to be a successor organisation to the company described in that definition if he or she is satisfied that—
 
 - (a) that company has ceased to carry out substantially the functions relating to the meat industry for which it was set up; and
 - (b) the organisation is carrying out substantially the same functions relating to the meat industry as those for which the company was set up.
@@ -174,7 +172,7 @@ This Act binds the Crown.
 
 (2) The Board is a body corporate with perpetual succession, and is the same legal entity as the former Board.
 
-(3) The Board’s assets belong ultimately to livestock farmers, but may for the time being be held and administered in accordance with the Board’s objects.
+(3) The Board's assets belong ultimately to livestock farmers, but may for the time being be held and administered in accordance with the Board's objects.
 
 1997 No 105 s 4
 
@@ -185,7 +183,7 @@ This Act binds the Crown.
 The objects of the Board are—
 
 - (a) to facilitate the capture, for New Zealand and in the interests of the meat industry, of the best possible ongoing returns available from quota markets:
-- (b) to manage the Board’s reserves and other assets in the interests of livestock farmers.
+- (b) to manage the Board's reserves and other assets in the interests of livestock farmers.
 
 1997 No 105 s 5
 
@@ -196,17 +194,17 @@ The objects of the Board are—
 (1) The functions of the Board are:
 
 - (a) to establish and operate quota management systems:
-- (b) to collect, process, and maintain information as required to support the Board’s function under paragraph (a):
-- (c) to manage, in the interests of livestock farmers, the Board’s reserves and other assets, including—
-  - (i) providing funding to assist in the meat industry’s response to any major industry crisis; and
+- (b) to collect, process, and maintain information as required to support the Board's function under paragraph [(a)](#DLM301779):
+- (c) to manage, in the interests of livestock farmers, the Board's reserves and other assets, including—
+  - (i) providing funding to assist in the meat industry's response to any major industry crisis; and
   - (ii) maintaining a prudent level of net assets to avoid jeopardising quota markets and the integrity of quota management systems; and
   - (iii) providing funding for industry-good activities:
-- (d) to account to livestock farmers regarding the Board’s activities:
+- (d) to account to livestock farmers regarding the Board's activities:
 - (e) to perform such other functions as are conferred on the Board by this Act or any other enactment.
 
-(2) Without limiting the Board’s ability to contract for services, the Board may not delegate any of its functions other than to a director, officer, or employee of the Board in accordance with clause 8 of Schedule 2.
+(2) Without limiting the Board's ability to contract for services, the Board may not delegate any of its functions other than to a director, officer, or employee of the Board in accordance with clause [8](#DLM302447) of Schedule 2.
 
-(3) The Board may perform any of the Board’s functions to the extent only that its performance is consistent with the Board’s objects.
+(3) The Board may perform any of the Board's functions to the extent only that its performance is consistent with the Board's objects.
 
 (4) It is also a function of the Board to report regularly to the Minister on—
 
@@ -224,20 +222,20 @@ The objects of the Board are—
 
 - (a) the rights, powers, and privileges of a natural person; and
 - (b) the power to issue debentures; and
-- (c) the power to grant floating charges on the Board’s undertaking or property, or any of it; and
+- (c) the power to grant floating charges on the Board's undertaking or property, or any of it; and
 - (d) the power to do any other thing it is authorised to do by this Act, or by any other enactment or rule of law.
 
-(2) Paragraphs (b) to (d) of subsection (1) do not affect the generality of paragraph (a) of that subsection.
+(2) Paragraphs [(b) to (d)](#DLM301780) of subsection (1) do not affect the generality of paragraph [(a)](#DLM301780) of that subsection.
 
 (3) The Board must not exercise any of its rights, powers, or privileges, except for the purpose of—
 
 - (a) achieving its objects; or
 - (b) performing its functions; or
 - (c) entering into any financial transaction or financial obligation intended to—
-  - (i) avoid or lessen any present or possible future risk to the Board’s current or future income or assets; or
+  - (i) avoid or lessen any present or possible future risk to the Board's current or future income or assets; or
   - (ii) lessen any liability of the Board; or
   - (iii) avoid or lessen any possible future liability of the Board; or
-  - (iv) maximise the Board’s current or future income, (whether net or gross).
+  - (iv) maximise the Board's current or future income, (whether net or gross).
 
 (4) Neither the Board nor any of its subsidiaries may—
 
@@ -250,9 +248,9 @@ The objects of the Board are—
 
 #### 10 Power to distribute assets to livestock farmers
 
-The Board may distribute any of its assets to livestock farmers (whether directly, indirectly through the industry-good organisation or the shareholding trust referred to in section 85(3), or otherwise) if—
+The Board may distribute any of its assets to livestock farmers (whether directly, indirectly through the industry-good organisation or the shareholding trust referred to in section [85(3)](#DLM302086), or otherwise) if—
 
-- (a) the distribution would not prejudice its obligations under section 12; and
+- (a) the distribution would not prejudice its obligations under section [12](#DLM301783); and
 - (b) the Board has previously consulted livestock farmers on the amount, terms, and nature of the distribution.
 
 <a id="DLM301782"></a>
@@ -262,7 +260,7 @@ The Board may distribute any of its assets to livestock farmers (whether directl
 (1) The Minister of the Crown who under the authority of any warrant or with the authority of the Prime Minister, is in charge of international trade may give the Board a written notice, specifying—
 
 - (a) a particular international obligation of New Zealand relating to production, processing, or trade in meat products; and
-- (b) an element of the performance of the Board’s functions or the exercise of the Board’s powers to which, in the Minister’s opinion, the obligation is relevant.
+- (b) an element of the performance of the Board's functions or the exercise of the Board's powers to which, in the Minister's opinion, the obligation is relevant.
 
 (2) Until the notice is revoked, the Board must ensure that its performance or exercise of the element is consistent with the obligation.
 
@@ -283,9 +281,9 @@ The Board may distribute any of its assets to livestock farmers (whether directl
 
 (3) The Board may not allocate funds from its reserves to the industry-good organisation or any other person to undertake specific industry-good projects unless it has first consulted livestock farmers.
 
-(4) Subsection (3) does not prevent the Board from allocating, without prior consultation, funds from its reserves for the purpose of assisting the meat industry in responding to any major industry crisis.
+(4) Subsection [(3)](#DLM301783) does not prevent the Board from allocating, without prior consultation, funds from its reserves for the purpose of assisting the meat industry in responding to any major industry crisis.
 
-(5) Subsection (2)(b) does not require the Board to consult livestock farmers on its reserves policy at any time before the first annual general meeting of the Board following the commencement of this Act, but it must consult them on that policy at that meeting.
+(5) Subsection [(2)(b)](#DLM301783) does not require the Board to consult livestock farmers on its reserves policy at any time before the first annual general meeting of the Board following the commencement of this Act, but it must consult them on that policy at that meeting.
 
 <a id="DLM301784"></a>
 
@@ -293,7 +291,7 @@ The Board may distribute any of its assets to livestock farmers (whether directl
 
 (1) The affairs of the Board are to be governed by, or under the supervision or direction of, the board of directors.
 
-(2) Subject to subsections (4) to (6), the board of directors comprises—
+(2) Subject to subsections [(4) to (6)](#DLM301784), the board of directors comprises—
 
 - (a) 6 directors nominated by the industry-good organisation who are elected by livestock farmers as directors of the organisation; and
 - (b) 2 directors nominated by the industry-good organisation who—
@@ -302,19 +300,19 @@ The Board may distribute any of its assets to livestock farmers (whether directl
 - (c) at the option of the industry-good organisation, 1 other director of the organisation nominated by the organisation; and
 - (d) 2 directors appointed by the Minister, after consultation with the Board (or the former Board, in the case of the first appointments after the commencement of this Act) and taking into account the need for the Board to have expertise in relation to the international meat trade, quota management, and international trade relations.
 
-(3) The industry-good organisation must notify the Minister in writing of its nomination of directors under subsection (2)(a) to (c), and those directors are deemed to have been appointed as directors on the date of the notification.
+(3) The industry-good organisation must notify the Minister in writing of its nomination of directors under subsection [(2)(a) to (c)](#DLM301784), and those directors are deemed to have been appointed as directors on the date of the notification.
 
 (4) If the industry-good organisation ceases to exist, or if the Minister is satisfied, and certifies accordingly, that—
 
 - (a) the organisation is no longer owned by a trust the beneficiaries of which consist of all livestock farmers (except any reasonably excluded for reasons of administrative cost); or
-- (b) the majority of the organisation’s directors are no longer elected by livestock farmers broadly in proportion to their share of the livestock farming industry; or
-- (c) the industry-good organisation has been unable to collect levies, neither in relation to sheepmeat nor to beef, under the Commodity Levies Act 1990 for the entire immediately preceding year,—
+- (b) the majority of the organisation's directors are no longer elected by livestock farmers broadly in proportion to their share of the livestock farming industry; or
+- (c) the industry-good organisation has been unable to collect levies, neither in relation to sheepmeat nor to beef, under the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) for the entire immediately preceding year,—
 
 then new directors of the Board must be appointed or elected in accordance with regulations made under this Act.
 
 (5) The regulations must provide for a majority of the directors of the Board to be elected by livestock farmers. They may also specify—
 
-- (a) the procedures the Minister must follow before and consequent upon being satisfied of the matters specified in subsection (4)(a), (b), or (c):
+- (a) the procedures the Minister must follow before and consequent upon being satisfied of the matters specified in subsection [(4)(a)](#DLM301784), [(b)](#DLM301784), or [(c)](#DLM301784):
 - (b) the number and type of directors to be elected or appointed to the Board:
 - (c) the method of their election or appointment:
 - (d) the term for which they hold office:
@@ -322,39 +320,39 @@ then new directors of the Board must be appointed or elected in accordance with 
   - (i) rolls of livestock farmers compiled or held for the purposes of elections of directors or a referendum of livestock farmers; and
   - (ii) any data compiled as a result of an election or referendum held using those rolls.
 
-(6) Where subsection (4) requires new directors to be appointed or elected,—
+(6) Where subsection [(4)](#DLM301784) requires new directors to be appointed or elected,—
 
 - (a) the appointments or elections must be made or conducted as soon as practicable; and
 - (b) the directors nominated by the industry-good organisation continue in office until replaced by—
   - (i) the new directors appointed or elected in accordance with regulations made for the purposes of this section; or
-  - (ii) interim directors appointed by the Minister under paragraph (c); and
+  - (ii) interim directors appointed by the Minister under paragraph [(c)](#DLM301784); and
 - (c) the Minister may if he or she thinks fit, after consultation with such organisations representing livestock farmers and organisations representing meat processors and exporters as the Minister considers appropriate, appoint interim directors to replace the existing directors nominated by the industry-good organisation, such directors to hold office until replaced by new directors appointed or elected in accordance with regulations made for the purposes of this section; and
-- (d) the existing directors appointed by the Minister under subsection (2)(d) continue in office until the new directors are appointed or elected.
+- (d) the existing directors appointed by the Minister under subsection [(2)(d)](#DLM301784) continue in office until the new directors are appointed or elected.
 
 1997 No 105 ss 13, 14
 
 <a id="DLM301785"></a>
 
-#### 14 Application of Part II of Commerce Act 1986
+#### 14 Application of Part [2](../1986/5-commerce-act-1986.md#DLM88261) of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
 
-(1) Nothing in Part II of the Commerce Act 1986 applies in respect of any act, matter, or thing done—
+(1) Nothing in Part [2](../1986/5-commerce-act-1986.md#DLM88261) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) applies in respect of any act, matter, or thing done—
 
-- (a) by the Board (or by any agent, director, employee, or officer of the Board) under sections 23 to 37 of this Act; or
+- (a) by the Board (or by any agent, director, employee, or officer of the Board) under sections [23 to 37](#DLM301796) of this Act; or
 - (b) by any person in compliance with any of those provisions.
 
-(2) In the determination for the purposes of section 43(1) of the Commerce Act 1986 of whether any act, matter, or thing of a kind not referred to in subsection (1) is or was specifically authorised by any enactment or Order in Council made under any Act, no regard may be had to subsection (1).
+(2) In the determination for the purposes of section [43(1)](../1986/5-commerce-act-1986.md#DLM88405) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) of whether any act, matter, or thing of a kind not referred to in subsection [(1)](#DLM301785) is or was specifically authorised by any enactment or Order in Council made under any Act, no regard may be had to subsection [(1)](#DLM301785).
 
 <a id="DLM301786"></a>
 
 #### 15 Provisions applying to directors
 
-The provisions in Schedule 1 apply to directors.
+The provisions in Schedule [1](#DLM302412) apply to directors.
 
 <a id="DLM301787"></a>
 
 #### 16 Provisions applying to Board and board of directors
 
-The provisions in Schedule 2 apply to the Board and the board of directors.
+The provisions in Schedule [2](#DLM302436) apply to the Board and the board of directors.
 
 ### Annual report and statements
 
@@ -365,15 +363,15 @@ The provisions in Schedule 2 apply to the Board and the board of directors.
 (1) As soon as practicable after the last day of each financial year but before the following 1 March, the Board must prepare—
 
 - (a) financial statements for the Board for that year; and
-- (b) financial statements for the Board and every subsidiary (within the meaning of section 5 of the Companies Act 1993) of the Board for that year.
+- (b) financial statements for the Board and every subsidiary (within the meaning of section [5](../1993/105-companies-act-1993.md#DLM319999) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)) of the Board for that year.
 
 (2) The financial statements must include explicit information on expenditure of reserves.
 
-(3) The Financial Reporting Act 1993 applies to the Board and all the financial statements referred to in subsection (1) as if—
+(3) The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) applies to the Board and all the financial statements referred to in subsection [(1)](#DLM301789) as if—
 
-- (a) the Board’s subsidiaries were companies within the meaning of that Act; and
-- (b) the Board and the Board’s subsidiaries were a group within the meaning of that Act; and
-- (c) the Board were both a company and an issuer within the meaning of that Act (and a company within the meaning of the Companies Act 1993).
+- (a) the Board's subsidiaries were companies within the meaning of that Act; and
+- (b) the Board and the Board's subsidiaries were a group within the meaning of that Act; and
+- (c) the Board were both a company and an issuer within the meaning of that Act (and a company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)).
 
 1997 No 105 s 50
 
@@ -381,14 +379,14 @@ The provisions in Schedule 2 apply to the Board and the board of directors.
 
 #### 18 Audit of financial statements
 
-(1) Subject to subsection (2),—
+(1) Subject to subsection [(2)](#DLM301790),—
 
-- (a) the statements referred to in section 17 must be audited by an auditor appointed or reappointed by the Board within 12 months before the end of the period to which the statements relate; but
+- (a) the statements referred to in section [17](#DLM301789) must be audited by an auditor appointed or reappointed by the Board within 12 months before the end of the period to which the statements relate; but
 - (b) the Board must not appoint or reappoint an auditor without the approval of livestock farmers obtained, within 12 months before the end of the period to which the statements relate, at an annual general meeting.
 
-(2) Where, at the end of the period to which any statements referred to in section 17 relate, there is no person appointed auditor under subsection (1), the statements must be audited by an auditor appointed by the Minister.
+(2) Where, at the end of the period to which any statements referred to in section [17](#DLM301789) relate, there is no person appointed auditor under subsection [(1)](#DLM301790), the statements must be audited by an auditor appointed by the Minister.
 
-(3) For the purposes of the audit of any statement referred to in section 17, an auditor appointed under this section has, and may exercise and perform, all the functions, duties, and powers of an auditor under the Companies Act 1993.
+(3) For the purposes of the audit of any statement referred to in section [17](#DLM301789), an auditor appointed under this section has, and may exercise and perform, all the functions, duties, and powers of an auditor under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 (4) Where the Board or the Minister appoints the Auditor-General to audit any statements, the Auditor-General may audit them.
 
@@ -409,22 +407,22 @@ The Board must pay the person who audits its financial statements—
 
 #### 20 Annual report and statements to be presented to House of Representatives
 
-(1) As soon as is practicable after the statements referred to in section 17 have been prepared in respect of any financial year and audited, the Board must prepare and give to the Minister—
+(1) As soon as is practicable after the statements referred to in section [17](#DLM301789) have been prepared in respect of any financial year and audited, the Board must prepare and give to the Minister—
 
 - (a) a report of its operations and proceedings for the year, including—
   - (i) a report on the exercise of its statutory powers during the year; and
-  - (ii) details of all particulars of indemnity and insurance recorded during the year under clause 11(4) of Schedule 2; and
+  - (ii) details of all particulars of indemnity and insurance recorded during the year under clause [11(4)](#DLM302452) of Schedule 2; and
 - (b) a copy of the statements and the report of its auditor on them; and
-- (c) a report of the matters required to be included in the annual report of a company by paragraphs (e), (f), and (g) of section 211(1) of the Companies Act 1993; and those paragraphs apply as if references to—
+- (c) a report of the matters required to be included in the annual report of a company by paragraphs [(e)](../1993/105-companies-act-1993.md#DLM321118), [(f)](../1993/105-companies-act-1993.md#DLM321118), and [(g)](../1993/105-companies-act-1993.md#DLM321118) of section 211(1) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and those paragraphs apply as if references to—
   - (i) an accounting period were references to that year; and
   - (ii) a company were references to the Board; and
   - (iii) a director or former director were references to a director or former director of the Board; and
 - (d) the maximum annual aggregate remuneration and benefits approved for industry-selected directors for that year; and
-- (e) where a resolution under section 59(2) applicable to the next financial year was approved at an annual general meeting in that year, the maximum annual aggregate remuneration and benefits approved by that resolution.
+- (e) where a resolution under section [59(2)](#DLM302053) applicable to the next financial year was approved at an annual general meeting in that year, the maximum annual aggregate remuneration and benefits approved by that resolution.
 
 (2) As soon as is practicable after receiving copies of any such report or copy, the Minister must present a copy of it to the House of Representatives.
 
-(3) The Board must, without charge, make copies of the reports and statements most recently given to the Minister under subsection (1) available to all livestock farmers who ask for them, and for that purpose must ensure that there are available at every annual general meeting copies for livestock farmers attending.
+(3) The Board must, without charge, make copies of the reports and statements most recently given to the Minister under subsection [(1)](#DLM301792) available to all livestock farmers who ask for them, and for that purpose must ensure that there are available at every annual general meeting copies for livestock farmers attending.
 
 (4) The Board must also make those reports and statements available on its website or by other electronic means.
 
@@ -440,7 +438,7 @@ The Board must pay the person who audits its financial statements—
 
 The purpose of this Part is—
 
-- (a) to provide for compliance with New Zealand’s international treaty obligations relating to quota markets by or through the Board on behalf of the Crown; and
+- (a) to provide for compliance with New Zealand's international treaty obligations relating to quota markets by or through the Board on behalf of the Crown; and
 - (b) to provide for the administration of the allocation of access to such quota markets; and
 - (c) to ensure that the meat industry is the recipient of the economic benefits deriving from quota markets.
 
@@ -454,7 +452,7 @@ The Crown owns the rights to secure the economic benefits deriving from quota ma
 
 #### 23 Board to consider establishment of quota allocation mechanisms in certain circumstances
 
-Where a quota market exists, the Board must establish and operate a mechanism for the allocation of access to that quota market if satisfied that the operation of an allocation mechanism would be consistent with the Board’s objects.
+Where a quota market exists, the Board must establish and operate a mechanism for the allocation of access to that quota market if satisfied that the operation of an allocation mechanism would be consistent with the Board's objects.
 
 1997 No 105 s 26
 
@@ -462,7 +460,7 @@ Where a quota market exists, the Board must establish and operate a mechanism fo
 
 #### 24 Requirements for allocation mechanisms
 
-(1) The Board must not establish any particular allocation mechanism for any quota market unless it is consistent with the Board’s objects.
+(1) The Board must not establish any particular allocation mechanism for any quota market unless it is consistent with the Board's objects.
 
 (2) An allocation mechanism—
 
@@ -479,7 +477,15 @@ Where a quota market exists, the Board must establish and operate a mechanism fo
 
 (4) Without limiting what an allocation mechanism may include, an allocation mechanism may provide for consideration to be given to the proportion of quota allocated to a particular quota holder or applicant that was unused in the previous year when determining the allocation of quota or any adjustment of allocation of quota to that quota holder or applicant for any year.
 
+(5) To avoid doubt, an allocation mechanism may provide for an allocation of access to quota markets to any person who is a registered exporter, whether or not the person currently exports meat products.
+
 1997 No 105 s 27
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was inserted, as from 1 July 2004, by section [4](../2006/39-meat-board-amendment-act-2006.md#DLM378366) Meat Board Amendment Act 2006 (2006 No 39).
+
+</details>
 
 <a id="DLM301799"></a>
 
@@ -491,20 +497,20 @@ Where a quota market exists, the Board must establish and operate a mechanism fo
 - (b) imposes (or provides for the imposition of) any condition or limitation on the allocation of access to the market concerned to any person on the ground that the person has not given a liability undertaking; or
 - (c) discriminates (or provides for discrimination) between persons who have given a liability undertaking and persons who have not.
 
-(2) An allocation mechanism must not contain any element having any of the effects specified in subsection (3), or contain any power to make the allocation of access to the market concerned subject to the imposition of any condition or requirement, except to the extent (if any) that is necessary—
+(2) An allocation mechanism must not contain any element having any of the effects specified in subsection [(3)](#DLM301799), or contain any power to make the allocation of access to the market concerned subject to the imposition of any condition or requirement, except to the extent (if any) that is necessary—
 
-- (a) to ensure that the mechanism is consistent with the Board’s objects; or
+- (a) to ensure that the mechanism is consistent with the Board's objects; or
 - (b) to avoid jeopardising the continuing acceptance by authorities responsible for a quota market of the allocation by authorities in New Zealand of access to that market on current terms.
 
-(3) The effects referred to in subsection (2) are—
+(3) The effects referred to in subsection [(2)](#DLM301799) are—
 
 - (a) excluding persons from the allocation of access to the market concerned:
-- (b) imposing any condition or limitation on the allocation to any person of access to the market concerned (except as provided in section 24(4)):
+- (b) imposing any condition or limitation on the allocation to any person of access to the market concerned (except as provided in section [24(4)](#DLM301797)):
 - (c) discriminating between persons.
 
 (4) An allocation mechanism must not require persons to give (or provide for persons to be required to give) information to the Board, except to the extent (if any) that is necessary to enable the mechanism to operate effectively.
 
-(5) In this section and section 32,—
+(5) In this section and section [32](#DLM302012),—
 
 **allocation** includes consideration for allocation and eligibility for allocation
 
@@ -531,10 +537,10 @@ The Board must not establish any particular allocation mechanism without consult
 
 (1) The Board may at any time amend an allocation mechanism.
 
-(2) Sections 24 to 26 apply to the amendment of an allocation mechanism as if it were the establishment of a new allocation mechanism having the effect of the existing mechanism as proposed to be amended, unless the amendment clearly has—
+(2) Sections [24 to 26](#DLM301797) apply to the amendment of an allocation mechanism as if it were the establishment of a new allocation mechanism having the effect of the existing mechanism as proposed to be amended, unless the amendment clearly has—
 
 - (a) no impact on the shares of quota allocated to any person; and
-- (b) no impact on whether or not a person receives any allocation in any subsequent year; and
+- (b) no impact on whether or not a person receives any allocation in any subsequent year, and
 - (c) no significant financial impact on any person to whom quota has been allocated.
 
 1997 No 105 s 30
@@ -546,7 +552,7 @@ The Board must not establish any particular allocation mechanism without consult
 Where the Board has an allocation mechanism in operation in relation to a quota market, no person may export any meat product to that quota market, directly or indirectly, unless—
 
 - (a) the person is the holder of quota access under the relevant allocation mechanism; and
-- (b) the person is the holder of a valid quota certificate for the meat product issued by the Board under section 33; and
+- (b) the person is the holder of a valid quota certificate for the meat product issued by the Board under section [33](#DLM302014); and
 - (c) the export is in accordance with that allocation mechanism and that certificate.
 
 <a id="DLM302009"></a>
@@ -557,12 +563,12 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 
 (2) The Board must review each unrevoked allocation mechanism at intervals not greater than 5 years. The first review of each allocation mechanism after the commencement of this Act must occur within 5 years of that commencement.
 
-(3) At the Minister’s request, the Board must provide to the Minister a report on a review of any allocation mechanism.
+(3) At the Minister's request, the Board must provide to the Minister a report on a review of any allocation mechanism.
 
-(4) Sections 23 to 26 apply to the review of an allocation mechanism as if it were the establishment of a new allocation mechanism that is identical; but,—
+(4) Sections [23 to 26](#DLM301796) apply to the review of an allocation mechanism as if it were the establishment of a new allocation mechanism that is identical; but,—
 
-- (a) if (by virtue of section 23) the Board would not be able to establish any new mechanism, it must as soon as practicable revoke the mechanism reviewed; and
-- (b) if (by virtue of section 24 or section 25) the Board would be required to establish an allocation mechanism different from the mechanism reviewed, it must, as soon as practicable, replace the mechanism reviewed with a different mechanism.
+- (a) if (by virtue of section [23](#DLM301796)) the Board would not be able to establish any new mechanism, it must as soon as practicable revoke the mechanism reviewed; and
+- (b) if (by virtue of section [24](#DLM301797) or section [25](#DLM301799)) the Board would be required to establish an allocation mechanism different from the mechanism reviewed, it must, as soon as practicable, replace the mechanism reviewed with a different mechanism.
 
 1997 No 105 s 31
 
@@ -572,12 +578,12 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 
 (1) If satisfied that a quota market has ceased to exist, the Board must, as soon as practicable, revoke every allocation mechanism relating to that market.
 
-(2) The revocation of an allocation mechanism (whether under section 29(4) or under subsection (1))—
+(2) The revocation of an allocation mechanism (whether under section [29(4)](#DLM302009) or under subsection [(1)](#DLM302010))
 
 - (a) does not limit or affect—
   - (i) the ability of the Board to put into effect any element of it providing for the adjustment of amounts of access already allocated or set aside under it; or
-  - (ii) the ability of the Board to take action under section 34 in respect of it; and
-- (b) subject to paragraph (a)(i), does not revoke or otherwise affect any allocation already made or set aside under it; and
+  - (ii) the ability of the Board to take action under section [34](#DLM302015) in respect of it; and
+- (b) subject to paragraph [(a)(i)](#DLM302010), does not revoke or otherwise affect any allocation already made or set aside under it; and
 - (c) does not affect the enforcement of any breach of the allocation mechanism occurring before its revocation.
 
 1997 No 105 s 32
@@ -593,7 +599,7 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
   - (i) all meat industry organisations the Board thinks appropriate; and
   - (ii) every other person the Board thinks likely to be directly affected by the mechanism or amendment.
 
-(2) Every notice must specify the matters referred to in section 24(3), and indicate that copies of a description of the mechanism are available from the Board.
+(2) Every notice must specify the matters referred to in section [24(3)](#DLM301797), and indicate that copies of a description of the mechanism are available from the Board.
 
 (3) As soon as practicable after revoking an allocation mechanism, the Board must—
 
@@ -610,9 +616,9 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 
 #### 32 Decisions
 
-(1) Subject to subsection (2), a decision maker exercising a power of decision relating to which of several persons should be allocated access, how much access (if any) each of several persons should be allocated, or both, must take into account their existing investment (if any) and committed future investment (if any) in the distribution, marketing, packaging, or processing of meat products for export.
+(1) Subject to subsection [(2)](#DLM302012), a decision maker exercising a power of decision relating to which of several persons should be allocated access, how much access (if any) each of several persons should be allocated, or both, must take into account their existing investment (if any) and committed future investment (if any) in the distribution, marketing, packaging, or processing of meat products eligible for export.
 
-(2) Subject to subsection (3), a decision maker must exercise a power of decision consistently with the Board’s objects.
+(2) Subject to subsection [(3)](#DLM302012), a decision maker must exercise a power of decision consistently with the Board's objects.
 
 (3) In exercising a power of decision, a decision maker must not—
 
@@ -626,22 +632,28 @@ Where the Board has an allocation mechanism in operation in relation to a quota 
 - (b) to allocate access subject to the imposition of any condition or requirement; or
 - (c) to recommend that access should be allocated subject to the imposition of any condition or requirement,—
 
-would have any of the effects specified in subsection (5), the decision maker concerned must not do so, except to the extent (if any) that is necessary to do any of the things specified in subsection (6).
+would have any of the effects specified in subsection [(5)](#DLM302012), the decision maker concerned must not do so, except to the extent (if any) that is necessary to do any of the things specified in subsection [(6)](#DLM302012).
 
-(5) The effects referred to in subsection (4) are—
+(5) The effects referred to in subsection [(4)](#DLM302012) are—
 
 - (a) excluding persons from the allocation of access to the market concerned:
-- (b) imposing any condition or limitation on the allocation to any person of access to the market concerned (except as provided in section 24(4)):
+- (b) imposing any condition or limitation on the allocation to any person of access to the market concerned (except as provided in section [24(4)](#DLM301797)):
 - (c) discriminating between persons.
 
-(6) The things referred to in subsection (4) are to—
+(6) The things referred to in subsection [(4)](#DLM302012) are to—
 
-- (a) ensure that the allocation mechanism concerned is consistent with the Board’s objects; or
+- (a) ensure that the allocation mechanism concerned is consistent with the Board's objects; or
 - (b) avoid jeopardising the continuing acceptance by authorities responsible for the quota market concerned of the allocation by authorities in New Zealand of access to that market on the current terms.
 
 (7) In exercising a power of decision, a decision maker must not require persons to give information to the Board (or to any other person), except to the extent (if any) that is necessary to enable the allocation mechanism concerned to operate effectively.
 
 1997 No 105 s 34
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 July 2004, by section [5](../2006/39-meat-board-amendment-act-2006.md#DLM378367) Meat Board Amendment Act 2006 (2006 No 39) by inserting the word “eligible” after the words “or processing of meat products”.
+
+</details>
 
 <a id="DLM302014"></a>
 
@@ -652,44 +664,44 @@ would have any of the effects specified in subsection (5), the decision maker co
 (2) The Board may issue quota certificates only to persons who are registered as exporters under both—
 
 - (a) this Part of this Act; and
-- (b) Part 5 of the Animal Products Act 1999 (unless the person is specifically exempted from the requirement to register under that Part 5).
+- (b) Part [5](../1999/93-animal-products-act-1999.md#DLM34802) of the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (unless the person is specifically exempted from the requirement to register under that Part [5](../1999/93-animal-products-act-1999.md#DLM34802)).
 
 <a id="DLM302015"></a>
 
 #### 34 Board may take action in certain circumstances
 
-(1) The Board may take all or any of the actions specified in subsection (2), if—
+(1) The Board may take all or any of the actions specified in subsection [(2)](#DLM302015), if—
 
 - (a) it is satisfied that any person has taken an action that has had, is likely to have had, or is likely to have, the effect of jeopardising the continuing acceptance by authorities responsible for a quota market of the allocation by authorities in New Zealand of access to that market on the current terms; or
 - (b) it is satisfied that any person has taken action intended to enable the person or any other person to obtain in any period access to any quota market—
   - (i) for which no allocation has been made to the person under the relevant mechanism; or
   - (ii) for an amount in excess of an allocation made to the person under the mechanism; or
-- (c) it has strong grounds to believe that a person is intending to take action that would have any of the effects described in paragraph (a) or paragraph (b).
+- (c) it has strong grounds to believe that a person is intending to take action that would have any of the effects described in paragraph [(a)](#DLM302015) or paragraph [(b)](#DLM302015).
 
 (2) The actions are,—
 
-- (a) by written notice to the person concerned, to suspend, until a day (not later than 1 year after the date of the notice) specified in the notice, the person’s ability to export meat products, or meat products of a specified kind, to the market to which the allocation mechanism concerned relates:
+- (a) by written notice to the person concerned, to suspend, until a day (not later than 1 year after the date of the notice) specified in the notice, the person's ability to export meat products, or meat products of a specified kind, to the market to which the allocation mechanism concerned relates:
 - (b) notwithstanding the elements of that allocation mechanism,—
   - (i) by written notice to the person, to refuse, for a period (of no more than 12 months) from the date of the notice specified in the notice, to issue quota certificates to that person under that mechanism; or
   - (ii) to cancel any quota certificates issued to that person under that mechanism; or
   - (iii) both.
 
-(3) The Board must not act under subsection (2) unless—
+(3) The Board must not act under subsection [(2)](#DLM302015) unless—
 
 - (a) it has first consulted the person concerned, and told the person the reasons for its—
-  - (i) being satisfied that the person has taken or is intending to take, an action of a kind specified in subsection (1); and
+  - (i) being satisfied that the person has taken or is intending to take, an action of a kind specified in subsection [(1)](#DLM302015); and
   - (ii) intending to act; or
 - (b) it is satisfied that there are good reasons for acting without consultation.
 
-(4) If the Board has taken action under subsection (2) without first consulting the person concerned and telling the person the reasons referred to in subsection (3)(a), it must, as soon as it practicably can after acting, give the person written notice of—
+(4) If the Board has taken action under subsection [(2)](#DLM302015) without first consulting the person concerned and telling the person the reasons referred to in subsection [(3)(a)](#DLM302015), it must, as soon as it practicably can after acting, give the person written notice of—
 
 - (a) those reasons; and
 - (b) its reasons for acting without consultation; and
 - (c) in the case only of the cancellation of quota certificates, the certificates cancelled.
 
-(5) In a case where subsection (1)(c) applies, any action taken by the Board under subsection (2) must be limited to such actions as are reasonably practicable to prevent the actions that the Board believes the person in question is intending to take.
+(5) In a case where subsection [(1)(c)](#DLM302015) applies, any action taken by the Board under subsection [(2)](#DLM302015) must be limited to such actions as are reasonably practicable to prevent the actions that the Board believes the person in question is intending to take.
 
-(6) Nothing in section 25 limits or affects this section.
+(6) Nothing in section [25](#DLM301799) limits or affects this section.
 
 1997 No 105 s 36
 
@@ -704,7 +716,7 @@ would have any of the effects specified in subsection (5), the decision maker co
   - (i) the imposition by authorities responsible for a quota market of any arrangements limiting access to that market (whether new arrangements, or arrangements substituted for existing arrangements); or
   - (ii) the amendment by authorities responsible for a quota market of any such arrangements.
 
-(2) Neither the Crown nor the Board is liable to any person for, or for any consequence of, any action, inaction, matter, or thing, by reason only that it is not referred to in subsection (1).
+(2) Neither the Crown nor the Board is liable to any person for, or for any consequence of, any action, inaction, matter, or thing, by reason only that it is not referred to in subsection [(1)](#DLM302016).
 
 1997 No 105 s 37
 
@@ -712,31 +724,38 @@ would have any of the effects specified in subsection (5), the decision maker co
 
 #### 36 Fees in relation to quota management systems
 
-(1) For the purpose of recovering the costs to the Board of carrying out its functions in relation to quota markets, the Board may set fees, payable by meat exporters in respect of applications for or allocations of quota, or both, that—
+(1) For the purpose of recovering the costs to the Board of carrying out its functions in relation to quota markets, the Board may set fees, payable by persons applying for or allocated quota in respect of applications for or allocations of quota, or both, that—
 
 - (a) are fair and reasonable; and
 - (b) provide the Board with adequate funding to carry out its quota management function for the relevant quota management system, including general administration costs.
 
 (2) The Board must publish any fees set under this section, and any changes to the fees, by notice in the *Gazette*.
 
-(3) The Board must take all reasonable steps to consult with meat exporters on the initial level of the fees, and on any increase in the fees.
+(3) The Board must take all reasonable steps to consult with registered exporters on the initial level of the fees, and on any increase in the fees.
 
 (4) The Board may, by written notice to the person concerned, refuse to issue a quota certificate to any person who has not paid any relevant fee within 30 days of the due date for its payment.
 
 (5) Nothing in this section authorises the collection of fees in respect of costs arising from events taking place before the commencement of this Act, unless those costs (if any) could have been recovered under the Meat Board Act 1997. In determining whether any such costs could have been recovered under that Act, no regard may be had to the provisions of this section.
 
-(6) In subsection (1), **adequate funding** includes funding for and in relation to any liability or possible liability of the Board in respect of its quota management function arising from events occurring after the commencement of this Act.
+(6) In subsection [(1)](#DLM302017), adequate funding includes funding for and in relation to any liability or possible liability of the Board in respect of its quota management function arising from events occurring after the commencement of this Act.
 
-(7) A notice under subsection (2)—
+(7) A notice under subsection [(2)](#DLM302017)—
 
-- (a) is to be treated as a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
-- (b) is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- (a) is to be treated as a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
+- (b) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 July 2004, by section [6(1)](../2006/39-meat-board-amendment-act-2006.md#DLM378368) Meat Board Amendment Act 2006 (2006 No 39) by substituting the words “by persons applying for or allocated quota” for the words “by meat exporters”.
+- Subsection (3) was amended, as from 1 July 2004, by section [6(2)](../2006/39-meat-board-amendment-act-2006.md#DLM378368) Meat Board Amendment Act 2006 (2006 No 39) by substituting the words “registered exporters” for the words “meat exporters”.
+
+</details>
 
 <a id="DLM302020"></a>
 
 #### 37 Transitional provision for existing allocation mechanisms
 
-Unless it is sooner revoked, a mechanism that immediately before the commencement of this Act the former Board had in place in relation to a quota market has effect as if it were an allocation mechanism properly established by the Board under this Act (and notified under section 31 on that commencement); and—
+Unless it is sooner revoked, a mechanism that immediately before the commencement of this Act the former Board had in place in relation to a quota market has effect as if it were an allocation mechanism properly established by the Board under this Act (and notified under section [31](#DLM302011) on that commencement); and—
 
 - (a) any action that could have been taken by the former Board under the Meat Board Act 1997 in relation to an event that took place before the commencement of this Act may be taken by the Board under that Act as if it had not been repealed; and
 - (b) any transfers of quota, allocations, amendments to allocations and reallocations of quota, and any other similar things done under or in relation to such a mechanism, continue as if done under this Act.
@@ -749,12 +768,12 @@ Unless it is sooner revoked, a mechanism that immediately before the commencemen
 
 (1) From time to time the Minister must cause to be conducted a compliance audit of each quota management system established and operated by the Board.
 
-(2) A compliance audit of a quota management system must assess the effectiveness of the system in achieving compliance with the Crown’s international treaty obligations relating to the relevant quota market, and any obligations deriving from those treaty obligations, including the performance of the Board in relation to—
+(2) A compliance audit of a quota management system must assess the effectiveness of the system in achieving compliance with the Crown's international treaty obligations relating to the relevant quota market, and any obligations deriving from those treaty obligations, including the performance of the Board in relation to—
 
-- (a) its functions and powers under section 34 (Board may take action in certain circumstances); and
-- (b) its enforcement of section 28 (exports must be in accordance with allocation mechanism).
+- (a) its functions and powers under section [34](#DLM302015) (Board may take action in certain circumstances); and
+- (b) its enforcement of section [28](#DLM302008) (exports must be in accordance with allocation mechanism).
 
-(3) The person conducting the audit of a quota management system must conduct it on the basis of the Board’s performance at the time the audit takes place, and also have regard to the Board’s performance since the time of the last audit of that system (or since the commencement of this Act, in the case of the first audit of the system after that commencement).
+(3) The person conducting the audit of a quota management system must conduct it on the basis of the Board's performance at the time the audit takes place, and also have regard to the Board's performance since the time of the last audit of that system (or since the commencement of this Act, in the case of the first audit of the system after that commencement).
 
 <a id="DLM302023"></a>
 
@@ -776,14 +795,14 @@ Unless it is sooner revoked, a mechanism that immediately before the commencemen
 
 (4) The first scheduled audit of each quota management system must be commenced during the period commencing with 1 January 2006 and ending with 30 June 2006.
 
-(5) In this section and sections 40 and 41,—
+(5) In this section and sections [40](#DLM302030) and [41](#DLM302031),—
 
 **scheduled**, in relation to a quota compliance audit, means an audit commenced during the period 1 January to 30 June (both dates inclusive) in—
 
 - (a) any of the years 2006, 2009, and 2012; and
 - (b) any later year determined by adding a multiple of 3 to the year 2012
 
-**3-yearly scheduled audit period** means the period 1 January to 30 June (both dates included) in any of the years referred to in paragraphs (a) and (b) of the definition of **scheduled**
+**3-yearly scheduled audit period** means the period 1 January to 30 June (both dates included) in any of the years referred to in paragraphs (a) and (b) of the definition of scheduled
 
 **unscheduled** in relation to a quota compliance audit, means any audit that is not a scheduled audit.
 
@@ -811,12 +830,12 @@ Unless it is sooner revoked, a mechanism that immediately before the commencemen
 
 #### 42 Powers of auditor
 
-(1) The person appointed to conduct a quota compliance audit (the **auditor**) may, for the purposes of the audit,—
+(1) The person appointed to conduct a quota compliance audit (the auditor) may, for the purposes of the audit,—
 
-- (a) examine the Board’s systems, processes, and records:
+- (a) examine the Board's systems, processes, and records:
 - (b) examine the systems, processes, and records of any meat processor or exporter.
 
-(2) For the purposes of an audit, the auditor may at any reasonable time (within or outside business hours)—
+(2) For the purposes of an audit, the auditor may at any reasonable time (within or outside business hours)
 
 - (a) enter any place where—
   - (i) any meat products are held or are likely to be held; or
@@ -827,16 +846,16 @@ Unless it is sooner revoked, a mechanism that immediately before the commencemen
   - (i) remove documents or records to another place for the purpose of copying them, for so long as is reasonably necessary to allow for their copying; and
   - (ii) require a person who has control of or knowledge of the documents or records to reproduce or assist in reproducing in usable form information recorded or stored in a computer or other device or system.
 
-(3) Subsection (2)(d)(ii) does not override the privilege against self-incrimination.
+(3) Subsection [(2)(d)(ii)](#DLM302032) does not override the privilege against self-incrimination.
 
-(4) An auditor must not under subsection (2) enter any place that is not a place of business without a warrant issued under subsection (5).
+(4) An auditor must not under subsection [(2)](#DLM302032) enter any place that is not a place of business without a warrant issued under subsection [(5)](#DLM302032).
 
-(5) A District Court Judge or a Court Registrar (not being a member of the police), who on an application in writing made on oath is satisfied that, as a consequence of the inspection under subsection (2) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
+(5) A District Court Judge or a Court Registrar (not being a member of the police), who on an application in writing made on oath is satisfied that, as a consequence of the inspection under subsection [(2)](#DLM302032) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
 
 - (a) any meat product; or
 - (b) any document relating to any meat product,—
 
-may issue a warrant in **form 1** in Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
+may issue a warrant in form [1](#DLM302471) in Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
 
 (6) A warrant must be directed to the auditor by name, or to a member of the police by name or to every member of the police, but, in any of these cases, the warrant may be executed by any member of the police.
 
@@ -846,14 +865,14 @@ may issue a warrant in **form 1** in Schedule 3 authorising the person named in 
 
 - (a) must identify himself or herself to the occupier; and
 - (b) if asked by an occupier to do so, must produce evidence of identity; and
-- (c) if entering under a warrant issued under subsection (5), must comply with section 63; and
-- (d) in any case, must comply with section 64.
+- (c) if entering under a warrant issued under subsection [(5)](#DLM302032), must comply with section [63](#DLM302058); and
+- (d) in any case, must comply with section [64](#DLM302059).
 
 <a id="DLM302033"></a>
 
 #### 43 Conduct of audit
 
-The quota compliance audit must be conducted in accordance with the terms of reference determined by the Minister under section 40.
+The quota compliance audit must be conducted in accordance with the terms of reference determined by the Minister under section [40](#DLM302030).
 
 <a id="DLM302034"></a>
 
@@ -866,20 +885,20 @@ The quota compliance audit must be conducted in accordance with the terms of ref
 
 (2) The Minister may give directions as to any further distribution of the report or any part of the report, and as to its availability for viewing.
 
-(3) The Minister must consult with the Board before giving directions as to the distribution or availability of the report or any part of it to persons other than other Ministers or persons within the public service (as defined in section 27 of the State Sector Act 1988).
+(3) The Minister must consult with the Board before giving directions as to the distribution or availability of the report or any part of it to persons other than other Ministers or persons within the public service (as defined in section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)).
 
 <a id="DLM302035"></a>
 
 #### 45 Confidentiality of report
 
-(1) Subject to any direction by the Minister under section 44(2), the report on the quota compliance audit, including any draft reports and related working papers—
+(1) Subject to any direction by the Minister under section [44(2)](#DLM302034), the report on the quota compliance audit, including any draft reports and related working papers—
 
 - (a) is not publicly available; and
 - (b) remains confidential to the recipients.
 
-(2) Despite subsection (1), any recommendations in the report may be made available to members of the Board and to any employees of the Board who may be required to give effect to the recommendations.
+(2) Despite subsection [(1)](#DLM302035), any recommendations in the report may be made available to members of the Board and to any employees of the Board who may be required to give effect to the recommendations.
 
-(3) Nothing in the Official Information Act 1982 applies to require or allow disclosure of a report or any part of a report on a quota compliance audit, or the whole or any part of any draft reports or related working papers, under this Act.
+(3) Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies to require or allow disclosure of a report or any part of a report on a quota compliance audit, or the whole or any part of any draft reports or related working papers, under this Act.
 
 <a id="DLM302036"></a>
 
@@ -887,19 +906,19 @@ The quota compliance audit must be conducted in accordance with the terms of ref
 
 (1) The Board and the chief executive of the Ministry must attempt to agree upon a plan to give effect to those recommendations of a report on a quota compliance audit that the chief executive considers require implementation in such a manner.
 
-(2) If agreement cannot be reached on an implementation plan within 30 working days after the report is given to the chief executive officer of the Board under section 44(1),—
+(2) If agreement cannot be reached on an implementation plan within 30 working days after the report is given to the chief executive officer of the Board under section [44(1)](#DLM302034),—
 
 - (a) the Minister may provide the Board with an implementation plan; and
 - (b) the Board must implement that plan within a reasonable period of time.
 
-(3) If the Board fails, to the satisfaction of the Minister, to implement within a reasonable time a plan agreed or provided under subsection (1) or subsection (2), the Minister may—
+(3) If the Board fails, to the satisfaction of the Minister, to implement within a reasonable time a plan agreed or provided under subsection [(1)](#DLM302036) or subsection [(2)](#DLM302036), the Minister may—
 
 - (a) remove any 1 or more directors from the Board; and
 - (b) by written notice to the Board, remove or suspend the authority of the Board to issue quota certificates in relation to 1 or more quota markets.
 
-(4) A director removed from the Board under subsection (3) must be replaced in accordance with clause 2(3) or (4) (whichever is appropriate) of Schedule 2.
+(4) A director removed from the Board under subsection [(3)](#DLM302036) must be replaced in accordance with clause [2(3)](#DLM302439) or [(4)](#DLM302439) (whichever is appropriate) of Schedule 2.
 
-(5) The Crown is not liable for any loss resulting from a removal or suspension under subsection (3)(b) of the Board’s authority to issue quota certificates.
+(5) The Crown is not liable for any loss resulting from a removal or suspension under subsection [(3)(b)](#DLM302036) of the Board's authority to issue quota certificates.
 
 <a id="DLM302037"></a>
 
@@ -916,7 +935,7 @@ The Board must pay the person who conducts a quota compliance audit—
 
 #### 48 Meat exporters to be registered
 
-Except as provided in sections 49 to 51, a person must not export a meat product at any time when the person is not registered as an exporter under this Act.
+Except as provided in sections [49 to 51](#DLM302040), a person must not export a meat product at any time when the person is not registered as an exporter under this Act.
 
 1997 No 105 s 18
 
@@ -924,7 +943,7 @@ Except as provided in sections 49 to 51, a person must not export a meat product
 
 #### 49 Exemptions for cooked and processed products
 
-Section 48 does not prevent a person who is not registered as an exporter from exporting a cooked or processed meat product of any kind to a market at any time if, before that time, the Board (or the former Board)—
+Section [48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting a cooked or processed meat product of any kind to a market at any time if, before that time, the Board (or the former Board)—
 
 - (a) has by notice in the *Gazette* authorised the export of product of that kind to that market by persons not registered as exporters; and
 - (b) has not by notice in the *Gazette* revoked the notice.
@@ -935,9 +954,9 @@ Section 48 does not prevent a person who is not registered as an exporter from e
 
 #### 50 Exemptions for limited consignments
 
-Section 48 does not prevent a person who is not registered as an exporter from exporting a consignment of meat product of any kind to a market at any time if—
+Section [48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting a consignment of meat product of any kind to a market at any time if—
 
-- (a) before that time, the Board (or the former Board)—
+- (a) before that time, the Board (or the former Board)
   - (i) has by notice in the *Gazette* authorised the export by persons not registered as exporters to that market of consignments of product of that kind no larger than a size specified in the notice; and
   - (ii) has not by notice in the *Gazette* revoked the notice; and
 - (b) the consignment is no larger than the size specified.
@@ -948,14 +967,14 @@ Section 48 does not prevent a person who is not registered as an exporter from e
 
 #### 51 Exemptions for trial and sample shipments
 
-(1) For the purpose of enabling trial or sample shipments of meat products, the Board may give any person written exemption from section 48, specifying—
+(1) For the purpose of enabling trial or sample shipments of meat products, the Board may give any person written exemption from section [48](#DLM302039), specifying—
 
 - (a) a market or markets to which meat products may be exported; and
 - (b) the kind or kinds of meat product that may be exported to the market (or each of the markets); and
 - (c) in relation to each market specified, the maximum quantity of each kind of meat product specified that may be exported; and
 - (d) the day on which the exemption expires.
 
-(2) Section 48 does not prevent a person who is not registered as an exporter from exporting meat products in accordance with an unexpired exemption given to that person by the Board under subsection (1) (or by the former Board under section 21(1) of the Meat Board Act 1997).
+(2) Section [48](#DLM302039) does not prevent a person who is not registered as an exporter from exporting meat products in accordance with an unexpired exemption given to that person by the Board under subsection [(1)](#DLM302042) (or by the former Board under section 21(1) of the Meat Board Act 1997).
 
 1997 No 105 s 21
 
@@ -965,10 +984,10 @@ Section 48 does not prevent a person who is not registered as an exporter from e
 
 (1) Any person may apply in writing to the Board for registration as an exporter, or for renewal of registration as an exporter that has not expired.
 
-(2) The Board must register an applicant as an exporter, or renew the applicant’s registration, if the application—
+(2) The Board must register an applicant as an exporter, or renew the applicant's registration, if the application—
 
-- (a) provides the applicant’s name and address (including telephone number and any fax number or electronic mail address); and
-- (b) is accompanied by the appropriate fee (if any), fixed by the Board under section 55.
+- (a) provides the applicant's name and address (including telephone number and any fax number or electronic mail address); and
+- (b) is accompanied by the appropriate fee (if any), fixed by the Board under section [55](#DLM302046).
 
 1997 No 105 s 22
 
@@ -976,7 +995,7 @@ Section 48 does not prevent a person who is not registered as an exporter from e
 
 #### 53 Registration to be for 3 years
 
-(1) Unless earlier renewed, registration of a person under section 52 expires at the close of 30 September in the year 3 years after the year in which it was issued.
+(1) Unless earlier renewed, registration of a person under section [52](#DLM302043) expires at the close of 30 September in the year 3 years after the year in which it was issued.
 
 (2) Unless earlier further renewed, a renewed registration expires at the close of 30 September in the year 3 years after the year in which it was last renewed.
 
@@ -986,7 +1005,7 @@ Section 48 does not prevent a person who is not registered as an exporter from e
 
 #### 54 Registration may be revoked on request
 
-The Board must revoke a person’s registration as an exporter if the person so requests.
+The Board must revoke a person's registration as an exporter if the person so requests.
 
 1997 No 105 s 24
 
@@ -1003,16 +1022,16 @@ The Board must revoke a person’s registration as an exporter if the person so 
 
 (3) The Board must take all reasonable steps to consult with meat exporters on the initial level of the fees if they are proposed to be higher than those charged under the Meat Board Regulations 1998, and on any increase in the fees.
 
-(4) A notice under subsection (2)—
+(4) A notice under subsection [(2)](#DLM302046)—
 
-- (a) is to be treated as a regulation for the purposes of the Regulations (Disallowance) Act 1989; but
-- (b) is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
+- (a) is to be treated as a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md); but
+- (b) is not a regulation for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 <a id="DLM302047"></a>
 
 #### 56 Transitional provision for existing export licences
 
-Subject to section 54, any person who, immediately before the commencement of this Act, held an export licence issued under section 22 of the Meat Board Act 1997 is deemed to be registered as an exporter under section 52 until the date on which that export licence would have expired under section 23 of the Meat Board Act 1997.
+Subject to section [54](#DLM302045), any person who, immediately before the commencement of this Act, held an export licence issued under section 22 of the Meat Board Act 1997 is deemed to be registered as an exporter under section [52](#DLM302043) until the date on which that export licence would have expired under section 23 of the Meat Board Act 1997.
 
 1997 No 105 s 25
 
@@ -1024,7 +1043,7 @@ Subject to section 54, any person who, immediately before the commencement of th
 
 (1) Nothing in this Part prevents the Crown from engaging in international trade negotiations for the purpose of establishing, amending, or terminating quota markets.
 
-(2) Nothing in this Part derogates from any requirement of Part 5 of the Animal Products Act 1999, or any related requirement of or under that Act.
+(2) Nothing in this Part derogates from any requirement of Part [5](../1999/93-animal-products-act-1999.md#DLM34802) of the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), or any related requirement of or under that Act.
 
 <a id="DLM302050"></a>
 
@@ -1044,7 +1063,9 @@ Subject to section 54, any person who, immediately before the commencement of th
 (2) The Board—
 
 - (a) may at any time, in accordance with regulations made under this Act (if any); and
-- (b) where any such regulations require it to do so, must,— call and hold a special meeting of livestock farmers.
+- (b) where any such regulations require it to do so, must,—
+
+call and hold a special meeting of livestock farmers.
 
 (3) Except as provided in this Act and in regulations made under it, the procedure for a meeting held under this section is to be determined by the Board.
 
@@ -1056,15 +1077,15 @@ Subject to section 54, any person who, immediately before the commencement of th
 
 (1) The Board must ensure that at every annual general meeting each of the following matters are considered:
 
-- (a) whether to approve the Board’s recommendation in respect of the appointment or reappointment of an auditor to audit the Board’s financial statements for the current financial year:
-- (b) discussion of the Board’s annual financial statement and report:
-- (c) consultation on use of the Board’s reserves for any industry-good project:
+- (a) whether to approve the Board's recommendation in respect of the appointment or reappointment of an auditor to audit the Board's financial statements for the current financial year:
+- (b) discussion of the Board's annual financial statement and report:
+- (c) consultation on use of the Board's reserves for any industry-good project:
 - (d) where and when the next annual general meeting should be held:
 - (e) such other matters as may be prescribed by regulations made under this Act.
 
 (2) The Board may put before any annual general meeting a resolution to approve maximum annual aggregate remuneration and benefits to be paid to industry-selected directors (for services as a director) during the next financial year.
 
-(3) Notwithstanding subsection (2), the Board may put before any annual general meeting a resolution to approve maximum annual aggregate remuneration and benefits (being greater than the maximum annual aggregate last approved under that subsection) to be paid to industry-selected directors (for services as a director) during the current financial year.
+(3) Notwithstanding subsection [(2)](#DLM302053), the Board may put before any annual general meeting a resolution to approve maximum annual aggregate remuneration and benefits (being greater than the maximum annual aggregate last approved under that subsection) to be paid to industry-selected directors (for services as a director) during the current financial year.
 
 1997 No 105 s 44
 
@@ -1074,7 +1095,7 @@ Subject to section 54, any person who, immediately before the commencement of th
 
 #### 60 Authorised persons
 
-(1) The Board may appoint or authorise suitably qualified and trained persons to exercise the powers conferred by section 61.
+(1) The Board may appoint or authorise suitably qualified and trained persons to exercise the powers conferred by section [61](#DLM302056)
 
 (2) The chief executive of the Ministry may, by notice in writing, give directions to the Board, or to any authorised person, as to the exercise by authorised persons of their powers under this Act, and the Board and any authorised person must take all reasonable steps to ensure those directions are complied with.
 
@@ -1082,12 +1103,12 @@ Subject to section 54, any person who, immediately before the commencement of th
 
 #### 61 Powers of inspection
 
-(1) An authorised person may exercise all or any of the powers specified in subsection (2) at any reasonable time (within or outside business hours) for the purpose of—
+(1) An authorised person may exercise all or any of the powers specified in subsection [(2)](#DLM302056) at any reasonable time (within or outside business hours) for the purpose of—
 
-- (a) ascertaining whether a person has taken or is intending to take an action of a kind described in section 34(1)(a) or (b); or
+- (a) ascertaining whether a person has taken or is intending to take an action of a kind described in section [34(1)(a)](#DLM302015) or [(b)](#DLM302015); or
 - (b) obtaining evidence that a person has taken or is intending to take such an action.
 
-(2) The powers referred to in subsection (1) are the power to—
+(2) The powers referred to in subsection [(1)](#DLM302056) are the power to—
 
 - (a) enter any place where—
   - (i) any meat products are held or are likely to be held; or
@@ -1096,14 +1117,14 @@ Subject to section 54, any person who, immediately before the commencement of th
 - (c) inspect any document there relating to any meat product:
 - (d) take or make copies of, or extracts from, any document inspected under this subsection.
 
-(3) An authorised person must not under subsection (2) enter any place that is not a place of business without a warrant obtained under section 62.
+(3) An authorised person must not under subsection [(2)](#DLM302056) enter any place that is not a place of business without a warrant obtained under section [62](#DLM302057).
 
-(4) For the purpose of the power conferred by subsection (2)(d), the person exercising the power may—
+(4) For the purpose of the power conferred by subsection [(2)(d)](#DLM302056), the person exercising the power may—
 
 - (a) take possession of and remove any document from the place where it is held, for so long as is reasonably necessary to allow for it to be copied:
 - (b) require any person to reproduce in usable form, or help reproduce in usable form, any information recorded or stored on a document electronically or by any other means.
 
-(5) Subsection (4)(b) does not override the privilege against self-incrimination.
+(5) Subsection [(4)(b)](#DLM302056) does not override the privilege against self-incrimination.
 
 1997 No 105 s 71
 
@@ -1113,14 +1134,14 @@ Subject to section 54, any person who, immediately before the commencement of th
 
 (1) A District Court Judge or a Court Registrar (not being a member of the Police) who, on an application in writing made on oath, is satisfied that there are reasonable grounds to believe that—
 
-- (a) a person has taken or is intending to take an action of a kind described in section 34(1)(a) or (b); and
+- (a) a person has taken or is intending to take an action of a kind described in section [34(1)(a)](#DLM302015) or [(b)](#DLM302015); and
 - (b) there is or is likely to be in some place that is not a place of business any meat product, or any document relating to any meat product,—
 
-may issue a warrant in form 2 in Schedule 3 authorising the person named in the warrant to enter and inspect the place.
+may issue a warrant in form [2](#DLM302473) in Schedule 3 authorising the person named in the warrant to enter and inspect the place.
 
-(2) A District Court Judge or a Court Registrar (not being a member of the Police) who, on an application in writing made on oath, is satisfied that, as a consequence of the inspection under section 61 of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business any meat product, or any document relating to any meat product, may issue a warrant in form 3 in Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
+(2) A District Court Judge or a Court Registrar (not being a member of the Police) who, on an application in writing made on oath, is satisfied that, as a consequence of the inspection under section [61](#DLM302056) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business any meat product, or any document relating to any meat product, may issue a warrant in form [3](#DLM302475) in Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
 
-(3) A warrant issued under subsection (1) or subsection (2) may be issued unconditionally or subject to conditions.
+(3) A warrant issued under subsection [(1)](#DLM302057) or subsection [(2)](#DLM302057) may be issued unconditionally or subject to conditions.
 
 (4) A warrant under this section must be directed to the authorised person by name, or to a member of the police by name or to every member of the police, but, in any of these cases, the warrant may be executed by any member of the police.
 
@@ -1130,7 +1151,7 @@ may issue a warrant in form 2 in Schedule 3 authorising the person named in the 
 
 #### 63 Duties of persons executing warrants
 
-A person executing a warrant issued under section 62, or under section 42, in respect of any place—
+A person executing a warrant issued under section [62](#DLM302057), or under section [42](#DLM302032), in respect of any place—
 
 - (a) must produce the warrant on initial entry and, if asked by an occupier, at any time afterwards; and
 - (b) if an occupier is present on initial entry, must identify himself or herself to that occupier; and
@@ -1142,10 +1163,10 @@ A person executing a warrant issued under section 62, or under section 42, in re
 
 #### 64 Other duties of persons carrying out inspections
 
-(1) A person who carries out an inspection under section 61, or under section 42, when no occupier of the place inspected was present must, on completing the inspection, leave prominently in the place a notice stating—
+(1) A person who carries out an inspection under section [61](#DLM302056), or under section [42](#DLM302032), when no occupier of the place inspected was present must, on completing the inspection, leave prominently in the place a notice stating—
 
 - (a) the day and time when the inspection was carried out; and
-- (b) the person’s name.
+- (b) the person's name.
 
 (2) If the person who carries out the inspection takes a document, article, or thing from the place inspected, the person must, on completing the inspection, leave prominently in the place a schedule of documents, articles, and things taken.
 
@@ -1190,23 +1211,23 @@ A person executing a warrant issued under section 62, or under section 42, in re
 - (a) in relation to meat products generally; or
 - (b) in relation to livestock or meat products of kinds specified in the request.
 
-(5) Instead of requesting any information under subsection (1), the Board may request it from the person holding office under the State Sector Act 1988 as the chief executive of the department of State referred to in section 5 of the Customs and Excise Act 1996; and in that case (notwithstanding any enactment to the contrary) the chief executive may cause to be supplied to the Board such of that information as is available to the chief executive.
+(5) Instead of requesting any information under subsection [(1)](#DLM302060), the Board may request it from the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the chief executive of the department of State referred to in section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); and in that case (notwithstanding any enactment to the contrary) the chief executive may cause to be supplied to the Board such of that information as is available to the chief executive.
 
-(6) The Board may require information under this section, and use the information obtained, only for the purpose of carrying out its function described in section 8(1)(a).
+(6) The Board may require information under this section, and use the information obtained, only for the purpose of carrying out its function described in section [8(1)(a)](#DLM301779).
 
 (7) The Board—
 
 - (a) must not publish or disclose to any person any information obtained under this section that enables the identity of the person to whom it relates to be identified, except—
-  - (i) for the purposes of the performance or exercise of any of the Board’s functions, powers, or duties under this Act; or
+  - (i) for the purposes of the performance or exercise of any of the Board's functions, powers, or duties under this Act; or
   - (ii) for the purposes of an action brought under or in relation to this Act; or
   - (iii) while giving evidence in any legal proceeding taken under or in relation to this Act; or
   - (iv) with the consent of every identifiable person to whom it relates; and
 - (b) must not use any information obtained under this section in any way for gain or reward.
 
-(8) A person to whom any information obtained under this section is published or disclosed (whether or not in accordance with subsection (7) or this subsection)—
+(8) A person to whom any information obtained under this section is published or disclosed (whether or not in accordance with subsection [(7)](#DLM302060) or this subsection)—
 
 - (a) must not publish or disclose to any person any information obtained under this section that enables the identity of the person to whom it relates to be identified, except—
-  - (i) for the purposes of the performance or exercise of any of the Board’s functions or powers under this Act; or
+  - (i) for the purposes of the performance or exercise of any of the Board's functions or powers under this Act; or
   - (ii) for the purposes of an action brought under or in relation to this Act; or
   - (iii) while giving evidence in any legal proceeding taken under or in relation to this Act; or
   - (iv) with the consent of every identifiable person to whom it relates; and
@@ -1228,8 +1249,8 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 (1) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $200,000, who—
 
-- (a) exports any meat product contrary to section 28; or
-- (b) while the person’s ability to export meat products of any kind to a market is suspended under section 34(2)(a), exports or attempts to export meat products of that kind to that market.
+- (a) exports any meat product contrary to section [28](#DLM302008); or
+- (b) while the person's ability to export meat products of any kind to a market is suspended under section [34(2)(a)](#DLM302015), exports or attempts to export meat products of that kind to that market.
 
 (2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $15,000, who, without reasonable excuse exports any meat product at any time when the person is not registered as an exporter under this Act.
 
@@ -1239,14 +1260,14 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 (1) Every person commits an offence who—
 
-- (a) without reasonable excuse, fails or refuses to comply with a request for information under section 65(1) or section 65(2); or
-- (b) in response to a request under section 65(1) or section 65(2), wilfully gives the Board false or misleading information.
+- (a) without reasonable excuse, fails or refuses to comply with a request for information under section [65(1)](#DLM302060) or section [65(2)](#DLM302060); or
+- (b) in response to a request under section [65(1)](#DLM302060) or section [65(2)](#DLM302060), wilfully gives the Board false or misleading information.
 
-(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who without reasonable excuse publishes, discloses, or uses information in contravention of section 65(7), section 65(8), section 79(3), section 79(4), or section 79(5).
+(2) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who without reasonable excuse publishes, discloses, or uses information in contravention of section [65(7)](#DLM302060), section [65(8)](#DLM302060), section [79(3)](#DLM302076), section [79(4)](#DLM302076), or section [79(5)](#DLM302076).
 
-(3) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who without reasonable excuse fails to return or destroy information, in contravention of section 79(9).
+(3) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $20,000, who without reasonable excuse fails to return or destroy information, in contravention of section [79(9)](#DLM302076).
 
-(4) A person who commits an offence against subsection (1) is liable on summary conviction to—
+(4) A person who commits an offence against subsection [(1)](#DLM302064) is liable on summary conviction to—
 
 - (a) a fine not exceeding $15,000; and
 - (b) a further fine not exceeding $750 for each day during which the offence continues.
@@ -1257,14 +1278,14 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 (1) Every person commits an offence who—
 
-- (a) wilfully prevents, obstructs, or hinders a person exercising or attempting to exercise any of the powers conferred by section 61; or
-- (b) without reasonable excuse, fails or refuses to make available to a person exercising any of the powers conferred by section 61—
+- (a) wilfully prevents, obstructs, or hinders a person exercising or attempting to exercise any of the powers conferred by section [61](#DLM302056); or
+- (b) without reasonable excuse, fails or refuses to make available to a person exercising any of the powers conferred by section [61](#DLM302056)—
   - (i) any document relating to any meat product; or
   - (ii) any meat product.
 
 (2) Every person commits an offence who—
 
-- (a) wilfully prevents, obstructs, or hinders a person conducting a quota compliance audit in the performance of that person’s audit function; or
+- (a) wilfully prevents, obstructs, or hinders a person conducting a quota compliance audit in the performance of that person's audit function; or
 - (b) fails without reasonable excuse to comply with any reasonable request or requirement of that person.
 
 (3) A person who commits an offence against this section is liable on summary conviction to—
@@ -1274,43 +1295,43 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 <a id="DLM302066"></a>
 
-#### 70 Customs and Excise Act 1996 to apply to prohibited exports
+#### 70 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to apply to prohibited exports
 
-(1) All the provisions of the Customs and Excise Act 1996, and any regulations made under that Act, that apply to prohibited exports apply to the export of any meat product in contravention of this Act in all respects as if the export of such meat products were prohibited under Part V of the Customs and Excise Act 1996.
+(1) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and any regulations made under that Act, that apply to prohibited exports apply to the export of any meat product in contravention of this Act in all respects as if the export of such meat products were prohibited under Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
-(2) The penalty for an offence against section 209(1)(b) of the Customs and Excise Act 1996 in respect of the export of any meat product in contravention of section 67(1) of this Act is—
+(2) The penalty for an offence against section [209(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in respect of the export of any meat product in contravention of section [67(1)](#DLM302063) of this Act is—
 
 - (a) in the case of an individual, a fine not exceeding $200,000:
 - (b) in the case of a body corporate, the greater of—
   - (i) a fine not exceeding $200,000; or
   - (ii) either—
     - (A) if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, a fine not greater than 3 times the value of the commercial gain resulting from the contravention; or
-    - (B) if the commercial gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (within the meaning of section 2(7) and (7A) of the Commerce Act 1986), if any.
+    - (B) if the commercial gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (within the meaning of section [2(7)](../1986/5-commerce-act-1986.md#DLM87631) and [(7A)](../1986/5-commerce-act-1986.md#DLM87631) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)), if any.
 
-2001 No 51 s 30
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [30](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108996)
 
 <a id="DLM302067"></a>
 
 #### 71 Strict liability
 
-(1) In any proceedings for an offence under section 67(1), it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
+(1) In any proceedings for an offence under section [67(1)](#DLM302063), it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
 
-(2) This section does not limit section 239(4) of the Customs and Excise Act 1996 if proceedings are taken for an offence under that Act.
+(2) This section does not limit section [239(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) if proceedings are taken for an offence under that Act.
 
-2001 No 51 s 32
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [32](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108998)
 
 <a id="DLM302068"></a>
 
 #### 72 Defence available
 
-(1) It is a defence in any proceedings for an offence under section 67(1) if the defendant proves that—
+(1) It is a defence in any proceedings for an offence under section [67(1)](#DLM302063) if the defendant proves that—
 
 - (a) the contravention was due to an event or cause beyond the control of the defendant, including natural disaster, mechanical failure, or sabotage; and
 - (b) the defendant took reasonable precautions and exercised due diligence to avoid the contravention.
 
-(2) A defendant is not, without leave of the Court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the defendant has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the event or cause relied on by the defendant.
+(2) A defendant is not, without leave of the Court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection [(1)(a)](#DLM302068) unless the defendant has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the informant a notice in writing identifying the event or cause relied on by the defendant.
 
-2001 No 51 s 33
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [33](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108999)
 
 <a id="DLM302069"></a>
 
@@ -1319,18 +1340,18 @@ No authorised person or person carrying out a quota compliance audit who does an
 (1) Any act or omission on behalf of a person other than a body corporate by—
 
 - (a) an agent or employee of that person; or
-- (b) any person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph (a),—
+- (b) any person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph [(a)](#DLM302069),—
 
 is treated, for the purpose of proceedings for an offence against this Act, also as the act or omission of the first-mentioned person.
 
 (2) Any act or omission on behalf of a body corporate by—
 
 - (a) a director, agent, or employee of that body corporate; or
-- (b) any other person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph (a)—
+- (b) any other person at the direction or with the consent or agreement, whether express or implied, of any person referred to in paragraph [(a)](#DLM302069)—
 
 is treated, for the purpose of proceedings for an offence against this Act, also as the act or omission of the body corporate.
 
-(3) However, if proceedings are brought under section 67(1) in respect of an act or omission under subsection (1) or subsection (2) of this section, it is a good defence if the defendant proves,—
+(3) However, if proceedings are brought under section [67(1)](#DLM302063) in respect of an act or omission under subsection [(1)](#DLM302069) or subsection [(2)](#DLM302069) of this section, it is a good defence if the defendant proves,—
 
 - (a) in the case of a natural person (including a partner in a firm), that—
   - (i) he or she did not know nor could reasonably be expected to have known, that the offence was to be or was being committed; or
@@ -1343,24 +1364,24 @@ is treated, for the purpose of proceedings for an offence against this Act, also
 (4) For the purposes of this section,—
 
 - (a) a person may act as an agent of another person or body corporate whether or not the first-mentioned person is employed by the other person or body corporate and whether or not he or she is acting for reward:
-- (b) any agent or employee of a person acting as an agent is treated as also acting as an agent for the other person or body corporate referred to in paragraph (a).
+- (b) any agent or employee of a person acting as an agent is treated as also acting as an agent for the other person or body corporate referred to in paragraph [(a)](#DLM302069).
 
-2001 No 51 s 34
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [34](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109100)
 
 <a id="DLM302070"></a>
 
 #### 74 Liability of directors and managers
 
-(1) If a body corporate commits an offence under section 67(1), every director, and every person concerned in the management of the body corporate, also commits an offence under that section if it is proved that—
+(1) If a body corporate commits an offence under section [67(1)](#DLM302063), every director, and every person concerned in the management of the body corporate, also commits an offence under that section if it is proved that—
 
-- (a) the act or omission that constituted the offence took place with the director’s or person’s authority, permission, or consent; or
+- (a) the act or omission that constituted the offence took place with the director's or person's authority, permission, or consent; or
 - (b) the director or person knew or should have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
-(2) Every person to whom subsection (1) applies is liable on summary conviction to the fine specified in section 67(1).
+(2) Every person to whom subsection [(1)](#DLM302070) applies is liable on summary conviction to the fine specified in section [67(1)](#DLM302063).
 
 (3) A person may be convicted of the offence even though the body corporate has not been charged with that offence or a similar offence.
 
-2001 No 51 s 35
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [35](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109101)
 
 <a id="DLM302071"></a>
 
@@ -1368,13 +1389,13 @@ is treated, for the purpose of proceedings for an offence against this Act, also
 
 A return, record, transaction, form, application, or other information purporting to be completed, kept, or provided by, or on behalf of, any person is, for the purpose of proceedings for an offence against this Act, treated as having been completed, kept, or provided by that person unless the contrary is proved.
 
-2001 No 51 s 36
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [36](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109102)
 
 <a id="DLM302072"></a>
 
 #### 76 Proceedings for offences
 
-Despite section 14 of the Summary Proceedings Act 1957, an information in respect of an offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
+Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information in respect of an offence against this Act may be laid at any time within 2 years after the time when the matter of the information arose.
 
 ### Supply of information
 
@@ -1382,26 +1403,26 @@ Despite section 14 of the Summary Proceedings Act 1957, an information in respec
 
 #### 77 Minister may require information
 
-(1) The Board must supply to the Minister any information relating to quota markets that the Minister considers is relevant to the purpose in section 21 and that the Minister from time to time requests in writing.
+(1) The Board must supply to the Minister any information relating to quota markets that the Minister considers is relevant to the purpose in section [21](#DLM301794) and that the Minister from time to time requests in writing.
 
-(2) Subsection (1) applies only to information that is in the Board’s possession or that the Board can obtain without unreasonable difficulty or expense.
+(2) Subsection [(1)](#DLM302074) applies only to information that is in the Board's possession or that the Board can obtain without unreasonable difficulty or expense.
 
-2001 No 51 s 41
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [41](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109109)
 
 <a id="DLM302075"></a>
 
 #### 78 Disclosure of information
 
-(1) The chief executive of the Ministry (or any officer of the Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the Customs and Excise Act 1996, disclose to each other, on request, information on exporters of meat products exported or proposed to be exported.
+(1) The chief executive of the Ministry (or any officer of the Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), disclose to each other, on request, information on exporters of meat products exported or proposed to be exported.
 
-(2) Information obtained under subsection (1) must not be disclosed except—
+(2) Information obtained under subsection [(1)](#DLM302075) must not be disclosed except—
 
 - (a) to the persons authorised under that subsection; or
 - (b) for the purpose of any proceedings that have been commenced or that are reasonably in contemplation and that are connected with a matter in relation to which those persons perform their duties.
 
 (3) No obligation as to secrecy or other restriction on the disclosure of information imposed by any enactment or otherwise prevents a disclosure under this section.
 
-2001 No 51 s 42
+[2001 No 51](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) s [42](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109110)
 
 <a id="DLM302076"></a>
 
@@ -1409,44 +1430,44 @@ Despite section 14 of the Summary Proceedings Act 1957, an information in respec
 
 (1) Subject to this section, the Board must, if the industry-good organisation requests it, supply the organisation with the following kinds of information:
 
-- (a) information of direct relevance to the monitoring or audit of the organisation’s levy returns or receipts:
+- (a) information of direct relevance to the monitoring or audit of the organisation's levy returns or receipts:
 - (b) information of direct relevance to the organisation for trade policy or market access purposes:
 - (c) information of a statistical kind that relates directly to the production and consumption of meat in New Zealand and the export of meat from New Zealand:
 - (d) information on the agricultural, trade, or economic policies, agricultural productions, consumption, and imports or exports of any country other than New Zealand.
 
-(2) Subsection (1) applies only to information that is in the Board’s possession.
+(2) Subsection [(1)](#DLM302076) applies only to information that is in the Board's possession.
 
-(3) Information of the kind referred to in subsection (1)(a) may be used only for the purpose of monitoring or auditing the industry-good organisation’s levy returns or receipts, and for no other purpose.
+(3) Information of the kind referred to in subsection [(1)(a)](#DLM302076) may be used only for the purpose of monitoring or auditing to industry-good organisation's levy returns or receipts, and for no other purpose.
 
-(4) Information of the kinds referred to in subsection (1)(b) and (c) that is acquired by the Board after the commencement of this Act may be supplied to the industry-good organisation only if—
+(4) Information of the kinds referred to in subsection [(1)(b)](#DLM302076) and [(c)](#DLM302076) that is acquired by the Board after the commencement of this Act may be supplied to the industry-good organisation only if—
 
 - (a) the information would not allow the organisation to separately identify or deduce data specific to a particular company or other trading entity, or a particular group of associated companies or entities; or
-- (b) information specific to a particular company or other trading entity, or a particular group of companies or entities, cannot be separately identified or deduced from the information requested;—
+- (b) information specific to a particular company or other trading entity, or a particular group of companies or entities, cannot be separately identified or deduced from the information requested;
 
 except to the extent that the company or entity or group of companies or entities concerned has given its or their prior approval in writing to the supply of the information.
 
-(5) Information of the kinds referred to in subsection (1)(b) and (c) that was held by the Board at the commencement of this Act and that the Board has supplied to the industry-good organisation may be supplied by the industry-good organisation to any other person only in the manner and circumstances described in subsection (4)(a) and (b), except to the extent that the company or entity or group of companies or entities concerned has given its or their prior approval in writing to the supply of the information.
+(5) Information of the kinds referred to in subsection [(1)(b)](#DLM302076) and [(c)](#DLM302076) that was held by the Board at the commencement of this Act and that the Board has supplied to the industry-good organisation may be supplied by the industry-good organisation to any other person only in the manner and circumstances described in subsection [(4)(a)](#DLM302076) and [(b)](#DLM302076), except to the extent that the company or entity or group of companies or entities concerned has given its or their prior approval in writing to the supply of the information.
 
-(6) The information referred to in subsection (1) includes information of the relevant kind that is—
+(6) The information referred to in subsection [(1)](#DLM302076) includes information of the relevant kind that is—
 
 - (a) held by the Board at the commencement of this Act; or
 - (b) subsequently acquired by the Board.
 
-(7) In respect of information supplied to the industry-good organisation that was acquired by the Board after the commencement of this Act, the Board may charge the industry-good organisation an appropriate amount for the purpose of recovering part of the costs of the Board’s acquisition of the information. The amount charged is recoverable by the Board as a debt.
+(7) In respect of information supplied to the industry-good organisation that was acquired by the Board after the commencement of this Act, the Board may charge the industry-good organisation an appropriate amount for the purpose of recovering part of the costs of the Board's acquisition of the information. The amount charged is recoverable by the Board as a debt.
 
 (8) This section ceases to apply to require the Board to supply information to the industry-good organisation if the Minister is satisfied, and certifies accordingly, that—
 
 - (a) the industry-good organisation is no longer owned by a trust the beneficiaries of which consist of all livestock farmers (except any reasonably excluded for reasons of administrative cost); or
-- (b) the majority of the industry-good organisation’s directors are no longer elected by livestock farmers broadly in proportion to their share of the industry; or
-- (c) the industry-good organisation has been unable to collect levies, neither in relation to sheepmeat nor to beef, under the Commodity Levies Act 1990 for the entire immediately preceding year.
+- (b) the majority of the industry-good organisation's directors are no longer elected by livestock farmers broadly in proportion to their share of the industry; or
+- (c) the industry-good organisation has been unable to collect levies, neither in relation to sheepmeat nor to beef, under the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) for the entire immediately preceding year.
 
-(9) Where the Minister gives a certificate under subsection (8), the industry-good organisation must either return to the Board or destroy information of a kind referred to in subsection (5) that would allow a person to separately identify or deduce data specific to a particular company or other trading entity, or a particular group of associated companies or entities.
+(9) Where the Minister gives a certificate under subsection [(8)](#DLM302076), the industry-good organisation must either return to the Board or destroy information of a kind referred to in subsection [(5)](#DLM302076) that would allow a person to separately identify or deduce data specific to a particular company or other trading entity, or a particular group of associated companies or entities.
 
 ### No Crown liability
 
 <a id="DLM302078"></a>
 
-#### 80 No Crown liability for Board’s debts
+#### 80 No Crown liability for Board's debts
 
 The Crown is not liable to any person for any amounts owing by the Board.
 
@@ -1458,9 +1479,9 @@ The Crown is not liable to any person for any amounts owing by the Board.
 
 The Governor-General may by Order in Council make regulations for all or any of the following purposes:
 
-- (a) prescribing matters of the kind referred to in section 13(5) in relation to elections or appointments of directors in the circumstances described in section 13(4):
-- (b) prescribing the manner and circumstances in which meetings held under section 58 may or must be called:
-- (c) prescribing procedures (not inconsistent with this Act) for meetings held under section 58, including—
+- (a) prescribing matters of the kind referred to in section [13(5)](#DLM301784) in relation to elections or appointments of directors in the circumstances described in section [13(4)](#DLM301784):
+- (b) prescribing the manner and circumstances in which meetings held under section [58](#DLM302052) may or must be called:
+- (c) prescribing procedures (not inconsistent with this Act) for meetings held under section [58](#DLM302052), including—
   - (i) who is eligible to vote; and
   - (ii) who may cast a vote as representative of an eligible body corporate, trust, partnership, or body of persons; and
   - (iii) who (if anybody) may cast a vote as a proxy for an eligible livestock farmer, and the circumstances (if any) in which a proxy vote may be cast; and
@@ -1477,14 +1498,14 @@ The Governor-General may by Order in Council make regulations for all or any of 
 (1) The Board may give any person a notice under this Act by causing it to be—
 
 - (a) delivered to the person; or
-- (b) addressed to the person and left at the person’s home or business; or
-- (c) transmitted to the person at the person’s home or business by fax; or
-- (d) transmitted to the person at the person’s home or business by or through any other device or system of devices from or through which the person might reasonably be expected to receive it; or
-- (e) posted in a letter addressed to the person at the person’s home or business.
+- (b) addressed to the person and left at the person's home or business; or
+- (c) transmitted to the person at the person's home or business by fax; or
+- (d) transmitted to the person at the person's home or business by or through any other device or system of devices from or through which the person might reasonably be expected to receive it; or
+- (e) posted in a letter addressed to the person at the person's home or business.
 
-(2) For the purposes of subsection (1), a person’s home or business—
+(2) For the purposes of subsection [(1)](#DLM302081), a person's home or business—
 
-- (a) is the person’s usual or last known place of abode or business; but
+- (a) is the person's usual or last known place of abode or business; but
 - (b) includes any place whose address is specified by the person (for the purpose of communications) in any application, notice, or other document received from the person by the Board.
 
 (3) If any such notice is posted to any person by registered letter, it is deemed to have been given to the person when it would have been delivered in the ordinary course of post; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
@@ -1499,21 +1520,21 @@ The Governor-General may by Order in Council make regulations for all or any of 
 
 (1) Every person who, immediately before the commencement of this Act, was a director of the former Board ceases to be a director of the Board on the commencement of this Act.
 
-(2) No compensation is payable for termination under subsection (1) of the appointment of a person as a director.
+(2) No compensation is payable for termination under subsection [(1)](#DLM302083) of the appointment of a person as a director.
 
 <a id="DLM302084"></a>
 
 #### 84 Transfer of assets and liabilities of Board
 
-(1) Subject to sections 12 and 79 and to this section, the Board may transfer any of its assets and liabilities to the industry-good organisation.
+(1) Subject to sections [12](#DLM301783) and [79](#DLM302076) and to this section, the Board may transfer any of its assets and liabilities to the industry-good organisation.
 
-(2) In particular, despite any limitation in section 79(3) and (4), the Board may transfer to the industry-good organisation—
+(2) In particular, despite any limitation in section [79(3)](#DLM302076) and [(4)](#DLM302076), the Board may transfer to the industry-good organisation—
 
 - (a) rolls of livestock farmers compiled by the former Board for the purpose of elections of directors of the former Board; and
 - (b) any similar rolls compiled or held for the purposes of a referendum of livestock farmers; and
 - (c) any data compiled as a result of an election or referendum held using those rolls.
 
-(3) The Board may not, during the 3-month period referred to in subsection (6), transfer to the industry-good organisation any liabilities relating to its quota management function.
+(3) The Board may not, during the 3-month period referred to in subsection [(6)](#DLM302084), transfer to the industry-good organisation any liabilities relating to its quota management function.
 
 (4) Where the Board transfers to the industry-good organisation a benefit or liability under any contract, agreement, conveyance, deed, lease, licence, or other instrument or undertaking, then, to the extent appropriate to the thing transferred,—
 
@@ -1536,20 +1557,20 @@ The Governor-General may by Order in Council make regulations for all or any of 
 
 #### 85 Tax provisions relating to Meat and Wool New Zealand Limited
 
-(1) The transfer of assets and liabilities from the Board to Meat and Wool New Zealand Limited pursuant to section 84—
+(1) The transfer of assets and liabilities from the Board to Meat and Wool New Zealand Limited pursuant to section [84](#DLM302084)
 
-- (a) is not a dutiable gift for the purposes of the Estate and Gift Duties Act 1968; and
+- (a) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591); and
 - (b) is not a sale, disposal, disposition, distribution, or transfer of any asset or any liability for the purposes of the Income Tax Act 1994; and
-- (c) is not a supply of goods or services for the purposes of the Goods and Services Tax Act 1985.
+- (c) is not a supply of goods or services for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
-(2) For the purposes of the Income Tax Act 1994 and the Goods and Services Tax Act 1985, as the case may be, Meat and Wool New Zealand Limited is treated as the same person as the former Board—
+(2) For the purposes of the Income Tax Act 1994 and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), as the case may be, Meat and Wool New Zealand Limited is treated as the same person as the former Board—
 
 - (a) for the purposes of applying the depreciation provisions in subpart EG of the Income Tax Act 1994; and
 - (b) when determining the date on which Meat and Wool New Zealand Limited is treated as acquiring any asset or liability; and
 - (c) when determining the cost or any amount of consideration provided or received in respect of any asset or liability of Meat and Wool New Zealand Limited; and
 - (d) when determining the unexpired portion of any amount of accrual expenditure of the former Board attributable to Meat and Wool New Zealand Limited; and
-- (e) for the purpose of applying any matching, spreading, or amortisation regime in the Income Tax Act 1994 (including the finance lease and hire purchase regimes) or the Goods and Services Tax Act 1985, as the case may be, to any asset or liability transferred from the Board to Meat and Wool New Zealand Limited; and
-- (f) to the extent not specifically contemplated by paragraphs (a) to (e), for the purpose of determining the treatment of any asset or liability transferred from the Board to Meat and Wool New Zealand Limited under the Income Tax Act 1994 or the Goods and Services Tax Act 1985, as the case may be.
+- (e) for the purpose of applying any matching, spreading, or amortisation regime in the Income Tax Act 1994 (including the finance lease and hire purchase regimes) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), as the case may be, to any asset or liability transferred from the Board to Meat and Wool New Zealand Limited; and
+- (f) to the extent not specifically contemplated by paragraphs [(a) to (e)](#DLM302086), for the purpose of determining the treatment of any asset or liability transferred from the Board to Meat and Wool New Zealand Limited under the Income Tax Act 1994 or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), as the case may be.
 
 (3) For the purposes of the Income Tax Act 1994, the trust formed to hold shares in Meat and Wool New Zealand Limited, the beneficiaries of which consist of all livestock farmers (except for any reasonably excluded for reasons of administrative cost), is treated as—
 
@@ -1558,7 +1579,7 @@ The Governor-General may by Order in Council make regulations for all or any of 
 
 (4) The issue, before the date of commencement of this Act, by Meat and Wool New Zealand Limited of shares in that company to the trust formed to hold shares in Meat and Wool New Zealand Limited, the beneficiaries of which consist of all livestock farmers (except for any reasonably excluded for reasons of administrative cost),—
 
-- (a) is not a dutiable gift for the purposes of the Estate and Gift Duties Act 1968; and
+- (a) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591); and
 - (b) is not a dividend for the purposes of the Income Tax Act 1994; and
 - (c) is not otherwise gross income of the trust for the purposes of the Income Tax Act 1994.
 
@@ -1574,38 +1595,38 @@ The Governor-General may by Order in Council make regulations for all or any of 
 (1) In the application of the definition of available subscribed capital in section OB 1 of the Income Tax Act 1994,—
 
 - (a) Meat and Wool New Zealand Limited is treated as having received an amount of $98,108,000 in consideration for the shares on issue on the date of commencement of this Act; and
-- (b) the available subscribed capital that arises under paragraph (a) is treated as allocated, as available subscribed capital of and between the classes of shares of Meat and Wool New Zealand Limited on issue on the date of commencement of this Act, to the shares issued to the trust formed to hold shares in Meat and Wool New Zealand Limited, the beneficiaries of which consist of all livestock farmers (except for any reasonably excluded for reasons of administrative cost), in such proportions as Meat and Wool New Zealand Limited nominates by notice to the Commissioner of Inland Revenue within 30 days after the date of commencement of this Act; and
-- (c) if the amount of an allocation of available subscribed capital referred to in paragraph (b) is not valid or an election is not received within the specified time period, the amount is to be treated as available subscribed capital in respect of the classes of shares referred to in paragraph (a) issued on or before the date of commencement of this Act to the trust in the same proportions as the number of shares issued in each class bears to the total number of shares of all classes issued to the trust.
+- (b) the available subscribed capital that arises under paragraph [(a)](#DLM302087) is treated as allocated, as available subscribed capital of and between the classes of shares of Meat and Wool New Zealand Limited on issue on the date of commencement of this Act, to the shares issued to the trust formed to hold shares in Meat and Wool New Zealand Limited, the beneficiaries of which consist of all livestock farmers (except for any reasonably excluded for reasons of administrative cost), in such proportions as Meat and Wool New Zealand Limited nominates by notice to the Commissioner of Inland Revenue within 30 days after the date of commencement of this Act; and
+- (c) if the amount of an allocation of available subscribed capital referred to in paragraph [(b)](#DLM302087) is not valid or an election is not received within the specified time period, the amount is to be treated as available subscribed capital in respect of the classes of shares referred to in paragraph [(a)](#DLM302087) issued on or before the date of commencement of this Act to the trust in the same proportions as the number of shares issued in each class bears to the total number of shares of all classes issued to the trust.
 
-(2) For the purposes of the Income Tax Act 1994, if the Board and Meat and Wool New Zealand Limited at any time cease to both be members of the same consolidated group, an amount of available subscribed capital to which subsection (1) applies, that was not distributed before the date on which the de-consolidation occurred, is cancelled.
+(2) For the purposes of the Income Tax Act 1994, if the Board and Meat and Wool New Zealand Limited at any time cease to both be members of the same consolidated group, an amount of available subscribed capital to which subsection [(1)](#DLM302087) applies, that was not distributed before the date on which the de-consolidation occurred, is cancelled.
 
 <a id="DLM302088"></a>
 
 #### 87 Consolidation
 
-For the purposes of the Estate and Gift Duties Act 1968 and the Income Tax Act 1994,—
+For the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) and the Income Tax Act 1994,—
 
 - (a) the Board, any subsidiary companies of the Board included in the same wholly-owned group of companies as the Board, and Meat and Wool New Zealand Limited are treated as members of the same consolidated group (within the meaning of the consolidation rules as defined in section OZ 1(1) of the Income Tax Act 1994); and
-- (b) if section 13(4)(a) or (b) applies, then the membership of the consolidated group formed under paragraph (a) of this section of both the Board and Meat and Wool New Zealand Limited ceases; and
+- (b) if section [13(4)(a)](#DLM301784) or [(b)](#DLM301784) applies, then the membership of the consolidated group formed under paragraph [(a)](#DLM302088) of this section of both the Board and Meat and Wool New Zealand Limited ceases; and
 - (c) at any time, any of the Board, any subsidiary company of the Board, and Meat and Wool New Zealand Limited may elect to cease membership of the consolidated group.
 
 <a id="DLM302089"></a>
 
 #### 88 Goods and services tax
 
-For the purposes of the Goods and Services Tax Act 1985, a payment of a grant of money by the Board to Meat and Wool New Zealand Limited is treated as not being consideration in respect of a supply of goods or services by Meat and Wool New Zealand Limited.
+For the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), a payment of a grant of money by the Board to Meat and Wool New Zealand Limited is treated as not being consideration in respect of a supply of goods or services by Meat and Wool New Zealand Limited.
 
 <a id="DLM302090"></a>
 
 #### 89 Definitions
 
-In sections 85 to 88,—
+In sections [85 to 88](#DLM302086),—
 
-- (a) the terms **accrual expenditure, available subscribed capital, consolidated group, consolidation rules, dividend, gross income, group of companies**, market value interest, **shares, voting interest**, and **wholly-owned group** have the same meanings as in the Income Tax Act 1994:
+- (a) the terms **accrual expenditure**, **available subscribed capital**, **consolidated group**, **consolidation rules**, **dividend**, **gross income**, **group of companies**, **market value interest**, **shares**, **voting interest**, and **wholly-owned group** have the same meanings as in the Income Tax Act 1994:
 - (b) in addition to their ordinary meanings, **disposal** and **disposition** have the same meanings as in section OB 1 of the Income Tax Act 1994:
-- (c) the terms **goods, money, services** and **supply** have the same meanings as in the Goods and Services Tax Act 1985:
-- (d) the term **consideration** has the same meaning as in the Income Tax Act 1994 and the Goods and Services Tax Act 1985, as the context requires:
-- (e) the term **dutiable gift** has the same meaning as in the Estate and Gift Duties Act 1968.
+- (c) the terms **goods**, **money**, **services** and **supply** have the same meanings as in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
+- (d) the term **consideration** has the same meaning as in the Income Tax Act 1994 and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), as the context requires:
+- (e) the term **dutiable gift** has the same meaning as in the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 ### Repeal and revocation
 
@@ -1621,7 +1642,7 @@ In sections 85 to 88,—
 
 ## Schedule 1 Provisions applying to directors
 
-s 15
+s [15](#DLM301786)
 
 <a id="DLM302413"></a>
 
@@ -1633,13 +1654,13 @@ A director, when exercising powers or performing duties, must act in good faith 
 
 #### 2 Exercise of powers in relation to employees
 
-(1) Nothing in clause 1 limits the power of a director to make provision for the benefit of employees of the Board in connection with the Board’s ceasing to carry on the whole or part of its affairs.
+(1) Nothing in clause [1](#DLM302413) limits the power of a director to make provision for the benefit of employees of the Board in connection with the Board's ceasing to carry on the whole or part of its affairs.
 
-(2) In subclause (1),—
+(2) In subclause [(1)](#DLM302414),—
 
 **Board** includes a subsidiary of the Board; and
 
-**employees** includes former employees and the dependants of employees or former employees; but does not include an employee or former employee in that person’s capacity as a director.
+**employees** includes former employees and the dependants of employees or former employees; but does not include an employee or former employee in that person's capacity as a director.
 
 <a id="DLM302419"></a>
 
@@ -1651,7 +1672,7 @@ A director must exercise a power for a proper purpose.
 
 #### 4 Directors to comply with Act
 
-A director must not act, or agree to the Board’s acting, in a manner that contravenes this Act.
+A director must not act, or agree to the Board's acting, in a manner that contravenes this Act.
 
 <a id="DLM302421"></a>
 
@@ -1659,18 +1680,18 @@ A director must not act, or agree to the Board’s acting, in a manner that cont
 
 A director must not—
 
-- (a) agree to the affairs of the Board being carried on in a manner likely to create a substantial risk of serious loss to the Board’s creditors; or
-- (b) cause or allow the affairs of the Board to be carried on in a manner likely to create a substantial risk of serious loss to the Board’s creditors.
+- (a) agree to the affairs of the Board being carried on in a manner likely to create a substantial risk of serious loss to the Board's creditors; or
+- (b) cause or allow the affairs of the Board to be carried on in a manner likely to create a substantial risk of serious loss to the Board's creditors.
 
 <a id="DLM302422"></a>
 
 #### 6 Duty in relation to obligations
 
-A director must not agree to the Board’s incurring an obligation unless the director believes at that time on reasonable grounds that the Board will be able to perform the obligation when it is required to do so.
+A director must not agree to the Board's incurring an obligation unless the director believes at that time on reasonable grounds that the Board will be able to perform the obligation when it is required to do so.
 
 <a id="DLM302423"></a>
 
-#### 7 Director’s duty of care
+#### 7 Director's duty of care
 
 A director, when exercising powers or performing duties as a director, must exercise the care, diligence, and skill that a reasonable director would exercise in the same circumstances taking into account, but without limitation,—
 
@@ -1685,10 +1706,10 @@ A director, when exercising powers or performing duties as a director, must exer
 (1) A director, when exercising powers or performing duties as a director, may rely on reports, statements, and financial data and other information prepared or supplied, and on professional or expert advice given, by any of the following persons:
 
 - (a) an employee of the Board whom the director believes on reasonable grounds to be reliable and competent in relation to the matters concerned:
-- (b) a professional adviser or expert in relation to matters which the director believes on reasonable grounds to be within the person’s professional or expert competence:
-- (c) any other director or committee of persons established by the Board (upon which the director did not serve) in relation to matters within the director’s or committee’s designated authority.
+- (b) a professional adviser or expert in relation to matters which the director believes on reasonable grounds to be within the person's professional or expert competence:
+- (c) any other director or committee of persons established by the Board (upon which the director did not serve) in relation to matters within the director's or committee's designated authority.
 
-(2) Subclause (1) applies to a director only if the director—
+(2) Subclause [(1)](#DLM302424) applies to a director only if the director—
 
 - (a) acts in good faith; and
 - (b) makes proper inquiry where the need for inquiry is indicated by the circumstances; and
@@ -1696,24 +1717,30 @@ A director, when exercising powers or performing duties as a director, must exer
 
 <a id="DLM302425"></a>
 
-#### 9 Meaning of “interested” and “transaction”
+#### 9 Meaning of **interested** and **transaction**
 
 (1) For the purposes of this schedule, a director is interested in a transaction to which the Board is a party if, and only if, the director—
 
 - (a) is a party to, or will or may derive a material financial benefit from, the transaction; or
 - (b) has a material financial interest in another party to the transaction; or
 - (c) is a director, officer, or trustee of another party to, or person who will or may derive a material financial benefit from, the transaction, not being a party or person that is a wholly-owned subsidiary of the Board; or
-- (d) is the parent, child, spouse, or de facto partner (whether of the same or different sex) of another party to, or person who will or may derive a material financial benefit from, the transaction; or
+- (d) is the parent, child, spouse, civil union partner, or de facto partner of another party to, or person who will or may derive a material financial benefit from, the transaction; or
 - (e) is otherwise directly or indirectly materially interested in the transaction.
 
 (2) For the purposes of this schedule, a director is not interested in a transaction involving a meat processor or exporter solely by reason of the director being a supplier of livestock to the processor or exporter in the ordinary course of farming business.
 
 (3) For the purposes of this schedule, a director is not interested in a transaction to which the Board is a party if the transaction comprises only the giving by the Board of security to a third party which has no connection with the director, at the request of the third party, in respect of a debt or obligation of the Board for which the director or another person has personally assumed responsibility in whole or in part under a guarantee, indemnity, or by the deposit of a security.
 
-(4) For the purposes of this clause and clause 10,—
+(4) For the purposes of this clause and clause [10](#DLM302429),—
 
-- (a) the exercise in relation to any person (or a group of persons including any person) of any of the Board’s powers under Part 3 of this Act is a transaction, to which the Board is a party; and
+- (a) the exercise in relation to any person (or a group of persons including any person) of any of the Board's powers under Part [3](#DLM301793) of this Act is a transaction, to which the Board is a party; and
 - (b) the exercise in relation to any person (or a group of persons including any person) of any power under an allocation mechanism to make a decision or recommendation is a transaction, to which the Board is a party.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(1)(d) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “civil union partner, or de facto partner” for the words “or de facto partner (whether of the same or different sex)”.
+
+</details>
 
 <a id="DLM302429"></a>
 
@@ -1721,14 +1748,14 @@ A director, when exercising powers or performing duties as a director, must exer
 
 (1) A director must, forthwith after becoming aware of the fact that he or she is interested in a transaction or proposed transaction with the Board, cause to be entered in the interests register and disclose to the board of directors,—
 
-- (a) if the monetary value of the director’s interest is able to be quantified, the nature and monetary value of that interest; or
-- (b) if the monetary value of the director’s interest cannot be quantified, the nature and extent of that interest.
+- (a) if the monetary value of the director's interest is able to be quantified, the nature and monetary value of that interest; or
+- (b) if the monetary value of the director's interest cannot be quantified, the nature and extent of that interest.
 
-(2) For the purposes of subclause (1), a general notice entered in the interests register and disclosed to the board of directors to the effect that a director is a shareholder, director, officer or trustee of a person named in the notice and is to be regarded as interested in any transaction that may, after the day on which the notice is given to the board of directors, be entered into by the Board with that person, is a sufficient disclosure of interest in relation to that transaction.
+(2) For the purposes of subclause [(1)](#DLM302429), a general notice entered in the interests register and disclosed to the board of directors to the effect that a director is a shareholder, director, officer or trustee of a person named in the notice and is to be regarded as interested in any transaction that may, after the day on which the notice is given to the board of directors, be entered into by the Board with that person, is a sufficient disclosure of interest in relation to that transaction.
 
-(3) A failure by a director to comply with subclause (1) does not affect the validity of a transaction entered into by the Board or the director.
+(3) A failure by a director to comply with subclause [(1)](#DLM302429) does not affect the validity of a transaction entered into by the Board or the director.
 
-(4) Every director who fails to comply with subclause (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Every director who fails to comply with subclause [(1)](#DLM302429) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 
 <a id="DLM302430"></a>
 
@@ -1738,32 +1765,32 @@ A director, when exercising powers or performing duties as a director, must exer
 
 (2) A transaction cannot be avoided if the Board receives fair value under it.
 
-(3) For the purposes of subclause (2), the question whether the Board receives fair value under a transaction is to be determined on the basis of the information known to the Board and to the interested director at the time the transaction is entered into.
+(3) For the purposes of subclause [(2)](#DLM302430), the question whether the Board receives fair value under a transaction is to be determined on the basis of the information known to the Board and to the interested director at the time the transaction is entered into.
 
 (4) If a transaction is entered into by the Board in the ordinary course of its business and on usual terms and conditions, the Board is presumed to receive fair value under the transaction.
 
 (5) For the purposes of this clause,—
 
-- (a) a person seeking to uphold a transaction who knew or ought to have known of the director’s interest at the time the transaction was entered into has the onus of establishing fair value; and
+- (a) a person seeking to uphold a transaction who knew or ought to have known of the director's interest at the time the transaction was entered into has the onus of establishing fair value; and
 - (b) in any other case, the Board has the onus of establishing that it did not receive fair value.
 
-(6) A transaction in which a director is interested can be avoided only on the ground of the director’s interest in accordance with this clause.
+(6) A transaction in which a director is interested can be avoided only on the ground of the director's interest in accordance with this clause.
 
 <a id="DLM302431"></a>
 
 #### 12 Effect on third parties
 
-The avoidance of a transaction under clause 11 does not affect the title or interest of a person in or to property which that person has acquired if the property was acquired—
+The avoidance of a transaction under clause [11](#DLM302430) does not affect the title or interest of a person in or to property which that person has acquired if the property was acquired—
 
 - (a) from a person other than the Board; and
 - (b) for valuable consideration; and
-- (c) without knowledge of the circumstances of the transaction under which the person referred to in paragraph (a) acquired the property from the Board.
+- (c) without knowledge of the circumstances of the transaction under which the person referred to in paragraph [(a)](#DLM302431) acquired the property from the Board.
 
 <a id="DLM302432"></a>
 
-#### 13 Application of clauses 10 and 11 in certain cases
+#### 13 Application of clauses [10](#DLM302429) and [11](#DLM302430) in certain cases
 
-Nothing in clauses 10 and 11 applies in relation to—
+Nothing in clauses [10](#DLM302429) and [11](#DLM302430) applies in relation to—
 
 - (a) remuneration or any other benefit given to a director in his or her capacity as a director; or
 - (b) an indemnity given to or insurance provided for a director in his or her capacity as a director.
@@ -1789,8 +1816,8 @@ as if the director were not interested in the transaction.
 
 - (a) for the purposes of the Board; or
 - (b) as required by law; or
-- (c) in accordance with subclause (2); or
-- (d) in complying with clause 10.
+- (c) in accordance with subclause [(2)](#DLM302434); or
+- (d) in complying with clause [10](#DLM302429).
 
 (2) A director may disclose, make use of, or act on the information if—
 
@@ -1808,9 +1835,11 @@ The duties of the directors of the Board set out in this schedule are owed to th
 
 ## Schedule 2 Provisions applying to Board and board of directors
 
-s 16
+s [16](#DLM301787)
 
-### Directors
+<a id="DLM302437"></a>
+
+###### Directors
 
 <a id="DLM302438"></a>
 
@@ -1826,9 +1855,11 @@ s 16
 (2) A director may continue in office after the expiry of the term for which the director was nominated or appointed or elected if the Minister—
 
 - (a) authorises the director to continue in office; and
-- (b) determines the length of the director’s extended term,— before that expiry (or before the expiry of any extension or extensions of that term authorised under this subclause).
+- (b) determines the length of the director's extended term,—
 
-(3) If a director continues in office for any period after the expiry of the director’s term, the successor’s term of office is reduced by that period.
+before that expiry (or before the expiry of any extension or extensions of that term authorised under this subclause).
+
+(3) If a director continues in office for any period after the expiry of the director's term, the successor's term of office is reduced by that period.
 
 (4) Any director may from time to time be re-nominated or reappointed or re-elected.
 
@@ -1836,7 +1867,7 @@ s 16
 
 #### 2 Extraordinary vacancies
 
-(1) The Minister may remove a director from office for disability affecting performance of duty, bankruptcy, breach of any duty set out in Schedule 1 that applies to the director, or misconduct, proved to the Minister’s satisfaction.
+(1) The Minister may remove a director from office for disability affecting performance of duty, bankruptcy, breach of any duty set out in Schedule [1](#DLM302412) that applies to the director, or misconduct, proved to the Minister's satisfaction.
 
 (2) A director may resign by written notice to the Minister.
 
@@ -1845,15 +1876,15 @@ s 16
 (4) If a director nominated by the industry-good organisation dies or resigns or is removed from office, then—
 
 - (a) the organisation may nominate another director of the organisation to fill the vacancy (not being a director who has previously been removed from the Board); or
-- (b) if the organisation informs the Minister that it is unable to nominate a director under paragraph (a), or if it fails to nominate a director within a reasonable period of time, the Minister may, after consulting the industry-good organisation, appoint a person to fill the vacancy for the residue of the term (or what would have been the term, if the director had not died, resigned, or been removed) of the director who died, resigned, or was removed.
+- (b) if the organisation informs the Minister that it is unable to nominate a director under paragraph [(a)](#DLM302439), or if it fails to nominate a director within a reasonable period of time, the Minister may, after consulting the industry-good organisation, appoint a person to fill the vacancy for the residue of the term (or what would have been the term, if the director had not died, resigned, or been removed) of the director who died, resigned, or was removed.
 
-(5) The powers of the Board or the board of directors are not affected by any vacancy in the board of directors (but subject to clause 5(3)).
+(5) The powers of the Board or the board of directors are not affected by any vacancy in the hoard of directors (but subject to clause [5(3)](#DLM302443)).
 
 <a id="DLM302440"></a>
 
 #### 3 Deputies of Minister-appointed directors
 
-(1) If satisfied that a director appointed under section 13(2)(d) is, because of illness, absence, or other sufficient cause, incapable of performing the duties of a director, the Minister may, after consulting the Board where practicable, appoint a deputy to act for the director during the director’s incapacity.
+(1) If satisfied that a director appointed under section [13(2)(d)](#DLM301784) is, because of illness, absence, or other sufficient cause, incapable of performing the duties of a director, the Minister may, after consulting the Board where practicable, appoint a deputy to act for the director during the director's incapacity.
 
 (2) A deputy appointed under this clause is deemed for all purposes to be a director.
 
@@ -1868,7 +1899,9 @@ The board of directors has all the powers necessary—
 - (a) for governing, and for directing and supervising the management of, the affairs of the Board; and
 - (b) for exercising the powers of the Board.
 
-### Meetings of Board
+<a id="DLM302442"></a>
+
+###### Meetings of Board
 
 <a id="DLM302443"></a>
 
@@ -1880,11 +1913,11 @@ The board of directors has all the powers necessary—
 
 (3) At all meetings of the board of directors, the quorum necessary for the transaction of business is a majority of directors currently in office.
 
-(4) Subject to subclauses (5) and (6), all questions arising at any meeting of the board of directors must be decided by a majority of the votes cast by the directors present at the meeting.
+(4) Subject to subclauses [(5)](#DLM302443) and [(6)](#DLM302443), all questions arising at any meeting of the board of directors must be decided by a majority of the votes cast by the directors present at the meeting.
 
-(5) Any decision relating directly to management of the Board’s reserves will not however be treated as valid unless, in addition to being supported by an overall majority of votes, a majority of the farmer-selected directors present (or participating under subclause (7) or subclause (8)) and voting on the resolution concerned also supports the decision.
+(5) Any decision relating directly to management of the Board's reserves will not however be treated as valid unless, in addition to being supported by an overall majority of votes, a majority of the farmer-selected directors present (or participating under subclause [(7)](#DLM302443) or subclause [(8)](#DLM302443)) and voting on the resolution concerned also supports the decision.
 
-(6) No decision relating directly to management of the Board’s reserves may be taken unless a minimum of 2 farmer-selected directors are present (or participating under subclause (7) or subclause (8)) and voting on the resolution concerned.
+(6) No decision relating directly to management of the Board's reserves may be taken unless a minimum of 2 farmer-selected directors are present (or participating under subclause [(7)](#DLM302443) or subclause [(8)](#DLM302443)) and voting on the resolution concerned.
 
 (7) A resolution assented to by letter, telegram, telex, fax, or electronic message by all directors is as valid and effectual as if it had been passed at a meeting of the board of directors duly called and constituted.
 
@@ -1898,17 +1931,17 @@ the resolution is as valid and effectual as if it had been passed at a meeting o
 
 (9) Except as provided in this Act and any regulations made under it, the board of directors may regulate its procedure at meetings in any manner it thinks fit.
 
-(10) In this clause, **farmer-selected director** means a director—
+(10) In this clause, farmer-selected director means a director—
 
-- (a) nominated by the industry-good organisation under section 13(2)(a); or
-- (b) nominated by the industry-good organisation under clause 2(4)(a) of this schedule, where the director concerned was elected by livestock farmers as a director of the industry-good organisation; or
+- (a) nominated by the industry-good organisation under section [13(2)(a)](#DLM301784); or
+- (b) nominated by the industry-good organisation under clause [2(4)(a)](#DLM302439) of this schedule, where the director concerned was elected by livestock farmers as a director of the industry-good organisation; or
 - (c) elected by livestock farmers to represent them under regulations made under this Act.
 
 <a id="DLM302444"></a>
 
 #### 6 Chairperson
 
-(1) At its first meeting after the commencement of this Act, and thereafter after the Board’s annual general meeting in each year, the board of directors must elect a chairperson from among the directors.
+(1) At its first meeting after the commencement of this Act, and thereafter after the Board's annual general meeting in each year, the board of directors must elect a chairperson from among the directors.
 
 (2) If the chairperson vacates office as chairperson or ceases to be a director, the board of directors must elect from among its members a further chairperson, who holds office until the next election of a chairperson.
 
@@ -1920,28 +1953,30 @@ the resolution is as valid and effectual as if it had been passed at a meeting o
 
 (6) A chairperson may from time to time be re-elected.
 
-### Other matters
+<a id="DLM302445"></a>
+
+###### Other matters
 
 <a id="DLM302446"></a>
 
 #### 7 Contracts of Board
 
-(1) Subject to clause 8, a contract or other enforceable obligation may be entered into by the Board as follows:
+(1) Subject to clause [8](#DLM302447), a contract or other enforceable obligation may be entered into by the Board as follows:
 
 - (a) an obligation which, if entered into by a natural person, would, by law, be required to be by deed, may be entered into on behalf of the Board in writing signed under the name of the Board by—
   - (i) two or more directors; or
-  - (ii) one or more persons authorised by the Board under clause 8:
-- (b) an obligation which, if entered into by a natural person, would, by law, be required to be in writing, may be entered into on behalf of the Board in writing by a person acting under the Board’s express or implied authority:
-- (c) an obligation which, if entered into by a natural person would not, by law, be required to be in writing, may be entered into on behalf of the Board in writing or orally by a person acting under the Board’s express or implied authority.
+  - (ii) one or more persons authorised by the Board under clause [8](#DLM302447):
+- (b) an obligation which, if entered into by a natural person, would, by law, be required to be in writing, may be entered into on behalf of the Board in writing by a person acting under the Board's express or implied authority:
+- (c) an obligation which, if entered into by a natural person would not, by law, be required to be in writing, may be entered into on behalf of the Board in writing or orally by a person acting under the Board's express or implied authority.
 
-(2) Nothing in subclause (1) limits or prevents the Board entering into a contract or other enforceable obligation in writing under its seal, if it has one.
+(2) Nothing in subclause [(1)](#DLM302446) limits or prevents the Board entering into a contract or other enforceable obligation in writing under its seal, if it has one.
 
-(3) Subclause (1) applies to a contract or other obligation—
+(3) Subclause [(1)](#DLM302446) applies to a contract or other obligation—
 
 - (a) whether or not that contract or obligation was entered into in New Zealand; and
 - (b) whether or not the law governing the contract or obligation is the law of New Zealand.
 
-(4) Notwithstanding anything in subclauses (1) to (3), no contract made by or on behalf of the Board is invalid by reason only that it was not made in the manner provided by this clause, if it was made under or to give effect to a resolution of the Board.
+(4) Notwithstanding anything in subclauses [(1) to (3)](#DLM302446), no contract made by or on behalf of the Board is invalid by reason only that it was not made in the manner provided by this clause, if it was made under or to give effect to a resolution of the Board.
 
 <a id="DLM302447"></a>
 
@@ -1949,14 +1984,14 @@ the resolution is as valid and effectual as if it had been passed at a meeting o
 
 (1) The Board may, either generally or in relation to a particular matter, delegate to a director or officer or employee of the Board any of the functions and powers of the Board under this Act, including the power to execute deeds, but not including this power of delegation.
 
-(2) A delegation under subclause (1) may be made to—
+(2) A delegation under subclause [(1)](#DLM302447) may be made to—
 
 - (a) a specified person; or
 - (b) persons of a specified class; or
 - (c) the holder for the time being of a specified office; or
 - (d) the holders for the time being of offices of a specified class.
 
-(3) With the Board’s prior written approval, the chief executive of the Board may delegate to any officer or employee of the Board any function or power of the Board delegated to the chief executive by the Board.
+(3) With the Board's prior written approval, the chief executive of the Board may delegate to any officer or employee of the Board any function or power of the Board delegated to the chief executive by the Board.
 
 (4) Subject to any general or special directions or conditions given or imposed by the Board or the chief executive, as the case may be, the person to whom any function or power is delegated may perform or exercise it in the same manner and with the same effect as if it had been conferred on that person directly by this Act and not by delegation.
 
@@ -1975,31 +2010,33 @@ the resolution is as valid and effectual as if it had been passed at a meeting o
 
 The Board may, in any financial year, expend out of the funds of the Board for purposes not otherwise authorised by this Act or any other enactment any sum or sums not exceeding $5,000 in total.
 
-### Remuneration of directors, and indemnity and insurance of directors, employees, etc
+<a id="DLM302449"></a>
+
+###### Remuneration of directors, and indemnity and insurance of directors, employees, etc
 
 <a id="DLM302450"></a>
 
 #### 10 Remuneration of directors
 
-(1) Subject to subclauses (2) to (5), the Board must pay to each director the remuneration and benefits the Board from time to time determines.
+(1) Subject to subclauses [(2) to (5)](#DLM302450), the Board must pay to each director the remuneration and benefits the Board from time to time determines.
 
-(2) The Board must pay to each director nominated or appointed by the Minister (whether under section 13(2)(d), section 13(6)(c), clause 2(3) or 3(1) of this schedule, or under regulations made under this Act) the remuneration and benefits that the Minister, after having regard to the Government’s fees framework and to the level of remuneration and benefits paid to the industry-selected directors, from time to time determines and advises to the Board in writing.
+(2) The Board must pay to each director nominated or appointed by the Minister (whether under section [13(2)(d)](#DLM301784), section [13(6)(c)](#DLM301784), clause [2(3)](#DLM302439) or [3(1)](#DLM302440) of this schedule, or under regulations made under this Act) the remuneration and benefits that the Minister, after having regard to the Government's fees framework and to the level of remuneration and benefits paid to the industry-selected directors, from time to time determines and advises to the Board in writing.
 
-(3) During any financial year to which a resolution under section 59(2) (or, as the case requires, section 59(3)) applies, the Board must not pay to industry-selected directors (for services as a director) remuneration and benefits that are in the aggregate more than the maximum aggregate remuneration and benefits approved by the resolution.
+(3) During any financial year to which a resolution under section [59(2)](#DLM302053) (or, as the case requires, section [59(3)](#DLM302053)) applies, the Board must not pay to industry-selected directors (for services as a director) remuneration and benefits that are in the aggregate more than the maximum aggregate remuneration and benefits approved by the resolution.
 
-(4) During any financial year after the first year to which a resolution under section 59(2) applies (being a year to which neither a resolution under section 59(2) nor a resolution under section 59(3) applies), the Board must not pay to industry-selected directors (for services as a director) remuneration and benefits that are in the aggregate more than the maximum aggregate remuneration and benefits approved by the most recently passed resolution under section 59(2).
+(4) During any financial year after the first year to which a resolution under section [59(2)](#DLM302053) applies (being a year to which neither a resolution under section [59(2)](#DLM302053) nor a resolution under section [59(3)](#DLM302053) applies), the Board must not pay to industry-selected directors (for services as a director) remuneration and benefits that are in the aggregate more than the maximum aggregate remuneration and benefits approved by the most recently passed resolution under section [59(2)](#DLM302053).
 
-(5) During any financial year before the first year to which a resolution under section 59(3) applies, the Board must not—
+(5) During any financial year before the first year to which a resolution under section [59(3)](#DLM302053) applies, the Board must not—
 
 - (a) pay to the chairperson of the Board (if an industry-selected director), for services as chairperson of the Board and a director, remuneration and benefits whose sum is greater than the sum of the remuneration and benefits paid to the chairperson of the former Board during the last complete financial year before the commencement of this Act; or
 - (b) pay to any other industry-selected director, for services as a director, remuneration and benefits whose sum is greater than the average sum of the remuneration and benefits paid to members (other than the chairperson) of the former Board during the last complete financial year before the commencement of this Act.
 
-(6) In this clause and in section 59, **benefit**,—
+(6) In this clause and in section [59](#DLM302053), **benefit**,—
 
-- (a) in relation to any goods or service of a non-monetary nature provided to or for a director or put at a director’s disposal, means the monetary value of those goods or that service; but
-- (b) does not (except for the purposes of subclause (2) of this clause) include the monetary value of—
-  - (i) any insurance of any kind in respect of any of the matters specified in clause 11(1)(a) and (b) provided or paid for the Board; or
-  - (ii) any thing done or payment made by the Board in indemnifying a director in respect of any of the matters specified in clause 11(1)(a) and (b).
+- (a) in relation to any goods or service of a non-monetary nature provided to or for a director or put at a director's disposal, means the monetary value of those goods or that service; but
+- (b) does not (except for the purposes of subclause [(2)](#DLM302450) of this clause) include the monetary value of—
+  - (i) any insurance of any kind in respect of any of the matters specified in clause [11(1)(a)](#DLM302452) and [(b)](#DLM302452) provided or paid for the Board; or
+  - (ii) any thing done or payment made by the Board in indemnifying a director in respect of any of the matters specified in clause [11(1)(a)](#DLM302452) and [(b)](#DLM302452).
 
 1997 No 105 s 45
 
@@ -2007,28 +2044,28 @@ The Board may, in any financial year, expend out of the funds of the Board for p
 
 #### 11 Restrictions on indemnity and insurance
 
-(1) Except as provided in clauses 12 to 14, the Board must not indemnify or agree to indemnify an official, or directly or indirectly effect insurance for an official, in respect of—
+(1) Except as provided in clauses [12 to 14](#DLM302467), the Board must not indemnify or agree to indemnify an official, or directly or indirectly effect insurance for an official, in respect of—
 
-- (a) liability for any act or omission in the official’s capacity as an official of the corporation; or
+- (a) liability for any act or omission in the official's capacity as an official of the corporation; or
 - (b) costs incurred by the official in defending or settling any proceeding relating to any such liability.
 
-(2) An indemnification or agreement to indemnify effected or entered into in breach of subclause (1) is void.
+(2) An indemnification or agreement to indemnify effected or entered into in breach of subclause [(1)](#DLM302452) is void.
 
-(3) If the Board becomes aware that any amount has been paid in breach of subclause (1),—
+(3) If the Board becomes aware that any amount has been paid in breach of subclause [(1)](#DLM302452),—
 
 - (a) the Board must take all reasonable steps to recover it from the person to whom it was paid or the person on whose behalf it was paid; or
 - (b) if—
   - (i) it is impossible, impracticable, or in all the circumstances inappropriate to recover the amount from the person to whom it was paid; and
   - (ii) it is impossible, impracticable, or in all the circumstances inappropriate to recover the amount from the person on whose behalf it was paid,—
 
-  the Board must take all reasonable steps to recover an equivalent amount from the person or persons responsible for paying the amount in breach of that subclause.
+the Board must take all reasonable steps to recover an equivalent amount from the person or persons responsible for paying the amount in breach of that subclause.
 
 (4) The board of directors must ensure that particulars of every indemnification of or agreement to indemnify an official, and particulars of all insurance effected for any official,—
 
 - (a) are as soon as is possible recorded in the records of the Board; and
 - (b) are retained by the Board.
 
-(5) In this clause and clauses 12 to 14,—
+(5) In this clause and clauses [12 to 14](#DLM302467),—
 
 **the corporation**,—
 
@@ -2039,13 +2076,13 @@ The Board may, in any financial year, expend out of the funds of the Board for p
 
 **indemnify** includes relieve or excuse from liability, whether before or after the liability arises
 
-**New Zealand company** means a company within the meaning of section 2(1) of the Companies Act 1993
+**New Zealand company** means a company within the meaning of section [2(1)](../1993/105-companies-act-1993.md#DLM319576) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
 **official** means a person who is a director, former director, officer, former officer, employee, or former employee of the Board or a subsidiary of the Board
 
 **proceeding** includes a claim
 
-**subsidiary of the Board** means a body corporate (whether or not a New Zealand company) that, if it and the Board were each a New Zealand company, would be a subsidiary of the Board within the meaning of section 5 of the Companies Act 1993.
+**subsidiary of the Board** means a body corporate (whether or not a New Zealand company) that, if it and the Board were each a New Zealand company, would be a subsidiary of the Board within the meaning of section [5](../1993/105-companies-act-1993.md#DLM319999) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
 1997 No 105 s 46
 
@@ -2053,22 +2090,22 @@ The Board may, in any financial year, expend out of the funds of the Board for p
 
 #### 12 Permitted indemnities
 
-(1) The Board may indemnify or agree to indemnify an official for any costs incurred by the official in any proceeding relating to liability for any act or omission in the official’s capacity as an official of the corporation—
+(1) The Board may indemnify or agree to indemnify an official for any costs incurred by the official in any proceeding relating to liability for any act or omission in the official's capacity as an official of the corporation—
 
-- (a) if judgment is given in the official’s favour; or
+- (a) if judgment is given in the official's favour; or
 - (b) if the official is acquitted; or
 - (c) if the proceeding is discontinued, and its discontinuance has not arisen during or as a consequence of its settlement.
 
-(2) The Board may indemnify or agree to indemnify an official in respect of liability (to any person other than the Board or any subsidiary of the Board) for any act or omission in the official’s capacity as an official of the corporation, other than a liability of a kind described in subclause (4).
+(2) The Board may indemnify or agree to indemnify an official in respect of liability (to any person other than the Board or any subsidiary of the Board) for any act or omission in the official's capacity as an official of the corporation, other than a liability of a kind described in subclause [(4)](#DLM302467).
 
-(3) The Board may indemnify or agree to indemnify an official in respect of costs incurred by the official in defending or settling any proceeding relating to any liability (to any person other than the Board or any subsidiary of the Board) for any act or omission in the official’s capacity as an official of the corporation, other than a liability of a kind described in subclause (4).
+(3) The Board may indemnify or agree to indemnify an official in respect of costs incurred by the official in defending or settling any proceeding relating to any liability (to any person other than the Board or any subsidiary of the Board) for any act or omission in the official's capacity as an official of the corporation, other than a liability of a kind described in subclause [(4)](#DLM302467).
 
-(4) In relation to any official, the kinds of liability referred to in subclauses (2) and (3) are—
+(4) In relation to any official, the kinds of liability referred to in subclauses [(2)](#DLM302467) and [(3)](#DLM302467) are—
 
 - (a) criminal liability arising under New Zealand law:
-- (b) liability in respect of an act or omission in the official’s capacity as a director of the Board that is in breach of the duty imposed by clause 1 of Schedule 1:
-- (c) liability in respect of an act or omission in the official’s capacity as a director of a subsidiary of the Board that, if the subsidiary and the Board were each a New Zealand company, would be in breach of the duty imposed by section 131(1) of the Companies Act 1993:
-- (d) liability in respect of an act or omission in the official’s capacity as an officer or employee of the corporation that is in breach of any fiduciary duty owed by the official to the corporation.
+- (b) liability in respect of an act or omission in the official's capacity as a director of the Board that is in breach of the duty imposed by clause [1](#DLM302413) of Schedule 1:
+- (c) liability in respect of an act or omission in the official's capacity as a director of a subsidiary of the Board that, if the subsidiary and the Board were each a New Zealand company, would be in breach of the duty imposed by section [131(1)](../1993/105-companies-act-1993.md#DLM320657) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (d) liability in respect of an act or omission in the official's capacity as an officer or employee of the corporation that is in breach of any fiduciary duty owed by the official to the corporation.
 
 1997 No 105 s 47
 
@@ -2078,18 +2115,18 @@ The Board may, in any financial year, expend out of the funds of the Board for p
 
 (1) The Board may, with the prior approval of the board of directors, effect insurance for a director of the Board in respect of—
 
-- (a) liability (not being criminal liability arising under New Zealand law) for any act or omission in the director’s capacity as a director, officer, or agent of the Board or a subsidiary of the Board; or
+- (a) liability (not being criminal liability arising under New Zealand law) for any act or omission in the director's capacity as a director, officer, or agent of the Board or a subsidiary of the Board; or
 - (b) costs incurred by the director in defending or settling any proceeding relating to any such liability; or
-- (c) costs incurred by the director in defending any criminal proceeding, in respect of an act or omission in the director’s capacity as a director, officer, or agent of the Board or a subsidiary of the Board, in which the director is acquitted.
+- (c) costs incurred by the director in defending any criminal proceeding, in respect of an act or omission in the director's capacity as a director, officer, or agent of the Board or a subsidiary of the Board, in which the director is acquitted.
 
-(2) The directors who vote in favour of the Board’s effecting insurance under subclause (1) must sign a certificate stating that, in their opinion, the cost of effecting the insurance is fair to the Board.
+(2) The directors who vote in favour of the Board's effecting insurance under subclause [(1)](#DLM302468) must sign a certificate stating that, in their opinion, the cost of effecting the insurance is fair to the Board.
 
 (3) Where—
 
-- (a) insurance not authorised by subclause (1) is effected for any director; or
-- (b) insurance authorised by subclause (1) is effected for any director, but—
-  - (i) subclause (2) has not been complied with; or
-  - (ii) subclause (2) had been complied with, but reasonable grounds did not exist for the opinion set out in the certificate given under it,—
+- (a) insurance not authorised by subclause [(1)](#DLM302468) is effected for any director; or
+- (b) insurance authorised by subclause [(1)](#DLM302468) is effected for any director, but—
+  - (i) subclause [(2)](#DLM302468) has not been complied with; or
+  - (ii) subclause [(2)](#DLM302468) had been complied with, but reasonable grounds did not exist for the opinion set out in the certificate given under it,
 
 the director is personally liable to the Board for the cost of effecting the insurance, except to the extent that the director proves that it was fair to the Board at the time the insurance was effected.
 
@@ -2099,17 +2136,17 @@ the director is personally liable to the Board for the cost of effecting the ins
 
 #### 14 Permitted insurance for other officials
 
-(1) The Board may, with the approval of the board of directors (given before or after the insurance is effected), effect insurance for any official in respect of—
+(1) The Board may, with the approval of the board of directors (given before or after the insurance is effected), effect insurance for any official in respect of
 
-- (a) liability (not being criminal liability arising under New Zealand law) for any act or omission in the official’s capacity as an official of the corporation; or
+- (a) liability (not being criminal liability arising under New Zealand law) for any act or omission in the official's capacity as an official of the corporation; or
 - (b) costs incurred by the official in defending or settling any proceeding relating to any such liability; or
-- (c) costs incurred by the official in defending any criminal proceeding, in respect of an act or omission in the official’s capacity as an official of the corporation, in which the official is acquitted.
+- (c) costs incurred by the official in defending any criminal proceeding, in respect of an act or omission in the official's capacity as an official of the corporation, in which the official is acquitted.
 
-(2) Subclause (1) does not authorise the Board to effect insurance for any director of the Board.
+(2) Subclause [(1)](#DLM302469) does not authorise the Board to effect insurance for any director of the Board.
 
-(3) If it becomes aware that any insurance permitted by subclause (1) has been effected without its approval, the Board must promptly give its approval or cancel the insurance.
+(3) If it becomes aware that any insurance permitted by subclause [(1)](#DLM302469) has been effected without its approval, the Board must promptly give its approval or cancel the insurance.
 
-(4) If it becomes aware that any insurance not permitted by subclause (1) has been effected without its approval, the Board must immediately cancel the insurance.
+(4) If it becomes aware that any insurance not permitted by subclause [(1)](#DLM302469) has been effected without its approval, the Board must immediately cancel the insurance.
 
 1997 No 105 s 49
 
@@ -2117,88 +2154,32 @@ the director is personally liable to the Board for the cost of effecting the ins
 
 ## Schedule 3 Forms of warrant
 
-ss 42(5), 62
+ss [42(5)](#DLM302032), [62](#DLM302057)
 
-<a id="LMS1243964"></a>
+<a id="DLM302471"></a>
 
 ### 1
 
-Warrant under section 42(5) of Meat Board Act 2004 to conduct search in relation to quota compliance audit
+![Image](58-meat-board-act-2004/act_nzl_pub.2004_058_end_sch.3_gph.63_v1.jpg)
 
-To: \[*person conducting quota compliance audit or member of the police*\]
-
-Being satisfied on an application in writing made on oath that, as a consequence of the inspection under section 42 of the Meat Board Act 2004 of a place of business, there are reasonable grounds to believe that there is or is likely to be in \[*describe place*\] (being a place that is not a place of business)—
-
-- (a) any meat product; or
-- (b) any document relating to any meat product; or
-- (c) both,—
-
-by this warrant I authorise you, on one occasion within 30 days of the issue of this warrant, to enter that place and inspect any documents relating to meat products, and any meat product.
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_
-
-Conditions (if any) subject to which warrant issued:
-
-District Court Judge (*or* Court Registrar (not being a member of the police)).
-
-<a id="LMS1243965"></a>
+<a id="DLM302473"></a>
 
 ### 2
 
-Warrant under section 62(1) of Meat Board Act 2004 to conduct search, in relation to quota markets, where certain actions suspected
+![Image](58-meat-board-act-2004/act_nzl_pub.2004_058_end_sch.3_gph.64_v1.jpg)
 
-To: \[*authorised person or member of the police*\]
-
-Being satisfied on an application in writing made on oath that there are reasonable grounds to believe that—
-
-- (a) a person has taken an action of a kind described in paragraph (a) or paragraph (b) of section 34(1) of the Meat Board Act 2004, or is intending to take such an action; and
-- (b) there is or is likely to be in \[*describe place*\] (being a place that is not a place of business)—
-  - (i) any meat product; or
-  - (ii) any document relating to any meat product; or
-  - (iii) both,—
-
-  that is evidence that such an action has been taken or is intended to be taken,—
-
-by this warrant I authorise you, on one occasion within 30 days of the issue of this warrant, to enter that place and inspect any documents relating to meat products, and any meat product.
-
-Dated at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_
-
-Conditions (if any) subject to which warrant issued:
-
-District Court Judge (*or* Court Registrar (not being a member of the police)).
-
-<a id="LMS1243966"></a>
+<a id="DLM302475"></a>
 
 ### 3
 
-Warrant under section 62(2) of Meat Board Act 2004 to conduct, in relation to quota markets, search arising out of search of business premises
-
-To: \[*authorised person or member of the police*\]
-
-Being satisfied on an application in writing made on oath that, as a consequence of the inspection under section 61 of the Meat Board Act 2004 of a place of business, there are reasonable grounds to believe that there is or is likely to be in \[*describe place*\] (being a place that is not a place of business)—
-
-- (a) any meat product; or
-- (b) any document relating to any meat product; or
-- (c) both,—
-
-by this warrant I authorise you, on one occasion within 30 days of the issue of this warrant, to enter that place and inspect any documents relating to meat products, and any meat product.
-
-Dated at  \_\_\_\_ this  \_\_\_\_ day of  \_\_\_\_
-
-Conditions (if any) subject to which warrant issued:
-
-District Court Judge (*or* Court Registrar (not being a member of the police)).
+![Image](58-meat-board-act-2004/act_nzl_pub.2004_058_end_sch.3_gph.65_v1.jpg)
 
 **Legislative history**
 
-2 December 2003 Introduction (Bill 94–1)
+2 December 2003 Introduction (Bill 94-1)
 
 17 February 2004 First reading and referral to Primary Production Committee
 
-27 May 2004 Reported from Primary Production Committee (Bill 94–2)
+27 May 2004 Reported from Primary Production Committee (Bill 94-2)
 
 29 June 2004 Second reading, committee of the whole House, third reading
-
-1 July 2004 Royal assent
-
-This Act is administered in the Ministry of Agriculture and Forestry.
