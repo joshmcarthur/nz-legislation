@@ -9,7 +9,7 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 October 1994
 
@@ -345,30 +345,21 @@ In exercising or performing any power or function under this Act, every person m
 
 #### 9 Deputy Commissioners
 
-(1) A Deputy Commissioner may be appointed in the same way as the Commissioner is appointed.
+(1) One or more Deputy Health and Disability Commissioners may be appointed in the same way as the Commissioner is appointed, except that the Minister must consult the Commissioner before recommending a person for appointment as a Deputy Commissioner.
 
-(2) *\[Repealed\]*
+(2) A Deputy Commissioner has any powers, duties, and functions that—
 
-(3) Sections [10 to 13](#DLM333907) apply to every Deputy Commissioner in the same manner as they apply to the Commissioner.
+- (a) the Commissioner delegates to the Deputy Commissioner under section 68(3A); and
+- (b) the Deputy Commissioner may exercise and perform under subsection (3).
 
-(4) *\[Repealed\]*
+(3) During the absence of the Commissioner from duty (for any reason) or a vacancy in the office of the Commissioner (for any reason), the powers, duties, and functions of the Commissioner may be exercised and performed by—
 
-(5) A delegation under subsection [(4)](#DLM333901) may be subject to any stated restrictions or conditions.
-
-(6) In the case of absence from duty of the Commissioner (from any cause) or on the occurrence of a vacancy in the office of Commissioner (whether because of death, resignation, or otherwise) and from time to time while the absence or vacancy continues, all or any of the powers, duties, and functions of the Commissioner may be exercised and performed by—
-
-- (a) a Deputy Commissioner who has, before the occurrence of the absence or vacancy, been nominated for the purpose by the Commissioner by a written notice that is in effect at the time of the absence or vacancy; or
-- (b) if there is no such notice at that time, by the Deputy Commissioner longest in that office.
-
-(7) The fact that a Deputy Commissioner exercises any power, duty, or function under this section is, in the absence of proof to the contrary, sufficient evidence of his or her authority to do so.
+- (a) the Deputy Commissioner who was nominated for the purpose by the Commissioner before the absence or vacancy by a written notice that is in force at the time of the absence or vacancy; or
+- (b) if there is no such notice, the Deputy Commissioner who has been Deputy Commissioner for the longest time.
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, as from 18 September 2004, by section [6](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206884) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section [22](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207423) of that Act as to the transitional provisions.
-- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was to be amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “, the Crown Entities Act 2004,” after the words “this Act”. However, the words “this Act” do not appear in subsection (3) of the version of section 9 that was substituted as from 18 September 2004, see above.
-- Subsection (4) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 9: substituted, on 25 January 2005, by [section 4](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968329) of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
 
 </details>
 
@@ -1628,7 +1619,7 @@ The Commissioner shall not, in any report or recommendation made or published un
 
 (1) *\[Repealed\]*
 
-(2) The Commissioner may not delegate—
+(2) The Commissioner may not delegate to any person other than a Deputy Commissioner—
 
 - (a) *\[Repealed\]*
 - (b) The functions of the Commissioner under Part [2](#DLM333932) of this Act; or
@@ -1656,6 +1647,7 @@ The Commissioner shall not, in any report or recommendation made or published un
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 68(2): amended, on 25 January 2005, by[section 5](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968331)of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
 - Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “The Commissioner may not delegate” for the words “No delegation under subsection (1) of this section shall include”.
 - Subsection (2)(a) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
@@ -1668,13 +1660,13 @@ The Commissioner shall not, in any report or recommendation made or published un
 
 #### 69 Further provisions relating to delegations
 
-(1) Every delegation under section [9](#DLM333901) or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall be in writing.
+(1) Every delegation under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall be in writing.
 
 (2) The power to delegate under section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act does not limit any power of delegation conferred on the Commissioner or the Director of Proceedings or the Director of Advocacy by any other Act.
 
-(3) Subject to any general or special directions given or conditions imposed by the person by whom the delegation is made, the person to whom any functions or powers are delegated under section [9](#DLM333901) or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act may exercise any functions or powers so delegated to that person in the same manner and with the same effect as if they had been conferred on that person directly by this section and not by delegation.
+(3) Subject to any general or special directions given or conditions imposed by the person by whom the delegation is made, the person to whom any functions or powers are delegated under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act may exercise any functions or powers so delegated to that person in the same manner and with the same effect as if they had been conferred on that person directly by this section and not by delegation.
 
-(4) Every person purporting to act pursuant to any delegation under section [9](#DLM333901) or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(4) Every person purporting to act pursuant to any delegation under  or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 (5) Any delegation under section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act may be made—
 
@@ -1682,14 +1674,17 @@ The Commissioner shall not, in any report or recommendation made or published un
 - (b) Subject to such restrictions and conditions as the person by whom the delegation is made thinks fit:
 - (c) Either generally or in relation to any particular case or class of cases.
 
-(6) No delegation under section [9](#DLM333901) or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall affect or prevent the exercise of any function or power by the Commissioner or, as the case requires, the Director of Proceedings or the Director of Advocacy, nor shall any such delegation affect the responsibility of the Commissioner for the actions of any person acting under the delegation.
+(6) No delegation under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall affect or prevent the exercise of any function or power by the Commissioner or, as the case requires, the Director of Proceedings or the Director of Advocacy, nor shall any such delegation affect the responsibility of the Commissioner for the actions of any person acting under the delegation.
 
 [1993 No 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) s [121(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [(4)-(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 69 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 68(4) or (5)” for the expression “section 68” wherever they appear.
-- Subsections (1), (3), (4), and (6) were amended, as from 18 September 2004, by section [18](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207418) Health and Disability Commissioner Amendment Act 2003 (2003 No 49) by inserting the words “section 9 or” before the expression “section 68”. *See* section [22](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207423) of that Act as to the transitional provisions.
+- Section 69(1): amended, on 1 January 2005, by [section 6](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968332) of theHealth and Disability Commissioner Amendment Act 2007 (2007 No 62).
+- Section 69(3): amended, on 1 January 2005, by [section 6](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968332) of theHealth and Disability Commissioner Amendment Act 2007 (2007 No 62).
+- Section 69(4): amended, on 1 January 2005, by [section 6](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968332) of theHealth and Disability Commissioner Amendment Act 2007 (2007 No 62).
+- Section 69(6): amended, on 1 January 2005, by [section 6](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968332) of theHealth and Disability Commissioner Amendment Act 2007 (2007 No 62).
 
 </details>
 
@@ -1711,7 +1706,7 @@ Any person purporting to exercise any power of the Commissioner or, as the case 
 
 #### 71 Revocation of delegations
 
-(1) Every delegation under section [9](#DLM333901) or section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall be revocable in writing at will.
+(1) Every delegation under  section [68(4)](#DLM334150) or [(5)](#DLM334150) of this Act shall be revocable in writing at will.
 
 (2) Any such delegation, until it is revoked, shall continue in force according to its tenor, notwithstanding that the person by whom the delegation was made may have ceased to hold office, and shall continue to have effect as if made by the successor in office of the person by whom the delegation was made.
 
@@ -1719,7 +1714,8 @@ Any person purporting to exercise any power of the Commissioner or, as the case 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 18 September 2004, by section [19](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207419) Health and Disability Commissioner Amendment Act 2003 (2003 No 49) by inserting the words “section 9 or” before the expression “section 68”. *See* section [22](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207423) of that Act as to the transitional provisions.
+- Section 70(1): amended, on 1 January 2005, by [section 7](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968333) of theHealth and Disability Commissioner Amendment Act 2007 (2007 No 62).
+-
 - Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “section 68(4) or (5)” for the expression “section 68”.
 
 </details>
@@ -2111,3 +2107,17 @@ Section [17](#DLM333930)
 #### 13 Exemption from income tax
 
 The income of the Commissioner shall be exempt from income tax.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Health and Disability Commissioner Act 1994. It incorporates all the amendments to the Health and Disability Commissioner Act 1994 as at 19 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Health and Disability Commissioner Amendment Act 2007 (2007 No 62)
