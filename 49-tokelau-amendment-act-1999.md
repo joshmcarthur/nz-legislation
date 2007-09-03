@@ -9,11 +9,11 @@ assent: "1999-05-07"
 
 # Tokelau Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/49-tokelau-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/49-tokelau-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/49-tokelau-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/49/en/1999-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/49-tokelau-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/49-tokelau-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/49-tokelau-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/49/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 May 1999
 
-An Act to amend the Tokelau Act 1948
+An Act to amend the [Tokelau Act 1948](../1948/24-tokelau-islands-act-1948.md#DLM247576)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,13 +21,15 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Tokelau Amendment Act 1999, and is part of the Tokelau Act 1948.
+(1) This Act may be cited as the Tokelau Amendment Act 1999, and is part of the [Tokelau Act 1948](../1948/24-tokelau-islands-act-1948.md#DLM247576).
 
-(2) Sections 3 to 5 come into force on the commencement of the order under section 2(1).
+(2) Sections [3 to 5](#DLM25201) come into force on the commencement of the order under section [2(1)](#DLM25200).
 
 (3) The rest of this Act comes into force on the day on which it receives the Royal Assent.
 
-### Tokelau Public Service
+<a id="DLM24799"></a>
+
+## Part Tokelau Public Service
 
 <a id="DLM25200"></a>
 
@@ -46,58 +48,38 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) The following enactments are repealed:
 
-- (a) Sections 2 to 15, 16(2), 16(3), and 17 of the Tokelau Amendment Act 1967:
-- (b) Sections 5 and 6 of the Tokelau Amendment Act 1969:
-- (c) Subsections (3) and (4)(a) of section 3 of the Tokelau Amendment Act 1976:
-- (d) So much of the Fifth Schedule of the State Sector Act 1988 as relates to the Tokelau Amendment Act 1967.
+- (a) Sections [2 to 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md), [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md), [16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) of the [Tokelau Amendment Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md):
+- (b) Sections [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/3-tokelau-islands-amendment-act-1969.md) and [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/3-tokelau-islands-amendment-act-1969.md) of the [Tokelau Amendment Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/3-tokelau-islands-amendment-act-1969.md):
+- (c) Subsections [(3)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) and [(4)(a)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of section 3 of the [Tokelau Amendment Act 1976](../1976/122-tokelau-amendment-act-1976.md#DLM439956):
+- (d) So much of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the [Tokelau Amendment Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md).
 
-(2) Section 3(2) of the Tokelau Amendment Act 1976 is amended by repealing subparagraphs (i) to (iii), and substituting the following subparagraph:
+(2) Section [3(2)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the [Tokelau Amendment Act 1976](../1976/122-tokelau-amendment-act-1976.md#DLM439956) is amended by repealing subparagraphs [(i) to (iii)](../1976/122-tokelau-amendment-act-1976.md#DLM439964), and substituting the following subparagraph:
 
-> - (“(iii) The definition of the term ‘public purposes’ in section 18(1), and section 24(4).”
+> - (iii) The definition of the term **public purposes** in section 18(1), and section 24(4).
 
-(3) Section 3(4)(b) of the Tokelau Amendment Act 1976 is amended by omitting the expression “8(3), 14(5)(a),”.
+(3) Section [3(4)(b)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the [Tokelau Amendment Act 1976](../1976/122-tokelau-amendment-act-1976.md#DLM439956) is amended by omitting the expression “8(3), 14(5)(a),”.
 
-(4) Subsections (1) to (3) do not affect—
+(4) Subsections [(1) to (3)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) do not affect—
 
 - (a) The continued existence of the Tokelau Public Service; or
 - (b) The continued employment in the Tokelau Public Service, or the terms and conditions of employment, of any person employed in the Tokelau Public Service immediately before the commencement of this section.
 
-(5) Subsection (4) does not limit or affect the powers of the General Fono.
+(5) Subsection [(4)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) does not limit or affect the powers of the General Fono.
 
-### Amendments to Government Superannuation Fund Act 1956
+<a id="DLM25202"></a>
+
+## Part Amendments to [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000)
 
 <a id="DLM25203"></a>
 
 #### 4 Superannuation rights of certain former employees of Tokelau Public Service
 
-The Government Superannuation Fund Act 1956 is amended by inserting, after section 2b, the following section:
-
-> #### “2c Short Title
->
-> (“(1) The Governor-General may from time to time, by Order in Council,—
->
-> - (“(a) Recognise as a public sector employer for the purposes of this Act any body, institution, or office, in Tokelau:
-> - (“(b) Recognise as public sector employers for the purposes of this Act bodies, institutions, or offices, in Tokelau of any kind or description:
-> - (“(c) Revoke any order under paragraph (a) or paragraph (b).
->
-> (“(2) Recognition takes effect on a day (before or after the commencement of that order) specified in the order concerned, and ceases on the revocation of that order.
->
-> (“(3) This Act has effect as if employment of either of the following descriptions is Government service while employed by the Tokelau Public Service Employing Authority:
->
-> - (“(a) Employment by a body or institution, or the holder of an office, for the time being recognised under subsection (1):
-> - (“(b) Employment by a body or institution of a kind or description, or the holder of an office of a kind or description, for the time being recognised under subsection (1).
->
-> (“(4) In subsection (3), ‘the Tokelau Public Service Employing Authority’—
->
-> - (“(a) Means the body or institution, or the holder of the office, recognised under section 2(1) of the Tokelau Amendment Act 1999; and
-> - (“(b) Includes the successor for the time being of that body or institution, or the holder of that office, as employer for the Tokelau Public Service.”
+This section inserted section [2C](../1956/47-superannuation-act-1956.md#DLM446189) in the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000)
 
 <a id="DLM25204"></a>
 
 #### 5 Consequential amendment
 
-(1) Section 2(1) of the Government Superannuation Fund Act 1956 is amended by omitting from the definition of the term “Government service” the words “Service and the Tokelau Public Service”, and substituting the words “Service; and, subject to section 2c(3), also includes the Tokelau Public Service (in respect of service before or after the commencement of section 3 of the Tokelau Amendment Act 1999);”.
+(1) This section amended Section [2(1)](../1956/47-superannuation-act-1956.md#DLM446007) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
-(2) Section 16(1)(a) of the Tokelau Amendment Act 1967 is repealed.
-
-This Act is administered in the Ministry of Foreign Affairs and Trade.
+(2) Section [16(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) of the [Tokelau Amendment Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/38-tokelau-islands-amendment-act-1967.md) is repealed.
