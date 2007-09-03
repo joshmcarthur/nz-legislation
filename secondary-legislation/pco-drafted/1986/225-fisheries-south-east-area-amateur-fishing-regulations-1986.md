@@ -2,6 +2,7 @@
 title: "Fisheries (South-East Area Amateur Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/225"
 number: "SR 1986/225"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Fisheries.
 
@@ -578,6 +585,20 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 </details>
 
+<a id="DLM1087601"></a>
+
+#### 3E Unattended set nets in East Otago taiapure
+
+(1) A person using a set net in East Otago taiapure must, at all times, remain in the immediate vicinity of the set net.
+
+(2) In this regulation, **East Otago taiapure** means the area described in the [Schedule](../1999/210-fisheries-east-otago-taiapure-order-1999.md#DLM288988) to the Fisheries (East Otago Taiapure) Order 1999.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3E: inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/49-fisheries-south-east-area-amateur-fishing-amendment-regulations-2007.md)of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (2007/248).
+
+</details>
+
 <a id="DLM115965"></a>
 
 #### 4 Netting prohibited in North Canterbury
@@ -838,3 +859,17 @@ These regulations replace the Fisheries (Christchurch Amateur Fishing) Notice 19
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (South-East Area Amateur Fishing) Regulations 1986 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007 (SR 2007/248)
