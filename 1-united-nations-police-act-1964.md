@@ -9,13 +9,11 @@ assent: "1964-06-21"
 
 # United Nations (Police) Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/1-united-nations-police-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/1-united-nations-police-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/1/en/1964-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/1-united-nations-police-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/1-united-nations-police-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 June 1964
 
-An Act to confer jurisdiction on the Courts of New Zealand in respect of acts or omissions of members of the Police while outside New Zealand as members of a unit of the Police forming part of a United Nations force and to provide for the discipline of such members in respect of misconduct or neglect of duty \[*21 June 1964*
-
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+An Act to confer jurisdiction on the Courts of New Zealand in respect of acts or omissions of members of the Police while outside New Zealand as members of a unit of the Police forming part of a United Nations force and to provide for the discipline of such members in respect of misconduct or neglect of duty
 
 <a id="DLM350930"></a>
 
@@ -23,13 +21,13 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act shall be cited as the United Nations (Police) Act 1964.
 
-(2) This Act shall be deemed to have come into force on the fourteenth day of May, nineteen hundred and sixty-four.
+(2) This Act shall be deemed to have come into force on the 14th day of May 1964.
 
 <a id="DLM350931"></a>
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires, “the Police” means the Police of New Zealand.
+In this Act, unless the context otherwise requires, **the Police** means the Police of New Zealand.
 
 <a id="DLM350933"></a>
 
@@ -53,7 +51,7 @@ Provided that a member may be arrested and detained in custody notwithstanding t
 
 #### 5 Arrest and detention of offender
 
-(1) The provisions of the Crimes Act 1961 relating to arrest shall apply in respect of the arrest of any member of the Police for any act or omission to which this Act applies in all respects as if the act or omission had occurred in New Zealand.
+(1) The provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) relating to arrest shall apply in respect of the arrest of any member of the Police for any act or omission to which this Act applies in all respects as if the act or omission had occurred in New Zealand.
 
 (2) Any member of the Police arrested under this section may be detained and held in custody until such time as he can be dealt with according to law.
 
@@ -61,7 +59,7 @@ Provided that a member may be arrested and detained in custody notwithstanding t
 
 #### 6 Misconduct or neglect of duty
 
-Where any member of the Police does or omits any act to which this Act applies, and that act or omission would, if it occurred in New Zealand, be misconduct or neglect of duty for the purposes of the Police Act 1958, he may be charged under that Act and proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand.
+Where any member of the Police does or omits any act to which this Act applies, and that act or omission would, if it occurred in New Zealand, be misconduct or neglect of duty for the purposes of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), he may be charged under that Act and proceeded against and punished in the same manner in all respects as if the act or omission had occurred in New Zealand.
 
 <a id="DLM350937"></a>
 
@@ -69,4 +67,14 @@ Where any member of the Police does or omits any act to which this Act applies, 
 
 Nothing in this Act shall limit or affect the provisions of any enactment or rule of law relating to the liability of persons in respect of acts done or omitted beyond New Zealand.
 
-This Act is administered in the Department of External Affairs.
+<a id="DLM350938"></a>
+
+#### 8 Act to be administered in Police Department
+
+This Act shall be administered in the Police Department.
+
+<details><summary>Amendment history</summary>
+
+- This section was inserted, as from 16 December 1983, section 32(1) Foreign Affairs and Overseas Service Act 1983 (1983 No 128).
+
+</details>
