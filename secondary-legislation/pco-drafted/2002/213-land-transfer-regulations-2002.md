@@ -1,0 +1,1442 @@
+---
+title: "Land Transfer Regulations 2002"
+work: "secondary-legislation/pco-drafted/2002/213"
+number: "SR 2002/213"
+gazetted: "2002-07-25"
+---
+
+<a id="DLM137199"></a>
+
+# Land Transfer Regulations 2002
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+These regulations are administered by Land Information New Zealand.
+
+Pursuant to sections [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+<a id="DLM138003"></a>
+
+#### 1 Title
+
+These regulations are the Land Transfer Regulations 2002.
+
+<a id="DLM138004"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="DLM138005"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 26 August 2002.
+
+<a id="DLM138006"></a>
+
+#### 3 Interpretation
+
+In these regulations, unless the context otherwise requires,—
+
+**2002 Act** means the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
+
+**Act** means the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+**auto lodgement**, in relation to an image or template specified in Schedule [5](#DLM139025), means the electronic lodgement of the image or template
+
+<details><summary>Amendment history</summary>
+
+- auto lodgement: this definition was inserted, as from 1 September 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/216-land-transfer-amendment-regulations-2007.md) Land Transfer Amendment Regulations 2007 (SR 2007/216).
+
+</details>
+
+**auto registration**, in relation to a document specified in Schedule [5](#DLM139025), means the electronic registration of the document.
+
+<details><summary>Amendment history</summary>
+
+- auto registration: this definition was inserted, as from 1 September 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/216-land-transfer-amendment-regulations-2007.md) Land Transfer Amendment Regulations 2007 (SR 2007/216).
+
+</details>
+
+**certificate of correctness** means a certificate of correctness required by section [164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act
+
+**certification** means a certification required by section [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act
+
+**Commonwealth country** —
+
+- (a) means a country that is a member of the British Commonwealth of Nations; and
+- (b) includes—
+  - (i) every territory for whose international relations the Government of that country is responsible; and
+  - (ii) the Republic of Ireland, as if that country were a member of the British Commonwealth of Nations
+
+**Commonwealth representative** —
+
+- (a) means an Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Charge d'Affaires, Head of Mission, Consular Officer, plenipotentiary, Pro-consul, Trade Commissioner, or Tourist Commissioner of a Commonwealth country (including New Zealand); and
+- (b) includes—
+  - (i) a person lawfully acting for an office holder referred to in paragraph (a); and
+  - (ii) a diplomatic secretary on the staff of an Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Charge d'Affaires, or Head of Mission referred to in paragraph (a)
+
+**conveyancer** has the same meaning as in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act
+
+**digital cadastral survey dataset** has the same meaning as in section [4](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142402) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994)
+
+**plan** means a graphical representation of 1 or more cadastral surveys.
+
+<a id="DLM138031"></a>
+
+## Part 2 Instruments
+
+<a id="DLM138032"></a>
+
+#### 4 Classes of instruments capable of being electronic instruments
+
+(1) An instrument is capable of being an electronic instrument if it meets the requirements of subclause [(2)](#DLM138032) or, in the case of a deposit document, meets the requirements of subclause [(3)](#DLM138032).
+
+(2) The instrument must—
+
+- (a) be presented for registration as part of a permissible transaction in accordance with Part [1](#DLM138500) of Schedule 1; and
+- (b) belong to a class of permissible instrument described in Part [2](#DLM138502) of Schedule 1; and
+- (c) contain the necessary elements that are set out for that class of permissible instrument in Part [3](#DLM138504) of Schedule 1.
+
+(3) A deposit document is capable of being an electronic instrument if—
+
+- (a) it has been prepared in an electronic workspace facility approved by the Registrar; and
+- (b) it is in an acceptable form under section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act; and
+- (c) it contains or is associated with any certification or approval given under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) or the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) by the relevant territorial authority that is a prerequisite to the deposit of the plan under section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, the issue of a certificate of title, or the creation of a computer register.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was amended, as from 30 October 2003, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/274-land-transfer-amendment-regulations-no-2-2003.md) Land Transfer Amendment Regulations (No 2) 2003 (SR 2003/274) by adding the words “or, in the case of a deposit document, meets the requirements of subclause (3)”.
+- Subclause (3) was inserted, as from 30 October 2003, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/274-land-transfer-amendment-regulations-no-2-2003.md) Land Transfer Amendment Regulations (No 2) 2003 (SR 2003/274).
+
+</details>
+
+<a id="DLM138035"></a>
+
+#### 5 How instruments must refer to register
+
+(1) An instrument that affects any land or estate or interest for which a computer register has been created must refer to the unique identifier for that computer register.
+
+(2) An instrument that affects any land or estate or interest for which no computer register has been created must refer to the unique identifier for the instrument or document that defines the land or estate or interest.
+
+<a id="DLM138036"></a>
+
+#### 6 Who must sign paper instruments
+
+If the instrument is of a class described in the first column of the following table and the case described in the second column applies, the party or parties specified (opposite those descriptions) in the third column must sign the instrument:
+
+| **Instrument** | **Case** | **Parties who must sign** |
+| --- | --- | --- |
+| Transfer instrument (section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | An easement is reserved | The transferor and the transferee |
+|  | An easement or *profit a prendre* is created or the transfer contains covenants binding on the person who is to take the interest under the transfer | The transferor and the person who is to take the interest |
+| Easement instrument (section [90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The easement to be created or surrendered is not in gross | The registered proprietors of the dominant and servient tenements |
+|  | The easement to be created or surrendered is in gross | The registered proprietor of the servient tenement and the grantee |
+| Easement variation instrument (section [90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The easement to be varied is not in gross | The registered proprietors of the dominant and servient tenements |
+|  | The easement to be varied is in gross | The registered proprietor of the servient tenement and the grantee |
+| Mortgage instrument (section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The registered proprietor of the land or estate or interest affected by the mortgage |
+| Mortgage variation instrument (section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The variation only operates to reduce the amount secured or the rate of interest | The mortgagee |
+|  | The variation only operates to increase the amount secured or the rate of interest | The registered proprietor of the land or estate or interest affected by the mortgage |
+|  | All other cases | The registered proprietor of the land or estate or interest affected by the mortgage and the mortgagee |
+| Mortgage priority instrument (section [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The registered proprietor of the land or estate or interest affected by the mortgage and every mortgagee under every mortgage that, as a result of the mortgage priority instrument, will be ranked after any mortgage over which it previously had priority |
+| Mortgage discharge instrument (section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The mortgagee |
+| Lease instrument (section [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The lessee and the lessor |
+| Lease variation instrument (section [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The lessee and the lessor |
+| Lease surrender instrument (section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The lessee and the lessor |
+| Caveat against bringing land under Act (section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The caveator or the caveator's attorney or agent |
+| Caveat against dealings with land under Act (section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | All cases | The caveator or the caveator's attorney or agent |
+
+<a id="DLM138038"></a>
+
+#### 7 Physical properties of paper documents
+
+(1) A paper document must—
+
+- (a) consist of paper that—
+  - (i) is cream or white; and
+  - (ii) is free from discoloration and blemishes; and
+  - (iii) is International size A4; and
+  - (iv) has a density of not less than 80 g/m<sup>2</sup> and
+- (b) have dense black or blue ink.
+
+(2) A paper document for which a form is set out in forms [1 to 24](#DLM138507) of Schedule 2 must—
+
+- (a) be on 1 page; or
+- (b) as far as is reasonably practicable, have the core elements on 1 page and have other elements on an annexure schedule that complies with subclause [(3)](#DLM138038).
+
+(3) An annexure schedule must—
+
+- (a) be in form [25](#DLM138587) of Schedule 2; and
+- (b) be initialed or signed by all persons who signed the page containing the core elements; and
+- (c) state the total number of pages contained in it; and
+- (d) if it consists of more than 1 page, have consecutively numbered pages.
+
+(4) In this regulation,—
+
+**core elements** means the following elements of a paper document
+
+- (a) the name of the paper document:
+- (b) the references in the document to the unique identifiers or certificates of title:
+- (c) the descriptions of the relevant land or estate or interest:
+- (d) the names of the parties involved:
+- (e) any relevant memorandum number:
+- (f) the operative clause, or the application contained in the document:
+- (g) the certificate of correctness (if the prescribed form requires this):
+- (h) the date (if the prescribed form requires this):
+- (i) any address for service (if the prescribed form requires this):
+- (j) any other information that the relevant prescribed form requires to be stated, being information that does not form part of an annexure schedule:
+- (k) any footnote relating to any matter referred to in paragraphs (a) to (j)
+
+**paper document** means—
+
+- (a) a paper instrument:
+- (b) a document if,—
+  - (i) on registration, it does not become part of the register; or
+  - (ii) on delivery to the Registrar, an entry in respect of the document does not have to be made in the register.
+
+SR 1966/25 r 5A
+
+<a id="DLM138043"></a>
+
+#### 8 Forms of paper instruments
+
+For the purposes of section [237(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, the forms set out in Schedule [2](#DLM138506) must be regarded as containing the information required by the Act for the relevant class of instrument.
+
+SR 1966/25 r 7
+
+<a id="DLM138044"></a>
+
+#### 9 Form of registrable memorandum
+
+The form set out in Schedule [3](#DLM138592) is the form of memorandum that must be used for the purposes of section [155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act in conjunction with the following forms (which are set out in Schedule [2](#DLM138506)):
+
+- (a) form [2](#DLM138510) (transfer instrument):
+- (b) form [3](#DLM138513) (easement instrument):
+- (c) form [6](#DLM138525) (mortgage instrument (all obligations)):
+- (d) form [7](#DLM138528) (mortgage instrument (fixed sum)):
+- (e) form [8](#DLM138531) (encumbrance instrument):
+- (f) form [12](#DLM138546) (lease instrument).
+
+SR 1966/25 r 6A
+
+<a id="DLM138045"></a>
+
+#### 10 Rights and powers implied in easements
+
+For the purposes of section [90D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act,—
+
+- (a) the different classes of easement to which implied rights and powers apply are set out in clause [2](#DLM139010) of Schedule 4:
+- (b) the provisions set out in clauses [3 to 9](#DLM139012) of Schedule 4 are implied in each class of easement to the extent indicated in those provisions:
+- (c) the provisions set out in clauses [10 to 14](#DLM139020) of Schedule [4](#DLM138595) are implied in each class of easement.
+
+<a id="DLM138046"></a>
+
+## Part 3 Certification and execution of instruments
+
+<a id="DLM138047"></a>
+
+#### 11 Parties in respect of whom certification under section [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act is required
+
+(1) If the instrument is of a class described in the first column of the following table and the case described in the second column applies, a certification must be given on behalf of the party specified (opposite those descriptions) in the third column:
+
+| **Electronic instrument** | **Case** | **Specified party** |
+| --- | --- | --- |
+| Transfer instrument (section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the transferor | The registered proprietor |
+|  | A conveyancer acting for the transferee | The transferee |
+| Mortgage instrument (section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the mortgagor | The mortgagor |
+|  | A conveyancer acting for the mortgagee | The mortgagee |
+| Mortgage discharge instrument (section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | A conveyancer acting for the mortgagee | The mortgagee |
+| Withdrawal instrument | A conveyancer acting for the chargeholder | The chargeholder |
+| Caveat withdrawal instrument | A conveyancer acting for the caveator | The caveator |
+
+(2) For the purposes of subclause [(1)](#DLM138047) and regulation [12](#DLM138055),—
+
+**charge** means the charge, notation, or other thing to which a withdrawal instrument relates
+
+**chargeholder**, in relation to a withdrawal instrument, means the person who is authorised by an enactment or rule of law to require the Registrar to give effect to the instrument
+
+**withdrawal instrument** means an instrument described as such in Part [2](#DLM138502) of Schedule 1.
+
+<a id="DLM138055"></a>
+
+#### 12 Form of certifications
+
+A certification that is given on behalf of a party specified in the third column of the table in regulation [11](#DLM138047) must be in the following form:
+
+I certify that I have the authority to act for \[*insert description of the appropriate party from the third column of the table in regulation [11](#DLM138047)*\] and that the party has the legal capacity to authorise me to lodge this instrument.
+
+I certify that I have taken reasonable steps to confirm the identity of the person who gave me authority to lodge this instrument.
+
+I certify that any statutory provisions specified by the Registrar for this class of instrument have been complied with or do not apply, and-
+
+- I certify that any statutory provisions specified by the Registrar relating to Maori freehold land have been complied with or do not apply \[*use this form if an electronic workspace facility generates a notification that the land is or could be Maori land*\]; *or*
+- I certify that the caveator of the caveat \[*insert caveat number here*\] has consented to this transaction, which is subject to the caveat, and I hold that consent \[*use this form if the transaction is to be registered with caveator's consent*\]; *or*
+- I certify that the chargeholder of the \[*insert type and registration number of charge here*\] has consented to this transaction and I hold that consent, or the charge does not prevent registration \[*use this form if the title affected by the transaction is subject to a charge*\]; *or*
+- I certify that the mortgagee of the mortgage \[*insert the mortgage number here*\] has consented to this transaction and I hold that consent \[*use this form if the transaction is to be registered with the mortgagee's consent*\].
+
+I certify that I hold evidence showing the truth of the certifications I have given and will retain that evidence for the prescribed period.
+
+<a id="DLM138056"></a>
+
+#### 13 Legal effect of certifications
+
+(1) For the purposes of section [164E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, on the registration of an instrument of a class described in the first column of the following table, the instrument has the same effect as a deed executed by the party or parties specified (opposite that description) in the second column:
+
+| **Instrument**<br>Transfer instrument (section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | **Parties deemed to have executed instrument**<br>The transferor and the transferee |
+| --- | --- |
+| Mortgage instrument (section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The registered proprietor of the land or estate or interest affected by the mortgage |
+
+(2) For the purposes of section [164E(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, on the registration of an instrument of a class described in the first column of the following table, the instrument has effect as an instrument made in writing and duly executed by the party or parties specified (opposite that description) in the second column:
+
+| **Instrument**<br>Transfer instrument (section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | **Parties deemed to have executed**<br>The transferor |
+| --- | --- |
+| Mortgage instrument (section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act) | The registered proprietor of the land or estate or interest affected by the mortgage |
+| Mortgage discharge instrument (various enactments) | The mortgagee |
+| Statutory land charge discharge instrument | The chargeholder or other person authorised to execute the discharge |
+| Compensation certificate discharge instrument | The person authorised to execute the discharge |
+| Caveat withdrawal instrument | The caveator |
+
+<a id="DLM138059"></a>
+
+#### 14 Period for which certifier must keep evidence showing truth of certification
+
+For the purposes of section [164A(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, the period for which evidence of the truth of a certification must be retained is 10 years from the date on which the instrument to which the certification relates is lodged for registration.
+
+<a id="DLM138060"></a>
+
+#### 15 How certificates of correctness must be executed
+
+A certificate of correctness that is given by a conveyancer must—
+
+- (a) be signed by the conveyancer in his or her own name and not in the name of any firm with which he or she may be connected; and
+- (b) show that he or she is acting for the party claiming under the instrument.
+
+<a id="DLM138061"></a>
+
+#### 16 How paper instruments must be executed
+
+(1) A person who is required to execute a paper instrument for the purposes of registration or deposit under the Act must be regarded as having complied with that requirement if—
+
+- (a) the person adds the person's signature or mark to the instrument before a witness who is not a party to the transaction; or
+- (b) the instrument is signed by the person's attorney, under a power of attorney deposited with the Registrar, before a witness who is not a party to the transaction; or
+- (c) the instrument is executed in accordance with any other enactment that prescribes a method of execution that may be adopted by that person.
+
+(2) A witness to the execution of an instrument under subclause [(1)](#DLM138061) must sign an attestation clause in form [26](#DLM138589) of Schedule 2 or in a form to the same effect.
+
+(3) Subject to subclause [(4)](#DLM138061), if the Registrar considers it necessary, he or she may, before registering an instrument, require that the authenticity or validity of the execution of the instrument be verified by a statutory declaration given by—
+
+- (a) the executing party in form [27](#DLM138590) of Schedule 2; or
+- (b) the witness to the execution in form [28](#DLM138591) of Schedule 2.
+
+(4) If execution occurs elsewhere than in New Zealand, no further proof of execution is required if the instrument has been witnessed—
+
+- (a) by a Commonwealth representative exercising his or her functions in that country and sealed with his or her seal of office (if any); or
+- (b) by a Notary Public exercising his or her office in that country; or
+- (c) if the provisions of section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/16-evidence-amendment-act-1945.md) of the [Evidence Amendment Act 1945](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/16-evidence-amendment-act-1945.md) apply, in the manner provided in that section; or
+- (d) if the instrument is executed in any Commonwealth country, then—
+  - (i) in a manner prescribed by paragraph [(a)](#DLM138061) for instruments executed in a foreign country; or
+  - (ii) in the manner (if any) prescribed by the law of that country for the verification of documents to be used abroad.
+
+(5) In the absence of proof to the contrary, it is presumed that—
+
+- (a) a seal or signature impressed, affixed, appended, or subscribed on or to an instrument submitted for registration or deposit, or on or to a document verifying the execution of any such instrument, is genuine; and
+- (b) the person appearing to have signed or attested the instrument or document had in fact authority to sign or attest it; and
+- (c) the document was in fact made in accordance with the law under which it purports to have been made.
+
+<a id="DLM138062"></a>
+
+## Part 4 Registration
+
+### Supporting documents
+
+<a id="DLM138064"></a>
+
+#### 17 When duplicate certificate or other instrument of title must be produced
+
+(1) This regulation applies to an instrument if its registration will—
+
+- (a) require the entry of a memorial of the instrument on the duplicate certificate or other instrument of title; or
+- (b) result in the issue of a new certificate of title under section [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act.
+
+(2) An instrument to which this regulation applies may be received for registration only if the duplicate certificate or other instrument of title either is produced with the instrument or has been previously lodged for the purposes of registration.
+
+(3) However, subclause [(2)](#DLM138064) does not apply when—
+
+- (a) the Registrar dispenses with the production of the duplicate certificate or other instrument of title under section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act; or
+- (b) the Registrar intends to give notice or has given notice, under section [211](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, for the production of the duplicate certificate or other instrument of title; or
+- (c) section [16(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act applies; or
+- (d) the instrument gives effect to a decree or order of a court, or to a proclamation, Order in Council, or other instrument made or issued under an Act; or
+- (e) section [16(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act or any other enactment provides that the production of the duplicate is not required.
+
+SR 1966/25 r 18
+
+<a id="DLM138065"></a>
+
+#### 18 When particulars of other instruments must be supplied
+
+(1) If an instrument is produced to the Registrar to enable the registration of any other instrument, the person producing it must supply, to the satisfaction of the Registrar, particulars of that other instrument.
+
+(2) No instrument other than one whose particulars are supplied under subclause [(1)](#DLM138065) may be accepted for registration against, or on the strength of, the produced instrument without the further authority of the person by whom it was produced unless the Registrar considers that acceptance is warranted by the circumstances.
+
+(3) For the purposes of this regulation,—
+
+- (a) an instrument lodged with any other instrument to enable that other instrument to be registered must be regarded as having been produced for that purpose; and
+- (b) that other instrument must be regarded as an instrument whose particulars have been supplied under subclause [(1)](#DLM138065).
+
+SR 1966/25 r 41
+
+<a id="DLM138066"></a>
+
+#### 19 Deposit of plans
+
+(1) A person seeking to deposit a plan must present it at a land registry office in the same manner and within the same hours that apply to the presentation of instruments for registration.
+
+(2) Subclause [(1)](#DLM138066) does not apply to digital cadastral survey datasets.
+
+SR 1966/25 r 31
+
+<a id="DLM138067"></a>
+
+#### 20 When plans must be deposited
+
+Before issuing a certificate or certificates of title or creating a computer register, on the application of any registered proprietor under section [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, the Registrar may require a plan of the land comprised in the certificate or certificates of title to be deposited in accordance with the requirements of section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act.
+
+SR 1966/25 r 34
+
+### Registration process
+
+<a id="DLM138069"></a>
+
+#### 21 Things that must not be registered
+
+The Registrar must not register any instrument that—
+
+- (a) does not comply in all respects with the requirements of the Act and of these and any other regulations for the time being in force under the Act; or
+- (b) is contrary to any other law or enactment; or
+- (c) appears to involve any fraud or improper dealing; or
+- (d) purports to create estates or interests not capable of registration, or to deal with estates or interests not registered or not capable of registration; or
+- (e) purports to deal with land or other property not subject to the provisions of the Act; or
+- (f) purports to deal with matters not capable of inclusion in the register; or
+- (g) contains an erasure, or contains an alteration to any writing that
+
+is not made in accordance with regulation [22](#DLM138070).
+
+SR 1966/25 rr 8, 16
+
+<a id="DLM138070"></a>
+
+#### 22 Alterations to instruments
+
+For the purposes of regulation [21(g)](#DLM138069), the following provisions apply to alterations made to instruments:
+
+- (a) any writing intended to have no effect must be struck out, but the struck-out writing must be left legible:
+- (b) any writing that is intended to replace the struck-out writing must be inserted as closely as possible to the struck-out writing:
+- (c) if the alteration affects or could affect the interests of any signatory of the instrument, the alteration must be initialled or signed by each signatory of the instrument and by either the signatory's witnesses (if any) or the conveyancer acting for that signatory; and
+- (d) if the alteration affects or could affect the interests of any person (other than a signatory of the instrument) receiving the benefit under the instrument, the alteration must be initialled or signed by each person or the conveyancer acting on the person's behalf.
+
+SR 1966/25 r 12
+
+<a id="DLM138071"></a>
+
+#### 23 Withdrawal of instruments after lodgement
+
+(1) This regulation applies if an instrument has been lodged for registration or deposit with the Registrar but has not been registered.
+
+(2) When this regulation applies, the person who lodged the instrument or the person's duly authorised agent may withdraw the instrument at any time before it is registered.
+
+(3) The right to withdraw an instrument includes the right to withdraw all instruments lodged in connection with it by the person, except those instruments that may be required to be retained by the Registrar.
+
+(4) A proportion of the fees paid in respect of the withdrawn instrument may be refunded or credited to the person by whom they were paid.
+
+SR 1966/25 r 40
+
+<a id="DLM138072"></a>
+
+#### 24 Registration as to part of land affected
+
+(1) An instrument dealing only with land subject to the provisions of the Act that is otherwise registrable or that will or could be registrable at some future time in its present form may be accepted for registration as to part only of the land affected if a request for partial registration is endorsed on the instrument and signed by the person presenting it for registration.
+
+(2) A partially registered instrument may, in the same manner, be subsequently accepted for registration as to the remainder or any other part of the land affected by the instrument, subject to payment in respect of each registration of the same fees as if each registration were effected by a separate instrument.
+
+SR 1966/25 r 9
+
+<a id="DLM138073"></a>
+
+#### 25 Merger of estates or interests
+
+(1) The registered proprietor of any estate or interest claiming that the estate or interest has merged in a greater estate or interest of which that person is also the registered proprietor may apply to the Registrar to note the merger of the lesser estate or interest.
+
+(2) The application must be supported by the statutory declaration of the registered proprietor or any other evidence that the Registrar considers necessary.
+
+(3) The Registrar, on being satisfied that the merger has been effected at law and in equity, must notify the merger on the register and on the appropriate instruments of title.
+
+SR 1966/25 r 37
+
+<a id="DLM138074"></a>
+
+#### 26 Change of name
+
+(1) This regulation applies if it appears to the satisfaction of the Registrar that—
+
+- (a) a registered proprietor has changed his, her, or its name; or
+- (b) the name of a registered proprietor is incorrectly stated in the Registrar's records.
+
+(2) When this regulation applies, the Registrar may, on payment of the prescribed fee, endorse a memorial of the change of name or make the necessary corrections in his or her records (as the case may be).
+
+(3) Form [23](#DLM138581) or form [24](#DLM138584) of Schedule 2 (whichever is appropriate) may be used to request the Registrar to take action under subclause [(2)](#DLM138506).
+
+SR 1966/25 r 38
+
+<a id="DLM138075"></a>
+
+#### 27 Notice to caveator of instrument presented for registration
+
+If a person presents an instrument for registration and the registration of the instrument is prevented by a caveat, the Registrar must give to the caveator the notice referred to in section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act.
+
+SR 1966/25 r 25
+
+<a id="DLM138076"></a>
+
+#### 28 Change by caveator of address for service
+
+(1) A caveator may give to the Registrar a notice under subclause [(2)](#DLM138076) at any time before the Registrar receives—
+
+- (a) a request to give the notice referred to in regulation [27](#DLM138075); or
+- (b) an application for the caveat to lapse under section [145A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act.
+
+(2) The notice must be in writing and appoint another place or address within the district at or to which notices and proceedings relating to the caveat may be served or addressed instead of the place or address stated in the caveat.
+
+SR 1966/25 r 26
+
+<a id="DLM138077"></a>
+
+#### 29 Death of caveator
+
+(1) If a caveator dies while a caveat is still in force, the caveator's legal personal representatives may withdraw the caveat or give an appropriate consent under section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act.
+
+(2) If there are no legal personal representatives, the person or persons who appear to the Registrar to be properly entitled to the estate or interest protected by the caveat may withdraw the caveat or give an appropriate consent under section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act.
+
+(3) The Registrar may require the person or persons referred to in subclause [(2)](#DLM138077) to provide a satisfactory indemnity against claims against the Crown or the Registrar arising out of his or her acceptance of the withdrawal or the consent.
+
+SR 1966/25 r 27
+
+<a id="DLM138078"></a>
+
+#### 30 Powers of attorney
+
+(1) The Registrar may decline to deposit a power of attorney or a duplicate or attested copy of a power of attorney unless the original has been duly executed in accordance with regulation [16](#DLM138061).
+
+(2) Every power of attorney or duplicate or attested copy of a power of attorney deposited with the Registrar must comply with regulation [7(1)](#DLM138038).
+
+SR 1966/25 r 28
+
+### Records and their integrity
+
+<a id="DLM138080"></a>
+
+#### 31 Records and indexes
+
+In addition to the registers provided for by the Act or by the 2002 Act, the Registrar must keep the following records for each district:
+
+- (a) a record of all instruments received for registration, which must specify for each instrument—
+  - (i) the reference number or other unique identifier given to the instrument; and
+  - (ii) the date and time when the instrument was received; and
+  - (iii) the reference number or other unique identifier of the provisional register, certificate of title, or computer register that is to be affected by the proposed registration of the instrument; and
+- (b) an indexing system that enables any provisional register, certificate of title, or computer register to be identified by reference to the name of the registered proprietor concerned or by reference to the description of the land concerned; and
+- (c) a record of all applications to bring land under the operation of the Act or the 2002 Act.
+
+SR 1966/25 r 5
+
+<a id="DLM138081"></a>
+
+#### 32 Documents must not be altered while retained by Registrar
+
+Except as authorised by the Registrar, no alteration may be made in any application or instrument during its retention in the office.
+
+SR 1966/25 r 13
+
+<a id="DLM138082"></a>
+
+#### 33 Documents must not be altered after registration
+
+No alteration may be made in any instrument after it has been registered.
+
+SR 1966/25 r 14
+
+<a id="DLM138083"></a>
+
+#### 34 Plans must not be altered after deposit
+
+(1) No alteration may be made in or to any plan after it has been deposited.
+
+(2) However, with the consent of the Registrar, additional or corrective information distinguished as such may be marginally added.
+
+SR 1966/25 r 33
+
+<a id="DLM138084"></a>
+
+## Part 5 Certificates of title
+
+<a id="DLM138085"></a>
+
+#### 35 Delivery of new certificate of title issued on request
+
+A certificate of title issued on the application of any person or by the Registrar of his or her own volition for the balance or any part or the whole of the land included in any existing certificate of title or lease (Crown or otherwise) may be delivered only—
+
+- (a) to the person by whom the existing certificate of title or lease was produced to the Registrar; or
+- (b) if the identity or whereabouts of that person is not known, to the mortgagee (if any) of the land; or
+- (c) to the person authorised in writing to receive it by the person by whom the existing title or lease was produced or by the mortgagee (as the case may be).
+
+SR 1966/25 r 21
+
+<a id="DLM138086"></a>
+
+#### 36 Delivery of new certificate of title issued on registration of instrument
+
+A certificate of title issued, under section [93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act or section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act, on the registration of any instrument of disposition of any land must be delivered to—
+
+- (a) the person who, for the purpose of obtaining that registration, produced the previous certificate of title for the land; or
+- (b) a person specified in writing to the Registrar by the person referred to in paragraph [(a)](#DLM138086).
+
+SR 1966/25 r 22
+
+<a id="DLM138087"></a>
+
+#### 37 General powers of Registrar as to delivery of documents
+
+Nothing in this Part prevents the Registrar from delivering any certificate of title, lease, or other instrument to the registered proprietor or to any other person appearing to the Registrar to be entitled to receive it.
+
+SR 1966/25 r 23
+
+<a id="DLM138088"></a>
+
+#### 38 Area of land or number of parcels or subdivisions on 1 title
+
+(1) The Registrar may, at his or her discretion, decide the area of land or number of allotments that may be included in 1 certificate of title or computer register.
+
+(2) The Registrar may, if the circumstances so warrant, issue a new certificate of title or create a computer register in respect of every allotment shown on a plan deposited under the Act or in respect of any 2 or more of those allotments.
+
+SR 1966/25 r 39
+
+<a id="DLM138089"></a>
+
+## Part 6 Administration
+
+<a id="DLM138090"></a>
+
+#### 39 Prescribed notice periods
+
+The first column of the following table lists provisions for which notice periods are to be prescribed, the second column describes each provision, and the third column prescribes the period of notice for each provision:
+
+| **Enactment**<br>[Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)— | **Description of provision** | **Prescribed period** |
+| --- | --- | --- |
+| sections [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [136(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The minimum period under section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the prescribed period under section [136(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) within which a caveat forbidding the bringing of land under the Act may be lodged | 1 month after the date of publication of the advertisement of the application in the *Gazette* |
+| section [44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The minimum period of notice that must be given by the Registrar before dispensing with production of a duplicate instrument to enable registration of a dealing | 14 days |
+| section [70(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The period of notice that must be given by the Registrar before removing a determined, extinguished, or redundant easement from the register | 1 month |
+| section [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The period of time for which the Registrar may withhold the issue of title where notice of an application is required to be given by advertisement | 14 days from the time limited in the advertisement |
+| section [87(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The minimum period of notice that must be given by the Registrar before issuing a provisional certificate of title | 14 days |
+| section [89C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The minimum period that may be set by the Registrar when advertising a time within which the local or controlling authority may lodge a caveat | 1 month |
+| section [121(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The minimum period of notice of re-entry by the lessor that must be given by the Registrar if publication is required | 1 month |
+| section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The first prescribed period, being the period within which a caveator may give notice to the Registrar that an application has been made to the High Court to prevent the caveat lapsing | Within 14 days after the date on which the Registrar has given notice to the caveator that an application has been made for the registration of an instrument affecting the land, estate, or interest protected by the caveat |
+| section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The second prescribed period, being the period within which a court order sustaining the caveat may be served on the Registrar to prevent the caveat lapsing | Within 28 days after the date on which the caveator has given notice to the Registrar that an application has been made to the High Court to prevent the caveat lapsing |
+| section [145A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The period within which a caveator may give notice to the Registrar that an application has been made to the High Court in order to prevent the caveat lapsing | Within 14 days after the date on which the Registrar has given notice to the caveator that an application has been made for the caveat to lapse |
+| section [145A(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | The period within which a court order sustaining the caveat may be served on the Registrar to prevent the caveat lapsing | Within 28 days after the date on which the caveator has given notice to the Registrar that an application has been made to the High Court to prevent the caveat lapsing |
+| [Land Transfer (Hawke's Bay) Act 1931](../../../act/public/1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209575)— |  |  |
+| section [11(4)](../../../act/public/1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209824) | The minimum period that may be set in a notice published by the Registrar appointing time within which a caveat may be lodged | 1 month from the date of the last publication of the notice |
+| section [17(5)](../../../act/public/1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209845) | The period after which the Registrar's discretion to remove any easement, *profit a prendre*, or other encumbrance may be exercised if the proprietor has failed to comply with a written notice requiring particulars of such matters | 6 months from the date of the notice |
+| [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md)— |  |  |
+| section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) | The date, for inclusion in the notice of the application, after which the Registrar may proceed with the application unless on or before that date a caveat has been lodged against the land concerned | A date not less than 1 month nor more than 12 months from the date of the first publication of the notice |
+| section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) | The minimum time period the Registrar may set in a notice to the caveator | Not less than 3 months after the giving of the notice |
+| section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) | The minimum time period that the Registrar may set in a notice to the caveator | Not less than 3 months after the giving of the notice |
+
+<a id="DLM138092"></a>
+
+#### 40 Where and when services must be available
+
+(1) There must be a land registry office for each land district, but the office need not be located within the land district.
+
+(2) A land registry office must be open to the public for the transaction of business daily, except—
+
+- (a) Sundays; and
+- (b) Saturdays; and
+- (c) holidays listed in section [44](../../../act/public/2003/129-holidays-act-2003.md#DLM237120) of the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386); and
+- (d) any other day authorised by the Registrar.
+
+(3) Land registry offices are to be open at the times fixed by the Registrar, and he or she may fix different opening hours for different purposes.
+
+SR 1966/25 r 3
+
+<details><summary>Amendment history</summary>
+
+- Subclause (2)(c) was amended, as from 1 April 2004, by section [91(2)](../../../act/public/2003/129-holidays-act-2003.md#DLM237502) Holidays Act 2003 (2003 No 129) by substituting the words “listed in section 44 of the Holidays Act 2003” for the words “specified in section 7A(2) of the Holidays Act 1981”.
+
+</details>
+
+<a id="DLM138094"></a>
+
+#### 41 Assistance to persons searching
+
+Employees of the chief executive of the Department may give reasonable assistance to persons searching, but no search on behalf of any person searching may be made by any of those employees except by special arrangement approved by the Registrar.
+
+SR 1966/25 r 30
+
+<a id="DLM138095"></a>
+
+## Part 7 Fees
+
+<a id="DLM138096"></a>
+
+#### 42 Fees
+
+(1) The fees set out in Schedule [5](#DLM139025) are payable in respect of the matters specified in that schedule.
+
+(2) The appropriate fees are payable to the Registrar, but he or she may permit a person to pay any fees in accordance with a credit arrangement.
+
+(3) A party to a credit arrangement who fails to pay a fee in accordance with the arrangement is liable to pay interest on that fee—
+
+- (a) at the rate prescribed for the time being under section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); and
+- (b) from the date on which the fee should have been paid to the date on which it is paid.
+
+(4) If there is no credit arrangement, any fee in respect of a requested matter is payable before the request is met.
+
+(5) If 2 or more proprietors holding separate parcels of land under separate certificates of title or having different interests or shares in separate parcels of land combine in 1 instrument to deal with their respective parcels or shares, the same registration fees are payable in respect of the instrument as if each proprietor had executed a separate instrument.
+
+(6) If 2 or more operations are included in the same instrument, the same fees are payable as if each operation were effected by a separate instrument.
+
+<a id="DLM138097"></a>
+
+#### 43 Fees are inclusive of GST
+
+The fees set out in Schedule [5](#DLM139025) are inclusive of goods and services tax.
+
+<a id="DLM138098"></a>
+
+#### 44 Revocation
+
+The Land Transfer Regulations 1966 (SR 1966/25) are revoked.
+
+<a id="DLM138099"></a>
+
+## Schedule 1 Electronic instruments
+
+r [4](#DLM138032)
+
+<a id="DLM138500"></a>
+
+### 1 Permissible transactions
+
+The following table sets out, for the purposes of regulation [4(2)(a)](#DLM138032), the number of instruments that may be included in a permissible transaction:
+
+| **Class of permissible instrument**<br>Discharge of mortgage | **Number of instruments**<br>No limit |
+| --- | --- |
+| Withdrawal instrument | No limit |
+| Transfer instrument | 1 |
+| Mortgage instrument | 1 |
+
+<a id="DLM138502"></a>
+
+### 2 Permissible instruments
+
+The following table describes, for the purposes of regulation [4(2)(b)](#DLM138032), the classes of permissible instrument:
+
+| **Class of permissible instrument** | **Description** |
+| --- | --- |
+| Discharge of mortgage | Section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |
+| Mortgage instrument | Made under section [101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |
+| Transfer instrument | Made for the purposes of registering a transfer of land under section [90(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |
+| Withdrawal instrument— |  |
+| (a) discharge of family benefit charge | Section [14(3) or (4)](../../../act/public/1964/32-family-benefits-home-ownership-act-1964.md#DLM351983), [Family Benefits (Home Ownership) Act 1964](../../../act/public/1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) |
+| (b) discharge of charging order | Rule [599](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) |
+| (c) discharge of compensation certificate | Section [19(7)](../../../act/public/1981/35-public-works-act-1981.md#DLM45786), [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md#DLM45426) |
+| (d) discharge of encumbrance | Section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |
+| (e) discharge of statutory land charge | Section [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) |
+|  | Section 52, Electricity Act 1968 |
+|  | Section [57(3)](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md#DLM386753), [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md#DLM385591) |
+|  | Section [14L(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md), [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md) |
+|  | Section 18, Legal Aid Act 1969 |
+|  | Section 40, Legal Services Act 1991 |
+|  | Section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md), [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) |
+|  | Sections [326(10)](../../../act/public/1974/66-local-government-act-1974.md#DLM420421), [331(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM420447), [335(7)](../../../act/public/1974/66-local-government-act-1974.md#DLM420465), [355(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM420698), [465](../../../act/public/1974/66-local-government-act-1974.md#DLM421249), [468(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM421258), [511(6)](../../../act/public/1974/66-local-government-act-1974.md#DLM421478), [626(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM423147), [650(5)](../../../act/public/1974/66-local-government-act-1974.md#DLM423522), [674(7)](../../../act/public/1974/66-local-government-act-1974.md#DLM423657), or [692ZK(3)](../../../act/public/1974/66-local-government-act-1974.md#DLM424234), [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531) |
+|  | Section 372, Municipal Corporations Act 1954 |
+|  | Section [73(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM46396), section [74(5)](../../../act/public/1981/35-public-works-act-1981.md#DLM46904), or section [107(6)](../../../act/public/1981/35-public-works-act-1981.md#DLM46969), [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md#DLM45426) |
+|  | Section 162(5), Rating Powers Act 1988 |
+|  | Section [109(5)](../../../act/public/1991/69-resource-management-act-1991.md#DLM234840) or section [315(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM238540), [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) |
+|  | Section 5A, Rural Housing Act 1939 |
+|  | Section [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+|  | Section [25](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230788), [Soil Conservation and River Control Act 1941](../../../act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) |
+|  | Any charge to which the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) applies |
+|  | Any other charge on land noted on the register under the authority of any enactment other than the Act or the 2002 Act |
+| (f) whole or partial withdrawal of caveat | Section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act |
+| (g) whole or partial withdrawal of notice of claim | Section [42(3)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723), [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) |
+
+<a id="DLM138504"></a>
+
+### 3 Necessary elements of electronic instruments
+
+The following table sets out, for the purposes of regulation [4(2)(c)](#DLM138032), necessary elements for each class of permissible instrument:
+
+| **Class of permissible instrument** | **Necessary elements** |
+| --- | --- |
+| Discharge of mortgage | (a) fully discharges or releases the land or estate or interest in 1 or more computer registers; and |
+|  | (b) affects only 1 registered mortgage |
+| Mortgage instrument | (a) is a mortgage of the whole of any land or estate or interest for which 1 computer register has been created; or |
+|  | (b) is a mortgage of the whole of any land or estate or interest for which more than 1 computer register has been created, if the registered proprietor is the same in each case, and is by way of a single mortgage instrument in favour of 1 mortgagee or co-mortgagees who take the mortgage either jointly or as tenants in common |
+| Transfer instrument | (a) is a transfer of the whole of any land or estate or interest for which a computer register has been created or is a transfer of the whole of any land or estate or interest for which more than 1 computer register has been created, if the registered proprietor is the same in each case; and |
+|  | (b) operates so that co-transferees take title either jointly or as tenants in common; and |
+|  | (c) does not express a purpose for which any land or estate or interest is held by the transferor or transferee; and |
+|  | (d) does not create or reserve any new rights interests covenants, or conditions (other than by creating a fencing covenant as defined in the [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806)) |
+| Withdrawal instrument | (a) fully withdraws a caveat or notice of claim from all the land described in 1 or more computer registers; and |
+|  | (b) affects only 1 particular caveat or notice of claim |
+
+<a id="DLM138506"></a>
+
+## Schedule 2 Forms of paper instruments
+
+r [8](#DLM138043)
+
+<a id="DLM138507"></a>
+
+### 1 Application for removal of easements and *profits a prendre*
+
+###### Section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.1_parag.18_gph.19_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.1_parag.18_gph.144_v1.jpg)
+
+<a id="DLM138510"></a>
+
+### 2 Transfer instrument
+
+###### Section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.2_parag.22_gph.23_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.2_parag.22_gph.145_v1.jpg)
+
+<a id="DLM138513"></a>
+
+### 3 Easement instrument to grant easement or *profit a prendre*, or create land covenant
+
+###### Sections [90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.3_parag.25_gph.26_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.3_parag.25_gph.146_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.3_parag.25_gph.147_v1.jpg)
+
+<a id="DLM138517"></a>
+
+### 4 Easement instrument to surrender easement, *profit a prendre*, or land covenant
+
+###### Sections [90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.4_parag.30_gph.31_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.4_parag.30_gph.148_v2.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.4_parag.30_gph.149_v1.jpg)
+
+<a id="DLM138521"></a>
+
+### 5 Easement variation instrument to vary easement, *profit a prendre*, or land covenant
+
+###### Sections [90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.5_parag.35_gph.36_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.5_parag.35_gph.150_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.5_parag.35_gph.151_v1.jpg)
+
+<a id="DLM138525"></a>
+
+### 6 Mortgage instrument (all obligations)
+
+###### Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.6_parag.40_gph.41_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.6_parag.40_gph.152_v1.jpg)
+
+<a id="DLM138528"></a>
+
+### 7 Mortgage instrument (fixed sum)
+
+###### Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.7_parag.43_gph.44_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.7_parag.43_gph.153_v1.jpg)
+
+<a id="DLM138531"></a>
+
+### 8 Encumbrance instrument
+
+###### Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.8_parag.46_gph.47_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.8_parag.46_gph.154_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.8_parag.46_gph.155_v1.jpg)
+
+<a id="DLM138535"></a>
+
+### 9 Mortgage variation instrument
+
+###### Section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.9_parag.51_gph.52_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.9_parag.51_gph.156_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.9_parag.51_gph.157_v1.jpg)
+
+<a id="DLM138539"></a>
+
+### 10 Mortgage priority instrument
+
+###### Section [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.10_parag.56_gph.57_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.10_parag.56_gph.158_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.10_parag.56_gph.159_v1.jpg)
+
+<a id="DLM138543"></a>
+
+### 11 Mortgage discharge instrument
+
+###### Section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.11_parag.61_gph.62_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.11_parag.61_gph.63_v1.jpg)
+
+<a id="DLM138546"></a>
+
+### 12 Lease instrument
+
+###### Section [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.12_parag.64_gph.65_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.12_parag.64_gph.160_v1.jpg)
+
+<a id="DLM138549"></a>
+
+### 13 Lease variation instrument
+
+###### Section [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.13_parag.67_gph.68_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.13_parag.67_gph.161_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.13_parag.67_gph.162_v1.jpg)
+
+<a id="DLM138553"></a>
+
+### 14 Lease surrender instrument
+
+###### Section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.14_parag.72_gph.73_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.14_parag.72_gph.163_v1.jpg)
+
+<a id="DLM138556"></a>
+
+### 15 Application for transmission (survivorship)
+
+###### Section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.15_parag.75_gph.76_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.15_parag.75_gph.164_v1.jpg)
+
+<a id="DLM138559"></a>
+
+### 16 Application for transmission (personal representatives)
+
+###### Section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.16_parag.80_gph.81_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.16_parag.80_gph.165_v1.jpg)
+
+<a id="DLM138562"></a>
+
+### 17 Caveat against bringing land under [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+###### Section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.17_parag.85_gph.86_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.17_parag.85_gph.166_v1.jpg)
+
+<a id="DLM138565"></a>
+
+### 18 Caveat against dealings with land under [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+###### Section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.18_parag.88_gph.89_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.18_parag.88_gph.167_v1.jpg)
+
+<a id="DLM138568"></a>
+
+### 19 Withdrawal or partial withdrawal of caveat
+
+###### Section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.19_parag.91_gph.92_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.19_parag.91_gph.168_v1.jpg)
+
+<a id="DLM138571"></a>
+
+### 20 Caveat giving notice of estate or interest under Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+###### Section [205(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.20_parag.94_gph.95_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.20_parag.94_gph.169_v1.jpg)
+
+<a id="DLM138574"></a>
+
+### 21 Caveat forbidding issue of ordinary certificate of title or computer register
+
+###### Section [205(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.21_parag.97_gph.98_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.21_parag.97_gph.170_v1.jpg)
+
+<a id="DLM138577"></a>
+
+### 22 Application for certificate of title on ground of possession
+
+###### Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md), [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.22_parag.100_gph.101_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.22_parag.100_gph.171_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.22_parag.100_gph.175_v1.jpg)
+
+<a id="DLM138581"></a>
+
+### 23 Application for correction or change of name
+
+###### Regulation [26](#DLM138074), Land Transfer Regulations 2002
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.23_parag.105_gph.106_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.23_parag.105_gph.172_v1.jpg)
+
+<a id="DLM138584"></a>
+
+### 24 Application for change of name (company or incorporated society)
+
+###### Regulation [26](#DLM138074), Land Transfer Regulations 2002
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.24_parag.108_gph.109_v1.jpg)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.24_parag.108_gph.174_v1.jpg)
+
+<a id="DLM138587"></a>
+
+### 25 Annexure Schedule
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.2_frm.25_gph.113_v1.jpg)
+
+<a id="DLM138589"></a>
+
+### 26 Attestation
+
+###### Regulation [16(2)](#DLM138061), Land Transfer Regulations 2002
+
+Signed in my presence by \[*insert name or description of executing party*\]
+
+Signature of Witness
+
+Witness to complete in BLOCK letters
+
+\[*Unless typewritten or legibly stamped*\]
+
+Witness name:
+
+Occupation:
+
+Address:
+
+<a id="DLM138590"></a>
+
+### 27 Statutory declaration of person executing
+
+###### Regulation [16(3)(a)](#DLM138061), Land Transfer Regulations 2002
+
+**I** \[*insert full name*\], of \[*insert address and occupation*\]
+
+**solemnly and sincerely declare that—**
+
+I executed the \[*specify type of instrument*\] instrument dated \[*insert date*\] and lodged for registration under number \[*specify registration number*\].
+
+The signature (*or* mark) purporting to be my signature name (*or* mark) is in my own handwriting.
+
+I am of sound mind, and I did freely and voluntarily sign the instrument.
+
+**AND I make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
+
+**DECLARED** at
+
+this \_\_\_\_ day of \_\_\_\_ 20 \_\_\_\_
+
+before me:
+
+\_\_\_\_
+
+**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)**
+
+<a id="DLM138591"></a>
+
+### 28 Statutory declaration of witness
+
+###### Regulation [16(3)(b)](#DLM138061), Land Transfer Regulations 2002
+
+**I** \[*insert full name*\], of \[*insert address and occupation*\]
+
+**solemnly and sincerely declare that—**
+
+I am the witness who attested the signing of the \[*specify type of instrument*\] dated \[*insert date*\] and lodged for registration under number \[*specify registration number*\].
+
+The name (*or* mark) purporting to be my name (*or* mark) as attesting witness is in my own handwriting.
+
+I personally know or have established the identity of \[*insert name of executing party*\], the person signing this instrument and whose signature I witnessed.
+
+The name purporting to be the signature of \[*insert name of executing party*\] is in his or her own handwriting.
+
+\[*Insert name of executing party*\] appeared to be of sound mind and did freely and voluntarily sign the instrument.
+
+**AND I make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
+
+**DECLARED** at
+
+this \_\_\_\_ day of \_\_\_\_ 20 \_\_\_\_
+
+before me:
+
+\_\_\_\_
+
+**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)**
+
+<a id="DLM138592"></a>
+
+## Schedule 3 Form of registrable memorandum
+
+r [9](#DLM138044)
+
+###### Section [155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+![Image](213-land-transfer-regulations-2002/reg_nzl_pub.2002_213_end_sch.3_frm.117_parag.118_gph.119_v1.jpg)
+
+<a id="DLM138595"></a>
+
+## Schedule 4 Rights and powers implied in easements
+
+r [10](#DLM138045)
+
+<a id="DLM138596"></a>
+
+#### 1 Interpretation
+
+In this schedule, unless the context requires otherwise,—
+
+**dominant land**, in relation to an easement, means the land that takes the benefit of the easement and that is described by reference to the register in a transfer instrument, easement instrument, or deposit document
+
+**easement facility**,—
+
+- (a) in relation to a right to convey water, means pipes, pumps, pump sheds, storage tanks, water purifying equipment, other equipment suitable for that purpose (whether above or under the ground), and anything in replacement or substitution:
+- (b) in relation to a right to convey electric power or a right to convey telecommunications and computer media, means wires, cables (containing wire or other media conducting materials), towers, poles, transformers, switching gear, other equipment suitable for that purpose (whether above or under the ground), and anything in replacement or substitution:
+- (c) in relation to a right of way, means that part of the surface of the land described as the stipulated area:
+- (d) in relation to a right to drain water, means pipes, conduits, open drains, pumps, tanks (with or without headwalls), manholes, valves, surface boxes, other equipment suitable for that purpose (whether above or under the ground), and anything in replacement or substitution:
+- (e) in relation to a right to drain sewage, means pipes, conduits, pumps, tanks (with or without headwalls), manholes, valves, surface boxes, other equipment suitable for that purpose (whether above or under the ground), and anything in replacement or substitution:
+- (f) in relation to a right to convey gas, means pipes, conduits, valves, other equipment suitable for that purpose (whether above or under the ground), and anything in replacement or substitution
+
+**grantee**, in relation to an easement,—
+
+- (a) means—
+  - (i) the registered proprietor of the dominant land; or
+  - (ii) the person having the benefit of an easement in gross; and
+- (b) includes the agents, employees, contractors, tenants, licensees, and other invitees of the grantee
+
+**grantor**, in relation to an easement,—
+
+- (a) means the registered proprietor of the servient land; and
+- (b) includes the agents, employees, contractors, tenants, licensees, and other invitees of the grantor
+
+**servient land**, in relation to an easement, means—
+
+- (a) the parcel of land over which an easement is registered and that is described by reference to the register in a transfer instrument, easement instrument, or deposit document:
+- (b) a stipulated course or stipulated area
+
+**stipulated course** or **stipulated area**, in relation to any of the classes of easements referred to in these regulations, means the course that—
+
+- (a) is shown on a plan prepared for the purpose of specifying the easement; and
+- (b) is referred to in a transfer instrument, easement instrument, or deposit document.
+
+<a id="DLM139010"></a>
+
+#### 2 Classes of easements
+
+For the purposes of regulation [10(a)](#DLM138045), easements are classified by reference to the following rights:
+
+- (a) a right to convey water:
+- (b) a right to drain water:
+- (c) a right to drain sewage:
+- (d) a right of way:
+- (e) a right to convey electricity:
+- (f) a right to convey telecommunications and computer media:
+- (g) a right to convey gas.
+
+<a id="DLM139011"></a>
+
+###### Rights and powers implied in easements granting certain rights
+
+<a id="DLM139012"></a>
+
+#### 3 Right to convey water
+
+(1) A right to convey water includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights to take and convey water in free and unimpeded flow from the source of supply or point of entry through the easement facility and over the servient land to the dominant land.
+
+(2) The right to take and convey water in free and unimpeded flow is limited to the extent required by any period of necessary cleansing, renewal, modification, or repair of the easement facility.
+
+(3) The easement facility referred to in subclause [(1)](#DLM139012) is the easement facility laid or to be laid along the stipulated course or stipulated area, as agreed by the grantor at the time of installation of the facility.
+
+(4) The grantor must not do and must not allow to be done anything on the servient land that may cause the purity or flow of water in the water supply system to be diminished or polluted.
+
+<a id="DLM139013"></a>
+
+#### 4 Right to drain water
+
+(1) A right to drain water includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights to convey water (whether sourced from rain, springs, soakage, or seepage) in any quantity from the dominant land through the easement facility and over the servient land.
+
+(2) The right to drain water is limited to the extent required by any period of necessary cleansing, renewal, modification, or repair of the easement facility.
+
+(3) The easement facility referred to in subclause [(1)](#DLM139013) is the easement facility laid or to be laid along the stipulated course or stipulated area, as agreed by the grantor at the time of installation of the facility.
+
+<a id="DLM139014"></a>
+
+#### 5 Right to drain sewage
+
+(1) A right to drain sewage includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights to drain, discharge, and convey sewage and other waste material and waste fluids through the easement facility and over the servient land.
+
+(2) The right to drain, discharge, and convey sewage and other waste material and waste fluids is limited to the extent required by any period of necessary cleansing, renewal, modification, or repair of the easement facility.
+
+(3) The easement facility referred to in subclause [(1)](#DLM139014) is the easement facility laid or to be laid along the stipulated course or stipulated area, as agreed by the grantor at the time of installation of the facility.
+
+<a id="DLM139015"></a>
+
+#### 6 Rights of way
+
+(1) A right of way includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights, at all times, to go over and along the easement facility.
+
+(2) The right to go over and along the easement facility includes the right to go over and along the easement facility with or without any kind of—
+
+- (a) vehicle, machinery, or implement; or
+- (b) domestic animal or (if the servient land is rural land) farm animal.
+
+(3) A right of way includes—
+
+- (a) the right to establish a driveway, to repair and maintain an existing driveway, and (if necessary for any of those purposes) to alter the state of the land over which the easement is granted; and
+- (b) the right to have the easement facility kept clear at all times of obstructions (whether caused by parked vehicles, deposit of materials, or unreasonable impediment) to the use and enjoyment of the driveway.
+
+<a id="DLM139016"></a>
+
+#### 7 Right to convey electricity
+
+(1) A right to convey electricity includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights, at all times, to lead and convey electricity and electric impulses without interruption or impediment from the point of entry through the easement facility and over the servient land.
+
+(2) The right to convey electricity without interruption or impediment is limited to the extent required by any period of necessary renewal or repair of the easement facility.
+
+(3) The easement facility referred to in subclause [(1)](#DLM139016) is the easement facility laid or to be laid along the stipulated course or stipulated area, as agreed by the grantor at the time of installation of the facility.
+
+<a id="DLM139017"></a>
+
+#### 8 Right to convey telecommunications and computer media
+
+(1) A right to convey telecommunications and computer media includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights, at all times, to lead and convey telecommunications and computer media without interruption or impediment from the point of entry through the easement facility and over the servient land.
+
+(2) The right to convey telecommunications and computer media without interruption or impediment is limited to the extent required by any period of necessary renewal or repair of the easement facility.
+
+(3) The easement facility referred to in subclause [(1)](#DLM139017) is the easement facility laid or to be laid along the stipulated course or stipulated area, as agreed by the grantor at the time of installation of the facility.
+
+<a id="DLM139018"></a>
+
+#### 9 Right to convey gas
+
+(1) A right to convey gas includes the right for the grantee in common with the grantor and other persons to whom the grantor may grant similar rights, at all times, to lead and convey gas without interruption or impediment from the point of entry through the easement facility and over the servient land.
+
+(2) The right to lead and convey gas without interruption or impediment is limited to the extent required by any period of necessary renewal or repair of the easement facility.
+
+(3) The easement facility referred to in subclause [(1)](#DLM139018) is the easement facility laid or to be laid along the stipulated course or stipulated area, as agreed by the grantor at the time of installation of the facility.
+
+<a id="DLM139019"></a>
+
+###### Rights and powers implied in all classes of easements
+
+<a id="DLM139020"></a>
+
+#### 10 General rights
+
+(1) All the easements referred to in this schedule include—
+
+- (a) the right to use any easement facility already situated on the stipulated area or course for the purpose of the easement granted; and
+- (b) if no suitable easement facility exists, the right to lay, install, and construct an easement facility reasonably required by the grantee (including the right to excavate land for the purpose of that construction).
+
+(2) The grantor must not do and must not allow to be done on the servient land anything that may interfere with or restrict the rights of any other party or interfere with the efficient operation of the easement facility.
+
+(3) The grantee must not do and must not allow to be done on the dominant land or the servient land anything that may interfere with or restrict the rights of any other party or interfere with the efficient operation of the easement facility.
+
+<a id="DLM139021"></a>
+
+#### 11 Repair, maintenance, and costs
+
+(1) If the grantee (or grantees, if more than 1) has (or have) exclusive use of the easement facility, each grantee is responsible for arranging the repair and maintenance of the easement facility, and for the associated costs, so as to keep the facility in good order and to prevent it from becoming a danger or nuisance.
+
+(2) If the grantee (or grantees, if more than 1) and the grantor share the use of the easement facility, each of them is responsible equally for the repair and maintenance of the easement facility, and for the associated costs, for the purposes set out in subclause [(1)](#DLM139021).
+
+(3) If the easement is in gross, the grantee bears the cost of all work done outside the servient land.
+
+(4) The parties responsible for maintenance under subclause [(1)](#DLM139021) or subclause [(2)](#DLM139021) (as the case may be) must meet any associated requirements of the relevant local authority.
+
+<a id="DLM139022"></a>
+
+#### 12 Rights of entry
+
+(1) For the purpose of performing any duty or in the exercise of any rights conferred under these regulations or implied in any easement, the grantee may—
+
+- (a) enter upon the servient land by a reasonable route and with all necessary tools, vehicles, and equipment; and
+- (b) remain on the servient land for a reasonable time for the sole purpose of completing the necessary work; and
+- (c) leave any vehicles or equipment on the servient land for a reasonable time if work is proceeding.
+
+(2) The grantee must ensure that as little damage or disturbance as possible is caused to the servient land or to the grantor.
+
+(3) The grantee must ensure that all work is performed in a proper and workmanlike manner.
+
+(4) The grantee must ensure that all work is completed promptly.
+
+(5) The grantee must immediately make good any damage done to the servient land by restoring the surface of the land as nearly as possible to its former condition.
+
+(6) The grantee must compensate the grantor for all damages caused by the work to any crop (whether ready for harvest or not) or to any buildings, erections, or fences on the servient land.
+
+<a id="DLM139023"></a>
+
+#### 13 Default
+
+If the grantor or the grantee does not meet the obligations implied or specified in any easement,—
+
+- (a) the party not in default may serve on the defaulting party written notice requiring the defaulting party to meet a specific obligation and stating that, after the expiration of 7 working days from service of the notice of default, the other party may meet the obligation:
+- (b) if, at the expiry of the 7-working-day period, the party in default has not met the obligation, the other party may—
+  - (i) meet the obligation; and
+  - (ii) for that purpose, enter the servient land:
+- (c) the party in default is liable to pay the other party the cost of preparing and serving the default notice and the costs incurred in meeting the obligation:
+- (d) the other party may recover from the party in default, as a liquidated debt, any money payable under this clause.
+
+<a id="DLM139024"></a>
+
+#### 14 Disputes
+
+If a dispute in relation to an easement arises between parties who have a registered interest under the easement,—
+
+- (a) the party initiating the dispute must provide full written particulars of the dispute to the other party; and
+- (b) the parties must promptly meet and in good faith try to resolve the dispute using informal dispute resolution techniques, which may include negotiation, mediation, independent expert appraisal, or any other dispute resolution technique that may be agreed by the parties; and
+- (c) if the dispute is not resolved within 14 working days of the written particulars being given (or any longer period agreed by the parties),—
+  - (i) the dispute must be referred to arbitration in accordance with the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276); and
+  - (ii) the arbitration must be conducted by a single arbitrator to be agreed on by the parties or, failing agreement, to be appointed by the President of the District Law Society (being the District Law Society that has its headquarters closest to the land).
+
+<a id="DLM139025"></a>
+
+## Schedule 5 Fees payable for matters under [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+r [42](#DLM138096)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 was substituted, as from 1 July 2003, by regulation 3 Land Transfer Amendment Regulations 2003 (SR 2003/125).
+- Schedule 5 was substituted, as from 5 July 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/158-land-transfer-amendment-regulations-2004.md) Land Transfer Amendment Regulations 2004 (SR 2004/158).
+- Schedule 5 was substituted, as from 1 September 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/216-land-transfer-amendment-regulations-2007.md) Land Transfer Amendment Regulations 2007 (SR 2007/216).
+
+</details>
+
+**Key to table**
+
+In the table below, **n/a** means that the manual or electronic process (as the case may be) is not applicable to the relevant item.
+
+**Part 1 Search fees**
+
+| **Description of item** |  | **Manual**<br>**($)** | **Auto lodgement image**<br>**($)** | **Auto lodgement template**<br>**($)** | **Auto registration**<br>**($)** |
+| --- | --- | --- | --- | --- | --- |
+| 1 | For inspecting in a land registry office— |  |  |  |  |
+|  | (a) a grant or certificate of title (CT), or a lease or licence in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) | 7 | n/a | n/a | n/a |
+|  | (b) a document not specified in paragraph (a) | 7 | n/a | n/a | n/a |
+| 2 | For providing, under section [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) or [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act,— |  |  |  |  |
+|  | (a) a search copy of any grant or certificate of title or computer register, or a search copy of any lease or licence registered or entered in the register in accordance with the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585) | 8 | n/a | n/a | 3 |
+|  | (b) a search copy showing only current information (other than the relevant plan or diagram) | 8 | n/a | n/a | 3 |
+|  | (c) a search copy showing current and historical information (other than the relevant plan or diagram) | 8 | n/a | n/a | 3 |
+|  | (d) a search copy under, and for the purposes of, section [172A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 8 | n/a | n/a | 3 |
+|  | (e) a copy of a document not specified in paragraphs (a) to (d) | 8 | n/a | n/a | 3 |
+|  | (f) an instrument structured text view (other than a detailed structured text view) | 8 | n/a | n/a | 3 |
+| 3 | For certification as a true copy | 3 | n/a | n/a | n/a |
+| 4 | On presentation of an electronic instrument from an electronic workspace facility, and for the automatic registration of that electronic instrument | n/a | n/a | n/a | 37 |
+| 5 | On presentation of an electronic instrument from an electronic workspace facility that is not capable of automatic registration | n/a | 37 | 37 | n/a |
+| 6 | On the deposit of a paper instrument in a secure facility under section [47(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, or the presentation of a paper instrument by post under section [47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, including (without limitation) the presentation of an instrument in place of an instrument that was found not to be in order for registration, and returned, under section [43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 37 | n/a | n/a | n/a |
+| 7 | On the presentation of a paper instrument by hand at a public counter under section [47(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, including ( without limitation) the presentation of an instrument in place of an instrument that was found not to be in order for registration, and returned, under section [43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 57 | n/a | n/a | n/a |
+| 8 | For registration, deposit, or filing of any instrument, dealing, or document, unless otherwise specifically exempted or provided for | 23 | 23 | No fee | n/a |
+| 9 | If any instrument or other matter purports to deal with or affect land included in more than 1 computer register, for each computer register other than the first | No fee | No fee | No fee | n/a |
+| 10 | For the creation of a computer register under sections [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) (in relation to an interest referred to in subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md), and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the 2002 Act | 65 | 65 | n/a | n/a |
+| 11 | For depositing a plan | 40 | 40 | n/a | n/a |
+| 12 | For approving a form | 52 | 52 | n/a | n/a |
+| 13 | For advertising an application or notice required to be advertised | 414 | 414 | n/a | n/a |
+| 14 | For sending a notice on the application or request of any person, whether required by the Act or otherwise, including the preparing and sending notice of the lodging of a caveat under the Act, or of a notice of the lodging of a claim under section [42](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441723) of the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) | 3 | 3 | n/a | n/a |
+| 15 | On the resubmission of an instrument in compliance with a requisition under section [43(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, including (without limitation) where the instrument is resubmitted in place of an instrument that was found not to be in order for registration, and retained, under that provision | 31 | 31 | 13 | n/a |
+
+**Part 2 Registrar's fees**
+
+| **Description of item** |  | **Manual ($)** | **Auto lodgement - image ($)** | **Auto lodgement template ($)** |
+| --- | --- | --- | --- | --- |
+| 1 | Examining evidence produced to the Registrar under section [164C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act that meets any requirements under section [164C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, where no action is taken under section [164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [164C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | n/a | n/a | n/a |
+| 2 | Examining evidence produced to the Registrar under section [164C(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act that does not meet the requirements under section [164C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act, where no action is taken under section [164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [164C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per person per hour plus reasonable disbursements | n/a | n/a |
+| 3 | Requiring a statement under section [164C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per person per hour | n/a | n/a |
+| 4 | Any other action relating to the audit of a certification for the purpose of exercising (or deciding whether to exercise) the powers under section [164B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Act | 130 per person per hour plus reasonable disbursements | n/a | n/a |
+
+Marie Shroff,
+
+Clerk of the Executive Council.
+
+<a id="DLM139032"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations, which come into force on 26 August 2002, revoke the Land Transfer Regulations 1966 (SR 1966/25) and replace those regulations with provisions that facilitate the *Landonline* changes introduced by the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md).
+
+The changes include—
+
+- • specifying the kinds of instruments that are capable of being electronic instruments:
+- • specifying who must sign certain kinds of instrument:
+- • prescribing various notice periods that were formerly prescribed in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- • prescribing forms and other matters relating to certifications under section [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- • prescribing a new set of rights and powers implied in easements for those formerly prescribed in Schedule [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- • prescribing new forms (some of which replace forms formerly prescribed in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)):
+- • prescribing fees payable for matters under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- • removing provisions that are now covered by the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 25 July 2002.
