@@ -2,6 +2,7 @@
 title: "Agricultural Chemicals (2,4,5-T Specification) Notice 1973"
 work: "secondary-legislation/pco-drafted/1973/72"
 number: "SR 1973/72"
+made: "1973-03-20"
 gazetted: "1973-03-02"
 ---
 
@@ -9,11 +10,19 @@ gazetted: "1973-03-02"
 
 # Agricultural Chemicals (2,4,5-T Specification) Notice 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/72-agricultural-chemicals-2-4-5-t-specification-notice-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/72-agricultural-chemicals-2-4-5-t-specification-notice-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/72-agricultural-chemicals-2-4-5-t-specification-notice-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/72/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/72-agricultural-chemicals-2-4-5-t-specification-notice-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/72-agricultural-chemicals-2-4-5-t-specification-notice-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/72-agricultural-chemicals-2-4-5-t-specification-notice-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/72/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This notice is administered in the Ministry of Agriculture and Fisheries.
 
-PURSUANT to the Agricultural Chemicals Regulations 1968 (footnote: SR 1968/201), the Director-General of Agriculture and Fisheries hereby gives the following notice.
+<details><summary>Amendment history</summary>
+
+- Agricultural Chemicals (2,4,5-T Specification) Notice 1973: revoked, on 1 July 2006, by section 152(4) of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+
+</details>
+
+Pursuant to the Agricultural Chemicals Regulations 1968 (footnote: SR 1968/201), the Director-General of Agriculture and Fisheries hereby gives the following notice.
+
+**Notice**
 
 <a id="DLM39326"></a>
 
