@@ -9,7 +9,7 @@ assent: "1999-08-31"
 
 # New Zealand Security Intelligence Service Amendment Act (No 2) 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/91/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/91/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 31 August 1999
 
@@ -139,7 +139,7 @@ Section [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 >   - (ii) For the purpose of gathering foreign intelligence information essential to security; and
 > - (b) The value of the information sought to be obtained under the proposed warrant justifies the particular interception or seizure; and
 > - (c) The information is not likely to be obtained by any other means; and
-> - (d) Any other communication sought to be intercepted or seized under the proposed warrant is not privileged in proceedings in a court of law under—
+> - (d) Any communication sought to be intercepted or seized under the proposed warrant is not privileged in proceedings in a court of law under—
 >   - (i) Any of sections 31 to 33 of the Evidence Amendment Act (No 2) 1980; or
 >   - (ii) Any rule of law that confers privilege on communications of a professional nature between a lawyer and his or her client.
 >
