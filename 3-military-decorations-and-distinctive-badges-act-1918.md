@@ -9,63 +9,102 @@ assent: "1918-12-10"
 
 # Military Decorations and Distinctive Badges Act 1918
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/1918-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1918/3-military-decorations-and-distinctive-badges-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 10 December 1918
 
-An Act to prohibit the Improper Use or Disposal of Military Decorations and other Insignia.
+This Act is administered in the Ministry of Defence
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows :—
+An Act to prohibit the improper use or disposal of military decorations and other insignia
 
 <a id="DLM190404"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Military Decorations and Distinctive Badges Act, 1918.
+This Act may be cited as the Military Decorations and Distinctive Badges Act 1918.
 
 <a id="DLM190405"></a>
 
-#### 2 “Military decoration” defined.
+#### 2
 
-In this Act “military decoration” means the insignia of any order granted by His Majesty, and any medal, clasp, good-conduct badge, or decoration issued or purporting or reputed to be issued by a competent military or naval authority whether in New Zealand or elsewhere within His Majesty’s dominions.
+<details><summary>Amendment history</summary>
+
+- Section 2 was repealed by section 2(1) of the Military Decorations and Distinctive Badges Amendment Act 1974.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM190407"></a>
 
-#### 3 Offences.
+#### 3
 
-(1.) Save in pursuance of the written permission of the Minister of Defence or by way of testamentary disposition, it shall not be lawful for any person to sell, exchange, pawn, pledge, give away, or otherwise alienate or dispose of any military decoration, or to purchase or accept by way of exchange, pawn, pledge, or other alienation or disposition any military decoration.
+<details><summary>Amendment history</summary>
 
-**Penalties.**
+- Section 3 was repealed by section 2(1) of the Military Decorations and Distinctive Badges Amendment Act 1974.
 
-(2.) Every person who commits an offence against this section shall be liable on summary conviction to imprisonment for a period not exceeding six months, or to a fine not exceeding fifty pounds.
+</details>
 
-(3.) If any person convicted of an offence against this section is a pawnbroker licensed under the Pawnbrokers Act, 1908, or a second-hand dealer licensed under the Second-hand Dealers Act, 1908, the convicting Court may further declare the license of such person to be void, and no license as a pawnbroker or second-hand dealer shall thereafter be granted to the person so convicted for the period of two years from the date of the conviction.
+*\[Repealed\]*
 
 <a id="DLM190409"></a>
 
-#### 4 Governor-General may define and assign distinctive badges to be worn only by members of specially authorized societies.
+#### 4 Governor-General may define and assign distinctive badges
 
-(1.) The Governor-General may, by Order in Council gazetted, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the Incorporated Societies Act, 1908, of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in His Majesty’s Forces during a period when His Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
+(1) The Governor-General may, by Order in Council gazetted, define a badge or badges and assign the same to be worn as a distinctive mark or marks only by the members of a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of which the membership (other than honorary membership) is limited to persons or classes of persons who have served in Her Majesty's forces during a period when Her Majesty is or was at war, or who have rendered public service, whether civil or military, during such a period.
 
-**Offence of wearing distinctive badge without authority.**
+(2) It shall not be lawful for any person other than a member of the incorporated society to which a badge is assigned under the foregoing provisions of this section to wear such badge or any colourable imitation thereof, or to pretend in any manner to be entitled to wear such badge.
 
-(2.) It shall not be lawful for any person other than a member of the incorporated society to which a badge is assigned under the foregoing provisions of this section to wear such badge or any colourable imitation thereof, or to pretend in any manner to be entitled to wear such badge.
+<details><summary>Amendment history</summary>
+
+- In subsection (1) the references to “Her Majesty's” and “Her Majesty” have been updated from “His Majesty's” and “His Majesty”
+
+</details>
+
+<a id="DLM190411"></a>
+
+#### 4A Offences in respect of military decorations
+
+(1) In this section the term **military decoration** means any medal, clasp, badge, ribbon, stripe, emblem, or decoration issued, supplied, or authorised, or purporting or reputed to be issued, supplied, or authorised, by a naval, military, or air force authority, whether in New Zealand or in any other Commonwealth country; but does not include an ordinary regimental badge or any brooch or ornament representing such a badge.
+
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $500—
+
+- (a) Who represents himself, contrary to the fact, to be a person who is or has been entitled to wear or use any military decoration; or
+- (b) Who wears or uses any medal, clasp, badge, ribbon, stripe, emblem, or decoration that is intended or is likely, by reason of its appearance or in any other manner, to cause any person to believe, contrary to the fact, that it is a military decoration; or
+- (c) Who, without reasonable excuse, supplies or offers to supply—
+  - (i) Any military decoration; or
+  - (ii) Any medal, clasp, badge, ribbon, stripe, emblem, or decoration that is intended or is likely, by reason of its appearance or in any other manner, to cause any person to believe, contrary to the fact, that it is a military decoration—
+
+  to any person who is not authorised to wear or use that military decoration.
+
+(3) In a prosecution under this section, the burden of proving that any person is authorised to wear or use any military decoration shall be on the defendant.
+
+<details><summary>Amendment history</summary>
+
+- This section was inserted by section [46(1)](../1981/113-summary-offences-act-1981.md#DLM53741) of the Summary Offences Act 1981.
+
+</details>
 
 <a id="DLM190414"></a>
 
-#### 5 Recognition of Boy Scouts’ Association.
+#### 5
 
-(1.) The Governor-General may, by Order in Council gazetted,—
+<details><summary>Amendment history</summary>
 
-- (a.) Declare the conditions of membership in New Zealand of the Boy Scouts’ Association established by Royal Charter; and
-- (b.) Define the uniforms of the officers and members of that association, and the badges that may be worn by such officers and members.
+- Section 5 was repealed by section 7 of the Scout Association of New Zealand Amendment Act 1967 (P).
 
-**Offence of unlawfully wearing uniform or badge of Boy Scouts’ Association.**
+</details>
 
-(2.) It shall not be lawful for any person who is not an officer or member of the said Boy Scouts’ Association within the conditions declared as aforesaid to wear any uniform or badge defined as provided by this section, or any colourable imitation of such uniform or badge, or to pretend in any manner to be entitled to wear such uniform or badge.
+*\[Repealed\]*
 
 <a id="DLM190416"></a>
 
-#### 6 Penalties.
+#### 6 Penalties
 
-Every person who commits an offence against either of the two last preceding sections is liable on summary conviction to imprisonment for a period not exceeding one month, or to a fine not exceeding twenty pounds.
+Every person who commits an offence against section [4](#DLM190409) of this Act is liable on summary conviction to imprisonment for a period not exceeding one month, or to a fine not exceeding $40.
+
+<details><summary>Amendment history</summary>
+
+- The words “section [4](#DLM190409) of this Act” were substituted for the words “either of the 2 last preceding sections” by section [46(2)](../1981/113-summary-offences-act-1981.md#DLM53741) of the Summary Offences Act 1981, and the expression “$40” was substituted for the words “twenty pounds” by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964.
+
+</details>
