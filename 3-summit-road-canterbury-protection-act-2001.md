@@ -9,11 +9,9 @@ assent: "2001-10-08"
 
 # Summit Road (Canterbury) Protection Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2001-10-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2001/3-summit-road-canterbury-protection-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/local/2001/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 8 October 2001
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -45,11 +43,11 @@ The purposes of this Act are as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Authority** means the Summit Road Protection Authority continued under section 7
+**Authority** means the Summit Road Protection Authority continued under section [7](#DLM85766)
 
-**contributory local bodies** means the councils named in Schedule 1
+**contributory local bodies** means the councils named in Schedule [1](#DLM85798)
 
-**Environment Court** means the Environment Court referred to in section 247 of the Resource Management Act 1991
+**Environment Court** means the Environment Court referred to in section [247](../../public/1991/69-resource-management-act-1991.md#DLM237638) of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264)
 
 **natural** means—
 
@@ -57,7 +55,7 @@ The purposes of this Act are as follows:
 - (b) uncluttered by obvious human influences; or
 - (c) both
 
-**natural amenities** means those natural or physical qualities and characteristics of an area that contribute to people’s appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
+**natural amenities** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
 **path** means a walking track or cycle track shown on a management plan approved by the Authority
 
@@ -66,16 +64,16 @@ The purposes of this Act are as follows:
 **protected land**—
 
 - (a) means—
-  - (i) the land described in Schedule 2 and shown on the plans set out in Schedule 3, and roads adjoining that land; and
-  - (ii) the land declared to be protected land in accordance with section 10; but
-- (b) does not include land that ceases to be protected land in accordance with section 11
+  - (i) the land described in Schedule [2](#DLM86100) and shown on the plans set out in Schedule [3](#DLM86102), and roads adjoining that land; and
+  - (ii) the land declared to be protected land in accordance with section [10](#DLM85769); but
+- (b) does not include land that ceases to be protected land in accordance with section [11](#DLM85770)
 
 **public open space**—
 
 - (a) means any land that is—
   - (i) privately or publicly owned, occupied, controlled, or administered or vested in the Crown, any local body, unincorporated or incorporated society, charitable trust, or trust; and
   - (ii) open to, and being used by, the public (with or without payment of a charge); and
-- (b) includes any public reserve within the meaning of section 2 of the Reserves Act 1977 to which the public generally has access
+- (b) includes any public reserve within the meaning of section [2](../../public/1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304) to which the public generally has access
 
 **quarrying**—
 
@@ -92,7 +90,7 @@ The purposes of this Act are as follows:
 
 **road** includes an unformed road; but does not include an access way for domestic or farming purposes
 
-**scenic amenity** means the extensive views from the Summit Road and other roads, walkways, paths, and public open spaces within the protected land to the prominent land forms of the Port Hills and of Christchurch (Ōtautahi), the Canterbury Plains, the mountains, the sea, and Lyttelton Harbour (Te Whakaraupo) basin
+**scenic amenity** means the extensive views from the Summit Road and other roads, walkways, paths, and public open spaces within the protected land to the prominent land forms of the Port Hills and of Christchurch (Otautahi), the Canterbury Plains, the mountains, the sea, and Lyttelton Harbour (Te Whakaraupo) basin
 
 **structure**—
 
@@ -106,39 +104,39 @@ The purposes of this Act are as follows:
   - (ii) any fence, gate, stile, driveway, track, or cattle stop for the control or movement of stock, produce, or farm machinery; or
   - (iii) any traffic sign or any other sign necessary for the administration of a public open space
 
-**subdivision** has the same meaning as in section 218 of the Resource Management Act 1991
+**subdivision** has the same meaning as in section [218](../../public/1991/69-resource-management-act-1991.md#DLM236787) of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264)
 
-**territorial authority** has the same meaning as in section 2(1) of the Local Government Act 1974
+**territorial authority** has the same meaning as in section [2(1)](../../public/1974/66-local-government-act-1974.md#DLM415539) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531)
 
-**walkway** means a walkway declared or established under the New Zealand Walkways Act 1990
+**walkway** means a walkway declared or established under the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md)
 
 **working day** means any day except—
 
-- (a) a Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day:
+- (a) a Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day:
 - (b) a day commencing with 20 December in any year and ending with 15 January in the following year.
 
 (2) If this Act requires anything to be publicly notified, or refers to public notification or public notice,—
 
 - (a) the subject matter must be published twice, with an interval of not less than 6 clear days, in a newspaper circulating throughout the area affected by the subject matter; and
-- (b) if the public notice refers to a proposal under section 10 or section 11, the notice must also be published in the *Gazette*; and
+- (b) if the public notice refers to a proposal under section [10](#DLM85769) or section [11](#DLM85770), the notice must also be published in the *Gazette*; and
 - (c) a public notice, in large bold lettering capable of being read at a distance of 5 metres, must also be affixed in a conspicuous place on, or adjacent to, the site to which the proposal or application relates, unless it is impractical or unreasonable to do so.
 
 (3) If time is to be measured from anything being publicly notified or from any public notification or public notice, it must be measured from the date of the last newspaper publication.
 
-(4) If there is any inconsistency between the description of land contained in Schedule 2 and the plans showing that land held in the office of Land Information New Zealand at Christchurch, reduced copies of which are set out in Schedule 3, the description in those plans prevails.
+(4) If there is any inconsistency between the description of land contained in Schedule [2](#DLM86100) and the plans showing that land held in the office of Land Information New Zealand at Christchurch, reduced copies of which are set out in Schedule [3](#DLM86102), the description in those plans prevails.
 
 <a id="DLM85764"></a>
 
 #### 5 Obligations of persons exercising functions and powers under this Act
 
-(1) A person or committee making a recommendation or decision on an application made under section 10 or section 11 or section 13 (whether initially or on appeal or otherwise) must give effect to the purposes of this Act, but must also have particular regard to—
+(1) A person or committee making a recommendation or decision on an application made under section [10](#DLM85769) or section [11](#DLM85770) or section [13](#DLM85772) (whether initially or on appeal or otherwise) must give effect to the purposes of this Act, but must also have particular regard to—
 
 - (a) the effect of the application on the maintenance and enhancement of the Summit Road, other roads, walkways, and paths; and
 - (b) the effect of the application on the use of the roads for the public enjoyment of the scenic amenity and the natural amenities, and on the safety of road users; and
 - (c) the effect of the application (if any) on farming operations; and
-- (d) the relationship of Māori and their culture and traditions with their ancestral lands, water, sites, wāhi tapu, and other taonga.
+- (d) the relationship of Maori and their culture and traditions with their ancestral lands, water, sites, wahi tapu, and other taonga.
 
-(2) This section is subject to section 11(5).
+(2) This section is subject to section [11(5)](#DLM85770).
 
 <a id="DLM85765"></a>
 
@@ -156,7 +154,7 @@ This Act binds the Crown.
 - (b) 1 member appointed by the Banks Peninsula District Council; and
 - (c) 1 member appointed by the Selwyn District Council.
 
-(2) The Authority is a joint committee of the councils named in Schedule 1, and must be treated, for the purposes of any enactment or rule of law, as if it were a joint committee appointed by those councils under section 114S of the Local Government Act 1974.
+(2) The Authority is a joint committee of the councils named in Schedule [1](#DLM85798), and must be treated, for the purposes of any enactment or rule of law, as if it were a joint committee appointed by those councils under section [114S](../../public/1974/66-local-government-act-1974.md#DLM418262) of the [Local Government Act 1974](../../public/1974/66-local-government-act-1974.md#DLM415531).
 
 <a id="DLM85767"></a>
 
@@ -164,10 +162,10 @@ This Act binds the Crown.
 
 (1) In relation to the protected land, the Authority is deemed to be—
 
-- (a) an affected local authority under clause 3 of Part I of the First Schedule of the Resource Management Act 1991; and
-- (b) an adjacent local authority under clause 5(4)(d) and a constituent territorial authority under clause 5(4)(e) of Part I of the First Schedule of the Resource Management Act 1991.
+- (a) an affected local authority under clause [3](../../public/1991/69-resource-management-act-1991.md#DLM240695) of Part 1 of Schedule 1 of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) an adjacent local authority under clause [5(4)(d)](../../public/1991/69-resource-management-act-1991.md#DLM241213) and a constituent territorial authority under clause [5(4)(e)](../../public/1991/69-resource-management-act-1991.md#DLM241213) of Part 1 of Schedule 1 of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) For the purposes of the Resource Management Act 1991, the Authority must be consulted and notified and may make submissions in respect of any proposal to prepare, change, or review any policy statement or plan referred to in that Act that affects or may affect the protected land.
+(2) For the purposes of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), the Authority must be consulted and notified and may make submissions in respect of any proposal to prepare, change, or review any policy statement or plan referred to in that Act that affects or may affect the protected land.
 
 <a id="DLM85768"></a>
 
@@ -180,21 +178,21 @@ This Act binds the Crown.
 - (c) 1 member appointed on the nomination of the Minister of Conservation; and
 - (d) 1 member appointed on the nomination of the Summit Road Society Incorporated; and
 - (e) 1 member appointed on the nomination of either—
-  - (i) te Papatipu Rūnanga o Rapaki; or
-  - (ii) te Rūnanga o Ngāi Tahu; and
+  - (i) te Papatipu Runanga o Rapaki; or
+  - (ii) te Runanga o Ngai Tahu; and
 - (f) 1 member who has a knowledge of open space management and park management and who is appointed on the nomination of the contributory local bodies; and
 - (g) 1 member appointed on the nomination of the Canterbury Regional Council (Environment Canterbury).
 
-(2) The Advisory Committee may operate with 5 or more members if those members include at least 1 representative of 4 of the persons, groups of persons, or bodies entitled to nominate members under subsection (1).
+(2) The Advisory Committee may operate with 5 or more members if those members include at least 1 representative of 4 of the persons, groups of persons, or bodies entitled to nominate members under subsection [(1)](#DLM85768).
 
-(3) The Authority may delegate to the Advisory Committee the Authority’s powers and duties to hear and decide applications made to the Authority under this Act (other than applications under section 11).
+(3) The Authority may delegate to the Advisory Committee the Authority's powers and duties to hear and decide applications made to the Authority under this Act (other than applications under section [11](#DLM85770)).
 
-(4) If the Advisory Committee is discharged, or if any member ceases to hold office or is removed from office, before the Advisory Committee has fully performed its functions under subsection (3) in respect of an application under this Act,—
+(4) If the Advisory Committee is discharged, or if any member ceases to hold office or is removed from office, before the Advisory Committee has fully performed its functions under subsection [(3)](#DLM85768) in respect of an application under this Act,—
 
 - (a) the Authority may alter or reconstitute the membership of the Advisory Committee, or may reappoint the Advisory Committee; and
 - (b) the Advisory Committee, whether or not it is so altered or reconstituted or reappointed, may continue and complete its hearing of the application and make its decision.
 
-(5) Despite subsection (4), a member of the Advisory Committee who has not had the opportunity of reading or hearing the representations made in respect of an application under this Act, may not take part in making the decision of the Advisory Committee.
+(5) Despite subsection [(4)](#DLM85768), a member of the Advisory Committee who has not had the opportunity of reading or hearing the representations made in respect of an application under this Act, may not take part in making the decision of the Advisory Committee.
 
 <a id="DLM85769"></a>
 
@@ -202,9 +200,9 @@ This Act binds the Crown.
 
 (1) The Authority may give public notice of its intention to declare any land described in the notice to be protected land.
 
-(2) The Authority must not give public notice under subsection (1) without the prior written consent of the owner of the land.
+(2) The Authority must not give public notice under subsection [(1)](#DLM85769) without the prior written consent of the owner of the land.
 
-(3) A public notice under subsection (1) must provide sufficient information to adequately describe the land or site affected by the proposal and must invite any person to make submissions to the authority on the proposal.
+(3) A public notice under subsection [(1)](#DLM85769) must provide sufficient information to adequately describe the land or site affected by the proposal and must invite any person to make submissions to the authority on the proposal.
 
 (4) In addition to publicly notifying the proposal, the Authority must serve a copy of the public notice on—
 
@@ -214,7 +212,7 @@ This Act binds the Crown.
 
 (5) The closing date for receiving submissions on the application is 20 working days after the date of public notification.
 
-(6) If the Authority decides, after hearing all submissions, to add all or part of the land described in the notice given under subsection (1) to the protected land, it may, by public notice after the time for lodging appeals has expired or all appeals have been disposed of, declare all or part of that land to be protected land.
+(6) If the Authority decides, after hearing all submissions, to add all or part of the land described in the notice given under subsection [(1)](#DLM85769) to the protected land, it may, by public notice after the time for lodging appeals has expired or all appeals have been disposed of, declare all or part of that land to be protected land.
 
 <a id="DLM85770"></a>
 
@@ -222,7 +220,7 @@ This Act binds the Crown.
 
 (1) The owner of any protected land may apply to the Authority to have the whole or any part of the land removed from the protected land.
 
-(2) An application under this section must be made to the Authority in writing and the Authority may require the applicant to supply such detail or plans as, in the Authority’s opinion, are necessary for a reasonable understanding of the application by any person who may wish to make a submission.
+(2) An application under this section must be made to the Authority in writing and the Authority may require the applicant to supply such detail or plans as, in the Authority's opinion, are necessary for a reasonable understanding of the application by any person who may wish to make a submission.
 
 (3) The Authority must publicly notify all applications for removal of land from the protected land and must serve copies of the application on the following parties:
 
@@ -231,7 +229,7 @@ This Act binds the Crown.
 
 (4) The closing date for receiving submissions on the application is 20 working days after the date of public notification.
 
-(5) The Authority may not remove the land described in the application under subsection (1) from the protected land unless the Authority is satisfied that the removal would not—
+(5) The Authority may not remove the land described in the application under subsection [(1)](#DLM85770) from the protected land unless the Authority is satisfied that the removal would not—
 
 - (a) be inconsistent with the purposes of the Act; or
 - (b) adversely affect—
@@ -239,12 +237,12 @@ This Act binds the Crown.
   - (ii) the safety of road users; or
 - (c) adversely affect the maintenance and enhancement of walkways.
 
-(6) If the Authority decides, after considering all submissions, to remove the land described in the application under subsection (1) from the protected land, it may, by public notice after the time for lodging appeals has expired or after all appeals have been disposed of,—
+(6) If the Authority decides, after considering all submissions, to remove the land described in the application under subsection [(1)](#DLM85770) from the protected land, it may, by public notice after the time for lodging appeals has expired or after all appeals have been disposed of,—
 
-- (a) declare the land to be removed from Schedule 2; or
-- (b) declare the land to be removed from the protected land (if it is land that has been added under section 10).
+- (a) declare the land to be removed from Schedule [2](#DLM86100); or
+- (b) declare the land to be removed from the protected land (if it is land that has been added under section [10](#DLM85769)).
 
-(7) A copy of the public notice must be deposited with the Registrar-General in accordance with section 16.
+(7) A copy of the public notice must be deposited with the Registrar-General in accordance with section [16](#DLM85775).
 
 <a id="DLM85771"></a>
 
@@ -256,20 +254,20 @@ This Act binds the Crown.
 
 - (a) the subdivision of land, except a subdivision that alters the boundary between adjacent allotments but does not increase the number of allotments or the area of any allotment by more than 50%:
 - (b) the erection, placement, alteration, reconstruction, repair, or extension of any structure, except—
-  - (i) the repair and maintenance of a public work (as defined in section 2 of the Public Works Act 1981); or
-  - (ii) the erection, placement, alteration, reconstruction, repair, or extension of a structure that is carried out under a designation prepared and approved in accordance with the Resource Management Act 1991, and that is also approved by the Authority:
+  - (i) the repair and maintenance of a public work (as defined in section [2](../../public/1981/35-public-works-act-1981.md#DLM45433) of the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426)); or
+  - (ii) the erection, placement, alteration, reconstruction, repair, or extension of a structure that is carried out under a designation prepared and approved in accordance with the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), and that is also approved by the Authority:
 - (c) quarrying:
 - (d) moving, removing, or heaping up more than 10 cubic metres of spoil:
 - (e) the planting of—
   - (i) any tree that is likely to grow to a height greater than 7 metres; or
   - (ii) a hedge, forest, or shelter belt.
 
-(3) Subsection (2)(b) and (d) does not apply if the action referred to in those provisions is carried out for the purpose of—
+(3) Subsection [(2)(b)](#DLM85771) and [(d)](#DLM85771) does not apply if the action referred to in those provisions is carried out for the purpose of—
 
 - (a) normal repairs and maintenance to a road (including resealing) that does not involve any realignment of the road, or any extension to the area of the formed surface of the road; or
 - (b) repairs to, or reconstruction of, a road to make it usable after a slip, subsidence, or other damage resulting from natural causes.
 
-(4) Subsection (2)(e) does not apply if the planting complies with a management plan for a public open space, prepared and approved in accordance with the Reserves Act 1977, or developed by the body or organisation responsible for the public open space after consultation with the Authority.
+(4) Subsection [(2)(e)](#DLM85771) does not apply if the planting complies with a management plan for a public open space, prepared and approved in accordance with the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304), or developed by the body or organisation responsible for the public open space after consultation with the Authority.
 
 (5) A structure that existed at the date of commencement of this Act or that was lawfully constructed after that date may be reconstructed, repaired, added to, or altered, without the consent of the Authority, if the effects of the structure on the scenic amenity or natural amenities after reconstruction, repair, addition, or alteration do not differ substantially from the effects before the reconstruction, repair, addition, or alteration.
 
@@ -279,7 +277,7 @@ This Act binds the Crown.
 
 #### 13 Applications to be made to Authority
 
-(1) Any person may apply to the Authority, in writing, for consent to carry out any activity specified in section 12(2).
+(1) Any person may apply to the Authority, in writing, for consent to carry out any activity specified in section [12(2)](#DLM85771).
 
 (2) Applications made to the Authority under this section must state—
 
@@ -289,7 +287,7 @@ This Act binds the Crown.
 - (d) give an address for service; and
 - (e) be signed by or on behalf of the applicant.
 
-(3) The Authority may require the applicant to supply such further details or plans as, in the Authority’s opinion, are necessary for a reasonable understanding of the application.
+(3) The Authority may require the applicant to supply such further details or plans as, in the Authority's opinion, are necessary for a reasonable understanding of the application.
 
 (4) If the Authority is satisfied that it has received adequate information, the likely effects of the application are more than minor, and the application has not been publicly notified separately by a territorial authority, it must give public notice of the application and ensure that notice of the application is served on the following persons:
 
@@ -300,14 +298,14 @@ This Act binds the Crown.
 (5) The public notice must—
 
 - (a) provide sufficient information to enable persons interested in the application to understand the general nature of the application; and
-- (b) be given within 10 working days after the date on which the Authority is satisfied, under subsection (4), that it has received adequate information; and
+- (b) be given within 10 working days after the date on which the Authority is satisfied, under subsection [(4)](#DLM85772), that it has received adequate information; and
 - (c) invite submissions on the application to be made within 20 working days after the date of the public notice.
 
 <a id="DLM85773"></a>
 
 #### 14 Procedures for hearing of submissions
 
-(1) Submissions made in respect of any proposal under section 10 or section 11, or any application under section 13, must be served on the Authority and state—
+(1) Submissions made in respect of any proposal under section [10](#DLM85769) or section [11](#DLM85770), or any application under section [13](#DLM85772), must be served on the Authority and state—
 
 - (a) the name and address of the submitter; and
 - (b) whether the submission is in support of, or in opposition to, the proposal or application; and
@@ -324,9 +322,9 @@ This Act binds the Crown.
 - (b) must establish a procedure that is fair and appropriate in the circumstances; and
 - (c) may summons witnesses and hear evidence on oath.
 
-(5) If a hearing is convened by the Authority under subsection 4(a), the date set for the commencement of the hearing must not be later than 25 working days after the closing date for submissions referred to in section 13(5)(c) unless the Authority is satisfied that it is impracticable to commence the hearing within that period or unless a later date of commencement is required for the purposes of section 15.
+(5) If a hearing is convened by the Authority under subsection [4(a)](#DLM85773), the date set for the commencement of the hearing must not be later than 25 working days after the closing date for submissions referred to in section [13(5)(c)](#DLM85772) unless the Authority is satisfied that it is impracticable to commence the hearing within that period or unless a later date of commencement is required for the purposes of section [15](#DLM85774).
 
-(6) Not less than 10 working days’ notice of the hearing must be given to the landowner, every territorial authority within whose district any part of the land lies, and each submitter who has given an address for service.
+(6) Not less than 10 working days' notice of the hearing must be given to the landowner, every territorial authority within whose district any part of the land lies, and each submitter who has given an address for service.
 
 (7) After considering the proposal or application and any submissions received, the Authority—
 
@@ -335,19 +333,19 @@ This Act binds the Crown.
   - (ii) disallow the proposal or application in whole or in part; and
 - (b) must, within 15 working days of the hearing, notify its decision and the reasons for its decision to every proposer or applicant, the landowners, all those persons who made written submissions and who supplied an address for service, and every territorial authority in whose district the property is situated.
 
-(8) The proposer or applicant, the landowner, the territorial authority within whose district the land is situated, and any person who made a submission may appeal to the Environment Court against that decision in the manner specified in section 24.
+(8) The proposer or applicant, the landowner, the territorial authority within whose district the land is situated, and any person who made a submission may appeal to the Environment Court against that decision in the manner specified in section [24](#DLM85784).
 
 <a id="DLM85774"></a>
 
-#### 15 Joint hearings with consent authorities under Resource Management Act 1991
+#### 15 Joint hearings with consent authorities under [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264)
 
-Any hearing under section 14 relating to a proposal in respect of which a resource consent is also sought under the Resource Management Act 1991 may be held jointly with a hearing held by 1 or more consent authorities under that Act to consider the application for a resource consent.
+Any hearing under section [14](#DLM85773) relating to a proposal in respect of which a resource consent is also sought under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) may be held jointly with a hearing held by 1 or more consent authorities under that Act to consider the application for a resource consent.
 
 <a id="DLM85775"></a>
 
 #### 16 Copy of public notice to be deposited
 
-(1) A copy of the public notice of every declaration made by the Authority under section 10(6) or section 11(6), certified as containing a correct copy of the declaration, must be sent by the Authority to the Registrar-General.
+(1) A copy of the public notice of every declaration made by the Authority under section [10(6)](#DLM85769) or section [11(6)](#DLM85770), certified as containing a correct copy of the declaration, must be sent by the Authority to the Registrar-General.
 
 (2) On receiving a copy of any such notice, the Registrar-General must, without fee,—
 
@@ -360,9 +358,9 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 
 #### 17 Applications not requiring notification
 
-(1) If the effects of an application under section 13 on the amenities are minor, the Authority may decide that the application does not require notification or approval by the Authority.
+(1) If the effects of an application under section [13](#DLM85772) on the amenities are minor, the Authority may decide that the application does not require notification or approval by the Authority.
 
-(2) A decision under subsection (1) that an application does not require notification or approval by the Authority may be made only—
+(2) A decision under subsection [(1)](#DLM85776) that an application does not require notification or approval by the Authority may be made only—
 
 - (a) with the unanimous agreement of the members of the Authority; or
 - (b) in a case where the decision is delegated to the Advisory Committee, with the unanimous agreement of the members of the Advisory Committee.
@@ -371,7 +369,7 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 
 #### 18 Declaration by Environment Court
 
-(1) On an originating application made by the Authority, or by any territorial authority, or by the owner or occupier of land affected by this Act, or on an application made in the course of proceedings under this Act, the Environment Court may declare that any actual or proposed action does or does not require consent under section 13.
+(1) On an originating application made by the Authority, or by any territorial authority, or by the owner or occupier of land affected by this Act, or on an application made in the course of proceedings under this Act, the Environment Court may declare that any actual or proposed action does or does not require consent under section [13](#DLM85772).
 
 (2) An originating application must be served on the Authority, the owner or occupier of the land (in cases where the owner or occupier is not the applicant), and the territorial authority within whose district any part of the land lies.
 
@@ -387,11 +385,11 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 
 (3) All interests in land acquired by way of lease under this section may be held jointly by the contributory local bodies and, during the term of the lease, are subject to this Act.
 
-(4) Despite the requirements of section 12(2)(a), the owner of any allotment which lies partly within the protected land may subdivide that allotment for the purpose of transferring to the contributory local bodies that part of the allotment which lies within the protected land.
+(4) Despite the requirements of section [12(2)(a)](#DLM85771), the owner of any allotment which lies partly within the protected land may subdivide that allotment for the purpose of transferring to the contributory local bodies that part of the allotment which lies within the protected land.
 
 (5) This section does not confer on the Authority a power to take land compulsorily.
 
-(6) Land acquired for the purposes of this Act by the contributory local bodies is not a reserve for the purposes of the Reserves Act 1977.
+(6) Land acquired for the purposes of this Act by the contributory local bodies is not a reserve for the purposes of the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM85779"></a>
 
@@ -399,22 +397,22 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 
 (1) If any land or interest in land held by a contributory local body for the purposes of this Act is no longer required for the purposes of this Act, the contributory local body may, subject to the provisions of any other enactment affecting the disposal of the land or interest, sell or otherwise dispose of the land or interest.
 
-(2) No land or interest referred to in subsection (1) may be sold or disposed of without the prior written approval of the Authority.
+(2) No land or interest referred to in subsection [(1)](#DLM85779) may be sold or disposed of without the prior written approval of the Authority.
 
 <a id="DLM85780"></a>
 
 #### 21 Compensation
 
-(1) Every person having any estate or interest in any land, building, or other improvements detrimentally affected by any decision of the Authority given under section 14 may, subject to the provisions of this section, make a claim for compensation from the Authority for loss sustained by that person.
+(1) Every person having any estate or interest in any land, building, or other improvements detrimentally affected by any decision of the Authority given under section [14](#DLM85773) may, subject to the provisions of this section, make a claim for compensation from the Authority for loss sustained by that person.
 
-(2) A claim for compensation under this section must be made and determined in accordance with the provisions of the Public Works Act 1981.
+(2) A claim for compensation under this section must be made and determined in accordance with the provisions of the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426).
 
-(3) In determining any claim for compensation under this section, the Authority or, on application under section 79 of the Public Works Act 1981, the Land Valuation Tribunal must have regard to—
+(3) In determining any claim for compensation under this section, the Authority or, on application under section [79](../../public/1981/35-public-works-act-1981.md#DLM46919) of the [Public Works Act 1981](../../public/1981/35-public-works-act-1981.md#DLM45426), the Land Valuation Tribunal must have regard to—
 
-- (a) section 3; and
+- (a) section [3](#DLM85726); and
 - (b) whether or not, and the extent to which, any decision by the Authority renders any land incapable of reasonable use, and places an unfair and unreasonable burden on any person having an interest in the land.
 
-(4) In subsection (3), **reasonable use**, in relation to any land, includes the use or potential use of the land for any activity if the actual or potential effects of that activity in terms of section 3 would not be significant.
+(4) In subsection [(3)](#DLM85780), **reasonable use**, in relation to any land, includes the use or potential use of the land for any activity if the actual or potential effects of that activity in terms of section [3](#DLM85726) would not be significant.
 
 (5) If a person is entitled to claim compensation in respect of any matter or thing under this Act and also under any other enactment, that person is not entitled to receive—
 
@@ -427,11 +425,11 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 
 (1) The Authority may, at any time within 1 month after the date of an award of compensation under this Act, give notice to the claimant of its intention to withdraw or modify all or any of the provisions of the decision or conditions that gave rise to the claim for compensation.
 
-(2) If notice is given under subsection (1), the Authority must, within 3 months from the date of the notice, withdraw or modify the decision or conditions and, on payment by the Authority of the claimant’s costs awarded by the Land Valuation Tribunal, the award is discharged.
+(2) If notice is given under subsection [(1)](#DLM85782), the Authority must, within 3 months from the date of the notice, withdraw or modify the decision or conditions and, on payment by the Authority of the claimant's costs awarded by the Land Valuation Tribunal, the award is discharged.
 
-(3) A discharge under subsection (2) does not preclude the claimant from making a further claim for compensation under this Act in respect of the decision or conditions as modified.
+(3) A discharge under subsection [(2)](#DLM85782) does not preclude the claimant from making a further claim for compensation under this Act in respect of the decision or conditions as modified.
 
-(4) If notice has been given under subsection (1), no award of compensation under this Act is enforceable until after—
+(4) If notice has been given under subsection [(1)](#DLM85782), no award of compensation under this Act is enforceable until after—
 
 - (a) the expiration of 3 months from the giving of the notice; or
 - (b) the time for objection or appeal has expired and all objections and appeals have been determined (in any case where the Authority has publicly notified a proposal to make a declaration excluding from protected land any part of the land in respect of which compensation has been awarded).
@@ -442,41 +440,41 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 
 (1) If, under this Act or any other enactment, the Authority has entered into an agreement for the payment of compensation for damaging or detrimentally affecting any interest in land, or for the temporary occupation of any land, or for any condition or restriction to be applied in respect of the land, the Authority may lodge with the Registrar-General a certificate to that effect.
 
-(2) The Registrar-General must, without fee, deposit a certificate under subsection (1) in his or her office and must register against the title to the land affected a memorial referring to the certificate.
+(2) The Registrar-General must, without fee, deposit a certificate under subsection [(1)](#DLM85783) in his or her office and must register against the title to the land affected a memorial referring to the certificate.
 
 <a id="DLM85784"></a>
 
 #### 24 Rights of appeal
 
-(1) Any person who is directly affected by any decision, condition, or review of any decision made or imposed by the Authority under any of sections 10, 12, 13, 14, and 22 may appeal against that decision, condition, or review to the Environment Court.
+(1) Any person who is directly affected by any decision, condition, or review of any decision made or imposed by the Authority under any of sections [10](#DLM85769), [12](#DLM85771), [13](#DLM85772), [14](#DLM85773), and [22](#DLM85782) may appeal against that decision, condition, or review to the Environment Court.
 
 (2) A notice of appeal must—
 
 - (a) state the reasons for the appeal and the relief sought; and
-- (b) state any matters that regulations made under the Resource Management Act 1991 require to be stated in the case of an appeal under section 120 of that Act; and
-- (c) be lodged with the Environment Court within 15 working days of notification of any decision of the Authority (including any condition or review of any decision made or imposed by the Authority) to which subsection (1) relates.
+- (b) state any matters that regulations made under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) require to be stated in the case of an appeal under section [120](../../public/1991/69-resource-management-act-1991.md#DLM234891) of that Act; and
+- (c) be lodged with the Environment Court within 15 working days of notification of any decision of the Authority (including any condition or review of any decision made or imposed by the Authority) to which subsection [(1)](#DLM85784) relates.
 
-(3) For the purposes of subsection (2)(c), a decision is notified on the date on which written notification would have been delivered in the ordinary course of post.
+(3) For the purposes of subsection [(2)(c)](#DLM85784), a decision is notified on the date on which written notification would have been delivered in the ordinary course of post.
 
 (4) The appellant must ensure that a copy of the notice of appeal is served on the applicant or owner concerned (if that person is not the appellant) within 5 working days after the notice has been lodged with the Environment Court.
 
-(5) Without limiting the powers of the Environment Court under the Resource Management Act 1991, in considering an appeal under this section, the Environment Court may confirm or reverse a decision appealed against or modify a decision in such manner as the Court thinks fit.
+(5) Without limiting the powers of the Environment Court under the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), in considering an appeal under this section, the Environment Court may confirm or reverse a decision appealed against or modify a decision in such manner as the Court thinks fit.
 
-(6) Subject to subsections (2) to (4), every appeal must be made, heard, and determined by the Environment Court in the manner prescribed by the Resource Management Act 1991 and regulations made under that Act.
+(6) Subject to subsections [(2) to (4)](#DLM85784), every appeal must be made, heard, and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) and regulations made under that Act.
 
 <a id="DLM85785"></a>
 
 #### 25 Expenses and funding of Authority
 
-(1) All expenses and liabilities, including compensation awards incurred by the Authority under this Act but excluding payments received by the Authority under section 14(3), must be apportioned between the contributory local bodies.
+(1) All expenses and liabilities, including compensation awards incurred by the Authority under this Act but excluding payments received by the Authority under section [14(3)](#DLM85773), must be apportioned between the contributory local bodies.
 
-(2) The apportionment required by subsection (1) must be undertaken in accordance with the adjusted rateable capital values, as ascertained under the provisions of the Rating Powers Act 1988, of so much of the district of each contributory local body as is specified in Schedule 4.
+(2) The apportionment required by subsection [(1)](#DLM85785) must be undertaken in accordance with the adjusted rateable capital values, as ascertained under the provisions of the Rating Powers Act 1988, of so much of the district of each contributory local body as is specified in Schedule [4](#DLM86119).
 
 (3) The amount to be paid at any time by a contributory local body in accordance with the apportionment is recoverable as a debt due to the Authority.
 
-(4) A contributory local body is not required, in any 1 year, to contribute to the expenditure of the Authority relating to the operation of this Act, a sum exceeding the amount of 1/4000 of a cent for every dollar of capital value of all rateable property within that part of its district specified in Schedule 4.
+(4) A contributory local body is not required, in any 1 year, to contribute to the expenditure of the Authority relating to the operation of this Act, a sum exceeding the amount of 1/4000 of a cent for every dollar of capital value of all rateable property within that part of its district specified in Schedule [4](#DLM86119).
 
-(5) Despite subsection (4), a contributory local body may be required to contribute to the expenditure of the Authority a sum exceeding the maximum amount due under subsection (4), if the contributory local body gives prior consent to the Authority in that year to the provision of a greater contribution.
+(5) Despite subsection [(4)](#DLM85785), a contributory local body may be required to contribute to the expenditure of the Authority a sum exceeding the maximum amount due under subsection [(4)](#DLM85785), if the contributory local body gives prior consent to the Authority in that year to the provision of a greater contribution.
 
 <a id="DLM85786"></a>
 
@@ -485,32 +483,32 @@ Any hearing under section 14 relating to a proposal in respect of which a resour
 As soon as practicable after this Act comes into force and not later than 31 March in each subsequent year, the Authority must, in respect of the administration of the provisions of this Act,—
 
 - (a) prepare and send to each of the contributory local bodies estimates of expenditure for the period of 12 months from 1 July in each year to 30 June in each succeeding year; and
-- (b) prepare a report on the Authority’s activities for the preceding year and send that report to the contributory local bodies.
+- (b) prepare a report on the Authority's activities for the preceding year and send that report to the contributory local bodies.
 
 <a id="DLM85787"></a>
 
 #### 27 Service of notices
 
-A notice must be served in accordance with sections 352 and 353 of the Resource Management Act 1991 as if it were a notice under that Act.
+A notice must be served in accordance with sections [352](../../public/1991/69-resource-management-act-1991.md#DLM239099) and 353 of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) as if it were a notice under that Act.
 
 <a id="DLM85788"></a>
 
 #### 28 Restoration of land or structure
 
-(1) The Authority may serve on any person who has carried out, or is carrying out, any action contrary to section 12, or on the owner or occupier of the land, a notice requiring the person served, within such reasonable time as is specified in the notice, to restore the land or the structure affected by the action as nearly as may be to its previous condition.
+(1) The Authority may serve on any person who has carried out, or is carrying out, any action contrary to section [12](#DLM85771), or on the owner or occupier of the land, a notice requiring the person served, within such reasonable time as is specified in the notice, to restore the land or the structure affected by the action as nearly as may be to its previous condition.
 
-(2) Every notice served under subsection (1) must state—
+(2) Every notice served under subsection [(1)](#DLM85788) must state—
 
 - (a) the name of the person to whom it is addressed; and
 - (b) the reasons for the notice; and
 - (c) the action required to be taken, ceased, or not undertaken; and
 - (d) the period within which the action must be taken or ceased, which must not be less than 7 days from the day on which the notice is served; and
 - (e) the consequences of not complying with the notice or lodging a notice of appeal; and
-- (f) the rights of appeal under section 24 and the last day on which a notice of appeal can be lodged; and
+- (f) the rights of appeal under section [24](#DLM85784) and the last day on which a notice of appeal can be lodged; and
 - (g) the rights of the Authority on failure of the recipient to comply with the notice within the time specified in the notice; and
 - (h) the name and address of the Authority.
 
-(3) Subject to the rights of appeal in section 24, a person on whom a notice has been served must—
+(3) Subject to the rights of appeal in section [24](#DLM85784), a person on whom a notice has been served must—
 
 - (a) comply with the notice within the period specified in the notice; and
 - (b) unless the notice directs otherwise, pay all the costs and expenses of complying with the notice.
@@ -519,24 +517,24 @@ A notice must be served in accordance with sections 352 and 353 of the Resource 
 
 #### 29 Enforcement orders
 
-(1) If the person served with a notice under section 28(1) fails to comply with the notice within the time specified, then the Authority, in addition to any other action taken, may at any time after the expiry of the time specified in the notice—
+(1) If the person served with a notice under section [28(1)](#DLM85788) fails to comply with the notice within the time specified, then the Authority, in addition to any other action taken, may at any time after the expiry of the time specified in the notice—
 
-- (a) apply to the Environment Court for an enforcement order under section 314 of the Resource Management Act 1991, as if the notice under subsection (1) were an abatement notice within the meaning of section 322 of the Resource Management Act 1991; and
+- (a) apply to the Environment Court for an enforcement order under section [314](../../public/1991/69-resource-management-act-1991.md#DLM238530) of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), as if the notice under subsection [(1)](#DLM85789) were an abatement notice within the meaning of section [322](../../public/1991/69-resource-management-act-1991.md#DLM238562) of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264); and
 - (b) take action as it sees fit to restore the land or structure.
 
-(2) The provisions of section 315 of the Resource Management Act 1991 apply in respect of any enforcement order made on an application under subsection (1).
+(2) The provisions of section [315](../../public/1991/69-resource-management-act-1991.md#DLM238540) of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264) apply in respect of any enforcement order made on an application under subsection [(1)](#DLM85789).
 
-(3) If a person continues to act in breach of section 12 or commits a continuing offence against this Act, then, despite any other enactment, the Environment Court may, on application by the Authority, grant an enforcement order under section 314 of the Resource Management Act 1991, as if that continuing breach or continuing offence contravenes, or is likely to contravene, the Resource Management Act 1991.
+(3) If a person continues to act in breach of section [12](#DLM85771) or commits a continuing offence against this Act, then, despite any other enactment, the Environment Court may, on application by the Authority, grant an enforcement order under section [314](../../public/1991/69-resource-management-act-1991.md#DLM238530) of the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264), as if that continuing breach or continuing offence contravenes, or is likely to contravene, the [Resource Management Act 1991](../../public/1991/69-resource-management-act-1991.md#DLM230264).
 
-(4) An enforcement order may be granted under subsection (2) or subsection (3) whether or not the person against whom the enforcement order is sought has been charged with or convicted of an offence against this Act.
+(4) An enforcement order may be granted under subsection [(2)](#DLM85789) or subsection [(3)](#DLM85789) whether or not the person against whom the enforcement order is sought has been charged with or convicted of an offence against this Act.
 
 <a id="DLM85790"></a>
 
 #### 30 Offences
 
-(1) Every person commits an offence against this Act who fails to comply with a notice served under section 28(1) within the time specified in the notice.
+(1) Every person commits an offence against this Act who fails to comply with a notice served under section [28(1)](#DLM85788) within the time specified in the notice.
 
-(2) Every person who fails to restore the land or structure as required after expiry of the time specified in a notice served under section 28(1) commits a continuing offence against this Act.
+(2) Every person who fails to restore the land or structure as required after expiry of the time specified in a notice served under section [28(1)](#DLM85788) commits a continuing offence against this Act.
 
 (3) The continued existence of any work or thing in a state, or the intermittent repetition of any action, contrary to any provision of this Act, is a continuing offence for the purposes of this section.
 
@@ -556,16 +554,16 @@ A notice must be served in accordance with sections 352 and 353 of the Resource 
   - (i) the action or event could not reasonably have been foreseen or prevented by the defendant; and
   - (ii) the effects of the action or event were adequately mitigated or remedied by the defendant after it occurred.
 
-(3) Except with the leave of the Court, subsection (2) does not apply unless, within 14 days of the date on which the hearing of the proceedings commences, or within any further time that the Court may allow, the defendant delivers to the Authority a written notice—
+(3) Except with the leave of the Court, subsection [(2)](#DLM85791) does not apply unless, within 14 days of the date on which the hearing of the proceedings commences, or within any further time that the Court may allow, the defendant delivers to the Authority a written notice—
 
-- (a) stating that he or she intends to rely on subsection (2); and
-- (b) specifying the facts that support his or her reliance on subsection (2).
+- (a) stating that he or she intends to rely on subsection [(2)](#DLM85791); and
+- (b) specifying the facts that support his or her reliance on subsection [(2)](#DLM85791).
 
 <a id="DLM85792"></a>
 
 #### 32 Time within which information may be laid
 
-Despite section 14 of the Summary Proceedings Act 1957, an information in respect of any offence against this Act may be laid at any time within 6 months from the date of the offence first coming to the notice of the Authority.
+Despite section [14](../../public/1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../../public/1957/87-summary-proceedings-act-1957.md#DLM310742), an information in respect of any offence against this Act may be laid at any time within 6 months from the date of the offence first coming to the notice of the Authority.
 
 <a id="DLM85793"></a>
 
@@ -582,7 +580,7 @@ Every person who commits an offence under this Act is liable to a fine not excee
 - (a) the principal administrative officer of the Authority; or
 - (b) a person appointed in writing by the Authority.
 
-(2) An appointment under subsection (1) may be for the purpose of laying an information in respect of a particular offence or may be a general appointment authorising the person to lay informations in respect of all offences against this Act.
+(2) An appointment under subsection [(1)](#DLM85794) may be for the purpose of laying an information in respect of a particular offence or may be a general appointment authorising the person to lay informations in respect of all offences against this Act.
 
 (3) An officer or servant of the Authority (whether or not an informant) may appear and conduct the prosecution in all proceedings for offences against this Act.
 
@@ -590,51 +588,57 @@ Every person who commits an offence under this Act is liable to a fine not excee
 
 #### 35 Relationship with other enactments
 
-Nothing in this Act affects the Building Act 1991, Te Runanga o Ngai Tahu Act 1996, the Ngāi Tahu Claims Settlement Act 1998, Te Ture Whenua Maori Act 1993, or any regulations made under those Acts.
+Nothing in this Act affects the [Building Act 2004](../../public/2004/72-building-act-2004.md#DLM306035), [Te Runanga o Ngai Tahu Act 1996](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117217), the [Ngai Tahu Claims Settlement Act 1998](../../public/1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089), [Te Ture Whenua Maori Act 1993](../../public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), or any regulations made under those Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 35 was amended, as from 31 March 2005, by section [414](../../public/2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “Building Act 2004” for the words “Building Act 1991”. *See* subpart [4](../../public/2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+
+</details>
 
 <a id="DLM85797"></a>
 
 #### 36 Repeals
 
-The enactments specified in Schedule 5 are repealed.
+The enactments specified in Schedule [5](#DLM86121) are repealed.
 
 <a id="DLM85798"></a>
 
 ## Schedule 1 Contributory local bodies
 
-s 4(1)
+s [4(1)](#DLM85727)
 
-Christchurch City Council
-
-Banks Peninsula District Council
-
-Selwyn District Council
+|  |
+| --- |
+| Christchurch City Council |
+| Banks Peninsula District Council |
+| Selwyn District Council |
 
 <a id="DLM86100"></a>
 
 ## Schedule 2 Protected land
 
-s 4(1)
+s [4(1)](#DLM85727)
 
-**Schedule of areas**
-
-| **Shown** | **Description** | **Title reference** | **Area** |
+|  |  |  |  |
 | --- | --- | --- | --- |
+| Schedule of areas |  |  |  |
+| **Shown** | **Description** | **Title reference** | **Area** |
 | The following parcels of land shown on SO Plan 20055 in the Canterbury Land District: |  |  |  |
 | AA | Part Lot 8 DP6355 | 38D/1048 | 17.9450 ha |
 | AB | Part Lot 8 DP6355 | 38D/1048 | 13.8540 ha |
 | AC | Part Rural Section 12764 | 373/25 limited as to parcels | 12.7620 ha |
-| Part Rural Section 12501 |  |  |  |
-| Part Rural Section 10164 |  |  |  |
-| Part Rural Section 12500 |  |  |  |
-| Part Rural Section 5788 |  |  |  |
-| Part Rural Section 4194 |  |  |  |
+|  | Part Rural Section 12501 |  |  |
+|  | Part Rural Section 10164 |  |  |
+|  | Part Rural Section 12500 |  |  |
+|  | Part Rural Section 5788 |  |  |
+|  | Part Rural Section 4194 |  |  |
 | AD | Closed Road | *Gazette* 1931 p 2209 | 5185 m<sup>2</sup> |
 | AE | Part Lot 8 DP6355 | 38D/1048 | 4.5810 ha |
 | AF | Part Lot 3 DP78999 | 45B/873 | 12.8450 ha |
 | AI | Part Lot 7 DP6355 | 45B/873 | 28.0400 ha |
-| AO | Part Lot 3 DP3320 | Al/558 | 3.8300 ha |
-| AP | Part Lot 3 DP3320 | Al/558 | 5.1900 ha |
+| AO | Part Lot 3 DP3320 | A1/558 | 3.8300 ha |
+| AP | Part Lot 3 DP3320 | A1/558 | 5.1900 ha |
 | AQ | Reserve 5005 | 290/270 | 6.7784 ha |
 | AR | Part Rural Section 1182 | 440/136 | 7710 m<sup>2</sup> |
 | AT | Reserve 5004 | 290/270 | 4.1986 ha |
@@ -642,17 +646,17 @@ s 4(1)
 | BB | Part Lot 5 DP70453 | 40D/1032 | 8.2700 ha |
 | BC | Reserve 3920 | 659/44 | 14.8721 ha |
 | BD | Part Rural Section 21719 | 32B/808 | 1.6960 ha |
-| Part Rural Section 34958 |  |  |  |
+|  | Part Rural Section 34958 |  |  |
 | BF | Reserve 3950 | *Gazette* 1914 p 2847 | 1.2039 ha |
 | BG | Lot 8 DP3125 | 535/56 | 10.9341 ha |
 | BH | Part Rural Section 22306 | 32A/848 | 8850 m<sup>2</sup> |
-| Part Rural Section 20961 |  |  |  |
+|  | Part Rural Section 20961 |  |  |
 | BI | Part Rural Section 35510 | 23B/333 | 1.5380 ha |
 | BJ | Part Lot 1 DP70111 | 40A/637 | 10.3250 ha |
 | BK | Part Rural Section 34229 | 32A/848 | 210 m<sup>2</sup> |
 | BL | Part Lot 1 DP8199 | 387/255 | 1.1930 ha |
 | BM | Part Rural Section 35510 | 23B/333 | 3.4850 ha |
-| Parts Rural Section 35511 |  |  |  |
+|  | Parts Rural Section 35511 |  |  |
 | BN | Part Lot 4 DP3125 | 535/56 | 4.0240 ha |
 | BO | Part Rural Section 35511 | 23B/333 | 1.2800 ha |
 | BP | Reserve 3921 | *Gazette* 1914 p 3235 | 2.8125 ha |
@@ -685,8 +689,8 @@ s 4(1)
 | CT | Part Lot 3 DP2905 | *Gazette* 1982 p 2156 | 1720 m<sup>2</sup> |
 | CU | Rural Section 42339 | *Gazette* 1912 p 3352 | 15.0720 ha |
 | CV | Part Lot 4 DP18411 | 9K/528 | 3757 m<sup>2</sup> |
-| CW | Part Lot 3 DP 18411 | 9K/527 | 3762 m<sup>2</sup> |
-| CX | Part Lot 2 DP 18411 | 9K/526 | 2345 m<sup>2</sup> |
+| CW | Part Lot 3 DP18411 | 9K/527 | 3762 m<sup>2</sup> |
+| CX | Part Lot 2 DP18411 | 9K/526 | 2345 m<sup>2</sup> |
 | CY | Part Lot 1 DP18411 | 9K/525 | 3974 m<sup>2</sup> |
 | CZ | Part Lot 1 DP12886 | 493/86 | 2239 m<sup>2</sup> |
 | DA | Part Lot 3 DP34290 | 31A/689 | 6.3320 ha |
@@ -737,7 +741,7 @@ s 4(1)
 | GB | Part Lot 1 DP2983 | 18A/1439 | 3300 m<sup>2</sup> |
 | GC | Part Lot 2 DP2907 | 40A/601 | 13.0960 ha |
 | GD | Part Lot 1 DP2983 | 18A/1439 | 8.5000 ha |
-| Part Lot 2 DP2983 |  |  |  |
+|  | Part Lot 2 DP2983 |  |  |
 | GE | Part Lot 1 DP68647 | 40A/601 | 3.4810 ha |
 | GF | Reserve 3815 | 37C/1206 | 5.3544 ha |
 | GG | Part Lot 3 DP2907 | *Gazette* 1997 p 947 | 10.7300 ha |
@@ -767,19 +771,19 @@ s 4(1)
 | HH | Lot 3 DP6336 | 403/201 | 2180 m<sup>2</sup> |
 | HI | Lot 4 DP6336 | 365/6 | 2638 m<sup>2</sup> |
 | HJ | Lot 1 DP4434 | 28A/1132 | 5232 m<sup>2</sup> |
-| Lot 2 DP4434 |  |  |  |
+|  | Lot 2 DP4434 |  |  |
 | HK | Lot 3 DP4434 | 28A/1109 | 3826 m<sup>2</sup> |
 | HL | Lot 4 DP4434 | 28A/1133 | 2663 m<sup>2</sup> |
 | HM | Lot 1 DP6312 | 342/231 | 7208 m<sup>2</sup> |
-| Lot2DP6312 |  |  |  |
-| Lot 3 DP6312 |  |  |  |
+|  | Lot 2 DP6312 |  |  |
+|  | Lot 3 DP6312 |  |  |
 | HN | Part Lot 1 DP6898 | 355/180 | 885 m<sup>2</sup> |
 | HO | Part Lot 2 DP11832 | 478/137 | 4.5977 ha |
 | HP | Part Lot 2 DP11832 | *Gazette* 1964 p 1117 | 8.3859 ha |
-| Part Lot 1 DP4018 |  |  |  |
-| Part Rural Section 500 |  |  |  |
-| Part Rural Section 34917 |  |  |  |
-| HQ | Part Lot 1 DP11832 | *Gazette* 1964 p 1117 | 5205 m<sup>2</sup> |
+|  | Part Lot 1 DP4018 |  |  |
+|  | Part Rural Section 500 |  |  |
+|  | Part Rural Section 34917 |  |  |
+| HQ | Part Lot 1 DP11832 | *Gazette* 1964 p 1117 | 5205 m 2 |
 | HR | Part Reserve 3817 | *Gazette* 1984 p 5671 | 2175 m<sup>2</sup> |
 | HS | Part Lot 3 DP11832 | 478/137 | 3.4100 ha |
 | HT | Part Lot 1 DP4018 | 6B/860 | 27.7400 ha |
@@ -787,7 +791,7 @@ s 4(1)
 | HV | Reserve 3818 | 37C/1206 | 1.1002 ha |
 | HW | Part Lot 1 DP10532 | 507/256 | 6.9430 ha |
 | HX | Part Rural Section 500 | *Gazette* 1994 p 2481 | 4.4700 ha |
-| Part Rural Section 500X |  |  |  |
+|  | Part Rural Section 500X |  |  |
 | HY | Part Lot 1 DP4462 | 23K/704 | 2.1500 ha |
 | HZ | Part Lot 1 DP4462 | 23K/704 | 18.9600 ha |
 | IA | Part Reserve 276 | *Gazette* 1979 p 3843 | 1.9400 ha |
@@ -796,78 +800,94 @@ s 4(1)
 | B | Part Lot 8 DP81401 | 47A/1279 | 5.1800 ha |
 | The following parcels of land shown on SO Plan 20210 in the Canterbury Land District: |  |  |  |
 | C | Part Lot 3 DP81448 | 46C/452 | 11.0860 ha |
-| Part Lot 1 DP76974 |  |  |  |
+|  | Part Lot 1 DP76974 |  |  |
 
 <a id="DLM86102"></a>
 
 ## Schedule 3 Plans of areas described in Schedule 2
 
-s 4(1)
+s [4(1)](#DLM85727)
 
-**Plan 1 (SO 20055)**
+<a id="DLM86103"></a>
 
-*\[Image\]*
+###### Plan 1 (SO 20055)
 
-**Plan 2 (SO 20056)**
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.21_gph.22_v1.jpg)
 
-*\[Image\]*
+<a id="DLM86105"></a>
 
-**Plan 3 (SO 20057)**
+###### Plan 2 (SO 20056)
 
-*\[Image\]*
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.23_gph.24_v1.jpg)
 
-**Plan 4 (SO 20058)**
+<a id="DLM86107"></a>
 
-*\[Image\]*
+###### Plan 3 (SO 20057)
 
-**Plan 5 (SO 20059)**
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.25_gph.26_v1.jpg)
 
-*\[Image\]*
+<a id="DLM86109"></a>
 
-**Plan 6 (SO 20060)**
+###### Plan 4 (SO 20058)
 
-*\[Image\]*
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.27_gph.28_v1.jpg)
 
-**Plan 7 (SO 20209)**
+<a id="DLM86111"></a>
 
-*\[Image\]*
+###### Plan 5 (SO 20059)
 
-**Plan 8 (SO 20210)**
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.29_gph.30_v1.jpg)
 
-*\[Image\]*
+<a id="DLM86113"></a>
+
+###### Plan 6 (SO 20060)
+
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.31_gph.32_v1.jpg)
+
+<a id="DLM86115"></a>
+
+###### Plan 7 (SO 20209)
+
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.33_gph.34_v1.jpg)
+
+<a id="DLM86117"></a>
+
+###### Plan 8 (SO 20210)
+
+![Image](3-summit-road-canterbury-protection-act-2001/act_nzl_loc.2001_003_end_sch.3_parag.35_gph.36_v1.jpg)
 
 <a id="DLM86119"></a>
 
 ## Schedule 4 Districts of contributory local bodies subject to levy
 
-s 25
+s [25](#DLM85785)
 
-The whole of the City of Christchurch
-
-The whole of the District of Banks Peninsula
-
-The whole of the District of Selwyn
+|  |
+| --- |
+| The whole of the City of Christchurch |
+| The whole of the District of Banks Peninsula |
+| The whole of the District of Selwyn |
 
 <a id="DLM86121"></a>
 
 ## Schedule 5 Enactment repealed
 
-s 36
+s [36](#DLM85797)
 
-**Summit Road (Canterbury) Protection Act 1963** (1963 No 16)
+<a id="DLM86122"></a>
+
+###### Summit Road (Canterbury) Protection Act 1963 (1963 No 16)
 
 **Legislative history**
 
-18 October 2000 Introduction (Bill 73–1)
+18 October 2000 Introduction (Bill 73-1)
 
 8 November 2000 First reading and referral to Government Administration Committee
 
-2 July 2001 Reported from Government Administration Committee (Bill 73–2)
+2 July 2001 Reported from Government Administration Committee (Bill 73-2)
 
 29 August 2001 Second reading
 
-12 September 2001 Committee of the whole House (Bill 73–3)
+12 September 2001 Committee of the whole House (Bill 73-3)
 
 3 October 2001 Third reading
-
-8 October 2001 Royal assent
