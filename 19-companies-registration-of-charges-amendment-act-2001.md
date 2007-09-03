@@ -9,11 +9,11 @@ assent: "2001-05-02"
 
 # Companies (Registration of Charges) Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/19/en/2001-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 2 May 2001
 
-**Commencement:** see section 2
+This Act is administered by the Ministry of Economic Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -44,5 +44,3 @@ Section 6(1) of the principal Act is amended by adding the words “, and may be
 1 May 2001 Third reading
 
 2 May 2001 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
