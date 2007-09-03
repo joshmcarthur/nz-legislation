@@ -9,13 +9,13 @@ assent: "1972-10-20"
 
 # Judicature Amendment Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/130/en/1972-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/130/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 20 October 1972
 
-An Act to amend the Judicature Act 1908
+This Act is administered in the Department of Justice.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+An Act to amend the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <a id="DLM408334"></a>
 
@@ -25,13 +25,13 @@ This Act may be cited as the Judicature Amendment Act 1972, and shall be read to
 
 <a id="DLM408335"></a>
 
-## Part I Single Procedure for the Judicial Review of The Exercise of or Failure to Exercise a Statutory Power
+## Part 1 Single procedure for the judicial review of the exercise of or failure to exercise a statutory power
 
 <a id="DLM408336"></a>
 
-#### 2 Relation to Part I of principal Act and commencement of this Part
+#### 2 Relation to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of principal Act and commencement of this Part
 
-(1) This Part of this Act shall be deemed part of Part I of the principal Act.
+(1) This Part of this Act shall be deemed part of Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act.
 
 (2) This Part of this Act shall come into force on the 1st day of January 1973.
 
@@ -41,44 +41,97 @@ This Act may be cited as the Judicature Amendment Act 1972, and shall be read to
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“Application for review” means an application under subsection (1) of section 4 of this Act:
+**Application for review** means an application under subsection [(1)](#DLM408360) of section 4 of this Act
 
-“Decision” includes a determination or order:
+**Decision** includes a determination or order
 
-“Licence” includes any permit, warrant, authorisation, registration, certificate, approval, or similar form of authority required by law:
+**Licence** includes any permit, warrant, authorisation, registration, certificate, approval, or similar form of authority required by law
 
-“Person” includes a corporation sole, and also a body of persons whether incorporated or not; and, in relation to the exercise, refusal to exercise, or proposed or purported exercise by any person of a statutory power of decision, includes a Magistrate’s Court, the Court of Arbitration, the Compensation Court, the Maori Land Court, and the Maori Appellate Court:
+**Person** includes a corporation sole, and also a body of persons whether incorporated or not; and, in relation to the exercise, refusal to exercise, or proposed or purported exercise by any person of a statutory power of decision, includes a District Court,, the Compensation Court, the Maori Land Court, and the Maori Appellate Court
 
-“Statutory power” means a power or right conferred by or under any Act—
+<details><summary>Amendment history</summary>
+
+- Person: the reference to “a District Court” was substituted for a reference to “a Magistrate's Court”, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Person: amended, as from 8 March 1974, by section 234(1) Industrial Relations Act 1973 (1973 No 19) by substituting the words “the Arbitration Court” for the words “the Industrial Court, the Industrial Commission”. Further amended, as from 1 August 1987, by section 341 Labour Relations Act 1987 (1987 No 77) by omitting the words “the Arbitration Court”.
+
+</details>
+
+**Statutory power** means a power or right conferred by or under any Act or by or under the constitution or other instrument of incorporation, rules, or bylaws of any body corporate—
 
 - (a) To make any regulation, rule, bylaw, or order, or to give any notice or direction having force as subordinate legislation; or
 - (b) To exercise a statutory power of decision; or
 - (c) To require any person to do or refrain from doing any act or thing that, but for such requirement, he would not be required by law to do or refrain from doing; or
-- (d) To do any act or thing that would, but for such power or right, be a breach of the legal rights of any person:
+- (d) To do any act or thing that would, but for such power or right, be a breach of the legal rights of any person; or
+- (e) To make any investigation or inquiry into the rights, powers, privileges, immunities, duties, or liabilities of any person:
 
-“Statutory power of decision” means a power or right conferred by or under any Act to make a decision deciding or prescribing—
+<details><summary>Amendment history</summary>
+
+- Statutory power: amended, as from 7 October 1977, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by inserting the words “or by or under the constitution or other instrument of incorporation, rules, or bylaws of any body corporate”.
+- Statutory power: further amended, as from 7 October 1977, by section [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by inserting the word “or” and paragraph (e).
+
+</details>
+
+**Statutory power of decision** means a power or right conferred by or under any Act, or by or under the constitution or other instrument of incorporation, rules, or bylaws of any body corporate, to make a decision deciding or prescribing or affecting—
 
 - (a) The rights, powers, privileges, immunities, duties, or liabilities of any person; or
 - (b) The eligibility of any person to receive, or to continue to receive, a benefit or licence, whether he is legally entitled to it or not.
+
+<details><summary>Amendment history</summary>
+
+- Statutory power of decision: amended, as from 7 October 1977, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by substituting the words “, or by or under the constitution or other instrument of incorporation, rules, or bylaws of any body corporate, to make a decision deciding or prescribing or affecting” for the words “to make a decision describing or prescribing”.
+
+</details>
+
+<a id="DLM408355"></a>
+
+#### 3A Jurisdiction of Employment Court
+
+This Part of this Act is subject to the provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) relating to the jurisdiction of the Employment Court and High Court in respect of applications for review or proceedings for a writ or order of, or in the nature of, mandamus, prohibition, certiorari, or for a declaration or injunction against any body constituted by, or any person acting pursuant to, the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+<details><summary>Amendment history</summary>
+
+- Section 3A was inserted, as from 1 August 1987, by section 342 Labour Relations Act 1987 (1987 No 77).
+- Section 3A was substituted, as from 15 May 1991, by section 163 Employment Contracts Act 1991 (1991 No 22).
+- Section 3A was further substituted, as from 2 October 2000 by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Section 3A was amended, as from 1 December 2004, by section [72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) Employment Relations Amendment Act (No 2) 2004 (2004 No 86) by inserting the words “and High Court” after the words “Employment Court”. *See* section [73](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316478) of that Act for the transitional provisions.
+
+</details>
 
 <a id="DLM408360"></a>
 
 #### 4 Application for review
 
-(1) On an application by motion which may be called an application for review, the Supreme Court may, notwithstanding any right of appeal possessed by the applicant in relation to the subject-matter of the application, by order grant, in relation to the exercise, refusal to exercise, or proposed or purported exercise by any person of a statutory power, any relief that the applicant would be entitled to, in any one or more of the proceedings for a writ or order of or in the nature of mandamus, prohibition, or certiorari or for a declaration or injunction, against that person in any such proceedings.
+(1) On an application which may be called an application for review, the High Court may, notwithstanding any right of appeal possessed by the applicant in relation to the subject-matter of the application, by order grant, in relation to the exercise, refusal to exercise, or proposed or purported exercise by any person of a statutory power, any relief that the applicant would be entitled to, in any one or more of the proceedings for a writ or order of or in the nature of mandamus, prohibition, or certiorari or for a declaration or injunction, against that person in any such proceedings.
 
 (2) Where on an application for review the applicant is entitled to an order declaring that a decision made in the exercise of a statutory power of decision is unauthorised or otherwise invalid, the Court may, instead of making such a declaration, set aside the decision.
 
-(3) Where in any of the proceedings referred to in subsection (1) of this section the Court had, before the commencement of this Part of this Act, a discretion to refuse to grant relief on any grounds, it shall have the like discretion, on like grounds, to refuse to grant any relief on an application for review.
+(2A) Notwithstanding any rule of law to the contrary, it shall not be a bar to the grant of relief in proceedings for a writ or an order of or in the nature of certiorari or prohibition, or to the grant of relief on an application for review, that the person who has exercised, or is proposing to exercise, a statutory power was not under a duty to act judicially; but this subsection shall not be construed to enlarge or modify the grounds on which the Court may treat an applicant as being entitled to an order of or in the nature of certiorari or prohibition under the foregoing provisions of this section.
 
-(4) Subsection (3) of this section shall not apply to the discretion of the Court, before the commencement of this Part of this Act, to refuse to grant relief in any of the said proceedings on the ground that the relief should have been sought in any other of the said proceedings.
+(3) Where in any of the proceedings referred to in subsection [(1)](#DLM408360) of this section the Court had, before the commencement of this Part of this Act, a discretion to refuse to grant relief on any grounds, it shall have the like discretion, on like grounds, to refuse to grant any relief on an application for review.
 
-(5) Without limiting the generality of the foregoing provisions of this section, on an application for review in relation to the exercise, refusal to exercise, or purported exercise of a statutory power of decision the Court may direct any person whose act or omission is the subject-matter of the application to reconsider and determine, either generally or in respect of any specified matters, the whole or any part of any matter to which the application relates. In giving any such direction the Court shall—
+(4) Subsection [(3)](#DLM408360) of this section shall not apply to the discretion of the Court, before the commencement of this Part of this Act, to refuse to grant relief in any of the said proceedings on the ground that the relief should have been sought in any other of the said proceedings.
+
+(5) Without limiting the generality of the foregoing provisions of this section, on an application for review in relation to the exercise, refusal to exercise, or purported exercise of a statutory power of decision the Court if it is satisfied that the applicant is entitled to relief under subsection [(1)](#DLM408360) of this section, may, in addition to or instead of granting any other relief under the foregoing provisions of this section, direct any person whose act or omission is the subject-matter of the application to reconsider and determine, either generally or in respect of any specified matters, the whole or any part of any matter to which the application relates. In giving any such direction the Court shall—
 
 - (a) Advise the person of its reasons for so doing; and
 - (b) Give to him such directions as it thinks just as to the reconsideration or otherwise of the whole or any part of the matter that is referred back for reconsideration.
 
-(6) In reconsidering any matter referred back to him under subsection (5) of this section the person to whom it is so referred shall have regard to the Court’s reasons for giving the direction and to the Court’s directions.
+(5A) If the Court gives a direction under subsection [(5)](#DLM408360) of this section it may make any order that it could make by way of interim order under section [8](#DLM408368) of this Act, and that section shall apply accordingly, so far as it is applicable and with all necessary modifications.
+
+(5B) Where any matter is referred back to any person under subsection [(5)](#DLM408360) of this section, that person shall have jurisdiction to reconsider and determine the matter in accordance with the Court's direction notwithstanding anything in any other enactment.
+
+(5C) Where any matter is referred back to any person under subsection [(5)](#DLM408360) of this section, the act or omission that is to be reconsidered shall, subject to any interim order made by the Court under subsection [(5A)](#DLM408360) of this section, continue to have effect according to its tenor unless and until it is revoked or amended by that person.
+
+(6) In reconsidering any matter referred back to him under subsection [(5)](#DLM408360) of this section the person to whom it is so referred shall have regard to the Court's reasons for giving the direction and to the Court's directions.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 7 October 1977, by section [13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by omitting the words “by motion”.
+- Subsection (2A) was inserted, as from 7 October 1977, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
+- Subsection (5) was amended, as from 7 October 1977, by section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32) by substituting the words “if it is satisfied that the applicant is entitled to relief under subsection (1) of this section, may, in addition to or instead of granting any other relief under the foregoing provisions of this section,” for the word “may”.
+- Subsections (5A), (5B) and (5C) were inserted, as from 7 October 1977, by section [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
+
+</details>
 
 <a id="DLM408365"></a>
 
@@ -102,23 +155,87 @@ Where proceedings are commenced for a declaration or injunction, or both, whethe
 
 #### 8 Interim orders
 
-On an application for review, the Court may make such interim order as it thinks proper pending the final determination of the application.
+(1) Subject to subsection [(2)](#DLM408368) of this section, at any time before the final determination of an application for review, and on the application of any party, the Court may, if in its opinion it is necessary to do so for the purpose of preserving the position of the applicant, make an interim order for all or any of the following purposes:
+
+- (a) Prohibiting any respondent to the application for review from taking any further action that is or would be consequential on the exercise of the statutory power:
+- (b) Prohibiting or staying any proceedings, civil or criminal, in connection with any matter to which the application for review relates:
+- (c) Declaring any licence that has been revoked or suspended in the exercise of the statutory power, or that will expire by effluxion of time before the final determination of the application for review, to continue and, where necessary, to be deemed to have continued in force.
+
+(2) Where the Crown is the respondent (or one of the respondents) to the application for review the Court shall not have power to make any order against the Crown under paragraph [(a)](#DLM408368) or paragraph [(b)](#DLM408368) of this section; but, instead, in any such case the Court may, by interim order,—
+
+- (a) Declare that the Crown ought not to take any further action that is or would be consequential on the exercise of the statutory power:
+- (b) Declare that the Crown ought not to institute or continue with any proceedings, civil or criminal, in connection with any matter to which the application for review relates.
+
+(3) Any order under subsection [(1)](#DLM408368) or subsection [(2)](#DLM408368) of this section may be made subject to such terms and conditions as the Court thinks fit, and may be expressed to continue in force until the application for review is finally determined or until such other date, or the happening of such other event, as the Court may specify.
+
+<details><summary>Amendment history</summary>
+
+- This section was substituted, as from 7 October 1977, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
+
+</details>
 
 <a id="DLM408370"></a>
 
-#### 9 Sufficiency of application
+#### 9 Procedure
 
-(1) In an application for review it is sufficient if the applicant sets out in the motion the grounds on which he is seeking relief, and the nature of the relief sought, without specifying the proceedings referred to in subsection (1) of section 4 of this Act in which the claim would have been made before the commencement of this Part of this Act.
+(1) An application for review shall be made by motion accompanied by a statement of claim.
 
-(2) In an application for review, the person whose act or omission is the subject-matter of the application shall be cited as a party to the proceedings.
+(2) The statement of claim shall—
 
-(3) For the purposes of subsection (2) of this section, where the act or omission is that of any 2 or more persons acting together under a collective title, they shall be cited by their collective title.
+- (a) State the facts on which the applicant bases his claim to relief:
+- (b) State the grounds on which the applicant seeks relief:
+- (c) State the relief sought.
+
+(3) It shall not be necessary for the statement of claim to specify the proceedings referred to in section [4(1)](#DLM408360) of this Act in which the claim would have been made before the commencement of this Part of this Act.
+
+(4) The person whose act or omission is the subject-matter of the application for review, and, subject to any direction given by a Judge under section [10](#DLM408373) of this Act, every party to the proceedings (if any) in which any decision to which the application relates was made, shall be cited as a respondent.
+
+(4A) For the purposes of subsection [(4)](#DLM408370) of this section, where the act or omission is that of a Judge, Registrar, or presiding officer of any Court or tribunal,—
+
+- (a) That Court or tribunal, and not that Judge, Registrar, or presiding officer, shall be cited as a respondent; but
+- (b) That Judge, Registrar, or presiding officer may file, on behalf of that Court or tribunal, a statement of defence to the statement of claim.
+
+(5) For the purposes of subsection [(4)](#DLM408370) of this section, where the act or omission is that of any 2 or more persons acting together under a collective title, they shall be cited by their collective title.
+
+(6) Subject to any direction given by a Judge under section [10](#DLM408373) of this Act, every respondent to the application for review shall file a statement of his defence to the statement of claim.
+
+(7) Subject to this Part of this Act, the procedure in respect of any application for review shall be in accordance with rules of Court.
+
+<details><summary>Amendment history</summary>
+
+- This section was substituted, as from 7 October 1977, by section [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
+- Subsection (4A) was inserted, as from 15 August 1991, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) Judicature Amendment Act 1991 (1991 No 60).
+
+</details>
 
 <a id="DLM408373"></a>
 
-#### 10 Court may give directions as to filing of record
+#### 10 Powers of Judge to call conference and give directions
 
-On an application for review of a decision made in the exercise or purported exercise of a statutory power of decision, the Court may direct that the record of the proceedings in which the decision was made, or any part of the record, be filed in an office of the Court.
+(1) For the purpose of ensuring that any application or intended application for review may be determined in a convenient and expeditious manner, and that all matters in dispute may be effectively and completely determined, a Judge may at any time, either on the application of any party or intended party or without any such application, and on such terms as he thinks fit, direct the holding of a conference of parties or intended parties or their counsel presided over by a Judge.
+
+(2) At any such conference the Judge presiding may—
+
+- (a) Settle the issues to be determined:
+- (b) Direct what persons shall be cited, or need not be cited, as respondents to the application for review, or direct that the name of any party be added or struck out:
+- (c) Direct what parties shall be served:
+- (d) Direct by whom and within what time any statement of defence shall be filed:
+- (e) Require any party to make admissions in respect of questions of fact; and, if that party refuses to make an admission in respect of any such question, that party shall be liable to bear the costs of proving that question, unless the Judge by whom the application for review is finally determined is satisfied that the party's refusal was reasonable in all the circumstances, and accordingly orders otherwise in respect of those costs:
+- (f) Fix a time by which any affidavits or other documents shall be filed:
+- (g) Fix a time and place for the hearing of the application for review:
+- (h) Require further or better particulars of any facts, or of the grounds for relief, or of the relief sought, or of the grounds of defence, or of any other circumstances connected with the application for review:
+- (i) Require any party to make discovery of documents, or permit any party to administer interrogatories:
+- (j) In the case of an application for review of a decision made in the exercise of a statutory power of decision, determine whether the whole or any part of the record of the proceedings in which the decision was made should be filed in Court, and give such directions as he thinks fit as to its filing:
+- (k) Exercise any powers of direction or appointment vested in the Court or a Judge by its rules of Court in respect of originating applications:
+- (l) Give such consequential directions as may be necessary.
+
+(3) Notwithstanding any of the foregoing provisions of this section, a Judge may, at any time before the hearing of an application for review has been commenced, exercise any of the powers specified in subsection [(2)](#DLM408373) of this section without holding a conference under subsection [(1)](#DLM408373) of this section.
+
+<details><summary>Amendment history</summary>
+
+- This section was substituted, as from 7 October 1977, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
+
+</details>
 
 <a id="DLM408375"></a>
 
@@ -128,152 +245,62 @@ Any party to an application for review who is dissatisfied with any final or int
 
 <a id="DLM408376"></a>
 
-#### 12 Procedure
+#### 12
 
-Subject to the provisions of this Part of this Act, the procedure in respect of any application for review shall be in accordance with rules of Court.
+<details><summary>Amendment history</summary>
+
+- Section 12 was repealed, as from 7 October 1977, by section [13(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) Judicature Amendment Act 1977 (1977 No 32).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM408378"></a>
 
 #### 13 This Part to bind the Crown
 
-Subject to section 14 of this Act, this Part of this Act shall bind the Crown.
+Subject to section [14](#DLM408379) of this Act, this Part of this Act shall bind the Crown.
 
 <a id="DLM408379"></a>
 
 #### 14 Application of Crown Proceedings Act 1950
 
-(1) Section 2 of the Crown Proceedings Act 1950 is hereby amended by adding to the definition of the term “civil proceedings”, in subsection (1), the words “or proceedings by way of an application for review under Part I of the Judicature Amendment Act 1972 to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari”.
+(1) Section [2](../1950/54-crown-proceedings-act-1950.md#DLM261472) of the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) is hereby amended by adding to the definition of the term **civil proceedings**, in subsection [(1)](../1950/54-crown-proceedings-act-1950.md#DLM261472), the words “or proceedings by way of an application for review under Part I of the Judicature Amendment Act 1972 to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari”.
 
-(2) In its application to the Crown, this Part of this Act shall be read subject to the Crown Proceedings Act 1950, as amended by subsection (1) of this section.
+(2) In its application to the Crown, this Part of this Act shall be read subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), as amended by subsection [(1)](#DLM408379) of this section.
 
 <a id="DLM408380"></a>
 
 #### 15 Jurisdiction of Administrative Division
 
-Section 26 of the principal Act (as inserted by section 2 of the Judicature Amendment Act 1968) is hereby amended by inserting in paragraph (c) of subsection (1), after the word “injunctions”, the words “and such applications or classes of application to the Court for review under Part I of the Judicature Amendment Act 1972,”.
+*This section amended s [26(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act*.
 
 <a id="DLM408381"></a>
 
 #### 16 References in enactments
 
-Subject to sections 14 and 15 of this Act, every reference in any enactment (other than this Act), or in any regulation, to any of the proceedings referred to in subsection (1) of section 4 of this Act shall hereafter, unless the context otherwise requires, be read as including a reference to an application for review.
+Subject to sections [14](#DLM408379) and [15](#DLM408380) of this Act, every reference to any enactment (other than this Act), or in any regulation, to any of the proceedings referred to in subsection [(1)](#DLM408360) of section 4 of this Act shall hereafter, unless the context otherwise requires, be read as including a reference to an application for review.
 
 <a id="DLM408382"></a>
 
-## Part II Miscellaneous Amendments
+## Part 2 Miscellaneous amendments
 
 <a id="DLM408383"></a>
 
-#### 17 Judges of the Supreme Court
-
-(1) Section 4 of the principal Act (as inserted by section 4(1) of the Judicature Amendment Act 1957 and amended by section 2(1) of the Judicature Amendment Act 1969) is hereby further amended by omitting from subsection (1) the word “sixteen”, and substituting the expression “17”.
-
-(2) Section 3 of the Judicature Amendment Act 1970 is hereby amended as from the commencement of that Act by omitting from subsection (5) and also from subsection (7) the words “section 2”, and substituting in each case the words “section 3”.
-
-(3) Section 2 of the Judicature Amendment Act 1969 is hereby consequentially repealed.
+#### 17
 
 <a id="DLM408384"></a>
 
-#### 18 Supreme Court Districts abolished
-
-(1) All Supreme Court districts established pursuant to section 20 of the principal Act or any corresponding former enactment are hereby abolished.
-
-(2) The principal Act is hereby amended in the manner indicated in the First Schedule to this Act.
-
-(3) The Acts specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
-
-(4) This section shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
+#### 18
 
 <a id="DLM408385"></a>
 
-#### 19 Offices of the Supreme Court
-
-(1) Section 23a of the principal Act (as inserted by section 2(1) of the Judicature Amendment Act 1952) is hereby amended by inserting, after subsection (1), the following subsection:
-
-> (“(1a) Notwithstanding anything in the Chattels Transfer Act 1924, the Governor-General may direct in any notice under subsection (1) of this section that any office of the Court to which the notice relates is not to be an office in which instruments within the meaning of that Act may be filed.”
-
-(2) Section 23a (as so inserted) is hereby further amended by adding to subsection (2) the words “or revoke any direction given pursuant to subsection (1a) of this section”.
-
-(3) Section 5 of the Chattels Transfer Act 1924 (as amended by section 2 of the Chattels Transfer Amendment Act 1969, section 2 of the Chattels Transfer Amendment Act 1970, and section 18(3) of this Act) is hereby further amended by inserting in subsection (1), after the words “giving thereof”, the words “(other than a Supreme Court Office in respect of which a direction under subsection (1a) of section 23a of the Judicature Act 1908 is in force)”.
+#### 19
 
 <a id="DLM408386"></a>
 
-#### 20 Sheriffs and deputy sheriffs
-
-(1) The principal Act is hereby amended by repealing sections 29 to 31, and substituting the following section:
-
-> #### “29
->
-> (“(1) Every Registrar of the Supreme Court for the time being shall be a Sheriff for New Zealand.
->
-> (“(2) There may be appointed under the State Services Act 1962 in respect of any office of the Court one or more Deputy Sheriffs.
->
-> (“(3) Every Deputy Sheriff shall, in the absence of the Sheriff or when acting for the Sheriff, have the powers and privileges, duties and responsibilities of the Sheriff under this Act or any other enactment.”
-
-(2) Every person who at the commencement of this section holds office as Deputy Sheriff shall continue to hold that office as if he had been appointed pursuant to section 29 of the principal Act (as substituted by this section).
-
-(3) This section shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
+#### 20
 
 <a id="DLM408387"></a>
 
-#### 21 Costs where intervener or counsel assisting Court appears
-
-The principal Act is hereby amended by inserting, after section 99, the following section:
-
-> #### “99a
->
-> (“(1) Where the Attorney-General or Solicitor-General or any other person appears in any action or in any proceedings on any appeal and argues any question of law or of fact arising in the action or proceedings the Court may, subject to the provisions of any other Act, make such order as it thinks just—
->
-> - (“(a) As to the payment by any party to the action or proceedings of the costs incurred by the Attorney-General or the Solicitor-General in so doing; or
-> - (“(b) As to the payment by any party to the action or proceedings or out of public funds of the costs incurred by any other person in so doing; or
-> - (“(c) As to the payment by the Attorney-General or the Solicitor-General or that other person of any costs incurred by any of those parties by reason of his so doing.
->
-> (“(2) Where the Court makes an order pursuant to paragraph (b) of subsection (1) of this section the Registrar of the Court shall forward a copy of the order to the Secretary for Justice who shall make the payment out of money appropriated by Parliament for the purpose.”
-
-**SCHEDULES**
-
-<a id="LMS1140088"></a>
-
-## FIRST SCHEDULE Amendments of Principal Act Consequential on Abolition of Supreme Court Districts
-
-Section 18(2)
-
-| Section Amended | Amendment |
-| --- | --- |
-| Section 2 | By repealing the definition of the term “district”. |
-| Sections 20 to 22 | By repealing these sections. |
-| Section 23a (as inserted by section 2(1) of the Judicature Amendment Act 1952) | By omitting from subsection (1) the words “in any district”. |
-| By omitting from subsection (3) the words “in the same district”. |  |
-| Section 33 | By omitting the words “within his district”. |
-| Sections 43 to 46 | By repealing these sections. |
-| Section 52 | By omitting the words “each district”, and substituting the words “each place where an office of the Supreme Court is established”. |
-| Section 69 | By omitting from subsection (1) the words “the judicial district in which the alleged offence was committed or the accused was apprehended, or from the judicial district in which such sitting of the Court of Appeal takes place (or from some other judicial district if sufficient reason is shown to the Court),”, and substituting the words “such jury district as the Court directs”. |
-| Section 72 | By omitting from subsection (2) the words “within his district”. |
-
-<a id="LMS1140090"></a>
-
-## SECOND SCHEDULE Amendments of Other Acts Consequential on Abolition of Supreme Court Districts
-
-Section 18(3)
-
-| Enactment Amended | Amendment |
-| --- | --- |
-| 1908, No. 47—The Distress and Replevin Act 1908 (1957 Reprint, Vol. 4, p. 225) | By omitting from subsection (1) of section 15 the words “Sheriff’s district in which”, and substituting the words “Court whose office is nearest by the most convenient route to the place where”. |
-| By omitting from subsection (1) of section 17 the words “of the Sheriff’s district in which”, and substituting the words “by whom”. |  |
-| By omitting from the form in the Fifth Schedule the words “in your bailiwick”, and substituting the words “by you”. |  |
-| 1908, No. 90—The Juries Act 1908 (Reprinted 1965, Vol. 3, p. 1429) | By omitting from section 31 the words “Sheriff’s district shall procure and keep in his office, for every Court town at which sittings of the Supreme Court are held within such district”, and substituting the words “jury district shall procure and keep in his office”. |
-| By repealing sections 44 and 45. |  |
-| By omitting from section 86 the words “of every Sheriff’s district”. |  |
-| By omitting from section 88 the words “of the Sheriff’s district within which”, and substituting the words “at the place where”. |  |
-| 1910, No. 27—The Judicature Amendment Act 1910 (1957 Reprint, Vol. 6, p. 738) | By repealing section 2. |
-| 1912, No. 26—The Aged an Infirm Persons Protection Act 1912 (1957 Reprint, Vol. 1, p. 115) | By omitting from the form in the First Schedule and the form in the Second chedule the word “District”, and substituting in each case the word “at”. |
-| 1924, No. 49—The Chattels Transfer Act 1924 (Reprinted 1968, Vol. 2, p. 1447) | By repealing the third proviso to subsection (1) of section 5 (as amended by section 2 of the Chattels Transfer Amendment Act 1969 and section 2 of the Chattels Transfer Amendment Act 1970), and substituting the following proviso:<br>“Provided further that for the purpose of registration that part of New Zealand included in the Judicial District of Gisborne at the time of the abolition of that district by section 18(1) of the Judicature Amendment Act 1972 shall be deemed to be a separate provincial district:”. |
-| By repealing the proviso added to section 5 by section 2 of the Chattels Transfer Amendment Act 1969, and substituting the following proviso:<br>“Provided further that for the purpose of registration that part of New Zealand included in the Judicial District of Westland at the time of the abolition of that district by section 18(1) of the Judicature Amendment Act 1972 shall be deemed to be a separate provincial district:”. |  |
-| 1947, No. 16—The Magistrates’ Courts Act 1947 (1957 Reprint, Vol. 8, p. 647) | By omitting from subsection (4) of section 66 the words “in the district or registry of which the Magistrate’s Court aforesaid is situated”, and substituting the words “nearest to that Magistrate’s Court by the most convenient route or any such other office as may be prescribed”. |
-| By repealing subsection (1) of section 72, and substituting the following subsection:<br>(“(1) Every appeal to the Supreme Court shall be brought by notice of motion lodged with the Registrar of the Supreme Court whose office is nearest by the most convenient route to the Magistrate’s Court from which the appeal is made or with such other Registrar of the Supreme Court as may be prescribed.” |  |
-| 1950, No. 54—The Crown Proceedings Act 1950 (1957 Reprint, Vol. 3, p. 517) | By omitting from the forms numbered (2), (4), and (5) in the Third Schedule the words<br>“In the Supreme Court of New Zealand,<br>District,<br>Registry.<br>and substituting the words<br>“In the Supreme Court of New Zealand, at.” |
-| 1969, No. 52—The Administration Act 1969 | By omitting from subsection (1) of section 60 the words “the district of the Court”, and substituting the words “New Zealand”. |
-| By omitting from the form of *Certificate of Administration* in the First Schedule the word “District”, and substituting the word “at”. |  |
-| 1969, No. 71—The Chattels Transfer Amendment Act 1969 | By repealing section 2. |
-
-This Act is administered in the Department of Justice.
+#### 21
