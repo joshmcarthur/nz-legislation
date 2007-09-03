@@ -9,9 +9,11 @@ assent: "1994-06-29"
 
 # Arts Council of New Zealand Toi Aotearoa Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/19/en/1994-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 June 1994
+
+This Act is administered in the Ministry of Cultural Affairs.
 
 An Act—
 
@@ -36,32 +38,38 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Arts” includes all forms of creative and interpretative expression:
+**Arts** includes all forms of creative and interpretative expression
 
-“Arts Board” means the general arts board constituted under section 13 of this Act:
+**Arts Board** means the general arts board constituted under section [13](#DLM330616) of this Act
 
-“Arts boards” or “boards” means the Arts Board and Te Waka Toi:
+**Arts boards** or **boards** means the Arts Board and Te Waka Toi
 
-“Arts Council” or “Council” means the Arts Council of New Zealand Toi Aotearoa constituted under section 6 of this Act:
+**Arts Council** or **Council** means the Arts Council of New Zealand Toi Aotearoa constituted under section [6](#DLM330197) of this Act
 
-“Community arts” means projects undertaken within a local community—
+**Community arts** means projects undertaken within a local community—
 
 - (a) That may represent either a specific geographical area or defined communities of interest; and
 - (b) That allow for access and participation by the wider community,—
 
-and includes recreational arts:
+and includes recreational arts
 
-“Community arts council” means any council established under section 22 of this Act, or deemed to be so established under section 26 of this Act:
+**Community arts council** means any council established under section [22](#DLM330627) of this Act, or deemed to be so established under section [26](#DLM330635) of this Act
 
-“Community arts provider” means any body that is designated under section 20 of this Act:
+**Community arts provider** means any body that is designated under section [20](#DLM330625) of this Act
 
-“Minister” means the Minister of Cultural Affairs:
+**Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
-“Professional arts” means projects that provide significant income for those undertaking the projects:
+<details><summary>Amendment history</summary>
 
-“Projects” includes productions, individual art works, programmes involving individuals, companies or organisations, workshops and educational programmes, and other kinds of arts activities:
+- Minister: this definition was substituted, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
-“Te Waka Toi” means the Maori arts board constituted under section 13 of this Act.
+</details>
+
+**Professional arts** means projects that provide significant income for those undertaking the projects
+
+**Projects** includes productions, individual art works, programmes involving individuals, companies or organisations, workshops and educational programmes, and other kinds of arts activities
+
+**Te Waka Toi** means the Maori arts board constituted under section [13](#DLM330616) of this Act.
 
 <a id="DLM330193"></a>
 
@@ -89,17 +97,17 @@ In achieving the purpose of this Act, all persons exercising functions or powers
 
 - (a) Shall recognise the cultural diversity of the people of New Zealand; and
 - (b) Shall recognise in the arts the role of Maori as tangata whenua; and
-- (c) Shall recognise the arts of the Pacific Islands’ peoples of New Zealand; and
+- (c) Shall recognise the arts of the Pacific Islands' peoples of New Zealand; and
 - (d) Shall recognise and uphold the following principles:
   - (i) Participation, by supporting initiatives which encourage participation in the arts:
   - (ii) Access, by supporting the availability of projects of merit to communities or sections of the population that would otherwise not have access to them:
   - (iii) Excellence and innovation, by supporting activities of artistic and cultural significance which develop the creative potential of artists and art forms:
   - (iv) Professionalism, by maintaining and developing a professional arts infrastructure, both at national and community levels:
-  - (v) Advocacy, by promoting New Zealand’s arts and artists locally, nationally, and internationally.
+  - (v) Advocacy, by promoting New Zealand's arts and artists locally, nationally, and internationally.
 
 <a id="DLM330196"></a>
 
-## Part I Arts Council of New Zealand Toi Aotearoa
+## Part 1 Arts Council of New Zealand Toi Aotearoa
 
 <a id="DLM330197"></a>
 
@@ -107,11 +115,17 @@ In achieving the purpose of this Act, all persons exercising functions or powers
 
 (1) There is hereby constituted a national body for the arts to be called the Arts Council of New Zealand Toi Aotearoa.
 
-(2) The Arts Council shall be a body corporate with perpetual succession and a common seal, and, subject to this Act and to any other Act or rule of law, shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+(2) The Arts Council is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(3) The Arts Council shall be accountable to the Minister for the discharge of its statutory functions.
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Council except to the extent that this Act expressly provides otherwise.
 
-1992, No. 19, s. 6(2)
+[1992 No 19](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260203) s [6(2)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260224)
+
+<details><summary>Amendment history</summary>
+
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330199"></a>
 
@@ -122,7 +136,7 @@ In achieving the purpose of this Act, all persons exercising functions or powers
 - (a) To encourage, promote, and support the arts in New Zealand for the benefit of all New Zealanders:
 - (b) To recognise in the arts the role of Maori as tangata whenua:
 - (c) To promote the development of a New Zealand identity in the arts:
-- (d) To encourage, promote, and support the arts of the Pacific Islands’ peoples of New Zealand and the arts of the diverse cultures of New Zealand:
+- (d) To encourage, promote, and support the arts of the Pacific Islands' peoples of New Zealand and the arts of the diverse cultures of New Zealand:
 - (e) To determine the level of funding that should be available for allocation by each arts board:
 - (f) To deliver funding in accordance with the allocation decisions of the arts boards:
 - (g) To formulate policies for the direction of the arts boards:
@@ -133,48 +147,66 @@ In achieving the purpose of this Act, all persons exercising functions or powers
 
 (2) In performing its functions, the Arts Council shall have regard to the principles of this Act.
 
+(3) The Minister may not give a direction to the Council in relation to cultural matters.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM330601"></a>
 
 #### 8 Powers
 
-(1) The Council shall have all such powers as are reasonably necessary or expedient to enable it to perform its functions.
+(1) *\[Repealed\]*
 
-(2) Without limiting the generality of subsection (1) of this section, the Council shall have power—
+(2) Without limiting sections [16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the Council has power—
 
-- (a) To take such measures as it considers necessary to ensure that adequate funds are available for the performance of its functions:
-- (b) To receive any money paid to the Council by the Crown or by any other person or agency:
-- (c) To deliver funding in accordance with decisions made by the arts boards:
-- (d) To make extraordinary grants, awards, or loans of money:
-- (e) To enter into agreements with legally constituted bodies for the administration of grants:
-- (f) To make advances with or without security, at such rates of interest as it determines or free of interest:
-- (g) To guarantee, with or without security, advances made by any person to any other person or persons:
-- (h) To establish any endowments or create any trusts on such terms and conditions, and for such objects within the purposes of this Act, as the Council thinks fit, and appoint trustees in respect of any such endowments or trusts:
-- (i) To accept gifts, devises, and bequests made to the Council, whether on trust or otherwise, and to act as trustees of money or other property vested in the Council upon trust:
-- (j) To acquire, hold, lease, dispose of, or occupy any land, buildings, or real or personal property as the Council sees fit:
-- (k) To establish such reserves as the Council thinks appropriate.
+- (a) to deliver funding in accordance with decisions made by the arts boards:
+- (b) to establish any endowments or create any trusts on any terms and conditions, and for any objects within the purposes of this Act, that the Council thinks fit, and appoint trustees in respect of any of those endowments or trusts.
 
-(3) The Council shall establish regional offices to enable it to perform its functions.
+(3) *\[Repealed\]*
 
-(4) The Council may perform its functions and exercise its powers outside New Zealand for the benefit of New Zealand and New Zealanders.
+(4) *\[Repealed\]*
 
-(5) Any trustees appointed in respect of a trust established under subsection (2)(h) of this section shall keep accounts in such manner as will enable the Council to fulfil its obligations under section 41 of the Public Finance Act 1989.
+(5) Any trustees appointed in respect of a trust must keep accounts in a manner that will enable the Council to fulfil its obligations under section [154](../2004/115-crown-entities-act-2004.md#DLM330556) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (3) and (4) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (5) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330606"></a>
 
 #### 9 Membership
 
-(1) The Council shall consist of 7 persons appointed by the Minister.
+(1) The board of the Council consists of 7 persons.
 
-(2) One member of the Council shall be appointed as Chairperson by the Minister.
+(2) *\[Repealed\]*
 
 (3) In making appointments, the Minister shall have regard to—
 
 - (a) The recognition of Maori as tangata whenua; and
 - (b) The need for members of the Council to have between them a blend of knowledge of professional and community arts, management, financial and special skills, and knowledge appropriate to the functions of the Council, culturally diverse backgrounds, and rural and urban backgrounds.
 
+(3A) Subsection [(3)](#DLM330606) does not limit section [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
 (4) All Maori members of the Council shall be appointed after consultation with the Minister of Maori Affairs.
 
-(5) The Council shall from time to time publicly invite, in such manner as it determines, nominations of persons who wish to be appointed as members of the Council or either of the 2 boards or the South Pacific Arts Committee or for peer assessment purposes, and the Council shall at all times maintain a list of the names of the persons wishing to be so appointed which shall be open to public inspection at the Council’s offices during normal office hours.
+(5) The Council shall from time to time publicly invite, in such manner as it determines, nominations of persons who wish to be appointed as members of the Council or either of the 2 boards or the South Pacific Arts Committee or for peer assessment purposes, and the Council shall at all times maintain a list of the names of the persons wishing to be so appointed which shall be open to public inspection at the Council's offices during normal office hours.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (3A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330610"></a>
 
@@ -193,21 +225,40 @@ In achieving the purpose of this Act, all persons exercising functions or powers
 
 <a id="DLM330611"></a>
 
-#### 11 Annual report
+#### 11 Delegation of functions and powers by Council
 
-(1) The Council shall, as soon as practicable after the end of each financial year, furnish to the Minister a report on its operations for that financial year.
+(1) Subject to subsections [(3)](#DLM330611) and [(4)](#DLM330611), the Council may delegate any of its functions and powers to an arts board.
 
-(2) The Minister shall lay a copy of the report before the House of Representatives in accordance with section 44A of the Public Finance Act 1989.
+(2) In other respects, section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies.
+
+(3) Sections [74 to 76](../2004/115-crown-entities-act-2004.md#DLM330309) of that Act apply to a delegation under subclause [(1)](#DLM330653).
+
+(4) The Council may not delegate—
+
+- (a) the power to determine the level of funding that should be available for allocation by each arts board:
+- (b) any power to borrow money that it may have under section [160](../2004/115-crown-entities-act-2004.md#DLM330565) or section [162](../2004/115-crown-entities-act-2004.md#DLM330567) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Sections 11 and 12 were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330613"></a>
 
-#### 12 Further provisions applying to Council
+#### 12 Exemption from income tax
 
-The provisions set out in the First Schedule to this Act shall apply in respect of the Council.
+The Council is exempt from the payment of income tax.
+
+<details><summary>Amendment history</summary>
+
+- Sections 11 and 12 were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330615"></a>
 
-## Part II Arts Boards
+## Part 2 Arts boards
 
 <a id="DLM330616"></a>
 
@@ -225,7 +276,7 @@ There are hereby constituted 2 arts boards, of which one is to be called the Art
 - (b) To recognise in the arts the role of Maori as tangata whenua:
 - (c) To promote the development of a New Zealand identity in the arts:
 - (d) In the case of the Arts Board, to allocate funding for the arts, including—
-  - (i) Those of the Pacific Islands’ peoples of New Zealand through a South Pacific Arts Committee; and
+  - (i) Those of the Pacific Islands' peoples of New Zealand through a South Pacific Arts Committee; and
   - (ii) Those of the diverse cultures of New Zealand:
 - (e) In the case of Te Waka Toi, to allocate funding for Maori arts,—
 
@@ -239,18 +290,24 @@ and, for those purposes,—
 (2) The arts boards shall also—
 
 - (a) Make such inquiries, and provide the Council with such reports, in connection with any matter referred by the Council, as the Council directs:
-- (b) Perform such functions as may be delegated under clause of the First Schedule to this Act:
+- (b) Perform such functions as may be delegated under section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630):
 - (c) Keep the Arts Council fully informed of all activities in their area of responsibility:
 - (d) Co-operate fully with and assist the Arts Council and each other in the carrying out of their functions.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “under section 73 of the Crown Entities Act 2004” for the words “under clause 8 of Schedule 1 to this Act”.
+
+</details>
 
 <a id="DLM330619"></a>
 
 #### 15 Performance of functions
 
-In performing then-functions, the arts boards shall—
+In performing their functions, the arts boards shall—
 
 - (a) Have regard to the principles of this Act; and
-- (b) Comply with any directions of the Arts Council made under section 18 of this Act.
+- (b) Comply with any directions of the Arts Council made under section [18](#DLM330622) of this Act.
 
 <a id="DLM330620"></a>
 
@@ -287,11 +344,11 @@ The arts boards shall have all such powers as are reasonably necessary or expedi
 
 #### 19 Further provisions applying to arts boards
 
-The provisions set out in the First Schedule to this Act shall apply in respect of each arts board.
+The provisions set out in Schedule [1](#DLM330651) to this Act shall apply in respect of each arts board.
 
 <a id="DLM330624"></a>
 
-## Part III Community Arts Providers
+## Part 3 Community arts providers
 
 <a id="DLM330625"></a>
 
@@ -306,7 +363,7 @@ The provisions set out in the First Schedule to this Act shall apply in respect 
 
 (3) Each arts board shall maintain a formal register of designated community arts providers.
 
-(4) An arts board may, if satisfied that any designated community arts provider has not complied with, or is not performing according to, the guidelines set by the arts board, revoke the designation of any community arts provider after giving the community arts provider not less than 60 days’ written notice of its intention to do so.
+(4) An arts board may, if satisfied that any designated community arts provider has not complied with, or is not performing according to, the guidelines set by the arts board, revoke the designation of any community arts provider after giving the community arts provider not less than 60 days' written notice of its intention to do so.
 
 <a id="DLM330626"></a>
 
@@ -326,7 +383,7 @@ The provisions set out in the First Schedule to this Act shall apply in respect 
 
 (3) A community arts council may apply in writing to an arts board to be designated as a community arts provider.
 
-(4) An arts board may, if satisfied that any community arts council has not complied with, or is not performing according to, the guidelines set by the arts board, disestablish any community arts council after giving the council not less than 60 days’ written notice of its intention to do so.
+(4) An arts board may, if satisfied that any community arts council has not complied with, or is not performing according to, the guidelines set by the arts board, disestablish any community arts council after giving the council not less than 60 days' written notice of its intention to do so.
 
 <a id="DLM330628"></a>
 
@@ -334,8 +391,8 @@ The provisions set out in the First Schedule to this Act shall apply in respect 
 
 Where—
 
-- (a) The designation of any community arts provider is revoked under section 20(4) of this Act; or
-- (b) Any community arts council is disestablished under section 22(4) of this Act,—
+- (a) The designation of any community arts provider is revoked under section [20(4)](#DLM330625) of this Act; or
+- (b) Any community arts council is disestablished under section [22(4)](#DLM330627) of this Act,—
 
 all funds of the Arts Council that have been allocated to the community arts provider or community arts council and that have not been allocated to community arts projects shall be repaid to the Arts Council.
 
@@ -347,91 +404,109 @@ all funds of the Arts Council that have been allocated to the community arts pro
 
 (2) A local authority shall not be designated as an administrative local authority under this section unless it has consented in writing to the designation.
 
-(3) Any consent under subsection (2) of this section may be given on such terms and conditions as to the appointment of a local authority representative as a member of the council or otherwise, as the local authority thinks appropriate.
+(3) Any consent under subsection [(2)](#DLM330629) of this section may be given on such terms and conditions as to the appointment of a local authority representative as a member of the council or otherwise, as the local authority thinks appropriate.
 
 (4) The administrative local authority in respect of a community arts council shall provide reasonable administrative and secretarial services for that council.
 
-(5) Notwithstanding subsection (1) of this section, an administrative local authority may, instead of providing the services specified in that subsection for the council, make a reasonable grant to the council to enable the council itself to provide for such services.
+(5) Notwithstanding subsection [(1)](#DLM330629) of this section, an administrative local authority may, instead of providing the services specified in that subsection for the council, make a reasonable grant to the council to enable the council itself to provide for such services.
 
 (6) The administrative local authority may appoint representatives of any community arts council to attend and participate in any local authority meeting considering funding of the arts, and may consult any community arts council on any proposed local authority policies, facilities, or activities relating to the arts.
 
-(7) An arts board may from time to time revoke the designation of any administrative local authority in respect of a community arts council after giving the administrative local authority and the community arts council not less than 60 days’ written notice of its intention to do so.
+(7) An arts board may from time to time revoke the designation of any administrative local authority in respect of a community arts council after giving the administrative local authority and the community arts council not less than 60 days' written notice of its intention to do so.
 
-(8) An arts board shall revoke the designation of any administrative local authority in respect of a community arts council if requested to do so in writing by the administrative local authority, effective at the expiry of 3 months after the date of the administrative local authority’s request.
+(8) An arts board shall revoke the designation of any administrative local authority in respect of a community arts council if requested to do so in writing by the administrative local authority, effective at the expiry of 3 months after the date of the administrative local authority's request.
 
-(9) In this section, “local authority” means a territorial authority within the meaning of the Local Government Act 1974.
+(9) In this section, **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-1974, No. 67, ss. 36, 37
+1974 No 67 ss 36, 37
+
+<details><summary>Amendment history</summary>
+
+- Subsection (9) was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act for the savings and transitional provisions.
+
+</details>
 
 <a id="DLM330632"></a>
 
-## Part IV Miscellaneous Provisions
+## Part 4 Miscellaneous provisions
 
 <a id="DLM330633"></a>
 
 #### 25 Dissolution of Queen Elizabeth the Second Arts Council of New Zealand and other bodies
 
-(1) The following bodies are hereby dissolved:
+<details><summary>Amendment history</summary>
 
-- (a) The Queen Elizabeth the Second Arts Council of New Zealand referred to in section 3 of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974:
-- (b) The Council for Maori and South Pacific Arts established under section 25A of that Act:
-- (c) Every Regional Arts Council established under section 27 of that Act.
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) No member of any Council referred to in this section shall be entitled to compensation for loss of office resulting from the dissolution of that Council or the enactment of this Act.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330635"></a>
 
 #### 26 Transitional provision applying to community arts councils
 
-Every body that as at the commencement of this Act is designated under section 32 of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974 as a Community Arts Council shall be deemed to be a community arts council established under section 22 of this Act.
+<details><summary>Amendment history</summary>
+
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330637"></a>
 
 #### 27 Assets and liabilities
 
-On the commencement of this Act all assets and liabilities of the Queen Elizabeth the Second Arts Council of New Zealand shall become assets and liabilities of the Arts Council.
+<details><summary>Amendment history</summary>
+
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330639"></a>
 
 #### 28 Vesting of assets
 
-(1) On the commencement of this Act all real and personal property vested in the Queen Elizabeth the Second Arts Council of New Zealand shall vest in the Arts Council subject to all liabilities, charges, obligations, or trusts affecting that property.
+<details><summary>Amendment history</summary>
 
-(2) All money payable to the Queen Elizabeth the Second Arts Council of New Zealand shall become payable to the Arts Council.
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330641"></a>
 
 #### 29 Final accounts
 
-(1) As soon as practicable after the commencement of this Act, the Arts Council shall cause to be prepared final accounts of the Queen Elizabeth the Second Arts Council of New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) A copy of the final accounts, together with a copy of the report of the Audit Office on those accounts, shall be sent by the Arts Council to the Minister.
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) A copy of the final accounts, together with a copy of the report of the Audit Office on those accounts, shall be laid before the House of Representatives by the Minister as soon as practicable after their receipt by that Minister.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330643"></a>
 
 #### 30 Transitional provisions relating to employees
 
-(1) Notwithstanding any other provision of this Act or any provision of the State Sector Act 1988,—
+<details><summary>Amendment history</summary>
 
-- (a) On the commencement of this Act, every person who was, immediately before the commencement of this Act, employed by the Queen Elizabeth the Second Arts Council of New Zealand shall become a person employed by the Council; and
-- (b) The terms and conditions of employment of every person who, by virtue of paragraph (a) of this subsection, becomes a person employed by the Council shall, until varied or until a new contract of employment is entered into, be based on the employment contract that applied to that person immediately before the commencement of this Act in respect of that person’s employment with the Queen Elizabeth the Second Arts Council of New Zealand.
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) For the purposes of every enactment, law, award, determination, contract, and agreement at any time relating to the employment of a person who, by virtue of paragraph (a) of subsection (1) of this section, becomes a person employed by the Council,—
+</details>
 
-- (a) The contract of employment that applied immediately before the commencement of this Act in respect of that person’s employment with the Queen Elizabeth the Second Arts Council of New Zealand shall be deemed not to have been broken by that person having so become a person employed by the Council; and
-- (b) Any period recognised by the Queen Elizabeth the Second Arts Council of New Zealand as continuous service with the Queen Elizabeth the Second Arts Council of New Zealand shall be deemed to have been a period of continuous service with the Council.
-
-(3) No person who, by virtue of paragraph (a) of subsection (1) of this section, becomes a person employed by the Council shall be entitled to any payment, benefit, or compensation by reason only of that person having ceased to be a person employed by the Queen Elizabeth the Second Arts Council of New Zealand.
-
-1992, No. 19, s. 30
+*\[Repealed\]*
 
 <a id="DLM330645"></a>
 
-#### 31 New Zealand Authors’ Fund
+#### 31 New Zealand Authors' Fund
 
-There shall be a fund to be called the New Zealand Authors’ Fund to compensate New Zealand authors for the loss of royalty income incurred as a result of their books being made available through New Zealand libraries, to be administered by the Arts Council.
+There shall be a fund to be called the New Zealand Authors' Fund to compensate New Zealand authors for the loss of royalty income incurred as a result of their books being made available through New Zealand libraries, to be administered by the Arts Council.
 
 <a id="DLM330646"></a>
 
@@ -439,10 +514,10 @@ There shall be a fund to be called the New Zealand Authors’ Fund to compensate
 
 (1) No body shall be incorporated or registered under any other enactment, or in any other manner, under any of the following names:
 
-- (a) “Arts Council of New Zealand Toi Aotearoa”:
-- (b) “Arts Board”:
-- (c) “Queen Elizabeth II Arts Council”:
-- (d) “Te Waka Toi”.
+- (a) Arts Council of New Zealand Toi Aotearoa:
+- (b) Arts Board:
+- (c) Queen Elizabeth II Arts Council:
+- (d) Te Waka Toi.
 
 (2) No body other than a community arts council within the meaning of this Act shall be incorporated or registered under any other enactment, or in any other manner, under the name “community arts council”.
 
@@ -456,69 +531,79 @@ Every reference in any enactment or document to the Queen Elizabeth the Second A
 
 #### 34 Consequential amendments
 
-(1) The enactments specified in the Second Schedule to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+<details><summary>Amendment history</summary>
 
-(2) The Public Bodies Contracts Act 1959 is hereby amended by omitting from Part II of the First Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand, and inserting, in its appropriate alphabetical order, the following item:
+- Section 34 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-> “The Arts Council of New Zealand Toi Aotearoa
->
-> 1994, No. 19—The Arts Council of New Zealand Toi Aotearoa Act 1994.”
+</details>
 
-(3) The Local Authorities (Members’ Interests) Act 1968 is hereby amended by omitting from Part II of the First Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand, and inserting, in its appropriate alphabetical order, the following item:
-
-> “The Arts Council of New Zealand Toi Aotearoa
->
-> 1994, No. 19—The Arts Council of New Zealand Toi Aotearoa Act 1994.”
+*\[Repealed\]*
 
 <a id="DLM330650"></a>
 
 #### 35 Repeals
 
-The enactments specified in the Third Schedule to this Act are hereby repealed.
+The enactments specified in Schedule [3](#DLM331018) to this Act are hereby repealed.
 
-**SCHEDULES**
+<a id="DLM330651"></a>
 
-<a id="LMS1210302"></a>
+## Schedule 1 Provisions applying in respect of arts boards
 
-## FIRST SCHEDULE Provisions Applying in Respect of Arts Council and Arts Boards
+Sections [12](#DLM330613), [19](#DLM330623)
 
-Sections 12, 19
+<details><summary>Amendment history</summary>
+
+- This heading was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “Arts Council and”. The heading previously read “Provisions applying in respect of Arts Council and arts boards”.
+
+</details>
 
 <a id="DLM330653"></a>
 
 #### 1 Term of office
 
-(1) Every member of the Council or a board shall be appointed for a term not exceeding 3 years.
+(1) Every member of a board shall be appointed for a term not exceeding 3 years.
 
-(2) Every member of the Council or a board shall be eligible for reappointment from time to time.
+(2) Every member of a board shall be eligible for reappointment from time to time.
 
-(3) Where the term for which a member of the Council or a board has been appointed expires, that member, unless sooner vacating or removed from office under clause 2 of this Schedule, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+(3) Where the term for which a member of a board has been appointed expires, that member, unless sooner vacating or removed from office under clause [2](#DLM330655) of this Schedule, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) That member is reappointed; or
 - (b) A successor to that member is appointed; or
 - (c) That member is informed in writing by the Minister that that member is not to be reappointed and that a successor to that member is not to be appointed.
 
+<details><summary>Amendment history</summary>
+
+- Subclauses (1) to (3) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council or”.
+
+</details>
+
 <a id="DLM330655"></a>
 
 #### 2 Extraordinary vacancies
 
-(1) Any member of the Council or a board may at any time be removed from office by the Minister for disability affecting performance of duty, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
+(1) Any member of a board may at any time be removed from office by the Minister for disability affecting performance of duty, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
-(2) Any member of the Council or a board may at any time resign his or her office by giving written notice to that effect to the Minister.
+(2) Any member of a board may at any time resign his or her office by giving written notice to that effect to the Minister.
 
-(3) The Chairperson or any appointed member shall be deemed to have vacated his or her office with the Council or a board if he or she is absent from 3 consecutive meetings of that body without its leave.
+(3) The Chairperson or any appointed member shall be deemed to have vacated his or her office with a board if he or she is absent from 3 consecutive meetings of that body without its leave.
 
 (4) If the Chairperson or any appointed member dies or resigns, or is removed from office, or is deemed to have vacated his or her office, the vacancy thereby occurring shall be deemed to be an extraordinary vacancy.
 
-(5) The powers of the Council or a board shall not be affected by any vacancy in its membership.
+(5) The powers of a board shall not be affected by any vacancy in its membership.
 
 (6) Every person who is appointed to fill an extraordinary vacancy shall be appointed for the remainder of the term for which his or her predecessor was appointed.
+
+<details><summary>Amendment history</summary>
+
+- Subclauses (1) to (3) and (5) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council or”.
+
+</details>
 
 <a id="DLM330657"></a>
 
 #### 3 Deputy Chairperson
 
-(1) The Council and each board may from time to time appoint one of its members as Deputy Chairperson.
+(1) each board may from time to time appoint one of its members as Deputy Chairperson.
 
 (2) Unless the Deputy Chairperson sooner resigns from that office, or is appointed to be the Chairperson of the body, or vacates his or her office as a member of the body, he or she shall hold the office of Deputy Chairperson until the appointment of a successor in accordance with this clause, and shall be eligible for reappointment.
 
@@ -528,288 +613,368 @@ Sections 12, 19
 
 (5) No acts done by the Deputy Chairperson acting as the Chairperson shall in any proceedings be questioned on the grounds that the occasion for the Deputy Chairperson so acting had not arisen or had ceased.
 
-<a id="LMS1210299"></a>
+<details><summary>Amendment history</summary>
 
-#### 4 Fees and allowances of members of Council, boards, and committees
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “The Council and”.
 
-(1) There may be paid out of money appropriated by Parliament for the purpose to the members of the Council and each board and the members of any committee appointed under this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+</details>
 
-(2) Nothing in subclause (1) of this clause shall apply to any member of a community arts council or other designated community arts provider.
+<a id="DLM330659"></a>
+
+#### 4 Fees and allowances of members of boards and committees
+
+(1) There may be paid out of money appropriated by Parliament for the purpose to the members of each board and the members of any committee appointed under this Act remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the fees framework, and the provisions of that Act shall apply accordingly.
+
+(1A) For the purposes of subclause [(1)](#DLM330659), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+(2) Nothing in subclause [(1)](#DLM330659) of this clause shall apply to any member of a community arts council or other designated community arts provider.
+
+<details><summary>Amendment history</summary>
+
+- The heading to clause 4 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “boards” for the words “Council, boards,”.
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council and”.
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “fees framework” for the words “Fees and Travelling Allowances Act 1951”.
+- Subclause (1A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330664"></a>
 
 #### 5 Meetings
 
-(1) Meetings of the Council and boards shall be held at such times and places as each body or its Chairperson from time to time appoints, but the Council and boards shall meet at least once in each financial year.
+(1) Meetings of boards shall be held at such times and places as each body or its Chairperson from time to time appoints, but boards shall meet at least once in each financial year.
 
 (2) The Chairperson, or any 2 members, may at any time call a special meeting in accordance with subclause (3) of this clause.
 
-(3) Not less than 7 days’ notice of any special meeting, and of the business to be transacted at that meeting, shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at that meeting.
+(3) Not less than 7 days' notice of any special meeting, and of the business to be transacted at that meeting, shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at that meeting.
 
-(4) At any meeting of the Council or a board the quorum necessary for the transaction of business shall be 5 members.
+(4) At any meeting of a board the quorum necessary for the transaction of business shall be 5 members.
 
-(5) At all meetings of the Council or boards the Chairperson shall preside if he or she is present. If the Chairperson and the Deputy Chairperson are absent, the members present shall appoint one of their number to be chairperson of that meeting.
+(5) At all meetings of boards the Chairperson shall preside if he or she is present. If the Chairperson and the Deputy Chairperson are absent, the members present shall appoint one of their number to be chairperson of that meeting.
 
-(6) All questions arising at any meeting of the Council or boards shall be decided by a majority of the valid votes recorded thereon.
+(6) All questions arising at any meeting of a board shall be decided by a majority of the valid votes recorded thereon.
 
-(7) At any meeting of the Council or boards, the Chairperson or other person presiding shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
+(7) At any meeting of a board, the Chairperson or other person presiding shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
 
-(8) A resolution signed, or assented to by letter, facsimile transmission, telex, or other method of communication, by not less than 5 members shall have the same effect as a resolution duly passed at a meeting of the Council or board.
+(8) A resolution signed, or assented to by letter, facsimile transmission, telex, or other method of communication, by not less than 5 members shall have the same effect as a resolution duly passed at a meeting of the board.
 
-(9) Subject to the provisions of this Act, and of any rules made under clause 6 of this Schedule, each body may regulate its own procedure.
+(9) Subject to the provisions of this Act, and of any rules made under clause [6](#DLM330670) of this Schedule, each body may regulate its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council and” in both places they appeared.
+- Subclause (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council or”.
+- Subclause (5) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council or”.
+- Subclauses (6) and (7) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “a board” for the words “the Council or boards”.
+- Subclause (8) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “Council or”.
+
+</details>
 
 <a id="DLM330670"></a>
 
 #### 6 Rules
 
-(1) The Council may from time to time, by resolution, make, alter, or rescind any rules not inconsistent with this Act, for all or any of the following purposes:
-
-- (a) Prescribing the procedure to be followed at any meeting of the Council or committee of the Council:
-- (b) Providing for the custody of its property and the use of its common seal:
-- (c) Prescribing the duties of its officers and other employees:
-- (d) Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Council or of any committee thereof.
+(1) *\[Repealed\]*
 
 (2) A board may from time to time, by resolution, make, alter, or rescind any rules not inconsistent with this Act for all or any of the following purposes:
 
 - (a) Prescribing the procedure to be followed at any meeting of the board or committee of the board or community arts council:
 - (b) Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the board or of any committee thereof or of any community arts council.
 
+<details><summary>Amendment history</summary>
+
+- Subclause (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM330672"></a>
 
 #### 7 Committees
 
-(1) The Council or a board may from time to time, by resolution, appoint, alter, discharge, continue, or reconstitute any committee to advise the Council or a board on such matters relating to the Council’s or a board’s functions and powers as may be delegated to the committee under clause 8 of this Schedule.
+(1) a board may from time to time, by resolution, appoint, alter, discharge, continue, or reconstitute any committee to advise a board on such matters relating to a board's functions and powers as may be delegated to the committee under clause [8](#DLM330677) of this Schedule.
 
-(2) Every committee shall consist of such number of persons as the Council or the board thinks fit to enable the committee to carry out such functions and powers as may be delegated to the committee under clause 8 of this Schedule.
+(2) Every committee shall consist of such number of persons as the board thinks fit to enable the committee to carry out such functions and powers as may be delegated to the committee under clause [8](#DLM330677) of this Schedule.
 
-(3) Any person may be appointed to be a member of a committee, whether or not that person is a member of the Council or a board.
+(3) Any person may be appointed to be a member of a committee, whether or not that person is a member of a board.
 
-(4) Subject to this Act, to any rules made by the Council or a board, and to any direction given by the Council or a board, every committee may regulate its own procedure.
+(4) Subject to this Act, to any rules made by a board, and to any direction given by the Council or a board, every committee of the board may regulate its own procedure.
 
-<a id="LMS1210300"></a>
+<details><summary>Amendment history</summary>
 
-#### 8 Delegation of functions and powers
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council or” wherever they appeared.
+- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council's or”.
+- Subclauses (2) and (3) were amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “the Council or”.
+- Subclause (4) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(1) Subject to subclause (3) of this clause, the Council may from time to time, either generally or specifically, delegate any of its functions and powers to an arts board.
+</details>
 
-(2) Subject to subclause (3) of this clause, the Council or a board may from time to time, either generally or specifically, delegate any of its functions and powers to any of its committees or members or to any employee or employees of the Council, whether by name or as the holder or holders for the time being of any specified office or offices.
+<a id="DLM330677"></a>
 
-(3) The Council shall not delegate the following powers:
+#### 8 Delegation of functions and powers by boards
 
-- (a) The power of delegation conferred by subclause (1) or subclause (2) of this clause:
-- (b) The power to determine the level of funding that should be available for allocation by each arts board:
-- (c) The power to borrow money conferred by clause 20 of this Schedule:
-- (d) The power to make, alter, or rescind rules conferred by clause 6 of this Schedule.
+(1) A board may, either generally or specifically, delegate any of its functions and powers to any of its committees or members or to any employee or employees of the Council, whether by name or as the holder or holders for the time being of any specified office or offices.
 
-(4) Every delegation under this clause shall be in writing.
+(2) Every delegation under this clause must be in writing.
 
-(5) The Council or board exercising the power of delegation shall ensure that a copy of every delegation under this clause is kept at its office and is made available for inspection by any person.
+(3) The board exercising the power of delegation must ensure that a copy of every delegation under this clause is kept at its office and is made available for inspection by any person.
 
-(6) Any delegation under this section may be made to—
+(4) Any delegation under this clause may be made to—
 
-- (a) A specified person; or
-- (b) A person belonging to a specified class of persons; or
-- (c) The holder for the time being of a specified office or appointment; or
-- (d) The holder for the time being of an office or appointment of a specified class.
+- (a) a specified person; or
+- (b) a person belonging to a specified class of persons; or
+- (c) the holder for the time being of a specified office or appointment; or
+- (d) the holder for the time being of an office or appointment of a specified class.
 
-(7) Subject to any general or special directions given or conditions imposed by the Council or board, the committee or person to whom any such delegation is made may exercise or perform the delegated functions or powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+(5) Subject to any general or special directions given or conditions imposed by the board, the committee or person to whom a delegation is made may exercise or perform the delegated functions or powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
-(8) Every committee or person purporting to act pursuant to any delegation under this clause shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(6) Every committee or person purporting to act under any delegation under this clause must, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
-(9) Where the Council or board, or any delegate of the Council or board, uses a written document to inform any other person of action taken by the delegate, that document shall—
+(7) If the board, or any delegate of the board, uses a written document to inform any other person of action taken by the delegate, that document must—
 
-- (a) State that the action was taken by a delegate of the Council or the board, as the case may be; and
-- (b) Give the delegate’s name and office, or the name of the committee that acted pursuant to the delegation, as the case may be; and
-- (c) State that a copy of the instrument of delegation is available for inspection at the Council’s or board’s office, as the case may be.
+- (a) state that the action was taken by a delegate of the board; and
+- (b) give the delegate's name and office, or the name of the committee that acted pursuant to the delegation, as the case may be; and
+- (c) state that a copy of the instrument of delegation is available for inspection at the board's office.
 
-(10) Every delegation under this clause shall be revocable at will, but any such revocation shall not take effect until it is communicated to the delegate.
+(8) Every delegation under this clause is revocable at will, but any such revocation does not take effect until it is communicated to the delegate.
 
-(11) Until any such delegation is revoked, it shall continue in force according to its tenor, notwithstanding any change in the membership of the Council or the board or of any committee.
+(9) Until the delegation is revoked, it continues in force according to its tenor, despite any change in the membership of the board or of any committee.
 
-(12) No delegation under this clause shall prevent the performance or exercise of any function or power by the Council or the board which made the delegation.
+(10) No delegation under this clause prevents the performance or exercise of any function or power by the board that made the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM330679"></a>
 
 #### 9 Appointment of chief executive officer
 
-(1) The Council may from tune to time appoint a chief executive officer.
+<details><summary>Amendment history</summary>
 
-(2) The conditions of employment of the chief executive officer shall be determined from time to time by the Council.
+- Clauses 9 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The Council shall not, in determining terms and conditions under subclause (2) of this clause, agree to any conditions of employment for a chief executive officer of the Council without—
+</details>
 
-- (a) Consulting the State Services Commissioner; and
-- (b) Having regard to all recommendations the Commissioner makes to the Council about them within a reasonable time of being consulted.
+*\[Repealed\]*
 
 <a id="DLM330681"></a>
 
 #### 10 Appointment of other employees
 
-(1) The chief executive officer may appoint such employees, including employees on secondment from other organisations, as he or she thinks necessary for the efficient performance of the Council’s functions, and, subject to subclauses (3) and (4) of this clause, may negotiate the terms and conditions of employment of such employees.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the terms and conditions of employment, the chief executive officer may at any time terminate or suspend the employment of any of the Council’s employees.
+- Subclauses (3) and (4) were substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Clauses 9 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Before entering into any collective employment contract under the Employment Contracts Act 1991, the Council shall consult with the State Services Commissioner about the conditions of employment to be included in the collective employment contract.
+</details>
 
-(4) Where there is no collective employment contract, the Council shall consult with the State Services Commissioner from time to time about the conditions of employment applying generally to the employees of the Council.
+*\[Repealed\]*
 
 <a id="DLM330684"></a>
 
 #### 11 Personnel policy
 
-(1) The Council shall operate a personnel policy that complies with the principle of being a good employer.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this clause, a “good employer” is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- Clauses 9 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) Good and safe working conditions; and
-- (b) An equal employment opportunities programme; and
-- (c) The impartial selection of suitably qualified persons for appointment; and
-- (d) Recognition of—
-  - (i) The aims and aspirations of Maori; and
-  - (ii) The employment requirements of Maori; and
-  - (iii) The need for involvement of Maori as employees of the Council; and
-- (e) Opportunities for the enhancement of the abilities of individual employees; and
-- (f) Recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-- (g) Recognition of the employment requirements of women; and
-- (h) Recognition of the employment requirements of persons with disabilities.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330686"></a>
 
 #### 12 Equal employment opportunities
 
-(1) The Council shall—
+<details><summary>Amendment history</summary>
 
-- (a) Develop and publish in each year an equal employment opportunities programme; and
-- (b) Ensure in each year that the programme for that year is complied with and reported on within the Council’s annual report.
+- Clauses 9 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) For the purposes of this clause and clause 11 of this Schedule, an equal employment opportunities programme means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330688"></a>
 
 #### 13 Choice of procedure
 
-Where the circumstances giving rise to a personal grievance by a person employed by the Council are also such that that person would be entitled to make a complaint under the Human Rights Act 1993, that person may take one, but not both, of the following steps:
+<details><summary>Amendment history</summary>
 
-- (a) The person may invoke, in relation to those circumstances, the procedures applicable in relation to personal grievances under the Employment Contracts Act 1991 or the relevant award or agreement; or
-- (b) The person may make, in relation to those circumstances, a complaint under the Human Rights Act 1993.
+- Paragraph (a) was amended, as from 2 October 2000 by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24) by substituting the expression “Employment Relations Act 2000” for the expression “Employment Contracts Act 1991”.
+- Clause 13 was repealed, as from 1 December 2004, by section [72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477) Employment Relations Amendment Act (No 2) 2004 (2004 No 86). *See* section [73](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316478) of that Act for the transitional provisions.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330691"></a>
 
 #### 14 Superannuation or retiring allowances
 
-For the purpose of providing a superannuation fund or retiring allowances for its employees, the Council may from time to time pay sums by way of subsidy or contribution into any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330693"></a>
 
 #### 15 Application of certain Acts to members and employees
 
-Subject to clause 14 of this Schedule, no person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment under clause 9 or clause 10 of this Schedule.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330695"></a>
 
-#### 16 Council to be Crown entity for purposes of Public Finance Act 1989
+#### 16 Council to be Crown entity for purposes of [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-The Council shall be a Crown entity for the purposes of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM330697"></a>
 
 #### 17 Funds of Council
 
-The funds of the Council shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) All money appropriated by Parliament for the purposes of the Arts Council and paid to the Council for the purposes of the Arts Council; and
-- (b) All money allocated to the Council under section 116J(1)(a) of the Gaming and Lotteries Act 1977 (as substituted by section 3 of the Gaming and Lotteries Amendment Act 1987); and
-- (c) All money lawfully contributed, donated, or bequeathed to the Council or otherwise lawfully payable to it; and
-- (d) All money received by the Council by way of fees, rent, or otherwise in respect of any real or personal property vested in or controlled by the Council, or in respect of the performance or exercise of any of the functions or powers of the Council; and
-- (e) All money received by the Council from the sale or other disposal of any of its real or personal property; and
-- (f) All accumulations of income derived from any such money.
+- Paragraph (b) was amended, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51) by substituting the words “section 279 of the Gambling Act 2003” for the words “under section 116J(1)(a) of the Gaming and Lotteries Act 1977 (as substituted by section 3 of the Gaming and Lotteries Amendment Act 1987)”.
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331000"></a>
 
 #### 18 Bank accounts
 
-(1) The Council shall open at any bank or banks such accounts as are necessary for the exercise of its functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) All money received by the Council, or by any member or employee of the Council for the purposes of the Council, shall, as soon as practicable after it has been received, be paid into such bank accounts of the Council as the Council from time to time determines.
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The withdrawal or payment of money from any such accounts shall be authorised in such manner as the Council thinks fit.
+</details>
 
-(4) Any bank account of the Council shall be operated only by cheque or other instrument signed by a member or an officer of the Council authorised by the Council to do so, and shall be countersigned by another member or officer of the Council authorised to do so.
+*\[Repealed\]*
 
 <a id="DLM331002"></a>
 
 #### 19 Investment of money
 
-Subject to the terms of any trust or endowment, any money held by or on behalf of the Council and which is not immediately required for expenditure, may be invested in accordance with section 25 of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331004"></a>
 
 #### 20 Borrowing powers
 
-(1) The Council may, from time to time, borrow money from any bank by way of overdraft.
+<details><summary>Amendment history</summary>
 
-(2) Without prejudice to subclause (1) of this clause, the Council may, with the prior written approval of the Minister of Finance, borrow money by way of mortgage, debentures, bonds, or otherwise, and may mortgage or charge any of its real or personal property, whether present or future, in such manner as it thinks fit.
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331006"></a>
 
 #### 21 Unauthorised expenditure
 
-The Council may, in any financial year, expend any sum or sums not amounting in the aggregate to more than $4,000 for purposes not authorised by this Act.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331008"></a>
 
 #### 22 Audits
 
-The annual financial statements of the Council shall be audited by the Audit Office, which shall, for that purpose, have the same powers as it has under Part II of the Public Finance Act 1977.
+<details><summary>Amendment history</summary>
+
+- Clause 22 was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM331011"></a>
 
 #### 23 Exemption from income tax
 
-The Council shall be exempt from the payment of income tax.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1210301"></a>
+- Clauses 14 to 23 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-#### 24 Protection of persons acting under authority of Act
+</details>
 
-No person who does any act in pursuance or intended pursuance of any of the functions conferred on him or her by or under this Act shall be under any civil or criminal liability in respect of the act, whether on the ground of want of jurisdiction, or mistake of law or fact, or on any other ground, unless he or she has acted in bad faith or without reasonable care.
+*\[Repealed\]*
 
-<a id="LMS1210304"></a>
+<a id="DLM331013"></a>
 
-## SECOND SCHEDULE Enactments Amended
+#### 24 Protection of members of arts boards acting under authority of Act
 
-Section 34(1)
+(1) Sections [120 to 126](../2004/115-crown-entities-act-2004.md#DLM330372) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to a member or employee of an arts board who performs any functions in accordance with this Act, whether or not under a delegation from the Council, as if he or she were a member of a statutory entity.
+
+(2) However, section [121(1)(a)](../2004/115-crown-entities-act-2004.md#DLM330373) and [(3)(a)](../2004/115-crown-entities-act-2004.md#DLM330373) do not apply to a member of an arts board.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM331015"></a>
+
+## Schedule 2 Enactments amended
+
+Section [34(1)](#DLM330648)
 
 | Enactment | Amendment |
 | --- | --- |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By omitting from Part II of the First Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand. |
-| By inserting in Part II of the First Schedule, in their appropriate alphabetical order, the following items:<br>“The Arts Council of New Zealand Toi Aotearoa.<br>“The Arts Board.<br>“Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994.<br>“Te Waka Toi.<br>“The South Pacific Arts Committee.” |  |
-| 1977, No. 84—The Gaming and Lotteries Act 1977 | By repealing paragraph (a) of section 116J(1) (as enacted by section 3 of the Gaming and Lotteries Amendment Act 1987), and substituting the following paragraph:<br>- (“(a) The Arts Council of New Zealand Toi Aotearoa constituted under the Arts Council of New Zealand Toi Aotearoa Act 1994:”. |
-| 1983, No. 130—The Films Act 1983 | By omitting from Part II of the Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand. |
-| By inserting in Part II of the Schedule, in its appropriate alphabetical order, the following item:<br>“Arts Council of New Zealand Toi Aotearoa.” |  |
-| 1988, No. 20—The State Sector Act 1988 | By repealing so much of the Fifth Schedule as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
-| 1989, No. 44—The Public Finance Act 1989 | By repealing so much of the First Schedule as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
-| By omitting from the Fourth Schedule (as added by section 41 of the Public Finance Amendment Act 1992) the item relating to the Queen Elizabeth the Second Arts Council of New Zealand. |  |
-| By inserting in the Fourth Schedule (as so added), in its appropriate alphabetical order, the following item:<br>“Arts Council of New Zealand Toi Aotearoa.” |  |
-| By omitting from the Fifth Schedule (as added by section 41 of the Public Finance Amendment Act 1992) the item relating to the Queen Elizabeth the Second Arts Council of New Zealand. |  |
-| By inserting in the Fifth Schedule (as so added), in its appropriate alphabetical order, the following item:<br>“Arts Council of New Zealand Toi Aotearoa.” |  |
-| 1990, No. 126—The National Provident Fund Restructuring Act 1990 | By repealing so much of the Sixth Schedule as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
-| 1992, No. 142—The Public Finance Amendment Act 1992 | By repealing so much of the Second Schedule as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
+| 1975, No 9—The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (RS Vol 21, p 657) |  |
+| 1977, No 84—The Gaming and Lotteries Act 1977 | By repealing paragraph (a) of section 116J(1) (as enacted by section 3 of the Gaming and Lotteries Amendment Act 1987), and substituting the following paragraph:<br>- (a) The Arts Council of New Zealand Toi Aotearoa constituted under the Arts Council of New Zealand Toi Aotearoa Act 1994:. |
+| 1983, No 130—The Films Act 1983 | By omitting from Part 2 of the Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand.<br>By inserting in Part 2 of the Schedule, in its appropriate alphabetical order, the following item:<br>Arts Council of New Zealand Toi Aotearoa. |
+| 1988, No 20—The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) | By repealing so much of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
+| 1989, No 44—The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) |  |
+| 1990, No 126—The [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) | By repealing so much of Schedule [6](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226658) as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
+| 1992, No 142—The [Public Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) | By repealing so much of Schedule [2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) as relates to the Queen Elizabeth the Second Arts Council of New Zealand Act 1974. |
 
-<a id="LMS1210305"></a>
+<details><summary>Amendment history</summary>
 
-## THIRD SCHEDULE Enactments Repealed
+- Items relating to the Ombudsmen Act 1975 and the Public Finance Act 1989 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-Section 35
+</details>
 
-1974, No. 67—The Queen Elizabeth the Second Arts Council of New Zealand Act 1974. (R.S. Vol. 24, p. 685.)
+<a id="DLM331018"></a>
 
-1977, No. 170—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1977. (R.S. Vol. 24, p. 715.)
+## Schedule 3 Enactments repealed
 
-1978, No. 29—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978. (R.S. Vol. 24, p. 716.)
+Section [35](#DLM330650)
 
-1983, No. 89—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1983. (R.S. Vol. 24, p. 718.)
-
-1990, No. 13—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1990.
-
-This Act is administered in the Ministry of Cultural Affairs.
+- 1974, No 67—The Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (RS Vol 24, p 685.)
+- 1977, No 170—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1977. (RS Vol 24, p 715.)
+- 1978, No 29—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1978. (RS Vol 24, p 716.)
+- 1983, No 89—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1983. (RS Vol 24, p 718.)
+- 1990, No 13—The Queen Elizabeth the Second Arts Council of New Zealand Amendment Act 1990.
