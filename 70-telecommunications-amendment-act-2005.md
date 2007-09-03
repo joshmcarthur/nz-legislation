@@ -9,11 +9,9 @@ assent: "2005-05-16"
 
 # Telecommunications Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/70-telecommunications-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/70-telecommunications-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/70-telecommunications-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/70/en/2005-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/70-telecommunications-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/70-telecommunications-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/70-telecommunications-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/70/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 May 2005
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Telecommunications Amendment Act 2005.
 
-(2) In this Act, the Telecommunications Act 2001 is called “the principal Act”.
+(2) In this Act, the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) is called “the principal Act”.
 
 <a id="DLM348981"></a>
 
@@ -35,32 +33,32 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Interpretation
 
-(1) Section 5 of the principal Act is amended by repealing the definition of **existing works**, and substituting the following definition:
+(1) Section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the principal Act is amended by repealing the definition of **existing works**, and substituting the following definition:
 
-> “**existing works—**
+> **existing works**—
 >
-> - (“(a) means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; and
-> - (“(b) includes, for the purposes of subpart 2 of Part 4, any works relating to any conveyance that constitutes broadcasting under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
-> - (“(c) does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be”.
+> - (a) means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; and
+> - (b) includes, for the purposes of subpart 2 of Part 4, any works relating to any conveyance that constitutes broadcasting under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
+> - (c) does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be
 
-(2) Section 5 of the principal Act is amended by repealing the definition of **telecommunication**, and substituting the following definition:
+.
 
-> “**telecommunication—**
+(2) Section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the principal Act is amended by repealing the definition of **telecommunication**, and substituting the following definition:
+
+> **telecommunication**—
 >
-> - (“(a) means the conveyance by electromagnetic means from one device to another of any encrypted or nonencrypted sign, signal, impulse, writing, image, sound, instruction, information, or intelligence of any nature, whether for the information of any person using the device or not; and
-> - (“(b) for the purposes of subpart 2 of Part 4, includes any conveyance that constitutes broadcasting; but
-> - (“(c) for all other purposes, does not include any conveyance that constitutes broadcasting”.
+> - (a) means the conveyance by electromagnetic means from one device to another of any encrypted or non-encrypted sign, signal, impulse, writing, image, sound, instruction, information, or intelligence of any nature, whether for the information of any person using the device or not; and
+> - (b) for the purposes of subpart 2 of Part 4, includes any conveyance that constitutes broadcasting; but
+> - (c) for all other purposes, does not include any conveyance that constitutes broadcasting
+
+.
 
 <a id="DLM348987"></a>
 
 #### 4 Persons declared to be network operators
 
-Section 102(1) of the principal Act is amended by adding the words “and broadcasting markets”.
+Section [102(1)](../2001/103-telecommunications-act-2001.md#DLM127183) of the principal Act is amended by adding the words “and broadcasting markets”.
 
 **Legislative history**
 
 10 May 2005 Divided from Statutes Amendment Bill (No 4), third reading
-
-16 May 2005 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
