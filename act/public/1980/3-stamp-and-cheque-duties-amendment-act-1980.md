@@ -9,11 +9,13 @@ assent: "1980-07-04"
 
 # Stamp and Cheque Duties Amendment Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/3/en/1980-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/3-stamp-and-cheque-duties-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 4 July 1980
 
-An Act to amend the Stamp and Cheque Duties Act 1971
+This Act is administered in the Inland Revenue Department.
+
+An Act to amend the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728)
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
@@ -21,30 +23,22 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title, commencement, and application
 
-(1) This Act may be cited as the Stamp and Cheque Duties Amendment Act 1980, and shall be read together with and deemed part of the Stamp and Cheque Duties Act 1971 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the Stamp and Cheque Duties Amendment Act 1980, and shall be read together with and deemed part of the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) (hereinafter referred to as the principal Act).
 
-(2) This Act shall come into force on the 4th day of July 1980, and, subject to section 3 of this Act, shall apply to every bill of exchange made or drawn on or after that date.
+(2) This Act shall come into force on the 4th day of July 1980, and, subject to section [3](#DLM35687) of this Act, shall apply to every bill of exchange made or drawn on or after that date.
 
 <a id="DLM35686"></a>
 
 #### 2 Rate of cheque duty
 
-The principal Act is hereby amended by repealing section 78, and substituting the following section:
-
-> #### “78
->
-> (“(1) Cheque duty shall be computed at the rate of 5 cents per bill of exchange.
->
-> (“(2) Cheque duty prepaid on bill of exchange forms under section 81, section 82, or section 83 of this Act shall be computed at the rate of 5 cents per form.”
+*This section substituted section [78](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400677) of the principal Act.*
 
 <a id="DLM35687"></a>
 
 #### 3 Transitional provisions
 
-Section 2 of this Act shall not apply to—
+Section [2](#DLM35686) of this Act shall not apply to—
 
-- (a) Any bill of exchange form which, pursuant to section 81 of the principal Act, was supplied by a bank to a customer or procured on its own behalf before this Act came into force:
-- (b) Any bill of exchange form which, pursuant to section 82 of the principal Act, was printed for the use of a customer of the printer or on the printers’ own behalf before this Act came into force:
-- (c) Any bill of exchange form on which, pursuant to section 83 of the principal Act, cheque duty was paid before this Act came into force.
-
-This Act is administered in the Inland Revenue Department.
+- (a) Any bill of exchange form which, pursuant to section [81](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400698) of the principal Act, was supplied by a bank to a customer or procured on its own behalf before this Act came into force:
+- (b) Any bill of exchange form which, pursuant to section [82](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400800) of the principal Act, was printed for the use of a customer of the printer or on the printer's own behalf before this Act came into force;
+- (c) Any bill of exchange form on which, pursuant to section [83](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400802) of the principal Act, cheque duty was paid before this Act came into force.
