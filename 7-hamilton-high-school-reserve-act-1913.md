@@ -9,7 +9,7 @@ assent: "1913-11-07"
 
 # Hamilton High School Reserve Act 1913
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/local/1913/7/en/1913-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1913/7-hamilton-high-school-reserve-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/local/1913/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 November 1913
 
@@ -19,26 +19,26 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM38781"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Hamilton High School Reserve Act, 1913.
+This Act may be cited as the Hamilton High School Reserve Act 1913.
 
 <a id="DLM38782"></a>
 
-#### 2 Certain lands vested in Governors of Hamilton High School.
+#### 2 Certain lands vested in Governors of Hamilton High School
 
 The parcel of land described in the Schedule hereto, and being part of the Hamilton Domain lands, is hereby vested in the Board of Governors of the Hamilton High School for an estate in fee-simple for the purposes of the Hamilton High School.
 
 <a id="DLM38783"></a>
 
-#### 3 Unless certain conditions fulfilled, land to revert to Crown.
+#### 3 Unless certain conditions fulfilled, land to revert to Crown
 
-(1.) The Board of Governors of the said school shall have no power to sell or lease or mortgage any portion of the said lands.
+(1) The Board of Governors of the said school shall have no power to sell or lease or mortgage any portion of the said lands.
 
-(2.) Unless within seven years after the passing of this Act the said Board of Governors has erected buildings as approved by the Minister of Education on the said land for the purposes of the Hamilton High School, the Hamilton Domain Board may, by notice in writing delivered to the Chairman of such Board of Governors, resume possession of such land, and the land shall at the expiration of three months after the service of the said notice revert to the Crown and be subject to the provisions of the Public Reserves and Domains Act, 1908, and the Hamilton Domains Act, 1911.
+(2) Unless within seven years after the passing of this Act the said Board of Governors has erected buildings as approved by the Minister of Education on the said land for the purposes of the Hamilton High School, the Hamilton Domain Board may, by notice in writing delivered to the Chairman of such Board of Governors, resume possession of such land, and the land shall at the expiration of three months after the service of the said notice revert to the Crown and be subject to the provisions of the Public Reserves and Domains Act 1908, and the Hamilton Domains Act 1911.
 
 <a id="DLM38784"></a>
 
 ## Schedule
 
-ALL that piece or parcel of land, containing by admeasurement 10 acres and 11·3 perches, being Sections 13, 13A, 14, and 14A of the Hamilton West Town Belt.
+ALL that piece or parcel of land, containing by admeasurement 10 acres and 11.3 perches, being Sections 13, 13A, 14 and 14A of the Hamilton West Town Belt.
