@@ -9,11 +9,11 @@ assent: "1999-05-07"
 
 # Ombudsmen Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/44-ombudsmen-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/44-ombudsmen-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/44-ombudsmen-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/44/en/1999-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/44-ombudsmen-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/44-ombudsmen-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/44-ombudsmen-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 May 1999
 
-An Act to amend the Ombudsmen Act 1975
+An Act to amend the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,15 +21,10 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title
 
-This Act may be cited as the Ombudsmen Amendment Act 1999, and is part of the Ombudsmen Act 1975 (“the principal Act”).
+This Act may be cited as the Ombudsmen Amendment Act 1999, and is part of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (“the principal Act”).
 
 <a id="DLM24764"></a>
 
-#### 2 First Schedule amended
+#### 2 Schedule [1](../1975/9-ombudsmen-act-1975.md#DLM431204) amended
 
-Part I of the First Schedule of the principal Act is amended—
-
-- (a) By omitting the item “The Government Superannuation Fund Department.”:
-- (b) By omitting the item “The Office of Youth Affairs.”, and substituting the item “The Ministry of Youth Affairs.”
-
-This Act is administered in the Ministry of Justice.
+This section amended Part [1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the principal Act.
