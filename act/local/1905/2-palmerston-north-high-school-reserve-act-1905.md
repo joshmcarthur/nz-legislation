@@ -9,7 +9,7 @@ assent: "1905-09-07"
 
 # Palmerston North High School Reserve Act 1905
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/2/en/1905-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/2/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 September 1905
 
@@ -19,34 +19,34 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM29084"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-The Short Title of this Act is “The Palmerston North High School Reserve Act, 1905.”
+The Short Title of this Act is The Palmerston North High School Reserve Act 1905.
 
 <a id="DLM29085"></a>
 
-#### 2 Certain lands vested in Governors of Palmerston North High School.
+#### 2 Certain lands vested in Governors of Palmerston North High School
 
 The parcel of land described in the Schedule hereto is hereby vested in the Board of Governors of the Palmerston North High School for an estate in fee-simple for the purposes of the Palmerston North High School.
 
 <a id="DLM29086"></a>
 
-#### 3 Power to lease any portion of the land.
+#### 3 Power to lease any portion of the land
 
-(1.) The Board of Governors may from time to time lease any portion of the said land not immediately required for the purposes of the High School.
+(1) The Board of Governors may from time to time lease any portion of the said land not immediately required for the purposes of the High School.
 
-(2.) The provisions of “The Public Bodies’ Powers Act, 1887,” shall apply to every such lease.
+(2) The provisions of The Public Bodies' Powers Act 1887, shall apply to every such lease.
 
-(3.) The rents and profits of every such lease shall be applied by the Board towards the maintenance of the High School, and the improvement of the grounds thereof.
+(3) The rents and profits of every such lease shall be applied by the Board towards the maintenance of the High School, and the improvement of the grounds thereof.
 
 <a id="DLM29087"></a>
 
-#### 4 Repeal.
+#### 4 Repeal
 
-Section three and the Second Schedule of “The Palmerston North Reserves Act Amendment Act, 1901,” is hereby repealed.
+Section three and Schedule 2 of The Palmerston North Reserves Act Amendment Act 1901, is hereby repealed.
 
 <a id="DLM29088"></a>
 
 ## Schedule
 
-All that parcel of land, containing by admeasurement 10 acres and 9 perches, being Section No. 225 on the survey plan of the Township of Palmerston North.
+ALL that parcel of land, containing by admeasurement 10 acres and 9 perches, being Section No 225 on the survey plan of the Township of Palmerston North.
