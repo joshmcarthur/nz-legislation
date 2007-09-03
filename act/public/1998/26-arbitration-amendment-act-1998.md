@@ -9,11 +9,11 @@ assent: "1998-06-03"
 
 # Arbitration Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/26-arbitration-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/26-arbitration-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/26-arbitration-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/26/en/1998-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/26-arbitration-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/26-arbitration-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/26-arbitration-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/26/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 June 1998
 
-An Act to amend the Arbitration Act 1996
+An Act to amend the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,24 +21,18 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Arbitration Amendment Act 1998, and is part of the Arbitration Act 1996 (“the principal Act”).
+(1) This Act may be cited as the Arbitration Amendment Act 1998, and is part of the [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) (“the principal Act”).
 
 (2) This Act is deemed to have come into force on 1 July 1997.
 
 <a id="DLM426229"></a>
 
-#### 2 First Schedule amended
+#### 2 Schedule [1](../1996/99-arbitration-act-1996.md#DLM405711) amended
 
-Article 7(1) of the First Schedule of the principal Act is amended by omitting the expression “section 9”, and substituting the expression “section 11”.
+This section amended article [7(1)](../1996/99-arbitration-act-1996.md#DLM405725) of Schedule 1 of the principal Act.
 
 <a id="DLM426230"></a>
 
-#### 3 Fourth Schedule amended
+#### 3 Schedule [4](../1996/99-arbitration-act-1996.md#DLM405820) amended
 
-The Fourth Schedule of the principal Act is amended by omitting the item relating to the Evidence Amendment Act (No. 2) 1980, and substituting the following item:
-
-> “1980, No. 27—The Evidence Amendment Act (No. 2) 1980 (R.S. Vol. 28, p. 505)
->
-> By repealing the definitions of the terms ‘Court’ and ‘proceeding’ in section 2(1).”
-
-This Act is administered in the Ministry of Justice.
+This section amended Schedule [4](../1996/99-arbitration-act-1996.md#DLM405820) of the principal Act.
