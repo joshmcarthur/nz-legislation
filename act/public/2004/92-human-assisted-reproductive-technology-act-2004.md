@@ -9,11 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2004-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 November 2004
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,7 +25,7 @@ This Act is the Human Assisted Reproductive Technology Act 2004.
 
 #### 2 Commencement
 
-(1) Part 1, subpart 1 of Part 2, the provisions of section 67 (other than subsection (2)(c)(ii) to (v)), sections 68 to 75, the provisions of section 76(1), sections 77, 79 to 85, and 87, and Schedules 1 and 2 come into force on the day after the date on which this Act receives the Royal assent.
+(1) Part [1](#DLM319246), subpart [1](#DLM319309) of Part 2, the provisions of section [67](#DLM319397) (other than subsection [(2)(c)(ii) to (v)](#DLM319397)), sections [68 to 75](#DLM319398), the provisions of section [76(1)](#DLM319807), sections [77](#DLM319808), [79 to 85](#DLM319816), and [87](#DLM319830), and Schedules [1](#DLM319832) and [2](#DLM319833) come into force on the day after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on the expiry of 9 months after the date on which it receives the Royal assent.
 
@@ -59,7 +57,7 @@ All persons exercising powers or performing functions under this Act must be gui
 - (c) while all persons are affected by assisted reproductive procedures and established procedures, women, more than men, are directly and significantly affected by their application, and the health and well-being of women must be protected in the use of these procedures:
 - (d) no assisted reproductive procedure should be performed on an individual and no human reproductive research should be conducted on an individual unless the individual has made an informed choice and given informed consent:
 - (e) donor offspring should be made aware of their genetic origins and be able to access information about those origins:
-- (f) the needs, values, and beliefs of Māori should be considered and treated with respect:
+- (f) the needs, values, and beliefs of Maori should be considered and treated with respect:
 - (g) the different ethical, spiritual, and cultural perspectives in society should be considered and treated with respect.
 
 <a id="DLM319249"></a>
@@ -68,11 +66,11 @@ All persons exercising powers or performing functions under this Act must be gui
 
 In this Act, unless the context otherwise requires,—
 
-**advisory committee** means the committee established under section 32
+**advisory committee** means the committee established under section [32](#DLM319345)
 
-**approval**, in relation to the ethics committee, means an approval given by the ethics committee under section 19
+**approval**, in relation to the ethics committee, means an approval given by the ethics committee under section [19](#DLM319326)
 
-**assisted reproductive procedure or procedure**—
+**assisted reproductive procedure** or procedure—
 
 - (a) means a procedure performed for the purpose of assisting human reproduction that involves—
   - (i) the creation of an in vitro human embryo; or
@@ -81,14 +79,14 @@ In this Act, unless the context otherwise requires,—
   - (iv) the implantation into a human being of human gametes or human embryos; but
 - (b) does not include an established procedure
 
-**authorised person**—
+**authorised person** —
 
 - (a) means a person authorised in writing by the Director-General of Health to enter and inspect premises for the purposes of this Act; and
 - (b) includes the Director-General of Health
 
 **cloned embryo** means a human embryo that is a genetic copy (whether identical or not) of a living or dead human being, a still-born child, a human embryo, or a human foetus
 
-**Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 **donated cell** means the whole or part of an in vitro human gamete or other in vitro human cell that is donated for reproductive purposes
 
@@ -102,14 +100,14 @@ In this Act, unless the context otherwise requires,—
 
 **donor offspring**,—
 
-- (a) in relation to a donor, means a person formed from a donated embryo, or a donated cell, that is derived wholly or partly from the donor’s body; and
+- (a) in relation to a donor, means a person formed from a donated embryo, or a donated cell, that is derived wholly or partly from the donor's body; and
 - (b) in relation to a provider, means a person formed from a donated embryo or a donated cell used in a service performed or arranged by the provider
 
 **embryo** includes a zygote and a cell or a group of cells that has the capacity to develop into an individual; but does not include stem cells derived from an embryo
 
-**established procedure** means any procedure, treatment, or application declared to be an established procedure under section 6
+**established procedure** means any procedure, treatment, or application declared to be an established procedure under section [6](#DLM319306)
 
-**ethics committee** means the committee designated under section 27
+**ethics committee** means the committee designated under section [27](#DLM319336)
 
 **gamete** means—
 
@@ -118,7 +116,7 @@ In this Act, unless the context otherwise requires,—
   - (i) contains only 1 copy of all or most chromosomes; and
   - (ii) is capable of being used for reproductive purposes
 
-**guardian**, in relation to a donor offspring, means the donor offspring’s guardian within the meaning of the Guardianship Act 1968
+**guardian**, in relation to a donor offspring, means the donor offspring's guardian within the meaning of the Guardianship Act 1968
 
 **human reproductive research** means research that uses or creates a human gamete, a human embryo, or a hybrid embryo
 
@@ -130,7 +128,7 @@ In this Act, unless the context otherwise requires,—
 - (d) by transferring the nucleus of a human cell into a non-human egg or a non-human embryo; or
 - (e) by transferring the nucleus of a non-human cell into a human egg or a human embryo
 
-**identifying information**, in relation to any person, means that person’s name, address, or contact details; and includes any information that is likely to enable another person to ascertain that person’s name, address, or contact details
+**identifying information**, in relation to any person, means that person's name, address, or contact details; and includes any information that is likely to enable another person to ascertain that person's name, address, or contact details
 
 **implant** includes insert into and inject into
 
@@ -138,16 +136,16 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of Health
 
-**person responsible**, in relation to an activity approved by the ethics committee, means the person for the time being approved under section 20
+**person responsible**, in relation to an activity approved by the ethics committee, means the person for the time being approved under section [20](#DLM319327)
 
 **provider**—
 
 - (a) means a person who, in the course of a business (whether or not carried on with a view to making a profit), performs, or arranges the performance of, services in which donated embryos or donated cells are used; and
 - (b) includes a successor provider
 
-**Registrar-General** means the person for the time being appointed to that office under section 79(1) of the Births, Deaths, and Marriages Registration Act 1995
+**Registrar-General** means the person for the time being appointed to that office under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
-**still-born child** has the meaning given to it by section 2 of the Births, Deaths, and Marriages Registration Act 1995
+**still-born child** has the meaning given to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
 **successor provider** means the successor, receiver, or liquidator of any provider or successor provider
 
@@ -159,14 +157,14 @@ In this Act, unless the context otherwise requires,—
 
 #### 6 Procedures or treatments may be declared to be established procedures
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister given after advice tendered by the advisory committee, declare any of the following to be an established procedure for the purposes of the definition of **assisted reproductive procedure** in section 5:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister given after advice tendered by the advisory committee, declare any of the following to be an established procedure for the purposes of the definition of **assisted reproductive procedure** in section [5](#DLM319249):
 
 - (a) a medical, scientific, or technical procedure:
 - (b) a medical treatment:
 - (c) an application of a medical, scientific, or technical procedure:
 - (d) an application of a medical treatment.
 
-(2) In tendering advice to the Minister, under subsection (1), about a procedure or treatment, the advisory committee must provide the Minister with a report that sets out the following:
+(2) In tendering advice to the Minister, under subsection [(1)](#DLM319306), about a procedure or treatment, the advisory committee must provide the Minister with a report that sets out the following:
 
 - (a) information about the procedure or treatment:
 - (b) an assessment, drawn from published and peer reviewed research, of the known risks and benefits to health of the procedure or treatment:
@@ -174,7 +172,7 @@ In this Act, unless the context otherwise requires,—
 - (d) an ethical analysis of the procedure or treatment:
 - (e) advice as to whether, in its expert opinion, the Minister should recommend that the procedure or treatment be declared an established procedure.
 
-(3) Promptly after providing the Minister with a report under subsection (2), the chairperson of the advisory committee must ensure that the report is published on the Internet.
+(3) Promptly after providing the Minister with a report under subsection [(2)](#DLM319306), the chairperson of the advisory committee must ensure that the report is published on the Internet.
 
 <a id="DLM319307"></a>
 
@@ -194,11 +192,11 @@ This Act binds the Crown.
 
 #### 8 Prohibited actions
 
-(1) Every person commits an offence who takes an action described in Schedule 1.
+(1) Every person commits an offence who takes an action described in Schedule [1](#DLM319832).
 
-(2) Every person commits an offence who, knowing that an in vitro gamete, an in vitro embryo or an in vitro foetus, or an in vitro being has been formed by an action described in Schedule 1, imports into, or exports from, New Zealand that in vitro gamete, in vitro embryo, in vitro foetus, or in vitro being.
+(2) Every person commits an offence who, knowing that an in vitro gamete, an in vitro embryo or an in vitro foetus, or an in vitro being has been formed by an action described in Schedule [1](#DLM319832), imports into, or exports from, New Zealand that in vitro gamete, in vitro embryo, in vitro foetus, or in vitro being.
 
-(3) Every person commits an offence who, knowing that a gamete, an embryo or foetus, or a being has been formed by an action described in Schedule 1, possesses, without reasonable excuse, that gamete, embryo, foetus, or being.
+(3) Every person commits an offence who, knowing that a gamete, an embryo or foetus, or a being has been formed by an action described in Schedule [1](#DLM319832), possesses, without reasonable excuse, that gamete, embryo, foetus, or being.
 
 (4) A person who commits an offence against this section is liable on conviction on indictment to imprisonment for a term not exceeding 5 years or a fine not exceeding $200,000, or both.
 
@@ -217,16 +215,16 @@ This Act binds the Crown.
 - (c) possesses the embryo with a view to using it in human reproductive research or for reproductive purposes; or
 - (d) uses the embryo in human reproductive research or for reproductive purposes.
 
-(3) Every provider and every person responsible for an activity approved by the ethics committee commits an offence who fails to take all practicable steps to ensure that subsection (2) is not contravened.
+(3) Every provider and every person responsible for an activity approved by the ethics committee commits an offence who fails to take all practicable steps to ensure that subsection [(2)](#DLM319311) is not contravened.
 
 (4) For the purposes of this section, **specified day** means,—
 
 - (a) in relation to a human embryo, the 14th day after its formation (exclusive of any day during which the development of the embryo is suspended); and
 - (b) in relation to a hybrid embryo, the 14th day after its formation (exclusive of any day during which the development of the embryo is suspended) or the day on which the primitive streak appears, whichever is the earlier.
 
-(5) Every person who commits an offence against subsection (2) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
+(5) Every person who commits an offence against subsection [(2)](#DLM319311) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
 
-(6) Every person who commits an offence against subsection (3) is liable on summary conviction to a fine not exceeding $50,000.
+(6) Every person who commits an offence against subsection [(3)](#DLM319311) is liable on summary conviction to a fine not exceeding $50,000.
 
 <a id="DLM319313"></a>
 
@@ -274,7 +272,7 @@ This Act binds the Crown.
 
 (1) No person may give or receive, or agree to give or receive, valuable consideration for the supply of a human embryo or human gamete.
 
-(2) Every person commits an offence who contravenes subsection (1) and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(2) Every person commits an offence who contravenes subsection [(1)](#DLM319316) and is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
 
 <a id="DLM319317"></a>
 
@@ -282,11 +280,11 @@ This Act binds the Crown.
 
 (1) A surrogacy arrangement is not of itself illegal, but is not enforceable by or against any person.
 
-(2) Subsection (1) does not affect the Status of Children Amendment Act 1987.
+(2) Subsection [(1)](#DLM319317) does not affect the Status of Children Amendment Act 1987.
 
-(3) Every person commits an offence who gives or receives, or agrees to give or receive, valuable consideration for his or her participation, or for any other person’s participation, or for arranging any other person’s participation, in a surrogacy arrangement.
+(3) Every person commits an offence who gives or receives, or agrees to give or receive, valuable consideration for his or her participation, or for any other person's participation, or for arranging any other person's participation, in a surrogacy arrangement.
 
-(4) Subsection (3) does not apply to a payment—
+(4) Subsection [(3)](#DLM319317) does not apply to a payment—
 
 - (a) to the provider concerned for any reasonable and necessary expenses incurred for any of the following purposes:
   - (i) collecting, storing, transporting, or using a human embryo or human gamete:
@@ -295,20 +293,20 @@ This Act binds the Crown.
   - (iv) ovulation or pregnancy tests; or
 - (b) to a legal adviser for independent legal advice to the woman who is, or who might become, pregnant under the surrogacy arrangement.
 
-(5) Every person who commits an offence against subsection (3) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
+(5) Every person who commits an offence against subsection [(3)](#DLM319317) is liable on summary conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $100,000, or both.
 
 <a id="DLM319318"></a>
 
 #### 15 Advertising for illegal action prohibited
 
-(1) No person may, with the intention of obtaining responses from members of the public, publish, or arrange for any other person to publish, any material that invites persons to participate, or to inquire about opportunities for participating, in actions that are prohibited by section 8 or section 13 or section 14.
+(1) No person may, with the intention of obtaining responses from members of the public, publish, or arrange for any other person to publish, any material that invites persons to participate, or to inquire about opportunities for participating, in actions that are prohibited by section [8](#DLM319310) or section [13](#DLM319316) or section [14](#DLM319317).
 
-(2) For the purposes of subsection (1), **publish** means—
+(2) For the purposes of subsection [(1)](#DLM319318), **publish** means—
 
 - (a) insert in any newspaper or other periodical publication printed, published, or distributed in New Zealand; or
 - (b) send to any person, by post or otherwise; or
 - (c) deliver to any person or leave upon premises occupied by any person; or
-- (d) broadcast within the meaning of the Broadcasting Act 1989; or
+- (d) broadcast within the meaning of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364); or
 - (e) include in any film or video recording; or
 - (f) include in any disk for use with a computer; or
 - (g) disseminate by means of the Internet or any other electronic medium; or
@@ -316,7 +314,7 @@ This Act binds the Crown.
 - (i) display by way of a sign, notice, poster, or other means; or
 - (j) bring to the notice of the public in New Zealand in any other manner.
 
-(3) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500, or both.
+(3) Every person who commits an offence against subsection [(1)](#DLM319318) is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500, or both.
 
 <a id="DLM319320"></a>
 
@@ -330,7 +328,7 @@ This Act binds the Crown.
 
 (1) Every person commits an offence who performs an assisted reproductive procedure or conducts human reproductive research without the prior approval in writing of the ethics committee.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $50,000.
+(2) Every person who commits an offence against subsection [(1)](#DLM319322) is liable on summary conviction to a fine not exceeding $50,000.
 
 <a id="DLM319323"></a>
 
@@ -338,8 +336,8 @@ This Act binds the Crown.
 
 The person responsible for an activity approved by the ethics committee must ensure that the activity is undertaken in accordance with—
 
-- (a) any conditions imposed by the committee under section 19 or section 21; and
-- (b) any regulations made under section 76 that for the time being govern the activity.
+- (a) any conditions imposed by the committee under section [19](#DLM319326) or section [21](#DLM319328); and
+- (b) any regulations made under section [76](#DLM319807) that for the time being govern the activity.
 
 ### Matters to be considered and decided by ethics committee
 
@@ -393,9 +391,9 @@ The person responsible for an activity approved by the ethics committee must ens
 
 #### 20 Person responsible for activity
 
-(1) Before the ethics committee gives an approval for an activity, it must approve a person nominated under section 18(1)(d) as the person responsible for the activity to be undertaken under the approval.
+(1) Before the ethics committee gives an approval for an activity, it must approve a person nominated under section [18(1)(d)](#DLM319325) as the person responsible for the activity to be undertaken under the approval.
 
-(2) If, at any time, the person responsible for an activity undertaken under an approval is, for any reason, unable or unwilling to perform the person’s duties, the activity under the approval must be suspended until the ethics committee concerned approves, or 1 or more members of the committee authorised by the committee in that behalf approve, another person nominated by the agency that applied for that approval under section 18 as the person responsible for the activity.
+(2) If, at any time, the person responsible for an activity undertaken under an approval is, for any reason, unable or unwilling to perform the person's duties, the activity under the approval must be suspended until the ethics committee concerned approves, or 1 or more members of the committee authorised by the committee in that behalf approve, another person nominated by the agency that applied for that approval under section [18](#DLM319325) as the person responsible for the activity.
 
 (3) Before the ethics committee approves a person under this section, the committee must be satisfied that the person—
 
@@ -421,7 +419,7 @@ The person responsible for an activity approved by the ethics committee must ens
 
 (3) The ethics committee may change the approval at the request of the person responsible for the activity undertaken under the approval if it is satisfied that the change is consistent with relevant guidelines or relevant advice issued or given by the advisory committee before or after the date on which the approval was given.
 
-(4) In any case where the person responsible for the activity requests the ethics committee to exercise its power under subsection (1)(a), the power may be exercised by 1 or more members of the committee authorised by the committee in that behalf.
+(4) In any case where the person responsible for the activity requests the ethics committee to exercise its power under subsection [(1)(a)](#DLM319328), the power may be exercised by 1 or more members of the committee authorised by the committee in that behalf.
 
 (5) The ethics committee may not change the approval on its own initiative unless it has first—
 
@@ -439,25 +437,25 @@ The person responsible for an activity approved by the ethics committee must ens
 - (b) that the activity undertaken, or purportedly undertaken, under the approval—
   - (i) is inconsistent with any relevant guidelines and advice issued by the advisory committee on or before or after the date on which the approval was given; or
   - (ii) is inconsistent with the description set out in the application in which the approval was sought; or
-  - (iii) breaches or has breached this Act or regulations made under section 76; or
+  - (iii) breaches or has breached this Act or regulations made under section [76](#DLM319807); or
 - (c) that, since giving the approval, the ethics committee has become aware that the activity to which the approval relates poses a serious risk to human health and safety.
 
-(2) The ethics committee must cancel an approval so far as it relates to a kind of assisted reproductive procedure or human reproductive research that has become subject to a moratorium imposed under section 24.
+(2) The ethics committee must cancel an approval so far as it relates to a kind of assisted reproductive procedure or human reproductive research that has become subject to a moratorium imposed under section [24](#DLM319332).
 
-(3) The ethics committee may not cancel an approval under subsection (1) unless it has first—
+(3) The ethics committee may not cancel an approval under subsection [(1)](#DLM319329) unless it has first—
 
 - (a) informed the person responsible for the activity under the approval why it is considering cancelling the approval; and
 - (b) given that person a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
 
-(4) Before the ethics committee cancels an approval under subsection (2), it must endeavour to inform the person responsible for the activity of the forthcoming cancellation and of the date on which the cancellation is to take effect.
+(4) Before the ethics committee cancels an approval under subsection [(2)](#DLM319329), it must endeavour to inform the person responsible for the activity of the forthcoming cancellation and of the date on which the cancellation is to take effect.
 
 (5) If the ethics committee cancels an approval, it may give directions on how the activity affected by the cancellation is to be stopped.
 
-(6) Directions under subsection (5) may, without limitation, relate to the preservation, custody, or disposal of in vitro human gametes, in vitro human embryos, or in vitro hybrid embryos.
+(6) Directions under subsection [(5)](#DLM319329) may, without limitation, relate to the preservation, custody, or disposal of in vitro human gametes, in vitro human embryos, or in vitro hybrid embryos.
 
 (7) The ethics committee cancels an approval under this section by written notice given or sent to the person responsible for the activity to which the approval relates or to any other person who appears to be in charge of the activity.
 
-(8) A notice issued under subsection (7) takes effect according to its tenor and must—
+(8) A notice issued under subsection [(7)](#DLM319329) takes effect according to its tenor and must—
 
 - (a) state the date on which it takes effect (not being a date earlier than the date of the notice); and
 - (b) if the cancellation relates to only part of the approval, identify the part to which it relates.
@@ -469,7 +467,7 @@ The person responsible for an activity approved by the ethics committee must ens
 If the ethics committee cancels an approval, the person who, immediately before the cancellation, is the person responsible for the activity under the approval must—
 
 - (a) ensure that the activity is stopped; and
-- (b) comply with any directions given, under section 22(5), on how the activity is to be stopped.
+- (b) comply with any directions given, under section [22(5)](#DLM319329), on how the activity is to be stopped.
 
 ### Moratorium for particular forms of assisted reproductive procedure or human reproductive research
 
@@ -479,15 +477,15 @@ If the ethics committee cancels an approval, the person who, immediately before 
 
 (1) For the purpose of allowing time for the development of advice or guidelines, or both, about any kind of assisted reproductive procedure or human reproductive research, the Governor-General may, by Order in Council made on the recommendation of the Minister, declare a particular kind of assisted reproductive procedure or human reproductive research to be subject to a moratorium for a period not exceeding 18 months.
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, extend a moratorium imposed under subsection (1) for 1 further period not exceeding 18 months.
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, extend a moratorium imposed under subsection [(1)](#DLM319332) for 1 further period not exceeding 18 months.
 
-(3) After the imposition of a moratorium under subsection (1) on a form of assisted reproductive procedure or human reproductive research, the advisory committee must, by a date agreed with the Minister, provide the Minister with information, advice, and, if the committee thinks fit, recommendations on that form of procedure or research.
+(3) After the imposition of a moratorium under subsection [(1)](#DLM319332) on a form of assisted reproductive procedure or human reproductive research, the advisory committee must, by a date agreed with the Minister, provide the Minister with information, advice, and, if the committee thinks fit, recommendations on that form of procedure or research.
 
 <a id="DLM319333"></a>
 
 #### 25 Committee must not consider applications for approvals subject to moratorium
 
-During any time that a kind of assisted reproductive procedure or human reproductive research is subject to a moratorium imposed under section 24, the ethics committee must not consider or grant a request to approve a proposal for that form of procedure or research.
+During any time that a kind of assisted reproductive procedure or human reproductive research is subject to a moratorium imposed under section [24](#DLM319332), the ethics committee must not consider or grant a request to approve a proposal for that form of procedure or research.
 
 <a id="DLM319334"></a>
 
@@ -495,12 +493,12 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 
 (1) Every person commits an offence who performs an assisted reproductive procedure or conducts human reproductive research in the following circumstances:
 
-- (a) the procedure or research is at the time of its performance of a kind that is subject to a moratorium imposed under section 24(1); and
+- (a) the procedure or research is at the time of its performance of a kind that is subject to a moratorium imposed under section [24(1)](#DLM319332); and
 - (b) the ethics committee—
   - (i) has never given its approval for the procedure or research; or
   - (ii) has cancelled any approval previously given for the procedure or research.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
+(2) Every person who commits an offence against subsection [(1)](#DLM319334) is liable on summary conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $100,000, or both.
 
 ### Designation and functions of ethics committee
 
@@ -517,12 +515,12 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 
 (3) In designating a committee under this section, the Minister must ensure that the committee—
 
-- (a) complies in its composition with any applicable standard governing ethics committees determined by the national advisory committee appointed under section 16(1) of the New Zealand Public Health and Disability Act 2000; and
+- (a) complies in its composition with any applicable standard governing ethics committees determined by the national advisory committee appointed under section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
 - (b) includes—
   - (i) 1 or more members with expertise in assisted reproductive procedures; and
   - (ii) 1 or more members with expertise in human reproductive research.
 
-(4) The committee designated under this section is subject to any applicable ethical standards determined by the national advisory committee appointed under section 16(1) of the New Zealand Public Health and Disability Act 2000.
+(4) The committee designated under this section is subject to any applicable ethical standards determined by the national advisory committee appointed under section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
 
 (5) Each meeting of the ethics committee may be attended by the chairperson of the advisory committee or a member of the advisory committee nominated by the chairperson for the meeting, but a person attending under this subsection is not a member of the ethics committee.
 
@@ -533,7 +531,7 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 
 (7) Each member of the ethics committee established for the purposes of this section is appointed on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
 
-(8) In order to meet the requirements of subsection (3), the Minister may appoint 1 or more additional members to a committee, being a committee established for another purpose, on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
+(8) In order to meet the requirements of subsection [(3)](#DLM319336), the Minister may appoint 1 or more additional members to a committee, being a committee established for another purpose, on any terms and conditions (including terms and conditions as to remuneration and travelling allowances and expenses) that the Minister determines by written notice to the member.
 
 (9) A change in the membership of the committee designated under this section does not affect its designation.
 
@@ -545,7 +543,7 @@ During any time that a kind of assisted reproductive procedure or human reproduc
 
 - (a) to consider and determine applications for approvals for the performance of assisted reproductive procedures or the conduct of human reproductive research:
 - (b) to keep under review any approvals previously given and, without limitation, to monitor the progress of any assisted reproductive procedures performed or any human reproductive research conducted under current approvals:
-- (c) to liaise with the advisory committee on general and specific matters relating to assisted reproductive procedures and human reproductive research and, without limitation, to forward to the advisory committee reports received under section 19(5) together with any comments or requests for advice that the ethics committee considers appropriate:
+- (c) to liaise with the advisory committee on general and specific matters relating to assisted reproductive procedures and human reproductive research and, without limitation, to forward to the advisory committee reports received under section [19(5)](#DLM319326) together with any comments or requests for advice that the ethics committee considers appropriate:
 - (d) to consult with any persons who, in the opinion of the committee, are able to assist it to perform its functions:
 - (e) any other functions that the Minister assigns to the committee by written notice.
 
@@ -574,12 +572,12 @@ As soon as practicable after the ethics committee grants an approval, it must gi
 
 #### 31 Information about ethics committee must be made public
 
-(1) As soon as practicable after giving a notice of the kind specified in subsection (2), the Minister must present a copy of the notice to the House of Representatives.
+(1) As soon as practicable after giving a notice of the kind specified in subsection [(2)](#DLM319342), the Minister must present a copy of the notice to the House of Representatives.
 
 (2) The kinds of notice are as follows:
 
-- (a) a notice designating the ethics committee under section 27:
-- (b) a notice assigning a function to an ethics committee under section 28(1)(e).
+- (a) a notice designating the ethics committee under section [27](#DLM319336):
+- (b) a notice assigning a function to an ethics committee under section [28(1)(e)](#DLM319337).
 
 (3) In every annual report of the Ministry of Health, the Ministry must publish—
 
@@ -615,7 +613,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
 
 #### 34 Appointment of members
 
-(1) The Minister may appoint any person to be a member or chairperson of the advisory committee and must, before doing so, consult any persons who, in the Minister’s opinion, are able to provide advice on prospective appointees who have the required expertise and the ability to reflect relevant perspectives and concerns, including, without limitation, the perspectives and concerns of women.
+(1) The Minister may appoint any person to be a member or chairperson of the advisory committee and must, before doing so, consult any persons who, in the Minister's opinion, are able to provide advice on prospective appointees who have the required expertise and the ability to reflect relevant perspectives and concerns, including, without limitation, the perspectives and concerns of women.
 
 (2) The Minister may, by written notice, terminate the appointment of a member or chairperson of the advisory committee.
 
@@ -626,18 +624,18 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (a) 1 or more members with expertise in assisted reproductive procedures; and
 - (b) 1 or more members with expertise in human reproductive research; and
 - (c) 1 or more members with expertise in ethics; and
-- (d) 1 or more Māori members with expertise in Māori customary values and practice and the ability to articulate issues from a Māori perspective; and
+- (d) 1 or more Maori members with expertise in Maori customary values and practice and the ability to articulate issues from a Maori perspective; and
 - (e) 1 or more members with the ability to articulate issues from a consumer perspective; and
 - (f) 1 or more members with expertise in relevant areas of the law; and
 - (g) 1 or more members with the ability to articulate the interests of children.
 
-(5) Any person appointed by virtue of subsection (4)(g) must at the time of his or her appointment hold the office of Children’s Commissioner or be a representative or employee of the person who holds that office.
+(5) Any person appointed by virtue of subsection [(4)(g)](#DLM319347) must at the time of his or her appointment hold the office of Children's Commissioner or be a representative or employee of the person who holds that office.
 
 (6) At least half the members of the advisory committee must be laypersons.
 
-(7) For the purposes of subsection (6), a layperson is a person who, at no time during the person’s membership of the advisory committee or in the 3 years before becoming a member of the committee,—
+(7) For the purposes of subsection [(6)](#DLM319347), a layperson is a person who, at no time during the person's membership of the advisory committee or in the 3 years before becoming a member of the committee,—
 
-- (a) is a health practitioner within the meaning of the Health Practitioners Competence Assurance Act 2003; or
+- (a) is a health practitioner within the meaning of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311); or
 - (b) is involved in health research; or
 - (c) is employed by or associated with, or has a pecuniary interest in, a provider.
 
@@ -650,15 +648,15 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (a) to issue guidelines and advice to the ethics committee on any matter relating to any kind of assisted reproductive procedure or human reproductive research and to keep such guidelines and advice under review:
 - (b) to provide the Minister with advice on aspects of, or issues arising out of, kinds of assisted reproductive procedure or human reproductive research and, without limitation, advice as to whether—
   - (i) this Act or another enactment should be amended to prohibit or provide for any kind of assisted reproductive procedure or human reproductive research:
-  - (ii) on the basis of the information, assessment, advice, and ethical analysis required under section 6(2)(a) to (d), any kind of procedure or treatment should be declared an established procedure:
+  - (ii) on the basis of the information, assessment, advice, and ethical analysis required under section [6(2)(a) to (d)](#DLM319306), any kind of procedure or treatment should be declared an established procedure:
   - (iii) any established procedure should be modified or should cease to be an established procedure:
   - (iv) a moratorium should be imposed on any kind of assisted reproductive procedure or human reproductive research:
-  - (v) regulations should be made under section 76 to regulate the performance of any kind of assisted reproductive procedure or the conduct of any kind of human reproductive research:
+  - (v) regulations should be made under section [76](#DLM319807) to regulate the performance of any kind of assisted reproductive procedure or the conduct of any kind of human reproductive research:
 - (c) to liaise with the ethics committee on general and specific matters relating to assisted reproductive procedures or human reproductive research:
 - (d) to consult with any persons who, in the opinion of the advisory committee, are able to assist it to perform its functions:
 - (e) any other function that the Minister assigns to the advisory committee by written notice.
 
-(2) For the purposes of performing its functions under subsection (1), the advisory committee must monitor—
+(2) For the purposes of performing its functions under subsection [(1)](#DLM319348), the advisory committee must monitor—
 
 - (a) the application, and health outcomes, of assisted reproductive procedures and established procedures; and
 - (b) developments in human reproductive research.
@@ -684,7 +682,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
   - (i) the date and subject matter of the guidelines; and
   - (ii) the Internet website on which they are published.
 
-(3) As soon as practicable after receiving a copy of guidelines under subsection (2)(a), the Minister must present a copy of those guidelines to the House of Representatives.
+(3) As soon as practicable after receiving a copy of guidelines under subsection [(2)(a)](#DLM319350), the Minister must present a copy of those guidelines to the House of Representatives.
 
 (4) The Director-General of Health must ensure that there are—
 
@@ -705,7 +703,7 @@ The Minister must establish a committee to be known as the Advisory Committee on
 - (f) requirements for informed consent:
 - (g) the import into, or export from, New Zealand of in vitro human gametes or in vitro human embryos.
 
-(2) In subsection (1)(e), **hybrid embryo** does not include a mixture of animal and human gametes that has been prepared for any diagnostic test.
+(2) In subsection [(1)(e)](#DLM319351), **hybrid embryo** does not include a mixture of animal and human gametes that has been prepared for any diagnostic test.
 
 <a id="DLM319353"></a>
 
@@ -726,7 +724,7 @@ The advisory committee must, within time frames agreed with the Minister, provid
 
 (1) This section applies to advice that—
 
-- (a) is given under section 37 or section 38; or
+- (a) is given under section [37](#DLM319351) or section [38](#DLM319353); or
 - (b) although not given under those sections, is of significant public interest but is not required as a matter of urgency.
 
 (2) The advisory committee may give advice to which this section applies only after it has,—
@@ -734,20 +732,20 @@ The advisory committee must, within time frames agreed with the Minister, provid
 - (a) on the basis of a discussion paper or an outline of the proposed advice, given interested parties and members of the public a reasonable opportunity to make submissions; and
 - (b) taken any such submissions into account.
 
-(3) For the purposes of subsection (1)(b), advice is not required as a matter of urgency if it relates to the question whether or not a treatment or procedure should be declared to be an established procedure.
+(3) For the purposes of subsection [(1)(b)](#DLM319354), advice is not required as a matter of urgency if it relates to the question whether or not a treatment or procedure should be declared to be an established procedure.
 
 <a id="DLM319355"></a>
 
 #### 40 Public meetings on proposed significant advice
 
-(1) If, in the opinion of the advisory committee, a significant number of persons wish to make oral submissions on a proposal to give advice of the kind to which section 39 applies, the advisory committee must hold as many meetings as are required to enable those submissions to be made.
+(1) If, in the opinion of the advisory committee, a significant number of persons wish to make oral submissions on a proposal to give advice of the kind to which section [39](#DLM319354) applies, the advisory committee must hold as many meetings as are required to enable those submissions to be made.
 
 (2) The advisory committee must—
 
-- (a) notify the persons who wish to make oral submissions of the time and place of any meeting to be held under subsection (1); and
+- (a) notify the persons who wish to make oral submissions of the time and place of any meeting to be held under subsection [(1)](#DLM319355); and
 - (b) publish a notice on the Internet and in any other publication the committee thinks appropriate that states the time, place, and purpose of any such meeting and that it will be held in public.
 
-(3) A meeting held under subsection (1) must be held in public.
+(3) A meeting held under subsection [(1)](#DLM319355) must be held in public.
 
 <a id="DLM319356"></a>
 
@@ -767,21 +765,21 @@ The advisory committee must, within time frames agreed with the Minister, provid
 
 #### 42 Information about advisory committees to be made public
 
-(1) As soon as practicable after giving a notice of the kind specified in subsection (2), the Minister must present a copy of the notice to the House of Representatives.
+(1) As soon as practicable after giving a notice of the kind specified in subsection [(2)](#DLM319358), the Minister must present a copy of the notice to the House of Representatives.
 
 (2) The kinds of notice are as follows:
 
-- (a) a notice appointing a member or chairperson of the advisory committee under section 34(1):
-- (b) a notice terminating the appointment of a member of the advisory committee under section 34(2):
-- (c) a notice assigning a function to the advisory committee under section 35(1)(e):
-- (d) a notice giving directions as to the procedure of the advisory committee under section 33(1)(b).
+- (a) a notice appointing a member or chairperson of the advisory committee under section [34(1)](#DLM319347):
+- (b) a notice terminating the appointment of a member of the advisory committee under section [34(2)](#DLM319347):
+- (c) a notice assigning a function to the advisory committee under section [35(1)(e)](#DLM319348):
+- (d) a notice giving directions as to the procedure of the advisory committee under section [33(1)(b)](#DLM319346).
 
 (3) The advisory committee must, as soon as practicable after each 12-month period ending on 30 June, give the Minister a report—
 
 - (a) on its progress in carrying out its functions; and
 - (b) on the number and kinds of decisions given by the ethics committee in that period.
 
-(4) As soon as practicable after receiving a report under subsection (3), the Minister must present the report to the House of Representatives.
+(4) As soon as practicable after receiving a report under subsection [(3)](#DLM319358), the Minister must present the report to the House of Representatives.
 
 <a id="DLM319359"></a>
 
@@ -793,7 +791,7 @@ The advisory committee must, within time frames agreed with the Minister, provid
 
 #### 43 No retroactive application
 
-Except for section 63, this Part—
+Except for section [63](#DLM319389), this Part—
 
 - (a) applies to an embryo if, and only if, the embryo is a donated embryo, or is formed from a donated cell, that was donated after the commencement of this Part; and
 - (b) applies to a donated cell if, and only if, it was donated after the commencement of this Part; and
@@ -826,9 +824,9 @@ The provisions of this Part apply to information only if the information is requ
 
 #### 46 Providers must give advice to prospective donors and prospective guardians
 
-(1) A provider must ensure that, before a person consents to donating a donated embryo or a donated cell to or through the provider, or to any service performed or arranged by the provider that involves a donated embryo or a donated cell, the person is told the things described in subsection (3).
+(1) A provider must ensure that, before a person consents to donating a donated embryo or a donated cell to or through the provider, or to any service performed or arranged by the provider that involves a donated embryo or a donated cell, the person is told the things described in subsection [(3)](#DLM319366).
 
-(2) Before a provider performs or arranges the performance of a service that may result in the birth of a donor offspring, the provider must ensure that each prospective guardian of the donor offspring is told the things described in subsection (3).
+(2) Before a provider performs or arranges the performance of a service that may result in the birth of a donor offspring, the provider must ensure that each prospective guardian of the donor offspring is told the things described in subsection [(3)](#DLM319366).
 
 (3) The things are as follows:
 
@@ -841,7 +839,7 @@ The provisions of this Part apply to information only if the information is requ
 - (g) the importance of telling offspring about the nature of their conception:
 - (h) the availability of counselling.
 
-(4) To avoid any doubt, this section does not limit any right or duty set out in the Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996.
+(4) To avoid any doubt, this section does not limit any right or duty set out in the [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079).
 
 ### Information about donors
 
@@ -851,35 +849,35 @@ The provisions of this Part apply to information only if the information is requ
 
 (1) When a donor donates a donated embryo or a donated cell to or through a provider, the provider must ensure that the provider has obtained the following information about the donor or, as the case requires, about each donor:
 
-- (a) the donor’s name:
-- (b) the donor’s gender:
-- (c) the donor’s address:
-- (d) the date, place, and country of the donor’s birth:
-- (e) the donor’s height:
-- (f) the colour of the donor’s eyes and hair:
-- (g) the donor’s ethnicity and any relevant cultural affiliation:
-- (h) in the case of a Māori donor, the donor’s whanau, hapu, and iwi, to the extent that the donor is aware of those affiliations:
+- (a) the donor's name:
+- (b) the donor's gender
+- (c) the donor's address:
+- (d) the date, place, and country of the donor's birth:
+- (e) the donor's height:
+- (f) the colour of the donor's eyes and hair:
+- (g) the donor's ethnicity and any relevant cultural affiliation:
+- (h) in the case of a Maori donor, the donor's whanau, hapu, and iwi, to the extent that the donor is aware of those affiliations:
 - (i) any aspects, considered significant by the provider, of the medical history of—
   - (i) the donor; and
-  - (ii) the donor’s parents and grandparents; and
-  - (iii) the donor’s children (if any); and
-  - (iv) the donor’s siblings (if any):
-- (j) the donor’s reasons for donating.
+  - (ii) the donor's parents and grandparents; and
+  - (iii) the donor's children (if any); and
+  - (iv) the donor's siblings (if any):
+- (j) the donor's reasons for donating.
 
-(2) The provider must accept any information that is offered by a donor that updates or corrects any of the information about the donor obtained under subsection (1).
+(2) The provider must accept any information that is offered by a donor that updates or corrects any of the information about the donor obtained under subsection [(1)](#DLM319368).
 
 <a id="DLM319369"></a>
 
 #### 48 Providers and Registrar-General must keep information about donors
 
-(1) A provider must, in accordance with this section, keep all information about a donor obtained or accepted under section 47 in relation to any donated embryo or a donated cell.
+(1) A provider must, in accordance with this section, keep all information about a donor obtained or accepted under section [47](#DLM319368) in relation to any donated embryo or a donated cell.
 
 (2) In any case where the use of the donated embryo or the donated cell results in the birth of a living donor offspring, the provider must give the information to the Registrar-General on the earlier of the following events:
 
 - (a) the expiry of 50 years after the date of that birth:
 - (b) the provider ceasing to be a provider in circumstances where there is no successor provider.
 
-(3) The Registrar-General must keep indefinitely all information given under subsection (2).
+(3) The Registrar-General must keep indefinitely all information given under subsection [(2)](#DLM319369).
 
 (4) In any case where no living donor offspring is formed from the donated embryo or the donated cell, the provider may destroy the information on the occurrence of any of the following events:
 
@@ -912,7 +910,7 @@ If asked to do so by a donor, a provider must—
 
 (6) The relevant agency must advise the donor concerned whenever a person is, under this section, given access to identifying information about the donor.
 
-(7) Subsection (4) overrides subsections (1) to (3).
+(7) Subsection [(4)](#DLM319371) overrides subsections [(1) to (3)](#DLM319371).
 
 (8) In this section, **relevant agency** means a provider or the Registrar-General.
 
@@ -941,36 +939,36 @@ A provider must ensure that, at all times, there is in place an effective system
 (1) A provider who learns of the birth of a donor offspring must promptly—
 
 - (a) take all practicable steps to obtain, from any person who knows of the donor offspring, the following information:
-  - (i) the date and place of the donor offspring’s birth:
-  - (ii) the donor offspring’s sex:
-  - (iii) the donor offspring’s name; and
+  - (i) the date and place of the donor offspring's birth:
+  - (ii) the donor offspring's sex:
+  - (iii) the donor offspring's name; and
 - (b) give to the Registrar-General, on a form provided by the Registrar-General for the purpose,—
-  - (i) the information that the provider has been able to obtain under paragraph (a); and
+  - (i) the information that the provider has been able to obtain under paragraph [(a)](#DLM319376); and
   - (ii) the names and addresses of the guardians of the donor offspring; and
-  - (iii) the information specified in subsection (2) about the donor or, as the case requires, about each donor; and
+  - (iii) the information specified in subsection [(2)](#DLM319376) about the donor or, as the case requires, about each donor; and
   - (iv) the name of the provider.
 
-(2) The information referred to in subsection (1)(b)(iii) is—
+(2) The information referred to in subsection [(1)(b)(iii)](#DLM319376) is—
 
-- (a) the donor’s name:
-- (b) the donor’s address:
-- (c) the date, place, and country of the donor’s birth.
+- (a) the donor's name:
+- (b) the donor's address:
+- (c) the date, place, and country of the donor's birth.
 
 <a id="DLM319377"></a>
 
 #### 54 Providers must give Registrar-General corrected information
 
-If a provider who has given the Registrar-General information under section 53(1)(b) receives additional information that updates or corrects any of the information already given, the provider must promptly give the Registrar-General the updated or corrected information.
+If a provider who has given the Registrar-General information under section [53(1)(b)](#DLM319376) receives additional information that updates or corrects any of the information already given, the provider must promptly give the Registrar-General the updated or corrected information.
 
 <a id="DLM319378"></a>
 
 #### 55 Registrar-General and providers must keep information about donor offspring
 
-(1) The Registrar-General must keep indefinitely all information given under section 53 or section 54.
+(1) The Registrar-General must keep indefinitely all information given under section [53](#DLM319376) or section [54](#DLM319377).
 
-(2) A provider must keep all information obtained under section 53 or accepted under section 56 until the expiry of the specified period.
+(2) A provider must keep all information obtained under section [53](#DLM319376) or accepted under section [56](#DLM319380) until the expiry of the specified period.
 
-(3) In subsection (2), **specified period** means the period that starts with the date of the birth of the donor offspring concerned and expires on the earlier of the following:
+(3) In subsection [(2)](#DLM319378), **specified period** means the period that starts with the date of the birth of the donor offspring concerned and expires on the earlier of the following:
 
 - (a) the expiry of 50 years after the date of that birth:
 - (b) the provider ceasing to be a provider in circumstances where there is no successor provider.
@@ -979,9 +977,9 @@ If a provider who has given the Registrar-General information under section 53(1
 
 #### 56 Providers to accept updated and corrected information about donor offspring
 
-(1) If a donor offspring who is 18 years or older offers to a provider any information that updates or corrects any of the information already given under section 53(1)(b) about the donor offspring, the provider must accept the updated or corrected information.
+(1) If a donor offspring who is 18 years or older offers to a provider any information that updates or corrects any of the information already given under section [53(1)(b)](#DLM319376) about the donor offspring, the provider must accept the updated or corrected information.
 
-(2) If a guardian of a donor offspring who is under 18 years offers to a provider any information that updates or corrects any of the information already given under section 53(1)(b) about the donor offspring, the provider must accept the updated or corrected information.
+(2) If a guardian of a donor offspring who is under 18 years offers to a provider any information that updates or corrects any of the information already given under section [53(1)(b)](#DLM319376) about the donor offspring, the provider must accept the updated or corrected information.
 
 <a id="DLM319381"></a>
 
@@ -1004,23 +1002,23 @@ If a provider who has given the Registrar-General information under section 53(1
 
 (4) The relevant agency that gives a person access to information under this section must advise the person of the desirability of counselling.
 
-(5) In this section, **relevant agency** means a provider or the Registrar-General.
+(5) In this section, relevant agency means a provider or the Registrar-General.
 
 <a id="DLM319382"></a>
 
 #### 58 Access to information about siblings of donor offspring
 
-(1) A provider or the Registrar-General may tell a donor offspring (**donor offspring A**) and, if donor offspring A is under 18 years, the guardian of donor offspring A whether donor offspring A shares a donor with another donor offspring (**donor offspring B**) and, if that is the case and the condition specified in subsection (2) is met, give access to identifying information about donor offspring B—
+(1) A provider or the Registrar-General may tell a donor offspring (**donor offspring A**) and, if donor offspring A is under 18 years, the guardian of donor offspring A whether donor off-spring A shares a donor with another donor offspring (**donor offspring B**) and, if that is the case and the condition specified in subsection [(2)](#DLM319382) is met, give access to identifying information about donor offspring B—
 
 - (a) if donor offspring A is 18 years or older, to donor offspring A; or
 - (b) if donor offspring A is under 18 years, to the guardian of donor offspring A.
 
-(2) The condition referred to in subsection (1) is that—
+(2) The condition referred to in subsection [(1)](#DLM319382) is that—
 
-- (a) if donor offspring B is 18 years or older, donor offspring B consents to the giving of access; or
+- (a) if donor offspring B is 18 years or older, donor off-spring B consents to the giving of access; or
 - (b) if donor offspring B is under 18 years, the guardian of donor offspring B consents to the giving of access.
 
-(3) This section overrides sections 51 and 62.
+(3) This section overrides sections [51](#DLM319373) and [62](#DLM319388).
 
 <a id="DLM319385"></a>
 
@@ -1029,38 +1027,38 @@ If a provider who has given the Registrar-General information under section 53(1
 (1) A donor offspring who is 18 years or older may give a provider or the Registrar-General a written notice—
 
 - (a) consenting to the disclosure of identifying information about the donor offspring to any named donor; or
-- (b) cancelling a notice given to the provider or the Registrar-General by the donor offspring under paragraph (a).
+- (b) cancelling a notice given to the provider or the Registrar-General by the donor offspring under paragraph [(a)](#DLM319385).
 
-(2) A provider or the Registrar-General must keep with any information about the donor offspring kept under this Act every notice given by the donor offspring under subsection (1).
+(2) A provider or the Registrar-General must keep with any information about the donor offspring kept under this Act every notice given by the donor offspring under subsection [(1)](#DLM319385).
 
 (3) For the purposes of any provision of this Act, a provider or the Registrar-General has the consent of a donor offspring to the disclosure to a donor of identifying information about the donor offspring if, and only if,—
 
-- (a) the provider or the Registrar-General holds a notice in relation to that donor given by the donor offspring under subsection (1)(a); and
-- (b) that notice has not been cancelled under subsection (1)(b).
+- (a) the provider or the Registrar-General holds a notice in relation to that donor given by the donor offspring under subsection [(1)(a)](#DLM319385); and
+- (b) that notice has not been cancelled under subsection [(1)(b)](#DLM319385).
 
 <a id="DLM319386"></a>
 
 #### 60 Access by donors to information about donor offspring kept by providers
 
-(1) At the request of a donor, a provider must tell the donor whether, to the best of the provider’s knowledge, there have been born any donor offspring formed from a donated embryo or a donated cell given to or through the provider and (if so) the sex of each donor offspring.
+(1) At the request of a donor, a provider must tell the donor whether, to the best of the provider's knowledge, there have been born any donor offspring formed from a donated embryo or a donated cell given to or through the provider and (if so) the sex of each donor offspring.
 
-(2) If the provider has the donor offspring’s consent to give the donor access to identifying information about the donor offspring, the provider must do so at the donor’s request.
+(2) If the provider has the donor offspring's consent to give the donor access to identifying information about the donor off-spring, the provider must do so at the donor's request.
 
 (3) The provider may refuse to disclose to the donor, or give the donor access to, information about the donor offspring if satisfied, on reasonable grounds, that to do so is likely to endanger any person.
 
-(4) Subsection (3) overrides subsections (1) and (2).
+(4) Subsection [(3)](#DLM319386) overrides subsections [(1)](#DLM319386) and [(2)](#DLM319386).
 
 <a id="DLM319387"></a>
 
 #### 61 Access by donors to information about donor offspring kept by Registrar-General
 
-(1) At the request of a donor, the Registrar-General must tell the donor whether information given to the Registrar-General under section 53(1)(b) discloses that there have been any donor offspring born and, if so, the sex of each donor offspring.
+(1) At the request of a donor, the Registrar-General must tell the donor whether information given to the Registrar-General under section [53(1)(b)](#DLM319376) discloses that there have been any donor offspring born and, if so, the sex of each donor offspring.
 
-(2) If the Registrar-General has the donor offspring’s consent to give the donor access to identifying information about the donor offspring, the Registrar-General must do so at the donor’s request.
+(2) If the Registrar-General has the donor offspring's consent to give the donor access to identifying information about the donor offspring, the Registrar-General must do so at the donor's request.
 
 (3) The Registrar-General may refuse to disclose to the donor, or give the donor access to, identifying information about the donor offspring if satisfied, on reasonable grounds, that to do so is likely to endanger any person.
 
-(4) Subsection (3) overrides subsections (1) and (2).
+(4) Subsection [(3)](#DLM319387) overrides subsections [(1)](#DLM319387) and [(2)](#DLM319387).
 
 <a id="DLM319388"></a>
 
@@ -1082,54 +1080,54 @@ A provider or the Registrar-General must not disclose any information about a do
 
 (2) A donor to whom this section applies may give to the Registrar-General, on a form provided by the Registrar-General for the purpose, the following information:
 
-- (a) the donor’s name:
-- (b) the donor’s gender:
-- (c) the donor’s address:
-- (d) the date, place, and country of the donor’s birth:
-- (e) the donor’s height:
-- (f) the colour of the donor’s eyes and hair:
-- (g) the donor’s ethnicity and any relevant cultural affiliation:
-- (h) in the case of a Maori donor, the donor’s whanau, hapu, and iwi, to the extent that the donor is aware of those affiliations:
+- (a) the donor's name:
+- (b) the donor's gender:
+- (c) the donor's address:
+- (d) the date, place, and country of the donor's birth:
+- (e) the donor's height:
+- (f) the colour of the donor's eyes and hair:
+- (g) the donor's ethnicity and any relevant cultural affiliation:
+- (h) in the case of a Maori donor, the donor's whanau, hapu, and iwi, to the extent that the donor is aware of those affiliations:
 - (i) any aspects, considered significant, of the medical history of—
   - (i) the donor; and
-  - (ii) the donor’s parents and grandparents; and
-  - (iii) the donor’s children (if any); and
-  - (iv) the donor’s siblings (if any):
+  - (ii) the donor's parents and grandparents; and
+  - (iii) the donor's children (if any); and
+  - (iv) the donor's siblings (if any):
 - (j) the name of the provider who received any donated embryo or donated cell from the donor:
 - (k) any number or other symbol used by the provider to identify the donor, if known.
 
-(3) The following persons may give to the Registrar-General, on a form provided by the Registrar-General for the purpose, the information specified in subsection (4):
+(3) The following persons may give to the Registrar-General, on a form provided by the Registrar-General for the purpose, the information specified in subsection [(4)](#DLM319389):
 
 - (a) a donor offspring who is 18 years or older and to whom this section applies:
-- (b) the guardian of a donor offspring, being a donor offspring who is under 18 years and to whom this section applies.
+- (b) the guardian of a donor offspring, being a donor off-spring who is under 18 years and to whom this section applies.
 
-(4) The following information is the information referred to in subsection (3):
+(4) The following information is the information referred to in subsection [(3)](#DLM319389):
 
-- (a) the donor offspring’s name:
-- (b) the date and place of the donor offspring’s birth:
-- (c) the donor offspring’s address:
-- (d) if the information is given by the guardian, the guardian’s name and address:
-- (e) the donor offspring’s gender:
-- (f) the donor offspring’s ethnicity and any cultural affiliation:
-- (g) in the case of a Maori donor offspring, the donor offspring’s whanau, hapu, and iwi, to the extent that those affiliations are known:
+- (a) the donor offspring's name:
+- (b) the date and place of the donor offspring's birth:
+- (c) the donor offspring's address:
+- (d) if the information is given by the guardian, the guardian's name and address:
+- (e) the donor offspring's gender:
+- (f) the donor offspring's ethnicity and any cultural affiliation:
+- (g) in the case of a Maori donor offspring, the donor off-spring's whanau, hapu, and iwi, to the extent that those affiliations are known:
 - (h) any aspects, considered significant, of the medical history of the donor offspring:
 - (i) the name of the provider who received the donated embryo or donated cell concerned:
 - (j) any number or other symbol used by the provider to identify the donor offspring, if known.
 
 (5) The Registrar-General must accept, on a form provided by the Registrar-General for the purpose, information—
 
-- (a) from a donor that updates information provided by the donor under subsection (2):
-- (b) from a donor offspring who is 18 years or older that updates information provided by the donor offspring or by the guardian of the donor offspring under subsection (3):
-- (c) from a guardian of a donor offspring who is under 18 years that updates information provided by the guardian under subsection (3).
+- (a) from a donor that updates information provided by the donor under subsection [(2)](#DLM319389):
+- (b) from a donor offspring who is 18 years or older that updates information provided by the donor offspring or by the guardian of the donor offspring under subsection [(3)](#DLM319389):
+- (c) from a guardian of a donor offspring who is under 18 years that updates information provided by the guardian under subsection [(3)](#DLM319389).
 
 (6) Any person who provides information under this section may also request the Registrar-General to restrict the access to the information in the manner specified in the request.
 
-(7) A donor offspring about whom information has been given by a guardian under subsection (3) may, at any time after turning 18, do either or both of the following:
+(7) A donor offspring about whom information has been given by a guardian under subsection [(3)](#DLM319389) may, at any time after turning 18, do either or both of the following:
 
 - (a) request the Registrar-General to restrict the access to that information:
-- (b) vary or revoke any request made by the guardian under subsection (6).
+- (b) vary or revoke any request made by the guardian under subsection [(6)](#DLM319389).
 
-(8) The Registrar-General may, subject to any request made under subsection (6), give each of the following persons access to information about a donor provided under subsection (2) and subsection (5):
+(8) The Registrar-General may, subject to any request made under subsection [(6)](#DLM319389), give each of the following persons access to information about a donor provided under subsection [(2)](#DLM319389) and subsection [(5)](#DLM319389):
 
 - (a) the donor:
 - (b) any person whom the Registrar-General believes on reasonable grounds to be—
@@ -1139,10 +1137,10 @@ A provider or the Registrar-General must not disclose any information about a do
   - (i) the offspring of the donor; and
   - (ii) under 18 years.
 
-(9) The Registrar-General may, subject to any request made under subsection (6) or subsection (7)(a), give each of the following persons access to information about a donor offspring provided under subsection (3) and subsection (5):
+(9) The Registrar-General may, subject to any request made under subsection [(6)](#DLM319389) or subsection [(7)(a)](#DLM319389), give each of the following persons access to information about a donor off-spring provided under subsection [(3)](#DLM319389) and subsection [(5)](#DLM319389):
 
 - (a) the donor offspring, if he or she is 18 years or older:
-- (b) the guardian of the donor offspring, if the donor offspring is under 18 years:
+- (b) the guardian of the donor offspring, if the donor off-spring is under 18 years:
 - (c) a person whom the Registrar-General believes on reasonable grounds to be the donor of the donor offspring:
 - (d) a person whom the Registrar-General believes on reasonable grounds to be a person—
   - (i) who shares a donor with the donor offspring; and
@@ -1157,9 +1155,9 @@ A provider or the Registrar-General must not disclose any information about a do
 
 <a id="DLM319390"></a>
 
-#### 64 Application of this Part to section 63
+#### 64 Application of this Part to section [63](#DLM319389)
 
-The provisions of this Part, other than this section and sections 43, 45, 51, 62, 65, and 66, do not apply to section 63.
+The provisions of this Part, other than this section and sections [43](#DLM319361), [45](#DLM319364), [51](#DLM319373), [62](#DLM319388), [65](#DLM319392), and [66](#DLM319394), do not apply to section [63](#DLM319389).
 
 ### Court orders deeming certain donor offspring to be 18
 
@@ -1167,21 +1165,21 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 #### 65 Family Court may confer certain rights on donor offspring aged 16 or 17
 
-(1) A donor offspring who is 16 years or older but under 18 years may apply to the Family Court for an order that, for the purposes of 1 or more of the provisions stated in subsection (2), the donor offspring is to be treated as a donor offspring who is 18 years old.
+(1) A donor offspring who is 16 years or older but under 18 years may apply to the Family Court for an order that, for the purposes of 1 or more of the provisions stated in subsection [(2)](#DLM319392), the donor offspring is to be treated as a donor offspring who is 18 years old.
 
-(2) The provisions are sections 50, 56, 57, 58, 59, and 63.
+(2) The provisions are sections [50](#DLM319371), [56](#DLM319380), [57](#DLM319381), [58](#DLM319382), [59](#DLM319385), and [63](#DLM319389).
 
-(3) If satisfied that it is in the best interests of the donor offspring to do so, a Family Court Judge may make an order that requires a named provider or the Registrar-General, or both, to treat, for the purposes of 1 or more of the provisions specified in subsection (2), the donor offspring as a donor offspring who is 18 years old.
+(3) If satisfied that it is in the best interests of the donor offspring to do so, a Family Court Judge may make an order that requires a named provider or the Registrar-General, or both, to treat, for the purposes of 1 or more of the provisions specified in subsection [(2)](#DLM319392), the donor offspring as a donor offspring who is 18 years old.
 
-(4) Rules may be made under section 16A of the Family Courts Act 1980 relating to the practice and procedure of Family Courts in proceedings under this Act.
+(4) Rules may be made under section [16A](../1980/161-family-courts-act-1980.md#DLM42296) of the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253) relating to the practice and procedure of Family Courts in proceedings under this Act.
 
 ### Application of Privacy Act 1993
 
 <a id="DLM319394"></a>
 
-#### 66 Application of Privacy Act 1993
+#### 66 Application of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
-(1) Any person may make a complaint to the Privacy Commissioner holding that office under section 12 of the Privacy Act 1993 if—
+(1) Any person may make a complaint to the Privacy Commissioner holding that office under section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) if—
 
 - (a) the person is dissatisfied with any decision, action, or failure to act by a provider or the Registrar-General in relation to—
   - (i) a request under this Act for information or access to information; or
@@ -1190,11 +1188,11 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
   - (i) has been obtained, kept, or disclosed otherwise than in accordance with this Act; or
   - (ii) has not been obtained, accepted, kept, or given, as required by this Act.
 
-(2) Sections 40 and 41 of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to any request of a kind referred to in subsection (1)(a).
+(2) Sections [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), so far as applicable and with any necessary modifications, apply to any request of a kind referred to in subsection [(1)(a)](#DLM319394).
 
-(3) Parts VIII, IX, and XII of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to the making of a complaint under subsection (1) as if the matter to which the complaint relates were an interference with privacy within the meaning of section 66 of that Act.
+(3) Parts [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), so far as applicable and with any necessary modifications, apply to the making of a complaint under subsection [(1)](#DLM319394) as if the matter to which the complaint relates were an interference with privacy within the meaning of section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
 
-(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the Privacy Act 1993 to investigate any complaint made under Part VIII of that Act.
+(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to investigate any complaint made under Part [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
 
 <a id="DLM319395"></a>
 
@@ -1206,19 +1204,19 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 #### 67 Matters to be ascertained by authorised persons
 
-(1) Subsection (2) applies if an authorised person believes on reasonable grounds that there is a place (**the place**) in which—
+(1) Subsection [(2)](#DLM319397) applies if an authorised person believes on reasonable grounds that there is a place (the place) in which—
 
-- (a) a gamete, an embryo or a foetus, or being that has been formed by an action described in Schedule 1 is located; or
+- (a) a gamete, an embryo or a foetus, or being that has been formed by an action described in Schedule [1](#DLM319832) is located; or
 - (b) any assisted reproductive procedure is performed or any human reproductive research is conducted.
 
-(2) The authorised person may at any reasonable time exercise any of the powers in section 68 reasonably necessary to ascertain all or any of the following matters:
+(2) The authorised person may at any reasonable time exercise any of the powers in section [68](#DLM319398) reasonably necessary to ascertain all or any of the following matters:
 
-- (a) whether a gamete, an embryo or a foetus, or being that has been formed by an action described in Schedule 1 is, in fact, located in the place:
+- (a) whether a gamete, an embryo or a foetus, or being that has been formed by an action described in Schedule [1](#DLM319832) is, in fact, located in the place:
 - (b) whether any assisted reproductive procedure or any human reproductive research is, in fact, performed or conducted in the place:
 - (c) whether the performance of any assisted reproductive procedure or the conduct of any human reproductive research—
-  - (i) involves a contravention of any of sections 8 to 13:
-  - (ii) involves a contravention of section 26:
-  - (iii) complies with any regulations made under section 76(1) that regulate any kind of assisted reproductive procedure or human reproductive research:
+  - (i) involves a contravention of any of sections [8 to 13](#DLM319310):
+  - (ii) involves a contravention of section [26](#DLM319334):
+  - (iii) complies with any regulations made under section [76(1)](#DLM319807) that regulate any kind of assisted reproductive procedure or human reproductive research:
   - (iv) complies with the requirement to obtain the approval of the ethics committee for the performance of an assisted reproductive procedure or the conduct of human reproductive research:
   - (v) complies with any conditions included in an approval given by an ethics committee.
 
@@ -1226,7 +1224,7 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 #### 68 Powers of authorised persons
 
-(1) The powers referred to in section 67, in relation to any place, are the powers to—
+(1) The powers referred to in section [67](#DLM319397), in relation to any place, are the powers to—
 
 - (a) enter the place:
 - (b) inspect—
@@ -1236,14 +1234,14 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
   - (i) take possession of and remove the document from the place for any reasonable period:
   - (ii) in the case of a document or information stored otherwise than on paper, take any reasonable steps to reproduce, in usable form, any or all of the information in it:
 - (d) search for and seize—
-  - (i) any equipment or device referred to in paragraph (b)(i):
+  - (i) any equipment or device referred to in paragraph [(b)(i)](#DLM319398):
   - (ii) an in vitro gamete:
   - (iii) an in vitro embryo or an in vitro foetus:
   - (iv) a document or record (whether in electronic or other form):
 - (e) use any force for gaining entry to the place and for breaking open any article or thing that is in the place, being force that is reasonable in the circumstances and applied in a manner that is calculated to avoid adverse effects on any gametes, embryos, or foetuses:
-- (f) take photographs, and make drawings or other representations, of any item that may be seized under paragraph (d):
-- (g) mark or identify, by any appropriate means, any item that may be seized under paragraph (d):
-- (h) require any person appearing to be in charge of the place concerned (or any part of it) to ensure that any item that may be seized under paragraph (d) is not removed or interfered with:
+- (f) take photographs, and make drawings or other representations, of any item that may be seized under paragraph [(d)](#DLM319398):
+- (g) mark or identify, by any appropriate means, any item that may be seized under paragraph [(d)](#DLM319398):
+- (h) require any person appearing to be in charge of the place concerned (or any part of it) to ensure that any item that may be seized under paragraph [(d)](#DLM319398) is not removed or interfered with:
 - (i) require any person appearing to be in charge of the place concerned (or any part of it) to answer any question the authorised person may reasonably ask for the purpose of exercising the powers of the authorised person.
 
 (2) An authorised person who enters a place under this section must produce evidence of his or her authorisation—
@@ -1253,7 +1251,7 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 (3) An authorised person who enters a place under this section may be accompanied by any number of persons (including any member of the police) reasonably necessary to assist him or her with the exercise of his or her powers under this section.
 
-(4) A person who accompanies an authorised person under subsection (3) may, under the direction of the authorised person, exercise each of the powers described in subsection (1)(a) to (g).
+(4) A person who accompanies an authorised person under subsection [(3)](#DLM319398) may, under the direction of the authorised person, exercise each of the powers described in subsection [(1)(a) to (g)](#DLM319398).
 
 (5) This section does not limit the privilege against self-incrimination.
 
@@ -1261,17 +1259,17 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 #### 69 Entry of dwellinghouses
 
-(1) An authorised person may not enter a dwellinghouse under section 68(1)(a), except—
+(1) An authorised person may not enter a dwellinghouse under section [68(1)(a)](#DLM319398), except—
 
 - (a) with the consent of an occupier of the dwellinghouse; or
-- (b) with the authority of a search warrant issued under subsection (2).
+- (b) with the authority of a search warrant issued under subsection [(2)](#DLM319399).
 
-(2) A District Court Judge, a Justice, or a Court Registrar who is not a member of the police, may, on a written application made on oath by an authorised person, issue a search warrant in the form set out in Schedule 2 in respect of a dwellinghouse if satisfied that there are reasonable grounds to believe that in that house—
+(2) A District Court Judge, a Justice, or a Court Registrar who is not a member of the police, may, on a written application made on oath by an authorised person, issue a search warrant in the form set out in Schedule [2](#DLM319833) in respect of a dwellinghouse if satisfied that there are reasonable grounds to believe that in that house—
 
 - (a) an offence against this Act has been or is being committed; or
 - (b) there is any gamete, any kind of embryo or foetus, or being that is or may be evidence of the commission of an offence against this Act.
 
-(3) The search warrant authorises the authorised person to whom it is directed to exercise in respect of the dwellinghouse all or any of the powers described in section 68, and the provisions of that section apply to the execution of the warrant.
+(3) The search warrant authorises the authorised person to whom it is directed to exercise in respect of the dwellinghouse all or any of the powers described in section [68](#DLM319398), and the provisions of that section apply to the execution of the warrant.
 
 (4) The Judge, Justice, or Court Registrar may issue the warrant unconditionally or subject to any conditions that he or she thinks fit.
 
@@ -1281,12 +1279,12 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 #### 70 Identification of authorised person
 
-(1) An authorised person exercising powers under section 68 in respect of any place,—
+(1) An authorised person exercising powers under section [68](#DLM319398) in respect of any place,—
 
 - (a) if a person appearing to be in charge of the place is present on first entering the place, must identify himself or herself to that person; and
 - (b) if asked by the person appearing to be in charge of the place or any part of the place to do so, must produce evidence of his or her identity and evidence of his or her appointment as an authorised person.
 
-(2) If the authorised person executes a search warrant issued under section 69, the authorised person must produce the warrant,—
+(2) If the authorised person executes a search warrant issued under section [69](#DLM319399), the authorised person must produce the warrant,—
 
 - (a) on first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
 - (b) whenever subsequently required to do so by any person appearing to be in charge of the place or any part of that place.
@@ -1295,18 +1293,18 @@ The provisions of this Part, other than this section and sections 43, 45, 51, 62
 
 #### 71 Notice requirements when place entered
 
-(1) If the occupier of the place is not present when an authorised person enters a place under section 68(1)(a), the authorised person must leave in a prominent location at the place a written statement of the time and date of the entry, the name of the person, and the address of the office of the Ministry of Health to which inquiries should be made.
+(1) If the occupier of the place is not present when an authorised person enters a place under section [68(1)(a)](#DLM319398), the authorised person must leave in a prominent location at the place a written statement of the time and date of the entry, the name of the person, and the address of the office of the Ministry of Health to which inquiries should be made.
 
-(2) If anything is seized under section 68(1)(d), the authorised person concerned must leave in a prominent location at the place, or deliver or send to the occupier within 10 working days after the search, a written inventory of all things seized.
+(2) If anything is seized under section [68(1)(d)](#DLM319398), the authorised person concerned must leave in a prominent location at the place, or deliver or send to the occupier within 10 working days after the search, a written inventory of all things seized.
 
 <a id="DLM319802"></a>
 
 #### 72 Disposal of property seized
 
-Section 199 of the Summary Proceedings Act 1957 applies to any property seized by an authorised person under section 68(1)(d), subject to the following provisions:
+Section [199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies to any property seized by an authorised person under section [68(1)(d)](#DLM319398), subject to the following provisions:
 
 - (a) an item seized by an authorised person may be retained by the authorised person or the Commissioner of Police pending the trial of the person for the offence in respect of which the item was seized; and
-- (b) any item retained under paragraph (a) that is any kind of gamete, embryo, or foetus must receive the expert treatment that is required to preserve it and to avoid any contravention of section 9; and
+- (b) any item retained under paragraph [(a)](#DLM319802) that is any kind of gamete, embryo, or foetus must receive the expert treatment that is required to preserve it and to avoid any contravention of section [9](#DLM319311); and
 - (c) the item in question must be returned to the person from whom it was seized,—
   - (i) if no proceedings are taken in respect of an offence to which the item relates, within 6 months after its seizure; or
   - (ii) if proceedings are completed in respect of the offence and no order of forfeiture is made in respect of the item; and
@@ -1316,33 +1314,33 @@ Section 199 of the Summary Proceedings Act 1957 applies to any property seized b
 
 #### 73 Detection of import and export offences
 
-(1) A Customs officer may detain any matter or item that he or she finds in the course of exercising any power of search or examination under the Customs and Excise Act 1996, if he or she believes on reasonable grounds that the matter or item is—
+(1) A Customs officer may detain any matter or item that he or she finds in the course of exercising any power of search or examination under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), if he or she believes on reasonable grounds that the matter or item is—
 
-- (a) a gamete, an embryo, or a foetus, or being that is being imported or exported in contravention of section 8(2) or section 9(2); or
+- (a) a gamete, an embryo, or a foetus, or being that is being imported or exported in contravention of section [8(2)](#DLM319310) or section [9(2)](#DLM319311); or
 - (b) any equipment or device used in relation to that import or export.
 
-(2) If a Customs officer detains any matter or item under subsection (1), he or she must, as soon as practicable, deliver that matter or item into the custody of an authorised person.
+(2) If a Customs officer detains any matter or item under subsection [(1)](#DLM319803), he or she must, as soon as practicable, deliver that matter or item into the custody of an authorised person.
 
-(3) Once a matter or item has been delivered under subsection (2),—
+(3) Once a matter or item has been delivered under subsection [(2)](#DLM319803),—
 
 - (a) responsibility for that matter or item passes from the Customs officer to the authorised person; and
-- (b) section 72 applies to that matter or item as if it had been seized under section 68(1)(d).
+- (b) section [72](#DLM319802) applies to that matter or item as if it had been seized under section [68(1)(d)](#DLM319398).
 
-(4) The following sections of the Customs and Excise Act 1996 apply, with any necessary modifications, to any gamete, embryo, foetus, or being that is imported or exported in contravention of section 8(2) or section 9(2) as if the gamete, embryo, foetus, or being and any equipment or device used in relation to that import or export were a prohibited import or, as the case requires, a prohibited export within the meaning of that Act:
+(4) The following sections of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) apply, with any necessary modifications, to any gamete, embryo, foetus, or being that is imported or exported in contravention of section [8(2)](#DLM319310) or section [9(2)](#DLM319311) as if the gamete, embryo, foetus, or being and any equipment or device used in relation to that import or export were a prohibited import or, as the case requires, a prohibited export within the meaning of that Act:
 
-- (a) section 145 (questioning persons about goods and debt):
-- (b) section 147 (evidence of identity and entitlement to travel):
-- (c) section 148 (detention of persons questioned about goods or debt):
-- (d) section 160 (requisition to produce documents):
-- (e) section 161(further powers in relation to documents).
+- (a) section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (questioning persons about goods and debt):
+- (b) section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (evidence of identity and entitlement to travel):
+- (c) section [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (detention of persons questioned about goods or debt):
+- (d) section [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (requisition to produce documents):
+- (e) section [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (further powers in relation to documents).
 
-(5) If a Customs officer requests an authorised person to assist the Customs officer in the exercise of a power under this section or any of the sections applied by subsection (4), the authorised person may exercise the relevant power under the direction of the Customs officer.
+(5) If a Customs officer requests an authorised person to assist the Customs officer in the exercise of a power under this section or any of the sections applied by subsection [(4)](#DLM319803), the authorised person may exercise the relevant power under the direction of the Customs officer.
 
 <a id="DLM319804"></a>
 
 #### 74 Exclusion of liability of authorised persons, Customs officers, and assistants
 
-No authorised person, or a person requested to assist an authorised person, or a Customs officer who does, or omits to do, an act in pursuance of a function or power conferred on that person by this Act or by the Customs and Excise Act 1996 as applied by section 73 is under civil or criminal liability for that act or omission unless the person acts, or omits to act, in bad faith or without reasonable cause.
+No authorised person, or a person requested to assist an authorised person, or a Customs officer who does, or omits to do, an act in pursuance of a function or power conferred on that person by this Act or by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) as applied by section [73](#DLM319803) is under civil or criminal liability for that act or omission unless the person acts, or omits to act, in bad faith or without reasonable cause.
 
 <a id="DLM319805"></a>
 
@@ -1350,10 +1348,10 @@ No authorised person, or a person requested to assist an authorised person, or a
 
 (1) Every person commits an offence who—
 
-- (a) intentionally obstructs, hinders, or resists an authorised person, or any person lawfully assisting an authorised person, in the exercise of the authorised person’s powers under this Act; or
+- (a) intentionally obstructs, hinders, or resists an authorised person, or any person lawfully assisting an authorised person, in the exercise of the authorised person's powers under this Act; or
 - (b) intentionally refuses or fails to comply with any lawful requirements of an authorised person under this Act.
 
-(2) A person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $20,000.
+(2) A person who commits an offence against subsection [(1)](#DLM319805) is liable on summary conviction to a fine not exceeding $20,000.
 
 ### Miscellaneous provisions
 
@@ -1364,22 +1362,22 @@ No authorised person, or a person requested to assist an authorised person, or a
 (1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for the circumstances and the manner in which, and the conditions subject to which, any kind of assisted reproductive procedure may be performed or any kind of human reproductive research may be conducted, including, without limitation:
-  - (i) prescribing requirements for informed consent in relation to the performance of assisted reproductive procedures or the conduct of human reproductive research, not being requirements that are inconsistent with this Act or the Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996:
+  - (i) prescribing requirements for informed consent in relation to the performance of assisted reproductive procedures or the conduct of human reproductive research, not being requirements that are inconsistent with this Act or the [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079):
   - (ii) providing for the use or destruction of in vitro gametes or in vitro embryos, in particular, without limitation, in cases where one party from whom such a gamete or embryo has been obtained or formed withdraws his or her consent to any course of action:
-  - (iii) prescribing requirements or conditions for, or imposing restrictions on, the import into, or the export from, New Zealand of in vitro gametes or in vitro embryos, including, without limitation, requirements for the giving of informed consent (not being requirements that are inconsistent with this Act or the Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996) by persons from whom gametes are obtained overseas:
-  - (iv) requiring any person approved under section 20 as the person responsible for an activity to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to that activity, and requiring that person to disclose, in the manner provided for by the regulations, that information to the advisory committee or any duly authorised representative of that committee or the Director-General of Health:
-  - (v) requiring persons who perform, or who arrange for the performance of, established procedures or any class of health practitioner (within the meaning of the Health Practitioners Competence Assurance Act 2003) to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to established procedures, and requiring those persons and health practitioners to disclose, in the manner provided for by the regulations, that information to the advisory committee or to any duly authorised representative of that committee or to the Director-General of Health:
-- (b) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under paragraph (a) and the amounts of fines that may be imposed in respect of those offences, which fines must not exceed $20,000:
-- (c) prescribing the fees to be paid in relation to the taking of any action under Part 3 by the Registrar-General:
+  - (iii) prescribing requirements or conditions for, or imposing restrictions on, the import into, or the export from, New Zealand of in vitro gametes or in vitro embryos, including, without limitation, requirements for the giving of informed consent (not being requirements that are inconsistent with this Act or the [Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079)) by persons from whom gametes are obtained overseas:
+  - (iv) requiring any person approved under section [20](#DLM319327) as the person responsible for an activity to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to that activity, and requiring that person to disclose, in the manner provided for by the regulations, that information to the advisory committee or any duly authorised representative of that committee or the Director-General of Health:
+  - (v) requiring persons who perform, or who arrange for the performance of, established procedures or any class of health practitioner (within the meaning of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)) to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to established procedures, and requiring those persons and health practitioners to disclose, in the manner provided for by the regulations, that information to the advisory committee or to any duly authorised representative of that committee or to the Director-General of Health:
+- (b) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under paragraph [(a)](#DLM319807) and the amounts of fines that may be imposed in respect of those offences, which fines must not exceed $20,000:
+- (c) prescribing the fees to be paid in relation to the taking of any action under Part [3](#DLM319359) by the Registrar-General:
 - (d) providing for any other matters that are contemplated by, or necessary for giving full effect to, this Act, and for its due administration.
 
-(2) Regulations under subsection (1)(a) may be made only on the recommendation of the Minister after the Minister has consulted and received advice from the advisory committee and consulted any other person the Minister thinks fit to consult.
+(2) Regulations under subsection [(1)(a)](#DLM319807) may be made only on the recommendation of the Minister after the Minister has consulted and received advice from the advisory committee and consulted any other person the Minister thinks fit to consult.
 
 <a id="DLM319808"></a>
 
 #### 77 Liability of employers, principals, and directors
 
-(1) An act done by a person as the employee (the **employee**) of another person (the **employer**) is, for the purposes of an offence against this Act, to be treated as done by the employer as well as by the employee if—
+(1) An act done by a person as the employee (the **employee)** of another person (the **employer**) is, for the purposes of an offence against this Act, to be treated as done by the employer as well as by the employee if—
 
 - (a) the employer approved of the act; or
 - (b) the employer knew that the act was to be done or was being done and failed to take all reasonable steps to prevent it.
@@ -1394,7 +1392,7 @@ No authorised person, or a person requested to assist an authorised person, or a
 - (a) the director approved of the act that constituted the offence; or
 - (b) the director knew the offence was to be or was being committed and failed to take all reasonable steps to prevent it.
 
-(4) In subsection (3), **director** includes a person who is concerned in the management of a body corporate.
+(4) In subsection [(3)](#DLM319808), **director** includes a person who is concerned in the management of a body corporate.
 
 <a id="DLM319814"></a>
 
@@ -1414,39 +1412,39 @@ The Registrar-General may refuse to take any action under this Act for which a f
 
 <a id="DLM319817"></a>
 
-#### 80 Health and Disability Services (Safety) Act 2001 applies to fertility services
+#### 80 [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) applies to fertility services
 
-(1) For the purposes of the Health and Disability Services (Safety) Act 2001, fertility services are deemed to be included in the definition of **specified health or disability services** in section 4(1) of that Act.
+(1) For the purposes of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974), fertility services are deemed to be included in the definition of **specified health or disability services** in section [4(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of that Act.
 
-(2) In this section and in sections 81 and 82, **fertility services** means services performed for the purpose of assisting human reproduction that involve—
+(2) In this section and in sections [81](#DLM319819) and [82](#DLM319821), **fertility services** means services performed for the purpose of assisting human reproduction that involve—
 
 - (a) the creation of an in vitro human embryo; or
 - (b) the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
 - (c) the use of cells derived from an in vitro human embryo; or
 - (d) the implantation in a human being of human gametes or human embryos.
 
-(3) Subsection (1) overrides section 7 of the Health and Disability Services (Safety) Act 2001.
+(3) Subsection [(1)](#DLM319817) overrides section [7](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120535) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974).
 
 <a id="DLM319819"></a>
 
-#### 81 Compliance with Health and Disability Services (Safety) Act 2001 by providers of fertility services during interim period
+#### 81 Compliance with [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) by providers of fertility services during interim period
 
-(1) During the interim period, the provision of fertility services by a person is deemed to comply with section 9 of the Health and Disability Services (Safety) Act 2001 if the person who provides those services—
+(1) During the interim period, the provision of fertility services by a person is deemed to comply with section [9](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120538) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) if the person who provides those services—
 
 - (a) is certified by the Director-General of Health; and
-- (b) has been the subject of an audit report completed, for the purposes of the person’s accreditation, by an organisation approved under subsection (4); and
-- (c) has, within 5 days after the receipt of the most recent report of the kind described in paragraph (b), given the Director-General a copy of the report; and
-- (d) complies with any standards approved by the Director-General of Health under section 82.
+- (b) has been the subject of an audit report completed, for the purposes of the person's accreditation, by an organisation approved under subsection [(4)](#DLM319819); and
+- (c) has, within 5 days after the receipt of the most recent report of the kind described in paragraph [(b)](#DLM319819), given the Director-General a copy of the report; and
+- (d) complies with any standards approved by the Director-General of Health under section [82](#DLM319821).
 
-(2) For the purposes of subsection (1)(a), a person who is accredited by an organisation approved under subsection (4) is deemed to be certified for the purposes of section 26 of the Health and Disability Services (Safety) Act 2001.
+(2) For the purposes of subsection [(1)(a)](#DLM319819), a person who is accredited by an organisation approved under subsection [(4)](#DLM319819) is deemed to be certified for the purposes of section [26](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120559) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974).
 
-(3) The provision of fertility services is not in compliance with section 9 of the Health and Disability Services (Safety) Act 2001 unless it is deemed to comply with that section by subsection (1).
+(3) The provision of fertility services is not in compliance with section [9](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120538) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) unless it is deemed to comply with that section by subsection [(1)](#DLM319819).
 
 (4) The Director-General may approve any organisation to act as auditing agency to accredit a person for the purposes of the interim period if the Director-General is satisfied that the organisation has the expertise and experience to carry out that function.
 
-(5) An organisation approved under subsection (4) may be a body corporate or an association of persons, whether or not that body is incorporated, or any of those persons reside, in New Zealand or overseas.
+(5) An organisation approved under subsection [(4)](#DLM319819) may be a body corporate or an association of persons, whether or not that body is incorporated, or any of those persons reside, in New Zealand or overseas.
 
-(6) In this section and in section 82, **interim period** means the period that commences on the day after the date on which this Act receives the Royal assent and ends immediately before the commencement of the first notice under section 13 of the Health and Disability Services (Safety) Act 2001 that approves standards for fertility services.
+(6) In this section and in section [82](#DLM319821), **interim period** means the period that commences on the day after the date on which this Act receives the Royal assent and ends immediately before the commencement of the first notice under section [13](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120545) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) that approves standards for fertility services.
 
 <a id="DLM319821"></a>
 
@@ -1486,10 +1484,10 @@ The Registrar-General may refuse to take any action under this Act for which a f
 
 (1) This section applies to the following documents:
 
-- (a) current notices issued under section 82:
-- (b) standards for the time being approved under section 82:
-- (c) current requirements issued under section 83:
-- (d) provisions required to be treated as guidelines under section 83.
+- (a) current notices issued under section [82](#DLM319821):
+- (b) standards for the time being approved under section [82](#DLM319821):
+- (c) current requirements issued under section [83](#DLM319822):
+- (d) provisions required to be treated as guidelines under section [83](#DLM319822).
 
 (2) The Director-General of Health must ensure that there are—
 
@@ -1500,41 +1498,43 @@ The Registrar-General may refuse to take any action under this Act for which a f
 
 <a id="DLM319826"></a>
 
-#### 85 Amendment to Customs and Excise Act 1996
+#### 85 Amendment to [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-Section 148(2)(b) of the Customs and Excise Act 1996 is amended by adding the following subparagraph:
+Section [148(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by adding the following subparagraph:
 
-> - (“(v) the Human Assisted Reproductive Technology Act 2004.”
+> - (v) the Human Assisted Reproductive Technology Act 2004.
 
 <a id="DLM319827"></a>
 
-#### 86 Amendment to Medicines Act 1981
+#### 86 Amendment to [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)
 
-(1) Section 96A of the Medicines Act 1981 is amended by repealing the definitions of **cloned human organism, cloning procedure, genetically modified embryo, genetically modified gamete**, and **germ-cell genetic procedure**.
+(1) Section [96A](../1981/118-medicines-act-1981.md#DLM56505) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) is amended by repealing the definitions of **cloned human organism**, **cloning procedure**, **genetically modified embryo**, **genetically modified gamete**, and **germ-cell genetic procedure**.
 
-(2) Section 96A of the Medicines Act 1981 is amended by repealing the definition of **specified biotechnical procedure**, and substituting the following definition:
+(2) Section [96A](../1981/118-medicines-act-1981.md#DLM56505) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) is amended by repealing the definition of **specified biotechnical procedure**, and substituting the following definition:
 
-> “**specified biotechnical procedure** means any xenotransplantation”.
+> **specified biotechnical procedure** means any xenotransplantation
 
-(3) Any application made, before the commencement of this section, under section 96G of the Medicines Act 1981 for the grant of an authorisation in relation to any germ-cell genetic procedure or any cloning procedure must be treated as if this Act had not been enacted; and an authorisation under section 96C or section 96D of that Act granted in respect of such an application has effect as if this Act had not been enacted.
+.
+
+(3) Any application made, before the commencement of this section, under section [96G](../1981/118-medicines-act-1981.md#DLM56540) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) for the grant of an authorisation in relation to any germ-cell genetic procedure or any cloning procedure must be treated as if this Act had not been enacted; and an authorisation under section [96C](../1981/118-medicines-act-1981.md#DLM56531) or section [96D](../1981/118-medicines-act-1981.md#DLM56533) of that Act granted in respect of such an application has effect as if this Act had not been enacted.
 
 <a id="DLM319830"></a>
 
-#### 87 Amendment to Summary Proceedings Act 1957
+#### 87 Amendment to [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-Part II of the First Schedule of the Summary Proceedings Act 1957 is amended by inserting, after the item relating to the Harbours Act 1950, the following item:
+Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) is amended by inserting, after the item relating to the Harbours Act 1950, the following item:
 
 > |  |  |  |
 > | --- | --- | --- |
 > | Human Assisted Reproductive Technology Act 2004 | 8(1) | Taking an action described in Schedule 1 |
-> | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule 1 |  |
-> | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule 1 |  |
+> |  | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule 1 |
+> |  | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule 1 |
 
 <a id="DLM319832"></a>
 
 ## Schedule 1 Prohibited actions
 
-s 8
+s [8](#DLM319310)
 
 - (1) Artificially form, for reproductive purposes, a cloned embryo. For the purposes of this item, a cloned embryo is not formed by splitting, on 1 or more occasions, an embryo that has been formed by the fusion of gametes.
 - (2) Artificially form, for reproductive purposes, a hybrid embryo.
@@ -1550,43 +1550,24 @@ s 8
 
 ## Schedule 2 Form of search warrant
 
-s 69(2)
+s [69(2)](#DLM319399)
 
-<a id="LMS1245382"></a>
+<a id="DLM319834"></a>
 
-### Warrant under section 69(2) of Human Assisted Reproductive Technology Act 2004 to enter dwellinghouse
+### Warrant under section [69(2)](#DLM319399) of Human Assisted Reproductive Technology Act 2004 to enter dwellinghouse
 
-To: \[*state name of authorised person*\]
-
-Being satisfied on written application made on oath by an authorised person that there are reasonable grounds to believe that in the dwellinghouse located at \[*state address or other description of location*\]—
-
-- (a) an offence against the Human Assisted Reproductive Technology Act 2004 has been or is being committed; or
-- (b) there is any gamete, any kind of embryo or foetus, or being that is or may be evidence of the commission of an offence against the Human Assisted Reproductive Technology Act 2004,—
-
-by this warrant I authorise you, on 1 occasion within 14 days of the issue of this warrant, to enter that dwellinghouse and exercise the powers conferred by section 68 of that Act.
-
-Dated at \[*state place and date of issue*\].
-
-Conditions (if any) subject to which warrant issued:
-
-\_\_\_\_
-
-District Court Judge (*or* Justice *or* Court Registrar (not being a member of the police)).
+![Image](92-human-assisted-reproductive-technology-act-2004/act_nzl_pub.2004_092_end_sch.2_frm.50_gph.51_v2.jpg)
 
 **Legislative history**
 
-27 June 1996 Introduction and first reading (Bill 195–1)
+27 June 1996 Introduction and first reading (Bill 195-1)
 
 23 April 1997 Second reading and referral to Health Committee
 
-6 August 2004 Reported from Health Committee (Bill 195–2)
+6 August 2004 Reported from Health Committee (Bill 195-2)
 
 25 August 2004 Consideration of report
 
-6, 20 October 2004 Committee of the whole House (Bill 195–3)
+6, 20 October 2004 Committee of the whole House (Bill 195-3)
 
 10 November 2004 Recommittal, third reading
-
-21 November 2004 Royal assent
-
-This Act is administered in the Ministry of Justice.
