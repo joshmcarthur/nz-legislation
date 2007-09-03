@@ -9,11 +9,13 @@ assent: "1997-09-16"
 
 # Child Support Amendment Act (No 2) 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/67-child-support-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/67-child-support-amendment-act-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/67-child-support-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/67/en/1997-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/67-child-support-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/67-child-support-amendment-act-no-2-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/67-child-support-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/67/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 September 1997
 
-An Act to amend the Child Support Act 1991
+This Act is administered in the Inland Revenue Department
+
+An Act to amend the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,7 +23,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Child Support Amendment Act (No. 2) 1997, and is part of the Child Support Act 1991 (“the principal Act”).
+(1) This Act may be cited as the Child Support Amendment Act (No 2) 1997, and is part of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (**the principal Act**).
 
 (2) This Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -29,15 +31,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Savings in respect of outstanding liable parent contributions
 
-Section 256(1)(a) of the principal Act is amended by omitting the words “apply until the 1st day of July 1998”, and substituting the words “continue to apply”.
+This section amended s [256(1)(a)](../1991/142-child-support-act-1991.md#DLM257729) of the principal Act.
 
 <a id="DLM411764"></a>
 
 #### 3 Savings in respect of outstanding maintenance liabilities
 
-Section 259(1) of the principal Act is amended—
-
-- (a) By omitting from paragraph (a) the words “apply until the 1st day of July 1998”, and substituting the words “continue to apply”:
-- (b) By inserting into paragraph (b), after the word “Act)” where it secondly occurs, the words “and section 101b of that Act (as inserted by section 2 of the Family Proceedings Amendment Act 1997)”.
-
-This Act is administered in the Inland Revenue Department.
+- (a) This paragraph amended s [259(1)(a)](../1991/142-child-support-act-1991.md#DLM257735) of the principal Act.
+- (b) This paragraph amended s [259(1)(b)](../1991/142-child-support-act-1991.md#DLM257735) of the principal Act.
