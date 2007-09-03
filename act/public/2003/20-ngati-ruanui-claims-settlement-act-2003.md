@@ -9,197 +9,159 @@ assent: "2003-05-05"
 
 # Ngati Ruanui Claims Settlement Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/20/en/2003-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/20/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 May 2003
-
-**Commencement:** see section 2
 
 <a id="DLM192295"></a>
 
 ## Preamble
 
-(1) The Treaty of Waitangi, as set out in English and in Maori in the First Schedule of the Treaty of Waitangi Act 1975, was signed in 1840:
+- (1) The [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), as set out in English and in Maori in the Schedule [1](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), was signed in 1840:
+- (2) Recitals [(3) to (15)](#DLM192295) of this Preamble present, in summary form, the background to the Ngati Ruanui historical claims that is set out in Part 6 of the deed of settlement entered into by Ngati Ruanui and the Crown:
 
-(2) Recitals (3) to (15) of this Preamble present, in summary form, the background to the Ngati Ruanui historical claims that is set out in Part 6 of the deed of settlement entered into by Ngati Ruanui and the Crown:
+**Pre-1860**
 
-#### *Pre-1860*
+- (3) Ngati Ruanui were prosperous and economically successful in the 1840s and 1850s, and traded extensively with European settlements and overseas traders. Following the signing of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), Ngati Ruanui consistently opposed the sale of Maori land in Taranaki. By the mid-1860s, Ngati Ruanui and other iwi of Taranaki and elsewhere had entered into a compact to oppose further land sales. By 1860, no Ngati Ruanui land had been sold to the Crown:
 
-(3) Ngati Ruanui were prosperous and economically successful in the 1840s and 1850s, and traded extensively with European settlements and overseas traders. Following the signing of the Treaty of Waitangi, Ngati Ruanui consistently opposed the sale of Maori land in Taranaki. By the mid-1860s, Ngati Ruanui and other iwi of Taranaki and elsewhere had entered into a compact to oppose further land sales. By 1860, no Ngati Ruanui land had been sold to the Crown:
+**Taranaki wars**
 
-#### *Taranaki wars*
+- (4) In 1860, Ngati Ruanui continued to support the people of Te Atiawa and Nga Rauru who opposed land sale, specifically with respect to the Pekapeka and Waitotara blocks. The Crown proclaimed martial law throughout Taranaki on 22 February 1860 in response to Maori opposition to the Crown's attempts to acquire the Pekapeka block at Waitara. The Taranaki wars of 1860-61 and 1863-69 followed. Ngati Ruanui suffered much loss of life and property during these wars:
+- (5) At the end of the war in 1869, some 233 Pakakohi men, women, and children of Ngati Ruanui surrendered, following promises that they would not be killed. Many of these people were tried for treason, and 74 were subsequently sentenced to death. These sentences were commuted to terms of imprisonment of 3 and 7 years. The prisoners were sent to South Island jails. At least 18 of the 74 imprisoned died before release. The remaining prisoners were released in 1872. Following their release, the Government would not permit them to return to their previous homes:
 
-(4) In 1860, Ngati Ruanui continued to support the people of Te Atiawa and Nga Rauru who opposed land sale, specifically with respect to the Pekapeka and Waitotara blocks. The Crown proclaimed martial law throughout Taranaki on 22 February 1860 in response to Maori opposition to the Crown’s attempts to acquire the Pekapeka block at Waitara. The Taranaki wars of 1860–61 and 1863–69 followed. Ngati Ruanui suffered much loss of life and property during these wars:
+**Confiscation**
 
-(5) At the end of the war in 1869, some 233 Pakakohi men, women, and children of Ngati Ruanui surrendered, following promises that they would not be killed. Many of these people were tried for treason, and 74 were subsequently sentenced to death. These sentences were commuted to terms of imprisonment of 3 and 7 years. The prisoners were sent to South Island jails. At least 18 of the 74 imprisoned died before release. The remaining prisoners were released in 1872. Following their release, the Government would not permit them to return to their previous homes:
+- (6) In 1863, the New Zealand Settlements Act 1863 was enacted. This Act was used to effect the confiscation of lands of Maori whom the Crown assessed to have been engaged in **rebellion** against the authority of the Queen. It was under this Act that, in 1865, the Governor of New Zealand confiscated much of the land of Ngati Ruanui. The confiscation proclamation of 2 September 1865 declared all of southern Taranaki an **eligible site**, liable to be used for the purposes of European settlement:
 
-#### *Confiscation*
+**Compensation Court**
 
-(6) In 1863, the New Zealand Settlements Act 1863 was enacted. This Act was used to effect the confiscation of lands of Maori whom the Crown assessed to have been engaged in “rebellion” against the authority of the Queen. It was under this Act that, in 1865, the Governor of New Zealand confiscated much of the land of Ngati Ruanui. The confiscation proclamation of 2 September 1865 declared all of southern Taranaki an “eligible site”, liable to be used for the purposes of European settlement:
+- (7) A Compensation Court was set up under the New Zealand Settlements Act 1863 to compensate some of those whose land was confiscated by the Crown. Maori who, for the purposes of the New Zealand Settlements Act 1863, had been found to be in arms against the Crown since 1 January 1863, or to have supported those found to be in arms, could not receive compensation. Claimants had to establish both that they had an interest in the land and that they had been loyal to the Crown. Almost all of the resident claimants within the rohe of Ngati Ruanui were rejected for one reason or another. Only 40 people out of 997 were assessed to be resident loyals and awarded a full share of the entitlement assessed by the Compensation Court for the middle section of the Ngati Ruanui Coast District. None of the awards was properly implemented and by 1880, when the West Coast Commission began its investigations, none of the people of Ngati Ruanui had received grants for the land:
 
-#### *Compensation Court*
+**Late purchases**
 
-(7) A Compensation Court was set up under the New Zealand Settlements Act 1863 to compensate some of those whose land was confiscated by the Crown. Maori who, for the purposes of the New Zealand Settlements Act 1863, had been found to be in arms against the Crown since 1 January 1863, or to have supported those found to be in arms, could not receive compensation. Claimants had to establish both that they had an interest in the land and that they had been loyal to the Crown. Almost all of the resident claimants within the rohe of Ngati Ruanui were rejected for one reason or another. Only 40 people out of 997 were assessed to be resident loyals and awarded a full share of the entitlement assessed by the Compensation Court for the middle section of the Ngati Ruanui Coast District. None of the awards was properly implemented and by 1880, when the West Coast Commission began its investigations, none of the people of Ngati Ruanui had received grants for the land:
+- (8) In the period 1874-81, the Crown claimed to acquire Ngati Ruanui lands situated both outside and inside the confiscation area by means of purchase effected through deeds of cession. In purchasing this land, the Crown did not properly investigate the customary title. Purchases both inside and outside the confiscation boundary were further flawed in that negotiations were not conducted openly, minimal consideration was paid, and very few reserves were promised. Of those reserves that were promised, none had been created by 1880, leaving Ngati Ruanui with very limited land for their support and maintenance:
 
-#### *Late purchases*
+**Parihaka**
 
-(8) In the period 1874–81, the Crown claimed to acquire Ngati Ruanui lands situated both outside and inside the confiscation area by means of purchase effected through deeds of cession. In purchasing this land, the Crown did not properly investigate the customary title. Purchases both inside and outside the confiscation boundary were further flawed in that negotiations were not conducted openly, minimal consideration was paid, and very few reserves were promised. Of those reserves that were promised, none had been created by 1880, leaving Ngati Ruanui with very limited land for their support and maintenance:
+- (9) Following the Taranaki wars, a number of Ngati Ruanui people joined the passive resistance settlement of Parihaka, which had been established before the Taranaki wars ended and, which was under the leadership of Tohu Kakahi and Te Whiti o Rongomai. This settlement was established on land in central Taranaki, the confiscation of which was widely perceived as having been abandoned. The passive resistance campaigns included the removal of survey pegs and fencing, and the ploughing of settler land throughout Taranaki, and led to more than 636 people from throughout Taranaki being arrested and imprisoned. Few of these people received a trial, and special legislation was passed to first defer the remainder of the trials and to then dispense with them altogether. Many prisoners, including people of Ngati Ruanui, were held in prisons in the South Island where conditions were harsh and included hard labour:
+- (10) In 1881, more than 1 500 Crown troops invaded and occupied the settlement of Parihaka. Over the following days, some 1 600 men, women, and children, not originally from Parihaka, were forcibly expelled from the settlement. Houses and cultivations in the vicinity were systematically destroyed, and stock was driven away or killed. Maori of Taranaki report that women were raped and otherwise molested by their attackers:
+- (11) The leaders of Parihaka, Tohu Kakahi and Te Whiti o Rongomai, were arrested, and special legislation provided for their imprisonment without trial:
 
-#### *Parihaka*
+**West Coast Commissions and the West Coast Settlement Reserves Act 1881**
 
-(9) Following the Taranaki wars, a number of Ngati Ruanui people joined the passive resistance settlement of Parihaka, which had been established before the Taranaki wars ended and, which was under the leadership of Tohu Kakahi and Te Whiti o Rongomai. This settlement was established on land in central Taranaki, the confiscation of which was widely perceived as having been abandoned. The passive resistance campaigns included the removal of survey pegs and fencing, and the ploughing of settler land throughout Taranaki, and led to more than 636 people from throughout Taranaki being arrested and imprisoned. Few of these people received a trial, and special legislation was passed to first defer the remainder of the trials and to then dispense with them altogether. Many prisoners, including people of Ngati Ruanui, were held in prisons in the South Island where conditions were harsh and included hard labour:
+- (12) Two West Coast Commissions were appointed in 1880. The first was established to inquire into the Compensation Court awards and specific promises made by the Crown to Maori in Taranaki concerning confiscated lands. The second was established to implement the recommendations of the first. The North and South of Taranaki had already been substantially settled by European settlers. This meant that land was not available for adequate reserves. A small amount of land was returned in South Taranaki. Most of Ngati Ruanui's productive coastal land was retained by the Crown, and they were left with insufficient agricultural land for their existence and future development:
+- (13) Virtually all of the land that was returned was returned under individualised title, overriding the customary forms of land tenure and providing no protection against future alienation:
+- (14) The reserves made by the West Coast Commission were vested in the Public Trustee in trust for Maori owners, so that Maori lost their legal ownership. The Public Trustee had full power to sell the alienable reserves and lease the inalienable ones under terms imposed by statute. A substantial proportion of the land was subsequently leased to settlers subject to perpetually renewable leases. This imposed system denied Ngati Ruanui control over their lands and control of the income from their lands:
+- (15) In 1926, the Sim Commission was set up to investigate confiscations under the New Zealand Settlements Act 1863 and subsequent legislation. The Commission's recommendations for an annuity of £5,000 for all the Taranaki confiscations and a single payment of £300 for the loss of property at Parihaka were not discussed with the iwi concerned and were never accepted as adequate. The timing of the payment of the annuity was uncertain, and the sums due in the early 1930s were not fully paid:
 
-(10) In 1881, more than 1 500 Crown troops invaded and occupied the settlement of Parihaka. Over the following days, some 1 600 men, women, and children, not originally from Parihaka, were forcibly expelled from the settlement. Houses and cultivations in the vicinity were systematically destroyed, and stock was driven away or killed. Maori of Taranaki report that women were raped and otherwise molested by their attackers:
+**Ngati Ruanui have long sought to have their grievances redressed**
 
-(11) The leaders of Parihaka, Tohu Kakahi and Te Whiti o Rongomai, were arrested, and special legislation provided for their imprisonment without trial:
+- (16) Taranaki Maori, including Ngati Ruanui, have longstanding claims against the Crown. Those claims have been expressed through petitions and protests made by Taranaki Maori, including Ngati Ruanui. Those petitions and protests contributed to the establishment, in the nineteenth and twentieth centuries, of various commissions of inquiry into lands confiscated from Taranaki Maori:
 
-#### *West Coast Commissions and the West Coast Settlement Reserves Act 1881*
+**Claims under the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367)**
 
-(12) Two West Coast Commissions were appointed in 1880. The first was established to inquire into the Compensation Court awards and specific promises made by the Crown to Maori in Taranaki concerning confiscated lands. The second was established to implement the recommendations of the first. The North and South of Taranaki had already been substantially settled by European settlers. This meant that land was not available for adequate reserves. A small amount of land was returned in South Taranaki. Most of Ngati Ruanui’s productive coastal land was retained by the Crown, and they were left with insufficient agricultural land for their existence and future development:
+- (17) The enactment of the Treaty of Waitangi Amendment Act 1985 made it possible for Maori to bring claims before the Waitangi Tribunal in respect of acts or omissions on or after 6 February 1840 by, or on behalf of, the Crown that were inconsistent with the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (18) Between 1990 and 1995, the Waitangi Tribunal investigated 21 claims concerning Taranaki Maori, including Ngati Ruanui:
 
-(13) Virtually all of the land that was returned was returned under individualised title, overriding the customary forms of land tenure and providing no protection against future alienation:
+**Interim views of the Waitangi Tribunal**
 
-(14) The reserves made by the West Coast Commission were vested in the Public Trustee in trust for Maori owners, so that Maori lost their legal ownership. The Public Trustee had full power to sell the alienable reserves and lease the inalienable ones under terms imposed by statute. A substantial proportion of the land was subsequently leased to settlers subject to perpetually renewable leases. This imposed system denied Ngati Ruanui control over their lands and control of the income from their lands:
+- (19) The Crown acknowledged to the Waitangi Tribunal, in its interim response to the Taranaki claims, that—
+  - (a) the Waitara purchase and the wars constituted an injustice and were therefore in breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+  - (b) the confiscation of land, as it occurred in Taranaki, also constituted an injustice and was therefore in breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+  - (c) confiscation had a severe impact on the welfare, economy, and development of Taranaki iwi:
+  - (d) in general terms, the delays in setting aside reserves contributed to the adverse effects of the confiscations:
+  - (e) events relating to the implementation of the confiscations leading to the invasion of Parihaka in 1881, the invasion itself, and its aftermath constituted a breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (20) On 11 June 1996, the Waitangi Tribunal released its interim report on the collective Taranaki Maori claims (Wai 143) entitled The Taranaki Report: Kaupapa Tuatahi:
+- (21) This report contained the preliminary views of the Waitangi Tribunal and was issued—
+  - (a) based on the Tribunal's inquiry up to the date of the report (noting, in particular, that the Crown was yet to be heard on many matters raised); and
+  - (b) in order to expedite intended negotiations for a settlement in relation to the Taranaki claims:
+- (22) The Waitangi Tribunal expressed some preliminary views concerning the Taranaki claims, including that—
+  - (a) the claims stood on 2 major foundations, land deprivation and disempowerment, with the latter being the main one. By disempowerment, the Waitangi Tribunal meant the denigration and destruction of Maori autonomy or self-government:
+  - (b) the Tribunal's Interim Report had introduced the historical claims of the Taranaki hapu and shown the need for a settlement:
+  - (c) generous reparation policies were needed to remove the prejudice to Maori, to restore the honour of the Government, to ensure cultural survival, and to re-establish effective interaction between the Treaty partners:
 
-(15) In 1926, the Sim Commission was set up to investigate confiscations under the New Zealand Settlements Act 1863 and subsequent legislation. The Commission’s recommendations for an annuity of £5,000 for all the Taranaki confiscations and a single payment of £300 for the loss of property at Parihaka were not discussed with the iwi concerned and were never accepted as adequate. The timing of the payment of the annuity was uncertain, and the sums due in the early 1930s were not fully paid:
+**The settlement negotiations**
 
-#### *Ngati Ruanui have long sought to have their grievances redressed*
+- (23) In April 1998, the Crown recognised the mandate of the Ngati Ruanui Muru Me Te Raupatu Working Party to represent Ngati Ruanui (including Tangahoe and Pakakohi) in negotiations for a settlement with the Crown:
+  - (a) terms of negotiation on 31 August 1998 that specified the scope, objectives, and general procedures for the negotiations:
+  - (b) a heads of agreement on 7 September 1999, recording that Ngati Ruanui and the Crown were, in principle, willing to enter into a deed of settlement on the basis of the Crown's settlement proposal set out in the heads of agreement:
+- (24) The Ngati Ruanui Muru Me Te Raupatu Working Party and the Crown entered into—
+- (25) The Crown and the Ngati Ruanui Muru Me Te Raupatu Working Party initialled a deed of settlement on 1 March 2001:
+- (26) Ngati Ruanui ratified the Crown's settlement offer and entered into a deed of settlement on 12 May 2001 that records the matters required to give effect to a full and final settlement of all of Ngati Ruanui's historical claims:
 
-(16) Taranaki Maori, including Ngati Ruanui, have longstanding claims against the Crown. Those claims have been expressed through petitions and protests made by Taranaki Maori, including Ngati Ruanui. Those petitions and protests contributed to the establishment, in the nineteenth and twentieth centuries, of various commissions of inquiry into lands confiscated from Taranaki Maori:
+**Kupu Whakataki**
 
-#### *Claims under the Treaty of Waitangi Act 1975*
+- (1) Ko te Tiriti o Waitangi, e whakatauria atu nei i te Apitihanga Tuatahi ki te Ture o te Tiriti o Waitangi 1975, i nga reo e rua, i hainatia i te tau 1840:
+- (2) Kei nga whiti [(3) ki te (15)](#DLM192295) o tenei kupu whakataki ka horaina atu tetehi whakarapopototanga mo nga whakamarama i nga kereme o nehe o Ngati Ruanui, e tuhia ana i te Wahanga 6 o te whakaaetanga whakataunga i whakataturia e Ngati Ruanui me te Karauna:
 
-(17) The enactment of the Treaty of Waitangi Amendment Act 1985 made it possible for Maori to bring claims before the Waitangi Tribunal in respect of acts or omissions on or after 6 February 1840 by, or on behalf of, the Crown that were inconsistent with the principles of the Treaty of Waitangi:
+**I mua atu i te tau 1860**
 
-(18) Between 1990 and 1995, the Waitangi Tribunal investigated 21 claims concerning Taranaki Maori, including Ngati Ruanui:
+- (3) I nga tau mai i 1840 ki 1860 he taurikura te noho o Ngati Ruanui, ka hua he oranga nui ki a ratou, he nui nga mahi hokohoko ki nga taone a te Pakeha, me nga kaihokohoko ano hoki o tawahi. Heoti ano, no muri i te hainatanga o te Tiriti o Waitangi, kihai tonu i mutu te whakahe a Ngati Ruanui ki nga hoko whenua Maori i Taranaki. Kia tae ki waenganui o nga tekau tau mai i 1860 kua oti tetehi kawenata na Ngati Ruanui me etehi atu iwi, kia kaua rawa e tukuna he whenua kia hokona. I te taenga ki te tau 1860 kaore ano i hokona tetehi wahi kotahi o nga whenua o Ngati Ruanui ki te Karauna:
 
-#### *Interim views of the Waitangi Tribunal*
+**Ko nga Pakanga i Taranaki**
 
-(19) The Crown acknowledged to the Waitangi Tribunal, in its interim response to the Taranaki claims, that—
+- (4) I te tau 1860 kaore i nuku a Ngati Ruanui, ka tautoko pumau i nga whanaunga i a Te Atiawa, i a Nga Rauru, i whakahe ki nga hoko whenua. Ko nga poraka i whakahengia ra te hoko ko Pekapeka me Waitotara. Ka panuitia e te Karauna ka mana te ture hoia puta noa i te rohe o Taranaki i te 22 o nga ra o Pepuere i te tau 1860. He whakautu tenei ki nga whakakahore a ngai Maori ki nga whainga a te Karauna kia riro mai i a ia te poraka i Pekapeka, ki Waitara. Ka whai mai ko nga pakanga o Taranaki o nga tau 1860 ki 1861, me nga pakanga o nga tau 1863 ki 1869. He nui tonu te mate o te tangata me te rironga o nga rawa o Ngati Ruanui i enei pakanga:
+- (5) I te mutunga o te pakanga i te tau 1869 e 233 nga tane, nga wahine me nga tamariki o Te Pakakohi o Ngati Ruanui i tuku i o ratou patu, i muri i nga ki taurangi kore rawa ratou e whakamatea. He nui tonu i whakawatia mo te kaikaiwaiu, e 74 i whakawhiua kia whakamatea rawatia. Heoi ano, ka whakangawaritia aua whakawhiu, me mauhere ratou mo te 3 ki te 7 tau. Ka tonoa ki nga whare herehere i Te Waipounamu. 18 o te 74, neke atu pea, e mohiotia ana, i mate i mua i te tukunga ki waho. I muri i te putanga ki waho i te herehere kaore i tukua e te Kawanatanga kia hoki ki o ratou kainga ake:
 
-- (a) the Waitara purchase and the wars constituted an injustice and were therefore in breach of the principles of the Treaty of Waitangi:
-- (b) the confiscation of land, as it occurred in Taranaki, also constituted an injustice and was therefore in breach of the principles of the Treaty of Waitangi:
-- (c) confiscation had a severe impact on the welfare, economy, and development of Taranaki iwi:
-- (d) in general terms, the delays in setting aside reserves contributed to the adverse effects of the confiscations:
-- (e) events relating to the implementation of the confiscations leading to the invasion of Parihaka in 1881, the invasion itself, and its aftermath constituted a breach of the principles of the Treaty of Waitangi:
+**Ko te Muru Raupatu**
 
-(20) On 11 June 1996, the Waitangi Tribunal released its interim report on the collective Taranaki Maori claims (Wai 143) entitled *The Taranaki Report: Kaupapa Tuatahi*:
+- (6) No te tau 1863 ka whakamanaia te Ture mo te Whakanoho i te Hunga Marie 1863 (New Zealand Settlements Act 1863). Whakamahia ai tenei ture hei muru i nga whenua o nga Maori i kiia, he whakakeke ta ratou ki te mana o te Kuini o Ingarangi mai i te tau 1863. I raro ano i taua ture i te tau 1865, ka murua e te Kawana o Niu Tireni te maha o nga whenua o Ngati Ruanui. Na te panuitanga raupatu o te 2 o nga ra o Hepetema 1865 i whakapuaki, ko te katoa o te rohe o Taranaki ki te Tonga he wahi ka ahei te tango hei whakanohonoho i te iwi Pakeha:
 
-(21) This report contained the preliminary views of the Waitangi Tribunal and was issued—
+**Ko te Koti Kapeneihana**
 
-- (a) based on the Tribunal’s inquiry up to the date of the report (noting, in particular, that the Crown was yet to be heard on many matters raised); and
-- (b) in order to expedite intended negotiations for a settlement in relation to the Taranaki claims:
+- (7) Ka whakaturia he Koti Kapeneihana i raro i te Ture Whakanoho o 1863, hei utu whakaeatanga ki etehi o te hunga i murua o ratou whenua e te Karauna. Ko nga Maori i kitea—e ai ki te Ture Whakanoho o 1863—kua hapai rakau ki te Karauna mai i te 1 o nga ra o Hanuere 1863, ko te hunga hoki i tautoko i aua Maori hapai rakau, kaore tonu i ahei kia whiwhi whakaeatanga. Ko te ture ia, me matua whakapumau e te kaikereme ona panga ki taua whenua, a, i piripono ratou ki te Karauna i mua. Tata ki te katoa o nga kaikereme e noho ana i roto i te rohe o Ngati Ruanui, i whakakahoretia a ratou tono whakaeatanga. E 40 noa iho o nga tangata 997, i whakatuturutia he tangata noho i reira, he piripono, i whakawhiwhia ki te katoa o te whakaeatanga a te Koti Kapeneihana, mo te wahanga o waenganui o te Rohe Takutai o Ngati Ruanui. Kaore kau i tika te whakatinanatanga o nga whiwhinga. No te taenga ki te tau 1880, i te timatatanga o nga mahi tirotiro a te Komihana mo te Tai Hauauru, kaore ano tetehi o nga tangata o Ngati Ruanui kia whiwhi whakaeatanga:
 
-(22) The Waitangi Tribunal expressed some preliminary views concerning the Taranaki claims, including that—
+**Ko nga Hokonga o Muri**
 
-- (a) the claims stood on 2 major foundations, land deprivation and disempowerment, with the latter being the main one. By disempowerment, the Waitangi Tribunal meant the denigration and destruction of Maori autonomy or self-government:
-- (b) the Tribunal’s Interim Report had introduced the historical claims of the Taranaki hapu and shown the need for a settlement:
-- (c) generous reparation policies were needed to remove the prejudice to Maori, to restore the honour of the Government, to ensure cultural survival, and to reestablish effective interaction between the Treaty partners:
+- (8) I nga tau 1874 ki te 1881, ka taunahatia e te Karauna nga whenua o Ngati Ruanui i waho, i roto hoki i te rohe raupatu, na runga i nga hokonga i whakatinanatia i nga whakaaetanga tuku whenua. I te hokonga o enei whenua, kaore te Karauna i ata tirotiro ki nga take pupuru whenua. Tetehi mate ano i he ai nga hokonga i roto, i waho i te whaitua raupatu, kaore i whitikia e te ra nga whiriwhiringa, he mea huna. Waihoki te utu, he iti rawa, a, i tino iti rawa nga rahui i kiia tera e whakamanaia. Kaore i whakaoti tetehi o aua rahui i te takanga o te tau 1880, no reira ka raruraru a Ngati Ruanui, he tino iti rawa te whenua, a, he iti noa ano hoki te oranga mo ratou:
 
-#### *The settlement negotiations*
+**Parihaka**
 
-(23) In April 1998, the Crown recognised the mandate of the Ngati Ruanui Muru Me Te Raupatu Working Party to represent Ngati Ruanui (including Tangahoe and Pakakohi) in negotiations for a settlement with the Crown:
-
-(24) The Ngati Ruanui Muru Me Te Raupatu Working Party and the Crown entered into—
-
-- (a) terms of negotiation on 31 August 1998 that specified the scope, objectives, and general procedures for the negotiations:
-- (b) a heads of agreement on 7 September 1999, recording that Ngati Ruanui and the Crown were, in principle, willing to enter into a deed of settlement on the basis of the Crown’s settlement proposal set out in the heads of agreement:
-
-(25) The Crown and the Ngati Ruanui Muru Me Te Raupatu Working Party initialled a deed of settlement on 1 March 2001:
-
-(26) Ngati Ruanui ratified the Crown’s settlement offer and entered into a deed of settlement on 12 May 2001 that records the matters required to give effect to a full and final settlement of all of Ngati Ruanui’s historical claims:
-
-#### *Kupu Whakataki*
-
-(1) Ko te Tiriti o Waitangi, e whakatauria atu nei i te Apitihanga Tuatahi ki te Ture o te Tiriti o Waitangi 1975, i nga reo e rua, i hainatia i te tau 1840:
-
-(2) Kei nga whiti (3) ki te (15) o tenei kupu whakataki ka horaina atu tetehi whakarapopototanga mo nga whakamarama i nga kereme o nehe o Ngati Ruanui, e tuhia ana i te Wahanga 6 o te whakaaetanga whakataunga i whakataturia e Ngati Ruanui me te Karauna:
-
-#### *I mua atu i te tau 1860*
-
-(3) I nga tau mai i 1840 ki 1860 he taurikura te noho o Ngati Ruanui, ka hua he oranga nui ki a ratou, he nui nga mahi hokohoko ki nga taone a te Pakeha, me nga kaihokohoko ano hoki o tawahi. Heoti ano, no muri i te hainatanga o te Tiriti o Waitangi, kihai tonu i mutu te whakahe a Ngati Ruanui ki nga hoko whenua Maori i Taranaki. Kia tae ki waenganui o nga tekau tau mai i 1860 kua oti tetehi kawenata na Ngati Ruanui me etehi atu iwi, kia kaua rawa e tukuna he whenua kia hokona. I te taenga ki te tau 1860 kaore ano i hokona tetehi wahi kotahi o nga whenua o Ngati Ruanui ki te Karauna:
-
-#### *Ko nga Pakanga i Taranaki*
-
-(4) I te tau 1860 kaore i nuku a Ngati Ruanui, ka tautoko pumau i nga whanaunga i a Te Atiawa, i a Nga Rauru, i whakahe ki nga hoko whenua. Ko nga poraka i whakahengia ra te hoko ko Pekapeka me Waitotara. Ka panuitia e te Karauna ka mana te ture hoia puta noa i te rohe o Taranaki i te 22 o nga ra o Pepuere i te tau 1860. He whakautu tenei ki nga whakakahore a ngai Maori ki nga whainga a te Karauna kia riro mai i a ia te poraka i Pekapeka, ki Waitara. Ka whai mai ko nga pakanga o Taranaki o nga tau 1860 ki 1861, me nga pakanga o nga tau 1863 ki 1869. He nui tonu te mate o te tangata me te rironga o nga rawa o Ngati Ruanui i enei pakanga:
-
-(5) I te mutunga o te pakanga i te tau 1869 e 233 nga tane, nga wahine me nga tamariki o Te Pakakohi o Ngati Ruanui i tuku i o ratou patu, i muri i nga ki taurangi kore rawa ratou e whakamatea. He nui tonu i whakawatia mo te kaikaiwaiu, e 74 i whakawhiua kia whakamatea rawatia. Heoi ano, ka whakangawaritia aua whakawhiu, me mauhere ratou mo te 3 ki te 7 tau. Ka tonoa ki nga whare herehere i Te Waipounamu. 18 o te 74, neke atu pea, e mohiotia ana, i mate i mua i te tukunga ki waho. I muri i te putanga ki waho i te herehere kaore i tukua e te Kawanatanga kia hoki ki o ratou kainga ake:
-
-#### *Ko te Muru Raupatu*
-
-(6) No te tau 1863 ka whakamanaia te Ture mo te Whakanoho i te Hunga Marie 1863 (New Zealand Settlements Act 1863). Whakamahia ai tenei ture hei muru i nga whenua o nga Maori i kiia, he whakakeke ta ratou ki te mana o te Kuini o Ingarangi mai i te tau 1863. I raro ano i taua ture i te tau 1865, ka murua e te Kawana o Niu Tireni te maha o nga whenua o Ngati Ruanui. Na te panuitanga raupatu o te 2 o nga ra o Hepetema 1865 i whakapuaki, ko te katoa o te rohe o Taranaki ki te Tonga he wahi ka ahei te tango hei whakanohonoho i te iwi Pakeha:
-
-#### *Ko te Koti Kapeneihana*
-
-(7) Ka whakaturia he Koti Kapeneihana i raro i te Ture Whakanoho o 1863, hei utu whakaeatanga ki etehi o te hunga i murua o ratou whenua e te Karauna. Ko nga Maori i kitea—e ai ki te Ture Whakanoho o 1863—kua hapai rakau ki te Karauna mai i te 1 o nga ra o Hanuere 1863, ko te hunga hoki i tautoko i aua Maori hapai rakau, kaore tonu i ahei kia whiwhi whakaeatanga. Ko te ture ia, me matua whakapumau e te kaikereme ona panga ki taua whenua, a, i piripono ratou ki te Karauna i mua. Tata ki te katoa o nga kaikereme e noho ana i roto i te rohe o Ngati Ruanui, i whakakahoretia a ratou tono whakaeatanga. E 40 noa iho o nga tangata 997, i whakatuturutia he tangata noho i reira, he piripono, i whakawhiwhia ki te katoa o te whakaeatanga a te Koti Kapeneihana, mo te wahanga o waenganui o te Rohe Takutai o Ngati Ruanui. Kaore kau i tika te whakatinanatanga o nga whiwhinga. No te taenga ki te tau 1880, i te timatatanga o nga mahi tirotiro a te Komihana mo te Tai Hauauru, kaore ano tetehi o nga tangata o Ngati Ruanui kia whiwhi whakaeatanga:
-
-#### *Ko nga Hokonga o Muri*
-
-(8) I nga tau 1874 ki te 1881, ka taunahatia e te Karauna nga whenua o Ngati Ruanui i waho, i roto hoki i te rohe raupatu, na runga i nga hokonga i whakatinanatia i nga whakaaetanga tuku whenua. I te hokonga o enei whenua, kaore te Karauna i ata tirotiro ki nga take pupuru whenua. Tetehi mate ano i he ai nga hokonga i roto, i waho i te whaitua raupatu, kaore i whitikia e te ra nga whiriwhiringa, he mea huna. Waihoki te utu, he iti rawa, a, i tino iti rawa nga rahui i kiia tera e whakamanaia. Kaore i whakaoti tetehi o aua rahui i te takanga o te tau 1880, no reira ka raruraru a Ngati Ruanui, he tino iti rawa te whenua, a, he iti noa ano hoki te oranga mo ratou:
-
-#### *Parihaka*
-
-(9) I muri i nga pakanga o Taranaki ka tuhono a Ngati Ruanui ki nga mahi atete ririkore o Parihaka, i raro i te mana o Tohu Kakahi raua ko Te Whiti o Rongomai. Ka whakaturia taua kainga i etehi whenua i Taranaki ki waenganui, a, ko te murunga o enei whenua e ai ki nga tirohanga, i waiho noa, kihai i oti. Kei raro i tenei kaupapa atete ririkore, ka haere nga mahi tangotango i nga tirau me nga taiapa a nga kairuri, me te parau i te whenua o nga Pakeha nohonoho i te whenua puta noa i te rohe o Taranaki. Neke atu i te 636 nga tangata mai i Taranaki whanui i hopukina, i mauheretia hoki. He torutoru noa enei tangata i whakawatia e te tiati. Ka whakamanaia he ture motuhake, te take tuatahi o taua ture he whakatarewa i te roanga atu o nga whakawa, te take tuarua he whakakore i aua whakawatanga. He nui tonu nga mauhere, ko nga tangata tonu o Ngati Ruanui etehi, i purutia atu ki nga whare herehere i Te Waipounamu, a, he whakawiri te noho, he mahi pakeke te whiu i etehi:
-
-(10) I te tau 1881 ka whakaekea te kainga o Parihaka e nga hoia a te Karauna, neke atu i 1 500 te ope, ka nohoia te pa. I nga ra i muri, neke atu i te 1 600 nga tane, nga wahine me nga tamariki, ehara no Parihaka taketake enei tangata, i panaia i te kainga. Ka horoa nga whare me nga mara i te takiwa, ka aia atu nga kararehe, ka patua ranei. E ai ki nga Maori o Taranaki i pawheratia etehi wahine, i takakinotia ranei e nga kaiwhakaeke:
-
-(11) Ko nga tino kaihautu o Parihaka, ko Tohu Kakahi raua ko Te Whiti o Rongomai, ka mauheretia, ka haere hoki he ture motuhake mo te mauheretanga, kaore he whakawatanga:
-
-#### *Ko nga Komihana me te Ture mo nga Rahui a te Whakataunga o te Tai Hauauru 1881 (West Coast Settlement Reserves Act 1881)*
-
-(12) E rua nga Komihana mo Te Tai Hauauru i tohua i te tau 1880. Ko ta te tuatahi he tirotiro ki nga whakawhiwhinga a te Koti Kopureihana, me nga ki taurangi a te Karauna ki nga tangata Maori o Taranaki mo nga whenua raupatu. Ko te tuarua, i whakaturia hei whakatinana i nga tohutohu a te tuatahi. Kua oti ke a Taranaki ki te raki, me Taranaki ki te tonga te whakanohonoho i te Pakeha. Na konei kaore i watea he whenua nui hei rahui totika. Iti noa te whenua i whakahokia, i Taranaki ki te tonga. Ko te nuinga o o Ngati Ruanui whenua momona o te takutai i purutia ketia e te Karauna. Heoti ano te whenua i whakahokia ki a ratou he whenua moroiti, kaore i nui rawa hei oranga, hei whanaketanga ranei mo nga ra o muri:
-
-(13) Tata ki te katoa o nga whenua i whakahokia, he taitara takitahi, na, ka raru nga tikanga me te mana pupuru whenua o te hapu, kaore he arainga atu i nga hoko whai i muri:
-
-(14) Ko nga rahui i wehea mai e te Komihana mo Te Tai Hauauru ka whakaritea atu ma te Kaitiaki Matua (Public Trustee) e whakahaere, ma nga rangatira Maori o aua whenua, a, ka ngaro i konei o ratou whainga tika hei rangatira o aua whenua. I te Kaitiaki ano te tino mana hei hoko i nga rahui i ahei ai te hoko, me te rihi i nga rahui kaore i whakaaetia kia hokona i raro ano i nga whakaritenga o te ture. Ko tetehi wahi nui o aua whenua i rihitia ki nga tangata nohonoho i aua whenua, he rihi i ahei te whakahou mo ake tonu atu. Na tenei whakaritenga, kaore i whakaaetia e Ngati Ruanui, i whakaporaru te mana o Ngati Ruanui ki o ratou whenua, me te kaha o Ngati Ruanui ki te tango moni rihi hoki i o ratou whenua:
-
-(15) No te tau 1926 ka noho te Komihana a Te Himi (Sim Commission) ki te ata tirotiro i nga murunga raupatu i raro i te Ture Whakanoho o te tau 1863 (New Zealand Settlements Act 1863), me nga ture whai i muri. Ko nga whakaritenga a te Komihana mo tetehi putea a-tau, e 5 000 pauna mo nga whenua raupatu katoa o Taranaki, me tetehi moni e 300 pauna, mo nga rironga taonga i Parihaka, kaore i ata korerotia ki te iwi whai panga, kaore hoki i whakaaetia e te iwi he totika tenei utu. Kaore i ata tau nga wa e utua ai, na konei kaore i utua te katoa o nga moni e tika ana kia utua i nga tau tuatahi o te tekau tau mai i 1930:
-
-#### *He roa noa a Ngati Ruanui e totohe ana ki tenei take, kia whakaeangia*
-
-(16) He roa tonu nga kereme a nga Maori o Taranaki, tae atu ki a Ngati Ruanui, ki te Karauna. Ko enei take i whakaputaina ma roto i nga pitihana me nga whakahe a nga Maori o Taranaki, tae atu ki a Ngati Ruanui. Na enei pitihana me enei whakahe, ka whakaturia etehi komihana uiui mo nga whenua Maori i murua i nga Maori o Taranaki, i nga rau tau tekau ma iwa, me te rau tau rua tekau ano hoki:
-
-#### *Ko nga Kereme i raro i te Ture o te Tiriti o Waitangi 1975*
-
-(17) Na te whakamananga o te Ture Whakatikatika i te Ture mo te Tiriti o Waitangi 1985 i ahei ai te tangata Maori ki te whakatakoto kereme ki mua i te aroaro o te Ropu Whakamana i te Tiriti o Waitangi mo nga mahi, mo nga hapanga i mahia e te Karauna, mo te Karauna ranei, i te ra 6 o te marama o Pepuere 1840, i muri mai ranei, kaore i hangai ki nga matapono o te Tiriti o Waitangi:
-
-(18) Mai i te tau 1990 ki te tau 1995, ka tirohia e te Ropu Whakamana i te Tiriti o Waitangi nga take 21 mo nga iwi Maori o Taranaki, ko Ngati Ruanui tetehi wahanga o enei:
-
-#### *Ko nga Whakatau mo tenei wa o te Ropu Whakamana i te Tiriti o Waitangi*
-
-(19) Ka whakaae te Karauna ki te Ropu Whakamana i te Tiriti o Waitangi, i tona urupare tuatahi ki nga kereme o Taranaki:
-
-- (a) I tino he te hokonga o Waitara me nga pakanga i whai muri, a, he mahi enei i takahi i nga matapono o te Tiriti o Waitangi:
-- (b) I he hoki te murunga whenua, pera i nga raupatu o Taranaki, na konei i takahia ai nga matapono o te Tiriti o Waitangi:
-- (c) I tino toimaha rawa te papatanga o te mahi muru whenua ki te oranga, ki te ohanga, ki te whanaketanga hoki o nga iwi o Taranaki:
-- (d) kia penei pea te korero, na nga takaroatanga o te whakarite whenua rahui i kino ke ake ai te toimahatanga o nga raupatu:
-- (e) ko nga mahi whakatinana i nga raupatu, i hua ake ai te whakaeketanga a Parihaka i te tau 1881, te whakaeketanga tonutanga, me nga ahuatanga whai i muri, he takahanga katoa enei i nga matapono o te Tiriti o Waitangi:
-
-(20) No te 11 o nga ra o Hune 1996, ka whakaputaina e te Ropu Whakamana i te Tiriti o Waitangi tana purongo tuatahi mo nga kereme topu o nga iwi Maori o Taranaki (Wai 143). Ko te ingoa, ko “The Taranaki Report: Kaupapa Tuatahi”:
-
-(21) Kei tenei purongo nga whakaaro tuatahi o te Ropu Whakamana i te Tiriti o Waitangi, a, i whakaputaina:
-
-- (a) i runga ano i nga rapunga korero a te Ropu Whakamana i te Tiriti o Waitangi tae mai ki te ra o taua purongo (me tana kupu whakamarama, kaore ano te Karauna kia rangona mo etehi take maha i whakaarahia);
-- (b) kia hohoro ai nga whiriwhiringa, kia kite ai he whakataunga e pa ana ki nga take o Taranaki:
-
-(22) Ka whakaputaina e te Ropu Whakamana i te Tiriti o Waitangi etehi whakaaro tuatahi mo nga kereme o Taranaki, a, ko etehi:
-
-- (a) e rua nga pou matua o enei kereme, ara, ko te rironga o te whenua, ko te turakitanga o te mana, a, ko to muri te mea nui atu. Ko te turakitanga o te mana, e ai ki te Ropu Whakamana i te Tiriti o Waitangi ko te whakahaweatanga me te whakamotitanga o te mana motuhake me te tino rangatiratanga a te Maori:
-- (b) na tenei purongo tuatahi a te Ropu Whakamana i te Tiriti o Waitangi i whakauru nga kereme o nehe o Taranaki, nana hoki i waitohu he mea tika kia kitea he whakatau:
-- (c) he tika tonu kia hangaia he kaupapa whakahoki taonga, hei whakaea i nga hara o mua, hei whakaora i te mana o te Kawanatanga, hei whakapiki i te oranga o te ahurea Maori, hei whakanoho hoki i te wairua whakawhanaunga i waenganui i nga hoa Tiriti:
-
-#### *Ko nga Whiriwhiringa mo te Whakataunga*
-
-(23) No te marama o Aperira 1998, ka whakaae te Karauna ki te mana o te ropu e kiia nei, ko Ngati Ruanui Muru Me Te Raupatu hei kanohi mo Ngati Ruanui (kei roto nei a Tangahoe me Te Pakakohi) i roto i nga whiriwhiringa ki te Karauna:
-
-(24) Na konei ka whakatauria e te ropu mahi a Ngati Ruanui Muru Me Te Raupatu me te Karauna:
-
-- (a) nga Whakaritenga o nga Whiriwhiringa i te 31 o nga ra o Akuhata 1998, i whakatakotoria ai te whanui o te titiro, nga whainga me nga tikanga whakahaere mo enei whiriwhiringa:
-- (b) he Whakaaetanga Taketake i te 7 o nga ra o Hepetema 1999, e whakaatu ana i te hiahia ngatahi o Ngati Ruanui me te Karauna ki te tatu i tetehi Whakaaetanga o nga Whakataunga, i runga ano i te kaupapa whakataunga a te Karauna i tatau ai i roto i taua Whakaaetanga Taketake:
-
-(25) Ka hainatia e te Karauna me te ropu mahi a Ngati Ruanui Muru Me Te Raupatu tetehi tauira o te Whakaaetanga Whakataunga i te 1 o nga ra o Maehe 2001. Na ka whakapumautia e te iwi o Ngati Ruanui te marohitanga a te Karauna mo te whakataunga kereme:
-
-(26) Ka tatu i te Karauna me Ngati Ruanui tetehi Whakaaetanga o nga Whakataunga i te 12 o nga ra o Mei 2001, e whakatatu ana i nga take katoa e tika ana kia whakatauria tuturutia te katoa o nga kereme o nehe o te iwi o Ngati Ruanui:
+- (9) I muri i nga pakanga o Taranaki ka tuhono a Ngati Ruanui ki nga mahi atete ririkore o Parihaka, i raro i te mana o Tohu Kakahi raua ko Te Whiti o Rongomai. Ka whakaturia taua kainga i etehi whenua i Taranaki ki waenganui, a, ko te murunga o enei whenua e ai ki nga tirohanga, i waiho noa, kihai i oti. Kei raro i tenei kaupapa atete ririkore, ka haere nga mahi tangotango i nga tirau me nga taiapa a nga kairuri, me te parau i te whenua o nga Pakeha nohonoho i te whenua puta noa i te rohe o Taranaki. Neke atu i te 636 nga tangata mai i Taranaki whanui i hopukina, i mauheretia hoki. He torutoru noa enei tangata i whakawatia e te tiati. Ka whakamanaia he ture motuhake, te take tuatahi o taua ture he whakatarewa i te roanga atu o nga whakawa, te take tuarua he whakakore i aua whakawatanga. He nui tonu nga mauhere, ko nga tangata tonu o Ngati Ruanui etehi, i purutia atu ki nga whare herehere i Te Waipounamu, a, he whakawiri te noho, he mahi pakeke te whiu i etehi:
+- (10) I te tau 1881 ka whakaekea te kainga o Parihaka e nga hoia a te Karauna , neke atu i 1 500 te ope, ka nohoia te pa. I nga ra i muri, neke atu i te 1 600 nga tane, nga wahine me nga tamariki, ehara no Parihaka taketake enei tangata, i panaia i te kainga. Ka horoa nga whare me nga mara i te takiwa, ka aia atu nga kararehe, ka patua ranei. E ai ki nga Maori o Taranaki i pawheratia etehi wahine, i takakinotia ranei e nga kaiwhakaeke:
+- (11) Ko nga tino kaihautu o Parihaka, ko Tohu Kakahi raua ko Te Whiti o Rongomai, ka mauheretia, ka haere hoki he ture motuhake mo te mauheretanga, kaore he whakawatanga:
+
+**Ko nga Komihana me te Ture mo nga Rahui a te Whakataunga o te Tai Hauauru 1881 (West Coast Settlement Reserves Act 1881)**
+
+- (12) E rua nga Komihana mo Te Tai Hauauru i tohua i te tau 1880. Ko ta te tuatahi he tirotiro ki nga whakawhiwhinga a te Koti Kopureihana, me nga ki taurangi a te Karauna ki nga tangata Maori o Taranaki mo nga whenua raupatu. Ko te tuarua, i whakaturia hei whakatinana i nga tohutohu a te tuatahi. Kua oti ke a Taranaki ki te raki, me Taranaki ki te tonga te whakanohonoho i te Pakeha. Na konei kaore i watea he whenua nui hei rahui totika. Iti noa te whenua i whakahokia, i Taranaki ki te tonga. Ko te nuinga o o Ngati Ruanui whenua momona o te takutai i purutia ketia e te Karauna. Heoti ano te whenua i whakahokia ki a ratou he whenua moroiti, kaore i nui rawa hei oranga, hei whanaketanga ranei mo nga ra o muri:
+- (13) Tata ki te katoa o nga whenua i whakahokia, he taitara takitahi, na, ka raru nga tikanga me te mana pupuru whenua o te hapu, kaore he arainga atu i nga hoko whai i muri:
+- (14) Ko nga rahui i wehea mai e te Komihana mo Te Tai Hauauru ka whakaritea atu ma te Kaitiaki Matua (Public Trustee) e whakahaere, ma nga rangatira Maori o aua whenua, a, ka ngaro i konei o ratou whainga tika hei rangatira o aua whenua. I te Kaitiaki ano te tino mana hei hoko i nga rahui i ahei ai te hoko, me te rihi i nga rahui kaore i whakaaetia kia hokona i raro ano i nga whakaritenga o te ture. Ko tetehi wahi nui o aua whenua i rihitia ki nga tangata nohonoho i aua whenua, he rihi i ahei te whakahou mo ake tonu atu. Na tenei whakaritenga, kaore i whakaaetia e Ngati Ruanui, i whakaporaru te mana o Ngati Ruanui ki o ratou whenua, me te kaha o Ngati Ruanui ki te tango moni rihi hoki i o ratou whenua:
+- (15) No te tau 1926 ka noho te Komihana a Te Himi (Sim Commission) ki te ata tirotiro i nga murunga raupatu i raro i te Ture Whakanoho o te tau 1863 (New Zealand Settlements Act 1863), me nga ture whai i muri. Ko nga whakaritenga a te Komihana mo tetehi putea a-tau, e 5 000 pauna mo nga whenua raupatu katoa o Taranaki, me tetehi moni e 300 pauna, mo nga rironga taonga i Parihaka, kaore i ata korerotia ki te iwi whai panga, kaore hoki i whakaaetia e te iwi he totika tenei utu. Kaore i ata tau nga wa e utua ai, na konei kaore i utua te katoa o nga moni e tika ana kia utua i nga tau tuatahi o te tekau tau mai i 1930:
+
+**He roa noa a Ngati Ruanui e totohe ana ki tenei take, kia whakaeangia**
+
+- (16) He roa tonu nga kereme a nga Maori o Taranaki, tae atu ki a Ngati Ruanui, ki te Karauna. Ko enei take i whakaputaina ma roto i nga pitihana me nga whakahe a nga Maori o Taranaki, tae atu ki a Ngati Ruanui. Na enei pitihana me enei whakahe, ka whakaturia etehi komihana uiui mo nga whenua Maori i murua i nga Maori o Taranaki, i nga rau tau tekau ma iwa, me te rau tau rua tekau ano hoki:
+
+**Ko nga Kereme i raro i te Ture o te Tiriti o Waitangi 1975**
+
+- (17) Na te whakamananga o te Ture Whakatikatika i te Ture mo te Tiriti o Waitangi 1985 i ahei ai te tangata Maori ki te whakatakoto kereme ki mua i te aroaro o te Ropu Whakamana i te Tiriti o Waitangi mo nga mahi, mo nga hapanga i mahia e te Karauna, mo te Karauna ranei, i te ra 6 o te marama o Pepuere 1840, i muri mai ranei, kaore i hangai ki nga matapono o te Tiriti o Waitangi:
+- (18) Mai i te tau 1990 ki te tau 1995, ka tirohia e te Ropu Whakamana i te Tiriti o Waitangi nga take 21 mo nga iwi Maori o Taranaki, ko Ngati Ruanui tetehi wahanga o enei:
+
+**Ko nga Whakatau mo tenei wa o te Ropu Whakamana i te Tiriti o Waitangi**
+
+- (19) Ka whakaae te Karauna ki te Ropu Whakamana i te Tiriti o Waitangi, i tona urupare tuatahi ki nga kereme o Taranaki:
+  - (a) I tino he te hokonga o Waitara me nga pakanga i whai muri, a, he mahi enei i takahi i nga matapono o te Tiriti o Waitangi:
+  - (b) I he hoki te murunga whenua, pera i nga raupatu o Taranaki, na konei i takahia ai nga matapono o te Tiriti o Waitangi:
+  - (c) I tino toimaha rawa te papatanga o te mahi muru whenua ki te oranga, ki te ohanga, ki te whanaketanga hoki o nga iwi o Taranaki:
+  - (d) kia penei pea te korero, na nga takaroatanga o te whakarite whenua rahui i kino ke ake ai te toimahatanga o nga raupatu:
+  - (e) ko nga mahi whakatinana i nga raupatu, i hua ake ai te whakaeketanga a Parihaka i te tau 1881, te whakaeketanga tonutanga, me nga ahuatanga whai i muri, he takahanga katoa enei i nga matapono o te Tiriti o Waitangi:
+- (20) No te 11 o nga ra o Hune 1996, ka whakaputaina e te Ropu Whakamana i te Tiriti o Waitangi tana purongo tuatahi mo nga kereme topu o nga iwi Maori o Taranaki (Wai 143). Ko te ingoa, ko “The Taranaki Report: Kaupapa Tuatahi”:
+- (21) Kei tenei purongo nga whakaaro tuatahi o te Ropu Whakamana i te Tiriti o Waitangi, a, i whakaputaina:
+  - (a) i runga ano i nga rapunga korero a te Ropu Whakamana i te Tiriti o Waitangi tae mai ki te ra o taua purongo (me tana kupu whakamarama, kaore ano te Karauna kia rangona mo etehi take maha i whakaarahia);
+  - (b) kia hohoro ai nga whiriwhiringa, kia kite ai he whakataunga e pa ana ki nga take o Taranaki:
+- (22) Ka whakaputaina e te Ropu Whakamana i te Tiriti o Waitangi etehi whakaaro tuatahi mo nga kereme o Taranaki, a, ko etehi:
+  - (a) e rua nga pou matua o enei kereme, ara, ko te rironga o te whenua, ko te turakitanga o te mana, a, ko to muri te mea nui atu. Ko te turakitanga o te mana, e ai ki te Ropu Whakamana i te Tiriti o Waitangi ko te whakahaweatanga me te whakamotitanga o te mana motuhake me te tino rangatiratanga a te Maori:
+  - (b) na tenei purongo tuatahi a te Ropu Whakamana i te Tiriti o Waitangi i whakauru nga kereme o nehe o Taranaki, nana hoki i waitohu he mea tika kia kitea he whakatau:
+  - (c) he tika tonu kia hangaia he kaupapa whakahoki taonga, hei whakaea i nga hara o mua, hei whakaora i te mana o te Kawanatanga, hei whakapiki i te oranga o te ahurea Maori, hei whakanoho hoki i te wairua whakawhanaunga i waenganui i nga hoa Tiriti:
+
+**Ko nga Whiriwhiringa mo te Whakataunga**
+
+- (23) No te marama o Aperira 1998, ka whakaae te Karauna ki te mana o te ropu e kiia nei, ko Ngati Ruanui Muru Me Te Raupatu hei kanohi mo Ngati Ruanui (kei roto nei a Tangahoe me Te Pakakohi) i roto i nga whiriwhiringa ki te Karauna:
+- (24) Na konei ka whakatauria e te ropu mahi a Ngati Ruanui Muru Me Te Raupatu me te Karauna:
+  - (a) nga Whakaritenga o nga Whiriwhiringa i te 31 o nga ra o Akuhata 1998, i whakatakotoria ai te whanui o te titiro, nga whainga me nga tikanga whakahaere mo enei whiriwhiringa:
+  - (b) he Whakaaetanga Taketake i te 7 o nga ra o Hepetema 1999, e whakaatu ana i te hiahia ngatahi o Ngati Ruanui me te Karauna ki te tatu i tetehi Whakaaetanga o nga Whakataunga, i runga ano i te kaupapa whakataunga a te Karauna i tatau ai i roto i taua Whakaaetanga Taketake:
+- (25) Ka hainatia e te Karauna me te ropu mahi a Ngati Ruanui Muru Me Te Raupatu tetehi tauira o te Whakaaetanga Whakataunga i te 1 o nga ra o Maehe 2001. Na ka whakapumautia e te iwi o Ngati Ruanui te marohitanga a te Karauna mo te whakataunga kereme:
+- (26) Ka tatu i te Karauna me Ngati Ruanui tetehi Whakaaetanga o nga Whakataunga i te 12 o nga ra o Mei 2001, e whakatatu ana i nga take katoa e tika ana kia whakatauria tuturutia te katoa o nga kereme o nehe o te iwi o Ngati Ruanui:
 
 The Parliament of New Zealand therefore enacts as follows:
 
@@ -240,23 +202,23 @@ This Act binds the Crown.
 
 (1) This section is a guide to the overall scheme and effect of this Act, but does not affect the interpretation or application of the other provisions of this Act or of the deed of settlement.
 
-(2) Part 1, which follows the title clause, includes preliminary provisions relating to the commencement and purpose of the Act, and records the acknowledgements and apology given by the Crown to Ngati Ruanui in the deed of settlement, with a Maori translation of the acknowledgement and apology.
+(2) Part [1](#DLM192299), which follows the title clause, includes preliminary provisions relating to the commencement and purpose of the Act, and records the acknowledgements and apology given by the Crown to Ngati Ruanui in the deed of settlement, with a Maori translation of the acknowledgement and apology.
 
-(3) Part 2 defines terms used in this Act, including the key terms **Ngati Ruanui** and **Ngati Ruanui historical claims**.
+(3) Part [2](#DLM192709) defines terms used in this Act, including the key terms Ngati Ruanui and Ngati Ruanui historical claims.
 
-(4) Part 3 provides that the settlement of the Ngati Ruanui historical claims is final, and deals with related issues, including—
+(4) Part [3](#DLM193039) provides that the settlement of the Ngati Ruanui historical claims is final, and deals with related issues, including—
 
 - (a) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Ngati Ruanui historical claims; and
-- (b) consequential amendments to the Treaty of Waitangi Act 1975; and
+- (b) consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
 - (c) the effect of the settlement on certain resumptive memorials; and
 - (d) miscellaneous matters relating to the settlement, such as the exclusion of the law against perpetuities and the timing of actions and matters provided for in the Act.
 
-(5) Part 4 sets out provisions relating to the transfer of commercial redress properties and related matters.
+(5) Part [4](#DLM193057) sets out provisions relating to the transfer of commercial redress properties and related matters.
 
-(6) Part 5 includes provisions relating to the following matters:
+(6) Part [5](#DLM193061) includes provisions relating to the following matters:
 
 - (a) the issue of protocols by the Ministers of Conservation, Fisheries, and Energy and the Minister for Arts, Culture and Heritage; and
-- (b) the vesting in the governance entity of the fee simple estate of 7 cultural redress properties, including the vesting of the Makino scenic reserve in the governance entity as an administering body under the Reserves Act 1977; and
+- (b) the vesting in the governance entity of the fee simple estate of 7 cultural redress properties, including the vesting of the Makino scenic reserve in the governance entity as an administering body under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (c) the grant of renewable Ukaipo entitlements over certain Ukaipo sites; and
 - (d) an acknowledgement by the Crown of Ngati Ruanui values in respect of the Taki Poipoia o Ngati Ruanui at Wai-Ariki; and
 - (e) a statutory acknowledgement by the Crown of the statements made by Ngati Ruanui of their cultural, spiritual, historical, and traditional association with 5 statutory areas, with provision for entering into deeds of recognition with the governance entity in relation to 4 statutory areas; and
@@ -264,7 +226,7 @@ This Act binds the Crown.
 - (g) an acknowledgement by the Crown of the statements by Ngati Ruanui of their cultural, spiritual, historical, and traditional association with Nga Taonga a Tane raua ko Tangaroa (the indigenous species and certain species of fish and other aquatic life in the DOC and fisheries protocol areas respectively) and purangi in the Ngati Ruanui area of interest; and
 - (h) an acknowledgement by the Crown of the customary non-commercial interest of Ngati Ruanui in the paua fishery within the fisheries protocol area; and
 - (i) a right of first refusal in favour of the governance entity for certain shellfish quota; and
-- (j) a preferential right to purchase authorisations if the Minister of Conservation offers, by public tender under Part VII of the Resource Management Act 1991, authorisations for any part of the specified coastal area.
+- (j) a preferential right to purchase authorisations if the Minister of Conservation offers, by public tender under Part [8](../1991/69-resource-management-act-1991.md#DLM236204) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), authorisations for any part of the specified coastal area.
 
 (7) There are 11 Schedules providing—
 
@@ -287,62 +249,62 @@ This Part records the acknowledgements and the apology given by the Crown to Nga
 
 The text of the acknowledgements made by the Crown is set out in the deed of settlement as follows:
 
-(“(1) The Crown acknowledges that:
+(1) The Crown acknowledges that:
 
-- (“(a) the cumulative effect of the Crown’s actions in purchasing land in Taranaki created tensions that led to the outbreak of war; and
-- (“(b) Ngati Ruanui suffered loss of life and destruction of property during the Taranaki wars; and
-- (“(c) the Taranaki wars constituted an injustice and were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi; and
-- (“(d) it acted unfairly in labelling Ngati Ruanui as rebels.
+- (a) the cumulative effect of the Crown's actions in purchasing land in Taranaki created tensions that led to the outbreak of war; and
+- (b) Ngati Ruanui suffered loss of life and destruction of property during the Taranaki wars; and
+- (c) the Taranaki wars constituted an injustice and were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+- (d) it acted unfairly in labelling Ngati Ruanui as rebels.
 
-(“(2) The Crown sincerely regrets that Ngawaka Taurua and his people suffered a heavy punishment due to a decision of the Government of the day to make an example of them in order to deter other Maori from taking up arms against the Queen’s authority. The Crown acknowledges that:
+(2) The Crown sincerely regrets that Ngawaka Taurua and his people suffered a heavy punishment due to a decision of the Government of the day to make an example of them in order to deter other Maori from taking up arms against the Queen's authority. The Crown acknowledges that:
 
-- (“(a) this punishment deprived Pakakohi of Ngati Ruanui of a significant number of their leaders; and
-- (“(b) the exile of those leaders from their lands, and the death of 18 of the men imprisoned, had a severe impact on the well-being of Pakakohi of Ngati Ruanui.
+- (a) this punishment deprived Pakakohi of Ngati Ruanui of a significant number of their leaders; and
+- (b) the exile of those leaders from their lands, and the death of 18 of the men imprisoned, had a severe impact on the well-being of Pakakohi of Ngati Ruanui.
 
-(“(3) The Crown acknowledges that:
+(3) The Crown acknowledges that:
 
-- (“(a) the confiscations were indiscriminate in extent and application and had a devastating effect on the welfare, economy and development of Ngati Ruanui in Taranaki; and
-- (“(b) the prejudice created by the confiscations was compounded by the inadequacies in the Compensation Court process; and
-- (“(c) as a result of the confiscations in 1865, Ngati Ruanui were deprived of access to their wahi tapu and sites of ancestral significance, traditional sources of food, and other resources on that land; and
-- (“(d) the confiscations were wrongful and in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+- (a) the confiscations were indiscriminate in extent and application and had a devastating effect on the welfare, economy and development of Ngati Ruanui in Taranaki; and
+- (b) the prejudice created by the confiscations was compounded by the inadequacies in the Compensation Court process; and
+- (c) as a result of the confiscations in 1865, Ngati Ruanui were deprived of access to their wahi tapu and sites of ancestral significance, traditional sources of food, and other resources on that land; and
+- (d) the confiscations were wrongful and in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(“(4) The Crown recognises that the lands and other resources confiscated from Ngati Ruanui have made a significant contribution to the wealth and development of New Zealand.
+(4) The Crown recognises that the lands and other resources confiscated from Ngati Ruanui have made a significant contribution to the wealth and development of New Zealand.
 
-(“(5) The Crown acknowledges that its conduct in acquiring Ngati Ruanui land outside the confiscation boundary was unreasonable and improper, and contributed to Ngati Ruanui being left with insufficient lands for their present and future needs. This was in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+(5) The Crown acknowledges that its conduct in acquiring Ngati Ruanui land outside the confiscation boundary was unreasonable and improper, and contributed to Ngati Ruanui being left with insufficient lands for their present and future needs. This was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(“(6) The Crown acknowledges that its treatment of Ngati Ruanui and Taranaki Maori involved in the passive resistance campaign of 1879–1880:
+(6) The Crown acknowledges that its treatment of Ngati Ruanui and Taranaki Maori involved in the passive resistance campaign of 1879-1880:
 
-- (“(a) deprived them of basic human rights and inflicted unwarranted hardships on them through imprisonment and exile; and
-- (“(b) was in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+- (a) deprived them of basic human rights and inflicted unwarranted hardships on them through imprisonment and exile; and
+- (b) was in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(“(7) The Crown acknowledges:
+(7) The Crown acknowledges:
 
-- (“(a) the serious damage it inflicted on the prosperous Maori village of Parihaka and the people of Ngati Ruanui residing there, its forcible dispersal of many of the inhabitants and its assault on the human rights of the people; and
-- (“(b) that these actions caused great distress and were a complete denial of the Maori right to develop and sustain autonomous communities in a peaceful manner; and
-- (“(c) that its treatment of the people of Ngati Ruanui residing at Parihaka was unconscionable and unjust and that these actions constituted a breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+- (a) the serious damage it inflicted on the prosperous Maori village of Parihaka and the people of Ngati Ruanui residing there, its forcible dispersal of many of the inhabitants and its assault on the human rights of the people; and
+- (b) that these actions caused great distress and were a complete denial of the Maori right to develop and sustain autonomous communities in a peaceful manner; and
+- (c) that its treatment of the people of Ngati Ruanui residing at Parihaka was unconscionable and unjust and that these actions constituted a breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(“(8) The Crown acknowledges that:
+(8) The Crown acknowledges that:
 
-- (“(a) the West Coast Commissions were inadequate in their scope and did not fully address the injustices perpetrated by the confiscations; and
-- (“(b) the reserves created by the Commissions in the 1880s were not sufficient for the present and future needs of Ngati Ruanui; and
-- (“(c) the Crown’s actions with respect to the West Coast Settlement Reserves, considered cumulatively, (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee):
-  - (“(i) have ultimately deprived Ngati Ruanui of the control and ownership of most of the lands set aside for them in Taranaki; and
-  - (“(ii) were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+- (a) the West Coast Commissions were inadequate in their scope and did not fully address the injustices perpetrated by the confiscations; and
+- (b) the reserves created by the Commissions in the 1880s were not sufficient for the present and future needs of Ngati Ruanui; and
+- (c) the Crown's actions with respect to the West Coast Settlement Reserves, considered cumulatively, (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee):
+  - (i) have ultimately deprived Ngati Ruanui of the control and ownership of most of the lands set aside for them in Taranaki; and
+  - (ii) were in breach of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(“(9) The Crown acknowledges that:
+(9) The Crown acknowledges that:
 
-- (“(a) despite previous efforts made in the twentieth century, including those of the Sim Commission, it has failed to deal in an appropriate way with the grievances of Ngati Ruanui; and
-- (“(b) the sense of grief and loss suffered by Ngati Ruanui remains today.
+- (a) despite previous efforts made in the twentieth century, including those of the Sim Commission, it has failed to deal in an appropriate way with the grievances of Ngati Ruanui; and
+- (b) the sense of grief and loss suffered by Ngati Ruanui remains today.
 
-(“(10) The Crown:
+(10) The Crown:
 
-- (“(a) recognises the efforts and struggles of Ngati Ruanui in pursuit of their claims for redress and compensation against the Crown for over 130 years; and
-- (“(b) acknowledges the legitimacy of those efforts and struggles of Ngati Ruanui; and
-- (“(c) acknowledges that recognition by the Crown of the grievances of Ngati Ruanui is overdue.”
+- (a) recognises the efforts and struggles of Ngati Ruanui in pursuit of their claims for redress and compensation against the Crown for over 130 years; and
+- (b) acknowledges the legitimacy of those efforts and struggles of Ngati Ruanui; and
+- (c) acknowledges that recognition by the Crown of the grievances of Ngati Ruanui is overdue.
 
 <a id="DLM192706"></a>
 
-#### 8 Text of acknowledgements in Maori He Whakaaetanga na te Karauna
+#### 8 Text of acknowledgements in Maori/He Whakaaetanga na te Karauna
 
 E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi ki te whakaaetanga o nga whakataunga:
 
@@ -350,7 +312,7 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
 
 - (a) ko te hua i puta i nga mahi hokohoko whenua a te Karauna i Taranaki he wene, he mauahara, a, na konei i timata te pakanga; a
 - (b) i ngawhi a Ngati Ruanui i te mate o ona tangata, i te urupatu o ona rawa i te wa o nga pakanga ki Taranaki; a
-- (c) kia meatia nga whawhai ki Taranaki he tukinotanga, he takahanga hoki i Te Tiriti o Waitangi me nga matapono o te Tiriti o Waitangi; a
+- (c) kia meatia nga whawhai ki Taranaki he tukinotanga, he takahanga hoki i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) me nga matapono o te Tiriti o Waitangi; a
 - (d) kaore i tika tana whakahua i a Ngati Ruanui he whakakeke.
 
 (2) E tino whakamomori ana te Karauna ki te karawhiu taimaha i whiua ki runga i a Ngawaka Taurua me tona iwi i runga i te whakatau a te kawanatanga o taua wa kia whakatauirahia ratou kia kore etahi atu Maori e hapai rakau hei whawhai ki te mana o te Kuini. E whakaae ana te Karauna:
@@ -369,7 +331,7 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
 
 (5) E whakaae ana te Karauna, he kutikuti, he he hoki tana kaitaonga i nga whenua o Ngati Ruanui i waho atu i te rohe o nga murunga whenua. Koinei ano he take e iti rawa nei nga whenua o Ngati Ruanui e tutuki ai o ratou hiahia o te wa, o muri ake nei hoki. He takahanga tenei i te Tiriti o Waitangi me nga matapono o te Tiriti o Waitangi.
 
-(6) E whakaae ana te Karauna, ko tana karawhiu i a Ngati Ruanui me nga Maori o Taranaki i whaiwahi ki te kaupapa atete ririkore i nga tau 1879–1880:
+(6) E whakaae ana te Karauna, ko tana karawhiu i a Ngati Ruanui me nga Maori o Taranaki i whaiwahi ki te kaupapa atete ririkore i nga tau 1879-1880:
 
 - (a) he mahi i hone ai i to ratou mana tangata, he mahi i whakawhiu i te taimahatanga take kore ki runga i a ratou ma te whakaherehere me te pana i a ratou ki whenua ke; a
 - (b) he mahi enei i takahi i te Tiriti o Waitangi me nga matapono o te Tiriti o Waitangi.
@@ -383,14 +345,14 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
 (8) E whakaae ana te Karauna:
 
 - (a) he takarepa te whanuitanga o nga Komihana Taihauauru, a, kahore i aro ki te katoa o nga tukinotanga i puta ake i nga murunga whenua; a
-- (b) kahore i rite te nui o nga rahui i whakataua e nga Komihana o nga tau 1880–1890 e tutuki ai nga hiahia o Ngati Ruanui o te wa, o muri ake nei hoki; a
+- (b) kahore i rite te nui o nga rahui i whakataua e nga Komihana o nga tau 1880-1890 e tutuki ai nga hiahia o Ngati Ruanui o te wa, o muri ake nei hoki; a
 - (c) ko nga mahi a te Karauna e pa ana ki nga Rahui a Te Whakataunga o te Taihauauru, ina ka whakaarohia kotahitia (tae atu ki te whakatakotoranga mai o tetahi tikanga rihi mutunga kore me te hokohokonga o te maha o nga whenua e te Kaitiaki o te Katoa me te Kaitiaki Maori);
   - (i) i tango i a Ngati Ruanui te mana me te rangatiratanga o te nuinga o nga whenua i rahuitia mo ratou i Taranaki; a
   - (ii) i takahi i te Tiriti o Waitangi me nga matapono o te Tiriti o Waitangi.
 
 (9) E whakaae ana te Karauna:
 
-- (a) ahakoa ano nga whakamatau o mua i te rau tau 1900–2000, tae atu ki te Komihana a Te Himi, kahore i oti te whakatau totika i nga take a Ngati Ruanui; a
+- (a) ahakoa ano nga whakamatau o mua i te rau tau 1900-2000, tae atu ki te Komihana a Te Himi, kahore i oti te whakatau totika i nga take a Ngati Ruanui; a
 - (b) e mau tonu nei i a Ngati Ruanui te mamae me te pouri mo enei ahuatanga.
 
 (10) Ko te Karauna ka:
@@ -405,19 +367,19 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
 
 The text of the apology made by the Crown to Ngati Ruanui (including Tangahoe and Pakakohi), to their ancestors, to their descendants, and to nga uri o nga hapu o Ngati Ruanui is set out in the deed of settlement as follows:
 
-“The Crown profoundly regrets, and unreservedly apologises to Ngati Ruanui, for its actions which have resulted in the loss of life during the Taranaki wars and the virtual landlessness of Ngati Ruanui in Taranaki and have caused suffering and hardship to Ngati Ruanui over the generations to the present day.
+The Crown profoundly regrets, and unreservedly apologises to Ngati Ruanui, for its actions which have resulted in the loss of life during the Taranaki wars and the virtual landlessness of Ngati Ruanui in Taranaki and have caused suffering and hardship to Ngati Ruanui over the generations to the present day.
 
-“The Crown profoundly regrets, and unreservedly apologises for, the destructive and demoralising effects of its unconscionable actions on Ngati Ruanui which, over the generations to the present day, have undermined the basis of their society and autonomy and have had a devastating impact on their economy and development.
+The Crown profoundly regrets, and unreservedly apologises for, the destructive and demoralising effects of its unconscionable actions on Ngati Ruanui which, over the generations to the present day, have undermined the basis of their society and autonomy and have had a devastating impact on their economy and development.
 
-“The Crown profoundly regrets its failure to acknowledge the mana, manawhenua, and rangatiratanga of Ngati Ruanui.
+The Crown profoundly regrets its failure to acknowledge the mana, manawhenua, and rangatiratanga of Ngati Ruanui.
 
-“The Crown apologises to Ngati Ruanui for all the breaches of the Treaty of Waitangi and its principles acknowledged by the Crown in Part 7 of the deed of settlement.
+The Crown apologises to Ngati Ruanui for all the breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles acknowledged by the Crown in Part 7 of the deed of settlement.
 
-“Accordingly, the Crown seeks to atone for these wrongs, and to begin the process of healing with the Settlement, and looks forward to building a relationship of mutual trust and cooperation with Ngati Ruanui.”
+“Accordingly, the Crown seeks to atone for these wrongs, and to begin the process of healing with the Settlement, and looks forward to building a relationship of mutual trust and co-operation with Ngati Ruanui.”
 
 <a id="DLM192708"></a>
 
-#### 10 Text of apology in Maori Ko Te Whakapaha a te Karauna
+#### 10 Text of apology in Maori/Ko Te Whakapaha a te Karauna
 
 E rarangi iho nei te whakapaha a te Karauna ki a Ngati Ruanui (apiti atu ko Tangahoe me Pakakohi), ki o ratou tupuna, ki o ratou uri, ki nga uri o nga hapu o Ngati Ruanui e takoto nei ki te whakaaetanga o nga whakataunga:
 
@@ -447,60 +409,69 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol** means a protocol issued under section 26 by the Minister for Arts, Culture and Heritage that—
+**antiquities protocol**
 
-- (a) sets out how the Ministry for Culture and Heritage will interact with the governance entity in relation to the matters specified in that protocol; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+<details><summary>Amendment history</summary>
 
-**antiquities protocol area** means the area shown on the map attached to the antiquities protocol, together with the adjacent waters
+- antiquities protocol: this definition was repealed, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
 
-**archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
+</details>
+
+**antiquities protocol area**
+
+<details><summary>Amendment history</summary>
+
+- antiquities protocol area: this definition was repealed, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
+
+</details>
+
+**archaeological site** has the meaning given to it in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
 **chief executive** means the chief executive of Land Information New Zealand
 
-**commercial redress property** means a property listed in Part 1 of Schedule 1 of the deed of settlement
+**commercial redress property** means a property listed in Part [1](#DLM193632) of Schedule 1 of the deed of settlement
 
-**consent authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**consent authority** has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**conservation board** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**conservation board** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
 **conservation document** means a national park management plan, conservation management strategy, or conservation management plan
 
-**conservation management plan** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**conservation management plan** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**conservation management strategy** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**conservation management strategy** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**Crown** has the meaning given to it in section 2(1) of the Public Finance Act 1989
+**Crown** has the meaning given to it in section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-**Crown owned mineral** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
+**Crown owned mineral** means a mineral (as that term is defined in section [2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)) that is the property of the Crown under sections [10](../1991/70-crown-minerals-act-1991.md#DLM246310) and [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or over which the Crown has jurisdiction under the [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule [1](#DLM193631)
 
 **Cultural Redress Schedule** means Schedule 2 set out in 15 Parts in the deed of settlement
 
-**deed of recognition** means a deed of recognition entered into by the Crown and the governance entity under section 96
+**deed of recognition** means a deed of recognition entered into by the Crown and the governance entity under section [96](#DLM193377)
 
-**deed of settlement** and **deed—**
+**deed of settlement** and **deed**—
 
 - (a) mean the deed of settlement dated 12 May 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Patrick John Heremaia, Hoani Rangiira Heremaia, Spencer Waemura Carr, and Simon Haimoana Maruera, for Ngati Ruanui; and
 - (b) include—
   - (i) the Schedules of the deed; and
   - (ii) amendments to the deed or to its Schedules
 
-**Director-General** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**Director-General** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**DOC protocol** means a protocol issued under section 26 by the Minister of Conservation that—
+**DOC protocol** means a protocol issued under section [26](#DLM193064) by the Minister of Conservation that—
 
 - (a) sets out how the Department of Conservation will, on a continuing basis, interact with the governance entity in relation to the matters specified in that protocol; and
-- (b) provides for Ngati Ruanui’s input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
+- (b) provides for Ngati Ruanui's input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
 - (c) includes provisions in relation to the management by the Department of Conservation of the indigenous species; and
-- (d) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+- (d) is in the form set out in Part [1](#DLM192299) of the Cultural Redress Schedule, or as the protocol is amended under section [26](#DLM193064)
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -509,18 +480,18 @@ In this Act, unless the context otherwise requires,—
 **encumbrance** means,—
 
 - (a) in respect of a commercial redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Part 1 of Schedule 1 of the deed of settlement; and
-- (b) in respect of a cultural redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Schedule 1
+- (b) in respect of a cultural redress property, a tenancy, lease, licence, easement, permit, covenant, or other right or interest listed in Schedule [1](#DLM193631)
 
 **fisheries legislation** means—
 
-- (a) the Fisheries Act 1983:
-- (b) the Fisheries Act 1996:
+- (a) the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
+- (b) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (c) all regulations made under either or both of those Acts
 
-**fisheries protocol** means a protocol issued under section 26 by the Minister of Fisheries that—
+**fisheries protocol** means a protocol issued under section [26](#DLM193064) by the Minister of Fisheries that—
 
 - (a) sets out how the Ministry of Fisheries will interact with the governance entity in a way that will enable Ngati Ruanui to provide input into the processes of that Ministry in relation to the matters specified in that protocol; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [26](#DLM193064)
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
@@ -530,73 +501,92 @@ In this Act, unless the context otherwise requires,—
 
 **land holding agent** means the Minister of the Crown responsible for the department of State that manages an existing or proposed Ukaipo site, or the Commissioner of Crown Lands, as the case may be
 
-**local authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**local authority** has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**MED protocol** means a protocol issued under section 26 by the Minister of Energy that
+**MED protocol** means a protocol issued under section [26](#DLM193064) by the Minister of Energy that—
 
 - (a) sets out how the Ministry of Economic Development will interact with the governance entity in relation to the matters specified in that protocol; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [26](#DLM193064)
 
-**MED protocol** area means the area shown on the map attached to the MED protocol, together with the adjacent waters
+**MED protocol area** means the area shown on the map attached to the MED protocol, together with the adjacent waters
 
 **member of Ngati Ruanui** means every individual referred to in section 13(1)(b)
 
-**national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
+**national park management plan** has the same meaning as management plan in section [2](../1980/66-national-parks-act-1980.md#DLM36968) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
-**New Zealand Conservation Authority** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**New Zealand Conservation Authority** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**Nga Taonga a Tane raua ko Tangaroa** means the species referred to in section 109
+**Nga Taonga a Tane raua ko Tangaroa** means the species referred to in section [109](#DLM193395)
 
-**Ngati Ruanui** has the meaning set out in section 13(1) and has the same meaning as Ngaati Ruanui in the deed of settlement
+**Ngati Ruanui** has the meaning set out in section [13(1)](#DLM193025) and has the same meaning as Ngaati Ruanui in the deed of settlement
 
 **Ngati Ruanui area of interest** means the area which Ngati Ruanui identify as their area of interest, as set out in Schedule 4 of the deed of settlement
 
-**Ngati Ruanui historical claims** has the meaning set out in section 14
+**Ngati Ruanui historical claims** has the meaning set out in section [14](#DLM193032)
 
-**Ngati Ruanui values** means, in relation to the Taki Poipoia o Ngati Ruanui, the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Taki Poipoia o Ngati Ruanui, the text of which is set out in Schedule 3
+**Ngati Ruanui values** means, in relation to the Taki Poipoia o Ngati Ruanui, the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Taki Poipoia o Ngati Ruanui, the text of which is set out in Schedule [3](#DLM193638)
 
-**protection principles** means the principles agreed under section 75
+**protected New Zealand objects protocol** means a protocol issued under section [26](#DLM193064) by the Minister for Arts, Culture and Heritage that—
 
-**protocol** means a protocol entered into in accordance with the provisions of subpart 1 of Part 5
+- (a) sets out how the Ministry for Culture and Heritage will interact with the governance entity in relation to the matters specified in that protocol; and
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [26](#DLM193064)
 
-**Registrar-General** means the Registrar-General of Land appointed in accordance with section 4 of the Land Transfer Act 1952
+<details><summary>Amendment history</summary>
 
-**resource consent** has the meaning given to it in section 87 of the Resource Management Act 1991
+- protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
 
-**responsible Minister,** in subpart 1 of Part 5, means 1 of the following Ministers:
+</details>
+
+**protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
+
+<details><summary>Amendment history</summary>
+
+- protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
+
+</details>
+
+**protection principles** means the principles agreed under section [75](#DLM193348)
+
+**protocol** means a protocol entered into in accordance with the provisions of subpart [1](#DLM193062) of Part 5
+
+**Registrar-General** means the Registrar-General of Land appointed in accordance with section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+**resource consent** has the meaning given to it in section [87](../1991/69-resource-management-act-1991.md#DLM233848) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+**responsible Minister**, in subpart [1](#DLM193062) of Part 5, means 1 of the following Ministers
 
 - (a) the Minister of Conservation:
 - (b) the Minister of Fisheries:
 - (c) the Minister of Energy:
 - (d) the Minister for Arts, Culture and Heritage:
-- (e) any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
+- (e) any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart [1](#DLM193062) of Part 5
 
-**responsible Ministry,** in subpart 1 of Part 5, means 1 of the following departments of State:
+**responsible Ministry**, in subpart [1](#DLM193062) of Part 5, means 1 of the following departments of State
 
 - (a) the Department of Conservation:
 - (b) the Ministry of Fisheries:
 - (c) the Ministry of Economic Development:
 - (d) the Ministry for Culture and Heritage:
-- (e) any other department of State authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
+- (e) any other department of State authorised by the Prime Minister to exercise powers and perform functions and duties under subpart [1](#DLM193062) of Part 5
 
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
-**statutory acknowledgement** means an acknowledgement made by the Crown under section 88 in respect of a statutory area, on the terms set out in sections 89 to 95 and 101 to 106
+**statutory acknowledgement** means an acknowledgement made by the Crown under section [88](#DLM193363) in respect of a statutory area, on the terms set out in sections [89 to 95](#DLM193364) and [101 to 106](#DLM193382)
 
-**statutory area** means the areas listed in Parts 1 and 2 of Schedule 4, the general locations of which are indicated on the SO plans referred to in Schedule 4 (but which are not intended to establish the precise boundaries of the statutory areas)
+**statutory area** means the areas listed in Parts [1](#DLM193644) and [2](#DLM193646) of Schedule 4, the general locations of which are indicated on the SO plans referred to in Schedule 4 (but which are not intended to establish the precise boundaries of the statutory areas)
 
-**Taki Poipoia o Ngati Ruanui** means the site described in Schedule 3 and declared to be a Taki Poipoia o Ngati Ruanui under section 72
+**Taki Poipoia o Ngati Ruanui** means the site described in Schedule [3](#DLM193638) and declared to be a Taki Poipoia o Ngati Ruanui under section [72](#DLM193345)
 
-**Ukaipo entitlement** means an entitlement, including a renewal of an entitlement under section 46, granted to the governance entity—
+**Ukaipo entitlement** means an entitlement, including a renewal of an entitlement under section [46](#DLM193312), granted to the governance entity—
 
-- (a) under subpart 3 of Part 5; and
-- (b) over those sites described in Schedule 2, or a site that is granted as a replacement site under section 63 or section 64; and
-- (c) in the form provided for under section 46(3)
+- (a) under subpart [3](#DLM193310) of Part 5; and
+- (b) over those sites described in Schedule [2](#DLM193636), or a site that is granted as a replacement site under section [63](#DLM193333) or section [64](#DLM193334); and
+- (c) in the form provided for under section [46(3)](#DLM193312)
 
 **Ukaipo site** means a site—
 
-- (a) described in Schedule 2; or
-- (b) granted as a replacement site under section 63 or section 64
+- (a) described in Schedule [2](#DLM193636); or
+- (b) granted as a replacement site under section [63](#DLM193333) or section [64](#DLM193334)
 
 **waterway** means—
 
@@ -632,7 +622,7 @@ In this Act, unless the context otherwise requires,—
 
 **taurima of Ngati Ruanui** means a Maori who is recognised as a taurima in accordance with Ngati Ruanui tikanga (including whanau and hapu endorsements).
 
-(3) In this section and in section 14, **Ngati Ruanui ancestor** means an individual who, at any time after 6 February 1840, exercised customary rights within the Ngati Ruanui area of interest by virtue of their being descended from 1 or more of the following:
+(3) In this section and in section [14](#DLM193032), Ngati Ruanui ancestor means an individual who, at any time after 6 February 1840, exercised customary rights within the Ngati Ruanui area of interest by virtue of their being descended from 1 or more of the following:
 
 - (a) Ruanui-a-Pokiwa; or
 - (b) a recognised ancestor of—
@@ -648,21 +638,21 @@ In this Act, unless the context otherwise requires,—
 
 - (a) every claim (whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date) that Ngati Ruanui (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
   - (i) is, or is founded on, a right arising—
-    - (A) from the Treaty of Waitangi or the principles of the Treaty of Waitangi; or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); or
     - (B) under legislation or at common law (including in relation to aboriginal title or customary law); or
     - (C) from fiduciary duty; or
     - (D) otherwise; and
   - (ii) arises from, or relates to, acts or omissions before 21 September 1992—
     - (A) by, or on behalf of, the Crown; or
     - (B) by or under legislation; and
-- (b) all claims to the Waitangi Tribunal to which paragraph (a) applies and that relate exclusively to Ngati Ruanui (or a representative entity), including—
+- (b) all claims to the Waitangi Tribunal to which paragraph [(a)](#DLM193032) applies and that relate exclusively to Ngati Ruanui (or a representative entity), including—
   - (i) Wai 99 (Te Pakakohi Lands and Fisheries); and
   - (ii) Wai 140 (Ngati Ruanui Land); and
   - (iii) Wai 142 (Tangahoe Land); and
   - (iv) Wai 419 (Ngati Ruanui and Pakakohi Lands); and
   - (v) Wai 713 (Patea Township and Lands); and
   - (vi) Wai 758 (Representation of Te Pakakohi in Treaty Negotiations with the Crown); and
-- (c) all other claims to the Waitangi Tribunal to which paragraph (a) applies, so far as they relate to Ngati Ruanui (or a representative entity), including—
+- (c) all other claims to the Waitangi Tribunal to which paragraph [(a)](#DLM193032) applies, so far as they relate to Ngati Ruanui (or a representative entity), including—
   - (i) Wai 54 (Taranaki Lands, Fisheries and Resources and Sacking of Parihaka); and
   - (ii) Wai 126 (Motuni Lands and Fisheries); and
   - (iii) Wai 131 (Taranaki Lands and Waters); and
@@ -671,22 +661,22 @@ In this Act, unless the context otherwise requires,—
   - (vi) Wai 552 (Ahitahi and Araukuku Lands, Forest and Fisheries); and
   - (vii) Wai 859 (Waimate Plain Block).
 
-(2) Subsection (1)(a) is not limited by subsection (1)(b) or subsection (1)(c).
+(2) Subsection [(1)(a)](#DLM193032) is not limited by subsection [(1)(b)](#DLM193032) or subsection [(1)(c)](#DLM193032).
 
-(3) In this Act, **Ngati Ruanui historical claims** does not include—
+(3) In this Act , **Ngati Ruanui historical claims** does not include—
 
 - (a) a claim that an individual referred to in section 13(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
 - (b) a claim that a hapu, group, family, or whanau referred to in section 13(1)(c) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
 - (c) a claim that Ngati Ruanui may have as a result of loss of interest in land, or natural or physical resources, in the land area outside Taranaki; or
-- (d) a claim that a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in paragraph (a), paragraph (b), or paragraph (c).
+- (d) a claim that a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in paragraph [(a)](#DLM193032), paragraph [(b)](#DLM193032), or paragraph [(c)](#DLM193032).
 
 (4) In this section,—
 
-**land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants’ boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal entitled *The Taranaki Report: Kaupapa Tuatahi* (1996)
+**land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants' boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal entitled The Taranaki Report: Kaupapa Tuatahi (1996)
 
-**land in New Zealand** means land within the baseline described in sections 5, 6, and 6A of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section 6 or section 6A of that Act)
+**land in New Zealand** means land within the baseline described in sections [5](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442668), [6](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442670), and [6A](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442671) of the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578) (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section [6](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442670) or section [6A](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442671) of that Act)
 
-**representative entity** means—
+representative entity means—
 
 - (a) the governance entity; and
 - (b) a person appointed as an agent for Ngati Ruanui under clause 3.4 of the deed of settlement; and
@@ -711,7 +701,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) The settlement of the Ngati Ruanui historical claims effected under the deed of settlement and this Act is final, and the Crown is released and discharged from all obligations and liabilities in respect of those claims.
 
-(2) Subsection (1) does not limit the acknowledgements expressed in, or the provisions of, the deed of settlement.
+(2) Subsection [(1)](#DLM193042) does not limit the acknowledgements expressed in, or the provisions of, the deed of settlement.
 
 (3) Despite any other enactment or rule of law, on and from settlement date, no court, tribunal, or other judicial body has jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
 
@@ -720,7 +710,7 @@ In this Act, unless the context otherwise requires,—
 - (c) the redress provided under this Act or under the deed of settlement; or
 - (d) this Act.
 
-(4) Subsection (3) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or implementation of the deed of settlement or this Act.
+(4) Subsection [(3)](#DLM193042) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or implementation of the deed of settlement or this Act.
 
 ### Treaty of Waitangi Act 1975 amended
 
@@ -728,16 +718,16 @@ In this Act, unless the context otherwise requires,—
 
 #### 16 Jurisdiction of Tribunal to consider claims
 
-Section 6 of the Treaty of Waitangi Act 1975 is amended by adding, after subsection (18), the following subsections:
+Section [6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) is amended by adding, after subsection [(18)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515), the following subsections:
 
-> (“(19) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section 12 of the Ngati Ruanui Claims Settlement Act 2003), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
+> (19) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section 12 of the Ngati Ruanui Claims Settlement Act 2003), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
 >
-> - (“(a) any or all of the Ngati Ruanui historical claims, as defined in section 14 of the Ngati Ruanui Claims Settlement Act 2003; or
-> - (“(b) the deed of settlement, as defined in section 12 of the Ngati Ruanui Claims Settlement Act 2003; or
-> - (“(c) the redress provided under the deed of settlement or under the Ngati Ruanui Claims Settlement Act 2003; or
-> - (“(d) the Ngati Ruanui Claims Settlement Act 2003.
+> - (a) any or all of the Ngati Ruanui historical claims, as defined in section 14 of the Ngati Ruanui Claims Settlement Act 2003; or
+> - (b) the deed of settlement, as defined in section 12 of the Ngati Ruanui Claims Settlement Act 2003; or
+> - (c) the redress provided under the deed of settlement or under the Ngati Ruanui Claims Settlement Act 2003; or
+> - (d) the Ngati Ruanui Claims Settlement Act 2003.
 >
-> (“(20) Subsection (19) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the Ngati Ruanui Claims Settlement Act 2003.”
+> (20) Subsection (19) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement or the Ngati Ruanui Claims Settlement Act 2003.
 
 ### Resumptive memorials no longer apply
 
@@ -745,15 +735,15 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by adding, after subsect
 
 #### 17 Enactments relating to resumptive memorials on land subject to Ngati Ruanui historical claims do not apply
 
-(1) Nothing in the enactments listed in subsection (2) applies in relation to the land shown on SO 14786.
+(1) Nothing in the enactments listed in subsection [(2)](#DLM193046) applies in relation to the land shown on SO 14786.
 
 (2) The enactments are—
 
-- (a) sections 8A to 8HJ of the Treaty of Waitangi Act 1975:
-- (b) sections 27A to 27C of the State-Owned Enterprises Act 1986:
-- (c) sections 211 to 213 of the Education Act 1989:
-- (d) Part III of the Crown Forest Assets Act 1989:
-- (e) Part III of the New Zealand Railways Corporation Restructuring Act 1990.
+- (a) sections [8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367):
+- (b) sections [27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376):
+- (c) sections [211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (d) Part [3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768):
+- (e) Part [3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).
 
 <a id="DLM193047"></a>
 
@@ -762,14 +752,14 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by adding, after subsect
 (1) The chief executive must, as soon as reasonably practicable after the settlement date, issue to the Registrar-General a certificate that identifies each certificate of title or computer register that—
 
 - (a) relates solely to the land shown on SO 14786; and
-- (b) contains a memorial entered under any of the enactments referred to in section 17(2).
+- (b) contains a memorial entered under any of the enactments referred to in section [17(2)](#DLM193046).
 
 (2) Each certificate must state that it is issued under this section.
 
-(3) The Registrar-General must, as soon as reasonably practicable after receiving a certificate issued under subsection (1), and without fee to the registered proprietor or to the governance entity,—
+(3) The Registrar-General must, as soon as reasonably practicable after receiving a certificate issued under subsection [(1)](#DLM193047), and without fee to the registered proprietor or to the governance entity,—
 
 - (a) register the certificate against each certificate of title or computer register identified in the certificate; and
-- (b) cancel each memorial that, under any of the enactments referred to in section 17(2), is entered on a certificate of title or computer register identified in the certificate.
+- (b) cancel each memorial that, under any of the enactments referred to in section [17(2)](#DLM193046), is entered on a certificate of title or computer register identified in the certificate.
 
 <a id="DLM193048"></a>
 
@@ -781,14 +771,14 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by adding, after subsect
 
 #### 19 Rule against perpetuities does not apply
 
-(1) Neither the rule against perpetuities nor any relevant provisions of the Perpetuities Act 1964—
+(1) Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
 
 - (a) prescribe or restrict the period during which the governance entity—
   - (i) may exist in law; or
   - (ii) may deal with property (including income from property); or
-- (b) apply to a document entered into to give effect to the deed of settlement (including the deeds that grant a right of first refusal referred to in clauses 8.7 and 9.7 of the deed of settlement) if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+- (b) apply to a document entered into to give effect to the deed of settlement (including the deeds that grant a right of first refusal referred to in clauses 8.7 and 9.7 of the deed of settlement) if the application of that rule or the provisions of that Act would otherwise make the document or a right conferred by the document, invalid or ineffective.,
 
-(2) Subsection (1)(a) does not apply if the governance entity is, or becomes, a charitable trust.
+(2) Subsection [(1)(a)](#DLM193050) does not apply if the governance entity is, or becomes, a charitable trust.
 
 ### Date when actions or matters required under Act occur
 
@@ -796,7 +786,7 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by adding, after subsect
 
 #### 20 Timing of actions or matters
 
-(1) Subject to subsection (2), actions and matters that occur under this Act occur or take effect on the settlement date.
+(1) Subject to subsection [(2)](#DLM193052), actions and matters that occur under this Act occur or take effect on the settlement date.
 
 (2) If a provision of this Act requires an action or matter to occur or take effect on a date other than the settlement date, that action or matter occurs or takes effect on that other date.
 
@@ -814,7 +804,7 @@ If an action is required to be undertaken by the Registrar-General under this Ac
 
 #### 22 Private roads, private ways, and rights of way
 
-The permission of a council under section 348 of the Local Government Act 1974 is not required for laying out, forming, granting, or reserving a private road, private way, or right of way that may be required to fulfil the terms of the deed of settlement in relation to a commercial redress property or a cultural redress property.
+The permission of a council under section [348](../1974/66-local-government-act-1974.md#DLM420676) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) is not required for laying out, forming, granting, or reserving a private road, private way, or right of way that may be required to fulfil the terms of the deed of settlement in relation to a commercial redress property or a cultural redress property.
 
 <a id="DLM193057"></a>
 
@@ -850,25 +840,25 @@ The permission of a council under section 348 of the Local Government Act 1974 i
 
 (5) The Crown may grant a covenant for the later creation of 1 or more computer freehold registers for a commercial redress property that is to be transferred to the governance entity.
 
-(6) Despite the Land Transfer Act 1952,—
+(6) Despite the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
 
-- (a) the Crown may request the Registrar-General to register a covenant referred to in subsection (5) under the Land Transfer Act 1952 by creating a computer interest register; and
-- (b) the Registrar-General must register the covenant in accordance with paragraph (a).
+- (a) the Crown may request the Registrar-General to register a covenant referred to in subsection [(5)](#DLM193059) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by creating a computer interest register; and
+- (b) the Registrar-General must register the covenant in accordance with paragraph [(a)](#DLM193059).
 
-(7) In this section, **allotment** has the meaning given to it in section 2(1) of the Resource Management Act 1991.
+(7) In this section, allotment has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM193060"></a>
 
 #### 25 Application of other enactments
 
-(1) Nothing in section 11 or Part X of the Resource Management Act 1991 applies to—
+(1) Nothing in section [11](../1991/69-resource-management-act-1991.md#DLM231942) or Part [10](../1991/69-resource-management-act-1991.md#DLM236786) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies to—
 
 - (a) the transfer of a commercial redress property to the governance entity; or
 - (b) a matter incidental to, or required for the purpose of, the transfer of a commercial redress property to the governance entity.
 
-(2) The transfer of a commercial redress property to the governance entity does not limit sections 10 or 11 of the Crown Minerals Act 1991.
+(2) The transfer of a commercial redress property to the governance entity does not limit sections [10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
-(3) The transfer of a commercial redress property to the governance entity is a disposition for the purposes of Part IVA of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+(3) The transfer of a commercial redress property to the governance entity is a disposition for the purposes of Part [4A](../1987/65-conservation-act-1987.md#DLM104697) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), but sections [24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 <a id="DLM193061"></a>
 
@@ -889,7 +879,7 @@ The permission of a council under section 348 of the Local Government Act 1974 i
 - (a) issue a protocol to the governance entity in the form set out in the Cultural Redress Schedule; and
 - (b) amend or cancel that protocol.
 
-(2) A protocol may be amended or cancelled under subsection (1) at the initiative of either—
+(2) A protocol may be amended or cancelled under subsection [(1)](#DLM193064) at the initiative of either—
 
 - (a) the governance entity; or
 - (b) the Minister who issued the protocol.
@@ -898,7 +888,7 @@ The permission of a council under section 348 of the Local Government Act 1974 i
 
 <a id="DLM193065"></a>
 
-#### 27 Protocols subject to the Crown’s obligations
+#### 27 Protocols subject to the Crown's obligations
 
 Protocols do not restrict—
 
@@ -914,14 +904,14 @@ Protocols do not restrict—
 
 (1) The Crown must comply with a protocol while it is in force.
 
-(2) If the Crown fails without good cause to comply with its obligations under a protocol, the governance entity may, subject to the Crown Proceedings Act 1950, enforce the protocol.
+(2) If the Crown fails without good cause to comply with its obligations under a protocol, the governance entity may, subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), enforce the protocol.
 
-(3) Despite subsection (2), damages or any form of monetary compensation are not available as a remedy for failure to comply with a protocol.
+(3) Despite subsection [(2)](#DLM193066), damages or any form of monetary compensation are not available as a remedy for failure to comply with a protocol.
 
 (4) To avoid doubt,—
 
-- (a) subsections (1) and (2) do not apply to guidelines developed for the implementation of a protocol:
-- (b) subsection (3) does not affect the ability of a court to award costs in relation to proceedings referred to in subsection (2).
+- (a) subsections [(1)](#DLM193066) and [(2)](#DLM193066) do not apply to guidelines developed for the implementation of a protocol:
+- (b) subsection [(3)](#DLM193066) does not affect the ability of a court to award costs in relation to proceedings referred to in subsection [(2)](#DLM193066).
 
 <a id="DLM193067"></a>
 
@@ -929,18 +919,28 @@ Protocols do not restrict—
 
 (1) The DOC protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, land held, managed, or administered, or flora or fauna managed or administered, under—
 
-- (a) the Conservation Act 1987; or
-- (b) the statutes listed in the First Schedule of that Act.
+- (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
+- (b) the statutes listed in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
 (2) The fisheries protocol does not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, assets or other property rights held, managed, or administered under fisheries legislation (including fish, aquatic life, and seaweed).
 
-(3) The MED protocol does not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, Crown owned minerals held, managed, or administered under the Crown Minerals Act 1991 or other relevant legislation.
+(3) The MED protocol does not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, Crown owned minerals held, managed, or administered under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or other relevant legislation.
 
-(4) The antiquities protocol does not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, antiquities or artifacts held, managed, or administered under the Antiquities Act 1975.
+(4) The protected New Zealand objects protocol does not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, protected New Zealand objects or nga taonga tuturu held, managed, or administered under the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115).
 
 (5) In this section,—
 
-**antiquity** and **artifact** have the meaning given to them in section 2 of the Antiquities Act 1975.
+**protected New Zealand object** and **taonga tuturu** have the meaning given to them in section [2](../1975/41-antiquities-act-1975.md#DLM432125) of the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “protected New Zealand objects protocol” for the words “antiquities protocol”.
+- Subsection (4) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “protected New Zealand objects or nga taonga tuturu” for the words “antiquities or artifacts”.
+- Subsection (4) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “Protected Objects” for the word “Antiquities”.
+- Subsection (5) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “protected New Zealand object and taonga tuturu” for the words “antiquity and artifact”.
+- Subsection (5) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “Protected Objects” for the word “Antiquities”.
+
+</details>
 
 ### Noting of certain protocols
 
@@ -955,7 +955,7 @@ Protocols do not restrict—
 (3) The noting of the DOC protocol—
 
 - (a) is for the purpose of public notice only; and
-- (b) is not an amendment to a conservation document for the purposes of section 17I of the Conservation Act 1987 or section 46 of the National Parks Act 1980.
+- (b) is not an amendment to a conservation document for the purposes of section [17I](../1987/65-conservation-act-1987.md#DLM104615) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or section [46](../1980/66-national-parks-act-1980.md#DLM38204) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
 
 <a id="DLM193078"></a>
 
@@ -968,9 +968,9 @@ Protocols do not restrict—
 (3) The noting of the fisheries protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to a fisheries plan for the purposes of section 11A of the Fisheries Act 1996.
+- (b) not an amendment to a fisheries plan for the purposes of section [11A](../1996/88-fisheries-act-1996.md#DLM395502) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
-(4) In this section, **fisheries plan** means a plan approved or amended under section 11A of the Fisheries Act 1996.
+(4) In this section, fisheries plan means a plan approved or amended under section [11A](../1996/88-fisheries-act-1996.md#DLM395502) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
 <a id="DLM193079"></a>
 
@@ -985,7 +985,7 @@ Protocols do not restrict—
 - (a) for the purpose of public notice only; and
 - (b) not an amendment to the relevant minerals programme.
 
-(4) In this section, **minerals programme** has the meaning given to it in section 2(1) of the Crown Minerals Act 1991.
+(4) In this section, minerals programme has the meaning given to it in section [2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 <a id="DLM193080"></a>
 
@@ -999,25 +999,25 @@ Protocols do not restrict—
 
 In this Act,—
 
-**Kaikura site** means the land described by that name in Part 1 of Schedule 1
+**Kaikura site** means the land described by that name in Part [1](#DLM193632) of Schedule 1
 
-**Maben site** means the land described by that name in Part 1 of Schedule 1
+**Maben site** means the land described by that name in Part [1](#DLM193632) of Schedule 1
 
-**Makino scenic reserve** means the land described by that name in Part 2 of Schedule 1
+**Makino scenic reserve** means the land described by that name in Part [2](#DLM193634) of Schedule 1
 
-**Pukemoko Pa site** means the land described by that name in Part 1 of Schedule 1
+**Pukemoko Pa site** means the land described by that name in Part [1](#DLM193632) of Schedule 1
 
-**Tarere site** means the land described by that name in Part 1 of Schedule 1
+**Tarere site** means the land described by that name in Part [1](#DLM193632) of Schedule 1
 
-**Turuturu Mokai site** means the land described by that name in Part 1 of Schedule 1
+**Turuturu Mokai site** means the land described by that name in Part [1](#DLM193632) of Schedule 1
 
-**Whakaahurangi Marae site** means the land described by that name in Part 1 of Schedule 1.
+**Whakaahurangi Marae site** means the land described by that name in Part [1](#DLM193632) of Schedule 1.
 
 <a id="DLM193097"></a>
 
 #### 34 Turuturu Mokai site
 
-(1) The reservations under the Reserves Act 1977 over the Turuturu Mokai site are revoked.
+(1) The reservations under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) over the Turuturu Mokai site are revoked.
 
 (2) The fee simple estate in the Turuturu Mokai site vests in the governance entity, subject to the easement referred to in clause 9.2.4 of the deed of settlement.
 
@@ -1025,7 +1025,7 @@ In this Act,—
 
 #### 35 Pukemoko Pa site
 
-(1) The reservation under the Reserves Act 1977 over the Pukemoko Pa site is revoked.
+(1) The reservation under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) over the Pukemoko Pa site is revoked.
 
 (2) The fee simple estate in the Pukemoko Pa site vests in the governance entity.
 
@@ -1033,7 +1033,7 @@ In this Act,—
 
 #### 36 Whakaahurangi Marae site
 
-(1) The reservations under the Reserves Act 1977 over the Whakaahurangi Marae site are revoked.
+(1) The reservations under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) over the Whakaahurangi Marae site are revoked.
 
 (2) The fee simple estate in the Whakaahurangi Marae site vests in the governance entity.
 
@@ -1041,27 +1041,27 @@ In this Act,—
 
 #### 37 Kaikura site
 
-(1) The Kaikura site ceases to be a conservation area under the Conservation Act 1987.
+(1) The Kaikura site ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Kaikura site vests in the governance entity.
 
-(3) Part IVA of the Conservation Act 1987 does not apply to the vesting under subsection (2).
+(3) Part [4A](../1987/65-conservation-act-1987.md#DLM104697) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) does not apply to the vesting under subsection [(2)](#DLM193300).
 
 <a id="DLM193301"></a>
 
 #### 38 Maben site
 
-(1) The Maben site ceases to be a conservation area under the Conservation Act 1987.
+(1) The Maben site ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Maben site vests in the governance entity, subject to the easement referred to in clause 9.2.10(d) of the deed of settlement.
 
-(3) Part IVA of the Conservation Act 1987 does not apply to the vesting under subsection (2).
+(3) Part [4A](../1987/65-conservation-act-1987.md#DLM104697) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) does not apply to the vesting under subsection [(2)](#DLM193301).
 
 <a id="DLM193302"></a>
 
 #### 39 Tarere site
 
-(1) The Tarere site ceases to be a conservation area under the Conservation Act 1987.
+(1) The Tarere site ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Tarere site vests in the governance entity.
 
@@ -1071,17 +1071,17 @@ In this Act,—
 
 #### 40 Makino scenic reserve
 
-(1) The Makino scenic reserve vests in the governance entity to hold and administer as a scenic reserve under section 26 of the Reserves Act 1977, subject to section 19(1)(a) of that Act.
+(1) The Makino scenic reserve vests in the governance entity to hold and administer as a scenic reserve under section [26](../1977/66-reserves-act-1977.md#DLM444650) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), subject to section [19(1)(a)](../1977/66-reserves-act-1977.md#DLM444610) of that Act.
 
-(2) The governance entity is an administering body, as defined in section 2(1) of the Reserves Act 1977, for the Makino scenic reserve.
+(2) The governance entity is an administering body, as defined in section [2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), for the Makino scenic reserve.
 
-(3) Section 24(7B) of the Conservation Act 1987 applies to the vesting under subsection (1).
+(3) Section [24(7B)](../1987/65-conservation-act-1987.md#DLM104699) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) applies to the vesting under subsection [(1)](#DLM193304).
 
 <a id="DLM193305"></a>
 
 #### 41 Vesting subject to encumbrances
 
-The vesting of each cultural redress property is subject to the encumbrances (if any) listed in column 3 of Schedule 1.
+The vesting of each cultural redress property is subject to the encumbrances (if any) listed in column 3 of Schedule [1](#DLM193631).
 
 <a id="DLM193306"></a>
 
@@ -1089,11 +1089,11 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (1) This section applies to—
 
-- (a) that part of the Turuturu Mokai site that was derived from the Crown as identified in Part 1 of Schedule 1:
+- (a) that part of the Turuturu Mokai site that was derived from the Crown as identified in Part [1](#DLM193632) of Schedule 1:
 - (b) the Pukemoko Pa site:
 - (c) the Whakaahurangi Marae site.
 
-(2) On revocation under this subpart of the reserve status of the sites identified in subsection (1), the sites vest in the Crown as Crown land and become subject to section 82 of the Reserves Act 1977 before they vest in the governance entity.
+(2) On revocation under this subpart of the reserve status of the sites identified in subsection [(1)](#DLM193306), the sites vest in the Crown as Crown land and become subject to section [82](../1977/66-reserves-act-1977.md#DLM444936) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) before they vest in the governance entity.
 
 <a id="DLM193307"></a>
 
@@ -1101,16 +1101,16 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (1) This section applies to the fee simple estate in a cultural redress property that vests in the governance entity by this Act.
 
-(2) The Registrar-General must, on written application by a person authorised by the chief executive, comply with subsections (3) and (4).
+(2) The Registrar-General must, on written application by a person authorised by the chief executive, comply with subsections [(3)](#DLM193307) and [(4)](#DLM193307).
 
 (3) To the extent that the property comprises all the land in a certificate of title or computer freehold register, the Registrar-General must—
 
 - (a) register the governance entity as the proprietor of the fee simple estate in the land; and
 - (b) make those entries in the register and generally do all things necessary to give effect to this subpart and Part 9 of the deed of settlement.
 
-(4) To the extent that the property does not comprise all the land in a certificate of title or computer freehold register, the Registrar-General must, in accordance with the application referred to in subsection (2), create 1 or more computer freehold registers in the name of the governance entity subject to, and together with, any encumbrances that are registrable or notifiable and that are described in the written application.
+(4) To the extent that the property does not comprise all the land in a certificate of title or computer freehold register, the Registrar-General must, in accordance with the application referred to in subsection [(2)](#DLM193307), create 1 or more computer freehold registers in the name of the governance entity subject to, and together with, any encumbrances that are registrable or notifiable and that are described in the written application.
 
-(5) Subsection (4) applies subject to completing any survey necessary to create a computer freehold register.
+(5) Subsection [(4)](#DLM193307) applies subject to completing any survey necessary to create a computer freehold register.
 
 (6) A computer freehold register must be created under this section as soon as reasonably practicable after the settlement date but no later than—
 
@@ -1121,16 +1121,16 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 #### 44 Application of other enactments
 
-(1) Sections 24 and 25 of the Reserves Act 1977 do not apply to a revocation under this Act of the reserve status of a cultural redress property vested under this Act.
+(1) Sections [24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) do not apply to a revocation under this Act of the reserve status of a cultural redress property vested under this Act.
 
-(2) Section 11 and Part X of the Resource Management Act 1991 do not apply to—
+(2) Section [11](../1991/69-resource-management-act-1991.md#DLM231942) and Part [10](../1991/69-resource-management-act-1991.md#DLM236786) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) do not apply to—
 
 - (a) the vesting of the fee simple estate in a cultural redress property under this Act; or
 - (b) a matter incidental to, or required for the purpose of, the vesting of a cultural redress property under this Act.
 
-(3) The vesting of the fee simple estate in a cultural redress property under this Act does not limit section 10 or section 11 of the Crown Minerals Act 1991.
+(3) The vesting of the fee simple estate in a cultural redress property under this Act does not limit section [10](../1991/70-crown-minerals-act-1991.md#DLM246310) or section [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
-(4) Except as provided for in sections 37 and 38, the vesting of the fee simple estate in a cultural redress property listed in Part 1 of Schedule 1 is a disposition for the purposes of Part IVA of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+(4) Except as provided for in sections [37](#DLM193300) and [38](#DLM193301), the vesting of the fee simple estate in a cultural redress property listed in Part [1](#DLM193632) of Schedule 1 is a disposition for the purposes of Part [4A](../1987/65-conservation-act-1987.md#DLM104697) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), but sections [24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 <a id="DLM193309"></a>
 
@@ -1138,7 +1138,7 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (1) The terms on which the fee simple estate in a cultural redress property vests in the governance entity bind successors in title to that property unless the Crown and the governance entity agree otherwise.
 
-(2) The Registrar-General must record on the certificate of title of a cultural redress property whether or not successors are bound, as provided for in subsection (1).
+(2) The Registrar-General must record on the certificate of title of a cultural redress property whether or not successors are bound, as provided for in subsection [(1)](#DLM193309).
 
 <a id="DLM193310"></a>
 
@@ -1154,11 +1154,11 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (2) The grant of an Ukaipo entitlement must be for an initial term of 10 years beginning on the settlement date.
 
-(3) The grant referred to in subsection (1) must be made in the form set out in Part 6 of the Cultural Redress Schedule, or as varied in accordance with section 48.
+(3) The grant referred to in subsection [(1)](#DLM193312) must be made in the form set out in Part 6 of the Cultural Redress Schedule, or as varied in accordance with section [48](#DLM193314).
 
-(4) If there is inconsistency between the provisions of the form used for the Ukaipo entitlement under subsection (3) and the provisions of this subpart, the provisions of this subpart prevail.
+(4) If there is inconsistency between the provisions of the form used for the Ukaipo entitlement under subsection [(3)](#DLM193312) and the provisions of this subpart, the provisions of this subpart prevail.
 
-(5) An Ukaipo entitlement must be renewed for further terms of 10 years unless the Ukaipo entitlement is terminated under section 53 or section 64.
+(5) An Ukaipo entitlement must be renewed for further terms of 10 years unless the Ukaipo entitlement is terminated under section [53](#DLM193321) or section [64](#DLM193334).
 
 <a id="DLM193313"></a>
 
@@ -1168,13 +1168,13 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (2) The chief executive must note in his or her records the grant of an Ukaipo entitlement and the notice in the *Gazette* relating to it.
 
-(3) Subsections (1) and (2) apply to the renewal of an Ukaipo entitlement as if it were the grant of the Ukaipo entitlement.
+(3) Subsections [(1)](#DLM193313) and [(2)](#DLM193313) apply to the renewal of an Ukaipo entitlement as if it were the grant of the Ukaipo entitlement.
 
 <a id="DLM193314"></a>
 
 #### 48 Terms and conditions of Ukaipo entitlement may be varied
 
-(1) The form of an Ukaipo entitlement granted under section 46 may be varied from the form used under section 46(3) by—
+(1) The form of an Ukaipo entitlement granted under section [46](#DLM193312) may be varied from the form used under section [46(3)](#DLM193312) by—
 
 - (a) the addition, at the time of the grant of an Ukaipo entitlement, of terms reasonably required by the Crown to protect and preserve—
   - (i) the land over which the Ukaipo entitlement is granted:
@@ -1182,7 +1182,7 @@ The vesting of each cultural redress property is subject to the encumbrances (if
   - (iii) associated flora and fauna; or
 - (b) agreement between the land holding agent and the governance entity.
 
-(2) Additional terms and terms varied under subsection (1) must be in writing and must not be inconsistent with this subpart.
+(2) Additional terms and terms varied under subsection [(1)](#DLM193314) must be in writing and must not be inconsistent with this subpart.
 
 ### Purpose of Ukaipo entitlements
 
@@ -1203,10 +1203,10 @@ An Ukaipo entitlement is granted to the governance entity for the purpose of per
 
 (1) The governance entity has the right to permit members of Ngati Ruanui to occupy an Ukaipo site—
 
-- (a) for the purpose of the Ukaipo entitlement, as set out in section 49; and
+- (a) for the purpose of the Ukaipo entitlement, as set out in section [49](#DLM193316); and
 - (b) to the exclusion of other persons during the period or periods that it exercises the right to occupy the site.
 
-(2) Subsection (1) applies subject to sections 51 and 56.
+(2) Subsection [(1)](#DLM193318) applies subject to sections [51](#DLM193319) and [56](#DLM193325).
 
 <a id="DLM193319"></a>
 
@@ -1228,32 +1228,32 @@ An Ukaipo entitlement is granted to the governance entity for the purpose of per
 
 #### 53 Condition of land when occupation ceases
 
-(1) The governance entity must, whenever members of Ngati Ruanui permitted to occupy an Ukaipo site under section 50 cease to occupy an Ukaipo site, leave the site in substantially the same condition as it was in at the beginning of the period when the governance entity was last entitled to permit members of Ngati Ruanui to occupy the site.
+(1) The governance entity must, whenever members of Ngati Ruanui permitted to occupy an Ukaipo site under section [50](#DLM193318) cease to occupy an Ukaipo site, leave the site in substantially the same condition as it was in at the beginning of the period when the governance entity was last entitled to permit members of Ngati Ruanui to occupy the site.
 
-(2) Subsection (1) does not apply to temporary effects normally associated with occupation of an Ukaipo site under an Ukaipo entitlement.
+(2) Subsection [(1)](#DLM193321) does not apply to temporary effects normally associated with occupation of an Ukaipo site under an Ukaipo entitlement.
 
 <a id="DLM193322"></a>
 
 #### 54 Activities on Ukaipo sites
 
-(1) This section applies subject to section 52.
+(1) This section applies subject to section [52](#DLM193320).
 
-(2) The governance entity may, with the consent of the land holding agent, undertake other activities on Ukaipo sites that are reasonably necessary for the Ukaipo entitlement to be used for the purpose set out in section 49.
+(2) The governance entity may, with the consent of the land holding agent, undertake other activities on Ukaipo sites that are reasonably necessary for the Ukaipo entitlement to be used for the purpose set out in section [49](#DLM193316).
 
-(3) When applying for the land holding agent’s consent, the governance entity must provide to the land holding agent details relating to the proposed activities, including (but not limited to)—
+(3) When applying for the land holding agent's consent, the governance entity must provide to the land holding agent details relating to the proposed activities, including (but not limited to)—
 
 - (a) the effect of the activities—
   - (i) on the Ukaipo sites; and
-  - (ii) if an Ukaipo site is held under the Conservation Act 1987 or an Act listed in the First Schedule of that Act, on the surrounding land and wildlife; and
-- (b) measures that the governance entity proposes to take (if the land holding agent’s consent is given) to avoid, remedy, or mitigate adverse effects.
+  - (ii) if an Ukaipo site is held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or an Act listed in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act, on the surrounding land and wildlife; and
+- (b) measures that the governance entity proposes to take (if the land holding agent's consent is given) to avoid, remedy, or mitigate adverse effects.
 
-(4) In considering whether to give consent in relation to land held under the Conservation Act 1987 or an Act listed in the First Schedule of that Act, the land holding agent may require the governance entity to obtain, at the expense of the governance entity, an environmental impact report about the proposed activities and an audit of that report.
+(4) In considering whether to give consent in relation to land held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or an Act listed in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act, the land holding agent may require the governance entity to obtain, at the expense of the governance entity, an environmental impact report about the proposed activities and an audit of that report.
 
 (5) The giving of consent is at the complete discretion of the land holding agent.
 
 (6) The land holding agent may give consent subject to any conditions that he or she thinks fit to impose.
 
-(7) Without limiting subsection (6), in giving consent in relation to land held under the Conservation Act 1987 or an Act listed in the First Schedule of that Act, the land holding agent may impose reasonable conditions to avoid, remedy, or mitigate adverse effects of the proposed activities on the Ukaipo sites, surrounding land, or wildlife.
+(7) Without limiting subsection [(6)](#DLM193322), in giving consent in relation to land held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or an Act listed in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act, the land holding agent may impose reasonable conditions to avoid, remedy, or mitigate adverse effects of the proposed activities on the Ukaipo sites, surrounding land, or wildlife.
 
 (8) If the Crown has complied with its obligations under an Ukaipo entitlement, the Crown is not liable to compensate the governance entity (whether on termination of an Ukaipo entitlement or at another time) for activities undertaken by the governance entity on the Ukaipo site.
 
@@ -1273,9 +1273,9 @@ The grant and exercise of an Ukaipo entitlement does not prevent agents of the C
 
 <a id="DLM193326"></a>
 
-#### 57 Ukaipo entitlement does not restrict the Crown’s right to alienate land
+#### 57 Ukaipo entitlement does not restrict the Crown's right to alienate land
 
-The grant and exercise of an Ukaipo entitlement does not restrict the Crown’s right to alienate an Ukaipo site, land adjacent to an Ukaipo site, or land adjacent to a waterway.
+The grant and exercise of an Ukaipo entitlement does not restrict the Crown's right to alienate an Ukaipo site, land adjacent to an Ukaipo site, or land adjacent to a waterway.
 
 <a id="DLM193327"></a>
 
@@ -1285,22 +1285,22 @@ While members of Ngati Ruanui are occupying an Ukaipo site under an Ukaipo entit
 
 <a id="DLM193328"></a>
 
-#### 59 Crown’s obligation to provide lawful access
+#### 59 Crown's obligation to provide lawful access
 
-(1) If an event described in subsection (2) occurs during the term of an Ukaipo entitlement, the Crown must ensure that the governance entity continues, for the rest of the term, to have the same type of access to the Ukaipo site as it had before the event occurred.
+(1) If an event described in subsection [(2)](#DLM193328) occurs during the term of an Ukaipo entitlement, the Crown must ensure that the governance entity continues, for the rest of the term, to have the same type of access to the Ukaipo site as it had before the event occurred.
 
 (2) The events are—
 
 - (a) the alienation by the Crown of land adjacent to an Ukaipo site:
 - (b) a change in the classification or status of land adjacent to an Ukaipo site.
 
-(3) The Crown’s obligation in subsection (1) is subject to compliance with all applicable provisions in or under any other enactment.
+(3) The Crown's obligation in subsection [(1)](#DLM193328) is subject to compliance with all applicable provisions in or under any other enactment.
 
 <a id="DLM193329"></a>
 
 #### 60 Compliance with laws, bylaws, and land and water management practices
 
-(1) The governance entity, members of Ngati Ruanui permitted to occupy an Ukaipo site under section 50, and activities carried out on that Ukaipo site by them are subject to the laws, regulations, bylaws, and land and water management practices that apply to that Ukaipo site.
+(1) The governance entity, members of Ngati Ruanui permitted to occupy an Ukaipo site under section [50](#DLM193318), and activities carried out on that Ukaipo site by them are subject to the laws, regulations, bylaws, and land and water management practices that apply to that Ukaipo site.
 
 (2) The land holding agent, in carrying out land and water management practices that relate to an Ukaipo site, must have regard to the existence of an Ukaipo entitlement and must—
 
@@ -1309,9 +1309,9 @@ While members of Ngati Ruanui are occupying an Ukaipo site under an Ukaipo entit
 
 (3) The governance entity is subject to any requirement to apply for resource consents for activities on the Ukaipo sites.
 
-(4) Subsection (3) does not limit subsection (1).
+(4) Subsection [(3)](#DLM193329) does not limit subsection [(1)](#DLM193329).
 
-(5) In this section, **activities** includes activities undertaken under section 54.
+(5) In this section, activities includes activities undertaken under section [54](#DLM193322).
 
 <a id="DLM193330"></a>
 
@@ -1336,7 +1336,7 @@ The rights of the governance entity under an Ukaipo entitlement are not assignab
 
 (4) If an Ukaipo entitlement is suspended, the governance entity may, after the end of the suspension, permit members of Ngati Ruanui to occupy the Ukaipo site for a period equal to the period of the suspension.
 
-(5) The occupation of an Ukaipo site under subsection (4) is not subject to the restriction under section 51(2).
+(5) The occupation of an Ukaipo site under subsection [(4)](#DLM193332) is not subject to the restriction under section [51(2)](#DLM193319).
 
 <a id="DLM193333"></a>
 
@@ -1350,13 +1350,13 @@ The rights of the governance entity under an Ukaipo entitlement are not assignab
 - (b) that the Ukaipo site has, by a natural cause, been destroyed or permanently and detrimentally affected:
 - (c) that the Ukaipo site is on reserve land that is required for the specific purpose for which it was originally set apart as a reserve:
 - (d) that the Ukaipo site is an unformed legal road that becomes formed:
-- (e) subject to section 59, that lawful access to the Ukaipo site has ceased to exist.
+- (e) subject to section [59](#DLM193328), that lawful access to the Ukaipo site has ceased to exist.
 
 (3) On the termination of an Ukaipo entitlement under this section, the Crown must take all reasonable steps to grant a replacement Ukaipo entitlement to the governance entity.
 
-(4) Subsection (3) does not apply in relation to an Ukaipo entitlement if the fee simple estate in the Ukaipo site is vested in the governance entity.
+(4) Subsection [(3)](#DLM193333) does not apply in relation to an Ukaipo entitlement if the fee simple estate in the Ukaipo site is vested in the governance entity.
 
-(5) The grant of a replacement Ukaipo entitlement under subsection (3) must be over land that—
+(5) The grant of a replacement Ukaipo entitlement under subsection [(3)](#DLM193333) must be over land that—
 
 - (a) complies with clause 9.2.31 of the deed of settlement; and
 - (b) is identified by similar processes used by the Crown and Ngati Ruanui to identify Ukaipo sites before entering into the deed of settlement.
@@ -1371,13 +1371,13 @@ The rights of the governance entity under an Ukaipo entitlement are not assignab
 
 (3) The remedy required by the Crown must be reasonable in the circumstances.
 
-(4) If, at the end of 41 business days after notice is given by the Crown under subsection (2), the governance entity has not remedied, or taken appropriate action to remedy, the default as required by the Crown, the Crown may immediately terminate the Ukaipo entitlement by notice in writing to the governance entity.
+(4) If, at the end of 41 business days after notice is given by the Crown under subsection [(2)](#DLM193334), the governance entity has not remedied, or taken appropriate action to remedy, the default as required by the Crown, the Crown may immediately terminate the Ukaipo entitlement by notice in writing to the governance entity.
 
 (5) If the default is not capable of remedy, the Crown may immediately terminate the Ukaipo entitlement by notice in writing to the governance entity.
 
 (6) The governance entity may, not earlier than 2 years after the termination of an Ukaipo entitlement under this section, apply to the Minister of Maori Affairs for the grant of a replacement Ukaipo entitlement that complies with clause 9.2.31 of the deed of settlement.
 
-(7) On receipt of an application under subsection (6), the Crown may, in its discretion, take reasonable steps to grant a replacement Ukaipo entitlement over land that—
+(7) On receipt of an application under subsection [(6)](#DLM193334), the Crown may, in its discretion, take reasonable steps to grant a replacement Ukaipo entitlement over land that—
 
 - (a) complies with clause 9.2.31 of the deed of settlement; and
 - (b) is identified by similar processes used by the Crown and Ngati Ruanui to identify Ukaipo sites before entering into the deed of settlement.
@@ -1386,7 +1386,7 @@ The rights of the governance entity under an Ukaipo entitlement are not assignab
 
 #### 65 Notification of termination of Ukaipo entitlement
 
-(1) If an Ukaipo entitlement is terminated under section 63 or section 64, the land holding agent must give notice of the termination in the *Gazette*.
+(1) If an Ukaipo entitlement is terminated under section [63](#DLM193333) or section [64](#DLM193334), the land holding agent must give notice of the termination in the *Gazette*.
 
 (2) The chief executive must note in his or her records the termination of the Ukaipo entitlement and its notification in the *Gazette*.
 
@@ -1408,29 +1408,29 @@ Except as expressly provided in this subpart, the grant and exercise of an Ukaip
 
 <a id="DLM193340"></a>
 
-#### 68 Part IIIB of Conservation Act 1987 not to apply
+#### 68 Part [3B](../1987/65-conservation-act-1987.md#DLM104633) of [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) not to apply
 
-Part IIIB of the Conservation Act 1987 does not apply to the grant of an Ukaipo entitlement.
+Part [3B](../1987/65-conservation-act-1987.md#DLM104633) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) does not apply to the grant of an Ukaipo entitlement.
 
 <a id="DLM193341"></a>
 
-#### 69 Local Government (Rating) Act 2002
+#### 69 [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393)
 
-(1) To avoid doubt, section 8(1) and (3) of the Local Government (Rating) Act 2002 applies to land over which an Ukaipo entitlement is granted.
+(1) To avoid doubt, section [8(1)](../2002/6-local-government-rating-act-2002.md#DLM132208) and [(3)](../2002/6-local-government-rating-act-2002.md#DLM132001) of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) applies to land over which an Ukaipo entitlement is granted.
 
-(2) The governance entity must reimburse the owner of an Ukaipo site for rates payable under section 9 of the Local Government (Rating) Act 2002 for the Ukaipo site in proportion to the period for which the governance entity is entitled to occupy the Ukaipo site.
+(2) The governance entity must reimburse the owner of an Ukaipo site for rates payable under section [9](../2002/6-local-government-rating-act-2002.md#DLM132209) of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) for the Ukaipo site in proportion to the period for which the governance entity is entitled to occupy the Ukaipo site.
 
 <a id="DLM193342"></a>
 
-#### 70 Section 44 of Reserves Act 1977 not to apply
+#### 70 Section [44](../1977/66-reserves-act-1977.md#DLM444690) of [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) not to apply
 
-Section 44 of the Reserves Act 1977 does not apply in relation to an Ukaipo entitlement granted over land subject to that Act.
+Section [44](../1977/66-reserves-act-1977.md#DLM444690) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) does not apply in relation to an Ukaipo entitlement granted over land subject to that Act.
 
 <a id="DLM193343"></a>
 
-#### 71 Section 11 and Part X of Resource Management Act 1991 do not apply
+#### 71 Section [11](../1991/69-resource-management-act-1991.md#DLM231942) and Part [10](../1991/69-resource-management-act-1991.md#DLM236786) of [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) do not apply
 
-The grant of an Ukaipo entitlement is not a subdivision for the purposes of section 11 and Part X of the Resource Management Act 1991.
+The grant of an Ukaipo entitlement is not a subdivision for the purposes of section [11](../1991/69-resource-management-act-1991.md#DLM231942) and Part [10](../1991/69-resource-management-act-1991.md#DLM236786) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM193344"></a>
 
@@ -1440,25 +1440,25 @@ The grant of an Ukaipo entitlement is not a subdivision for the purposes of sect
 
 #### 72 Declaration of Taki Poipoia o Ngati Ruanui
 
-The site described in Schedule 3 is a Taki Poipoia o Ngati Ruanui.
+The site described in Schedule [3](#DLM193638) is a Taki Poipoia o Ngati Ruanui.
 
 <a id="DLM193346"></a>
 
-#### 73 Crown’s acknowledgement of Ngati Ruanui values
+#### 73 Crown's acknowledgement of Ngati Ruanui values
 
-The Crown acknowledges the statement by Ngati Ruanui of Ngati Ruanui values, the text of which is set out in Schedule 3.
+The Crown acknowledges the statement by Ngati Ruanui of Ngati Ruanui values, the text of which is set out in Schedule [3](#DLM193638).
 
 <a id="DLM193347"></a>
 
 #### 74 Purposes of Taki Poipoia o Ngati Ruanui
 
-(1) The only purposes of the declaration of a Taki Poipoia o Ngati Ruanui under section 72 and of the Crown’s acknowledgement of Ngati Ruanui values in relation to the site are—
+(1) The only purposes of the declaration of a Taki Poipoia o Ngati Ruanui under section [72](#DLM193345) and of the Crown's acknowledgement of Ngati Ruanui values in relation to the site are—
 
-- (a) to enable agreement on protection principles under section 75:
-- (b) to give effect to the requirement that the New Zealand Conservation Authority and relevant conservation boards must have particular regard to Ngati Ruanui values and the protection principles, as provided in section 76:
-- (c) to enable the taking of action under section 78 or section 81.
+- (a) to enable agreement on protection principles under section [75](#DLM193348):
+- (b) to give effect to the requirement that the New Zealand Conservation Authority and relevant conservation boards must have particular regard to Ngati Ruanui values and the protection principles, as provided in section [76](#DLM193349):
+- (c) to enable the taking of action under section [78](#DLM193351) or section [81](#DLM193354).
 
-(2) This section does not limit sections 75 to 87.
+(2) This section does not limit sections [75 to 87](#DLM193348).
 
 <a id="DLM193348"></a>
 
@@ -1486,10 +1486,10 @@ The New Zealand Conservation Authority or a conservation board must,—
 
 (1) The declaration of the Taki Poipoia o Ngati Ruanui must be noted in conservation documents affecting the site.
 
-(2) The noting of the Taki Poipoia o Ngati Ruanui under subsection (1)—
+(2) The noting of the Taki Poipoia o Ngati Ruanui under subsection [(1)](#DLM193350)—
 
 - (a) is for the purpose of public notice only; and
-- (b) is not an amendment to a conservation document for the purposes of section 17I of the Conservation Act 1987 or section 46 of the National Parks Act 1980.
+- (b) is not an amendment to a conservation document for the purposes of section [17I](../1987/65-conservation-act-1987.md#DLM104615) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or section [46](../1980/66-national-parks-act-1980.md#DLM38204) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
 
 <a id="DLM193351"></a>
 
@@ -1497,13 +1497,13 @@ The New Zealand Conservation Authority or a conservation board must,—
 
 (1) On notification by the Minister of Conservation in the *Gazette* of the protection principles, the Director-General must take action in relation to those principles.
 
-(2) The Director-General retains a complete discretion to determine the method and extent of the action to be taken under subsection (1).
+(2) The Director-General retains a complete discretion to determine the method and extent of the action to be taken under subsection [(1)](#DLM193351).
 
-(3) The Director-General must notify the governance entity of what action the Director-General intends to take under subsection (1).
+(3) The Director-General must notify the governance entity of what action the Director-General intends to take under subsection [(1)](#DLM193351).
 
 (4) If requested in writing by the governance entity, the Director-General must not take action in respect of the protection principles to which the request relates.
 
-(5) Subsection (1) applies subject to subsections (2) to (4).
+(5) Subsection [(1)](#DLM193351) applies subject to subsections [(2) to (4)](#DLM193351).
 
 <a id="DLM193352"></a>
 
@@ -1511,11 +1511,11 @@ The New Zealand Conservation Authority or a conservation board must,—
 
 (1) The Director-General may initiate an amendment of a conservation document to incorporate objectives relating to the protection principles (including incorporating a recommendation to promulgate regulations or make bylaws).
 
-(2) The Director-General must consult with affected conservation boards before initiating an amendment under subsection (1).
+(2) The Director-General must consult with affected conservation boards before initiating an amendment under subsection [(1)](#DLM193352).
 
-(3) An amendment initiated under subsection (1) is an amendment for the purposes of section 17I(1) to (3) of the Conservation Act 1987 or section 46(1) to (4) of the National Parks Act 1980, as the case may be.
+(3) An amendment initiated under subsection [(1)](#DLM193352) is an amendment for the purposes of section [17I(1) to (3)](../1987/65-conservation-act-1987.md#DLM104615) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or section [46(1) to (4)](../1980/66-national-parks-act-1980.md#DLM38204) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), as the case may be.
 
-(4) This section does not limit section 78(2).
+(4) This section does not limit section [78(2)](#DLM193351).
 
 <a id="DLM193353"></a>
 
@@ -1523,9 +1523,9 @@ The New Zealand Conservation Authority or a conservation board must,—
 
 The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, make regulations for the following purposes:
 
-- (a) to provide for the implementation of objectives included in a conservation document under section 79(1):
+- (a) to provide for the implementation of objectives included in a conservation document under section [79(1)](#DLM193352):
 - (b) to regulate or prohibit activities or conduct by members of the public on the Taki Poipoia o Ngati Ruanui:
-- (c) to create offences for breaches of regulations made under paragraph (b), and provide for the imposition of fines—
+- (c) to create offences for breaches of regulations made under paragraph [(b)](#DLM193353), and provide for the imposition of fines—
   - (i) not exceeding $5,000 for those offences; and
   - (ii) if the offence is a continuing one, a further amount not exceeding $50 for every day during which the offence continues.
 
@@ -1535,22 +1535,22 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 The Minister of Conservation may make bylaws for the following purposes:
 
-- (a) to provide for the implementation of objectives included in a conservation document under section 79(1):
+- (a) to provide for the implementation of objectives included in a conservation document under section [79(1)](#DLM193352):
 - (b) to regulate or prohibit activities or conduct by members of the public on the Taki Poipoia o Ngati Ruanui:
-- (c) to create offences for breaches of bylaws made under paragraph (b) and to provide for the imposition of fines not exceeding $1,000 for those offences.
+- (c) to create offences for breaches of bylaws made under paragraph [(b)](#DLM193354) and to provide for the imposition of fines not exceeding $1,000 for those offences.
 
 <a id="DLM193355"></a>
 
 #### 82 Notification of actions in *Gazette*
 
-(1) The Minister of Conservation must notify in the *Gazette—*
+(1) The Minister of Conservation must notify in the *Gazette* —
 
 - (a) the declaration of the Taki Poipoia o Ngati Ruanui; and
 - (b) the protection principles.
 
-(2) The Director-General may, at his or her discretion, notify in the *Gazette* any action taken or intended to be taken under any of sections 78 to 80.
+(2) The Director-General may, at his or her discretion, notify in the *Gazette* any action taken or intended to be taken under any of sections [78 to 80](#DLM193351).
 
-(3) The Director-General must notify in the *Gazette* any action taken or intended to be taken under section 81.
+(3) The Director-General must notify in the *Gazette* any action taken or intended to be taken under section [81](#DLM193354).
 
 <a id="DLM193356"></a>
 
@@ -1564,15 +1564,15 @@ The purpose or classification of an area as a national park, reserve, or conserv
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Conservation, declare that all or part of the Taki Poipoia o Ngati Ruanui is no longer a Taki Poipoia o Ngati Ruanui.
 
-(2) The Minister of Conservation must not make a recommendation for the purposes of subsection (1) unless—
+(2) The Minister of Conservation must not make a recommendation for the purposes of subsection [(1)](#DLM193357) unless—
 
 - (a) the governance entity and the Minister of Conservation have agreed in writing that the Taki Poipoia o Ngati Ruanui status is no longer appropriate for the area concerned; or
 - (b) the area concerned is alienated by the Crown; or
 - (c) the responsibility for managing the area concerned is transferred to a different Minister of the Crown or department of State.
 
-(3) Subsection (4) applies if—
+(3) Subsection [(4)](#DLM193357) applies if—
 
-- (a) either of paragraph (b) or paragraph (c) of subsection (2) applies; or
+- (a) either of paragraph [(b)](#DLM193357) or paragraph [(c)](#DLM193357) of subsection (2) applies; or
 - (b) there is a change in the statutory management regime that applies to all or part of the Taki Poipoia o Ngati Ruanui.
 
 (4) If this subsection applies, the Crown must take reasonable steps to ensure that the governance entity continues to have input into the management of the Taki Poipoia o Ngati Ruanui or that part of it affected by the alienation or change in management responsibility through negotiation with the governance entity by—
@@ -1587,22 +1587,22 @@ The purpose or classification of an area as a national park, reserve, or conserv
 
 (1) Except as expressly provided in this subpart,—
 
-- (a) the declaration under section 72 and the acknowledgement under section 73 do not affect, and may not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
-- (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to Ngati Ruanui values than that person would give under the relevant statute, regulation, or bylaw if the site had not been declared a Taki Poipoia o Ngati Ruanui and Ngati Ruanui values had not been acknowledged.
+- (a) the declaration under section [72](#DLM193345) and the acknowledgement under section [73](#DLM193346) do not affect, and may not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
+- (b) No person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to Ngati Ruanui values than that person would give under the relevant statute, regulation, or bylaw if the site had not been declared a Taki Poipoia o Ngati Ruanui and Ngati Ruanui values had not been acknowledged.
 
-(2) Subsection (1)(b) does not limit subsection (1)(a).
+(2) Subsection [(1)(b)](#DLM193358) does not limit subsection [(1)(a)](#DLM193358).
 
 <a id="DLM193359"></a>
 
 #### 86 Rights not affected
 
-Except as expressly provided in this subpart, sections 72 and 73 do not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
+Except as expressly provided in this subpart, sections [72](#DLM193345) and [73](#DLM193346) do not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
 
 <a id="DLM193360"></a>
 
 #### 87 Limitation of rights
 
-Except as expressly provided in this subpart, sections 72 and 73 do not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, the Taki Poipoia o Ngati Ruanui.
+Except as expressly provided in this subpart, sections [72](#DLM193345) and [73](#DLM193346) do not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to, the Taki Poipoia o Ngati Ruanui.
 
 <a id="DLM193361"></a>
 
@@ -1614,7 +1614,7 @@ Except as expressly provided in this subpart, sections 72 and 73 do not have the
 
 #### 88 Statutory acknowledgements by the Crown
 
-The Crown acknowledges the statements made by Ngati Ruanui of the particular cultural, spiritual, historical, and traditional association of Ngati Ruanui with the statutory areas listed in Part 1 of Schedule 4, the texts of which are set out in Schedules 5 to 9.
+The Crown acknowledges the statements made by Ngati Ruanui of the particular cultural, spiritual, historical, and traditional association of Ngati Ruanui with the statutory areas listed in Part [1](#DLM193644) of Schedule 4, the texts of which are set out in Schedules [5 to 9](#DLM193648).
 
 <a id="DLM193364"></a>
 
@@ -1622,38 +1622,38 @@ The Crown acknowledges the statements made by Ngati Ruanui of the particular cul
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to the statutory acknowledgements in relation to the statutory areas, as provided for in sections 90 to 92:
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94:
-- (c) to enable the governance entity and a member of Ngati Ruanui to cite the statutory acknowledgements as evidence of the association of Ngati Ruanui with the statutory areas, as provided for in section 95:
-- (d) to enable the Minister of the Crown responsible for the management of the statutory areas, or the Commissioner of Crown Lands, to enter into deeds of recognition, as provided for in section 96.
+- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to the statutory acknowledgements in relation to the statutory areas, as provided for in sections [90 to 92](#DLM193365):
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [94](#DLM193370):
+- (c) to enable the governance entity and a member of Ngati Ruanui to cite the statutory acknowledgements as evidence of the association of Ngati Ruanui with the statutory areas, as provided for in section [95](#DLM193375):
+- (d) to enable the Minister of the Crown responsible for the management of the statutory areas, or the Commissioner of Crown Lands, to enter into deeds of recognition, as provided for in section [96](#DLM193377).
 
-(2) This section does not limit the operation of sections 103 to 106.
+(2) This section does not limit the operation of sections [103 to 106](#DLM193385).
 
 <a id="DLM193365"></a>
 
-#### 90 Consent authorities to have regard to statutory acknowledgements
+#### 90 Consent authorities must have regard to statutory acknowledgments
 
-(1) From the effective date, a consent authority must have regard to a statutory acknowledgement relating to a statutory area—
+From the effective date, and without limiting its obligations under Part [2](../1991/69-resource-management-act-1991.md#DLM231904) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), a consent authority must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion in accordance with sections [93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of that Act as to whether the governance entity is a person who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or impacting directly on, the statutory area.
 
-- (a) in forming an opinion under section 93(1)(e) of the Resource Management Act 1991 as to whether the governance entity is a person who is likely to be directly affected by an application for activities within, adjacent to, or impacting directly on the statutory area:
-- (b) in forming an opinion under either section 94(1)(c)(ii) or section 94(3)(c) of the Resource Management Act 1991 as to whether the governance entity is a person who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or impacting directly on the statutory area:
-- (c) in satisfying itself under section 94(2)(b) of the Resource Management Act 1991 as to whether the governance entity is a person who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) does not limit the obligations of a consent authority under Part II of the Resource Management Act 1991.
+- Section 90 was substituted, as from 1 August 2003, by section [108(1)](23-resource-management-amendment-act-2003.md#DLM197015) Resource Management Amendment Act 2003 (2003 No 23). *See* sections [109 to 113](23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM193367"></a>
 
 #### 91 Environment Court must have regard to statutory acknowledgements
 
-(1) From the effective date, the Environment Court must have regard to a statutory acknowledgement relating to a statutory area in determining, under section 274 of the Resource Management Act 1991, whether the governance entity is a person having an interest in the proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
+(1) From the effective date, the Environment Court must have regard to a statutory acknowledgement relating to a statutory area in determining, under section [274](../1991/69-resource-management-act-1991.md#DLM237755) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), whether the governance entity is a person having an interest in the proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
 
-(2) Subsection (1) does not limit the obligations of the Environment Court under Part II of the Resource Management Act 1991.
+(2) Subsection [(1)](#DLM193367) does not limit the obligations of the Environment Court under Part [2](../1991/69-resource-management-act-1991.md#DLM231904) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM193368"></a>
 
 #### 92 New Zealand Historic Places Trust and Environment Court must have regard to statutory acknowledgements
 
-From the effective date, the New Zealand Historic Places Trust and the Environment Court must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion under section 14(6)(a) or section 20(1) of the Historic Places Act 1993, as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
+From the effective date, the New Zealand Historic Places Trust and the Environment Court must have regard to the statutory acknowledgement relating to a statutory area in forming an opinion under section [14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md), as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
 
 <a id="DLM193369"></a>
 
@@ -1661,14 +1661,14 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 
 (1) Local authorities with jurisdiction in an area that includes a statutory area must attach information recording the statutory acknowledgement to all statutory plans that wholly or partly cover the statutory area.
 
-(2) The attachment of information under subsection (1) to a statutory plan—
+(2) The attachment of information under subsection [(1)](#DLM193369) to a statutory plan—
 
 - (a) may be by reference to this subpart or by setting out the statutory acknowledgement in full; and
 - (b) is for the purpose of public information only, and the information is not—
   - (i) part of the statutory plan (unless adopted by the relevant regional council or district council); or
-  - (ii) subject to the provisions of the First Schedule of the Resource Management Act 1991.
+  - (ii) subject to the provisions of Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(3) In this section, **statutory plans** means regional policy statements, regional coastal plans, district plans, regional plans, and proposed plans as defined in section 2(1) of the Resource Management Act 1991; and includes proposed policy statements referred to in the First Schedule of the Resource Management Act 1991.
+(3) In this section, statutory plans means regional policy statements, regional coastal plans, district plans, regional plans, and proposed plans as defined in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and includes proposed policy statements referred to in Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM193370"></a>
 
@@ -1676,10 +1676,10 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 
 (1) A relevant consent authority must, for a period of 20 years from the effective date, forward to the governance entity a summary of resource consent applications for activities within, adjacent to, or impacting directly on a statutory area.
 
-(2) The information provided under subsection (1) must be—
+(2) The information provided under subsection [(1)](#DLM193370) must be—
 
-- (a) the same as would be given under section 93 of the Resource Management Act 1991 to persons likely to be directly affected, or as may be agreed between the governance entity and the relevant consent authority; and
-- (b) provided as soon as reasonably practicable after the application is received and before a determination is made under section 93 or section 94 of the Resource Management Act 1991.
+- (a) the same as would be given under section [93](../1991/69-resource-management-act-1991.md#DLM234301) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to persons likely to be adversely affected, or as may be agreed between the governance entity and the relevant consent authority; and
+- (b) provided as soon as reasonably practicable after the application is received and before a determination is made under sections [93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) The governance entity may, by notice in writing to a relevant consent authority,—
 
@@ -1688,10 +1688,19 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 
 (4) This section does not affect the discretion of a relevant consent authority as to whether—
 
-- (a) to notify an application under sections 93 and 94 of the Resource Management Act 1991; or
-- (b) the governance entity is a person who is likely to be directly affected under those sections.
+- (a) to notify an application under sections [93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) the governance entity is a person who is likely to be adversely affected under those sections.
 
-(5) In this section, **relevant consent authority** means a consent authority of the region or district that contains, or is adjacent to, a statutory area.
+(5) In this section, relevant consent authority means a consent authority of the region or district that contains, or is adjacent to, a statutory area.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a) was amended, as from 1 August 2003, by section [108(2)(a)](23-resource-management-amendment-act-2003.md#DLM197015) Resource Management Amendment Act 2003 (2003 No 23) by substituting the word “adversely” for the word “directly”. *See* sections [109 to 113](23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+- Subsection (2)(b) was amended, as from 1 August 2003, by section [108(2)(b)](23-resource-management-amendment-act-2003.md#DLM197015) Resource Management Amendment Act 2003 (2003 No 23) by substituting the words “sections 93 to 94C” for the words “section 93 or section 94”. *See* sections [109 to 113](23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+- Subsection (4)(a) was amended, as from 1 August 2003, by section [108(3)(a)](23-resource-management-amendment-act-2003.md#DLM197015) Resource Management Amendment Act 2003 (2003 No 23) by substituting the expression “to 94C” for the expression “and 94”. *See* sections [109 to 113](23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+- Subsection (4)(b) was amended, as from 1 August 2003, by section [108(3)(b)](23-resource-management-amendment-act-2003.md#DLM197015) Resource Management Amendment Act 2003 (2003 No 23) by substituting the word “adversely” for the word “directly”. *See* sections [109 to 113](23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM193375"></a>
 
@@ -1707,11 +1716,11 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
-(3) Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
+(3) Despite subsection [(2)](#DLM193375), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
 
 (4) Neither the governance entity nor a member of Ngati Ruanui is precluded from stating that Ngati Ruanui have an association with a statutory area that is not described in the statutory acknowledgement.
 
-(5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+(5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection [(4)](#DLM193375).
 
 ### Deeds of recognition
 
@@ -1722,9 +1731,9 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 (1) The Minister of Conservation or the Commissioner of Crown Lands may—
 
 - (a) enter into a deed of recognition with the governance entity—
-  - (i) in respect of the land within a statutory area referred to in Part 2 of Schedule 4; and
+  - (i) in respect of the land within a statutory area referred to in Part [2](#DLM193646) of Schedule 4; and
   - (ii) in the form set out for each statutory area in Part 11 of the Cultural Redress Schedule; and
-- (b) subject to subsection (2), amend a deed of recognition.
+- (b) subject to subsection [(2)](#DLM193377), amend a deed of recognition.
 
 (2) A deed of recognition may be amended only by written agreement between—
 
@@ -1735,15 +1744,15 @@ From the effective date, the New Zealand Historic Places Trust and the Environme
 
 #### 97 Purpose of deed of recognition
 
-(1) The only purpose of a deed of recognition is to require that the governance entity be consulted and regard be had to its views, as provided in section 98.
+(1) The only purpose of a deed of recognition is to require that the governance entity be consulted and regard be had to its views, as provided in section [98](#DLM193379).
 
-(2) Subsection (1) does not limit or affect sections 105 and 106.
+(2) Subsection [(1)](#DLM193378) does not limit or affect sections [105](#DLM193387) and [106](#DLM193388).
 
 <a id="DLM193379"></a>
 
 #### 98 Form and terms of deeds of recognition
 
-A deed of recognition entered into under section 96 must provide, in relation to the matters it specifies concerning the management or administration by the Minister of Conservation or the Commissioner of Crown Lands of the statutory area (or that part of it to which the deed of recognition applies), that—
+A deed of recognition entered into under section [96](#DLM193377) must provide, in relation to the matters it specifies concerning the management or administration by the Minister of Conservation or the Commissioner of Crown Lands of the statutory area (or that part of it to which the deed of recognition applies), that—
 
 - (a) the governance entity must be consulted; and
 - (b) regard must be had to the views of the governance entity relating to the association described in the statutory acknowledgement to which the deed of recognition relates.
@@ -1767,7 +1776,7 @@ The entry into a deed of recognition does not, in relation to a statutory area t
 - (a) require the Crown to increase or resume management or administrative functions; or
 - (b) preclude the Crown from undertaking only limited management or administrative functions.
 
-### Application of statutory acknowledgements and deeds of recognition to rivers
+Application of statutory acknowledgements and deeds of recognition to rivers
 
 <a id="DLM193382"></a>
 
@@ -1803,12 +1812,12 @@ Neither the provision of a statutory acknowledgement nor the entry into a deed o
 
 #### 104 Exercise of powers, functions, and duties not affected
 
-(1) Except as expressly provided in sections 89 to 92, 95, 97, and 98,—
+(1) Except as expressly provided in sections [89 to 92](#DLM193364), [95](#DLM193375), [97](#DLM193378), and [98](#DLM193379),—
 
 - (a) neither a statutory acknowledgement nor a deed of recognition affects, or may be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
-- (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with a statutory area (as described in the relevant statutory acknowledgement) than that person would give under the relevant statute, regulation, or bylaw if no statutory acknowledgement or deed of recognition existed in respect of the statutory area.
+- (b) No person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with a statutory area (as described in the relevant statutory acknowledgement) than that person would give under the relevant statute, regulation, or bylaw if no statutory acknowledgement or deed of recognition existed in respect of the statutory area.
 
-(2) Subsection (1)(b) does not limit subsection (1)(a).
+(2) Subsection [(1)(b)](#DLM193386) does not limit subsection [(1)(a)](#DLM193386).
 
 <a id="DLM193387"></a>
 
@@ -1826,11 +1835,11 @@ Except as expressly provided in this subpart, neither a statutory acknowledgemen
 
 <a id="DLM193390"></a>
 
-#### 107 Amendment to Resource Management Act 1991
+#### 107 Amendment to [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-Schedule 11 of the Resource Management Act 1991 is amended by inserting, in its correct alphabetical order, the following item:
+Schedule 11 of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is amended by inserting, in its correct alphabetical order, the following item:
 
-> “Ngati Ruanui Claims Settlement Act 2003”.
+> Ngati Ruanui Claims Settlement Act 2003.
 
 <a id="DLM193391"></a>
 
@@ -1840,14 +1849,14 @@ Schedule 11 of the Resource Management Act 1991 is amended by inserting, in its 
 
 #### 108 Change of place names
 
-(1) The existing place name in column 1 of Part 1 of Schedule 10 is altered to the corresponding name in column 2 of that part of the Schedule.
+(1) The existing place name in column 1 of Part 1 of Schedule [10](#DLM193686) is altered to the corresponding name in column 2 of that part of the Schedule.
 
-(2) Each place name in column 1 of Part 2 of Schedule 10 is assigned to the corresponding location set out in column 2 of that part of the Schedule.
+(2) Each place name in column 1 of Part 2 of Schedule [10](#DLM193686) is assigned to the corresponding location set out in column 2 of that part of the Schedule.
 
-(3) The changes made under subsections (1) and (2) are to be treated as made—
+(3) The changes made under subsections [(1)](#DLM193392) and [(2)](#DLM193392) are to be treated as made—
 
 - (a) with the approval of the New Zealand Geographic Board; and
-- (b) in accordance with the New Zealand Geographic Board Act 1946.
+- (b) in accordance with the [New Zealand Geographic Board Act 1946](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md).
 
 <a id="DLM193393"></a>
 
@@ -1864,13 +1873,13 @@ Schedule 11 of the Resource Management Act 1991 is amended by inserting, in its 
 - (a) the indigenous species; and
 - (b) the species of fish and other aquatic life found within the fisheries protocol area and managed by the Ministry of Fisheries under the fisheries legislation.
 
-(2) The text of the statement of association by Ngati Ruanui referred to in subsection (1) is set out in Part 1 of Schedule 11.
+(2) The text of the statement of association by Ngati Ruanui referred to in subsection [(1)](#DLM193395) is set out in Part [1](#DLM193691) of Schedule 11.
 
 <a id="DLM193396"></a>
 
 #### 110 Purpose of acknowledgement
 
-The only purpose of the acknowledgement given in relation to the indigenous species under section 109 is for the acknowledgement to be included in the DOC protocol.
+The only purpose of the acknowledgement given in relation to the indigenous species under section [109](#DLM193395) is for the acknowledgement to be included in the DOC protocol.
 
 ### Purangi
 
@@ -1880,9 +1889,9 @@ The only purpose of the acknowledgement given in relation to the indigenous spec
 
 (1) The Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with purangi in the Ngati Ruanui area of interest.
 
-(2) The text of the statement of association by Ngati Ruanui referred to in subsection (1) is set out in Part 2 of Schedule 11;
+(2) The text of the statement of association by Ngati Ruanui referred to in subsection [(1)](#DLM193398) is set out in Part [2](#DLM193692) of Schedule 11.
 
-(3) In this subpart, **purangi** means the green stone found in the Ngati Ruanui area of interest and described in Part 2 of Schedule 11.
+(3) In this subpart, **purangi** means the green stone found in the Ngati Ruanui area of interest and described in Part [2](#DLM193692) of Schedule 11.
 
 ### Paua fishery
 
@@ -1892,7 +1901,7 @@ The only purpose of the acknowledgement given in relation to the indigenous spec
 
 (1) The Crown acknowledges the customary, non-commercial interest of Ngati Ruanui in the paua fishery.
 
-(2) In this subpart, **paua fishery** means the fishery of the species of paua named *Haliotis iris* in the fisheries protocol area.
+(2) In this subpart, paua fishery means the fishery of the species of paua named Haliotis iris in the fisheries protocol area.
 
 ### General provisions
 
@@ -1902,22 +1911,22 @@ The only purpose of the acknowledgement given in relation to the indigenous spec
 
 (1) Except as expressly provided in this subpart,—
 
-- (a) the acknowledgements given under sections 109, 111, and 112 do not affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
-- (b) no person, in considering a matter or making a decision under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with Nga Taonga a Tane raua ko Tangaroa, purangi, or the interest of Ngati Ruanui in the paua fishery, as acknowledged in sections 109, 111, and 112, than the person would give under the statute, regulation, or bylaw if no acknowledgement of that association existed.
+- (a) the acknowledgements given under sections [109](#DLM193395), [111](#DLM193398), and [112](#DLM193601) do not affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
+- (b) No person, in considering a matter or making a decision under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with Nga Taonga a Tane raua ko Tangaroa, purangi, or the interest of Ngati Ruanui in the paua fishery, as acknowledged in sections [109](#DLM193395), [111](#DLM193398), and [112](#DLM193601), than the person would give under the statute, regulation, or bylaw if no acknowledgement of that association existed.
 
-(2) Subsection (1)(b) does not limit subsection (1)(a).
+(2) Subsection [(1)(b)](#DLM193603) does not limit subsection [(1)(a)](#DLM193603).
 
 <a id="DLM193604"></a>
 
 #### 114 Rights not affected
 
-Except as expressly provided in this subpart, the acknowledgements given under sections 109, 111, and 112 do not affect the lawful rights or interests of a person who is not party to the deed of settlement.
+Except as expressly provided in this subpart, the acknowledgements given under sections [109](#DLM193395), [111](#DLM193398), and [112](#DLM193601) do not affect the lawful rights or interests of a person who is not party to the deed of settlement.
 
 <a id="DLM193605"></a>
 
 #### 115 Limitation of rights
 
-Except as expressly provided in this subpart, the acknowledgements given in sections 109, 111, and 112 do not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to—
+Except as expressly provided in this subpart, the acknowledgements given in sections [109](#DLM193395), [111](#DLM193398), and [112](#DLM193601) do not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to—
 
 - (a) Nga Taonga a Tane raua ko Tangaroa:
 - (b) purangi:
@@ -1935,12 +1944,12 @@ In this subpart,—
 
 **excess shellfish quota** is the aggregate shellfish quota that—
 
-- (a) exceeds the quota permitted by section 59 of the Fisheries Act 1996; and
+- (a) exceeds the quota permitted by section [59](../1996/88-fisheries-act-1996.md#DLM396334) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191); and
 - (b) is—
   - (i) purchased by the governance entity under the deed granting a right of first refusal over shellfish quota that is to be entered into by the Minister and the governance entity under clauses 9.7.1 and 9.7.4 of the deed of settlement; and
   - (ii) received by the governance entity from the Treaty of Waitangi Fisheries Commission
 
-**Minister** has the meaning given to it in section 2(1) of the Fisheries Act 1996
+**Minister** has the meaning given to it in section [2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
 **shellfish quota** has the meaning given to it in the deed granting a right of first refusal over shellfish quota referred to in paragraph (b)(i).
 
@@ -1948,9 +1957,9 @@ In this subpart,—
 
 #### 117 Consent to holding excess quota
 
-(1) The Minister must be treated as having consented under section 60(1) of the Fisheries Act 1996 to the governance entity owning excess shellfish quota.
+(1) The Minister must be treated as having consented under section [60(1)](../1996/88-fisheries-act-1996.md#DLM396347) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) to the governance entity owning excess shellfish quota.
 
-(2) The Minister must be treated as complying with the requirements of section 60 of the Fisheries Act 1996 in relation to the consent referred to in subsection (1).
+(2) The Minister must be treated as complying with the requirements of section [60](../1996/88-fisheries-act-1996.md#DLM396347) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) in relation to the consent referred to in subsection [(1)](#DLM193614).
 
 <a id="DLM193615"></a>
 
@@ -1962,9 +1971,9 @@ In this subpart,—
 
 In this subpart,—
 
-**authorisation** means an authorisation granted by the Minister of Conservation under section 161 of the Resource Management Act 1991
+**authorisation** means an authorisation granted by the Minister of Conservation under section [161](../1991/69-resource-management-act-1991.md#DLM235495) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**coastal marine area** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**coastal marine area** has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Minister** means the Minister of Conservation
 
@@ -1974,28 +1983,28 @@ In this subpart,—
 
 #### 119 Preferential right to purchase authorisations
 
-(1) If the Minister offers authorisations for a part of the specified coastal area by public tender under Part VII of the Resource Management Act 1991, the governance entity has a preferential right to purchase a proportion of the authorisations that are the subject of that tender round.
+(1) If the Minister offers authorisations for a part of the specified coastal area by public tender under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the governance entity has a preferential right to purchase a proportion of the authorisations that are the subject of that tender round.
 
-(2) The preferential right referred to in subsection (1) must be exercised in accordance with the process set out in Part 15 of the Cultural Redress Schedule.
+(2) The preferential right referred to in subsection [(1)](#DLM193625) must be exercised in accordance with the process set out in Part 15 of the Cultural Redress Schedule.
 
 <a id="DLM193626"></a>
 
 #### 120 Limit on proportion of authorisations able to be purchased
 
-(1) The authorisations that the governance entity has a preferential right to purchase under section 119 must—
+(1) The authorisations that the governance entity has a preferential right to purchase under section [119](#DLM193625) must—
 
 - (a) not exceed in area 10% of the authorisations granted or proposed to be granted by the Minister in the tender round for the specified coastal area; and
 - (b) be of not less than fair average quality in terms of the relevant portion of the specified coastal area, relative to the quality of those portions for all other authorisations that are the subject of the tender round.
 
-(2) The limit specified in subsection (1)(a) may be exceeded if the size and shape of the part of the specified coastal area for the authorisations to which that tender round relates make it impractical to comply with the limitation.
+(2) The limit specified in subsection [(1)(a)](#DLM193626) may be exceeded if the size and shape of the part of the specified coastal area for the authorisations to which that tender round relates make it impractical to comply with the limitation.
 
 <a id="DLM193627"></a>
 
 #### 121 Governance entity treated as having made tender
 
-(1) If the governance entity has a preferential right under section 119 to purchase authorisations, the governance entity must be treated as having lodged a valid tender for the authorisations, for $1 consideration, in compliance with section 158 of the Resource Management Act 1991.
+(1) If the governance entity has a preferential right under section [119](#DLM193625) to purchase authorisations, the governance entity must be treated as having lodged a valid tender for the authorisations, for $1 consideration, in compliance with section [158](../1991/69-resource-management-act-1991.md#DLM235490) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) The tender of the governance entity under subsection (1) must be treated as the most preferred tender by the Minister for the relevant authorisations if, in response to an offer made by public tender under Part VII of the Resource Management Act 1991, the Minister—
+(2) The tender of the governance entity under subsection [(1)](#DLM193627) must be treated as the most preferred tender by the Minister for the relevant authorisations if, in response to an offer made by public tender under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the Minister—
 
 - (a) receives no tenders; or
 - (b) considers that he or she would reject every tender received.
@@ -2004,7 +2013,7 @@ In this subpart,—
 
 #### 122 Exercise of powers, functions, and duties
 
-Except as expressly provided in this subpart, nothing in this Act affects the powers, functions, and duties of the Minister under Part VII of the Resource Management Act 1991.
+Except as expressly provided in this subpart, nothing in this Act affects the powers, functions, and duties of the Minister under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM193629"></a>
 
@@ -2025,67 +2034,88 @@ Except as expressly provided in this subpart,—
 
 ## Schedule 1 Cultural redress properties
 
-ss 12, 33 to 40
+ss [12](#DLM192711), [33 to 40](#DLM193082)
 
-<a id="LMS1239800"></a>
+<a id="DLM193632"></a>
 
-## Part 1 Sites to be vested in fee simple
+### 1 Sites to be vested in fee simple
 
 | Name of site | Description | Encumbrances |
 | --- | --- | --- |
-| Turuturu Mokai Site | **Taranaki Land District-South Taranaki District**<br>*Derived from Crown*<br>9874 square metres, more or less, being Sections 719 and 720, Patea District, All *Gazette* Notice 147331. | Subject to an easement over Section 329 to provide access to that section for the South Taranaki District Council and the public, and protection of a memorial cairn on that section. As referred to in clause 9.2.4 of the deed of settlement. |
+| Turuturu Mokai | **Taranaki Land District**- | Subject to an easement over Section 329 to provide access to that section for the South section for the South Taranaki District Council and the public, and protection of a memorial cairn on that section. As referred to in clause 9.2.4 of the deed of settlement. |
+| Site | **South Taranaki District** |  |
+|  | *Derived from Crown* |  |
+|  | 9874 square metres, more or less, being Sections 719 and 720, Patea District, All Gazette Notice 147331. |  |
 |  | 1.2242 hectares, more or less, being Section 329 Patea District. All Computer Freehold Register TN 136/107 |  |
 |  | 5.8098 hectares, more or less, being Lot 1 DP 2257. All Computer Freehold Register TN 264/10. |  |
 |  | *Derived from South Taranaki District Council* |  |
 |  | 3.7795 hectares, more or less, being Part Section 177 Patea District. All Computer Freehold Register TN B1/614. |  |
-| Pukemoko Pa Site | **Taranaki Land District-South Taranaki District**<br>2.1175 hectares, more or less, being Sections 1 and 2<br>SO 307659. Part *Proclamation* 200A. |  |
-| Whakaahurangi Marae Site | **Taranaki Land District, Stratford District**<br>9337 square metres, more or less, being Section 1<br>SO 13312, Sections 146 and 149 Block II Ngaere Survey District, and Lots 1 and 2 LT 307658. Part Computer Freehold Register TN 94/239 | Subject to the rights to construct and maintain a tunnel and use that tunnel as a water race for the free passage and running of water. Created by Transfer 9284. |
+| Pukemoko Pa | **Taranaki Land District**- |  |
+| Site | **South Taranaki District** |  |
+|  | 2.1175 hectares, more or less, being Sections 1 and 2 SO 307659. Part Proclamation 200A. |  |
+| Whakaahurangi | **Taranaki Land District**, | Subject to the rights to construct and maintain a tunnel and use that tunnel as a water race for the free passage and running of water. Created by Transfer 9284. |
+| Marae Site | **Stratford District** |  |
+|  | 9337 square metres, more or less, being Section 1 SO 13312, Sections 146 and 149 Block II Ngaere Survey District, and Lots 1 and 2 LT 307658. Part Computer Freehold Register TN 94/239 |  |
 |  |  | Subject to an unregistered lease to Whakaahurangi Marae (Incorporated) over Section 146 expiring on 31 March 2005. |
 |  |  | Subject to an unregistered lease to Whakaahurangi Marae (Incorporated) over Section 149 expiring on 31 March 2005. |
-| Kaikura Site | **Taranaki Land District-South Taranaki District**<br>2.5000 hectares more or less, being Section 1 SO 307661. Part *Gazette* 1864 page 461 |  |
-| Maben Site | **Taranaki Land District-South Taranaki District**<br>4 7551 hectares, more or less, being Section 8 Block II Opaku Survey District. Part *Gazette* 1877 pages 733 | Subject to an easement for water storage and release in favour of Taranaki Generation Limited. As referred to in clause 9 2.10(d) of the deed of settlement. |
-| Tarere Site | **Taranaki Land District-South Taranaki District**<br>1 0050 hectares, more or less, being Section 1 SO 307660 Part *Gazette* 1956 page 301 |  |
+| Kaikura Site | **Taranaki Land District-** |  |
+|  | **South Taranaki District** |  |
+|  | 2.5000 hectares more or less, being Section 1 SO 307661. Part Gazette 1864 page 461. |  |
+| Maben Site | **Taranaki Land District-** | Subject to an easement for water storage and release in favour of Taranaki Generation Limited. As referred to in clause 9.2.10(d) of the deed of settlement. |
+|  | **South Taranaki District** |  |
+|  | 4.7551 hectares, more or less, being Section 8 Block II Opaku Survey District. Part Gazette 1877 pages 733. |  |
+| Tarere Site | **Taranaki Land District-** |  |
+|  | **South Taranaki District** |  |
+|  | 1.0050 hectares, more or less, being Section 1 SO 307660. Part Gazette 1956 page 301. |  |
 
-<a id="LMS1239802"></a>
+<a id="DLM193634"></a>
 
-## Part 2 Vesting of land in governance entity subject to Reserves Act 1977
+### 2 Vesting of land in governance entity subject to Reserves Act 1977
 
-| Name of site | Description | Encumbrances |
+|  |  |  |
 | --- | --- | --- |
-| Makino scenic reserve | **Taranaki Land District-South Taranaki District**<br>1 9600 hectares, more or less, being Section 10 Block IV Hawera Survey District Balance *Gazette* Notice 305526.1<br>5.6680 hectares, more or less, being Lot 1 DP 14035. All Transfer 306150 3. | Scenic reserve subject to the Reserves Act 1977. |
+| **Name of site** | **Description** | **Encumbrances** |
+| Makino scenic reserve | **Taranaki Land District- South Taranaki District** | Scenic reserve subject to the Reserves Act 1977. |
+|  | 1.9600 hectares, more or less, being Section 10 Block IV Hawera Survey District. Balance Gazette Notice 305526.1. |  |
+|  | 5.6680 hectares, more or less, being Lot 1 DP 14035. All Transfer 306150.3. |  |
 
 <a id="DLM193636"></a>
 
 ## Schedule 2 Ukaipo sites
 
-s 12, 46
+s [12](#DLM192711), [46](#DLM193312)
 
-| Name of site | Description |
+|  |  |
 | --- | --- |
-| Tarere Ukaipo site 1 | **Taranaki Land District-South Taranaki District**<br>1 hectare as shown marked A on SO 307662. |
-| Tarere Ukaipo site 2 | **Taranaki Land District-South Taranaki District**<br>1 hectare as shown marked B on SO 307662. |
+| Name of site | Description |
+|  |  |
+| Tarere Ukaipo | Taranaki Land District-South Taranaki District |
+| site 1 | 1 hectare as shown marked A on SO 307662. |
+|  |  |
+| Tarere Ukaipo | Taranaki Land District-South Taranaki District |
+| site 2 | 1 hectare as shown marked B on SO 307662. |
 
 <a id="DLM193638"></a>
 
 ## Schedule 3 Taki Poipoia o Ngati Ruanui
 
-ss 12, 72
+ss [12](#DLM192711), [72](#DLM193345)
 
-<a id="LMS1239803"></a>
+<a id="DLM193639"></a>
 
-###### *Description of area*
+###### Description of area
 
 The area over which the Taki Poipoia o Ngati Ruanui is created is the area known as Wai-Ariki (part of the Waitotara conservation area), as shown marked A on SO 14735.
 
-<a id="LMS1239804"></a>
+<a id="DLM193640"></a>
 
-###### *Preamble*
+###### Preamble
 
-Under section 73, the Crown acknowledges Ngati Ruanui’s statement of their cultural, spiritual, historical, and traditional values relating to Wai-Ariki, as set out below.
+Under section [73](#DLM193346), the Crown acknowledges Ngati Ruanui's statement of their cultural, spiritual, historical, and traditional values relating to Wai-Ariki, as set out below.
 
-<a id="LMS1239805"></a>
+<a id="DLM193641"></a>
 
-###### *Ngati Ruanui’s statement of Ngati Ruanui values relating to Wai-Ariki*
+###### Ngati Ruanui's statement of Ngati Ruanui values relating to Wai-Ariki
 
 Wai-Ariki is the name of the spring that is the source of the Whenuakura River. It was between the Whenuakura and Patea nui a Turi rivers that Turi Ariki settled with his family and named the 2 rivers. Turi was the Ariki (Rangatira of highest rank) of the Aotea Waka, which he left at Kawhia before travelling overland to settle between the Patea and Whenuakura rivers.
 
@@ -2096,40 +2126,36 @@ To the people of Ngati Hine, the names have the following meanings:
 |  |  |
 | --- | --- |
 | Whenuakura: | *the land belonging to those of high rank; and* |
-| Wai-Ariki: | *the waters of nga Ariki*. |
+| Wai-Ariki: | *the waters of nga Ariki.* |
 
 <a id="DLM193643"></a>
 
 ## Schedule 4 Statutory acknowledgements and deeds of recognition
 
-ss 12, 88, 96
+ss [12](#DLM192711), [88](#DLM193363), [96](#DLM193377)
 
-<a id="LMS1239807"></a>
+<a id="DLM193644"></a>
 
-### Part 1 Statutory areas for statutory acknowledgements
+### 1 Statutory areas for statutory acknowledgements
 
-<a id="LMS1239806"></a>
-
-###### *Taranaki Land District*
-
-| Area | Location |
+|  |  |
 | --- | --- |
-| Otoki Gorge Scenic Reserve | As shown on SO 14738. |
-| Te Moananui A Kupe O Ngati Ruanui (Coastal Area) | As shown on SO 14739. |
-| Tangahoe River | As shown on SO 14740. |
+| *Taranaki Land District* |  |
+| **Area** | **Location** |
+| Otoki Gorge Scenic Reserve | As shown on SO 14738 |
+| Te Moananui A Kupe O Ngati Ruanui (Coastal Area) | As shown on SO 14739 |
+| Tangahoe River | As shown on SO 14740 |
 | Whenuakura River | As shown on SO 14741. |
 | Patea River | As shown on SO 14742. |
 
-<a id="LMS1239809"></a>
+<a id="DLM193646"></a>
 
-### Part 2 Statutory areas for which deeds of recognition may be entered into
+### 2 Statutory areas for which deeds of recognition may be entered into
 
-<a id="LMS1239808"></a>
-
-###### *Taranaki Land District*
-
-| Area | Location |
+|  |  |
 | --- | --- |
+| *Taranaki Land District* |  |
+| **Area** | **Location** |
 | Otoki Gorge Scenic Reserve | As shown on SO 14738. |
 | Tangahoe River | As shown on SO 14740. |
 | Whenuakura River | As shown on SO 14741. |
@@ -2139,23 +2165,23 @@ ss 12, 88, 96
 
 ## Schedule 5 Statutory acknowledgement for Otoki Gorge Scenic Reserve
 
-s 88
+s [88](#DLM193363)
 
-<a id="LMS1239810"></a>
+<a id="DLM193649"></a>
 
-###### *Statutory area*
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as the Otoki Gorge scenic reserve, as shown on SO 14738.
 
-<a id="LMS1239811"></a>
+<a id="DLM193650"></a>
 
-###### *Preamble*
+###### Preamble
 
-Under section 88, the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Otoki Gorge scenic reserve as set out below.
+Under section [88](#DLM193363), the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Otoki Gorge scenic reserve as set out below.
 
-<a id="LMS1239812"></a>
+<a id="DLM193651"></a>
 
-###### *Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Otoki Gorge scenic reserve*
+###### Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Otoki Gorge scenic reserve
 
 The Pukemoko Pa site is located within the Otoki Gorge scenic reserve, which can be found within the area of Whakamara. It was within this pa that Wharematangi, a Rangatira of Ngati Hine (a close fighting ally of Hanataua of Tangahoe), resided before joining Hanataua in his battles with Waikato and Te Rauparaha of Ngati Raukawa.
 
@@ -2165,35 +2191,31 @@ Within the surrounding valleys, the richness of the soil and waterways provided 
 
 The pa remains one of the areas where the footsteps of our Tupuna remain pristine. The area remains uncut, uncultivated, and in its unspoiled state. It is a remote place where the people would be able to sit and reflect on the life of their ancestors sensing the Ihi (power), Wehi (fear), and the Mauri (life force) emanating from the land.
 
-<a id="LMS1239813"></a>
+<a id="DLM193652"></a>
 
-###### *Purposes of statutory acknowledgement*
+###### Purposes of statutory acknowledgement
 
-Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Otoki Gorge scenic reserve, as provided for in sections 90 to 92; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
-- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Otoki Gorge scenic reserve, as provided for in section 95; and
+- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Otoki Gorge scenic reserve, as provided for in sections [90 to 92](#DLM193365); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [94](#DLM193370); and
+- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Otoki Gorge scenic reserve, as provided for in section [95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Otoki Gorge scenic reserve for inclusion in a deed of recognition.
 
-<a id="LMS1239814"></a>
+<a id="DLM193653"></a>
 
-###### *Limitations on effect of statutory acknowledgement*
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in sections 89 to 92 and 95,—
+- (1) Except as expressly provided in sections [89 to 92](#DLM193364) and [95](#DLM193375),—
+  - (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
+  - (b) No person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Otoki Gorge scenic reserve described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Otoki Gorge scenic reserve.
+- (2) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
+- (3) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Otoki Gorge scenic reserve.
+- (4) Clause [(1)(b)](#DLM193653) does not limit clause [(1)(a)](#DLM193653).
 
-- (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
-- (b) no person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Otoki Gorge scenic reserve described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Otoki Gorge scenic reserve.
+<a id="DLM193654"></a>
 
-(2) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
-
-(3) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Otoki Gorge scenic reserve.
-
-(4) Clause (1)(b) does not limit clause (1)(a).
-
-<a id="LMS1239816"></a>
-
-###### *No limitation on the Crown*
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of the Otoki Gorge scenic reserve.
 
@@ -2201,23 +2223,23 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 6 Statutory acknowledgement for Te Moananui A Kupe O Ngati Ruanui
 
-s 88
+s [88](#DLM193363)
 
-<a id="LMS1239817"></a>
+<a id="DLM193656"></a>
 
-###### *Statutory area*
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as Te Moananui A Kupe O Ngati Ruanui (coastal area) as shown on SO 14739.
 
-<a id="LMS1239818"></a>
+<a id="DLM193657"></a>
 
-###### *Preamble*
+###### Preamble
 
-Under section 88, the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui (coastal area) as set out below.
+Under section [88](#DLM193363), the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui (coastal area) as set out below.
 
-<a id="LMS1239819"></a>
+<a id="DLM193658"></a>
 
-###### *Cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui*
+###### Cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui
 
 The resources found within Te Moananui A Kupe have, since time immemorial, provided the people of Ngati Ruanui with a constant supply of food resources. The hidden reefs provided koura, paua, kina, pupu, papaka, pipi, tuatua, and many other species of reef inhabitants. Hapuka, moki, kanae, mako, and patiki swim freely between the many reefs that can be found stretching out into the spiritual waters of Te Moananui A Kupe and along the Ngati Ruanui coastline.
 
@@ -2229,30 +2251,30 @@ Tragedies of the sea are also linked to these reefs. Ngati Ruanui oral history r
 
 The people of Ngati Hine believe that they did something wrong and in turn were punished by the Ngati Ruanui taniwha named Toi, kaitiaki (guardian) of the fishing reefs and grounds, who is renowned to this day to eat the eyes of his victims.
 
-<a id="LMS1239820"></a>
+<a id="DLM193659"></a>
 
-###### *Purposes of statutory acknowledgement*
+###### Purposes of statutory acknowledgement
 
-Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to Te Moananui A Kupe O Ngati Ruanui, as provided for in sections 90 to 92; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
-- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui, as provided for in section 95.
+- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to Te Moananui A Kupe O Ngati Ruanui, as provided for in sections [90 to 92](#DLM193365); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [94](#DLM193370); and
+- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui, as provided for in section [95](#DLM193375).
 
-<a id="LMS1239821"></a>
+<a id="DLM193660"></a>
 
-###### *Limitations on effect of statutory acknowledgement*
+###### Limitations on effect of statutory acknowledgement
 
-- (1) Except as expressly provided in sections 89 to 92 and 95,—
+- (1) Except as expressly provided in sections [89 to 92](#DLM193364) and [95](#DLM193375),—
   - (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
-  - (b) no person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of Te Moananui A Kupe O Ngati Ruanui.
-- (2) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
-- (3) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, Te Moananui A Kupe O Ngati Ruanui.
-- (4) Clause (1)(b) does not limit clause (1)(a).
+  - (b) No person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of Te Moananui A Kupe O Ngati Ruanui.
+- (2) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
+- (3) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, Te Moananui A Kupe O Ngati Ruanui.
+- (4) Clause [(1)(b)](#DLM193660) does not limit clause [(1)(a)](#DLM193660).
 
-<a id="LMS1239822"></a>
+<a id="DLM193661"></a>
 
-###### *No limitation on the Crown*
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of Te Moananui A Kupe O Ngati Ruanui.
 
@@ -2260,23 +2282,23 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 7 Statutory acknowledgement for Tangahoe River
 
-s 88
+s [88](#DLM193363)
 
-<a id="LMS1239823"></a>
+<a id="DLM193663"></a>
 
-###### *Statutory area*
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as the Tangahoe River, as shown on SO 14740.
 
-<a id="LMS1239824"></a>
+<a id="DLM193664"></a>
 
-###### *Preamble*
+###### Preamble
 
-Under section 88, the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Tangahoe River as set out below.
+Under section [88](#DLM193363), the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Tangahoe River as set out below.
 
-<a id="LMS1239825"></a>
+<a id="DLM193665"></a>
 
-###### *Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Tangahoe River*
+###### Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Tangahoe River
 
 Ngati Ruanui history informs us that the people of the Kahui Maunga (mountain people of the highest rank) inhabited the South Taranaki area prior to the arrival of the Aotea Waka. They in turn were vanquished and enveloped through warfare and intermarriage into the Aotea, Ruanui-a Pokiwa history. One of the areas in which these people were renowned to have flourished is known as the Tangahoe River and valley.
 
@@ -2284,7 +2306,7 @@ The late Ueroa (Charlie) Ngarewa, an elder of both Tangahoe and Ngati Hine desce
 
 |  |  |
 | --- | --- |
-| Tangahoe: | *the steering oars of Turi Ariki* |
+| Tangahoe: | the steering oars of Turi Ariki |
 
 The Tangahoe River has been a major supply of food and water resources to its people both prior to, and since, the arrival of the Aotea Waka. The valley, like the rest of the southern lands, was a fertile paradise. Because of the mild temperatures, it was without extremes and promoted lush vegetation that was checked only by the occasional equinoctial weather patterns. Birds such as manunui (which made its nests amongst the koromiko bushes), kereru (the food of nga Ariki), pukeko (the treasured species brought on the Aotea Waka), tiwaiwaka (the guardian left by Kupe), kahu (the sentinel), kakapo, kiwi, korimako, miromiro (the custodians of the forest), and pipiwharauroa (the heralder of the new year) flourished in the berry-filled trees, like the koromiko, kohia, hinau, piripiri, mamaku, and rewarewa at the side of the eel- and koura-filled creeks. Fish, such as the piharau, kokopu, tunaheke, patiki, and shellfish, were abundant in the waters and on the reefs at the mouth of the river.
 
@@ -2292,35 +2314,31 @@ During the time of internal warfare, the valley through which the river runs was
 
 To the people of Ngati Ruanui, all the rivers and their respective valleys are of the utmost importance because of their physical, spiritual, and social significance in the past, present, and future.
 
-<a id="LMS1239826"></a>
+<a id="DLM193667"></a>
 
-###### *Purposes of statutory acknowledgement*
+###### Purposes of statutory acknowledgement
 
-Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Tangahoe River, as provided for in sections 90 to 92; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
-- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Tangahoe River as provided for in section 95; and
+- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Tangahoe River, as provided for in sections [90 to 92](#DLM193365); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [94](#DLM193370); and
+- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Tangahoe River as provided for in section [95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Tangahoe River for inclusion in a deed of recognition.
 
-<a id="LMS1239827"></a>
+<a id="DLM193668"></a>
 
-###### *Limitations on effect of statutory acknowledgement*
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in sections 89 to 92 and 95,—
+- (1) Except as expressly provided in sections [89 to 92](#DLM193364) and [95](#DLM193375),—
+  - (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
+  - (b) No person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Tangahoe River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Tangahoe River.
+- (2) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
+- (3) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Tangahoe River.
+- (4) Clause [(1)(b)](#DLM193668) does not limit clause [(1)(a)](#DLM193668).
 
-- (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
-- (b) no person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Tangahoe River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Tangahoe River.
+<a id="DLM193669"></a>
 
-(2) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
-
-(3) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Tangahoe River.
-
-(4) Clause (1)(b) does not limit clause (1)(a).
-
-<a id="LMS1239829"></a>
-
-###### *No limitation on the Crown*
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of the Tangahoe River.
 
@@ -2328,29 +2346,29 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 8 Statutory acknowledgement for Whenuakura River
 
-s 88
+s [88](#DLM193363)
 
-<a id="LMS1239830"></a>
+<a id="DLM193671"></a>
 
-###### *Statutory area*
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as the Whenuakura River, as shown on SO 14741.
 
-<a id="LMS1239831"></a>
+<a id="DLM193672"></a>
 
-###### *Preamble*
+###### Preamble
 
-Under section 88, the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Whenuakura River as set out below.
+Under section [88](#DLM193363), the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Whenuakura River as set out below.
 
-<a id="LMS1239832"></a>
+<a id="DLM193673"></a>
 
-###### *Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Whenuakura River*
+###### Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Whenuakura River
 
 The name of this river originated during the time of Turi Arikinui, Kaihautu of the Waka Tipua Aotea, and his wife Rongorongo Tapairu. They lived with their families between the 2 rivers, Patea nui a Turi and Whenuakura. Turi was the Ariki (Rangatira of highest rank) of the Aotea Waka.
 
 |  |  |
 | --- | --- |
-| Whenuakura: | *the land belonging to the people of high rank* |
+| Whenuakura: | the land belonging to the people of high rank |
 
 Like the Tangahoe River, this river provided the people of the Aotea Waka, and later the people of Ngati Hine and Ngati Tupito, with all the resources of life they required to survive.
 
@@ -2358,35 +2376,31 @@ The valley through which the river flowed provided multiple bird life, animals, 
 
 This river, like the others within the rohe, will always be an integral part of the social, spiritual, and physical lifestyle of the Ngati Ruanui people.
 
-<a id="LMS1239833"></a>
+<a id="DLM193675"></a>
 
-###### *Purposes of statutory acknowledgement*
+###### Purposes of statutory acknowledgement
 
-Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Whenuakura River, as provided for in sections 90 to 92; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
-- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Whenuakura River as provided for in section 95; and
+- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Whenuakura River, as provided for in sections [90 to 92](#DLM193365); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [94](#DLM193370); and
+- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Whenuakura River as provided for in section [95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Whenuakura River for inclusion in a deed of recognition.
 
-<a id="LMS1239834"></a>
+<a id="DLM193676"></a>
 
-###### *Limitations on effect of statutory acknowledgement*
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in sections 89 to 92 and 95,—
+- (1) Except as expressly provided in sections [89 to 92](#DLM193364) and [95](#DLM193375),—
+  - (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
+  - (b) No person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Whenuakura River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Whenuakura River.
+- (2) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
+- (3) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Whenuakura River.
+- (4) Clause [(1)(b)](#DLM193676) does not limit clause [(1)(a)](#DLM193676).
 
-- (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
-- (b) no person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Whenuakura River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Whenuakura River.
+<a id="DLM193677"></a>
 
-(2) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
-
-(3) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Whenuakura River.
-
-(4) Clause (1)(b) does not limit clause (1)(a).
-
-<a id="LMS1239836"></a>
-
-###### *No limitation on the Crown*
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui or the governance entity in respect of the Whenuakura River.
 
@@ -2394,25 +2408,25 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 9 Statutory acknowledgement for Patea River
 
-s 88
+s [88](#DLM193363)
 
-<a id="LMS1239837"></a>
+<a id="DLM193679"></a>
 
-###### *Statutory are*
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as the Patea River (excluding Lake Rotorangi), as shown on SO 14742.
 
-<a id="LMS1239838"></a>
+<a id="DLM193680"></a>
 
-###### *Preamble*
+###### Preamble
 
-Under section 88, the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Patea River as set out below.
+Under section [88](#DLM193363), the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Patea River as set out below.
 
-<a id="LMS1239839"></a>
+<a id="DLM193681"></a>
 
-###### *Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Patea River*
+###### Cultural, spiritual, historical, and traditional association of Ngati Ruanui with the Patea River
 
-The full name of this river is Patea nui a Turi. It was named by Turi on his arrival overland after leaving the Aotea Waka at Kawhia. The name Patea was given by Turi Ariki when, upon seeing nga kaitiaki (the guardians) left by Kupe as guides for him and his family, he exclaimed “Ka Patea tatou”- *we have arrived at Patea*.
+The full name of this river is Patea nui a Turi. It was named by Turi on his arrival overland after leaving the Aotea Waka at Kawhia. The name Patea was given by Turi Ariki when, upon seeing nga kaitiaki (the guardians) left by Kupe as guides for him and his family, he exclaimed “Ka Patea tatou” - *we have arrived at Patea.*
 
 Since that arrival, the river has played an important part in the lifestyles of the Aotea people. The riverbanks have provided the soil for the gardens of Rongorongo Tapairu called Hekeheke I papa, the karaka grove called Papawhero, and the spring of life of Turi and Rongorongo called Parara-ki-te-Uru.
 
@@ -2430,75 +2444,69 @@ The newly claimed river, because of its spiritual and life-giving resources, was
 | pou: | *pillar of strength* |
 | karakia: | *invocation* |
 
-<a id="LMS1239840"></a>
+<a id="DLM193683"></a>
 
-###### *Purposes of statutory acknowledgement*
+###### Purposes of statutory acknowledgement
 
-Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [89](#DLM193364), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court, to have regard to this statutory acknowledgement in relation to the Patea River, as provided for in sections 90 to 92; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
-- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Patea River, as provided for in section 95; and
+- (a) to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court, to have regard to this statutory acknowledgement in relation to the Patea River, as provided for in sections [90 to 92](#DLM193365); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [94](#DLM193370); and
+- (c) to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with the Patea River, as provided for in section [95](#DLM193375); and
 - (d) to provide a statement by Ngati Ruanui of the association of Ngati Ruanui with the Patea River for inclusion in a deed of recognition.
 
-<a id="LMS1239841"></a>
+<a id="DLM193684"></a>
 
-###### *Limitations on effect of statutory acknowledgement*
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in sections 89 to 92 and 95,—
+- (1) Except as expressly provided in sections [89 to 92](#DLM193364) and [95](#DLM193375),—
+  - (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
+  - (b) No person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Patea River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Patea River.
+- (2) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
+- (3) Except as expressly provided in subpart [5](#DLM193361) of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Patea River.
+- (4) Clause [(1)(b)](#DLM193668) does not limit clause [(1)(a)](#DLM193668).
 
-- (a) this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
-- (b) no person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with the Patea River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Patea River.
+<a id="DLM193685"></a>
 
-(2) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
-
-(3) Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights relating to, the Patea River.
-
-(4) Clause (1)(b) does not limit clause (1)(a).
-
-<a id="LMS1239843"></a>
-
-###### *No limitation on the Crown*
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of the Patea River.
 
-<a id="LMS1239849"></a>
+<a id="DLM193686"></a>
 
 ## Schedule 10 Place names
 
-s 108
+s [108](#DLM193392)
 
-<a id="LMS1239848"></a>
+<a id="DLM193687"></a>
 
-### *Taranaki Land District*
+###### Taranaki Land District
 
-<a id="LMS1239845"></a>
-
-#### Part 1 Name to be altered
-
-| Existing name | New name |
+|  |  |
 | --- | --- |
+| Part 1 |  |
+| Name to be altered |  |
+| Existing name | New name |
 | Mangimangi Stream | Mangemange Stream |
 
-<a id="LMS1239847"></a>
-
-#### Part 2 Name to be assigned
-
-| Names to be assigned | Location NZMS 260 Q21 |
+|  |  |
 | --- | --- |
+| Part 2 |  |
+| Name to be assigned |  |
+| Names to be assigned | Location NZMS 260 Q21 |
 | Whitikau | Grid Reference 336 610 |
 | Maraeroa | Grid Reference 445 817 |
 | Te Ramanui | Grid Reference 188 790 |
 
-<a id="LMS1239852"></a>
+<a id="DLM193690"></a>
 
 ## Schedule 11 Statements of association of Ngati Ruanui
 
-ss 109, 111
+ss [109](#DLM193395), [111](#DLM193398)
 
-<a id="LMS1239850"></a>
+<a id="DLM193691"></a>
 
-## Part 1 Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with Nga Taonga a Tane raua ko Tangaroa
+### 1 Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with Nga Taonga a Tane raua ko Tangaroa
 
 The whaikorero (oral history) of our tupuna of old, and now honoured by each generation thereafter, places the utmost importance on the role of Ngati Ruanui as kaitiaki (guardians) for all the life forms of the environment. Ngati Ruanui have always believed that the environment, including all indigenous species of fish, flora, and fauna, are interrelated through whakapapa and are all precious to Ngati Ruanui. All species are important and all play their particular role within the environment. The integration of all species in the environment is woven within the holistic pattern of life itself. Ngati Ruanui as a people are part and parcel of the environment itself.
 
@@ -2506,32 +2514,28 @@ Ngati Ruanui recognise that any negative effects on one species may cause ill ef
 
 The mauri (life force) of all species is important to Ngati Ruanui, the essence that binds the physical and spiritual elements of all things together, generating and upholding all life. All species of the natural environment possess a life force, and all forms of life are related.
 
-<a id="LMS1239851"></a>
+<a id="DLM193692"></a>
 
-## Part 2 Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with purangi
+### 2 Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with purangi
 
 Purangi is the name of the green stone known as argillite found within the rohe of Ngati Ruanui.
 
 The legend of purangi has its origin back in time during the mystical and legendary period of the spiritual bird, Te Manu-nui a Ruakapanga. Ruakapanga was the name given to the manu that flew between the heavens and earth as a Kaitiaki for both Nga Atua me nga Tangata. This manu was believed to drink from the waters of Rua Taranaki at a place named “Nga Wai o Ruakapanga” and then fly on to the inland region of purangi (the place) to feed. Legend has it that purangi was formed from the spittle of Ruakapanga that fell when it fed. Ngati Ruanui used to gather food and natural resources, such as purangi, from that particular region.
 
-Purangi is the only known local argillite within the Taranaki region. Although argillite comes in many colours, the only other known source of this green-coloured argillite is on D’Urville Island (known by Ngati Ruanui as “Ngamotu o Raumano”). Purangi is a hard, finegrained, and distinctly green-coloured kohatu.
+Purangi is the only known local argillite within the Taranaki region. Although argillite comes in many colours, the only other known source of this green-coloured argillite is on D'Urville Island (known by Ngati Ruanui as “Ngamotu o Raumano”). Purangi is a hard, fine-grained, and distinctly green-coloured kohatu.
 
-Purangi is one of the rock types that was taken from a steep valley in the inland region (near Mangaehu) and made into adzes by Ngati Ruanui. The discovery of a significant percentage of adzes in the coastal belt of Taranaki that could have been made from rocks common in the inland Taranaki region has led historians to infer that there were strong cultural ties between inland and coastal Maori. A common saying within many hapu of Ngati Ruanui is “Ngati Ruanui ki Uta, Ngati Ruanui ki Tai, Ngati Ruanui ki Tai, Ngati Ruanui ki Uta, orite”— *Ngati Ruanui extends from the inland areas to the sea, from the sea to the inland areas*.
+Purangi is one of the rock types that was taken from a steep valley in the inland region (near Mangaehu) and made into adzes by Ngati Ruanui. The discovery of a significant percentage of adzes in the coastal belt of Taranaki that could have been made from rocks common in the inland Taranaki region has led historians to infer that there were strong cultural ties between inland and coastal Maori. A common saying within many hapu of Ngati Ruanui is “Ngati Ruanui ki Uta, Ngati Ruanui ki Tai, Ngati Ruanui ki Tai, Ngati Ruanui ki Uta, orite” —Ngati Ruanui extends from the inland areas to the sea, from the sea to the inland areas.
 
 **Legislative history**
 
-15 May 2002 Introduction (Bill 215–1)
+15 May 2002 Introduction (Bill 215-1)
 
 3 October 2002 First reading and referral to Maori Affairs Committee
 
-16 December 2002 Reported from Maori Affairs Committee (Bill 215–2)
+16 December 2002 Reported from Maori Affairs Committee (Bill 215-2)
 
 1 April 2003 Second reading
 
-8 April 2003 Committee of the whole House (Bill 215–3)
+8 April 2003 Committee of the whole House (Bill 215-3)
 
 1 May 2003 Third reading
-
-5 May 2003 Royal assent
-
-This Act is administered in the Office of Treaty Settlements.
