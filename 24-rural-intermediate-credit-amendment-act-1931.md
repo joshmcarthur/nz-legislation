@@ -9,40 +9,45 @@ assent: "1931-11-05"
 
 # Rural Intermediate Credit Amendment Act 1931
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/24/en/1931-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/24/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 November 1931
 
-An Act to amend the Rural Intermediate Credit Act, 1927.
+This Act is administered in the National Bank of New Zealand Ltd.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to amend the [Rural Intermediate Credit Act 1927](../1927/45-rural-intermediate-credit-act-1927.md#DLM203214)
 
 <a id="DLM209568"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Rural Intermediate Credit Amendment Act, 1931, and shall be read together with and deemed part of the Rural Intermediate Credit Act, 1927 (hereinafter referred to as the principal Act).
+This Act may be cited as the Rural Intermediate Credit Amendment Act 1931, and shall be read together with and deemed part of the [Rural Intermediate Credit Act 1927](../1927/45-rural-intermediate-credit-act-1927.md#DLM203214) (hereinafter referred to as the principal Act).
 
 <a id="DLM209569"></a>
 
-#### 2 Section 15 of principal Act amended.
+#### 2
 
-Section fifteen of the principal Act is hereby amended by repealing subsection two and substituting the following subsections:—
+<details><summary>Amendment history</summary>
 
-> (“(2) In addition to such business the Board, for the purposes of this Act and within limits defined by this Act or by regulations thereunder, may make advances to co-operative societies, and may carry on the business of discounting promissory notes and bills of exchange. In the exercise of its power to discount promissory notes or bills of exchange the Board shall not be concerned to inquire whether or not any person who has signed any such note or bill as the maker, drawer, acceptor, or endorser thereof has received value therefor.
->
-> (“(3) Any company may, notwithstanding anything to the contrary in its memorandum or articles of association, make, draw, accept, or endorse any promissory note or bill of exchange to be discounted by the Board pursuant to this section:
->
-> “Provided that the power conferred by this subsection shall not be exercised by any company unless the company by special resolution so determines. Except as expressly provided to the contrary therein, every such resolution shall be deemed to authorize the company to exercise such power from time to time, and shall continue in force until the Board has received written notice of its rescission by a subsequent special resolution:
->
-> “Provided also that nothing in this subsection shall affect any power conferred upon any company by its memorandum of association or otherwise possessed by it.”
+- Section 2 was repealed, as from 1 October 1946, by section [11](../1946/5-rural-intermediate-credit-amendment-act-1946.md#DLM240500) Rural Intermediate Credit Amendment Act 1946 (1946 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM209571"></a>
 
-#### 3 Trustees may obtain loans under principal Act.
+#### 3 Trustees may obtain loans under principal Act
 
-(1) Where any person is carrying on farming operations as a trustee, he shall for the purposes of the principal Act be deemed to be engaged in such operations on his own account, and, unless expressly prohibited by the Act or instrument creating the trust or by any Act or instrument limiting his powers, he may apply for and be granted loans from the Board or an association pursuant to the provisions of the principal Act and, for the purposes of any such loan, may apply for and hold shares in an association, and may give such security (whether by a mortgage of property subject to the trust or otherwise) as may be required by the Board or association, as the case may be, in accordance with the provisions of the principal Act.
+(1) Where any person is carrying on farming operations as a trustee, he shall for the purposes of the principal Act be deemed to be engaged in such operations on his own account, and, unless expressly prohibited by the Act or instrument creating the trust or by any Act or instrument limiting his powers, he may apply for and be granted loans from an association pursuant to the provisions of the principal Act and, for the purposes of any such loan, may apply for and hold shares in an association, and may give such security (whether by a mortgage of property subject to the trust or otherwise) as may be required by the association in accordance with the provisions of the principal Act.
 
 (2) The liability of a trustee in respect of any such loan or shares applied for by him pursuant to the last preceding subsection shall be limited to the property subject to the trust for the time being in his possession.
 
-(3) For the purposes of this section the term “trustee” includes an executor or administrator, a committee or person authorized to administer the estate of a mentally defective person under the Mental Defectives Act, 1911, an administrator under Part III of the Prisons Act, 1908, and a manager under the Aged and Infirm Persons Protection Act, 1912.
+(3) For the purposes of this section the term **trustee** includes an executor or administrator, a committee or person authorised to administer the estate of a mentally disordered person under the Mental Health Act 1969, an administrator under Part 3 of the Prisons Act 1908, and a manager under the Aged and Infirm Persons Protection Act 1912.
+
+<details><summary>Amendment history</summary>
+
+- In subsection (1) the words “the Corporation or” (as amended by section 11 of the Rural Intermediate Credit Amendment Act 1946) were omitted by section [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965; and the word “association” was substituted for the words “Corporation or association, as the case may be” (as amended by section 11 of the Rural Intermediate Credit Amendment Act 1946) by section [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965.
+- In subsection (3) the reference to a “mentally disordered person” was substituted for a reference to a “mentally defective person” by section 129(4) of the Mental Health Act 1969, and the latter Act, being the corresponding enactment in force, has been substituted for the repealed Mental Health Act 1911.
+
+</details>
