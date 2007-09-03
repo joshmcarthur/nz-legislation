@@ -9,9 +9,11 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/1994-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 December 1994
+
+This Act is administered in the Ministry of Commerce
 
 An Act to consolidate and amend the law relating to copyright
 
@@ -23,7 +25,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Copyright Act 1994.
 
-(2) Except as provided in sections 27(2) and 144(5) of this Act, this Act shall come into force on the 1st day of January 1995.
+(2) Except as provided in sections [27(2)](#DLM345939) and [144(5)](#DLM346663) of this Act, this Act shall come into force on the 1st day of January 1995.
 
 <a id="DLM345639"></a>
 
@@ -31,7 +33,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Adaptation”,—
+**Adaptation**,—
 
 - (a) In relation to a literary or dramatic work, includes—
   - (i) A translation of the work from one language to another:
@@ -40,166 +42,194 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (b) In relation to a literary work that is a computer program, includes a version of the program in which it is converted into or out of a computer language or code or into a different computer language or code, otherwise than incidentally in the course of running the program:
 - (c) In relation to a musical work, means an arrangement or transcription of the work:
 
-“Article”, in relation to an article in a periodical, includes an item of any description:
+**Archives New Zealand** has the same meaning as in section [4](../2005/40-public-records-act-2005.md#DLM345537) of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528)
 
-“Artistic work”—
+<details><summary>Amendment history</summary>
+
+- Archives New Zealand: this definition was inserted, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+
+</details>
+
+**Article**, in relation to an article in a periodical, includes an item of any description
+
+**Artistic work**—
 
 - (a) Means—
   - (i) A graphic work, photograph, sculpture, collage, or model, irrespective of artistic quality; or
   - (ii) A work of architecture, being a building or a model for a building; or
   - (iii) A work of artistic craftsmanship, not falling within subparagraph (i) or subparagraph (ii) of this definition; but
-- (b) Does not include a layout design or an integrated circuit within the meaning of section 2 of the Layout Designs Act 1994:
+- (b) Does not include a layout design or an integrated circuit within the meaning of section [2](116-layout-designs-act-1994.md#DLM341487) of the [Layout Designs Act 1994](116-layout-designs-act-1994.md#DLM341480):
 
-“Authorised”, with respect to anything done in relation to a work, means done—
+**Authorised**, with respect to anything done in relation to a work, means done—
 
 - (a) By or with the licence of the copyright owner; or
-- (b) Pursuant to section 62 of this Act:
+- (b) Pursuant to section [62](#DLM346202) of this Act:
 
-“Broadcast” means a transmission, whether or not encrypted, of a programme by wireless communication, where the transmission is—
+**Broadcast** means a transmission, whether or not encrypted, of a programme by wireless communication, where the transmission is—
 
 - (a) Capable of being lawfully received, in New Zealand or elsewhere, by members of the public; or
 - (b) For presentation to members of the public in New Zealand or elsewhere;—
 
-  and “broadcasting” has a corresponding meaning:
+and **broadcasting** has a corresponding meaning
 
-“Building” includes—
+**Building** includes—
 
 - (a) Any fixed structure; and
 - (b) A part of a building or fixed structure:
 
-“Business” includes a trade or profession:
+**Business** includes a trade or profession
 
-“Collective work” means—
+**Collective work** means—
 
 - (a) A work of joint authorship; or
 - (b) A work in which there are distinct contributions by different authors or in which works, or parts of works, of different authors are incorporated:
 
-“Compilation” includes—
+**Compilation** includes—
 
 - (a) A compilation consisting wholly of works or parts of works; and
 - (b) A compilation consisting partly of works or parts of works; and
 - (c) A compilation of data other than works or parts of works:
 
-“Computer-generated”, in relation to a work, means that the work is generated by computer in circumstances such that there is no human author of the work:
+**Computer-generated**, in relation to a work, means that the work is generated by computer in circumstances such that there is no human author of the work
 
-“Convention country”, except in Part IX of this Act, means a country that is a party to a convention or other international instrument relating to copyright to which New Zealand is also a party:
+**Convention country**, except in Part [9](#DLM346804), means an entity that is a party to an international agreement or arrangement relating to copyright
 
-“Copying”—
+<details><summary>Amendment history</summary>
+
+- Convention country: this definition was substituted, as from 14 October 1999, by section [3(2)](../1999/124-copyright-amendment-act-1999.md#DLM45503) Copyright Amendment Act 1999 (1999 No 124).
+
+</details>
+
+**Copying**—
 
 - (a) Means, in relation to any description of work, reproducing or recording the work in any material form; and
 - (b) Includes, in relation to a literary, dramatic, musical, or artistic work, storing the work in any medium by any means; and
 - (c) Includes, in relation to an artistic work, the making of a copy in 3 dimensions of a two-dimensional work and the making of a copy in 2 dimensions of a three-dimensional work; and
 - (d) Includes, in relation to a film, television broadcast, or cable programme, the making of a photograph of the whole or any substantial part of any image forming part of the film, broadcast, or cable programme;—
 
-and “copy” and “copies” have corresponding meanings:
+and **copy** and **copies** have corresponding meanings
 
-“Copyright licence” means a licence to do, or authorise the doing of, any restricted act:
+**Copyright licence** means a licence to do, or authorise the doing of, any restricted act
 
-“Copyright work” means a work of any of the descriptions in section 14(1) of this Act in which copyright exists:
+**Copyright work** means a work of any of the descriptions in section [14(1)](#DLM345921) of this Act in which copyright exists
 
-“Country” includes every territory for whose international relations the Government of that country is responsible:
+**Country** includes every territory for whose international relations the Government of that country is responsible
 
-“Crown”—
+**Crown**—
 
 - (a) Means Her Majesty the Queen in right of New Zealand; and
 - (b) Includes a Minister of the Crown, a government department, and an Office of Parliament; but
 - (c) Does not include—
   - (i) A Crown entity; or
-  - (ii) A State enterprise named in the First Schedule to the State-Owned Enterprises Act 1986:
+  - (ii) A State enterprise named in Schedule [1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376):
 
-“Crown entity” has the same meaning as it has in section 2(1) of the Public Finance Act 1989:
+**Crown entity** has the same meaning as it has in section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-“Director”, in relation to a copyright work that is a film, includes any person nominated by the director of the film to exercise the director’s rights under Part IV of this Act if—
+**Director**, in relation to a copyright work that is a film, includes any person nominated by the director of the film to exercise the director's rights under Part [4](#DLM346244) of this Act if—
 
 - (a) The nomination is in writing and signed by the director; and
 - (b) The nomination is made before the completion of the making of the film; and
 - (c) The person nominated makes a creative contribution to the making of the film:
 
-“Dramatic work” includes—
+**Dramatic work** includes—
 
 - (a) A work of dance or mime; and
 - (b) A scenario or script for a film:
 
-“Educational establishment” means—
+**Educational establishment** means—
 
-- (a) Any school to which the Education Act 1989 or the Private Schools Conditional Integration Act 1975 applies:
+- (a) Any school to which the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) applies:
 - (b) Any—
   - (i) Special school; or
   - (ii) Special class; or
   - (iii) Special clinic; or
   - (iv) Special service—
 
-  established under section 98(1) of the Education Act 1964:
+  established under section [98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
 
-- (c) Any special institution within the meaning of section 92(1) of the Education Act 1989:
-- (d) Any early childhood centre within the meaning of section 308(1) of the Education Act 1989:
+- (c) Any special institution within the meaning of section [92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (d) Any early childhood centre within the meaning of section [308(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 - (e) Any—
   - (i) Institution; or
   - (ii) Private training establishment; or
   - (iii) Government training establishment—
 
-  within the meaning of section 159(1) of the Education Act 1989, that is not conducted for profit:
+  within the meaning of section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), that is not conducted for profit:
 
-- (f) Any body, or class of body, that is not conducted for profit and that is approved by the Minister of Education as an educational establishment for the purposes of this Act by a notice published in the *Gazette:*
+- (f) Any body, or class of body, that is not conducted for profit and that is approved by the Minister of Education as an educational establishment for the purposes of this Act by a notice published in the *Gazette*:
 
-“Electronic” means actuated by electric, magnetic, electromagnetic, electro-chemical, or electro-mechanical energy; and “in electronic form” means in a form usable only by electronic means:
+**Electronic** means actuated by electric, magnetic, electro-magnetic, electro-chemical, or electro-mechanical energy; and **in electronic form** means in a form usable only by electronic means
 
-“Employed” means employed under a contract of service or a contract of apprenticeship; and “employee”, “employer”, and “employment” have corresponding meanings:
+**Employed** means employed under a contract of service or a contract of apprenticeship; and **employee**, **employer**, and **employment** have corresponding meanings
 
-“Exclusive licence” means a licence in writing, signed by or on behalf of a copyright owner, authorising the licensee, to the exclusion of all other persons (including the copyright owner), to exercise a right that would otherwise be exercisable exclusively by the copyright owner:
+**Exclusive licence** means a licence in writing, signed by or on behalf of a copyright owner, authorising the licensee, to the exclusion of all other persons (including the copyright owner), to exercise a right that would otherwise be exercisable exclusively by the copyright owner
 
-“Facsimile copy” includes a copy that is reduced or enlarged in scale:
+**Facsimile copy** includes a copy that is reduced or enlarged in scale
 
-“Film” means a recording on any medium from which a moving image may by any means be produced:
+**Film** means a recording on any medium from which a moving image may by any means be produced
 
-“Future copyright” means copyright that will or may come into existence in respect of a future work or a class of future work or on the occurrence of a future event:
+**Future copyright** means copyright that will or may come into existence in respect of a future work or a class of future work or on the occurrence of a future event
 
-“Government” means the Executive Government of New Zealand:
+**Government** means the Executive Government of New Zealand
 
-“Government department” means any department or instrument of the Government, or any branch or division of any such department or instrument; but does not include—
+**Government department** means any department or instrument of the Government, or any branch or division of any such department or instrument; but does not include—
 
 - (a) A body corporate or other legal entity that has the power to contract:
 - (b) An Office of Parliament:
-- (c) The Public Trust Office:
+- (c) Public Trust:
 - (d) The Export Guarantee Office:
 
-“Graphic work” includes—
+<details><summary>Amendment history</summary>
+
+- Government department: paragraph (c) of this definition was substituted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+
+</details>
+
+**Graphic work** includes—
 
 - (a) Any painting, drawing, diagram, map, chart, or plan; and
 - (b) Any engraving, etching, lithograph, woodcut, print, or similar work:
 
-“Instruction” means—
+**Infringing copy** has the meaning given by section [12](#DLM345914)
+
+<details><summary>Amendment history</summary>
+
+- Infringing copy: this definition was inserted, as from 19 May 1998, by section [3](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426047) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+
+</details>
+
+**Instruction** means—
 
 - (a) Giving a lesson, either in person or by correspondence, to a student or a group of students, at an educational establishment or elsewhere; or
 - (b) Receiving a lesson, either in person or by correspondence and either alone or in a group of students, at an educational establishment or elsewhere:
 
-“International organisation” means an organisation the members of which include one or more states:
+**International organisation** means an organisation the members of which include one or more states
 
-“Judicial proceedings” includes—
+**Judicial proceedings** includes—
 
-- (a) Proceedings before any court, tribunal, or person having authority to decide any matter affecting a person’s legal rights or liabilities; and
+- (a) Proceedings before any court, tribunal, or person having authority to decide any matter affecting a person's legal rights or liabilities; and
 - (b) Proceedings before any other body that is prescribed by regulations made under this Act as a judicial body for the purposes of this Act:
 
-“Lawful user”, in relation to a computer program, means a person who has a right to use the program, whether under a copyright licence or otherwise:
+**Lawful user**, in relation to a computer program, means a person who has a right to use the program, whether under a copyright licence or otherwise
 
-“Licensing body" means a body of persons (whether corporate or unincorporate) that, as copyright owner or prospective copyright owner or as agent for a copyright owner,—
+**Licensing body** means a body of persons (whether corporate or unincorporate) that, as copyright owner or prospective copyright owner or as agent for a copyright owner,—
 
 - (a) Negotiates copyright licences; and
 - (b) Grants copyright licences, including licences that cover the works of more than one author:
 
-“Licensing scheme” means a scheme setting out—
+**Licensing scheme** means a scheme setting out—
 
 - (a) The classes of cases in which the operator of the scheme, or the person on whose behalf the operator acts, is willing to grant copyright licences; and
 - (b) The terms on which copyright licences would be granted in those classes of cases;—
 
-  and for the purpose of this definition a “scheme” includes anything in the nature of a scheme, whether described as a scheme or as a tariff or by any other name:
+and for the purpose of this definition a **scheme** includes anything in the nature of a scheme, whether described as a scheme or as a tariff or by any other name
 
-“Literary work” means any work, other than a dramatic or musical work, that is written, spoken, or sung; and includes—
+**Literary work** means any work, other than a dramatic or musical work, that is written, spoken, or sung; and includes—
 
 - (a) A table or compilation; and
 - (b) A computer program:
 
-“Material time”,—
+**Material time**,—
 
 - (a) In relation to a literary, dramatic, musical, or artistic work, means,—
   - (i) In the case of an unpublished work, when the work is made or, if the making of the work extends over a period, a substantial part of that period; and
@@ -209,105 +239,123 @@ and “copy” and “copies” have corresponding meanings:
 - (d) In relation to a cable programme, means when the programme is included in a cable programme service; and
 - (e) In relation to a typographical arrangement of a published edition, means when the edition is first published:
 
-“Minister” means the Minister of Justice:
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-“Ministerial inquiry” includes the proceedings of a committee set up by the Government or a Minister or Ministers to inquire into or advise on any matter:
+<details><summary>Amendment history</summary>
 
-“Musical work” means a work consisting of music, exclusive of any words intended to be sung or spoken with the music or any actions intended to be performed with the music:
+- Minister: substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
-“National Archives” has the same meaning as it has in the Archives Act 1957:
+</details>
 
-“New Zealand” includes Tokelau:
+**Ministerial inquiry** includes the proceedings of a committee set up by the Government or a Minister or Ministers to inquire into or advise on any matter
 
-“Office of Parliament” means—
+**Musical work** means a work consisting of music, exclusive of any words intended to be sung or spoken with the music or any actions intended to be performed with the music
 
-- (a) The Parliamentary Commissioner for the Environment (and that Commissioner’s office):
+**National Archives**
+
+<details><summary>Amendment history</summary>
+
+- National Archives: this definition was repealed, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+
+</details>
+
+**New Zealand** includes Tokelau
+
+**Office of Parliament** means—
+
+- (a) The Parliamentary Commissioner for the Environment (and that Commissioner's office):
 - (b) The Office of Ombudsmen:
-- (c) The Audit Office (including the Audit Department):
+- (c) The Auditor-General:
 - (d) The Parliamentary Counsel Office:
 
-“Performance”, except in Part IX of this Act,—
+<details><summary>Amendment history</summary>
+
+- Office of Parliament: paragraph (c) of this definition was substituted, as from 1 July 2001, by section [53](../2001/10-public-audit-act-2001.md#DLM88957) Public Audit Act 2001 (2001 No 10).
+
+</details>
+
+**Performance**, except in Part [9](#DLM346804) of this Act,—
 
 - (a) In the case of a literary work that is a lecture, address, speech, or sermon, includes delivery of that work; and
 - (b) In general, includes any mode of visual or acoustic presentation of a literary, dramatic, musical, or artistic work, including presentation of the work by means of a sound recording, film, broadcast, or cable programme:
 
-“Photograph” means a recording of light or other radiation on any medium on which an image is produced or from which an image may by any means be produced; but does not include a film or part of a film:
+**Photograph** means a recording of light or other radiation on any medium on which an image is produced or from which an image may by any means be produced; but does not include a film or part of a film
 
-“Plate” includes any stereotype, stone, block, mould, matrix, transfer, negative, or other similar appliance:
+**Plate** includes any stereotype, stone, block, mould, matrix, transfer, negative, or other similar appliance
 
-“Prescribed foreign country” means any country (other than New Zealand)—
+**Prescribed foreign country** means any country (other than New Zealand)—
 
-- (a) To which section 230 of this Act applies; or
-- (b) That is declared by Order in Council made under section 232 of this Act to be a foreign country to which any provision of this Act applies; and, with respect to the application of any provision of this Act to such a country, the provision shall be read subject to the terms of that Order in Council:
+- (a) To which section [230](#DLM347104) of this Act applies; or
+- (b) That is declared by Order in Council made under section [232](#DLM347106) of this Act to be a foreign country to which any provision of this Act applies; and, with respect to the application of any provision of this Act to such a country, the provision shall be read subject to the terms of that Order in Council:
 
-“Proceedings” includes a counterclaim; and references to the plaintiff and to the defendant in proceedings shall be construed accordingly:
+**Proceedings** includes a counterclaim; and references to the plaintiff and to the defendant in proceedings shall be construed accordingly
 
-“Published edition” means a published edition of the whole or any part of one or more literary, dramatic, or musical works:
+**Published edition** means a published edition of the whole or any part of one or more literary, dramatic, or musical works
 
-“Regulations”—
+**Regulations**—
 
-- (a) Has the same meaning as it has in section 2 of the Acts and Regulations Publication Act 1989; and
-- (b) Includes any instruments that have, pursuant to section 6A of the Regulations Act 1936 or section 14 of the Acts and Regulations Publication Act 1989, been printed or published as if they were regulations:
+- (a) Has the same meaning as it has in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md); and
+- (b) Includes any instruments that have, pursuant to section 6A of the Regulations Act 1936 or section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), been printed or published as if they were regulations:
 
-“Rental” means any arrangement under which a copy of a work is made available—
+**Rental** means any arrangement under which a copy of a work is made available—
 
-- (a) For payment (in money or money’s worth); or
+- (a) For payment (in money or money's worth); or
 - (b) In the course of a business, as part of services or amenities for which payment is made,—
 
-  on terms that it will or may be returned:
+on terms that it will or may be returned
 
-“Reprographic copy” means a copy made by a reprographic process; and “reprographic copying” has a corresponding meaning:
+**Reprographic copy** means a copy made by a reprographic process; and **reprographic copying** has a corresponding meaning
 
-“Reprographic process” means a process—
+**Reprographic process** means a process—
 
 - (a) For making facsimile copies; or
 - (b) Involving the use of an appliance for making multiple copies;—
 
-and includes, in relation to a work held in electronic form, any copying by electronic means; but does not include the making of a film or sound recording:
+and includes, in relation to a work held in electronic form, any copying by electronic means; but does not include the making of a film or sound recording
 
-“Restricted act” means any of the acts described in section 16 of this Act:
+**Restricted act** means any of the acts described in section [16](#DLM345923) of this Act
 
-“Sculpture” includes a cast or model made for purposes of sculpture:
+**Sculpture** includes a cast or model made for purposes of sculpture
 
-“Sound recording” means—
+**Sound recording** means—
 
 - (a) A recording of sounds, from which the sounds may be reproduced; or
 - (b) A recording of the whole or any part of a literary, dramatic, or musical work, from which sounds reproducing the work or part may be produced,—
 
-regardless of the medium on which the recording is made or the method by which the sounds are reproduced or produced:
+regardless of the medium on which the recording is made or the method by which the sounds are reproduced or produced
 
-“Statutory inquiry” means an inquiry held or investigation conducted in pursuance of a duty imposed or power conferred by or under an enactment:
+**Statutory inquiry** means an inquiry held or investigation conducted in pursuance of a duty imposed or power conferred by or under an enactment
 
-“Sufficient acknowledgement”, in relation to a work, means an acknowledgement identifying—
+**Sufficient acknowledgement**, in relation to a work, means an acknowledgement identifying—
 
 - (a) The work by its title or other description; and
 - (b) The author of the work, unless,—
   - (i) In the case of a published work, it is published anonymously:
   - (ii) In the case of an unpublished work, it is not possible by reasonable inquiry to ascertain the identity of the author:
 
-“Telecommunications system” means a system for conveying visual images, sounds, or other information by electronic means:
+**Telecommunications system** means a system for conveying visual images, sounds, or other information by electronic means
 
-“Transcript” means a written record of words spoken on a recording:
+**Transcript** means a written record of words spoken on a recording
 
-“Tribunal” means the Copyright Tribunal continued by section 205 of this Act:
+**Tribunal** means the Copyright Tribunal continued by section [205](#DLM346873) of this Act
 
-“Unauthorised”, with respect to anything done in relation to a work, means done otherwise than—
+**Unauthorised**, with respect to anything done in relation to a work, means done otherwise than—
 
 - (a) By or with the licence of the copyright owner; or
-- (b) Pursuant to section 62 of this Act:
+- (b) Pursuant to section [62](#DLM346202) of this Act:
 
-“Wireless communication” means the sending of electromagnetic energy over paths not provided by a material substance constructed or arranged for that purpose:
+**Wireless communication** means the sending of electromagnetic energy over paths not provided by a material substance constructed or arranged for that purpose
 
-“Working day” means any day of the week other than—
+**Working day** means any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) A day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year:
 
-“Writing” includes any form of notation or code, whether by hand or otherwise and regardless of the method by which, or medium in or on which, it is recorded; and “written” has a corresponding meaning.
+**Writing** includes any form of notation or code, whether by hand or otherwise and regardless of the method by which, or medium in or on which, it is recorded; and **written** has a corresponding meaning.
 
 (2) References in this Act to the time at which a literary, dramatic, or musical work is made are to the time at which the work is recorded, in writing or otherwise.
 
-Copyright, Designs and Patents Act 1988, ss. 1(2), 3(1), 3(2), 4, 5(1), 6(1), 8(1), 16(1), 19(2), 21(3), 21(4), 92(1), 178 (U.K.); 1962, No. 33, ss. 2(1), 3(6), 3(8), 17(1), 24(5), 26(9), 36(1); 1989, No. 44, s. 2
+Copyright, Designs and Patents Act 1988, ss 1(2), 3(1), 3(2), 4, 5(1), 6(1), 8(1), 16(1), 19(2), 21(3), 21(4), 92(1), 178 (UK); 1962 No 33 ss 2(1), 3(6), 3(8), 17(1), 24(5), 26(9), 36(1); [1989 No 44](../1989/44-public-finance-act-1989.md#DLM160808) s [2](../1989/44-public-finance-act-1989.md#DLM160819)
 
 <a id="DLM345891"></a>
 
@@ -329,30 +377,30 @@ Copyright, Designs and Patents Act 1988, ss. 1(2), 3(1), 3(2), 4, 5(1), 6(1), 8(
 
 (5) References in this Act to the reception of a broadcast include reception of a broadcast relayed by means of a telecommunications system.
 
-Copyright, Designs and Patents Act 1988, s. 6(2)–(5) (U.K.); Copyright Act 1968, s. 22(6) (Aust.)
+Copyright, Designs and Patents Act 1988, s 6(2)-(5) (UK); Copyright Act 1968, s 22(6) (Aust).
 
 <a id="DLM345892"></a>
 
-#### 4 Meaning of “cable programme service”, and associated definitions
+#### 4 Meaning of **cable programme service**, and associated definitions
 
 (1) In this Act, unless the context otherwise requires,—
 
-“Cable programme” means any item included in a cable programme service:
+**Cable programme** means any item included in a cable programme service
 
-“Cable programme service” means a transmission service where the transmission is—
+**Cable programme service** means a transmission service where the transmission is—
 
 - (a) For reception at 2 or more places, either simultaneously or at different times, in response to requests by different users; or
 - (b) For presentation to members of the public;—
 
-but does not include a transmission service that is, or so far as it is, excepted by or under any provision of subsections (2) to (4) of this section:
+but does not include a transmission service that is, or so far as it is, excepted by or under any provision of subsections [(2) to (4)](#DLM345892) of this section
 
-“Transmission service” means a service that consists wholly or mainly in sending visual images, sounds, or other information by means of a telecommunications system, otherwise than by wireless communication.
+**Transmission service** means a service that consists wholly or mainly in sending visual images, sounds, or other information by means of a telecommunications system, otherwise than by wireless communication.
 
 (2) A cable programme service does not include—
 
 - (a) A transmission service or part of a transmission service of which it is an essential feature that while visual images, sounds, or other information are being transmitted, by means of a telecommunications system, by the person providing the service, there will or may be transmitted from each place of reception, by means of the same system or, as the case may be, the same part of the system, visual images, sounds, or other information (other than signals sent for the operation or control of the service) for reception by the person providing the service or other persons receiving it:
 - (b) A transmission service run for the purposes of a business where—
-  - (i) No person except the person carrying on the business is concerned in the control of the equipment used for the purposes of the telecommunications system through wnich the service operates; and
+  - (i) No person except the person carrying on the business is concerned in the control of the equipment used for the purposes of the telecommunications system through which the service operates; and
   - (ii) Visual images, sounds, or other information are transmitted by the system solely for purposes internal to the running of the business and not by way of rendering a service or providing amenities for others; and
   - (iii) The system is not connected to any other telecommunications system:
 - (c) A transmission service run by a single individual where—
@@ -367,13 +415,13 @@ but does not include a transmission service that is, or so far as it is, excepte
 
 - (e) A transmission service that is, or to the extent that it is, run for persons providing broadcasting or cable programme services or providing programmes for such services.
 
-(3) The Governor-General may, from time to time, by Order in Council, amend subsection (2) of this section by—
+(3) The Governor-General may, from time to time, by Order in Council, amend subsection [(2)](#DLM345892) of this section by—
 
 - (a) Varying any exclusion and making such transitional provisions in relation to the variation as appear to the Governor-General to be necessary; or
 - (b) Repealing any exclusion and making such transitional provisions in relation to the repeal as appear to the Governor-General to be necessary; or
 - (c) Adding a new exclusion.
 
-(4) Where any amendment is made to subsection (2) of this section by an Order in Council made under subsection (3) of this section, the amendment shall expire—
+(4) Where any amendment is made to subsection [(2)](#DLM345892) of this section by an Order in Council made under subsection [(3)](#DLM345892) of this section, the amendment shall expire—
 
 - (a) On the date specified in the Order in Council for the expiry of the Order in Council; or
 - (b) At the end of a period of 5 years commencing with the day on which the amendment comes into force,—
@@ -384,15 +432,15 @@ whichever is the earlier.
 
 (6) References in this Act to the person including a work in a cable programme, including a work in a cable programme service, or including a cable programme in a cable programme service, are to the person providing the cable programme service.
 
-Copyright, Designs and Patents Act 1988, s. 7(1)–(3), (5) (U.K.); 1962, No. 33, s. 2(4)
+Copyright, Designs and Patents Act 1988 (UK), s 7(1) to (3), (5); 1962 No 33 s 2(4)
 
 <a id="DLM345899"></a>
 
-#### 5 Meaning of “author”
+#### 5 Meaning of **author**
 
 (1) For the purposes of this Act, the author of a work is the person who creates it.
 
-(2) For the purposes of subsection (1) of this section, the person who creates a work shall be taken to be,—
+(2) For the purposes of subsection [(1)](#DLM345899) of this section, the person who creates a work shall be taken to be,—
 
 - (a) In the case of a literary, dramatic, musical, or artistic work that is computer-generated, the person by whom the arrangements necessary for the creation of the work are undertaken:
 - (b) In the case of a sound recording or film, the person by whom the arrangements necessary for the making of the recording or film are undertaken:
@@ -400,15 +448,15 @@ Copyright, Designs and Patents Act 1988, s. 7(1)–(3), (5) (U.K.); 1962, No. 33
 - (d) In the case of a cable programme, the person providing the cable programme service in which the programme is included:
 - (e) In the case of a typographical arrangement of a published edition, the publisher.
 
-(3) The author of a work of any of the descriptions referred to in subsection (2) of this section may be a natural person or a body corporate.
+(3) The author of a work of any of the descriptions referred to in subsection [(2)](#DLM345899) of this section may be a natural person or a body corporate.
 
-Copyright, Designs and Patents Act 1988, s. 9(1)–(3) (U.K.)
+Copyright, Designs and Patents Act 1988, s 9(1)-(3) (UK)
 
 <a id="DLM345900"></a>
 
-#### 6 Meaning of “work of joint authorship”
+#### 6 Meaning of **work of joint authorship**
 
-(1) In this Act, the term “work of joint authorship” means a work produced by the collaboration of 2 or more authors in which the contribution of each author is not distinct from that of the other author or authors.
+(1) In this Act, the term **work of joint authorship** means a work produced by the collaboration of 2 or more authors in which the contribution of each author is not distinct from that of the other author or authors.
 
 (2) A broadcast shall be treated as a work of joint authorship in any case where more than one person is to be taken as making the broadcast.
 
@@ -416,60 +464,70 @@ Copyright, Designs and Patents Act 1988, s. 9(1)–(3) (U.K.)
 
 (4) Where, in relation to a work of joint authorship, copyright would not exist in the work if one or more of the authors were the sole author or sole joint authors, the work shall be treated as if the other author or authors were the sole author or sole joint authors of the work.
 
-Copyright, Designs and Patents Act 1988, s. 10 (U.K.); 1962, No. 33, s. 12(3), (4), (6)
+Copyright, Designs and Patents Act 1988, s 10 (UK); 1962 No 33 ss 12(3), (4), (6)
 
 <a id="DLM345902"></a>
 
-#### 7 Meaning of “unknown authorship”
+#### 7 Meaning of **unknown authorship**
 
 (1) For the purposes of this Act, a work is of unknown authorship if the identity of the author is unknown or, in the case of a work of joint authorship, if the identity of none of the authors is known.
 
 (2) For the purposes of this Act, the identity of an author shall be regarded as unknown if it is not possible for a person who wishes to ascertain the identity of the author to do so by reasonable inquiry; but if that identity is once known it shall not subsequently be regarded as unknown.
 
-Copyright, Designs and Patents Act 1988, s. 9(4), (5) (U.K.); 1962, No. 33, s. 11(3), (4)
+Copyright, Designs and Patents Act 1988, s 9(4), (5) (UK); 1962 No 33 s 11(3), (4)
 
 <a id="DLM345903"></a>
 
-#### 8 Meaning of “copyright owner”
+#### 8 Meaning of **copyright owner**
 
 (1) Where copyright or any aspect of copyright is owned by more than one person jointly, references in this Act to the copyright owner, or to the owner of the copyright in the work, are to all owners.
 
 (2) Where different persons are entitled to different aspects of copyright in a work, the copyright owner for any purpose of this Act is the person who is entitled to the aspect of copyright relevant for that purpose.
 
-(3) Subject to the provisions of Part VII of this Act, where a question arises under this Act whether an object of any description has been imported, sold, or otherwise dealt with other than pursuant to a copyright licence, the copyright owner shall be taken to be the person entitled to the copyright in respect of its application to the making of objects of that description in the country into which the object was imported or in which it was sold or otherwise dealt with.
+(3) Subject to the provisions of Part [7](#DLM346616) of this Act, where a question arises under this Act whether an object of any description has been imported, sold, or otherwise dealt with other than pursuant to a copyright licence, the copyright owner shall be taken to be the person entitled to the copyright in respect of its application to the making of objects of that description in the country into which the object was imported or in which it was sold or otherwise dealt with.
 
-Copyright, Designs and Patents Act 1988, s. 173 (U.K.); 1962, No. 33, s. 3(10)
+Copyright, Designs and Patents Act 1988, s 173 (UK); 1962 No 33 s 3(10)
 
 <a id="DLM345904"></a>
 
-#### 9 Meaning of “issue to the public”
+#### 9 Meaning of **issue to the public**
 
 (1) References in this Act to the issue of copies of a work to the public mean the act of putting into circulation copies not previously put into circulation; and do not include the acts of—
 
 - (a) Subsequent distribution or sale of those copies; or
-- (b) Subject to subsections (2) and (3) of this section, subsequent hiring or loan of those copies; or
-- (c) Subsequent importation of those copies into New Zealand.
+- (b) Subject to subsections [(2)](#DLM345904) and [(3)](#DLM345904) of this section, subsequent hiring or loan of those copies; or
+- (c) Subsequent importation of those copies into New Zealand; or
+- (d) Distribution of imported copies that are not infringing copies within the meaning of section [12](#DLM345914) subsequent to their importation into New Zealand.
 
-(2) The issue of copies of a work to the public, in relation to computer programs, includes the rental of copies of computer programs to the public; but does not include any such rental where—
+(2) The issue of copies of a work to the public, in relation to computer programs, includes the rental of copies of computer programs to the public and rental subsequent to those works having been put into circulation; but does not include any such rental where—
 
 - (a) The computer program is incorporated into any other thing; and
 - (b) The rental of the computer program is not the principal purpose or one of the principal purposes of the rental; and
 - (c) The computer program cannot readily be copied by the hirer.
 
-(3) The issue of copies of a work to the public, in relation to sound recordings and films, includes the rental of copies of those works to the public.
+(3) The issue of copies of a work to the public, in relation to sound recordings and films, includes the rental of copies of those works to the public and rental subsequent to those works having been put into circulation.
 
-Copyright, Designs and Patents Act 1988, s. 18(2) (U.K.)
+Copyright, Designs and Patents Act 1988 (UK), s 18(2)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c) was amended, as from 19 May 1998, by section [4](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426048) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20) by inserting “; or”. *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+- Subsection (1)(d) was inserted, as from 19 May 1998, by section [4](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426048) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+- Subsection (2) was amended, as from 31 October 2003, by section [3(1)](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220356) Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111) by inserting “and rental subsequent to those works having been put into circulation” after “programs to the public”.
+- Subsection (3) was amended, as from 31 October 2003, by section [3(2)](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220356) Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111) by inserting “and rental subsequent to those works having been put into circulation”.
+
+</details>
 
 <a id="DLM345909"></a>
 
-#### 10 Meaning of “publication”
+#### 10 Meaning of **publication**
 
-(1) In this Act, the term “publication”, in relation to a work,—
+(1) In this Act, the term **publication**, in relation to a work,—
 
 - (a) Means the issue of copies of the work to the public; and
 - (b) Includes, in the case of a literary, dramatic, musical, or artistic work, making it available to the public by means of an electronic retrieval system;—
 
-and “publish” has a corresponding meaning.
+and **publish** has a corresponding meaning.
 
 (2) In the case of a work of architecture in the form of a building, or an artistic work incorporated in a building, construction of the building shall be treated as equivalent to publication of the work.
 
@@ -489,7 +547,7 @@ and “publish” has a corresponding meaning.
   - (ii) A work of architecture in the form of a building or a model for a building; or
   - (iii) A work of artistic craftsmanship,—
 
-    the issue to the public of copies of a graphic work representing, or of photographs of, the work:
+  the issue to the public of copies of a graphic work representing, or of photographs of, the work:
 
 - (d) In the case of a sound recording or film,—
   - (i) The playing or showing of the work in public; or
@@ -497,33 +555,33 @@ and “publish” has a corresponding meaning.
 
 (5) No account shall be taken for the purposes of this section of any unauthorised act.
 
-Copyright, Designs and Patents Act 1988, s. 175(1), (3)–(6) (U.K.); 1962, No. 33, s. 3(1), (2), (5), (6)
+Copyright, Designs and Patents Act 1988, s 175(1), (3)-(6) (UK); 1962 No 33 s 3(1), (2), (5), (6)
 
 <a id="DLM345912"></a>
 
-#### 11 Meaning of “commercial publication”
+#### 11 Meaning of **commercial publication**
 
-In this Act, the term “commercial publication”, in relation to a literary, dramatic, musical, or artistic work, means the publication of the work consisting of—
+In this Act, the term **commercial publication**, in relation to a literary, dramatic, musical, or artistic work, means the publication of the work consisting of—
 
 - (a) Issuing copies of the work to the public at a time when copies made in advance of the receipt of orders are generally available to the public; or
 - (b) Making the work available to the public by means of an electronic retrieval system;—
 
 and related expressions shall be construed accordingly.
 
-Copyright, Designs and Patents Act 1988, s. 175(2) (U.K.)
+Copyright, Designs and Patents Act 1988, s 175(2) (UK)
 
 <a id="DLM345914"></a>
 
-#### 12 Meaning of “infringing copy”
+#### 12 Meaning of **infringing copy**
 
-(1) In this Act, the term “infringing copy”, in relation to a copyright work, shall be construed in accordance with this section.
+(1) In this Act, the term **infringing copy**, in relation to a copyright work, shall be construed in accordance with this section.
 
 (2) An object is an infringing copy if its making constitutes an infringement of the copyright in the work in question.
 
-(3) An object that a person imports, or proposes to import, into New Zealand is an infringing copy—
+(3) An object that a person imports, or proposes to import, into New Zealand is an infringing copy if—
 
-- (a) If, had that person made the object in New Zealand, that person would have infringed the copyright in the work in question; or
-- (b) If the making of the object, by whomever it was made and wherever it was made, constituted an infringement of the copyright in the work in question.
+- (a) The making of the object constituted an infringement of the copyright in the work in question in the country in which the object was made; or
+- (b) The importer would have infringed the copyright in the work in question in New Zealand had the importer made the object in New Zealand, unless the object is one to which subsection [(5A)](#DLM345914) or subsection [(6)](#DLM345914) applies.
 
 (4) Where in any proceedings the question arises whether an object is an infringing copy, and it is shown—
 
@@ -534,15 +592,31 @@ it shall be presumed until the contrary is proved that the object was made at a 
 
 (5) In this Act, an infringing copy includes a copy falling to be treated as an infringing copy under any of the following provisions of this Act:
 
-- (a) Section 85(4) (which relates to incidental recording for the purposes of a broadcast or cable programme):
-- (b) Section 93(1) (which relates to subsequent dealings with copies made under Part III of this Act).
+- (a) Section [85(4)](#DLM346230) (which relates to incidental recording for the purposes of a broadcast or cable programme):
+- (b) Section [93(1)](#DLM346242) (which relates to subsequent dealings with copies made under Part [3](#DLM345958) of this Act).
+
+(5A) An object that a person imports or proposes to import into New Zealand is not an infringing copy under subsection [(3)(b)](#DLM345914) if—
+
+- (a) It was made by or with the consent of the owner of the copyright, or other equivalent intellectual property right, in the work in question in the country in which the object was made; or
+- (b) Where no person owned the copyright, or other equivalent intellectual property right, in the work in question in the country in which the object was made, any of the following applies:
+  - (i) The copyright protection (or other equivalent intellectual property right protection) formerly afforded to the work in question in that country has expired:
+  - (ii) The person otherwise entitled to be the owner of the copyright (or other equivalent intellectual property right) in the work in question in that country has failed to take some step legally available to them to secure the copyright (or other equivalent intellectual property right) in the work in that country:
+  - (iii) The object is a copy in 3 dimensions of an artistic work that has been industrially applied in that country in the manner specified in section [75(4)](#DLM346217):
+  - (iv) The object was made in that country by or with the consent of the owner of the copyright in the work in New Zealand.
 
 (6) In this Act, an infringing copy does not include a literary work or an artistic work that—
 
-- (a) Relates to a medicine that has been imported by the Crown pursuant to section 32A of the Medicines Act 1981; and
+- (a) Relates to a medicine that has been imported by the Crown pursuant to section [32A](../1981/118-medicines-act-1981.md#DLM55435) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); and
 - (b) Has been made, copied, published, adapted, or distributed, in an overseas country, by or with the licence of the owner of the copyright in the work in that country.
 
-Copyright, Designs and Patents Act 1988, s. 27 (U.K.); 1962, No. 33, s. 10(5); 1990, No. 71, s. 2
+Copyright, Designs and Patents Act 1988 (UK), s 27; 1962 No 33 s 10(5); 1990 No 71 s 2
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was substituted, as from 19 May 1998, by section [5(1)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426049) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+- Subsection (5A) was inserted, as from 19 May 1998, by section [5(2)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426049) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+
+</details>
 
 <a id="DLM345918"></a>
 
@@ -552,9 +626,9 @@ This Act binds the Crown.
 
 <a id="DLM345919"></a>
 
-## Part I Description, Ownership, and Duration of Copyright
+## Part 1 Description, ownership, and duration of copyright
 
-### Description of Copyright
+### Description of copyright
 
 <a id="DLM345921"></a>
 
@@ -576,7 +650,7 @@ This Act binds the Crown.
 
 (3) A cable programme is not an original work if its inclusion in a cable programme service is by way of reception and immediate retransmission of a broadcast.
 
-Copyright, Designs and Patents Act 1988, ss. 1(1), 5(2), 6(6), 7(6), 8(2) (U.K.); 1962, No. 33, ss. 7(1), 13(1), 14(1), 15(1), 17(1)
+Copyright, Designs and Patents Act 1988, ss 1(1), 5(2), 6(6), 7(6), 8(2) (UK); 1962 No 33 ss 7(1), 13(1), 14(1), 15(1), 17(1)
 
 <a id="DLM345922"></a>
 
@@ -584,17 +658,17 @@ Copyright, Designs and Patents Act 1988, ss. 1(1), 5(2), 6(6), 7(6), 8(2) (U.K.)
 
 (1) Copyright does not exist in a literary or dramatic or musical work unless and until the work is recorded, in writing or otherwise.
 
-(2) It is immaterial for the purposes of subsection (1) of this section whether the work is recorded by or with the consent of the author.
+(2) It is immaterial for the purposes of subsection [(1)](#DLM345922) of this section whether the work is recorded by or with the consent of the author.
 
-(3) Where a work is not recorded by the author, the question whether copyright exists in the record, as distinct from the work recorded, is not affected by anything in subsection (1) of this section.
+(3) Where a work is not recorded by the author, the question whether copyright exists in the record, as distinct from the work recorded, is not affected by anything in subsection [(1)](#DLM345922) of this section.
 
-Copyright, Designs and Patents Act 1988, s. 3(2), (3) (U.K.)
+Copyright, Designs and Patents Act 1988, s 3(2), (3) (UK)
 
 <a id="DLM345923"></a>
 
 #### 16 Acts restricted by copyright
 
-(1) The owner of the copyright in a work has the exclusive right to do, in accordance with sections 30 to 34 of this Act, the following acts in New Zealand:
+(1) The owner of the copyright in a work has the exclusive right to do, in accordance with sections [30 to 34](#DLM345945) of this Act, the following acts in New Zealand:
 
 - (a) To copy the work:
 - (b) To issue copies of the work to the public, whether by sale or otherwise:
@@ -603,28 +677,28 @@ Copyright, Designs and Patents Act 1988, s. 3(2), (3) (U.K.)
 - (e) To show the work in public:
 - (f) To broadcast the work or include the work in a cable programme service:
 - (g) To make an adaptation of the work:
-- (h) To do any of the acts referred to in any of paragraphs (a) to (f) of this subsection in relation to an adaptation of the work:
-- (i) To authorise another person to do any of the acts referred to in any of paragraphs (a) to (h) of this subsection.
+- (h) To do any of the acts referred to in any of paragraphs [(a) to (f)](#DLM345923) of this subsection in relation to an adaptation of the work:
+- (i) To authorise another person to do any of the acts referred to in any of paragraphs [(a) to (h)](#DLM345923) of this subsection.
 
-(2) Subsection (1) of this section applies subject to Parts III and VIII of this Act.
+(2) Subsection [(1)](#DLM345923) of this section applies subject to Parts [3](#DLM345958) and [8](#DLM346670) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 16(1), (4) (U.K.); 1962, No. 33, ss. 6(1), 7(3), 7(4), 13(5), 14(5), 17(3)
+Copyright, Designs and Patents Act 1988, s 16(1), (4) (UK); 1962 No 33 ss 6(1), 7(3), 7(4), 13(5), 14(5), 17(3)
 
-### Qualification for Copyright
+### Qualification for copyright
 
 <a id="DLM345925"></a>
 
 #### 17 Qualification for copyright
 
-(1) Copyright does not exist in a work unless the requirements of section 18 or section 19 or section 20 of this Act are satisfied in respect of that work.
+(1) Copyright does not exist in a work unless the requirements of section [18](#DLM345926) or section [19](#DLM345927) or section [20](#DLM345928) of this Act are satisfied in respect of that work.
 
-(2) Subsection (1) of this section does not apply to copyright that exists by virtue of section 26 or section 28 of this Act.
+(2) Subsection [(1)](#DLM345925) of this section does not apply to copyright that exists by virtue of section [26](#DLM345937) or section [28](#DLM345941) of this Act.
 
-(3) If the requirements of section 18 or section 19 or section 20 or section 26 or section 28 of this Act are once satisfied in respect of a work, copyright in that work does not cease to exist if any change occurs in any of the circumstances by reason of which those requirements were satisfied.
+(3) If the requirements of section [18](#DLM345926) or section [19](#DLM345927) or section [20](#DLM345928) or section [26](#DLM345937) or section [28](#DLM345941) of this Act are once satisfied in respect of a work, copyright in that work does not cease to exist if any change occurs in any of the circumstances by reason of which those requirements were satisfied.
 
-(4) For the avoidance of doubt, it is hereby declared that where any other provision of this Act imposes requirements, in addition to the requirements of section 18 or section 19 or section 20 of this Act, that must be satisfied for copyright to exist in a work, copyright does not exist in a work unless the requirements of that provision and the requirements of section 18 or section 19 or section 20 of this Act are satisfied in respect of that work.
+(4) For the avoidance of doubt, it is hereby declared that where any other provision of this Act imposes requirements, in addition to the requirements of section [18](#DLM345926) or section [19](#DLM345927) or section [20](#DLM345928) of this Act, that must be satisfied for copyright to exist in a work, copyright does not exist in a work unless the requirements of that provision and the requirements of section [18](#DLM345926) or section [19](#DLM345927) or section [20](#DLM345928) of this Act are satisfied in respect of that work.
 
-Copyright, Designs and Patents Act 1988, s. 153 (U.K.)
+Copyright, Designs and Patents Act 1988, s 153 (UK)
 
 <a id="DLM345926"></a>
 
@@ -642,15 +716,15 @@ Copyright, Designs and Patents Act 1988, s. 153 (U.K.)
 - (b) An individual domiciled or resident in a prescribed foreign country; or
 - (c) A body incorporated under the law of a prescribed foreign country.
 
-(3) Subject to subsection (4) of this section, a work of joint authorship qualifies for copyright if, at the material time, any of the authors satisfies the requirements of subsection (1) or subsection (2) of this section.
+(3) Subject to subsection [(4)](#DLM345926) of this section, a work of joint authorship qualifies for copyright if, at the material time, any of the authors satisfies the requirements of subsection [(1)](#DLM345926) or subsection [(2)](#DLM345926) of this section.
 
-(4) Where a work of joint authorship qualifies for copyright under this section alone, only those authors who satisfy the requirements of subsection (1) or subsection (2) of this section shall be taken into account for the purposes of the application, to that work, of the following provisions of this Act:
+(4) Where a work of joint authorship qualifies for copyright under this section alone, only those authors who satisfy the requirements of subsection [(1)](#DLM345926) or subsection [(2)](#DLM345926) of this section shall be taken into account for the purposes of the application, to that work, of the following provisions of this Act:
 
-- (a) Section 21 (which relates to the first ownership of copyright):
-- (b) Subsections (1) and (4) of section 22 (which relate to the duration of copyright in literary, dramatic, musical, or artistic works):
-- (c) Section 67 (which relates to acts permitted on assumptions as to expiry of copyright or death of the author in relation to anonymous or pseudonymous works).
+- (a) Section [21](#DLM345930) (which relates to the first ownership of copyright):
+- (b) Subsections [(1)](#DLM345932) and [(4)](#DLM345932) of section 22 (which relate to the duration of copyright in literary, dramatic, musical, or artistic works):
+- (c) Section [67](#DLM346209) (which relates to acts permitted on assumptions as to expiry of copyright or death of the author in relation to anonymous or pseudonymous works).
 
-Copyright, Designs and Patents Act 1988, s. 154 (U.K.); 1962, No. 33, ss. 7(1), 12(1), 13(1), 14(1), 15(1), 17(1)
+Copyright, Designs and Patents Act 1988, s 154 (UK); 1962 No 33 ss 7(1), 12(1), 13(1), 14(1), 15(1), 17(1)
 
 <a id="DLM345927"></a>
 
@@ -661,9 +735,9 @@ Copyright, Designs and Patents Act 1988, s. 154 (U.K.); 1962, No. 33, ss. 7(1), 
 - (a) In New Zealand; or
 - (b) In a prescribed foreign country.
 
-(2) For the purposes of this section, publication in one country shall not be regarded as other than the first publication by reason of simultaneous publication elsewhere; and for this purpose publication elsewhere within the previous 30 days shall treated as simultaneous.
+(2) For the purposes of this section, publication in one country shall not be regarded as other than the first publication by reason of simultaneous publication elsewhere; and for this purpose publication elsewhere within the previous 30 days shall be treated as simultaneous.
 
-Copyright, Designs and Patents Act 1988, s. 155 (U.K.); 1962, No. 33, ss. 7(2), 13(2), 14(2), 17(1)
+Copyright, Designs and Patents Act 1988 (UK), s 155; 1962 No 33 ss 7(2), 13(2), 14(2), 17(1)
 
 <a id="DLM345928"></a>
 
@@ -679,9 +753,9 @@ Copyright, Designs and Patents Act 1988, s. 155 (U.K.); 1962, No. 33, ss. 7(2), 
 - (a) A place in New Zealand; or
 - (b) A place in a prescribed foreign country.
 
-Copyright, Designs and Patents Act 1988, s. 156 (U.K.)
+Copyright, Designs and Patents Act 1988 (UK), s 156
 
-### Ownership of Copyright
+### Ownership of copyright
 
 <a id="DLM345930"></a>
 
@@ -689,7 +763,7 @@ Copyright, Designs and Patents Act 1988, s. 156 (U.K.)
 
 (1) Subject to the provisions of this section, the person who is the author of a work is the first owner of any copyright in the work.
 
-(2) Where an employee makes, in the course of his or her employment, a literary, dramatic, musical, or artistic work, that person’s employer is the first owner of any copyright in the work.
+(2) Where an employee makes, in the course of his or her employment, a literary, dramatic, musical, or artistic work, that person's employer is the first owner of any copyright in the work.
 
 (3) Where—
 
@@ -698,13 +772,13 @@ Copyright, Designs and Patents Act 1988, s. 156 (U.K.)
 
 that person is the first owner of any copyright in the work.
 
-(4) Subsections (2) and (3) of this section apply subject to any agreement to the contrary.
+(4) Subsections [(2)](#DLM345930) and [(3)](#DLM345930) of this section apply subject to any agreement to the contrary.
 
-(5) Subsections (1) to (4) of this section apply subject to sections 26 and 28 of this Act.
+(5) Subsections [(1) to (4)](#DLM345930) of this section apply subject to sections [26](#DLM345937) and [28](#DLM345941) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 11 (U.K.); 1962, No. 33, ss. 9, 13(4), 14(4)
+Copyright, Designs and Patents Act 1988, s 11 (UK); 1962 No 33 ss 9, 13(4), 14(4)
 
-### Duration of Copyright
+### Duration of copyright
 
 <a id="DLM345932"></a>
 
@@ -716,7 +790,7 @@ Copyright, Designs and Patents Act 1988, s. 11 (U.K.); 1962, No. 33, ss. 9, 13(4
 
 (3) If the work is of unknown authorship, copyright expires at the end of the period of 50 years from the end of the calendar year in which it is first made available to the public by an authorised act.
 
-(4) For the purposes of subsection (3) of this section, the circumstances in which a work may be made available to the public include,—
+(4) For the purposes of subsection [(3)](#DLM345932) of this section, the circumstances in which a work may be made available to the public include,—
 
 - (a) In the case of a literary, dramatic, or musical work,—
   - (i) Performance in public:
@@ -731,21 +805,21 @@ Copyright, Designs and Patents Act 1988, s. 11 (U.K.); 1962, No. 33, ss. 9, 13(4
 (5) If—
 
 - (a) A work is of unknown authorship; and
-- (b) Copyright in the work has expired pursuant to subsection (3) of this section; and
+- (b) Copyright in the work has expired pursuant to subsection [(3)](#DLM345932) of this section; and
 - (c) The identity of the author becomes known after the copyright has expired,—
 
-subsection (1) of this section does not apply to revive copyright in the work.
+subsection [(1)](#DLM345932) of this section does not apply to revive copyright in the work.
 
 (6) In relation to a work of joint authorship,—
 
-- (a) The reference in subsection (1) of this section to the death of the author shall be construed,—
+- (a) The reference in subsection [(1)](#DLM345932) of this section to the death of the author shall be construed,—
   - (i) If the identity of all the authors is known, as a reference to the last of them to die:
   - (ii) If the identity of one or more, but not all, of the authors is known, as a reference to the death of the last of the authors whose identity is known; and
-- (b) The reference in subsection (5) of this section to the identity of the author becoming known shall be construed as a reference to the identity of any of the authors becoming known.
+- (b) The reference in subsection [(5)](#DLM345932) of this section to the identity of the author becoming known shall be construed as a reference to the identity of any of the authors becoming known.
 
-(7) This section does not apply to copyright in a work to which section 26 or section 28 of this Act applies.
+(7) This section does not apply to copyright in a work to which section [26](#DLM345937) or section [28](#DLM345941) of this Act applies.
 
-Copyright, Designs and Patents Act 1988, s. 12 (U.K.); 1962, No. 33, s. 8(1)
+Copyright, Designs and Patents Act 1988, s 12 (UK); 1962 No 33 s 8(1)
 
 <a id="DLM345933"></a>
 
@@ -758,17 +832,17 @@ Copyright, Designs and Patents Act 1988, s. 12 (U.K.); 1962, No. 33, s. 8(1)
 
 whichever is the later.
 
-(2) For the purposes of subsection (1) of this section, a sound recording or film is made available to the public when—
+(2) For the purposes of subsection [(1)](#DLM345933) of this section, a sound recording or film is made available to the public when—
 
 - (a) The work is first—
   - (i) Published; or
   - (ii) Broadcast; or
   - (iii) Included in a cable programme service; or
-- (b) In the case of a film or film sound track, —
+- (b) In the case of a film or film sound track,—
   - (i) The work is first shown in public; or
   - (ii) The work is first played in public.
 
-Copyright, Designs and Patents Act 1988, s. 13 (U.K.); 1962, No. 33, ss. 13(3), 14(3)
+Copyright, Designs and Patents Act 1988, s 13 (UK); 1962 No 33 ss 13(3), 14(3)
 
 <a id="DLM345934"></a>
 
@@ -782,7 +856,7 @@ Copyright, Designs and Patents Act 1988, s. 13 (U.K.); 1962, No. 33, ss. 13(3), 
 
 (4) A repeated cable programme means a cable programme previously included in a cable programme service.
 
-Copyright, Designs and Patents Act 1988, s. 14 (U.K.); 1962, No. 33, s. 15(2), (3)
+Copyright, Designs and Patents Act 1988 (UK), s 14; 1962 No 33 ss 15(2), (3)
 
 <a id="DLM345935"></a>
 
@@ -790,9 +864,9 @@ Copyright, Designs and Patents Act 1988, s. 14 (U.K.); 1962, No. 33, s. 15(2), (
 
 Copyright in a typographical arrangement of a published edition expires at the end of the period of 25 years from the end of the calendar year in which the edition is first published.
 
-Copyright, Designs and Patents Act 1988, s. 15 (U.K.); 1962, No. 33, s. 17(2)
+Copyright, Designs and Patents Act 1988 (UK), s 15; 1962 No 33 s 17(2)
 
-### Crown Copyright
+### Crown copyright
 
 <a id="DLM345937"></a>
 
@@ -800,10 +874,10 @@ Copyright, Designs and Patents Act 1988, s. 15 (U.K.); 1962, No. 33, s. 17(2)
 
 (1) Where a work is made by a person employed or engaged by the Crown under a contract of service, a contract of apprenticeship, or a contract for services,—
 
-- (a) The work qualifies for copyright notwithstanding section 17(1) of this Act; and
+- (a) The work qualifies for copyright notwithstanding section [17(1)](#DLM345925) of this Act; and
 - (b) The Crown is the first owner of any copyright in the work.
 
-(2) Copyright in such a work is referred to in this Act as “Crown copyright”, notwithstanding that such copyright is assigned to another person.
+(2) Copyright in such a work is referred to in this Act as **Crown copyright**, notwithstanding that such copyright is assigned to another person.
 
 (3) Crown copyright shall expire,—
 
@@ -814,11 +888,11 @@ Copyright, Designs and Patents Act 1988, s. 15 (U.K.); 1962, No. 33, s. 17(2)
 
 (5) Subject to this section and to any other express provision of this Act, the provisions of this Act apply in relation to Crown copyright as to other copyright.
 
-(6) Subsection (1) of this section applies subject to any agreement to the contrary.
+(6) Subsection [(1)](#DLM345937) of this section applies subject to any agreement to the contrary.
 
-(7) This section is subject to section 27 of this Act.
+(7) This section is subject to section [27](#DLM345939) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 163 (U.K.); 1962, No. 33, s. 52
+Copyright, Designs and Patents Act 1988, s 163 (UK); 1962 No 33 s 52
 
 <a id="DLM345939"></a>
 
@@ -829,13 +903,26 @@ Copyright, Designs and Patents Act 1988, s. 163 (U.K.); 1962, No. 33, s. 52
 - (a) Any Bill introduced into the House of Representatives:
 - (b) Any Act as defined in section 4 of the Acts Interpretation Act 1924:
 - (c) Any regulations:
-- (d) Any bylaw as defined in section 2 of the Bylaws Act 1910:
+- (d) Any bylaw as defined in section [2](../1910/28-by-laws-act-1910.md#DLM176987) of the [Bylaws Act 1910](../1910/28-by-laws-act-1910.md#DLM176981):
 - (e) The New Zealand Parliamentary Debates:
 - (f) Reports of select committees laid before the House of Representatives:
 - (g) Judgments of any court or tribunal:
 - (h) Reports of Royal commissions, commissions of inquiry, ministerial inquiries, or statutory inquiries.
 
-(2) Subsection (1) of this section shall come into force on a date to be appointed by the Governor-General by Order in Council; and one or more Orders in Council may be made appointing different dates for different paragraphs of that subsection.
+(1A) No Crown copyright exists in any work, whenever that work was made,—
+
+- (a) in which the Crown copyright has not been assigned to another person; and
+- (b) that is incorporated by reference in a work referred to in subsection [(1)](#DLM345939).
+
+(1B) Except as specified in subsection [(1A)](#DLM345939), nothing in subsection [(1)](#DLM345939) affects copyright in any work that is incorporated by reference in a work referred to in subsection [(1)](#DLM345939).
+
+(2) Subsection [(1)](#DLM345939) of this section shall come into force on a date to be appointed by the Governor-General by Order in Council; and one or more Orders in Council may be made appointing different dates for different paragraphs of that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1A) and (1B) were inserted, as from 14 April 2005, by section [3](../2005/33-copyright-amendment-act-2005.md#DLM341203) Copyright Amendment Act 2005 (2005 No 33).
+
+</details>
 
 <a id="DLM345941"></a>
 
@@ -843,13 +930,13 @@ Copyright, Designs and Patents Act 1988, s. 163 (U.K.); 1962, No. 33, s. 52
 
 (1) Where an original work (being a literary, dramatic, musical, or artistic work or a film) is made by an officer or employee of, or is published by, an international organisation to which this section applies,—
 
-- (a) The work qualifies for copyright notwithstanding section 17(1) of this Act; and
+- (a) The work qualifies for copyright notwithstanding section [17(1)](#DLM345925) of this Act; and
 - (b) The organisation is the first owner of any copyright in the work.
 
 (2) The copyright of an international organisation under this section shall expire,—
 
-- (a) In the case of a typographical arrangement of a published edition, at the end of the period of 25 years from the end of the calendar year in which the work is made or such longer period as may be specified for the purposes of this paragraph pursuant to subsection (5) of this section:
-- (b) In the case of any other work, at the end of the period of 50 years from the end of the calendar year in which the work is made or such longer period as may be specified for the purposes of this paragraph pursuant to subsection (5) of this section.
+- (a) In the case of a typographical arrangement of a published edition, at the end of the period of 25 years from the end of the calendar year in which the work is made or such longer period as may be specified for the purposes of this paragraph pursuant to subsection [(5)](#DLM345941) of this section:
+- (b) In the case of any other work, at the end of the period of 50 years from the end of the calendar year in which the work is made or such longer period as may be specified for the purposes of this paragraph pursuant to subsection [(5)](#DLM345941) of this section.
 
 (3) Subject to this section and to any other express provision of this Act, the provisions of this Act apply in relation to the copyright of an international organisation under this section.
 
@@ -858,15 +945,15 @@ Copyright, Designs and Patents Act 1988, s. 163 (U.K.); 1962, No. 33, s. 52
 (5) The Governor-General may from time to time, by Order in Council,—
 
 - (a) Declare that any international organisation is an international organisation to which this section applies:
-- (b) For the purposes of complying with any international obligation of New Zealand, specify a period for the purposes of paragraph (a) or paragraph (b) of subsection (2) of this section.
+- (b) For the purposes of complying with any international obligation of New Zealand, specify a period for the purposes of paragraph [(a)](#DLM345941) or paragraph [(b)](#DLM345941) of subsection (2) of this section.
 
-Copyright, Designs and Patents Act 1988, s. 168 (U.K.); 1962, No. 33, s. 50
+Copyright, Designs and Patents Act 1988 (UK), s 168; 1962 No 33 s 50
 
 <a id="DLM345942"></a>
 
-## Part II Infringement of Copyright
+## Part 2 Infringement of copyright
 
-### Primary Infringement of Copyright
+### Primary infringement of copyright
 
 <a id="DLM345944"></a>
 
@@ -881,9 +968,9 @@ Copyright, Designs and Patents Act 1988, s. 168 (U.K.); 1962, No. 33, s. 50
 
 and it is immaterial whether any intervening acts themselves infringe copyright.
 
-(3) This Part of this Act is subject to Parts III and VIII of this Act.
+(3) This Part of this Act is subject to Parts [3](#DLM345958) and [8](#DLM346670) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 16(2), (3), (4) (U.K.); 1962, No. 33, s. 3(1)
+Copyright, Designs and Patents Act 1988, s 16(2), (3), (4) (UK); 1962 No 33 ss 3(1)
 
 <a id="DLM345945"></a>
 
@@ -891,7 +978,7 @@ Copyright, Designs and Patents Act 1988, s. 16(2), (3), (4) (U.K.); 1962, No. 33
 
 The copying of a work is a restricted act in relation to every description of copyright work.
 
-Copyright, Designs and Patents Act 1988, s. 17(1) (U.K.)
+Copyright, Designs and Patents Act 1988, s 17(1) (UK)
 
 <a id="DLM345946"></a>
 
@@ -899,7 +986,7 @@ Copyright, Designs and Patents Act 1988, s. 17(1) (U.K.)
 
 The issue of copies of a work to the public is a restricted act in relation to every description of copyright work.
 
-Copyright, Designs and Patents Act 1988, s. 18(1) (U.K.)
+Copyright, Designs and Patents Act 1988, s 18(1) (UK)
 
 <a id="DLM345947"></a>
 
@@ -916,9 +1003,9 @@ Copyright, Designs and Patents Act 1988, s. 18(1) (U.K.)
 
 shall not be regarded as responsible for the infringement.
 
-(4) For the purposes of subsection (3) of this section, a person who sends visual images or sounds does not include a person who retransmits visual images or sounds.
+(4) For the purposes of subsection [(3)](#DLM345947) of this section, a person who sends visual images or sounds does not include a person who retransmits visual images or sounds.
 
-Copyright, Designs and Patents Acts 1988, s. 19(1), (3), (4) (U.K.)
+Copyright, Designs and Patents Acts 1988, s 19(1), (3), (4) (UK)
 
 <a id="DLM345948"></a>
 
@@ -930,7 +1017,7 @@ The broadcasting of a work or its inclusion in a cable programme service is a re
 - (b) A sound recording or film:
 - (c) A broadcast or cable programme.
 
-Copyright, Designs and Patents Act 1988, s. 20 (U.K.)
+Copyright, Designs and Patents Act 1988 (UK), s 20
 
 <a id="DLM345949"></a>
 
@@ -938,23 +1025,57 @@ Copyright, Designs and Patents Act 1988, s. 20 (U.K.)
 
 (1) The making of an adaptation of a work is a restricted act only in relation to a literary, dramatic, or musical work.
 
-(2) For the purposes of subsection (1) of this section, an adaptation is made when it is recorded, in writing or otherwise.
+(2) For the purposes of subsection [(1)](#DLM345949) of this section, an adaptation is made when it is recorded, in writing or otherwise.
 
-(3) The doing of any of the acts specified in any of sections 30 to 33 of this Act or in subsection (1) of this section, in relation to an adaptation of a work, is also a restricted act in relation to the literary, dramatic, or musical work from which the adaptation was made.
+(3) The doing of any of the acts specified in any of sections [30 to 33](#DLM345945) of this Act or in subsection [(1)](#DLM345949) of this section, in relation to an adaptation of a work, is also a restricted act in relation to the literary, dramatic, or musical work from which the adaptation was made.
 
-(4) For the purposes of subsection (3) of this section, where the act done in relation to an adaptation of a work is an act specified in section 32 or section 33 of this Act, it is immaterial whether the adaptation has been recorded, in writing or otherwise, at the time the act is done.
+(4) For the purposes of subsection [(3)](#DLM345949) of this section, where the act done in relation to an adaptation of a work is an act specified in section [32](#DLM345947) or section [33](#DLM345948) of this Act, it is immaterial whether the adaptation has been recorded, in writing or otherwise, at the time the act is done.
 
-Copyright, Designs and Patents Act 1988, s. 21(1), (2) (U.K.)
+Copyright, Designs and Patents Act 1988, s 21(1), (2) (UK)
 
-### Secondary Infringement of Copyright
+### Secondary infringement of copyright
 
 <a id="DLM345951"></a>
 
-#### 35 Importing infringing copy
+#### 35 Infringement by importation
 
-Copyright in a work is infringed by a person who, other than pursuant to a copyright licence, imports into New Zealand, otherwise than for that person’s private and domestic use, an object that is, and that the person knows or has reason to believe is, an infringing copy of the work.
+(1) A person infringes copyright in a work if—
 
-Copyright, Designs and Patents Act 1988, s. 22 (U.K.); 1962, No. 33, ss. 10(2), 18(2)
+- (a) that person imports into New Zealand an object that is an infringing copy of the work and,—
+  - (i) in the case of a work that is a sound recording, film, or computer program to which subsection [(6)](#DLM345951) applies, that person knows or ought reasonably to know that the object is an infringing copy; or
+  - (ii) in the case of other works, that person knows or has reason to believe that the object is an infringing copy; and
+- (b) the object was imported into New Zealand without a copyright licence; and
+- (c) the object was imported into New Zealand other than for that person's private or domestic use.
+
+(2) In civil proceedings for infringement of copyright under subsection [(1)](#DLM345951), in the case of a work that is a sound recording, film, or computer program to which subsection [(6)](#DLM345951) applies,—
+
+- (a) an object is presumed to be an infringing copy in the absence of evidence to the contrary; and
+- (b) the Court must not require any person to disclose any information concerning the sources of supply of the object if it appears to the Court that it is unreasonable to do so.
+
+(3) A person also infringes copyright in a film to which subsection [(6)](#DLM345951) applies if that person—
+
+- (a) imports a copy of the film into New Zealand within 9 months of first being made available to the public; and
+- (b) knows or has reason to believe that the film is imported into New Zealand within 9 months of first being made available to the public; and
+- (c) is not the licensee of the copyright in New Zealand; and
+- (d) imports the film into New Zealand other than for that person's private and domestic use.
+
+(4) For the purposes of subsection [(3)](#DLM345951), a film is first made available to the public (as set out in section [23(2)](#DLM345933)) by any authorised act whether in New Zealand or elsewhere.
+
+(5) Subsection [(3)](#DLM345951) expires with the close of the period of 5 years beginning on the date of commencement of this Act.
+
+(6) This subsection applies to the following sound recordings, films, and computer programs:
+
+- (a) a sound recording stored in a material form that is separate from any device or apparatus capable of playing sound recordings:
+- (b) a film produced principally for cinematic release, or a copy of that film, or a copy of a substantial part of that film:
+- (c) a computer program stored in a material form that is separate from any device or apparatus capable of executing computer programs.
+
+Copyright, Designs and Patents Act 1988, s 22 (UK); 1962 No 33 ss 10(2), 18(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 35 was substituted, as from 31 October 2003, by section [4](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220357) Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111).
+
+</details>
 
 <a id="DLM345953"></a>
 
@@ -970,7 +1091,7 @@ Copyright in a work is infringed by a person who, in New Zealand, other than pur
 
 an object that is, and that the person knows or has reason to believe is, an infringing copy of the work.
 
-Copyright, Designs and Patents Act 1988, s. 23 (U.K.); 1962, No. 33, ss. 10(3), (4), 18(3), (4)
+Copyright, Designs and Patents Act 1988, s 23 (UK); 1962 No 33 ss 10(3)-(4), 18(3)-(4)
 
 <a id="DLM345954"></a>
 
@@ -988,7 +1109,7 @@ an object specifically designed or adapted for making copies of that work, knowi
 
 (2) Copyright in a work is infringed by a person who, other than pursuant to a copyright licence, transmits the work by means of a telecommunications system (otherwise than by broadcasting or inclusion in a cable programme service), knowing or having reason to believe that infringing copies of the work will be made by means of the reception of the transmission in New Zealand or elsewhere.
 
-Copyright, Designs and Patents Act 1988, s. 24 (U.K.)
+Copyright, Designs and Patents Act 1988, s 24 (UK)
 
 <a id="DLM345955"></a>
 
@@ -996,13 +1117,13 @@ Copyright, Designs and Patents Act 1988, s. 24 (U.K.)
 
 (1) Where copyright in a literary, dramatic, or musical work is infringed by a performance at a place of public entertainment, any person who gave permission for that place to be used for the performance is also liable for the infringement unless, when the person gave that permission, he or she believed on reasonable grounds that the performance would not infringe copyright.
 
-(2) In this section, the term “place of public entertainment” includes premises that are occupied mainly for purposes other than public entertainment but are from time to time made available for hire for the purposes of public entertainment.
+(2) In this section, the term **place of public entertainment** includes premises that are occupied mainly for purposes other than public entertainment but are from time to time made available for hire for the purposes of public entertainment.
 
-Copyright, Designs and Patents Act 1988, s. 25 (U.K.)
+Copyright, Designs and Patents Act 1988, s 25 (UK)
 
 <a id="DLM345957"></a>
 
-#### 39 Provision of apparatus for infringing performance, etc.
+#### 39 Provision of apparatus for infringing performance, etc
 
 (1) Where copyright in a work is infringed by a performance of the work in public, or by the playing or showing of the work in public, by means of apparatus for—
 
@@ -1010,7 +1131,7 @@ Copyright, Designs and Patents Act 1988, s. 25 (U.K.)
 - (b) Showing films; or
 - (c) Receiving visual images or sounds conveyed by electronic means,—
 
-the persons described in subsections (2) to (4) of this section are also liable for the infringement.
+the persons described in subsections [(2) to (4)](#DLM345957) of this section are also liable for the infringement.
 
 (2) A person who supplied the apparatus, or any substantial part of it, is liable for the infringement if, when he or she supplied the apparatus or part,—
 
@@ -1021,11 +1142,11 @@ the persons described in subsections (2) to (4) of this section are also liable 
 
 (4) A person who supplied a copy of a sound recording or film used to infringe copyright is liable for the infringement if, when the person supplied the copy, he or she knew, or had reason to believe, that the copy he or she supplied, or a copy made directly or indirectly from the copy, was likely to be so used as to infringe copyright.
 
-Copyright, Designs and Patents Act 1988, s. 26 (U.K.)
+Copyright, Designs and Patents Act 1988, s 26 (UK)
 
 <a id="DLM345958"></a>
 
-## Part III Acts Permitted in relation to Copyright Works
+## Part 3 Acts permitted in relation to copyright works
 
 <a id="DLM345959"></a>
 
@@ -1033,7 +1154,7 @@ Copyright, Designs and Patents Act 1988, s. 26 (U.K.)
 
 The provisions of this Part of this Act are to be construed independently of one another so that the fact that an act is not permitted by one provision does not mean that it is not permitted by another provision.
 
-Copyright, Designs and Patents Act 1988, s. 28(4) (U.K.)
+Copyright, Designs and Patents Act 1988, s 28(4) (UK)
 
 <a id="DLM345960"></a>
 
@@ -1043,11 +1164,11 @@ Copyright, Designs and Patents Act 1988, s. 28(4) (U.K.)
 
 - (a) The incidental copying of the work in an artistic work, a sound recording, a film, a broadcast, or a cable programme; or
 - (b) The issue to the public of copies of an artistic work, the playing of a sound recording, the showing of a film, the making of a broadcast, or the inclusion of a cable programme in a cable programme service, in which a copyright work has been incidentally copied; or
-- (c) The issue to the public of copies of a sound recording, film, broadcast, or cable programme to which paragraph (a) or paragraph (b) of this subsection applies.
+- (c) The issue to the public of copies of a sound recording, film, broadcast, or cable programme to which paragraph [(a)](#DLM345960) or paragraph [(b)](#DLM345960) of this subsection applies.
 
-(2) For the purposes of subsection (1) of this section, a musical work, words spoken or sung with music, or so much of a sound recording, broadcast, or cable programme as includes a musical work or such words, shall not be regarded as incidentally copied in another work if the musical work or, as the case requires, such words or that sound recording, broadcast, or cable programme is deliberately copied.
+(2) For the purposes of subsection [(1)](#DLM345960) of this section, a musical work, words spoken or sung with music, or so much of a sound recording, broadcast, or cable programme as includes a musical work or such words, shall not be regarded as incidentally copied in another work if the musical work or, as the case requires, such words or that sound recording, broadcast, or cable programme is deliberately copied.
 
-Copyright, Designs and Patents Act 1988, s. 31 (U.K.); 1962, No. 33, s. 20(3)
+Copyright, Designs and Patents Act 1988, s 31 (UK); 1962 No 33 s 20(3)
 
 <a id="DLM345961"></a>
 
@@ -1057,19 +1178,19 @@ Copyright, Designs and Patents Act 1988, s. 31 (U.K.); 1962, No. 33, s. 20(3)
 
 (2) Fair dealing with a work for the purposes of reporting current events by means of a sound recording, film, broadcast, or cable programme does not infringe copyright in the work.
 
-(3) Fair dealing with a work (other than a photograph) for the purposes of reporting current events by any means other than those referred to in subsection (2) of this section does not infringe copyright in the work if such fair dealing is accompanied by a sufficient acknowledgement.
+(3) Fair dealing with a work (other than a photograph) for the purposes of reporting current events by any means other than those referred to in subsection [(2)](#DLM345961) of this section does not infringe copyright in the work if such fair dealing is accompanied by a sufficient acknowledgement.
 
-Copyright, Designs and Patents Act 1988, s. 30 (U.K.); 1962, No. 33, ss. 19(2), (3), 20(2), (3)
+Copyright, Designs and Patents Act 1988, s 30 (UK); 1962 No 33 ss 19(2), (3), 20(2), (3)
 
 <a id="DLM345962"></a>
 
 #### 43 Research or private study
 
-(1) Fair dealing with a work for the purposes of research or private study does not infringe copyright in the work
+(1) Fair dealing with a work for the purposes of research or private study does not infringe copyright in the work.
 
 (2) For the avoidance of doubt, it is hereby declared that fair dealing with a published edition for the purposes of research or private study does not infringe copyright in either the typographical arrangement of the edition or any literary, dramatic, musical, or artistic work or part of a work in the edition.
 
-(3) In determining, for the purposes of subsection (1) of this section, whether copying, by means of a reprographic process or by any other means, constitutes fair dealing for the purposes of research or private study, a court shall have regard to—
+(3) In determining, for the purposes of subsection [(1)](#DLM345962) of this section, whether copying, by means of a reprographic process or by any other means, constitutes fair dealing for the purposes of research or private study, a court shall have regard to—
 
 - (a) The purpose of the copying; and
 - (b) The nature of the work copied; and
@@ -1079,13 +1200,13 @@ Copyright, Designs and Patents Act 1988, s. 30 (U.K.); 1962, No. 33, ss. 19(2), 
 
 (4) Nothing in this section authorises the making of more than one copy of the same work, or the same part of a work, on any one occasion.
 
-Copyright, Designs and Patents Act 1988, s. 29(1), (2) (U.K.); Copyright Act 1968, s. 40(1), (2) (Aust.); 1962, No. 33, ss. 19(1), (5), 20(1)
+Copyright, Designs and Patents Act 1988, s 29(1), (2) (UK); Copyright Act 1968, s 40(1), (2) (Aust); 1962 No 33 ss 19(1), (5), 20(1)
 
 ### Education
 
 <a id="DLM345964"></a>
 
-#### 44 Copying for educational purposes of literary, dramatic, musical, or artistic works or typographical arrangements
+#### 44 Copying for educational purposes of literary, dramatic, musical or artistic works or typographical arrangements
 
 (1) Copyright in a literary, dramatic, musical, or artistic work or the typographical arrangement of a published edition is not infringed by the copying of the whole or part of the work or edition if—
 
@@ -1115,26 +1236,26 @@ Copyright, Designs and Patents Act 1988, s. 29(1), (2) (U.K.); Copyright Act 196
 - (c) The copying is done by or on behalf of an educational establishment; and
 - (d) One or more copies of part of the work or edition is or are made on any one occasion; and
 - (e) No charge is made for the supply of a copy to any student or other person who is to receive, is receiving, or has received a lesson; and
-- (f) Subject to subsection (4) of this section, either,—
+- (f) Subject to subsection [(4)](#DLM345964) of this section, either,—
   - (i) In the period beginning with the commencement of this Act and ending with the close of the 31st day of December 1997, the copying is of no more than the greater of 5 percent of the work or edition or 5 pages of the work or edition; or
   - (ii) On and after the 1st day of January 1998, the copying is of no more than the greater of 3 percent of the work or edition or 3 pages of the work or edition.
 
-(4) If the effect of subparagraph (i) or subparagraph (ii) of subsection (3)(f) of this section would be that the whole of a work or edition is copied, those subparagraphs shall not apply and the copying that is permitted under subsection (3) of this section shall be of no more than 50 percent of the whole work or edition.
+(4) If the effect of subparagraph [(i)](#DLM345964) or subparagraph [(ii)](#DLM345964) of subsection (3)(f) of this section would be that the whole of a work or edition is copied, those subparagraphs shall not apply and the copying that is permitted under subsection [(3)](#DLM345964) of this section shall be of no more than 50 percent of the whole work or edition.
 
 (5) Copyright in an artistic work is not infringed by the copying, by means of a reprographic process or by any other means, of the whole or a part of that work if the artistic work is included within the part of any work or edition copied under subsection (3) of this section.
 
-(6) Where any part of a work or edition is copied under subsection (3) of this section by or on behalf of an educational establishment, —
+(6) Where any part of a work or edition is copied under subsection [(3)](#DLM345964) of this section by or on behalf of an educational establishment,—
 
 - (a) That part of that work or edition may not, within 14 days of that copying, be copied again under that subsection by or on behalf of that educational establishment; and
 - (b) No other part of that work or edition may, within 14 days of that copying, be copied under that subsection by or on behalf of that educational establishment.
 
-(7) In subsections (3) to (6) of this section,—
+(7) In subsections [(3) to (6)](#DLM345964) of this section,—
 
-“Published edition” or “edition”, in relation to a collective work, means that part of the edition containing each work or part of a work:
+**Published edition** or **edition**, in relation to a collective work, means that part of the edition containing each work or part of a work
 
-“Work”, in relation to a collective work, means each of the works or parts of works in the collective work.
+**Work**, in relation to a collective work, means each of the works or parts of works in the collective work.
 
-Copyright, Designs and Patents Act 1988, ss. 32(1), 36(1) (U.K.)
+Copyright, Designs and Patents Act 1988, ss 32(1), 36(1) (UK)
 
 <a id="DLM345970"></a>
 
@@ -1145,9 +1266,9 @@ Copyright, Designs and Patents Act 1988, ss. 32(1), 36(1) (U.K.)
 - (a) Any work that is a sound recording, film, broadcast, or cable programme; or
 - (b) Any work included in a sound recording, film, broadcast, or cable programme—
 
-is not infringed by the copying of that work in the circumstances set out in subsection (2) of this section.
+is not infringed by the copying of that work in the circumstances set out in subsection [(2)](#DLM345970) of this section.
 
-(2) The circumstances referred to in subsection (1) of this section are—
+(2) The circumstances referred to in subsection [(1)](#DLM345970) of this section are—
 
 - (a) That the copying consists of or includes the making of a film or film sound-track—
   - (i) In the course of preparation for instruction; or
@@ -1155,7 +1276,7 @@ is not infringed by the copying of that work in the circumstances set out in sub
   - (iii) In the course of instruction; or
   - (iv) After the course of instruction,—
 
-    where the lesson is on how to make films or film sound-tracks; and
+  where the lesson is on how to make films or film sound-tracks; and
 
 - (b) That the copying is done by or on behalf of a person who is to give, is giving, or has given the lesson or by or on behalf of a person who is to receive, is receiving, or has received the lesson; and
 - (c) That no charge is made for the supply of a copy to any student or other person who is to receive, is receiving, or has received the lesson.
@@ -1165,9 +1286,9 @@ is not infringed by the copying of that work in the circumstances set out in sub
 - (a) Any work that is a sound recording; or
 - (b) Any work included in a sound recording—
 
-is not infringed by the copying of that work in the circumstances set out in subsection (4) of this section.
+is not infringed by the copying of that work in the circumstances set out in subsection [(4)](#DLM345970) of this section.
 
-(4) The circumstances referred to in subsection (3) of this section are—
+(4) The circumstances referred to in subsection [(3)](#DLM345970) of this section are—
 
 - (a) That the copying is done—
   - (i) In the course of preparation for instruction; or
@@ -1182,9 +1303,9 @@ is not infringed by the copying of that work in the circumstances set out in sub
 - (b) That the copying is done by or on behalf of a person who is to give, is giving, or has given the lesson or by or on behalf of a person who is to receive, is receiving, or has received the lesson; and
 - (c) That no charge is made for the supply of a copy to any student or other person who is to receive, is receiving, or has received the lesson.
 
-(5) Subsections (3) and (4) of this section do not apply if or to the extent that licences authorising the copying of a work in the circumstances set out in subsection (4) of this section are available under a licensing scheme and the person doing the copying knew that fact.
+(5) Subsections [(3)](#DLM345970) and [(4)](#DLM345970) of this section do not apply if or to the extent that licences authorising the copying of a work in the circumstances set out in subsection [(4)](#DLM345970) of this section are available under a licensing scheme and the person doing the copying knew that fact.
 
-Copyright, Designs and Patents Act 1988, s. 32(2) (U.K.)
+Copyright, Designs and Patents Act 1988, s 32(2) (UK)
 
 <a id="DLM345971"></a>
 
@@ -1200,18 +1321,18 @@ does not infringe copyright in the work if—
 - (c) The publisher of the work did not intend it to be used in such establishments; and
 - (d) The passage is accompanied by a sufficient acknowledgement.
 
-(2) Subsection (1) of this section does not authorise the copying of more than 2 passages from copyright works by the same author in collections published by the same publisher over any period of 5 years.
+(2) Subsection [(1)](#DLM345971) of this section does not authorise the copying of more than 2 passages from copyright works by the same author in collections published by the same publisher over any period of 5 years.
 
-(3) In relation to any given passage, the reference in subsection (2) of this section to passages from copyright works by the same author—
+(3) In relation to any given passage, the reference in subsection [(2)](#DLM345971) of this section to passages from copyright works by the same author—
 
 - (a) Shall be taken to include passages from collective works of which that author is one of the authors; and
 - (b) If the passage in question is from such a collective work, shall be taken to include passages from works by any of the authors, whether alone or in collaboration with another.
 
 (4) References in this section to the use of a work in an educational establishment are to any use for the educational purposes of such an establishment.
 
-(5) Subsection (1) of this section does not apply to a literary work, that is a computer program.
+(5) Subsection [(1)](#DLM345971) of this section does not apply to a literary work that is a computer program.
 
-Copyright, Designs and Patents Act 1988, s. 33 (U.K.); 1962, No. 33, s. 19(6)
+Copyright, Designs and Patents Act 1988, s 33 (UK); 1962 No 33 s 19(6)
 
 <a id="DLM345972"></a>
 
@@ -1222,13 +1343,13 @@ Copyright, Designs and Patents Act 1988, s. 33 (U.K.); 1962, No. 33, s. 19(6)
 - (a) By a student or staff member in the course of the activities of the establishment; or
 - (b) At the establishment, by any person for the purposes of instruction,—
 
-is not a performance in public for the purposes of section 32(1) of this Act.
+is not a performance in public for the purposes of section [32(1)](#DLM345947) of this Act.
 
-(2) The playing or showing, for the purposes of instruction, of a sound recording, film, broadcast, or cable programme before such an audience at an educational establishment is not a playing or showing of the work in public for the purposes of section 32(2) of this Act.
+(2) The playing or showing, for the purposes of instruction, of a sound recording, film, broadcast, or cable programme before such an audience at an educational establishment is not a playing or showing of the work in public for the purposes of section [32(2)](#DLM345947) of this Act.
 
 (3) For the purposes of this section, a person shall not be treated as a person directly connected with the activities of an educational establishment by reason only that the person is a parent or guardian of a student at that educational establishment.
 
-Copyright, Designs and Patents Act 1988, s. 34 (U.K.); 1962, No. 33, s. 21(5)
+Copyright, Designs and Patents Act 1988, s 34 (UK); 1962 No 33 s 21(5)
 
 <a id="DLM345973"></a>
 
@@ -1238,7 +1359,7 @@ Copyright, Designs and Patents Act 1988, s. 34 (U.K.); 1962, No. 33, s. 21(5)
 
 (2) This section does not apply if or to the extent that licences authorising the recording of a broadcast or cable programme by or on behalf of an educational establishment are available under a licensing scheme and the educational establishment knew that fact.
 
-Copyright, Designs and Patents Act 1988, s. 35(1), (2) (U.K.)
+Copyright, Designs and Patents Act 1988, s 35(1), (2) (UK)
 
 <a id="DLM345974"></a>
 
@@ -1246,46 +1367,53 @@ Copyright, Designs and Patents Act 1988, s. 35(1), (2) (U.K.)
 
 Copyright is not infringed by anything done for the purposes of an examination, whether by way of setting the questions, communicating the questions to the candidates, or answering the questions.
 
-Copyright, Designs and Patents Act 1988, s. 32(3) (U.K.); 1962, No. 33, s. 21(4)(b)
+Copyright, Designs and Patents Act 1988, s 32(3) (UK); 1962 No 33 s 21(4)(b)
 
-### Libraries and Archives
+### Libraries and archives
 
 <a id="DLM345976"></a>
 
 #### 50 Interpretation
 
-(1) In sections 51 to 56 of this Act, unless the context otherwise requires,—
+(1) In sections [51 to 56](#DLM345983) of this Act, unless the context otherwise requires,—
 
-“Archive”—
+**Archive**—
 
 - (a) Means—
-  - (i) The National Archives; or
+  - (i) Archives New Zealand (Te Rua Mahara o te Kawanatanga); or
   - (ii) The National Library; or
   - (iii) The sound archive maintained by Radio New Zealand Limited; or
   - (iv) The film archive maintained by Television New Zealand Limited; or
   - (v) The film archive maintained by the New Zealand Film Archive Incorporated; or
-  - (vi) Any collection of documents (within the meaning of section 2 of the Official Information Act 1982) of historical significance or public interest that is in the custody of and being maintained by a body, whether incorporated or unincorporated, that does not keep and maintain the collection for the purpose of deriving a profit; and
-- (b) Includes, in relation only to its holding of public archives (within the meaning of section 2 of the Archives Act 1957), any other library, museum, or other body approved by the Minister of Internal Affairs to be a repository of archival material under section 19 of the Archives Act 1957:
+  - (vi) Any collection of documents (within the meaning of section [2](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)) of historical significance or public interest that is in the custody of and being maintained by a body, whether incorporated or unincorporated, that does not keep and maintain the collection for the purpose of deriving a profit; and
+- (b) includes, in relation only to its holding of public archives (within the meaning of section [4](../2005/40-public-records-act-2005.md#DLM345537) of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528)), an approved repository within the meaning of that section of that Act:
 
-“Prescribed library” means—
+<details><summary>Amendment history</summary>
+
+- Archive: paragraph (a)(i) of this definition was substituted, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+- Archive: paragraph (b) of this definition was substituted, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+
+</details>
+
+**Prescribed library** means—
 
 - (a) The National Library; or
 - (b) The Parliamentary Library; or
-- (c) Every law library provided and maintained pursuant to section 26(2) of the Law Practitioners Act 1982; or
+- (c) Every law library provided and maintained pursuant to section [26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); or
 - (d) A library maintained by an educational establishment, government department, or local authority; or
 - (e) A library of any other class of library prescribed by regulations made under this Act, not being a library conducted for profit.
 
-(2) In sections 51 to 56 of this Act, every reference to the librarian of a prescribed library or the archivist of an archive shall be read as including a person acting on behalf of the librarian or archivist.
+(2) In sections [51 to 56](#DLM345983) of this Act, every reference to the librarian of a prescribed library or the archivist of an archive shall be read as including a person acting on behalf of the librarian or archivist.
 
-Copyright, Designs and Patents Act 1988, s. 37(6) (U.K.)
+Copyright, Designs and Patents Act 1988, s 37(6) (UK)
 
 <a id="DLM345983"></a>
 
 #### 51 Copying by librarians of parts of published works
 
-(1) The librarian of a prescribed library may, if the conditions contained in subsection (2) of this section are complied with, make from a published edition (other than a published edition that is an article in a periodical), for supply to any person, a copy of a reasonable proportion of any literary, dramatic, or musical work, and may include in the copy any artistic work that appears within the proportion copied, without infringing copyright in the literary, dramatic, musical, or artistic work or the typographical arrangement of the published edition.
+(1) The librarian of a prescribed library may, if the conditions contained in subsection [(2)](#DLM345983) of this section are complied with, make from a published edition (other than a published edition that is an article in a periodical), for supply to any person, a copy of a reasonable proportion of any literary, dramatic, or musical work and may include in the copy any artistic work that appears within the proportion copied, without infringing copyright in the literary, dramatic, musical, or artistic work or the typographical arrangement of the published edition.
 
-(2) The conditions referred to in subsection (1) of this section are—
+(2) The conditions referred to in subsection [(1)](#DLM345983) of this section are—
 
 - (a) That no person is supplied on the same occasion with more than one copy of the same material; and
 - (b) That, where any person to whom a copy is supplied is required to pay for the copy, the payment required is no higher than a sum consisting of the total of the cost of production of the copy and a reasonable contribution to the general expenses of the library.
@@ -1294,20 +1422,20 @@ Copyright, Designs and Patents Act 1988, s. 37(6) (U.K.)
 
 (4) This section does not apply to a literary work that is a computer program.
 
-Copyright, Designs and Patents Act 1988, s. 39 (U.K.); 1962, No. 33, s. 21(1)
+Copyright, Designs and Patents Act 1988, s 39 (UK); 1962 No 33 s 21(1)
 
 <a id="DLM345984"></a>
 
 #### 52 Copying by librarians of articles in periodicals
 
-(1) The librarian of a prescribed library may, if the conditions contained in subsection (2) of this section are complied with, make for supply to any person a copy of—
+(1) The librarian of a prescribed library may, if the conditions contained in subsection [(2)](#DLM345984) of this section are complied with, make for supply to any person a copy of—
 
 - (a) A literary, dramatic, or musical work, and any artistic work included in that work, that is contained in an article in a periodical; or
 - (b) A published edition that is an article in a periodical,—
 
 without infringing copyright in the literary, dramatic, musical, or artistic work or the typographical arrangement of the published edition.
 
-(2) The conditions referred to in subsection (1) of this section are—
+(2) The conditions referred to in subsection [(1)](#DLM345984) of this section are—
 
 - (a) That no person is supplied on the same occasion with more than one copy of the same article; and
 - (b) That no person is supplied on the same occasion with copies of more than one article contained in the same issue of a periodical, unless the copies supplied all relate to the same subject-matter; and
@@ -1315,22 +1443,22 @@ without infringing copyright in the literary, dramatic, musical, or artistic wor
 
 (3) Where any person is supplied with, or otherwise comes into possession of, a copy made in accordance with this section, that person may use the copy only for the purposes of research or private study.
 
-Copyright, Designs and Patents Act 1988, s. 38 (U.K.); 1962, No. 33, s. 21(1)
+Copyright, Designs and Patents Act 1988, s 38 (UK); 1962 No 33 s 21(1)
 
 <a id="DLM345985"></a>
 
 #### 53 Copying by librarians for users of other libraries
 
-(1) The librarian of a prescribed library may, if the condition contained in subsection (2) of this section is complied with, make from a published edition, for supply to another prescribed library, a copy of,—
+(1) The librarian of a prescribed library may, if the condition contained in subsection [(2)](#DLM345985) of this section is complied with, make from a published edition, for supply to another prescribed library, a copy of,—
 
-- (a) Subject to paragraph (b) of this subsection, a reasonable proportion of any literary, dramatic, or musical work (and the librarian may include in the copy any artistic work that appears within the proportion copied):
+- (a) Subject to paragraph [(b)](#DLM345985) of this subsection, a reasonable proportion of any literary, dramatic, or musical work (and the librarian may include in the copy any artistic work that appears within the proportion copied):
 - (b) In relation to a literary, dramatic, or musical work that is contained in an article in a periodical,—
   - (i) The whole article and any artistic work included in that article; and
   - (ii) If there is any other article in the same issue of the periodical relating to the same subject-matter as the first article copied, the whole of that other article and any artistic work included in that article,—
 
-  without infringing copyright in the literary, dramatic, musical, or artistic work or the typographical arrangement of the published edition.
+without infringing copyright in the literary, dramatic, musical, or artistic work or the typographical arrangement of the published edition.
 
-(2) The condition referred to in subsection (1) of this section is that a person has requested the library to which the copy is being supplied to supply him or her with the copy for the purposes of research or private study.
+(2) The condition referred to in subsection [(1)](#DLM345985) of this section is that a person has requested the library to which the copy is being supplied to supply him or her with the copy for the purposes of research or private study.
 
 (3) Where any person is supplied with, or otherwise comes into possession of, a copy made in accordance with this section, that person may use the copy only for the purposes of research or private study.
 
@@ -1340,29 +1468,29 @@ Copyright, Designs and Patents Act 1988, s. 38 (U.K.); 1962, No. 33, s. 21(1)
 
 #### 54 Copying by librarians for collections of other libraries
 
-(1) The librarian of a prescribed library may, if the conditions contained in subsection (2) of this section are complied with, make a copy of a literary, dramatic, or musical work and any artistic work included in the work, where the copy is—
+(1) The librarian of a prescribed library may, if the conditions contained in subsection [(2)](#DLM345986) of this section are complied with, make a copy of a literary, dramatic, or musical work and any artistic work included in the work, where the copy is—
 
 - (a) From a published edition that is a book; and
 - (b) For supply to the librarian of another prescribed library,—
 
 without infringing copyright in the literary, dramatic, musical, or artistic work or the typographical arrangement of the published edition.
 
-(2) The conditions referred to in subsection (1) of this section are that the librarian to whom the copy of the work is supplied—
+(2) The conditions referred to in subsection [(1)](#DLM345986) of this section are that the librarian to whom the copy of the work is supplied—
 
 - (a) Has been unable to obtain the work at an ordinary commercial price within the 6 months preceding the supply; and
 - (b) Makes and keeps a record sufficient to identify the work copied; and
 - (c) Permits the inspection of the record by the copyright owner during normal office hours; and
 - (d) Pays, on demand, equitable remuneration to the copyright owner for the work copied.
 
-(3) In subsection (2)(d) of this section, the term “equitable remuneration” means a sum agreed by the librarian and the copyright owner or, in the absence of agreement, a sum determined by the Tribunal on an application under section 168 of this Act.
+(3) In subsection [(2)(d)](#DLM345986) of this section, the term **equitable remuneration** means a sum agreed by the librarian and the copyright owner or, in the absence of agreement, a sum determined by the Tribunal on an application under section [168](#DLM346803) of this Act.
 
 (4) This section does not apply to a literary work that is a computer program.
 
-Copyright, Designs and Patents Act 1988, s. 41 (U.K.); 1962, No. 3, s. 21(2)
+Copyright, Designs and Patents Act 1988, s 41 (UK); 1962 No 33 s 21(2)
 
 <a id="DLM345988"></a>
 
-#### 55 Copying by librarians or archivists to replace copies or works
+#### 55 Copying by librarians or archivists to replace copies of works
 
 (1) The librarian of a prescribed library or the archivist of an archive may make a copy of any item in the collection of the library or archive for the purposes of—
 
@@ -1371,19 +1499,19 @@ Copyright, Designs and Patents Act 1988, s. 41 (U.K.); 1962, No. 3, s. 21(2)
 
 without infringing copyright in any work included in the item.
 
-(2) Subsection (1) of this section applies only where it is not reasonably practicable to purchase a copy of the item in question to fulfil the purpose.
+(2) Subsection [(1)](#DLM345988) of this section applies only where it is not reasonably practicable to purchase a copy of the item in question to fulfil the purpose.
 
-Copyright, Designs and Patents Act 1988, s. 42 (U.K.)
+Copyright, Designs and Patents Act 1988, s 42 (UK)
 
 <a id="DLM345989"></a>
 
 #### 56 Copying by librarians or archivists of certain unpublished works
 
-(1) The librarian of a prescribed library or the archivist of an archive may, if the conditions contained in subsection (3) of this section are complied with, copy for supply to any person a copy of an unpublished work in the library or archive, without infringing copyright in that work.
+(1) The librarian of a prescribed library or the archivist of an archive may, if the conditions contained in subsection [(3)](#DLM345989) of this section are complied with, copy for supply to any person a copy of an unpublished work in the library or archive, without infringing copyright in that work.
 
 (2) This section does not apply if the copyright owner has prohibited copying of the work and at the time the copy is made the librarian or archivist making it is, or ought to be, aware of that fact.
 
-(3) The conditions referred to in subsection (1) of this section are—
+(3) The conditions referred to in subsection [(1)](#DLM345989) of this section are—
 
 - (a) That no person is supplied on the same occasion with more than one copy of the same work; and
 - (b) That, where any person to whom a copy is supplied is required to pay for the copy, the payment required is no higher than a sum consisting of the total of the cost of production of the copy and a reasonable contribution to the general expenses of the library or archive.
@@ -1392,36 +1520,36 @@ Copyright, Designs and Patents Act 1988, s. 42 (U.K.)
 
 (5) The provisions of this section do not apply to the sound archive maintained by Radio New Zealand Limited, the film archive maintained by Television New Zealand Limited, or the film archive maintained by the New Zealand Film Archive Incorporated.
 
-Copyright, Designs and Patents Act 1988, s. 43 (U.K.); 1962, No. 33, s. 21(3)
+Copyright, Designs and Patents Act 1988, s 43 (UK); 1962 No 33 s 21(3)
 
 <a id="DLM345990"></a>
 
 #### 57 Playing or showing sound recordings or films
 
-(1) The sound archive maintained by Radio New Zealand Limited may play a sound recording held in the archive to an audience consisting of members of the public, without infringing copyright in the sound recording or in any work included in the sound recording, if the condition contained in subsection (3) of this section is complied with.
+(1) The sound archive maintained by Radio New Zealand Limited may play a sound recording held in the archive to an audience consisting of members of the public, without infringing copyright in the sound recording or in any work included in the sound recording, if the condition contained in subsection [(3)](#DLM345990) of this section is complied with.
 
-(2) The film archive maintained by Television New Zealand Limited or by the New Zealand Film Archive Incorporated may show a film, and play any sound recording associated with the film, held in the archive to an audience consisting of members of the public, without infringing copyright in the film or in any sound recording associated with the film or in any work included in the film or sound recording, if the condition contained in subsection (3) of this section is complied with.
+(2) The film archive maintained by Television New Zealand Limited or by the New Zealand Film Archive Incorporated may show a film, and play any sound recording associated with the film, held in the archive to an audience consisting of members of the public, without infringing copyright in the film or in any sound recording associated with the film or in any work included in the film or sound recording, if the condition contained in subsection [(3)](#DLM345990) of this section is complied with.
 
-(3) The condition referred to in subsections (1) and (2) of this section is that, where any person is required to pay to—
+(3) The condition referred to in subsections [(1)](#DLM345990) and [(2)](#DLM345990) of this section is that, where any person is required to pay to—
 
-- (a) Hear any sound recording played under subsection (1) of this section; or
-- (b) See any film shown, and hear any sound recording associated with the film played, under subsection (2) of this section,—
+- (a) Hear any sound recording played under subsection [(1)](#DLM345990) of this section; or
+- (b) See any film shown, and hear any sound recording associated with the film played, under subsection [(2)](#DLM345990) of this section,—
 
 the payment required is no more than a reasonable contribution towards the maintenance of the archive in which the sound recording or film is held.
 
 (4) This section does not apply if or to the extent that licences authorising the playing of a sound recording, or the showing of a film and the playing of a sound recording associated with the film, by an archive to which this section applies are available and if the archive knew that fact.
 
-### Public Administration
+### Public administration
 
 <a id="DLM345992"></a>
 
 #### 58 Copying by Parliamentary Library for members of Parliament
 
-(1) An officer of the Parliamentary Library may, if the conditions contained in subsection (3) of this section are complied with, supply to any member of Parliament a copy of a literary or dramatic work, and any artistic work included in that work, without infringing copyright in that literary, dramatic, or artistic work or the typographical arrangement of a published edition.
+(1) An officer of the Parliamentary Library may, if the conditions contained in subsection [(3)](#DLM345992) of this section are complied with, supply to any member of Parliament a copy of a literary or dramatic work, and any artistic work included in that work, without infringing copyright in that literary, dramatic, or artistic work or the typographical arrangement of a published edition.
 
-(2) An officer of the Parliamentary Library may, if the conditions contained in subsection (3) of this section are complied with, supply to any member of Parliament a recording of a broadcast or cable programme or a transcript of a recording of the broadcast or cable programme, without infringing copyright in the broadcast or cable programme or any work included in that broadcast or cable programme.
+(2) An officer of the Parliamentary Library may, if the conditions contained in subsection [(3)](#DLM345992) of this section are complied with, supply to any member of Parliament a recording of a broadcast or cable programme or a transcript of a recording of the broadcast or cable programme, without infringing copyright in the broadcast or cable programme or any work included in that broadcast or cable programme.
 
-(3) The conditions referred to in subsections (1) and (2) of this section are—
+(3) The conditions referred to in subsections [(1)](#DLM345992) and [(2)](#DLM345992) of this section are—
 
 - (a) That no member of Parliament is supplied on the same occasion with more than one copy or recording or transcript, as the case may be, of the same material; and
 - (b) That the copy or recording or transcript is required by that member of Parliament for the purposes of performing his or her duties as such a member.
@@ -1434,7 +1562,7 @@ the payment required is no more than a reasonable contribution towards the maint
 
 (2) Copyright is not infringed by anything done for the purposes of reporting parliamentary or judicial proceedings.
 
-Copyright, Designs and Patents Act 1988, s. 45 (U.K.); 1962, No. 38, ss. 19(4), 20(7)
+Copyright, Designs and Patents Act 1988, s 45 (UK); 1962 No 33 ss 19(4), 20(7)
 
 <a id="DLM345994"></a>
 
@@ -1446,21 +1574,21 @@ Copyright, Designs and Patents Act 1988, s. 45 (U.K.); 1962, No. 38, ss. 19(4), 
 
 (3) Copyright in a work is not infringed by the issue to the public of copies of the report of a Royal commission, commission of inquiry, ministerial inquiry, or statutory inquiry containing the work or material from it.
 
-Copyright, Designs and Patents Act 1988, s. 46 (U.K.)
+Copyright, Designs and Patents Act 1988, s 46 (UK)
 
 <a id="DLM345995"></a>
 
 #### 61 Material open to public inspection or on official register
 
-(1) Subject to any Order in Council made under subsection (4) of this section, where material is open to public inspection or public reference pursuant to a statutory requirement, or is on a statutory register, copyright in the material is not infringed by the copying of the material, by or with the authority of the appropriate person, for a purpose that does not involve the issuing of copies to the public.
+(1) Subject to any Order in Council made under subsection [(4)](#DLM345995) of this section, where material is open to public inspection or public reference pursuant to a statutory requirement, or is on a statutory register, copyright in the material is not infringed by the copying of the material, by or with the authority of the appropriate person, for a purpose that does not involve the issuing of copies to the public.
 
-(2) Subject to any Order in Council made under subsection (4) of this section, where material is open to public inspection or public reference pursuant to a statutory requirement, copyright is not infringed by the copying or issuing to the public of copies of the material, by or with the authority of the appropriate person, for the purpose of enabling the material to be inspected at a more convenient time or place or otherwise facilitating the exercise of any right for the purpose of which the requirement is imposed.
+(2) Subject to any Order in Council made under subsection [(4)](#DLM345995) of this section, where material is open to public inspection or public reference pursuant to a statutory requirement, copyright is not infringed by the copying or issuing to the public of copies of the material, by or with the authority of the appropriate person, for the purpose of enabling the material to be inspected at a more convenient time or place or otherwise facilitating the exercise of any right for the purpose of which the requirement is imposed.
 
-(3) Subject to any Order in Council made under subsection (4) of this section, where material that is open to public inspection or public reference pursuant to a statutory requirement, or that is on a statutory register, contains information about matters of general scientific, technical, commercial, or economic interest, copyright is not infringed by the copying or issuing to the public of copies of the material, by or with the authority of the appropriate person, for the purpose of disseminating that information.
+(3) Subject to any Order in Council made under subsection [(4)](#DLM345995) of this section, where material that is open to public inspection or public reference pursuant to a statutory requirement, or that is on a statutory register, contains information about matters of general scientific, technical, commercial, or economic interest, copyright is not infringed by the copying or issuing to the public of copies of the material, by or with the authority of the appropriate person, for the purpose of disseminating that information.
 
-(4) The Governor-General may from time to time, by Order in Council, provide that all or any of subsections (1) to (3) of this section shall, in such cases as may be specified in the order, apply only to copies marked in such manner as may be so specified.
+(4) The Governor-General may from time to time, by Order in Council, provide that all or any of subsections [(1) to (3)](#DLM345995) of this section shall, in such cases as may be specified in the order, apply only to copies marked in such manner as may be so specified.
 
-(5) The Governor-General may from time to time, by Order in Council, provide that all or any of subsections (1) to (3) of this section apply, to such extent and with such modifications as may be specified in the order, in relation to—
+(5) The Governor-General may from time to time, by Order in Council, provide that all or any of subsections [(1) to (3)](#DLM345995) of this section apply, to such extent and with such modifications as may be specified in the order, in relation to—
 
 - (a) Material made open to public inspection or public reference by—
   - (i) An international organisation specified in the order; or
@@ -1471,13 +1599,13 @@ as those provisions apply in relation to material open to public inspection or p
 
 (6) In this section,—
 
-“Appropriate person” means the person required to make the material open to public inspection or public reference or, as the case may be, the person maintaining the register:
+**Appropriate person** means the person required to make the material open to public inspection or public reference or, as the case may be, the person maintaining the register
 
-“Statutory register” means a register maintained pursuant to a statutory requirement:
+**Statutory register** means a register maintained pursuant to a statutory requirement
 
-“Statutory requirement” means a requirement imposed by a provision of an enactment.
+**Statutory requirement** means a requirement imposed by a provision of an enactment.
 
-Copyright, Designs and Patents Act 1988, ss. 47, 49 (U.K.); 1962, No. 33, s. 61
+Copyright, Designs and Patents Act 1988, ss 47, 49 (UK); 1962 No 33 s 61
 
 <a id="DLM346202"></a>
 
@@ -1486,7 +1614,7 @@ Copyright, Designs and Patents Act 1988, ss. 47, 49 (U.K.); 1962, No. 33, s. 61
 (1) This section applies where—
 
 - (a) A literary, dramatic, musical, or artistic work has, in the course of public business, been communicated to the Crown for any purpose, by or with the licence of the copyright owner; and
-- (b) A document (within the meaning of section 2 of the Official Information Act 1982) recording or embodying the work is owned by, or is in the custody or control of, the Crown.
+- (b) A document (within the meaning of section [2](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)) recording or embodying the work is owned by, or is in the custody or control of, the Crown.
 
 (2) The Crown may, for—
 
@@ -1497,11 +1625,11 @@ copy the work, and issue copies of the work to the public, without infringing co
 
 (3) The Crown may not copy a work, or issue copies of a work to the public, under this section if the work has previously been published otherwise than under this section.
 
-(4) In subsection (1) of this section, the term “public business” includes any activity carried on by the Crown.
+(4) In subsection [(1)](#DLM346202) of this section, the term **public business** includes any activity carried on by the Crown.
 
 (5) This section has effect subject to any agreement to the contrary between the Crown and the copyright owner.
 
-Copyright, Designs and Patents Act 1988, s. 48 (U.K.)
+Copyright, Designs and Patents Act 1988, s 48 (UK)
 
 <a id="DLM346204"></a>
 
@@ -1512,24 +1640,24 @@ Copyright, Designs and Patents Act 1988, s. 48 (U.K.)
 - (a) For the purpose of national security or during a period of emergency; or
 - (b) In the interests of the safety or health of the public or any members of the public.
 
-(2) Where any act is done under subsection (1) of this section, the Crown shall be liable to pay, out of money appropriated by Parliament for the purpose, equitable remuneration to the copyright owner upon such terms as may be agreed upon between the Crown and the copyright owner or, in the absence of agreement, upon such terms as shall be determined by the Tribunal.
+(2) Where any act is done under subsection [(1)](#DLM346204) of this section, the Crown shall be liable to pay, out of money appropriated by Parliament for the purpose, equitable remuneration to the copyright owner upon such terms as may be agreed upon between the Crown and the copyright owner or, in the absence of agreement, upon such terms as shall be determined by the Tribunal.
 
-(3) No act to which subsection (1) of this section applies shall—
+(3) No act to which subsection [(1)](#DLM346204) of this section applies shall—
 
 - (a) Constitute publication of a work; or
 - (b) Affect the term of copyright in a work.
 
-1962, No. 33, s. 53(1), (3), (4)
+1962 No 33 s 53(1), (3), (4)
 
 <a id="DLM346205"></a>
 
 #### 64 Rights of third parties in respect of Crown use
 
-(1) No provision of any assignment or licence in force between the copyright owner and a person other than a government department shall be effective to prevent any act being done in relation to a copyright work, where that act is done under section 63 of this Act.
+(1) No provision of any assignment or licence in force between the copyright owner and a person other than a government department shall be effective to prevent any act being done in relation to a copyright work, where that act is done under section [63](#DLM346204) of this Act.
 
 (2) Where—
 
-- (a) An act is done under section 63 of this Act; and
+- (a) An act is done under section [63](#DLM346204) of this Act; and
 - (b) An exclusive licence is in force in respect of the work in relation to which the act is done,—
 
 the Crown shall be liable to pay, out of money appropriated by Parliament for the purpose, equitable remuneration to the licensee upon such terms as may be agreed between the Crown and the licensee or, in the absence of agreement, upon such terms as shall be determined by the Tribunal.
@@ -1537,21 +1665,21 @@ the Crown shall be liable to pay, out of money appropriated by Parliament for th
 (3) Where—
 
 - (a) A person has a right in relation to a work, by any licence other than an exclusive licence; and
-- (b) A payment is made, in respect of that work, under section 63 of this Act to the copyright owner or under subsection (2) of this section to the exclusive licensee,—
+- (b) A payment is made, in respect of that work, under section [63](#DLM346204) of this Act to the copyright owner or under subsection [(2)](#DLM346205) of this section to the exclusive licensee,—
 
 the person is entitled to recover from the owner or exclusive licensee, as the case may be, such part of any payment as may be agreed between that person and the copyright owner or the exclusive licensee, as the case may be, or, in the absence of agreement, as shall be determined by the Tribunal.
 
-1962, No. 33, s. 54
+1962 No 33 s 54
 
 <a id="DLM346206"></a>
 
 #### 65 Proceedings against the Crown
 
-(1) Where any employee or agent of the Crown infringes copyright in a work, and the infringement is committed with the authority of the Crown, civil proceedings in respect of the infringement shall, subject to this Act, lie against the Crown under the Crown Proceedings Act 1950.
+(1) Where any employee or agent of the Crown infringes copyright in a work, and the infringement is committed with the authority of the Crown, civil proceedings in respect of the infringement shall, subject to this Act, lie against the Crown under the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466).
 
-(2) Nothing in subsection (1) of this section shall affect the rights of the Crown, or any person authorised by a government department, under section 63 of this Act.
+(2) Nothing in subsection [(1)](#DLM346206) of this section shall affect the rights of the Crown, or any person authorised by a government department, under section [63](#DLM346204) of this Act.
 
-1962, No. 33, s. 55(1), (2)
+1962 No 33 s 55(1), (2)
 
 <a id="DLM346207"></a>
 
@@ -1561,9 +1689,9 @@ the person is entitled to recover from the owner or exclusive licensee, as the c
 
 (2) Nothing in this section shall be construed as excluding any defence of statutory authority otherwise available under or pursuant to any enactment.
 
-Copyright, Designs and Patents Act 1988, s. 50 (U.K.)
+Copyright, Designs and Patents Act 1988, s 50 (UK)
 
-### Literary, Dramatic, Musical, or Artistic Works
+### Literary, dramatic, musical, or artistic works
 
 <a id="DLM346209"></a>
 
@@ -1576,19 +1704,19 @@ Copyright, Designs and Patents Act 1988, s. 50 (U.K.)
   - (i) That copyright has expired; or
   - (ii) That the author died 50 years or more before the beginning of the calendar year in which the act is done or the arrangements are made.
 
-(2) Subsection (1)(b)(ii) of this section does not apply in relation to—
+(2) Subsection [(1)(b)(ii)](#DLM346209) of this section does not apply in relation to—
 
-- (a) A work in which Crown copyright exists under section 26 of this Act; or
+- (a) A work in which Crown copyright exists under section [26](#DLM345937) of this Act; or
 - (b) A work—
-  - (i) In which copyright originally vested in an international organisation under section 28 of this Act; and
+  - (i) In which copyright originally vested in an international organisation under section [28](#DLM345941) of this Act; and
   - (ii) In respect of which an order made under that section specifies a copyright period longer than 50 years.
 
 (3) In relation to a work of joint authorship,—
 
-- (a) The reference in subsection (1)(a) of this section to its being possible to ascertain the identity of the author shall be construed as a reference to its being possible to ascertain the identity of any of the authors; and
-- (b) The reference in subsection (1)(b)(ii) of this section to the author having died shall be construed as a reference to all the authors having died.
+- (a) The reference in subsection [(1)(a)](#DLM346209) of this section to its being possible to ascertain the identity of the author shall be construed as a reference to its being possible to ascertain the identity of any of the authors; and
+- (b) The reference in subsection [(1)(b)(ii)](#DLM346209) of this section to the author having died shall be construed as a reference to all the authors having died.
 
-Copyright, Designs and Patents Act 1988, s. 57 (U.K.)
+Copyright, Designs and Patents Act 1988, s 57 (UK)
 
 <a id="DLM346210"></a>
 
@@ -1597,33 +1725,33 @@ Copyright, Designs and Patents Act 1988, s. 57 (U.K.)
 (1) Where a recording of spoken words is made, in writing or otherwise, for the purpose of—
 
 - (a) Reporting current events; or
-- (b) Broadcasting or including in a cable programme service the whole or part or the work,—
+- (b) Broadcasting or including in a cable programme service the whole or part of the work,—
 
-it is not an infringement of copyright in the words as a literary work to use the recording or material taken from it (or to copy the recording, or any such material, and use the copy) for that purpose, if the conditions in subsection (2) of this section are complied with.
+it is not an infringement of copyright in the words as a literary work to use the recording or material taken from it (or to copy the recording, or any such material, and use the copy) for that purpose, if the conditions in subsection [(2)](#DLM346210) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are that—
+(2) The conditions referred to in subsection [(1)](#DLM346210) of this section are that—
 
 - (a) The recording is a direct record of the spoken words and is not taken from a previous recording or from a broadcast or cable programme; and
 - (b) The making of the recording was not prohibited by the speaker and, where copyright already existed in the work, did not infringe copyright; and
 - (c) The use made of the recording or material taken from it is not of a kind prohibited by or on behalf of the speaker or copyright owner before the recording was made; and
 - (d) The use is by or with the authority of a person who is lawfully in possession of the recording.
 
-Copyright, Designs and Patents Act 1988, s. 58 (U.K.)
+Copyright, Designs and Patents Act 1988, s 58 (UK)
 
 <a id="DLM346211"></a>
 
 #### 69 Provision of Braille copies of literary or dramatic works
 
-(1) A body prescribed by regulations made under this Act may, if the conditions contained in subsection (2) of this section are complied with, make copies or adaptations of published literary or dramatic works for the purpose of providing persons who have a print disability with copies that are in Braille or otherwise modified for their special needs, without infringing copyright in those literary or dramatic works.
+(1) A body prescribed by regulations made under this Act may, if the conditions contained in subsection [(2)](#DLM346211) of this section are complied with, make copies or adaptations of published literary or dramatic works for the purpose of providing persons who have a print disability with copies that are in Braille or otherwise modified for their special needs, without infringing copyright in those literary or dramatic works.
 
-(2) The conditions referred to in subsection (1) of this section are—
+(2) The conditions referred to in subsection [(1)](#DLM346211) of this section are—
 
 - (a) That the prescribed body has made reasonable efforts to obtain a copy of the complete work, in Braille or otherwise modified as required by the person or persons to whom it is to be provided, within a reasonable time at an ordinary commercial price, but has been unable to do so; and
 - (b) That the copies are provided only to persons having a print disability; and
 - (c) That, where any body makes a copy or adaptation of a published literary or dramatic work under this section, the body shall, as soon as is reasonably practicable, take all reasonable steps to notify the owner of the copyright in the work of the making of the copy or adaptation; and
 - (d) That, where any person to whom a copy is provided is required to pay for the copy, the payment required is no higher than a sum consisting of the total cost of the production of the copy and a reasonable contribution to the general expenses of the prescribed body.
 
-(3) A body shall not be prescribed for the purposes of subsection (1) of this section if it is established or conducted for profit.
+(3) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346211) of this section if it is established or conducted for profit.
 
 (4) For the purposes of this section, a person has a print disability if he or she—
 
@@ -1637,11 +1765,11 @@ Copyright, Designs and Patents Act 1988, s. 58 (U.K.)
 
 #### 70 Public reading or recitation
 
-(1) The reading in public or recitation in public by one person of a reasonable extract from a published literary or dramatic work shall not be treated as a performance in public for the purposes of section 32(1) of this Act, if that reading or recitation is accompanied by a sufficient acknowledgement.
+(1) The reading in public or recitation in public by one person of a reasonable extract from a published literary or dramatic work shall not be treated as a performance in public for the purposes of section [32(1)](#DLM345947) of this Act, if that reading or recitation is accompanied by a sufficient acknowledgement.
 
-(2) Copyright in a work is not infringed by the making of a sound recording, or the broadcasting or inclusion in a cable programme, of a reading or recitation that pursuant to subsection (1) of this section is not treated as a performance in public, if the recording, broadcast, or cable programme consists mainly of material in relation to which it is not necessary to rely on that subsection.
+(2) Copyright in a work is not infringed by the making of a sound recording, or the broadcasting or inclusion in a cable programme, of a reading or recitation that pursuant to subsection [(1)](#DLM346212) of this section is not treated as a performance in public, if the recording, broadcast, or cable programme consists mainly of material in relation to which it is not necessary to rely on that subsection.
 
-Copyright, Designs and Patents Act 1988, s. 59 (U.K.); 1962, No. 33, s. 19(8)
+Copyright, Designs and Patents Act 1988, s 59 (UK); 1962 No 33 s 19(8)
 
 <a id="DLM346213"></a>
 
@@ -1649,25 +1777,25 @@ Copyright, Designs and Patents Act 1988, s. 59 (U.K.); 1962, No. 33, s. 19(8)
 
 Where an article on a scientific or technical subject is published in a periodical accompanied by an abstract indicating the contents of the article, it is not an infringement of copyright in the abstract, or in the article, to copy the abstract or issue copies of the abstract to the public.
 
-Copyright, Designs and Patents Act 1988, s. 60(1) (U.K.)
+Copyright, Designs and Patents Act 1988, s 60(1) (UK)
 
 <a id="DLM346214"></a>
 
 #### 72 Recordings of folk-songs
 
-(1) A sound recording of a performance of a song may be made for the purpose of including the song in an archive maintained by a body prescribed by regulations made under this Act, without infringing copyright in the words as a literary work or in the accompanying musical work, if the conditions in subsection (2) of this section are complied with.
+(1) A sound recording of a performance of a song may be made for the purpose of including the song in an archive maintained by a body prescribed by regulations made under this Act, without infringing copyright in the words as a literary work or in the accompanying musical work, if the conditions in subsection [(2)](#DLM346214) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are that—
+(2) The conditions referred to in subsection [(1)](#DLM346214) of this section are that—
 
 - (a) The words are unpublished and of unknown authorship at the time the recording is made; and
 - (b) The making of the recording does not infringe any other copyright; and
 - (c) The making of the recording is not prohibited by any performer.
 
-(3) Copies of a sound recording made in reliance on subsection (1) of this section and included in an archive maintained by a body prescribed by regulations made under this Act may, if the condition contained in subsection (4) of this section is complied with, be made and supplied by the archivist without infringing copyright in the recording or the works included in it.
+(3) Copies of a sound recording made in reliance on subsection [(1)](#DLM346214) of this section and included in an archive maintained by a body prescribed by regulations made under this Act may, if the condition contained in subsection [(4)](#DLM346214) of this section is complied with, be made and supplied by the archivist without infringing copyright in the recording or the works included in it.
 
-(4) The condition referred to in subsection (3) of this section is that no person is furnished with more than one copy of the same recording.
+(4) The condition referred to in subsection [(3)](#DLM346214) of this section is that no person is furnished with more than one copy of the same recording.
 
-Copyright, Designs and Patents Act 1988, s. 61 (U.K.)
+Copyright, Designs and Patents Act 1988, s 61 (UK)
 
 <a id="DLM346215"></a>
 
@@ -1686,13 +1814,13 @@ Copyright, Designs and Patents Act 1988, s. 61 (U.K.)
 
 (3) Copyright is not infringed by the issue to the public of copies, or the broadcasting or inclusion in a cable programme, of anything whose making was, under this section, not an infringement of copyright.
 
-Copyright, Designs and Patents Act 1988, s. 62 (U.K.)
+Copyright, Designs and Patents Act 1988, s 62 (UK)
 
 <a id="DLM346216"></a>
 
 #### 74 Special exception from protection of literary or artistic works
 
-(1) The making of any object in 3 dimensions (including, subject to subsection (2) of this section, a copy in 2 dimensions reasonably required for the making of the object) does not infringe copyright in a literary or artistic work, if the work or a copy of it forms part of—
+(1) The making of any object in 3 dimensions (including, subject to subsection [(2)](#DLM346216) of this section, a copy in 2 dimensions reasonably required for the making of the object) does not infringe copyright in a literary or artistic work, if the work or a copy of it forms part of—
 
 - (a) A patent specification that—
   - (i) Is open to public inspection in the New Zealand Patent Office in respect of a New Zealand patent that, for any reason, has ceased to have effect; and
@@ -1701,19 +1829,19 @@ Copyright, Designs and Patents Act 1988, s. 62 (U.K.)
   - (i) Is open to public inspection in the New Zealand Patent Office in respect of a design for which registered protection in New Zealand has ceased; and
   - (ii) Is used for the purpose of making the object.
 
-(2) Subsection (1) of this section does not authorise—
+(2) Subsection [(1)](#DLM346216) of this section does not authorise—
 
 - (a) The making of a copy in 2 dimensions of an artistic work—
-  - (i) To which subsection (1) of this section applies; and
+  - (i) To which subsection [(1)](#DLM346216) of this section applies; and
   - (ii) That is in 2 dimensions,—
 
   where the copy is made directly from that artistic work; or
 
-- (b) The making of a copy of a literary work to which subsection (1) of this section applies, where the copy is made directly from that literary work.
+- (b) The making of a copy of a literary work to which subsection [(1)](#DLM346216) of this section applies, where the copy is made directly from that literary work.
 
-(3) Where a patent that has ceased to have effect is restored by an order made under section 35 of the Patents Act 1953, nothing done pursuant to subsection (1) of this section in the period beginning with the day on which the patent ceased to have effect and ending with the close of the day on which the order is made shall constitute an infringement of copyright in any literary or artistic work or copy of the work forming part of the patent specification.
+(3) Where a patent that has ceased to have effect is restored by an order made under section [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), nothing done pursuant to subsection [(1)](#DLM346216) of this section in the period beginning with the day on which the patent ceased to have effect and ending with the close of the day on which the order is made shall constitute an infringement of copyright in any literary or artistic work or copy of the work forming part of the patent specification.
 
-1962, No. 33, s. 20a; 1985, No. 134, s. 4
+1962 No 33 s 20A; 1985 No 134 s 4
 
 <a id="DLM346217"></a>
 
@@ -1722,22 +1850,22 @@ Copyright, Designs and Patents Act 1988, s. 62 (U.K.)
 (1) The making of—
 
 - (a) Any object in 3 dimensions; or
-- (b) Subject to subsection (3) of this section, a copy in 2 dimensions reasonably required for the making of the object—
+- (b) Subject to subsection [(3)](#DLM346217) of this section, a copy in 2 dimensions reasonably required for the making of the object—
 
 does not infringe copyright in an artistic work if, when the object or copy is made, the artistic work has been applied industrially, in New Zealand or in any other country, by or with the licence of the copyright owner,—
 
 - (c) In the case of a work of artistic craftsmanship, more than 25 years before the object or copy is made:
 - (d) In the case of a sculpture that is a cast or pattern for an object that has a primarily utilitarian function, more than 16 years before the object or copy is made:
-- (e) Subject to subsection (2) of this section, in the case of any other artistic work, more than 16 years before the object or copy is made.
+- (e) Subject to subsection [(2)](#DLM346217) of this section, in the case of any other artistic work, more than 16 years before the object or copy is made.
 
-(2) Subsection (1) of this section does not apply to—
+(2) Subsection [(1)](#DLM346217) of this section does not apply to—
 
 - (a) A sculpture that is not a cast or pattern for an object that has a primarily utilitarian function; or
 - (b) A work of architecture, being a building or a model for a building.
 
-(3) Subsection (1) of this section does not authorise the making of a copy in 2 dimensions of an artistic work that is in 2 dimensions, where the copy is made directly from that artistic work.
+(3) Subsection [(1)](#DLM346217) of this section does not authorise the making of a copy in 2 dimensions of an artistic work that is in 2 dimensions, where the copy is made directly from that artistic work.
 
-(4) For the purposes of subsection (1) of this section, an artistic work is applied industrially if—
+(4) For the purposes of subsection [(1)](#DLM346217) of this section, an artistic work is applied industrially if—
 
 - (a) More than 50 copies in 3 dimensions are made of the work, for the purposes of sale or hire; or
 - (b) The work is copied in 3 dimensions in one or more objects manufactured in lengths, for the purposes of sale or hire; or
@@ -1745,9 +1873,9 @@ does not infringe copyright in an artistic work if, when the object or copy is m
   - (i) More than 50 copies of an object in 3 dimensions for the purpose of sale or hire; or
   - (ii) One or more objects in 3 dimensions manufactured in lengths for the purposes of sale or hire.
 
-(5) For the purposes of subsection (4) of this section, 2 or more copies in 3 dimensions that are of the same general character and intended for use together are a single copy.
+(5) For the purposes of subsection [(4)](#DLM346217) of this section, 2 or more copies in 3 dimensions that are of the same general character and intended for use together are a single copy.
 
-1962, No. 33, s. 20b; 1985, No. 134, s. 5
+1962 No 33 s 20B; 1985 No 134 s 5
 
 <a id="DLM346218"></a>
 
@@ -1755,10 +1883,10 @@ does not infringe copyright in an artistic work if, when the object or copy is m
 
 The copying or adaptation or publication of a literary work or an artistic work does not infringe copyright in that work if that work—
 
-- (a) Relates to a medicine that has been imported by the Crown pursuant to section 32A of the Medicines Act 1981; and
+- (a) Relates to a medicine that has been imported by the Crown pursuant to section [32A](../1981/118-medicines-act-1981.md#DLM55435) of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); and
 - (b) Has been made, copied, published, adapted, or distributed, in an overseas country, by or with the licence of the owner of the copyright in the work in that country.
 
-1962, No. 33, s. 20c; 1990, No. 71, s. 5
+1962 No 33 s 20C; 1990 No 71 s 5
 
 <a id="DLM346219"></a>
 
@@ -1766,7 +1894,7 @@ The copying or adaptation or publication of a literary work or an artistic work 
 
 Where the author of an artistic work is not the copyright owner, he or she does not infringe copyright in that work by copying the work in making another artistic work, if the main design of the earlier work is not repeated or imitated.
 
-Copyright, Designs and Patents Act 1988, s. 64 (U.K.); 1962, No. 33, s. 20(9)
+Copyright, Designs and Patents Act 1988, s 64 (UK); 1962 No 33 s 20(9)
 
 <a id="DLM346220"></a>
 
@@ -1777,15 +1905,15 @@ Anything done for the purposes of reconstructing a building does not infringe co
 - (a) In the building; or
 - (b) In any drawings or plans in accordance with which the building was, by or with the licence of the copyright owner, constructed.
 
-Copyright, Designs and Patents Act 1988, s. 65 (U.K.); 1962, No. 33, s. 20(10)
+Copyright, Designs and Patents Act 1988, s 65 (UK); 1962 No 33 s 20(10)
 
-### Computer Programs, Sound Recordings, and Films
+### Computer programs, sound recordings, and films
 
 <a id="DLM346222"></a>
 
 #### 79 Rental by educational establishments and libraries
 
-Copyright in a work (being a computer program, sound recording, or film) is not infringed by the rental of that work to any person by an educational establishment or a prescribed library within the meaning of section 50 of this Act, where—
+Copyright in a work (being a computer program, sound recording, or film) is not infringed by the rental of that work to any person by an educational establishment or a prescribed library within the meaning of section [50](#DLM345976) of this Act, where—
 
 - (a) The educational establishment or prescribed library does not effect the rental of the work for the purposes of making a profit; and
 - (b) The work that is the subject of the rental has previously been put into circulation with the licence of the copyright owner.
@@ -1794,16 +1922,16 @@ Copyright in a work (being a computer program, sound recording, or film) is not 
 
 #### 80 Back-up copy of computer program
 
-(1) Subject to subsection (3) of this section, copyright in a computer program is not infringed by the making of a copy of the computer program if—
+(1) Subject to subsection [(3)](#DLM346223) of this section, copyright in a computer program is not infringed by the making of a copy of the computer program if—
 
-- (a) The copy is made by or on behalf of the lawful user of the copy of the program (in this section referred to as the “original copy”) from which the first-mentioned copy is made; and
+- (a) The copy is made by or on behalf of the lawful user of the copy of the program (in this section referred to as the **original copy**) from which the first-mentioned copy is made; and
 - (b) The copy is made solely for the purpose of being used by or on behalf of the lawful user of the original copy—
   - (i) Instead of the original copy in order to preserve the original copy for use if the copy is lost, destroyed, or rendered unusable; or
   - (ii) If the original copy is lost, destroyed, or rendered unusable.
 
-(2) If the original copy is lost, destroyed, or rendered unusable, the copy made pursuant to subsection (1) of this section shall be deemed for the purposes of this section to be the original copy.
+(2) If the original copy is lost, destroyed, or rendered unusable, the copy made pursuant to subsection [(1)](#DLM346223) of this section shall be deemed for the purposes of this section to be the original copy.
 
-(3) Subsection (1) of this section does not apply to the making of a copy of a computer program—
+(3) Subsection [(1)](#DLM346223) of this section does not apply to the making of a copy of a computer program—
 
 - (a) From an infringing copy of the computer program; or
 - (b) Contrary to an express direction by or on behalf of the owner of the copyright in the computer program given to the lawful user of the original copy not later than the time when the lawful user of the original copy acquired that original copy.
@@ -1814,23 +1942,23 @@ Copyright in a work (being a computer program, sound recording, or film) is not 
 - (b) A reference to a copy of a computer program is a reference to any object in which the program is reproduced in a material form; and
 - (c) A reference to an express direction, in relation to a copy of a computer program, includes a reference to a clearly legible direction printed on the copy or on a package in which the copy is supplied.
 
-Copyright Act 1968, s. 43a (Aust.)
+Copyright Act 1968, s 43A (Aust)
 
 <a id="DLM346225"></a>
 
-#### 81 Playing of sound recordings for purposes of club, society, etc.
+#### 81 Playing of sound recordings for purposes of club, society, etc
 
-(1) It is not an infringement of copyright in a sound recording to play the sound recording as part of the activities of, or for the benefit of, a club, society, or other organisation, if the conditions contained in subsection (2) of this section are complied with.
+(1) It is not an infringement of copyright in a sound recording to play the sound recording as part of the activities of, or for the benefit of, a club, society, or other organisation, if the conditions contained in subsection [(2)](#DLM346225) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are—
+(2) The conditions referred to in subsection [(1)](#DLM346225) of this section are—
 
 - (a) That the club, society, or organisation is not established or conducted for profit; and
 - (b) That the main objects of the club, society, or organisation are charitable or are otherwise concerned with the advancement of religion, education, or social welfare; and
 - (c) That the proceeds of any charge for admission to the place where the recording is to be heard are applied solely for the purposes of the club, society, or organisation.
 
-Copyright, Designs and Patents Act 1988, s. 67 (U.K.); 1962, No. 33, s. 13(6)
+Copyright, Designs and Patents Act 1988, s 67 (UK); 1962 No 33 s 13(6)
 
-### Broadcasts and Cable Programmes
+### Broadcasts and cable programmes
 
 <a id="DLM346227"></a>
 
@@ -1846,7 +1974,7 @@ The making of a recording of a broadcast or cable programme does not infringe co
 
 (2) A recording that is—
 
-- (a) Made under subsection (1) of this section; and
+- (a) Made under subsection [(1)](#DLM346228) of this section; and
 - (b) Retained for any longer than is reasonably necessary to enable the person who made the recording to prepare and despatch the complaint—
 
 infringes copyright in the broadcast or cable programme recorded and in any work included in the recording, and shall be treated as an infringing copy.
@@ -1859,14 +1987,14 @@ infringes copyright in the broadcast or cable programme recorded and in any work
 
 (2) A recording that is—
 
-- (a) Made under subsection (1) of this section; and
+- (a) Made under subsection [(1)](#DLM346229) of this section; and
 - (b) Retained for any longer than is necessary—
   - (i) To enable the recording to be viewed or listened to at a more convenient time; and
   - (ii) If the person who viewed or listened to the recording wishes to make a complaint, to enable that person to prepare and despatch a complaint, including the recording, to any person or body having responsibility for dealing with complaints about the content of broadcasts or cable programmes or advertising contained in broadcasts or cable programmes—
 
 infringes copyright in the broadcast or cable programme recorded and in any work included in the recording, and shall be treated as an infringing copy.
 
-Copyright, Designs and Patents Act 1988, s. 70 (U.K.); 1962, No. 33, s. 15(4)(a), (b)
+Copyright, Designs and Patents Act 1988, s 70 (UK); 1962 No 33 s 15(4)(a), (b)
 
 <a id="DLM346230"></a>
 
@@ -1878,23 +2006,29 @@ Copyright, Designs and Patents Act 1988, s. 70 (U.K.); 1962, No. 33, s. 15(4)(a)
 - (b) An artistic work; or
 - (c) A sound recording or film.
 
-(2) Where this section applies, the person so authorised may, without the consent of the copyright owner but only if the conditions contained in subsection (3) of this section are complied with, do or authorise the doing of any of the following acts for the purposes of the broadcast or cable programme:
+(2) Where this section applies, the person so authorised may, without the consent of the copyright owner but only if the conditions contained in subsection [(3)](#DLM346230) of this section are complied with, do or authorise the doing of any of the following acts for the purposes of the broadcast or cable programme:
 
 - (a) In the case of a literary, dramatic, or musical work, or an adaptation of such a work, copy the work or adaptation by making a sound recording or film of the work or adaptation:
 - (b) In the case of an artistic work, copy the work by taking a photograph or making a film of the work:
 - (c) In the case of a sound recording or a film, make a copy of the recording or film.
 
-(3) The conditions referred to in subsection (2) of this section are—
+(3) The conditions referred to in subsection [(2)](#DLM346230) of this section are—
 
 - (a) That the recording, film, photograph, or copy is not used for any other purpose; and
-- (b) That the recording, film, photograph, or copy is destroyed within 6 months of being first used for broadcasting the work or, as the case may be, including the work in a cable programme, unless the Minister has authorised the preservation of any recording, film, photograph, or copy in the records of a government department or in the National Archives because of its documentary character or exceptional importance.
+- (b) That the recording, film, photograph, or copy is destroyed within 6 months of being first used for broadcasting the work or, as the case may be, including the work in a cable programme, unless the Minister has authorised the preservation of any recording, film, photograph, or copy in the records of a government department or in Archives New Zealand (Te Rua Mahara o te Kawanatanga) because of its documentary character or exceptional importance.
 
 (4) A recording, film, photograph, or copy made in accordance with this section shall be treated as an infringing copy—
 
-- (a) For the purposes of any use in breach of the condition contained in subsection (3)(a) of this section; and
-- (b) For all purposes after either of the conditions contained in subsection (3) of this section is broken.
+- (a) For the purposes of any use in breach of the condition contained in subsection [(3)(a)](#DLM346230) of this section; and
+- (b) For all purposes after either of the conditions contained in subsection [(3)](#DLM346230) of this section is broken.
 
-Copyright, Designs and Patents Act 1988, s. 68 (U.K.); 1962, No. 33, s. 19(9), (10)
+Copyright, Designs and Patents Act 1988, s 68 (UK); 1962 No 33 s 19(9)-(10)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(b) was amended, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40) by substituting “Archives New Zealand (Te Rua Mahara o te Kawanatanga)” for “the National Archives”.
+
+</details>
 
 <a id="DLM346232"></a>
 
@@ -1910,18 +2044,18 @@ is not infringed by the copying for private and domestic use of the whole or any
 - (c) The taking of a photograph of the image; or
 - (d) The making of a copy of such a photograph.
 
-Copyright, Designs and Patents Act 1988, s. 71 (U.K.); 1962, No. 33, s. 15(4)(a)
+Copyright, Designs and Patents Act 1988, s 71 (UK); 1962 No 33 s 15(4)(a)
 
 <a id="DLM346233"></a>
 
 #### 87 Free public playing or showing of broadcast or cable programme
 
-(1) The playing in public or showing in public of a broadcast (other than a broadcast to which subsections (4) to (7) of this section apply) or cable programme to an audience who have not paid for admission to the place where the broadcast or cable programme is to be heard or seen does not infringe any copyright in—
+(1) The playing in public or showing in public of a broadcast (other than a broadcast to which subsections [(4) to (7)](#DLM346233) of this section apply) or cable programme to an audience who have not paid for admission to the place where the broadcast or cable programme is to be heard or seen does not infringe any copyright in—
 
 - (a) The broadcast or cable programme; or
 - (b) Any sound recording or film included in the broadcast or programme.
 
-(2) For the purposes of subsection (1) of this section, the audience shall be treated as having paid for admission to a place—
+(2) For the purposes of subsection [(1)](#DLM346233) of this section, the audience shall be treated as having paid for admission to a place—
 
 - (a) If they have paid for admission to a place of which that place forms part; or
 - (b) If goods or services are supplied at that place, or a place of which that place forms part,—
@@ -1929,37 +2063,37 @@ Copyright, Designs and Patents Act 1988, s. 71 (U.K.); 1962, No. 33, s. 15(4)(a)
   - (ii) At prices exceeding those usually charged there and that are partly attributable to those facilities; or
 - (c) If the place is a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature and they are persons residing at the hotel, motel, camping ground, or other place.
 
-(3) For the purposes of subsection (1) of this section, the following persons shall not be treated as having paid for admission to a place:
+(3) For the purposes of subsection [(1)](#DLM346233) of this section, the following persons shall not be treated as having paid for admission to a place:
 
-- (a) Persons admitted as residents or inmates of a place (other than a hotel, motel, camping ground, or other place to which subsection (2)(c) of this section applies):
+- (a) Persons admitted as residents or inmates of a place (other than a hotel, motel, camping ground, or other place to which subsection [(2)(c)](#DLM346233) of this section applies):
 - (b) Persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
 
-(4) Subsections (5) to (7) of this section apply in respect of the playing or showing of a broadcast—
+(4) Subsections [(5) to (7)](#DLM346233) of this section apply in respect of the playing or showing of a broadcast—
 
 - (a) That is made for reception in the area in which it is played or shown; and
 - (b) That is not a satellite transmission or an encrypted transmission; and
 - (c) That is shown or played simultaneously upon reception of the transmission of the broadcast.
 
-(5) The playing in public or showing in public of a broadcast to which subsection (4) of this section applies to an audience who have not paid for admission to the place where the broadcast is to be heard or seen does not infringe any copyright in—
+(5) The playing in public or showing in public of a broadcast to which subsection [(4)](#DLM346233) of this section applies to an audience who have not paid for admission to the place where the broadcast is to be heard or seen does not infringe any copyright in—
 
 - (a) The broadcast; or
 - (b) Any sound recording or film included in the broadcast.
 
-(6) For the purposes of subsection (5) of this section, the audience shall be treated as having paid for admission to a place—
+(6) For the purposes of subsection [(5)](#DLM346233) of this section, the audience shall be treated as having paid for admission to a place—
 
 - (a) If they have paid for admission to a place of which that place forms part; or
 - (b) If goods or services are supplied at that place, or a place of which that place forms part,—
   - (i) At prices that are substantially attributable to the facilities afforded for hearing or seeing the broadcast; or
   - (ii) At prices exceeding those usually charged there and that are partly attributable to those facilities.
 
-(7) For the purposes of subsection (5) of this section, the following persons shall not be treated as having paid for admission to a place:
+(7) For the purposes of subsection [(5)](#DLM346233) of this section, the following persons shall not be treated as having paid for admission to a place:
 
 - (a) Persons admitted as residents or inmates of a place (including, without limitation, persons residing in a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature):
 - (b) Persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
 
 (8) Where the making of the broadcast or inclusion of the programme in a cable programme service was an infringement of the copyright in a sound recording or film, the fact that the broadcast or programme was heard or seen in public by the reception of the broadcast or cable programme shall be taken into account in assessing the damages for that infringement.
 
-Copyright, Designs and Patents Act 1988, s. 72 (U.K.)
+Copyright, Designs and Patents Act 1988, s 72 (UK)
 
 <a id="DLM346234"></a>
 
@@ -1977,7 +2111,7 @@ Copyright, Designs and Patents Act 1988, s. 72 (U.K.)
 
 (3) This section does not apply if or to the extent that licences authorising the reception and immediate retransmission of a broadcast and any work included in the broadcast are available to the person providing the cable programme service under a licensing scheme and the person providing the cable programme service knew that fact.
 
-Copyright, Designs and Patents Act 1988, s. 73 (U.K.); 1962, No. 33, s. 60
+Copyright, Designs and Patents Act 1988, s 73 (UK); 1962 No 33 s 60
 
 <a id="DLM346235"></a>
 
@@ -1985,9 +2119,9 @@ Copyright, Designs and Patents Act 1988, s. 73 (U.K.); 1962, No. 33, s. 60
 
 (1) A body prescribed by regulations made under this Act may, for the purpose of providing people who are deaf or hard of hearing, or physically or mentally handicapped in any other way, with copies that are subtitled or otherwise modified for their special needs, make copies of television broadcasts or cable programmes and issue copies to the public, without infringing any copyright in the broadcasts or programmes or works included in those broadcasts or programmes.
 
-(2) A body shall not be prescribed for the purposes of subsection (1) of this section if it is established or conducted for profit.
+(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346235) of this section if it is established or conducted for profit.
 
-Copyright, Designs and Patents Act 1988, s. 74 (U.K.)
+Copyright, Designs and Patents Act 1988, s 74 (UK)
 
 <a id="DLM346236"></a>
 
@@ -1995,9 +2129,9 @@ Copyright, Designs and Patents Act 1988, s. 74 (U.K.)
 
 (1) A recording of a broadcast or cable programme of a class prescribed by regulations made under this Act, or a copy of such a recording, may be made for the purpose of being placed in an archive maintained by a body prescribed by regulations made under this Act, without infringing copyright in the broadcast or programme or in any work included in the broadcast or programme.
 
-(2) A body shall not be prescribed for the purposes of subsection (1) of this section if it is established or conducted for profit.
+(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346236) of this section if it is established or conducted for profit.
 
-Copyright, Designs and Patents Act 1988, s. 75 (U.K.)
+Copyright, Designs and Patents Act 1988, s 75 (UK)
 
 <a id="DLM346237"></a>
 
@@ -2008,9 +2142,9 @@ Copyright, Designs and Patents Act 1988, s. 75 (U.K.)
 - (a) Makes a recording of a broadcast or cable programme, being a broadcast or cable programme that consists wholly or substantially of news or reports or discussions of current events; or
 - (b) Makes a transcript of such a recording—
 
-does not infringe copyright in the broadcast or cable programme or in any work included in the broadcast or cable programme, if the conditions contained in subsection (2) of this section are complied with.
+does not infringe copyright in the broadcast or cable programme or in any work included in the broadcast or cable programme, if the conditions contained in subsection [(2)](#DLM346237) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are—
+(2) The conditions referred to in subsection [(1)](#DLM346237) of this section are—
 
 - (a) That the recording—
   - (i) Is played solely to enable the making of a transcript of it; and
@@ -2023,7 +2157,7 @@ does not infringe copyright in the broadcast or cable programme or in any work i
   - (ii) For the use of that person or in response to a request from another person for a copy of a transcript of the recording; and
 - (d) That the person who made the recording pays equitable remuneration to the copyright owner.
 
-(3) In subsection (2)(d) of this section, the term “equitable remuneration” means a sum agreed by the person who makes the recording and the copyright owner or, in the absence of agreement, a sum determined by the Tribunal on an application under section 168 of this Act.
+(3) In subsection [(2)(d)](#DLM346237) of this section, the term **equitable remuneration** means a sum agreed by the person who makes the recording and the copyright owner or, in the absence of agreement, a sum determined by the Tribunal on an application under section [168](#DLM346803) of this Act.
 
 (4) This section does not apply if or to the extent that licences authorising the recording of broadcasts or cable programmes and the making of transcripts of the recordings are available under a licensing scheme and the person making the recording knew that fact.
 
@@ -2035,9 +2169,9 @@ does not infringe copyright in the broadcast or cable programme or in any work i
 
 An act that under this Act may be done without infringing copyright in a literary, dramatic, or musical work does not, where that work is an adaptation, infringe any copyright in the work from which the adaptation was made.
 
-Copyright, Designs and Patents Act 1988, s. 76 (U.K.)
+Copyright, Designs and Patents Act 1988, s 76 (UK)
 
-### Subsequent Dealings
+### Subsequent dealings
 
 <a id="DLM346242"></a>
 
@@ -2046,55 +2180,55 @@ Copyright, Designs and Patents Act 1988, s. 76 (U.K.)
 (1) Where a copy that would otherwise be an infringing copy—
 
 - (a) Is either—
-  - (i) Made in accordance with any of the provisions of this Act referred to in subsection (2) of this section; or
-  - (ii) Made in accordance with any of the provisions of this Act referred to in subsection (2) of this section and, where the provision in accordance with which the copy is made allows the copy to be dealt with, is dealt with; and
+  - (i) Made in accordance with any of the provisions of this Act referred to in subsection [(2)](#DLM346242) of this section; or
+  - (ii) Made in accordance with any of the provisions of this Act referred to in subsection [(2)](#DLM346242) of this section and, where the provision in accordance with which the copy is made allows the copy to be dealt with, is dealt with; and
 - (b) Is subsequently dealt with,—
 
 it shall be treated as an infringing copy—
 
-- (c) For the purposes of the dealing referred to in paragraph (b) of this subsection, unless that dealing is an authorised dealing; and
-- (d) For the purposes of any dealing that is subsequent to the dealing referred to in paragraph (b) of this subsection, unless the first-mentioned dealing is an authorised dealing.
+- (c) For the purposes of the dealing referred to in paragraph [(b)](#DLM346242) of this subsection, unless that dealing is an authorised dealing; and
+- (d) For the purposes of any dealing that is subsequent to the dealing referred to in paragraph [(b)](#DLM346242) of this subsection, unless the first-mentioned dealing is an authorised dealing.
 
-(2) The provisions referred to in subsection (1) of this section are as follows:
+(2) The provisions referred to in subsection [(1)](#DLM346242) of this section are as follows:
 
-- (a) Section 44 (which relates to copying for educational purposes of literary, dramatic, musical, or artistic works or typographical arrangements):
-- (b) Section 45 (which relates to copying for educational purposes of films and sound recordings):
-- (c) Section 48 (which relates to recording by educational establishments of broadcasts and cable programmes):
-- (d) Section 49 (which relates to things done for the purposes of an examination):
-- (e) Section 51 (which relates to copying by librarians of parts of published works):
-- (f) Section 52 (which relates to copying by librarians of articles in periodicals):
-- (g) Section 53 (which relates to copying by librarians for users of other libraries):
-- (h) Section 55 (which relates to copying by librarians or archivists to replace copies of works):
-- (i) Section 56 (which relates to copying by librarians or archivists of certain unpublished works):
-- (j) Section 58 (which relates to copying by the Parliamentary Library for members of Parliament):
-- (k) Section 69 (which relates to the provision of Braille copies of literary or dramatic works):
-- (l) Section 83 (which relates to recording for the purposes of complaining):
-- (m) Section 84 (which relates to recording for the purposes of time shifting):
-- (n) Section 90 (which relates to recording for archival purposes).
+- (a) Section [44](#DLM345964) (which relates to copying for educational purposes of literary, dramatic, musical, or artistic works or typographical arrangements):
+- (b) Section [45](#DLM345970) (which relates to copying for educational purposes of films and sound recordings):
+- (c) Section [48](#DLM345973) (which relates to recording by educational establishments of broadcasts and cable programmes):
+- (d) Section [49](#DLM345974) (which relates to things done for the purposes of an examination):
+- (e) Section [51](#DLM345983) (which relates to copying by librarians of parts of published works):
+- (f) Section [52](#DLM345984) (which relates to copying by librarians of articles in periodicals):
+- (g) Section [53](#DLM345985) (which relates to copying by librarians for users of other libraries):
+- (h) Section [55](#DLM345988) (which relates to copying by librarians or archivists to replace copies of works):
+- (i) Section [56](#DLM345989) (which relates to copying by librarians or archivists of certain unpublished works):
+- (j) Section [58](#DLM345992) (which relates to copying by the Parliamentary Library for members of Parliament):
+- (k) Section [69](#DLM346211) (which relates to the provision of Braille copies of literary or dramatic works):
+- (l) Section [83](#DLM346228) (which relates to recording for the purposes of complaining):
+- (m) Section [84](#DLM346229) (which relates to recording for the purposes of time shifting):
+- (n) Section [90](#DLM346236) (which relates to recording for archival purposes).
 
-(3) In subsection (1) of this section, the term “dealt with” means—
+(3) In subsection [(1)](#DLM346242) of this section, the term **dealt with** means—
 
 - (a) Sold or let for hire in the course of a business or otherwise; or
 - (b) Offered or exposed for sale or hire in the course of a business.
 
-Copyright, Designs and Patents Act 1988, ss. 32(5), 35(3), 36(5) (U.K.)
+Copyright, Designs and Patents Act 1988, ss 32(5), 35(3), 36(5) (UK)
 
 <a id="DLM346244"></a>
 
-## Part IV Moral Rights
+## Part 4 Moral rights
 
-### Right to be Identified as Author or Director
+### Right to be identified as author or director
 
 <a id="DLM346246"></a>
 
 #### 94 Right to be identified as author or director
 
-(1) Subject to section 97 of this Act,—
+(1) Subject to section [97](#DLM346249) of this Act,—
 
 - (a) The author of a literary, dramatic, musical, or artistic work that is a copyright work has the right to be identified as the author of the work; and
 - (b) The director of a film that is a copyright work has the right to be identified as the director of the work,—
 
-in the circumstances described in this section, but the right is not infringed unless it has been asserted in accordance with section 96 of this Act.
+in the circumstances described in this section, but the right is not infringed unless it has been asserted in accordance with section [96](#DLM346248) of this Act.
 
 (2) The author of a literary work (other than words intended to be sung or spoken with music) or a dramatic work has the right to be identified as the author of the work whenever—
 
@@ -2106,7 +2240,7 @@ in the circumstances described in this section, but the right is not infringed u
 - (a) A literary work (other than words intended to be sung or spoken with music); or
 - (b) A dramatic work—
 
-from which an adaptation is made has the right to be identified as the author of the work from which the adaptation is made whenever any of the events described in subsection (2) of this section occurs in relation to the adaptation of the work.
+from which an adaptation is made has the right to be identified as the author of the work from which the adaptation is made whenever any of the events described in subsection [(2)](#DLM346246) of this section occurs in relation to the adaptation of the work.
 
 (4) The author of a musical work, or a literary work consisting of words intended to be sung or spoken with music, has the right to be identified as the author of the work whenever—
 
@@ -2120,7 +2254,7 @@ from which an adaptation is made has the right to be identified as the author of
 - (a) A musical work; or
 - (b) A literary work consisting of words intended to be sung or spoken with music—
 
-from which an adaptation is made has the right to be identified as the author of the work from which the adaptation is made whenever any of the events described in subsection (4) of this section occurs in relation to the adaptation of the work.
+from which an adaptation is made has the right to be identified as the author of the work from which the adaptation is made whenever any of the events described in subsection [(4)](#DLM346246) of this section occurs in relation to the adaptation of the work.
 
 (6) The author of an artistic work has the right to be identified as the author of the work whenever—
 
@@ -2137,13 +2271,13 @@ from which an adaptation is made has the right to be identified as the author of
 - (a) The film is shown in public, broadcast, or included in a cable programme; or
 - (b) Copies of the film are issued to the public.
 
-Copyright, Designs and Patents Act 1988, s. 77(1)–(6), (9) (U.K.)
+Copyright, Designs and Patents Act 1988, s 77(1)-(6), (9) (UK)
 
 <a id="DLM346247"></a>
 
 #### 95 Content of right to be identified
 
-(1) The right conferred by section 94 of this Act on an author or director is as follows:
+(1) The right conferred by section [94](#DLM346246) of this Act on an author or director is as follows:
 
 - (a) In the case of commercial publication, or the issue to the public of copies of a film or sound recording, to be identified clearly and reasonably prominently—
   - (i) In or on each copy published commercially or issued, as the case may be; or
@@ -2151,15 +2285,15 @@ Copyright, Designs and Patents Act 1988, s. 77(1)–(6), (9) (U.K.)
 - (b) In the case of identification on a building, to be identified by appropriate means visible to persons entering or approaching the building:
 - (c) In any other case, to be identified clearly and reasonably prominently in a manner likely to bring his or her identity to the attention of a person seeing or hearing the performance, exhibition, showing, broadcast, cable programme, graphic work, or photograph.
 
-(2) For the purposes of subsection (1) of this section, if the author or director, in asserting his or her right to be identified, specifies a pseudonym, initials, or some other particular form of identification, that form shall be used, but, in any other case, any reasonable form of identification may be used.
+(2) For the purposes of subsection [(1)](#DLM346247) of this section, if the author or director, in asserting his or her right to be identified, specifies a pseudonym, initials, or some other particular form of identification, that form shall be used, but, in any other case, any reasonable form of identification may be used.
 
-Copyright, Designs and Patents Act 1988, s. 77(7), (8)(U.K.)
+Copyright, Designs and Patents Act 1988, s 77(7)-(8) (UK)
 
 <a id="DLM346248"></a>
 
 #### 96 Right must be asserted
 
-(1) A person does not infringe the right conferred by section 94 of this Act by failing, in the circumstances described in that section, to identify the author as the author of the work or to identify the director as the director of the work, as the case may be, unless the right has been asserted under this section in such a way as to require that person to so identify the author or director.
+(1) A person does not infringe the right conferred by section [94](#DLM346246) of this Act by failing, in the circumstances described in that section, to identify the author as the author of the work or to identify the director as the director of the work, as the case may be, unless the right has been asserted under this section in such a way as to require that person to so identify the author or director.
 
 (2) The right may be asserted generally, or in relation to any specified circumstances,—
 
@@ -2171,22 +2305,22 @@ Copyright, Designs and Patents Act 1988, s. 77(7), (8)(U.K.)
 - (a) By ensuring that when the author or other first owner of copyright parts with possession of the original, or of a copy made by him or her or under his or her direction or control, the author is identified as the author on the original or copy, or on a frame, mount, or other thing to which it is attached; or
 - (b) By including in any licence by which the author or other first owner of copyright authorises the making of copies of the work a statement signed by or on behalf of the author or other first owner of the copyright that the author asserts his or her right to be identified as the author in the event of the public exhibition of a copy made in pursuance of the licence.
 
-(4) The persons bound by an assertion of the right under subsection (2) or subsection (3) of this section are,—
+(4) The persons bound by an assertion of the right under subsection [(2)](#DLM346248) or subsection [(3)](#DLM346248) of this section are,—
 
-- (a) In the case of an assertion under subsection (2)(a) of this section, the assignee and anyone claiming through the assignee, whether or not the person claiming through the assignee has notice of the assertion; and
-- (b) In the case of an assertion under subsection (2)(b) of this section, anyone to whose notice the assertion is brought; and
-- (c) In the case of an assertion under subsection (3)(a) of this section, anyone into whose hands that original or copy comes, whether or not the identification is still present or visible; and
-- (d) In the case of an assertion under subsection (3)(b) of this section, the person to whom the licence is granted and any person into whose hands a copy made in pursuance of the licence comes, whether or not the person has notice of the assertion.
+- (a) In the case of an assertion under subsection [(2)(a)](#DLM346248) of this section, the assignee and anyone claiming through the assignee, whether or not the person claiming through the assignee has notice of the assertion; and
+- (b) In the case of an assertion under subsection [(2)(b)](#DLM346248) of this section, anyone to whose notice the assertion is brought; and
+- (c) In the case of an assertion under subsection [(3)(a)](#DLM346248) of this section, anyone into whose hands that original or copy comes, whether or not the identification is still present or visible; and
+- (d) In the case of an assertion under subsection [(3)(b)](#DLM346248) of this section, the person to whom the licence is granted and any person into whose hands a copy made in pursuance of the licence comes, whether or not the person has notice of the assertion.
 
 (5) In an action for infringement of the right, the court shall, in considering remedies, take into account any delay in asserting the right.
 
-Copyright, Designs and Patents Act 1988, s. 78 (U.K.)
+Copyright, Designs and Patents Act 1988, s 78 (UK)
 
 <a id="DLM346249"></a>
 
 #### 97 Exceptions to right to be identified
 
-(1) The right conferred by section 94 of this Act is subject to the exceptions set out in this section.
+(1) The right conferred by section [94](#DLM346246) of this Act is subject to the exceptions set out in this section.
 
 (2) The right does not apply in relation to—
 
@@ -2196,23 +2330,23 @@ Copyright, Designs and Patents Act 1988, s. 78 (U.K.)
 
 (3) The right is not infringed by an act that, under any of the following provisions of this Act, would not infringe copyright in the work:
 
-- (a) Section 41 (which relates to the incidental copying of a work in an artistic work, sound recording, film, broadcast, or cable programme):
-- (b) Section 42 (which relates to criticism, review, and news reporting):
-- (c) Section 49 (which relates to things done for the purposes of an examination):
-- (d) Section 59 (which relates to parliamentary and judicial proceedings):
-- (e) Section 60 (which relates to Royal commissions and statutory inquiries):
-- (f) Section 67 (which relates to acts permitted on assumptions as to expiry of copyright or death of author in relation to anonymous or pseudonymous works).
+- (a) Section [41](#DLM345960) (which relates to the incidental copying of a work in an artistic work, sound recording, film, broadcast, or cable programme):
+- (b) Section [42](#DLM345961) (which relates to criticism, review, and news reporting):
+- (c) Section [49](#DLM345974) (which relates to things done for the purposes of an examination):
+- (d) Section [59](#DLM345993) (which relates to parliamentary and judicial proceedings):
+- (e) Section [60](#DLM345994) (which relates to Royal commissions and statutory inquiries):
+- (f) Section [67](#DLM346209) (which relates to acts permitted on assumptions as to expiry of copyright or death of author in relation to anonymous or pseudonymous works).
 
 (4) The right does not apply in relation to any work made for the purpose of reporting current events.
 
 (5) The right does not apply in relation to the publication, in—
 
 - (a) A newspaper, magazine, or similar periodical; or
-- (b) An encyclopaedia, dictionary, year-book, or other collective work of reference,—
+- (b) An encyclopedia, dictionary, year-book, or other collective work of reference,—
 
 of a literary, dramatic, musical, or artistic work made for the purposes of such publication or made available with the consent of the author for the purposes of such publication.
 
-(6) The right does not apply to any act done by or with the licence of the copyright owner in relation to a work in which copyright first vested in the author’s employer under section 21(2) of this Act or in the director’s employer under section 5(2)(b) of this Act, if—
+(6) The right does not apply to any act done by or with the licence of the copyright owner in relation to a work in which copyright first vested in the author's employer under section [21(2)](#DLM345930) of this Act or in the director's employer under section [5(2)(b)](#DLM345899) of this Act, if—
 
 - (a) The author or director cannot readily be identified at the time of the act; or
 - (b) In the case of a literary, dramatic, musical, or artistic work—
@@ -2221,8 +2355,8 @@ of a literary, dramatic, musical, or artistic work made for the purposes of such
 
 (7) The right does not apply in relation to—
 
-- (a) A work in which Crown copyright exists under section 26 of this Act; or
-- (b) A work in which copyright first vested in an international organisation under section 28 of this Act,—
+- (a) A work in which Crown copyright exists under section [26](#DLM345937) of this Act; or
+- (b) A work in which copyright first vested in an international organisation under section [28](#DLM345941) of this Act,—
 
 unless the author or director has previously been identified as such in or on published copies of the work.
 
@@ -2236,46 +2370,46 @@ unless the author or director has previously been identified as such in or on pu
 
   if that part is not a substantial part of the film.
 
-Copyright, Designs and Patents Act 1988, s. 79 (U.K.)
+Copyright, Designs and Patents Act 1988, s 79 (UK)
 
-### Right to Object to Derogatory Treatment of Work
+### Right to object to derogatory treatment of work
 
 <a id="DLM346251"></a>
 
 #### 98 Right to object to derogatory treatment of work
 
-(1) For the purposes of this section and section 99 of this Act,—
+(1) For the purposes of this section and section [99](#DLM346253) of this Act,—
 
-- (a) The term “treatment” of a work means any addition to, deletion from, alteration to, or adaptation of the work, other than—
+- (a) The term **treatment** of a work means any addition to, deletion from, alteration to, or adaptation of the work, other than—
   - (i) A translation of a literary or dramatic work; or
   - (ii) An arrangement or transcription of a musical work involving no more than a change of key or register; and
 - (b) The treatment of a work is derogatory if, whether by distortion or mutilation of the work or otherwise, the treatment is prejudicial to the honour or reputation of the author or director;—
 
 and in the following provisions of this section any reference to a derogatory treatment of a work shall be construed accordingly.
 
-(2) Subject to sections 100 and 101 of this Act,—
+(2) Subject to section [100](#DLM346254) and [101](#DLM346255) of this Act,—
 
 - (a) The author of a literary, dramatic, musical, or artistic work that is a copyright work; and
 - (b) The director of a film that is a copyright work—
 
 has the right not to have his or her work subjected to a derogatory treatment.
 
-Copyright, Designs and Patents Act 1988, s. 80(1), (2), (8) (U.K.)
+Copyright, Designs and Patents Act 1988, s 80(1)-(2), (8) (UK)
 
 <a id="DLM346253"></a>
 
 #### 99 Content of right to object to derogatory treatment
 
-(1) In the case of a literary, dramatic, or musical work, the right conferred by section 98(2) of this Act is infringed by a person who—
+(1) In the case of a literary, dramatic, or musical work, the right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who—
 
 - (a) Publishes commercially, performs in public, broadcasts, or includes in a cable programme a derogatory treatment of the work; or
 - (b) Issues to the public copies of—
   - (i) A film or sound recording of; or
   - (ii) A film or sound recording that includes—
 
-  a derogatory treatment of the work.
+a derogatory treatment of the work.
 
-(2) In the case of an artistic work, the right conferred by section 98(2) of this Act is infringed by a person who—
+(2) In the case of an artistic work, the right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who—
 
 - (a) Publishes commercially or exhibits in public a derogatory treatment of the work, or broadcasts or includes in a cable programme a visual image of a derogatory treatment of the work; or
 - (b) Shows in public a film that includes a visual image of a derogatory treatment of the work or issues to the public copies of such a film; or
@@ -2286,9 +2420,9 @@ Copyright, Designs and Patents Act 1988, s. 80(1), (2), (8) (U.K.)
 
   issues to the public copies of a graphic work representing, or of a photograph of, a derogatory treatment of the work.
 
-(3) Subsection (2) of this section does not apply to a work of architecture in the form of a building; but where the author of such a work is identified on the building and it is the subject of derogatory treatment the author has the right to require the identification to be removed.
+(3) Subsection [(2)](#DLM346253) of this section does not apply to a work of architecture in the form of a building; but where the author of such a work is identified on the building and it is the subject of derogatory treatment the author has the right to require the identification to be removed.
 
-(4) In the case of a film, the right conferred by section 98(2) of this Act is infringed by a person who—
+(4) In the case of a film, the right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who—
 
 - (a) Shows in public, broadcasts, or includes in a cable programme a derogatory treatment of the film; or
 - (b) Issues to the public copies of a derogatory treatment of the film; or
@@ -2298,9 +2432,9 @@ Copyright, Designs and Patents Act 1988, s. 80(1), (2), (8) (U.K.)
 
   a derogatory treatment of the film sound-track.
 
-(5) The right conferred by section 98(2) of this Act extends to the treatment of parts of a work resulting from a previous treatment by a person other than the author or director of the work, if those parts are attributed to, or are likely to be regarded as the work of, the author or director.
+(5) The right conferred by section [98(2)](#DLM346251) of this Act extends to the treatment of parts of a work resulting from a previous treatment by a person other than the author or director of the work, if those parts are attributed to, or are likely to be regarded as the work of, the author or director.
 
-(6) The right conferred by section 98(2) of this Act is infringed by a person who, in the course of a business,—
+(6) The right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who, in the course of a business,—
 
 - (a) Possesses; or
 - (b) Sells or lets for hire; or
@@ -2310,17 +2444,17 @@ Copyright, Designs and Patents Act 1988, s. 80(1), (2), (8) (U.K.)
 an object that is, and that the person knows or has reason to believe is, a work or a copy of a work that—
 
 - (e) Has been subjected to derogatory treatment; and
-- (f) Has been, or is likely to be, the subject of any of the acts described in this section in circumstances infringing the right conferred by section 98(2) of this Act.
+- (f) Has been, or is likely to be, the subject of any of the acts described in this section in circumstances infringing the right conferred by section [98(2)](#DLM346251) of this Act.
 
-(7) The right conferred by section 98(2) of this Act is infringed by a person who does an act described in subsection (1) or subsection (2) or subsection (4) or subsection (6) of this section or who authorises another person to do such an act.
+(7) The right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who does an act described in subsection [(1)](#DLM346253) or subsection [(2)](#DLM346253) or subsection [(4)](#DLM346253) or subsection [(6)](#DLM346253) of this section or who authorises another person to do such an act.
 
-Copyright, Designs and Patents Act 1988, ss. 80(3)–(7), 83 (U.K.)
+Copyright, Designs and Patents Act 1988, ss 80(3)-(7), 83 (UK)
 
 <a id="DLM346254"></a>
 
 #### 100 Exceptions to right to object to derogatory treatment of literary, dramatic, musical, or artistic work
 
-(1) The right conferred by section 98(2) of this Act is, in relation to literary, dramatic, musical, or artistic works, subject to the exceptions set out in this section.
+(1) The right conferred by section [98(2)](#DLM346251) of this Act is, in relation to literary, dramatic, musical, or artistic works, subject to the exceptions set out in this section.
 
 (2) The right does not apply to—
 
@@ -2335,9 +2469,9 @@ Copyright, Designs and Patents Act 1988, ss. 80(3)–(7), 83 (U.K.)
 
 of a literary, dramatic, musical, or artistic work made for the purposes of such publication or made available with the consent of the author for the purposes of such publication.
 
-(4) The right does not apply in relation to any subsequent exploitation elsewhere, without any modification of the published version, of a work to which subsection (8) of this section applies.
+(4) The right does not apply in relation to any subsequent exploitation elsewhere, without any modification of the published version, of a work to which subsection [(3)](#DLM346254) of this section applies.
 
-(5) The right is not infringed by an act that, under section 67 of this Act, would not infringe copyright.
+(5) The right is not infringed by an act that, under section [67](#DLM346209) of this Act, would not infringe copyright.
 
 (6) The right does not apply in relation to any work made for the purpose of reporting current events.
 
@@ -2353,16 +2487,16 @@ if,—
 
 (8) The right does not apply to any act done, by or with the licence of the copyright owner, in relation to—
 
-- (a) A work in which copyright first vested in the author’s employer under section 21(2) of this Act; or
-- (b) A work in which Crown copyright exists under section 26 of this Act; or
-- (c) A work in which copyright first vested in an international organisation under section 28 of this Act—
+- (a) A work in which copyright first vested in the author's employer under section [21(2)](#DLM345930) of this Act; or
+- (b) A work in which Crown copyright exists under section [26](#DLM345937) of this Act; or
+- (c) A work in which copyright first vested in an international organisation under section [28](#DLM345941) of this Act—
 
 unless the author—
 
 - (d) Is identified at the time of the act; or
 - (e) Has previously been identified in or on published copies of the work.
 
-(9) Where the right applies under subsection (8) of this section, the right is not infringed if,—
+(9) Where the right applies under subsection [(8)](#DLM346254) of this section, the right is not infringed if,—
 
 - (a) Where the author is identified at the time of the act, there is a clear and reasonably prominent indication, given at the time of the act and appearing with the identification, that the work has been subjected to treatment to which the author has not consented; or
 - (b) Where the author has previously been identified in or on published copies of the work, there is a clear and reasonably prominent indication, given at the time of the act, that the work has been subjected to treatment to which the author has not consented.
@@ -2371,14 +2505,14 @@ unless the author—
 
 #### 101 Exceptions to right to object to derogatory treatment of films
 
-(1) The right conferred by section 98(2) of this Act is, in relation to films, subject to the exceptions set out in this section.
+(1) The right conferred by section [98(2)](#DLM346251) of this Act is, in relation to films, subject to the exceptions set out in this section.
 
 (2) The right does not apply in relation to any film made for the purpose of reporting current events.
 
 (3) The right is not infringed by any act done for the purpose of,—
 
 - (a) In relation to the broadcast of a film,—
-  - (i) Complying with a duty imposed under section 4 of the Broadcasting Act 1989; or
+  - (i) Complying with a duty imposed under section [4](../1989/25-broadcasting-act-1989.md#DLM157413) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364); or
   - (ii) Avoiding the commission of an offence; or
   - (iii) Complying with a duty imposed by or under any enactment; or
 - (b) In relation to the inclusion of a film in a cable programme service,—
@@ -2386,23 +2520,23 @@ unless the author—
   - (ii) Avoiding the commission of an offence; or
   - (iii) Complying with a duty imposed by or under any enactment—
 
-if —
+if,—
 
 - (c) Where the director is identified at the time of the act, there is a clear and reasonably prominent indication, given at the time of the act and appearing with the identification, that the film has been subjected to treatment to which the director has not consented; or
 - (d) Where the director has previously been identified in or on published copies of the work, there is a clear and reasonably prominent indication, given at the time of the act, that the film has been subjected to treatment to which the director has not consented.
 
 (4) The right does not apply to any act done, by or with the licence of the copyright owner, in relation to—
 
-- (a) A film in which copyright first vested in the director’s employer under section 5(2)(b) of this Act; or
-- (b) A film in which Crown copyright exists under section 26 of this Act; or
-- (c) A film in which copyright first vested in an international organisation under section 28 of this Act—
+- (a) A film in which copyright first vested in the director's employer under section [5(2)(b)](#DLM345899) of this Act; or
+- (b) A film in which Crown copyright exists under section [26](#DLM345937) of this Act; or
+- (c) A film in which copyright first vested in an international organisation under section [28](#DLM345941) of this Act—
 
 unless the director—
 
 - (d) Is identified at the time of the act; or
 - (e) Has previously been identified in or on published copies of the film.
 
-(5) Where the right applies under subsection (4) of this section, the right is not infringed if,—
+(5) Where the right applies under subsection [(4)](#DLM346255) of this section, the right is not infringed if,—
 
 - (a) Where the director is identified at the time of the act, there is a clear and reasonably prominent indication, given at the time of the act and appearing with the identification, that the film has been subjected to treatment to which the director has not consented; or
 - (b) Where the director has previously been identified in or on published copies of the work, there is a clear and reasonably prominent indication, given at the time of the act, that the film has been subjected to treatment to which the director has not consented.
@@ -2415,28 +2549,28 @@ unless the director—
 - (b) Broadcasts or transmits the film in separate parts because of its length; or
 - (c) Uses a clip of a film in an advertisement for the showing of a film.
 
-Copyright, Designs and Patents Act 1988, ss. 81, 82 (U.K.)
+Copyright, Designs and Patents Act 1988, ss 81, 82 (UK)
 
-### False Attribution
+### False attribution
 
 <a id="DLM346257"></a>
 
 #### 102 False attribution of identity of author or director
 
-(1) In this section, the term “attribution”, in relation to a literary, dramatic, musical, or artistic work or a film, means an express or implied statement as to the identity of the author of the work or the director of the film.
+(1) In this section, the term **attribution**, in relation to a literary, dramatic, musical, or artistic work or a film, means an express or implied statement as to the identity of the author of the work or the director of the film.
 
 (2) A person has the right—
 
 - (a) Not to have a literary, dramatic, musical, or artistic work falsely attributed to him or her as author; and
 - (b) Not to have a film falsely attributed to him or her as director.
 
-(3) The right conferred by subsection (2) of this section is infringed by a person who—
+(3) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by a person who—
 
 - (a) Issues to the public copies of—
   - (i) A literary, dramatic, musical, or artistic work; or
   - (ii) A film—
 
-in or on which there is a false attribution; or
+  in or on which there is a false attribution; or
 
 - (b) Exhibits in public—
   - (i) An artistic work; or
@@ -2446,7 +2580,7 @@ in or on which there is a false attribution; or
 
 knowing, or having reason to believe, that the attribution is false.
 
-(4) The right conferred by subsection (2) of this section is infringed by a person who,—
+(4) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by a person who,—
 
 - (a) In the case of a literary, dramatic, or musical work,—
   - (i) Performs the work in public; or
@@ -2462,16 +2596,16 @@ knowing, or having reason to believe, that the attribution is false.
 
   accompanied by a false attribution,—
 
-  knowing, or having reason to believe, that the attribution is false.
+knowing, or having reason to believe, that the attribution is false.
 
-(5) The right conferred by subsection (2) of this section is infringed by—
+(5) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by—
 
 - (a) The issue to the public; or
 - (b) The public display—
 
-of material containing a false attribution in connection with any of the acts referred to in subsection (3) or subsection (4) of this section.
+of material containing a false attribution in connection with any of the acts referred to in subsection [(3)](#DLM346257) or subsection [(4)](#DLM346257) of this section.
 
-(6) The right conferred by subsection (2) of this section is infringed by a person who, in the course of a business,—
+(6) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by a person who, in the course of a business,—
 
 - (a) Possesses a copy of—
   - (i) A literary, dramatic, musical, or artistic work; or
@@ -2490,45 +2624,45 @@ of material containing a false attribution in connection with any of the acts re
 
 knowing, or having reason to believe, that there is such an attribution and that the attribution is false.
 
-(7) The right conferred by subsection (2) of this section is infringed by a person who does an act described in this section or who authorises another person to do such an act.
+(7) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by a person who does an act described in this section or who authorises another person to do such an act.
 
-Copyright, Designs and Patents Act 1988, s. 84(1)–(5), (7) (U.K.); 1962, No. 88, s. 62(1), (2)
+Copyright, Designs and Patents Act 1988, s 84(1)-(5), (7) (UK); 1962 No 33 s 62(1), (2)
 
 <a id="DLM346259"></a>
 
 #### 103 False representation as to literary, dramatic, or musical work
 
-(1) In this section, the term “representation”, in relation to a literary, dramatic, or musical work, means an express or implied statement as to the work being an adaptation of a work by a particular author.
+(1) In this section, the term **representation**, in relation to a literary, dramatic, or musical work, means an express or implied statement as to the work being an adaptation of a work by a particular author.
 
 (2) A person has the right not to have a literary, dramatic, or musical work falsely represented as being an adaptation of a work of which the person is the author.
 
-(3) The right conferred by subsection (2) of this section is infringed by a person who issues to the public copies of a literary, dramatic, or musical work in or on which there is a false representation, knowing or having reason to believe that the representation is false.
+(3) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who issues to the public copies of a literary, dramatic, or musical work in or on which there is a false representation, knowing or having reason to believe that the representation is false.
 
-(4) The right conferred by subsection (2) of this section is infringed by a person who performs in public, broadcasts, or includes in a cable programme a literary, dramatic, or musical work, accompanied by a false representation, knowing or having reason to believe that the representation is false.
+(4) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who performs in public, broadcasts, or includes in a cable programme a literary, dramatic, or musical work, accompanied by a false representation, knowing or having reason to believe that the representation is false.
 
-(5) The right conferred by subsection (2) of this section is infringed by—
+(5) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by—
 
 - (a) The issue to the public; or
 - (b) The public display—
 
-of material containing a false representation in connection with any of the acts mentioned in subsection (8) or subsection (4) of this section.
+of material containing a false representation in connection with any of the acts mentioned in subsection [(3)](#DLM346259) or subsection [(4)](#DLM346259) of this section.
 
-(6) The right conferred by subsection (2) of this section is infringed by a person who, in the course of a business,—
+(6) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who, in the course of a business,—
 
 - (a) Possesses a copy of a literary, dramatic, or musical work in or on which there is a false representation; or
 - (b) Sells or lets for hire, offers or exposes for sale or hire, distributes, or exhibits in public a copy of a literary, dramatic, or musical work in or on which there is a false representation,—
 
 knowing, or having reason to believe, that there is such a representation and that the representation is false.
 
-(7) The right conferred by subsection (2) of this section is infringed by a person who does an act described in this section or who authorises another person to do such an act.
+(7) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who does an act described in this section or who authorises another person to do such an act.
 
-Copyright, Designs and Patents Act 1988, s. 84(8)(a) (U.K.); 1962, No. 83, s. 62(3)
+Copyright, Designs and Patents Act 1988, s 84(8)(a) (UK); 1962 No 33 s 62(3)
 
 <a id="DLM346261"></a>
 
 #### 104 False representations as to artistic work
 
-(1) In this section, the term “representation” means an express or implied statement as to a matter referred to in paragraph (a) or paragraph (b) or paragraph (c) of subsection (2) of this section.
+(1) In this section, the term **representation** means an express or implied statement as to a matter referred to in paragraph [(a)](#DLM346261) or paragraph [(b)](#DLM346261) or paragraph [(c)](#DLM346261) of subsection (2) of this section.
 
 (2) The author of an artistic work has the right—
 
@@ -2536,16 +2670,16 @@ Copyright, Designs and Patents Act 1988, s. 84(8)(a) (U.K.); 1962, No. 83, s. 62
 - (b) Not to have a copy of a work that has been altered after the author parted with possession of the work falsely represented as a copy of an unaltered work of the author; and
 - (c) Not to have a copy of an artistic work falsely represented as being a copy made by the author of the artistic work.
 
-(3) The right conferred by subsection (2) of this section is infringed by a person who exhibits in public an artistic work, or a copy of an artistic work, as the case may be, in or on which there is a false representation, knowing or having reason to believe that the representation is false.
+(3) The right conferred by subsection [(2)](#DLM346261) of this section is infringed by a person who exhibits in public an artistic work, or a copy of an artistic work, as the case may be, in or on which there is a false representation, knowing or having reason to believe that the representation is false.
 
-(4) The right conferred by subsection (2) of this section is infringed by—
+(4) The right conferred by subsection [(2)](#DLM346261) of this section is infringed by—
 
 - (a) The issue to the public; or
 - (b) The public display—
 
-of material containing a false representation in connection with any act referred to in subsection (3) of this section.
+of material containing a false representation in connection with any act referred to in subsection [(3)](#DLM346261) of this section.
 
-(5) The right conferred by subsection (2) of this section is infringed by a person who, in the course of a business,—
+(5) The right conferred by subsection [(2)](#DLM346261) of this section is infringed by a person who, in the course of a business,—
 
 - (a) Possesses an artistic work or a copy of an artistic work, as the case may be, in or on which there is a false representation or when there is a false representation in or on the work or copy; or
 - (b) Sells or lets for hire, offers or exposes for sale or hire, distributes, or exhibits in public an artistic work or a copy of an artistic work, as the case may be, in or on which there is a false representation or when there is a false representation in or on the work or copy,—
@@ -2554,9 +2688,9 @@ knowing or having reason to believe there is such a representation and that the 
 
 (6) The right conferred by subsection (2) of this section is infringed by a person who does an act described in this section or who authorises another person to do such an act.
 
-Copyright, Designs and Patents Act 1988, s. 84(6), (8)(b)(U.K.); 1962, No. 33, s. 62(4), (6)
+Copyright, Designs and Patents Act 1988, s 84(6), (8)(b) (UK); 1962 No 33 s 62(4), (6)
 
-### Right to Privacy of Certain Photographs and Films
+### Right to privacy of certain photographs and films
 
 <a id="DLM346264"></a>
 
@@ -2568,21 +2702,21 @@ Copyright, Designs and Patents Act 1988, s. 84(6), (8)(b)(U.K.); 1962, No. 33, s
 - (b) Not to have the work exhibited or shown in public; and
 - (c) Not to have the work broadcast or included in a cable programme.
 
-(2) Subject to subsection (3) of this section, the right conferred by subsection (1) of this section is infringed by a person who does an act of the kind described in paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) of this section.
+(2) Subject to subsection [(3)](#DLM346264) of this section, the right conferred by subsection [(1)](#DLM346264) of this section is infringed by a person who does an act of the kind described in paragraph [(a)](#DLM346264) or paragraph [(b)](#DLM346264) or paragraph [(c)](#DLM346264) of subsection (1) of this section.
 
-(3) The right conferred by subsection (1) of this section is not infringed by an act that, under any of the following provisions of this Act, would not infringe copyright in the work:
+(3) The right conferred by subsection [(1)](#DLM346264) of this section is not infringed by an act that, under any of the following provisions of this Act, would not infringe copyright in the work:
 
-- (a) Section 41 (which relates to the incidental copying of a work in an artistic work, film, broadcast or cable programme):
-- (b) Section 59 (which relates to parliamentary and judicial proceedings):
-- (c) Section 60 (which relates to Royal commissions and statutory inquiries):
-- (d) Section 66 (which relates to acts done under statutory authority):
-- (e) Section 67 (which relates to acts permitted on assumptions as to expiry of copyright or death of the author in relation to anonymous or pseudonymous works).
+- (a) Section [41](#DLM345960) (which relates to the incidental copying of a work in an artistic work, film, broadcast or cable programme):
+- (b) Section [59](#DLM345993) (which relates to parliamentary and judicial proceedings):
+- (c) Section [60](#DLM345994) (which relates to Royal commissions and statutory inquiries):
+- (d) Section [66](#DLM346207) (which relates to acts done under statutory authority):
+- (e) Section [67](#DLM346209) (which relates to acts permitted on assumptions as to expiry of copyright or death of the author in relation to anonymous or pseudonymous works).
 
-(4) The right conferred by subsection (1) of this section is infringed by a person who does an act described in subsection (2) of this section or who authorises another person to do such an act.
+(4) The right conferred by subsection [(1)](#DLM346264) of this section is infringed by a person who does an act described in subsection [(2)](#DLM346264) of this section or who authorises another person to do such an act.
 
-Copyright, Designs and Patents Act 1988, s. 85 (U.K.)
+Copyright, Designs and Patents Act 1988, s 85 (UK)
 
-### Supplementary Provisions
+### Supplementary provisions
 
 <a id="DLM346266"></a>
 
@@ -2590,17 +2724,17 @@ Copyright, Designs and Patents Act 1988, s. 85 (U.K.)
 
 (1) The rights conferred by the following provisions of this Act expire when the copyright in any work that is the subject of the right expires:
 
-- (a) Section 94 (which relates to the right to be identified as author or director):
-- (b) Section 98 (which relates to the right to object to derogatory treatment of a work):
-- (c) Section 105 (which relates to the right to privacy of certain photographs and films).
+- (a) Section [94](#DLM346246) (which relates to the right to be identified as author or director):
+- (b) Section [98](#DLM346251) (which relates to the right to object to derogatory treatment of a work):
+- (c) Section [105](#DLM346264) (which relates to the right to privacy of certain photographs and films).
 
 (2) The rights conferred by the following provisions of this Act expire at the end of the period of 20 years from the end of the calendar year in which the person who is entitled to the right dies:
 
-- (a) Section 102 (which relates to false attribution of the identity of an author or director):
-- (b) Section 103 (which relates to a false representation as to literary, dramatic, or musical works):
-- (c) Section 104 (which relates to false representations as to artistic works).
+- (a) Section [102](#DLM346257) (which relates to false attribution of the identity of an author or director):
+- (b) Section [103](#DLM346259) (which relates to a false representation as to literary, dramatic, or musical works):
+- (c) Section [104](#DLM346261) (which relates to false representations as to artistic works).
 
-Copyright, Designs and Patents Act 1988, s. 86 (U.K.); 1962, No. 33, s. 62(5)
+Copyright, Designs and Patents Act 1988, s 86 (UK); 1962 No 33 s 62(5)
 
 <a id="DLM346267"></a>
 
@@ -2610,14 +2744,14 @@ Copyright, Designs and Patents Act 1988, s. 86 (U.K.); 1962, No. 33, s. 62(5)
 
 (2) Any of the rights conferred by this Part of this Act may be waived by instrument in writing signed by the person waiving the right.
 
-(3) A waiver given pursuant to subsection (2) of this section—
+(3) A waiver given pursuant to subsection [(2)](#DLM346267) of this section—
 
 - (a) May relate to a specific work, or to works of a specified description that are in existence, in progress, or about to be commenced; and
 - (b) Shall state the rights to which the waiver relates; and
 - (c) May be expressed to be subject to revocation; and
 - (d) If made in favour of the owner or prospective owner of the copyright in the work or works to which the waiver relates, shall be presumed to extend to his or her licensees and successors in title unless a contrary intention is expressed.
 
-Copyright, Designs and Patents Act 1988, s. 87 (U.K.)
+Copyright, Designs and Patents Act 1988, s 87 (UK)
 
 <a id="DLM346268"></a>
 
@@ -2625,29 +2759,29 @@ Copyright, Designs and Patents Act 1988, s. 87 (U.K.)
 
 (1) This section does not apply to a film.
 
-(2) A consent or waiver under section 107 of this Act by one joint author does not affect the rights of the other joint authors.
+(2) A consent or waiver under section [107](#DLM346267) of this Act by one joint author does not affect the rights of the other joint authors.
 
-(3) The right conferred by section 94 of this Act is, in the case of a work of joint authorship, a right of each joint author to be identified as a joint author, and must be asserted in accordance with section 96 of this Act by each joint author in relation to himself or herself.
+(3) The right conferred by section [94](#DLM346246) of this Act is, in the case of a work of joint authorship, a right of each joint author to be identified as a joint author, and must be asserted in accordance with section [96](#DLM346248) of this Act by each joint author in relation to himself or herself.
 
-(4) The right conferred by section 98 of this Act is, in the case of a work of joint authorship, a right of each joint author.
+(4) The right conferred by section [98](#DLM346251) of this Act is, in the case of a work of joint authorship, a right of each joint author.
 
-(5) The right conferred by section 102 of this Act is infringed, in the circumstances described in that section,—
+(5) The right conferred by section [102](#DLM346257) of this Act is infringed, in the circumstances described in that section,—
 
 - (a) By any false statement as to the authorship of a work of joint authorship; and
 - (b) By the false attribution of joint authorship in relation to a work of sole authorship;—
 
 and such a false attribution infringes the right of every person to whom authorship of any description is, whether rightly or wrongly, attributed.
 
-(6) The right conferred by section 103 of this Act is infringed, in the circumstances described in that section, by any false representation as to an adaptation of a work of joint authorship, and such a false representation infringes the right of each joint author.
+(6) The right conferred by section [103](#DLM346259) of this Act is infringed, in the circumstances described in that section, by any false representation as to an adaptation of a work of joint authorship, and such a false representation infringes the right of each joint author.
 
-(7) The right conferred by section 104 of this Act is infringed, in the circumstances described in that section, by any false representation as to a matter referred to in paragraph (a) or paragraph (b) or paragraph (c) of subsection (2) of that section, and such a false representation infringes the right of each joint author.
+(7) The right conferred by section [104](#DLM346261) of this Act is infringed, in the circumstances described in that section, by any false representation as to a matter referred to in paragraph [(a)](#DLM346261) or paragraph [(b)](#DLM346261) or paragraph [(c)](#DLM346261) of subsection (2) of that section, and such a false representation infringes the right of each joint author.
 
-(8) The right conferred by section 105 of this Act is, in the case of a photograph made in pursuance of a joint commission, a right of each person who commissioned the taking of the photograph, so that—
+(8) The right conferred by section [105](#DLM346264) of this Act is, in the case of a photograph made in pursuance of a joint commission, a right of each person who commissioned the taking of the photograph, so that—
 
 - (a) The right of each person is satisfied if he or she consents to the act in question; and
-- (b) A waiver under section 107 of this Act by one person does not affect the rights of the other persons.
+- (b) A waiver under section [107](#DLM346267) of this Act by one person does not affect the rights of the other persons.
 
-Copyright, Designs and Patents Act 1988, s. 88(1)–(4), (6) (U.K.)
+Copyright, Designs and Patents Act 1988, s 88(1)-(4), (6) (UK)
 
 <a id="DLM346269"></a>
 
@@ -2655,50 +2789,50 @@ Copyright, Designs and Patents Act 1988, s. 88(1)–(4), (6) (U.K.)
 
 (1) Where a film was, or is alleged to have been, jointly directed,—
 
-- (a) A consent or waiver under section 107 of this Act by one joint director does not affect the rights of the other joint directors; and
-- (b) The right conferred by section 94 of this Act is a right of each joint director to be identified as a joint director, and must be asserted in accordance with section 96 of this Act by each joint director in relation to himself or herself; and
-- (c) The right conferred by section 98 of this Act is a right of each joint director; and
-- (d) The right conferred by section 102 of this Act is infringed, in the circumstances described in that section,—
+- (a) A consent or waiver under section [107](#DLM346267) of this Act by one joint director does not affect the rights of the other joint directors; and
+- (b) The right conferred by section [94](#DLM346246) of this Act is a right of each joint director to be identified as a joint director, and must be asserted in accordance with section [96](#DLM346248) of this Act by each joint director in relation to himself or herself; and
+- (c) The right conferred by section [98](#DLM346251) of this Act is a right of each joint director; and
+- (d) The right conferred by section [102](#DLM346257) of this Act is infringed, in the circumstances described in that section,—
   - (i) By any false statement as to the directorship of the film; or
   - (ii) By the false attribution of joint directorship in relation to a film of sole directorship;—
 
   and such a false attribution infringes the right of every person to whom directorship of any description is, whether rightly or wrongly, attributed.
 
-(2) For the purposes of subsection (1) of this section, a film is jointly directed if the film is made by the collaboration of 2 or more directors and the contribution of each director is not distinct from that of the other director or directors.
+(2) For the purposes of subsection [(1)](#DLM346269) of this section, a film is jointly directed if the film is made by the collaboration of 2 or more directors and the contribution of each director is not distinct from that of the other director or directors.
 
-(3) The right conferred by section 105 of this Act is, in the case of a film made in pursuance of a joint commission, a right of each person who commissioned the making of the film, so that—
+(3) The right conferred by section [105](#DLM346264) of this Act is, in the case of a film made in pursuance of a joint commission, a right of each person who commissioned the making of the film, so that—
 
 - (a) The right of each person is satisfied if he or she consents to the act in question; and
-- (b) A waiver under section 107 of this Act by one person does not affect the rights of the other persons.
+- (b) A waiver under section [107](#DLM346267) of this Act by one person does not affect the rights of the other persons.
 
-Copyright, Designs and Patents Act 1988, s. 88(5) (U.K.)
+Copyright, Designs and Patents Act 1988, s 88(5) (UK)
 
 <a id="DLM346270"></a>
 
 #### 110 Application of provisions to parts of works
 
-(1) The rights conferred by section 94 or section 105 of this Act apply in relation to the whole or any substantial part of a work.
+(1) The rights conferred by section [94](#DLM346246) or section [105](#DLM346264) of this Act apply in relation to the whole or any substantial part of a work.
 
 (2) The rights conferred by the following provisions of this Act apply in relation to the whole or any part of a work:
 
-- (a) Section 98 (which relates to the right to object to derogatory treatment of a work):
-- (b) Section 102 (which relates to false attribution of the identity of an author or director):
-- (c) Section 103 (which relates to a false representation as to literary, dramatic, or musical works):
-- (d) Section 104 (which relates to false representations as to artistic works).
+- (a) Section [98](#DLM346251) (which relates to the right to object to derogatory treatment of a work):
+- (b) Section [102](#DLM346257) (which relates to false attribution of the identity of an author or director):
+- (c) Section [103](#DLM346259) (which relates to a false representation as to literary, dramatic, or musical works):
+- (d) Section [104](#DLM346261) (which relates to false representations as to artistic works).
 
-Copyright, Designs and Patents Act 1988, s. 89 (U.K.)
+Copyright, Designs and Patents Act 1988, s 89 (UK)
 
 <a id="DLM346271"></a>
 
-## Part V Dealing with Rights in Copyright Works
+## Part 5 Dealing with rights in copyright works
 
-### Licences to Deal with Copyright Works
+### Licences to deal with copyright works
 
 <a id="DLM346273"></a>
 
 #### 111 Licences
 
-(1) A licence granted by a copyright owner is binding on every successor in title to that person’s interest in the copyright, except a purchaser in good faith for valuable consideration and without notice (actual or constructive) of the licence or a person deriving title from such a purchaser; and references in this Act to doing anything—
+(1) A licence granted by a copyright owner is binding on every successor in title to that person's interest in the copyright, except a purchaser in good faith for valuable consideration and without notice (actual or constructive) of the licence or a person deriving title from such a purchaser; and references in this Act to doing anything—
 
 - (a) With, or without, the licence of the copyright owner; or
 - (b) Other than pursuant to a copyright licence—
@@ -2707,7 +2841,7 @@ shall be construed accordingly.
 
 (2) The licensee under an exclusive licence has the same rights against a successor in title who is bound by the licence as that licensee has against the copyright owner.
 
-Copyright, Designs and Patents Act 1988, s. 90(4), 92(2) (U.K.); 1962, No. 33, s. 56(4)
+Copyright, Designs and Patents Act 1988, s 90(4), 92(2) (UK); 1962 No 33 s 56(4)
 
 <a id="DLM346274"></a>
 
@@ -2734,9 +2868,9 @@ the court may award damages sufficient to recompense the person threatened or th
 
 (3) The provisions of this section shall have effect notwithstanding any provision to the contrary in any licence, and shall extend to all licences whether granted before or after the commencement of this Act.
 
-1962, No. 33, s. 63
+1962 No 33 s 63
 
-### Transmission of Copyright
+### Transmission of copyright
 
 <a id="DLM346276"></a>
 
@@ -2753,7 +2887,7 @@ the court may award damages sufficient to recompense the person threatened or th
 - (a) To one or more, but not all, of the things the copyright owner has the exclusive right to do:
 - (b) To part, but not the whole, of the period for which the copyright is to exist.
 
-Copyright, Designs and Patents Act 1988, s. 90(1), (2) (U.K.); 1962, No. 33, s. 56(1), (2)
+Copyright, Designs and Patents Act 1988, s 90(1), (2) (UK); 1962 No 33 s 56(1), (2)
 
 <a id="DLM346277"></a>
 
@@ -2761,7 +2895,7 @@ Copyright, Designs and Patents Act 1988, s. 90(1), (2) (U.K.); 1962, No. 33, s. 
 
 An assignment of copyright is not effective unless it is in writing signed by or on behalf of the assignor.
 
-Copyright, Designs and Patents Act 1988, s. 90(3) (U.K.); 1962, No. 33, s. 56(3)
+Copyright Designs and Patents Act 1988, s 90(3) (UK); 1962 No 33 s 56(3)
 
 <a id="DLM346278"></a>
 
@@ -2772,26 +2906,26 @@ Where under a bequest (whether specific or general) a person is entitled, benefi
 - (a) An original document or other material thing recording or embodying a literary, dramatic, musical, or artistic work that was not published before the death of the testator; or
 - (b) An original material thing containing a sound recording or film that was not published before the death of the testator,—
 
-the bequest shall, unless a contrary intention is indicated in the testator’s will or a codicil to that will, be construed as including the copyright in the work in so far as the testator was the copyright owner immediately before his or her death.
+the bequest shall, unless a contrary intention is indicated in the testator's will or a codicil to that will, be construed as including the copyright in the work in so far as the testator was the copyright owner immediately before his or her death.
 
-Copyright, Designs and Patents Act 1988, s. 93 (U.K.); 1962, No. 33, s. 59
+Copyright, Designs and Patents Act 1988, s 93 (UK); 1962 No 33 s 59
 
 <a id="DLM346279"></a>
 
 #### 116 Future copyright
 
-(1) Future copyright shall be capable of being assigned, wholly or partially, in the same manner and in all respects as if the copyright were then in existence, and on coming into existence the copyright shall vest in the assignee or the assignee’s successor in title accordingly.
+(1) Future copyright shall be capable of being assigned, wholly or partially, in the same manner and in all respects as if the copyright were then in existence, and on coming into existence the copyright shall vest in the assignee or the assignee's successor in title accordingly.
 
-(2) Sections 111(1), 113(2), and 114 of this Act apply to future copyright in the same manner as they apply to existing copyright.
+(2) Sections [111(1)](#DLM346273), [113(2)](#DLM346276), and [114](#DLM346277) of this Act apply to future copyright in the same manner as they apply to existing copyright.
 
-(3) A licence granted by a person to whom future copyright has been assigned is binding on every successor in title to that person’s interest in the copyright, except a purchaser in good faith for valuable consideration and without notice (actual or constructive) of the licence or a person deriving title from such a purchaser; and references in this Act to doing anything—
+(3) A licence granted by a person to whom future copyright has been assigned is binding on every successor in title to that person's interest in the copyright, except a purchaser in good faith for valuable consideration and without notice (actual or constructive) of the licence or a person deriving title from such a purchaser; and references in this Act to doing anything—
 
 - (a) With, or without, the licence of the copyright owner; or
 - (b) Other than pursuant to a copyright licence—
 
 shall be construed accordingly.
 
-Copyright, Designs and Patents Act 1988, s. 91 (U.K.); 1962, No. 33, s. 57
+Copyright, Designs and Patents Act 1988, s 91 (UK); 1962 No 33 s 57
 
 <a id="DLM346280"></a>
 
@@ -2814,56 +2948,56 @@ shall, notwithstanding that the copyright in the work may have expired, be actio
 
 (3) Nothing in this section applies to any publication with the consent of the person who would be the owner of the copyright in the work if the copyright had not expired.
 
-(4) In this section, the term “institution” means the Crown, a local body, a prescribed library or archive within the meaning of section 50 of this Act, an institution within the meaning of section 159 of the Education Act 1989, or any other institution prescribed by regulations made under this Act.
+(4) In this section, the term **institution** means the Crown, a local body, a prescribed library or archive within the meaning of section [50](#DLM345976) of this Act, an institution within the meaning of section [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or any other institution prescribed by regulations made under this Act.
 
-1962, No. 33, s. 58
+1962 No 33 s 58
 
-### Moral Rights
+### Moral rights
 
 <a id="DLM346283"></a>
 
 #### 118 Moral rights not assignable
 
-The rights conferred by Part IV of this Act are not assignable.
+The rights conferred by Part [4](#DLM346244) of this Act are not assignable.
 
-Copyright, Designs and Patents Act 1988, s. 94 (U.K.)
+Copyright, Designs and Patents Act 1988, s 94 (UK)
 
 <a id="DLM346284"></a>
 
 #### 119 Transmission of moral rights on death
 
-(1) On the death of a person entitled to the right conferred by section 94 or section 98 or section 105 of this Act,—
+(1) On the death of a person entitled to the right conferred by section [94](#DLM346246) or section [98](#DLM346251) or section [105](#DLM346264) of this Act,—
 
 - (a) The right passes to such person as he or she may by testamentary disposition specifically direct; or
 - (b) If there is no such direction but the copyright in the work in question forms part of the estate, the right passes to the person to whom the copyright passes; or
-- (c) If or to the extent that the right does not pass under paragraph (a) or paragraph (b) of this subsection, the right is exercisable by the personal representatives.
+- (c) If or to the extent that the right does not pass under paragraph [(a)](#DLM346284) or paragraph [(b)](#DLM346284) of this subsection, the right is exercisable by the personal representatives.
 
 (2) Where—
 
-- (a) Under subsection (1)(b) of this section any right passes to the person to whom the copyright passes; and
+- (a) Under subsection [(1)(b)](#DLM346284) of this section any right passes to the person to whom the copyright passes; and
 - (b) The copyright passes in part to one person and in part to another,—
 
 the right shall pass in the same manner as the copyright.
 
-(3) Where under paragraph (a) or paragraph (b) of subsection (1) of this section a right becomes exercisable by more than one person,—
+(3) Where under paragraph [(a)](#DLM346284) or paragraph [(b)](#DLM346284) of subsection (1) of this section a right becomes exercisable by more than one person,—
 
-- (a) In the case of the right conferred by section 94 of this Act, the right may be asserted by any of those persons; and
-- (b) In the case of the right conferred by section 98 or section 105 of this Act, the right is exercisable by each of those persons and is satisfied in relation to any of those persons if one of them consents to the treatment or act in question; and
-- (c) Any waiver of the right in accordance with section 107 of this Act by one of those persons does not affect the rights of the others.
+- (a) In the case of the right conferred by section [94](#DLM346246) of this Act, the right may be asserted by any of those persons; and
+- (b) In the case of the right conferred by section [98](#DLM346251) or section [105](#DLM346264) of this Act, the right is exercisable by each of those persons and is satisfied in relation to any of those persons if one of them consents to the treatment or act in question; and
+- (c) Any waiver of the right in accordance with section [107](#DLM346267) of this Act by one of those persons does not affect the rights of the others.
 
-(4) A consent or waiver previously given or made binds any person to whom a right passes under subsection (1) of this section.
+(4) A consent or waiver previously given or made binds any person to whom a right passes under subsection [(1)](#DLM346284) of this section.
 
-(5) Any infringement after a person’s death of the right conferred by section 102 or section 103 or section 104 of this Act is actionable by his or her personal representatives.
+(5) Any infringement after a person's death of the right conferred by section [102](#DLM346257) or section [103](#DLM346259) or section [104](#DLM346261) of this Act is actionable by his or her personal representatives.
 
-(6) Any damages recovered by personal representatives in respect of an infringement after the death of a person entitled to a right conferred by Part IV of this Act shall devolve as part of the estate as if the right of action had existed and been vested in the person immediately before his or her death.
+(6) Any damages recovered by personal representatives in respect of an infringement after the death of a person entitled to a right conferred by Part [4](#DLM346244) of this Act shall devolve as part of the estate as if the right of action had existed and been vested in the person immediately before his or her death.
 
-Copyright, Designs and Patents Act 1988, s. 95 (U.K.)
+Copyright, Designs and Patents Act 1988, s 95 (UK)
 
 <a id="DLM346285"></a>
 
-## Part VI Remedies for Infringement
+## Part 6 Remedies for infringement
 
-### Rights and Remedies of Copyright Owner
+### Rights and remedies of copyright owner
 
 <a id="DLM346287"></a>
 
@@ -2875,7 +3009,7 @@ Copyright, Designs and Patents Act 1988, s. 95 (U.K.)
 
 (3) This section has effect subject to the following provisions of this Part of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 96 (U.K.); 1962, No. 33, s. 24(1)
+Copyright, Designs and Patents Act 1988, s 96 (UK); 1962 No 33 s 24(1)
 
 <a id="DLM346288"></a>
 
@@ -2895,7 +3029,7 @@ award such additional damages as the justice of the case may require.
 - (a) After the construction of the building has been begun, so as to prevent the building from being completed; or
 - (b) So as to require the building, in so far as it has been constructed, to be demolished.
 
-Copyright, Designs and Patents Act 1988, s. 97 (U.K.); 1962, No. 33, s. 24(2)–(4)
+Copyright, Designs and Patents Act 1988, s 97 (UK); 1962 No 33 s 24(2)-(4)
 
 <a id="DLM346289"></a>
 
@@ -2903,34 +3037,34 @@ Copyright, Designs and Patents Act 1988, s. 97 (U.K.); 1962, No. 33, s. 24(2)–
 
 (1) Where a person—
 
-- (a) Has an infringing copy of a work in that person’s possession, custody, or control in the course of a business; or
-- (b) Has in that person’s possession, custody, or control an object specifically designed or adapted for making copies of a particular copyright work, knowing or having reason to believe that the object has been or is to be used to make infringing copies,—
+- (a) Has an infringing copy of a work in that person's possession, custody, or control in the course of a business; or
+- (b) Has in that person's possession, custody, or control an object specifically designed or adapted for making copies of a particular copyright work, knowing or having reason to believe that the object has been or is to be used to make infringing copies,—
 
 the owner of the copyright in the work may apply to the court for an order that the infringing copy or object be delivered up to the copyright owner or such other person as the court may direct.
 
-(2) No order shall be made unless the court also makes, or it appears to the court that there are grounds for making, an order under section 134 of this Act.
+(2) No order shall be made unless the court also makes, or it appears to the court that there are grounds for making, an order under section [134](#DLM346615) of this Act.
 
-(3) A person to whom an infringing copy or other object is delivered up in pursuance of an order under this section shall, if an order under section 134 of this Act is not made, retain the copy or object pending the making of an order, or the decision not to make an order, under that section.
+(3) A person to whom an infringing copy or other object is delivered up in pursuance of an order under this section shall, if an order under section [134](#DLM346615) of this Act is not made, retain the copy or object pending the making of an order, or the decision not to make an order, under that section.
 
 (4) Notwithstanding any rule of court, an order may be made pursuant to this section on an *ex parte* application by the copyright owner where service of notice of the application would cause undue delay or other serious detriment to the copyright owner.
 
 (5) Nothing in this section affects any other power of the court.
 
-Copyright, Designs and Patents Act 1988, s. 99 (U.K.)
+Copyright, Designs and Patents Act 1988, s 99 (UK)
 
-### Rights and Remedies of Exclusive Licensee
+### Rights and remedies of exclusive licensee
 
 <a id="DLM346291"></a>
 
 #### 123 Rights and remedies of exclusive licensee
 
-(1) An exclusive licensee has, except against the copyright owner, the same rights and remedies under sections 120, 121, and 122 of this Act in respect of matters occurring after the grant of the licence as if the licence were an assignment.
+(1) An exclusive licensee has, except against the copyright owner, the same rights and remedies under sections [120](#DLM346287), [121](#DLM346288), and [122](#DLM346289) of this Act in respect of matters occurring after the grant of the licence as if the licence were an assignment.
 
-(2) The rights and remedies of the exclusive licensee under sections 120, 121, and 122 of this Act are concurrent with those of the copyright owner.
+(2) The rights and remedies of the exclusive licensee under sections [120](#DLM346287), [121](#DLM346288), and [122](#DLM346289) of this Act are concurrent with those of the copyright owner.
 
 (3) In proceedings brought by an exclusive licensee pursuant to this section, a defendant may avail himself or herself or itself of any defence that would have been available if the proceedings had been brought by the copyright owner.
 
-Copyright, Designs and Patents Act 1988, s. 101 (U.K.); 1962, No. 33, s. 26(2)(a), (b), (4)
+Copyright, Designs and Patents Act 1988, s 101 (UK); 1962 No 33 s 26(2)(a)-(b), (4)
 
 <a id="DLM346292"></a>
 
@@ -2940,7 +3074,7 @@ Copyright, Designs and Patents Act 1988, s. 101 (U.K.); 1962, No. 33, s. 26(2)(a
 
 (2) A copyright owner or exclusive licensee who is joined as a plaintiff or added as a defendant pursuant to subsection (1) of this section is not liable for any costs in the proceedings unless that person takes part in the proceedings.
 
-(3) Subsections (1) and (2) of this section do not affect the granting of interlocutory relief on an application by a copyright owner or exclusive licensee alone.
+(3) Subsections [(1)](#DLM346292) and [(2)](#DLM346292) of this section do not affect the granting of interlocutory relief on an application by a copyright owner or exclusive licensee alone.
 
 (4) Whether or not the copyright owner and the exclusive licensee are both parties to proceedings for infringement of copyright that relate (wholly or partly) to an infringement in respect of which they have or had concurrent rights of action,—
 
@@ -2950,23 +3084,23 @@ Copyright, Designs and Patents Act 1988, s. 101 (U.K.); 1962, No. 33, s. 26(2)(a
 - (b) No account of profits shall be directed if an award of damages has been made, or an account of profits has been directed, in favour of either the copyright owner or the exclusive licensee in respect of the infringement; and
 - (c) The court shall, if an account of profits is directed, apportion the profits between the copyright owner and the exclusive licensee in such manner as the court considers just, subject to any agreement between them.
 
-(5) The copyright owner shall notify any exclusive licensee having concurrent rights before applying for an order under section 122 of this Act; and the court may on the application of the licensee make such order under that section as it thinks fit having regard to the terms of the licence.
+(5) The copyright owner shall notify any exclusive licensee having concurrent rights before applying for an order under section [122](#DLM346289) of this Act; and the court may on the application of the licensee make such order under that section as it thinks fit having regard to the terms of the licence.
 
-Copyright, Designs and Patents Act 1988, s. 102 (U.K.); 1962, No. 33, s. 26(3)–(8)
+Copyright, Designs and Patents Act 1988, s 102 (UK); 1962 No 33 s 26(3)-(8)
 
-### Rights and Remedies in relation to Moral Rights
+### Rights and remedies in relation to moral rights
 
 <a id="DLM346294"></a>
 
 #### 125 Infringement of moral rights actionable
 
-(1) An infringement of a right conferred by Part IV of this Act is actionable by the person entitled to the right.
+(1) An infringement of a right conferred by Part [4](#DLM346244) of this Act is actionable by the person entitled to the right.
 
-(2) In proceedings for infringement of a right conferred by Part IV of this Act, relief by way of damages and injunction is available to the plaintiff.
+(2) In proceedings for infringement of a right conferred by Part [4](#DLM346244) of this Act, relief by way of damages and injunction is available to the plaintiff.
 
-(3) In proceedings for infringement of the right conferred by section 98(2) of this Act, the court may, if it thinks it is an adequate remedy in the circumstances, grant an injunction on terms prohibiting the doing of any act unless a disclaimer is made, in such terms and in such manner as may be approved by the court, dissociating the author or director from the treatment of the work.
+(3) In proceedings for infringement of the right conferred by section [98(2)](#DLM346251) of this Act, the court may, if it thinks it is an adequate remedy in the circumstances, grant an injunction on terms prohibiting the doing of any act unless a disclaimer is made, in such terms and in such manner as may be approved by the court, dissociating the author or director from the treatment of the work.
 
-Copyright, Designs and Patents Act 1988, s. 103 (U.K.); 1962, No. 33, s. 62(8)
+Copyright, Designs and Patents Act 1988, s 103 (UK); 1962 No 33 s 62(8)
 
 ### Presumptions
 
@@ -2974,28 +3108,28 @@ Copyright, Designs and Patents Act 1988, s. 103 (U.K.); 1962, No. 33, s. 62(8)
 
 #### 126 Presumptions relevant to literary, dramatic, musical, or artistic works
 
-(1) The presumptions set out in subsections (2) to (5) of this section apply in proceedings brought under this Act with respect to a literary, dramatic, musical, or artistic work.
+(1) The presumptions set out in subsections [(2) to (5)](#DLM346296) of this section apply in proceedings brought under this Act with respect to a literary, dramatic, musical, or artistic work.
 
 (2) Where a name purporting to be that of the author appeared on copies of a literary, dramatic, or musical work as published or on an artistic work when it was made, the person whose name appeared shall be presumed, until the contrary is proved,—
 
 - (a) To be the author of the work; and
-- (b) To have made the work in circumstances not falling within subsections (2) and (3) of section 21, or section 26, or section 28 of this Act.
+- (b) To have made the work in circumstances not falling within subsections [(2)](#DLM345930) and [(3)](#DLM345930) of section 21, or section [26](#DLM345937), or section [28](#DLM345941) of this Act.
 
-(3) In the case of a work alleged to be a work of joint authorship, subsection (2) of this section applies in relation to each person alleged to be one of the authors.
+(3) In the case of a work alleged to be a work of joint authorship, subsection [(2)](#DLM346296) of this section applies in relation to each person alleged to be one of the authors.
 
 (4) Where no name purporting to be that of the author appeared on copies of the work as published or on the work when it was made, but—
 
-- (a) The work qualifies for copyright under section 19 of this Act; and
+- (a) The work qualifies for copyright under section [19](#DLM345927) of this Act; and
 - (b) A name purporting to be that of the publisher appeared on copies of the work as first published,—
 
-the person whose name appeared shall be presumed, until the contrary is proved, to represent the author and shall be entitled to protect and enforce the author’s rights.
+the person whose name appeared shall be presumed, until the contrary is proved, to represent the author and shall be entitled to protect and enforce the author's rights.
 
 (5) If the author of the work is dead or the identity of the author cannot be ascertained by reasonable inquiry, it shall be presumed, until the contrary is proved,—
 
 - (a) That the work is an original work; and
-- (b) That the plaintiff's. allegations as to what was the first publication of the work and as to the country of first publication are correct.
+- (b) That the plaintiff's allegations as to what was the first publication of the work and as to the country of first publication are correct.
 
-Copyright, Designs and Patents Act 1988, s. 104 (U.K.); 1962, No. 33, s. 27(2)–(5)
+Copyright, Designs and Patents Act 1988, s 104 (UK); 1962 No 33 s 27(2)-(5)
 
 <a id="DLM346297"></a>
 
@@ -3012,14 +3146,14 @@ Copyright, Designs and Patents Act 1988, s. 104 (U.K.); 1962, No. 33, s. 27(2)�
 
 it shall be presumed until the contrary is proved—
 
-- (e) That at all material times the defendant had knowledge of each of the claims specified in paragraphs (a) to (d) of this subsection; and
+- (e) That at all material times the defendant had knowledge of each of the claims specified in paragraphs [(a) to (d)](#DLM346297) of this subsection; and
 - (f) That the copy was first made available to the public in the year specified.
 
-(3) For the purposes of subsection (2) of this section, the symbol “©” on a label or other mark shall be taken to indicate that copyright is claimed to exist in the artistic work of which the copy so labelled or marked is made.
+(3) For the purposes of subsection [(2)](#DLM346297) of this section, the symbol “©” on a label or other mark shall be taken to indicate that copyright is claimed to exist in the artistic work of which the copy so labelled or marked is made.
 
-(4) Nothing in this section limits or affects section 126 of this Act.
+(4) Nothing in this section limits or affects section [126](#DLM346296) of this Act.
 
-1962, No. 33, s. 27a; 1985, No. 134, s. 7(1)
+1962 No 33 s 27A; 1985 No 134 s 7(1)
 
 <a id="DLM346298"></a>
 
@@ -3047,7 +3181,7 @@ the label or mark shall be admissible as evidence of the facts stated and shall 
 
 the statement shall be admissible as evidence of the facts stated and shall be presumed to be correct until the contrary is proved.
 
-(4) The presumptions created in subsections (1) to (3) of this section apply in proceedings relating to an infringement alleged to have occurred before the date on which the copies were issued to the public in the same manner as they apply in proceedings relating to an infringement alleged to have occurred after the date on which the copies were issued to the public.
+(4) The presumptions created in subsections [(1) to (3)](#DLM346298) of this section apply in proceedings relating to an infringement alleged to have occurred before the date on which the copies were issued to the public in the same manner as they apply in proceedings relating to an infringement alleged to have occurred after the date on which the copies were issued to the public.
 
 (5) In proceedings brought under this Act with respect to a film, where the film as shown in public, broadcast, or included in a cable programme bears a statement—
 
@@ -3056,9 +3190,9 @@ the statement shall be admissible as evidence of the facts stated and shall be p
 
 the statement shall be admissible as evidence of the facts stated and shall be presumed to be correct until the contrary is proved.
 
-(6) The presumption created by subsection (5) of this section applies in proceedings relating to an infringement alleged to have occurred before the date on which the film was shown in public, broadcast, or included in a cable programme in the same manner as it applies in proceedings relating to an infringement alleged to have occurred after the date on which the film was shown in public, broadcast, or included in a cable programme.
+(6) The presumption created by subsection [(5)](#DLM346298) of this section applies in proceedings relating to an infringement alleged to have occurred before the date on which the film was shown in public, broadcast, or included in a cable programme in the same manner as it applies in proceedings relating to an infringement alleged to have occurred after the date on which the film was shown in public, broadcast, or included in a cable programme.
 
-Copyright, Designs and Patents Act 1988, s. 105 (U.K.); 1962, No. 33, s. 27(7)
+Copyright, Designs and Patents Act 1988, s 105 (UK); 1962 No 33 s 27(7)
 
 <a id="DLM346299"></a>
 
@@ -3066,7 +3200,7 @@ Copyright, Designs and Patents Act 1988, s. 105 (U.K.); 1962, No. 33, s. 27(7)
 
 In proceedings brought under this Act with respect to a literary, dramatic, or musical work in which Crown copyright exists, where there appears on printed copies of the work a statement of the year in which the work was first published commercially, that statement shall be admissible as evidence of the fact stated and shall be presumed to be correct until the contrary is proved.
 
-Copyright, Designs and Patents Act 1988, s. 106 (U.K.)
+Copyright, Designs and Patents Act 1988, s 106 (UK)
 
 <a id="DLM346600"></a>
 
@@ -3081,7 +3215,7 @@ Copyright, Designs and Patents Act 1988, s. 106 (U.K.)
 
 (3) Nothing in this section makes a barrister or solicitor of the High Court of New Zealand liable to any proceedings under this section in respect of any act done in his or her professional capacity on behalf of a client.
 
-1994, No. 116, s. 40; Copyright, Designs and Patents Act 1988, s. 253 (U.K.)
+[1994 No 116](116-layout-designs-act-1994.md#DLM341480) s [40](116-layout-designs-act-1994.md#DLM342181); Copyright, Designs and Patents Act 1988, s 253 (UK)
 
 ### Offences
 
@@ -3092,7 +3226,7 @@ Copyright, Designs and Patents Act 1988, s. 106 (U.K.)
 (1) Every person commits an offence against this section who, other than pursuant to a copyright licence,—
 
 - (a) Makes for sale or hire; or
-- (b) Imports into New Zealand otherwise than for that person’s private and domestic use; or
+- (b) Imports into New Zealand otherwise than for that person's private and domestic use; or
 - (c) Possesses in the course of a business with a view to committing any act infringing the copyright; or
 - (d) In the course of a business,—
   - (i) Offers or exposes for sale or hire; or
@@ -3106,79 +3240,115 @@ an object that is, and that the person knows is, an infringing copy of a copyrig
 (2) Every person commits an offence against this section who—
 
 - (a) Makes an object specifically designed or adapted for making copies of a particular copyright work; or
-- (b) Has such an object in that person’s possession,—
+- (b) Has such an object in that person's possession,—
 
 knowing that the object is to be used to make infringing copies for sale or hire or for use in the course of a business.
 
-(3) Subject to subsection (4) of this section, every person commits an offence against this section who—
+(3) Subject to subsection [(4)](#DLM346602) of this section, every person commits an offence against this section who—
 
 - (a) Causes a literary, dramatic, or musical work to be performed, where that performance infringes copyright in that work; or
 - (b) Causes a sound recording or film to be played in public or shown in public, where that playing or showing infringes copyright in that sound recording or film,—
 
 knowing that copyright in the work or, as the case requires, the sound recording or film would be infringed by that performance or, as the case requires, that playing or that showing.
 
-(4) Nothing in subsection (3) of this section applies in respect of infringement of copyright by the reception of a broadcast or cable programme.
+(4) Nothing in subsection [(3)](#DLM346602) of this section applies in respect of infringement of copyright by the reception of a broadcast or cable programme.
 
-(5) Every person who commits an offence against this section is liable on summary conviction,—
+(5) Every person who commits an offence against this section is liable on conviction—
 
-- (a) In the case of an offence against subsection (1) of this section, to a fine not exceeding $5,000 for every infringing copy to which the offence relates, but not exceeding $50,000 in respect of the same transaction, or to imprisonment for a term not exceeding 3 months:
-- (b) In the case of an offence against subsection (2) or subsection (3) of this section, to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 months.
+- (a) In the case of an offence against subsection [(1)](#DLM346602), to a fine not exceeding $10,000 for every infringing copy to which the offence relates, but not exceeding $150,000 in respect of the same transaction, or to imprisonment for a term not exceeding 5 years:
+- (b) In the case of an offence against subsection [(2)](#DLM346602) or subsection [(3)](#DLM346602), to a fine not exceeding $150,000 or to imprisonment for a term not exceeding 5 years.
 
-(6) Where any person is convicted of an offence against this section in circumstances where that offence involves the making of profit or gain, that offence shall be deemed to have caused a loss of property for the purposes of section 22(1)(b) of the Criminal Justice Act 1985, and the provisions of that Act relating to the imposition of the sentence of reparation shall apply accordingly.
+(6) Where any person is convicted of an offence against this section in circumstances where that offence involves the making of profit or gain, that offence shall be deemed to have caused a loss of property for the purposes of section [32(1)(a)](../2002/9-sentencing-act-2002.md#DLM135596) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), and the provisions of that Act relating to the imposition of the sentence of reparation shall apply accordingly.
 
-(7) Sections 126 to 129 of this Act (which relate to presumptions) do not apply to proceedings for an offence against this section.
+(7) Sections [126 to 129](#DLM346296) of this Act (which relate to presumptions) do not apply to proceedings for an offence against this section.
 
-(8) Nothing in subsection (1) of this section applies in relation to a work that has been made, copied, published, adapted, or distributed, in an overseas country, by or with the licence of the owner of the copyright in the work in that country.
+(8) *\[Repealed\]*
 
-Copyright, Designs and Patents Act 1988, s. 107 (U.K.); 1962, No. 33, s. 28(1)–(3), (5); 1990, No. 71, s. 3
+Copyright, Designs and Patents Act 1988, s 107 (UK); 1962 No 33 s 28(1)-(3), (5); 1990 No 71 s 3
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was substituted, as from 19 May 1998, by section [6(1)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426050) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+- Subsection (5) was amended, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49) by omitting “summary”. *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+- Subsection (5)(a) and (5)(b) was amended, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49) by substituting “5 years” for “3 months”. *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+- Subsection (6) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “section 32(1)(a) of the Sentencing Act 2002” for “section 22(1)(b) of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Subsection (8) was repealed, as from 19 May 1998, by section [6(2)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426050) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+
+</details>
+
+<a id="DLM346608"></a>
+
+#### 131A Time for laying information
+
+Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an information in respect of an offence against section [131](#DLM346602) may be laid at any time within 3 years of the time when the matter of the information arose.
+
+<details><summary>Amendment history</summary>
+
+- Section 131A was inserted, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+
+</details>
 
 <a id="DLM346610"></a>
 
 #### 132 Order for delivery up in criminal proceedings
 
-(1) The court before which proceedings are brought against a person for an offence against section 131 of this Act may, if it is satisfied that, at the time of the defendant’s arrest or charge,—
+(1) The court before which proceedings are brought against a person for an offence against section [131](#DLM346602) of this Act may, if it is satisfied that, at the time of the defendant's arrest or charge,—
 
-- (a) The defendant had in the defendant’s possession, custody, or control in the course of a business an infringing copy of a copyright work; or
-- (b) The defendant had in the defendant’s possession, custody, or control an object specifically designed or adapted for making copies of a particular copyright work, knowing that the object had been or was to be used to make infringing copies,—
+- (a) The defendant had in the defendant's possession, custody, or control in the course of a business an infringing copy of a copyright work; or
+- (b) The defendant had in the defendant's possession, custody, or control an object specifically designed or adapted for making copies of a particular copyright work, knowing that the object had been or was to be used to make infringing copies,—
 
 order that the infringing copy or object be delivered up to the copyright owner or to such other person as the court may direct.
 
-(2) An order may be made under subsection (1) of this section by the court of its own motion or on the application of the prosecution, and may be made whether or not the person is convicted of the offence, but shall not be made—
+(2) An order may be made under subsection [(1)](#DLM346610) of this section by the court of its own motion or on the application of the prosecution, and may be made whether or not the person is convicted of the offence, but shall not be made—
 
 - (a) After the end of the period of 6 years from the date on which the infringing copy or object in question was made; or
-- (b) If it appears to the court unlikely that any order will be made under section 134 of this Act in the proceedings.
+- (b) If it appears to the court unlikely that any order will be made under section [134](#DLM346615) of this Act in the proceedings.
 
-(3) Sections 126 to 129 of this Act (which relate to presumptions) apply in proceedings for an order under this section.
+(3) Sections [126 to 129](#DLM346296) of this Act (which relate to presumptions) apply in proceedings for an order under this section.
 
-(4) A person to whom an infringing copy or other object is delivered up pursuant to an order made under this section shall retain the copy or object pending the making of an order, or the decision not to make an order, under section 134 of this Act.
+(4) A person to whom an infringing copy or other object is delivered up pursuant to an order made under this section shall retain the copy or object pending the making of an order, or the decision not to make an order, under section [134](#DLM346615) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 108(1), (3), (5) (U.K.); 1962, No. 33, s. 28(4)
+Copyright, Designs and Patents Act 1988, s 108(1), (3), (5) (UK); 1962 No 33 s 28(4)
 
 <a id="DLM346611"></a>
 
 #### 133 Liability of officers of body corporate
 
-Where any body corporate is convicted of an offence against section 131 of this Act, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
+Where any body corporate is convicted of an offence against section [131](#DLM346602) of this Act, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
 
 - (a) That the act that constituted the offence took place with his or her authority, permission, or consent; and
 - (b) That he or she—
   - (i) Knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
   - (ii) Failed to take all reasonable steps to prevent or stop it.
 
-1991, No. 69, s. 340
+[1991 No 69](../1991/69-resource-management-act-1991.md#DLM230264) s [340](../1991/69-resource-management-act-1991.md#DLM239053)
 
-### Disposal of Infringing Copy or Other Object
+<a id="DLM346612"></a>
+
+#### 133A Evidence in proceedings
+
+(1) In proceedings for an offence against section [131](#DLM346602), whether by way of a hearing in the first instance or by way of appeal or otherwise, the court may receive an affidavit as evidence of the existence and ownership of copyright.
+
+(2) A party to the proceedings may apply to the court to require a person whose evidence has been given by affidavit to attend the proceedings for the purposes of cross-examination; and the court may make an order accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A was inserted, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+
+</details>
+
+### Disposal of infringing copy or other object
 
 <a id="DLM346615"></a>
 
 #### 134 Order as to disposal of infringing copy or other object
 
-(1) An application may be made to the court for an order that an infringing copy or other object delivered up pursuant to an order made under section 122 or section 132 of this Act shall be—
+(1) An application may be made to the court for an order that an infringing copy or other object delivered up pursuant to an order made under section [122](#DLM346289) or section [132](#DLM346610) of this Act shall be—
 
 - (a) Forfeited to the copyright owner; or
 - (b) Destroyed or otherwise dealt with as the court thinks fit.
 
-(2) In considering what order (if any) should be made under subsection (1) of this section, the court shall have regard to—
+(2) In considering what order (if any) should be made under subsection [(1)](#DLM346615) of this section, the court shall have regard to—
 
 - (a) Whether other remedies available in proceedings for infringement of copyright would be adequate to compensate the copyright owner and to protect the interests of the copyright owner; and
 - (b) The need to ensure that no infringing copy is disposed of in a manner that would adversely affect the copyright owner.
@@ -3190,17 +3360,17 @@ Where any body corporate is convicted of an offence against section 131 of this 
 - (a) To appear in proceedings for an order under this section, whether or not that person is served with notice; and
 - (b) To appeal against any order made, whether or not that person appears in the proceedings;—
 
-and an order made under subsection (1) of this section shall not take effect until the end of the period within which notice of an appeal may be given or, if before the end of that period notice of appeal is duly given, until the final determination or abandonment of the proceedings on the appeal.
+and an order made under subsection [(1)](#DLM346615) of this section shall not take effect until the end of the period within which notice of an appeal may be given or, if before the end of that period notice of appeal is duly given, until the final determination or abandonment of the proceedings on the appeal.
 
 (5) Where there is more than one person interested in a copy or other object, the court may direct that the object be sold, or otherwise dealt with, and the proceeds divided, and shall make any other order as it thinks just.
 
 (6) If the court decides that no order should be made under this section, the person in whose possession, custody, or control the copy or other object was before being delivered up is entitled to its return.
 
-Copyright, Designs and Patents Act 1988, s. 114 (U.K.); 1962, No. 33, s. 28(4)
+Copyright, Designs and Patents Act 1988, s 114 (UK); 1962 No 33 s 28(4)
 
 <a id="DLM346616"></a>
 
-## Part VII Border Protection Measures
+## Part 7 Border protection measures
 
 <a id="DLM346617"></a>
 
@@ -3208,58 +3378,112 @@ Copyright, Designs and Patents Act 1988, s. 114 (U.K.); 1962, No. 33, s. 28(4)
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“Claimant” means a person who gives a notice under section 136(1) of this Act:
+**Chief Executive** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-“Collector” has the same meaning as it has in section 2(1) of the Customs Act 1966:
+<details><summary>Amendment history</summary>
 
-“Comptroller” has the same meaning as it has in section 2(1) of the Customs Act 1966:
+- Chief Executive: this definition was inserted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
 
-“Control of the Customs” has the same meaning as it has in section 16 of the Customs Act 1966:
+</details>
 
-“Court” means the High Court:
+**Claimant** means a person who gives a notice under section [136(1)](#DLM346644) of this Act
 
-“Officer of Customs” has the same meaning as it has in section 2(1) of the Customs Act 1966:
+**Collector**
 
-“Pirated copy”—
+<details><summary>Amendment history</summary>
+
+- Collector: this definition was repealed, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+**Comptroller**
+
+<details><summary>Amendment history</summary>
+
+- Comptroller: this definition was repealed, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+**Control of the Customs** has the meaning given to it by section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Control of the Customs: this definition was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+**Court** means the High Court
+
+**Customs officer** has the meaning given to it in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Customs Officer: this definition was inserted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+**Officer of Customs**
+
+<details><summary>Amendment history</summary>
+
+- Officer of Customs: this definition was repealed, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
+**Pirated copy**—
 
 - (a) Means any copy of a copyright work that is a literary, dramatic, musical, or artistic work or the typographical arrangement of a published edition or a sound recording or a film, where the copy is made—
   - (i) Directly or indirectly from the copyright work; and
   - (ii) Without the licence of the person who owns, in the country where the copy is made, the copyright in the work; and
   - (iii) In circumstances in which the making of the copy would, if it had been done in New Zealand, have constituted an infringement of copyright under this Act; and
-- (b) Includes any illicit recording within the meaning of section 169 of this Act, including any illicit recording that is a copyright work sold in a country other than New Zealand by or with the licence of the owner of the copyright in the work in that country; but
+- (b) Includes any illicit recording within the meaning of section [169](#DLM346805) of this Act, including any illicit recording that is a copyright work sold in a country other than New Zealand by or with the licence of the owner of the copyright in the work in that country; but
 - (c) Does not include—
   - (i) Any other copyright work sold in a country other than New Zealand by or with the licence of the owner of the copyright in the work in that country; or
-  - (ii) Any copyright work in transit to a country other than New Zealand.
+  - (ia) Any other work that is not an infringing copy within the meaning of section [12](#DLM345914); or
+  - (ii) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Pirated copy: paragraph (c)(ia) of this definition was inserted, as from 19 May 1998, by section [7](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426051) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+- Pirated copy: paragraph (c)(ii) of this definition was repealed, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+
+</details>
 
 <a id="DLM346644"></a>
 
-#### 136 Notice may be given to Comptroller of Customs
+#### 136 Notice may be given to Chief Executive
 
-(1) A person who owns the copyright in any literary, dramatic, musical, or artistic work, or the typographical arrangement of a published edition, or a sound recording, or a film may give a notice in writing to the Comptroller—
+(1) A person who owns the copyright in any one or more literary, dramatic, musical, or artistic works, or one or more typographical arrangements of a published edition, or one or more sound recordings or films may give a notice in writing to the Chief Executive—
 
-- (a) Claiming that an item is a work in which the person owns the copyright; and
-- (b) Requesting the Comptroller to detain any pirated copies of the item that are in, or at any time come into, the control of the Customs.
+- (a) Claiming that an item is a work, or items are works, as the case may be, in which the person owns the copyright; and
+- (b) Requesting the Chief Executive to detain any pirated copies of the item or items, as the case may be, that are in, or at any time come into, the control of the Customs.
 
-(2) A notice under subsection (1) of this section shall—
+(2) A notice under subsection [(1)](#DLM346644) of this section shall—
 
-- (a) Contain such particulars in support of the claim that the item is a pirated copy as may be prescribed in regulations made under this Act; and
+- (a) Contain such particulars in support of the claim that the item is a pirated copy, or items are pirated copies, as the case may be, as may be prescribed in regulations made under this Act; and
 - (b) Specify the period for which the notice is to be in force, which period shall be—
   - (i) Not longer than 5 years from the date of the notice; or
-  - (ii) If copyright in the work to which the notice relates will expire within the period of 5 years from the date of the notice, not longer than the period for which copyright will last.
+  - (ii) If the copyright in the work or any of the works to which the notice relates will expire within the period of 5 years from the date of the notice, not longer than the period for which that copyright will last.
 
-(3) The Comptroller shall, in relation to any notice given under subsection (1) of this section,—
+(3) The Chief Executive shall, in relation to any notice given under subsection [(1)](#DLM346644) of this section,—
 
 - (a) Accept the notice if the claimant and the notice given by the claimant comply with the requirements of this section and any regulations made under this Act:
-- (b) Decline the notice if the claimant or the notice given by the claimant does not comply with the requirements of this section and any regulations made under this Act;—
+- (b) Decline the notice if the claimant or the notice given by the claimant does not comply with the requirements of this section and any regulations made under this Act,—
 
 and shall within a reasonable period of receiving the notice advise the claimant whether the notice has been accepted or declined.
 
-(4) A notice accepted under subsection (3)(a) of this section remains in force for the period specified in the notice unless—
+(4) A notice accepted under subsection [(3)(a)](#DLM346644) of this section remains in force for the period specified in the notice unless—
 
 - (a) It is revoked by the claimant by notice in writing; or
-- (b) The Court orders, in proceedings under section 141(1) of this Act, that the notice be discharged.
+- (b) The Court orders, in proceedings under section [141(1)](#DLM346654) of this Act, that the notice be discharged.
 
-1962, No. 33, s. 29(1), (2), (7); 1990, No. 71, s. 4
+1962 No 33 s 29(1), (2), (7); 1990 No 71 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 136 was substituted, as from 1 October 1996, by section 2 Copyright Amendment Act 1996 (1996 No 28).
+
+</details>
 
 <a id="DLM346646"></a>
 
@@ -3267,44 +3491,56 @@ and shall within a reasonable period of receiving the notice advise the claimant
 
 (1) Where—
 
-- (a) A notice that has been accepted under section 136(3)(a) of this Act is in force; and
-- (b) A Collector forms the opinion that any item that has been imported and that is in the control of the Customs may be a pirated copy to which the notice relates,—
+- (a) A notice that has been accepted under section 136(3)(a) is in force; and
+- (b) The Chief Executive forms the opinion that any item that has been imported and that is in the control of the Customs may be a pirated copy to which the notice relates,—
 
-the Collector may conduct such investigation as he or she considers necessary in order to establish whether or not the item appears to be a pirated copy to which the notice relates.
+the Chief Executive may conduct such investigation as he or she considers necessary in order to establish whether or not the item appears to be a pirated copy to which the notice relates.
 
-(2) Where the Collector conducts an investigation, he or she may, subject to section 138 of this Act, require—
+(2) Where the Chief Executive conducts an investigation, he or she may, subject to section [138](#DLM346648), require—
 
 - (a) The claimant; or
-- (b) Any other person appearing to the Collector to have an interest in the item—
+- (b) Any other person appearing to the Chief Executive to have an interest in the item—
 
-to supply such information as the Collector may specify for the purpose of the investigation within 10 working days of being required to do so.
+to supply such information as the Chief Executive may specify for the purpose of the investigation, within 10 working days of being required to do so.
 
-(3) Whether or not the Collector conducts any investigation, he or she shall, within a reasonable period of forming an opinion under subsection (1) of this section, make a determination whether or not the item appears to be a pirated copy to which the notice relates.
+(3) Whether or not the Chief Executive conducts any investigation, he or she must, within a reasonable period of forming an opinion under subsection [(1)](#DLM346646), make a determination whether or not the item appears to be a pirated copy to which the notice relates.
 
 (4) Nothing in this section applies to an item that has been imported for private and domestic use.
+
+<details><summary>Amendment history</summary>
+
+- Sections 137 and 138 were substituted, as from 28 July 1997, by section [2](../1997/38-copyright-amendment-act-1997.md#DLM409981) Copyright Amendment Act 1997 (1997 No 38).
+
+</details>
 
 <a id="DLM346648"></a>
 
 #### 138 Limitations on requirement to supply information
 
-(1) A Collector shall not require any person to supply any information under section 137(2) of this Act unless the Collector believes that the information is reasonably necessary for the purposes of an investigation under section 137(1) of this Act.
+(1) The Chief Executive must not require any person to supply any information under section [137(2)](#DLM346646) unless the Chief Executive believes that the information is reasonably necessary for the purposes of an investigation under section [137(1)](#DLM346646).
 
-(2) Every person who is required to supply information to a Collector under section 137(2) of this Act shall have the same privileges in relation to the giving of the information as witnesses have in any court.
+(2) Every person who is required to supply information to the Chief Executive under section [137(2)](#DLM346646) has the same privileges in relation to the giving of the information as witnesses have in any court.
 
-(3) Where any person refuses or fails to supply information required by a Collector under section 137(2) of this Act, the Collector may, subject to subsection (2) of this section, take that refusal or failure into account in forming any opinion under section 137(1) of this Act or in making any determination under section 137(3) of this Act.
+(3) Where any person refuses or fails to supply information required by the Chief Executive under section [137(2)](#DLM346646), the Chief Executive may, subject to subsection [(2)](#DLM346648), take that refusal or failure into account in forming any opinion under section [137(1)](#DLM346646) or in making any determination under section [137(3)](#DLM346646).
+
+<details><summary>Amendment history</summary>
+
+- Sections 137 and 138 were substituted, as from 28 July 1997, by section [2](../1997/38-copyright-amendment-act-1997.md#DLM409981) Copyright Amendment Act 1997 (1997 No 38).
+
+</details>
 
 <a id="DLM346650"></a>
 
 #### 139 Notice of determination
 
-(1) A Collector who makes a determination under section 137(3) of this Act shall cause written notice of the determination to be served on—
+(1) Where the Chief Executive makes a determination under section [137(3)](#DLM346646), the Chief Executive must cause written notice of the determination to be served on—
 
 - (a) The claimant; and
-- (b) Any other person appearing to the Collector to have an interest in the item—
+- (b) Any other person appearing to the Chief Executive to have an interest in the item—
 
 within such period as may reasonably be necessary to effect service.
 
-(2) Every notice required to be served on the claimant or other person under subsection (1) of this section may be given to the claimant or other person—
+(2) Every notice required to be served on the claimant or other person under subsection [(1)](#DLM346650) of this section may be given to the claimant or other person—
 
 - (a) By personal delivery to the claimant or other person; or
 - (b) By posting it to the last known address of the claimant or other person, in which case it shall be deemed to have been served on the claimant or other person at the time at which it would have been delivered in the ordinary course of post; and in proving posting—
@@ -3312,160 +3548,186 @@ within such period as may reasonably be necessary to effect service.
   - (ii) It shall be presumed, in the absence of proof to the contrary, that the notice was posted on the day on which it was dated; or
 - (c) By sending it by facsimile to the last known facsimile number of the claimant or other person, in which case it shall, in the absence of proof to the contrary, be deemed to have been served on the claimant or other person on the day after the day on which it was sent; and, in proving sending, it shall be sufficient to prove that a facsimile machine generated a record of the transmission of the notice to such facsimile number.
 
-(3) The detention of any item under section 140 of this Act is not rendered illegal by a failure to serve notice under subsection (1) of this section.
+(3) The detention of any item under section [140](#DLM346652) of this Act is not rendered illegal by a failure to serve notice under subsection [(1)](#DLM346650) of this section.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was substituted, as from 28 July 1997, by section [3](../1997/38-copyright-amendment-act-1997.md#DLM409982) Copyright Amendment Act 1997 (1997 No 38).
+
+</details>
 
 <a id="DLM346652"></a>
 
 #### 140 Detention of pirated copy
 
-(1) Where a Collector has formed an opinion that an item that has been imported and that is in the control of the Customs may be a pirated copy to which a notice accepted under section 136(3)(a) of this Act relates, that item shall be detained in the custody of the Comptroller or any Collector or any officer of Customs until—
+(1) Where the Chief Executive has formed an opinion that an item that has been imported and that is in the control of the Customs may be a pirated copy to which a notice accepted under section [136(3)(a)](#DLM346644) of this Act relates, that item shall be detained in the custody of the Chief Executive or any Customs officer until—
 
-- (a) The Comptroller or any Collector is served with an order made in proceedings under section 141(1) of this Act that the notice be discharged; or
-- (b) The Comptroller or any Collector is served with an order made in proceedings under section 141(2) of this Act that the item be released; or
-- (c) Any proceedings under section 141(3) of this Act in respect of that item (including any appeal) are determined by a decision that the item is not a pirated copy that has been imported other than for private and domestic use; or
-- (d) Any proceedings under section 141(3) of this Act in respect of that item, including any appeal, are abandoned; or
-- (e) Ten working days have elapsed since notice was served under section 139 of this Act and neither the Comptroller nor a Collector has been served with notice of proceedings brought under section 141(3) of this Act by a person other than the importer or consignee;—
+- (a) The Chief Executive is served with an order made in proceedings under section [141(1)](#DLM346654) of this Act that the notice be discharged; or
+- (b) The Chief Executive is served with an order made in proceedings under section [141(2)](#DLM346654) of this Act that the item be released; or
+- (c) Any proceedings under section [141(3)](#DLM346654) of this Act in respect of that item (including any appeal) are determined by a decision that the item is not a pirated copy that has been imported other than for private and domestic use; or
+- (d) Any proceedings under section [141(3)](#DLM346654) of this Act in respect of that item, including any appeal, are abandoned; or
+- (e) Ten working days have elapsed since notice was served under section [139](#DLM346650) of this Act and the Chief Executive has not been served with notice of proceedings brought under section [141(3)](#DLM346654) of this Act by a person other than the importer or consignee;—
 
-whereupon the item shall, subject to subsection (3) of this section, be released to the person entitled to it.
+whereupon the item shall, subject to subsection [(3)](#DLM346652) of this section, be released to the person entitled to it.
 
-(2) The Comptroller or any Collector may in any particular case extend the period referred to in subsection (1)(e) of this section to 20 working days if he or she considers it appropriate to do so in all the circumstances.
+(2) The Chief Executive may in any particular case extend the period referred to in subsection [(1)(e)](#DLM346652) of this section to 20 working days if he or she considers it appropriate to do so in all the circumstances.
 
-(3) The Comptroller or any Collector or any officer of Customs shall not release any item under subsection (1) of this section unless—
+(3) The Chief Executive or any Customs officer shall not release any item under subsection [(1)](#DLM346652) of this section unless—
 
 - (a) Any other legal requirements as to importation of the item are satisfied; and
 - (b) Any requirements made pursuant to any regulations made under this Act requiring the deposit of a security have been satisfied; and
 - (c) The release of the item is not otherwise contrary to law.
 
+<details><summary>Amendment history</summary>
+
+- Section 140 was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
+
 <a id="DLM346654"></a>
 
 #### 141 Proceedings
 
-(1) Any person may apply to the Court for an order that a notice accepted under section 136(3)(a) of this Act be discharged, and the Court may make such an order accordingly.
+(1) Any person may apply to the Court for an order that a notice accepted under section [136(3)(a)](#DLM346644) of this Act be discharged, and the Court may make such an order accordingly.
 
-(2) Any person may apply to the Court for an order that an item detained under section 140 of this Act be released, and the Court may make such an order accordingly.
+(2) Any person may apply to the Court for an order that an item detained under section [140](#DLM346652) of this Act be released, and the Court may make such an order accordingly.
 
-(3) Any person may apply to the Court for a decision on whether or not an item the subject of a determination made under section 137(3) of this Act is a pirated copy that has been imported other than for private and domestic use, and the Court shall make such a decision accordingly.
+(3) Any person may apply to the Court for a decision on whether or not an item the subject of a determination made under section [137(3)](#DLM346646) of this Act is a pirated copy that has been imported other than for private and domestic use, and the Court shall make such a decision accordingly.
 
-(4) Notice of proceedings under subsection (3) of this section shall be served on the Comptroller or any Collector.
+(4) Notice of proceedings under subsection [(3)](#DLM346654) of this section shall be served on the Chief Executive.
 
-(5) In proceedings under subsection (3) of this section, the Court shall issue directions as to the service of notice on persons having an interest in the item that is the subject of proceedings, and any such person is entitled—
+(5) In proceedings under subsection [(3)](#DLM346654) of this section, the Court shall issue directions as to the service of notice on persons having an interest in the item that is the subject of proceedings, and any such person is entitled—
 
-- (a) To appear in those proceedings, whether or not that person was served with notice under section 139 of this Act; and
+- (a) To appear in those proceedings, whether or not that person was served with notice under section [139](#DLM346650) of this Act; and
 - (b) To appeal against any order made in those proceedings, whether or not that person appeared in the proceedings.
 
-(6) No order made in proceedings under subsection (3) of this section shall take effect until the end of the period within which notice of an appeal may be given or, if before the end of that period notice of appeal is duly given, until the final determination or abandonment of the proceedings on the appeal.
+(6) No order made in proceedings under subsection [(3)](#DLM346654) of this section shall take effect until the end of the period within which notice of an appeal may be given or, if before the end of that period notice of appeal is duly given, until the final determination or abandonment of the proceedings on the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27), by substituting “Chief Executive” for “Comptroller or any Collector”.
+
+</details>
+
+<a id="DLM346656"></a>
+
+#### 141A Forfeiture of goods by consent
+
+If any pirated copies have been detained in the custody of the Chief Executive or any customs officer, the importer or consignee of the copies may, by notice in writing to the Chief Executive, consent to the copies being forfeited to the Crown and, on the giving of such notice, the copies will be forfeited to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 141A was inserted, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49). *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
+
+</details>
 
 <a id="DLM346658"></a>
 
 #### 142 Powers of Court
 
-(1) Where, in proceedings under section 141(3) of this Act, the Court decides that an item the subject of a determination made under section 137(3) of this Act is a pirated copy that has been imported other than for private and domestic use, the Court shall make an order that the item be—
+(1) Where, in proceedings under section [141(3)](#DLM346654) of this Act, the Court decides that an item the subject of a determination made under section [137(3)](#DLM346646) of this Act is a pirated copy that has been imported other than for private and domestic use, the Court shall make an order that the item be—
 
 - (a) Forfeited to the claimant; or
 - (b) Destroyed; or
 - (c) Otherwise dealt with as the Court thinks fit.
 
-(2) In considering what order should be made under subsection (1) of this section, the Court shall have regard to—
+(2) In considering what order should be made under subsection [(1)](#DLM346658) of this section, the Court shall have regard to—
 
-- (a) Whether other remedies available in proceedings for infringement of copyright would be adequate to compensate the claimant and to protect that person’s interests; and
+- (a) Whether other remedies available in proceedings for infringement of copyright would be adequate to compensate the claimant and to protect that person's interests; and
 - (b) The need to ensure that no pirated copy is disposed of in a manner that would adversely affect the claimant.
 
 (3) Where more than one person is interested in an item, the Court may direct that the item be sold, or otherwise dealt with, and the proceeds divided, and shall make any other order as it thinks just.
 
-(4) Where, in proceedings under section 141(3) of this Act, the Court decides that an item the subject of a determination made under section 141(3) of this Act is not a pirated copy that has been imported other than for private and domestic use, the Court may make an order that any person who is a party to the proceedings pay compensation in such amount as the Court thinks fit to the importer, consignee, or owner of the item.
+(4) Where, in proceedings under section [141(3)](#DLM346654) of this Act, the Court decides that an item the subject of a determination made under section [141(3)](#DLM346654) of this Act is not a pirated copy that has been imported other than for private and domestic use, the Court may make an order that any person who is a party to the proceedings pay compensation in such amount as the Court thinks fit to the importer, consignee, or owner of the item.
 
 <a id="DLM346659"></a>
 
 #### 143 Inspection of item
 
-(1) The Comptroller or a Collector or an officer of Customs shall, in respect of any item in his or her possession that is or may be the subject of—
+(1) The Chief Executive or a Customs officer shall, in respect of any item in his or her possession that is or may be the subject of—
 
-- (a) A notice given under section 136(1) of this Act; or
-- (b) An investigation under section 137 of this Act; or
-- (c) Proceedings under section 141 of this Act,—
+- (a) A notice given under section [136(1)](#DLM346644) of this Act; or
+- (b) An investigation under section [137](#DLM346646) of this Act; or
+- (c) Proceedings under section [141](#DLM346654) of this Act,—
 
 allow any person claiming to have an interest in—
 
 - (d) The item; or
-- (e) Any investigation under section 137 of this Act, or any proceedings under section 141 of this Act, in relation to the item—
+- (e) Any investigation under section [137](#DLM346646) of this Act, or any proceedings under section [141](#DLM346654) of this Act, in relation to the item—
 
 to inspect that item.
 
-(2) A person referred to in subsection (1) of this section may—
+(2) A person referred to in subsection [(1)](#DLM346659) of this section may—
 
 - (a) Inspect the item during normal office hours; or
-- (b) With the approval of the Comptroller or a Collector or an officer of Customs, remove the item or an example of the item to such place, for such period, and on such conditions as the Comptroller or Collector or officer may specify, for the purpose of inspecting it.
+- (b) With the approval of the Chief Executive or a Customs officer, remove the item or an example of the item to such place, for such period, and on such conditions as the Chief Executive or Customs officer may specify, for the purpose of inspecting it.
 
-(3) Any person who intends to inspect any item under this section shall give the Comptroller or Collector or officer of Customs not less than 72 hours’ notice of his or her intention to inspect that item.
+(3) Any person who intends to inspect any item under this section shall give the Chief Executive or Customs officer not less than 72 hours' notice of his or her intention to inspect that item.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27), by substituting “Chief Executive or a Customs officer” for “Comptroller or a Collector or an officer of Customs”.
+- Subsection (2) was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- Subsection (3) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27), by substituting “Chief Executive or Customs officer” for “Comptroller or Collector or officer of Customs”.
+
+</details>
 
 <a id="DLM346663"></a>
 
-#### 144 Notice of parallel import may be given to Comptroller of Customs
+#### 144 Notice of parallel import may be given to Chief Executive
 
-(1) Any person who owns the copyright in any literary, dramatic, musical, or artistic work, or the typographical arrangement of a published edition, or a sound recording, or a film, may give a notice in writing to the Comptroller—
+<details><summary>Amendment history</summary>
 
-- (a) Claiming—
-  - (i) That an object specified in the notice is an infringing copy under section 12(3) of this Act; and
-  - (ii) That the person is the person whose copyright would be infringed by the importation of the object; and
-- (b) Requesting the Comptroller to inform the person—
-  - (i) If the Comptroller becomes aware that any such object is intended to be imported into New Zealand; or
-  - (ii) If any such object is in, or at any time comes into, the control of the Customs.
+- Section 144 was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- Section 144 was repealed, as from 19 May 1998, by section [8(1)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426052) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 
-(2) A notice under subsection (1) of this section shall—
+</details>
 
-- (a) Contain such particulars in support of the claims referred to in subsection (1)(a) of this section as may be required in a form approved by the Comptroller; and
-- (b) Specify the period for which the notice is to be in force, which period shall be—
-  - (i) Not longer than 5 years from the date of the notice; or
-  - (ii) If copyright in the work to which the notice relates will expire within the period of 5 years from the date of the notice, not longer than the period for which copyright will last; and
-- (c) Be accompanied by the prescribed fee.
-
-(3) The Comptroller shall, in relation to any notice given under subsection (1) of this section,—
-
-- (a) Accept the notice if the person and the notice given by the person comply with the requirements of this section:
-- (b) Decline the notice if the person or the notice given by the person does not comply with the requirements of this section;—
-
-and shall within a reasonable period of receiving the notice advise the claimant whether the notice has been accepted or declined.
-
-(4) A notice accepted under subsection (3)(a) of this section remains in force for the period specified in the notice unless—
-
-- (a) It is revoked by the person by notice in writing; or
-- (b) The Court orders in any proceedings under Part VI of this Act that the notice be discharged.
-
-(5) This section shall come into force on the 1st day of April 1995.
+*\[Repealed\]*
 
 <a id="DLM346666"></a>
 
 #### 145 Delegation of powers, duties, and functions
 
-(1) With the written consent of the Minister of Customs, the Comptroller may from time to time, either generally or particularly, by writing under his or her hand, delegate to any officer of Customs all or any of the powers, duties, and functions conferred or imposed on the Comptroller by or under this Part of this Act.
+(1) With the written consent of the Minister of Customs, the Chief Executive may from time to time, either generally or particularly, by writing under his or her hand, delegate to any Customs officer all or any of the powers, duties, and functions conferred or imposed on the Chief Executive by or under this Part of this Act.
 
-(2) With the written consent of the Comptroller, a Collector may from time to time, either generally or particularly, by writing under his or her hand, delegate to any officer of Customs all or any of the powers, duties, and functions conferred or imposed on the Collector by or under this Part of this Act.
+(2) No delegation under subsection [(1)](#DLM346666) of this section shall include the power to delegate under that subsection.
 
-(3) No delegation under subsection (1) or subsection (2) of this section shall include the power to delegate under either of those subsections.
+(3) Subject to any general or special directions given or conditions imposed from time to time by the Minister of Customs or the Chief Executive, as the case may be, the officer to whom any powers are so delegated may exercise those powers in the same manner and with the same effect as if they had been conferred on that officer directly by this Act and not by delegation.
 
-(4) Subject to any general or special directions given or conditions imposed from time to time by the Minister of Customs or the Comptroller or a Collector, as the case may be, the officer to whom any powers are so delegated may exercise those powers in the same manner and with the same effect as if they had been conferred on that officer directly by this Act and not by delegation.
+(4) Every Customs officer purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
-(5) Every officer of Customs purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(5) Any delegation under this section may be made to any specified person or to the holder or holders for the time being of any specified office or class of offices.
 
-(6) Any delegation under this section may be made to any specified person or to the holder or holders for the time being of any specified office or class of offices.
+(6) Every such delegation shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Chief Executive.
 
-(7) Every such delegation, whether by the Comptroller or a Collector, shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Comptroller or a Collector.
+(7) Any such delegation shall, until revoked, continue in force according to its tenor, notwithstanding the fact that the Chief Executive by whom it was made has ceased to hold office, and shall continue to have effect as if made by the successor in office of the Chief Executive.
 
-(8) Any such delegation shall, until revoked, continue in force according to its tenor, notwithstanding the fact that the Comptroller or Collector by whom it was made has ceased to hold office, and shall continue to have effect as if made by the successor in office of that Comptroller or Collector.
+1966 No 19 s 9; 1983 No 41 s 3
 
-1966, No. 19, s. 9; 1983, No. 41, s. 3
+<details><summary>Amendment history</summary>
+
+- Section 145 was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+
+</details>
 
 <a id="DLM346668"></a>
 
 #### 146 Protection of persons acting under authority of Act
 
-Neither the Crown nor the Comptroller nor any Collector nor any officer of Customs shall be liable for any loss or damage occasioned by anything done or omitted to be done or purporting to have been done in the exercise of any power, duty, or function under this Part of this Act or any regulations made under this Act for the purposes of this Part of this Act, unless the Comptroller or any Collector or any officer of Customs has not acted in good faith.
+Neither the Crown nor the Chief Executive nor any Customs officer shall be liable for any loss or damage occasioned by anything done or omitted to be done or purporting to have been done in the exercise of any power, duty, or function under this Part of this Act or any regulations made under this Act for the purposes of this Part of this Act, unless the Chief Executive or any Customs officer has not acted in good faith.
 
-1966, No. 19, s. 228a; 1971, No. 42, s. 10
+1966 No 19 s 228A; 1971 No 42 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 146 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27), by substituting “Chief Executive nor any Customs officer” and “Chief Executive or any Customs officer” for “Comptroller nor any Collector nor any officer of Customs” and “Comptroller or any Collector or any officer of Customs”.
+
+</details>
 
 <a id="DLM346670"></a>
 
-## Part VIII Copyright Licensing
+## Part 8 Copyright licensing
 
 <a id="DLM346671"></a>
 
@@ -3476,38 +3738,36 @@ Neither the Crown nor the Comptroller nor any Collector nor any officer of Custo
 - (a) A single collective work or collective works of which the authors are the same; or
 - (b) Works made by or by employees of, or commissioned by, a single individual, firm, company, or group of companies.
 
-(2) For the purposes of subsection (1) of this section, a group of companies means a holding company and its subsidiaries within the meaning of sections 158 and 158a of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be.
+(2) For the purposes of subsection [(1)](#DLM346671) of this section, a group of companies means a holding company and its subsidiaries within the meaning of sections 158 and 158A of the Companies Act 1955 or sections [5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
 
-Copyright, Designs and Patents Act 1988, s. 116(4) (U.K.)
-
-### References and Applications with respect to Licensing Schemes
+### References and applications with respect to licensing schemes
 
 <a id="DLM346673"></a>
 
-#### 148 Licensing schemes to which sections 149 to 155 apply
+#### 148 Licensing schemes to which sections [149 to 155](#DLM346676) apply
 
-Sections 149 to 155 of this Act apply to—
+Sections [149 to 155](#DLM346676) of this Act apply to—
 
 - (a) Licensing schemes that—
   - (i) Are operated by licensing bodies; and
-  - (ii) Relate to copyright in literary, dramatic, musical, or artistic works, or films, or film soundtracks when accompanying a film; and
+  - (ii) Relate to copyright in literary, dramatic, musical, or artistic works, or films, or film sound-tracks when accompanying a film; and
   - (iii) Cover works of more than one author; and
   - (iv) Relate to licences for copying the work or performing, showing, or playing the work in public or broadcasting the work or including the work in a cable programme:
-- (b) All licensing schemes in relation to copyright in sound recordings (other than film sound tracks when accompanying a film), broadcasts, or cable programmes, or the typographical arrangement of published editions:
+- (b) All licensing schemes in relation to copyright in sound recordings (other than film sound-tracks when accompanying a film), broadcasts, or cable programmes, or the typographical arrangement of published editions:
 - (c) All licensing schemes that—
   - (i) Relate to copyright in computer programs, sound recordings, or films; and
   - (ii) Relate to licences for the rental of copies of works of those descriptions to the public:
 - (d) All licensing schemes that authorise—
   - (i) Copying of literary, dramatic, musical, or artistic works or the typographical arrangements of published editions by or on behalf of educational establishments; or
-  - (ii) Copying in the circumstances set out in section 45(4) of this Act; or
-  - (iii) Recording in the circumstances set out in sections 48(1) and 91(2) of this Act; or
+  - (ii) Copying in the circumstances set out in section [45(4)](#DLM345970) of this Act; or
+  - (iii) Recording in the circumstances set out in sections [48(1)](#DLM345973) and [91(2)](#DLM346237) of this Act; or
   - (iv) The inclusion in a cable programme service of a broadcast made from a place in New Zealand by reception and immediate retransmission;—
 
-  and in those sections the term “licensing scheme” means a licensing scheme of any of those descriptions.
+and in those sections the term **licensing scheme** means a licensing scheme of any of those descriptions.
 
-Copyright, Designs and Patents Act 1988, s. 117 (U.K.)
+Copyright, Designs and Patents Act 1988, s 117 (UK)
 
-### References with respect to Licensing Schemes
+### References with respect to licensing schemes
 
 <a id="DLM346676"></a>
 
@@ -3529,7 +3789,7 @@ may be referred to the Tribunal by—
 
 (4) The order may be made so as to be in force indefinitely or for such period as the Tribunal may determine.
 
-Copyright, Designs and Patents Act 1988, s. 118 (U.K.)
+Copyright, Designs and Patents Act 1988, s 118 (UK)
 
 <a id="DLM346677"></a>
 
@@ -3548,13 +3808,13 @@ the operator or that person or organisation may refer the scheme, in so far as i
 
 (4) The order may be made so as to be in force indefinitely or for such period as the Tribunal may determine.
 
-Copyright, Designs and Patents Act 1988, s. 119 (U.K.); 1962, No. 33, s. 39(1), (3)–(5)(a)
+Copyright, Designs and Patents Act 1988, s 119 (UK); 1962 No 33 s 39(1), (3)-(5)(a)
 
 <a id="DLM346678"></a>
 
 #### 151 Further reference of scheme to Tribunal
 
-(1) Where the Tribunal has on a previous reference of a licensing scheme (whether under this section or section 149 or section 150 of this Act), made an order with respect to the scheme, then, subject to subsection (2) of this section, while the order remains in force,—
+(1) Where the Tribunal has on a previous reference of a licensing scheme (whether under this section or section [149](#DLM346676) or section [150](#DLM346677) of this Act), made an order with respect to the scheme, then, subject to subsection [(2)](#DLM346678) of this section, while the order remains in force,—
 
 - (a) The operator of the scheme; or
 - (b) A person claiming that he or she requires a licence in a case of the description to which the order applies; or
@@ -3562,7 +3822,7 @@ Copyright, Designs and Patents Act 1988, s. 119 (U.K.); 1962, No. 33, s. 39(1), 
 
 may again refer the scheme, so far as it relates to cases of that description, to the Tribunal.
 
-(2) Except with the special leave of the Tribunal, a licensing scheme shall not be referred again to the Tribunal under subsection (1) of this section in respect of the same description of cases at a time earlier than—
+(2) Except with the special leave of the Tribunal, a licensing scheme shall not be referred again to the Tribunal under subsection [(1)](#DLM346678) of this section in respect of the same description of cases at a time earlier than—
 
 - (a) The end of the period of 12 months from the date of the order on the previous reference; or
 - (b) If the order was made so as to be in force for 15 months or less, the beginning of the period of 3 months immediately before the expiry of the order,—
@@ -3575,13 +3835,13 @@ whichever occurs first.
 
 (5) The order may be made so as to be in force indefinitely or for such period as the Tribunal may determine.
 
-Copyright, Designs and Patents Act 1988, s. 120 (U.K.); 1962, No. 33, s. 40
+Copyright, Designs and Patents Act 1988, s 120 (UK); 1962 No 33 s 40
 
 <a id="DLM346679"></a>
 
 #### 152 Effect of order of Tribunal made on reference
 
-(1) A licensing scheme that has been confirmed or varied by an order of the Tribunal made under section 149 or section 150 or section 151 of this Act shall be in force or, as the case may be, remain in operation so far as it relates to cases of the description in respect of which the order was made, so long as the order remains in force.
+(1) A licensing scheme that has been confirmed or varied by an order of the Tribunal made under section [149](#DLM346676) or section [150](#DLM346677) or section [151](#DLM346678) of this Act shall be in force or, as the case may be, remain in operation so far as it relates to cases of the description in respect of which the order was made, so long as the order remains in force.
 
 (2) While an order is in force, a person who, in a case of a class to which the order applies,—
 
@@ -3595,11 +3855,11 @@ shall be in the same position as regards infringement of copyright as if that pe
 (4) If such a direction is made,—
 
 - (a) Any necessary repayments, or further payments, shall be made in respect of charges already paid; and
-- (b) The reference in subsection (2)(a) of this section to the charges payable under the scheme shall be construed as a reference to the charges so payable under the order.
+- (b) The reference in subsection [(2)(a)](#DLM346679) of this section to the charges payable under the scheme shall be construed as a reference to the charges so payable under the order.
 
-Copyright, Designs and Patents Act 1988, s. 123(1)–(3) (U.K.); 1962, No. 33, ss. 39(5)(b), 45(1)–(3)
+Copyright, Designs and Patents Act 1988, s 123(1)-(3) (UK); 1962 No 33 ss 39(5)(b), 45(1)-(3)
 
-### Applications with respect to Licensing Schemes
+### Applications with respect to licensing schemes
 
 <a id="DLM346681"></a>
 
@@ -3614,7 +3874,7 @@ Copyright, Designs and Patents Act 1988, s. 123(1)–(3) (U.K.); 1962, No. 33, s
 
 may apply to the Tribunal.
 
-(3) A case shall be regarded as excluded from a licensing scheme for the purposes of subsection (2) of this section if—
+(3) A case shall be regarded as excluded from a licensing scheme for the purposes of subsection [(2)](#DLM346681) of this section if—
 
 - (a) The scheme provides for the grant of licences subject to terms excepting matters from the licence and the case falls within such an exception; or
 - (b) The case is so similar to those in which licences are granted under the scheme that it is unreasonable that it should not be dealt with in the same way.
@@ -3623,15 +3883,15 @@ may apply to the Tribunal.
 
 (5) The order may be made so as to be in force indefinitely or for such period as the Tribunal may determine.
 
-Copyright, Designs and Patents Act 1988, s. 121 (U.K.); 1962, No. 33, ss. 36(3), 38(1)–(4)
+Copyright, Designs and Patents Act 1988, s 121 (UK); 1962 No 33 ss 36(3), 38(1)-(4)
 
 <a id="DLM346682"></a>
 
 #### 154 Application for review of order as to entitlement to licence
 
-(1) Where the Tribunal has made an order under section 153 of this Act that a person is entitled to a licence under a licensing scheme, the operator of the scheme or the original applicant may from time to time apply to the Tribunal to review the order.
+(1) Where the Tribunal has made an order under section [153](#DLM346681) of this Act that a person is entitled to a licence under a licensing scheme, the operator of the scheme or the original applicant may from time to time apply to the Tribunal to review the order.
 
-(2) Except with the special leave of the Tribunal, an application shall not be made under subsection (1) of this section at a time earlier than—
+(2) Except with the special leave of the Tribunal, an application shall not be made under subsection [(1)](#DLM346682) of this section at a time earlier than—
 
 - (a) The end of the period of 12 months from the date of the order, or of the decision on a previous application under this section; or
 - (b) If the order was made so as to be in force for 15 months or less, or as a result of the decision on a previous application under this section is due to expire within 15 months of that decision, the beginning of the period of 3 months immediately before the expiry date,—
@@ -3640,40 +3900,40 @@ whichever occurs first.
 
 (3) The Tribunal shall on an application for review under this section confirm or vary its order as the Tribunal may determine to be reasonable having regard to the terms applicable in accordance with the licensing scheme or, as the case may be, the circumstances of the case.
 
-Copyright, Designs and Patents Act 1988, s. 122 (U.K.)
+Copyright, Designs and Patents Act 1988, s 122 (UK)
 
 <a id="DLM346683"></a>
 
 #### 155 Effect of order of Tribunal made on application
 
-Where the Tribunal has made an order under section 153 of this Act and the order remains in force, the person in whose favour the order is made shall, if that person—
+Where the Tribunal has made an order under section [153](#DLM346681) of this Act and the order remains in force, the person in whose favour the order is made shall, if that person—
 
 - (a) Pays to the operator of the scheme any charges payable in accordance with the order or, if the amount cannot be ascertained, gives an undertaking to pay the charges when ascertained; and
 - (b) Complies with the other terms specified in the order,—
 
 be in the same position as regards infringement of copyright as if that person had at all material times been the holder of a licence granted by the owner of the copyright in question on the terms specified in the order.
 
-Copyright, Designs and Patents Act 1988, s. 123(5) (U.K.); 1962, No. 33, s. 45(1)–(3)
+Copyright, Designs and Patents Act 1988, s 123(5) (UK); 1962 No 33 s 45(1)-(3)
 
-### References and Applications with respect to Licensing by Licensing Bodies
+### References and applications with respect to licensing by licensing bodies
 
 <a id="DLM346685"></a>
 
-#### 156 Licences to which sections 157 to 160 apply
+#### 156 Licences to which sections [157 to 160](#DLM346687) apply
 
-Sections 157 to 160 of this Act apply to the following descriptions of licences granted by a licensing body otherwise than under a licensing scheme:
+Sections [157 to 160](#DLM346687) of this Act apply to the following descriptions of licences granted by a licensing body otherwise than under a licensing scheme:
 
 - (a) Licences that—
-  - (i) Relate to copyright in literary, dramatic, musical, or artistic works, or films, or film soundtracks when accompanying a film; and
+  - (i) Relate to copyright in literary, dramatic, musical, or artistic works, or films, or film sound-tracks when accompanying a film; and
   - (ii) Cover works of more than one author; and
   - (iii) Authorise the copying of the work or the performance, showing, or playing of the work in public or the broadcasting of the work or the inclusion of the work in a cable programme:
 - (b) Any licence relating to copyright in a sound recording (other than a film sound-track when accompanying a film), broadcast, or cable programme, or the typographical arrangement of a published edition:
 - (c) All licences relating to copyright in computer programs, sound recordings, or films, so far as the licences relate to the rental of copies to the public:
 - (d) Licences that authorise the copying of literary, dramatic, musical, or artistic works or the typographical arrangements of published editions by or on behalf of educational establishments;—
 
-and in those sections the term “licence” means a licence of any of those descriptions.
+and in those sections the term **licence** means a licence of any of those descriptions.
 
-Copyright, Designs and Patents Act 1988, s. 124 (U.K.)
+Copyright, Designs and Patents Act 1988, s 124 (UK)
 
 <a id="DLM346687"></a>
 
@@ -3687,7 +3947,7 @@ Copyright, Designs and Patents Act 1988, s. 124 (U.K.)
 
 (4) The order may be made so as to be in force indefinitely or for such period as the Tribunal may determine.
 
-Copyright, Designs and Patents Act 1988, s. 125 (U.K.)
+Copyright, Designs and Patents Act 1988, s 125 (UK)
 
 <a id="DLM346688"></a>
 
@@ -3703,15 +3963,15 @@ Copyright, Designs and Patents Act 1988, s. 125 (U.K.)
 
 (5) An order of the Tribunal under this section may be made so as to be in force indefinitely or for such period as the Tribunal may determine.
 
-Copyright, Designs and Patents Act 1988, s. 126 (U.K.)
+Copyright, Designs and Patents Act 1988, s 126 (UK)
 
 <a id="DLM346689"></a>
 
 #### 159 Application for review of order as to licence
 
-(1) Where the Tribunal has made an order under section 157 or section 158 of this Act, the licensing body or the person entitled to the benefit of the order may apply to the Tribunal to review the order.
+(1) Where the Tribunal has made an order under section [157](#DLM346687) or section [158](#DLM346688) of this Act, the licensing body or the person entitled to the benefit of the order may apply to the Tribunal to review the order.
 
-(2) Except with the special leave of the Tribunal, an application shall not be made under subsection (1) of this section at a time earlier than—
+(2) Except with the special leave of the Tribunal, an application shall not be made under subsection [(1)](#DLM346689) of this section at a time earlier than—
 
 - (a) The end of the period of 12 months from the date of the order or of the decision on a previous application under this section; or
 - (b) If the order was made so as to be in force for 15 months or less, or as a result of the decision on a previous application under this section is due to expire within 15 months of that decision, the beginning of the period of 3 months immediately before the expiry date,—
@@ -3720,13 +3980,13 @@ whichever occurs first.
 
 (3) The Tribunal shall on an application for review under this section confirm or vary its order as the Tribunal may determine to be reasonable in the circumstances.
 
-Copyright, Designs and Patents Act 1988, s. 127 (U.K.)
+Copyright, Designs and Patents Act 1988, s 127 (UK)
 
 <a id="DLM346690"></a>
 
 #### 160 Effect of order of Tribunal as to licence
 
-(1) Where the Tribunal has made an order under section 157 or section 158 of this Act and the order remains in force, the person entitled to the benefit of the order shall, if that person—
+(1) Where the Tribunal has made an order under section [157](#DLM346687) or section [158](#DLM346688) of this Act and the order remains in force, the person entitled to the benefit of the order shall, if that person—
 
 - (a) Pays to the licensing body any charges payable in accordance with the order or, if the amount cannot be ascertained, gives an undertaking to pay the charges when ascertained; and
 - (b) Complies with the other terms specified in the order,—
@@ -3735,19 +3995,19 @@ be in the same position as regards infringement of copyright as if that person h
 
 (2) The benefit of the order may be assigned,—
 
-- (a) In the case of an order made under section 157 of this Act, if assignment is not prohibited under the terms of the Tribunal’s order; and
-- (b) In the case of an order made under section 158 of this Act, if assignment was not prohibited under the terms of the original licence.
+- (a) In the case of an order made under section [157](#DLM346687) of this Act, if assignment is not prohibited under the terms of the Tribunal's order; and
+- (b) In the case of an order made under section [158](#DLM346688) of this Act, if assignment was not prohibited under the terms of the original licence.
 
-(3) The Tribunal may direct that an order made under section 157 or section 158 of this Act, or an order made under section 159 of this Act varying such an order, so far as it varies the amount of charges payable, has effect from a date before that on which the order is made, but not earlier than the date on which the reference or application was made or, if later, on which the licence was granted or, as the case may be, was due to expire.
+(3) The Tribunal may direct that an order made under section [157](#DLM346687) or section [158](#DLM346688) of this Act, or an order made under section [159](#DLM346689) of this Act varying such an order, so far as it varies the amount of charges payable, has effect from a date before that on which the order is made, but not earlier than the date on which the reference or application was made or, if later, on which the licence was granted or, as the case may be, was due to expire.
 
 (4) If such a direction is made,—
 
 - (a) Any necessary repayments, or further payments, shall be made in respect of charges already paid; and
-- (b) The reference in subsection (1)(a) of this section to the charges payable in accordance with the order shall be construed, where the order is varied by a later order, as a reference to the charges so payable under the later order.
+- (b) The reference in subsection [(1)(a)](#DLM346690) of this section to the charges payable in accordance with the order shall be construed, where the order is varied by a later order, as a reference to the charges so payable under the later order.
 
-Copyright, Designs and Patents Act 1988, s. 128 (U.K.)
+Copyright, Designs and Patents Act 1988, s 128 (UK)
 
-### Factors to be Taken into Account in Certain Classes of Cases
+### Factors to be taken into account in certain classes of cases
 
 <a id="DLM346692"></a>
 
@@ -3760,7 +4020,7 @@ In determining what is reasonable on a reference or application under this Part 
 
 and shall exercise its powers so as to ensure that there is no unreasonable discrimination between licensees, or prospective licensees, under the scheme or licence to which the reference or application relates and licensees under other schemes operated by, or other licences granted by, the same person.
 
-Copyright, Designs and Patents Act 1988, s. 129 (U.K.)
+Copyright, Designs and Patents Act 1988, s 129 (UK)
 
 <a id="DLM346693"></a>
 
@@ -3772,7 +4032,7 @@ Where a reference or application is made under this Part of this Act relating to
 - (b) The proportion of the work to be copied; and
 - (c) The nature of the use to which the copies are likely to be put.
 
-Copyright, Designs and Patents Act 1988, s. 130 (U.K.)
+Copyright, Designs and Patents Act 1988, s 130 (UK)
 
 <a id="DLM346694"></a>
 
@@ -3787,7 +4047,7 @@ for educational purposes.
 
 (2) Where this section applies, the Tribunal shall, in considering what charges (if any) should be paid for a licence, have regard to the extent to which the owners of copyright in the works included in the broadcast or cable programme have already received, or are entitled to receive, payment in respect of their inclusion.
 
-Copyright, Designs and Patents Act 1988, s. 131 (U.K.)
+Copyright, Designs and Patents Act 1988, s 131 (UK)
 
 <a id="DLM346695"></a>
 
@@ -3803,7 +4063,7 @@ Copyright, Designs and Patents Act 1988, s. 131 (U.K.)
 - (a) Purport to regulate the charges to be imposed in respect of the grant of licences; or
 - (b) Relate to payments to be made to the promoters of any entertainment or other event in consideration of the grant of facilities for making the recording, film, broadcast, or cable programme.
 
-Copyright, Designs and Patents Act 1988, s. 132 (U.K.)
+Copyright, Designs and Patents Act 1988, s 132 (UK)
 
 <a id="DLM346696"></a>
 
@@ -3813,7 +4073,7 @@ Copyright, Designs and Patents Act 1988, s. 132 (U.K.)
 
 (2) On any reference or application made under this Part of this Act in relation to licensing in respect of copyright in sound recordings, films, broadcasts, or cable programmes, the Tribunal shall take into account, in considering what charges (if any) should be paid for a licence, any reasonable payments that the copyright owner is liable to make, in consequence of the granting of the licence or of the acts authorised by the licence, in respect of any performance included in the recording, film, broadcast, or cable programme.
 
-Copyright, Designs and Patents Act 1988, s. 133 (U.K.)
+Copyright, Designs and Patents Act 1988, s 133 (UK)
 
 <a id="DLM346697"></a>
 
@@ -3824,15 +4084,15 @@ Copyright, Designs and Patents Act 1988, s. 133 (U.K.)
 - (a) Literary, dramatic, musical, or artistic works; or
 - (b) Sound recordings or films,—
 
-where one broadcast or cable programme (in this section referred to as “the first transmission”) is, by reception and immediate retransmission, to be further broadcast or included in a cable programme (in this section referred to as “the further transmission”).
+where one broadcast or cable programme (in this section referred to as **the first transmission**) is, by reception and immediate retransmission, to be further broadcast or included in a cable programme (in this section referred to as **the further transmission**).
 
 (2) So far as the further transmission is to the same area as the first transmission, the Tribunal shall, in considering what charges (if any) should be paid for licences for either transmission, have regard to the extent to which the copyright owner has already received, or is entitled to receive, payment for the other transmission that adequately remunerates the copyright owner in respect of transmissions to that area.
 
 (3) So far as the further transmission is to an area outside that to which the first transmission is made, the Tribunal shall not take the further transmission into account in considering what charges (if any) should be paid for licences for the first transmission.
 
-Copyright, Designs and Patents Act 1988, s. 134 (U.K.)
+Copyright, Designs and Patents Act 1988, s 134 (UK)
 
-### Implied Indemnity in Schemes or Licences for Reprographic Copying
+### Implied indemnity in schemes or licences for reprographic copying
 
 <a id="DLM346801"></a>
 
@@ -3857,14 +4117,14 @@ against any liability incurred by the licensee by reason of the licensee having 
 - (a) It is not apparent from inspection of the licence and the work in question that the work does not fall within the description of works to which the licence applies; and
 - (b) The licence does not expressly provide that it does not extend to copyright of the description infringed.
 
-(4) In this section, the term “liability” includes liability to pay costs; and this section applies in relation to costs reasonably incurred by a licensee in connection with actual or contemplated proceedings against the licensee for infringement of copyright and to sums that the licensee is liable to pay in respect of such infringement.
+(4) In this section, the term **liability** includes liability to pay costs; and this section applies in relation to costs reasonably incurred by a licensee in connection with actual or contemplated proceedings against the licensee for infringement of copyright and to sums that the licensee is liable to pay in respect of such infringement.
 
 (5) A scheme or licence to which this section applies may contain reasonable provision—
 
 - (a) With respect to the manner in which, and time within which, claims under the undertaking implied by this section are to be made:
-- (b) Enabling the operator of the scheme or, as the case may be, the licensing body to take over the conduct of any proceedings affecting the amount of the operator’s or, as the case may be, the licensing body’s liability to indemnify under such an undertaking.
+- (b) Enabling the operator of the scheme or, as the case may be, the licensing body to take over the conduct of any proceedings affecting the amount of the operator's or, as the case may be, the licensing body's liability to indemnify under such an undertaking.
 
-Copyright, Designs and Patents Act 1988, s. 136 (U.K.)
+Copyright, Designs and Patents Act 1988, s 136 (UK)
 
 <a id="DLM346803"></a>
 
@@ -3872,11 +4132,11 @@ Copyright, Designs and Patents Act 1988, s. 136 (U.K.)
 
 (1) Where—
 
-- (a) A copyright owner and a librarian cannot agree as to the remuneration to be paid to the copyright owner under section 54(2)(d) of this Act; or
-- (b) A copyright owner and the Crown cannot agree as to the remuneration to be paid to the copyright owner under section 63(2) of this Act; or
-- (c) An exclusive licensee and the Crown cannot agree as to the remuneration to be paid to the exclusive licensee under section 64(2) of this Act; or
-- (d) A licensee and the copyright owner or the exclusive licensee, as the case may be, cannot agree on the part of the payment to be paid to the licensee under section 64(3) of this Act; or
-- (e) A copyright owner and a person who makes a recording of a broadcast or cable programme cannot agree as to the remuneration to be paid to the copyright owner under section 91(2)(d) of this Act,—
+- (a) A copyright owner and a librarian cannot agree as to the remuneration to be paid to the copyright owner under section [54(2)(d)](#DLM345986) of this Act; or
+- (b) A copyright owner and the Crown cannot agree as to the remuneration to be paid to the copyright owner under section [63(2)](#DLM346204) of this Act; or
+- (c) An exclusive licensee and the Crown cannot agree as to the remuneration to be paid to the exclusive licensee under section [64(2)](#DLM346205) of this Act; or
+- (d) A licensee and the copyright owner or the exclusive licensee, as the case may be, cannot agree on the part of the payment to be paid to the licensee under section [64(3)](#DLM346205) of this Act; or
+- (e) A copyright owner and a person who makes a recording of a broadcast or cable programme cannot agree as to the remuneration to be paid to the copyright owner under section [91(2)(d)](#DLM346237) of this Act,—
 
 either party may apply to the Tribunal to determine the remuneration to be paid.
 
@@ -3884,15 +4144,15 @@ either party may apply to the Tribunal to determine the remuneration to be paid.
 
 (3) Either party to an order made under this section may apply to the Tribunal to review its order.
 
-(4) Except with the special leave of the Tribunal, an application under subsection (3) of this section shall not be made earlier than the end of the period of 12 months from the date of the original order or of the order on a previous application under that subsection.
+(4) Except with the special leave of the Tribunal, an application under subsection [(3)](#DLM346803) of this section shall not be made earlier than the end of the period of 12 months from the date of the original order or of the order on a previous application under that subsection.
 
 (5) The Tribunal shall on an application for review under this section confirm or vary its original order as the Tribunal may determine to be reasonable in the circumstances of the case.
 
-(6) An order under subsection (5) of this section has effect from the date on which it is made or such later date as may be specified by the Tribunal.
+(6) An order under subsection [(5)](#DLM346803) of this section has effect from the date on which it is made or such later date as may be specified by the Tribunal.
 
 <a id="DLM346804"></a>
 
-## Part IX Performers' Rights
+## Part 9 Performers' rights
 
 <a id="DLM346805"></a>
 
@@ -3900,31 +4160,37 @@ either party may apply to the Tribunal to determine the remuneration to be paid.
 
 In this Part of this Act, unless the context otherwise requires,—
 
-“Commercial exploitation” means—
+**Commercial exploitation** means—
 
 - (a) Issuing recordings or copies of recordings to the public; or
 - (b) Playing recordings or copies of recordings in public; or
 - (c) Showing recordings or copies of recordings in public; or
 - (d) Broadcasting recordings or copies of recordings, or including recordings or copies of recordings in a cable programme service:
 
-“Convention country” means a country that is a party to a convention or other international instrument relating to performers’ rights to which New Zealand is also a party:
+**Convention country** means an entity (whether a state, part of a state, a territory for whose international relations a state is responsible, a political union, an international organisation, or any other entity) that is a party to an international agreement or arrangement relating to performers' rights
 
-“Copy”, in relation to a recording,—
+<details><summary>Amendment history</summary>
+
+- Convention country: this definition was substituted, as from 14 October 1999, by section [2(2)](../1999/124-copyright-amendment-act-1999.md#DLM44999) Copyright Amendment Act 1999 (1999 No 124).
+
+</details>
+
+**Copy**, in relation to a recording,—
 
 - (a) Means a copy of a recording made directly from that recording; and
 - (b) Includes a copy of a recording made indirectly from that recording:
 
-“Exclusive recording contract” means a contract between a performer and another person under which that person is entitled, to the exclusion of all other persons (including the performer), to make recordings or copies of recordings for the purposes of commercial exploitation:
+**Exclusive recording contract** means a contract between a performer and another person under which that person is entitled, to the exclusion of all other persons (including the performer), to make recordings or copies of recordings for the purposes of commercial exploitation
 
-“Illicit recording”—
+**Illicit recording**—
 
-- (a) Means a recording of the whole or any substantial part of a performance made without the performer’s consent and otherwise than for private and domestic use; and
-- (b) Includes a copy, made without the performer’s consent and otherwise than for private and domestic use, of a recording where—
-  - (i) The recording was made without the performer’s consent; or
+- (a) Means a recording of the whole or any substantial part of a performance made without the performer's consent and otherwise than for private and domestic use; and
+- (b) Includes a copy, made without the performer's consent and otherwise than for private and domestic use, of a recording where—
+  - (i) The recording was made without the performer's consent; or
   - (ii) The copy is made for purposes different from those for which the performer gave his or her consent to the recording; or
-  - (iii) The recording was made in accordance with any of the exemptions contained in sections 175 to 179 or sections 181 to 191 of this Act, and the copy is made for different purposes:
+  - (iii) The recording was made in accordance with any of the exemptions contained in sections [175 to 179](#DLM346831) or sections [181 to 191](#DLM346838) of this Act, and the copy is made for different purposes:
 
-“Performance”—
+**Performance**—
 
 - (a) Means—
   - (i) A dramatic performance, including a dance, a mime, and a performance given with the use of puppets; or
@@ -3936,25 +4202,25 @@ In this Part of this Act, unless the context otherwise requires,—
 
   - (v) A live performance given in any country by a New Zealand citizen or a person domiciled or resident in New Zealand, or by a citizen or subject of or a person domiciled or resident in a Convention country; or
   - (vi) A live performance given in New Zealand or a Convention country; or
-  - (vii) A performance to which this Part of this Act applies pursuant to section 170(2) or section 203 of this Act or pursuant to an Order in Council made under section 204 of this Act; but
+  - (vii) A performance to which this Part of this Act applies pursuant to section [170(2)](#DLM346823) or section [203](#DLM346867) of this Act or pursuant to an Order in Council made under section [204](#DLM346869) of this Act; but
 - (b) Does not include—
-  - (i) A performance referred to in section 47(1) of this Act; or
+  - (i) A performance referred to in section [47(1)](#DLM345972) of this Act; or
   - (ii) A reading, recital, or delivery of any item of news and information; or
   - (iii) A performance of a sporting activity; or
   - (iv) Participation in a performance as a member of an audience:
 
-“Person having recording rights” includes—
+**Person having recording rights** includes—
 
 - (a) Any person who is a party to, and has the benefit of, an exclusive recording contract to which the performance is subject; or
 - (b) Any person to whom the benefit of an exclusive recording contract has been assigned; or
 - (c) Any person who is authorised to make recordings or copies of recordings for the purposes of commercial exploitation by a person to whom paragraph (a) or paragraph (b) of this definition applies:
 
-“Recording”, in relation to a performance, means a sound recording or film—
+**Recording**, in relation to a performance, means a sound recording or film—
 
 - (a) Made directly from the performance; or
 - (b) Made from a broadcast of, or a cable programme that includes, the performance.
 
-Copyright, Designs and Patents Act 1988, s. 180(2) (U.K.); Copyright Act 1968, s. 248a(2) (Aust.)
+Copyright, Designs and Patents Act 1988 (UK), s 180(2); Copyright Act 1968 (Aust), s 248A(2)
 
 <a id="DLM346823"></a>
 
@@ -3962,11 +4228,11 @@ Copyright, Designs and Patents Act 1988, s. 180(2) (U.K.); Copyright Act 1968, s
 
 (1) This Part of this Act applies to any act done on or after the commencement of this Act in relation to a performance given on or after that commencement.
 
-(2) Notwithstanding subsection (1) of this section, where the performance was given—
+(2) Notwithstanding subsection [(1)](#DLM346823) of this section, where the performance was given—
 
 - (a) In New Zealand; or
-- (b) In a Convention country in respect of which section 203 of this Act applies this Part of this Act; or
-- (c) In a Convention country in respect of which an Order in Council made under section 204 of this Act is in force; or
+- (b) In a Convention country in respect of which section [203](#DLM346867) of this Act applies this Part of this Act; or
+- (c) In a Convention country in respect of which an Order in Council made under section [204](#DLM346869) of this Act is in force; or
 - (d) In any country by a New Zealand citizen or a person domiciled or resident in New Zealand, or by a citizen or subject of or a person domiciled or resident in a Convention country,—
 
 this Part of this Act also applies in relation to a performance given before the commencement of this Act if—
@@ -3974,7 +4240,7 @@ this Part of this Act also applies in relation to a performance given before the
 - (e) A period of not more than 50 years has elapsed from the end of the calendar year in which the performance was given; or
 - (f) In the case of a performance given in a Convention country, or in another country by a citizen or subject of or a person domiciled or resident in a Convention country, any term of protection given to that performance in the Convention country has not already expired.
 
-(3) Notwithstanding that, by virtue of subsection (2) of this section, this Part of this Act applies to a performance given before the commencement of this Act, nothing in this Part of this Act applies to—
+(3) Notwithstanding that, by virtue of subsection [(2)](#DLM346823) of this section, this Part of this Act applies to a performance given before the commencement of this Act, nothing in this Part of this Act applies to—
 
 - (a) Any act done, in relation to that performance, before the commencement of this Act or in pursuance of arrangements made before the commencement of this Act; or
 - (b) The sale, letting for hire, or offer or exposure for sale or hire, after the commencement of this Act, of any recording or copy of a recording in existence in New Zealand immediately before the commencement of this Act.
@@ -3986,69 +4252,69 @@ this Part of this Act also applies in relation to a performance given before the
 
 (5) The rights conferred by this Part of this Act on a performer are conferred only in relation to performances by that performer, whether alone or with others.
 
-Copyright, Designs and Patents Act 1988, s. 180(3), (4)(U.K.)
+Copyright, Designs and Patents Act 1988, s 180(3), (4) (UK)
 
-### Performers’ Rights
+### Performers' rights
 
 <a id="DLM346825"></a>
 
 #### 171 Consent required for recording or live transmission of performance
 
-(1) A performer’s rights are infringed by a person who, without the performer’s consent,—
+(1) A performer's rights are infringed by a person who, without the performer's consent,—
 
 - (a) Makes, otherwise than for his or her private and domestic use, a recording of the whole or any substantial part of a performance; or
 - (b) Broadcasts live, or includes live in a cable programme, the whole or any substantial part of a performance.
 
-(2) In proceedings for infringement of a performer’s rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer’s consent had been given.
+(2) In proceedings for infringement of a performer's rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer's consent had been given.
 
-Copyright, Designs and Patents Act 1988, s. 182 (U.K.)
+Copyright, Designs and Patents Act 1988 (UK), s 182
 
 <a id="DLM346826"></a>
 
 #### 172 Infringement by use of illicit recording
 
-A performer’s rights are infringed by a person who, without the performer’s consent,—
+A performer's rights are infringed by a person who, without the performer's consent,—
 
 - (a) Shows in public or plays in public the whole or any substantial part of a performance; or
 - (b) Broadcasts or includes in a cable programme the whole or any substantial part of a performance—
 
 by means of a recording that is, and that the person knows or has reason to believe is, an illicit recording.
 
-Copyright, Designs and Patents Act 1988, s. 183 (U.K.)
+Copyright, Designs and Patents Act 1988 (UK), s 183
 
 <a id="DLM346827"></a>
 
 #### 173 Copying of recordings
 
-(1) A performer’s rights are infringed by a person who, without the performer’s consent and otherwise than for that person’s private and domestic use, copies a recording if the person knows or has reason to believe that the recording was made without the performer’s consent.
+(1) A performer's rights are infringed by a person who, without the performer's consent and otherwise than for that person's private and domestic use, copies a recording if the person knows or has reason to believe that the recording was made without the performer's consent.
 
-(2) In proceedings for infringement of a performer’s rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer’s consent to the recording had been given.
+(2) In proceedings for infringement of a performer's rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer's consent to the recording had been given.
 
-(3) A performer’s rights are infringed by a person who, without the performer’s consent and otherwise than for that person’s private and domestic use, copies a recording—
+(3) A performer's rights are infringed by a person who, without the performer's consent and otherwise than for that person's private and domestic use, copies a recording—
 
 - (a) If the copy is made for purposes different from those for which the performer gave his or her consent to the recording; or
-- (b) If the recording was made in accordance with any of the exemptions contained in any of sections 175 to 179 or sections 181 to 191 of this Act and the copy is made for different purposes.
+- (b) If the recording was made in accordance with any of the exemptions contained in any of sections [175 to 179](#DLM346831) or sections [181 to 191](#DLM346838) of this Act and the copy is made for different purposes.
 
-(4) In proceedings for infringement of a performer’s rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer’s consent to the copying of the recording had been given.
+(4) In proceedings for infringement of a performer's rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer's consent to the copying of the recording had been given.
 
 <a id="DLM346828"></a>
 
 #### 174 Infringement by importing, possessing, or dealing with illicit recording
 
-(1) A performer’s rights are infringed by a person who, without the performer’s consent,—
+(1) A performer's rights are infringed by a person who, without the performer's consent,—
 
-- (a) Imports into New Zealand otherwise than for that person’s private and domestic use; or
+- (a) Imports into New Zealand otherwise than for that person's private and domestic use; or
 - (b) In the course of a business, possesses, sells, lets for hire, offers or exposes for sale or hire, or distributes—
 
 a recording that is, and that the person knows or has reason to believe is, an illicit recording.
 
-(2) Where, in proceedings for infringement of a performer’s rights brought under this section, a defendant shows that the recording was innocently acquired by the defendant or a predecessor in title of the defendant, the only remedy available against the defendant in respect of the infringement is damages not exceeding a reasonable payment in respect of the act complained of.
+(2) Where, in proceedings for infringement of a performer's rights brought under this section, a defendant shows that the recording was innocently acquired by the defendant or a predecessor in title of the defendant, the only remedy available against the defendant in respect of the infringement is damages not exceeding a reasonable payment in respect of the act complained of.
 
-(3) In subsection (2) of this section, the term “innocently acquired” means that the person acquiring the recording did not know, and had no reason to believe, that it was an illicit recording.
+(3) In subsection [(2)](#DLM346828) of this section, the term **innocently acquired** means that the person acquiring the recording did not know, and had no reason to believe, that it was an illicit recording.
 
-Copyright, Designs and Patents Act 1988, s. 184 (U.K.)
+Copyright, Designs and Patents Act 1988, s 184 (UK)
 
-### Acts Permitted in relation to Performances
+### Acts permitted in relation to performances
 
 <a id="DLM346831"></a>
 
@@ -4067,7 +4333,7 @@ Copyright, Designs and Patents Act 1988, s. 184 (U.K.)
 
 shall not be regarded as incidentally copied in another work if the performance or recording is deliberately copied.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 3 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 3 (UK)
 
 <a id="DLM346832"></a>
 
@@ -4080,7 +4346,7 @@ Fair dealing with a performance or recording—
 
 does not infringe any of the rights conferred by this Part of this Act.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 2 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 2 (UK)
 
 <a id="DLM346833"></a>
 
@@ -4096,15 +4362,15 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 2 (U.K.)
 
   where the lesson is on how to make films or film sound-tracks or relates to the learning of a language or is conducted by correspondence; and
 
-  - (b) The copying is done by or on behalf of a person who is to give, is giving, or has given the lesson or by or on behalf of a person who is to receive, is receiving, or has received the lesson; and
-  - (c) No charge is made for the supply of a copy to any student or other person who is to receive, is receiving, or has received the lesson.
+- (b) The copying is done by or on behalf of a person who is to give, is giving, or has given the lesson or by or on behalf of a person who is to receive, is receiving, or has received the lesson; and
+- (c) No charge is made for the supply of a copy to any student or other person who is to receive, is receiving, or has received the lesson.
 
 (2) The rights conferred by this Part of this Act are not infringed—
 
 - (a) By the copying of a recording of a performance for the purposes of setting or answering the questions in an examination; or
 - (b) By anything done for the purposes of an examination by way of communicating the questions to the candidates.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 4(1), (2) (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 4(1)-(2) (UK)
 
 <a id="DLM346834"></a>
 
@@ -4114,7 +4380,7 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 4(1), (2) (U.K.)
 
 (2) For the purposes of this section, a person shall not be treated as a person directly connected with the activities of an educational establishment by reason only that the person is a parent or guardian of a student at that educational establishment.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 5 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 5 (UK)
 
 <a id="DLM346835"></a>
 
@@ -4122,7 +4388,7 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 5 (U.K.)
 
 A recording of a broadcast or cable programme, or a copy of such a recording, may be made by or on behalf of an educational establishment for the educational purposes of that establishment without infringing any of the rights conferred by this Part of this Act in relation to any performance or recording included in the recording or copy.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 6(1) (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 6(1) (UK)
 
 <a id="DLM346836"></a>
 
@@ -4130,25 +4396,25 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 6(1) (U.K.)
 
 (1) Where a recording, or a copy of a recording, that would otherwise be an illicit recording—
 
-- (a) Is made in accordance with section 177 or section 179 of this Act; and
+- (a) Is made in accordance with section [177](#DLM346833) or section [179](#DLM346835) of this Act; and
 - (b) Is subsequently dealt with,—
 
 it shall be treated as an illicit recording—
 
-- (c) For the purposes of the dealing referred to in paragraph (b) of this subsection, unless that dealing is authorised by the performer; and
-- (d) For the purposes of any dealing that is subsequent to the dealing referred to in paragraph (b) of this subsection, unless the first-mentioned dealing is authorised by the performer.
+- (c) For the purposes of the dealing referred to in paragraph [(b)](#DLM346836) of this subsection, unless that dealing is authorised by the performer; and
+- (d) For the purposes of any dealing that is subsequent to the dealing referred to in paragraph [(b)](#DLM346836) of this subsection, unless the first-mentioned dealing is authorised by the performer.
 
-(2) In subsection (1) of this section, the term “dealt with” means sold or let for hire, or offered or exposed for sale or hire, in the course of a business.
+(2) In subsection [(1)](#DLM346836) of this section, the term **dealt with** means sold or let for hire, or offered or exposed for sale or hire, in the course of a business.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, paras. 4(3), 6(2) (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, paras 4(3), 6(2) (UK)
 
 <a id="DLM346838"></a>
 
 #### 181 Parliamentary and judicial proceedings
 
-The rights conferred by this Part or this Act are not infringed by anything done for the purposes of parliamentary or judicial proceedings or for the purposes of reporting such proceedings.
+The rights conferred by this Part of this Act are not infringed by anything done for the purposes of parliamentary or judicial proceedings or for the purposes of reporting such proceedings.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 8 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 8 (UK)
 
 <a id="DLM346839"></a>
 
@@ -4156,7 +4422,7 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 8 (U.K.)
 
 The rights conferred by this Part of this Act are not infringed by anything done for the purposes of a Royal commission, a commission of inquiry, a ministerial inquiry, or a statutory inquiry.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 9 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 9 (UK)
 
 <a id="DLM346840"></a>
 
@@ -4166,7 +4432,7 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 9 (U.K.)
 
 (2) Nothing in this section shall be construed as excluding any defence of statutory authority otherwise available under or pursuant to any enactment.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 11 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 11 (UK)
 
 <a id="DLM346841"></a>
 
@@ -4177,48 +4443,48 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 11 (U.K.)
 - (a) For the purpose of reporting current events; or
 - (b) For the purpose of broadcasting, or including in a cable programme, the whole or part of the reading or recitation,—
 
-it is not an infringement of the rights conferred by this Part of this Act to use the recording (or to copy the recording and use the copy) for that purpose, if the conditions contained in subsection (2) of this section are complied with.
+it is not an infringement of the rights conferred by this Part of this Act to use the recording (or to copy the recording and use the copy) for that purpose, if the conditions contained in subsection [(2)](#DLM346841) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are that—
+(2) The conditions referred to in subsection [(1)](#DLM346841) of this section are that—
 
 - (a) The recording is a direct recording of the reading or recitation and is not taken from a previous recording or from a broadcast or cable programme; and
 - (b) The making of the recording was not prohibited by or on behalf of the person giving the reading or recitation; and
 - (c) The use made of the recording is not of a kind prohibited by or on behalf of that person before the recording was made; and
 - (d) The use is by or with the authority of a person who is lawfully in possession of the recording.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 13 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 13 (UK)
 
 <a id="DLM346842"></a>
 
 #### 185 Recordings of folk-songs
 
-(1) A recording of a performance of a song may be made for the purpose of including the song in an archive maintained by a body prescribed by regulations made under this Act without infringing any of the rights conferred by this Part of this Act, if the conditions in subsection (2) of this section are complied with.
+(1) A recording of a performance of a song may be made for the purpose of including the song in an archive maintained by a body prescribed by regulations made under this Act without infringing any of the rights conferred by this Part of this Act, if the conditions in subsection [(2)](#DLM346842) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are that—
+(2) The conditions referred to in subsection [(1)](#DLM346842) of this section are that—
 
 - (a) The words are unpublished and of unknown authorship at the time the recording is made; and
 - (b) The making of the recording does not infringe any copyright; and
 - (c) The making of the recording is not prohibited by any performer.
 
-(3) Copies of a recording made in reliance on subsection (1) of this section and included in an archive maintained by a body prescribed by regulations made under this Act may, if the condition contained in subsection (4) of this section is complied with, be made and supplied by the archivist without infringing any of the rights conferred by this Part of this Act.
+(3) Copies of a recording made in reliance on subsection [(1)](#DLM346842) of this section and included in an archive maintained by a body prescribed by regulations made under this Act may, if the condition contained in subsection [(4)](#DLM346842) of this section is complied with, be made and supplied by the archivist without infringing any of the rights conferred by this Part of this Act.
 
-(4) The condition referred to in subsection (3) of this section is that no person is furnished with more than one copy of the same recording.
+(4) The condition referred to in subsection [(3)](#DLM346842) of this section is that no person is furnished with more than one copy of the same recording.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 14 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 14 (UK)
 
 <a id="DLM346843"></a>
 
-#### 186 Playing of sound recordings for purposes of club, society, etc.
+#### 186 Playing of sound recordings for purposes of club, society, etc
 
-(1) It is not an infringement of any right conferred by this Part of this Act to play a sound recording as part of the activities of, or for the benefit of, a club, society, or other organisation, if the conditions contained in subsection (2) of this section are complied with.
+(1) It is not an infringement of any right conferred by this Part of this Act to play a sound recording as part of the activities of, or for the benefit of, a club, society, or other organisation, if the conditions contained in subsection [(2)](#DLM346843) of this section are complied with.
 
-(2) The conditions referred to in subsection (1) of this section are—
+(2) The conditions referred to in subsection [(1)](#DLM346843) of this section are—
 
 - (a) That the club, society, or organisation is not established or conducted for profit; and
 - (b) That the main objects of the club, society, or organisation are charitable or are otherwise concerned with the advancement of religion, education, or social welfare; and
 - (c) That the proceeds of any charge for admission to the place where the recording is to be heard are applied solely for the purposes of the club, society, or organisation.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 15 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 15 (UK)
 
 <a id="DLM346844"></a>
 
@@ -4231,28 +4497,34 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 15 (U.K.)
 
 in circumstances not infringing the rights conferred by this Part of this Act, shall be treated as having obtained consent for the purposes of this Part of this Act to the making of a recording for the purposes of the broadcast or cable programme.
 
-(2) The consent referred to in subsection (1) of this section is subject to the conditions that the recording—
+(2) The consent referred to in subsection [(1)](#DLM346844) of this section is subject to the conditions that the recording—
 
 - (a) Shall not be used for any other purpose; and
-- (b) Shall be destroyed within 6 months of being first used for broadcasting the performance or, as the case may be, including the performance in a cable programme, unless the Minister has authorised the preservation of the recording in the records of a government department or in the National Archives because of its documentary character or exceptional importance.
+- (b) Shall be destroyed within 6 months of being first used for broadcasting the performance or, as the case may be, including the performance in a cable programme, unless the Minister has authorised the preservation of the recording in the records of a government department or in Archives New Zealand (Te Rua Mahara o te Kawanatanga) because of its documentary character or exceptional importance.
 
 (3) A recording made in accordance with this section shall be treated as an illicit recording—
 
-- (a) For the purposes of any use in breach of the condition contained in subsection (2)(a) of this section; and
-- (b) For all purposes after either of the conditions contained in subsection (2) of this section is broken.
+- (a) For the purposes of any use in breach of the condition contained in subsection [(2)(a)](#DLM346844) of this section; and
+- (b) For all purposes after either of the conditions contained in subsection [(2)](#DLM346844) of this section is broken.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 16 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 16 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40) by substituting “Archives New Zealand (Te Rua Mahara o te Kawanatanga)” for “the National Archives”.
+
+</details>
 
 <a id="DLM346846"></a>
 
 #### 188 Free public playing or showing of broadcast or cable programme
 
-(1) The playing in public or showing in public of a broadcast (other than a broadcast to which subsections (4) to (7) of this section apply) or cable programme to an audience who have not paid for admission to the place where the broadcast or cable programme is to be heard or seen does not infringe any right conferred by this Part of this Act in relation to a performance or recording included in—
+(1) The playing in public or showing in public of a broadcast (other than a broadcast to which subsections [(4) to (7)](#DLM346846) of this section apply) or cable programme to an audience who have not paid for admission to the place where the broadcast or cable programme is to be heard or seen does not infringe any right conferred by this Part of this Act in relation to a performance or recording included in—
 
 - (a) The broadcast or cable programme; or
 - (b) Any sound recording or film that is played in public or shown in public by reception of the broadcast or cable programme.
 
-(2) For the purposes of subsection (1) of this section, the audience shall be treated as having paid for admission to a place—
+(2) For the purposes of subsection [(1)](#DLM346846) of this section, the audience shall be treated as having paid for admission to a place—
 
 - (a) If they have paid for admission to a place of which that place forms part; or
 - (b) If goods or services are supplied at that place, or a place of which that place forms part,—
@@ -4260,37 +4532,37 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 16 (U.K.)
   - (ii) At prices exceeding those usually charged there and that are partly attributable to those facilities; or
 - (c) If the place is a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature and they are persons residing at the hotel, motel, camping ground, or other place.
 
-(3) For the purposes of subsection (1) of this section, the following persons shall not be treated as having paid for admission to a place:
+(3) For the purposes of subsection [(1)](#DLM346846) of this section, the following persons shall not be treated as having paid for admission to a place:
 
-- (a) Persons admitted as residents or inmates of a place (other than a hotel, motel, camping ground, or other place to which subsection (2)(c) of this section applies):
+- (a) Persons admitted as residents or inmates of a place (other than a hotel, motel, camping ground, or other place to which subsection [(2)(c)](#DLM346846) of this section applies):
 - (b) Persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
 
-(4) Subsections (5) to (7) of this section apply in respect of the playing or showing of a broadcast—
+(4) Subsections [(5) to (7)](#DLM346846) of this section apply in respect of the playing or showing of a broadcast—
 
 - (a) That is made for reception in the area in which it is played or shown; and
 - (b) That is not a satellite transmission or an encrypted transmission; and
 - (c) That is shown or played simultaneously upon reception of the transmission of the broadcast.
 
-(5) The playing in public or showing in public of a broadcast to which subsection (4) of this section applies to an audience who have not paid for admission to the place where the broadcast is to be heard or seen does not infringe any right conferred by this Part of this Act in relation to a performance or recording included in—
+(5) The playing in public or showing in public of a broadcast to which subsection [(4)](#DLM346846) of this section applies to an audience who have not paid for admission to the place where the broadcast is to be heard or seen does not infringe any right conferred by this Part of this Act in relation to a performance or recording included in—
 
 - (a) The broadcast; or
 - (b) Any sound recording or film included in the broadcast.
 
-(6) For the purposes of subsection (5) of this section, the audience shall be treated as having paid for admission to a place—
+(6) For the purposes of subsection [(5)](#DLM346846) of this section, the audience shall be treated as having paid for admission to a place—
 
 - (a) If they have paid for admission to a place of which that place forms part; or
 - (b) If goods or services are supplied at that place, or a place of which that place forms part,—
   - (i) At prices that are substantially attributable to the facilities afforded for hearing or seeing the broadcast; or
   - (ii) At prices exceeding those usually charged there and that are partly attributable to those facilities.
 
-(7) For the purposes of subsection (5) of this section, the following persons shall not be treated as having paid for admission to a place:
+(7) For the purposes of subsection [(5)](#DLM346846) of this section, the following persons shall not be treated as having paid for admission to a place:
 
 - (a) Persons admitted as residents or inmates of a place (including, without limitation, persons residing in a hotel, motel, camping ground, or any other place that admits persons for a fee for the purposes of obtaining accommodation of a temporary nature):
 - (b) Persons admitted as members of a club or society where the payment is only for membership of the club or society and the provision of facilities for hearing or seeing broadcasts or cable programmes is only incidental to the main purposes of the club or society.
 
 (8) Where the making of the broadcast or inclusion of the programme in a cable programme service was an infringement of the rights conferred by this Part of this Act in relation to a performance or recording, the fact that the broadcast or programme was heard or seen in public by the reception of the broadcast or cable programme shall be taken into account in assessing the damages for that infringement.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 18 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 18 (UK)
 
 <a id="DLM346847"></a>
 
@@ -4303,7 +4575,7 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 18 (U.K.)
 - (a) The rights conferred by this Part of this Act in relation to a performance or recording included in the broadcast are not infringed if and to the extent that the broadcast is made for reception in the area in which the cable programme service is provided; and
 - (b) Where the making of the broadcast was an infringement of any right conferred by this Part of this Act, the fact that the broadcast was retransmitted as a programme in a cable programme service shall be taken into account in assessing the damages for that infringement.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 19 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 19 (UK)
 
 <a id="DLM346848"></a>
 
@@ -4311,9 +4583,9 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 19 (U.K.)
 
 (1) A body prescribed by regulations made under this Act may, for the purpose of providing people who are deaf or hard of hearing, or physically or mentally handicapped in any other way, with copies that are subtitled or otherwise modified for their special needs, make recordings of television broadcasts or cable programmes without infringing any right conferred by this Part of this Act in relation to a performance or recording included in the broadcast or cable programme.
 
-(2) A body shall not be prescribed for the purposes of subsection (1) of this section if it is established or conducted for profit.
+(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346848) of this section if it is established or conducted for profit.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 20 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 20 (UK)
 
 <a id="DLM346849"></a>
 
@@ -4321,9 +4593,9 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 20 (U.K.)
 
 (1) A recording of a broadcast or cable programme of a class prescribed by regulations made under this Act, or a copy of such a recording, may be made for the purpose of being placed in an archive maintained by a body prescribed by regulations made under this Act, without infringing any right conferred by this Part of this Act in relation to a performance or recording included in the broadcast or cable programme.
 
-(2) A body shall not be prescribed for the purposes of subsection (1) of this section if it is established or conducted for profit.
+(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346849) of this section if it is established or conducted for profit.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para. 21 (U.K.)
+Copyright, Designs and Patents Act 1988, Schedule 2, para 21 (UK)
 
 <a id="DLM346850"></a>
 
@@ -4336,26 +4608,26 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para. 21 (U.K.)
   - (i) The identity or whereabouts of the performer cannot be ascertained by reasonable inquiry; or
   - (ii) The performer unreasonably withholds his or her consent,—
 
-  the person may apply to the Tribunal for consent to make the copy.
+the person may apply to the Tribunal for consent to make the copy.
 
 (2) The Tribunal may, subject to the provisions of this section, make an order giving consent to the making of the copy and may impose such conditions on the order as it thinks fit.
 
-(3) The consent given by the Tribunal under subsection (2) of this section has effect as the consent of the performer for the purposes of the provisions of this Part of this Act relating to performers’ rights.
+(3) The consent given by the Tribunal under subsection [(2)](#DLM346850) of this section has effect as the consent of the performer for the purposes of the provisions of this Part of this Act relating to performers' rights.
 
-(4) The Tribunal shall not give consent under subsection (2) of this section unless satisfied that such directions as to the service or publication of notices as the Tribunal may give have been complied with.
+(4) The Tribunal shall not give consent under subsection [(2)](#DLM346850) of this section unless satisfied that such directions as to the service or publication of notices as the Tribunal may give have been complied with.
 
-(5) The Tribunal shall not give consent under subsection (2) of this section unless satisfied that the performer’s reasons for withholding consent do not include the protection of any legitimate interests of the performer; but it shall be for the performer to show what his or her reasons are for withholding consent, and in default of evidence as to his or her reasons the Tribunal may draw such inferences as it thinks fit.
+(5) The Tribunal shall not give consent under subsection [(2)](#DLM346850) of this section unless satisfied that the performer's reasons for withholding consent do not include the protection of any legitimate interests of the performer; but it shall be for the performer to show what his or her reasons are for withholding consent, and in default of evidence as to his or her reasons the Tribunal may draw such inferences as it thinks fit.
 
 (6) In any case the Tribunal shall take into account the following factors:
 
-- (a) Whether the recording of which the applicant seeks to make a copy was made with the performer’s consent and is lawfully in the possession or control of the person proposing to make the copy:
+- (a) Whether the recording of which the applicant seeks to make a copy was made with the performer's consent and is lawfully in the possession or control of the person proposing to make the copy:
 - (b) Whether the making of the copy is consistent with the obligations of the parties to the arrangements under which the recording was made, or is otherwise consistent with the purposes for which the recording was made.
 
 (7) Where the Tribunal gives consent under this section, it shall, in default of agreement between the applicant and the performer, make such order as it thinks fit as to the payment to be made to the performer in consideration of consent being given.
 
-Copyright, Designs and Patents Act 1988, s. 190 (U.K.)
+Copyright, Designs and Patents Act 1988, s 190 (UK)
 
-### Duration and Transmission of Rights
+### Duration and transmission of rights
 
 <a id="DLM346852"></a>
 
@@ -4363,7 +4635,7 @@ Copyright, Designs and Patents Act 1988, s. 190 (U.K.)
 
 The rights conferred by this Part of this Act exist in relation to a performance until the end of the period of 50 years from the end of the calendar year in which the performance takes place.
 
-Copyright, Designs and Patents Act 1988, s. 191 (U.K.)
+Copyright, Designs and Patents Act 1988, s 191 (UK)
 
 <a id="DLM346853"></a>
 
@@ -4371,18 +4643,18 @@ Copyright, Designs and Patents Act 1988, s. 191 (U.K.)
 
 (1) The rights conferred by this Part of this Act are not assignable, and are transmissible only in accordance with the provisions of this section.
 
-(2) On the death of a person entitled to performers’ rights,—
+(2) On the death of a person entitled to performers' rights,—
 
 - (a) The rights pass to such person or persons as he or she may by testamentary disposition specifically direct; and
 - (b) If or to the extent that there is no such direction, the rights are exercisable by his or her personal representatives;—
 
-and references in this Part of this Act to the performer, in the context of the person having performers’ rights, shall be construed as references to the person for the time being entitled to exercise those rights.
+and references in this Part of this Act to the performer, in the context of the person having performers' rights, shall be construed as references to the person for the time being entitled to exercise those rights.
 
-(3) Where, under subsection (2)(a) of this section, a right becomes exercisable by more than one person, it is exercisable by each of them independently of the other or others.
+(3) Where, under subsection [(2)(a)](#DLM346853) of this section, a right becomes exercisable by more than one person, it is exercisable by each of them independently of the other or others.
 
-(4) Any damages recovered by personal representatives pursuant to this section in respect of an infringement after a person’s death shall devolve as part of his or her estate as if the right of action had existed and been vested in him or her immediately before his or her death.
+(4) Any damages recovered by personal representatives pursuant to this section in respect of an infringement after a person's death shall devolve as part of his or her estate as if the right of action had existed and been vested in him or her immediately before his or her death.
 
-Copyright, Designs and Patents Act 1988, s. 192 (U.K.)
+Copyright, Designs and Patents Act 1988, s 192 (UK)
 
 ### Consent
 
@@ -4394,13 +4666,13 @@ Copyright, Designs and Patents Act 1988, s. 192 (U.K.)
 
 (2) Where a right conferred by this Part of this Act passes to another person, any consent binding on the person previously entitled binds the person to whom the right passes in the same way as if the consent had been given by him or her.
 
-Copyright, Designs and Patents Act 1988, s. 193 (U.K.)
+Copyright, Designs and Patents Act 1988, s 193 (UK)
 
-### Remedies for Infringement
+### Remedies for infringement
 
 <a id="DLM346857"></a>
 
-#### 196 Proceedings for infringement of performers’ rights
+#### 196 Proceedings for infringement of performers' rights
 
 (1) An infringement of any of the rights conferred by this Part of this Act is actionable by the performer in whom the right is vested.
 
@@ -4419,24 +4691,24 @@ Copyright, Designs and Patents Act 1988, s. 193 (U.K.)
   - (ii) Any benefit accruing to the defendant by reason of the infringement; and
   - (iii) All other relevant matters,—
 
-  the court may award such additional damages as the justice of the case may require.
+the court may award such additional damages as the justice of the case may require.
 
-Copyright Act 1968, s. 248j (Aust.)
+Copyright Act 1968, s 248J (Aust)
 
 <a id="DLM346858"></a>
 
 #### 197 Order for delivery up in civil proceedings
 
-(1) Where a person has an illicit recording of a performance in that person’s possession, custody, or control in the course of a business,—
+(1) Where a person has an illicit recording of a performance in that person's possession, custody, or control in the course of a business,—
 
-- (a) Any person having performers’ rights in relation to the performance under this Part of this Act; or
+- (a) Any person having performers' rights in relation to the performance under this Part of this Act; or
 - (b) Any person having recording rights in relation to the performance under this Part of this Act—
 
 may apply to the court for an order that the illicit recording be delivered up to him or her or such other person as the court may direct.
 
-(2) No order shall be made unless the court also makes, or it appears to the court that there are grounds for making, an order under section 202 of this Act.
+(2) No order shall be made unless the court also makes, or it appears to the court that there are grounds for making, an order under section [202](#DLM346865) of this Act.
 
-(3) A person to whom an illicit recording is delivered up in pursuance of an order under this section shall, if an order under section 202 of this Act is not made, retain the illicit recording pending the making of an order, or the decision not to make an order, under that section.
+(3) A person to whom an illicit recording is delivered up in pursuance of an order under this section shall, if an order under section [202](#DLM346865) of this Act is not made, retain the illicit recording pending the making of an order, or the decision not to make an order, under that section.
 
 (4) Notwithstanding any rule of court, an order may be made pursuant to this section on an *ex parte* application where service of notice of the application would cause undue delay or other serious detriment to the applicant.
 
@@ -4451,46 +4723,52 @@ may apply to the court for an order that the illicit recording be delivered up t
 (1) Every person commits an offence against this section who, without the consent of the performer,—
 
 - (a) Makes for sale or hire; or
-- (b) Imports into New Zealand otherwise than for that person’s private and domestic use; or
+- (b) Imports into New Zealand otherwise than for that person's private and domestic use; or
 - (c) Possesses in the course of a business with a view to committing any act infringing the rights conferred by this Part of this Act; or
 - (d) In the course of a business,—
   - (i) Offers or exposes for sale or hire; or
   - (ii) Sells or lets for hire; or
   - (iii) Distributes—
 
-  a recording that is, and that the person knows is, an illicit recording.
+a recording that is, and that the person knows is, an illicit recording.
 
 (2) Every person commits an offence against this section who causes a recording that is, and that the person knows is, an illicit recording, to be—
 
 - (a) Played in public or shown in public; or
 - (b) Broadcast or included in a cable programme.
 
-(3) Every person commits an offence against this section who, otherwise than for that person’s private and domestic use, copies a recording—
+(3) Every person commits an offence against this section who, otherwise than for that person's private and domestic use, copies a recording—
 
-- (a) Without the consent of the performer, if the person knows that the recording was made without the performer’s consent; or
+- (a) Without the consent of the performer, if the person knows that the recording was made without the performer's consent; or
 - (b) If the copy is made for purposes different from those for which the performer gave his or her consent, and the person knows that the performer has not consented to the copying of the recording for different purposes; or
-- (c) If the original recording was made in accordance with any of the exemptions contained in any of sections 175 to 179 or sections 181 to 191 of this Act, and the copy is made for different purposes, and the person knows that the performer has not consented to the copying of the recording for those different purposes.
+- (c) If the original recording was made in accordance with any of the exemptions contained in any of sections [175 to 179](#DLM346831) or sections [181 to 191](#DLM346838) of this Act, and the copy is made for different purposes, and the person knows that the performer has not consented to the copying of the recording for those different purposes.
 
-(4) Every person who commits an offence against subsection (1) or subsection (2) or subsection (3) of this section is liable on summary conviction,—
+(4) Every person who commits an offence against subsection [(1)](#DLM346860) or subsection [(2)](#DLM346860) or subsection [(3)](#DLM346860) of this section is liable on summary conviction,—
 
 - (a) In the case of an offence against subsection (1) of this section, to a fine not exceeding $5,000 for every illicit recording to which the offence relates, but not exceeding $50,000 in respect of the same transaction, or to imprisonment for a term not exceeding 3 months:
-- (b) In the case of an offence against subsection (2) or subsection (3) of this section, to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 months.
+- (b) In the case of an offence against subsection [(2)](#DLM346860) or subsection [(3)](#DLM346860) of this section, to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 3 months.
 
-(5) Where any person is convicted of an offence against this section in circumstances where that offence involves the making of profit or gain, that offence shall be deemed to have caused a loss of property for the purposes of section 22(1)(b) of the Criminal Justice Act 1985, and the provisions of that Act relating to the imposition of the sentence of reparation shall apply accordingly.
+(5) Where any person is convicted of an offence against this section in circumstances where that offence involves the making of profit or gain, that offence shall be deemed to have caused a loss of property for the purposes of section [32(1)(a)](../2002/9-sentencing-act-2002.md#DLM135596) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), and the provisions of that Act relating to the imposition of the sentence of reparation shall apply accordingly.
 
-Copyright, Designs and Patents Act 1988, s. 198(1), (2), (3)(a), (5), (6) (U.K.)
+Copyright, Designs and Patents Act 1988 (UK), s 198(1), (2), (3)(a), (5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (5) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “section 32(1)(a) of the Sentencing Act 2002” for “section 22(1)(b) of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+
+</details>
 
 <a id="DLM346862"></a>
 
 #### 199 Order for delivery up in criminal proceedings
 
-(1) The court before which proceedings are brought against a person for an offence against section 198 of this Act may, if satisfied that, at the time of the defendant’s arrest or charge, the defendant had in his possession, custody, or control in the course of a business an illicit recording, order that the recording be delivered up to a person having performers’ rights in relation to the performance or to such other person as the court may direct.
+(1) The court before which proceedings are brought against a person for an offence against section [198](#DLM346860) of this Act may, if satisfied that, at the time of the defendant's arrest or charge, the defendant had in his possession, custody, or control in the course of a business an illicit recording, order that the recording be delivered up to a person having performers' rights in relation to the performance or to such other person as the court may direct.
 
-(2) An order may be made under subsection (1) of this section by the court of its own motion or on the application of the prosecution, and may be made whether or not the person is convicted of the offence, but shall not be made if it appears to the court unlikely that any order will be made under section 202 of this Act in the proceedings.
+(2) An order may be made under subsection [(1)](#DLM346862) of this section by the court of its own motion or on the application of the prosecution, and may be made whether or not the person is convicted of the offence, but shall not be made if it appears to the court unlikely that any order will be made under section [202](#DLM346865) of this Act in the proceedings.
 
-(3) A person to whom an illicit recording is delivered up pursuant to an order made under this section shall retain the recording pending the making of an order, or the decision not to make an order, under section 202 of this Act.
+(3) A person to whom an illicit recording is delivered up pursuant to an order made under this section shall retain the recording pending the making of an order, or the decision not to make an order, under section [202](#DLM346865) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 199(1), (3), (5) (U.K.)
+Copyright, Designs and Patents Act 1988, s 199(1), (3), (5) (UK)
 
 <a id="DLM346863"></a>
 
@@ -4500,34 +4778,34 @@ Copyright, Designs and Patents Act 1988, s. 199(1), (3), (5) (U.K.)
 
 (2) A person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000.
 
-Copyright, Designs and Patents Act 1988, s. 201 (U.K.)
+Copyright, Designs and Patents Act 1988, s 201 (UK)
 
 <a id="DLM346864"></a>
 
 #### 201 Liability of officers of body corporate
 
-Where any body corporate is convicted of an offence against section 198 or section 200 of this Act, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
+Where any body corporate is convicted of an offence against section [198](#DLM346860) or section [200](#DLM346863) of this Act, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
 
 - (a) That the act that constituted the offence took place with his or her authority, permission, or consent; and
 - (b) That he or she—
   - (i) Knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
   - (ii) Failed to take all reasonable steps to prevent or stop it.
 
-1991, No. 69, s. 340
+[1991 No 69](../1991/69-resource-management-act-1991.md#DLM230264) s [340](../1991/69-resource-management-act-1991.md#DLM239053)
 
 <a id="DLM346865"></a>
 
 #### 202 Order as to disposal of illicit recording
 
-(1) An application may be made to the court for an order that an illicit recording delivered up pursuant to an order made under section 197 or section 199 of this Act shall be—
+(1) An application may be made to the court for an order that an illicit recording delivered up pursuant to an order made under section [197](#DLM346858) or section [199](#DLM346862) of this Act shall be—
 
-- (a) Forfeited to such person having performers’ rights in relation to the performance as the court may direct; or
+- (a) Forfeited to such person having performers' rights in relation to the performance as the court may direct; or
 - (b) Destroyed or otherwise dealt with as the court thinks fit.
 
-(2) In considering what order (if any) should be made under subsection (1) of this section, the court shall have regard to—
+(2) In considering what order (if any) should be made under subsection [(1)](#DLM346865) of this section, the court shall have regard to—
 
 - (a) Whether other remedies available in proceedings for infringement of the rights conferred by this Part of this Act would be adequate to compensate the person or persons entitled to the rights and to protect the interests of that person or those persons; and
-- (b) The need to ensure that no illicit recording is disposed of in a manner that would adversely affect a person having performers’ rights in the performance.
+- (b) The need to ensure that no illicit recording is disposed of in a manner that would adversely affect a person having performers' rights in the performance.
 
 (3) The court shall issue directions as to the service of notice on persons having an interest in the recording.
 
@@ -4536,49 +4814,61 @@ Where any body corporate is convicted of an offence against section 198 or secti
 - (a) To appear in proceedings for an order under this section, whether or not he or she is served with notice; and
 - (b) To appeal against any order made, whether or not he or she appears in the proceedings;—
 
-and an order made under subsection (1) of this section shall not take effect until the end of the period within which notice of an appeal may be given or, if before the end of that period notice of appeal is duly given, until the final determination or abandonment of the proceedings on the appeal.
+and an order made under subsection [(1)](#DLM346865) of this section shall not take effect until the end of the period within which notice of an appeal may be given or, if before the end of that period notice of appeal is duly given, until the final determination or abandonment of the proceedings on the appeal.
 
 (5) Where there is more than one person interested in a recording, the court may direct that the recording be sold, or otherwise dealt with, and the proceeds divided, and shall make any other order as it thinks just.
 
 (6) If the court decides that no order should be made under this section, the person in whose possession, custody, or control the recording was before being delivered up is entitled to its return.
 
-Copyright, Designs and Patents Act 1988, s. 204 (U.K.)
+Copyright, Designs and Patents Act 1988, s 204 (UK)
 
-### Application to Foreign Countries
+### Application to foreign countries
 
 <a id="DLM346867"></a>
 
 #### 203 Application of this Part to Convention countries
 
-(1) This Part of this Act shall apply in respect of a performance given in any country by a citizen or subject of, or a person domiciled or resident in, a Convention country until—
+<details><summary>Amendment history</summary>
 
-- (a) The close of the 31st day of December 1995; or
-- (b) The coming into force in respect of that Convention country of an Order in Council made under section 204 of this Act,—
+- Section 203 was repealed, as from 14 October 1999, by section [4](../1999/124-copyright-amendment-act-1999.md#DLM45507) Copyright Amendment Act 1999 (1999 No 124).
 
-whichever is the earlier.
+</details>
 
-(2) For the avoidance of doubt, it is hereby declared that subsection (1) of this section applies, in relation to a person referred to in that subsection as a citizen or subject of a Convention country or as a person domiciled or resident in a Convention country, whether or not the country was, at the time the person was a citizen or subject of it or domiciled or resident there, a Convention country.
+*\[Repealed\]*
 
 <a id="DLM346869"></a>
 
-#### 204 Application of this Part to Convention and other countries
+#### 204 Application of Part [9](#DLM346804) to other entities
 
-(1) The Governor-General may from time to time, by Order in Council, apply in relation to any country (other than New Zealand) any of the provisions of this Part of this Act specified in the order.
+(1) On the recommendation of the Minister, the Governor-General may by Order in Council apply any provision or provisions of this Part to any entity specified in the order (whether a state, part of a state, a territory for whose international relations a state is responsible, a political union, an international organisation, or any other entity).
 
-(2) An Order in Council made under this section may—
+(2) An order—
 
-- (a) Apply any provisions of this Part of this Act subject to such exceptions and modifications as are specified in the order; and
-- (b) Direct that any provisions of this Part of this Act apply either generally or in relation to such classes of performances as are specified in the order.
+- (a) May apply a provision unconditionally, or subject to conditions, modifications, or both; and
+- (b) May apply a provision generally, or in relation to performances of a particular class or classes.
 
-(3) Except in the case of a Convention country, the Governor-General shall not make an Order in Council under this section in relation to a country unless satisfied that reciprocal provision has been or will be made under the law of that country, in respect of the class of performance to which the order relates.
+(3) The Minister must not recommend the making of an order applying any provision of this Part to any entity unless satisfied that—
 
-(4) An Order in Council under this section may be so made as to apply generally to a country, or to any territories for whose international relations the Government of that country is responsible, or to the country exclusive of all or any such territories.
+- (a) The entity is a convention country; or
+- (b) Provision is or will be made under the law of or applicable to the entity giving reciprocal protection to performances generally or (as the case requires) performances of the class or classes to which the order applies that provision of this Part.
 
-Copyright, Designs and Patents Act 1988, ss. 159, 208 (U.K.)
+(4) If the Government of a state is responsible for the international relations of 1 or more territories, an order may apply a provision to—
+
+- (a) The state and the territory (or 1 or more of the territories) concerned; or
+- (b) Just the state; or
+- (c) Just the territory (or 1 or more of the territories) concerned.
+
+Copyright, Designs and Patents Act 1988, ss 159, 208 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 204 was substituted, as from 14 October 1999, by section [2(1)](../1999/124-copyright-amendment-act-1999.md#DLM44999) Copyright Amendment Act 1999 (1999 No 124). *See* section [2(3)](../1999/124-copyright-amendment-act-1999.md#DLM44999) of that Act as to this substitution not affecting any order made under the original section 204.
+
+</details>
 
 <a id="DLM346871"></a>
 
-## Part X Copyright Tribunal
+## Part 10 Copyright Tribunal
 
 ### Constitution
 
@@ -4586,7 +4876,7 @@ Copyright, Designs and Patents Act 1988, ss. 159, 208 (U.K.)
 
 #### 205 Copyright Tribunal
 
-The Tribunal constituted by section 80 of the Copyright Act 1962 and known as the Copyright Tribunal shall continue in being.
+The Tribunal constituted by section 30 of the Copyright Act 1962 and known as the Copyright Tribunal shall continue in being.
 
 <a id="DLM346874"></a>
 
@@ -4596,14 +4886,20 @@ The Tribunal constituted by section 80 of the Copyright Act 1962 and known as th
 
 (2) The Chairperson of the Tribunal—
 
-- (a) Shall be appointed as Chairperson by the Governor-General on the recommendation of the Minister; and
-- (b) Shall be a barrister or solicitor of the High Court of not less than 7 years’ practice, whether or not the barrister or solicitor holds or has held judicial office.
+- (a) Shall be appointed as Chairperson by the Governor-General on the recommendation of the Minister made after consultation with the Minister of Justice; and
+- (b) Shall be a barrister or solicitor of the High Court of not less than 7 years' practice, whether or not the barrister or solicitor holds or has held judicial office.
 
 (3) The 2 other persons shall be appointed as members of the Tribunal by the Governor-General on the recommendation of the Minister.
 
-(4) No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 by virtue merely of his or her appointment to the Tribunal.
+(4) No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by virtue merely of his or her appointment to the Tribunal.
 
-1962, No. 33, s. 30(1), (2), (7)
+1962 No 33 s 30(1), (2), (7)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(a) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
+
+</details>
 
 <a id="DLM346876"></a>
 
@@ -4613,14 +4909,14 @@ The Tribunal constituted by section 80 of the Copyright Act 1962 and known as th
 
 (2) Any member of the Tribunal may hold that office concurrently with any other office held by him or her and may from time to time be reappointed.
 
-(3) Where the term for which a member was appointed expires, that member, unless sooner vacating or removed from office under section 208 of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+(3) Where the term for which a member was appointed expires, that member, unless sooner vacating or removed from office under section [208](#DLM346877) of this Act, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
 
 - (a) That member is reappointed; or
 - (b) A successor to that member is appointed.
 
 (4) The powers of the Tribunal shall not be affected by any vacancy in its membership.
 
-1962, No. 33, s. 30(3)–(6)
+1962 No 33 s 30(3)-(6)
 
 <a id="DLM346877"></a>
 
@@ -4628,11 +4924,11 @@ The Tribunal constituted by section 80 of the Copyright Act 1962 and known as th
 
 (1) Any member of the Tribunal may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-(2) Any member of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 1967, adjudged bankrupt.
+(2) Any member of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
 
 (3) Any member of the Tribunal may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
-1962, No. 33, ss. 31, 32
+1962 No 33 ss 31, 32
 
 <a id="DLM346878"></a>
 
@@ -4651,19 +4947,19 @@ the Governor-General, on the recommendation of the Minister, may appoint a perso
 
 (4) No appointment of a deputy, and no acts done by a deputy as such, and no acts done by the Tribunal while any deputy is acting as such, shall in any proceedings be questioned on the ground that the occasion for the appointment had not arisen or had ceased.
 
-1962, No. 33, s. 33
+1962 No 33 s 33
 
 <a id="DLM346879"></a>
 
 #### 210 Remuneration and travelling allowances
 
-(1) The Tribunal is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The Tribunal is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There shall be paid to members of the Tribunal, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+(2) There shall be paid to members of the Tribunal, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
 
-1962, No. 33, s. 35
+1962 No 33 s 35
 
-### Jurisdiction and Procedure
+### Jurisdiction and procedure
 
 <a id="DLM346881"></a>
 
@@ -4671,13 +4967,13 @@ the Governor-General, on the recommendation of the Minister, may appoint a perso
 
 The Tribunal shall have such functions as are conferred on it by this Act or any other enactment.
 
-1962, No. 33, s. 37
+1962 No 33 s 37
 
 <a id="DLM346882"></a>
 
 #### 212 Parties to proceedings
 
-(1) The operator of the licensing scheme or the proposed licensing scheme shall be a party to any proceedings under section 149 or section 150 or section 151 or section 153 or section 154 or section 157 or section 158 or section 159 of this Act.
+(1) The operator of the licensing scheme or the proposed licensing scheme shall be a party to any proceedings under section [149](#DLM346676) or section [150](#DLM346677) or section [151](#DLM346678) or section [153](#DLM346681) or section [154](#DLM346682) or section [157](#DLM346687) or section [158](#DLM346688) or section [159](#DLM346689) of this Act.
 
 (2) The Tribunal may direct that an organisation or person be added as a party to any proceedings before the Tribunal under this Act where the Tribunal is satisfied that the organisation or person has a substantial interest in the matter in dispute and either—
 
@@ -4686,7 +4982,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (3) The Attorney-General, if in his or her opinion the public interest is or may be involved, may, on giving such notice to other parties as the Tribunal may direct, appear and be heard, or present submissions in writing on any proceedings before the Tribunal.
 
-1962, No. 33, s. 42
+1962 No 33 s 42
 
 <a id="DLM346883"></a>
 
@@ -4702,17 +4998,17 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (5) The Tribunal may make an order prohibiting the publication of any report or description of the proceedings or of any part of the proceedings.
 
-(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection (5) of this section.
+(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who acts in contravention of any order made by the Tribunal under subsection [(5)](#DLM346883) of this section.
 
 (7) Any sitting of the Tribunal may be adjourned from time to time and from place to place.
 
-1962, No. 33, s. 43(1)–(4)
+1962 No 33 s 43(1)-(4)
 
 <a id="DLM346884"></a>
 
 #### 214 Procedure of Tribunal
 
-(1) Any party to proceedings before the Tribunal may appear personally or by the party’s barrister, solicitor, or agent.
+(1) Any party to proceedings before the Tribunal may appear personally or by the party's barrister, solicitor, or agent.
 
 (2) The Tribunal may appoint a barrister or solicitor to appear and be heard in proceedings as counsel assisting the Tribunal.
 
@@ -4722,7 +5018,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (5) Except as otherwise provided in this Part of this Act, the Tribunal shall determine its own procedure.
 
-1962, No. 33, s. 43(5)–(8)
+1962 No 33 s 43(5) to (8)
 
 <a id="DLM346885"></a>
 
@@ -4734,9 +5030,15 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (3) The Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Tribunal thinks fit, verifying it by oath.
 
-(4) Subject to subsections (1) to (3) of this section, the Evidence Act 1908 applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+(4) Subject to subsections [(1) to (3)](#DLM346885) of this section, the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
 
-1962, No. 33, s. 44; 1993, No. 82, s. 106
+1962 No 33 s 44; [1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [106](../1993/82-human-rights-act-1993.md#DLM305410)
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “Evidence Act 2006” for “Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
 
 <a id="DLM346887"></a>
 
@@ -4754,7 +5056,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (3) The power to issue a witness summons may be exercised by the Tribunal or the Chairperson, or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or the Chairperson.
 
-1993, No. 82, s. 109
+[1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [109](../1993/82-human-rights-act-1993.md#DLM305420)
 
 <a id="DLM346888"></a>
 
@@ -4763,26 +5065,26 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 (1) A witness summons may be served—
 
 - (a) By delivering it personally to the person summoned; or
-- (b) By posting it by registered letter addressed to the person summoned at that person’s usual place of residence.
+- (b) By posting it by registered letter addressed to the person summoned at that person's usual place of residence.
 
 (2) The summons shall,—
 
-- (a) Where it is served under subsection (1)(a) of this section, be served at least 24 hours before the attendance of the witness is required; or
-- (b) Where it is served under subsection (1)(b) of this section, be served at least 10 days before the date on which the attendance of the witness is required.
+- (a) Where it is served under subsection [(1)(a)](#DLM346888) of this section, be served at least 24 hours before the attendance of the witness is required; or
+- (b) Where it is served under subsection [(1)(b)](#DLM346888) of this section, be served at least 10 days before the date on which the attendance of the witness is required.
 
-(3) If the summons is posted by registered letter, it shall be deemed for the purposes of subsection (2)(b) of this section to have been served at the time when the letter would be delivered in the ordinary course of post.
+(3) If the summons is posted by registered letter, it shall be deemed for the purposes of subsection [(2)(b)](#DLM346888) of this section to have been served at the time when the letter would be delivered in the ordinary course of post.
 
-1993, No. 82, s. 110
+[1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [110](../1993/82-human-rights-act-1993.md#DLM305422)
 
 <a id="DLM346889"></a>
 
-#### 218 Witnesses’ allowances
+#### 218 Witnesses' allowances
 
-(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses’ fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957, and those regulations shall apply accordingly.
+(1) Every witness attending before the Tribunal to give evidence pursuant to a summons shall be entitled to be paid witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and those regulations shall apply accordingly.
 
-(2) On each occasion on which the Tribunal issues a summons under section 216 of this Act, the Tribunal, or the person exercising the power of the Tribunal under subsection (3) of that section, shall fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
+(2) On each occasion on which the Tribunal issues a summons under section [216](#DLM346887) of this Act, the Tribunal, or the person exercising the power of the Tribunal under subsection [(3)](#DLM346887) of that section, shall fix an amount that, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
-(3) The amount fixed under subsection (2) of this section shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Tribunal or person, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
+(3) The amount fixed under subsection [(2)](#DLM346889) of this section shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Tribunal or person, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
 
 (4) Where a party to the proceedings has requested the issue of the witness summons, the fees, allowances, and travelling expenses payable to the witness shall be paid by that party.
 
@@ -4791,7 +5093,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 - (a) Form part of the costs of the proceedings; or
 - (b) Be paid from money appropriated by Parliament for the purpose.
 
-1993, No. 82, s. 111
+[1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [111](../1993/82-human-rights-act-1993.md#DLM305423)
 
 <a id="DLM346890"></a>
 
@@ -4801,7 +5103,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (2) Counsel and agents appearing before the Tribunal shall have the same privileges and immunities as counsel have in proceedings in a District Court.
 
-1993, No. 82, s. 112
+[1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [112](../1993/82-human-rights-act-1993.md#DLM305424)
 
 <a id="DLM346891"></a>
 
@@ -4813,11 +5115,11 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 - (b) Refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the proceedings; or
 - (c) Fails to produce any such paper, document, record, or thing.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction to a fine not exceeding $1,500.
+(2) Every person who commits an offence against subsection [(1)](#DLM346891) of this section is liable on summary conviction to a fine not exceeding $1,500.
 
-(3) No person summoned to attend before the Tribunal shall be convicted of an offence against subsection (1) of this section unless there was tendered or paid to that person travelling expenses in accordance with section 218 of this Act.
+(3) No person summoned to attend before the Tribunal shall be convicted of an offence against subsection [(1)](#DLM346891) of this section unless there was tendered or paid to that person travelling expenses in accordance with section [218](#DLM346889) of this Act.
 
-1993, No. 82, s. 113
+[1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [113](../1993/82-human-rights-act-1993.md#DLM305425)
 
 <a id="DLM346892"></a>
 
@@ -4829,7 +5131,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 - (b) Intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (c) Intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal.
 
-(2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in that member’s opinion, constitutes an offence against subsection (1) of this section, whether or not such person is charged with the offence; and any member of the Police may take such steps as are reasonably necessary to enforce such an exclusion.
+(2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection [(1)](#DLM346892) of this section, whether or not such person is charged with the offence; and any member of the Police may take such steps as are reasonably necessary to enforce such an exclusion.
 
 <a id="DLM346893"></a>
 
@@ -4839,7 +5141,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (2) Any such order as to costs may be filed in a District Court and may be enforced as a judgment of that Court.
 
-1962, No. 33, s. 46
+1962 No 33 s 46
 
 <a id="DLM346894"></a>
 
@@ -4847,7 +5149,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (1) The Tribunal may, at any time, before or during the hearing or before delivering its decision, on the application of any party to the proceedings or of its own motion, state a case for the opinion of the High Court on any question of law arising in any proceedings before the Tribunal.
 
-(2) The Tribunal shall give notice to the parties to the proceedings of the Tribunal’s intention to state a case under this section, specifying the registry of the High Court in which the case is to be filed.
+(2) The Tribunal shall give notice to the parties to the proceedings of the Tribunal's intention to state a case under this section, specifying the registry of the High Court in which the case is to be filed.
 
 (3) Except where the Tribunal intends to state the case of its own motion, the question shall be in the form of a special case to be drawn up by the parties to the proceedings, and, if the parties do not agree, to be settled by the Tribunal.
 
@@ -4857,7 +5159,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (6) The High Court shall hear and determine any question submitted to it under this section, and shall remit the case with its opinion to the Tribunal.
 
-1962, No. 33, s. 47; 1993, No. 82, s. 122
+1962 No 33 s 47; [1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) s [122](../1993/82-human-rights-act-1993.md#DLM305441)
 
 <a id="DLM346895"></a>
 
@@ -4867,11 +5169,11 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (2) Every appeal under this section shall be dealt with in accordance with rules of Court.
 
-1993, No. 94, s. 58
+[1993 No 94](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) s [58](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313818)
 
 <a id="DLM346896"></a>
 
-## Part XI Miscellaneous Provisions
+## Part 11 Miscellaneous provisions
 
 <a id="DLM346897"></a>
 
@@ -4885,15 +5187,15 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 - (d) The right of the Crown or any person deriving title from the Crown to sell, use, or otherwise deal with objects forfeited under the laws relating to customs and excise:
 - (e) The operation of any rule of equity relating to breaches of trust or confidence.
 
-(2) Subject to subsection (1) of this section, no copyright or right in the nature of copyright shall exist otherwise than under this Act or some other enactment in that behalf.
+(2) Subject to subsection [(1)](#DLM346897) of this section, no copyright or right in the nature of copyright shall exist otherwise than under this Act or some other enactment in that behalf.
 
 (3) Nothing in this Act affects any rule of law preventing or restricting the enforcement of copyright, on grounds of public interest or otherwise.
 
-(4) Nothing in this Act affects any right of action or other remedy, whether civil or criminal, available otherwise than under this Act in respect of acts infringing any of the rights conferred by Part IV of this Act.
+(4) Nothing in this Act affects any right of action or other remedy, whether civil or criminal, available otherwise than under this Act in respect of acts infringing any of the rights conferred by Part [4](#DLM346244) of this Act.
 
-Copyright, Designs and Patents Act 1988, s. 171 (U.K.); 1962, No. 33, ss. 5, 67
+Copyright, Designs and Patents Act 1988, s 171 (UK); 1962 No 33 ss 5, 67
 
-### Devices Designed to Circumvent Copy-Protection
+### Devices designed to circumvent copy-protection
 
 <a id="DLM346899"></a>
 
@@ -4901,29 +5203,29 @@ Copyright, Designs and Patents Act 1988, s. 171 (U.K.); 1962, No. 33, ss. 5, 67
 
 (1) Where copies of a copyright work are issued to the public, by or with the licence of the copyright owner, in an electronic form that is copy-protected,—
 
-- (a) The person issuing the copies to the public has the same rights against a person specified in subsection (2) of this section as a copyright owner has in respect of an infringement of copyright; and
-- (b) The person issuing the copies to the public has the same rights under section 122 or section 132 of this Act in relation to any device or means (of the kind referred to in subsection (2)(a) of this section) that a person has in his or her possession, custody, or control with the intention that it should be used to make infringing copies of copyright works, as a copyright owner has in relation to an infringing copy.
+- (a) The person issuing the copies to the public has the same rights against a person specified in subsection [(2)](#DLM346899) of this section as a copyright owner has in respect of an infringement of copyright; and
+- (b) The person issuing the copies to the public has the same rights under section [122](#DLM346289) or section [132](#DLM346610) of this Act in relation to any device or means (of the kind referred to in subsection [(2)(a)](#DLM346899) of this section) that a person has in his or her possession, custody, or control with the intention that it should be used to make infringing copies of copyright works, as a copyright owner has in relation to an infringing copy.
 
-(2) The person referred to in subsection (1) of this section is a person who—
+(2) The person referred to in subsection [(1)](#DLM346899) of this section is a person who—
 
-- (a) Makes, imports, sells, lets for hire, offers or exposes for sale or hire, or advertises for sale or hire, any device or means specifically designed or adapted to circumvent the form of copy protection employed; or
+- (a) Makes, imports, sells, lets for hire, offers or exposes for sale or hire, or advertises for sale or hire, any device or means specifically designed or adapted to circumvent the form of copy-protection employed; or
 - (b) Publishes information intended to enable or assist persons to circumvent that form of copy-protection,—
 
 knowing or having reason to believe that the devices, means, or information will be used to make infringing copies.
 
 (3) References in this section to copy-protection include any device or means intended to prevent or restrict copying of a work or to impair the quality of copies made.
 
-(4) Sections 126 to 129 of this Act apply in relation to proceedings under this section.
+(4) Sections [126 to 129](#DLM346296) of this Act apply in relation to proceedings under this section.
 
-(5) Section 134 of this Act applies, with all necessary modifications, in relation to the disposal of anything delivered up under subsection (1)(b) of this section.
+(5) Section [134](#DLM346615) of this Act applies, with all necessary modifications, in relation to the disposal of anything delivered up under subsection [(1)(b)](#DLM346899) of this section.
 
-Copyright, Designs and Patents Act 1988, s. 296 (U.K.)
+Copyright, Designs and Patents Act 1988, s 296 (UK)
 
 <a id="DLM347100"></a>
 
 #### 227 Offence of fraudulently receiving programmes
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, with intent to avoid payment of any charge applicable to the reception of a programme included in a broadcasting service or cable programme service provided from a place in New Zealand, receives such a programme.
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5000 who, with intent to avoid payment of any charge applicable to the reception of a programme included in a broadcasting service or cable programme service provided from a place in New Zealand, receives such a programme.
 
 (2) Where any body corporate is convicted of an offence against this section, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
 
@@ -4932,36 +5234,36 @@ Copyright, Designs and Patents Act 1988, s. 296 (U.K.)
   - (i) Knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
   - (ii) Failed to take all reasonable steps to prevent or stop it.
 
-Copyright, Designs and Patents Act 1988, s. 297 (U.K.); 1991, No. 69, s. 340
+Copyright, Designs and Patents Act 1988, s 297 (UK); [1991 No 69](../1991/69-resource-management-act-1991.md#DLM230264) s [340](../1991/69-resource-management-act-1991.md#DLM239053)
 
 <a id="DLM347101"></a>
 
-#### 228 Rights and remedies in respect of apparatus, etc., for unauthorised reception of transmissions
+#### 228 Rights and remedies in respect of apparatus, etc, for unauthorised reception of transmissions
 
 (1) A person who—
 
 - (a) Makes charges for the reception of programmes included in a broadcasting service or cable programme service provided from a place in New Zealand; or
 - (b) Sends encrypted transmissions of any other description from a place in New Zealand—
 
-is entitled to the rights and remedies in subsections (2) and (3) of this section.
+is entitled to the rights and remedies in subsections [(2)](#DLM347101) and [(3)](#DLM347101) of this section.
 
-(2) A person to whom subsection (1) of this section applies—
+(2) A person to whom subsection [(1)](#DLM347101) of this section applies—
 
-- (a) Has the same rights and remedies against a person referred to in subsection (3) of this section as a copyright owner has in respect of an infringement of copyright; and
-- (b) Has the same rights under section 122 or section 132 of this Act in relation to any apparatus or device (of the kind referred to in subsection (3)(a) of this section) as a copyright owner has in relation to an infringing copy.
+- (a) Has the same rights and remedies against a person referred to in subsection [(3)](#DLM347101) of this section as a copyright owner has in respect of an infringement of copyright; and
+- (b) Has the same rights under section [122](#DLM346289) or section [132](#DLM346610) of this Act in relation to any apparatus or device (of the kind referred to in subsection [(3)(a)](#DLM347101) of this section) as a copyright owner has in relation to an infringing copy.
 
-(3) The person referred to in subsection (2) of this section is a person who—
+(3) The person referred to in subsection [(2)](#DLM347101) of this section is a person who—
 
 - (a) Makes, imports, sells, or lets for hire any apparatus or device designed or adapted to enable or assist persons to receive the programmes or other transmissions when they are not entitled to do so; or
 - (b) Publishes any information that is calculated to enable or assist persons to receive the programmes or other transmissions when they are not entitled to do so.
 
-(4) In section 121(1) of this Act as it applies to proceedings for infringement of the rights conferred by this section, the reference to the defendant not knowing or having reason to believe that copyright existed in the work shall be construed as a reference to not knowing or having reason to believe that the acts complained of infringed the rights conferred by this section.
+(4) In section [121(1)](#DLM346288) of this Act as it applies to proceedings for infringement of the rights conferred by this section, the reference to the defendant not knowing or having reason to believe that copyright existed in the work shall be construed as a reference to not knowing or having reason to believe that the acts complained of infringed the rights conferred by this section.
 
-(5) Section 134 of this Act applies, with all necessary modifications, in relation to the disposal of anything delivered up under subsection (2)(b) of this section.
+(5) Section [134](#DLM346615) of this Act applies, with all necessary modifications, in relation to the disposal of anything delivered up under subsection [(2)(b)](#DLM347101) of this section.
 
-Copyright, Designs and Patents Act 1988, s. 298 (U.K.)
+Copyright, Designs and Patents Act 1988, s 298 (UK)
 
-### Other Countries
+### Other countries
 
 <a id="DLM347103"></a>
 
@@ -4969,31 +5271,31 @@ Copyright, Designs and Patents Act 1988, s. 298 (U.K.)
 
 (1) The Governor-General may from time to time, by Order in Council,—
 
-- (a) Provide that section 227 of this Act applies in relation to programmes included in services provided from a country or territory outside New Zealand; and
-- (b) Provide that section 228 of this Act applies in relation to such programmes and to encrypted transmissions sent from such a country or territory.
+- (a) Provide that section [227](#DLM347100) of this Act applies in relation to programmes included in services provided from a country or territory outside New Zealand; and
+- (b) Provide that section [228](#DLM347101) of this Act applies in relation to such programmes and to encrypted transmissions sent from such a country or territory.
 
 (2) No such order shall be made unless it appears to the Governor-General that provision has been or will be made under the laws of that country or territory giving adequate protection to persons making charges for programmes included in broadcasting services or cable programme services provided from New Zealand or, as the case may be, for encrypted transmissions sent from New Zealand.
 
-(3) Where sections 227 and 228 of this Act apply in relation to a broadcasting service or cable programme service, they also apply to any service run for the person providing that service, or a person providing programmes for that service, where the service so run consists wholly or mainly in the sending by means of a telecommunications system of sounds or visual images, or both.
+(3) Where sections [227](#DLM347100) and [228](#DLM347101) of this Act apply in relation to a broadcasting service or cable programme service, they also apply to any service run for the person providing that service, or a person providing programmes for that service, where the service so run consists wholly or mainly in the sending by means of a telecommunications system of sounds or visual images, or both.
 
-Copyright, Designs and Patents Act 1988, s. 299 (U.K.)
+Copyright, Designs and Patents Act 1988, s 299 (UK)
 
 <a id="DLM347104"></a>
 
 #### 230 Application to Convention countries
 
-(1) Subject to subsection (2) of this section, the provisions of this Act, other than the provisions of Part IX of this Act, shall—
+(1) Subject to subsection [(2)](#DLM347104) of this section, the provisions of this Act, other than the provisions of Part [9](#DLM346804) of this Act, shall—
 
 - (a) Apply in relation to persons who are citizens or subjects of any Convention country or are domiciled or resident there, as they apply in relation to persons who are New Zealand citizens or are domiciled or resident in New Zealand:
 - (b) Apply in relation to bodies incorporated under the law of any Convention country as they apply in relation to bodies incorporated under the law of New Zealand:
 - (c) Apply in relation to works first published in any Convention country as they apply in relation to works first published in New Zealand:
 - (d) Apply in relation to broadcasts made from, or cable programmes sent from, any Convention country as they apply in relation to broadcasts made from, or cable programmes sent from, New Zealand,—
 
-until the close of the 31st day of December 1995 or, in relation to any particular Convention country, the coming into force in respect of that Convention country of an Order in Council made under section 232 of this Act, whichever is the earlier.
+until the close of the 31st day of December 1995 or, in relation to any particular Convention country, the coming into force in respect of that Convention country of an Order in Council made under section [232](#DLM347106) of this Act, whichever is the earlier.
 
-(2) For the avoidance of doubt, it is hereby declared that subsection (1) of this section applies, in relation to a state of affairs or an action referred to in that subsection as existing or taking place in a Convention country, whether or not the country in which the state of affairs existed or the action was taken was, at the time the state of affairs existed or the action was taken, a Convention country.
+(2) For the avoidance of doubt, it is hereby declared that subsection [(1)](#DLM347104) of this section applies, in relation to a state of affairs or an action referred to in that subsection as existing or taking place in a Convention country, whether or not the country in which the state of affairs existed or the action was taken was, at the time the state of affairs existed or the action was taken, a Convention country.
 
-(3) No provision of this Act shall apply, pursuant to subsection (1) of this section, to a work made before the commencement of this Act unless—
+(3) No provision of this Act shall apply, pursuant to subsection [(1)](#DLM347104) of this section, to a work made before the commencement of this Act unless—
 
 - (a) Copyright existed in the work under the Copyright Act 1962 immediately before the commencement of this Act; or
 - (b) The work enjoyed protection in the nature of copyright in any Convention country and, at the commencement of this Act, the term of that protection had not expired; or
@@ -5007,43 +5309,56 @@ until the close of the 31st day of December 1995 or, in relation to any particul
 
 - (a) A work was made before the commencement of this Act; and
 - (b) Copyright did not exist in the work under the Copyright Act 1962 when the work was made; and
-- (c) On the commencement of this Act, copyright exists in the work pursuant to section 230 of this Act.
+- (c) On the commencement of this Act, copyright exists in the work pursuant to section [230](#DLM347104) of this Act.
 
-(2) Where, in any case to which subsection (1) of this section applies, a person incurred any expenditure or liability relating to an act that, at the time the act was done, was not an act restricted by copyright in the work, the person does not do an act restricted by copyright by doing, or continuing to do, that act in respect of the work when copyright exists in the work.
+(2) Where, in any case to which subsection [(1)](#DLM347105) of this section applies, a person incurred any expenditure or liability relating to an act that, at the time the act was done, was not an act restricted by copyright in the work, the person does not do an act restricted by copyright by doing, or continuing to do, that act in respect of the work when copyright exists in the work.
 
-(3) Notwithstanding subsection (2) of this section, an act that under that subsection is not an act restricted by copyright when copyright exists in the work may become an act restricted by copyright if the owner of the copyright or his or her exclusive licensee (if any) pays the person such compensation for the person’s expenditure or liability as may be agreed upon or, in default of agreement, as shall be determined by arbitration in accordance with the provisions of the Arbitration Act 1908.
+(3) Notwithstanding subsection [(2)](#DLM347105) of this section, an act that under that subsection is not an act restricted by copyright when copyright exists in the work may become an act restricted by copyright if the owner of the copyright or his or her exclusive licensee (if any) pays the person such compensation for the person's expenditure or liability as may be agreed upon or, in default of agreement, as shall be determined by arbitration in accordance with the provisions of the Arbitration Act 1908.
 
 <a id="DLM347106"></a>
 
-#### 232 Application to Convention and other countries
+#### 232 Application of Act (other than Part [9](#DLM346804)) to other entities
 
-(1) The Governor-General may from time to time, by Order in Council, apply in relation to any country (other than New Zealand) any of the provisions of this Act specified in the order, other than the provisions of Part IX of this Act.
+(1) On the recommendation of the Minister, the Governor-General may by Order in Council apply any provision or provisions of this Act (other than a provision of Part [9](#DLM346804)) to any entity specified in the order (whether a state, part of a state, a territory for whose international relations a state is responsible, a political union, an international organisation, or any other entity).
 
-(2) Subject to subsection (1) of this section, an Order in Council made under this section may apply in relation to a country any of the provisions of this Act so that the provisions—
+(2) To the extent that the nature of the entity permits, an order may apply a provision to an entity so that it has all or any of the following effects:
 
-- (a) Apply in relation to persons who are citizens or subjects of that country or are domiciled or resident there, as they apply in relation to persons who are New Zealand citizens or are domiciled or resident in New Zealand:
-- (b) Apply in relation to bodies incorporated under the law of that country as they apply in relation to bodies incorporated under the law of New Zealand:
-- (c) Apply in relation to works first published in that country as they apply in relation to works first published in New Zealand:
-- (d) Apply in relation to broadcasts made from, or cable programmes sent from, that country as they apply in relation to broadcasts made from, or cable programmes sent from, New Zealand.
+- (a) It applies to persons who are citizens or subjects of, or domiciled or resident in, the entity as it applies to persons who are citizens or subjects of, or domiciled or resident in, New Zealand:
+- (b) It applies to bodies incorporated under the law of the entity as it applies to bodies incorporated under the law of New Zealand:
+- (c) It applies to works first published in the entity as it applies to works first published in New Zealand:
+- (d) It applies to broadcasts or cable programmes made or sent from the entity as it applies to broadcasts or cable programmes made or sent from New Zealand.
 
-(3) Subject to subsection (1) of this section, an Order in Council made under this section may make provision for all or any of the matters mentioned in subsection (2) of this section and may—
+(3) An order—
 
-- (a) Apply any provisions of this Act subject to such exceptions and modifications as are specified in the order; and
-- (b) Direct that any provisions of this Act apply either generally or in relation to such classes of works, or other classes of cases, as are specified in the order.
+- (a) May apply a provision unconditionally, or subject to conditions, modifications, or both; and
+- (b) May apply a provision generally, or in relation to works or cases of a particular class or classes.
 
-(4) Except in the case of a Convention country, the Governor-General shall not make an Order in Council under this section in relation to a country unless satisfied that provision has been or will be made under the law of that country, in respect of the class of work to which the order relates, giving adequate protection to copyright owners under this Act.
+(4) The Minister must not recommend the making of an order applying any provision of this Act to any entity unless satisfied that—
 
-(5) An Order in Council under this section may be so made as to apply generally to a country, or to any territories for whose international relations the Government of that country is responsible, or to the country exclusive of all or any such territories.
+- (a) The entity is a convention country; or
+- (b) Provision is or will be made under the law of or applicable to the entity giving reciprocal protection to copyright owners in respect of works generally or (as the case requires) works or cases of the class or classes to which the order applies that provision of this Act.
 
-(6) Where—
+(5) If the Government of a state is responsible for the international relations of 1 or more territories, an order may apply a provision to—
 
-- (a) An unpublished work is of unknown authorship but there are reasonable grounds to suppose that the author of the work was at the material time a citizen or subject of a country other than New Zealand or domiciled or resident in a country other than New Zealand; and
-- (b) Provision has been made in an Order in Council made under this section for applying any of the provisions of this Act in relation to persons who are citizens or subjects of that other country or are domiciled or resident there; and
-- (c) Under the law of that other country a person is authorised to represent the author, or to protect and enforce the rights of the author in relation to that work,—
+- (a) Both the state and the territory (or 1 or more of the territories) concerned; or
+- (b) Just the state; or
+- (c) Just the territory (or 1 or more of the territories) concerned.
 
-the person so authorised shall be treated as if he or she were the author of the work for the purposes of the application of any provisions of this Act pursuant to the order.
+(6) If—
 
-Copyright, Designs and Patents Act 1988, ss. 159, 208 (U.K.); Copyright Act 1968, s. 184 (Aust.); 1962, No. 33, s. 49
+- (a) An unpublished work is of unknown authorship, but there are reasonable grounds to suppose that the author was at the material time a citizen or subject of, or domiciled or resident in, an entity other than New Zealand; and
+- (b) An order under this section has applied a provision of this Act to that entity so that it applies to persons who are citizens or subjects of the entity, or are domiciled or resident there, as it applies to persons who are citizens or subjects of, or domiciled or resident in, New Zealand; and
+- (c) A person is authorised under the law of or applicable to the entity to represent the author, or protect and enforce the rights of the author in relation to the work,—
+
+the authorised person must be treated as if he or she were the author of the work for the purposes of the provision.
+
+Copyright, Designs and Patents Act 1988 (UK), ss 159, 208; Copyright Act 1968 (Aust), s 184; 1962 No 33 s 49
+
+<details><summary>Amendment history</summary>
+
+- Section 232 was substituted, as from 14 October 1999, by section [3(1)](../1999/124-copyright-amendment-act-1999.md#DLM45503) Copyright Amendment Act 1999 (1999 No 124). *See* section [3(3)](../1999/124-copyright-amendment-act-1999.md#DLM45503) of that Act as to this substitution not affecting any order made under the original section 232.
+
+</details>
 
 <a id="DLM347108"></a>
 
@@ -5056,17 +5371,17 @@ Copyright, Designs and Patents Act 1988, ss. 159, 208 (U.K.); Copyright Act 1968
 - (a) Citizens or subjects of that country (not domiciled or resident in New Zealand); or
 - (b) Bodies incorporated under the law of that country;—
 
-and the order may make such provision for all purposes of this Act or for such purposes as are specified in the order, and either generally or in relation to such classes of cases as are specified in the order, having regard to the nature and extent of the failure referred to in subsection (1) of this section.
+and the order may make such provision for all purposes of this Act or for such purposes as are specified in the order, and either generally or in relation to such classes of cases as are specified in the order, having regard to the nature and extent of the failure referred to in subsection [(1)](#DLM347108) of this section.
 
 (3) An Order in Council under this section may be so made as to apply generally to a country, or to any territories for whose international relations the Government of that country is responsible, or to the country exclusive of all or any such territories.
 
 (4) In this section,—
 
-“New Zealand works” means works of which the author was at the material time a person to whom section 18 of this Act applied:
+**New Zealand works** means works of which the author was at the material time a person to whom section [18](#DLM345926) of this Act applied
 
-“Works” means literary, dramatic, musical, and artistic works, sound recordings, and films.
+**Works** means literary, dramatic, musical, and artistic works, sound recordings, and films.
 
-Copyright, Designs and Patents Act 1988, s. 160 (U.K.); Copyright Act 1968, s. 185 (Aust.); 1962, No. 33, s. 51
+Copyright, Designs and Patents Act 1988 (UK), s 160; Copyright Act 1968 (Aust), s 185; 1962 No 33 s 51
 
 <a id="DLM347113"></a>
 
@@ -5075,23 +5390,23 @@ Copyright, Designs and Patents Act 1988, s. 160 (U.K.); Copyright Act 1968, s. 1
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) Prescribing a body as a judicial body for the purposes of this Act:
-- (b) Prescribing classes of libraries for the purposes of section 50 of this Act:
-- (c) Prescribing institutions for the purposes of section 117 of this Act:
-- (d) Prescribing bodies for the purposes of section 69 or section 72 or section 89 or section 90 or section 185 or section 190 or section 191 of this Act:
-- (e) Prescribing classes of broadcasts or cable programmes for the purposes of section 90 or section 191 of this Act:
-- (f) Prescribing the form in which a notice is to be given under section 136(1) of this Act:
-- (g) Prescribing the particulars to be contained in a notice given under section 136(1) of this Act:
-- (h) Requiring a person giving a notice under section 136(1) of this Act, either at the time of giving the notice or subsequently, to furnish evidence in support of the claim that an item is a work in which the person owns the copyright:
+- (b) Prescribing classes of libraries for the purposes of section [50](#DLM345976) of this Act:
+- (c) Prescribing institutions for the purposes of section [117](#DLM346280) of this Act:
+- (d) Prescribing bodies for the purposes of section [69](#DLM346211) or section [72](#DLM346214) or section [89](#DLM346235) or section [90](#DLM346236) or section [185](#DLM346842) or section [190](#DLM346848) or section [191](#DLM346849) of this Act:
+- (e) Prescribing classes of broadcasts or cable programmes for the purposes of section [90](#DLM346236) or section [191](#DLM346849) of this Act:
+- (f) Prescribing the form in which a notice is to be given under section [136(1)](#DLM346644) of this Act:
+- (g) Prescribing the particulars to be contained in a notice given under section [136(1)](#DLM346644) of this Act:
+- (h) Requiring a person giving a notice under section [136(1)](#DLM346644) of this Act, either at the time of giving the notice or subsequently, to furnish evidence in support of the claim that an item is a work in which the person owns the copyright:
 - (i) Requiring—
-  - (i) A person giving a notice under section 136(1) of this Act, either at the time of giving the notice or subsequently; or
-  - (ii) A person to whom an item is to be or has been released from detention under section 140(1) of this Act—
+  - (i) A person giving a notice under section [136(1)](#DLM346644) of this Act, either at the time of giving the notice or subsequently; or
+  - (ii) A person to whom an item is to be or has been released from detention under section [140(1)](#DLM346652) of this Act—
 
-  to give security or an indemnity, or both, to such persons, of such amount, and on such terms and conditions as may be determined by the Comptroller:
+  to give security or an indemnity, or both, to such persons, of such amount, and on such terms and conditions as may be determined by the Chief Executive of the New Zealand Customs Service:
 
-- (j) Providing for exceptions to any requirement to give security or an indemnity imposed by any regulations made under paragraph (i) of this section:
-- (k) Providing for the disposition of any security given under any regulations made under paragraph (i) of this section:
-- (l) Providing for the forfeiture to the claimant, by consent, of an item detained under section 140(1) of this Act:
-- (m) Prescribing a fee for the purposes of section 144(2)(c) of this Act:
+- (j) Providing for exceptions to any requirement to give security or an indemnity imposed by any regulations made under paragraph [(i)](#DLM347113) of this section:
+- (k) Providing for the disposition of any security given under any regulations made under paragraph [(i)](#DLM347113) of this section:
+- (l) Providing for the forfeiture to the claimant, by consent, of an item detained under section [140(1)](#DLM346652) of this Act:
+- (m) Prescribing a fee for the purposes of section [144(2)(c)](#DLM346663) of this Act:
 - (n) Imposing requirements in respect of licensing bodies or any specified class or classes of licensing body or any specified licensing body, in relation to all or any of the following matters:
   - (i) The contents of the constitution or other form of rules of the licensing body or bodies:
   - (ii) The representation of copyright owners in the management of the licensing body or bodies:
@@ -5107,731 +5422,850 @@ The Governor-General may from time to time, by Order in Council, make regulation
   without the consent of the owner of the copyright in the work:
 
 - (p) Regulating the making, importation, sale, hire, or use of decoding equipment:
-- (q) Prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under paragraph (p) of this section, and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offences:
+- (q) Prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under paragraph [(p)](#DLM347113) of this section, and prescribing fines, not exceeding $5,000, that may, on summary conviction, be imposed in respect of any such offences:
 - (r) Providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-1962, No. 33, ss. 29(4), (5), 66
+1962 No 33 ss 29(4), (5), 66
 
-### Transitional Provisions and Savings
+<details><summary>Amendment history</summary>
+
+- Paragraph (i) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27), by substituting “Chief Executive of the New Zealand Customs Service” for “Comptroller”.
+
+</details>
+
+### Transitional provisions and savings
 
 <a id="DLM347116"></a>
 
 #### 235 Transitional provisions and savings
 
-The transitional provisions in the First Schedule to this Act shall have effect for the purposes of this Act.
+The transitional provisions in Schedule [1](#DLM347118) to this Act shall have effect for the purposes of this Act.
 
-1962, No. 33, s. 68(1)
+1962 No 33 s 68(1)
 
 <a id="DLM347117"></a>
 
 #### 236 Consequential amendments and repeals
 
-(1) The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in Schedule [2](#DLM347405) to this Act are hereby amended in the manner indicated in that Schedule.
 
-(2) The enactments specified in the Third Schedule to this Act are hereby repealed.
+(2) The enactments specified in Schedule [3](#DLM347411) to this Act are hereby repealed.
 
-(3) The regulations specified in the Fourth Schedule to this Act are hereby revoked.
+(3) The regulations specified in Schedule [4](#DLM347412) to this Act are hereby revoked.
 
-**SCHEDULES**
+<a id="DLM347118"></a>
 
-<a id="LMS1209834"></a>
+## Schedule 1 Transitional provisions and savings
 
-## FIRST SCHEDULE Transitional Provisions and Savings
+Section [235](#DLM347116)
 
-Section 235
+<a id="DLM347119"></a>
 
-> #### “1 Interpretation
->
-> (1) In this Schedule, unless the context otherwise requires,—
->
-> “The 1913 Act” means the Copyright Act 1913:
->
-> “The 1962 Act” means the Copyright Act 1962:
->
-> “The 1985 Amendment” means the Copyright Amendment Act 1985:
->
-> “The new copyright provisions” means the provisions of this Act:
->
-> “Work” means,—
->
-> - (a) In relation to the 1913 Act, any thing recognised by that Act as a subject of copyright; and
-> - (b) In relation to the 1962 Act, any thing recognised by that Act as a subject of copyright.
->
-> (2) References in this Schedule to “commencement”, without more, are to the date on which the new copyright provisions come into force.
->
-> (3) For the purposes of this Schedule, a work of which the making extended over a period shall be taken to have been made when its making was completed.
->
-> (4) Unless the context otherwise requires, provisions of the 1913 Act or the 1962 Act referred to in this Schedule shall be taken as continuing in force for the purposes of this Schedule, notwithstanding the repeal of the 1913 Act and the 1962 Act.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 1, 2(1) (U.K.); 1962, No. 33, First Schedule, 47(2)
->
-> #### 2 Continuity of the law
->
-> (1) A reference in an enactment, instrument, or other document to copyright that, apart from this Act, would be construed as referring to copyright under the 1962 Act or any corresponding earlier enactment, shall be construed, so far as may be required for continuing its effect, as being, or as the case may require including, a reference to copyright under this Act.
->
-> (2) A reference in an enactment, instrument, or other document to a work in which copyright exists that, apart from this Act, would be construed as referring to a work in which copyright exists under the 1962 Act or any corresponding earlier enactment, shall be construed, so far as may be required for continuing its effect, as being, or as the case may require including, a reference to a work in which copyright exists under this Act.
->
-> (3) Express or implied references in this Act or any other enactment, instrument, or document to any of the new copyright provisions shall, so far as the context permits, be construed as including, in relation to times, circumstances, and purposes before commencement, a reference to corresponding earlier provisions.
->
-> (4) An express or implied reference in an instrument or other document to a provision repealed by this Act shall be construed, so far as may be required for continuing its effect, as a reference to the corresponding provision of this Act.
->
-> (5) The provisions of this clause have effect subject to any specific transitional and savings provision and to any express amendment made by this Act.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 4(2), (4)–(6) (U.K.); 1962, No. 33, First Schedule, clause 46(1)(a), (b)
->
-> #### 3 Copyright under new copyright provisions in works in which copyright exists at commencement
->
-> (1) Copyright exists under the new copyright provisions in any work in which copyright existed immediately before commencement.
->
-> (2) For the purposes of subclause (1) of this clause, a work in which copyright existed immediately before commencement includes a work in which a right was conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act.
->
-> (3) Where copyright exists under the new copyright provisions in a work in which copyright existed immediately before commencement, the copyright in that work under the new provisions is subject to any modifications made by the provisions of this Schedule.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 2(2)(a), 5(1) (U.K.); 1962, No. 33, First Schedule, clause 38(2)
->
-> #### 4 Application of new copyright provisions to works in which copyright exists at commencement
->
-> (1) The new copyright provisions—
->
-> - (a) Apply to any work in which copyright existed immediately before commencement; and
-> - (b) Are deemed to be satisfied, so far as they relate to qualification for copyright, by every work in which copyright existed immediately before commencement.
->
-> (2) For the purposes of subclause (1) of this clause, a work in which copyright existed immediately before commencement includes a work in which a right was conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act.
->
-> (3) Where the new copyright provisions apply to a work in which copyright existed immediately before commencement, the new copyright provisions are subject, in their application to that work, to any modifications made by the provisions of this Schedule.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 3, 35 (U.K.); 1962, No. 33, First Schedule, clauses 38(2), 47(1)
->
-> #### 5 Works may qualify under new copyright provisions
->
-> (1) Subject to subclause (2) of this clause, a work made before commencement may qualify for copyright after commencement—
->
-> - (a) Under section 19 of this Act; or
-> - (b) Under section 230 of this Act; or
-> - (c) Under an Order in Council made under section 232 of this Act.
->
-> (2) A work first published in New Zealand before the 1st day of April 1963 does not qualify for copyright under section 19(1)(a) of this Act if the work was published elsewhere more than 14 days before the publication in New Zealand.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 5(2) (U.K.); 1962, No. 33, First Schedule, clause 2(1)
->
-> #### 6 No copyright under new copyright provisions in certain works
->
-> (1) No copyright exists, under the new copyright provisions, in the following works:
->
-> - (a) A film, within the meaning of this Act, made before the 1st day of April 1963:
-> - (b) A broadcast made before the 1st day of April 1963:
-> - (c) The typographical arrangement of a published edition made before the 1st day of April 1963.
->
-> (2) Section 28 of this Act does not confer copyright on a work that was, before the 1st day of April 1963, made by an officer or employee of, or published by, an international organisation to which that section applies.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 7(1), 9 (U.K.); 1962, No. 33, First Schedule, clauses 14, 17, 20, 33
->
-> ### Interpretation Provisions
->
-> #### 7 Meaning of “author”
->
-> The question of authorship of a work made before commencement shall be determined in accordance with—
->
-> - (a) Clause 11(3)(b) of this Schedule in relation to a sound-track associated with a cinematograph film within the meaning of the 1962 Act:
-> - (b) Clause 12(1) of this Schedule in relation to a film made before the 1st day of April 1963:
-> - (c) The new copyright provisions for the purposes of the rights conferred by Part IV of this Act:
-> - (d) The law in force at the time the work was made, for all other works and purposes.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 10 (U.K.)
->
-> #### 8 Meaning of “issue to the public”
->
-> (1) Subsections (2) and (3) of section 9 of this Act do not apply in relation to a copy of a computer program, sound recording, or film acquired by any person before commencement for the purpose of renting the copy to the public.
->
-> (2) In subclause (1) of this clause,—
->
-> “Film” includes a film that was an original dramatic work within the meaning of the 1913 Act:
->
-> “Sound recording” includes a contrivance of the kind to which section 25 of the 1913 Act applied.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 2(2)(b), 14(2) (U.K.)
->
-> #### 9 Meaning of “publication”
->
-> Section 10(2) of this Act applies only where the construction of the building began after commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 45 (U.K.)
->
-> #### 10 Meaning of “infringing copy”
->
-> For the purposes of section 12 of this Act, the question of whether the making of an object constituted an infringement of copyright, or would have constituted an infringement of copyright had the object been made in New Zealand, shall be determined,—
->
-> - (a) In relation to an object made on or after the 1st day of April 1963 and before commencement, by reference to the provisions of the 1962 Act:
-> - (b) In relation to an object made before the 1st day of April 1963, by reference to the provisions of the 1913 Act.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 14(3) (U.K.)
->
-> ### Description of Copyright
->
-> #### 11 Sound-tracks to be treated as sound recordings
->
-> (1) In this clause,—
->
-> “Cinematograph film” or “film” has the meaning that “cinematograph film” had in the 1962 Act:
->
-> “Sound recording” has the meaning it has in this Act.
->
-> (2) A sound-track associated with a cinematograph film, being a sound-track to which the 1962 Act applied before commencement, shall be treated for the purposes of the new copyright provisions not as part of the film, but as a sound recording.
->
-> (3) The following provisions apply to a sound-track treated as a sound recording under subclause (2) of this clause:
->
-> - (a) Copyright exists in the sound recording only if copyright existed in the film immediately before commencement, and it continues to exist until copyright in the film expires:
-> - (b) The author and first owner of copyright in the film shall be treated as the author and first owner of the copyright in the sound recording:
-> - (c) Anything done before commencement under or in relation to the copyright in the film continues to have effect in relation to the sound recording.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 8 (U.K.)
->
-> #### 12 Films
->
-> (1) The new copyright provisions have effect in relation to a film—
->
-> - (a) That was made before the 1st day of April 1963; and
-> - (b) That was an original dramatic work within the meaning of the 1913 Act—
->
-> as if it were an original dramatic work within the meaning of the new copyright provisions, except that the person who was the author of the work for the purposes of the 1913 Act shall be taken to be the author for the purposes of the new copyright provisions.
->
-> (2) The new copyright provisions in relation to photographs apply in relation to photographs forming part of a film—
->
-> - (a) That was made before the 1st day of April 1963; and
-> - (b) That was an original dramatic work within the meaning of the 1913 Act.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 7(2), (3) (U.K.); 1962, No. 33, First Schedule, clauses 15, 16
->
-> ### Acts Restricted by Copyright
->
-> #### 13 Certain dramatic or musical works published before 1 April 1914
->
-> (1) Where—
->
-> - (a) A dramatic or musical work was published before the 1st day of April 1914; and
-> - (b) The copyright that existed immediately before commencement (being the right conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act) did not include the sole right to perform the work in public,—
->
-> the acts restricted by the copyright under the new copyright provisions shall be treated as not including—
->
-> - (c) Performing the work in public:
-> - (d) Broadcasting the work or including it in a cable programme:
-> - (e) Doing any of the above in relation to an adaptation of the work
->
-> (2) Where—
->
-> - (a) A dramatic or musical work was published before the 1st day of April 1914; and
-> - (b) The copyright that existed immediately before commencement (being the right conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act) consisted only of the sole right to perform the work in public,—
->
-> the acts restricted by the copyright under the new copyright provisions shall be treated as consisting only of the acts of—
->
-> - (c) Performing the work in public:
-> - (d) Broadcasting the work or including it in a cable programme:
-> - (e) Doing any of the above in relation to an adaptation of the work
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 17 (U.K.); 1962, No. 33, First Schedule, clauses 38, 40
->
-> ### Ownership of Copyright
->
-> #### 14 First ownership
->
-> The question of first ownership of copyright in a work made before commencement shall be determined in accordance with the law in force at the time the work was made.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 11(1) (U.K.)
->
-> #### 15 Certain literary works made before 1 April 1963
->
-> Where a literary work—
->
-> - (a) Was made before the 1st day of April 1963; and
-> - (b) Was made in the course of the author’s employment;—
->
-> the ownership of copyright in the work, under section 8(1)(b) of the 1913 Act, by the person by whom the author was employed shall be subject to a right in the author to restrain the publication of the work otherwise than as part of a newspaper, magazine, or similar periodical (being the right referred to in paragraph (b) of the proviso to section 8(1) of the 1913 Act).
->
-> 1962, No. 33, First Schedule, clause 7(2)
->
-> #### 16 Certain literary works published before 1 April 1914
->
-> Where a literary work—
->
-> - (a) Was published before the 1st day of April 1914; and
-> - (b) Consists of an essay, article, or portion forming part of and first published in a review, magazine, or other periodical or work of a like nature,—
->
-> any copyright in that work under the new copyright provisions is subject to the right of the author to publish the essay, article, or portion in a separate form at the end of the period of 28 years from its first publication in a review, magazine, or other periodical or work of a like nature (being the right referred to in section 18 of the Copyright Act 1842 (U.K.)).
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 18 (U.K.); 1962, No. 38, First Schedule, clause 41
->
-> ### Duration of Copyright
->
-> #### 17 Duration of copyright in works generally
->
-> (1) In this clause,—
->
-> “Dramatic work” includes a film of the kind to which the definition of “dramatic work” in section 2(1) of the 1913 Act applied:
->
-> “Generated by computer”, in relation to a work, means that the work is generated by computer in circumstances such that there is no human author of the work:
->
-> “Sound recording” includes a contrivance of the kind to which section 25 of the 1913 Act applied.
->
-> (2) In relation to—
->
-> - (a) A literary, dramatic, musical, or artistic work that was generated by computer before commencement, section 22(2) of this Act applies; and
-> - (b) A literary, dramatic, musical, or artistic work (other than a photograph) of joint authorship published before the 1st day of April 1963, the period of the copyright is the longer of the periods of—
->   - (i) The life of the author who died first and a term of 50 years after his or her death; and
->   - (ii) The life of the author who died last; and
-> - (c) A literary, dramatic, musical, or artistic work (other than a photograph) of joint authorship made before commencement out not published before the 1st day of April 1963, section 22(6) of this Act applies; and
-> - (d) A work of unknown authorship, being a literary, dramatic, musical, or artistic work (other than a photograph),—
->   - (i) If the work was published before commencement, subsections (3) to (5) of section 22 of this Act apply; and
->   - (ii) If the work was unpublished before commencement, copyright exists until the end of the period of 50 years from the end of the calendar year in which the new copyright provisions come into force or, if during that period the work is first made available to the public within the meaning of subsection (4) of section 22 of this Act, the date on which copyright expires under subsection (3) of that section; and
-> - (e) A literary, dramatic, musical, or artistic work made before commencement, other than a work to which paragraphs (a) to (d) of this subclause or clause 18 or clause 19 of this Schedule applies, section 22(1) of this Act applies.
->
-> (3) If, in any case to which subclause (2)(d)(ii) of this clause applies, the identity of the author becomes known before the date on which the copyright would otherwise have expired, copyright expires in accordance with section 22(1) of this Act.
->
-> (4) In relation to—
->
-> - (a) A sound recording made before commencement, section 23(1) of this Act applies; and
-> - (b) A cinematograph film, within the meaning of the 1962 Act, made on or after the 1st day of April 1963 and before the commencement, section 23(1) of this Act applies; and
-> - (c) A broadcast made—
->   - (i) On or after the 1st day of April 1963 and before commencement, section 24(1) of this Act applies:
->   - (ii) Before the 1st day of April 1963, section 24(2) of this Act applies as if such a broadcast had not been made; and
-> - (d) The typographical arrangement of any published edition made on or after the 1st day of April 1963 and before commencement, section 25 of this Act applies; and
-> - (e) A work made by or under the direction or control of the Crown before commencement (other than a work to which section 27 of the Act applies), section 26(3) of this Act applies; and
-> - (f) A work that was, on or after the 1st day of April 1963 and before commencement, made by an officer or employee of, or published by, an international organisation to which section 28 of this Act applies, section 28(2) of this Act applies.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 9, 12(3), (6) (U.K.); 1962, No. 33, First Schedule, clause 11
->
-> #### 18 Duration of copyright in certain works made on or after 1 April 1963 and before commencement
->
-> (1) In relation to a literary, dramatic, musical, or artistic work (other than a photograph)—
->
-> - (a) Made on or after the 1st day of April 1963 and before commencement; and
-> - (b) The author of which died before commencement; and
-> - (c) That was not, after the death of the author and before commencement, published or performed in public or included in a broadcast, or offered for sale to the public on a record,—
->
-> copyright exists until the end of the period of 75 years from the end of the calendar year in which the author died.
->
-> (2) In relation to a literary, dramatic, musical, or artistic work (other than a photograph)—
->
-> - (a) Made on or after the 1st day of April 1963 and before commencement; and
-> - (b) The author of which died before commencement; and
-> - (c) That was, after the death of the author and before commencement, published or performed in public or included in a broadcast, or offered for sale to the public on a record,—
->
-> copyright exists until the expiry of the shorter of the following periods:
->
-> - (d) 50 years from the end of the calendar year in which an act referred to in paragraph (c) of this subclause was first done:
-> - (e) 75 years from the end of the calendar year in which the author died.
->
-> 1962, No. 33, s. 8(1)(b)
->
-> #### 19 Duration of copyright in certain works made before 1 April 1963
->
-> In relation to a literary, dramatic, or musical work or an engraving—
->
-> - (a) Made before the 1st day of April 1963; and
-> - (b) The author of which died before the 1st day of April 1963; and
-> - (c) In which copyright existed immediately before the death of the author or, where the work was of joint authorship, at or before the death of the author who died last; and
-> - (d) Being a literary, dramatic, or musical work or an engraving that was published, or being a dramatic or musical work that was performed in public, or being a lecture that was delivered in public after the death of the author and before the 1st day of April 1963,—
->
-> copyright exists until the end of the period of 50 years from the end of the year that includes the earliest occasion on which the work,—
->
-> - (e) Being a literary, dramatic, or musical work or an engraving, was published; or
-> - (f) Being a dramatic or musical work, was performed in public; or
-> - (g) Being a lecture, was delivered in public.
->
-> 1962, No. 33, First Schedule, clause 6
->
-> ### Crown Copyright
->
-> #### 20 Crown copyright
->
-> The provisions of section 26 of this Act apply to a work made before commencement if—
->
-> - (a) Section 52 of the 1962 Act applied to the work immediately before commencement; and
-> - (b) The work is not one to which section 27 of this Act applies.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 40 (U.K.)
->
-> ### Infringement of Copyright
->
-> #### 21 Acts done before commencement
->
-> The provisions of the 1962 Act that specify acts constituting infringements of copyright continue to apply in relation to acts done before commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 14(1) (U.K.)
->
-> #### 22 Acts done after commencement
->
-> The provisions of this Act that specify acts constituting infringements of copyright apply only in relation to acts done after commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 14(1) (U.K.)
->
-> #### 23 Infringement by issue of copies to public
->
-> (1) Where a person gave the notice required under the proviso to section 6 of the 1913 Act before the repeal of that section, that proviso and section 22(1) of the 1913 Act shall, in relation to copies of the relevant work made by that person after commencement, have effect as if that proviso and section 22(1) had been re-enacted in this Act as a proviso to section 31 of this Act.
->
-> (2) For the purposes of the operation of the proviso to section 6 of the 1913 Act,—
->
-> - (a) Any regulations made before the repeal of that section shall have effect as if they had been made under this Act; and
-> - (b) The power of the Governor-General in Council to make further regulations under that section shall apply as if the proviso had been re-enacted in this Act as a proviso to section 31 of this Act.
->
-> 1962, No. 33, First Schedule, clause 10
->
-> #### 24 Importing infringing copy
->
-> For the purposes of section 35 of this Act, if a person knows or has reason to believe that an object made before commencement and imported by that person into New Zealand after commencement would have been an infringing copy if the question had fallen to be determined under the provisions of the 1962 Act or, as the case may be, the 1913 Act, that person shall be deemed to know or to have reason to believe that the object is an infringing copy under this Act.
->
-> 1962, No. 33, First Schedule, clauses 8, 21
->
-> ### Acts Permitted in Relation to Copyright Works
->
-> #### 25 Incidental copying of copyright work
->
-> Where the acts described in section 41(1)(b) or (c) of this Act are done after commencement, it shall be assumed that all the provisions of section 41 of this Act were in force at all material times.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 14(4) (U.K.)
->
-> #### 26 Acts permitted on assumptions as to expiry of copyright or death of author in relation to anonymous or pseudonymous works
->
-> Section 67(1)(b)(ii) of this Act applies—
->
-> - (a) To a work of unknown authorship that was unpublished before commencement, being a literary, dramatic, musical, or artistic work (other than a photograph), only after the end of the period of 50 years from the end of the calendar year in which the new copyright provisions come into force; and
-> - (b) To a work referred to in clause 17 of this Schedule, if the work is one to which, under that clause, a section of this Act applies.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 15(3) (U.K.)
->
-> #### 27 Representation of certain artistic works on public display
->
-> Where the acts described in section 73(3) of this Act are done after commencement, it shall be assumed that all the provisions of section 78 of this Act were in force at all material times.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 14(4) (U.K.)
->
-> ### Special Exceptions from Protection of Artistic Works that have been Applied Industrially
->
-> #### 28 Artistic works made before 1 April 1968
->
-> (1) No copyright exists in an artistic work that—
->
-> - (a) Was made before the 1st day of April 1963; and
-> - (b) At the time when the work was made, constituted a design capable of registration under the Designs Act 1953 or under the enactments repealed by that Act; and
-> - (c) Has been used as a model or pattern to be multiplied by an industrial process or is intended to be so used.
->
-> (2) For the purposes of subclause (1)(c) of this clause, a design shall be deemed to have been used, or to be intended to be used, as a model or pattern to be multiplied by any industrial process—
->
-> - (a) When the design is copied or is intended to be copied on more than 50 single objects, unless all the objects in which the design is copied or intended to be copied together form only a single set of articles as defined in section 2(1) of the Designs Act 1953; or
-> - (b) When the design is applied to, or is intended to be applied to,—
-> - (i) Printed paper hangings; or
-> - (ii) Carpets, floorcloths, or oilcloths, manufactured or sold in lengths or pieces; or
-> - (iii) Textile-piece goods, or textile goods manufactured or sold in lengths or pieces; or
-> - (iv) Lace, not made by hand.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 6 (U.K.); 1962, No. 33, First Schedule, clause 9
->
-> #### 29 Literary and artistic works made on or after 1 April 1968
->
-> (1) Nothing in section 74(1) of this Act shall apply to or affect—
->
-> - (a) The settlement of any action or claim made before the commencement of the 1985 Amendment; or
-> - (b) Any proceedings completed before the commencement of the 1985 Amendment; or
-> - (c) Any proceedings instituted or commenced before the commencement of the 1985 Amendment in which the trial of the substantive matters in issue had commenced on or before that commencement.
->
-> (2) Where, at commencement, a copy of a literary or artistic work exists, and the making of that copy is excluded by section 74(2) of this Act from being authorised by section 74(1) of this Act, that copy is not an infringing object for the purposes of this Act.
->
-> (3) Where, at commencement, a copy of an artistic work exists, and the making of that copy is excluded by section 75(3) of this Act from being authorised by section 75(1) of this Act, that copy is not an infringing object for the purposes of this Act.
->
-> (4) Where—
->
-> - (a) An object or reproduction made pursuant to section 20B of the 1962 Act exists at commencement; and
-> - (b) That object is a copy in 3 dimensions of—
->   - (i) A work of artistic craftsmanship; or
->   - (ii) A sculpture that is not a cast or pattern for an object that has a primarily utilitarian function; or
->   - (iii) A work of architecture, being a building or a model for a building;—
->
->   and that reproduction is a reproduction in 2 dimensions reasonably required for the making of the object,—
->
-> that object or copy is not an infringing object for the purposes of this Act.
->
-> 1985, No. 134, s. 4(3)
->
-> #### 30 Models made before the commencement of the 1985 Amendment
->
-> Copyright does not exist by virtue of any amendment made to the 1962 Act by the 1985 Amendment in any model made before the commencement of the 1985 Amendment.
->
-> 1985, No. 134, s. 10
->
-> #### 31 Reconstruction of buildings
->
-> In section 78 of this Act, the reference to the owner of the copyright in the drawings or plans is, in relation to buildings constructed before commencement, to the person who at the time of the construction was the owner of the copyright in the drawings or plans under the 1962 Act, the 1913 Act, or any enactment repealed by the 1913 Act.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 14(7) (U.K.); 1962, No. 33, First Schedule, clause 23(2)
->
-> #### 32 Incidental recording for purposes of broadcast or cable programme
->
-> Section 85 of this Act does not apply where the authority to broadcast a work or include it in a cable programme was given before the 1st day of April 1963.
->
-> 1962, No. 33, First Schedule, clause 22
->
-> ### Moral Rights
->
-> #### 33 Moral rights
->
-> (1) No act done before commencement is actionable under any provision of Part IV of this Act.
->
-> (2) Section 62 of the 1962 Act continues to apply in relation to acts done on or after the 1st day of April 1963 and before commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 22 (U.K.); 1962, No. 33, First Schedule, clause 37
->
-> #### 34 Application of moral rights
->
-> (1) Subject to subclause (5) of this clause, the following provisions of this clause have effect in relation to—
->
-> - (a) The rights conferred by section 94 of this Act; and
-> - (b) The rights conferred by section 98 of this Act.
->
-> (2) The rights described in subclause (1) of this clause do not apply—
->
-> - (a) In relation to a literary, dramatic, musical, or artistic work of which the author died before commencement; or
-> - (b) In relation to a film made before commencement.
->
-> (3) The rights described in subclause (1) of this clause in relation to a literary, dramatic, musical, or artistic work made before commencement do not apply,—
->
-> - (a) Where copyright first vested in the author, to anything that by virtue of an assignment of copyright made or licence granted before commencement may be done without infringing copyright; or
-> - (b) Where copyright first vested in a person other than the author, to anything done by or with the licence of the copyright owner.
->
-> (4) The rights described in subclause (1) of this clause do not apply to anything done in relation to a record made in pursuance of sections 22 and 23 of the 1962 Act.
->
-> (5) The rights conferred by section 94 of this Act do not apply in respect of any work in which, before commencement, the copyright vested in the employer of the author or director, unless the author or director has previously been identified as such in or on published copies of the work
->
-> (6) In this clause, the term “dramatic work” includes a film of the kind to which the definition of “dramatic work” in section 2(1) of the 1913 Act applied.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 23 (U.K.)
->
-> #### 35 Right to privacy of certain photographs and films
->
-> The right conferred by section 105 of this Act does not apply to photographs taken or films made before commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 24 (U.K.)
->
-> ### Dealing with Rights in Copyright Works
->
-> #### 36 Licences
->
-> Section 111(2) of this Act does not apply in relation to an exclusive licence granted before commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 29 (U.K.)
->
-> #### 37 Documents or events before commencement
->
-> (1) Where copyright exists in a work under the new copyright provisions, any document that—
->
-> - (a) Was made before commencement; and
-> - (b) Had any operation affecting the title to copyright in the work under the 1913 Act, or would have had such an operation if the 1913 Act had continued in force; or
-> - (c) Had any operation affecting the title to copyright in the work under the 1962 Act or would have had such an operation if the 1962 Act had continued in force,—
->
-> shall, subject to subclause (2) of this clause, have the corresponding operation in relation to copyright in the work under the new copyright provisions.
->
-> (2) If the operation of any such document was or would have been limited to a period specified in the document, it shall not have any operation in relation to the copyright under the new copyright provisions, except in so far as that period extends beyond commencement.
->
-> (3) For the purposes of the operation of a document in accordance with subclause (1) of this clause,—
->
-> - (a) Expressions used in the document shall be construed in accordance with their effect immediately before commencement, notwithstanding that a different meaning is assigned to them for the purposes of this Act; and
-> - (b) Section 116 of this Act shall not apply in respect of any agreement made before the 1st day of April 1963.
->
-> (4) Where copyright exists in a work under the new copyright provisions, any event that—
->
-> - (a) Occurred before commencement; and
-> - (b) Had any operation affecting the title to copyright in the work under the 1913 Act, or would have had such an operation if the 1913 Act had continued in force; or
-> - (c) Had any operation affecting the title to copyright in the work under the 1962 Act or would have had such an operation if the 1962 Act had continued in force,—
->
-> shall have the corresponding operation in relation to copyright in the work under the new copyright provisions.
->
-> (5) In this clause,—
->
-> “Copyright in the work under the 1913 Act” includes, in relation to a him, any copyright under the 1913 Act in the film in so far as it constituted a dramatic work for the purposes of the 1913 Act and any copyright under the 1913 Act in photographs forming part of the film:
->
-> “Operation affecting the title” means any operation affecting the ownership of that copyright, or creating, transferring, or terminating an interest, right, or licence in respect of that copyright.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 25, 26(1) (U.K.); 1962, No. 33, First Schedule, clause 36(1), (2), (4)(b), (5)
->
-> #### 38 Certain assignments or licences on or after 1 April 1914 and before 1 April 1963
->
-> (1) Where a document to which clause 37(1) of this Schedule applies is an assignment made or a licence granted—
->
-> - (a) On or after the 1st day of April 1914 and before the 1st day of April 1963; and
-> - (b) By the author of a literary, dramatic, musical, or artistic work, where the author is the first owner of copyright in the work; and
-> - (c) Otherwise than by will,—
->
-> the assignment or licence shall not be operative to vest in the assignee or licensee any rights with respect to copyright in the work beyond the expiration of 25 years from the death of the author.
->
-> (2) After commencement and during the life of the author, the author may assign the reversionary interest in the copyright expectant on the termination of the period specified in subclause (1) of this clause.
->
-> (3) If the author does not make an assignment as permitted by subclause (2) of this clause, the reversionary interest in the copyright expectant on the termination of the period specified in subclause (1) of this clause shall, on the author’s death, devolve on his or her legal personal representatives as part of his or her estate.
->
-> (4) Nothing in this clause affects—
->
-> - (a) An assignment of the reversionary interest by a person to whom it has been assigned; or
-> - (b) An assignment of the reversionary interest after the death of the author by his or her personal representatives or any person becoming entitled to it; or
-> - (c) Any assignment of the copyright after the reversionary interest has fallen in.
->
-> (5) Nothing in this clause applies to the assignment of the copyright in a collective work or a licence to publish a work or part of a work as part of a collective work
->
-> (6) In subclause (5) of this clause, the term “collective work” means—
->
-> - (a) Any encyclopaedia, dictionary, year-book or similar work:
-> - (b) A newspaper, review, magazine, or similar periodical:
-> - (c) Any work written in distinct parts by different authors, or in which works or parts of works of different authors are incorporated.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 27 (U.K.); 1962, No. 33, First Schedule, clause 36(3)
->
-> #### 39 Assignments or grants made before 1 April 1914
->
-> (1) This clause applies where the author of a literary, dramatic, musical, or artistic work published before the 1st day of April 1914 assigned or granted, before the 1st day of April 1914, an interest in the copyright or performing right in the work for the full term of that right under the law in force before the 1913 Act (being such an assignment or grant as was mentioned in paragraph (a) of the proviso to section 32(1) of the 1913 Act).
->
-> (2) If, before commencement, any thing was done in relation to the copyright in the work under paragraph (a) of the proviso to section 32(1) of the 1913 Act, that thing has a corresponding operation under the new copyright provisions.
->
-> (3) Any right that, before commencement,—
->
-> - (a) Was exercisable in relation to the work or copyright in it under paragraph (a) of the proviso to section 82(1) of me 1913 Act; or
-> - (b) Would have been exercisable in relation to the work or copyright in it under paragraph (a) of the proviso to section 32(1) of the 1913 Act, if that provision had continued in force—
->
-> is exercisable in relation to the work or copyright in it under the new copyright provisions.
->
-> (4) If, in accordance with paragraph (a) of the proviso to section 32(1) of the 1913 Act, copyright would have reverted to the author or his or her personal representatives on the date referred to in that paragraph, and that date falls after commencement, then, on that date—
->
-> - (a) The copyright in the work shall revert to the author or his or her personal representatives, as the case may be; and
-> - (b) Any interest of any other person in the copyright that exists on that date by virtue of any document made before the commencement of the 1913 Act shall cease to exist.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 28 (U.K.); 1962, No. 33, First Schedule, clause 42
->
-> #### 40 Copyright to pass under will with unpublished works
->
-> (1) Section 115 of this Act—
->
-> - (a) Does not apply where the testator died before the 1st day of April 1963; and
-> - (b) Where the testator died on or after that date and before commencement, applies only in relation to an original document embodying a work.
->
-> (2) In the case of an author who died before the 1st day of April 1963, the ownership after the author’s death of a manuscript of the author, where such ownership has been acquired under a testamentary disposition made by the author and the manuscript is of a work that has not been published or performed in public, is prima facie proof of the copyright being with the owner of the manuscript.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 30 (U.K.)
->
-> ### Remedies for Infringement
->
-> #### 41 Remedies for infringement
->
-> (1) The following provisions apply in relation to an infringement of copyright:
->
-> - (a) In relation to an infringement of copyright committed after commencement, sections 120 to 122 of this Act apply:
-> - (b) In relation to an infringement of copyright committed on or after the 1st day of April 1963 and before commencement, sections 24 and 25 of the 1962 Act and section 6(2) of the 1985 Amendment continue to apply:
-> - (c) In relation to an infringement of copyright committed before the 1st day of April 1963, sections 9(1) and (2) and 10 to 13 of the 1913 Act continue to apply.
->
-> (2) The following provisions apply in relation to the rights and remedies of an exclusive licensee:
->
-> - (a) Sections 123 and 124 of this Act apply where sections 120 to 122 of this Act apply:
-> - (b) Section 26 of the 1962 Act continues to apply where sections 24 and 25 of that Act continue to apply:
-> - (c) Sections 123 and 124 of this Act and section 26 of the 1962 Act do not apply to a licence granted before the 1st day of April 1963.
->
-> (3) The following provisions apply in relation to presumptions:
->
-> - (a) Sections 126 to 129 of this Act apply only in proceedings brought under this Act:
-> - (b) Sections 27 and 27A of the 1962 Act continue to apply to proceedings brought under that Act:
-> - (c) Section 9(3) of the 1913 Act continues to apply to proceedings brought under that Act.
->
-> (4) The following provisions apply in relation to criminal liability for making or dealing with infringing objects:
->
-> - (a) In relation to acts done after commencement, section 131 of this Act applies:
-> - (b) In relation to acts done before commencement, including acts done before the 1st day of April 1963, section 28 of the 1962 Act continues to apply.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, paras. 31–33 (U.K.); 1962, No. 33, First Schedule, clauses 25–28
->
-> ### Effect of Notices Given under Section 22 or Section 29 of the Copyright Act 1962
->
-> #### 42 Records of musical works
->
-> (1) Where, before commencement, a person gave notice under section 22(1)(b) of the 1962 Act of his or her intention to make or import a record of a musical work, any making or importing of the record by that person after commencement shall not be an infringement of any copyright in the musical work if the conditions set out in section 22 of the 1962 Act are fulfilled.
->
-> (2) The provisions of—
->
-> - (a) Sections 22 and 23 of the 1962 Act; and
-> - (b) Regulations 3(2) and 4 to 7 of the Copyright (Record Royalties) Regulations 1963—
->
-> that are in force immediately before commencement shall continue to apply for the purpose of completing or perfecting any matter in progress immediately before commencement.
->
-> Copyright, Designs and Patents Act 1988, Schedule 1, para. 21 (U.K.); 1962, No. 33, First Schedule, clause 24
->
-> #### 43 Notice may be given to Comptroller of Customs
->
-> (1) Subject to subclause (2) of this clause, where, before commencement, a notice was given in respect of a work under section 29 of the 1962 Act, and that notice had not been withdrawn and had not otherwise ceased to have effect before commencement, the notice shall have effect after commencement as if it had been accepted under section 136 of this Act, and section 136 of this Act shall apply with any necessary modifications.
->
-> (2) The notice shall, upon commencement, cease to have any effect in respect of—
->
-> - (a) Any items sold in another country by or with the consent of the owner of the copyright in that country; and
-> - (b) Any items in transit to a country other than New Zealand.
->
-> 1962, No. 33, First Schedule, clause 29
+#### 1 Interpretation
 
-<a id="LMS1209841"></a>
+(1) In this Schedule, unless the context otherwise requires,—
 
-## SECOND SCHEDULE Enactments Amended
+**The 1913 Act** means the Copyright Act 1913
 
-Section 236(1)
+**The 1962 Act** means the Copyright Act 1962
+
+**The 1985 Amendment** means the Copyright Amendment Act 1985
+
+**The new copyright provisions** means the provisions of this Act
+
+**Work** means,—
+
+- (a) In relation to the 1913 Act, any thing recognised by that Act as a subject of copyright; and
+- (b) In relation to the 1962 Act, any thing recognised by that Act as a subject of copyright.
+
+(2) References in this Schedule to “commencement”, without more, are to the date on which the new copyright provisions come into force.
+
+(3) For the purposes of this Schedule, a work of which the making extended over a period shall be taken to have been made when its making was completed.
+
+(4) Unless the context otherwise requires, provisions of the 1913 Act or the 1962 Act referred to in this Schedule shall be taken as continuing in force for the purposes of this Schedule, notwithstanding the repeal of the 1913 Act and the 1962 Act.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 1, 2(1) (UK); 1962 No 33 First Schedule, 47(2)
+
+<a id="DLM347130"></a>
+
+#### 2 Continuity of the law
+
+(1) A reference in an enactment, instrument, or other document to copyright that, apart from this Act, would be construed as referring to copyright under the 1962 Act or any corresponding earlier enactment, shall be construed, so far as may be required for continuing its effect, as being, or as the case may require including, a reference to copyright under this Act.
+
+(2) A reference in an enactment, instrument, or other document to a work in which copyright exists that, apart from this Act, would be construed as referring to a work in which copyright exists under the 1962 Act or any corresponding earlier enactment, shall be construed, so far as may be required for continuing its effect, as being, or as the case may require including, a reference to a work in which copyright exists under this Act.
+
+(3) Express or implied references in this Act or any other enactment, instrument, or document to any of the new copyright provisions shall, so far as the context permits, be construed as including, in relation to times, circumstances, and purposes before commencement, a reference to corresponding earlier provisions.
+
+(4) An express or implied reference in an instrument or other document to a provision repealed by this Act shall be construed, so far as may be required for continuing its effect, as a reference to the corresponding provision of this Act.
+
+(5) The provisions of this clause have effect subject to any specific transitional and savings provision and to any express amendment made by this Act.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 4(2), (4)-(6) (UK); 1962 No 33 First Schedule, cl 46(1)(a), (b)
+
+<a id="DLM347131"></a>
+
+#### 3 Copyright under new copyright provisions in works in which copyright exists at commencement
+
+(1) Copyright exists under the new copyright provisions in any work in which copyright existed immediately before commencement.
+
+(2) For the purposes of subclause [(1)](#DLM347131) of this clause, a work in which copyright existed immediately before commencement includes a work in which a right was conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act.
+
+(3) Where copyright exists under the new copyright provisions in a work in which copyright existed immediately before commencement, the copyright in that work under the new provisions is subject to any modifications made by the provisions of this Schedule.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 2(2)(a), 5(1) (UK); 1962 No 33 First Schedule, cl 38(2)
+
+<a id="DLM347132"></a>
+
+#### 4 Application of new copyright provisions to works in which copyright exists at commencement
+
+(1) The new copyright provisions—
+
+- (a) Apply to any work in which copyright existed immediately before commencement; and
+- (b) Are deemed to be satisfied, so far as they relate to qualification for copyright, by every work in which copyright existed immediately before commencement.
+
+(2) For the purposes of subclause [(1)](#DLM347132) of this clause, a work in which copyright existed immediately before commencement includes a work in which a right was conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act.
+
+(3) Where the new copyright provisions apply to a work in which copyright existed immediately before commencement, the new copyright provisions are subject, in their application to that work, to any modifications made by the provisions of this Schedule.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 3, 35 (UK); 1962 No 33 First Schedule, clauses 38(2), 47(1)
+
+<a id="DLM347133"></a>
+
+#### 5 Works may qualify under new copyright provisions
+
+(1) Subject to subclause [(2)](#DLM347133) of this clause, a work made before commencement may qualify for copyright after commencement—
+
+- (a) Under section [19](#DLM345927) of this Act; or
+- (b) Under section [230](#DLM347104) of this Act; or
+- (c) Under an Order in Council made under section [232](#DLM347106) of this Act.
+
+(2) A work first published in New Zealand before the 1st day of April 1963 does not qualify for copyright under section [19(1)(a)](#DLM345927) of this Act if the work was published elsewhere more than 14 days before the publication in New Zealand.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 5(2) (UK); 1962 No 33 First Schedule, cl 2(1)
+
+<a id="DLM347134"></a>
+
+#### 6 No copyright under new copyright provisions in certain works
+
+(1) No copyright exists, under the new copyright provisions, in the following works:
+
+- (a) A film, within the meaning of this Act, made before the 1st day of April 1963:
+- (b) A broadcast made before the 1st day of April 1963:
+- (c) The typographical arrangement of a published edition made before the 1st day of April 1963.
+
+(2) Section [28](#DLM345941) of this Act does not confer copyright on a work that was, before the 1st day of April 1963, made by an officer or employee of, or published by, an international organisation to which that section applies.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 7(1), 9 (UK); 1962 No 33 First Schedule, clauses 14, 17, 20, 33
+
+<a id="DLM347135"></a>
+
+###### Interpretation provisions
+
+<a id="DLM347136"></a>
+
+#### 7 Meaning of **author**
+
+The question of authorship of a work made before commencement shall be determined in accordance with—
+
+- (a) Clause [11(3)(b)](#DLM347145) of this Schedule in relation to a sound-track associated with a cinematograph film within the meaning of the 1962 Act:
+- (b) Clause [12(1)](#DLM347151) of this Schedule in relation to a film made before the 1st day of April 1963:
+- (c) The new copyright provisions for the purposes of the rights conferred by Part [4](#DLM346244) of this Act:
+- (d) The law in force at the time the work was made, for all other works and purposes.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 10 (UK)
+
+<a id="DLM347137"></a>
+
+#### 8 Meaning of **issue to the public**
+
+(1) Subsections [(2)](#DLM345904) and [(3)](#DLM345904) of section 9 of this Act do not apply in relation to a copy of a computer program, sound recording, or film acquired by any person before commencement for the purpose of renting the copy to the public.
+
+(2) In subclause [(1)](#DLM347137) of this clause,—
+
+**Film** includes a film that was an original dramatic work within the meaning of the 1913 Act
+
+**Sound recording** includes a contrivance of the kind to which section 25 of the 1913 Act applied.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 2(2)(b), 14(2) (UK)
+
+<a id="DLM347142"></a>
+
+#### 9 Meaning of **publication**
+
+Section [10(2)](#DLM345909) of this Act applies only where the construction of the building began after commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 45 (UK)
+
+<a id="DLM347143"></a>
+
+#### 10 Meaning of **infringing copy**
+
+For the purposes of section [12](#DLM345914) of this Act, the question of whether the making of an object constituted an infringement of copyright, or would have constituted an infringement of copyright had the object been made in New Zealand, shall be determined,—
+
+- (a) In relation to an object made on or after the 1st day of April 1963 and before commencement, by reference to the provisions of the 1962 Act:
+- (b) In relation to an object made before the 1st day of April 1963, by reference to the provisions of the 1913 Act.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 14(3) (UK)
+
+<a id="DLM347144"></a>
+
+###### Description of copyright
+
+<a id="DLM347145"></a>
+
+#### 11 Sound-tracks to be treated sound recordings
+
+(1) In this clause,—
+
+**Cinematograph film** or **film** has the meaning that **cinematograph film** had in the 1962 Act
+
+**Sound recording** has the meaning it has in this Act.
+
+(2) A sound-track associated with a cinematograph film, being a sound-track to which the 1962 Act applied before commencement, shall be treated for the purposes of the new copyright provisions not as part of the film, but as a sound recording.
+
+(3) The following provisions apply to a sound-track treated as a sound recording under subclause [(2)](#DLM347145) of this clause:
+
+- (a) Copyright exists in the sound recording only if copyright existed in the film immediately before commencement, and it continues to exist until copyright in the film expires:
+- (b) The author and first owner of copyright in the film shall be treated as the author and first owner of the copyright in the sound recording:
+- (c) Anything done before commencement under or in relation to the copyright in the film continues to have effect in relation to the sound recording.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 8 (UK)
+
+<a id="DLM347151"></a>
+
+#### 12 Films
+
+(1) The new copyright provisions have effect in relation to a film—
+
+- (a) That was made before the 1st day of April 1963; and
+- (b) That was an original dramatic work within the meaning of the 1913 Act—
+
+as if it were an original dramatic work within the meaning of the new copyright provisions, except that the person who was the author of the work for the purposes of the 1913 Act shall be taken to be the author for the purposes of the new copyright provisions.
+
+(2) The new copyright provisions in relation to photographs apply in relation to photographs forming part of a film—
+
+- (a) That was made before the 1st day of April 1963; and
+- (b) That was an original dramatic work within the meaning of the 1913 Act.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 7(2), (3) (UK); 1962 No 33 First Schedule, clauses 15, 16
+
+<a id="DLM347152"></a>
+
+###### Acts restricted by copyright
+
+<a id="DLM347153"></a>
+
+#### 13 Certain dramatic or musical works published before 1 April 1914
+
+(1) Where—
+
+- (a) A dramatic or musical work was published before the 1st day of April 1914; and
+- (b) The copyright that existed immediately before commencement (being the right conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act) did not include the sole right to perform the work in public,—
+
+the acts restricted by the copyright under the new copyright provisions shall be treated as not including—
+
+- (c) Performing the work in public:
+- (d) Broadcasting the work or including it in a cable programme:
+- (e) Doing any of the above in relation to an adaptation of the work.
+
+(2) Where—
+
+- (a) A dramatic or musical work was published before the 1st day of April 1914; and
+- (b) The copyright that existed immediately before commencement (being the right conferred by section 32 of the 1913 Act in substitution for a right existing immediately before the commencement of the 1913 Act) consisted only of the sole right to perform the work in public,—
+
+the acts restricted by the copyright under the new copyright provisions shall be treated as consisting only of the acts of—
+
+- (c) Performing the work in public:
+- (d) Broadcasting the work or including it in a cable programme:
+- (e) Doing any of the above in relation to an adaptation of the work.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 17 (UK); 1962 No 33 First Schedule, clauses 38, 40
+
+<a id="DLM347154"></a>
+
+###### Ownership of copyright
+
+<a id="DLM347155"></a>
+
+#### 14 First ownership
+
+The question of first ownership of copyright in a work made before commencement shall be determined in accordance with the law in force at the time the work was made.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 11(1) (UK)
+
+<a id="DLM347156"></a>
+
+#### 15 Certain literary works made before 1 April 1963
+
+Where a literary work—
+
+- (a) Was made before the 1st day of April 1963; and
+- (b) Was made in the course of the author's employment;—
+
+the ownership of copyright in the work, under section 8(1)(b) of the 1913 Act, by the person by whom the author was employed shall be subject to a right in the author to restrain the publication of the work otherwise than as part of a newspaper, magazine, or similar periodical (being the right referred to in paragraph (b) of the proviso to section 8(1) of the 1913 Act).
+
+1962 No 33 Schedule 1, cl 7(2)
+
+<a id="DLM347157"></a>
+
+#### 16 Certain literary works published before 1 April 1914
+
+Where a literary work—
+
+- (a) Was published before the 1st day of April 1914; and
+- (b) Consists of an essay, article, or portion forming part of and first published in a review, magazine, or other periodical or work of a like nature,—
+
+any copyright in that work under the new copyright provisions is subject to the right of the author to publish the essay, article, or portion in a separate form at the end of the period of 28 years from its first publication in a review, magazine, or other periodical or work of a like nature (being the right referred to in section 18 of the Copyright Act 1842 (UK)).
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 18 (UK); 1962 No 33 First Schedule, cl 41
+
+<a id="DLM347158"></a>
+
+###### Duration of copyright
+
+<a id="DLM347159"></a>
+
+#### 17 Duration of copyright in works generally
+
+(1) In this clause,—
+
+**Dramatic work** includes a film of the kind to which the definition of **dramatic work** in section 2(1) of the 1913 Act applied
+
+**Generated by computer**, in relation to a work, means that the work is generated by computer in circumstances such that there is no human author of the work
+
+**Sound recording** includes a contrivance of the kind to which section 25 of the 1913 Act applied.
+
+(2) In relation to—
+
+- (a) A literary, dramatic, musical, or artistic work that was generated by computer before commencement, section [22(2)](#DLM345932) of this Act applies; and
+- (b) A literary, dramatic, musical, or artistic work (other than a photograph) of joint authorship published before the 1st day of April 1963, the period of the copyright is the longer of the periods of—
+  - (i) The life of the author who died first and a term of 50 years after his or her death; and
+  - (ii) The life of the author who died last; and
+- (c) A literary, dramatic, musical, or artistic work (other than a photograph) of joint authorship made before commencement but not published before the 1st day of April 1963, section [22(6)](#DLM345932) of this Act applies; and
+- (d) A work of unknown authorship, being a literary, dramatic, musical, or artistic work (other than a photograph),—
+  - (i) If the work was published before commencement, subsections [(3) to (5)](#DLM345932) of section 22 of this Act apply; and
+  - (ii) If the work was unpublished before commencement, copyright exists until the end of the period of 50 years from the end of the calendar year in which the new copyright provisions come into force or, if during that period the work is first made available to the public within the meaning of subsection [(4)](#DLM345932) of section 22 of this Act, the date on which copyright expires under subsection [(3)](#DLM345932) of that section; and
+- (e) A literary, dramatic, musical, or artistic work made before commencement, other than a work to which paragraphs [(a) to (d)](#DLM347159) of this subclause or clause [18](#DLM347166) or clause [19](#DLM347167) of this Schedule applies, section [22(1)](#DLM345932) of this Act applies.
+
+(3) If, in any case to which subclause [(2)(d)(ii)](#DLM347159) of this clause applies, the identity of the author becomes known before the date on which the copyright would otherwise have expired, copyright expires in accordance with section [22(1)](#DLM345932) of this Act.
+
+(4) In relation to—
+
+- (a) A sound recording made before commencement, section [23(1)](#DLM345933) of this Act applies; and
+- (b) A cinematograph film, within the meaning of the 1962 Act, made on or after the 1st day of April 1963 and before the commencement, section [23(1)](#DLM345933) of this Act applies; and
+- (c) A broadcast made—
+  - (i) On or after the 1st day of April 1963 and before commencement, section [24(1)](#DLM345934) of this Act applies:
+  - (ii) Before the 1st day of April 1963, section [24(2)](#DLM345934) of this Act applies as if such a broadcast had not been made; and
+- (d) The typographical arrangement of any published edition made on or after the 1st day of April 1963 and before commencement, section [25](#DLM345935) of this Act applies; and
+- (e) A work made by or under the direction or control of the Crown before commencement (other than a work to which section [27](#DLM345939) of the Act applies), section [26(3)](#DLM345937) of this Act applies; and
+- (f) A work that was, on or after the 1st day of April 1963 and before commencement, made by an officer or employee of, or published by, an international organisation to which section [28](#DLM345941) of this Act applies, section [28(2)](#DLM345941) of this Act applies.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 9, 12(3), (6) (UK); 1962 No 33 First Schedule, cl 11
+
+<a id="DLM347166"></a>
+
+#### 18 Duration of copyright in certain works made on or after 1 April 1963 and before commencement
+
+(1) In relation to a literary, dramatic, musical, or artistic work (other than a photograph)—
+
+- (a) Made on or after the 1st day of April 1963 and before commencement; and
+- (b) The author of which died before commencement; and
+- (c) That was not, after the death of the author and before commencement, published or performed in public or included in a broadcast, or offered for sale to the public on a record,—
+
+copyright exists until the end of the period of 75 years from the end of the calendar year in which the author died.
+
+(2) In relation to a literary, dramatic, musical, or artistic work (other than a photograph)—
+
+- (a) Made on or after the 1st day of April 1963 and before commencement; and
+- (b) The author of which died before commencement; and
+- (c) That was, after the death of the author and before commencement, published or performed in public or included in a broadcast, or offered for sale to the public on a record,—
+
+copyright exists until the expiry of the shorter of the following periods:
+
+- (d) 50 years from the end of the calendar year in which an act referred to in paragraph [(c)](#DLM347166) of this subclause was first done:
+- (e) 75 years from the end of the calendar year in which the author died.
+
+1962 No 33 section 8(1)(b)
+
+<a id="DLM347167"></a>
+
+#### 19 Duration of copyright in certain works made before 1 April 1963
+
+In relation to a literary, dramatic, or musical work or an engraving—
+
+- (a) Made before the 1st day of April 1963; and
+- (b) The author of which died before the 1st day of April 1963; and
+- (c) In which copyright existed immediately before the death of the author or, where the work was of joint authorship, at or before the death of the author who died last; and
+- (d) Being a literary, dramatic, or musical work or an engraving that was published, or being a dramatic or musical work that was performed in public, or being a lecture that was delivered in public after the death of the author and before the 1st day of April 1963,—
+
+copyright exists until the end of the period of 50 years from the end of the year that includes the earliest occasion on which the work,—
+
+- (e) Being a literary, dramatic, or musical work or an engraving, was published; or
+- (f) Being a dramatic or musical work, was performed in public; or
+- (g) Being a lecture, was delivered in public.
+
+1962 No 33 Schedule 1, cl 6
+
+<a id="DLM347168"></a>
+
+###### Crown copyright
+
+<a id="DLM347169"></a>
+
+#### 20 Crown copyright
+
+The provisions of section [26](#DLM345937) of this Act apply to a work made before commencement if—
+
+- (a) Section 52 of the 1962 Act applied to the work immediately before commencement; and
+- (b) The work is not one to which section [27](#DLM345939) of this Act applies.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 40 (UK)
+
+<a id="DLM347170"></a>
+
+###### Infringement of copyright
+
+<a id="DLM347171"></a>
+
+#### 21 Acts done before commencement
+
+The provisions of the 1962 Act that specify acts constituting infringements of copyright continue to apply in relation to acts done before commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 14(1) (UK)
+
+<a id="DLM347172"></a>
+
+#### 22 Acts done after commencement
+
+The provisions of this Act that specify acts constituting infringements of copyright apply only in relation to acts done after commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 14(1) (UK)
+
+<a id="DLM347173"></a>
+
+#### 23 Infringement by issue of copies to public
+
+(1) Where a person gave the notice required under the proviso to section 6 of the 1913 Act before the repeal of that section, that proviso and section 22(1) of the 1913 Act shall, in relation to copies of the relevant work made by that person after commencement, have effect as if that proviso and section 22(1) had been re-enacted in this Act as a proviso to section [31](#DLM345946) of this Act.
+
+(2) For the purposes of the operation of the proviso to section 6 of the 1913 Act,—
+
+- (a) Any regulations made before the repeal of that section shall have effect as if they had been made under this Act; and
+- (b) The power of the Governor-General in Council to make further regulations under that section shall apply as if the proviso had been re-enacted in this Act as a proviso to section [31](#DLM345946) of this Act.
+
+1962 No 33 Schedule 1, cl 10
+
+<a id="DLM347174"></a>
+
+#### 24 Importing infringing copy
+
+For the purposes of section [35](#DLM345951) of this Act, if a person knows or has reason to believe that an object made before commencement and imported by that person into New Zealand after commencement would have been an infringing copy if the question had fallen to be determined under the provisions of the 1962 Act or, as the case may be, the 1913 Act, that person shall be deemed to know or to have reason to believe that the object is an infringing copy under this Act.
+
+1962 No 33 Schedule 1, clauses 8, 21
+
+<a id="DLM347175"></a>
+
+###### Acts permitted in relation to copyright works
+
+<a id="DLM347176"></a>
+
+#### 25 Incidental copying of copyright work
+
+Where the acts described in section [41(1)(b)](#DLM345960) or [(c)](#DLM345960) of this Act are done after commencement, it shall be assumed that all the provisions of section [41](#DLM345960) of this Act were in force at all material times.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 14(4) (UK)
+
+<a id="DLM347177"></a>
+
+#### 26 Acts permitted on assumptions as to expiry of copyright or death of author in relation to anonymous or pseudonymous works
+
+Section [67(1)(b)(ii)](#DLM346209) of this Act applies—
+
+- (a) To a work of unknown authorship that was unpublished before commencement, being a literary, dramatic, musical, or artistic work (other than a photograph), only after the end of the period of 50 years from the end of the calendar year in which the new copyright provisions come into force; and
+- (b) To a work referred to in clause [17](#DLM347159) of this Schedule, if the work is one to which, under that clause, a section of this Act applies.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 15(3) (UK)
+
+<a id="DLM347178"></a>
+
+#### 27 Representation of certain artistic works on public display
+
+Where the acts described in section [73(3)](#DLM346215) of this Act are done after commencement, it shall be assumed that all the provisions of section [73](#DLM346215) of this Act were in force at all material times.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 14(4) (UK)
+
+<a id="DLM347179"></a>
+
+###### Special exceptions from protection of artistic works that have been applied industrially
+
+<a id="DLM347180"></a>
+
+#### 28 Artistic works made before 1 April 1963
+
+(1) No copyright exists in an artistic work that—
+
+- (a) Was made before the 1st day of April 1963; and
+- (b) At the time when the work was made, constituted a design capable of registration under the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) or under the enactments repealed by that Act; and
+- (c) Has been used as a model or pattern to be multiplied by an industrial process or is intended to be so used.
+
+(2) For the purposes of subclause [(1)(c)](#DLM347180) of this clause, a design shall be deemed to have been used, or to be intended to be used, as a model or pattern to be multiplied by any industrial process—
+
+- (a) When the design is copied or is intended to be copied on more than 50 single objects, unless all the objects in which the design is copied or intended to be copied together form only a single set of articles as defined in section [2(1)](../1953/65-designs-act-1953.md#DLM281076) of the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070); or
+- (b) When the design is applied to, or is intended to be applied to,—
+  - (i) Printed paper hangings; or
+  - (ii) Carpets, floorcloths, or oilcloths, manufactured or sold in lengths or pieces; or
+  - (iii) Textile-piece goods, or textile goods manufactured or sold in lengths or pieces; or
+  - (iv) Lace, not made by hand.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 6 (UK); 1962 No 33 First Schedule, cl 9
+
+<a id="DLM347181"></a>
+
+#### 29 Literary and artistic works made on or after 1 April 1963
+
+(1) Nothing in section [74(1)](#DLM346216) of this Act shall apply to or affect—
+
+- (a) The settlement of any action or claim made before the commencement of the 1985 Amendment; or
+- (b) Any proceedings completed before the commencement of the 1985 Amendment; or
+- (c) Any proceedings instituted or commenced before the commencement of the 1985 Amendment in which the trial of the substantive matters in issue had commenced on or before that commencement.
+
+(2) Where, at commencement, a copy of a literary or artistic work exists, and the making of that copy is excluded by section [74(2)](#DLM346216) of this Act from being authorised by section [74(1)](#DLM346216) of this Act, that copy is not an infringing object for the purposes of this Act.
+
+(3) Where, at commencement, a copy of an artistic work exists, and the making of that copy is excluded by section [75(3)](#DLM346217) of this Act from being authorised by section [75(1)](#DLM346217) of this Act, that copy is not an infringing object for the purposes of this Act.
+
+(4) Where—
+
+- (a) An object or reproduction made pursuant to section 20B of the 1962 Act exists at commencement; and
+- (b) That object is a copy in 3 dimensions of—
+  - (i) A work of artistic craftsmanship; or
+  - (ii) A sculpture that is not a cast or pattern for an object that has a primarily utilitarian function; or
+  - (iii) A work of architecture, being a building or a model for a building;—
+
+  and that reproduction is a reproduction in 2 dimensions reasonably required for the making of the object,—
+
+that object or copy is not an infringing object for the purposes of this Act.
+
+1985 No 134 s 4(3)
+
+<a id="DLM347182"></a>
+
+#### 30 Models made before the commencement of the 1985 Amendment
+
+Copyright does not exist by virtue of any amendment made to the 1962 Act by the 1985 Amendment in any model made before the commencement of the 1985 Amendment.
+
+1985 No 134 s 10
+
+<a id="DLM347183"></a>
+
+#### 31 Reconstruction of buildings
+
+In section [78](#DLM346220) of this Act, the reference to the owner of the copyright in the drawings or plans is, in relation to buildings constructed before commencement, to the person who at the time of the construction was the owner of the copyright in the drawings or plans under the 1962 Act, the 1913 Act, or any enactment repealed by the 1913 Act.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 14(7) (UK); 1962 No 33 First Schedule, cl 23(2)
+
+<a id="DLM347184"></a>
+
+#### 32 Incidental recording for purposes of broadcast or cable programme
+
+Section [85](#DLM346230) of this Act does not apply where the authority to broadcast a work or include it in a cable programme was given before the 1st day of April 1963.
+
+1962 No 33 Schedule 1, cl 22
+
+<a id="DLM347185"></a>
+
+###### Moral rights
+
+<a id="DLM347186"></a>
+
+#### 33 Moral rights
+
+(1) No act done before commencement is actionable under any provision of Part [4](#DLM346244) of this Act.
+
+(2) Section 62 of the 1962 Act continues to apply in relation to acts done on or after the 1st day of April 1963 and before commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 22 (UK); 1962 No 33 First Schedule, cl 37
+
+<a id="DLM347187"></a>
+
+#### 34 Application of moral rights
+
+(1) Subject to subclause [(5)](#DLM347187) of this clause, the following provisions of this clause have effect in relation to—
+
+- (a) The rights conferred by section [94](#DLM346246) of this Act; and
+- (b) The rights conferred by section [98](#DLM346251) of this Act.
+
+(2) The rights described in subclause [(1)](#DLM347187) of this clause do not apply—
+
+- (a) In relation to a literary, dramatic, musical, or artistic work of which the author died before commencement; or
+- (b) In relation to a film made before commencement.
+
+(3) The rights described in subclause [(1)](#DLM347187) of this clause in relation to a literary, dramatic, musical, or artistic work made before commencement do not apply,—
+
+- (a) Where copyright first vested in the author, to anything that by virtue of an assignment of copyright made or licence granted before commencement may be done without infringing copyright; or
+- (b) Where copyright first vested in a person other than the author, to anything done by or with the licence of the copyright owner.
+
+(4) The rights described in subclause [(1)](#DLM347187) of this clause do not apply to anything done in relation to a record made in pursuance of sections 22 and 23 of the 1962 Act.
+
+(5) The rights conferred by section [94](#DLM346246) of this Act do not apply in respect of any work in which, before commencement, the copyright vested in the employer of the author or director, unless the author or director has previously been identified as such in or on published copies of the work.
+
+(6) In this clause, the term **dramatic work** includes a film of the kind to which the definition of **dramatic work** in section 2(1) of the 1913 Act applied.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 23 (UK)
+
+<a id="DLM347188"></a>
+
+#### 35 Right to privacy of certain photographs and films
+
+The right conferred by section [105](#DLM346264) of this Act does not apply to photographs taken or films made before commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 24 (UK)
+
+<a id="DLM347189"></a>
+
+###### Dealing with rights in copyright works
+
+<a id="DLM347190"></a>
+
+#### 36 Licences
+
+Section [111(2)](#DLM346273) of this Act does not apply in relation to an exclusive licence granted before commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 29 (UK)
+
+<a id="DLM347191"></a>
+
+#### 37 Documents or events before commencement
+
+(1) Where copyright exists in a work under the new copyright provisions, any document that—
+
+- (a) Was made before commencement; and
+- (b) Had any operation affecting the title to copyright in the work under the 1913 Act, or would have had such an operation if the 1913 Act had continued in force; or
+- (c) Had any operation affecting the title to copyright in the work under the 1962 Act or would have had such an operation if the 1962 Act had continued in force,—
+
+shall, subject to subclause [(2)](#DLM347191) of this clause, have the corresponding operation in relation to copyright in the work under the new copyright provisions.
+
+(2) If the operation of any such document was or would have been limited to a period specified in the document, it shall not have any operation in relation to the copyright under the new copyright provisions, except in so far as that period extends beyond commencement.
+
+(3) For the purposes of the operation of a document in accordance with subclause [(1)](#DLM347191) of this clause,—
+
+- (a) Expressions used in the document shall be construed in accordance with their effect immediately before commencement, notwithstanding that a different meaning is assigned to them for the purposes of this Act; and
+- (b) Section [116](#DLM346279) of this Act shall not apply in respect of any agreement made before the 1st day of April 1963.
+
+(4) Where copyright exists in a work under the new copyright provisions, any event that—
+
+- (a) Occurred before commencement; and
+- (b) Had any operation affecting the title to copyright in the work under the 1913 Act, or would have had such an operation if the 1913 Act had continued in force; or
+- (c) Had any operation affecting the title to copyright in the work under the 1962 Act or would have had such an operation if the 1962 Act had continued in force,—
+
+shall have the corresponding operation in relation to copyright in the work under the new copyright provisions.
+
+(5) In this clause,—
+
+**Copyright in the work under the 1913 Act** includes, in relation to a film, any copyright under the 1913 Act in the film in so far as it constituted a dramatic work for the purposes of the 1913 Act and any copyright under the 1913 Act in photographs forming part of the film
+
+**Operation affecting the title** means any operation affecting the ownership of that copyright, or creating, transferring, or terminating an interest, right, or licence in respect of that copyright.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 25, 26(1) (UK); 1962 No 33 First Schedule, cl 36(1), (2), (4)(b), (5)
+
+<a id="DLM347196"></a>
+
+#### 38 Certain assignments or licences on or after 1 April 1914 and before 1 April 1963
+
+(1) Where a document to which clause [37(1)](#DLM347191) of this Schedule applies is an assignment made or a licence granted—
+
+- (a) On or after the 1st day of April 1914 and before the 1st day of April 1963; and
+- (b) By the author of a literary, dramatic, musical, or artistic work, where the author is the first owner of copyright in the work; and
+- (c) Otherwise than by will,—
+
+the assignment or licence shall not be operative to vest in the assignee or licensee any rights with respect to copyright in the work beyond the expiration of 25 years from the death of the author.
+
+(2) After commencement and during the life of the author, the author may assign the reversionary interest in the copyright expectant on the termination of the period specified in subclause [(1)](#DLM347196) of this clause.
+
+(3) If the author does not make an assignment as permitted by subclause [(2)](#DLM347196) of this clause, the reversionary interest in the copyright expectant on the termination of the period specified in subclause [(1)](#DLM347196) of this clause shall, on the author's death, devolve on his or her legal personal representatives as part of his or her estate.
+
+(4) Nothing in this clause affects—
+
+- (a) An assignment of the reversionary interest by a person to whom it has been assigned; or
+- (b) An assignment of the reversionary interest after the death of the author by his or her personal representatives or any person becoming entitled to it; or
+- (c) Any assignment of the copyright after the reversionary interest has fallen in.
+
+(5) Nothing in this clause applies to the assignment of the copyright in a collective work or a licence to publish a work or part of a work as part of a collective work.
+
+(6) In subclause [(5)](#DLM347196) of this clause, the term **collective work** means—
+
+- (a) Any encyclopaedia, dictionary, year-book, or similar work:
+- (b) A newspaper, review, magazine, or similar periodical:
+- (c) Any work written in distinct parts by different authors, or in which works or parts of works of different authors are incorporated.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 27 (UK); 1962 No 33 First Schedule, cl 36(3)
+
+<a id="DLM347198"></a>
+
+#### 39 Assignments or grants made before 1 April 1914
+
+(1) This clause applies where the author of a literary, dramatic, musical, or artistic work published before the 1st day of April 1914 assigned or granted, before the 1st day of April 1914, an interest in the copyright or performing right in the work for the full term of that right under the law in force before the 1913 Act (being such an assignment or grant as was mentioned in paragraph (a) of the proviso to section 32(1) of the 1913 Act).
+
+(2) If, before commencement, any thing was done in relation to the copyright in the work under paragraph (a) of the proviso to section 32(1) of the 1913 Act, that thing has a corresponding operation under the new copyright provisions.
+
+(3) Any right that, before commencement,—
+
+- (a) Was exercisable in relation to the work or copyright in it under paragraph (a) of the proviso to section 32(1) of the 1913 Act; or
+- (b) Would have been exercisable in relation to the work or copyright in it under paragraph (a) of the proviso to section 32(1) of the 1913 Act, if that provision had continued in force—
+
+is exercisable in relation to the work or copyright in it under the new copyright provisions.
+
+(4) If, in accordance with paragraph (a) of the proviso to section 32(1) of the 1913 Act, copyright would have reverted to the author or his or her personal representatives on the date referred to in that paragraph, and that date falls after commencement, then, on that date—
+
+- (a) The copyright in the work shall revert to the author or his or her personal representatives, as the case may be; and
+- (b) Any interest of any other person in the copyright that exists on that date by virtue of any document made before the commencement of the 1913 Act shall cease to exist.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 28 (UK); 1962 No 33 First Schedule, cl 42
+
+<a id="DLM347199"></a>
+
+#### 40 Copyright to pass under will with unpublished works
+
+(1) Section [115](#DLM346278) of this Act—
+
+- (a) Does not apply where the testator died before the 1st day of April 1963; and
+- (b) Where the testator died on or after that date and before commencement, applies only in relation to an original document embodying a work.
+
+(2) In the case of an author who died before the 1st day of April 1963, the ownership after the author's death of a manuscript of the author, where such ownership has been acquired under a testamentary disposition made by the author and the manuscript is of a work that has not been published or performed in public, is prima facie proof of the copyright being with the owner of the manuscript.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 30 (UK)
+
+<a id="DLM347400"></a>
+
+###### Remedies for infringement
+
+<a id="DLM347401"></a>
+
+#### 41 Remedies for infringement
+
+(1) The following provisions apply in relation to an infringement of copyright:
+
+- (a) In relation to an infringement of copyright committed after commencement, sections [120 to 122](#DLM346287) of this Act apply:
+- (b) In relation to an infringement of copyright committed on or after the 1st day of April 1963 and before commencement, sections 24 and 25 of the 1962 Act and section 6(2) of the 1985 Amendment continue to apply:
+- (c) In relation to an infringement of copyright committed before the 1st day of April 1963, sections 9(1) and (2) and 10 to 13 of the 1913 Act continue to apply.
+
+(2) The following provisions apply in relation to the rights and remedies of an exclusive licensee:
+
+- (a) Sections [123](#DLM346291) and [124](#DLM346292) of this Act apply where sections [120 to 122](#DLM346287) of this Act apply:
+- (b) Section 26 of the 1962 Act continues to apply where sections 24 and 25 of that Act continue to apply:
+- (c) Sections [123](#DLM346291) and [124](#DLM346292) of this Act and section 26 of the 1962 Act do not apply to a licence granted before the 1st day of April 1963.
+
+(3) The following provisions apply in relation to presumptions:
+
+- (a) Sections [126 to 129](#DLM346296) of this Act apply only in proceedings brought under this Act:
+- (b) Sections 27 and 27A of the 1962 Act continue to apply to proceedings brought under that Act:
+- (c) Section 9(3) of the 1913 Act continues to apply to proceedings brought under that Act.
+
+(4) The following provisions apply in relation to criminal liability for making or dealing with infringing objects:
+
+- (a) In relation to acts done after commencement, section [131](#DLM346602) of this Act applies:
+- (b) In relation to acts done before commencement, including acts done before the 1st day of April 1963, section 28 of the 1962 Act continues to apply.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, paras 31-33 (UK); 1962 No 33 First Schedule, clauses 25-28
+
+<a id="DLM347402"></a>
+
+###### Effect of notices given under section 22 or section 29 of the Copyright Act 1962
+
+<a id="DLM347403"></a>
+
+#### 42 Records of musical works
+
+(1) Where, before commencement, a person gave notice under section 22(1)(b) of the 1962 Act of his or her intention to make or import a record of a musical work, any making or importing of the record by that person after commencement shall not be an infringement of any copyright in the musical work if the conditions set out in section 22 of the 1962 Act are fulfilled.
+
+(2) The provisions of—
+
+- (a) Sections 22 and 23 of the 1962 Act; and
+- (b) Regulations 3(2) and 4 to 7 of the Copyright (Record Royalties) Regulations 1963—
+
+that are in force immediately before commencement shall continue to apply for the purpose of completing or perfecting any matter in progress immediately before commencement.
+
+Copyright, Designs and Patents Act 1988, Schedule 1, para 21 (UK); 1962 No 33 First Schedule, cl 24
+
+<a id="DLM347404"></a>
+
+#### 43 Notice may be given to Comptroller of Customs
+
+(1) Subject to subclause [(2)](#DLM347404) of this clause, where, before commencement, a notice was given in respect of a work under section 29 of the 1962 Act, and that notice had not been withdrawn and had not otherwise ceased to have effect before commencement, the notice shall have effect after commencement as if it had been accepted under section [136](#DLM346644) of this Act, and section [136](#DLM346644) of this Act shall apply with any necessary modifications.
+
+(2) The notice shall, upon commencement, cease to have any effect in respect of—
+
+- (a) Any items sold in another country by or with the consent of the owner of the copyright in that country; and
+- (b) Any items in transit to a country other than New Zealand.
+
+1962 No 33 Schedule 1, cl 29
+
+<a id="DLM347405"></a>
+
+## Schedule 2 Enactments amended
+
+Section [236(1)](#DLM347117)
 
 | Enactment | Amendment |
 | --- | --- |
-| 1951, No. 48—The Enemy Property Act 1951 (R.S. Vol. 6, p. 317) | By repealing paragraph (j) of section 3(2). |
-| 1953, No. 7—The Ministry of Agriculture and Fisheries Act 1953 (R.S. Vol. 18, p. 509) | By omitting from the definition of the term “intellectual property” in section 2(1) (as substituted by section 2(1) of the Ministry of Agriculture and Fisheries Amendment Act 1989) the words “Copyright Act 1962”, and substituting the words “Copyright Act 1994”. |
-| 1957, No. 13—The Archives Act 1957 (R.S. Vol. 1, p. 127) | By repealing subsection (1) of section 22, and substituting the following subsection:<br>(“(1) Nothing in this Act shall derogate from any provision of the Copyright Act 1994 in relation to anything contained in any public archive deposited in the National Archives under this Act.” |
-| 1965, No. 136—The National Library Act 1965 (R.S. Vol. 11, p. 225) | By inserting, after section 30, the following section:<br>#### “30A Delivery of copies of books<br>(“(1) The publisher of every book that—<br>- (“(a) Is printed in New Zealand; or<br>- (“(b) Is commissioned to be printed outside New Zealand by a publisher resident in New Zealand or whose principal place of business is in New Zealand,—<br>and in which copyright exists by virtue of the Copyright Act 1994, shall within a period of 30 days from the date of publication deliver at that person’s own expense to the National Librarian 3 copies of the book, or such lesser number of copies as the National Librarian may specify. The National Librarian shall give a written receipt for them.<br>(“(2) The copies delivered under subsection (1) of this section shall be copies of the whole book, with all maps and illustrations belonging to the book, finished and coloured in the same manner as the best copies of the book are published, and bound, sewed, or stitched together, and on the best paper on which the book is printed.<br>(“(3) Where the name of the publisher does not appear on the book, the printer (if the printer is resident in New Zealand or if his, her, or its principal place of business is in New Zealand) as well as the publisher shall be liable for a failure to comply with the provisions of this section.<br>(“(4) Where any copies of a book are delivered by the printer under subsection (1) of this section, the printer shall be entitled to recover from the publisher the cost of the copies.<br>(“(5) Notwithstanding anything to the contrary in this section, there shall be no liability to deliver copies of a second or subsequent edition of a book that is a photocopy of, or otherwise identical in content with, the first edition (or, as the case may be, the latest edition of which copies have been delivered) and does not contain any additions or alterations in letterpress or maps or illustrations belonging to the book.<br>(“(6) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails to comply with any of the provisions of this section.<br>(“(7) In this section,—<br>“‘Book’ means any collection of printed sheets of paper or other substance; and includes—<br>- (“(a) Every part or division of a book and every pamphlet, magazine, periodical, sheet of letterpress, sheet of music, map, plan, chart, art print, or table separately published; and<br>- (“(b) Every second or subsequent edition of a book:<br>“‘Printer’, in relation to any book, means the owner of the undertaking by which it was printed:<br>“‘Printing’—<br>- (“(a) Includes the production of copies by any duplicating process, whether letterpress, lithographic, photographic, stencilling, xerographic, or otherwise; but<br>- (“(b) Does not include typewriting;—<br>and ‘printed’ has a corresponding meaning:<br>“‘Publication’ has the same meaning as it has in section 10 of the Copyright Act 1994.” |
-| 1975, No. 41—The Antiquities Act 1975 (R.S. Vol. 26, p. 31) | By omitting from section 8(2) the words “Copyright Act 1962”, and substituting the words “Copyright Act 1994”. |
-| 1981, No. 35—The Public Works Act 1981 | By omitting from the definition of the term “intellectual property” in section 2 (as that definition was inserted by section 2(3) of the Public Works Amendment Act (No. 2) 1987) the words “Copyright Act 1962”, and substituting the words “Copyright Act 1994”. |
-| 1986, No. 5—The Commerce Act 1986 (R.S. Vol. 31, p. 71) | By repealing paragraph (d) of section 45(2) (as substituted by section 42 of the Layout Designs Act 1994), and substituting the following paragraph:<br>- (“(d) The Copyright Act 1994; or”. |
-| 1986, No. 123—The Survey Act 1986 | By omitting from paragraph (i) of section 11 the words “Copyright Act 1962”, and substituting the words “Copyright Act 1994”. |
-| 1988, No. 110—The Disputes Tribunals Act 1988 | By omitting from the definition of the term “intellectual property” in section 2 the words “Copyright Act 1962”, and substituting the words “Copyright Act 1994”. |
-| 1993, No. 94—The Films, Videos, and Publications Classification Act 1993 | By omitting from paragraph (k) of section 131(4) the words “section 64 of the Copyright Act 1962”, and substituting the words “section 30A of the National Library Act 1965”. |
-| By omitting from paragraph (f) of section 131(5) the words “section 64 of the Copyright Act 1962”, and substituting the words “section 30a of the National Library Act 1965”. |  |
-| 1994, No. 116—The Layout Designs Act 1994 | By omitting from the definition of the term “Copyright Tribunal” in section 2 the words “Part V of the Copyright Act 1962”, and substituting the words “Part X of the Copyright Act 1994”. |
-| By omitting from section 19(2) the words “Notwithstanding subsections (2) and (3) of section 10 of the Copyright Act 1962 to the extent that those subsections apply to imported articles,”, and substituting the words “Notwithstanding sections 12(3), 35, and 36 of the Copyright Act 1994 to the extent that those provisions apply to imported articles,”. |  |
-| By omitting from section 19(3) the words “Copyright Act 1962”, and substituting the words “Copyright Act 1994”. |  |
-| By repealing section 41. |  |
+| 1951, No 48-The Enemy Property Act 1951 (RS Vol 6, p 317) | By repealing paragraph (j) of section 3(2). |
+|  |  |
+| 1957, No 13-The Archives Act 1957 (RS Vol 1, p 127) |  |
+|  |  |
+| 1975, No 41-The [Antiquities Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) (RS Vol 26, p 31) | By omitting from section [8(2)](../1975/41-antiquities-act-1975.md#DLM432283) the words “Copyright Act 1962”, and substituting “Copyright Act 1994”. |
+| 1981, No 35-The [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) | By omitting from the definition of the term “intellectual property” in section [2](../1981/35-public-works-act-1981.md#DLM45433) (as that definition was inserted by section 2(3) of the Public Works Amendment Act (No 2) 1987) the words “Copyright Act 1962”, and substituting “Copyright Act 1994”. |
+| 1986, No 5-The [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (RS Vol 31, p 71) | By repealing paragraph [(d)](../1986/5-commerce-act-1986.md#DLM88410) of section 45(2) (as substituted by section [42](116-layout-designs-act-1994.md#DLM342184) of the [Layout Designs Act 1994](116-layout-designs-act-1994.md#DLM341480)), and substituting the following paragraph:<br>- (d) The Copyright Act 1994; or. |
+|  |  |
+| 1988, No 110-The [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) | By omitting from the definition of the term “Intellectual property” in section [2](../1988/110-disputes-tribunals-act-1988.md#DLM133287) the words “Copyright Act 1962”, and substituting “Copyright Act 1994”. |
+| 1993, No 94-The [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) | By omitting from paragraph [(k)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163) of section 131(4) the words “section 64 of the Copyright Act 1962”, and substituting “section 30A of the National Library Act 1965”.<br>By omitting from paragraph [(f)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163) of section 131(5) the words “section 64 of the Copyright Act 1962”, and substituting “section 30A of the National Library Act 1965”. |
+| 1994, No 116-The [Layout Designs Act 1994](116-layout-designs-act-1994.md#DLM341480) | By omitting from the definition of the term “Copyright Tribunal” in section [2](116-layout-designs-act-1994.md#DLM341487) the words “Part V of the Copyright Act 1962”, and substituting “Part X of the Copyright Act 1994”.<br>By omitting from section [19(2)](116-layout-designs-act-1994.md#DLM342153) the words “Notwithstanding subsections (2) and (3) of section 10 of the Copyright Act 1962 to the extent that those subsections apply to imported articles,”, and substituting “Notwithstanding sections 12(3), 35, and 36 of the Copyright Act 1994 to the extent that those provisions apply to imported articles,”.<br>By omitting from section [19(3)](116-layout-designs-act-1994.md#DLM342153) the words “Copyright Act 1962”, and substituting “Copyright Act 1994 By repealing section 41”. |
 
-<a id="LMS1209842"></a>
+<details><summary>Amendment history</summary>
 
-## THIRD SCHEDULE Enactments Repealed
+- An item relating to the Archives Act 1957 was repealed, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40).
+- An item relating to the Ministry of Agriculture and Fisheries Act 1953 was omitted, as from 1 July 1995, by section [4(1)(j)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366835) Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- An item relating to the National Library Act 1965 was omitted, as from 6 May 2003, by section [47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19).
+- An item relating to the Survey Act 1986 was omitted, as from 1 July 1996, by section 7(h) Survey Amendment Act 1996 (1996 No 55).
 
-Section 236(2)
+</details>
 
-1957, No. 87—The Summary Proceedings Act 1957: So much of the First Schedule as relates to the Copyright Act 1962.
+<a id="DLM347411"></a>
 
-1962, No. 33—The Copyright Act 1962.
+## Schedule 3 Enactments repealed
 
-1964, No. 27—The Decimal Currency Act 1964: So much of the Fifth Schedule as relates to the Copyright Act 1962.
+Section [236(2)](#DLM347117)
 
-1967, No. 65—The Copyright Amendment Act 1967.
+1957, No 87—The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742): So much of Schedule [1](../1957/87-summary-proceedings-act-1957.md#DLM314307) as relates to the Copyright Act 1962.
 
-1971, No. 91—The Copyright Amendment Act 1971.
+1962, No 33—The Copyright Act 1962.
 
-1985, No. 134—The Copyright Amendment Act 1985.
+1964, No 27—The [Decimal Currency Act 1964](../1964/27-decimal-currency-act-1964.md#DLM351232): So much of Schedule 5 as relates to the Copyright Act 1962.
 
-1986, No. 81—The Copyright Amendment Act 1986.
+1967, No 65—The Copyright Amendment Act 1967.
 
-1989, No. 25—The Broadcasting Act 1989: Section 89(2)(a); and so much of the Second Schedule as relates to the Copyright Act 1962.
+1971, No 91—The Copyright Amendment Act 1971.
 
-1989, No. 112—The Copyright Amendment Act 1989.
+1985, No 134—The Copyright Amendment Act 1985.
 
-1990, No. 71—The Copyright Amendment Act 1990.
+1986, No 81—The Copyright Amendment Act 1986.
 
-<a id="LMS1209844"></a>
+1989, No 25—The [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364): Section [89(2)(a)](../1989/25-broadcasting-act-1989.md#DLM158931); and so much of Schedule 2 as relates to the Copyright Act 1962.
 
-## FOURTH SCHEDULE Regulations Revoked
+1989, No 112—The Copyright Amendment Act 1989.
 
-Section 236(3)
+1990, No 71—The Copyright Amendment Act 1990.
+
+<a id="DLM347412"></a>
+
+## Schedule 4 Regulations revoked
+
+Section [236(3)](#DLM347117)
 
 | Title | *Gazette* Reference or Statutory Regulations Serial Number |
 | --- | --- |
-| The Copyright Regulations 1913 | *Gazette*, 1914, Vol. I, p. 1325 |
-| Works the Importation of which is prohibited under the Copyright Act, 1913 | *Gazette*, 1925, Vol. I, p. 16 |
+| The Copyright Regulations 1913 | *Gazette*, 1914, Vol I, p 1325 |
+| Works the Importation of which is prohibited under the Copyright Act 1913 | *Gazette*, 1925, Vol 1, p 16 |
 | The Copyright Amending Regulations 1946 | 1946/142 |
 | The Copyright Amending Regulations 1955 | 1955/45 |
 | The Copyright (Record Royalties) Regulations 1963 | 1963/84 |
 | The Copyright (Customs) Regulations 1963 | 1963/85 |
 | The Copyright (International Conventions) Order 1964 | 1964/53 |
-| The Copyright (International Conventions) Order 1964, Amendment No. 1 | 1979/64 |
-
-This Act is administered in the Department of Justice.
+| The Copyright (International Conventions) Order 1964, Amendment No 1 | 1979/64 |
