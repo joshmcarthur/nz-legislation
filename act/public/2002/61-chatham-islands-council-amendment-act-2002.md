@@ -9,7 +9,7 @@ assent: "2002-12-18"
 
 # Chatham Islands Council Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/61-chatham-islands-council-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/61-chatham-islands-council-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/61-chatham-islands-council-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/61/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/61-chatham-islands-council-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/61-chatham-islands-council-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/61-chatham-islands-council-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/61/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 December 2002
 
@@ -21,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Chatham Islands Council Amendment Act 2002.
 
-(2) In this Act, the [Chatham Islands Council Act 1975](../1995/41-chatham-islands-council-act-1995.md#DLM367665) is called “the principal Act”.
+(2) In this Act, the [Chatham Islands Council Act 1995](../1995/41-chatham-islands-council-act-1995.md#DLM367665) is called “the principal Act”.
 
 <a id="DLM167873"></a>
 
@@ -33,14 +33,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Persons liable to pay council dues
 
-(1) Section [16](../1995/41-chatham-islands-council-act-1995.md#DLM368024) of the principal Act is amended by inserting, after subsection [(3)](../1995/41-chatham-islands-council-act-1995.md#DLM368024), the following subsection:
+(1) [Section 16](../1995/41-chatham-islands-council-act-1995.md#DLM368024) of the principal Act is amended by inserting, after subsection (3), the following subsection:
 
 > (3A) A person required by notice under subsection (3) to collect council dues on behalf of the Chatham Islands Council—
 >
 > - (a) holds the dues collected in trust for the Chatham Islands Council; and
 > - (b) must pay those dues into a separate account at a bank.
 
-(2) Section [16](../1995/41-chatham-islands-council-act-1995.md#DLM368024) of the principal Act is amended by inserting, after subsection [(5)](../1995/41-chatham-islands-council-act-1995.md#DLM368024), the following subsections:
+(2) [Section 16](../1995/41-chatham-islands-council-act-1995.md#DLM368024) of the principal Act is amended by inserting, after subsection (5), the following subsections:
 
 > (5A) If a person required by notice under subsection (3) to collect council dues does not pay them to the Chatham Islands Council in accordance with subsection (5), the Chatham Islands Council may—
 >
