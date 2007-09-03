@@ -9,9 +9,11 @@ assent: "1993-05-17"
 
 # Historic Places Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/1993-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/38-historic-places-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/38-historic-places-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 May 1993
+
+This Act is administered in the Department of Conservation.
 
 An Act—
 
@@ -36,83 +38,168 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Archaeological site” means any place in New Zealand that—
+**Archaeological site** means any place in New Zealand that—
 
 - (a) Either—
   - (i) Was associated with human activity that occurred before 1900; or
   - (ii) Is the site of the wreck of any vessel where that wreck occurred before 1900; and
 - (b) Is or may be able through investigation by archaeological methods to provide evidence relating to the history of New Zealand:
 
-“Board” means the New Zealand Historic Places Board of Trustees continued by section 40 of this Act:
+**Board** means the New Zealand Historic Places Board of Trustees continued by section [40](#DLM300689) of this Act
 
-“Conservation” includes the processes of preserving, maintaining, and restoring historic places and historic areas so as to safeguard their historical and cultural values:
+**chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
-“Council” means the Maori Heritage Council established by section 84(1) of this Act:
+<details><summary>Amendment history</summary>
 
-“Director-General” means the Director-General of Conservation:
+- chief executive: this definition was inserted, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
-“Financial year” means a period of 12 months commencing on the 1st day of July and ending with the 30th day of June:
+</details>
 
-“Heritage order” has the same meaning as in the Resource Management Act 1991:
+**Conservation** includes the processes of preserving, maintaining, and restoring historic places and historic areas so as to safeguard their historical and cultural values
 
-“Historic area” means an area of land that—
+**Council** means the Maori Heritage Council established by section [84(1)](#DLM301196) of this Act
+
+**Director-General**
+
+<details><summary>Amendment history</summary>
+
+- Director-General: this definition was repealed, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+
+</details>
+
+**Environment Court** means the Environment Court continued by section [247](../1991/69-resource-management-act-1991.md#DLM237638) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+<details><summary>Amendment history</summary>
+
+- Environment Court: this definition was inserted, as from 2 September 1996 pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
+
+</details>
+
+**financial year** means the 12 months ending on the close of 30 June or any other date determined for the Trust by the Minister of Finance.
+
+<details><summary>Amendment history</summary>
+
+- Financial year: this definition was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+**Heritage order** has the same meaning as in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+**Historic area** means an area of land that—
 
 - (a) Contains an inter-related group of historic places; and
 - (b) Forms part of the historical and cultural heritage of New Zealand; and
-- (c) Lies within the territorial limits of New Zealand: “Historic place”—
+- (c) Lies within the territorial limits of New Zealand:
+
+**Historic place**—
+
 - (a) Means—
   - (i) Any land (including an archaeological site); or
   - (ii) Any building or structure (including part of a building or structure); or
-  - (iii) Any combination of land and a building or structure,—
+  - (iii) Any combination of land and a building or structure; or
+  - (iv) any combination of land, buildings or structures, and associated buildings or structures (including any part of those buildings or structures, or associated buildings or structures)
 
-  that forms part of the historical and cultural heritage of New Zealand and lies within the territorial limits of New Zealand; and
+  that forms a place that is part of the historical and cultural heritage of New Zealand and lies within the territorial limits of New Zealand; and
 
 - (b) Includes anything that is in or fixed to such land:
 
-“Holder of an authority” means the person to whom an authority is granted under section 14 of this Act; and “holder” has a corresponding meaning:
+<details><summary>Amendment history</summary>
 
-“Land” includes land covered by water and the air space above land:
+- Historic place: paragraph (a) of this definition was amended, as from 1 August 2006, by section [4(2)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “a place that is” after the word “forms”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Historic place: paragraph (a)(iii) of this definition was amended, as from 1 August 2006, by section [4(1)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) Historic Places Amendment Act 2006 (2006 No 33) by inserting the expression “; or”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Historic place: paragraph (a)(iv) of this definition was inserted, as from 1 August 2006, by section [4(1)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
 
-“Local authority” means a regional council or territorial authority:
+</details>
 
-“Maori Heritage Council” means the Maori Heritage Council established by section 84 of this Act:
+**Holder of an authority** means the person to whom an authority is granted under section [14](#DLM300610) of this Act; and **holder** has a corresponding meaning
 
-“Minister” means the Minister of Conservation:
+**Land** includes land covered by water and the air space above land
 
-“Occupier”—
+**Local authority** means a regional council or territorial authority
 
-- (a) Means the inhabitant occupier of any property; and
-- (b) In relation to any rateable property within the meaning of the Rating Powers Act 1988, includes any occupier of the property within the meaning of that Act:
+**Maori Heritage Council** means the Maori Heritage Council established by section [84](#DLM301196) of this Act
 
-“Planning Tribunal” means the Planning Tribunal continued by section 247 of the Resource Management Act 1991:
+**Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
-“Public notice” means a notice published in—
+<details><summary>Amendment history</summary>
+
+- Minister: this definition was substituted, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+
+</details>
+
+**occupier** means the inhabitant occupier of any property
+
+<details><summary>Amendment history</summary>
+
+- Occupier: this definition was substituted, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2003 No 6). *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+
+</details>
+
+**Planning tribunal**
+
+<details><summary>Amendment history</summary>
+
+- Planning Tribunal: this definition was repealed, as from 2 September 1996 pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
+
+</details>
+
+**Public notice** means a notice published in—
 
 - (a) One or more daily newspapers circulating in the region or district in which the historic place, historic area, wahi tapu, or wahi tapu area concerned is situated; or
 - (b) One or more other newspapers that have at least an equivalent circulation in that region or district to the daily newspapers circulating in that region or district,—
 
-  together with such other public notice (if any) as the Trust thinks desirable in the circumstances; and “publicly notify” and “public notification” have corresponding meanings:
+together with such other public notice (if any) as the Trust thinks desirable in the circumstances; and **publicly notify** and **public notification** have corresponding meanings
 
-“Regional council” has the same meaning as in the Local Government Act 1974; and includes the Chatham Islands County Council:
+**regional council**—
 
-“Register” means the register established under section 22 of this Act:
+- (a) means a regional council within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
+- (b) *\[Repealed\]*
 
-“Registered interest” means any registered estate or interest in land under the Land Transfer Act 1952; and includes any mortgage or charge registered under that Act:
+<details><summary>Amendment history</summary>
 
-“Registered place” means a place registered under Part II of this Act:
+- Regional council: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Regional council: paragraph (b) of this definition was repealed, as from 1 August 2006, by section [4(3)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
 
-“Territorial authority” has the same meaning as in the Local Government Act 1974:
+</details>
 
-“Trust” means the New Zealand Historic Places Trust continued by section 38 of this Act:
+**Register** means the register established under section [22](#DLM300635) of this Act
 
-“Wahi tapu” means a place sacred to Maori in the traditional, spiritual, religious, ritual, or mythological sense:
+**Registered interest** means any registered estate or interest in land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and includes any mortgage or charge registered under that Act
 
-“Wahi tapu area” means an area of land that contains one or more wahi tapu:
+**Registered place** means a place registered under Part [2](#DLM300634) of this Act
 
-“Working day” means any day except—
+**Statutory acknowledgement** means a statutory acknowledgement within the meaning of an Act specified in Schedule [11](../1991/69-resource-management-act-1991.md#DLM242504) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-- (a) A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
-- (b) A day in the period commencing with the 20th day of December in any year and ending with the 15 th day of January in the following year.
+<details><summary>Amendment history</summary>
+
+- Statutory acknowledgement: this definition was inserted, as from 1 October 1998, by section [227](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430070) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) [Ngai Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
+
+</details>
+
+**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- Territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**Trust** means the New Zealand Historic Places Trust continued by section [38](#DLM300681) of this Act
+
+**Wahi tapu** means a place sacred to Maori in the traditional, spiritual, religious, ritual, or mythological sense
+
+**Wahi tapu area** means an area of land that contains one or more wahi tapu
+
+**Working day** means any day except—
+
+- (a) A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (b) A day in the period commencing with the 20th day of December in any year and ending with the 10th day of January in the following year.
+
+<details><summary>Amendment history</summary>
+
+- Working day: paragraph (b) of this definition was amended, as from 1 August 2006, by section [4(4)](../2006/33-historic-places-amendment-act-2006.md#DLM374634) Historic Places Amendment Act 2006 (2006 No 33) by substituting the expression “10th” for the expression “15th” *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300593"></a>
 
@@ -120,7 +207,7 @@ In this Act, unless the context otherwise requires,—
 
 This Act shall bind the Crown.
 
-1980, No. 16, s. 3
+1980 No 16 s 3
 
 <a id="DLM300594"></a>
 
@@ -130,8 +217,8 @@ This Act shall bind the Crown.
 
 (2) In achieving the purpose of this Act, all persons exercising functions and powers under it shall recognise—
 
-- (a) The principle that historic places have lasting value in their own right and provide evidence of the origins of New Zealand’s distinct society; and
-- (b) The principle that the identification, protection, preservation, and conservation of New Zealand’s historical and cultural heritage should—
+- (a) The principle that historic places have lasting value in their own right and provide evidence of the origins of New Zealand's distinct society; and
+- (b) The principle that the identification, protection, preservation, and conservation of New Zealand's historical and cultural heritage should—
   - (i) Take account of all relevant cultural values, knowledge, and disciplines; and
   - (ii) Take account of material of cultural heritage value and involve the least possible alteration or loss of it; and
   - (iii) Safeguard the options of present and future generations; and
@@ -140,48 +227,48 @@ This Act shall bind the Crown.
 
 <a id="DLM300595"></a>
 
-## Part I Protection of Historic Places
+## Part 1 Protection of historic places
 
-### Heritage Orders
+### Heritage orders
 
 <a id="DLM300597"></a>
 
 #### 5 Heritage orders
 
-Without limiting any of the provisions of the Resource Management Act 1991, the Trust or the Minister may give notice to the relevant territorial authority of a requirement for a heritage order in accordance with that Act to protect—
+Without limiting any of the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the Trust or the Minister may give notice to the relevant territorial authority of a requirement for a heritage order in accordance with that Act to protect—
 
 - (a) The whole or part of any historic place, historic area, wahi tapu, or wahi tapu area; and
 - (b) Such area of land (if any) surrounding that historic place, historic area, wahi tapu, or wahi tapu area as is reasonably necessary for the purpose of ensuring the protection and reasonable enjoyment of it.
 
-### Heritage Covenants
+### Heritage covenants
 
 <a id="DLM300599"></a>
 
 #### 6 Heritage covenants
 
-(1) Subject to subsection (5) of this section, the Trust may negotiate and agree with the owner or lessee or licensee of any historic place, historic area, wahi tapu, or wahi tapu area for the execution of a heritage covenant to provide for the protection, conservation, and maintenance of that place, area, or wahi tapu.
+(1) Subject to subsection [(5)](#DLM300599) of this section, the Trust may negotiate and agree with the owner or lessee or licensee of any historic place, historic area, wahi tapu, or wahi tapu area for the execution of a heritage covenant to provide for the protection, conservation, and maintenance of that place, area, or wahi tapu.
 
-(2) Subject to subsection (5) of this section, a heritage covenant may include such terms and conditions as the parties think fit, including provision for public access.
+(2) Subject to subsection [(5)](#DLM300599) of this section, a heritage covenant may include such terms and conditions as the parties think fit, including provision for public access.
 
-(3) Without limiting subsection (2) of this section, a heritage covenant may be expressed to have effect in perpetuity or for any specified term, or may be expressed to terminate upon the happening of a specific event or events.
+(3) Without limiting subsection [(2)](#DLM300599) of this section, a heritage covenant may be expressed to have effect in perpetuity or for any specified term, or may be expressed to terminate upon the happening of a specific event or events.
 
-(4) Subject to subsection (5) of this section, any heritage covenant may be varied or cancelled by agreement between the owner, lessee, or licensee (as the case may be) of the land for the time being and the Trust.
+(4) Subject to subsection [(5)](#DLM300599) of this section, any heritage covenant may be varied or cancelled by agreement between the owner, lessee, or licensee (as the case may be) of the land for the time being and the Trust.
 
 (5) The consent of the owner of the land shall be required where—
 
 - (a) Any lessee or licensee of any land proposes to enter into a heritage covenant with the Trust; or
-- (b) Any lessee or licensee of any land and the Trust propose to vary or cancel a heritage covenant under subsection (4) of this section.
+- (b) Any lessee or licensee of any land and the Trust propose to vary or cancel a heritage covenant under subsection [(4)](#DLM300599) of this section.
 
-(6) In the case of the proposed execution of a heritage covenant or a variation of such a covenant, any consent given under subsection (5) of this section may be given subject to the inclusion in the heritage covenant or variation of the heritage covenant of any additional provisions or modified provisions, or to the deletion of such provisions, as the owner giving the consent considers necessary.
+(6) In the case of the proposed execution of a heritage covenant or a variation of such a covenant, any consent given under subsection [(5)](#DLM300599) of this section may be given subject to the inclusion in the heritage covenant or variation of the heritage covenant of any additional provisions or modified provisions, or to the deletion of such provisions, as the owner giving the consent considers necessary.
 
-(7) For the purposes of this section and section 8 of this Act,—
+(7) For the purposes of this section and section [8](#DLM300603) of this Act,—
 
-- (a) The term “owner” includes the owner of the fee simple and any lessee or licensee from whom a lessee or licensee derives title; and
-- (b) The term “land” means the land to which the heritage covenant relates; and includes, in the case of a building or structure that is the subject or intended subject of a heritage covenant, the land on which that building or structure is located.
+- (a) The term **owner** includes the owner of the fee simple and any lessee or licensee from whom a lessee or licensee derives title; and
+- (b) The term **land** means the land to which the heritage covenant relates; and includes, in the case of a building or structure that is the subject or intended subject of a heritage covenant, the land on which that building or structure is located.
 
 (8) Nothing in this Act shall require the Trust to negotiate or agree with any person to enter into or execute any heritage covenant.
 
-(9) Nothing in section 126g of the Property Law Act 1952 applies to any heritage covenant entered into in accordance with this Act.
+(9) Nothing in section [126G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) applies to any heritage covenant entered into in accordance with this Act.
 
 <a id="DLM300602"></a>
 
@@ -191,7 +278,7 @@ Without limiting any of the provisions of the Resource Management Act 1991, the 
 
 (2) For the avoidance of doubt, it is hereby declared that—
 
-- (a) The execution of a heritage covenant in respect of a historic place, historic area, wahi tapu, or wahi tapu area shall not prevent the Trust from exercising any powers in the Resource Management Act 1991 or in this Act, in relation to that place, area, or wahi tapu; and
+- (a) The execution of a heritage covenant in respect of a historic place, historic area, wahi tapu, or wahi tapu area shall not prevent the Trust from exercising any powers in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or in this Act, in relation to that place, area, or wahi tapu; and
 - (b) Nothing in any heritage covenant shall permit or allow any person to carry out any act contrary to the provisions of this Act.
 
 <a id="DLM300603"></a>
@@ -200,32 +287,32 @@ Without limiting any of the provisions of the Resource Management Act 1991, the 
 
 (1) Every heritage covenant—
 
-- (a) Shall be deemed to be an instrument creating an interest in the land within the meaning of section 62 of the Land Transfer Act 1952 and may be registered accordingly; and
-- (b) Shall be deemed to be a covenant running with the land when registered under the Land Transfer Act 1952 and shall bind all subsequent owners of the land.
+- (a) Shall be deemed to be an instrument creating an interest in the land within the meaning of section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and may be registered accordingly; and
+- (b) Shall be deemed to be a covenant running with the land when registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and shall bind all subsequent owners of the land.
 
-(2) Where a heritage covenant has been registered under the Land Transfer Act 1952 and any provision in that covenant has been varied or cancelled by any agreement under section 6(4) of this Act or has expired, the District Land Registrar shall, if he or she is satisfied that any provision in that covenant has been so varied or cancelled or has expired, make an entry in the register and on any relevant instrument of title noting that the heritage covenant has been varied or cancelled or has expired, and the provisions of the heritage covenant shall take effect as so varied or cease to have any effect, as the case may be.
+(2) Where a heritage covenant has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and any provision in that covenant has been varied or cancelled by any agreement under section [6(4)](#DLM300599) of this Act or has expired, the District Land Registrar shall, if he or she is satisfied that any provision in that covenant has been so varied or cancelled or has expired, make an entry in the register and on any relevant instrument of title noting that the heritage covenant has been varied or cancelled or has expired, and the provisions of the heritage covenant shall take effect as so varied or cease to have any effect, as the case may be.
 
-(3) Where the burden of a heritage covenant applies to land comprising part of the land in a certificate of title, the District Land Registrar may require the deposit of a plan in accordance with section 167 of the Land Transfer Act 1952.
+(3) Where the burden of a heritage covenant applies to land comprising part of the land in a certificate of title, the District Land Registrar may require the deposit of a plan in accordance with section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
-### Archaeological Sites
+### Archaeological sites
 
 <a id="DLM300605"></a>
 
-#### 9 Application of sections 10 to 20
+#### 9 Application of sections [10 to 20](#DLM300606)
 
-(1) Sections 10 to 20 of this Act shall apply to every archaeological site, whether or not the site is entered on the Register.
+(1) Sections [10 to 20](#DLM300606) of this Act shall apply to every archaeological site, whether or not the site is entered on the Register.
 
-(2) Sections 10 to 20 of this Act shall also apply to any site that is not referred to in paragraph (a) of the definition of the term “archaeological site” in section 2 of this Act but is declared by the Trust on reasonable grounds, by notice in the *Gazette* and by public notice, to be a site that is or may be able, through investigation by archaeological methods, to provide significant evidence relating to the historical and cultural heritage of New Zealand.
+(2) Sections [10 to 20](#DLM300606) of this Act shall also apply to any site that is not referred to in paragraph (a) of the definition of the term **archaeological site** in section 2 of this Act but is declared by the Trust on reasonable grounds, by notice in the *Gazette* and by public notice, to be a site that is or may be able, through investigation by archaeological methods, to provide significant evidence relating to the historical and cultural heritage of New Zealand.
 
-(3) As soon as practicable after a declaration is notified in the *Gazette* under subsection (2) of this section, the Trust shall serve on the owner or occupier affected a notice in writing setting out the terms of the declaration.
+(3) As soon as practicable after a declaration is notified in the *Gazette* under subsection [(2)](#DLM300605) of this section, the Trust shall serve on the owner or occupier affected a notice in writing setting out the terms of the declaration.
 
 <a id="DLM300606"></a>
 
 #### 10 Archaeological sites not to be destroyed, damaged, or modified
 
-(1) Except pursuant to an authority granted under section 14 of this Act, it shall not be lawful for any person to destroy, damage, or modify, or cause to be destroyed, damaged, or modified, the whole or any part of any archaeological site, knowing or having reasonable cause to suspect that it is an archaeological site.
+(1) Except pursuant to an authority granted under section [14](#DLM300610) of this Act, it shall not be lawful for any person to destroy, damage, or modify, or cause to be destroyed, damaged, or modified, the whole or any part of any archaeological site, knowing or having reasonable cause to suspect that it is an archaeological site.
 
-(2) Except as provided in section 15 or in section 18 of this Act, it shall not be lawful for any person to carry out any archaeological investigation that may destroy, damage, or modify any archaeological site.
+(2) Except as provided in section 15 or in section [18](#DLM300616) of this Act, it shall not be lawful for any person to carry out any archaeological investigation that may destroy, damage, or modify any archaeological site.
 
 <a id="DLM300607"></a>
 
@@ -254,17 +341,17 @@ Without limiting any of the provisions of the Resource Management Act 1991, the 
 - (a) All archaeological sites within a specified area of land; or
 - (b) Any class of archaeological site within a specified area of land,—
 
-may, instead of making an application under section 11 of this Act, make an application under this section for the grant of a general authority under section 14 of this Act.
+may, instead of making an application under section [11](#DLM300607) of this Act, make an application under this section for the grant of a general authority under section [14](#DLM300610) of this Act.
 
-(2) Subsection (1) of this section applies notwithstanding that some or all of the sites or possible sites within the specified area of land have not been recorded or otherwise previously identified.
+(2) Subsection [(1)](#DLM300608) of this section applies notwithstanding that some or all of the sites or possible sites within the specified area of land have not been recorded or otherwise previously identified.
 
-(3) Sections 11(2), 11(3), and 14 of this Act shall apply with the necessary modifications to an application for a general authority made under subsection (1) of this section.
+(3) Sections [11(2)](#DLM300607), [11(3)](#DLM300607), and [14](#DLM300610) of this Act shall apply with the necessary modifications to an application for a general authority made under subsection [(1)](#DLM300608) of this section.
 
 <a id="DLM300609"></a>
 
 #### 13 Investigation where no authority application lodged
 
-Where the Trust has reasonable cause to believe that work that will destroy, damage, or modify any archaeological site will proceed and where no application for an authority has been made under section 11 or section 12 of this Act, the Trust may—
+Where the Trust has reasonable cause to believe that work that will destroy, damage, or modify any archaeological site will proceed and where no application for an authority has been made under section [11](#DLM300607) or section [12](#DLM300608) of this Act, the Trust may—
 
 - (a) Carry out an investigation for the purpose of obtaining information on whether or not an archaeological site exists and whether an authority is necessary; and
 - (b) Recover an amount not exceeding the cost of such investigation from the owner or occupier of the land on which there is believed to be an archaeological site or from any person carrying out the work.
@@ -273,80 +360,89 @@ Where the Trust has reasonable cause to believe that work that will destroy, dam
 
 #### 14 Powers of Trust in relation to authority application
 
-(1) On receipt of an application for an authority to destroy, damage, or modify any archaeological site or sites under section 11 or section 12 of this Act, the Trust may, subject to subsection (3) of this section, exercise one or more of the following powers:
+(1) On receipt of an application for an authority to destroy, damage, or modify any archaeological site or sites under section [11](#DLM300607) or section [12](#DLM300608) of this Act, the Trust may, subject to subsection [(3)](#DLM300610) of this section, exercise one or more of the following powers:
 
 - (a) Grant an authority in whole or in part, subject to such conditions as it sees fit:
 - (b) Decline to grant an authority in whole or in part:
-- (c) Exercise all or any of the powers specified in any of sections 5, 16, 17, 18, and 21 of this Act.
+- (c) Exercise all or any of the powers specified in any of sections [5](#DLM300597), [16](#DLM300614), [17](#DLM300615), [18](#DLM300616), and [21](#DLM300633) of this Act.
 
-(2) Where an application is made for a general authority, under section 12 of this Act, the Trust shall grant that application only if it is satisfied on reasonable grounds that there is no particular benefit to justify the likely cost of locating and identifying—
+(2) Where an application is made for a general authority, under section [12](#DLM300608) of this Act, the Trust shall grant that application only if it is satisfied on reasonable grounds that there is no particular benefit to justify the likely cost of locating and identifying—
 
 - (a) Every individual site present within the specified area of land; or
 - (b) Every individual site of the class to which the application relates that is present within that area.
 
-(3) Where an application made under subsection (2) of this section relates to a site or sites that the Trust considers to be a site of Maori interest, the Trust shall refer that application to the Maori Heritage Council to make such recommendations as the Council may consider appropriate, following such consultation as the Council considers appropriate.
+(3) Where an application made under subsection [(2)](#DLM300610) of this section relates to a site or sites that the Trust considers to be a site of Maori interest, the Trust shall refer that application to the Maori Heritage Council to make such recommendations as the Council may consider appropriate, following such consultation as the Council considers appropriate.
 
-(4) The Trust shall make its decision within 3 months after an application in respect of a site is lodged with the Trust under section 11 or section 12 of this Act, unless the Trust, by written notice to the applicant, requires the applicant to provide further information relating to the application.
+(3A) In exercising a power under any of subsections [(1) to (3)](#DLM300610), the Trust must have regard (in accordance with the provisions of the relevant Act) to a statutory acknowledgement that relates to the site or sites concerned.
 
-(5) Subject to subsections (6) and (7) of this section or where the Trust requires further information under subsection (4) of this section, the Trust may extend the time period specified in subsection (4) of this section.
+(4) The Trust shall make its decision within 3 months after an application in respect of a site is lodged with the Trust under section [11](#DLM300607) or section [12](#DLM300608) of this Act, unless the Trust, by written notice to the applicant, requires the applicant to provide further information relating to the application.
 
-(6) When exercising its power under subsection (5) of this section, the Trust shall have regard to—
+(5) Subject to subsections [(6)](#DLM300610) and [(7)](#DLM300610) of this section or where the Trust requires further information under subsection [(4)](#DLM300610) of this section, the Trust may extend the time period specified in subsection [(4)](#DLM300610) of this section.
+
+(6) When exercising its power under subsection [(5)](#DLM300610) of this section, the Trust shall have regard to—
 
 - (a) The interests of any person who, in its opinion, may be directly affected by the extension; and
 - (b) The necessity to achieve adequate assessment of the application.
 
-(7) The extension of a time period under subsection (5) of this section shall not have the effect of more than doubling the maximum time period specified in subsection (4) of this section.
+(7) The extension of a time period under subsection [(5)](#DLM300610) of this section shall not have the effect of more than doubling the maximum time period specified in subsection [(4)](#DLM300610) of this section.
 
-(8) If the Trust extends the time period specified under subsection (4) of this section, it shall without delay notify every person who, in its opinion, is directly affected by the extension of the time period of—
+(8) If the Trust extends the time period specified under subsection [(4)](#DLM300610) of this section, it shall without delay notify every person who, in its opinion, is directly affected by the extension of the time period of—
 
 - (a) The reasons for the decision; and
 - (b) The new time limit within which any action must be completed.
 
-(9) The Trust shall advise the appropriate local authority of any decision made under subsection (1) of this section.
+(9) The Trust shall advise the appropriate local authority of any decision made under subsection [(1)](#DLM300610) of this section.
 
-(10) An authority granted under subsection (1) of this section shall be deemed to lapse on the expiry of 2 years after the date of the granting of that authority.
+(10) An authority granted under subsection [(1)](#DLM300610) lapses on the date specified in the authority, or if no date is specified, 5 years after the date of the granting of the authority.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3A) was inserted, as from 1 October 1998, by section [228](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430073) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) [Ngai Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
+- Subsection (10) was substituted, as from 1 August 2003, by section [102(1)](../2003/23-resource-management-amendment-act-2003.md#DLM197006) Resource Management Amendment Act 2003 (2003 No 23). *See* sections [109 to 113](../2003/23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+
+</details>
 
 <a id="DLM300613"></a>
 
 #### 15 Conditions of authority
 
-(1) Without limiting the powers of the Trust to impose conditions when granting an authority under section 14(1) of this Act, the Trust, if satisfied on reasonable grounds that an archaeological investigation in that case is likely to provide significant information as to the historical and cultural heritage of New Zealand, may grant an authority to destroy, damage, or modify a site or sites subject to a condition requiring that an archaeological investigation of the site be carried out by or on behalf of the Trust.
+(1) Without limiting the powers of the Trust to impose conditions when granting an authority under section [14(1)](#DLM300610) of this Act, the Trust, if satisfied on reasonable grounds that an archaeological investigation in that case is likely to provide significant information as to the historical and cultural heritage of New Zealand, may grant an authority to destroy, damage, or modify a site or sites subject to a condition requiring that an archaeological investigation of the site be carried out by or on behalf of the Trust.
 
-(2) Where the Trust has imposed a condition of a kind referred to in subsection (1) of this section, then, unless the Trust determines otherwise in any particular case, the authority shall not be exercised by the holder until the Trust has been advised in writing by that holder of the completion of the on-site archaeological investigation, and either—
+(2) Where the Trust has imposed a condition of a kind referred to in subsection [(1)](#DLM300613) of this section, then, unless the Trust determines otherwise in any particular case, the authority shall not be exercised by the holder until the Trust has been advised in writing by that holder of the completion of the on-site archaeological investigation, and either—
 
 - (a) Twenty working days have elapsed after receipt of that advice; or
-- (b) A decision made by the Trust under section 16 of this Act in respect of a review of the conditions of an authority is notified to the holder of that authority within 20 working days of the receipt of that advice,—
+- (b) A decision made by the Trust under section [16](#DLM300614) of this Act in respect of a review of the conditions of an authority is notified to the holder of that authority within 20 working days of the receipt of that advice,—
 
 whichever is the later.
 
-(3) Notwithstanding subsection (2) of this section, where the Trust imposes a condition of a kind referred to in subsection (1) of this section, no person shall exercise any authority to destroy, damage, or modify the site unless the person has paid to the Trust an amount equal to the cost of carrying out the investigation, although in the case of hardship or other special circumstances, the Trust may, at its discretion, require this amount to be paid in instalments, reduce the amount payable, or waive payment.
+(3) Notwithstanding subsection [(2)](#DLM300613) of this section, where the Trust imposes a condition of a kind referred to in subsection [(1)](#DLM300613) of this section, no person shall exercise any authority to destroy, damage, or modify the site unless the person has paid to the Trust an amount equal to the cost of carrying out the investigation, although in the case of hardship or other special circumstances, the Trust may, at its discretion, require this amount to be paid in instalments, reduce the amount payable, or waive payment.
 
-(4) Nothing in subsection (3) of this section applies where the Trust has given its consent under section 17 of this Act to enable the holder of an authority to engage an approved person to carry out the work required for the purposes of the investigation.
+(4) Nothing in subsection [(3)](#DLM300613) of this section applies where the Trust has given its consent under section [17](#DLM300615) of this Act to enable the holder of an authority to engage an approved person to carry out the work required for the purposes of the investigation.
 
 <a id="DLM300614"></a>
 
 #### 16 Review of conditions of authority
 
-(1) At any time while an authority granted under section 14 of this Act is in force,—
+(1) At any time while an authority granted under section [14](#DLM300610) of this Act is in force,—
 
 - (a) The holder of an authority may apply to the Trust for the change or cancellation of any condition of the authority; or
 - (b) The Trust may initiate a review of all or any of the conditions of the authority and, following that review, may change or cancel any of those conditions.
 
-(2) An application made under subsection (1)(a) of this section shall specify—
+(2) An application made under subsection [(1)(a)](#DLM300614) of this section shall specify—
 
 - (a) Details of the authority; and
 - (b) The area of land involved; and
 - (c) The condition or conditions in respect of which a variation is sought; and
 - (d) The reasons for the application.
 
-(3) The Trust may decline to consider an application under subsection (1)(a) of this section if the application does not comply with subsection (2) of this section, in which event it shall advise the applicant.
+(3) The Trust may decline to consider an application under subsection [(1)(a)](#DLM300614) of this section if the application does not comply with subsection [(2)](#DLM300614) of this section, in which event it shall advise the applicant.
 
-(4) On receipt of an application for review under subsection (1)(a) of this section, the Trust shall consider the application in the same manner as if it were an application for an authority and shall make a decision on the application; and the provisions of subsection (1) and subsections (6) to (10) of section 14 of this Act shall apply with the necessary modifications.
+(4) On receipt of an application for review under subsection [(1)(a)](#DLM300614) of this section, the Trust shall consider the application in the same manner as if it were an application for an authority and shall make a decision on the application; and the provisions of subsection [(1)](#DLM300610) and subsections [(6) to (10)](#DLM300610) of section 14 of this Act shall apply with the necessary modifications.
 
-(5) Where the Trust initiates a review of the conditions of an authority under subsection (1)(b) of this section, the following provisions shall apply:
+(5) Where the Trust initiates a review of the conditions of an authority under subsection [(1)(b)](#DLM300614) of this section, the following provisions shall apply:
 
 - (a) The Trust shall serve a notice on the holder of the authority of its intention to review all or specified conditions of the authority:
-- (b) The holder of the authority may, within 20 working days after the date of service of a notice under paragraph (a) of this subsection or within such further time as may be allowed by the Trust, make written submissions concerning the review of the conditions specified in the notice:
+- (b) The holder of the authority may, within 20 working days after the date of service of a notice under paragraph [(a)](#DLM300614) of this subsection or within such further time as may be allowed by the Trust, make written submissions concerning the review of the conditions specified in the notice:
 - (c) The Trust shall consider any written submissions before making a decision upon the review:
 - (d) The Trust shall make a decision on the review within 20 working days after the last date for receiving submissions.
 
@@ -354,9 +450,9 @@ whichever is the later.
 
 #### 17 Rights and duties under authority applications
 
-(1) With the prior consent in writing of the Trust, the holder of an authority granted under section 14 of this Act may engage any person approved by the Trust to carry out any work required as a condition of the authority and nothing in section 15(3) of this Act shall thereafter apply.
+(1) With the prior consent in writing of the Trust, the holder of an authority granted under section [14](#DLM300610) of this Act may engage any person approved by the Trust to carry out any work required as a condition of the authority and nothing in section [15(3)](#DLM300613) of this Act shall thereafter apply.
 
-(2) The Trust may refuse consent under subsection (1) of this section if not satisfied that the person proposed by the holder of the authority to carry out the work—
+(2) The Trust may refuse consent under subsection [(1)](#DLM300615) of this section if not satisfied that the person proposed by the holder of the authority to carry out the work—
 
 - (a) Has sufficient access to appropriate institutional and professional resources; or
 - (b) Is sufficiently skilled and competent and is in every other way capable of ensuring the proposed work is carried out satisfactorily.
@@ -370,26 +466,34 @@ whichever is the later.
 
 #### 18 Investigation of archaeological sites
 
-(1) For any purpose consistent with this Act, but subject to subsections (2) and (4) of this section, the Trust may—
+(1) For any purpose consistent with this Act, but subject to subsections [(2)](#DLM300616) and [(4)](#DLM300616) of this section, the Trust may—
 
 - (a) Carry out an archaeological investigation of any archaeological site:
 - (b) Authorise in writing any person to carry out an archaeological investigation of any such site subject to such conditions as it thinks fit to impose.
 
-(2) Any person may apply to the Trust for an authority under subsection (1)(b) of this section and the Trust, in considering the application, shall take into account the purposes of the investigation, the competency of the person, and the adequacy of the institutional and professional resources available to that person to enable the investigation to be satisfactorily carried out.
+(2) Any person may apply to the Trust for an authority under subsection [(1)(b)](#DLM300616) of this section and the Trust, in considering the application, shall take into account the purposes of the investigation, the competency of the person, and the adequacy of the institutional and professional resources available to that person to enable the investigation to be satisfactorily carried out.
 
 (3) No archaeological investigation shall be carried out under this section except with the consent of the owner and occupier of the land on which the site is situated and, where the Maori Heritage Council considers it appropriate, with the consent of such iwi authority or other body as the Maori Heritage Council considers appropriate.
 
-(4) All archaeological work done under subsection (1) of this section shall conform to accepted archaeological practice and the land shall be returned to its former state as near as possible, unless otherwise agreed with the owner.
+(4) All archaeological work done under subsection [(1)](#DLM300616) of this section shall conform to accepted archaeological practice and the land shall be returned to its former state as near as possible, unless otherwise agreed with the owner.
 
-(5) Nothing in this section applies to an investigation required as a condition of an authority imposed under section 15 of this Act.
+(5) Nothing in this section applies to an investigation required as a condition of an authority imposed under section [15](#DLM300613) of this Act.
 
 <a id="DLM300617"></a>
 
-#### 19 Advice to Secretary for Internal Affairs
+#### 19 Advice to chief executive
 
-The Trust shall, within 20 working days after granting an authority under section 14 or section 18 of this Act, give notice in writing of the authority either to the Secretary for Internal Affairs or to the nearest public museum (within the meaning of the Antiquities Act 1975).
+The Trust shall, within 20 working days after granting an authority under section [14](#DLM300610) or section [18](#DLM300616) of this Act, give notice in writing of the authority either to the chief executive or to the nearest public museum (within the meaning of the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115)).
 
-### Rights of Appeal
+<details><summary>Amendment history</summary>
+
+- The heading was amended by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by substituting the words “chief executive” for the words “Secretary for Internal Affairs”.
+- Section 19 was amended, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by substituting the words “chief executive” for the words “Secretary for Internal Affairs”.
+- Section 19 was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “Protected Objects” for the word “Antiquities”.
+
+</details>
+
+### Rights of appeal
 
 <a id="DLM300622"></a>
 
@@ -397,38 +501,74 @@ The Trust shall, within 20 working days after granting an authority under sectio
 
 (1) Any person who is directly affected by any declaration, decision, condition, or review of any decision made or imposed by the Trust under—
 
-- (a) Section 9 of this Act (which relates to the Trust’s power to declare that a site is or may be able to provide significant evidence relating to the history of New Zealand); or
-- (b) Section 13 of this Act (which relates to the Trust’s power to carry out an investigation where no authority application has been lodged); or
-- (c) Paragraph (a) or paragraph (b) of section 14(1) of this Act (which relates to the Trust’s powers in respect of an authority application); or
-- (d) Section 15 of this Act (which relates to the Trust’s power to grant an authority subject to the condition that an archaeological investigation be carried out); or
-- (e) Section 16 of this Act (which relates to the Trust’s power to review the conditions of an authority); or
-- (f) Section 17 of this Act (which relates to the Trust’s power to consent to the holder of an authority engaging a person to carry out work under the authority); or
-- (g) Section 18 of this Act (which relates to the Trust’s powers to investigate archaeological sites)—
+- (a) Section [9](#DLM300605) of this Act (which relates to the Trust's power to declare that a site is or may be able to provide significant evidence relating to the history of New Zealand); or
+- (b) Section [13](#DLM300609) of this Act (which relates to the Trust's power to carry out an investigation where no authority application has been lodged); or
+- (c) section [14(1)(a)](#DLM300610), or [(b)](#DLM300610), or [(10)](#DLM300610) (which relates to the Trust's powers in respect of an authority application); or
+- (d) Section [15](#DLM300613) of this Act (which relates to the Trust's power to grant an authority subject to the condition that an archaeological investigation be carried out); or
+- (e) Section [16](#DLM300614) of this Act (which relates to the Trust's power to review the conditions of an authority); or
+- (f) Section [17](#DLM300615) of this Act (which relates to the Trust's power to consent to the holder of an authority engaging a person to carry out work under the authority); or
+- (g) Section [18](#DLM300616) of this Act (which relates to the Trust's powers to investigate archaeological sites)—
 
-may appeal against that declaration, decision, condition, or review to the Planning Tribunal.
+may appeal against that declaration, decision, condition, or review to the Environment Court.
 
 (2) Notice of appeal under this section shall—
 
 - (a) State the reasons for the appeal and the relief sought; and
-- (b) State any matters that regulations made under the Resource Management Act 1991 require to be stated in the case of an appeal under section 120 of that Act; and
-- (c) Be lodged with the Planning Tribunal and served on the Trust within 15 working days of receiving any decision of the Trust to which subsection (1) of this section relates.
+- (b) State any matters that regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) require to be stated in the case of an appeal under section [120](../1991/69-resource-management-act-1991.md#DLM234891) of that Act; and
+- (c) Be lodged with the Environment Court and served on the Trust within 15 working days of receiving any decision of the Trust to which subsection [(1)](#DLM300622) of this section relates.
 
-(3) The appellant shall ensure that a copy of the notice of appeal is served on the applicant or owner concerned (where that person is not the appellant) within 5 working days of the notice being lodged with the Planning Tribunal.
+(3) The appellant shall ensure that a copy of the notice of appeal is served on the applicant or owner concerned (where that person is not the appellant) within 5 working days of the notice being lodged with the Environment Court.
 
-(4) Without limiting the powers of the Tribunal under the Resource Management Act 1991, but subject to subsection (6) of this section, in considering an appeal under this section the Tribunal may confirm or reverse a decision appealed against or modify the decision in such manner as the Tribunal thinks fit.
+(4) Without limiting the powers of the Environment Court under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), but subject to subsection [(6)](#DLM300622) of this section, in considering an appeal under this section the Environment Court may confirm or reverse a decision appealed against or modify the decision in such manner as the Environment Court thinks fit.
 
-(5) Subject to subsections (2), (3), and (6) of this section, every appeal shall be made, heard, and determined by the Planning Tribunal in the manner prescribed by the Resource Management Act 1991 and the regulations made under that Act.
+(5) Subject to subsections [(2)](#DLM300622), [(3)](#DLM300622), and [(6)](#DLM300622) of this section, every appeal shall be made, heard, and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the regulations made under that Act.
 
-(6) In determining an appeal under this section in respect of a decision made under paragraph (a) or paragraph (b) of section 14(1) of this Act, the Tribunal shall have regard to any matter it considers appropriate, including (but not limited to)—
+(6) In determining an appeal under this section in respect of a decision made under paragraph [(a)](#DLM300610) or paragraph [(b)](#DLM300610) of section 14(1) of this Act, the Environment Court shall have regard to any matter it considers appropriate, including (but not limited to)—
 
 - (a) The historical and cultural heritage value of the site and any other factors justifying the protection of the site:
 - (b) The purpose and principles of this Act:
 - (c) The extent to which protection of the site prevents or restricts the existing or reasonable future use of the site for any lawful purpose:
-- (d) The interests of any person directly affected by the decision of the Trust.
+- (d) The interests of any person directly affected by the decision of the Trust:
+- (e) A statutory acknowledgement that relates to the site or sites concerned.
+- (f) the relationship of Maori and their culture and traditions with their ancestral lands, water, sites, wahi tapu, and other taonga.
+
+(6A) For the purposes of subsection [(6)(e)](#DLM300622), if the Court has regard to a statutory acknowledgement, the Court must have regard to the statutory acknowledgement in accordance with the provisions of the relevant Act.
 
 (7) Nothing in this section limits or affects the powers of the Trust to issue a requirement for a heritage order.
 
-### Rights of Entry
+<details><summary>Amendment history</summary>
+
+- The words “Environment Court” in subsection (1) were substituted, as from 2 September 1996, for the words “Planning Tribunal” pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
+- Subsection (1)(c) was amended, as from 1 August 2003, by section [102(2)](../2003/23-resource-management-amendment-act-2003.md#DLM197006) Resource Management Amendment Act 2003 (2003 No 23) by substituting the words “section 14(1)(a), or (b), or (10)” for the words “Paragraph (a) or paragraph (b) of section 14(1) of this Act”. *See* sections [109 to 113](../2003/23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
+- The words “Environment Court” in subsections (2)(c), (3) and (5) were substituted, as from 2 September 1996, for the words “Planning Tribunal” pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
+- The words “Environment Court” in subsections (4) and (6) were substituted, as from 2 September 1996, for the words “Tribunal” pursuant to section [6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160).
+- Subsection (6)(e) was inserted, as from 1 October 1998, by section [229(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430074) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) [Ngai Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
+- Subsection (6)(f) was inserted, as from 1 August 2006, by section [5](../2006/33-historic-places-amendment-act-2006.md#DLM374635) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (6A) was inserted, as from 1 October 1998, by section [229(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430074) Ngai Tahu Claims Settlement Act 1998 (1998 No 97). *See* clause [2](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261589) [Ngai Tahu Claims Settlement Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md#DLM261584) (SR 1998/295).
+
+</details>
+
+<a id="DLM300630"></a>
+
+#### 20A Commencement of authority
+
+(1) An authority granted under this Act by the Trust commences when—
+
+- (a) the time for lodging appeals under section [20(1)(c)](#DLM300622), [(d)](#DLM300622), [(e)](#DLM300622), [(f)](#DLM300622), or [(g)](#DLM300622) expires and no appeals have been lodged; or
+- (b) the Environment Court determines any appeals lodged under section [20(1)(c)](#DLM300622), [(d)](#DLM300622), [(e)](#DLM300622), [(f)](#DLM300622), or [(g)](#DLM300622); or
+- (c) all appellants withdraw their appeals lodged under section [20(1)(c)](#DLM300622), [(d)](#DLM300622), [(e)](#DLM300622), [(f)](#DLM300622), or [(g)](#DLM300622).
+
+(2) Subsection [(1)](#DLM300630) applies subject to the authority or a determination of the Environment Court specifying a later commencement date.
+
+1991 No 69 s [116(1)](../1991/69-resource-management-act-1991.md#DLM234865)
+
+<details><summary>Amendment history</summary>
+
+- Section 20A was inserted, as from 1 August 2006, by section [6](../2006/33-historic-places-amendment-act-2006.md#DLM374636) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+### Rights of entry
 
 <a id="DLM300633"></a>
 
@@ -436,15 +576,17 @@ may appeal against that declaration, decision, condition, or review to the Plann
 
 (1) Any employee of the Trust or any person authorised by the Trust, with such assistants as that employee or person thinks fit, may enter upon any land for the purposes of—
 
-- (a) Carrying out an investigation under section 13 of this Act to determine whether or not there is an archaeological site upon the land and whether or not an authority is necessary:
-- (b) Obtaining information as to the significance of an archaeological site in order to decide whether or not to impose a condition on an authority under section 15(1) of this Act:
-- (c) Locating, recording, or inspecting any historic place;—and the owner or applicant or occupier shall not obstruct the carrying out of any investigation, locating, recording, or inspection.
+- (a) Carrying out an investigation under section [13](#DLM300609) of this Act to determine whether or not there is an archaeological site upon the land and whether or not an authority is necessary:
+- (b) Obtaining information as to the significance of an archaeological site in order to decide whether or not to impose a condition on an authority under section [15(1)](#DLM300613) of this Act:
+- (c) Locating, recording, or inspecting any historic place;—
 
-(2) When an application is granted under section 14(1) of this Act subject to conditions of the kind referred to in section 15(1) of this Act, any employee of the Trust or any person authorised by the Trust, with such assistants as that employee or person thinks fit, may enter upon any land for the purposes of carrying out an archaeological investigation of the site, and the owner or applicant shall not obstruct the carrying out of that archaeological investigation.
+and the owner or applicant or occupier shall not obstruct the carrying out of any investigation, locating, recording, or inspection.
 
-(3) The power conferred by subsections (1) and (2) of this section shall include a power to locate, record, or inspect any historic place and to do all things as may be reasonably necessary for such locating, recording, or inspecting, including affixing any pegs, marks, or poles.
+(2) When an application is granted under section [14(1)](#DLM300610) of this Act subject to conditions of the kind referred to in section [15(1)](#DLM300613) of this Act, any employee of the Trust or any person authorised by the Trust, with such assistants as that employee or person thinks fit, may enter upon any land for the purposes of carrying out an archaeological investigation of the site, and the owner or applicant shall not obstruct the carrying out of that archaeological investigation.
 
-(4) The power to enter upon land conferred by subsections (1) and (2) of this section shall be subject to the following conditions:
+(3) The power conferred by subsections [(1)](#DLM300633) and [(2)](#DLM300633) of this section shall include a power to locate, record, or inspect any historic place and to do all things as may be reasonably necessary for such locating, recording, or inspecting, including affixing any pegs, marks, or poles.
+
+(4) The power to enter upon land conferred by subsections [(1)](#DLM300633) and [(2)](#DLM300633) of this section shall be subject to the following conditions:
 
 - (a) Entry to the land shall be made only by an employee of the Trust or person authorised by it in writing:
 - (b) Reasonable notice of the intention to enter shall be given:
@@ -456,7 +598,7 @@ may appeal against that declaration, decision, condition, or review to the Plann
 
 <a id="DLM300634"></a>
 
-## Part II Registration of Historic Places, Historic Areas, Wahi Tapu, and Wahi Tapu Areas
+## Part 2 Registration of historic places, historic areas, wahi tapu, and wahi tapu areas
 
 <a id="DLM300635"></a>
 
@@ -468,7 +610,7 @@ may appeal against that declaration, decision, condition, or review to the Plann
 
 - (a) To inform members of the public about historic places, historic areas, wahi tapu, and wahi tapu areas:
 - (b) To notify owners of historic places, historic areas, wahi tapu, and wahi tapu areas where necessary for the purposes of this Act:
-- (c) To assist historic places, historic areas, wahi tapu, and wahi tapu areas to be protected under the Resource Management Act 1991.
+- (c) To assist historic places, historic areas, wahi tapu, and wahi tapu areas to be protected under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) The Register shall consist of the following:
 
@@ -507,7 +649,7 @@ may appeal against that declaration, decision, condition, or review to the Plann
 - (j) The importance of identifying rare types of historic places:
 - (k) The extent to which the place forms part of a wider historical and cultural complex or historical and cultural landscape:
 - (l) Such additional criteria for registration of wahi tapu, wahi tapu areas, historic places, and historic areas of Maori interest as may be prescribed in regulations made under this Act:
-- (m) Such additional criteria not inconsistent with those in paragraphs (a) to (k) of this subsection for the purpose of assigning Category I or Category II status to any historic place, and for the purpose of registration of any historic area, as may be prescribed in regulations made under this Act.
+- (m) Such additional criteria not inconsistent with those in paragraphs [(a) to (k)](#DLM300636) of this subsection for the purpose of assigning Category I or Category II status to any historic place, and for the purpose of registration of any historic area, as may be prescribed in regulations made under this Act.
 
 <a id="DLM300637"></a>
 
@@ -526,19 +668,25 @@ may appeal against that declaration, decision, condition, or review to the Plann
 - (b) Give notice in writing of the proposal to—
   - (i) The owner of the historic place concerned; and
   - (ii) Every person having a registered interest in the place; and
-  - (iii) The relevant territorial authority.
+  - (iii) The relevant territorial authority and regional council.
 
-(4) Every owner of an historic place who receives a notice under subsection (3)(b) of this section shall give notice in writing of the proposal to the occupiers of the place.
+(4) Every owner of an historic place who receives a notice under subsection [(3)(b)](#DLM300637) of this section shall give notice in writing of the proposal to the occupiers of the place.
 
 (5) In the case of an application affecting Maori land, the Trust shall give notice of the application to the Registrar of the appropriate Maori Land Court, who shall record the effect of the notice in the Court records.
 
-(6) No failure of an owner to notify an occupier pursuant to subsection (4) of this section shall invalidate the registration process.
+(6) No failure of an owner to notify an occupier pursuant to subsection [(4)](#DLM300637) of this section shall invalidate the registration process.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(b)(iii) was amended, as from 1 August 2006, by section [7](../2006/33-historic-places-amendment-act-2006.md#DLM374638) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “and regional council” after the word “authority”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300639"></a>
 
 #### 25 Provisions relating to wahi tapu
 
-(1) Any person may apply to the Maori Heritage Council to nave any wahi tapu entered on the Register.
+(1) Any person may apply to the Maori Heritage Council to have any wahi tapu entered on the Register.
 
 (2) An application under this section shall contain a legal description of the land affected and specify the general location and nature of the wahi tapu.
 
@@ -547,15 +695,21 @@ may appeal against that declaration, decision, condition, or review to the Plann
 - (a) Publicly notify the proposal for registration in such manner as the Council considers appropriate; and
 - (b) Give notice in writing of the proposal to—
   - (i) The owner of the wahi tapu concerned; and
-  - (ii) The relevant territorial authority; and
+  - (ii) The relevant territorial authority and regional council; and
   - (iii) Every person having a registered interest in the wahi tapu; and
   - (iv) The appropriate iwi.
 
-(4) Every owner of a wahi tapu who receives a notice under subsection (3)(b) of this section shall give notice in writing of the proposal to the occupiers of the place.
+(4) Every owner of a wahi tapu who receives a notice under subsection [(3)(b)](#DLM300639) of this section shall give notice in writing of the proposal to the occupiers of the place.
 
 (5) In the case of an application affecting Maori land, the Trust shall give notice of the application to the Registrar of the appropriate Maori Land Court, who shall record the effect of the notice in the Court records.
 
-(6) No failure of an owner to notify an occupier pursuant to subsection (4) of this section shall invalidate the registration process in that case.
+(6) No failure of an owner to notify an occupier pursuant to subsection [(4)](#DLM300639) of this section shall invalidate the registration process in that case.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(b)(ii) was amended, as from 1 August 2006, by section [8](../2006/33-historic-places-amendment-act-2006.md#DLM374639) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “and regional council” after the word “authority”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300641"></a>
 
@@ -565,68 +719,89 @@ may appeal against that declaration, decision, condition, or review to the Plann
 
 (2) The Maori Heritage Council may grant interim registration of any wahi tapu, if satisfied that the proposal is supported by sufficient evidence.
 
-(3) Interim registration of any historic place or wahi tapu shall be effective on and from the day on which the notice given under section 24(3)(b) or section 25(3)(b) of this Act is received by the owner of that place or wahi tapu, and shall lapse—
+(3) Interim registration of any historic place or wahi tapu shall be effective on and from the day on which the notice given under section [24(3)(b)](#DLM300637) or section [25(3)(b)](#DLM300639) of this Act is received by the owner of that place or wahi tapu, and shall lapse—
 
-- (a) When final registration is confirmed under section 29 or section 30 of this Act; or
-- (b) Six months after the date of such interim registration, if final registration is not confirmed or interim registration is not cancelled within that period.
+- (a) When registration is confirmed under section [32B](#DLM300661) or section [32C](#DLM300663) of this Act; or
+- (b) Six months after the date of such interim registration, if registration is not confirmed or interim registration is not cancelled within that period.
 
-(4) Notwithstanding subsection (3)(b) of this section, the Trust or the Council, as the case may be, may extend the period of 6 months referred to in that subsection by a further period not exceeding 2 months, and the interim registration of the historic place or wahi tapu concerned shall continue in force for that further period and shall then lapse in accordance with subsection (3) of this section.
+(4) Notwithstanding subsection [(3)(b)](#DLM300641) of this section, the Trust or the Council, as the case may be, may extend the period of 6 months referred to in that subsection by a further period not exceeding 2 months, and the interim registration of the historic place or wahi tapu concerned shall continue in force for that further period and shall then lapse in accordance with subsection [(3)](#DLM300641) of this section.
 
-(5) Where the Trust or the Council proposes to extend the interim registration of any historic place or wahi tapu under subsection (4) of this section, it shall, at least 1 month before that interim registration expires, notify the owner concerned of the proposal.
+(5) Where the Trust or the Council proposes to extend the interim registration of any historic place or wahi tapu under subsection [(4)](#DLM300641) of this section, it shall, at least 1 month before that interim registration expires, notify the owner concerned of the proposal.
 
-(6) The owner may, within 5 working days after receiving notice under subsection (5) of this section, object in writing to the proposed extension of interim registration and the Trust or the Council, as the case may be, shall determine the objection within 5 working days after receiving the objection.
+(6) The owner may, within 5 working days after receiving notice under subsection [(5)](#DLM300641) of this section, object in writing to the proposed extension of interim registration and the Trust or the Council, as the case may be, shall determine the objection within 5 working days after receiving the objection.
 
-(7) The Trust or the Council, as the case may be, shall, as soon as practicable after the date of its decision to grant an extension under subsection (4) of this section, notify the owner concerned of its decision.
+(7) The Trust or the Council, as the case may be, shall, as soon as practicable after the date of its decision to grant an extension under subsection [(4)](#DLM300641) of this section, notify the owner concerned of its decision.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3)(a) was amended, as from 1 August 2006, by section [9(1)](../2006/33-historic-places-amendment-act-2006.md#DLM374640) Historic Places Amendment Act 2006 (2006 No 33) by substituting the words “section 32B or section 32C” for the words “section 29 or section 30”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (3)(a) and (b) was amended, as from 1 August 2006, by section [9(2)](../2006/33-historic-places-amendment-act-2006.md#DLM374640) Historic Places Amendment Act 2006 (2006 No 33) by omitting the word “final”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300644"></a>
 
 #### 27 Interim protection of places proposed for registration
 
-While any historic place or wahi tapu has interim registration under section 26 of this Act, sections 194 and 195 of the Resource Management Act 1991 shall apply to that place or wahi tapu as if interim registration were notice of a requirement for a heritage order.
+While any historic place or wahi tapu has interim registration under section [26](#DLM300641) of this Act, sections [194](../1991/69-resource-management-act-1991.md#DLM236736) and [195](../1991/69-resource-management-act-1991.md#DLM236739) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) shall apply to that place or wahi tapu as if interim registration were notice of a requirement for a heritage order.
 
 <a id="DLM300645"></a>
 
-#### 28 Procedure applying where interim registration effected
+#### 28 Procedure if registration of historic place or wahi tapu proposed
 
-(1) Where the Trust (in the case of an historic place) or the Maori Heritage Council (in the case of a wahi tapu) grants interim registration under section 26 of this Act, the following persons may make written submissions under this section about the grant, which submissions shall be made to the Trust or the Council, as the case may be, within 20 working days after the date of the public notification of the grant:
+(1) The following persons may make written submissions on a proposal under section [24](#DLM300637) to register an historic place or on an application under section [25](#DLM300639) to enter a wahi tapu on the Register:
 
-- (a) The owner of the historic place or wahi tapu:
-- (b) Any occupier of the historic place or wahi tapu:
-- (c) Any person having a registered interest in the historic place or wahi tapu:
-- (d) Any incorporated society or body corporate engaged in or having as one of its objects the protection of historic places:
-- (e) The territorial authority having jurisdiction in the area:
-- (f) The appropriate iwi.
+- (a) the owner of the historic place or wahi tapu:
+- (b) any occupier of the historic place or wahi tapu:
+- (c) any person having a registered interest in the historic place or wahi tapu:
+- (d) any incorporated society or body corporate engaged in or having as one of its objects the protection of historical and cultural heritage:
+- (e) the territorial authority and regional council having jurisdiction in the area:
+- (f) the appropriate iwi.
 
-(2) The Maori Heritage Council may make such enquiries as it sees fit before deciding whether or not to confirm the registration of any wahi tapu.
+(2) Submissions may be made on a proposal or application whether or not interim registration of the historic place that the proposal relates to or of the wahi tapu that the application relates to has been granted.
 
-(3) Where the Trust considers that any historic place granted interim registration is of Maori interest, the Trust shall refer the grant to the Maori Heritage Council for its recommendation as to whether final registration should be confirmed.
+(3) In the case of an interim registration, submissions must be made to the Trust or Council, as the case may require, within 20 working days after the date of the public notification of the grant of interim registration
 
-(4) When deciding whether or not to confirm the registration of any historic place, the Trust may reconsider the category of registration proposed of the place concerned and alter the category if it considers such action appropriate.
+(4) In all other cases, submissions must be made to the Trust or Council, as the case may require, within—
+
+- (a) 20 working days after the public notification of the proposal or application; or
+- (b) any longer period specified by the Trust or Council in a particular case, but not longer than 40 working days after the public notification of the proposal or application.
+
+(5) The Council may make any inquiries that it sees fit before deciding whether to register a wahi tapu.
+
+(6) If the Trust considers that an historic place proposed for registration is of Maori interest, the Trust must refer the proposal to the Council for its recommendation as to whether the historic place should be registered.
+
+(7) When deciding whether to register an historic place, the Trust may reconsider the category of registration proposed of the place concerned and alter the category if it considers this action appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 28 was substituted, as from 1 August 2006, by section [10](../2006/33-historic-places-amendment-act-2006.md#DLM374641) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300647"></a>
 
 #### 29 Final registration may be confirmed by agreement
 
-Where notice of a proposal has been given in accordance with section 24(3)(b) or section 25(3)(b) of this Act, the Trust or the Maori Heritage Council, as the case may be, with the agreement of the owner of the place or wahi tapu and of every person holding a registered interest in the place or wahi tapu, may confirm the registration of the place or wahi tapu at any time after the requirements of those provisions have been complied with.
+<details><summary>Amendment history</summary>
+
+- Sections 29 and 30 were repealed, as from 1 August 2006, by section [11](../2006/33-historic-places-amendment-act-2006.md#DLM374643) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM300649"></a>
 
 #### 30 Final registration
 
-(1) Registration of any historic place or wahi tapu shall be final when—
+<details><summary>Amendment history</summary>
 
-- (a) Either—
-  - (i) The Trust (in the case of an historic place) or the Maori Heritage Council (in the case of a wahi tapu) has confirmed the registration of that place or wahi tapu; or
-  - (ii) The registration of that place or wahi tapu has been confirmed by agreement under section 29 of this Act; and
-- (b) The owner of that historic place or wahi tapu has received a notice under subsection (2)(b) of this section.
+- Sections 29 and 30 were repealed, as from 1 August 2006, by section [11](../2006/33-historic-places-amendment-act-2006.md#DLM374643) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
 
-(2) The Trust shall—
+</details>
 
-- (a) Publicly notify final registration; and
-- (b) Give written notice of final registration to—
-  - (i) The owner of the historic place or wahi tapu concerned; and
-  - (ii) The holder of any registered interest in that place or wahi tapu; and
-  - (iii) The relevant territorial authority.
+*\[Repealed\]*
 
 <a id="DLM300651"></a>
 
@@ -636,16 +811,41 @@ Where notice of a proposal has been given in accordance with section 24(3)(b) or
 
 (2) Every proposal for registration shall describe the historic area to which it relates in such a way as to sufficiently identify it.
 
-(3) If the Trust is satisfied that the proposal is supported by sufficient evidence, the Trust may register the historic area.
+(3) If satisfied that the proposal is supported by sufficient evidence, the Trust must—
 
-(4) In respect of any registered historic area, the Trust—
+- (a) publicly notify the proposal for registration in the manner that the Trust considers appropriate; and
+- (b) give notice in writing of the proposal to—
+  - (i) any person that—
+    - (A) is an owner of the historic area or part of the historic area; or
+    - (B) has a registered interest in the historic area or part of the historic area; and
+  - (ii) the relevant territorial authority and regional council.
 
-- (a) Shall give written notice of the registration to the appropriate territorial authority or regional council in whose area the historic area is located; and
-- (b) May make specific recommendations to that territorial authority or regional council as to the appropriate measures the authority or council should take to assist in the conservation and protection of the historic area.
+(4) Despite subsection [(3)(b)](#DLM300651), the Trust is not required to give notice under subsection [(3)(b)(i)](#DLM300651) if—
 
-(5) Any territorial authority or regional council receiving a recommendation under subsection (4)(b) of this section shall have particular regard to the Trust’s recommendations.
+- (a) the person is both—
+  - (i) unknown to the Trust; and
+  - (ii) unidentifiable by the Trust from publicly available records; or
+- (b) the person's address is both—
+  - (i) unknown to the Trust; and
+  - (ii) unidentifiable by the Trust from publicly available records.
 
-(6) The Trust may from time to time, after making such enquiries as it considers appropriate, vary or remove the registration of any historic area contained in the Register and, as soon as practicable after making that variation or removal, the Trust shall notify in writing the appropriate territorial authority in whose area the historic area is located.
+(5) An owner of an historic area or part of an historic area who receives a notice under subsection [(3)(b)(i)(A)](#DLM300651) must give notice in writing of the proposal to any occupiers of the historic area or part of the historic area owned by the owner.
+
+(6) Failure to give notice under subsection [(5)](#DLM300651) does not invalidate the registration process.
+
+(7) In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the Court records.
+
+(8) For the purposes of this section, **address** means usual or last known place of—
+
+- (a) residence; or
+- (b) business.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (3) to (6) were substituted, as from 1 August 2006, by section [12](../2006/33-historic-places-amendment-act-2006.md#DLM374644) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsections (7) and (8) were inserted, as from 1 August 2006, by section [12](../2006/33-historic-places-amendment-act-2006.md#DLM374644) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300655"></a>
 
@@ -655,16 +855,123 @@ Where notice of a proposal has been given in accordance with section 24(3)(b) or
 
 (2) Every proposal for registration shall contain a legal description of the general area of land affected and specify the general nature of the wahi tapu included in the area.
 
-(3) If, after making such enquiries as it considers appropriate, the Council is satisfied that the proposal is supported by sufficient evidence, the Council may register the wahi tapu area.
+(3) If satisfied that the proposal is supported by sufficient evidence, the Council must—
 
-(4) In respect of any registered wahi tapu area, the Council—
+- (a) publicly notify the proposal for registration in the manner that the Council considers appropriate; and
+- (b) give notice in writing of the proposal to—
+  - (i) any person that—
+    - (A) is an owner of the wahi tapu area or part of the wahi tapu area; or
+    - (B) has a registered interest in the wahi tapu area or part of the wahi tapu area; and
+  - (ii) the relevant territorial authority and regional council; and
+  - (iii) the appropriate iwi
 
-- (a) Shall give written notice of the registration to the territorial authority or regional council in whose area the wahi tapu area is located; and
-- (b) May make specific recommendations to that territorial authority or regional council as to appropriate measures the authority or council should take to assist in the conservation and protection of the wahi tapu area.
+(4) Despite subsection [(3)(b)](#DLM300655), the Council is not required to give notice under subsection [(3)(b)(i)](#DLM300655) if—
 
-(5) Any territorial authority or regional council receiving a recommendation pursuant to subsection (4)(b) of this section shall have particular regard to the Council’s recommendations.
+- (a) the person is both—
+  - (i) unknown to the Council; and
+  - (ii) unidentifiable by the Council from publicly available records; or
+- (b) the person's address is both—
+  - (i) unknown to the Council; and
+  - (ii) unidentifiable by the Council from publicly available records.
 
-(6) The Council may from time to time, after such consultation as it considers appropriate, vary or remove the registration of any wahi tapu area contained in the Register and, as soon as practicable after making that variation or removal, the Council shall notify in writing the appropriate territorial authority or regional council in whose area the wahi tapu area is located.
+(5) An owner of a wahi tapu area or part of a wahi tapu area who receives a notice under subsection [(3)(b)(i)(A)](#DLM300655) must give notice in writing of the proposal to any occupiers of the wahi tapu area or part of the wahi tapu area owned by the owner.
+
+(6) Failure to give notice under subsection [(5)](#DLM300655) does not invalidate the registration process.
+
+(7) In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the Court records.
+
+(8) For the purposes of this section, **address** means usual or last known place of—
+
+- (a) residence; or
+- (b) business.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (3) to (6) were substituted, as from 1 August 2006, by section [13](../2006/33-historic-places-amendment-act-2006.md#DLM374646) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsections (7) and (8) were inserted, as from 1 August 2006, by section [13](../2006/33-historic-places-amendment-act-2006.md#DLM374646) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM300659"></a>
+
+#### 32A Procedure if registration of historic area or wahi tapu area proposed
+
+(1) The following persons may make written submissions on a proposal under section [31](#DLM300651) to register an historic area or on a proposal under section [32](#DLM300655) to enter a wahi tapu area on the Register:
+
+- (a) every owner of the historic area or wahi tapu area, or part of the historic area or wahi tapu area:
+- (b) any occupier of the historic area or wahi tapu area, or part of the historic area or wahi tapu area:
+- (c) every person having a registered interest in the historic area or wahi tapu area, or part of the historic area or wahi tapu area:
+- (d) any incorporated society or body corporate engaged in or having as one of its objects the protection of historical and cultural heritage:
+- (e) the relevant territorial authority and regional council:
+- (f) the appropriate iwi.
+
+(2) The submissions must be made to the Trust or Council, as the case may require, within—
+
+- (a) 20 working days after the public notification of the proposal or application; or
+- (b) any longer period specified by the Trust or Council in a particular case, but not longer than 40 working days after the public notification of the proposal or application.
+
+(3) The Council may make any inquiries that it sees fit before deciding whether to register a wahi tapu area.
+
+(4) If the Trust considers that an historic area proposed for registration is of Maori interest, the Trust must refer the proposal to the Council for its recommendation as to whether the historic area should be registered.
+
+<details><summary>Amendment history</summary>
+
+- Sections 32A to 32D were inserted, as from 1 August 2006, by section [14](../2006/33-historic-places-amendment-act-2006.md#DLM374648) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM300661"></a>
+
+#### 32B Registration may be confirmed by agreement
+
+The Trust or the Council (as the case may be) may confirm the registration of the historic place, wahi tapu, historic area, or wahi tapu area at any time—
+
+- (a) after notice of a proposal has been given under section [24(3)(b)](#DLM300637), section [25(3)(b)](#DLM300639), section [31(3)(b)](#DLM300651), or section [32(3)(b)](#DLM300655); and
+- (b) with the agreement of all owners and all persons holding a registered interest.
+
+<details><summary>Amendment history</summary>
+
+- Sections 32A to 32D were inserted, as from 1 August 2006, by section [14](../2006/33-historic-places-amendment-act-2006.md#DLM374648) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM300663"></a>
+
+#### 32C When registration occurs
+
+(1) An historic place, a wahi tapu, an historic area, or a wahi tapu area is registered when—
+
+- (a) either—
+  - (i) the Trust (in the case of an historic place or historic area) or the Council (in the case of a wahi tapu or wahi tapu area) has confirmed its registration; or
+  - (ii) its registration has been confirmed by agreement under section [32B](#DLM300661); and
+- (b) every owner of the historic place, wahi tapu, historic area, or wahi tapu area has received a notice under subsection [(2)(b)](#DLM300663).
+
+(2) The Trust or the Council (as the case may require) must—
+
+- (a) publicly notify the registration; and
+- (b) give written notice of the registration to any person that has been given notice under section [24(3)(b)](#DLM300637), section [25(3)(b)](#DLM300639), section [31(3)(b)](#DLM300651), or section [32(3)(b)](#DLM300655).
+
+<details><summary>Amendment history</summary>
+
+- Sections 32A to 32D were inserted, as from 1 August 2006, by section [14](../2006/33-historic-places-amendment-act-2006.md#DLM374648) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM300665"></a>
+
+#### 32D Territorial authorities and regional councils must have particular regard to recommendations
+
+(1) In respect of any registered historic area, the Trust may make recommendations to the territorial authority and regional council where the historic area is located as to the appropriate measures that the authority or council should take to assist in the conservation and protection of the historic area.
+
+(2) In respect of any registered wahi tapu area, the Council may make recommendations to the territorial authority and regional council where the wahi tapu area is located as to the appropriate measures that the authority or council should take to assist in the conservation and protection of the wahi tapu area.
+
+(3) A territorial authority or regional council receiving recommendations under subsection [(1)](#DLM300665) or subsection [(2)](#DLM300665) must have particular regard to the Trust's or the Council's recommendations.
+
+<details><summary>Amendment history</summary>
+
+- Sections 32A to 32D were inserted, as from 1 August 2006, by section [14](../2006/33-historic-places-amendment-act-2006.md#DLM374648) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300667"></a>
 
@@ -673,36 +980,55 @@ Where notice of a proposal has been given in accordance with section 24(3)(b) or
 (1) Where the Trust—
 
 - (a) Is advised by a local authority that the authority has received an application for a resource consent in respect of any wahi tapu area; or
-- (b) Is considering an application or proposal under section 14 or section 18(2) of this Act that affects any wahi tapu area; or
+- (b) Is considering an application or proposal under section [14](#DLM300610) or section [18(2)](#DLM300616) of this Act that affects any wahi tapu area; or
 - (c) Proposes to take any action in respect of any wahi tapu area,—
 
 the Trust shall refer the application or proposal to the Maori Heritage Council before taking any action in respect of the application or proposal.
 
-(2) The Council shall consult the local territorial authority, the applicant for the resource consent, the relevant iwi or other Maori groups, and the proposers of the wahi tapu area, as the case may require, before taking any action in respect of the application or proposal.
+(2) The Council shall consult the local territorial authority, the relevant regional council, the applicant for the resource consent, the relevant iwi or other Maori groups, and the proposers of the wahi tapu area, as the case may require, before taking any action in respect of the application or proposal.
 
-(3) The Council shall, within 3 months of the date of receipt of that application or proposal by the Council, advise the Trust of any comment or recommendation it wishes to make on any application or proposal referred to it under subsection (1) of this section.
+(3) The Council shall, within 3 months of the date of receipt of that application or proposal by the Council, advise the Trust of any comment or recommendation it wishes to make on any application or proposal referred to it under subsection [(1)](#DLM300667) of this section.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 August 2006, by section [15](../2006/33-historic-places-amendment-act-2006.md#DLM374653) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “the relevant regional council,” after the expression “authority,”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300669"></a>
 
 #### 34 Records to be supplied to territorial authorities
 
-(1) The Trust shall maintain and supply to every territorial authority a record of registered historic places, historic areas, wahi tapu, and wahi tapu areas that are located within that territorial authority’s district and heritage covenants that have effect in that area, and the territorial authority shall keep the record available for public inspection during its usual business hours.
+(1) The Trust shall maintain and supply to every territorial authority a record of registered historic places, historic areas, wahi tapu, and wahi tapu areas that are located within that territorial authority's district and heritage covenants that have effect in that area, and the territorial authority shall keep the record available for public inspection during its usual business hours.
 
 (2) Notification to a territorial authority—
 
-- (a) Pursuant to section 24(3)(b) of this Act of a proposal for interim registration or removal from the register; and
-- (b) Pursuant to section 30(2)(b) of this Act of final registration or removal from the register—
+- (a) Pursuant to section [24(3)(b)](#DLM300637) of this Act of a proposal for interim registration or removal from the register; and
+- (b) Pursuant to section [32C(2)(b)](#DLM300663) or section [37(7)](#DLM300675) or section [37A(b)](#DLM300677) of registration or removal from the register—
 
-of any historic place, historic area, wahi tapu, or wahi tapu area (but no other notification) shall, for the purposes of section 31(2)(b) of the Building Act 1991 and section 44a(2)(g) of the Local Government Official Information and Meetings Act 1987, constitute information which has in terms of this Act been notified to the territorial authority by a statutory organisation having the power to classify land or buildings for any purpose.
+of any historic place, historic area, wahi tapu, or wahi tapu area (but no other notification) shall, for the purposes of section [34(1)(b)](../2004/72-building-act-2004.md#DLM306365) of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) and section [44A(2)(g)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), constitute information which has in terms of this Act been notified to the territorial authority by a statutory organisation having the power to classify land or buildings for any purpose.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “for the purposes of section 34(1)(b) of the Building Act 2004” for the words “for the purposes of section 31(2)(b) of the Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Subsection (2)(b) was amended, as from 1 August 2006, by section [16](../2006/33-historic-places-amendment-act-2006.md#DLM374654) Historic Places Amendment Act 2006 (2006 No 33) by substituting the words “section 32C(2)(b) or section 37(7) or section 37A(b) of” for the words “section 30(2)(b) of this Act of final”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300672"></a>
 
 #### 35 Notification to territorial authorities for land information memorandum and project information memorandum purposes
 
-The Trust may, in its discretion, notify any territorial authority of the particulars of any registered historic place, historic area, wahi tapu, or wahi tapu area in that territorial authority’s district with sufficient detail to enable those particulars to be included in—
+The Trust may, in its discretion, notify any territorial authority of the particulars of any registered historic place, historic area, wahi tapu, or wahi tapu area in that territorial authority's district with sufficient detail to enable those particulars to be included in—
 
-- (a) Any land information memorandum issued by the territorial authority under section 44a of the Local Government Official Information and Meetings Act 1987; and
-- (b) Any project information memorandum issued by the territorial authority under section 31 of the Building Act 1991.
+- (a) Any land information memorandum issued by the territorial authority under section [44A](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241); and
+- (b) Any project information memorandum issued by the territorial authority under section [34](../2004/72-building-act-2004.md#DLM306365) of the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035).
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (b) was amended, as from 31 March 2005, by section [414](../2004/72-building-act-2004.md#DLM309090) Building Act 2004 (2004 No 72) by substituting the words “section 34 of the Building Act 2004” for the words “section 31 of the Building Act 1991”. *See* subpart [4](../2004/72-building-act-2004.md#DLM309092) of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+
+</details>
 
 <a id="DLM300674"></a>
 
@@ -712,34 +1038,67 @@ The Register shall be open for public inspection during usual business hours at 
 
 <a id="DLM300675"></a>
 
-#### 37 Review of registration
+#### 37 Review, variation, or removal of registration
 
-(1) The Trust (in the case of an historic place or historic area) and the Maori Heritage Council (in the case of a wahi tapu or a wahi tapu area) may at any time review the registration of that historic place, historic area, wahi tapu, or wahi tapu area.
+(1) The Trust (in the case of an historic place or historic area) or the Council (in the case of a wahi tapu or wahi tapu area) may, at any time, review the registration of the historic place, historic area, wahi tapu, or wahi tapu area.
 
-(2) Any person or body may—
+(2) Any person may—
 
-- (a) Apply to the Trust for a review of the registration of any historic place or historic area:
-- (b) Apply to the Maori Heritage Council for a review of the registration of any wahi tapu or wahi tapu area.
+- (a) apply to the Trust for a review of the registration of any historic place or historic area:
+- (b) apply to the Council for a review of the registration of any wahi tapu or wahi tapu area.
 
-(3) Applications for the review of registration shall be made in the prescribed form (if any) and state the grounds for review.
+(3) However, no person may apply for a review of a registration within 3 years after the date of—
 
-(4) The Trust or the Council, as the case may be, may decline to consider any application that does not state any grounds for review or if it considers that the grounds stated are insufficient to justify a review, and shall advise the applicant of its decision.
+- (a) the registration; or
+- (b) the last review of the registration.
 
-(5) Following consideration of the review of registration, the Trust or the Council, as the case may be, may—
+(4) An application for the review of a registration must be made in the prescribed form (if any) and state the grounds for review.
 
-- (a) Confirm or modify the registration; or
-- (b) In the case of an historic place, change the category of registration; or
-- (c) Remove the entry from the Register.
+(5) An application for the review of registration must be considered by the Trust or the Council (as the case may be) not later than 1 year after the date of its receipt by the Trust or the Council.
 
-(6) Subject to subsection (4) of this section, every application for the review of registration shall be considered by the Trust or the Council, as the case may be, in the same manner as if it were a proposal for registration under this Act but no person or body may apply for a review of registration of any historic place, historic area, wahi tapu, or wahi tapu area within 3 years after the date of the last submission or review.
+(6) However, the Trust or the Council (as the case may be)—
 
-(7) Every application for the review of registration shall be considered by the Trust or the Council, as the case may be, not later than 2 years after the date of its receipt by the Trust or Council.
+- (a) may decline to consider any application that does not state any grounds for review or if it considers that the grounds stated are insufficient to justify a review; and
+- (b) must notify the applicant of its decision in writing.
 
-(8) Where the Trust has publicly notified a proposal under this section to change the category of a registered historic place to Category I, sections 194 and 195 of the Resource Management Act 1991 shall apply until the Trust has finally dealt with the application, as if the application were a notice of a requirement for a heritage order.
+(7) If the Trust or the Council decides to review a registration (whether on its own initiative or as a result of an application), the Trust or the Council (as the case may be) must conduct the review in the same manner as if it were a proposal for registration or an application to enter on the Register (as appropriate) under this Act.
+
+(8) When its review is completed, the Trust or the Council (as the case may be) may—
+
+- (a) vary the registration; or
+- (b) remove the registration; or
+- (c) confirm the registration; or
+- (d) in the case of an historic place, change or confirm the category of registration.
+
+(9) If the Trust has, as part of its review, publicly notified a proposal to change the category of a registered historic place to Category I,—
+
+- (a) the Trust may apply section [194](../1991/69-resource-management-act-1991.md#DLM236736) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) until the Trust has finally dealt with the application, as if the application were a notice of a requirement for a heritage order; and
+- (b) if the Trust applies section [194](../1991/69-resource-management-act-1991.md#DLM236736) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), section [195](../1991/69-resource-management-act-1991.md#DLM236739) of that Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 37 was substituted, as from 1 August 2006, by section [17](../2006/33-historic-places-amendment-act-2006.md#DLM374655) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+<a id="DLM300677"></a>
+
+#### 37A Removal of registration in cases of destruction or demolition
+
+If an historic place, a wahi tapu, an historic area, or a wahi tapu area is destroyed or demolished, the Trust or the Council (as the case may be)—
+
+- (a) may, after making any inquiries that it sees fit, remove the registration of that historic place, wahi tapu, historic area, or wahi tapu area; and
+- (b) must, as soon as practicable after removing a registration, notify in writing the relevant territorial authority and regional council.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A was inserted, as from 1 August 2006, by section [17](../2006/33-historic-places-amendment-act-2006.md#DLM374655) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300679"></a>
 
-## Part III New Zealand Historic Places Trust (Pouhere Taonga) and Board of Trustees
+## Part 3 New Zealand Historic Places Trust (Pouhere Taonga) and Board of Trustees
 
 ### Constitution of Trust and Board
 
@@ -749,23 +1108,45 @@ The Register shall be open for public inspection during usual business hours at 
 
 (1) There shall continue to be a Trust called the New Zealand Historic Places Trust (Pouhere Taonga).
 
-(2) The Trust is hereby declared to be the same body corporate as the New Zealand Historic Places Trust established under section 4 of the Historic Places Act 1980, with perpetual succession and a common seal, and shall be capable of acquiring, holding, and disposing of real and personal property, and of suing and being sued, and of doing and suffering all other things that bodies corporate may lawfully do and suffer.
+(2) The Trust is the same body corporate as the New Zealand Historic Places Trust continued under section 4 of the Historic Places Act 1980.
 
-1980, No. 16, s. 4
+(3) The Trust is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(4) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Trust except to the extent that this Act expressly provides otherwise.
+
+1980 No 16 s 4
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (3) and (4) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM300684"></a>
 
 #### 39 Functions of Trust
 
-The general functions of the Trust shall be as follows:
+(1) The general functions of the Trust shall be as follows:
 
-- (a) To identify, record, investigate, assess, register, protect, and conserve wahi tapu areas, historic places, and historic areas or to assist in doing any of those things, and to keep permanent records of such work:
-- (b) To advocate the conservation and protection of wahi tapu areas, historic places, and historic areas:
+- (a) To identify, record, investigate, assess, register, protect, and conserve wahi tapu, wahi tapu areas, historic places, and historic areas or to assist in doing any of those things, and to keep permanent records of such work:
+- (b) To advocate the conservation and protection of wahi tapu, wahi tapu areas, historic places, and historic areas:
 - (c) To foster public interest and involvement in historic places and historic areas and in the identification, recording, investigation, assessment, registration, protection, and conservation of them:
-- (d) To furnish information, advice, and assistance in relation to the identification, recording, investigation, assessment, registration, protection, and conservation of wahi tapu areas, historic places, and historic areas:
+- (d) To furnish information, advice, and assistance in relation to the identification, recording, investigation, assessment, registration, protection, and conservation of wahi tapu, wahi tapu areas, historic places, and historic areas:
 - (e) To manage, administer, and control all historic places, buildings, and other property owned or controlled by the Trust or vested in it, to ensure the protection, preservation, and conservation of such historic places, buildings, and other property.
 
-1980, No. 16, s. 5
+(2) The Minister may not give a direction to the Trust in relation to heritage matters.
+
+1980 No 16 s 5
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 1 August 2006, by section [18(1)](../2006/33-historic-places-amendment-act-2006.md#DLM374658) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “wahi tapu,” after the word “conserve”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (1)(b) was amended, as from 1 August 2006, by section [18(2)](../2006/33-historic-places-amendment-act-2006.md#DLM374658) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “wahi tapu,” after the word “of”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (1)(d) was amended, as from 1 August 2006, by section [18(3)](../2006/33-historic-places-amendment-act-2006.md#DLM374658) Historic Places Amendment Act 2006 (2006 No 33) by inserting the words “wahi tapu,” after the word “of”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM300689"></a>
 
@@ -773,157 +1154,192 @@ The general functions of the Trust shall be as follows:
 
 There shall continue to be a Board of Trustees called the New Zealand Historic Places Board of Trustees.
 
-1980, No. 16, s. 6(1)
+1980 No 16 s 6(1)
 
 <a id="DLM300690"></a>
 
 #### 41 Board has functions and powers of Trust
 
-Wherever this Act or any other enactment provides for the Trust to carry out any function or power, that function or power shall, unless the context otherwise requires, vest in and be undertaken by the Board.
+<details><summary>Amendment history</summary>
 
-1980, No. 16, s. 6(2)
+- Section 41 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM300692"></a>
 
 #### 42 Membership of Board
 
-The Board shall consist of the following:
+(1) The membership of the Board consists of 9 persons, of whom—
 
-- (a) One person to be appointed as Chairperson by the Minister:
-- (b) Two persons, being Maori and having skills or knowledge appropriate to the functions and powers of the Trust, to be appointed by the Minister after consultation with the Minister of Maori Affairs and such national Maori organisations as the Minister thinks fit:
-- (c) Three persons elected by the Trust’s members in accordance with regulations made under section 113 of this Act:
-- (d) Five persons, having skills, knowledge, or cultural background appropriate to the functions and powers of the Trust, at least one of whom is Maori, to be appointed by the Board members appointed or elected in terms of paragraph (a) or paragraph (b) or paragraph (c) of this section.
+- (a) 3 are elected by the members of the Trust in accordance with regulations made under section [113(a)](#DLM301637); and
+- (b) 6 are appointed by the Minister.
+
+(2) The persons appointed under subsection [(1)(b)](#DLM300692) must have the skills, knowledge, or cultural background appropriate to the functions and powers of the Trust.
+
+(3) At least 3 of the persons appointed under subsection [(1)(b)](#DLM300692) must, in the opinion of the Minister after consultation with the Minister of Maori Affairs, be qualified for appointment, having regard to their knowledge of te ao Maori (Maori worldview) and tikanga Maori (Maori protocol and culture).
+
+(4) One of the persons appointed under subsection [(1)(b)](#DLM300692) must be appointed as Chairperson.
+
+(5) The appointments made under subsections [(1)(b)](#DLM300692) and [(4)](#DLM300692) must be made in accordance with the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (d) was substituted, as from 3 June 1998, by section [2](../1998/49-historic-places-amendment-act-1998.md#DLM426641) Historic Places Amendment Act 1998 (1998 No 49).
+- Paragraph (a) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “by the Minister”.
+- Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 42 was substituted, as from 1 August 2006, by section [19](../2006/33-historic-places-amendment-act-2006.md#DLM374659) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM300697"></a>
 
-#### 43 Term of office of members of Board
+#### 43 Term of office of elected members of Board
 
-(1) Every member of the Board appointed under paragraph (a) or paragraph (b) or paragraph (d) of section 42 of this Act shall hold office for a term of not more than 3 years and may be reappointed.
+(1) *\[Repealed\]*
 
-(2) Every member of the Board elected under section 42(c) of this Act shall hold office for 3 years from the date of election and may be re-elected.
+(2) Every member of the Board elected under section [42(1)(a)](#DLM300692) holds office for 3 years from the date of the certificate declaring the result of the election given in accordance with regulations made under section [113](#DLM301637) and may be re-elected.
 
-(3) Unless a member vacates or is removed from office under section 45 of this Act, he or she shall continue in office until his or her successor comes into office.
+(3) Unless an elected member vacates or is removed from office under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), he or she continues in office until his or her successor comes into office.
 
-1980, No. 16, s. 8
+1980 No 16 s 8
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 43 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the word “elected” before the word “members”.
+- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was substituted, as from 3 June 1998, by section [3](../1998/49-historic-places-amendment-act-1998.md#DLM426642) Historic Places Amendment Act 1998 (1998 No 49).
+- Subsection (2) was amended, as from 1 August 2006, by section [20](../2006/33-historic-places-amendment-act-2006.md#DLM374661) Historic Places Amendment Act 2006 (2006 No 33) by substituting the expression “section 42(1)(a)” for the expression “section 42(c)”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM301103"></a>
 
 #### 44 Deputy Chairperson of Board
 
-(1) At the first meeting of the Board after the commencement of this Act and thereafter at the first meeting of the Board held after the 30th day of June in each year and at the first meeting of the Board held after the occurrence of a vacancy in the office of the Deputy Chairperson, the Board shall elect one of its members to be the Deputy Chairperson.
+<details><summary>Amendment history</summary>
 
-(2) The Deputy Chairperson shall hold office while he or she continues to be a member of the Board until the appointment of his or her successor in accordance with subsection (1) of this section, and may be reappointed.
+- Section 44 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The Deputy Chairperson shall perform all the functions and duties and exercise all the powers of the Chairperson,—
+</details>
 
-- (a) With the consent of the Chairperson, at any time during the temporary absence of the Chairperson:
-- (b) Without that consent, at any time while the Chairperson is temporarily incapacitated or prevented by illness or other cause from performing the functions and duties of his or her office:
-- (c) While there is any vacancy in the office of Chairperson.
-
-1980, No. 16, s. 10
+*\[Repealed\]*
 
 <a id="DLM301105"></a>
 
 #### 45 Resignation or removal from office
 
-(1) Any member of the Board may resign from office at any time by written notice given to,—
+<details><summary>Amendment history</summary>
 
-- (a) In the case of a member appointed by the Minister, the Minister:
-- (b) In the case of any other member, the Trust.
+- Subsection (2) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) Any member may be removed from office at any time by the Minister (in the case of a member appointed by the Minister) or the Trust (in the case of any other member) for disability, bankruptcy, neglect of duty, or misconduct, if proved to the satisfaction of the Minister or the Trust, as the case may be, or a conviction for an offence relating to historic places.
+</details>
 
-1980, No. 16, s. 9(1), (2)
+*\[Repealed\]*
 
 <a id="DLM301108"></a>
 
 #### 46 Leave of absence
 
-(1) The Board may give leave of absence to any member.
+<details><summary>Amendment history</summary>
 
-(2) A member shall be deemed to have vacated his or her office if he or she is absent from 3 consecutive meetings of the Board without its leave.
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 9(3), (4)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301110"></a>
 
 #### 47 Co-opted members
 
-(1) Where leave of absence has been given to any member, the Board may co-opt any person to be a co-opted member of the Board.
+<details><summary>Amendment history</summary>
 
-(2) The term of office of a co-opted member shall cease on the expiry of the leave of absence of the original member or the earlier vacation of or removal from office of that original member.
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 9(5), (6)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301112"></a>
 
 #### 48 Extraordinary vacancies
 
-(1) If any member dies or resigns his or her office or is removed from office, the vacancy thereby occurring shall be deemed to be an extraordinary vacancy.
+<details><summary>Amendment history</summary>
 
-(2) Every extraordinary vacancy shall be filled in the same manner as that of the person whose office has become vacant.
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Every person who fills an extraordinary vacancy shall hold office for the remainder of the term for which his or her predecessor was to hold office.
+</details>
 
-1980, No. 16, s. 9(7), (8), (9)
+*\[Repealed\]*
 
 <a id="DLM301114"></a>
 
 #### 49 Powers of Board not affected by vacancies
 
-The powers of the Board shall not be affected by any vacancy in the membership of the Board.
+<details><summary>Amendment history</summary>
 
-Cf. 1980, No. 16, s. 9(10)
+- Sections 45 to 49 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-### Conduct of Business
+</details>
+
+*\[Repealed\]*
+
+### Conduct of business
 
 <a id="DLM301117"></a>
 
 #### 50 Meetings of Board
 
-(1) The Chairperson shall preside at all meetings of the Board at which he or she is present.
+Clauses [6 to 13](../2004/115-crown-entities-act-2004.md#DLM331139) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply except that, despite clause [13](../2004/115-crown-entities-act-2004.md#DLM331146) of that schedule, a resolution signed or assented to in writing, by members who together form a quorum, is as valid and effectual as if it had been passed at a meeting of the Board duly called and constituted.
 
-(2) In the absence of both the Chairperson and the Deputy Chairperson from any meeting, the members present shall appoint one of their number to be the Chairperson of that meeting.
+<details><summary>Amendment history</summary>
 
-(3) Meetings of the Board shall be held at such times and places as the Board or Chairperson from time to time appoints.
+- Section 50 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(4) Subject to subsection (5) of this section, the Chairperson may at any time call a special meeting of the Board, and the Chairperson shall call a special meeting of the Board whenever requested to do so in writing by 2 members of the Board.
-
-(5) Not less than 5 working days’ notice of every special meeting and of the business to be transacted at that meeting shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at that meeting.
-
-(6) At all meetings of the Board, 6 members shall constitute a quorum.
-
-(7) The decision of the Board on any matter shall be determined by a majority of the valid votes recorded on it.
-
-(8) Notwithstanding subsection (7) of this section, a resolution signed or assented to in writing, by 6 or more members of the Board for the time being in New Zealand, shall have the same effect as a decision under that subsection.
-
-(9) At any meeting of the Board the person for the time being acting as the Chairperson shall have a deliberative vote, and, in the case of an equality of votes, shall also have a casting vote.
-
-(10) Subject to this Act and the rules of the Trust made under section 60 of this Act, the Board may regulate its own procedure.
-
-1980, No. 16, s. 11
+</details>
 
 <a id="DLM301119"></a>
 
-#### 51 Director-General entitled to attend meetings of Board
+#### 51 Chief executive entitled to attend meetings of Board
 
-Notice in writing of every meeting of the Board and of the business proposed to be transacted at that meeting shall be given to the Director-General, and the Director-General or the Director-General’s nominee shall be entitled to attend and speak at any such meeting, but shall not be entitled to vote on any question.
+<details><summary>Amendment history</summary>
+
+- The heading to section 51 was amended by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 by substituting the words “Chief executive” for the expression “Director-General”.
+- Section 51 was amended, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by substituting the words “chief executive” and “chief executive's” for the words “Director-General” and “Director-General's”.
+- Section 51 was repealed, as from 1 August 2006, by section [21](../2006/33-historic-places-amendment-act-2006.md#DLM374662) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301123"></a>
 
 #### 52 Proceedings not affected by certain irregularities
 
-No act or proceeding of the Board or of any person acting as a member of the Board, shall be invalidated by reason of a vacancy in the membership of the Board at the time of the act or proceeding, or because of the subsequent discovery that there was some defect in the appointment of any person so acting, or that he or she was incapable of being a member or had ceased to be a member.
+<details><summary>Amendment history</summary>
 
-1980, No. 16, s. 12
+- Sections 52 and 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-<a id="DLM301142"></a>
+</details>
 
-#### 58 Members of Board not personally liable
+*\[Repealed\]*
 
-No member of the Board or of any committee of the Board shall be personally liable for any default made by the Board or any committee of the Board or by any member of it, in good faith in the course of its operations.
+<a id="DLM301125"></a>
 
-1980, No. 16, s. 13
+#### 53 Members of Board not personally liable
+
+<details><summary>Amendment history</summary>
+
+- Sections 52 and 53 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 ### Powers of Trust
 
@@ -931,28 +1347,28 @@ No member of the Board or of any committee of the Board shall be personally liab
 
 #### 54 Powers of Trust
 
-(1) The Trust shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+(1) *\[Repealed\]*
 
-(2) Without limiting the generality of subsection (1) of this section, the Trust may do all or any of the following:
+(2) The Trust may do all or any of the following:
 
 - (a) Advocate its interests at any public forum or in any statutory planning process:
 - (b) Identify, record, investigate, assess, register, protect, and conserve wahi tapu, wahi tapu areas, historic places, and historic areas, or assist any person or organisation to do any of those things:
 - (c) Acquire, restore, conserve, and manage historic places and historic areas, or assist any person or organisation to acquire, restore, conserve, and manage any such area or place:
 - (d) Assist any person or organisation to acquire, restore, conserve, or manage any wahi tapu or wahi tapu area:
-- (e) Take such measures as it considers necessary to ensure that adequate finance is available to carry out its functions:
+- (e) *\[Repealed\]*
 - (f) Erect suitable signs and notices on historic places and historic areas, subject, in the case of any historic place or historic area not owned by or under the control of the Trust, to the consent of the owner first being obtained:
 - (g) Enter into agreements with local authorities, corporations, societies, individuals, or other controlling bodies for the management, maintenance, and preservation of any historic place or historic area:
-- (h) Acquire by purchase, lease, exchange, bailment, gift, or otherwise any interest in real or personal property:
-- (i) Dispose of any of its property as it thinks fit by sale, lease, exchange, bailment, gift, or otherwise:
+- (h) *\[Repealed\]*
+- (i) *\[Repealed\]*
 - (j) Make accessible to the public, charge fees for admission, lease or let, or use for any suitable purpose, any lands or buildings vested in the Trust or under its control:
 - (k) Promote or supervise the investigation of any historic place or historic area:
-- (l) Appoint Board committees and branch committees, whether composed of members of the Board or not:
-- (m) Make grants for the undertaking of studies or investigations approved by the Trust:
-- (n) Publish in any form any information relating to any function of the Trust:
-- (o) Make grants or advances of money on such terms and conditions as it sees fit (including advances free of interest) to further the functions of the Trust:
-- (p) Expend any money and generally undertake any other powers and actions that are necessary for the exercise of or ancillary to any of its functions:
-- (q) Dispose of in such manner as it thinks fit, as if it were the owner, any building, sign, hoarding, or apparatus erected without its consent in writing on any land vested in it or under its control:
-- (r) Produce, acquire, and market products relating to historic places or historic areas, and enter into arrangements for the production, acquisition, and marketing of such products, or any of those things:
+- (l) appoint and remove Board committees and their members, and establish and disestablish Branch committees:
+- (m) *\[Repealed\]*
+- (n) *\[Repealed\]*
+- (o) *\[Repealed\]*
+- (p) *\[Repealed\]*
+- (q) *\[Repealed\]*
+- (r) *\[Repealed\]*
 - (s) Provide information relating to historic places and historic areas and, where appropriate, wahi tapu and wahi tapu areas:
 - (t) Charge for the provision of services by the Trust under this Act, including (but not limited to)—
   - (i) The processing of applications received by the Trust:
@@ -964,63 +1380,91 @@ No member of the Board or of any committee of the Board shall be personally liab
 
 (4) No interest in land shall be regarded as having been taken or injuriously affected and no compensation shall be payable, by reason only of any provision of this Act.
 
-1980, No. 16, ss. 14, 57
+1980 No 16 ss 14, 57
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “The” for the words “Without limiting the generality of subsection (1) of this section, the”.
+- Subsection (2)(e), (2)(h), and (2)(i) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (2)(l) was substituted, as from 1 August 2006, by section [22](../2006/33-historic-places-amendment-act-2006.md#DLM374663) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (2)(m) to (2)(r) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM301134"></a>
 
-#### 55 Delegation of functions or powers by Board
+#### 55 General rules as to delegation of functions or powers by Board
 
-(1) Subject to subsections (2) and (3) of this section, the Board may from time to time by writing delegate any of its functions or powers to all or any of the following:
+(1) The rules about delegation in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to delegations by the Board.
 
-- (a) The Maori Heritage Council:
-- (b) Any Board committee:
-- (c) Any branch committee of the Trust:
-- (d) The chief executive officer or any other employee of the Trust:
-- (e) Any member of the Board.
+(2) However, the Board must not delegate the power to—
 
-(2) The Board shall not delegate power to do any of the following:
+- (a) execute a heritage covenant under section [6](#DLM300599):
+- (b) declare an archaeological site under section [9(2)](#DLM300605):
+- (c) consent to an authority under section [14](#DLM300610) where the costs of investigation exceed $100,000:
+- (d) confirm registration under section [30](#DLM300649):
+- (e) change or remove a registration under section [37](#DLM300675):
+- (f) acquire real property:
+- (g) dispose of real property:
+- (h) borrow money:
+- (i) adopt any statement of general policy under section [57](#DLM301140):
+- (j) adopt any conservation plan under section [58](#DLM301142).
 
-- (a) Execute a heritage covenant under section 6 of this Act:
-- (b) Declare an archaeological site under section 9(2) of this Act:
-- (c) Consent to an authority under section 14 of this Act where the costs of investigation exceed $100,000:
-- (d) Confirm registration under section 30 of this Act:
-- (e) Change or remove a registration under section 37 of this Act:
-- (f) Acquire real property under paragraph (c) or paragraph (h) of section 54(2) of this Act:
-- (g) Dispose of real property under section 54(2)(i) of this Act:
-- (h) Borrow money under section 76 of this Act:
-- (i) Adopt any statement of general policy under section 57 of this Act:
-- (j) Adopt any conservation plan under section 58 of this Act.
+(3) Also, the Board must not delegate the power to give notice of requirement for a heritage order, or to grant interim registration under section [26](#DLM300641), unless the delegation is one that must be jointly exercised by any 2 of the following persons, namely, the Chairperson, 1 of the members appointed by the Minister, or the chief executive officer.
 
-(3) In the case of the Board’s power—
+<details><summary>Amendment history</summary>
 
-- (a) To give notice of requirement for a heritage order; or
-- (b) To grant interim registration under section 26 of this Act,—
+- Section 55 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-the Board may delegate either or both of those powers to 2 of the following, namely, the Chairperson, Deputy Chairperson, or chief executive officer, but shall not delegate such powers to any other person.
+</details>
 
-(4) Subject to any general or special directions given by the Board, a person or body to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on the person or body directly by this Act and not by delegation.
+<a id="DLM301136"></a>
 
-(5) A person purporting to act pursuant to a delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+#### 55A Additional powers of delegation in respect of Maori Heritage Council and branch committees
 
-(6) Each delegation under this section shall be revocable at will, and no such delegation shall prevent the exercise of any power by the Board.
+(1) The Board may, by writing, delegate any of its functions or powers (except those referred to in section [55(2)](#DLM301134) or [(3)](#DLM301134)) to—
 
-1980, No. 16, s. 19(3), (5)
+- (a) the Maori Heritage Council; or
+- (b) any branch committee of the Trust.
+
+(2) Clause [14(1)(b)](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not limit subsection [(1)](#DLM301136).
+
+(3) Subject to any general or special directions given by the Board, the Council or branch committee may exercise those powers in the same manner and with the same effect as if they had been conferred on the body directly by this Act and not by delegation.
+
+(4) A body to which a power has been delegated under this section may delegate the power only—
+
+- (a) with the prior written consent of the Board; and
+- (b) subject to the same restrictions, and with the same effect, as if the subdelegate were the delegate.
+
+(5) A body purporting to act in accordance with a delegation under this section—
+
+- (a) is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation; and
+- (b) must, if reasonably requested to do so, produce evidence of its authority to act in accordance with the delegation.
+
+(6) A delegation under this section is revocable at will, and does not prevent the exercise of any power by the Trust or the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 55A was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM301138"></a>
 
 #### 56 Delegation of functions or powers by chief executive officer
 
-(1) The chief executive officer of the Trust may from time to time by writing, either generally or particularly, delegate to any employee of the Trust, any of the chief executive officer’s functions and powers under this Act or any other Act, or under any regulations made under this Act, including functions or powers delegated to the chief executive officer under this Act.
+<details><summary>Amendment history</summary>
 
-(2) No delegation under this section shall include the power to delegate under this section.
+- Section 56 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Notwithstanding subsection (1) of this section, the chief executive officer shall not delegate any function or power delegated to the chief executive officer by the Board without the written consent of the Board.
+</details>
 
-(4) The provisions of subsections (4) to (6) of section 55 of this Act shall, with necessary modifications, apply to any delegation under this section.
+*\[Repealed\]*
 
 <a id="DLM301140"></a>
 
-#### 57 General policy for historic places, etc.
+#### 57 General policy for historic places, etc
 
 (1) The Trust—
 
@@ -1042,17 +1486,17 @@ the Board may delegate either or both of those powers to 2 of the following, nam
 
 (4) The Trust shall consider any comments received and shall review the draft statement of general policy before adopting the policy.
 
-(5) The provisions of subsections (3) and (4) of this section shall apply to every amendment of any statement of general policy, except where the Trust resolves on reasonable grounds that those provisions need not be followed.
+(5) The provisions of subsections [(3)](#DLM301140) and [(4)](#DLM301140) of this section shall apply to every amendment of any statement of general policy, except where the Trust resolves on reasonable grounds that those provisions need not be followed.
 
 (6) The Trust shall not act in any manner inconsistent with any statement of general policy.
 
 (7) Every current statement of general policy adopted in accordance with this section shall be available for public inspection free of charge during usual business hours at the principal office of the Trust in Wellington and at regional offices of the Trust.
 
-(8) For the purposes of this section and section 58 of this Act, “historic place” includes any chattel or object or class of chattel or objects entered in the Register in respect of that place.
+(8) For the purposes of this section and section [58](#DLM301142) of this Act, **historic place** includes any chattel or object or class of chattel or objects entered in the Register in respect of that place.
 
-1980, No. 66, s. 44
+[1980 No 66](../1980/66-national-parks-act-1980.md#DLM36962) s [44](../1980/66-national-parks-act-1980.md#DLM37993)
 
-<a id="LMS1206401"></a>
+<a id="DLM301142"></a>
 
 #### 58 Conservation plans
 
@@ -1066,7 +1510,7 @@ the Board may delegate either or both of those powers to 2 of the following, nam
 
 (3) The Trust shall consider any comments received and shall review the draft conservation plan before adopting that plan.
 
-(4) The Trust may from time to time amend or review any conservation plan adopted by it, and the provisions of subsections (2) and (3) of this section shall apply to every such amendment or review of a conservation plan, except (in the case of an amendment) where the Trust resolves on reasonable grounds that those provisions need not be followed.
+(4) The Trust may from time to time amend or review any conservation plan adopted by it, and the provisions of subsections [(2)](#DLM301142) and [(3)](#DLM301142) of this section shall apply to every such amendment or review of a conservation plan, except (in the case of an amendment) where the Trust resolves on reasonable grounds that those provisions need not be followed.
 
 (5) The Trust shall not act in any manner inconsistent with any conservation plan.
 
@@ -1076,32 +1520,41 @@ the Board may delegate either or both of those powers to 2 of the following, nam
 
 #### 59 Contracts of Trust
 
-(1) Any contract which, if made between private persons, must be by deed shall, when made by the Trust, be in writing under the common seal of the Trust.
+<details><summary>Amendment history</summary>
 
-(2) Any contract which, if made between private persons, must be in writing signed by the parties to be charged therewith shall, when made by the Trust, be either in writing under the seal of the Trust or in writing signed by any person acting on behalf of and under the express or implied authority of the Trust.
+- Section 59 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The common seal of the Trust shall not be affixed to any document except pursuant to a resolution of the Board, and the execution of any document so sealed shall be attested by 2 members of the Board.
+</details>
 
-(4) No contract made by or on behalf of the Trust shall be invalid only by reason that it was not made in the manner provided by this section, if it was made pursuant to a resolution of the Board or to give effect to a resolution of the Board.
-
-1980, No. 16, s. 16
+*\[Repealed\]*
 
 <a id="DLM301145"></a>
 
 #### 60 Rules of Trust
 
-(1) The Board may, by resolution, make rules that are not inconsistent with this Act for all or any of the following purposes:
+(1) The Board may, by resolution, make rules that are not inconsistent with this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) for all or any of the following purposes:
 
 - (a) Regulating the proceedings of the Board and the conduct of its meetings:
 - (b) Providing for the custody of the property of the Trust and the custody and use of the common seal of the Trust:
 - (c) Providing for members, prescribing different classes of members and the subscriptions (if any) payable by members of different classes, and prescribing the manner of keeping a register of members:
-- (d) Providing for the establishment, functions, and powers of local branches for the furthering of the work of the Trust; and prescribing such other matters as may be necessary for the efficient functioning of the local branches:
-- (e) Providing for the appointment and removal of members of Board committees and branch committees:
+- (d) Providing for the establishment, disestablishment, functions, and powers of local branches for the furthering of the work of the Trust; and prescribing such other matters as may be necessary for the efficient functioning of the local branches:
+- (e) Providing for the appointment and removal of members of Board committees:
+- (ea) providing for the election and removal of members of branch committees:
 - (f) Such other purposes as may be deemed necessary or expedient for duly carrying out the work of the Trust.
 
-(2) Notice of every resolution proposed to be submitted to any meeting for the making, amendment, or revocation of any such rules as aforesaid shall be given to every member of the Board for the time being in New Zealand not less than 10 working days before the day fixed for the meeting.
+(2) *\[Repealed\]*
 
-1980, No. 16, s. 17
+1980 No 16 s 17
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “or the Crown Entities Act 2004” after the words “this Act”.
+- Subsection (1)(d) was amended, as from 1 August 2006, by section [23(1)](../2006/33-historic-places-amendment-act-2006.md#DLM374664) Historic Places Amendment Act 2006 (2006 No 33) by inserting the expression “disestablishment,” after the expression “establishment,”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (1)(e) was amended, as from 1 August 2006, by section [23(2)](../2006/33-historic-places-amendment-act-2006.md#DLM374664) Historic Places Amendment Act 2006 (2006 No 33) by omitting the words “and branch committees”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (1)(ea) was inserted, as from 1 August 2006, by section [23(3)](../2006/33-historic-places-amendment-act-2006.md#DLM374664) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+- Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 ### Bylaws
 
@@ -1116,13 +1569,13 @@ The Trust may, in respect of any land or historic place vested in the Trust or u
 - (c) Prohibiting or controlling the taking of any animal or vehicle upon such land, and prescribing rules to be observed by any person taking any animal or vehicle upon such land:
 - (d) Providing generally for control of the use, management, and better preservation of such land or historic place, and of any erection or thing thereon or therein.
 
-1980, No. 16, s. 20
+1980 No 16 s 20
 
 <a id="DLM301153"></a>
 
 #### 62 Procedure for making bylaws
 
-(1) Bylaws shall be made only by resolution of the Board and shall nave the seal of the Trust duly affixed thereto, and shall be signed by 2 members of the Board.
+(1) Bylaws shall be made only by resolution of the Board and shall have the seal of the Trust duly affixed thereto, and shall be signed by 2 members of the Board.
 
 (2) A notice stating the object or purport of the proposed bylaws shall be published in some newspaper circulating in the district in which the land or historic place is situated once in each of the 2 weeks immediately preceding the day on which the bylaws are made.
 
@@ -1132,7 +1585,7 @@ The Trust may, in respect of any land or historic place vested in the Trust or u
 
 (5) The Trust shall advise relevant local authorities of every bylaw and every amendment to any bylaw made by the Board.
 
-1980, No. 16, s. 21
+1980 No 16 s 21
 
 <a id="DLM301154"></a>
 
@@ -1140,7 +1593,7 @@ The Trust may, in respect of any land or historic place vested in the Trust or u
 
 The production of any document purporting to contain a printed copy of any bylaw made under the authority of this Act and authenticated by the common seal of the Trust shall, until the contrary is proved, be sufficient evidence of the existence and provisions of the bylaw.
 
-1980, No. 16, s. 22
+1980 No 16 s 22
 
 <a id="DLM301155"></a>
 
@@ -1148,7 +1601,7 @@ The production of any document purporting to contain a printed copy of any bylaw
 
 The Trust shall cause printed copies of all bylaws to be kept at an office of the Trust, and to be available for sale to members of the public at a reasonable price.
 
-1980, No. 16, s. 23
+1980 No 16 s 23
 
 <a id="DLM301156"></a>
 
@@ -1156,7 +1609,7 @@ The Trust shall cause printed copies of all bylaws to be kept at an office of th
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who acts in contravention of or fails to comply with any bylaw under this Act.
 
-1980, No. 16, s. 24
+1980 No 16 s 24
 
 ### Employees
 
@@ -1164,210 +1617,232 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 66 Appointment of chief executive officer
 
-(1) The Trust may from time to time appoint a chief executive officer.
+<details><summary>Amendment history</summary>
 
-(2) The conditions of employment of the chief executive officer shall be determined from time to time by the Trust.
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The Trust shall not, in determining terms and conditions under subsection (2) of this section, agree to any conditions of employment for a chief executive officer of the Trust without—
+</details>
 
-- (a) Consulting the State Services Commissioner; and
-- (b) Having regard to all recommendations the Commissioner makes to the Trust about them within a reasonable time of being consulted.
+*\[Repealed\]*
 
 <a id="DLM301160"></a>
 
 #### 67 Appointment of other employees
 
-(1) The chief executive officer may appoint such employees, including employees on secondment from other organisations, as he or she thinks necessary for the efficient performance of the Trust’s functions, and, subject to subsections (3) and (4) of this section, may negotiate the terms and conditions of employment of such employees.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the terms and conditions of employment, the chief executive officer may at any time terminate or suspend the employment of any of the Trust’s employees.
+- Subsections (3) and (4) were substituted, as from 2 October 2000, by section [240](../2000/24-employment-relations-act-2000.md#DLM61487) Employment Relations Act 2000 (2000 No 24).
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Before entering into any collective employment contract under the Employment Contracts Act 1991, the Trust shall consult with the State Services Commissioner about the conditions of employment to be included in the collective employment contract.
+</details>
 
-(4) Where there is no collective employment contract, the Trust shall consult with the State Services Commissioner from time to time about the conditions of employment applying generally to the employees of the Trust.
+*\[Repealed\]*
 
 <a id="DLM301163"></a>
 
 #### 68 Personal liability
 
-Neither the chief executive officer nor any other employee of the Trust shall be personally liable for any liability of the Trust, or for any act done or omitted by the Trust or by the chief executive officer or any other employee of the Trust in good faith in pursuance or intended pursuance of the functions or powers of the Trust or the chief executive officer.
+<details><summary>Amendment history</summary>
+
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301165"></a>
 
 #### 69 Personnel policy
 
-The Trust shall operate a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+<details><summary>Amendment history</summary>
 
-- (a) Good and safe working conditions; and
-- (b) The impartial selection of suitably qualified people for appointment; and
-- (c) Recognition of—
-  - (i) The aims and aspirations of Maori; and
-  - (ii) The employment requirements of Maori; and
-  - (iii) The need for greater involvement of Maori as employees of the Trust; and
-- (d) Opportunities for the enhancement of the abilities of individual employees; and
-- (e) Recognition of the aims and aspirations, and the cultural differences, of ethnic and minority groups; and
-- (f) Recognition of the employment requirements of women; and
-- (g) Recognition of the employment requirements of people with disabilities.
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301167"></a>
 
 #### 70 Equal employment opportunities programme
 
-(1) In each financial year, the Trust shall—
+<details><summary>Amendment history</summary>
 
-- (a) Develop and publish an equal employment opportunities programme for the Trust; and
-- (b) Ensure that the programme is complied with.
+- Sections 66 to 70 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) For the purposes of this section, an equal employment opportunities programme is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers, that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any people or group of people.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301169"></a>
 
 #### 71 Transitional provisions relating to employees
 
-(1) Notwithstanding any other provision of this Act or any provision of the State Sector Act 1988,—
+(1) Notwithstanding any other provision of this Act or any provision of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md),—
 
 - (a) Every employee of the Department of Conservation who was, immediately before the commencement of this Act, employed wholly on servicing the functions of the Trust, is hereby deemed to be an employee of the Trust (in this section referred to as a transferred employee); and
-- (b) The terms and conditions of employment of every transferred employee shall, until varied or until a new contract of employment is entered into, be based on the employment contract that applied to that person immediately before the commencement of this Act in respect of that person’s employment with the Department of Conservation.
+- (b) The terms and conditions of employment of every transferred employee shall, until varied or until a new contract of employment is entered into, be based on the employment contract that applied to that person immediately before the commencement of this Act in respect of that person's employment with the Department of Conservation.
 
 (2) For the purposes of every enactment, law, award, determination, contract, and agreement at any time relating to the employment of a transferred employee,—
 
-- (a) The contract of employment that applied immediately before the commencement of this Act in respect of that person’s employment with the Department of Conservation shall be deemed not to have been broken by that person having so become a person employed by the Trust; and
+- (a) The contract of employment that applied immediately before the commencement of this Act in respect of that person's employment with the Department of Conservation shall be deemed not to have been broken by that person having so become a person employed by the Trust; and
 - (b) Any period recognised by the Department as continuous service with the Department shall be deemed to have been a period of continuous service with the Trust.
 
 (3) No transferred employee of the Trust shall be entitled to any payment, benefit, or compensation by reason only of that person having ceased to be a person employed with the Department.
 
-(4) Nothing in subsection (1)(b) of this section applies to any transferred employee who receives a subsequent appointment within the Trust.
+(4) Nothing in subsection [(1)(b)](#DLM301169) of this section applies to any transferred employee who receives a subsequent appointment within the Trust.
 
 <a id="DLM301170"></a>
 
 #### 72 Contributors to Government Superannuation Fund
 
-(1) Any person who, immediately before becoming an officer or employee of the Trust, is an appointee under the State Sector Act 1988 and a contributor to the Government Superannuation Fund under the Government Superannuation Fund Act 1956 shall, on becoming an officer or employee of the Trust, be deemed for the purposes of the Government Superannuation Fund Act 1956 to be employed in the Government service so long as that person continues in the service of the Trust; and the Government Superannuation Fund Act 1956 shall apply to that person in all respects as if the service with the Trust were Government service.
+(1) Any person who, immediately before becoming an officer or employee of the Trust, is an appointee under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and a contributor to the Government Superannuation Fund under the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall, on becoming an officer or employee of the Trust, be deemed for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) to be employed in the Government service so long as that person continues in the service of the Trust; and the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall apply to that person in all respects as if the service with the Trust were Government service.
 
-(2) Subject to the Government Superannuation Fund Act 1956, nothing in subsection (1) of this section shall entitle any such transferred employee to become a contributor to the Government Superannuation Fund after that person has once ceased to become a contributor.
+(2) Subject to the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), nothing in subsection [(1)](#DLM301170) of this section shall entitle any such transferred employee to become a contributor to the Government Superannuation Fund after that person has once ceased to become a contributor.
 
-(3) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subsection (1) of this section, to a person who is in the service of the Trust and who is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to that person, means the Trust.
+(3) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subsection [(1)](#DLM301170) of this section, to a person who is in the service of the Trust and who is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to that person, means the Trust.
 
 (4) The Trust may, for the purpose of providing superannuation or retirement allowances for its officers and employees, subsidise out of its funds any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or any other employer-subsidised scheme approved by the Minister of Finance.
 
-### Financial Provisions
+### Financial provisions
 
 <a id="DLM301173"></a>
 
 #### 73 Funds of Trust
 
-The funds of the Trust shall consist of the following:
+<details><summary>Amendment history</summary>
 
-- (a) All money received by the Trust out of money appropriated by Parliament for the purpose:
-- (b) All money lawfully contributed or donated or bequeathed to the Trust or otherwise lawfully payable to the Trust:
-- (c) All money received by the Trust by way of fees, rent, or otherwise in respect of any real or personal property vested in or controlled by the Trust:
-- (d) All money received by the Trust in respect of the provision of services by the Trust or in respect of the exercise of any of the functions or powers of the Trust:
-- (e) All money received by the Trust from the sale or other disposal of any real or personal property of the Trust:
-- (f) All accumulations of money belonging to the Trust.
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 25
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301175"></a>
 
 #### 74 Payment to and withdrawal from bank accounts
 
-(1) All money belonging to the Trust shall, within 5 working days after the receipt thereof by the proper officer of the Trust, be paid into the appropriate account at such bank as the Board from time to time appoints.
+<details><summary>Amendment history</summary>
 
-(2) No money shall be paid out of any bank account of the Trust except with the authority, and in accordance with any general or special directions, of the Board.
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) A bank account of the Trust may be operated only by cheque or other instrument signed by an officer of the Trust authorised by the Board to sign cheques or other instruments drawn on that account.
+</details>
 
-(4) Except as provided in subsection (5) of this section, all cheques and other instruments drawn on a bank account of the Trust shall be countersigned by a member of the Board or other person authorised by the Board.
-
-(5) A counter-signature shall not be required for a cheque drawn on an imprest account of the Board or for a credit card or other debit card transaction, if the amount of the cheque or transaction does not exceed the limit fixed by the Board for the purpose of this subsection.
-
-(6) No bank account of the Trust shall be operated by a promissory note or a bill.
-
-1980, No. 16, s. 26; 1985, No. 22, s. 2
+*\[Repealed\]*
 
 <a id="DLM301177"></a>
 
 #### 75 Unauthorised expenditure
 
-The Trust may, in any financial year, expend out of its funds for purposes not authorised by this or any other enactment any sum or sums not amounting in the whole to more than $10,000.
+<details><summary>Amendment history</summary>
 
-1986, No. 15, s. 27
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301179"></a>
 
 #### 76 Borrowing powers
 
-The Trust may borrow by way of mortgage, debentures, bonds, overdraft, or otherwise, and may mortgage or charge any of its real or personal property, whether present or future, in such manner as it thinks fit.
+<details><summary>Amendment history</summary>
 
-1980, No. 16, s. 28
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301181"></a>
 
 #### 77 Liability for debts of Trust
 
-The Crown shall not be liable to contribute towards the payment of any debts or liabilities of the Trust other than any sum the Crown is liable to contribute under any guarantee or indemnity given by the Minister of Finance under section 59 of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
+
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301183"></a>
 
 #### 78 Investment of funds
 
-(1) Subject to the terms of any trust or endowment, any money held by or on behalf of the Trust and available for investment shall be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
+<details><summary>Amendment history</summary>
 
-(2) Notwithstanding any rule of law or equity to the contrary, the Trust shall not be obliged to convert any property or investment which is the subject of a gift to the Trust and which is not property or an investment in which the Trust may properly invest money pursuant to this section.
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 29; 1988, No. 119, s. 14(1)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301185"></a>
 
 #### 79 Accounts
 
-(1) The Trust shall keep full and correct accounts of all money received and expended by it.
+<details><summary>Amendment history</summary>
 
-(2) Part V of the Public Finance Act 1989 shall apply to the Trust as if it were a Crown entity named in the Fourth and Fifth Schedules to that Act.
+- Sections 73 to 79 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 30
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301187"></a>
 
-#### 80 Exemption from land tax and income tax
+#### 80 Exemption from income tax
 
-The Trust shall be exempt from the payment of land tax and income tax.
+The Trust shall be exempt from the payment of and income tax.
 
-1980, No. 16, s. 31
+1980 No 16 s 31
+
+<details><summary>Amendment history</summary>
+
+- The heading to section 80 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “land tax and”.
+- Section 80 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “land tax and”.
+
+</details>
 
 <a id="DLM301190"></a>
 
 #### 81 Annual report
 
-(1) The Trust shall, as soon as practicable after the end of each financial year, furnish to the Minister a report of the proceedings and operations of the Trust for that financial year, together with a copy of its accounts for that financial year certified by the Audit Office.
+<details><summary>Amendment history</summary>
 
-(2) The annual report shall include a statement of the extent to which the Trust’s equal employment opportunities programme for the year to which the report relates was complied with.
+- Section 81 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 32
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301192"></a>
 
-#### 82 Contributions by territorial authorities, etc.
+#### 82 Contributions by territorial authorities, etc
 
 For the purpose of providing funds for the exercise of the functions of the Trust—
 
 - (a) Any territorial authority or public body of any kind may from time to time out of its general fund or account make such contributions to the Trust as it thinks fit:
 - (b) Any University may from time to time, with the consent of the Minister of Education, make such contributions to the Trust as it thinks fit.
 
-1980, No. 16, s. 33
+1980 No 16 s 33
 
 <a id="DLM301193"></a>
 
 #### 83 Fees and travelling allowances
 
-(1) The Board and any committee of the Board, and the Maori Heritage Council, are hereby declared to be statutory Boards within the meaning of the Fees and Travelling Allowances Act 1951.
+<details><summary>Amendment history</summary>
 
-(2) There may be paid to the members of the Board and committees of the Board, and to members of the Council, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and that Act shall apply accordingly.
+- Section 83 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-1980, No. 16, s. 34
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301195"></a>
 
-## Part IV Maori Heritage Council
+## Part 4 Maori Heritage Council
 
 <a id="DLM301196"></a>
 
@@ -1375,18 +1850,26 @@ For the purpose of providing funds for the exercise of the functions of the Trus
 
 (1) There is hereby established a Council to be called the Maori Heritage Council.
 
-(2) The Council shall consist of the following:
+(2) The membership of the Council consists of—
 
-- (a) Two members of the Board who have been appointed under section 42(b) of this Act; and
-- (b) One member of the Board, being Maori, who has been appointed under section 42(d) of this Act; and
-- (c) One member of the Board who has been either elected by virtue of section 42(c) of this Act and the regulations under the Act or who has been appointed under section 42(d) of this Act; and
-- (d) Four persons, being Maori and having skills, knowledge, or cultural background appropriate to the functions and powers of the Council, to be appointed by the Minister after consultation with the Minister of Maori Affairs and the Board.
+- (a) 3 members of the Board who have been appointed in accordance with section [42(3)](#DLM300692); and
+- (b) 1 member of the Board who has been either appointed or elected under section [42(1)](#DLM300692); and
+- (c) 4 persons who—
+  - (i) are Maori; and
+  - (ii) have the skills, knowledge, or cultural background appropriate to the functions and powers of the Council; and
+  - (iii) are appointed by the Minister after consultation with the Minister of Maori Affairs and the Board.
 
 (3) The Chairperson of the Council shall be a member of the Board and shall be appointed by all members of the Council from among their number.
 
 (4) Members of the Council shall hold office for a term of not more than 3 years and may from time to time be reappointed.
 
-(5) Unless a member of the Council vacates or is removed from his or her office under section 88 of this Act, or (in the case of a member appointed under subsection (2)(a) of this section) who ceases to be a member of the Board, he or she shall continue in office until his or her successor comes into office.
+(5) Unless a member of the Council vacates or is removed from his or her office under section [88](#DLM301601) of this Act, or (in the case of a member appointed under subsection [(2)(a)](#DLM301196) of this section) who ceases to be a member of the Board, he or she shall continue in office until his or her successor comes into office.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 1 August 2006, by section [24](../2006/33-historic-places-amendment-act-2006.md#DLM374665) Historic Places Amendment Act 2006 (2006 No 33). *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM301198"></a>
 
@@ -1398,10 +1881,10 @@ The Maori Heritage Council shall have the following functions:
 - (b) To develop Maori programmes for the identification and conservation of wahi tapu, wahi tapu areas, and historic places and historic areas of Maori interest, and to inform the Board of all activities, needs and developments relating to Maori interests in such areas and places:
 - (c) To assist the Trust to develop and reflect a bicultural view in the exercise of its powers and functions:
 - (d) To develop its own iwi and other consultative and reporting processes and to recommend such processes for adoption by the Board, branches, and staff of the Trust when dealing with matters of Maori interest:
-- (e) To make recommendations to the Trust on applications referred by the Trust under section 14(3) of this Act that relate to archaeological sites of Maori interest:
+- (e) To make recommendations to the Trust on applications referred by the Trust under section [14(3)](#DLM300610) of this Act that relate to archaeological sites of Maori interest:
 - (f) To consider and determine proposals for the registration of wahi tapu and wahi tapu areas:
 - (g) To propose the registration of historic places and historic areas of Maori interest:
-- (h) To make recommendations to the Trust on applications for resource consents referred by the Trust under section 33 of this Act:
+- (h) To make recommendations to the Trust on applications for resource consents referred by the Trust under section [33](#DLM300667) of this Act:
 - (i) To perform such functions as are delegated to the Council by the Board:
 - (j) To perform such other functions as are imposed on the Council by this Act or any other Act:
 - (k) To advocate the interests of the Trust and the Council so far as they relate to matters of Maori heritage at any public or Maori forum.
@@ -1412,12 +1895,12 @@ The Maori Heritage Council shall have the following functions:
 
 (1) The Maori Heritage Council shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
 
-(2) Without limiting the generality of subsection (1) of this section, the Council may—
+(2) Without limiting the generality of subsection [(1)](#DLM301199) of this section, the Council may—
 
 - (a) Appoint committees consisting of such persons, whether or not members of the Council, as the Council considers appropriate:
-- (b) Subject to subsection (3) of this section, delegate any functions of the Council under this Act to the Chairperson, Deputy Chairperson, any committee of the Council, or the chief executive officer of the Trust.
+- (b) Subject to subsection [(3)](#DLM301199) of this section, delegate any functions of the Council under this Act to the Chairperson, Deputy Chairperson, any committee of the Council, or the chief executive officer of the Trust.
 
-(3) In the case of the Council’s power to grant interim registration under section 26(2) of this Act, the Council may delegate the power to 2 of the following, namely, the Chairperson, Deputy Chairperson, or chief executive officer of the Trust, but shall not delegate such power to any other person.
+(3) In the case of the Council's power to grant interim registration under section [26(2)](#DLM300641) of this Act, the Council may delegate the power to 2 of the following, namely, the Chairperson, Deputy Chairperson, or chief executive officer of the Trust, but shall not delegate such power to any other person.
 
 <a id="DLM301600"></a>
 
@@ -1425,7 +1908,7 @@ The Maori Heritage Council shall have the following functions:
 
 (1) At the first meeting of the Council after the commencement of this Act, and thereafter at the first meeting of the Council held after the 30th day of June in each year and at the first meeting of the Council held after the occurrence of a vacancy in the office of the Deputy Chairperson, the Council shall elect one of its members to be the Deputy Chairperson.
 
-(2) The Deputy Chairperson shall hold office while he or she continues to be a member of the Council until the appointment of his or her successor in accordance with subsection (1) of this section, and may be reappointed.
+(2) The Deputy Chairperson shall hold office while he or she continues to be a member of the Council until the appointment of his or her successor in accordance with subsection [(1)](#DLM301600) of this section, and may be reappointed.
 
 (3) The Deputy Chairperson shall perform all the functions and duties and exercise all the powers of the Chairperson,—
 
@@ -1439,7 +1922,13 @@ The Maori Heritage Council shall have the following functions:
 
 (1) Any member of the Council may resign from office at any time by written notice given to the Minister.
 
-(2) Any member may be removed from office at any time by the Minister for disability, bankruptcy, neglect of duty, or misconduct, if proved to the satisfaction of the Minister, or a conviction for an offence relating to historic places.
+(2) Any member may be removed from office at any time by the Minister for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct, if proved to the satisfaction of the Minister, or a conviction for an offence relating to historic places.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
+
+</details>
 
 <a id="DLM301603"></a>
 
@@ -1453,11 +1942,11 @@ The Maori Heritage Council shall have the following functions:
 
 #### 90 Co-opted members
 
-(1) Subject to subsection (2) of this section, where leave of absence has been given to any member, the Council may co-opt a person to be a co-opted member of the Council.
+(1) Subject to subsection [(2)](#DLM301604) of this section, where leave of absence has been given to any member, the Council may co-opt a person to be a co-opted member of the Council.
 
-(2) In the case of a Council member appointed pursuant to section 84(2)(a) of this Act, any co-opted Board member filling such leave of absence shall also become a co-opted member of the Council for the period of such absence.
+(2) In the case of a Council member appointed pursuant to section [84(2)(a)](#DLM301196) of this Act, any co-opted Board member filling such leave of absence shall also become a co-opted member of the Council for the period of such absence.
 
-(3) The term of office of a member co-opted under subsections (1) and (2) of this section shall cease on the expiry of the leave of absence of the original member or the earlier vacation of or removal from office of that original member.
+(3) The term of office of a member co-opted under subsections [(1)](#DLM301604) and [(2)](#DLM301604) of this section shall cease on the expiry of the leave of absence of the original member or the earlier vacation of or removal from office of that original member.
 
 <a id="DLM301605"></a>
 
@@ -1485,25 +1974,31 @@ The powers of the Council shall not be affected by any vacancy in the membership
 
 (3) Meetings of the Council shall be held at such times and places as the Council or its Chairperson from time to time appoints.
 
-(4) Subject to subsection (5) of this section, the Chairperson may at any time call a special meeting of the Council and the Chairperson shall call a special meeting of the Council whenever requested to do so in writing by 2 members of the Council.
+(4) Subject to subsection [(5)](#DLM301607) of this section, the Chairperson may at any time call a special meeting of the Council and the Chairperson shall call a special meeting of the Council whenever requested to do so in writing by 2 members of the Council.
 
-(5) Not less than 5 working days’ notice of every special meeting and of the business to be transacted at that meeting shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at that meeting.
+(5) Not less than 5 working days' notice of every special meeting and of the business to be transacted at that meeting shall be given to each member for the time being in New Zealand, and no business other than that specified in the notice shall be transacted at that meeting.
 
 (6) At all meetings of the Council, 4 members, of whom 2 shall be members of the Board, shall constitute a quorum.
 
 (7) The decision of the Council on any matter shall be determined by a majority of the valid votes recorded on it.
 
-(8) Notwithstanding subsection (7) of this section, a resolution signed or assented to in writing by 4 or more of the members of the Council for the time being in New Zealand, 2 of whom are members of the Board, shall have the same effect as a decision under that subsection.
+(8) Notwithstanding subsection [(7)](#DLM301607) of this section, a resolution signed or assented to in writing by 4 or more of the members of the Council for the time being in New Zealand, 2 of whom are members of the Board, shall have the same effect as a decision under that subsection.
 
 (9) At any meeting of the Council the person for the time being acting as the Chairperson shall have a deliberative vote, and, in the case of an equality of votes, shall also have a casting vote.
 
-(10) Subject to this Act and the rules of the Trust made under section 60 of this Act, the Council may regulate its own procedure.
+(10) Subject to this Act and the rules of the Trust made under section [60](#DLM301145) of this Act, the Council may regulate its own procedure.
 
 <a id="DLM301608"></a>
 
 #### 94 Chairperson of Board entitled to attend meetings of Council
 
-Notice in writing of every meeting of the Council and of the business proposed to be transacted at that meeting shall be given to the Chairperson of the Board, and the Chairperson or, in his or her absence, the Deputy Chairperson of the Board shall be entitled to attend and speak at any such meeting, but shall not be entitled to vote on any question.
+Notice in writing of every meeting of the Council and of the business proposed to be transacted at that meeting shall be given to the Chairperson of the Board, and the Chairperson or, in his or her absence, the Deputy Chairperson of the Board (if any) shall be entitled to attend and speak at any such meeting, but shall not be entitled to vote on any question.
+
+<details><summary>Amendment history</summary>
+
+- Section 94 was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting the words “(if any)” after the words “the Deputy Chairperson of the Board”.
+
+</details>
 
 <a id="DLM301610"></a>
 
@@ -1520,9 +2015,21 @@ No act or proceeding of the Council, or of any person acting as a member of the 
 
 No member of the Council or of any committee of the Council shall be personally liable for any default made by the Council or any committee of the Council, or by any member of it, in good faith in the course of its operations.
 
+<a id="DLM301612"></a>
+
+#### 96A Fees and travelling allowances in respect of Council
+
+The members of the Council are entitled to be paid, out of money appropriated by Parliament for the purpose, remuneration by way of fees or salary, and allowances and expenses, in accordance with the fees framework for members of statutory and other bodies.
+
+<details><summary>Amendment history</summary>
+
+- Section 96A was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
 <a id="DLM301614"></a>
 
-## Part V Offences
+## Part 5 Offences
 
 <a id="DLM301615"></a>
 
@@ -1535,7 +2042,7 @@ No member of the Council or of any committee of the Council shall be personally 
 
 without the authority of the Trust or any person or body authorised by the Trust in that behalf.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction,—
+(2) Every person who commits an offence against subsection [(1)](#DLM301615) of this section is liable on summary conviction,—
 
 - (a) In the case of destruction, to a fine not exceeding $100,000:
 - (b) In the case of damage or modification, to a fine not exceeding $40,000.
@@ -1551,7 +2058,7 @@ without the authority of the Trust or any person or body authorised by the Trust
 
 otherwise than in accordance with the provisions of that heritage covenant.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction,—
+(2) Every person who commits an offence against subsection [(1)](#DLM301616) of this section is liable on summary conviction,—
 
 - (a) In the case of destruction, to a fine not exceeding $100,000:
 - (b) In the case of damage or modification, to a fine not exceeding $40,000.
@@ -1567,7 +2074,7 @@ otherwise than in accordance with the provisions of that heritage covenant.
 
 without the authority of the Trust or any person or body authorised by the Trust in that behalf.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction,—
+(2) Every person who commits an offence against subsection [(1)](#DLM301617) of this section is liable on summary conviction,—
 
 - (a) In the case of destruction, to a fine not exceeding $100,000:
 - (b) In the case of damage or modification, to a fine not exceeding $40,000.
@@ -1576,27 +2083,27 @@ without the authority of the Trust or any person or body authorised by the Trust
 
 #### 100 Offence of breaching conditions of authority
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who contravenes or fails to comply with any condition imposed under section 14(1) or section 15 of this Act.
+Every person commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who contravenes or fails to comply with any condition imposed under section [14(1)](#DLM300610) or section [15](#DLM300613) of this Act.
 
 <a id="DLM301619"></a>
 
-#### 101 Offence of refusing access, etc.
+#### 101 Offence of refusing access, etc
 
 Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,500 who—
 
-- (a) Refuses to let a person authorised by or under section 21 of this Act to have access to an archaeological site or historic place for a purpose referred to in that section; or
+- (a) Refuses to let a person authorised by or under section [21](#DLM300633) of this Act to have access to an archaeological site or historic place for a purpose referred to in that section; or
 - (b) Obstructs any person—
-  - (i) In the carrying out of any investigation under section 13 of this Act; or
-  - (ii) In the carrying out of any investigation pursuant to a condition imposed under section 15(1) of this Act; or
-  - (iii) In the exercise of any power referred to in section 21(3) of this Act.
+  - (i) In the carrying out of any investigation under section [13](#DLM300609) of this Act; or
+  - (ii) In the carrying out of any investigation pursuant to a condition imposed under section [15(1)](#DLM300613) of this Act; or
+  - (iii) In the exercise of any power referred to in section [21(3)](#DLM300633) of this Act.
 
 <a id="DLM301620"></a>
 
 #### 102 Offence of carrying out archaeological investigation in breach of conditions or without written permission
 
-(1) Every person who carries out an archaeological investigation that is subject to any conditions imposed by the Trust under section 18(1) of this Act commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who contravenes, or fails to comply with, any of those conditions.
+(1) Every person who carries out an archaeological investigation that is subject to any conditions imposed by the Trust under section [18(1)](#DLM300616) of this Act commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who contravenes, or fails to comply with, any of those conditions.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who carries out an archaeological investigation without the written permission of the Trust under section 18(1) of this Act.
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $40,000 who carries out an archaeological investigation without the written permission of the Trust under section [18(1)](#DLM300616) of this Act.
 
 <a id="DLM301621"></a>
 
@@ -1604,12 +2111,12 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 (1) Every person commits an offence who—
 
-- (a) Demolishes, damages, modifies, or extends any historic place that has interim registration under section 26 of this Act, or causes any such place to be demolished, damaged, modified, or extended; or
-- (b) Destroys, damages, or modifies any wahi tapu that has interim registration under section 26 of this Act, or causes any such wahi tapu to be destroyed, damaged, or modified,—
+- (a) Demolishes, damages, modifies, or extends any historic place that has interim registration under section [26](#DLM300641) of this Act, or causes any such place to be demolished, damaged, modified, or extended; or
+- (b) Destroys, damages, or modifies any wahi tapu that has interim registration under section [26](#DLM300641) of this Act, or causes any such wahi tapu to be destroyed, damaged, or modified,—
 
 without (in the case of an historic place) the authority of the Trust or any person or body authorised by the Trust for the purpose or (in the case of a wahi tapu) the authority of the Maori Heritage Council or any person or body authorised by the Council for the purpose.
 
-(2) Every person who commits an offence against subsection (1) of this section is liable on summary conviction,—
+(2) Every person who commits an offence against subsection [(1)](#DLM301621) of this section is liable on summary conviction,—
 
 - (a) In the case of demolition or destruction, to a fine not exceeding $100,000:
 - (b) In the case of alteration, extension, damage, or modification, to a fine not exceeding $40,000.
@@ -1628,8 +2135,8 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - (f) Alters, obliterates, defaces, pulls up, removes, or destroys any plaque or sign supplied and erected by the Trust on any land or building, other than any land or building vested in or under the control of the Trust, and where the consent of the owner of the land or building has not first been obtained; or
 - (g) Intentionally takes or removes, or causes to be taken or removed, from any land or building vested in or under the control of the Trust, any property or thing vested in or under the control of the Trust; or
 - (h) Receives any property or thing vested in or under the control of the Trust knowing the same to have been removed unlawfully from any land or building vested in or under the control of the Trust; or
-- (i) Fails to comply with an order made under section 105 of this Act; or
-- (j) Fails to carry out pest and weed control, to maintain land in a clean and safe condition, or to take any necessary protective measures, as required by section 105(2)(c) of this Act.
+- (i) Fails to comply with an order made under section [105](#DLM301623) of this Act; or
+- (j) Fails to carry out pest and weed control, to maintain land in a clean and safe condition, or to take any necessary protective measures, as required by section [105(2)(c)](#DLM301623) of this Act.
 
 <a id="DLM301623"></a>
 
@@ -1641,7 +2148,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 - (b) A heritage order issued by the Trust; or
 - (c) Interim registration under this Act—
 
-is convicted of an offence against section 338(1)(a) of the Resource Management Act 1991 (being an offence in respect of section 9(2) of that Act) or against section 103 of this Act, being an offence in respect of that land or place, then, in addition to any penalty it may impose under those sections, a Court may make an order suspending for such period not exceeding 5 years as the Court thinks fit—
+is convicted of an offence against section [338(1)(a)](../1991/69-resource-management-act-1991.md#DLM239038) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (being an offence in respect of section [9(2)](../1991/69-resource-management-act-1991.md#DLM231918) of that Act) or against section [103](#DLM301621) of this Act, being an offence in respect of that land or place, then, in addition to any penalty it may impose under those sections, a Court may make an order suspending for such period not exceeding 5 years as the Court thinks fit—
 
 - (d) The exercise of any rights under a resource consent granted to that person in respect of that land; or
 - (e) The carrying out of any activity the person is permitted to carry out under a district plan; or
@@ -1660,7 +2167,7 @@ is convicted of an offence against section 338(1)(a) of the Resource Management 
 
 (3) Nothing in this section prevents an owner or occupier of any land subject to a Court order under this section agreeing with the local territorial authority to develop a public amenity on that land in accordance with the heritage order (if any) applying to the land.
 
-(4) Before a local territorial authority enters into an agreement under subsection (3) of this section, it shall consult the Trust.
+(4) Before a local territorial authority enters into an agreement under subsection [(3)](#DLM301623) of this section, it shall consult the Trust.
 
 (5) For the purposes of this section, a right exercisable under a resource consent includes (but is not limited to) the right to carry out all or any of the following:
 
@@ -1668,34 +2175,40 @@ is convicted of an offence against section 338(1)(a) of the Resource Management 
   - (i) The construction of any new building, structure, or other fixture; and
   - (ii) Any alteration or extension to any existing building, structure, or other fixture on that land:
 - (b) Any subdivision of the land:
-- (c) Any use of the land that is permissible under section 9 of the Resource Management Act 1991.
+- (c) Any use of the land that is permissible under section [9](../1991/69-resource-management-act-1991.md#DLM231918) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM301624"></a>
 
 #### 106 Strict liability and defences
 
-(1) In any prosecution for an offence against section 99 or section 100 or section 103 of this Act, it is not necessary to prove that the defendant intended to commit the offence.
+(1) In any prosecution for an offence against section [99](#DLM301617) or section [100](#DLM301618) or section [103](#DLM301621) of this Act, it is not necessary to prove that the defendant intended to commit the offence.
 
-(2) Subject to subsection (3) of this section, it is a defence to a prosecution of the kind referred to in subsection (1) of this section if the defendant proves—
+(2) Subject to subsection [(3)](#DLM301624) of this section, it is a defence to a prosecution of the kind referred to in subsection [(1)](#DLM301624) of this section if the defendant proves—
 
 - (a) That—
   - (i) The action or event was necessary for the purposes of saving or protecting life or preventing serious damage to property or any historic place or wahi tapu; and
   - (ii) The conduct of the defendant was reasonable in the circumstances; and
   - (iii) The effects of the action or event were adequately mitigated or remedied by the defendant after it occurred; or
-- (b) That the action or event to which the prosecution relates was due to an event beyond the control of the defendant, including natural disaster, mechanical failure, or sabotage, and in each case either—
+- (b) That the action or event to which the prosecution relates was due to an event beyond the control of the defendant, including natural disaster, mechanical failure, or sabotage, and in each case—
   - (i) The action or event could not reasonably have been foreseen or been provided against by the defendant; and
   - (ii) The effects of the action or event were adequately mitigated or remedied by the defendant after it occurred.
 
-(3) Except with the leave of the Court, subsection (2) of this section does not apply unless, within 7 days after the service of the summons or within such further time as the Court may allow, the defendant delivers to the prosecutor a written notice—
+(3) Except with the leave of the Court, subsection [(2)](#DLM301624) of this section does not apply unless, within 7 days after the service of the summons or within such further time as the Court may allow, the defendant delivers to the prosecutor a written notice—
 
-- (a) Stating that he or she intends to rely on subsection (2) of this section; and
+- (a) Stating that he or she intends to rely on subsection [(2)](#DLM301624) of this section; and
 - (b) Specifying the facts that support his or her reliance on that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 1 August 2006, by section [25](../2006/33-historic-places-amendment-act-2006.md#DLM374666) Historic Places Amendment Act 2006 (2006 No 33) by omitting the word “either”. *See* section [26](../2006/33-historic-places-amendment-act-2006.md#DLM374668) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM301626"></a>
 
 #### 107 Offender to give name and address
 
-(1) Where any person is found offending against this Act, it shall be lawful for any officer or employee of the Trust or any person authorised in writing in that behalf by the Trust or any employee of the Department of Conservation authorised in writing in that behalf by the Director-General or any constable to require the offender forthwith to desist from the offence and also to give his or her name and address.
+(1) Where any person is found offending against this Act, it shall be lawful for any officer or employee of the Trust or any person authorised in writing in that behalf by the Trust or any employee of the department for the time being responsible for the administration of this Act authorised in writing in that behalf by the chief executive or any constable to require the offender forthwith to desist from the offence and also to give his or her name and address.
 
 (2) If the offender, after being so required, fails to give his or her name or address, or gives a false name or address, or wilfully continues the offence, he or she commits a further offence against this Act.
 
@@ -1703,44 +2216,63 @@ is convicted of an offence against section 338(1)(a) of the Resource Management 
 
 (4) The Trust may apply to the Court for a writ of injunction to restrain any person from breach of any duty or obligation imposed upon him or her by this Act, if he or she has threatened or already commenced to commit the breach or the Trust has reasonable cause to believe that such a breach is likely to occur.
 
-1980, No. 16, s. 55
+1980 No 16 s 55
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by substituting the words “department for the time being responsible for the administration of this Act” and “chief executive” for the words “Department of Conservation” and “Director-General” respectively.
+
+</details>
 
 <a id="DLM301628"></a>
 
 #### 108 Time within which information may be laid
 
-Notwithstanding anything in the Summary Proceedings Act 1957, any information in respect of any offence against this Act may be laid at any time within 12 months from the time the offence was committed.
+Notwithstanding anything in the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information in respect of any offence against this Act may be laid at any time within 12 months from the time the offence was committed.
 
-1980, No. 16, s. 56
+1980 No 16 s 56
 
 <a id="DLM301629"></a>
 
-## Part VI Miscellaneous Provisions
+## Part 6 Miscellaneous provisions
 
 <a id="DLM301630"></a>
 
 #### 109 Members and employees not in service of the Crown
 
-No person, by reason only that he or she is a member of the Board or a member of a committee of the Board, or an officer or employee of the Board, shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+<details><summary>Amendment history</summary>
 
-1980, No. 16, s. 58
+- Section 109 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301632"></a>
 
 #### 110 Local authorities may transfer land to Trust
 
-Notwithstanding anything in any enactment, any local authority (within the meaning of Part VI of the Local Authorities Loans Act 1956) may, without further authority than this section, convey or transfer any land (not being a public reserve within the meaning of the Reserves Act 1977) to the Trust and the Trust may accept such land to be held for the purposes of this Act.
+Notwithstanding anything in any enactment, any local authority (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)) may, without further authority than this section, convey or transfer any land (not being a public reserve within the meaning of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)) to the Trust and the Trust may accept such land to be held for the purposes of this Act.
 
-1980, No. 16, s. 59
+1980 No 16 s 59
+
+<details><summary>Amendment history</summary>
+
+- Section 110 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “the Local Government Act 2002” for the words “Part 6 of the Local Authorities Loans Act 1956”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+
+</details>
 
 <a id="DLM301634"></a>
 
 #### 111 Notification to territorial authorities for land information memorandum and project information memorandum purposes
 
-The Trust may, in its discretion, notify any territorial authority of the particulars of any registered historic place and any registered historic area in that territorial authority’s district with sufficient detail to enable those particulars to be included in—
+<details><summary>Amendment history</summary>
 
-- (a) Any land information memorandum issued by the territorial authority under section 44a of the Local Government Official Information and Meetings Act 1987; and
-- (b) Any project information memorandum issued by the territorial authority under the Building Act 1991.
+- Section 111 was repealed, as from 3 June 1998, by section [4](../1998/49-historic-places-amendment-act-1998.md#DLM426643) Historic Places Amendment Act 1998 (1998 No 49).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM301636"></a>
 
@@ -1752,15 +2284,15 @@ The Trust may, in its discretion, notify any territorial authority of the partic
 - (b) By delivering it at the usual or last known place of residence or business of the person, including by facsimile; or
 - (c) By sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person.
 
-(2) Where a notice or other document is to be served on a body (whether incorporated or not) for the purposes of this Act, service on an officer of the body in accordance with subsection (1) of this section shall be deemed to be service on the body.
+(2) Where a notice or other document is to be served on a body (whether incorporated or not) for the purposes of this Act, service on an officer of the body in accordance with subsection [(1)](#DLM301636) of this section shall be deemed to be service on the body.
 
-(3) Where a notice or other document is to be served on a partnership for the purposes of this Act, service on any one of the partners in accordance with subsections (1) and (2) of this section shall be deemed to be service on the partnership.
+(3) Where a notice or other document is to be served on a partnership for the purposes of this Act, service on any one of the partners in accordance with subsections [(1)](#DLM301636) and [(2)](#DLM301636) of this section shall be deemed to be service on the partnership.
 
-(4) Where a notice or other document is sent by post to a person in accordance with subsection (1)(c) of this section, it shall be deemed to be received by the person at the time at which the letter would have been delivered in the ordinary course of the post.
+(4) Where a notice or other document is sent by post to a person in accordance with subsection [(1)(c)](#DLM301636) of this section, it shall be deemed to be received by the person at the time at which the letter would have been delivered in the ordinary course of the post.
 
-<a id="DLM301645"></a>
+<a id="DLM301637"></a>
 
-#### 118 Regulations
+#### 113 Regulations
 
 The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -1769,15 +2301,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (c) Prescribing the form or content of applications, notices, or any other documentation or information as may be required under this Act and the manner in which such documentation is to be provided:
 - (d) Providing for such other matters as may be contemplated by or necessary for giving full effect to this Act and its due administration.
 
-1980, No. 16, s. 60
+1980 No 16 s 60
 
-### Transitional Provisions and Consequential Amendments
+### Transitional provisions and consequential amendments
 
 <a id="DLM301639"></a>
 
 #### 114 Registration or classification under former Act
 
-(1) All buildings classified under paragraph (a) or paragraph (b) of section 35(1) of the Historic Places Act 1980, and all places recorded under section 51 of that Act, shall, notwithstanding subsection (8) of this section, be deemed to have final registration in Category I of the Register.
+(1) All buildings classified under paragraph (a) or paragraph (b) of section 35(1) of the Historic Places Act 1980, and all places recorded under section 51 of that Act, shall, notwithstanding subsection [(8)](#DLM301639) of this section, be deemed to have final registration in Category I of the Register.
 
 (2) Where a proposal for classification made under section 35 or section 49 of the Historic Places Act 1980, or an application made under section 50(1) of that Act, has not been finally dealt with before the commencement of this Act, those proposals or applications shall be dealt with and completed after that date in accordance with the provisions of that Act as if this Act had not been enacted.
 
@@ -1790,7 +2322,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (5) In respect of traditional sites declared under section 50(1) of the Historic Places Act 1980, the following provisions shall apply:
 
-- (a) Notwithstanding paragraph (b) of this subsection, traditional sites will be deemed to have final registration as wahi tapu:
+- (a) Notwithstanding paragraph [(b)](#DLM301639) of this subsection, traditional sites will be deemed to have final registration as wahi tapu:
 - (b) Within 12 months of the date of enactment of this Act, the Maori Heritage Council shall reassess every such site on an individual basis, and shall enter it in the part of the Register relating to—
   - (i) Historic places; or
   - (ii) Historic areas; or
@@ -1800,9 +2332,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 (6) Within 12 months after the commencement of this Act, the Trust shall notify each owner concerned of—
 
 - (a) The provisions of this section that affect the owner; and
-- (b) The relevant provisions of Part II of this Act.
+- (b) The relevant provisions of Part [2](#DLM300634) of this Act.
 
-(7) Where the Trust fails to notify an owner in accordance with subsection (4) of this section, the registration conferred by this section shall be deemed to have been removed under section 31(6) or section 32(6) of this Act.
+(7) Where the Trust fails to notify an owner in accordance with subsection [(4)](#DLM301639) of this section, the registration conferred by this section shall be deemed to have been removed under section [31(6)](#DLM300651) or section [32(6)](#DLM300655) of this Act.
 
 (8) Every notification to a District Land Registrar made under section 51 of the Historic Places Act 1980 shall be deemed to lapse at the date of commencement of this Act; and the Trust shall, within 3 months after that date, notify the owner of the land or building concerned and the District Land Registrar of the district concerned accordingly; and the District Land Registrar shall thereupon cancel the notification on every relevant certificate of title.
 
@@ -1810,7 +2342,18 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 115 Savings
 
-Notwithstanding the repeal of the Historic Places Act 1980 by section 118(1) of this Act, all rules made by the Board under section 17 of that Act (other than rules relating to the election of members of the Board) shall continue to have effect as if that section had not been repealed, and may be amended or revoked under section 60 of this Act.
+(1) Notwithstanding the repeal of the Historic Places Act 1980 by section [118(1)](#DLM301645) of this Act, all rules made by the Board under section 17 of that Act (other than rules relating to the election of members of the Board) shall continue to have effect as if that section had not been repealed, and may be amended or revoked under section [60](#DLM301145) of this Act.
+
+(2) This Act must continue to be interpreted and administered to give effect to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), unless the context otherwise requires, even though this Act is no longer—
+
+- (a) administered by the Department of Conservation; or
+- (b) included in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was inserted, as from 1 October 2000, by section [12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+
+</details>
 
 <a id="DLM301642"></a>
 
@@ -1820,7 +2363,7 @@ Notwithstanding the repeal of the Historic Places Act 1980 by section 118(1) of 
 
 (2) Every right of appeal under section 48(1) of the Historic Places Act 1980 that was exercisable immediately before the date of commencement of this Act, but was not exercised before that date, shall be exercisable as if this Act had not been passed; and every such appeal shall be determined as if this Act had not been passed.
 
-(3) Where an application to which subsection (1) of this section applies is determined in accordance with that subsection, every person who would have had a right of appeal against that determination under section 48 of the Historic Places Act 1980, if the determination had been made immediately before the commencement of this Act, may exercise that right of appeal as if this Act had not been passed; and every such appeal shall be determined as if this Act had not been passed.
+(3) Where an application to which subsection [(1)](#DLM301642) of this section applies is determined in accordance with that subsection, every person who would have had a right of appeal against that determination under section 48 of the Historic Places Act 1980, if the determination had been made immediately before the commencement of this Act, may exercise that right of appeal as if this Act had not been passed; and every such appeal shall be determined as if this Act had not been passed.
 
 (4) Every appeal lodged under section 48(1) of the Historic Places Act 1980 before the date of commencement of this Act, but not determined before that date, shall be determined as if this Act had not been passed.
 
@@ -1828,61 +2371,59 @@ Notwithstanding the repeal of the Historic Places Act 1980 by section 118(1) of 
 
 #### 117 Transitional Board of Trustees
 
-(1) Notwithstanding anything in this Act, the Board of Trustees holding office as at the date of commencement of this Act shall continue in office as a transitional Board of Trustees under this Act for a period not exceeding 12 months from that date or until the completion of elections held under section 42(c) of this Act, whichever date is sooner.
+<details><summary>Amendment history</summary>
 
-(2) During the period of office of the transitional Board of Trustees under subsection (1) of this section, the quorum for meetings shall be 6 members and any resolution signed or assented to in writing under section 50(8) of this Act shall be deemed to be valid if signed or assented to in writing by 6 members of the Board.
+- Sections 117 and 118 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-<a id="LMS1206402"></a>
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM301645"></a>
 
 #### 118 Repeals and amendments
 
-(1) The enactments specified in the First Schedule to this Act are hereby repealed.
+<details><summary>Amendment history</summary>
 
-(2) The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+- Subsection (3) was amended, as from 23 July 1993, by section 2 Historic Places Amendment Act 1993 (1993 No 81) by inserting the word “second”.
+- Sections 117 and 118 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The reference in Part I of the Eighth Schedule to the Resource Management Act 1991 to section 25e(1) of the Valuation of Land Act 1951 is hereby deemed to be, and always to have been, a reference to section 25f(1) of that Act (as inserted by section 16 of the Valuation of Land Amendment Act 1988).
+</details>
 
-**SCHEDULES**
+*\[Repealed\]*
 
-<a id="LMS1206403"></a>
+<a id="DLM301648"></a>
 
-## FIRST SCHEDULE Enactments Repealed
+## Schedule 1 Enactments repealed
 
-Section 118(1)
+Section [118(1)](#DLM301645)
 
-1980, No. 16—The Historic Places Act 1980.
+- 1980, No 16—The Historic Places Act 1980.
+- 1982, No 75—The Historic Places Amendment Act 1982.
+- 1985, No 22—The Historic Places Amendment Act 1985.
+- 1988, No 119—The [Trustee Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md): So much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) as relates to the Historic Places Act 1980.
+- 1988, No 156—The [Trade and Industry Act Repeal Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md): So much of Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md) as relates to the Historic Places Act 1980.
+- 1988, No 189—The Historic Places Amendment Act (No 2) 1988.
 
-1982, No. 75—The Historic Places Amendment Act 1982.
+<a id="DLM301649"></a>
 
-1985, No. 22—The Historic Places Amendment Act 1985.
+## Schedule 2 Enactments amended
 
-1988, No. 119—The Trustee Amendment Act 1988: So much of the Second Schedule as relates to the Historic Places Act 1980.
+Section [118(2)](#DLM301645)
 
-1988, No. 156—The Trade and Industry Act Repeal Act 1988: So much of the First Schedule as relates to the Historic Places Act 1980.
+<details><summary>Amendment history</summary>
 
-1988, No. 189—The Historic Places Amendment Act (No. 2) 1988.
+- The item relating to section 25F Valuation of Land Act 1951 was omitted, as from 1 July 1998, by section [53](../1998/69-rating-valuations-act-1998.md#DLM427716) Ratings Valuations Act 1998 (1998 No 69). *See* sections [55 to 63](../1998/69-rating-valuations-act-1998.md#DLM427719) for the savings and transitional provisions.
+- The item relating to the Ombudsmen Act 1975 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- The item relating to section 93 Resource Management Act 1991 was repealed, as from 1 August 2003, by section [96](../2003/23-resource-management-amendment-act-2003.md#DLM196399) Resource Management Amendment Act 2003 (2003 No 23). *See* sections [109 to 113](../2003/23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
 
-<a id="LMS1206405"></a>
-
-## SECOND SCHEDULE Enactments Amended
-
-Section 118(2)
+</details>
 
 | Enactment | Amendment |
 | --- | --- |
-| 1951, No. 19—The Valuation of Land Act 1951 (R.S. Vol. 21, p. 851) | By repealing paragraphs (a) and (aa) of section 25f(1) (as substituted by section 362 of the Resource Management Act 1991), and substituting the following paragraphs:<br>- (“(a) Heritage covenants under the Historic Places Act 1993; or<br>- (“(aa) Heritage orders under the Resource Management Act 1991; or”. |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:<br>“The Maori Heritage Council.” |
-| 1987, No. 65—The Conservation Act 1987 | By omitting from the First Schedule the item relating to the Historic Places Act 1980, and substituting the following item:<br>“The Historic Places Act 1993”. |
-| 1991, No. 69—The Resource Management Act 1991 | By adding to the definition of the term “prohibited activity” the words “; and includes any activity prohibited by section 105(2)(b) of the Historic Places Act 1993”. |
-| By inserting in section 61(2)(a), after subparagraph (ii), the following subparagraph:<br>- (“(iia) Relevant entry in the Historic Places Register; and”. |  |
-| By inserting in section 66(2)(c), after subparagraph (ii), the following subparagraph:<br>- (“(iia) Relevant entry in the Historic Places Register; and”. |  |
-| By inserting in section 74(2)(b), after subparagraph (ii), the following subparagraph:<br>- (“(iia) Relevant entry in the Historic Places Register; and”. |  |
-| By repealing paragraph (c) of section 93(1), and substituting the following paragraph:<br>- (“(c) Served on the New Zealand Historic Places Trust if the application—<br>- (i) Relates to land that is subject to a heritage order or a requirement for a heritage order or is otherwise identified in the plan as having heritage value; or<br>- (ii) Affects any historic place, historic area, wahi tapu, or wahi tapu area registered under the Historic Places Act 1998; and”. |  |
-| By repealing so much of Part I of the Eighth Schedule as relates to section 25f(1) of the Valuation of Land Act 1951 and to the Historic Places Act 1980. |  |
-| 1991, No. 150—The Building Act 1991 | By adding to section 30 the following subsection:<br>(“(4) The territorial authority shall advise the Historic Places Trust of any application for a project information memorandum within 5 days of the receipt of the application, where the application affects any registered historic place, historic area, wahi tapu, or wahi tapu area.” |
-| By inserting in subsection (2)(b) and also in subsection (5) of section 31, after the word “classify”, the words “or register”. |  |
-| By adding to section 33 the following subsection:<br>(“(6) The territorial authority shall advise the Historic Places Trust of any application for a building consent within 5 days of the receipt of the application, where—<br>- (“(a) The application affects any registered historic place, historic area, wahi tapu, or wahi tapu area; and<br>- (“(b) The applicant has not previously applied to the territorial authority for a project information memorandum that conforms with the application for the building consent.” |  |
-| By repealing so much of the Fourth Schedule as relates to the Historic Places Act 1980. |  |
-| 1992, No. 142—The Public Finance Amendment Act 1992 | By repealing so much of the Second Schedule as relates to the Historic Places Act 1980. |
-
-This Act is administered in the Department of Conservation.
+|  |  |
+| 1975, No 9—The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (RS Vol 21, p 657) |  |
+| 1987, No 65—The [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) | By omitting from Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) the item relating to the [Historic Places Act 1980](../1987/65-conservation-act-1987.md#DLM103609), and substituting the following item:<br>The Historic Places Act 1993<br>. |
+| 1991, No 69—The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) | By adding to the definition of the term “prohibited activity” the words “; and includes any activity prohibited by section 105(2)(b) of the Historic Places Act 1993”.<br>By inserting in section [61(2)(a)](../1991/69-resource-management-act-1991.md#DLM233389), after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM233389), the following subparagraph:<br>- (iia) Relevant entry in the Historic Places Places Register; and<br>.<br>By inserting in section [66(2)(c)](../1991/69-resource-management-act-1991.md#DLM233620), after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM233620), the following subparagraph:<br>- (iia) Relevant entry in the Historic Places Register; and<br>.<br>By inserting in section [74(2)(b)](../1991/69-resource-management-act-1991.md#DLM233671), after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM233671), the following subparagraph:<br>- (iia) Relevant entry in the Historic Places Register; and<br>.<br>By repealing so much of Part [1](../1991/69-resource-management-act-1991.md#DLM242025) of Schedule 8 as relates to section 25F(1) of the Valuation of Land Act 1951 and to the Historic Places Act 1980. |
+| 1991, No 150—The Building Act 1991 | By adding to section 30 the following subsection:<br>(4) The territorial authority shall advise the Historic Places Trust of any application for a project information memorandum within 5 days of the receipt of the application, where the application affects any registered historic place, historic area, wahi tapu, or wahi tapu area.<br>By inserting in subsection (2)(b) and also in subsection (5) of section 31, after the word “classify”, the words “or register”.<br>By adding to section 33 the following subsection:<br>(6) The territorial authority shall advise the Historic Places Trust of any application for a building consent within 5 days of the receipt of the application, where—<br>- (a) The application affects any registered historic place, historic area, wahi tapu, or wahi tapu area; and<br>- (b) The applicant has not previously applied to the territorial authority for a project information memorandum that conforms with the application for the building consent.<br>By repealing so much of Schedule 4 as relates to the Historic Places Act 1980. |
+| 1992, No 142—The [Finance Amendment Act 1992](../1992/142-public-finance-amendment-act-1992.md#DLM288888) | By repealing so much of Schedule [2](../1992/142-public-finance-amendment-act-1992.md#DLM289859) as relates to the Historic Places Act 1980. |
