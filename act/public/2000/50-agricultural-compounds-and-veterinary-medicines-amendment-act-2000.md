@@ -9,11 +9,9 @@ assent: "2000-11-14"
 
 # Agricultural Compounds and Veterinary Medicines Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/50/en/2000-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/50/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 14 November 2000
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Agricultural Compounds and Veterinary Medicines Amendment Act 2000.
 
-(2) In this Act, the Agricultural Compounds and Veterinary Medicines Act 1997 is called “the principal Act”.
+(2) In this Act, the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) is called “the principal Act”.
 
 <a id="DLM75099"></a>
 
@@ -33,85 +31,81 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <a id="DLM75700"></a>
 
-#### 3 New sections 6 and 7 substituted
+#### 3 New sections [6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415064) and [7](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415067) substituted
 
-The principal Act is amended by repealing sections 6 and 7, and substituting the following sections:
+The principal Act is amended by repealing sections [6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415064) and [7](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415067), and substituting the following sections:
 
-> #### “6 Agricultural compound clearance
+> #### 6 Agricultural compound clearance
 >
-> (“(1) In this section and section 7, **goods** means any of the following that is capable of being used as an agricultural compound:
+> (1) In this section and section 7, **goods** means any of the following that is capable of being used as an agricultural compound:
 >
-> - (“(a) an agricultural compound:
-> - (“(b) a substance:
-> - (“(c) a mixture of substances:
-> - (“(d) a biological compound.
+> - (a) an agricultural compound:
+> - (b) a substance:
+> - (c) a mixture of substances:
+> - (d) a biological compound.
 >
-> (“(2) An inspector may give a clearance for entry into New Zealand for any goods if the circumstances described in subsection (3) exist.
+> (2) An inspector may give a clearance for entry into New Zealand for any goods if the circumstances described in subsection (3) exist.
 >
-> (“(3) The circumstances are—
+> (3) The circumstances are—
 >
-> - (“(a) that—
->   - (“(i) the goods are goods that the importer has declared, under section 7, that the importer will not sell or use as an agricultural compound; or
->   - (“(ii) the goods are a registered trade name product, and the product complies with the conditions imposed on its registration under section 23 or its provisional registration under section 27; or
->   - (“(iii) the goods are an agricultural compound and are exempt from registration as a trade name product by regulations made under section 75; or
->   - (“(iv) the goods are an agricultural compound that complies with Part 8; and
-> - (“(b) that there are no discrepancies that suggest that it may be unwise to rely on the documentation accompanying the goods, either—
->   - (“(i) in the documentation itself; or
->   - (“(ii) between the documentation and the goods.
+> - (a) that—
+>   - (i) the goods are goods that the importer has declared, under section 7, that the importer will not sell or use as an agricultural compound; or
+>   - (ii) the goods are a registered trade name product, and the product complies with the conditions imposed on its registration under section 23 or its provisional registration under section 27; or
+>   - (iii) the goods are an agricultural compound and are exempt from registration as a trade name product by regulations made under section 75; or
+>   - (iv) the goods are an agricultural compound that complies with Part 8; and
+> - (b) that there are no discrepancies that suggest that it may be unwise to rely on the documentation accompanying the goods, either—
+>   - (i) in the documentation itself; or
+>   - (ii) between the documentation and the goods.
 >
-> (“(4) A clearance for entry into New Zealand given under this section does not affect the provisions of any other Act.
+> (4) A clearance for entry into New Zealand given under this section does not affect the provisions of any other Act.
 >
-> #### “7 Declaration
+> #### 7 Declaration
 >
-> The importer of any goods may, for the purposes of section 6(3)(a)(i), make a statutory declaration declaring that the importer will not sell or use the goods as an agricultural compound.”
+> The importer of any goods may, for the purposes of section 6(3)(a)(i), make a statutory declaration declaring that the importer will not sell or use the goods as an agricultural compound.
 
 <a id="DLM75704"></a>
 
 #### 4 Decision on application for provisional registration
 
-(1) Section 27 of the principal Act is amended by repealing subsection (2), and substituting the following subsection:
+(1) Section [27](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the principal Act is amended by repealing subsection [(2)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094), and substituting the following subsection:
 
-> (“(2) The Director-General must provisionally register the trade name product if—
+> (2) The Director-General must provisionally register the trade name product if—
 >
-> - (“(a) the provisional registration will enable the product’s use—
->   - (“(i) for the purpose of obtaining further information on it in order to determine whether it should be registered under section 21; or
->   - (“(ii) in research that does not have as a purpose the registration of the product in New Zealand; and
-> - (“(b) in the Director-General’s opinion, the risks of using the product can be adequately managed by imposing conditions on the provisional registration that—
->   - (“(i) ensure that neither the product nor any animals, plants, or primary produce to which it has been applied or exposed are sold, released, or used in any way for purposes other than those for which the provisional registration is granted; and
->   - (“(ii) ensure that the product and any animals, plants, or primary produce to which it has been applied or exposed are disposed of in a way that minimises the risks from it.”
+> - (a) the provisional registration will enable the product's use—
+>   - (i) for the purpose of obtaining further information on it in order to determine whether it should be registered under section 21; or
+>   - (ii) in research that does not have as a purpose the registration of the product in New Zealand; and
+> - (b) in the Director-General's opinion, the risks of using the product can be adequately managed by imposing conditions on the provisional registration that—
+>   - (i) ensure that neither the product nor any animals, plants, or primary produce to which it has been applied or exposed are sold, released, or used in any way for purposes other than those for which the provisional registration is granted; and
+>   - (ii) ensure that the product and any animals, plants, or primary produce to which it has been applied or exposed are disposed of in a way that minimises the risks from it.
 
-(2) Section 27(5) of the principal Act is amended by omitting the expression “subsection 2(a) and (b)”, and substituting the words “the provisional registration”.
+(2) Section [27(5)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415094) of the principal Act is amended by omitting the expression “subsection 2(a) and (b)”, and substituting the words “the provisional registration”.
 
 <a id="DLM75705"></a>
 
 #### 5 Offences
 
-Section 55(2)(a) of the principal Act is amended by omitting the words “an inspector or authorised person”, and substituting the words “the Director-General or an inspector or an authorised person”.
+Section [55(2)(a)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415129) of the principal Act is amended by omitting the words “an inspector or authorised person”, and substituting the words “the Director-General or an inspector or an authorised person”.
 
 <a id="DLM75706"></a>
 
 #### 6 Appointment of inspectors
 
-Section 60(2) of the principal Act is amended by omitting the word “certificate”, and substituting the word “instrument”.
+Section [60(2)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415136) of the principal Act is amended by omitting the word “certificate”, and substituting the word “instrument”.
 
 <a id="DLM75707"></a>
 
 #### 7 Appointment of authorised persons
 
-(1) Section 61(1) of the principal Act is amended by omitting the word “certificates”, and substituting the word “instruments”.
+(1) Section [61(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415138) of the principal Act is amended by omitting the word “certificates”, and substituting the word “instruments”.
 
-(2) Section 61(2) of the principal Act is amended by omitting the word “certificate”, and substituting the word “instrument”.
+(2) Section [61(2)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415138) of the principal Act is amended by omitting the word “certificate”, and substituting the word “instrument”.
 
 <a id="DLM75708"></a>
 
 #### 8 Appointment of accredited persons
 
-Section 62(2) of the principal Act is amended by omitting the words “certificate of appointment”, and substituting the words “instrument of accreditation”.
+Section [62(2)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415141) of the principal Act is amended by omitting the words “certificate of appointment”, and substituting the words “instrument of accreditation”.
 
 **Legislative history**
 
 9 November 2000 Divided from the Statutes Amendment Bill (No 7) as reported from the Justice and Electoral Committee (Bill 334-A2), third reading
-
-14 November 2000 Royal assent
-
-This Act is administered in the Ministry of Agriculture and Forestry.
