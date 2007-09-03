@@ -9,11 +9,9 @@ assent: "2003-04-09"
 
 # Broadcasting Amendment Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/14-broadcasting-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/14-broadcasting-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/14-broadcasting-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/14/en/2003-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/14-broadcasting-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/14-broadcasting-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/14-broadcasting-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/14/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 9 April 2003
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Broadcasting Amendment Act 2003.
 
-(2) In this Act, the Broadcasting Act 1989 is called “the principal Act”.
+(2) In this Act, the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) is called “the principal Act”.
 
 <a id="DLM189250"></a>
 
@@ -35,22 +33,18 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Membership of Te Reo Whakapuaki Irirangi
 
-Section 53I of the principal Act is amended by omitting the words “, after consultation with the Minister of Maori Affairs,”.
+Section [53I](../1989/25-broadcasting-act-1989.md#DLM158077) of the principal Act is amended by omitting the words “, after consultation with the Minister of Maori Affairs,”.
 
 <a id="DLM189252"></a>
 
 #### 4 Te Reo Whakapuaki Irirangi to have regard to Government policy
 
-(1) Section 53S(1) of the principal Act is amended by omitting the words “jointly by the Minister and the Minister of Māori Affairs”, and substituting the words “by the Minister”.
+(1) Section [53S(1)](../1989/25-broadcasting-act-1989.md#DLM158110) of the principal Act is amended by omitting the words “jointly by the Minister and the Minister of Maori Affairs”, and substituting the words “by the Minister”.
 
-(2) Section 53S(2) of the principal Act is amended by omitting the words “and the Minister of Māori Affairs”.
+(2) Section [53S(2)](../1989/25-broadcasting-act-1989.md#DLM158110) of the principal Act is amended by omitting the words “and the Minister of Maori Affairs”.
 
-(3) Section 53S(3) of the principal Act is amended by omitting the words “and the Minister of Maori Affairs, acting jointly,”.
+(3) Section [53S(3)](../1989/25-broadcasting-act-1989.md#DLM158110) of the principal Act is amended by omitting the words “and the Minister of Maori Affairs, acting jointly,”.
 
 **Legislative history**
 
-1 April 2003 Divided from Maori Purposes Bill (No 2), third reading
-
-9 April 2003 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
+1 April 2003 Divided from Maori Purposes Bill (No 2), Third reading
