@@ -9,9 +9,17 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2007-09-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2007
 
 **Assent:** 29 November 1988
+
+**Commencement:** see section 1
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Commerce
 
@@ -820,6 +828,16 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 Section [3](#DLM137062)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 1 September 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md#DLM445305) of the Tariff (Concession) Amendment Order 2007 (SR 2007/224).
+
+</details>
+
+|  |
+| --- |
+| *“The Working Tariff Document of New Zealand” is not available on this website. For the latest version of “The Working Tariff Document of New Zealand” see www.customs.govt.nz.* |
+
 <a id="DLM137539"></a>
 
 ## Schedule 2 Enactments amended
@@ -848,3 +866,17 @@ Section [18(2)](#DLM137536)
 - 1986, No 114—The [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203): So much of Schedule [1](../1986/121-fair-trading-act-1986.md#DLM97352) as relates to section 133 of the Customs Act 1966.
 - 1987, No 63—The Customs Acts Amendment Act 1987: Section 3 and Schedule 1.
 - 1987, No 128—The Customs Amendment Act (No 4) 1987: Sections 3, 6, and 10(1) and (3).
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Tariff Act 1988. It incorporates all the amendments to the Tariff Act 1988 as at 1 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Tariff (Concession) Amendment Order 2007](../../../secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md#DLM445197) (SR 2007/224)
