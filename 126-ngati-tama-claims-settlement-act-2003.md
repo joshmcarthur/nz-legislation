@@ -9,99 +9,80 @@ assent: "2003-11-25"
 
 # Ngati Tama Claims Settlement Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/126/en/2003-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/126/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 November 2003
-
-**Commencement:** see section 2
 
 <a id="DLM233717"></a>
 
 ## Preamble
 
-(1) The Treaty of Waitangi, as set out in English and in Maori in the First Schedule of the Treaty of Waitangi Act 1975, was signed in 1840:
+- (1) The [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), as set out in English and in Maori in Schedule [1](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), was signed in 1840:
+- (2) Recitals (3) to (13) of this Preamble present, in summary form, the background to the Ngati Tama Taranaki historical claims that is set out in Part 6 of the deed of settlement entered into by Ngati Tama and the Crown:
 
-(2) Recitals (3) to (13) of this Preamble present, in summary form, the background to the Ngati Tama Taranaki historical claims that is set out in Part 6 of the deed of settlement entered into by Ngati Tama and the Crown:
+**Taranaki wars**
 
-#### Taranaki wars
+- (3) The Crown proclaimed martial law throughout Taranaki on 22 February 1860. The Taranaki wars of 1860-61 and 1863-69 followed. During the course of the wars, the Crown built redoubts at Pukearuhe and Waiiti to secure military occupation of the land. These also provided security for military settlements that were established on confiscated land. Both redoubts were built on wahi tapu:
 
-(3) The Crown proclaimed martial law throughout Taranaki on 22 February 1860. The Taranaki wars of 1860–61 and 1863–69 followed. During the course of the wars, the Crown built redoubts at Pukearuhe and Waiiti to secure military occupation of the land. These also provided security for military settlements that were established on confiscated land. Both redoubts were built on wahi tapu:
+**Confiscation**
 
-#### Confiscation
+- (4) In 1863, the New Zealand Settlements Act 1863 was enacted. This Act provided for the confiscation, by the Crown, of lands of Maori whom the Crown assessed to have been in “rebellion” against the authority of the Queen. On 30 January 1865, the Governor declared “Middle Taranaki” to be a confiscation district, and set aside blocks at Oakura and Waitara South as “eligible Sites for settlements for colonisation”. On 2 September 1865, the Governor declared 2 further confiscation districts, “Ngatiawa” and “Ngatiruanui”. The Governor also designated “Ngatiawa Coast” and “Ngatiruanui Coast” as eligible sites for settlement. These eligible sites took in a substantial part of the land in the rohe of Ngati Tama. All the Ngati Tama land that could be confiscated within the declared confiscation districts was confiscated, despite the declaration that land of “loyal inhabitants” would be taken only where “absolutely necessary for the security of the country”:
 
-(4) In 1863, the New Zealand Settlements Act 1863 was enacted. This Act provided for the confiscation, by the Crown, of lands of Maori whom the Crown assessed to have been in “rebellion” against the authority of the Queen. On 30 January 1865, the Governor declared “Middle Taranaki” to be a confiscation district, and set aside blocks at Oakura and Waitara South as “eligible Sites for settlements for colonisation”. On 2 September 1865, the Governor declared 2 further confiscation districts, “Ngatiawa” and “Ngatiruanui”. The Governor also designated “Ngatiawa Coast” and “Ngatiruanui Coast” as eligible sites for settlement. These eligible sites took in a substantial part of the land in the rohe of Ngati Tama. All the Ngati Tama land that could be confiscated within the declared confiscation districts was confiscated, despite the declaration that land of “loyal inhabitants” would be taken only where “absolutely necessary for the security of the country”:
+**Compensation Court**
 
-#### Compensation Court
+- (5) A Compensation Court was set up under the New Zealand Settlements Act 1863 to compensate some of those whose land was confiscated by the Crown. The compensation process and its outcomes added to the uncertainty, distress, and confusion among the people of Ngati Tama as to where they were to live and whether they had security of title. Those considered to be rebels could not make claims. All of the Compensation Court awards within the rohe of Ngati Tama were based on out-of-court settlements. By the time these were made, most of the readily usable land in the north had already been disposed of by the Crown. These settlements were not properly investigated by the Compensation Court. All of the awards made by the Compensation Court on the basis of these settlements were made to individuals, rather than to hapu. Often awards did not include traditional whanau and hapu land. The awards did not reflect customary forms of land tenure. Out of some 74 000 acres confiscated from Ngati Tama, 3 458 acres were awarded to Ngati Tama individuals. By 1880, title had not been issued to this land. Some claimants were informally aware of the location of their awards and believed they had a right to occupy the land, only to find that it was classified as Crown land. In 1867, the Crown promised awards of land to the absentee owners from each iwi. By 1880, these awards were still undefined on the ground:
 
-(5) A Compensation Court was set up under the New Zealand Settlements Act 1863 to compensate some of those whose land was confiscated by the Crown. The compensation process and its outcomes added to the uncertainty, distress, and confusion among the people of Ngati Tama as to where they were to live and whether they had security of title. Those considered to be rebels could not make claims. All of the Compensation Court awards within the rohe of Ngati Tama were based on out-of-court settlements. By the time these were made, most of the readily usable land in the north had already been disposed of by the Crown. These settlements were not properly investigated by the Compensation Court. All of the awards made by the Compensation Court on the basis of these settlements were made to individuals, rather than to hapu. Often awards did not include traditional whanau and hapu land. The awards did not reflect customary forms of land tenure. Out of some 74 000 acres confiscated from Ngati Tama, 3 458 acres were awarded to Ngati Tama individuals. By 1880, title had not been issued to this land. Some claimants were informally aware of the location of their awards and believed they had a right to occupy the land, only to find that it was classified as Crown land. In 1867, the Crown promised awards of land to the absentee owners from each iwi. By 1880, these awards were still undefined on the ground:
+**Parihaka**
 
-#### Parihaka
+- (6) The prophets Te Whiti o Rongomai and Tohu Kakahi introduced a policy of passive resistance to the surveyors and the European settlers who followed. Prior to the Crown's attack on Parihaka, this policy was supported by the people of Ngati Tama and other iwi. Such resistance in 1879-80 led to more than 420 “ploughmen” and 216 “fencers” being arrested. Most were denied a trial and many prisoners were held in the South Island. Prison conditions were harsh and included hard labour:
+- (7) On 5 November 1881, more than 1 500 Crown troops invaded and occupied the settlement of Parihaka. Over the following days, some 1 600 Maori were forcibly expelled from Parihaka and made to return to their own settlements. Houses and crops were systematically destroyed, and stock was driven away or killed. Taranaki Maori report that women were raped and otherwise molested by soldiers:
+- (8) The leaders of Parihaka, Te Whiti o Rongomai and Tohu Kakahi, were arrested, and special legislation provided for their imprisonment without trial:
 
-(6) The prophets Te Whiti o Rongomai and Tohu Kakahi introduced a policy of passive resistance to the surveyors and the European settlers who followed. Prior to the Crown’s attack on Parihaka, this policy was supported by the people of Ngati Tama and other iwi. Such resistance in 1879–80 led to more than 420 “ploughmen” and 216 “fencers” being arrested. Most were denied a trial and many prisoners were held in the South Island. Prison conditions were harsh and included hard labour:
+**West Coast Commissions and West Coast Settlement Reserves**
 
-(7) On 5 November 1881, more than 1 500 Crown troops invaded and occupied the settlement of Parihaka. Over the following days, some 1 600 Maori were forcibly expelled from Parihaka and made to return to their own settlements. Houses and crops were systematically destroyed, and stock was driven away or killed. Taranaki Maori report that women were raped and otherwise molested by soldiers:
+- (9) Two West Coast Commissions were appointed in 1880. The first was established to inquire into the Compensation Court awards and specific promises made by the Crown to Maori in Taranaki concerning confiscated lands. The second was established to implement the recommendations of the first. Almost all of the productive land confiscated within the rohe of Ngati Tama had already been provided to military settlers. Ngati Tama were left with insufficient agricultural land for their present and future needs:
+- (10) Of the land that was returned to Ngati Tama, all was returned under individualised title. Many of the reserves were protected against sale when granted, but those restrictions were later removed and much of this land was permanently alienated:
+- (11) The reserves made by the West Coast Commission were vested in the Public Trustee in trust for Maori owners, with Maori thereby losing legal ownership and control of their lands. The Public Trustee had full power to sell the alienable reserves and lease the inalienable ones under terms imposed by statute. The West Coast Settlement Reserves Act 1881 provided for perpetually renewable leases with rent based on the unimproved value of the land:
+- (12) In 1926, the Sim Commission was set up to investigate confiscations under the New Zealand Settlements Act 1863 and subsequent legislation. The Commission's recommendations for an annuity of £5,000 for all the Taranaki confiscations and a single payment of £300 for the loss of property at Parihaka were not discussed with the iwi concerned and were never accepted as adequate. The timing of the payment of the annuity was uncertain, and the sums due in the early 1930s were not fully paid:
 
-(8) The leaders of Parihaka, Te Whiti o Rongomai and Tohu Kakahi, were arrested, and special legislation provided for their imprisonment without trial:
+**Ngati Tama lands**
 
-#### West Coast Commissions and West Coast Settlement Reserves
+- (13) In 1882, the titles to 2 large blocks totalling more than 120 000 acres on the northern side of the confiscation line (Mohakatino-Paraninihi) were investigated by the Native Land Court. Although the area was part of Ngati Tama's ancestral lands, Chief Judge Fenton awarded full ownership of both blocks to Ngati Maniapoto claimants, citing conquest and possession, although admitting that occupation prior to 1840 was “sparse”. The Judge subsequently refused to hear an appeal by Ngati Tama. This outcome magnified the impact of any adverse consequences of decisions by the Compensation Court regarding Ngati Tama lands, and meant that in the future the Crown did not recognise Ngati Tama as being able to speak for these blocks. It also meant that Ngati Tama considered it futile to make further claims to land in this area through the Native Land Court. The Crown has acquired Ngati Tama land under Public Works legislation. Land taken includes wahi tapu of particular significance to Ngati Tama. As a result of these actions by the Crown, and the decisions of the Compensation and Native Land Courts, Ngati Tama in Taranaki were left with very little land and none in tribal ownership:
 
-(9) Two West Coast Commissions were appointed in 1880. The first was established to inquire into the Compensation Court awards and specific promises made by the Crown to Maori in Taranaki concerning confiscated lands. The second was established to implement the recommendations of the first. Almost all of the productive land confiscated within the rohe of Ngati Tama had already been provided to military settlers. Ngati Tama were left with insufficient agricultural land for their present and future needs:
+**Ngati Tama have long sought to have their grievances redressed**
 
-(10) Of the land that was returned to Ngati Tama, all was returned under individualised title. Many of the reserves were protected against sale when granted, but those restrictions were later removed and much of this land was permanently alienated:
+- (14) Taranaki Maori, including Ngati Tama, have longstanding claims against the Crown. Those claims have been expressed through petitions and protests made by Taranaki Maori, including Ngati Tama. Those petitions and protests contributed to the establishment, in the 19th and 20th centuries, of various committees of inquiry into lands confiscated from Taranaki Maori:
 
-(11) The reserves made by the West Coast Commission were vested in the Public Trustee in trust for Maori owners, with Maori thereby losing legal ownership and control of their lands. The Public Trustee had full power to sell the alienable reserves and lease the inalienable ones under terms imposed by statute. The West Coast Settlement Reserves Act 1881 provided for perpetually renewable leases with rent based on the unimproved value of the land:
+**Claims under [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367)**
 
-(12) In 1926, the Sim Commission was set up to investigate confiscations under the New Zealand Settlements Act 1863 and subsequent legislation. The Commission’s recommendations for an annuity of £5,000 for all the Taranaki confiscations and a single payment of £300 for the loss of property at Parihaka were not discussed with the iwi concerned and were never accepted as adequate. The timing of the payment of the annuity was uncertain, and the sums due in the early 1930s were not fully paid:
+- (15) The enactment of the Treaty of Waitangi Amendment Act 1985 made it possible for Maori to bring claims before the Waitangi Tribunal in respect of acts or omissions on or after 6 February 1840 by, or on behalf of, the Crown that were inconsistent with the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+- (16) Between 1990 and 1995, the Waitangi Tribunal investigated 21 claims concerning Taranaki Maori, including Ngati Tama:
 
-#### Ngati Tama lands
+**Interim views of Waitangi Tribunal**
 
-(13) In 1882, the titles to 2 large blocks totalling more than 120 000 acres on the northern side of the confiscation line (Mohakatino–Paraninihi) were investigated by the Native Land Court. Although the area was part of Ngati Tama’s ancestral lands, Chief Judge Fenton awarded full ownership of both blocks to Ngati Maniapoto claimants, citing conquest and possession, although admitting that occupation prior to 1840 was “sparse”. The Judge subsequently refused to hear an appeal by Ngati Tama. This outcome magnified the impact of any adverse consequences of decisions by the Compensation Court regarding Ngati Tama lands, and meant that in the future the Crown did not recognise Ngati Tama as being able to speak for these blocks. It also meant that Ngati Tama considered it futile to make further claims to land in this area through the Native Land Court. The Crown has acquired Ngati Tama land under Public Works legislation. Land taken includes wahi tapu of particular significance to Ngati Tama. As a result of these actions by the Crown, and the decisions of the Compensation and Native Land Courts, Ngati Tama in Taranaki were left with very little land and none in tribal ownership:
+- (17) On 11 June 1996, the Waitangi Tribunal released its interim report on the collective Taranaki Maori claims (Wai 143) entitled The Taranaki Report: Kaupapa Tuatahi:
+- (18) This report contained the preliminary views of the Waitangi Tribunal and was issued—
+  - (a) based on the Tribunal's inquiry up to the date of the report (noting, in particular, that the Crown was yet to be heard on many matters raised); and
+  - (b) in order to expedite intended negotiations for a settlement in relation to the Taranaki claims:
+- (19) The Waitangi Tribunal expressed some preliminary views concerning the Taranaki claims, including that—
+  - (a) the claims stood on 2 major foundations, land deprivation and disempowerment, with the latter being the main one. By disempowerment, the Waitangi Tribunal meant the denigration and destruction of Maori autonomy or self-government:
+  - (b) the Waitangi Tribunal's Interim Report had introduced the historical claims of the Taranaki hapu and shown the need for a settlement:
+  - (c) generous reparation policies were needed to remove the prejudice to Maori, to restore the honour of the Government, to ensure cultural survival, and to reestablish effective interaction between the Treaty partners:
+- (20) The Crown acknowledged to the Waitangi Tribunal, in its interim response to the Taranaki claims, that—
+  - (a) the Waitara purchase and the wars constituted an injustice and were therefore in breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+  - (b) the confiscation of land, as it occurred in Taranaki, also constituted an injustice and was therefore in breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+  - (c) confiscation had a severe impact on the welfare, economy, and development of Taranaki iwi:
+  - (d) in general terms, the delays in setting aside reserves contributed to the adverse effects of the confiscations:
+  - (e) events relating to the implementation of the confiscations leading to the invasion of Parihaka in 1881, the invasion itself, and its aftermath constituted a breach of the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
 
-#### Ngati Tama have long sought to have their grievances redressed
+**Settlement negotiations**
 
-(14) Taranaki Maori, including Ngati Tama, have longstanding claims against the Crown. Those claims have been expressed through petitions and protests made by Taranaki Maori, including Ngati Tama. Those petitions and protests contributed to the establishment, in the 19th and 20th centuries, of various committees of inquiry into lands confiscated from Taranaki Maori:
-
-#### Claims under Treaty of Waitangi Act 1975
-
-(15) The enactment of the Treaty of Waitangi Amendment Act 1985 made it possible for Maori to bring claims before the Waitangi Tribunal in respect of acts or omissions on or after 6 February 1840 by, or on behalf of, the Crown that were inconsistent with the principles of the Treaty of Waitangi:
-
-(16) Between 1990 and 1995, the Waitangi Tribunal investigated 21 claims concerning Taranaki Maori, including Ngati Tama:
-
-#### Interim views of Waitangi Tribunal
-
-(17) On 11 June 1996, the Waitangi Tribunal released its interim report on the collective Taranaki Maori claims (Wai 143) entitled *The Taranaki Report: Kaupapa Tuatahi*:
-
-(18) This report contained the preliminary views of the Waitangi Tribunal and was issued—
-
-- (a) based on the Tribunal’s inquiry up to the date of the report (noting, in particular, that the Crown was yet to be heard on many matters raised); and
-- (b) in order to expedite intended negotiations for a settlement in relation to the Taranaki claims:
-
-(19) The Waitangi Tribunal expressed some preliminary views concerning the Taranaki claims, including that—
-
-- (a) the claims stood on 2 major foundations, land deprivation and disempowerment, with the latter being the main one. By disempowerment, the Waitangi Tribunal meant the denigration and destruction of Maori autonomy or self-government:
-- (b) the Waitangi Tribunal’s Interim Report had introduced the historical claims of the Taranaki hapu and shown the need for a settlement:
-- (c) generous reparation policies were needed to remove the prejudice to Maori, to restore the honour of the Government, to ensure cultural survival, and to re-establish effective interaction between the Treaty partners:
-
-(20) The Crown acknowledged to the Waitangi Tribunal, in its interim response to the Taranaki claims, that—
-
-- (a) the Waitara purchase and the wars constituted an injustice and were therefore in breach of the principles of the Treaty of Waitangi:
-- (b) the confiscation of land, as it occurred in Taranaki, also constituted an injustice and was therefore in breach of the principles of the Treaty of Waitangi:
-- (c) confiscation had a severe impact on the welfare, economy, and development of Taranaki iwi:
-- (d) in general terms, the delays in setting aside reserves contributed to the adverse effects of the confiscations:
-- (e) events relating to the implementation of the confiscations leading to the invasion of Parihaka in 1881, the invasion itself, and its aftermath constituted a breach of the principles of the Treaty of Waitangi:
-
-#### Settlement negotiations
-
-(21) In November 1996, the Crown recognised the mandate of the Ngati Tama Iwi Development Trust to represent Ngati Tama in negotiations for a settlement with the Crown:
-
-(22) The mandated negotiators for Ngati Tama and the Crown entered into—
-
-- (a) terms of negotiation on 18 August 1997 specifying the scope, objectives, and general procedures for the negotiations:
-- (b) a heads of agreement on 24 September 1999 recording that Ngati Tama and the Crown were, in principle, willing to enter into a deed of settlement on the basis of the Crown’s settlement proposal set out in the heads of agreement:
-
-(23) A deed of settlement was agreed to by the Crown and the Ngati Tama Mandated Negotiators in a Letter of Exchange on 5 November 2001. The people of Ngati Tama then ratified the Crown’s offer:
-
-(24) The Crown and Ngati Tama entered into a deed of settlement on 20 December 2001 recording matters required to give effect to a comprehensive settlement of all Ngati Tama’s historical claims in Taranaki:
+- (21) In November 1996, the Crown recognised the mandate of the Ngati Tama Iwi Development Trust to represent Ngati Tama in negotiations for a settlement with the Crown:
+- (22) The mandated negotiators for Ngati Tama and the Crown entered into—
+  - (a) terms of negotiation on 18 August 1997 specifying the scope, objectives, and general procedures for the negotiations:
+  - (b) a heads of agreement on 24 September 1999 recording that Ngati Tama and the Crown were, in principle, willing to enter into a deed of settlement on the basis of the Crown's settlement proposal set out in the heads of agreement:
+- (23) A deed of settlement was agreed to by the Crown and the Ngati Tama Mandated Negotiators in a Letter of Exchange on 5 November 2001. The people of Ngati Tama then ratified the Crown's offer:
+- (24) The Crown and Ngati Tama entered into a deed of settlement on 20 December 2001 recording matters required to give effect to a comprehensive settlement of all Ngati Tama's historical claims in Taranaki:
 
 The Parliament of New Zealand therefore enacts as follows:
 
@@ -142,29 +123,29 @@ This Act binds the Crown.
 
 (1) This section is a guide to the overall scheme and effect of this Act, but does not affect the interpretation or application of the other provisions of this Act or of the deed of settlement.
 
-(2) Part 1 includes the preliminary provisions and records the acknowledgements and apology given by the Crown to Ngati Tama in the deed of settlement.
+(2) Part [1](#DLM233721) includes the preliminary provisions and records the acknowledgements and apology given by the Crown to Ngati Tama in the deed of settlement.
 
-(3) Part 2 defines terms used in this Act, including key terms such as **Ngati Tama** and **Ngati Tama historical claims**.
+(3) Part [2](#DLM233728) defines terms used in this Act, including key terms such as **Ngati Tama** and **Ngati Tama historical claims**.
 
-(4) Part 3 provides that the settlement of Ngati Tama historical claims is final, and deals with related issues, including—
+(4) Part [3](#DLM233955) provides that the settlement of Ngati Tama historical claims is final, and deals with related issues, including—
 
 - (a) a statement of the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Ngati Tama historical claims; and
-- (b) provision for consequential amendments to the Treaty of Waitangi Act 1975; and
+- (b) provision for consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
 - (c) a statement of the effect of the settlement on certain resumptive memorials; and
 - (d) miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and the fees of the Registrar-General.
 
-(5) Part 4 authorises the actions necessary to implement certain aspects of the commercial redress.
+(5) Part [4](#DLM233971) authorises the actions necessary to implement certain aspects of the commercial redress.
 
-(6) Part 5 includes provisions relating to the following matters:
+(6) Part [5](#DLM233974) includes provisions relating to the following matters:
 
 - (a) the issue of protocols to the governance entity by the Ministers of Conservation, Fisheries, and Energy, the Minister for Arts, Culture and Heritage, and the Minister for Land Information; and
 - (b) the vesting in the governance entity of the fee simple estate in 6 cultural redress properties; and
-- (c) the vesting of a recreation reserve in the governance entity as an administering body under the Reserves Act 1977; and
+- (c) the vesting of a recreation reserve in the governance entity as an administering body under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (d) the establishment of a joint advisory committee to perform specified functions in relation to 3 cultural redress properties and the Whitecliffs conservation area; and
 - (e) an acknowledgement by the Crown of the statements made by Ngati Tama of their cultural, spiritual, historical, and traditional association with 12 statutory areas, with provision for entering into deeds of recognition in relation to 8 statutory areas, together with provisions as to the effect of these instruments; and
 - (f) an acknowledgement by the Crown of the customary non-commercial interest of Ngati Tama in the paua fishery within the fisheries protocol area; and
 - (g) a right of first refusal for 50 years in favour of the governance entity for certain shellfish quota; and
-- (h) a preferential right to purchase authorisations if the Minister of Conservation offers, by public tender under Part VII of the Resource Management Act 1991, authorisations for any part of the specified coastal area.
+- (h) a preferential right to purchase authorisations if the Minister of Conservation offers, by public tender under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), authorisations for any part of the specified coastal area.
 
 (7) There are 14 schedules setting out—
 
@@ -178,35 +159,35 @@ This Act binds the Crown.
 
 The text of the acknowledgements made by the Crown, as set out in the deed of settlement, is as follows:
 
-(“(1) The Crown acknowledges that the wars in Taranaki constituted an injustice and were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
-
-(“(2) The Crown acknowledges that—
-
-- (“(a) the confiscations were indiscriminate in extent and application and had a devastating effect on the welfare, economy, and development of Ngati Tama:
-- (“(b) the division of the ancestral land of Ngati Tama by the arbitrary placement of the northern confiscation boundary has resulted in iwi rights in these areas being assessed under 2 different systems:
-- (“(c) the prejudicial effects of the confiscations were compounded by the inadequacies in the Compensation Court process that included long delays in the promised return of land to Ngati Tama individuals:
-- (“(d) the confiscations of 1865 deprived Ngati Tama of access to their traditional sources of food and other resources associated with that confiscated land:
-- (“(e) the confiscations were wrongful and in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
-
-(“(3) The Crown recognises that the lands and other resources confiscated from Ngati Tama have made a significant contribution to the wealth and development of New Zealand.
-
-(“(4) The Crown acknowledges—
-
-- (“(a) the serious damage it inflicted on the prosperous Maori village of Parihaka and the people residing there, its forcible dispersal of many of the inhabitants, and its assault on the human rights of the people:
-- (“(b) that these actions caused great distress and were a complete denial of the Maori right to develop and sustain autonomous communities in a peaceful manner:
-- (“(c) that its treatment of the Ngati Tama people at Parihaka was unconscionable and unjust and that these actions constituted a breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
-
-(“(5) The Crown acknowledges that—
-
-- (“(a) the West Coast Commissions were inadequate in their scope and therefore did not fully address the injustices perpetrated by the confiscations:
-- (“(b) the reserves created by the Commissions in the 1880s were not sufficient for the present and future needs of Ngati Tama:
-- (“(c) the Crown’s actions with respect to the West Coast Settlement Reserves Act 1881, considered cumulatively (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee),—
-  - (“(i) ultimately deprived Ngati Tama of the control and ownership of the lands reserved for them in Taranaki; and
-  - (“(ii) were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
-
-(“(6) The Crown acknowledges that despite previous efforts made in the twentieth century, including those of the Sim Commission, it has failed to deal in an appropriate way with the grievances of Ngati Tama. In particular, the payments made under the Taranaki Maori Claims Settlement Act 1944 did not sufficiently address the grievances of Ngati Tama.
-
-(“(7) The Crown recognises the efforts and struggles of Ngati Tama in pursuit of their claims for redress and compensation against the Crown for over 130 years.”
+> (1) The Crown acknowledges that the wars in Taranaki constituted an injustice and were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+>
+> (2) The Crown acknowledges that—
+>
+> - (a) the confiscations were indiscriminate in extent and application and had a devastating effect on the welfare, economy, and development of Ngati Tama:
+> - (b) the division of the ancestral land of Ngati Tama by the arbitrary placement of the northern confiscation boundary has resulted in iwi rights in these areas being assessed under 2 different systems:
+> - (c) the prejudicial effects of the confiscations were compounded by the inadequacies in the Compensation Court process that included long delays in the promised return of land to Ngati Tama individuals:
+> - (d) the confiscations of 1865 deprived Ngati Tama of access to their traditional sources of food and other resources associated with that confiscated land:
+> - (e) the confiscations were wrongful and in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+>
+> (3) The Crown recognises that the lands and other resources confiscated from Ngati Tama have made a significant contribution to the wealth and development of New Zealand.
+>
+> (4) The Crown acknowledges—
+>
+> - (a) the serious damage it inflicted on the prosperous Maori village of Parihaka and the people residing there, its forcible dispersal of many of the inhabitants, and its assault on the human rights of the people:
+> - (b) that these actions caused great distress and were a complete denial of the Maori right to develop and sustain autonomous communities in a peaceful manner:
+> - (c) that its treatment of the Ngati Tama people at Parihaka was unconscionable and unjust and that these actions constituted a breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+>
+> (5) The Crown acknowledges that—
+>
+> - (a) the West Coast Commissions were inadequate in their scope and therefore did not fully address the injustices perpetrated by the confiscations:
+> - (b) the reserves created by the Commissions in the 1880s were not sufficient for the present and future needs of Ngati Tama:
+> - (c) the Crown's actions with respect to the West Coast Settlement Reserves Act 1881, considered cumulatively (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee),—
+> - (i) ultimately deprived Ngati Tama of the control and ownership of the lands reserved for them in Taranaki; and
+> - (ii) were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+>
+> (6) The Crown acknowledges that despite previous efforts made in the twentieth century, including those of the Sim Commission, it has failed to deal in an appropriate way with the grievances of Ngati Tama. In particular, the payments made under the Taranaki Maori Claims Settlement Act 1944 did not sufficiently address the grievances of Ngati Tama.
+>
+> (7) The Crown recognises the efforts and struggles of Ngati Tama in pursuit of their claims for redress and compensation against the Crown for over 130 years.
 
 <a id="DLM233727"></a>
 
@@ -214,17 +195,17 @@ The text of the acknowledgements made by the Crown, as set out in the deed of se
 
 The text of the apology made by the Crown to Ngati Tama, to their ancestors, and to their descendants, as set out in the deed of settlement, is as follows:
 
-- “The Crown profoundly regrets and unreservedly apologises to Ngati Tama for its actions, which have resulted in the virtual landlessness of Ngati Tama in Taranaki, and which have caused suffering and hardship to Ngati Tama over the generations to the present day.
+The Crown profoundly regrets and unreservedly apologises to Ngati Tama for its actions, which have resulted in the virtual landlessness of Ngati Tama in Taranaki, and which have caused suffering and hardship to Ngati Tama over the generations to the present day.
 
-  “The Crown profoundly regrets, and unreservedly apologises for—
+The Crown profoundly regrets, and unreservedly apologises for—
 
-  - the destructive and demoralising effects of its unconscionable actions on Ngati Tama, which have undermined the basis of their society and autonomy; and
-  - its actions at Parihaka; and
-  - its failure to acknowledge the mana and rangatiratanga of Ngati Tama.
+- • the destructive and demoralising effects of its unconscionable actions on Ngati Tama, which have undermined the basis of their society and autonomy; and
+- • its actions at Parihaka; and
+- • its failure to acknowledge the mana and rangatiratanga of Ngati Tama.
 
-  “The Crown apologises to Ngati Tama for all the breaches of the Treaty of Waitangi and its principles acknowledged by the Crown.
+The Crown apologises to Ngati Tama for all the breaches of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and its principles acknowledged by the Crown.
 
-  “Accordingly, the Crown atones for these wrongs, and seeks to assist the process of healing with this Settlement and looks forward to building a relationship of mutual trust and co-operation with Ngati Tama.”
+Accordingly, the Crown atones for these wrongs, and seeks to assist the process of healing with this Settlement and looks forward to building a relationship of mutual trust and co operation with Ngati Tama.
 
 <a id="DLM233728"></a>
 
@@ -242,150 +223,178 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol** means a protocol issued under section 20 by the Minister for Arts, Culture and Heritage that—
+**antiquities protocol**
 
-- (a) sets out how the Ministry for Culture and Heritage will interact with the governance entity on the matters specified in that protocol; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
+<details><summary>Amendment history</summary>
 
-**antiquities protocol area** means the area shown on the map attached to the antiquities protocol, together with the adjacent waters
+- antiquities protocol: this definition was repealed, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
 
-**archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
+</details>
+
+**antiquities protocol area**
+
+<details><summary>Amendment history</summary>
+
+- antiquities protocol area: this definition was repealed, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
+
+</details>
+
+**archaeological site** has the meaning given to it in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 - (c) the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
-**consent authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**consent authority** has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**Conservation Authority** means the New Zealand Conservation Authority as defined in section 2(1) of the Conservation Act 1987
+**Conservation Authority** means the New Zealand Conservation Authority as defined in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**conservation board** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**conservation board** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**conservation covenant** means a covenant entered into under subpart 2 of Part 5 in respect of specified cultural redress properties in the form set out in Part 3 of the Cultural Redress Schedule
+**conservation covenant** means a covenant entered into under subpart [2](#DLM233993) of Part 5 in respect of specified cultural redress properties in the form set out in Part 3 of the Cultural Redress Schedule
 
 **conservation document** means a national park management plan, conservation management strategy, or conservation management plan
 
-**conservation management plan** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**conservation management plan** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**conservation management strategy** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**conservation management strategy** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**Crown** has the meaning given to it in section 2(1) of the Public Finance Act 1989
+**Crown** has the meaning given to it in section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-**Crown entity** has the meaning given to it in section 2(1) of the Public Finance Act 1989
+**Crown entity** has the meaning given to it in section [2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
-**Crown owned minerals** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
+**Crown owned minerals** means a mineral (as that term is defined in section [2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)) that is the property of the Crown under sections [10](../1991/70-crown-minerals-act-1991.md#DLM246310) and [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) or over which the Crown has jurisdiction under the [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638)
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule [1](#DLM234519)
 
 **Cultural Redress Schedule** means Schedule 2 set out in 8 parts in the deed of settlement
 
-**deed of recognition** means a deed of recognition entered into by the Crown and the governance entity under section 61
+**deed of recognition** means a deed of recognition entered into by the Crown and the governance entity under section [61](#DLM234274)
 
-**deed of settlement** and **deed—**
+**deed of settlement** and **deed**—
 
 - (a) mean the deed of settlement dated 20 December 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Stephen Taitoko White, Te Aramou Lake, Peter Te Maihengia White, Kenneth Crete Matuku, Nora Te Mate Horere Tahuna Tearanga Leatherby, Reece Baker, and Davis Rawiri McClutchie, for Ngati Tama; and
 - (b) includes—
   - (i) the schedules of the deed; and
   - (ii) amendments to the deed or to the attachments or the schedules
 
-**Director-General** has the meaning given to it in section 2(1) of the Conservation Act 1987
+**Director-General** has the meaning given to it in section [2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**DOC protocol** means a protocol issued under section 20 by the Minister of Conservation that
+**DOC protocol** means a protocol issued under section [20](#DLM233977) by the Minister of Conservation that—
 
 - (a) sets out how the Department of Conservation will interact with the governance entity in relation to the matters specified in that protocol; and
 - (b) provides for Ngati Tama input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
-- (c) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
+- (c) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [20](#DLM233977)
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
 **effective date** means the date that is 6 months after the settlement date
 
-**encumbrance** means, in respect of a cultural redress property, a tenancy, lease, licence, easement, covenant, permit, or other right or interest, whether registered or unregistered, and, without limitation, includes the encumbrances listed in column 3 of Parts 1 and 2 of Schedule 1
+**encumbrance** means, in respect of a cultural redress property, a tenancy, lease, licence, easement, covenant, permit, or other right or interest, whether registered or unregistered, and, without limitation, includes the encumbrances listed in column 3 of Parts [1](#DLM234520) and [2](#DLM234522) of Schedule 1
 
 **fisheries legislation** means—
 
-- (a) the Fisheries Act 1983:
-- (b) the Fisheries Act 1996:
+- (a) the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
+- (b) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (c) all regulations made under either or both of those Acts
 
-**fisheries protocol** means a protocol issued under section 20 by the Minister of Fisheries that—
+**fisheries protocol** means a protocol issued under section [20](#DLM233977) by the Minister of Fisheries that—
 
 - (a) sets out how the Ministry of Fisheries will interact with the governance entity in a way that will enable Ngati Tama to provide input into the processes of the Ministry on the matters specified in that protocol; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [20](#DLM233977)
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
 **governance entity** means Te Runanga o Ngati Tama Trust established in accordance with clause 3.3 of the deed of settlement
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) provided for in section 38 of the Historic Places Act 1993
+**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) provided for in section [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md)
 
-**LINZ protocol** means a protocol issued under section 20 by the Minister for Land Information that
+**LINZ protocol** means a protocol issued under section [20](#DLM233977) by the Minister for Land Information that—
 
-- (a) sets out how Land Information New Zealand will consult with the governance entity before the Minister for Land Information resumes ownership from local authorities under section 323 of the Local Government Act 1974 of unformed roads within the LINZ protocol area; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
+- (a) sets out how Land Information New Zealand will consult with the governance entity before the Minister for Land Information resumes ownership from local authorities under section [323](../1974/66-local-government-act-1974.md#DLM420409) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) of unformed roads within the LINZ protocol area; and
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [20](#DLM233977)
 
 **LINZ protocol area** means the area shown on the map attached to the LINZ protocol
 
-**local authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**local authority** has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**MED protocol** means a protocol issued under section 20 by the Minister of Energy that
+**MED protocol** means a protocol issued under section [20](#DLM233977) by the Minister of Energy that—
 
 - (a) sets out how the Ministry of Economic Development will interact with the governance entity in relation to the matters specified in that protocol; and
-- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [20](#DLM233977)
 
 **MED protocol area** means the area shown on the map attached to the MED protocol, together with the adjacent waters
 
-**member of Ngati Tama** means every individual referred to in section 10(1)
+**member of Ngati Tama** means every individual referred to in section [10(1)](#DLM233943)
 
-**national park management plan** means a management plan as defined in section 2 of the National Parks Act 1980
+**national park management plan** means a management plan as defined in section [2](../1980/66-national-parks-act-1980.md#DLM36968) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962)
 
-**Ngati Tama** and **Ngati Tama ancestor** have the meanings set out in section 10
+**Ngati Tama** and **Ngati Tama ancestor** have the meanings set out in section [10](#DLM233943)
 
 **Ngati Tama area of interest** means the area that Ngati Tama identify as their area of interest, as set out in Schedule 4 of the deed of settlement
 
-**Ngati Tama historical claims** has the meaning set out in section 11
+**Ngati Tama historical claims** has the meaning set out in section [11](#DLM233947)
 
-**protocol** means a protocol entered into in accordance with the provisions of subpart 1 of Part 5
+**protected New Zealand objects protocol** means a protocol issued under section [20](#DLM233977) by the Minister for Arts, Culture and Heritage that—
 
-**Registrar-General** means the Registrar-General of Land appointed in accordance with section 4 of the Land Transfer Act 1952
+- (a) sets out how the Ministry for Culture and Heritage will interact with the governance entity on the matters specified in that protocol; and
+- (b) is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section [20](#DLM233977)
 
-**resource consent** has the meaning given to it in section 87 of the Resource Management Act 1991
+<details><summary>Amendment history</summary>
 
-**responsible Minister**, in subpart 1 of Part 5, means any of the following Ministers:
+- protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
+
+</details>
+
+**protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
+
+<details><summary>Amendment history</summary>
+
+- protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
+
+</details>
+
+**protocol** means a protocol entered into in accordance with the provisions of subpart 1 of Part [5](#DLM233974)
+
+**Registrar-General** means the Registrar-General of Land appointed in accordance with section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+**resource consent** has the meaning given to it in section [87](../1991/69-resource-management-act-1991.md#DLM233848) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+
+**responsible Minister**, in subpart [1](#DLM233975) of Part 5, means any of the following Ministers
 
 - (a) the Minister of Conservation:
 - (b) the Minister of Fisheries:
 - (c) the Minister of Energy:
 - (d) the Minister for Arts, Culture and Heritage:
 - (e) the Minister for Land Information:
-- (f) any other Minister of the Crown authorised by the Prime Minister to perform functions and duties, and exercise powers, under subpart 1 of Part 5
+- (f) any other Minister of the Crown authorised by the Prime Minister to perform functions and duties, and exercise powers, under subpart [1](#DLM233975) of Part 5
 
-**responsible Ministry**, in subpart 1 of Part 5, means any of the following departments of State:
+**responsible Ministry**, in subpart 1 of Part [5](#DLM233974), means any of the following departments of State
 
 - (a) the Department of Conservation:
 - (b) the Ministry of Fisheries:
 - (c) the Ministry of Economic Development:
 - (d) the Ministry for Culture and Heritage:
 - (e) Land Information New Zealand:
-- (f) any other department of State authorised by the Prime Minister to perform functions and duties, and exercise powers, under subpart 1 of Part 5
+- (f) any other department of State authorised by the Prime Minister to perform functions and duties, and exercise powers, under subpart [1](#DLM233975) of Part 5
 
 **RFR area** means the area of land within the boundary on SO 14863 Taranaki Land District and shown for the purposes of identification only in the map included in Schedule 3 of the RFR deed
 
-**RFR deed** means the deed entered into by the Crown and the governance entity under Part 8 of the deed of settlement, the form of which is set out in Schedule 1 of the deed of settlement
+**RFR deed** means the deed entered into by the Crown and the governance entity under Part 8 of the deed of settlement, the form of which is set out in Schedule [1](#DLM234519) of the deed of settlement
 
 **river**, in relation to a statutory acknowledgement, means a continuously or intermittently flowing body of fresh water, including a stream or modified watercourse and the bed of the river
 
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
-**statutory acknowledgement** means an acknowledgement made by the Crown under section 53 in respect of a statutory area, on the terms set out in subpart 4 of Part 5
+**statutory acknowledgement** means an acknowledgement made by the Crown under section [53](#DLM234263) in respect of a statutory area, on the terms set out in subpart [4](#DLM234261) of Part 5
 
-**statutory area** means the areas listed in Parts 1 and 2 of Schedule 2, the general locations of which are indicated on the SO plans referred to in that schedule (but which are not intended to establish the precise boundaries of the statutory areas)
+**statutory area** means the areas listed in Parts [1](#DLM234525) and [2](#DLM234527) of Schedule 2, the general locations of which are indicated on the SO plans referred to in that schedule (but which are not intended to establish the precise boundaries of the statutory areas)
 
-**Taranaki** means the area of land that is within the outer boundaries, as set out in figure 4 of the interim report on the collective Taranaki Maori claims (Wai 143), *The Taranaki Report: Kaupapa Tuatahi* (1996)
+**Taranaki** means the area of land that is within the outer boundaries, as set out in figure 4 of the interim report on the collective Taranaki Maori claims (Wai 143), The Taranaki Report: Kaupapa Tuatahi (1996)
 
-**waterway—**
+**waterway** —
 
 - (a) means a lake, being a body of fresh water that is entirely or nearly surrounded by land, or a river, being a continuously or intermittently flowing body of fresh water, and includes a stream and modified water course; and
 - (b) includes coastal waters, including harbours; but
@@ -397,15 +406,15 @@ In this Act, unless the context otherwise requires,—
 
 (1) In this Act, **Ngati Tama**—
 
-- (a) means the iwi, or collective group, composed of individuals referred to in paragraph (b); and
+- (a) means the iwi, or collective group, composed of individuals referred to in paragraph [(b)](#DLM233943); and
 - (b) means every individual who is—
   - (i) descended from 1 or more Ngati Tama ancestors:
   - (ii) recognised as Ngati Tama by customary adoption in accordance with Ngati Tama tikanga; and
-- (c) includes a family, whanau, or group of individuals composed of individuals referred to in paragraph (b).
+- (c) includes a family, whanau, or group of individuals composed of individuals referred to in paragraph [(b)](#DLM233943).
 
-(2) In this section and section 11, **Ngati Tama ancestor** means an individual who, at any time after 1 January 1800 (a date after which Ngati Tama began to migrate from the Ngati Tama area of interest in significant numbers), exercised customary rights within the Ngati Tama area of interest by virtue of being descended from Whata, Rakaeiora, or Tamaariki (who were on board the Tokomaru waka that arrived in Aotearoa).
+(2) In this section and section [11](#DLM233947), **Ngati Tama ancestor** means an individual who, at any time after 1 January 1800 (a date after which Ngati Tama began to migrate from the Ngati Tama area of interest in significant numbers), exercised customary rights within the Ngati Tama area of interest by virtue of being descended from Whata, Rakaeiora, or Tamaariki (who were on board the Tokomaru waka that arrived in Aotearoa).
 
-(3) In subsection (2), **customary rights** means rights according to Maori customary law, including—
+(3) In subsection [(2)](#DLM233943), **customary rights** means rights according to Maori customary law, including—
 
 - (a) rights to occupy land; and
 - (b) rights in relation to the use of—
@@ -420,15 +429,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means every claim (whether or not the claim has arisen or been considered, researched, registered, or notified on or before the settlement date) that Ngati Tama (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
   - (i) is founded on a right arising—
-    - (A) from the Treaty of Waitangi or the principles of the Treaty of Waitangi: or
+    - (A) from the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) or the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834): or
     - (B) under legislation or at common law (including aboriginal title or customary law); or
     - (C) from fiduciary duty, or
     - (D) otherwise; and
   - (ii) arises from, or relates to, acts or omissions before 21 September 1992—
     - (A) by, or on behalf of, the Crown; or
     - (B) by or under legislation; and
-- (b) includes all claims to the Waitangi Tribunal to which paragraph (a) applies and that relate exclusively to Ngati Tama (or a representative entity), including Wai 135 (the Ngati Tama land claim of Stephen Taitoko White); and
-- (c) includes all other claims to the Waitangi Tribunal to which paragraph (a) applies, so far as they relate to Ngati Tama (or a representative entity), including—
+- (b) includes all claims to the Waitangi Tribunal to which paragraph [(a)](#DLM233947) applies and that relate exclusively to Ngati Tama (or a representative entity), including Wai 135 (the Ngati Tama land claim of Stephen Taitoko White); and
+- (c) includes all other claims to the Waitangi Tribunal to which paragraph [(a)](#DLM233947) applies, so far as they relate to Ngati Tama (or a representative entity), including—
   - (i) Wai 54 (Nga Iwi O Taranaki claim of Makere Rangiatea Love and another); and
   - (ii) Wai 126 (Motunui Plant and Petrocorp claim of John Hanita Paki and others); and
   - (iii) Wai 131 (Taranaki Maori Trust Board claim of Hamiora Raumati and others); and
@@ -436,26 +445,26 @@ In this Act, unless the context otherwise requires,—
   - (v) Wai 529 (Mokau Mohakatino block claim of Paraone W Lake and another); and
   - (vi) Wai 577 (Poutama land blocks claim of Poutama Lewis Te Rata and another); but
 - (d) does not include—
-  - (i) a claim that an individual referred to in section 10(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
-  - (ii) any claim that a family, whanau, or group of individuals referred to in section 10(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
+  - (i) a claim that an individual referred to in section [10(1)(b)](#DLM233943) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
+  - (ii) any claim that a family, whanau, or group of individuals referred to in section [10(1)(b)](#DLM233943) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
   - (iii) a claim that Ngati Tama may have as a result of a loss of interest in land, or in the natural or physical resources, in the land area outside Taranaki; or
-  - (iv) a claim that a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in subparagraph (i) or subparagraph (ii).
+  - (iv) a claim that a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in subparagraph [(i)](#DLM233947) or subparagraph [(ii)](#DLM233947).
 
-(2) Subsection (1)(a) is not limited by subsection (1)(b) or (c).
+(2) Subsection [(1)(a)](#DLM233947) is not limited by subsection [(1)(b)](#DLM233947) or [(c)](#DLM233947).
 
 (3) In this section,—
 
-**land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants’ boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal, *The Taranaki Report: Kaupapa Tuatahi* (1996)
+**land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants' boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal, The Taranaki Report: Kaupapa Tuatahi (1996)
 
-**land in New Zealand** means land within the baseline described in sections 5, 6, and 6A of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section 6 or section 6A of that Act)
+**land in New Zealand** means land within the baseline described in sections [5](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442668), [6](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442670), and [6A](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442671) of the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578) (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section [6](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442670) or section [6A](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442671) of that Act)
 
 **representative entity** means—
 
 - (a) the governance entity; and
 - (b) a person appointed as an agent for Ngati Tama under clause 3.4 of the deed of settlement; and
 - (c) a person (including a trust or trustees) acting for, or on behalf of,—
-  - (i) the iwi or collective group or 1 or more individuals referred to in section 10(1)(a):
-  - (ii) 1 or more of the families, whanau, or groups of individuals, referred to in section 10(1)(b).
+  - (i) the iwi or collective group or 1 or more individuals referred to in section [10(1)(a)](#DLM233943):
+  - (ii) 1 or more of the families, whanau, or groups of individuals, referred to in section [10(1)(b)](#DLM233943).
 
 <a id="DLM233955"></a>
 
@@ -473,7 +482,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) The settlement of Ngati Tama historical claims effected under the deed of settlement and this Act is final, and on and from the settlement date the Crown is released and discharged from all obligations and liabilities in respect of those claims.
 
-(2) Subsection (1) does not limit the acknowledgements expressed in, or the provisions of, the deed of settlement.
+(2) Subsection [(1)](#DLM233958) does not limit the acknowledgements expressed in, or the provisions of, the deed of settlement.
 
 (3) Despite any other enactment or rule of law, on and from the settlement date, no court, tribunal, or other judicial body has jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
 
@@ -482,7 +491,7 @@ In this Act, unless the context otherwise requires,—
 - (c) the redress provided to the governance entity under the deed of settlement or under this Act; or
 - (d) this Act.
 
-(4) Subsection (3) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or enforcement of the deed of settlement or this Act.
+(4) Subsection [(3)](#DLM233958) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or enforcement of the deed of settlement or this Act.
 
 ### Treaty of Waitangi Act 1975 amended
 
@@ -490,16 +499,16 @@ In this Act, unless the context otherwise requires,—
 
 #### 13 Jurisdiction of Tribunal to consider claims
 
-Section 6 of the Treaty of Waitangi Act 1975 is amended by inserting, after subsection (20), the following subsections:
+Section [6](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) is amended by inserting, after subsection [(20)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435515), the following subsections:
 
-> (“(21) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section 9 of the Ngati Tama Claims Settlement Act 2003), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
+> (21) Despite anything in this Act or in any other enactment or rule of law, on and from the settlement date (as defined in section 9 of the Ngati Tama Claims Settlement Act 2003), the Tribunal does not have jurisdiction (including, without limitation, the jurisdiction to inquire or further inquire into, or to make a finding or recommendation) in respect of—
 >
-> - (“(a) any or all of the Ngati Tama historical claims, as defined in section 11 of the Ngati Tama Claims Settlement Act 2003; or
-> - (“(b) the deed of settlement, as defined in section 9 of the Ngati Tama Claims Settlement Act 2003; or
-> - (“(c) the redress provided to the governance entity (as defined in section 9 of the Ngati Tama Claims Settlement Act 2003) under the deed of settlement or under the Ngati Tama Claims Settlement Act 2003; or
-> - (“(d) the Ngati Tama Claims Settlement Act 2003.
+> - (a) any or all of the Ngati Tama historical claims, as defined in section 11 of the Ngati Tama Claims Settlement Act 2003; or
+> - (b) the deed of settlement, as defined in section 9 of the Ngati Tama Claims Settlement Act 2003; or
+> - (c) the redress provided to the governance entity (as defined in section 9 of the Ngati Tama Claims Settlement Act 2003) under the deed of settlement or under the Ngati Tama Claims Settlement Act 2003; or
+> - (d) the Ngati Tama Claims Settlement Act 2003.
 >
-> (“(22) Subsection (21) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or enforcement of the deed of settlement or the Ngati Tama Claims Settlement Act 2003.”
+> (22) Subsection (21) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or enforcement of the deed of settlement or the Ngati Tama Claims Settlement Act 2003.
 
 ### Resumptive memorials no longer apply
 
@@ -507,18 +516,18 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by inserting, after subs
 
 #### 14 Enactments relating to resumptive memorials do not apply
 
-(1) Nothing in the enactments listed in subsection (2) applies—
+(1) Nothing in the enactments listed in subsection [(2)](#DLM233962) applies—
 
 - (a) to the RFR area; or
 - (b) in respect of Ngati Tama or a representative entity, to land in Taranaki outside the RFR area.
 
 (2) The enactments are—
 
-- (a) sections 8A to 8HJ of the Treaty of Waitangi Act 1975:
-- (b) sections 27A to 27C of the State-Owned Enterprises Act 1986:
-- (c) sections 211 to 213 of the Education Act 1989:
-- (d) Part III of the Crown Forest Assets Act 1989:
-- (e) Part III of the New Zealand Railways Corporation Restructuring Act 1990.
+- (a) sections [8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367):
+- (b) sections [27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376):
+- (c) sections [211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (d) Part [3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768):
+- (e) Part [3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).
 
 <a id="DLM233963"></a>
 
@@ -527,14 +536,14 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by inserting, after subs
 (1) The chief executive of Land Information New Zealand must, as soon as reasonably practicable after the settlement date, issue to the Registrar-General a certificate that identifies each certificate of title or computer register that—
 
 - (a) relates solely to the RFR area; and
-- (b) contains a memorial entered under an enactment referred to in section 14(2).
+- (b) contains a memorial entered under an enactment referred to in section [14(2)](#DLM233962).
 
 (2) Each certificate must state that it is issued under this section.
 
-(3) The Registrar-General must, as soon as reasonably practicable after receiving a certificate issued under subsection (1),—
+(3) The Registrar-General must, as soon as reasonably practicable after receiving a certificate issued under subsection [(1)](#DLM233963),—
 
 - (a) register the certificate against each certificate of title or computer register identified in the certificate; and
-- (b) cancel each memorial that, under an enactment referred to in section 14(2), is entered on a certificate of title or computer register identified in the certificate.
+- (b) cancel each memorial that, under an enactment referred to in section [14(2)](#DLM233962), is entered on a certificate of title or computer register identified in the certificate.
 
 <a id="DLM233964"></a>
 
@@ -546,14 +555,14 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by inserting, after subs
 
 #### 16 Rule against perpetuities does not apply
 
-(1) Neither the rule against perpetuities nor any relevant provisions of the Perpetuities Act 1964—
+(1) Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
 
 - (a) prescribe or restrict the period during which the governance entity may—
   - (i) exist in law; or
   - (ii) deal with property (including income derived from property); or
 - (b) apply to a document entered into to give effect to the deed of settlement (including the deeds that grant a right of first refusal referred to in clauses 8.2 and 9.15.1 of the deed of settlement) if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) Subsection (1)(a) does not apply if the governance entity is, or becomes, a charitable trust.
+(2) Subsection [(1)(a)](#DLM233966) does not apply if the governance entity is, or becomes, a charitable trust.
 
 ### Date when actions or matters must occur
 
@@ -561,7 +570,7 @@ Section 6 of the Treaty of Waitangi Act 1975 is amended by inserting, after subs
 
 #### 17 Timing of actions or matter
 
-(1) Subject to subsection (2), actions or matters occurring under this Act occur or take effect on the settlement date.
+(1) Subject to subsection [(2)](#DLM233968), actions or matters occurring under this Act occur or take effect on the settlement date.
 
 (2) If a provision of this Act requires an action or matter to occur or take effect on a date other than the settlement date, that action or matter occurs or takes effect on that other date.
 
@@ -583,26 +592,26 @@ If an action is required to be undertaken by the Registrar-General under this Ac
 
 (1) The chief executive of the New Plymouth District Council must authorise and direct a person to make written application in accordance with this section within 6 months of the settlement date.
 
-(2) The Registrar-General must, as soon as reasonably practicable after receiving written application by a person authorised by the chief executive of the New Plymouth District Council, create 1 computer freehold register under the Land Transfer Act 1952 in the name of the New Plymouth District Council for the fee simple estate in the Tongaporutu RFR site,—
+(2) The Registrar-General must, as soon as reasonably practicable after receiving written application by a person authorised by the chief executive of the New Plymouth District Council, create 1 computer freehold register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of the New Plymouth District Council for the fee simple estate in the Tongaporutu RFR site,—
 
-- (a) as a recreation reserve, subject to the Reserves Act 1977; and
+- (a) as a recreation reserve, subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
 - (b) subject to the matters identified in the written application received by the Registrar-General.
 
-(3) The written application referred to in subsection (2) must—
+(3) The written application referred to in subsection [(2)](#DLM233972) must—
 
 - (a) identify all registrable or notifiable encumbrances to which the land is subject or that benefit the land; and
 - (b) specify that the land should be identified by a memorial on the computer freehold register, recording that,—
-  - (i) if any part of the Tongaporutu RFR site ceases to be classified as a reserve under the Reserves Act 1977, that part will vest in the Crown as Crown land under the Land Act 1948; and
-  - (ii) the Crown’s obligations under the RFR deed apply in relation to the site.
+  - (i) if any part of the Tongaporutu RFR site ceases to be classified as a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), that part will vest in the Crown as Crown land under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585); and
+  - (ii) the Crown's obligations under the RFR deed apply in relation to the site.
 
 (4) If the Crown transfers any part of the Tongaporutu RFR site—
 
-- (a) to the governance entity, the Registrar-General must cancel the memorial referred to in subsection (3)(b) in relation to that part:
+- (a) to the governance entity, the Registrar-General must cancel the memorial referred to in subsection [(3)(b)](#DLM233972) in relation to that part:
 - (b) to a third party, and the obligations under the RFR deed no longer apply,—
-  - (i) the Crown must apply to the Registrar-General to cancel the memorial referred to in subsection (3)(b) in relation to that part; and
-  - (ii) the Registrar-General must take the Crown’s application under subparagraph (i) as conclusive proof that the Crown’s obligations under the RFR deed no longer apply, and must cancel the memorial in relation to that part.
+  - (i) the Crown must apply to the Registrar-General to cancel the memorial referred to in subsection [(3)(b)](#DLM233972) in relation to that part; and
+  - (ii) the Registrar-General must take the Crown's application under subparagraph [(i)](#DLM233972) as conclusive proof that the Crown's obligations under the RFR deed no longer apply, and must cancel the memorial in relation to that part.
 
-(5) In this section, **Tongaporutu RFR site** means all that land situated in the Taranaki Land District—New Plymouth District, comprising 2.6526 hectares, more or less, being Lot 9 DP 8357. All Transfer 100397. And Section 35 Block IV Mimi Survey District. All *Gazette* Notice 177072. And Section 39 Block IV Mimi Survey District. All *Gazette* Notice 229988 and All Computer Freehold Register TND2/757.
+(5) In this section, **Tongaporutu RFR** site means all that land situated in the Taranaki Land District—New Plymouth District, comprising 2.6526 hectares, more or less, being Lot 9 DP 8357. All Transfer 100397. And Section 35 Block IV Mimi Survey District. All *Gazette* Notice 177072. And Section 39 Block IV Mimi Survey District. All Gazette Notice 229988 and All Computer Freehold Register TND2/757.
 
 <a id="DLM233974"></a>
 
@@ -623,7 +632,7 @@ If an action is required to be undertaken by the Registrar-General under this Ac
 - (a) issue a protocol to the governance entity in the form set out in the Cultural Redress Schedule; and
 - (b) amend or cancel that protocol.
 
-(2) A protocol may be amended or cancelled under subsection (1) at the initiative of either—
+(2) A protocol may be amended or cancelled under subsection [(1)](#DLM233977) at the initiative of either—
 
 - (a) the governance entity; or
 - (b) the Minister who issued the protocol.
@@ -632,7 +641,7 @@ If an action is required to be undertaken by the Registrar-General under this Ac
 
 <a id="DLM233978"></a>
 
-#### 21 Protocols subject to the Crown’s obligations
+#### 21 Protocols subject to the Crown's obligations
 
 Protocols do not restrict—
 
@@ -648,14 +657,14 @@ Protocols do not restrict—
 
 (1) The Crown must comply with a protocol issued by that Minister while it is in force.
 
-(2) If the Crown fails without good cause to comply with its obligations under a protocol, the governance entity may, subject to the Crown Proceedings Act 1950, enforce the protocol.
+(2) If the Crown fails without good cause to comply with its obligations under a protocol, the governance entity may, subject to the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), enforce the protocol.
 
-(3) Despite subsection (2), damages or any form of monetary compensation are not available as a remedy for failure to comply with a protocol.
+(3) Despite subsection [(2)](#DLM233979), damages or any form of monetary compensation are not available as a remedy for failure to comply with a protocol.
 
 (4) To avoid doubt,—
 
-- (a) subsections (1) and (2) do not apply to guidelines developed by the Crown for the implementation of a protocol; and
-- (b) subsection (3) does not affect the ability of a court to award costs in relation to proceedings referred to in subsection (2).
+- (a) subsections [(1)](#DLM233979) and [(2)](#DLM233979) do not apply to guidelines developed by the Crown for the implementation of a protocol; and
+- (b) subsection [(3)](#DLM233979) does not affect the ability of a court to award costs in relation to proceedings referred to in subsection [(2)](#DLM233979).
 
 <a id="DLM233980"></a>
 
@@ -663,18 +672,27 @@ Protocols do not restrict—
 
 (1) The DOC protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, land held, managed, or administered, or flora or fauna managed or administered, under—
 
-- (a) the Conservation Act 1987; or
-- (b) the statutes listed in the First Schedule of that Act.
+- (a) the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
+- (b) the statutes listed in Schedule [1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
 
-(2) The fisheries protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or property rights held, managed, or administered under fisheries legislation or under the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (including fish, aquatic life, and seaweed).
+(2) The fisheries protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, assets or property rights held, managed, or administered under fisheries legislation or under the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432) (including fish, aquatic life, and seaweed).
 
 (3) The MED protocol does not have the effect of granting, creating, or providing evidence of, an estate or interest in, or rights relating to Crown owned minerals.
 
-(4) The antiquities protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, antiquities or artifacts.
+(4) The protected New Zealand objects protocol does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, protected New Zealand objects or nga taonga tuturu.
 
 (5) The LINZ protocol does not have the effect of granting, creating, or providing evidence of property rights.
 
-(6) In this section, **antiquity** and **artifact** have the meanings they are given in section 2 of the Antiquities Act 1975.
+(6) In this section, **protected New Zealand object** and **taonga tuturu** have the meanings they are given in section [2](../1975/41-antiquities-act-1975.md#DLM432125) of the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “protected New Zealand objects protocol” for the words “antiquities protocol”.
+- Subsection (4) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “protected New Zealand objects or nga taonga tuturu” for the words “antiquities or artifacts”.
+- Subsection (6) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “protected New Zealand object and taonga tuturu” for the words “antiquity and artifact”.
+- Subsection (6) was amended, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words “Protected Objects” for the word “Antiquities”.
+
+</details>
 
 ### Noting of certain protocols
 
@@ -689,7 +707,7 @@ Protocols do not restrict—
 (3) The noting of the DOC protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to a conservation document for the purposes of section 17I of the Conservation Act 1987 or section 46 of the National Parks Act 1980.
+- (b) not an amendment to a conservation document for the purposes of section [17I](../1987/65-conservation-act-1987.md#DLM104615) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or section [46](../1980/66-national-parks-act-1980.md#DLM38204) of the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962).
 
 <a id="DLM233989"></a>
 
@@ -702,9 +720,9 @@ Protocols do not restrict—
 (3) The noting of the fisheries protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to a fisheries plan for the purposes of section 11A of the Fisheries Act 1996.
+- (b) not an amendment to a fisheries plan for the purposes of section [11A](../1996/88-fisheries-act-1996.md#DLM395502) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
-(4) In this section, **fisheries plan** means a plan approved or amended under section 11A of the Fisheries Act 1996.
+(4) In this section, **fisheries plan** means a plan approved or amended under section [11A](../1996/88-fisheries-act-1996.md#DLM395502) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
 <a id="DLM233991"></a>
 
@@ -717,9 +735,9 @@ Protocols do not restrict—
 (3) The noting of the MED protocol is—
 
 - (a) for the purpose of public notice only; and
-- (b) not an amendment to the relevant minerals programme for the purposes of the Crown Minerals Act 1991.
+- (b) not an amendment to the relevant minerals programme for the purposes of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
-(4) In this section, **minerals programme** has the meaning given to it in section 2(1) of the Crown Minerals Act 1991.
+(4) In this section, **minerals programme** has the meaning given to it in section [2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 <a id="DLM233993"></a>
 
@@ -733,25 +751,25 @@ Protocols do not restrict—
 
 In this Act,—
 
-**Additional Whitecliffs sites** means the land described by that name in Part 1 of Schedule 1
+**Additional Whitecliffs sites** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Mount Messenger site** means the land described by that name in Part 1 of Schedule 1
+**Mount Messenger site** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Pukearuhe site** means the land described by that name in Part 1 of Schedule 1
+**Pukearuhe site** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Tongaporutu site** means the land described by that name in Part 1 of Schedule 1
+**Tongaporutu site** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Umukaha Point recreation reserve** means the land described by that name in Part 2 of Schedule 1
+**Umukaha Point recreation reserve** means the land described by that name in Part [2](#DLM234522) of Schedule 1
 
-**Uruti site** means the land described by that name in Part 1 of Schedule 1
+**Uruti site** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Whitecliffs site** means the land described by that name in Part 1 of Schedule 1.
+**Whitecliffs site** means the land described by that name in Part [1](#DLM234520) of Schedule 1.
 
 <a id="DLM234210"></a>
 
 #### 28 Pukearuhe site
 
-(1) The reservation is revoked of the Pukearuhe site as an historic reserve subject to section 18 of the Reserves Act 1977.
+(1) The reservation is revoked of the Pukearuhe site as an historic reserve subject to section [18](../1977/66-reserves-act-1977.md#DLM444607) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 (2) The fee simple estate in the Pukearuhe site vests in the governance entity.
 
@@ -759,7 +777,7 @@ In this Act,—
 
 #### 29 Tongaporutu site
 
-(1) The Tongaporutu site ceases to be part of a conservation area under the Conservation Act 1987.
+(1) The Tongaporutu site ceases to be part of a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Tongaporutu site vests in the governance entity.
 
@@ -767,7 +785,7 @@ In this Act,—
 
 #### 30 Whitecliffs site
 
-(1) The Whitecliffs site ceases to be part of a conservation area under the Conservation Act 1987.
+(1) The Whitecliffs site ceases to be part of a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Whitecliffs site vests in the governance entity, subject to the conservation covenant and easements required by clause 9.6.5(c)(ii) of the deed of settlement.
 
@@ -775,7 +793,7 @@ In this Act,—
 
 #### 31 Additional Whitecliffs sites
 
-(1) The Additional Whitecliffs sites cease to be parts of a conservation area under the Conservation Act 1987.
+(1) The Additional Whitecliffs sites cease to be parts of a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Additional Whitecliffs sites vests in the governance entity.
 
@@ -783,7 +801,7 @@ In this Act,—
 
 #### 32 Uruti site
 
-(1) The Uruti site ceases to be a conservation area under the Conservation Act 1987.
+(1) The Uruti site ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in the Uruti site vests in the governance entity, subject to the conservation covenant required by clause 9.6.9(c) of the deed of settlement.
 
@@ -791,9 +809,9 @@ In this Act,—
 
 #### 33 Mount Messenger site
 
-(1) The reservation is revoked of the part of the Mount Messenger site described as Mount Messenger scenic reserve in column 2 of Part 1 of Schedule 1 subject to section 19 of the Reserves Act 1977.
+(1) The reservation is revoked of the part of the Mount Messenger site described as Mount Messenger scenic reserve in column 2 of Part [1](#DLM234520) of Schedule 1 subject to section [19](../1977/66-reserves-act-1977.md#DLM444610) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(2) The part of the Mount Messenger site described as Part Mount Messenger conservation area in column 2 of Part 1 of Schedule 1 ceases to be a conservation area under the Conservation Act 1987.
+(2) The part of the Mount Messenger site described as Part Mount Messenger conservation area in column 2 of Part [1](#DLM234520) of Schedule 1 ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (3) The fee simple estate in the Mount Messenger site vests in the governance entity, subject to the conservation covenant and easement required by clause 9.6.10(d) of the deed of settlement.
 
@@ -803,11 +821,11 @@ In this Act,—
 
 #### 34 Umukaha Point recreation reserve
 
-(1) The Umukaha Point recreation reserve is vested in the governance entity to hold and administer as a recreation reserve under section 26 of the Reserves Act 1977, subject to section 17 of that Act.
+(1) The Umukaha Point recreation reserve is vested in the governance entity to hold and administer as a recreation reserve under section [26](../1977/66-reserves-act-1977.md#DLM444650) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), subject to section [17](../1977/66-reserves-act-1977.md#DLM444605) of that Act.
 
-(2) The governance entity is an administering body, as defined in section 2(1) of the Reserves Act 1977, for the Umukaha Point recreation reserve.
+(2) The governance entity is an administering body, as defined in section [2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), for the Umukaha Point recreation reserve.
 
-(3) Section 24(7B) of the Conservation Act 1987 applies to the vesting under subsection (1).
+(3) Section [24(7B)](../1987/65-conservation-act-1987.md#DLM104699) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) applies to the vesting under subsection [(1)](#DLM234217).
 
 ### Provisions relating to vesting of cultural redress properties
 
@@ -815,7 +833,7 @@ In this Act,—
 
 #### 35 Vesting subject to encumbrances
 
-The vesting of each cultural redress property is subject to the encumbrances (if any) listed in column 3 of Parts 1 and 2 of Schedule 1.
+The vesting of each cultural redress property is subject to the encumbrances (if any) listed in column 3 of Parts [1](#DLM234520) and [2](#DLM234522) of Schedule 1.
 
 <a id="DLM234220"></a>
 
@@ -824,9 +842,9 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 (1) This section applies to—
 
 - (a) the Pukearuhe site; and
-- (b) that part of the Mount Messenger site described as the Mount Messenger scenic reserve in column 2 of Part 1 of Schedule 1.
+- (b) that part of the Mount Messenger site described as the Mount Messenger scenic reserve in column 2 of Part [1](#DLM234520) of Schedule 1.
 
-(2) When the reserve status of the sites identified in subsection (1) is revoked under this subpart, the sites vest in the Crown as Crown land and are subject to section 82 of the Reserves Act 1977 before they vest in the governance entity.
+(2) When the reserve status of the sites identified in subsection [(1)](#DLM234220) is revoked under this subpart, the sites vest in the Crown as Crown land and are subject to section [82](../1977/66-reserves-act-1977.md#DLM444936) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) before they vest in the governance entity.
 
 <a id="DLM234221"></a>
 
@@ -834,16 +852,16 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 (1) This section applies to the fee simple estate in a cultural redress property that vests in the governance entity by this Act.
 
-(2) The Registrar-General must, on written application by a person authorised by the Director-General of Conservation, comply with subsections (3) and (4).
+(2) The Registrar-General must, on written application by a person authorised by the Director-General of Conservation, comply with subsections [(3)](#DLM234221) and [(4)](#DLM234221).
 
 (3) To the extent that the property comprises all the land in a certificate of title or computer freehold register, the Registrar-General must—
 
 - (a) register the governance entity as the proprietor of the fee simple estate in the land; and
 - (b) make those entries in the register and generally do all things necessary to give effect to this subpart and Part 9 of the deed of settlement.
 
-(4) To the extent that the property does not comprise all the land in a certificate of title or computer freehold register, the Registrar-General must, in accordance with the application referred to in subsection (2), create 1 or more computer freehold registers in the name of the governance entity, subject to, and together with, any encumbrances that are registrable or notifiable and that are described in the written application.
+(4) To the extent that the property does not comprise all the land in a certificate of title or computer freehold register, the Registrar-General must, in accordance with the application referred to in subsection [(2)](#DLM234221), create 1 or more computer freehold registers in the name of the governance entity, subject to, and together with, any encumbrances that are registrable or notifiable and that are described in the written application.
 
-(5) Subsection (4) applies subject to completing any survey necessary to create a computer freehold register.
+(5) Subsection [(4)](#DLM234221) applies subject to completing any survey necessary to create a computer freehold register.
 
 (6) A computer freehold register must be created under this section as soon as reasonably practicable after the settlement date but no later than—
 
@@ -854,33 +872,33 @@ The vesting of each cultural redress property is subject to the encumbrances (if
 
 #### 38 Application of other enactments
 
-(1) Sections 24 and 25 of the Reserves Act 1977 do not apply to the revocation under this subpart of the reserve status of a cultural redress property vested in the governance entity under this subpart.
+(1) Sections [24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) do not apply to the revocation under this subpart of the reserve status of a cultural redress property vested in the governance entity under this subpart.
 
-(2) Section 11 and Part X of the Resource Management Act 1991 do not apply to—
+(2) Section [11](../1991/69-resource-management-act-1991.md#DLM231942) and Part [10](../1991/69-resource-management-act-1991.md#DLM236786) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) do not apply to—
 
 - (a) the vesting in the governance entity of the fee simple estate in a cultural redress property under this subpart; or
 - (b) a matter incidental to, or required for the purpose of, the vesting of the fee simple estate in a cultural redress property under this subpart.
 
 (3) The vesting of the fee simple estate in a cultural redress property under this subpart does not—
 
-- (a) limit section 10 or section 11 of the Crown Minerals Act 1991; or
+- (a) limit section [10](../1991/70-crown-minerals-act-1991.md#DLM246310) or section [11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); or
 - (b) affect other rights to subsurface minerals.
 
-(4) The permission of a council under section 348 of the Local Government Act 1974 is not required to lay out, form, grant, or reserve a private road, private way, or right of way required by Part 9 of the deed of settlement.
+(4) The permission of a council under section [348](../1974/66-local-government-act-1974.md#DLM420676) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) is not required to lay out, form, grant, or reserve a private road, private way, or right of way required by Part 9 of the deed of settlement.
 
-(5) The vesting in the governance entity of a fee simple estate in a cultural redress property under this subpart is a disposition for the purposes of Part IVA of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+(5) The vesting in the governance entity of a fee simple estate in a cultural redress property under this subpart is a disposition for the purposes of Part [4A](../1987/65-conservation-act-1987.md#DLM104697) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), but sections [24(2A)](../1987/65-conservation-act-1987.md#DLM104699), [24A](../1987/65-conservation-act-1987.md#DLM104910), and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the disposition.
 
 <a id="DLM234223"></a>
 
-#### 39 Covenants under Conservation Act 1987
+#### 39 Covenants under [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-The conservation covenants required by sections 30(2), 32(2), and 33(3) (to the extent that section 33(3) relates to the part of the Mount Messenger site described as the Mount Messenger conservation area in column 2 of Part 1 of Schedule 1) must be treated as conservation covenants for the purposes of section 27 of the Conservation Act 1987.
+The conservation covenants required by sections 30(2)(b), 32(2), and 33(3) (to the extent that section 33(3) relates to the part of the Mount Messenger site described as the Mount Messenger conservation area in column 2 of Part 1 of Schedule 1) must be treated as conservation covenants for the purposes of section [27](../1987/65-conservation-act-1987.md#DLM106603) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 <a id="DLM234224"></a>
 
-#### 40 Covenant under Reserves Act 1977
+#### 40 Covenant under [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
-The conservation covenant required by section 33(3) (to the extent that it relates to the part of the Mount Messenger site described as the Mount Messenger scenic reserve in column 2 of Part 1 of Schedule 1) must be treated as a conservation covenant for the purposes of section 77 of the Reserves Act 1977.
+The conservation covenant required by section [33(3)](#DLM234215) (to the extent that it relates to the part of the Mount Messenger site described as the Mount Messenger scenic reserve in column 2 of Part [1](#DLM234520) of Schedule 1) must be treated as a conservation covenant for the purposes of section [77](../1977/66-reserves-act-1977.md#DLM444912) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM234225"></a>
 
@@ -892,28 +910,28 @@ The conservation covenant required by section 33(3) (to the extent that it relat
 
 In this subpart, unless the context otherwise requires,—
 
-**conservation** has the meaning given to it in section 2 of the Conservation Act 1987
+**conservation** has the meaning given to it in section [2](../1987/65-conservation-act-1987.md#DLM103616) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**joint advisory committee** and **committee** mean the committee appointed under section 56 of the Conservation Act 1987 in accordance with this subpart
+**joint advisory committee** and **committee** mean the committee appointed under section [56](../1987/65-conservation-act-1987.md#DLM106933) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) in accordance with this subpart
 
 **Minister** means the Minister of Conservation
 
-**Mount Messenger site** means the land described by that name in Part 1 of Schedule 1
+**Mount Messenger site** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Parininihi marine reserve** means the marine area that lies to the north of Pariokariwa Point and to the west of Whitecliffs and that is the area subject to the application notified by the Director-General under section 5 of the Marine Reserves Act 1971
+**Parininihi marine reserve** means the marine area that lies to the north of Pariokariwa Point and to the west of Whitecliffs and that is the area subject to the application notified by the Director-General under section [5](../1971/15-marine-reserves-act-1971.md#DLM398113) of the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837)
 
-**Taranaki/Wanganui conservation board** and **board** mean the conservation board of that name established under section 6L of the Conservation Act 1987
+**Taranaki/Wanganui conservation board** and **board** mean the conservation board of that name established under section [6L](../1987/65-conservation-act-1987.md#DLM104213) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)
 
-**Uruti site** means the land described by that name in Part 1 of Schedule 1
+**Uruti site** means the land described by that name in Part [1](#DLM234520) of Schedule 1
 
-**Whitecliffs conservation area** means the following land in the Taranaki Land District—New Plymouth District:
+**Whitecliffs conservation area** means the following land in the Taranaki Land District—New Plymouth District
 
-- (a) 45.7400 hectares, more or less, being Section 1 SO 313261. Part *Gazette* 1899 page 164; and
-- (b) 122.8920 hectares, more or less, being Section 6 SO 313250. And Section 5 SO 313259. Part *Gazette* 1906 page 829; and
-- (c) 75.0590 hectares, more or less, being Section 3 SO 313260. Part *Gazette* 1906 page 829 and Part *Gazette* Notice 300730.1; and
-- (d) 264.7175 hectares, more or less, being Sections 4A and 20 Block IV Mimi Survey District. Part *Gazette* 1906 page 829
+- (a) 45.7400 hectares, more or less, being Section 1 SO 313261. Part Gazette 1899 page 164; and
+- (b) 122.8920 hectares, more or less, being Section 6 SO 313250. And Section 5 SO 313259. Part Gazette 1906 page 829; and
+- (c) 75.0590 hectares, more or less, being Section 3 SO 313260. Part Gazette 1906 page 829 and Part Gazette Notice 300730.1; and
+- (d) 264.7175 hectares, more or less, being Sections 4A and 20 Block IV Mimi Survey District. Part Gazette 1906 page 829
 
-**Whitecliffs site** means the land described by that name in Part 1 of Schedule 1.
+**Whitecliffs site** means the land described by that name in Part [1](#DLM234520) of Schedule 1.
 
 ### Membership of joint advisory committee
 
@@ -921,11 +939,11 @@ In this subpart, unless the context otherwise requires,—
 
 #### 42 Appointment of members of joint advisory committee
 
-(1) The Minister must appoint the members of the joint advisory committee in accordance with section 43.
+(1) The Minister must appoint the members of the joint advisory committee in accordance with section [43](#DLM234249).
 
-(2) Every member of the committee, including the member appointed as chairperson, is appointed under section 56(1) of the Conservation Act 1987 by notice published in the *Gazette*.
+(2) Every member of the committee, including the member appointed as chairperson, is appointed under section [56(1)](../1987/65-conservation-act-1987.md#DLM106933) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) by notice published in the *Gazette*.
 
-(3) The notice of appointment must specify each member’s term of office.
+(3) The notice of appointment must specify each member's term of office.
 
 (4) A member takes office from the date stated in the notice of appointment.
 
@@ -935,7 +953,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 43 Constitution of joint advisory committee
 
-(1) The joint advisory committee must consist of not more than 6 members appointed under section 42.
+(1) The joint advisory committee must consist of not more than 6 members appointed under section [42](#DLM234248).
 
 (2) Nominations must be made in writing to the Director-General, not later than 6 months after the settlement date, as follows:
 
@@ -952,9 +970,9 @@ In this subpart, unless the context otherwise requires,—
 The functions of the joint advisory committee are—
 
 - (a) to advise the Minister on conservation matters affecting the Whitecliffs conservation area:
-- (b) to prepare management plans in relation to the Whitecliffs, Uruti, and Mount Messenger sites in accordance with clause 4 of the conservation covenants referred to in sections 30(2), 32(2), and 33(3):
+- (b) to prepare management plans in relation to the Whitecliffs, Uruti, and Mount Messenger sites in accordance with clause 4 of the conservation covenants referred to in sections [30(2)](#DLM234212), [32(2)](#DLM234214), and [33(3)](#DLM234215):
 - (c) to undertake other responsibilities required by the conservation covenant:
-- (d) if section 46 applies, to approve conservation management plans, and a review or amendment of the plans, for the Parininihi marine reserve.
+- (d) if section [46](#DLM234252) applies, to approve conservation management plans, and a review or amendment of the plans, for the Parininihi marine reserve.
 
 <a id="DLM234251"></a>
 
@@ -969,16 +987,16 @@ The Director-General must, in relation to the Whitecliffs conservation area, con
 
 #### 46 Paraninihi marine reserve
 
-If the Paraninihi marine reserve is declared under section 4 of the Marine Reserves Act 1971, the Taranaki/Wanganui conservation board must—
+If the Paraninihi marine reserve is declared under section [4](../1971/15-marine-reserves-act-1971.md#DLM398107) of the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), the Taranaki/Wanganui conservation board must—
 
-- (a) appoint the joint advisory committee as a committee of the board under section 6N(2)(b) of the Conservation Act 1987; and
-- (b) delegate to the committee the power to approve conservation management plans under the Conservation Act 1987 and under the Marine Reserves Act 1971, and a review or amendment of any of those plans.
+- (a) appoint the joint advisory committee as a committee of the board under section [6N(2)(b)](../1987/65-conservation-act-1987.md#DLM104217) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); and
+- (b) delegate to the committee the power to approve conservation management plans under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) and under the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837), and a review or amendment of any of those plans.
 
 <a id="DLM234253"></a>
 
 #### 47 Consultation
 
-If section 46 applies, the Minister, the Director-General, the Conservation Authority, and the Taranaki/Wanganui conservation board must consult with the committee on conservation matters affecting the Paraninihi marine reserve, and have regard to the advice of the committee on those matters.
+If section [46](#DLM234252) applies, the Minister, the Director-General, the Conservation Authority, and the Taranaki/Wanganui conservation board must consult with the committee on conservation matters affecting the Paraninihi marine reserve, and have regard to the advice of the committee on those matters.
 
 ### Procedures of joint advisory committee
 
@@ -997,7 +1015,7 @@ If section 46 applies, the Minister, the Director-General, the Conservation Auth
 
 #### 49 Vacancy in membership of committee
 
-No act or proceeding of the joint advisory committee is invalid merely because of a failure of the governance entity, the Director-General, or the Taranaki/Wanganui Conservation Board to nominate persons as members of the committee under section 42.
+No act or proceeding of the joint advisory committee is invalid merely because of a failure of the governance entity, the Director-General, or the Taranaki/Wanganui Conservation Board to nominate persons as members of the committee under section [42](#DLM234248).
 
 ### Funding provisions
 
@@ -1007,7 +1025,7 @@ No act or proceeding of the joint advisory committee is invalid merely because o
 
 (1) Members of the joint advisory committee are entitled to be reimbursed for their costs and expenses incurred in acting as members of the committee.
 
-(2) The costs and expenses referred to in subsection (1) must be paid—
+(2) The costs and expenses referred to in subsection [(1)](#DLM234258) must be paid—
 
 - (a) by the Crown to the members nominated by the Director-General; and
 - (b) by the governance entity to the members nominated by the governance entity; and
@@ -1017,7 +1035,7 @@ No act or proceeding of the joint advisory committee is invalid merely because o
 
 #### 51 Other costs and expenses of committee
 
-The costs and expenses of the joint advisory committee in performing its functions under section 44 (other than the costs and expenses referred to in section 50) must be paid as follows:
+The costs and expenses of the joint advisory committee in performing its functions under section [44](#DLM234250) (other than the costs and expenses referred to in section [50](#DLM234258)) must be paid as follows:
 
 - (a) the Crown must pay 33.3%:
 - (b) the governance entity must pay 50%:
@@ -1029,7 +1047,7 @@ The costs and expenses of the joint advisory committee in performing its functio
 
 Nothing in the deed of settlement or this Act limits the discretion—
 
-- (a) of the Minister of Conservation under section 56(1) of the Conservation Act 1987 in relation to the joint advisory committee (including the discretion to discharge and not reappoint that committee); or
+- (a) of the Minister of Conservation under section [56(1)](../1987/65-conservation-act-1987.md#DLM106933) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) in relation to the joint advisory committee (including the discretion to discharge and not reappoint that committee); or
 - (b) of the Minister of Conservation or of the Taranaki/Wanganui conservation board to—
   - (i) appoint any person as an adviser:
   - (ii) take advice from any person:
@@ -1045,7 +1063,7 @@ Nothing in the deed of settlement or this Act limits the discretion—
 
 #### 53 Statutory acknowledgements by the Crown
 
-The Crown acknowledges the statements made by Ngati Tama of the particular cultural, spiritual, historic, and traditional association of Ngati Tama with the statutory areas listed in Parts 1 and 2 of Schedule 2, the texts of which are set out in Schedules 3 to 14.
+The Crown acknowledges the statements made by Ngati Tama of the particular cultural, spiritual, historic, and traditional association of Ngati Tama with the statutory areas listed in Parts [1](#DLM234525) and [2](#DLM234527) of Schedule 2, the texts of which are set out in Schedules [3 to 14](#DLM234529).
 
 <a id="DLM234264"></a>
 
@@ -1053,12 +1071,12 @@ The Crown acknowledges the statements made by Ngati Tama of the particular cultu
 
 (1) The only purposes of the statutory acknowledgements are—
 
-- (a) to require consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgements, as provided for in sections 55 to 57; and
-- (b) to require relevant consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and a member of Ngati Tama to cite the statutory acknowledgements as evidence of the association of Ngati Tama with the relevant statutory areas, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, and the Historic Places Trust to have regard to the statutory acknowledgements, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require relevant consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and a member of Ngati Tama to cite the statutory acknowledgements as evidence of the association of Ngati Tama with the relevant statutory areas, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama, for inclusion in a deed of recognition, of the association of Ngati Tama with a statutory area.
 
-(2) This section does not limit the operation of sections 67 to 70.
+(2) This section does not limit the operation of sections [67 to 70](#DLM234282).
 
 (3) In this subpart, **relevant consent authority** means a consent authority of the region or district that contains, or is adjacent to, a statutory area.
 
@@ -1066,23 +1084,23 @@ The Crown acknowledges the statements made by Ngati Tama of the particular cultu
 
 #### 55 Consent authorities to have regard to statutory acknowledgements
 
-(1) From the effective date, a consent authority must have regard to a statutory acknowledgement relating to a statutory area in forming an opinion in accordance with sections 93 to 94C of the Resource Management Act 1991 as to whether the governance entity is a person who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or impacting directly on, the statutory area.
+(1) From the effective date, a consent authority must have regard to a statutory acknowledgement relating to a statutory area in forming an opinion in accordance with sections [93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) as to whether the governance entity is a person who may be adversely affected by the granting of a resource consent for activities within, adjacent to, or impacting directly on, the statutory area.
 
-(2) Subsection (1) does not limit the obligations of a consent authority under Part II of the Resource Management Act 1991.
+(2) Subsection [(1)](#DLM234266) does not limit the obligations of a consent authority under Part [2](../1991/69-resource-management-act-1991.md#DLM231904) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM234267"></a>
 
 #### 56 Environment Court to have regard to statutory acknowledgements
 
-(1) From the effective date, the Environment Court must have regard to a statutory acknowledgement in determining under section 274 of the Resource Management Act 1991 whether the governance entity is a person having an interest in the proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
+(1) From the effective date, the Environment Court must have regard to a statutory acknowledgement in determining under section [274](../1991/69-resource-management-act-1991.md#DLM237755) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) whether the governance entity is a person having an interest in the proceedings greater than the public generally in respect of an application for a resource consent for activities within, adjacent to, or impacting directly on the statutory area.
 
-(2) Subsection (1) does not limit the obligations of the Environment Court under Part II of the Resource Management Act 1991.
+(2) Subsection [(1)](#DLM234267) does not limit the obligations of the Environment Court under Part [2](../1991/69-resource-management-act-1991.md#DLM231904) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM234268"></a>
 
 #### 57 Historic Places Trust and Environment Court to have regard to statutory acknowledgements
 
-From the effective date, the Historic Places Trust and the Environment Court must have regard to a statutory acknowledgement in forming an opinion under section 14(6)(a) or section 20(1) of the Historic Places Act 1993, as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
+From the effective date, the Historic Places Trust and the Environment Court must have regard to a statutory acknowledgement in forming an opinion under section [14(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md), as the case may be, as to whether the governance entity is a person directly affected in relation to an archaeological site within the statutory area.
 
 <a id="DLM234269"></a>
 
@@ -1090,17 +1108,17 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 (1) From the effective date, local authorities with jurisdiction in an area which includes a statutory area must attach information recording a statutory acknowledgement to all statutory plans that wholly or partly cover the statutory area.
 
-(2) The attachment of information under subsection (1) to a statutory plan—
+(2) The attachment of information under subsection [(1)](#DLM234269) to a statutory plan—
 
 - (a) may be by reference to this subpart or by setting out the statutory acknowledgement in full; and
 - (b) is for the purpose of public information only, and the information is not—
   - (i) part of the statutory plan (unless adopted by the relevant local authority); or
-  - (ii) subject to the provisions of the First Schedule of the Resource Management Act 1991.
+  - (ii) subject to the provisions of Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(3) In this section, **statutory plan—**
+(3) In this section, **statutory plan**—
 
-- (a) means a regional policy statement, regional coastal plan, district plan, regional plan, or proposed plan as defined in section 2(1) of the Resource Management Act 1991; and
-- (b) includes a proposed policy statement provided for in the First Schedule of the Resource Management Act 1991.
+- (a) means a regional policy statement, regional coastal plan, district plan, regional plan, or proposed plan as defined in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) includes a proposed policy statement provided for in Schedule [1](../1991/69-resource-management-act-1991.md#DLM240686) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM234271"></a>
 
@@ -1108,10 +1126,10 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 (1) A relevant consent authority must, for a period of 20 years from the effective date, forward to the governance entity a summary of resource consent applications received by that consent authority for activities within, adjacent to, or impacting directly on a statutory area.
 
-(2) The information provided under subsection (1) must be—
+(2) The information provided under subsection [(1)](#DLM234271) must be—
 
-- (a) the same as would be given under section 93 of the Resource Management Act 1991 to persons likely to be adversely affected, or as may be agreed between the governance entity and the relevant consent authority; and
-- (b) provided as soon as reasonably practicable after the application is received, and before a determination is made in accordance with sections 93 to 94C of the Resource Management Act 1991.
+- (a) the same as would be given under section [93](../1991/69-resource-management-act-1991.md#DLM234301) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to persons likely to be adversely affected, or as may be agreed between the governance entity and the relevant consent authority; and
+- (b) provided as soon as reasonably practicable after the application is received, and before a determination is made in accordance with sections [93 to 94C](../1991/69-resource-management-act-1991.md#DLM234301) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) The governance entity may, by notice in writing to a relevant consent authority,—
 
@@ -1120,7 +1138,7 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 
 (4) This section does not affect the obligation of a consent authority to—
 
-- (a) notify an application in accordance with sections 93 and 94C of the Resource Management Act 1991:
+- (a) notify an application in accordance with sections [93](../1991/69-resource-management-act-1991.md#DLM234301) and [94C](../1991/69-resource-management-act-1991.md#DLM234321) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (b) form an opinion as to whether the governance entity is a person that is likely to be adversely affected under those sections.
 
 <a id="DLM234272"></a>
@@ -1137,11 +1155,11 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 - (d) parties to proceedings before those bodies:
 - (e) any other person able to participate in those proceedings.
 
-(3) Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
+(3) Despite subsection [(2)](#DLM234272), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
 
 (4) Neither the governance entity nor a member of Ngati Tama is precluded from stating that Ngati Tama have an association with a statutory area that is not described in the statutory acknowledgement.
 
-(5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection (4).
+(5) The content and existence of the statutory acknowledgement do not limit a statement made under subsection [(4)](#DLM234272).
 
 ### Deeds of recognition
 
@@ -1152,7 +1170,7 @@ From the effective date, the Historic Places Trust and the Environment Court mus
 A Minister of the Crown with statutory responsibility for land within a statutory area, or the Commissioner of Crown Lands, may—
 
 - (a) enter into deeds of recognition with the governance entity—
-  - (i) in respect of the land within the statutory areas referred to in Part 1 of Schedule 2; and
+  - (i) in respect of the land within the statutory areas referred to in Part [1](#DLM234525) of Schedule 2; and
   - (ii) in the form set out for each statutory area (or part of an area) in Part 6 of the Cultural Redress Schedule:
 - (b) amend a deed of recognition by entering into a deed with the governance entity to amend that deed of recognition.
 
@@ -1162,7 +1180,7 @@ A Minister of the Crown with statutory responsibility for land within a statutor
 
 (1) The only purpose of a deed of recognition is to require that the governance entity be consulted, and regard be had to its views, as provided for in the deed of settlement and in each deed of recognition.
 
-(2) Subsection (1) does not limit or affect sections 67 to 70.
+(2) Subsection [(1)](#DLM234275) does not limit or affect sections [67 to 70](#DLM234282).
 
 <a id="DLM234276"></a>
 
@@ -1224,7 +1242,7 @@ Neither the provision of a statutory acknowledgement nor the entry into a deed o
 - (a) neither a statutory acknowledgement nor a deed of recognition affects, or may be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw may give greater or lesser weight to the association of Ngati Tama with a statutory area (as described in the relevant statutory acknowledgement) than that person would give under the relevant statute, regulation, or bylaw if no statutory acknowledgement or deed of recognition existed in respect of the statutory area.
 
-(2) Subsection (1)(b) does not affect the operation of subsection (1)(a).
+(2) Subsection [(1)(b)](#DLM234283) does not affect the operation of subsection [(1)(a)](#DLM234283).
 
 <a id="DLM234284"></a>
 
@@ -1242,11 +1260,13 @@ Except as expressly provided in this subpart, neither a statutory acknowledgemen
 
 <a id="DLM234287"></a>
 
-#### 71 Amendment to Resource Management Act 1991
+#### 71 Amendment to [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-Schedule 11 of the Resource Management Act 1991 is amended by adding the following item:
+Schedule [11](../1991/69-resource-management-act-1991.md#DLM242504) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) is amended by adding the following item:
 
-> “Ngati Tama Claims Settlement Act 2003”.
+> Ngati Tama Claims Settlement Act 2003
+
+.
 
 <a id="DLM234288"></a>
 
@@ -1267,13 +1287,13 @@ In this subpart, **paua fishery** means the fishery of the species of paua named
 - (a) the acknowledgement given by the Crown in clause 9.13.1 of the deed of settlement as to the customary non-commercial interest of Ngati Tama in the paua fishery does not affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw; and
 - (b) no person, in considering a matter or making a decision under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the paua fishery, as acknowledged in the deed of settlement, than the person would give under the statute, regulation, or bylaw if no acknowledgement of that association existed.
 
-(2) Subsection (1)(b) does not limit subsection (1)(a).
+(2) Subsection [(1)(b)](#DLM234291) does not limit subsection [(1)(a)](#DLM234291).
 
 <a id="DLM234292"></a>
 
 #### 74 Rights not affected
 
-Except as expressly provided in this subpart, the acknowledgement referred to in section 73 does not—
+Except as expressly provided in this subpart, the acknowledgement referred to in section [73](#DLM234291) does not—
 
 - (a) affect the lawful rights or interests of a person who is not party to the deed of settlement; or
 - (b) prevent the Crown from providing an acknowledgement with respect to the paua fishery in the fisheries protocol area to persons other than Ngati Tama.
@@ -1282,7 +1302,7 @@ Except as expressly provided in this subpart, the acknowledgement referred to in
 
 #### 75 Limitation of rights
 
-Except as expressly provided in this subpart, the acknowledgement referred to in section 73 does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, the paua fishery.
+Except as expressly provided in this subpart, the acknowledgement referred to in section [73](#DLM234291) does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, the paua fishery.
 
 <a id="DLM234294"></a>
 
@@ -1298,9 +1318,9 @@ In this subpart,—
 
 - (a) purchased by the governance entity under the deed granting a right of first refusal over shellfish quota that is to be entered into by the Minister and the governance entity under clauses 9.15.1 and 9.15.2 of the deed of settlement; and
 - (b) received by the governance entity from the Treaty of Waitangi Fisheries Commission; and
-- (c) greater than the quota permitted by section 59 of the Fisheries Act 1996
+- (c) greater than the quota permitted by section [59](../1996/88-fisheries-act-1996.md#DLM396334) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
-**Minister** has the meaning given to it in section 2(1) of the Fisheries Act 1996
+**Minister** has the meaning given to it in section [2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)
 
 **shellfish quota** has the meaning given to it in the deed granting a right of first refusal over shellfish quota referred to in paragraph (a).
 
@@ -1310,8 +1330,8 @@ In this subpart,—
 
 The Minister is to be treated as—
 
-- (a) having consented under section 60(1) of the Fisheries Act 1996 to the governance entity owning excess shellfish quota; and
-- (b) complying with the requirements of section 60 of the Fisheries Act 1996 in relation to the consent referred to in paragraph (a).
+- (a) having consented under section [60(1)](../1996/88-fisheries-act-1996.md#DLM396347) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) to the governance entity owning excess shellfish quota; and .
+- (b) complying with the requirements of section [60](../1996/88-fisheries-act-1996.md#DLM396347) of the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) in relation to the consent referred to in paragraph [(a)](#DLM234502).
 
 <a id="DLM234503"></a>
 
@@ -1323,9 +1343,9 @@ The Minister is to be treated as—
 
 In this subpart,—
 
-**authorisation** means an authorisation granted by the Minister of Conservation under section 161 of the Resource Management Act 1991
+**authorisation** means an authorisation granted by the Minister of Conservation under section [161](../1991/69-resource-management-act-1991.md#DLM235495) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**coastal marine area** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**coastal marine area** has the meaning given to it in section [2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Minister** means the Minister of Conservation
 
@@ -1335,28 +1355,28 @@ In this subpart,—
 
 #### 79 Preferential right to purchase authorisations
 
-(1) If the Minister offers authorisations for a part of the specified coastal area by public tender under Part VII of the Resource Management Act 1991, the governance entity has a preferential right to purchase a proportion of the authorisations that are the subject of that tender.
+(1) If the Minister offers authorisations for a part of the specified coastal area by public tender under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the governance entity has a preferential right to purchase a proportion of the authorisations that are the subject of that tender.
 
-(2) The preferential right referred to in subsection (1) must be exercised in accordance with the process set out in Part 8 of the Cultural Redress Schedule.
+(2) The preferential right referred to in subsection [(1)](#DLM234513) must be exercised in accordance with the process set out in Part 8 of the Cultural Redress Schedule.
 
 <a id="DLM234514"></a>
 
 #### 80 Limit on proportion of authorisations able to be purchased
 
-(1) The authorisations that the governance entity has a preferential right to purchase under section 79 must—
+(1) The authorisations that the governance entity has a preferential right to purchase under section [79](#DLM234513) must—
 
 - (a) not exceed in area 10% of the authorisations granted or proposed to be granted by the Minister in the public tender for the specified coastal area; and
 - (b) be of not less than fair average quality in terms of the relevant portion of the specified coastal area, relative to the quality of those portions for all other authorisations that are granted in that public tender.
 
-(2) The limit specified in subsection (1)(a) may be exceeded if the size and shape of the part of the specified coastal area for the authorisations to which that tender round relates make it impractical to comply with the limitation.
+(2) The limit specified in subsection [(1)(a)](#DLM234514) may be exceeded if the size and shape of the part of the specified coastal area for the authorisations to which that tender round relates make it impractical to comply with the limitation.
 
 <a id="DLM234515"></a>
 
 #### 81 Governance entity treated as having made tender
 
-(1) If the governance entity has a preferential right under section 79 to purchase authorisations, the governance entity must be treated as having lodged a valid tender for the authorisations, for $1 consideration, in compliance with section 158 of the Resource Management Act 1991.
+(1) If the governance entity has a preferential right under section [79](#DLM234513) to purchase authorisations, the governance entity must be treated as having lodged a valid tender for the authorisations, for $1 consideration, in compliance with section [158](../1991/69-resource-management-act-1991.md#DLM235490) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) The tender of the governance entity under subsection (1) must be treated as the most preferred tender by the Minister for the relevant authorisations if, in response to an offer made by public tender under Part VII of the Resource Management Act 1991, the Minister—
+(2) The tender of the governance entity under subsection [(1)](#DLM234515) must be treated as the most preferred tender by the Minister for the relevant authorisations if, in response to an offer made by public tender under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the Minister—
 
 - (a) receives no tenders; or
 - (b) considers that he or she would reject every tender received.
@@ -1365,7 +1385,7 @@ In this subpart,—
 
 #### 82 Exercise of powers, duties, and functions
 
-Except as expressly provided in this subpart, nothing in this subpart affects the powers, functions, and duties of the Minister under Part VII of the Resource Management Act 1991.
+Except as expressly provided in this subpart, nothing in this subpart affects the powers, functions, and duties of the Minister under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <a id="DLM234517"></a>
 
@@ -1380,53 +1400,51 @@ Except as expressly provided in this subpart, the provisions of this subpart do 
 Except as expressly provided in this subpart,—
 
 - (a) the preferential right provided to the governance entity under this subpart does not have the effect of granting, creating, or providing evidence of an estate or interest in, or rights relating to, the specified coastal area:
-- (b) nothing in this subpart limits or affects the rights of Ngati Tama to acquire authorisations or otherwise exercise a statutory right, power, or privilege under Part VII of the Resource Management Act 1991 in respect of the specified coastal area.
+- (b) nothing in this subpart limits or affects the rights of Ngati Tama to acquire authorisations or otherwise exercise a statutory right, power, or privilege under Part [7](../1991/69-resource-management-act-1991.md#DLM235456) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in respect of the specified coastal area.
 
 <a id="DLM234519"></a>
 
 ## Schedule 1 Cultural redress properties
 
-ss 27 to 34
+ss [27 to 34](#DLM233995)
 
-<a id="LMS1239139"></a>
+<a id="DLM234520"></a>
 
-### Part 1 Sites to be vested in governance entity in fee simple
+### 1 Sites to be vested in governance entity in fee simple
 
-| Name of site | Description | Encumbrances |
+| **Name of site** | **Description** | **Encumbrances** |
 | --- | --- | --- |
-| Pukearuhe site | **Taranaki Land District—New Plymouth District**<br>4.1450 hectares, more or less, being Section 1 SO 313237. All *Gazette* Notice 294836.1 and Part Proclamation 349. | Subject to:<br>Grazing Permit Concession (WA 071) dated 5 March 2001 issued under Part IIIB of the Conservation Act 1987 to Michael J Kuriger:<br>Pipeline Easement Certificate 171845. |
-| Tongaporutu site | **Taranaki Land District—New Plymouth District**<br>6.8240 hectares, more or less, being Section 1 SO 313240. Part *Gazette* 1898 page 442. |  |
-| Whitecliffs site | **Taranaki Land District—New Plymouth District**<br>1310.7777 hectares, more or less, being Lot 3 LT 316317, Section 2 SO 313261 and Section 12 Block VIII Mimi Survey District. Part *Gazette* 1899 page 164 and All *Gazette* Notice 257614. | Subject to:<br>Pipeline Easement Certificate 270025:<br>Pipeline Easement Certificate 269142:<br>Conservation covenant, walkway easement, and easements to protect the existing pipeline referred to in section 30(2). |
-| Additional Whitecliffs sites | **Taranaki Land District—New Plymouth District**<br>1.3820 hectares, more or less, being Section 1 SO 313260. Part *Gazette* 1981 page 2919, Part *Gazette* Notice 300730.1 and Part *Gazette* 1906 page 829; and | Subject to:<br>Informal grazing right of N G and C H Hagenson:<br>Informal right of the Ahititi School to continue to convey water. |
-| 2.2100 hectares, more or less, being Section 2 SO 313260. Part *Gazette* 1906 page 829; and | Subject to:<br>Informal grazing right of T and R J Whitehead. |  |
-| 17.9985 hectares, more or less, being Sections 1, 2, 3, 4, and 5 SO 313250 and Sections 1, 2, 3, and 4 SO 313259. Part *Gazette* 1906 page 829; and | Subject to:<br>Grazing Permit Concession (WA 069) dated 30 May 2002 issued under Part IIIB of the Conservation Act 1987 to David George and Faye Betty Innes: |  |
-| 13.4560 hectares, more or less, being Lots 1 and 2 LT 316317. Part *Gazette* 1899 page 164. | Subject to:<br>Grazing licence No 123 dated 1 August 1986 issued by NZ Forest Service to Ralph Noel Bryant and Moreen Fay Bryant: |  |
-| An easement to protect the existing pipeline on the terms and conditions set out in Part 3 of the Cultural Redress Schedule: |  |  |
-| Pipeline Easement Certificate 165781: |  |  |
-| An easement to protect existing walkway on the terms and conditions set out in Part 3 of the Cultural Redress Schedule. |  |  |
+| Pukearuhe site | **Taranaki Land District—New Plymouth**<br>District 4.1450 hectares, more or less, being Section 1 SO 313237. All *Gazette* Notice 294836.1 and Part Proclamation 349. | Subject to:<br>Grazing Permit Concession (WA 071) dated 5 March 2001 issued under Part 3B of the Conservation Act 1987 to Michael J Kuriger:<br>Pipeline Easement Certificate 171845. |
+| Tongaporutu site | **Taranaki Land District—New Plymouth District**<br>6.8240 hectares, more or less. being Section 1 SO 313240. Part Gazette 1898 page 442. |  |
+| Whitecliffs site | **Taranaki Land District—New Plymouth District**<br>1310.7777 hectares, more or less, being Lot 3 LT 316317, Section 2 SO 313261 and Section 12 Block VIII Mimi Survey District. Part Gazette 1899 page 164 and All *Gazette* Notice 257614. | Subject to:<br>Pipeline Easement Certificate 270025:<br>Pipeline Easement Certificate 269142:<br>Conservation covenant, walkway easement, and easements to protect the existing pipeline referred to in section [30(2)](#DLM234212). |
+| Additional Whitecliffs sites | **Taranaki Land District—New Plymouth District**<br>1.3820 hectares, more or less, being Section 1 SO 313260. Part Gazette 1981 page 2919, Part Gazette Notice 300730.1 and Part Gazette 1906 page 829; and | Subject to:<br>Informal grazing right of N G and C H Hagenson:<br>Informal right of the Ahititi School to continue to convey water. |
+|  | 2.2100 hectares, more or less, being Section 2 SO 313260. Part Gazette 1906 page 829: and | Subject to:<br>Informal grazing right of T and R J Whitehead. |
+|  | 17.9985 hectares, more or less, being Sections 1, 2, 3, 4, and 5 SO 313250 and Sections 1, 2, 3, and 4 SO 313259. Part Gazette 1906 page 829; and | Subject to:<br>Grazing Permit Concession (WA 069) dated 30 May 2002 issued under Part [3B](../1987/65-conservation-act-1987.md#DLM104633) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) to David George and Faye Betty Innes: |
+|  | 13.4560 hectares, more or less, being Lots 1 and 2 LT 316317. Part *Gazette* 1899 page 164. | Subject to:<br>Grazing licence No 123 dated 1 August 1986 issued by NZ Forest Service to Ralph Noel Bryant and Moreen Fay Bryant:<br>An easement to protect the existing pipeline on the terms and conditions set out in Part 3 of the Cultural Redress Schedule:<br>Pipeline Easement Certificate 165781:<br>An easement to protect existing walkway on the terms and conditions set out in Part 3 of the Cultural Redress Schedule. |
 | Uruti site | **Taranaki Land District—New Plymouth District**<br>252.9285 hectares, more or less, being Section 9 Block VII and Section 16 Block XI Mimi Survey District. Part *Gazette* 1893 page 891. | Subject to:<br>Informal grazing right of J H & C A Cawley:<br>Conservation covenant referred to in section 32(3). |
-| Mount Messenger site | **Taranaki Land District—New Plymouth District**<br>*Mount Messenger scenic reserve*<br>13.7660 hectares, more or less, being Section 1 SO 313244. Balance *Gazette* Notice 302208.1; and<br>24.1800 hectares, more or less, being Section 1 SO 313245. Balance *Gazette* Notice 256256; and<br>29.5420 hectares, more or less, being Lot 1 DP 5188. Part *Gazette* Notice 294693.1.<br>*Part Mount Messenger conservation area*<br>182.7400 hectares, more or less, being Section 1 SO 313242. Part *Gazette* Notice 342563.1; and<br>44.2683 hectares, more or less, being Section 1 SO 313243. Part *Gazette* 1900 page 160. | Subject to:<br>Informal grazing right of T J Pascoe:<br>Conservation covenant and walkway easement referred to in section 33(3). |
+| Mount Messenger site | **Taranaki Land District—New Plymouth District**<br>*Mount Messenger scenic reserve*<br>13.7660 hectares, more or less. being Section 1 SO 313244. Balance *Gazette* Notice 302208.1: and<br>24.1800 hectares, more or less, being Section 1 SO 313245. Balance *Gazette* Notice 256256; and<br>29.5420 hectares, more or less, being Lot 1 DP 5188. Part *Gazette* Notice 294693.1.<br>*Part Mount Messenger conservation area*<br>44.2683 hectares, more or less, being Section 1 SO 313243. Part *Gazette* 1900 page 160. | Subject to:<br>Informal grazing right of T J Pascoe:<br>Conservation covenant and walkway easement referred to in section [33(3)](#DLM234215). |
 
-<a id="LMS1239140"></a>
+<a id="DLM234522"></a>
 
-### Part 2 Vesting of land in governance entity subject to Reserves Act 1977
+### 2 Vesting of land in governance entity subject to [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
-| Name of site | Description | Encumbrances |
+| **Name of site** | **Description** | **Encumbrances** |
 | --- | --- | --- |
-| Umukaha Point recreation reserve | **Taranaki Land District—New Plymouth District**<br>2.8834 hectares, more or less, being Section 25 Tongaporutu Village. All Transfer 176209. | Recreation reserve subject to Reserves Act 1977:<br>Subject to:<br>Grazing Permit Concession (WA 075) dated 9 April 2002 issued under Part IIIB of the Conservation Act 1987 to D C and A W O’Sullivan. |
+| Umukaha Point recreation reserve | **Taranaki Land District—New Plymouth District**<br>2.8834 hectares, more or less, being Section 25 Tongaporutu Village. All Transfer 176209. | Recreation reserve subject to [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):<br>Subject to:<br>Grazing Permit Concession (WA 075) dated 9 April 2002 issued under Part [3B](../1987/65-conservation-act-1987.md#DLM104633) of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) to D C and A W O'Sullivan. |
 
 <a id="DLM234524"></a>
 
 ## Schedule 2 Statutory acknowledgements and deeds of recognition
 
-ss 53, 61
+ss [53](#DLM234263), [61](#DLM234274)
 
-<a id="LMS1239141"></a>
+<a id="DLM234525"></a>
 
-### Part 1 Areas for which both statutory acknowledgement and deed of recognition provided *Taranaki Land District*
+### 1 Areas for which both statutory acknowledgement and deed of recognition provided
 
-| **Area** | **Location** |
+| *Taranaki Land District* |  |
 | --- | --- |
+| **Area** | **Location** |
 | Part of Mimi-Pukearuhe coast marginal strip | As shown on SO 14705 |
 | Part of Mount Messenger conservation area in the Ngati Tama area of interest | As shown on SO 14706 |
 | Moki conservation area | As shown on SO 14707 |
@@ -1436,12 +1454,13 @@ ss 53, 61
 | Mohakatino River | As shown on SO 14718 |
 | Tongaporutu River | As shown on SO 14719 |
 
-<a id="LMS1239142"></a>
+<a id="DLM234527"></a>
 
-### Part 2 Areas for which only statutory acknowledgement provided *Taranaki Land District*
+### 2 Areas for which only statutory acknowledgement provided
 
-| Area | Description |
+| *Taranaki Land District* |  |
 | --- | --- |
+| **Area** | **Location** |
 | Mohakatino River (No 1) marginal strip | As shown on SO 14713 |
 | Mohakatino River (No 2) marginal strip | As shown on SO 14715 |
 | Mohakatino coastal marginal strip | As shown on SO 14749 |
@@ -1451,23 +1470,23 @@ ss 53, 61
 
 ## Schedule 3 Statutory acknowledgement for part of Mimi-Pukearuhe coast marginal strip
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239144"></a>
+<a id="DLM234530"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as part of the Mimi-Pukearuhe coast marginal strip, the general location of which is indicated on SO 14705.
 
-<a id="LMS1239146"></a>
+<a id="DLM234531"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with part of Mimi-Pukearuhe coast marginal strip as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with part of Mimi-Pukearuhe coast marginal strip as set out below.
 
-<a id="LMS1239148"></a>
+<a id="DLM234532"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with part of Mimi–Pukearuhe coast marginal strip
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with part of Mimi—Pukearuhe coast marginal strip
 
 This is an area of high historic importance to Ngati Tama and contains some significant pa sites, including Titoki, Whakarewa, Otumatua, and Pukearuhe.
 
@@ -1481,34 +1500,42 @@ Koura (freshwater crayfish), kutae (mussels), kina (sea eggs), paua, and other r
 
 Where the cliffs incline to sea level, there are a number of tauranga waka (canoe berths) formerly used for fishing canoes. These have special significance to Ngati Tama in their identification with the area as physical symbols of an historical association with it.
 
-<a id="LMS1239150"></a>
+<a id="DLM234533"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to part of the Mimi-Pukearuhe coast marginal strip, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with part of the Mimi-Pukearuhe coast marginal strip, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to part of the Mimi-Pukearuhe coast marginal strip, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with part of the Mimi-Pukearuhe coast marginal strip, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Mimi-Pukearuhe coast marginal strip for inclusion in a deed of recognition.
 
-<a id="LMS1239152"></a>
+<a id="DLM234534"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234535"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
   - (ii) affect the lawful rights or interests of a person who is not a party to the deed of settlement:
-  - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, part of the Mimi-Pukearuhe coast marginal strip; and
-- (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the part of the Mimi-Pukearuhe coast marginal strip described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of that part of the Mimi-Pukearuhe coast marginal strip.
+  - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, part of the Mini-Pukearuhe coast marginal strip; and
+- (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the part of the Minti-Pukearuhe coast marginal strip described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of that part of the Mimi-Pukearuhe coast marginal strip.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234536"></a>
 
-<a id="LMS1239154"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234535) does not limit clause [1(a)](#DLM234535).
+
+<a id="DLM234537"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of part of the Mimi-Pukearuhe coast marginal strip.
 
@@ -1516,23 +1543,23 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 4 Statutory acknowledgement for part of Mount Messenger conservation area in Ngati Tama area of interest
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239156"></a>
+<a id="DLM234539"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the part of the Mount Messenger conservation area in the Ngati Tama area of interest, the general location of which is indicated on SO 14706.
 
-<a id="LMS1239158"></a>
+<a id="DLM234540"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as set out below.
 
-<a id="LMS1239160"></a>
+<a id="DLM234541"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with part of the Mount Messenger conservation area in Ngati Tama area of interest
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with part of the Mount Messenger conservation area in Ngati Tama area of interest
 
 This is an important area containing Ngati Tama pa sites and mahinga kai sources of birds and fish.
 
@@ -1540,22 +1567,26 @@ The once great Katikatiaka Pa was located here, inhabited by the descendants of 
 
 Kiwi, kahurangi, kereru, eels, inanga, and the paua slug were traditional resources found here. Papa clay types found here were used for dyeing muka. A range of temperate zone flora was also available to Ngati Tama from this area, including beech, rata, rimu, and a variety of ferns. Important mahinga kai streams include Te Horo, Ruataniwha, Waipingao, and Waikaramarama.
 
-<a id="LMS1239162"></a>
+<a id="DLM234542"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest for inclusion in a deed of recognition.
 
-<a id="LMS1239164"></a>
+<a id="DLM234543"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234544"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -1563,11 +1594,15 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the part of the Mount Messenger conservation area in the Ngati Tama area of interest; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the part of the Mount Messenger conservation area in the Ngati Tama area of interest described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the part of the Mount Messenger conservation area in the Ngati Tama area of interest.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234545"></a>
 
-<a id="LMS1239166"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234544) does not limit clause [1(a)](#DLM234544).
+
+<a id="DLM234546"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the part of the Mount Messenger conservation area in the Ngati Tama area of interest.
 
@@ -1575,54 +1610,62 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 5 Statutory acknowledgement for Moki conservation area
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239168"></a>
+<a id="DLM234548"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Moki conservation area, the general location of which is indicated on SO 14707.
 
-<a id="LMS1239170"></a>
+<a id="DLM234549"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Moki conservation area, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Moki conservation area, as set out below.
 
-<a id="LMS1239172"></a>
+<a id="DLM234550"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Moki conservation area
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Moki conservation area
 
 This area is important to Ngati Tama for the inland walking track that Ngati Tama used to travel overland to Wanganui and an alternative route from the coast to neighbouring iwi. This area also contains a pa site, the Tihi Manuka pa, of importance to Ngati Tama.
 
-<a id="LMS1239174"></a>
+<a id="DLM234551"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, and the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Moki conservation area, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Moki conservation area, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, and the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Moki conservation area, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Moki conservation area, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Moki conservation area for inclusion in a deed of recognition.
 
-<a id="LMS1239176"></a>
+<a id="DLM234552"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234553"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
-  - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw.
+  - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
   - (ii) affect the lawful rights or interests of a person who is not a party to the deed of settlement:
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Moki conservation area; and
-- (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Moki conservation area, described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Moki conservation area.
+- (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Moki conservation area described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Moki conservation area.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234554"></a>
 
-<a id="LMS1239178"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234553) does not limit clause [1(a)](#DLM234553).
+
+<a id="DLM234555"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Moki conservation area.
 
@@ -1630,42 +1673,46 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 6 Statutory acknowledgement for Tongaporutu conservation area
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239180"></a>
+<a id="DLM234557"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Tongaporutu conservation area, the general location of which is indicated on SO 14708.
 
-<a id="LMS1239182"></a>
+<a id="DLM234558"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Tongaporutu conservation area, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Tongaporutu conservation area, as set out below.
 
-<a id="LMS1239184"></a>
+<a id="DLM234559"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Tongaporutu conservation area
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Tongaporutu conservation area
 
 Te Umukaha Pa was another important defence link in this area in the chain of Ngati Tama fighting pa along the coast. Close by, on the opposite bank, stood the mighty Pukeariki, which served as a refuge for the local people in times of war. Pukeariki was also an important beacon point in the coastal network. Beacon fires were lit at strategic points along the coast to carry prearranged messages between settlements.
 
-<a id="LMS1239186"></a>
+<a id="DLM234560"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu conservation area, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Tongaporutu conservation area, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu conservation area, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Tongaporutu conservation area, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Tongaporutu conservation area, for inclusion in a deed of recognition.
 
-<a id="LMS1239188"></a>
+<a id="DLM234561"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234562"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -1673,11 +1720,15 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Tongaporutu conservation area; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Tongaporutu conservation area described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Tongaporutu conservation area.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234563"></a>
 
-<a id="LMS1239190"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234562) does not limit clause [1(a)](#DLM234562).
+
+<a id="DLM234564"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Tongaporutu conservation area.
 
@@ -1685,54 +1736,62 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 7 Statutory acknowledgement for Mohakatino swamp conservation area
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239192"></a>
+<a id="DLM234566"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Mohakatino swamp conservation area, the general location of which is indicated on SO 14710.
 
-<a id="LMS1239194"></a>
+<a id="DLM234567"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino swamp conservation area, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino swamp conservation area, as set out below.
 
-<a id="LMS1239196"></a>
+<a id="DLM234568"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino swamp conservation area
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino swamp conservation area
 
 This is an area that has many significant wahi tapu. It is also valuable to Ngati Tama due to it being an historical garden area where the cultivation of taewa (potato varieties) and kumara (sweet potato) was a specialist activity. The garden kaitiaki were the local people from Pa Hukunui and Pukekarirua. The area was also used by Ngati Tama for access to mahinga kai and cultivation of other crops.
 
-<a id="LMS1239198"></a>
+<a id="DLM234569"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino swamp conservation area, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino swamp conservation area, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino swamp conservation area, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino swamp conservation area, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Mohakatino swamp conservation area for inclusion in a deed of recognition.
 
-<a id="LMS1239200"></a>
+<a id="DLM234570"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234571"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
   - (ii) affect the lawful rights or interests of a person who is not a party to the deed of settlement:
-  - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Mohakatino swamp conservation area; and
+  - (iii) affect the lawful rights or interests of a person who is not a party to the deed of settlement:
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Mohakatino swamp conservation area described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Mohakatino swamp conservation area.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234572"></a>
 
-<a id="LMS1239202"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234598) does not limit clause [1(a)](#DLM234571).
+
+<a id="DLM234573"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino swamp conservation area.
 
@@ -1740,23 +1799,23 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 8 Statutory acknowledgement for Pou Tehia historic reserve
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239204"></a>
+<a id="DLM234575"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Pou Tehia historic reserve, the general location of which is indicated on SO 14694.
 
-<a id="LMS1239206"></a>
+<a id="DLM234576"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Pou Tehia historic reserve, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Pou Tehia historic reserve, as set out below.
 
-<a id="LMS1239208"></a>
+<a id="DLM234577"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Pou Tehia historic reserve
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Pou Tehia historic reserve
 
 Pou Tehia Pa was one of 2 significant Ngati Tama fighting pa on the banks of the Tongaporutu. The other pa was the mighty Pukeariki Pa, which provided refuge for the occupants of the area in time of war, as well as being the lookout and beacon point in the Ngati Tama network of coastal strongholds.
 
@@ -1764,22 +1823,26 @@ On the northern bank of the Tongaporutu, Umukaha Pa and Omaha Pa formed part of 
 
 Many urupa (burial sites) are to be found on both sides of the river. These provided the last resting places for the communities and their defenders.
 
-<a id="LMS1239210"></a>
+<a id="DLM234578"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Pou Tehia historic reserve, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Pou Tehia historic reserve, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Pou Tehia historic reserve, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Pou Tehia historic reserve, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Pou Tehia historic reserve for inclusion in a deed of recognition.
 
-<a id="LMS1239212"></a>
+<a id="DLM234579"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234580"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -1787,11 +1850,15 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Pou Tehia historic reserve; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Pou Tehia historic reserve described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Pou Tehia historic reserve.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234581"></a>
 
-<a id="LMS1239214"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234580) does not limit clause [1(a)](#DLM234580).
+
+<a id="DLM234582"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Pou Tehia historic reserve.
 
@@ -1799,46 +1866,50 @@ This statutory acknowledgement does not preclude the Crown from providing a stat
 
 ## Schedule 9 Statutory acknowledgement for Mohakatino River
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239216"></a>
+<a id="DLM234584"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Mohakatino River, the general location of which is indicated on SO 14718.
 
-<a id="LMS1239218"></a>
+<a id="DLM234585"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River, as set out below.
 
-<a id="LMS1239220"></a>
+<a id="DLM234586"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino River
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino River
 
 The Mohakatino River has great significance for Ngati Tama, being the landing place of the Tokomaru waka and the original site of Ngati Tama residence. Marae-Rotohia, for centuries the ancient house of learning of Tokomaru descendants, was established in this area by Rakeiora, one of the Tokomaru waka chiefs and tohunga (specialist in traditional knowledge), and faithfully guarded by Ngati Tama during their dominion.
 
-Te Rangihiroa wrote in loving recollection of his kuia Kapuakore’s stories about the area:
+Te Rangihiroa wrote in loving recollection of his kuia Kapuakore's stories about the area:
 
-“On the edge of the sand lapped by the sea which watched over Poutama since the beginning, stands the rock Paroa where 10 Ngati Tama gaily fishing with their faces turned to the sea marked not the mustering ‘taua’ \[war party\] gathering on the beach behind until the rising tide waist-high upon the rock forced them to turn. I verily believe that Pakeha would have drowned themselves, but the naked and unarmed N’Tama grasping the stone sinkers of their lines unhesitatingly waded ashore and fought like war-gods so that relatives in the ‘taua’ in thrusting, let their spears go. The flying weapons were promptly caught in mid-air and lo the valiant ten were armed and slew and slew beneath the shining sun until the enemy were put to flight.”
+On the edge of the sand .... lapped by the sea which watched over Poutama since the beginning, stands the rock Paroa where 10 Ngati Tama gaily fishing with their faces turned to the sea marked not the mustering ‘taua' \[war party\] gathering on the beach behind until the rising tide waist-high upon the rock forced them to turn. I verily believe that Pakeha would have drowned themselves, but the naked and unarmed N'Tama grasping the stone sinkers of their lines unhesitatingly waded ashore and fought like war-gods so that relatives in the ‘taua' in thrusting, let their spears go. The flying weapons were promptly caught in mid-air and to the valiant ten were armed and slew and slew beneath the shining sun until the enemy were put to flight.
 
-<a id="LMS1239222"></a>
+<a id="DLM234587"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Mohakatino River for inclusion in a deed of recognition.
 
-<a id="LMS1239224"></a>
+<a id="DLM234588"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234589"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -1846,56 +1917,64 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Mohakatino River; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Mohakatino River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Mohakatino River.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234590"></a>
 
-<a id="LMS1239226"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234589) does not limit clause [1(a)](#DLM234589).
+
+<a id="DLM234591"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River.
 
-<a id="LMS1239239"></a>
+<a id="DLM234592"></a>
 
 ## Schedule 10 Statutory acknowledgement for Tongaporutu River
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239228"></a>
+<a id="DLM234593"></a>
 
-#### Statutory area
+###### This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River.
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Tongaporutu River, the general location of which is indicated on SO 14719.
 
-<a id="LMS1239230"></a>
+<a id="DLM234594"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Tongaporutu River, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Tongaporutu River, as set out below.
 
-<a id="LMS1239232"></a>
+<a id="DLM234595"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Tongaporutu River
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Tongaporutu River
 
-This area can be considered part of the heart of Poutama country, to whose fighting fame some notable Ngati Tama warriors contributed. It was the battleground of many a hostile incursion from the north, located between Te Umukaha Pa and Omaha Pa. On the southern bank of the Tongaporutu stood Pou Tehia Pa. A little westward on the headland stood Pukeariki Pa and offshore was Te Kaeaea’s island pa, Pa Tangata.
+This area can be considered part of the heart of Poutama country, to whose fighting fame some notable Ngati Tama warriors contributed. It was the battleground of many a hostile incursion from the north, located between Te Umukaha Pa and Omaha Pa. On the southern bank of the Tongaporutu stood Pou Tehia Pa. A little westward on the headland stood Pukeariki Pa and offshore was Te Kaeaea's island pa, Pa Tangata.
 
 The proximity and quantity of sea and forest resources, the abundance of river and agricultural produce, the subtropical climate, and relatively protected river inlet was a paradise for the closely linked coastal population. Among the most famous of the area was Te Kaeaea, also known as Taringa Kuri, and brother of Te Puoho, their parents being Whangataki II and Hinewairoro, both of whom trace their lineage back to the Tokomaru.
 
-<a id="LMS1239234"></a>
+<a id="DLM234596"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu River, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Tongaporutu River, as provided for in section 60; and
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Tongaporutu River, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Tongaporutu River, as provided for in section [60](#DLM234272); and
 - (d) to provide a statement by Ngati Tama of the association of Ngati Tama with the Tongaporutu River for inclusion in a deed of settlement.
 
-<a id="LMS1239236"></a>
+<a id="DLM234597"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234598"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -1903,55 +1982,63 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Tongaporutu River; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Tongaporutu River described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Tongaporutu River.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234599"></a>
 
-<a id="LMS1239238"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234598) does not limit clause [1(a)](#DLM234598).
+
+<a id="DLM234900"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Tongaporutu River.
 
-<a id="LMS1239252"></a>
+<a id="DLM234901"></a>
 
 ## Schedule 11 Statutory acknowledgement for Mohakatino River (No 1) marginal strip
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239241"></a>
+<a id="DLM234902"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Mohakatino River (No 1) marginal strip, the general location of which is indicated on SO 14713.
 
-<a id="LMS1239243"></a>
+<a id="DLM234903"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River (No 1) marginal strip, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River (No 1) marginal strip, as set out below.
 
-<a id="LMS1239245"></a>
+<a id="DLM234904"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River (No 1) marginal strip
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River (No 1) marginal strip
 
 This area is near the site of the landing of the Tokomaru waka and the original site of Ngati Tama residence. As a consequence, it holds significant value to Ngati Tama.
 
 The area was also a valuable source of mahinga kai for Ngati Tama. Tuna (eels), inanga (whitebait), and koura (freshwater crayfish) were among the river resources found here. A diverse range of vegetation such as nikau, beech, rata, rimu, and fern varieties provided food and also building and ornamental materials. Kokako, kereru, kiwi, and kaka were significant among the fauna of the area.
 
-<a id="LMS1239247"></a>
+<a id="DLM234905"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 1) marginal strip, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River (No 1) marginal strip, as provided for in section 60.
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 1) marginal strip, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River (No 1) marginal strip, as provided for in section [60](#DLM234272).
 
-<a id="LMS1239249"></a>
+<a id="DLM234906"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234907"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -1959,53 +2046,61 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Mohakatino River (No 1) marginal strip; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Mohakatino River (No 1) marginal strip described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Mohakatino River (No 1) marginal strip.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234908"></a>
 
-<a id="LMS1239251"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234907) does not limit clause [1(a)](#DLM234907).
+
+<a id="DLM234909"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River (No 1) marginal strip.
 
-<a id="LMS1239265"></a>
+<a id="DLM234910"></a>
 
 ## Schedule 12 Statutory acknowledgement for Mohakatino River (No 2) marginal strip
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239254"></a>
+<a id="DLM234911"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Mohakatino River (No 2) marginal strip, the general location of which is indicated on SO 14715.
 
-<a id="LMS1239256"></a>
+<a id="DLM234912"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River (No 2) marginal strip, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino River (No 2) marginal strip, as set out below.
 
-<a id="LMS1239258"></a>
+<a id="DLM234913"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino River (No 2) marginal strip
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino River (No 2) marginal strip
 
 This area is important to Ngati Tama as a mahinga kai reserve. Abundant river resources such as tuna, inanga, and koura were sourced from the area. Forest resources, including the medicinally important kawakawa, were abundant. Kokako, kereru, kiwi, and kaka were key fauna of the area.
 
-<a id="LMS1239260"></a>
+<a id="DLM234914"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 2) marginal strip, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River (No 2) marginal strip, as provided for in section 60.
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino River (No 2) marginal strip, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino River (No 2) marginal strip, as provided for in section [60](#DLM234272).
 
-<a id="LMS1239262"></a>
+<a id="DLM234915"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234916"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -2013,35 +2108,39 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Mohakatino River (No 2) marginal strip; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Mohakatino River (No 2) marginal strip described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Mohakatino River (No 2) marginal strip.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234917"></a>
 
-<a id="LMS1239264"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234916) does not limit clause [1(a)](#DLM234916).
+
+<a id="DLM234918"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino River (No 2) marginal strip.
 
-<a id="LMS1239278"></a>
+<a id="DLM234919"></a>
 
 ## Schedule 13 Statutory acknowledgement for Mohakatino coastal marginal strip
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239267"></a>
+<a id="DLM234920"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the Mohakatino coastal marginal strip, the general location of which is indicated on SO 14749.
 
-<a id="LMS1239269"></a>
+<a id="DLM234921"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino coastal marginal strip, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the Mohakatino coastal marginal strip, as set out below.
 
-<a id="LMS1239271"></a>
+<a id="DLM234922"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino coastal marginal strip
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with Mohakatino coastal marginal strip
 
 Along this beach between the Mohakatino and Mokau Rivers, Ngati Tama engaged in numerous battles with northern iwi. One of these battles was “Nga-tai-pari-rua” in 1815, which, as its name indicates, was fought during 2 high tides.
 
@@ -2049,21 +2148,25 @@ Because of such battles and the communities in the area, there are a number of u
 
 The mataitai resources along this beach are of great value to the tribes associated with them and were often a cause for dispute.
 
-<a id="LMS1239273"></a>
+<a id="DLM234923"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino coastal marginal strip as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino coastal marginal strip, as provided for in section 60.
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Mohakatino coastal marginal strip as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the Mohakatino coastal marginal strip, as provided for in section [60](#DLM234272).
 
-<a id="LMS1239275"></a>
+<a id="DLM234924"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234925"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -2071,55 +2174,63 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Mohakatino coastal marginal strip; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Mohakatino coastal marginal strip described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of the Mohakatino coastal marginal strip.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234926"></a>
 
-<a id="LMS1239277"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234925) does not limit clause [1(a)](#DLM234925).
+
+<a id="DLM234927"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Mohakatino coastal marginal strip.
 
-<a id="LMS1239291"></a>
+<a id="DLM234928"></a>
 
 ## Schedule 14 Statutory acknowledgement for coastal marine area adjoining the Ngati Tama area of interest
 
-s 53
+s [53](#DLM234263)
 
-<a id="LMS1239280"></a>
+<a id="DLM234929"></a>
 
-#### Statutory area
+###### Statutory area
 
 The area to which this statutory acknowledgement applies is the area referred to in the deed of settlement as the coastal marine area adjoining the Ngati Tama area of interest, the general location of which is indicated on SO 14716.
 
-<a id="LMS1239282"></a>
+<a id="DLM234930"></a>
 
-#### Preamble
+###### Preamble
 
-Under section 53, the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the coastal marine area adjoining the Ngati Tama area of interest, as set out below.
+Under section [53](#DLM234263), the Crown acknowledges the statement by Ngati Tama of the cultural, spiritual, historical, and traditional association of Ngati Tama with the coastal marine area adjoining the Ngati Tama area of interest, as set out below.
 
-<a id="LMS1239284"></a>
+<a id="DLM234931"></a>
 
-#### Cultural, spiritual, historical, and traditional association of Ngati Tama with coastal marine area adjoining the Ngati Tama area of interest
+###### Cultural, spiritual, historical, and traditional association of Ngati Tama with coastal marine area adjoining the Ngati Tama area of interest
 
-Te Rangihiroa (Sir Peter Buck) wrote of Ngati Tama’s renown throughout the country for their fighting prowess. He recorded the words of an unnamed old man:
+Te Rangihiroa (Sir Peter Buck) wrote of Ngati Tama's renown throughout the country for their fighting prowess. He recorded the words of an unnamed old man:
 
-“\[O\]ther tribes fought for fat lands, for birds and rat preserves, an aruhe rahui \[fernroot reserve\] but Ngati Tama fought for the sake of fighting, with a parcel of wet land as take \[cause\]”.
+\[O\]ther tribes fought for fat lands, for birds and rat preserves, an aruhe rahui \[fernroot reserve\] but Ngati Tama fought for the sake of fighting, with a parcel of wet land as take \[cause\].
 
-<a id="LMS1239286"></a>
+<a id="DLM234932"></a>
 
-#### Purposes of statutory acknowledgement
+###### Purposes of statutory acknowledgement
 
-Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
+Under section [54](#DLM234264), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the coastal marine area adjoining the Ngati Tama area of interest, as provided for in sections 55 to 57; and
-- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity as provided for in section 59; and
-- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the coastal marine area adjoining the Ngati Tama area of interest, as provided for in section 60.
+- (a) to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the coastal marine area adjoining the Ngati Tama area of interest, as provided for in sections [55 to 57](#DLM234266); and
+- (b) to require consent authorities to forward summaries of resource consent applications to the governance entity as provided for in section [59](#DLM234271); and
+- (c) to enable the governance entity and members of Ngati Tama to cite this statutory acknowledgement as evidence of the association of Ngati Tama with the coastal marine area adjoining the Ngati Tama area of interest, as provided for in section [60](#DLM234272).
 
-<a id="LMS1239288"></a>
+<a id="DLM234933"></a>
 
-#### Limitations on effect of statutory acknowledgement
+###### Limitations on effect of statutory acknowledgement
 
-(1) Except as expressly provided in subpart 4 of Part 5,—
+<a id="DLM234934"></a>
+
+#### 1
+
+Except as expressly provided in subpart [4](#DLM234261) of Part 5,—
 
 - (a) this statutory acknowledgement does not—
   - (i) affect, and must not be taken into account by, a person exercising a power or performing a function or duty under a statute, regulation, or bylaw:
@@ -2127,28 +2238,28 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
   - (iii) have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the coastal marine area adjoining the Ngati Tama area of interest; and
 - (b) no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the coastal marine area adjoining the Ngati Tama area of interest described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the coastal marine area adjoining the Ngati Tama area of interest.
 
-(2) Clause 1(b) does not limit clause 1(a).
+<a id="DLM234935"></a>
 
-<a id="LMS1239290"></a>
+#### 2
 
-#### No limitation on the Crown
+Clause [1(b)](#DLM234934) does not limit clause [1(a)](#DLM234934).
+
+<a id="DLM234936"></a>
+
+###### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the coastal marine area adjoining the Ngati Tama area of interest.
 
 **Legislative history**
 
-15 April 2003 Introduction (Bill 44–1)
+15 April 2003 Introduction (Bill 44-1)
 
 13 May 2003 First reading and referral to Maori Affairs Committee
 
-10 November 2003 Reported from Maori Affairs Committee (Bill 44–2)
+10 November 2003 Reported from Maori Affairs Committee (Bill 44-2)
 
 18 November 2003 Second reading
 
 19 November 2003 Committee of the whole House
 
 20 November 2003 Third reading
-
-25 November 2003 Royal assent
-
-This Act is administered in the Ministry of Justice.
