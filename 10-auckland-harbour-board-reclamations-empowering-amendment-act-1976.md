@@ -9,21 +9,25 @@ assent: "1976-12-11"
 
 # Auckland Harbour Board (Reclamations) Empowering Amendment Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/local/1976/10/en/1976-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1976/10-auckland-harbour-board-reclamations-empowering-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/local/1976/10/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 11 December 1976
 
-An Act to amend the Auckland Harbour Board (Reclamations) Empowering Act 1967
+An Act to amend the [Auckland Harbour Board (Reclamations) Empowering Act 1967](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65294)
 
-WHEREAS the Manukau Harbour Act 1911 vested certain tidal land in the Manukau Harbour in the Auckland Harbour Board: And whereas such tidal land includes the land more particularly described in the First and Second Schedules to this Act: And whereas the Board has agreed to promote a special Act to authorise the Auckland Regional Authority to reclaim certain tidal land known as Pikes Point East for the purpose of disposing of refuse: And whereas the reclamation of the land by the Authority will sever certain other areas of tidal land from the sea: And whereas the Board has agreed with the New Zealand Government Railways Department to promote a special Act to authorise the reclamation of the areas of tidal land severed from the sea (subject always to the special Act being promoted on behalf of the Authority to authorise the Authority to reclaim the land known as Pikes Point East for the purpose of disposing of refuse being first enacted): And whereas the Board will require power to develop the reclaimed land, including the land reclaimed by the Authority: And whereas the Board will require power to transfer certain parts of the land to the Crown and certain parts of other land which the Board is authorised to reclaim pursuant to the Auckland Harbour Board (Reclamations) Empowering Act 1967 to the Authority: And whereas the Board will require further powers to improve and realign certain boundary lines of the reclaimed land:
+<a id="DLM72851"></a>
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+## Preamble
+
+WHEREAS the Manukau Harbour Act 1911 vested certain tidal land in the Manukau Harbour in the Auckland Harbour Board: And whereas such tidal land includes the land more particularly described in Schedules [1](#DLM72867) and [2](#DLM72869) to this Act: And whereas the Board has agreed to promote a special Act to authorise the Auckland Regional Authority to reclaim certain tidal land known as Pikes Point East for the purpose of disposing of refuse: And whereas the reclamation of the land by the Authority will sever certain other areas of tidal land from the sea: And whereas the Board has agreed with the New Zealand Government Railways Department to promote a special Act to authorise the reclamation of the areas of tidal land severed from the sea (subject always to the special Act being promoted on behalf of the Authority to authorise the Authority to reclaim the land known as Pikes Point East for the purpose of disposing of refuse being first enacted): And whereas the Board will require power to develop the reclaimed land, including the land reclaimed by the Authority: And whereas the Board will require power to transfer certain parts of the land to the Crown and certain parts of other land which the Board is authorised to reclaim pursuant to the [Auckland Harbour Board (Reclamations) Empowering Act 1967](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65294) to the Authority: And whereas the Board will require further powers to improve and realign certain boundary lines of the reclaimed land:
+
+BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
 <a id="DLM72854"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Auckland Harbour Board (Reclamations) Empowering Amendment Act 1976, and shall be read together with and deemed part of the Auckland Harbour Board (Reclamations) Empowering Act 1967 (hereinafter referred to as the principal Act).
+This Act may be cited as the Auckland Harbour Board (Reclamations) Empowering Amendment Act 1976, and shall be read together with and deemed part of the [Auckland Harbour Board (Reclamations) Empowering Act 1967](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65294) (hereinafter referred to as the “principal Act”).
 
 <a id="DLM72855"></a>
 
@@ -35,82 +39,80 @@ This Act shall be deemed to be a special Act within the meaning of the Harbours 
 
 #### 3 Interpretation
 
-Section 2 of the principal Act is hereby amended by inserting, before the definition of the term “Board”, the following definition:
+Section [2](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65800) of the principal Act is hereby amended by inserting, before the definition of the term **Board**, the following definition:
 
-> “‘Auckland Regional Authority’ means the Auckland Regional Authority, a body corporate constituted under the provisions of the Auckland Regional Authority Act 1963:”.
+> **Auckland Regional Authority** means the Auckland Regional Authority, a body corporate constituted under the provisions of the Auckland Regional Authority Act 1963
+
+.
 
 <a id="DLM72859"></a>
 
 #### 4 Authority to reclaim
 
-Section 4(2) of the principal Act is hereby amended by inserting, before the words “any local authority”, the words “the Crown, the Auckland Regional Authority, and”.
+Section [4(2)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65810) of the principal Act is hereby amended by inserting, before the words “any local authority”, the words “the Crown, the Auckland Regional Authority, and”.
 
 <a id="DLM72860"></a>
 
 #### 5 Authority for Board to subdivide bed of harbour
 
-The principal Act is hereby further amended by inserting, after section 4, the following section:
+The principal Act is hereby further amended by inserting, after section [4](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65810), the following section:
 
-> - (“4a.) The Board is hereby authorised, for the purposes of this Act, to divide and separate from its existing title and subdivide the whole or any part or parts of the land described in the First Schedule to this Act (whether reclaimed or not) in such manner as it thinks fit, and may do all such things as may be necessary for that purpose.”
+> #### 4A
+>
+> The Board is hereby authorised, for the purposes of this Act, to divide and separate from its existing title and subdivide the whole or any part or parts of the land described in the First Schedule to this Act (whether reclaimed or not) in such manner as it thinks fit, and may do all such things as may be necessary for that purpose.
 
 <a id="DLM72862"></a>
 
 #### 6 Authority for Board to transfer land to the Crown and the Auckland Regional Authority
 
-Section 5a of the principal Act (as inserted by section 6 of the Auckland Harbour Board (Reclamations) Empowering Amendment Act 1972) is hereby amended—
+Section [5A](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818) of the principal Act (as inserted by section [6](../1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md#DLM70007) of the [Auckland Harbour Board (Reclamations) Empowering Amendment Act 1972](../1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md#DLM69397)) is hereby amended—
 
-- (a) By inserting in subsection (1), before the words “to the local authority” where they first occur, the words “to the Crown or the Auckland Regional Authority or”:
-- (b) By omitting from subsection (1) the words “such local authority”, and substituting the words “the Crown, the Auckland Regional Authority, or such local authority, as the case may be”:
-- (c) By inserting in subsection (2), before the words “a local authority”, the words, “the Crown, or the Auckland Regional Authority or”:
-- (d) By omitting from subsection (2) the words “the local authority”, and substituting the words “the Crown, the Auckland Regional Authority, or the local authority, as the case may be”:
-- (e) By omitting from subsection (3) the words “the local authority”, and substituting the words “the Crown, the Auckland Regional Authority, or the local authority, as the case may be,”:
-- (f) By inserting in subsection (5), before the words “in a local authority”, the words “in the Auckland Regional Authority or”:
-- (g) By inserting in subsection (5), before the words “the local authority”, the words “the Auckland Regional Authority or”.
+- (a) By inserting in subsection [(1)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818), before the words “to the local authority” where they first occur, the words “to the Crown or the Auckland Regional Authority or”:
+- (b) By omitting from subsection [(1)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818) the words “such local authority”, and substituting the words “the Crown, the Auckland Regional Authority, or such local authority, as the case may be”:
+- (c) By inserting in subsection [(2)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818), before the words “a local authority”, the words “, the Crown, or the Auckland Regional Authority or”:
+- (d) By omitting from subsection [(2)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818) the words “the local authority”, and substituting the words “the Crown, the Auckland Regional Authority, or the local authority, as the case may be”:
+- (e) By omitting from subsection [(3)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818) the words “the local authority”, and substituting the words “the Crown, the Auckland Regional Authority, or the local authority, as the case may be,”:
+- (f) By inserting in subsection [(5)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818), before the words “in a local authority”, the words “in the Auckland Regional Authority or”:
+- (g) By inserting in subsection [(5)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818), before the words “the local authority”, the words “the Auckland Regional Authority or”.
 
 <a id="DLM72863"></a>
 
 #### 7 Other powers and rights not affected
 
-Section 6(1) of the principal Act is hereby amended by adding the following paragraph:
+Section [6(1)](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65827) of the principal Act is hereby amended by adding the following paragraph:
 
-> - (“(c) The functions and powers of the Auckland Regional Water Board under the Water and Soil Conservation Act 1967 or any other Act.”
+> - (c) The functions and powers of the Auckland Regional Water Board under the Water and Soil Conservation Act 1967 or any other Act.
 
 <a id="DLM72864"></a>
 
-#### 8 First Schedule amended
+#### 8 Schedule 1 amended
 
-The First Schedule to the principal Act is hereby amended by inserting, after Part IV, the new Part IVa set out in the First Schedule to this Act.
+Schedule [1](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65294) to the principal Act is hereby amended by inserting, after Part [4](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65294), the new Part 4A set out in Schedule [1](#DLM72867) to this Act.
 
 <a id="DLM72865"></a>
 
-#### 9 Second Schedule amended
+#### 9 Schedule 2 amended
 
-The Second Schedule to the principal Act is hereby amended by inserting, after Part IV, the new Part IVa set out in the Second Schedule to this Act.
+Schedule 2 to the principal Act is hereby amended by inserting, after Part 4, the new Part 4A set out in Schedule [2](#DLM72869) to this Act.
 
 <a id="DLM72866"></a>
 
 #### 10 Adjoining local authority
 
-For the purposes of section 9 of the principal Act, the local authority whose district adjoins the land or any part of the land described in the Second Schedule to this Act shall be such local authority as may be agreed upon between the Board, the Onehunga Borough Council, and the One Tree Hill Borough Council or, failing agreement, such local authority as is determined by the Local Government Commission on the application of the Board.
+For the purposes of section [9](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65833) of the principal Act, the local authority whose district adjoins the land or any part of the land described in Schedule [2](#DLM72869) to this Act shall be such local authority as may be agreed upon between the Board, the Onehunga Borough Council, and the One Tree Hill Borough Council or, failing agreement, such local authority as is determined by the Local Government Commission on the application of the Board.
 
-**SCHEDULES**
+<a id="DLM72867"></a>
 
-<a id="LMS1149730"></a>
+## Schedule 1 New Part 4A of Schedule 1 to [principal Act](../1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65294)
 
-## FIRST SCHEDULE NEW PART IVa OF FIRST SCHEDULE TO PRINCIPAL ACT
+> ### IVA Onehunga-Pikes Point East
+>
+> ALL those areas situated in the North Auckland Land District containing 7.8100 hectares, more or less, being part tidal lands of the Manukau Harbour, certificate of title, Volume 12D, folio 604 (Limited as to Parcels), Auckland Registry, situated in Block V, Otahuhu Survey District; as more particularly shown marked B, C, D, and E on SO Plan 51332 lodged in the office of the Chief Surveyor at Auckland.
 
-<a id="LMS1149729"></a>
+<a id="DLM72869"></a>
 
-### “PART IVa *Onehunga—Pikes Point East*
+## Schedule 2 New Part 4A of Schedule 2 to principal Act
 
-All those areas situated in the North Auckland Land District containing 7.8100 hectares, more or less, being part tidal lands of the Manukau Harbour, certificate of title, Volume 12D, folio 604(Limited as to Parcels), Auckand Registry, situated in Block V, Otahuhu Survey District; as more particularly shown marked B, C, D, and E on S.O. Plan 51332 lodged in the office of the Chief Surveyor at Auckland.”
-
-<a id="LMS1149732"></a>
-
-## SECOND SCHEDULE NEW PART IVa OF SECOND SCHEDULE TO PRINCIPAL ACT
-
-<a id="LMS1149731"></a>
-
-### “PART IVa *Onehunga—Pikes Point East*
-
-All those areas situated in the North Auckland Land District containing 27.5550 hectares, more or less, being part tidal lands of the Manukau Harbour, certificate of title, Volume 12D, folio 604(Limited as to Parcels), Auckand Registry, situated in Block V, Otahuhu Survey District; as more particularly shown marked A on S.O. Plan 51331 and shown marked B, C, D, and E on S.O. Plan 51332 lodged in the office of the Chief Surveyor at Auckand.”
+> ### IVA Onehunga-Pikes Point East
+>
+> ALL those areas situated in the North Auckland Land District containing 27.5550 hectares, more or less, being part tidal lands of the Manukau Harbour, certificate of title, Volume 12D, folio 604 (Limited as to Parcels), Auckand Registry, situated in Block V, Otahuhu Survey District; as more particularly shown marked A on SO Plan 51331 and shown marked B, C, D, and E on SO Plan 51332 lodged in the office of the Chief Surveyor at Auckand.
