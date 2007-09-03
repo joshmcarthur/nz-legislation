@@ -9,11 +9,11 @@ assent: "1998-06-03"
 
 # Diplomatic Privileges and Immunities Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/40-diplomatic-privileges-and-immunities-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/40-diplomatic-privileges-and-immunities-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/40-diplomatic-privileges-and-immunities-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/40/en/1998-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/40-diplomatic-privileges-and-immunities-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/40-diplomatic-privileges-and-immunities-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/40-diplomatic-privileges-and-immunities-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/40/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 June 1998
 
-An Act to amend the Diplomatic Privileges and Immunities Act 1968
+An Act to amend the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,14 +21,10 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title
 
-This Act may be cited as the Diplomatic Privileges and Immunities Amendment Act 1998, and is part of the Diplomatic Privileges and Immunities Act 1968 (“the principal Act”).
+This Act may be cited as the Diplomatic Privileges and Immunities Amendment Act 1998, and is part of the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) (“the principal Act”).
 
 <a id="DLM426471"></a>
 
-#### 2 Second Schedule amended
+#### 2 Schedule [2](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388195) amended
 
-The Second Schedule of the principal Act is amended by omitting clause 4, and substituting the following clause:
-
-> (“4) Exemption from taxes and rates, other than taxes on the importation of goods.”
-
-This Act is administered in the Ministry of Foreign Affairs and Trade.
+This section substituted cl 4 of Schedule 2 of the principal Act.
