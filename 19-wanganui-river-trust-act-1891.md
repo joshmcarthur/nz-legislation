@@ -9,7 +9,7 @@ assent: "1891-09-24"
 
 # Wanganui River Trust Act 1891
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1891/19-wanganui-river-trust-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/local/1891/19/en/1891-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1891/19-wanganui-river-trust-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1891/19-wanganui-river-trust-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/local/1891/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 September 1891
 
@@ -19,15 +19,15 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM22935"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-The Short Title of this Act is “The Wanganui River Trust Act, 1891.” It shall come into operation on the first day of January, one thousand eight hundred and ninety-two.
+The Short Title of this Act is the Wanganui River Trust Act 1891. It shall come into operation on the first day of January, one thousand eight hundred and ninety-two.
 
 <a id="DLM22936"></a>
 
-#### 2 Wanganui River Trust constituted.
+#### 2 Wanganui River Trust constituted
 
-A Trust, to be called “The Wanganui River Trust,” is hereby constituted consisting of the persons following, for the time being:—
+A Trust, to be called **The Wanganui River Trust**, is hereby constituted consisting of the persons following, for the time being:—
 
 - The Mayor of the Borough of Wanganui;
 - The Chairman for the time being of the Wanganui Chamber of Commerce;
@@ -39,80 +39,92 @@ Every official member of the Trust shall continue as member thereof, notwithstan
 
 <a id="DLM22937"></a>
 
-#### 3 Upper Wanganui River District constituted.
+#### 3 Upper Wanganui River District constituted
 
-A river district under “The River Boards Act, 1884,” is hereby constituted by the name of the “Upper Wanganui River District,” and shall be deemed to have been so constituted under section six of the last-mentioned Act, and shall form the district over which the Trust shall have jurisdiction under such Act.
+A river district under the River Boards Act 1884, is hereby constituted by the name of the **Upper Wanganui River District**, and shall be deemed to have been so constituted under section six of the last-mentioned Act, and shall form the district over which the Trust shall have jurisdiction under such Act.
 
-The boundaries of the said (district shall comprise—
+The boundaries of the said district shall comprise—
 
-- All that area included within a line commencing at the point where the southern boundary of the Raorikia Native Reserve strikes the right bank of the Wanganui River, and running thence across the said river in a direction S. 46° E. to a point one mile from the left bank of the said river, and continued from the aforesaid point parallel to and distant one mile from the said river to a point four miles from the source of the said river, thence by a line due north to a point one mile from the right bank, and thence continued parallel to and one mile distant from the right bank of the said river to a line bearing N. 46° W. from Raorikia, and thence by the said line to the commencing-point.
+- All that area included within a line commencing at the point where the southern boundary of the Raorikia Maori Reserve strikes the right bank of the Wanganui River, and running thence across the said river in a direction S 46° E to a point one mile from the left bank of the said river, and continued from the aforesaid point parallel to and distant one mile from the said river to a point four miles from the source of the said river, thence by a line due north to a point one mile from the right bank, and thence continued parallel to and one mile distant from the right bank of the said river to a line bearing N 46° W from Raorikia, and thence by the said line to the commencing-point.
+
+<details><summary>Amendment history</summary>
+
+- The reference to “Maori” was substituted, as from 27 November 1947, for a reference to “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59)
+
+</details>
 
 <a id="DLM22939"></a>
 
-#### 4 Trust to be a River Board with certain powers.
+#### 4 Trust to be a River Board with certain powers
 
-The Trust shall be deemed to be a River Board under “The River Boards Act, 1884,” and may exercise all or any of the powers conferred upon River Boards by that Act, excepting the powers conferred by sections eighty-eight to one hundred and twenty, relating to the levying of rates and the borrowing of moneys respectively, which shall not be exercisable by the Trust.
+The Trust shall be deemed to be a River Board under the River Boards Act 1884, and may exercise all or any of the powers conferred upon River Boards by that Act, excepting the powers conferred by sections eighty-eight to one hundred and twenty, relating to the levying of rates and the borrowing of moneys respectively, which shall not be exercisable by the Trust.
 
 <a id="DLM22940"></a>
 
-#### 5 Trust to improve navigation of upper river, and may construct jetties and landing-places and establish ferries.
+#### 5 Trust to improve navigation of upper river, and may construct jetties and landing-places and establish ferries
 
 In addition to the aforesaid authorities, the Trust shall have full power and authority—
 
-(1.) To do all things necessary for opening up or improving the navigation of that part of the Wanganui River which is within their jurisdiction, and for the removal of all obstructions impeding or preventing such navigation; and,
+(1) To do all things necessary for opening up or improving the navigation of that part of the Wanganui River which is within their jurisdiction, and for the removal of all obstructions impeding or preventing such navigation; and,
 
-(2.) With the sanction of the Governor in Council, to erect jetties and make landing-places in the banks thereof, and to maintain ferries; and
+(2) With the sanction of the Governor in Council, to erect jetties and make landing-places in the banks thereof, and to maintain ferries; and
 
-(3.) To make, alter, or revoke from time to time regulations by special orders under “The River Boards Act, 1884,” for regulating the use of such jetties, landing-places, or ferries respectively, and for imposing fees or tolls in respect of such use for shipping or landing any passengers, goods, merchandise, or animals.
+(3) To make, alter, or revoke from time to time regulations by special orders under the River Boards Act 1884, for regulating the use of such jetties, landing-places, or ferries respectively, and for imposing fees or tolls in respect of such use for shipping or landing any passengers, goods, merchandise, or animals.
 
-(4.) Nothing in this section shall charge with any fees or tolls—
+(4) Nothing in this section shall charge with any fees or tolls—
 
-- (a.) Any person in the service of Her Majesty or the Government of the colony, travelling on public service, or his luggage;
-- (b.) Goods of or for the service of Her Majesty in the colony, including goods consigned to and the property of the Colonial Government;
-- (c.) Any of Her Majesty’s military forces, or of the Militia or Volunteer forces, or any constables while travelling on duty, or their luggage.
+- (a) Any person in the service of Her Majesty or the Government of the colony, travelling on public service, or his luggage;
+- (b) Goods of or for the service of Her Majesty in the colony, including goods consigned to and the property of the Colonial Government;
+- (c) Any of Her Majesty's military forces, or of the Militia or volunteer forces, or any constables while travelling on duty, or their luggage.
 
 If any person claims and takes, or endeavours to take, the benefit of any exemption under this subsection without being entitled thereto, he shall be liable for every such offence to a penalty not exceeding ten pounds.
 
 <a id="DLM22941"></a>
 
-#### 6 Lands in Waimarino Block as apart as an endowment for Trust.
+#### 6 Lands in the Waimarino Block set apart as an endowment for Trust
 
-The Governor may, by Order in Council, set apart not exceeding ten thousand acres of land within that part of the Waimarino Block which is situated within the Wellington Land District as an endowment for the Trust, subject to such lands being administered by the Land Board of the land district in which they are situated under any provisions of “The Land Act, 1885,” except that none of the said lands shall be disposed of absolutely in freehold.
+The Governor may, by Order in Council, set apart not exceeding ten thousand acres of land within that part of the Waimarino Block which is situated within the Wellington Land District as endowment for the Trust, subject to such lands being administered by the Land Board of the land district in which they are situated under any provisions of the Land Act 1885 except that none of the said lands shall be disposed of absolutely in freehold.
 
 After deducting all costs of administration of the said lands, and also the aliquot parts of the price or rental payable to local authorities for road-making under the last-mentioned Act, the Receiver of Land Revenue of the aforesaid district shall pay from time to time the proceeds of such land to the Trust, who shall apply the said proceeds to the purposes of this Act.
 
 <a id="DLM22942"></a>
 
-#### 7 Occupiers to be liable for rates.
+#### 7 Occupiers to be liable for rates
 
-Notwithstanding the setting apart of such lands as aforesaid, they shall be deemed to be lands vested in Her Majesty within the meaning of “The Rating Act, 1882,” but the lessee or licensee of any of the said lands shall be liable for all rates, taxes, or assessments of every nature or kind whatsoever imposed upon the occupier of the lands included in his lease or license during the term for which he is lessee or licensee.
+Notwithstanding the setting apart of such lands as aforesaid, they shall be deemed to be lands vested in Her Majesty within the meaning of the Rating Act 1882, but the lessee or licensee of any of the said lands shall be liable for all rates, taxes, or assessments of every nature or kind whatsoever imposed upon the occupier of the lands included in his lease or license during the term for which he is lessee or licensee.
 
 <a id="DLM22943"></a>
 
-#### 8 Lands within district may be placed under control of Trust.
+#### 8 Lands within district may be placed under control of Trust
 
 The Governor from time to time, by Order in Council, may declare any Crown lands within the district under the jurisdiction of the Trust to be vested in such Trust for an estate in fee-simple, subject that they shall not be absolutely alienated at any time by the Trust, who shall have power to let any of such lands from time to time for any period not exceeding twenty-one years, or may lay out any of such lands into townships, for occupation on perpetual lease; and may make reserves for any purpose of public utility in the said townships, which shall be subject to the general law relating to public reserves.
 
 <a id="DLM22944"></a>
 
-#### 9 Lands of natural scenery may be declared public domain subject to Trust.
+#### 9 Lands of natural scenery may be declared public domain subject to Trust
 
-The Governor also may from time to time, by Proclamation, declare any lands within the district under the jurisdiction of the Trust to be a public domain; and in such case the Trust shall, in respect of such lands, be deemed to be a Public Domain Board under “The Public Domains Act, 1881,” with all the powers conferred by that Act; and, further, may do all things necessary for the conservation of natural scenery and the prevention of the removal or injury to any trees or shrubs growing thereon, or of anything forming part of the landscape.
+The Governor also may from time to time, by Proclamation, declare any lands within the district under the jurisdiction of the Trust to be a public domain; and in such case the Trust shall, in respect of such lands, be deemed to be a Public Domain Board under the Public Domains Act 1881, with all the powers conferred by that Act; and, further, may do all things necessary for the conservation of natural scenery and the prevention of the removal or injury to any trees or shrubs growing thereon, or of anything forming part of the landscape.
 
 <a id="DLM22945"></a>
 
-#### 10 Lands outside of district may be brought under jurisdiction of Trust.
+#### 10 Lands outside of district may be brought under jurisdiction of Trust
 
 The Governor may from time to time, by Proclamation, declare any lands lying outside of the district under the jurisdiction of the Trust to come, from a date to be specified in such Proclamation, to be a public domain within the jurisdiction of the Trust, and from and after such date the Trust may exercise, in respect of the lands so proclaimed, all the powers and authorities conferred by this Act in the same manner as if such lands had been originally included in the Trust district constituted under this Act.
 
 <a id="DLM22946"></a>
 
-#### 11 Act not to apply to Native or private lands.
+#### 11 Act not to apply to Maori or private lands
 
-Nothing in this Act contained shall affect any rights conferred upon the Natives by the Treaty of Waitangi, or shall be deemed to confer upon the Trust any jurisdiction over private lands, or over any Native lands the title to which has not been investigated by the Native Land Court; but as soon as the title to any Native lands has been ascertained as aforesaid, and the same are acquired by or on behalf of Her Majesty, the Governor may from time to time declare any such lands to be subject to the jurisdiction of the Trust, either for an estate in fee-simple subject to section eight, or as a public domain under section nine; and any lands so acquired by the Trust shall be subject to the provisions of this Act.
+Nothing in this Act contained shall affect any rights conferred upon the Maoris by the [Treaty of Waitangi](../../public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834), or shall be deemed to confer upon the Trust any jurisdiction over private lands, or over any Maori lands the title to which has not been investigated by the Maori Land Court; but as soon as the title to any Maori lands has been ascertained as aforesaid, and the same are acquired by or on behalf of Her Majesty, the Governor may from time to time declare any such lands to be subject to the jurisdiction of the Trust, either for an estate in fee-simple subject to section [eight](#DLM22943), or as a public domain under section nine; and any lands so acquired by the Trust shall be subject to the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- The references to “Maori” was substituted, as from 27 November 1947, for references to “Native” pursuant to section [2(2)](../../public/1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59)
+
+</details>
 
 <a id="DLM22948"></a>
 
-#### 12 Governor may make regulations for administration of Act.
+#### 12 Governor may make regulations for administration of Act
 
-The Governor in Council from time to time may make, alter, or revoke any regulations which he may think necessary for the better administration of this Act, and for the management, control, and use of any lands of beautiful natural scenery, or containing mineral springs, in addition to any powers he may possess under “The Public Domains Act, 1881.”
+The Governor in Council from time to time may make, alter, or revoke any regulations which he may think necessary for the better administration of this Act, and for the management, control, and use of any lands of beautiful natural scenery, or containing mineral springs, in addition to any powers he may possess under the Public Domains Act 1881.
