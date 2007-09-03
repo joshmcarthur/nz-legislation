@@ -9,39 +9,41 @@ assent: "1999-05-24"
 
 # Broadcasting Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/63-broadcasting-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/63-broadcasting-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/63-broadcasting-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/63/en/1999-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/63-broadcasting-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/63-broadcasting-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/63-broadcasting-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/63/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 24 May 1999
 
-An Act to amend the Broadcasting Act 1989 by abolishing the public broadcasting fee from 1 July 2000
+This Act is administered in the Ministry of Commerce.
+
+An Act to amend the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) by abolishing the public broadcasting fee from 1 July 2000
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM30039"></a>
 
-#### 1 Short Title and commencement
+#### 1 Short Title and Commencement
 
-(1) This Act may be cited as the Broadcasting Amendment Act 1999, and is part of the Broadcasting Act 1989 (“the principal Act”).
+(1) This Act may be cited as the Broadcasting Amendment Act 1999, and is part of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (“the principal Act”).
 
-(2) Except for Part 2, this Act comes into force on the date on which this Act receives the Royal assent.
+(2) Except for Part [2](#DLM30064), this Act comes into force on the date on which this Act receives the Royal assent.
 
-(3) Part 2 comes into force on 1 July 2000.
+(3) Part [2](#DLM30064) comes into force on 1 July 2000.
 
 <a id="DLM30040"></a>
 
-## Part 1 Transitional Provisions
+## Part 1 Transitional provisions
 
 <a id="DLM30041"></a>
 
 #### 2 Interpretation
 
-In this Part, unless the context otherwise requires, “Fees Regulations” means the Broadcasting (Public Broadcasting Fees) Regulations 1998.
+In this Part, unless the context otherwise requires, **Fees Regulations** means the Broadcasting (Public Broadcasting Fees) Regulations 1998.
 
 <a id="DLM30043"></a>
 
 #### 3 Public broadcasting fees
 
-Section 47(1) of the principal Act is amended by inserting, after the words “Commission may”, the expression “, until 30 June 2000,”.
+This section amended s [47(1)](../1989/25-broadcasting-act-1989.md#DLM158039) of the principal Act is amended by inserting, after the words “Commission may”, the expression “, until 30 June 2000,”.
 
 <a id="DLM30044"></a>
 
@@ -55,7 +57,7 @@ Section 47(1) of the principal Act is amended by inserting, after the words “C
 
 (2) A person who has, in accordance with regulation 5 of the Fees Regulations, chosen to pay a fee in respect of a period of 1 year must pay a fee calculated in accordance with the following formula:
 
-y ÷ 12 × $110 ÷ 1
+![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.4_ss.2_eqn.1_gph.2_v1.jpg)
 
 where—
 
@@ -66,7 +68,7 @@ where—
 - (a) A payment of $30 for each 3-month period; and
 - (b) If the period of payment from the date a 3-monthly payment becomes payable to 1 July 2000 is less than 3 months, a final payment calculated in accordance with the following formula:
 
-  y ÷ 12 × $73 ÷ 1
+  ![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.4_ss.2_eqn.1_gph.2_v1.jpg)
 
   where—
 
@@ -86,7 +88,7 @@ where—
 
 (2) A person who has, in accordance with regulation 5 of the Fees Regulations, chosen to pay a fee in respect of a period of 1 year must pay a fee calculated in accordance with the following formula:
 
-y ÷ 12 × $73 ÷ 1
+![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.5_ss.2_eqn.5_gph.6_v1.jpg)
 
 where—
 
@@ -97,7 +99,7 @@ where—
 - (a) A payment of $20 for each 3-month period; and
 - (b) If the period of payment from the date a 3-monthly payment becomes payable to 1 July 2000 is less than 3 months, a final payment calculated in accordance with the following formula:
 
-  y ÷ 12 × $108.90 ÷ 1
+  ![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.5_ss.2_eqn.5_gph.6_v1.jpg)
 
   where—
 
@@ -117,7 +119,7 @@ where—
 
 (2) A person who has, in accordance with regulation 5 of the Fees Regulations, chosen to pay a fee in respect of a period of 1 year must pay a fee calculated in accordance with the following formula:
 
-y ÷ 12 × $108.90 ÷ 1
+![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.6_ss.2_eqn.9_gph.10_v1.jpg)
 
 where—
 
@@ -128,7 +130,7 @@ where—
 - (a) A payment of $29.70 for each 3-month period; and
 - (b) If the period of payment from the date a 3-monthly payment becomes payable to 1 July 2000 is less than 3 months, a final payment calculated in accordance with the following formula:
 
-  y ÷ 12 × $108.90 ÷ 1
+  ![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.6_ss.2_eqn.9_gph.10_v1.jpg)
 
   where—
 
@@ -148,7 +150,7 @@ where—
 
 (2) A person who has, in accordance with regulation 5 of the Fees Regulations, chosen to pay a fee in respect of a period of 1 year must pay a fee calculated in accordance with the following formula:
 
-y ÷ 12 × $72.27 ÷ 1
+![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.7_ss.2_eqn.13_gph.14_v1.jpg)
 
 where—
 
@@ -159,7 +161,7 @@ where—
 - (a) A payment of $19.80 for each 3-month period; and
 - (b) If the period of payment from the date a 3-monthly payment becomes payable to 1 July 2000 is less than 3 months, a final payment calculated in accordance with the following formula:
 
-  y ÷ 12 × $72.27 ÷ 1
+  ![Image](63-broadcasting-amendment-act-1999/act_nzl_pub.1999_063_bdy_pt.1_s.7_ss.2_eqn.13_gph.14_v1.jpg)
 
   where—
 
@@ -175,7 +177,7 @@ where—
 
 #### 8 Recovery of money
 
-(1) Despite the repeal by this Act of section 47 of the principal Act, any public broadcasting fee payable in accordance with this Act or regulations made under the principal Act may be recovered from the person liable at the suit of the Commission in any court of competent jurisdiction.
+(1) Despite the repeal by this Act of section [47](../1989/25-broadcasting-act-1989.md#DLM158039) of the principal Act, any public broadcasting fee payable in accordance with this Act or regulations made under the principal Act may be recovered from the person liable at the suit of the Commission in any court of competent jurisdiction.
 
 (2) The Commission may from time to time enter into agreements or arrangements, on such terms and conditions as it thinks fit, with any person to collect or assist in collecting public broadcasting fees.
 
@@ -189,7 +191,7 @@ Any public broadcasting fee paid to the Commission in accordance with this Act o
 
 #### 10 Funds of Commission
 
-Despite the repeal of section 48(b) of the principal Act, the Commission’s funds include any public broadcasting fee payable under this Act or regulations made under the principal Act and owing at 1 July 2000.
+Despite the repeal of section [48(b)](../1989/25-broadcasting-act-1989.md#DLM158042) of the principal Act, the Commission's funds include any public broadcasting fee payable under this Act or regulations made under the principal Act and owing at 1 July 2000.
 
 <a id="DLM30068"></a>
 
@@ -197,21 +199,19 @@ Despite the repeal of section 48(b) of the principal Act, the Commission’s fun
 
 The following provisions of the principal Act are repealed:
 
-- (a) Section 47:
-- (b) Paragraph (b) of section 48:
-- (c) Section 49:
-- (d) Section 50:
-- (e) Paragraph (b) of section 53k:
-- (f) Section 53l:
-- (g) Section 53m:
-- (h) Section 53n:
-- (i) Section 82:
-- (j) Section 91.
+- (a) Section [47](../1989/25-broadcasting-act-1989.md#DLM158039):
+- (b) Paragraph [(b)](../1989/25-broadcasting-act-1989.md#DLM158042) of section 48:
+- (c) Section [49](../1989/25-broadcasting-act-1989.md#DLM158045):
+- (d) Section [50](../1989/25-broadcasting-act-1989.md#DLM158048):
+- (e) Paragraph [(b)](../1989/25-broadcasting-act-1989.md#DLM158084) of section 53K:
+- (f) Section [53L](../1989/25-broadcasting-act-1989.md#DLM158088):
+- (g) Section [53M](../1989/25-broadcasting-act-1989.md#DLM158091):
+- (h) Section [53N](../1989/25-broadcasting-act-1989.md#DLM158095):
+- (i) Section [82](../1989/25-broadcasting-act-1989.md#DLM158918):
+- (j) Section [91](../1989/25-broadcasting-act-1989.md#DLM158934).
 
 <a id="DLM30069"></a>
 
 #### 12 Revocation of Broadcasting (Public Broadcasting Fees) Regulations 1998
 
-The Broadcasting (Public Broadcasting Fees) Regulations 1998 (S.R. 1998/221) are revoked.
-
-This Act is administered in the Ministry of Commerce.
+The Broadcasting (Public Broadcasting Fees) Regulations 1998 (SR 1998/221) are revoked.
