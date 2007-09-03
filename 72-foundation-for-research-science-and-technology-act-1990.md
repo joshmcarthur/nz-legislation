@@ -9,9 +9,11 @@ assent: "1990-08-01"
 
 # Foundation for Research, Science, and Technology Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/72/en/1990-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/72/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 August 1990
+
+This Act is administered in the Ministry of Research, Science and Technology.
 
 An Act—
 
@@ -34,23 +36,36 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 In this Act, unless the context otherwise requires,—
 
-“Foundation” means the Foundation for Research, Science, and Technology established by section 4 of this Act:
+**Foundation** means the Foundation for Research, Science, and Technology established by section [4](#DLM213904) of this Act
 
-“Minister” means the Minister of Research, Science, and Technology:
+**Minister** means the Minister of Research, Science, and Technology
 
-“Ministry” means the Ministry of Research, Science, and Technology:
+**Ministerial scheme** means a scheme that is for the time being the subject of a direction to the Foundation pursuant to section [8A](#DLM213918) of this Act
 
-“Public good science outputs” means science outputs—
+**Ministry** means the Ministry of Research, Science, and Technology
 
-- (a) That are likely to increase knowledge or understanding of the physical, biological, or social environment; or
-- (b) That are likely to develop, maintain, or increase research skills or scientific expertise that are or is of particular importance to New Zealand; or
-- (c) That may be of benefit to New Zealand, but are unlikely to be funded, or adequately funded, from non-governmental sources:
+**Outputs** means goods or services; and includes knowledge and information
 
-“Research” means scientific research; and includes scientific development, and services:
+**Public good science and technology** means science or technology—
 
-“Science” includes the social sciences; and “scientific” has a corresponding meaning:
+- (a) That is likely to increase knowledge or understanding of the physical, biological, or social environment; or
+- (b) That is likely to develop, maintain, or increase skills or scientific or technological expertise that is of particular importance to New Zealand; or
+- (c) That may be of benefit to New Zealand, but is unlikely to be funded, or adequately funded, from non-governmental sources:
 
-“Science outputs” means goods and services (including information) that relate to research, science, or technology.
+**Research**—
+
+- (a) Means—
+  - (i) Scientific research:
+  - (ii) Technological research; and
+- (b) Includes scientific development and technological development, and related services:
+
+**Science** includes the physical sciences, the biological sciences, and the social sciences; and **scientific** has a corresponding meaning.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 was substituted, as from 1 April 1993, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+
+</details>
 
 <a id="DLM213903"></a>
 
@@ -64,9 +79,17 @@ This Act binds the Crown.
 
 (1) There is hereby established a foundation called the Foundation for Research, Science, and Technology.
 
-(2) The Foundation shall be a body corporate with perpetual succession and a common seal, and shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+(2) The Foundation is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(3) The Foundation shall be a Crown agency for the purposes of the Public Finance Act 1989, and, notwithstanding anything in section 1(3) of that Act, Part V of that Act shall apply to the Foundation as if that Part of that Act were in force on the commencement of this Act.
+(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Foundation except to the extent that this Act expressly provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (3) was substituted, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
+- Subsection (3) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213908"></a>
 
@@ -74,85 +97,204 @@ This Act binds the Crown.
 
 (1) The functions of the Foundation are—
 
-- (a) To allocate funds for the production of public good science outputs:
-- (b) To provide independent policy advice to the Minister on matters relating to research, science, and technology, including advice on national priorities for those matters.
+- (a) To allocate funds for the production of outputs relating to public good science and technology:
+- (b) To allocate funds pursuant to ministerial schemes:
+- (c) To provide independent policy advice to the Minister on matters relating to research, science, and technology, including advice on national priorities for those matters.
 
-(2) The Foundation’s advice shall be formulated after consultation between the Foundation and representatives of industry, researchers, and the community.
+(2) The Foundation's advice on matters relating to national priorities for research, science, and technology shall be formulated after consultation between the Foundation and representatives of industry, researchers, Maori, and the community.
 
-(3) The Foundation shall ensure that the advice that it provides to the Minister on national priorities for research, science, and technology is publicised by such means as appear to the Foundation to be necessary to ensure that it is readily available to the scientific community and the public as soon as practicable after the advice is provided to the Minister.
+(3) In order to ensure that the views of industry, researchers, Maori, and the community are able to be considered in the formulation of the Foundation's advice on other matters, the Foundation shall institute a programme of regular consultation with representatives of industry, researchers, Maori, and the community, but nothing in this subsection shall be taken to require such consultation before each and every occasion on which such advice is formulated.
+
+(4) The Foundation shall ensure that the advice that it provides to the Minister on national priorities for research, science, and technology is publicised by such means as appear to the Foundation to be necessary to ensure that the advice is readily available to researchers and the public as soon as practicable after the advice is provided to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 was substituted, as from 1 April 1993, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+
+</details>
 
 <a id="DLM213910"></a>
 
 #### 6 Powers of Foundation
 
-The Foundation shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+<details><summary>Amendment history</summary>
+
+- Section 6 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213912"></a>
 
 #### 7 Foundation to adhere to Government priorities
 
-(1) Not later than the 1st day of March in each year, the Minister shall, by notice in writing to the Foundation, advise the Foundation of the priorities that the Foundation shall adhere to in carrying out its functions under section 5(1)(a) of this Act during its next financial year.
+(1) The Minister shall from time to time, at intervals of not more than 3 years, advise the Foundation, by notice in writing, of the priorities that the Foundation shall adhere to in carrying out its functions under section [5(1)(a)](#DLM213908) of this Act.
 
-(2) In each financial year, the Foundation shall carry out its functions under section 5(1)(a) of this Act in accordance with the priorities advised to it by the Minister pursuant to subsection (1) of this section in respect of that financial year.
+(2) The Foundation shall carry out its functions under section [5(1)(a)](#DLM213908) of this Act in accordance with the priorities from time to time advised to it by the Minister pursuant to subsection [(1)](#DLM213912) of this section.
 
-(3) Nothing in subsection (1) of this section authorises the Minister to give a direction under that subsection in respect of the production of public good science outputs by a particular person.
+(3) Nothing in subsection [(1)](#DLM213912) of this section authorises the Minister to give a direction under that subsection in respect of the production, by a particular person, of outputs relating to public good science and technology.
 
-(4) Where a notice is given to the Foundation under subsection (1) of this section, the Minister shall, as soon as practicable after the giving of the notice,—
+(4) This section applies in addition to sections [103](../2004/115-crown-entities-act-2004.md#DLM330351) and [115](../2004/115-crown-entities-act-2004.md#DLM330364) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-- (a) Publish a copy of it in the *Gazette;* and
-- (b) Lay a copy of it before the House of Representatives.
+<details><summary>Amendment history</summary>
 
-(5) Notwithstanding anything in subsection (1) of this section, the Minister shall, as soon as practicable after the commencement of this Act, by notice in writing to the Foundation, advise the Foundation of the priorities that the Foundation shall adhere to in carrying out its functions under section 5(1)(a) of this Act during the financial year ending with the 30th day of June 1991, and subsections(2) to (4) of this section shall apply as if that notice had been given pursuant to subsection (1) of this section.
+- Section 7 was substituted, as from 1 April 1993, by section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18). See section 4(2) of that Act as to this section applying as if the notice given to the Foundation under the former section 7 and in force immediately before the commencement of this section had been given under this section.
+- Subsection (4) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213915"></a>
 
 #### 8 Contracts in relation to use of funds
 
-In carrying out its functions under section 5(1)(a) of this Act, the Foundation shall, to the extent that, in the opinion of the Foundation, it is practicable to do so,—
+In carrying out its functions under section [5(1)(a)](#DLM213908) of this Act, the Foundation shall, to the extent that, in the opinion of the Foundation, it is practicable to do so,—
 
-- (a) Invite competitive proposals for the provision of public good science outputs; and
-- (b) Ensure by the terms of contracts pursuant to which the Foundation funds the production of public good science outputs that the producers of those outputs are obliged both to attain specified standards of performance in relation to those outputs and to account for the use of the funds provided by the Foundation; and
+- (a) ensure that the process for determining the allocation of funds for the production of outputs relating to public good science and technology is designed to ensure contestability in the allocation of those funds; and
+- (b) Ensure by the terms of contracts pursuant to which the Foundation funds the production of outputs relating to public good science and technology that the producers of those outputs are obliged both to attain specified standards of performance in relation to those outputs and to account for the use of the funds provided by the Foundation; and
 - (c) Adopt measures to ensure that those terms are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 8 was amended, as from 1 April 1993, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18) by substituting the words “outputs relating to public good science and technology” for the words “public good science outputs” in paragraphs (a) and (b).
+- Paragraph (a) was substituted, as from 27 September 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/66-foundation-for-research-science-and-technology-amendment-act-2001.md) Foundation For Research, Science, and Technology Amendment Act 2001 (2001 No 66).
+
+</details>
+
+<a id="DLM213918"></a>
+
+#### 8A Foundation to fund schemes at direction of Minister
+
+(1) Subject to subsections [(3)](#DLM213918) and [(4)](#DLM213918) of this section, the Minister may, from time to time, by notice in writing to the Foundation, direct the Foundation to allocate funds in accordance with such scheme as is specified in the notice, and the Foundation shall comply with the direction.
+
+(2) Any direction given by the Minister pursuant to subsection [(1)](#DLM213918) of this section may be in like manner amended or revoked at any time.
+
+(3) The Minister may direct the Foundation to allocate funds in accordance with a ministerial scheme only if—
+
+- (a) the scheme is intended to do any 1 or more of the following:
+  - (i) develop, or assist in the development of, skills relating to research, science, and technology, or any of them:
+  - (ii) facilitate research:
+  - (iii) promote or facilitate the application of the results of research:
+  - (iv) promote or facilitate the application of technological developments; and
+- (b) The Minister is satisfied that the Foundation has, or will have, sufficient money available to it to fund the scheme.
+
+(4) Nothing in this section authorises the Minister to direct the Foundation to allocate funds to or for the benefit of a particular person.
+
+(5) Every direction given to the Foundation pursuant to subsection [(1)](#DLM213918) of this section shall specify, in relation to the scheme to which the direction relates,—
+
+- (a) The nature of the scheme; and
+- (b) The objectives of the scheme; and
+- (c) An estimate of the amount of funds that will be required to be allocated by the Foundation for the purposes of the scheme; and
+- (d) An estimate of the period for which the scheme will operate; and
+- (e) The agency that is to monitor the scheme.
+
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Sections 8A, 8B and 8C were inserted, as from 1 April 1993, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+- Subsection (3)(a) was substituted, as from 27 September 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/66-foundation-for-research-science-and-technology-amendment-act-2001.md) Foundation For Research, Science, and Technology Amendment Act 2001 (2001 No 66).
+- Subsection (5) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the word “direction” for the word “notice” in both places it appeared.
+- Subsection (6) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+<a id="DLM213923"></a>
+
+#### 8B Further provisions relating to ministerial schemes
+
+(1) The Foundation shall fund a ministerial scheme only out of—
+
+- (a) Money appropriated by Parliament for the purposes of the scheme:
+- (b) Any accumulation of income derived from money appropriated by Parliament for the purposes of the scheme.
+
+(2) The funding, by the Foundation, of a ministerial scheme shall take the form of the allocation of funds by the Foundation, and, subject to section [161](../2004/115-crown-entities-act-2004.md#DLM330566) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), shall in no respect involve the investment of funds by the Foundation with a view to providing the Foundation with a financial return.
+
+(3) In particular, the Foundation shall not, in funding any ministerial scheme, require or permit the allocation, to or for the benefit of the Foundation, of any equity securities or debt securities (as those terms are defined in the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)).
+
+(4) Where, pursuant to section [8A(1)](#DLM213918) of this Act, the Minister directs the Foundation to allocate funds in accordance with a ministerial scheme, the Minister shall appoint an appropriate agency to monitor the scheme, and to report from time to time to the Minister.
+
+(5) In funding a ministerial scheme, the Foundation shall, to the extent that, in the opinion of the Foundation, it is practicable to do so,—
+
+- (a) Ensure, by the terms of contracts pursuant to which funds are made available to persons pursuant to the scheme, that those persons are obliged—
+  - (i) To attain specified standards of performance in relation to the use of those funds; and
+  - (ii) To account for the use of the funds; and
+- (b) Adopt measures to ensure that those terms are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Sections 8A, 8B and 8C were inserted, as from 1 April 1993, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “subject to section 161 of the Crown Entities Act 2004” for the words “subject to clause 18 of Schedule 1 to this Act”.
+
+</details>
+
+<a id="DLM213926"></a>
+
+#### 8C Provision of information
+
+(1) The Foundation must supply any information that the Minister requests to any person or class or classes of persons that the Minister specifies.
+
+(2) The Minister may request information to be supplied only if the supply of the information is necessary for the purposes of monitoring a ministerial scheme.
+
+(3) Subsection [(1)](#DLM213926) does not limit section [133](../2004/115-crown-entities-act-2004.md#DLM330501) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+(4) No member of the Foundation, and no officer or employee of the Foundation, who acts in accordance with a request or direction under this section is liable to any person under any other enactment or rule of law by reason of acting in accordance with that request or direction.
+
+<details><summary>Amendment history</summary>
+
+- Sections 8A, 8B and 8C were inserted, as from 1 April 1993, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+- Section 8C was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213929"></a>
 
 #### 9 Membership of Foundation
 
-(1) The Foundation shall consist of not fewer than 5 nor more than 9 members, who shall be appointed by the Governor-General on the recommendation of the Minister.
+(1) The Foundation shall consist of not fewer than 5 nor more than 9 members.
 
-(2) No person shall be recommended for appointment as a member of the Foundation unless, in the opinion of the Minister, that person is qualified for appointment, having regard to the functions and powers of the Foundation.
+(2) *\[Repealed\]*
 
-(3) In making any recommendation to the Governor-General under subsection (1) of this section, the Minister shall have regard to the desirability of the Foundation’s reflecting, so far as is reasonably practicable, the gender composition and ethnic composition of the population of New Zealand.
+(3) *\[Repealed\]*
 
-(4) One member of the Foundation shall be appointed as Presiding Member and another shall be appointed as Deputy Presiding Member.
+(3A) Members of the Foundation are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(5) Any person appointed as a member of the Foundation may hold that office concurrently with any other office.
+(4) *\[Repealed\]*
+
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting the words “, who shall be appointed by the Governor-General on the recommendation of the Minister”.
+- Subsections (2) and (3) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsection (3A) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Subsections (4) and (5) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM213934"></a>
 
 #### 10 Co-opted members
 
-(1) For the purposes of any matter before the Foundation, the Foundation may co-opt any one or more persons whose qualifications or experience are likely, in the opinion of the Foundation, to be of assistance to the Foundation in dealing with that matter.
+<details><summary>Amendment history</summary>
 
-(2) Every person co-opted under this section for the purposes of any matter shall be entitled to take part in the Foundation’s proceedings in relation to that matter, but shall not be entitled to vote on that matter.
+- Sections 10 and 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Where any person co-opted under this section fails to exercise, in relation to any matter, any right conferred on that person by subsection (2) of this section, that failure shall not affect the validity of any meeting or other proceeding of the Foundation in respect of that matter.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213936"></a>
 
 #### 11 Disclosure of interests
 
-(1) Any member of the Foundation who, otherwise than as a member, is directly or indirectly interested in the exercise or performance of any power or function by the Foundation, or who is directly or indirectly interested in any arrangement, agreement, or contract made or entered into, or proposed to be made or entered into, by the Foundation, as soon as practicable after the relevant facts have come to the member’s knowledge, shall,—
+<details><summary>Amendment history</summary>
 
-- (a) If that person is the Presiding Member, disclose the nature of the interest to the Minister:
-- (b) In any other case, disclose the nature of the interest to the Presiding Member.
+- Sections 10 and 11 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) Where a member of the Foundation makes a disclosure under this section, that member—
+</details>
 
-- (a) Shall not take part, after the disclosure, in any deliberation or decision of the Foundation relating to the exercise or performance of the power or function by the Foundation or relating to the arrangement, agreement, or contract; and
-- (b) Shall be disregarded for the purpose of forming a quorum of the Foundation for any such deliberation or decision.
-
-(3) Failure to comply with this section shall not affect the validity of any action taken, or contract made, by the Foundation.
+*\[Repealed\]*
 
 <a id="DLM213938"></a>
 
@@ -169,179 +311,175 @@ In carrying out its functions under section 5(1)(a) of this Act, the Foundation 
   - (ii) Whether any amendments to this Act are necessary or desirable; and
 - (c) Report their findings to the Minister.
 
-(2) As soon as practicable after receiving a report from the Foundation or the Ministry under subsection (1)(c) of this section, the Minister shall lay a copy of that report before the House of Representatives.
+(2) As soon as practicable after receiving a report from the Foundation or the Ministry under subsection [(1)(c)](#DLM213938) of this section, the Minister shall lay a copy of that report before the House of Representatives.
 
 <a id="DLM213939"></a>
 
 #### 13 Further provisions applying to Foundation
 
-The provisions set out in the First Schedule to this Act shall apply in respect of the Foundation.
+The provisions set out in Schedule [1](#DLM213941) to this Act shall apply in respect of the Foundation.
 
 <a id="DLM213940"></a>
 
 #### 14 Consequential amendments and repeals
 
-(1) The enactments specified in the Second Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in Schedule [2](#DLM213992) to this Act are hereby amended in the manner indicated in that Schedule.
 
 (2) The following enactments are hereby consequentially repealed:
 
 - (a) Section 2 of the Carter Observatory Amendment Act 1977:
-- (b) Section 18(4) of the Finance Act 1988.
+- (b) Section [18(4)](../1988/107-finance-act-1988.md#DLM133273) of the [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221).
 
-**SCHEDULES**
+<a id="DLM213941"></a>
 
-<a id="LMS1196797"></a>
+## Schedule 1 Provisions applying in respect of Foundation
 
-## FIRST SCHEDULE Provisions Applying in Respect of Foundation
-
-Section 13
+Section [13](#DLM213939)
 
 <a id="DLM213942"></a>
 
 #### 1 Term of office
 
-Every member of the Foundation—
+<details><summary>Amendment history</summary>
 
-- (a) Shall be appointed by notice published in the *Gazette:*
-- (b) Shall be appointed for a term not exceeding 3 years:
-- (c) Shall take office from the date of the notice of appointment or such later date as may be specified in the notice:
-- (d) Shall be eligible for reappointment for 1 further term not exceeding 3 years.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213944"></a>
 
 #### 2 Continuation in office after term expires
 
-Notwithstanding clause 1 of this Schedule, every member of the Foundation whose term of office has expired shall, unless sooner vacating office under clause 3 of this Schedule, continue to hold office by virtue of the appointment for the term that has expired, until—
+<details><summary>Amendment history</summary>
 
-- (a) That member is reappointed; or
-- (b) A successor to that member is appointed; or
-- (c) That member is informed in writing by the Minister that the member is not to be reappointed and that a successor to that member is not to be appointed.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213946"></a>
 
 #### 3 Extraordinary vacancies
 
-(1) Any member of the Foundation may at any time be removed from office by the Governor-General for disability, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+<details><summary>Amendment history</summary>
 
-(2) Any member of the Foundation may at any time resign his or her office by giving written notice to that effect to the Minister.
+- Subclause (1) was amended, as from 1 January 2002, by section [70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “inability to perform the functions of the office” for the word “disability”.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) If any member of the Foundation dies, or resigns, or is removed from office, the vacancy so created shall be deemed to be an extraordinary vacancy.
+</details>
 
-(4) An extraordinary vacancy may be filled by the appointment of a person by the Governor-General on the recommendation of the Minister.
-
-(5) Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
-
-(6) The powers of the Foundation shall not be affected by any vacancy in its membership.
+*\[Repealed\]*
 
 <a id="DLM213949"></a>
 
 #### 4 Meetings
 
-(1) Meetings of the Foundation shall be held at such times and places as the Foundation or its Presiding Member from time to time appoints.
+<details><summary>Amendment history</summary>
 
-(2) At any meeting of the Foundation the quorum necessary for the transaction of business shall be,—
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) If the Foundation has an even number of members, half the number of members; or
-- (b) If the Foundation has an odd number of members, a majority of the number of members,—
+</details>
 
-but in no case shall the quorum be fewer than 3 members.
+*\[Repealed\]*
 
 <a id="DLM213951"></a>
 
 #### 5 Presiding Member to preside at meetings
 
-(1) At every meeting of the Foundation the Presiding Member shall preside if he or she is present.
+<details><summary>Amendment history</summary>
 
-(2) If the Presiding Member is not present at any such meeting, or if there is no Presiding Member, the Deputy Presiding Member, if present, shall preside.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) If neither the Presiding Member nor the Deputy Presiding Member are present at any such meeting, or if there is no Presiding Member and no Deputy Presiding Member, the members present shall elect some member present to preside at that meeting, and the person so elected shall have and may exercise in such case all the powers and functions of the Presiding Member for the purposes of that meeting.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213953"></a>
 
 #### 6 Voting at meetings
 
-(1) All questions arising at any meeting of the Foundation shall be decided by a majority of the votes cast by the members present.
+<details><summary>Amendment history</summary>
 
-(2) The member presiding at any such meeting shall have a deliberative vote, and, in the case of an equality of votes, shall also have a casting vote.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) A resolution in writing signed, or assented to by letter or telegram or facsimile transmission or telex, by all members of the Foundation, shall be as valid and effectual as if it had been passed at a meeting of the Foundation duly called and constituted.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213955"></a>
 
 #### 7 Procedure
 
-Subject to this Act, the Foundation may regulate its procedure in such manner as it thinks fit.
+<details><summary>Amendment history</summary>
+
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213957"></a>
 
 #### 8 Committees
 
-(1) The Foundation may from time to time appoint committees, consisting of 2 or more members of the Foundation and such other persons (if any) as the Foundation thinks fit, to inquire into and report to the Foundation on such matters within the scope of its functions as are referred to them by the Foundation, or to exercise on behalf of the Foundation any of its functions or powers, and may from time to time delegate to any such committee any such function or power.
+<details><summary>Amendment history</summary>
 
-(2) Every committee appointed under this clause shall be subject in all things to the control of the Foundation, and may at any time be discharged, altered, or reconstituted by the Foundation.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Subject to any general or special directions given or conditions imposed by the Foundation, any committee to which any function or power is delegated under this clause may exercise that function or power in the same manner and with the same effect as if it had been conferred directly by this Act and not by delegation.
+</details>
 
-(4) Every committee purporting to act pursuant to any delegation under this clause shall, until the contrary is proved, be presumed to be acting in accordance with the terms of the delegation.
-
-(5) Any delegation under this clause may be revoked at any time.
-
-(6) No delegation under this clause shall prevent the exercise of any function or power by the Foundation.
+*\[Repealed\]*
 
 <a id="DLM213959"></a>
 
 #### 9 Remuneration and travelling allowances
 
-(1) The members of the Foundation, and the members of any committee appointed by the Foundation, shall be paid such fees, salaries, and allowances, and such travelling allowances and expenses, as the Foundation may from time to time determine with the approval of the Minister.
+<details><summary>Amendment history</summary>
 
-(2) Any persons co-opted, under section 10 of this Act, by the Foundation shall be paid such fees, salaries, and allowances, and such travelling allowances and expenses, as the Foundation may from time to time determine with the approval of the Minister.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213961"></a>
 
 #### 10 Employees
 
-(1) The Foundation may appoint such officers and employees, including officers and employees on secondment from other organisations, as it thinks necessary for the efficient performance of its functions.
+<details><summary>Amendment history</summary>
 
-(2) Subject to the terms and conditions of employment, the Foundation may at any time terminate or suspend the employment of any of its officers and employees.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) Officers and employees appointed under subclause (1) of this clause shall be employed on such terms and conditions of employment, and shall be paid such salaries and allowances, as the Foundation from time to time determines after consultation with the State Services Commissioner.
+</details>
 
-(4) Any determination under subclause (3) of this clause shall take effect on such date (whether the date of the determination or any earlier or later date) as may be specified in the determination.
-
-(5) If no date is so specified, the determination shall take effect on the date of the determination.
+*\[Repealed\]*
 
 <a id="DLM213963"></a>
 
 #### 11 Personnel policy
 
-(1) The Foundation shall operate a personnel policy that complies with the principle of being a good employer.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of this clause, a “good employer” is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-- (a) Good and safe working conditions; and
-- (b) An equal employment opportunities programme; and
-- (c) The impartial selection of suitably qualified persons for appointment; and
-- (d) Recognition of—
-  - (i) The aims and aspirations of Maori; and
-  - (ii) The employment requirements of Maori; and
-  - (iii) The need for greater involvement of Maori as employees of the employer operating the personnel policy; and
-- (e) Opportunities for the enhancement of the abilities of individual employees; and
-- (f) Recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-- (g) Recognition of the employment requirements of women; and
-- (h) Recognition of the employment requirements of persons with disabilities.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213965"></a>
 
 #### 12 Equal employment opportunities programme
 
-(1) The Foundation—
+<details><summary>Amendment history</summary>
 
-- (a) Shall develop and publish in each year an equal employment opportunities programme:
-- (b) Shall ensure in each year that the equal employment opportunities programme for that year is complied with.
+- Clauses 1 to 12 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) For the purposes of this clause and clause 11 of this Schedule, an equal employment opportunities programme means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+</details>
 
-(3) The Foundation shall include in every annual report of the Foundation a statement of the extent to which the Foundation’s equal employment opportunities programme for the year to which the report relates was complied with.
+*\[Repealed\]*
 
 <a id="DLM213967"></a>
 
@@ -349,55 +487,83 @@ Subject to this Act, the Foundation may regulate its procedure in such manner as
 
 (1) For the purpose of providing a superannuation fund or retiring allowance for any of the officers or employees of the Foundation, sums by way of subsidy may from time to time be paid into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme approved by the Minister of Finance for the purposes of this clause.
 
-(2) Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Foundation, is a contributor to the Government Superannuation Fund under Part II or Part IIa of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to be an officer or employee of the Foundation; and that Act shall apply to that person in all respects as if that person’s service as such an officer or employee were Government service.
+(2) Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Foundation, is a contributor to the Government Superannuation Fund under Part [2](../1956/47-superannuation-act-1956.md#DLM446395) or Part [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall be deemed to be, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), employed in the Government service so long as that person continues to be an officer or employee of the Foundation; and that Act shall apply to that person in all respects as if that person's service as such an officer or employee were Government service.
 
-(3) Subject to the Government Superannuation Fund Act 1956, nothing in subclause (2) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+(3) Subject to the Government Superannuation Fund Act 1956, nothing in subclause [(2)](#DLM213967) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-(4) For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2) of this clause, to a person who is in the service of the Foundation as an officer or employee and is a contributor to the Government Superannuation Fund, the term “controlling authority”, in relation to any such person who is in the service of the Foundation, means the Foundation.
+(4) For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause [(2)](#DLM213967) of this clause, to a person who is in the service of the Foundation as an officer or employee and is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person who is in the service of the Foundation, means the Foundation.
 
 <a id="DLM213969"></a>
 
 #### 14 Crown may provide services for Foundation
 
-The Crown, acting through any department, may from time to time, at the request of the Foundation, execute any work or enter into any arrangements for the execution or provision by the department for the Foundation of any work or service, or for the supply to the Foundation of any goods, stores, or equipment, on and subject to such terms and conditions as may be agreed.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213971"></a>
 
 #### 15 Application of certain Acts to members and employees
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as a member of the Foundation or by reason only of that person’s employment under clause 10 of this Schedule.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213973"></a>
 
 #### 16 Funds of Foundation
 
-The funds of the Foundation shall consist of—
+<details><summary>Amendment history</summary>
 
-- (a) Any money appropriated by Parliament for the purposes of the Foundation and paid to the Foundation for the purposes of the Foundation:
-- (b) All other money lawfully received by the Foundation for the purposes of the Foundation:
-- (c) All accumulations of income derived from any such money.
+- Clauses 14 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213975"></a>
 
 #### 17 Bank accounts
 
-(1) The Foundation shall open at any bank or banks such accounts as are necessary for the exercise of its functions and powers.
+<details><summary>Amendment history</summary>
 
-(2) All money received by the Foundation, or by any employee of the Foundation, shall, as soon as practicable after it has been received, be paid into such bank accounts of the Foundation as the Foundation from time to time determines.
+- Clauses 14 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) The withdrawal or payment of money from any such account shall be authorised in such manner as the Foundation thinks fit.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213977"></a>
 
 #### 18 Investment of money
 
-Any money that belongs to the Foundation and that is not immediately required for expenditure by the Foundation may be invested pursuant to section 25 of the Public Finance Act 1989.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213979"></a>
 
 #### 19 Seal
 
-The common seal of the Foundation shall be judicially noticed in all Courts and for all purposes.
+<details><summary>Amendment history</summary>
+
+- Clauses 14 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213981"></a>
 
@@ -409,64 +575,76 @@ The income of the Foundation shall be exempt from income tax.
 
 #### 21 Annual report
 
-(1) The Foundation shall in each year furnish to the Minister a report with respect to the operation of this Act.
+<details><summary>Amendment history</summary>
 
-(2) The Foundation shall include in every annual report of the Foundation the financial statements prepared by the Foundation, in accordance with Part V of the Public Finance Act 1989, in respect of the financial year to which the report relates, together with the audit report and the management statement relating to those financial statements.
+- Clause 21(3) was substituted, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142).
+- Clauses 21 to 24 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(3) A copy of every annual report of the Foundation shall be tabled in the House of Representatives in accordance with section 44 of the Public Finance Act 1989.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213985"></a>
 
 #### 22 Further matters to be included in annual report
 
-(1) The Foundation shall include in every annual report of the Foundation—
+<details><summary>Amendment history</summary>
 
-- (a) The details of the advice that, during the year to which the report relates, has been provided by the Foundation to the Minister in respect of national priorities for research, science, and technology; and
-- (b) In relation to each project that received funding from the Foundation during the year to which the report relates,—
-  - (i) A summary of the nature and purposes of the project; and
-  - (ii) A statement of the total amount paid by the Foundation during that year to fund the project; and
-- (c) The contents of any report that, during the year to which the annual report relates, has been made by the Foundation to the Minister in respect of the allocation, by the Foundation, of funds for the production of public good science outputs.
+- Clause 22 was substituted, as from 1 April 1993, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/18-foundation-for-research-science-and-technology-amendment-act-1993.md) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+- Clauses 21 to 24 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-(2) Nothing in subclause (1)(b) or (c) of this clause requires the Foundation to include in any annual report any information for which good reason for withholding would exist under the Official Information Act 1982.
+</details>
 
-<a id="LMS1196796"></a>
+*\[Repealed\]*
 
-#### 23 Statement of Foundation’s goals
+<a id="DLM213988"></a>
 
-The Foundation shall in each year include in its report of its operations for that year—
+#### 23 Statement of Foundation's goals
 
-- (a) A statement of its goals for the next 3 years and of the steps that it proposes to take for the purpose of meeting those goals; and
-- (b) A statement of the extent to which it met its goals in the year to which the report relates.
+<details><summary>Amendment history</summary>
+
+- Clauses 21 to 24 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213990"></a>
 
 #### 24 Members not personally liable
 
-No member of the Foundation shall be personally liable for any act or default done or made by the Foundation or by any member of the Foundation in good faith in the course of the operations of the Foundation.
+<details><summary>Amendment history</summary>
 
-<a id="LMS1196806"></a>
+- Clauses 21 to 24 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
-## SECOND SCHEDULE Enactments Consequentially Amended
+</details>
 
-Section 14
+*\[Repealed\]*
+
+<a id="DLM213992"></a>
+
+## Schedule 2 Enactments consequentially amended
+
+Section [14](#DLM213940)
 
 | Enactment | Amendment |
 | --- | --- |
-| 1924, No. 6 (Private)—The Thomas Cawthron Trust Act 1924 | By repealing paragraph (b) of section 3(1) (as substituted by section 2(1) of the Thomas Cawthron Trust Amendment Act 1966 and amended by section 18(4) of the Finance Act 1988), and substituting the following paragraph:<br>- (“(b) Three members appointed by the Minister of Research, Science, and Technology:”. |
-| By omitting from section 3(5) (as substituted by section 2(1) of the Thomas Cawthron Trust Amendment Act 1966) the words “Minister of Science”, and substituting the words “Minister of Research, Science, and Technology”. |  |
-| 1938, No. 9—The Carter Observatory Act 1938 (R.S. Vol. 1, p. 429) | By repealing the definition of the term “Minister” in section 2 (as substituted by section 2 of the Carter Observatory Amendment Act 1977), and substituting the following definition:<br>“‘Minister’ means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| 1959, No. 98—The Public Bodies Contracts Act 1959 (Reprinted 1975, Vol. 3, p. 2251) | By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:<br>“Foundation for Research, Science, and Technology<br>1990, No. 72—The Foundation for Research, Science, and Technology Act 1990.” |
-| 1965, No. 38—The Royal Society of New Zealand Act 1965 (R.S. Vol. 18, p. 845) | By repealing the definition of the term “Minister” in section 2, and substituting the following definition:<br>“‘Minister’ means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 9 the words “of Science”. |  |
-| 1969, No. 23—The Building Research Levy Act 1969 (R.S. Vol. 21, p. 195) | By repealing the definitions of the terms “Director-General” and “Minister” in section 2, and substituting the following definitions:<br>“‘Chief Executive’ means the chief executive of the Ministry of Research, Science, and Technology:<br>“‘Minister’ means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 13(1) the word “Director-General”, and substituting the words “chief executive”. |  |
-| 1972, No. 36—The Testing Laboratory Registration Act 1972 (R.S. Vol. 23, p. 847) | By repealing the definition of the term “Minister” in section 2, and substituting the following definition:<br>“‘Minister’ means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| 1974, No. 6—The Scientific and Industrial Research Act 1974 (R.S. Vol. 24, p. 773) | By repealing the definition of the term “research association” in section 2. |
-| By repealing section 5(f). |  |
-| By repealing section 5a (as inserted by section 87 of the State Sector Act 1988). |  |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:<br>“The Foundation for Research, Science, and Technology.” |
-| 1978, No. 81—The Heavy Engineering Research Levy Act 1978 | By repealing the definitions of the terms “Director-General” and “Minister” in section 2, and substituting the following definitions:<br>“‘Chief executive’ means the chief executive of the Ministry of Research, Science, and Technology:<br>“‘Minister’ means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act:”. |
-| By omitting from section 15(1) the word “Director-General”, and substituting the words “chief executive”. |  |
-| 1988, No. 20—The State Sector Act 1988 | By repealing so much of the Fifth Schedule as relates to the Scientific and Industrial Research Act 1974. |
+|  |  |
+| 1938, No 9 — The [Carter Observatory Act 1938](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/9-carter-observatory-act-1938.md) (RS Vol 1, p 429) | By repealing the definition of the term **Minister** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/9-carter-observatory-act-1938.md) (as substituted by section 2 of the Carter Observatory Amendment Act 1977), and substituting the following definition:<br>**Minister** means, subject to an enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>. |
+| 1959, No 98 — The [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) (Reprinted 1975, Vol 3, p 2251) |  |
+| 1965, No 38—The Royal Society of New Zealand Act 1965 (RS Vol 18, p 845) | By repealing the definition of the term **Minister** in section 2, and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section 9 the words **of Science**. |
+| 1969, No 23 — The [Building Research Levy Act 1969](../1969/23-building-research-levy-act-1969.md#DLM391230) (RS Vol 21, p 195) | By repealing the definitions of the terms **Director-General** and **Minister** in section [2](../1969/23-building-research-levy-act-1969.md#DLM391236), and substituting the following definitions:<br>**Chief Executive** means the chief executive of the Ministry of Research, Science, and Technology<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section [13(1)](../1969/23-building-research-levy-act-1969.md#DLM391298) the word “Director-General”, and substituting the words “chief executive”. |
+| 1972, No 36 — The [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) (RS Vol 23, p 847) | By repealing the definition of the term **Minister** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md), and substituting the following definition:<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>. |
+|  |  |
+| 1975, No 9 — The [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (RS Vol 21, p 657) |  |
+| 1978, No 81 - The [Heavy Engineering Research Levy Act 1978](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390) | By repealing the definitions of the terms **Director-General** and **Minister** in section [2](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25396), and substituting the following definitions:<br>**Chief executive** means the chief executive of the Ministry of Research, Science, and Technology<br>**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act<br>.<br>By omitting from section [15(1)](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25964) the word “Director-General”, and substituting the words “chief executive”. |
+| 1988, No 20 - The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) | By repealing so much of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the Scientific and Industrial Research Act 1974. |
 
-This Act is administered in the Ministry of Research, Science, and Technology.
+<details><summary>Amendment history</summary>
+
+- An item relating to the Ombudsmen Act 1975 was omitted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- An item relating to the Public Bodies Contracts Act 1959 was omitted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- An item relating to the Scientific and Industrial Research Act 1974 was omitted, as from 10 April 1998, by section [48(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265669) Crown Research Institutes Act 1992 (1992 No 47). See clause 2 Crown Research Institutes Act Commencement Order 1998 (SR 1998/40).
+- An item relating to the Thomas Cawthron Trust Act 1924 was omitted, as from 20 September 1993, by section 4(d) Thomas Cawthron Trust Amendment Act 1993 (1993 No 3(P)).
+
+</details>
