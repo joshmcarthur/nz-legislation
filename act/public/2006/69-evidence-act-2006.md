@@ -9,11 +9,11 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2006-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 4 December 2006
 
-**Commencement:** see section 2
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,14 +47,14 @@ This Act binds the Crown.
 
 (1) In this Act, unless the context otherwise requires,—
 
-**admission,** in relation to a civil proceeding, means a statement that is—
+**admission**, in relation to a civil proceeding, means a statement that is—
 
 - (a) made by a person who is or becomes a party to the proceeding; and
-- (b) adverse to the person’s interest in the outcome of the proceeding
+- (b) adverse to the person's interest in the outcome of the proceeding
 
 **child** means a person under the age of 18 years
 
-**child complainant,** in relation to any proceeding, means a complainant who is a child when the proceeding commences
+**child complainant**, in relation to any proceeding, means a complainant who is a child when the proceeding commences
 
 **common bundle** means a compilation of documents that the parties to a civil proceeding wish to offer in evidence at the hearing of the proceeding, being a compilation that—
 
@@ -70,12 +70,12 @@ This Act binds the Crown.
 
 **conviction** means,—
 
-- (a) in sections 47 to 49, a subsisting conviction entered before or after the commencement of this Act by—
+- (a) in sections [47 to 49](#DLM393642), a subsisting conviction entered before or after the commencement of this Act by—
   - (i) a New Zealand court or a court-martial conducted under New Zealand law in New Zealand or elsewhere; or
-  - (ii) a court established by, or a court-martial conducted under, the law of Australia, United Kingdom, Canada, or any other foreign country in respect of which an Order in Council has been made under section 140(5); and
-- (b) in sections 139 and 140, a subsisting conviction entered before or after the commencement of this Act by a New Zealand or foreign court or a court-martial conducted under New Zealand or foreign law
+  - (ii) a court established by, or a court-martial conducted under, the law of Australia, United Kingdom, Canada, or any other foreign country in respect of which an Order in Council has been made under section [140(5)](#DLM393982); and
+- (b) in sections [139](#DLM393981) and [140](#DLM393982), a subsisting conviction entered before or after the commencement of this Act by a New Zealand or foreign court or a court-martial conducted under New Zealand or foreign law
 
-**copy,** in relation to a document, includes a copy of a copy and a copy that is not an exact copy of the document but is identical to the document in all relevant respects
+**copy**, in relation to a document, includes a copy of a copy and a copy that is not an exact copy of the document but is identical to the document in all relevant respects
 
 **country** includes a State, territory, province, or other part of a country
 
@@ -94,7 +94,7 @@ This Act binds the Crown.
   - (iii) a photograph, film, or negative; and
 - (b) information electronically recorded or stored, and information derived from that information
 
-**domestic violence** has the same meaning as in section 3(1) of the Domestic Violence Act 1995
+**domestic violence** has the same meaning as in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 **enforcement agency** means the New Zealand Police or any body or organisation that has a statutory responsibility for the enforcement of an enactment
 
@@ -106,13 +106,13 @@ This Act binds the Crown.
 
 **give evidence** means to give evidence in a proceeding—
 
-- (a) in the ordinary way, as described in section 83; or
-- (b) in an alternative way, as provided for by section 105; or
+- (a) in the ordinary way, as described in section [83](#DLM393914); or
+- (b) in an alternative way, as provided for by section [105](#DLM393938); or
 - (c) in any other way provided for under this Act or any other enactment
 
-**harassment** has the same meaning as in section 3 of the Harassment Act 1997
+**harassment** has the same meaning as in section [3](../1997/92-harassment-act-1997.md#DLM417725) of the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077)
 
-**hearsay rule** means the rule described in section 17
+**hearsay rule** means the rule described in section [17](#DLM393591)
 
 **hearsay statement** means a statement that—
 
@@ -138,7 +138,7 @@ This Act binds the Crown.
 
 **Judge** includes a Justice of the Peace, a community magistrate, and any tribunal
 
-**lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+**lawyer** means a barrister or solicitor, as those terms are defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
 **leading question** means a question that directly or indirectly suggests a particular answer to the question
 
@@ -146,11 +146,11 @@ This Act binds the Crown.
 
 **opinion**, in relation to a statement offered in evidence, means a statement of opinion that tends to prove or disprove a fact
 
-**opinion rule** means the rule described in section 23
+**opinion rule** means the rule described in section [23](#DLM393598)
 
 **party** means a party to a proceeding
 
-**previous consistent statements rule** means the rule described in section 35
+**previous consistent statements rule** means the rule described in section [35](#DLM393619)
 
 **previous statement** means a statement made by a witness at any time other than at the hearing at which the witness is giving evidence
 
@@ -159,15 +159,15 @@ This Act binds the Crown.
 - (a) a proceeding conducted by a court; and
 - (b) any interlocutory or other application to a court connected with that proceeding
 
-**propensity rule** means the rule described in section 40
+**propensity rule** means the rule described in section [40](#DLM393629)
 
-**public document**—
+**public document** —
 
 - (a) means a document that—
   - (i) forms part of the official records of the legislative, executive, or judicial branch of the Government of New Zealand or of a foreign country or of a person or body holding a public office or exercising a function of a public nature under the law of New Zealand or a foreign country; or
   - (ii) forms part of the official records of an international organisation; or
   - (iii) is being kept by, or on behalf of, a branch of any government, person, body, or organisation referred to in subparagraph (i) or (ii), for the purpose of carrying out the official functions of that government, person, body, or organisation; but
-- (b) in sections 145 to 147, has the meaning set out in section 145
+- (b) in sections [145 to 147](#DLM393989), has the meaning set out in section [145](#DLM393989)
 
 **seal** includes a stamp
 
@@ -175,7 +175,7 @@ This Act binds the Crown.
 
 **sexual case** means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for,—
 
-- (a) an offence against any of the provisions of sections 128 to 142A or section 144A of the Crimes Act 1961; or
+- (a) an offence against any of the provisions of sections [128 to 142A](../1961/43-crimes-act-1961.md#DLM329051) or section [144A](../1961/43-crimes-act-1961.md#DLM329264) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
 - (b) any other offence against the person of a sexual nature
 
 **statement** means—
@@ -183,7 +183,7 @@ This Act binds the Crown.
 - (a) a spoken or written assertion by a person of any matter; or
 - (b) non-verbal conduct of a person that is intended by that person as an assertion of any matter
 
-**veracity rules** means the rules described in section 37
+**veracity rules** means the rules described in section [37](#DLM393624)
 
 **video record** means a recording on any medium from which a moving image may be produced by any means; and includes an accompanying sound track
 
@@ -192,11 +192,11 @@ This Act binds the Crown.
 - (a) an assertion by a person, based wholly or partly on what that person saw, to the effect that a defendant was present at or near a place where an act constituting direct or circumstantial evidence of the commission of an offence was done at, or about, the time the act was done; or
 - (b) an account (whether oral or in writing) of an assertion of the kind described in paragraph (a)
 
-**voice identification evidence** means evidence that is an assertion by a person to the effect that a voice, whether heard first hand or through mechanical or electronic transmission or recording, is the voice of a defendant or any other person who was connected with an act constituting direct or circumstantial evidence of the commission of an offence
+**voice identification evidence** means evidence that is an assertion by a person to the effect that a voice, whether heard first-hand or through mechanical or electronic transmission or recording, is the voice of a defendant or any other person who was connected with an act constituting direct or circumstantial evidence of the commission of an offence
 
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
 
-(2) A hearing commences for the purposes of this Act when at the substantive hearing of the issues that are the subject of proceedings the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
+(2) A hearing commences for the purposes of this Act when at the substantive hearing of the issues that are the subject of proceedings the party having the right to begin commences to state that party's case or, having waived the right to make an opening address, calls that party's first witness.
 
 <a id="DLM393564"></a>
 
@@ -204,12 +204,18 @@ This Act binds the Crown.
 
 (1) If there is an inconsistency between the provisions of this Act and any other enactment, the provisions of that other enactment prevail, unless this Act provides otherwise.
 
-(2) Despite subsection (1), if there is any inconsistency between rules of court made under any enactment with the concurrence of 2 or more members of the Rules Committee and this Act, the provisions of this Act prevail.
+(2) Despite subsection [(1)](#DLM393564), if there is any inconsistency between rules of court made under any enactment with the concurrence of 2 or more members of the Rules Committee and this Act, the provisions of this Act prevail.
 
-(3) This Act applies to all proceedings commenced before, on, or after the commencement of this Act except—
+(3) This Act applies to all proceedings commenced before, on, or after the commencement of this section except—
 
-- (a) the continuation of a hearing that commenced before the commencement of this Act; and
+- (a) the continuation of a hearing that commenced before the commencement of this section; and
 - (b) any appeal from, or review of, a determination made at a hearing of that kind.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 4 July 2007, by section [4](../2007/24-evidence-amendment-act-2007.md#DLM410018) Evidence Amendment Act 2007 (2007 No 24) by substituting “section” for “Act” in the second and third places it appears.
+
+</details>
 
 ### Purpose, principles, and matters of general application
 
@@ -220,7 +226,7 @@ This Act binds the Crown.
 The purpose of this Act is to help secure the just determination of proceedings by—
 
 - (a) providing for facts to be established by the application of logical rules; and
-- (b) providing rules of evidence that recognise the importance of the rights affirmed by the New Zealand Bill of Rights Act 1990; and
+- (b) providing rules of evidence that recognise the importance of the rights affirmed by the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
 - (c) promoting fairness to parties and witnesses; and
 - (d) protecting rights of confidentiality and other important public interests; and
 - (e) avoiding unjustifiable expense and delay; and
@@ -274,9 +280,9 @@ The purpose of this Act is to help secure the just determination of proceedings 
 - (c) may be interpreted having regard to the common law, but only to the extent that the common law is consistent with—
   - (i) its provisions; and
   - (ii) the promotion of its purpose and its principles; and
-  - (iii) the application of the rule in section 12.
+  - (iii) the application of the rule in section [12](#DLM393573).
 
-(2) Subsection (1) does not affect the application of the Interpretation Act 1999 to this Act.
+(2) Subsection [(1)](#DLM393571) does not affect the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) to this Act.
 
 <a id="DLM393572"></a>
 
@@ -284,7 +290,7 @@ The purpose of this Act is to help secure the just determination of proceedings 
 
 (1) The inherent and implied powers of a court are not affected by this Act, except to the extent that this Act provides otherwise.
 
-(2) Despite subsection (1), a court must have regard to the purpose and the principles set out in sections 6, 7, and 8 when exercising its inherent or implied powers.
+(2) Despite subsection [(1)](#DLM393572), a court must have regard to the purpose and the principles set out in sections [6](#DLM393567), [7](#DLM393568), and [8](#DLM393569) when exercising its inherent or implied powers.
 
 <a id="DLM393573"></a>
 
@@ -292,8 +298,23 @@ The purpose of this Act is to help secure the just determination of proceedings 
 
 If there is no provision in this Act or any other enactment regulating the admission of any particular evidence or the relevant provisions deal with that question only in part, decisions about the admission of that evidence—
 
-- (a) must be made having regard to the purpose and the principles set out in sections 6, 7, and 8; and
+- (a) must be made having regard to the purpose and the principles set out in sections [6](#DLM393567), [7](#DLM393568), and [8](#DLM393569); and
 - (b) to the extent that the common law is consistent with the promotion of that purpose and those principles and is relevant to the decisions to be taken, must be made having regard to the common law.
+
+<a id="DLM393574"></a>
+
+#### 12A Rules of common law relating to statements of co-conspirators, persons involved in joint criminal enterprises, and certain co-defendants preserved
+
+Nothing in this Act affects the rules of the common law relating to—
+
+- (a) the admissibility of statements of co-conspirators or persons involved in joint criminal enterprises; or
+- (b) the admissibility of a defendant's statement against a co-defendant in circumstances where the defendant's statement is accepted by the co-defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A was inserted, as from 4 July 2007, by section [5](../2007/24-evidence-amendment-act-2007.md#DLM410019) Evidence Amendment Act 2007 (2007 No 24).
+
+</details>
 
 <a id="DLM393576"></a>
 
@@ -313,7 +334,7 @@ If a question arises concerning the admissibility of any evidence, the Judge may
 
 Evidence given by a witness to prove the facts necessary for deciding whether some other evidence should be admitted in a proceeding—
 
-- (a) is admissible in the proceeding if the evidence given by the witness is inconsistent with the witness’s subsequent testimony in the proceeding (whether or not the other evidence is admitted):
+- (a) is admissible in the proceeding if the evidence given by the witness is inconsistent with the witness's subsequent testimony in the proceeding (whether or not the other evidence is admitted):
 - (b) is not otherwise admissible in the proceeding.
 
 <a id="DLM393579"></a>
@@ -360,7 +381,7 @@ Evidence given by a witness to prove the facts necessary for deciding whether so
 - (d) cannot with reasonable diligence be identified or found; or
 - (e) is not compellable to give evidence.
 
-(3) Subsection (2) does not apply to a person whose statement is sought to be offered in evidence by a party who has caused the person to be unavailable in order to prevent the person from attending or giving evidence.
+(3) Subsection [(2)](#DLM393581) does not apply to a person whose statement is sought to be offered in evidence by a party who has caused the person to be unavailable in order to prevent the person from attending or giving evidence.
 
 <a id="DLM393591"></a>
 
@@ -384,7 +405,7 @@ A hearsay statement is not admissible except—
   - (i) the maker of the statement is unavailable as a witness; or
   - (ii) the Judge considers that undue expense or delay would be caused if the maker of the statement were required to be a witness.
 
-(2) This section is subject to sections 20 and 22.
+(2) This section is subject to sections [20](#DLM393594) and [22](#DLM393596).
 
 <a id="DLM393593"></a>
 
@@ -396,7 +417,7 @@ A hearsay statement is not admissible except—
 - (b) the Judge considers no useful purpose would be served by requiring that person to be a witness as that person cannot reasonably be expected (having regard to the time that has elapsed since he or she supplied the information and to all the other circumstances of the case) to recollect the matters dealt with in the information he or she supplied; or
 - (c) the Judge considers that undue expense or delay would be caused if that person were required to be a witness.
 
-(2) This section is subject to sections 20 and 22.
+(2) This section is subject to sections [20](#DLM393594) and [22](#DLM393596).
 
 <a id="DLM393594"></a>
 
@@ -406,7 +427,7 @@ A hearsay statement is not admissible except—
 
 (2) In a civil proceeding, a hearsay statement in a document by which documents are discovered or interrogatories are answered is admissible in that proceeding if, and to the extent that, the applicable rules of court require or permit the making of a statement of that kind.
 
-HCR 138(5), 248, 249, 283(2)(a)
+HCR [138(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [248](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [249](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [283(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <a id="DLM393595"></a>
 
@@ -422,25 +443,25 @@ HCR 138(5), 248, 249, 283(2)(a)
 
 (1) In a criminal proceeding, no hearsay statement may be offered in evidence unless—
 
-- (a) the party proposing to offer the statement has complied with the requirements of subsections (2), (3), and (4); or
+- (a) the party proposing to offer the statement has complied with the requirements of subsections [(2)](#DLM393596), [(3)](#DLM393596), and [(4)](#DLM393596); or
 - (b) every other party has waived those requirements; or
 - (c) the Judge dispenses with those requirements.
 
 (2) A party who proposes to offer a hearsay statement in a criminal proceeding, must provide every other party with a written notice stating—
 
-- (a) the party’s intention to offer the hearsay statement in evidence; and
+- (a) the party's intention to offer the hearsay statement in evidence; and
 - (b) the name of the maker of the statement, if known (subject to the terms of any witness anonymity order); and
 - (c) if the hearsay statement was made orally, the contents of the hearsay statement; and
-- (d) if section 18(1)(a) is relied on, the circumstances relating to the statement that provide reasonable assurance that the statement is reliable; and
-- (e) if section 19 is relied on, why the document is a business record; and
-- (f) if section 18(1)(b)(i) or 19(1)(a) is relied on, why the person is unavailable as a witness; and
-- (g) if section 18(1)(b)(ii) or 19(1)(c) is relied on, why undue expense or delay would be caused if the person were required to be a witness.
+- (d) if section [18(1)(a)](#DLM393592) is relied on, the circumstances relating to the statement that provide reasonable assurance that the statement is reliable; and
+- (e) if section [19](#DLM393593) is relied on, why the document is a business record; and
+- (f) if section [18(1)(b)(i)](#DLM393592) or [19(1)(a)](#DLM393593) is relied on, why the person is unavailable as a witness; and
+- (g) if section [18(1)(b)(ii)](#DLM393592) or [19(1)(c)](#DLM393593) is relied on, why undue expense or delay would be caused if the person were required to be a witness.
 
 (3) If the hearsay statement was made in writing, the notice must be accompanied by a copy of the document in which the statement is contained.
 
-(4) The requirements of subsections (2) and (3) must be complied with in sufficient time before the hearing to provide all other parties to the proceeding with a fair opportunity to respond to the statement.
+(4) The requirements of subsections [(2)](#DLM393596) and [(3)](#DLM393596) must be complied with in sufficient time before the hearing to provide all other parties to the proceeding with a fair opportunity to respond to the statement.
 
-(5) The Judge may dispense with the requirements of subsections (2), (3), and (4) if—
+(5) The Judge may dispense with the requirements of subsections [(2)](#DLM393596), [(3)](#DLM393596), and [(4)](#DLM393596) if,—
 
 - (a) having regard to the nature and contents of the statement, no party is substantially prejudiced by the failure to comply with the requirements; or
 - (b) compliance was not reasonably practicable in the circumstances; or
@@ -454,7 +475,7 @@ HCR 138(5), 248, 249, 283(2)(a)
 
 #### 23 Opinion rule
 
-A statement of an opinion is not admissible in a proceeding, except as provided by section 24 or 25.
+A statement of an opinion is not admissible in a proceeding, except as provided by section [24](#DLM393599) or [25](#DLM393600).
 
 <a id="DLM393599"></a>
 
@@ -475,12 +496,12 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 
 (3) If an opinion by an expert is based on a fact that is outside the general body of knowledge that makes up the expertise of the expert, the opinion may be relied on by the fact-finder only if that fact is or will be proved or judicially noticed in the proceeding.
 
-(4) If expert evidence about the sanity of a person is based in whole or in part on a statement that the person made to the expert about the person’s state of mind, then—
+(4) If expert evidence about the sanity of a person is based in whole or in part on a statement that the person made to the expert about the person's state of mind, then—
 
-- (a) the statement of the person is admissible to establish the facts on which the expert’s opinion is based; and
+- (a) the statement of the person is admissible to establish the facts on which the expert's opinion is based; and
 - (b) neither the hearsay rule nor the previous consistent statements rule applies to evidence of the statement made by the person.
 
-(5) Subsection (3) is subject to subsection (4).
+(5) Subsection [(3)](#DLM393600) is subject to subsection [(4)](#DLM393600).
 
 <a id="DLM393601"></a>
 
@@ -488,23 +509,31 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 
 (1) In a civil proceeding, experts are to conduct themselves in preparing and giving expert evidence in accordance with the applicable rules of court relating to the conduct of experts.
 
-(2) The expert evidence of an expert who has not complied with rules of court of the kind specified in subsection (1) may be given only with the permission of the Judge.
+(2) The expert evidence of an expert who has not complied with rules of court of the kind specified in subsection [(1)](#DLM393601) may be given only with the permission of the Judge.
 
-HCR 330A
+HCR [330A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <a id="DLM393602"></a>
 
-### Subpart 3 Defendants’ statements, improperly obtained evidence, silence of parties in proceedings, and admissions in civil proceedings
+### Subpart 3 Defendants' statements, improperly obtained evidence, silence of parties in proceedings, and admissions in civil proceedings
 
 <a id="DLM393603"></a>
 
-#### 27 Defendants’ statements offered by prosecution
+#### 27 Defendants' statements offered by prosecution
 
 (1) Evidence offered by the prosecution in a criminal proceeding of a statement made by a defendant is admissible against that defendant, but not against a co-defendant in the proceeding.
 
-(2) However, evidence offered under subsection (1) is not admissible against that defendant if it is excluded under section 28, 29, or 30.
+(2) However, evidence offered under subsection [(1)](#DLM393603) is not admissible against that defendant if it is excluded under section [28](#DLM393605), [29](#DLM393607), or [30](#DLM393610).
 
-(3) Subpart 1 (hearsay evidence), subpart 2 (opinion evidence and expert evidence), and section 35 (previous consistent statements rule) do not apply to evidence offered under subsection (1).
+(3) Subpart [1](#DLM393580) (hearsay evidence), subpart [2](#DLM393597) (opinion evidence and expert evidence), and section [35](#DLM393619) (previous consistent statements rule) do not apply to evidence offered under subsection [(1)](#DLM393603).
+
+(4) To avoid doubt, this section is subject to section [12A](#DLM393574).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (4) was inserted, as from 4 July 2007, by section [6](../2007/24-evidence-amendment-act-2007.md#DLM410021) Evidence Amendment Act 2007 (2007 No 24).
+
+</details>
 
 <a id="DLM393605"></a>
 
@@ -512,19 +541,25 @@ HCR 330A
 
 (1) This section applies to a criminal proceeding in which the prosecution offers or proposes to offer a statement of a defendant if—
 
-- (a) the defendant against whom the statement is offered raises, on the basis of an evidential foundation, the issue of the reliability of the statement and informs the Judge and the prosecution of the grounds for raising the issue; or
+- (a) the defendant or, if applicable, a co-defendant against whom the statement is offered raises, on the basis of an evidential foundation, the issue of the reliability of the statement and informs the Judge and the prosecution of the grounds for raising the issue; or
 - (b) the Judge raises the issue of the reliability of the statement and informs the prosecution of the grounds for raising the issue.
 
 (2) The Judge must exclude the statement unless satisfied on the balance of probabilities that the circumstances in which the statement was made were not likely to have adversely affected its reliability.
 
-(3) However, subsection (2) does not have effect to exclude a statement made by a defendant if the statement is offered only as evidence of the physical, mental, or psychological condition of the defendant at the time the statement was made or as evidence of whether the statement was made.
+(3) However, subsection [(2)](#DLM393605) does not have effect to exclude a statement made by a defendant if the statement is offered only as evidence of the physical, mental, or psychological condition of the defendant at the time the statement was made or as evidence of whether the statement was made.
 
-(4) Without limiting the matters that a Judge may take into account for the purpose of applying subsection (2), the Judge must, in each case, take into account any of the following matters that are relevant to the case:
+(4) Without limiting the matters that a Judge may take into account for the purpose of applying subsection [(2)](#DLM393605), the Judge must, in each case, take into account any of the following matters that are relevant to the case:
 
 - (a) any pertinent physical, mental, or psychological condition of the defendant when the statement was made (whether apparent or not):
 - (b) any pertinent characteristics of the defendant including any mental, intellectual, or physical disability to which the defendant is subject (whether apparent or not):
 - (c) the nature of any questions put to the defendant and the manner and circumstances in which they were put:
 - (d) the nature of any threat, promise, or representation made to the defendant or any other person.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 4 July 2007, by section [7](../2007/24-evidence-amendment-act-2007.md#DLM410023) Evidence Amendment Act 2007 (2007 No 24) by inserting “or, if applicable, a co-defendant” after “the defendant”.
+
+</details>
 
 <a id="DLM393607"></a>
 
@@ -532,14 +567,14 @@ HCR 330A
 
 (1) This section applies to a criminal proceeding in which the prosecution offers or proposes to offer a statement of a defendant if—
 
-- (a) the defendant against whom the statement is offered raises, on the basis of an evidential foundation, the issue of whether the statement was influenced by oppression and informs the Judge and the prosecution of the grounds for raising the issue; or
+- (a) the defendant or, if applicable, a co-defendant against whom the statement is offered raises, on the basis of an evidential foundation, the issue of whether the statement was influenced by oppression and informs the Judge and the prosecution of the grounds for raising the issue; or
 - (b) the Judge raises the issue of whether the statement was influenced by oppression and informs the prosecution of the grounds for raising the issue.
 
 (2) The Judge must exclude the statement unless satisfied beyond reasonable doubt that the statement was not influenced by oppression.
 
 (3) For the purpose of applying this section, it is irrelevant whether or not the statement is true.
 
-(4) Without limiting the matters that a Judge may take into account for the purpose of applying subsection (2), the Judge must, in each case, take into account any of the following matters that are relevant to the case:
+(4) Without limiting the matters that a Judge may take into account for the purpose of applying subsection [(2)](#DLM393607), the Judge must, in each case, take into account any of the following matters that are relevant to the case:
 
 - (a) any pertinent physical, mental, or psychological condition of the defendant when the statement was made (whether apparent or not):
 - (b) any pertinent characteristics of the defendant including any mental, intellectual, or physical disability to which the defendant is subject (whether apparent or not):
@@ -551,13 +586,19 @@ HCR 330A
 - (a) oppressive, violent, inhuman, or degrading conduct towards, or treatment of, the defendant or another person; or
 - (b) a threat of conduct or treatment of that kind.
 
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 4 July 2007, by section [8](../2007/24-evidence-amendment-act-2007.md#DLM410024) Evidence Amendment Act 2007 (2007 No 24) by inserting “or, if applicable, a co-defendant” after “the defendant”.
+
+</details>
+
 <a id="DLM393610"></a>
 
 #### 30 Improperly obtained evidence
 
 (1) This section applies to a criminal proceeding in which the prosecution offers or proposes to offer evidence if—
 
-- (a) the defendant against whom the evidence is offered raises, on the basis of an evidential foundation, the issue of whether the evidence was improperly obtained and informs the prosecution of the grounds for raising the issue; or
+- (a) the defendant or, if applicable, a co-defendant against whom the evidence is offered raises, on the basis of an evidential foundation, the issue of whether the evidence was improperly obtained and informs the prosecution of the grounds for raising the issue; or
 - (b) the Judge raises the issue of whether the evidence was improperly obtained and informs the prosecution of the grounds for raising the issue.
 
 (2) The Judge must—
@@ -565,7 +606,7 @@ HCR 330A
 - (a) find, on the balance of probabilities, whether or not the evidence was improperly obtained; and
 - (b) if the Judge finds that the evidence has been improperly obtained, determine whether or not the exclusion of the evidence is proportionate to the impropriety by means of a balancing process that gives appropriate weight to the impropriety but also takes proper account of the need for an effective and credible system of justice.
 
-(3) For the purposes of subsection (2), the court may, among any other matters, have regard to the following:
+(3) For the purposes of subsection [(2)](#DLM393610), the court may, among any other matters, have regard to the following:
 
 - (a) the importance of any right breached by the impropriety and the seriousness of the intrusion on it:
 - (b) the nature of the impropriety, in particular, whether it was deliberate, reckless, or done in bad faith:
@@ -576,49 +617,55 @@ HCR 330A
 - (g) whether the impropriety was necessary to avoid apprehended physical danger to the police or others:
 - (h) whether there was any urgency in obtaining the improperly obtained evidence.
 
-(4) The Judge must exclude any improperly obtained evidence if, in accordance with subsection (2), the Judge determines that its exclusion is proportionate to the impropriety.
+(4) The Judge must exclude any improperly obtained evidence if, in accordance with subsection [(2)](#DLM393610), the Judge determines that its exclusion is proportionate to the impropriety.
 
 (5) For the purposes of this section, evidence is **improperly obtained** if it is obtained—
 
-- (a) in consequence of a breach of any enactment or rule of law by a person to whom section 3 of the New Zealand Bill of Rights Act 1990 applies; or
+- (a) in consequence of a breach of any enactment or rule of law by a person to whom section [3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) applies; or
 - (b) in consequence of a statement made by a defendant that is or would be inadmissible if it were offered in evidence by the prosecution; or
 - (c) unfairly.
 
-(6) Without limiting subsection (5)(c), in deciding whether a statement obtained by a member of the police has been obtained unfairly for the purposes of that provision, the Judge must take into account guidelines set out in practice notes on that subject issued by the Chief Justice.
+(6) Without limiting subsection [(5)(c)](#DLM393610), in deciding whether a statement obtained by a member of the police has been obtained unfairly for the purposes of that provision, the Judge must take into account guidelines set out in practice notes on that subject issued by the Chief Justice.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) was amended, as from 4 July 2007, by section [9](../2007/24-evidence-amendment-act-2007.md#DLM410025) Evidence Amendment Act 2007 (2007 No 24) by inserting “or, if applicable, a co-defendant” after “the defendant”.
+
+</details>
 
 <a id="DLM393613"></a>
 
 #### 31 Prosecution may not rely on certain evidence offered by other parties
 
-Evidence that is liable to be excluded if offered by the prosecution in a criminal proceeding because of section 28 or 29 or 30 may not be relied on by the prosecution if that evidence is offered by any other party.
+Evidence that is liable to be excluded if offered by the prosecution in a criminal proceeding because of section [28](#DLM393605) or [29](#DLM393607) or [30](#DLM393610) may not be relied on by the prosecution if that evidence is offered by any other party.
 
 <a id="DLM393614"></a>
 
-#### 32 Fact-finder not to be invited to infer guilt from defendant’s silence before trial
+#### 32 Fact-finder not to be invited to infer guilt from defendant's silence before trial
 
 (1) This section applies to a criminal proceeding in which it appears that the defendant failed—
 
 - (a) to answer a question put, or respond to a statement made, to the defendant in the course of investigative questioning before the trial; or
 - (b) to disclose a defence before trial.
 
-(2) If subsection (1) applies,—
+(2) If subsection [(1)](#DLM393614) applies,—
 
-- (a) no person may invite the fact-finder to draw an inference that the defendant is guilty from a failure of the kind described in subsection (1); and
+- (a) no person may invite the fact-finder to draw an inference that the defendant is guilty from a failure of the kind described in subsection [(1)](#DLM393614); and
 - (b) if the proceeding is with a jury, the Judge must direct the jury that it may not draw that inference from a failure of that kind.
 
 (3) This section does not apply if the fact that the defendant did not answer a question put, or respond to a statement made, before the trial is a fact required to be proved in the proceeding.
 
 <a id="DLM393615"></a>
 
-#### 33 Restrictions on comment on defendant’s right of silence at trial
+#### 33 Restrictions on comment on defendant's right of silence at trial
 
-In a criminal proceeding, no person other than the defendant or the defendant’s counsel or the Judge may comment on the fact that the defendant did not give evidence at his or her trial.
+In a criminal proceeding, no person other than the defendant or the defendant's counsel or the Judge may comment on the fact that the defendant did not give evidence at his or her trial.
 
 <a id="DLM393616"></a>
 
 #### 34 Admissions in civil proceedings
 
-(1) Subpart 1 (hearsay evidence), subpart 2 (opinion evidence and expert evidence), and section 35 (the previous consistent statements rule) do not apply to evidence of an admission offered in a civil proceeding that is—
+(1) Subpart [1](#DLM393580) (hearsay evidence), subpart [2](#DLM393597) (opinion evidence and expert evidence), and section [35](#DLM393619) (the previous consistent statements rule) do not apply to evidence of an admission offered in a civil proceeding that is—
 
 - (a) given orally by a person who saw, heard, or otherwise perceived the admission being made; or
 - (b) contained in a document.
@@ -641,11 +688,11 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 #### 35 Previous consistent statements rule
 
-(1) A previous statement of a witness that is consistent with the witness’s evidence is not admissible unless subsection (2) or subsection (3) applies to the statement.
+(1) A previous statement of a witness that is consistent with the witness's evidence is not admissible unless subsection [(2)](#DLM393619) or subsection [(3)](#DLM393619) applies to the statement.
 
-(2) A previous statement of a witness that is consistent with the witness’s evidence is admissible to the extent that the statement is necessary to respond to a challenge to the witness’s veracity or accuracy, based on a previous inconsistent statement of the witness or on a claim of recent invention on the part of the witness.
+(2) A previous statement of a witness that is consistent with the witness's evidence is admissible to the extent that the statement is necessary to respond to a challenge to the witness's veracity or accuracy, based on a previous inconsistent statement of the witness or on a claim of recent invention on the part of the witness.
 
-(3) A previous statement of a witness that is consistent with the witness’s evidence is admissible if—
+(3) A previous statement of a witness that is consistent with the witness's evidence is admissible if—
 
 - (a) the circumstances relating to the statement provide reasonable assurance that the statement is reliable; and
 - (b) the statement provides the court with information that the witness is unable to recall.
@@ -660,11 +707,11 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 #### 36 Application of subpart to evidence of veracity and propensity
 
-(1) This subpart does not apply to evidence about a person’s veracity if that veracity is an ingredient of the claim in a civil proceeding or one of the elements of the offence for which a person is being tried in a criminal proceeding.
+(1) This subpart does not apply to evidence about a person's veracity if that veracity is an ingredient of the claim in a civil proceeding or one of the elements of the offence for which a person is being tried in a criminal proceeding.
 
 (2) This subpart does not apply so far as a proceeding relates to bail or sentencing.
 
-(3) Subsection (2) is subject to section 44.
+(3) Subsection [(2)](#DLM393622) is subject to section [44](#DLM393635).
 
 ### Evidence of veracity
 
@@ -672,11 +719,11 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 #### 37 Veracity rules
 
-(1) A party may not offer evidence in a civil or criminal proceeding about a person’s veracity unless the evidence is substantially helpful in assessing that person’s veracity.
+(1) A party may not offer evidence in a civil or criminal proceeding about a person's veracity unless the evidence is substantially helpful in assessing that person's veracity.
 
-(2) In a criminal proceeding, evidence about a defendant’s veracity must also comply with section 38 or, as the case requires, section 39.
+(2) In a criminal proceeding, evidence about a defendant's veracity must also comply with section [38](#DLM393626) or, as the case requires, section [39](#DLM393627).
 
-(3) In deciding, for the purposes of subsection (1), whether or not evidence proposed to be offered about the veracity of a person is substantially helpful, the Judge may consider, among any other matters, whether the proposed evidence tends to show 1 or more of the following matters:
+(3) In deciding, for the purposes of subsection [(1)](#DLM393624), whether or not evidence proposed to be offered about the veracity of a person is substantially helpful, the Judge may consider, among any other matters, whether the proposed evidence tends to show 1 or more of the following matters:
 
 - (a) lack of veracity on the part of the person when under a legal obligation to tell the truth (for example, in an earlier proceeding or in a signed declaration):
 - (b) that the person has been convicted of 1 or more offences that indicate a propensity for dishonesty or lack of veracity:
@@ -686,31 +733,31 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (4) A party who calls a witness—
 
-- (a) may not offer evidence to challenge that witness’s veracity unless the Judge determines the witness to be hostile; but
+- (a) may not offer evidence to challenge that witness's veracity unless the Judge determines the witness to be hostile; but
 - (b) may offer evidence as to the facts in issue contrary to the evidence of that witness.
 
 (5) For the purposes of this Act, **veracity** means the disposition of a person to refrain from lying, whether generally or in the proceeding.
 
 <a id="DLM393626"></a>
 
-#### 38 Evidence of defendant’s veracity
+#### 38 Evidence of defendant's veracity
 
 (1) A defendant in a criminal proceeding may offer evidence about his or her veracity.
 
-(2) The prosecution in a criminal proceeding may offer evidence about a defendant’s veracity only if—
+(2) The prosecution in a criminal proceeding may offer evidence about a defendant's veracity only if—
 
 - (a) the defendant has offered evidence about his or her veracity or has challenged the veracity of a prosecution witness by reference to matters other than the facts in issue; and
 - (b) the Judge permits the prosecution to do so.
 
-(3) In determining whether to give permission under subsection (2)(b), the Judge may take into account any of the following matters:
+(3) In determining whether to give permission under subsection [(2)(b)](#DLM393626), the Judge may take into account any of the following matters:
 
-- (a) the extent to which the defendant’s veracity or the veracity of a prosecution witness has been put in issue in the defendant’s evidence:
+- (a) the extent to which the defendant's veracity or the veracity of a prosecution witness has been put in issue in the defendant's evidence:
 - (b) the time that has elapsed since any conviction about which the prosecution seeks to give evidence:
 - (c) whether any evidence given by the defendant about veracity was elicited by the prosecution.
 
 <a id="DLM393627"></a>
 
-#### 39 Evidence of co-defendant’s veracity
+#### 39 Evidence of co-defendant's veracity
 
 (1) A defendant in a criminal proceeding may offer evidence that challenges the veracity of a co-defendant only if—
 
@@ -733,9 +780,9 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 #### 40 Propensity rule
 
-(1) In this section and sections 41 to 43, **propensity evidence**—
+(1) In this section and sections [41 to 43](#DLM393631), **propensity evidence**—
 
-- (a) means evidence that tends to show a person’s propensity to act in a particular way or to have a particular state of mind, being evidence of acts, omissions, events, or circumstances with which a person is alleged to have been involved; but
+- (a) means evidence that tends to show a person's propensity to act in a particular way or to have a particular state of mind, being evidence of acts, omissions, events, or circumstances with which a person is alleged to have been involved; but
 - (b) does not include evidence of an act or omission that is—
   - (i) 1 of the elements of the offence for which the person is being tried; or
   - (ii) the cause of action in the proceeding in question.
@@ -744,10 +791,10 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (3) However, propensity evidence about—
 
-- (a) a defendant in a criminal proceeding may be offered only in accordance with section 41 or 42 or 43, whichever section is applicable; and
-- (b) a complainant in a sexual case in relation to the complainant’s sexual experience may be offered only in accordance with section 44.
+- (a) a defendant in a criminal proceeding may be offered only in accordance with section [41](#DLM393631) or [42](#DLM393632) or [43](#DLM393633), whichever section is applicable; and
+- (b) a complainant in a sexual case in relation to the complainant's sexual experience may be offered only in accordance with section [44](#DLM393635).
 
-(4) Evidence that is solely or mainly relevant to veracity is governed by the veracity rules set out in section 37 and, accordingly, this section does not apply to evidence of that kind.
+(4) Evidence that is solely or mainly relevant to veracity is governed by the veracity rules set out in section [37](#DLM393624) and, accordingly, this section does not apply to evidence of that kind.
 
 <a id="DLM393631"></a>
 
@@ -757,7 +804,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (2) If a defendant offers propensity evidence about himself or herself, the prosecution or another party may, with the permission of the Judge, offer propensity evidence about that defendant.
 
-(3) Section 43 does not apply to propensity evidence offered by the prosecution under subsection (2).
+(3) Section [43](#DLM393633) does not apply to propensity evidence offered by the prosecution under subsection [(2)](#DLM393631).
 
 <a id="DLM393632"></a>
 
@@ -792,7 +839,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 - (b) the connection in time between the acts, omissions, events, or circumstances which are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried:
 - (c) the extent of the similarity between the acts, omissions, events, or circumstances which are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried:
 - (d) the number of persons making allegations against the defendant that are the same as, or are similar to, the subject of the offence for which the defendant is being tried:
-- (e) whether the allegations described in paragraph (d) may be the result of collusion or suggestibility:
+- (e) whether the allegations described in paragraph [(d)](#DLM393633) may be the result of collusion or suggestibility:
 - (f) the extent to which the acts, omissions, events, or circumstances which are the subject of the evidence and the acts, omissions, events, or circumstances which constitute the offence for which the defendant is being tried are unusual.
 
 (4) When assessing the prejudicial effect of evidence on the defendant, the Judge must consider, among any other matters,—
@@ -810,11 +857,11 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (2) In a sexual case, no evidence can be given and no question can be put to a witness that relates directly or indirectly to the reputation of the complainant in sexual matters.
 
-(3) In an application for permission under subsection (1), the Judge must not grant permission unless satisfied that the evidence or question is of such direct relevance to facts in issue in the proceeding, or the issue of the appropriate sentence, that it would be contrary to the interests of justice to exclude it.
+(3) In an application for permission under subsection [(1)](#DLM393635), the Judge must not grant permission unless satisfied that the evidence or question is of such direct relevance to facts in issue in the proceeding, or the issue of the appropriate sentence, that it would be contrary to the interests of justice to exclude it.
 
-(4) The permission of the Judge is not required to rebut or contradict evidence given under subsection (1).
+(4) The permission of the Judge is not required to rebut or contradict evidence given under subsection [(1)](#DLM393635).
 
-(5) In a sexual case in which the defendant is charged as a party and cannot be convicted unless it is shown that another person committed a sexual offence against the complainant, subsection (1) does not apply to any evidence given, or any question put, that relates directly or indirectly to the sexual experience of the complainant with that other person.
+(5) In a sexual case in which the defendant is charged as a party and cannot be convicted unless it is shown that another person committed a sexual offence against the complainant, subsection [(1)](#DLM393635) does not apply to any evidence given, or any question put, that relates directly or indirectly to the sexual experience of the complainant with that other person.
 
 (6) This section does not authorise evidence to be given or any question to be put that could not be given or put apart from this section.
 
@@ -838,7 +885,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 - (d) in which the person making the identification is informed that the person to be identified may or may not be among the persons in the procedure; and
 - (e) that is the subject of a written record of the procedure actually followed that is sworn to be true and complete by the officer who conducted the procedure and provided to the Judge and the defendant (but not the jury) at the hearing; and
 - (f) that is the subject of a pictorial record of what the witness looked at that is prepared and certified to be true and complete by the officer who conducted the procedure and provided to the Judge and the defendant (but not the jury) at the hearing; and
-- (g) that complies with any further requirements provided for in regulations made under section 201.
+- (g) that complies with any further requirements provided for in regulations made under section [201](#DLM394532).
 
 (4) The circumstances referred to in the following paragraphs are **good reasons** for not following a formal procedure:
 
@@ -846,7 +893,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 - (b) the singular appearance of the person to be identified (being of a nature that cannot be disguised so that the person is similar in appearance to those with whom the person is to be compared):
 - (c) a substantial change in the appearance of the person to be identified after the alleged offence occurred and before it was practical to hold a formal procedure:
 - (d) no officer involved in the investigation or the prosecution of the alleged offence could reasonably anticipate that identification would be an issue at the trial of the defendant:
-- (e) if an identification of a person alleged to have committed an offence has been made to an officer of an enforcement agency soon after the offence was reported and in the course of that officer’s initial investigation:
+- (e) if an identification of a person alleged to have committed an offence has been made to an officer of an enforcement agency soon after the offence was reported and in the course of that officer's initial investigation:
 - (f) if an identification of a person alleged to have committed an offence has been made to an officer of an enforcement agency after a chance meeting between the person who made the identification and the person alleged to have committed the offence.
 
 <a id="DLM393640"></a>
@@ -865,7 +912,7 @@ Voice identification evidence offered by the prosecution in a criminal proceedin
 
 (1) When the fact that a person has committed an offence is relevant to an issue in a civil proceeding, proof that the person has been convicted of that offence is conclusive proof that the person committed the offence.
 
-(2) Despite subsection (1), if the conviction of a person is proved under that subsection, the Judge may, in exceptional circumstances,—
+(2) Despite subsection [(1)](#DLM393642), if the conviction of a person is proved under that subsection, the Judge may, in exceptional circumstances,—
 
 - (a) permit a party to the proceeding to offer evidence tending to prove that the person convicted did not commit the offence for which the person was convicted; and
 - (b) if satisfied that it is appropriate to do so, direct that the issue whether the person committed the offence be determined without reference to that subsection.
@@ -877,7 +924,7 @@ Voice identification evidence offered by the prosecution in a criminal proceedin
 
 (4) This section—
 
-- (a) is subject to section 48; and
+- (a) is subject to section [48](#DLM393643); and
 - (b) does not affect a provision in any other enactment to the effect that a conviction or a finding of fact in a criminal proceeding is to constitute conclusive evidence for the purposes of any other proceeding.
 
 <a id="DLM393643"></a>
@@ -895,7 +942,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (1) Evidence of the fact that a person has been convicted of an offence is, if not excluded by any other provision of this Act, admissible in a criminal proceeding and proof that the person has been convicted of that offence is conclusive proof that the person committed the offence.
 
-(2) Despite subsection (1), if the conviction of a person is proved under that subsection, the Judge may, in exceptional circumstances,—
+(2) Despite subsection [(1)](#DLM393644), if the conviction of a person is proved under that subsection, the Judge may, in exceptional circumstances,—
 
 - (a) permit a party to the proceeding to offer evidence tending to prove that the person convicted did not commit the offence for which the person was convicted; and
 - (b) if satisfied that it is appropriate to do so, direct that the issue whether the person committed the offence be determined without reference to that subsection.
@@ -910,8 +957,8 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (2) This section does not affect the operation of—
 
-- (a) a judgment *in rem*; or
-- (b) the law relating to *res judicata* or issue estoppel; or
+- (a) a judgment **in rem**; or
+- (b) the law relating to **res judicata** or issue estoppel; or
 - (c) the law relating to an action on, or the enforcement of, a judgment
 
 <a id="DLM393646"></a>
@@ -926,7 +973,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (1) In this subpart,—
 
-**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
+**lawyer** has the meaning given to it by section [6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
 **legal adviser** means—
 
@@ -942,22 +989,22 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (2) A reference in this subpart to a communication or to any information includes a reference to a communication or to information contained in a document.
 
-(3) Despite subsection (2), in sections 60 to 63, **information** means a statement of fact or opinion given, or to be given,—
+(3) Despite subsection [(2)](#DLM393648), in sections [60 to 63](#DLM393672), **information** means a statement of fact or opinion given, or to be given,—
 
 - (a) orally; or
 - (b) in a document that is prepared or created—
   - (i) after and in response to a requirement to which any of those sections applies; but
   - (ii) not for the principal purpose of avoiding criminal prosecution under New Zealand law.
 
-(4) A reference in this subpart to a communication made or received by a person or an act carried out by a person includes a reference to a communication made or received or an act carried out by an authorised representative of that person on that person’s behalf.
+(4) A reference in this subpart to a communication made or received by a person or an act carried out by a person includes a reference to a communication made or received or an act carried out by an authorised representative of that person on that person's behalf.
 
-(5) However, subsection (4) does not apply to any of the following sections:
+(5) However, subsection [(4)](#DLM393648) does not apply to any of the following sections:
 
-- (a) section 58 (privilege for communications with ministers of religion):
-- (b) section 59 (privilege in criminal proceedings for information obtained by medical practitioners and clinical psychologists):
-- (c) section 64 (informers).
+- (a) section [58](#DLM393665) (privilege for communications with ministers of religion):
+- (b) section [59](#DLM393667) (privilege in criminal proceedings for information obtained by medical practitioners and clinical psychologists):
+- (c) section [64](#DLM393676) (informers).
 
-(6) The Governor-General may, by Order in Council, for the purposes of the definition of **overseas practitioner** in subsection (1), specify any country other than New Zealand or Australia.
+(6) The Governor-General may, by Order in Council, for the purposes of the definition of **overseas practitioner** in subsection [(1)](#DLM393648), specify any country other than New Zealand or Australia.
 
 <a id="DLM393656"></a>
 
@@ -965,18 +1012,18 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (1) A Judge may order that evidence must not be given in a proceeding of a communication, information, opinion, or document in respect of which a person has a privilege conferred by this subpart and may make an order under this subsection—
 
-- (a) on the Judge’s own initiative; or
+- (a) on the Judge's own initiative; or
 - (b) on the application of the person who has the privilege; or
 - (c) on the application of an interested person other than the person who has the privilege.
 
-(2) A Judge may give a direction under section 69 (confidential information) or section 70 (matters of State) on the Judge’s own initiative or on the application of an interested person.
+(2) A Judge may give a direction under section [69](#DLM393690) (confidential information) or section [70](#DLM393692) (matters of State) on the Judge's own initiative or on the application of an interested person.
 
-(3) An application under subsection (1) or (2) may be made at any time either before or after any relevant proceeding is commenced.
+(3) An application under subsection [(1)](#DLM393656) or [(2)](#DLM393656) may be made at any time either before or after any relevant proceeding is commenced.
 
 (4) A Judge may give any directions that are necessary to protect the confidentiality of, or limit the use which may be made of,—
 
 - (a) any privileged communication, information, opinion, or document that is disclosed to a Judge or other body or person in compliance with a judicial or administrative order; or
-- (b) any communication or information that is the subject of a direction under section 69 (confidential information) or section 70 (matters of State) but is disclosed to a Judge or other body or person in compliance with a judicial or administrative order.
+- (b) any communication or information that is the subject of a direction under section [69](#DLM393690) (confidential information) or section [70](#DLM393692) (matters of State) but is disclosed to a Judge or other body or person in compliance with a judicial or administrative order.
 
 ### Privilege
 
@@ -984,20 +1031,20 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 #### 53 Effect and protection of privilege
 
-(1) A person who has a privilege conferred by any of sections 54 to 59 in respect of a communication or any information has the right to refuse to disclose in a proceeding—
+(1) A person who has a privilege conferred by any of sections [54 to 59](#DLM393659) in respect of a communication or any information has the right to refuse to disclose in a proceeding—
 
 - (a) the communication; and
 - (b) the information, including any information contained in the communication; and
 - (c) any opinion formed by a person that is based on the communication or information.
 
-(2) A person who has a privilege conferred by section 60 or 64 in respect of information has the right to refuse to disclose in a proceeding the information.
+(2) A person who has a privilege conferred by section [60](#DLM393672) or [64](#DLM393676) in respect of information has the right to refuse to disclose in a proceeding the information.
 
-(3) A person who has a privilege conferred by any of sections 54 to 59 and 64 in respect of a communication, information, opinion, or document may require that the communication, information, opinion, or document not be disclosed in a proceeding—
+(3) A person who has a privilege conferred by any of sections [54 to 59](#DLM393659) and [64](#DLM393676) in respect of a communication, information, opinion, or document may require that the communication, information, opinion, or document not be disclosed in a proceeding—
 
 - (a) by the person to whom the communication is made or the information is given, or by whom the opinion is given or the information or document is prepared or compiled; or
 - (b) by any other person who has come into possession of it with the authority of the person who has the privilege, in confidence and for purposes related to the circumstances that have given rise to the privilege.
 
-(4) If a communication, information, opinion, or document, in respect of which a person has a privilege conferred by any of sections 54 to 59 and 64, is in the possession of a person other than a person referred to in subsection (3), a Judge may, on the Judge’s own initiative or on the application of the person who has the privilege, order that the communication, information, opinion, or document not be disclosed in a proceeding.
+(4) If a communication, information, opinion, or document, in respect of which a person has a privilege conferred by any of sections [54 to 59](#DLM393659) and [64](#DLM393676), is in the possession of a person other than a person referred to in subsection [(3)](#DLM393658), a Judge may, on the Judge's own initiative or on the application of the person who has the privilege, order that the communication, information, opinion, or document not be disclosed in a proceeding.
 
 (5) This Act does not affect the general law governing legal professional privilege, so far as it applies to the determination of claims to that privilege that are made neither in the course of, nor for the purpose of, a proceeding.
 
@@ -1014,7 +1061,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (2) In this section, **professional legal services** means, in the case of a registered patent attorney or an overseas practitioner whose functions wholly or partly correspond to those of a registered patent attorney, obtaining or giving information or advice concerning intellectual property.
 
-(3) In subsection (2), **intellectual property** means 1 or more of the following matters:
+(3) In subsection [(2)](#DLM393659), **intellectual property** means 1 or more of the following matters:
 
 - (a) literary, artistic, and scientific works, and copyright:
 - (b) performances of performing artists, phonograms, and broadcasts:
@@ -1029,18 +1076,18 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 <a id="DLM393662"></a>
 
-#### 55 Privilege and solicitors’ trust accounts
+#### 55 Privilege and solicitors' trust accounts
 
 (1) This section applies to documents that are books of account or accounting records kept—
 
-- (a) by a solicitor in relation to any trust account money that is subject to section 112 of the Lawyers and Conveyancers Act 2006; or
+- (a) by a solicitor in relation to any trust account money that is subject to section [112](1-lawyers-and-conveyancers-act-2006.md#DLM366142) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
 - (b) by a nominee company that—
-  - (i) is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section 96 of the Lawyers and Conveyancers Act 2006; and
+  - (i) is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section [96](1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938); and
   - (ii) is operated by a barrister and solicitor or an incorporated law firm as a nominee in respect of securities and documents of title held for clients.
 
-(2) Section 54 does not prevent, limit, or affect—
+(2) Section [54](#DLM393659) does not prevent, limit, or affect—
 
-- (a) the issue by a District Court Judge of a search warrant under section 198 of the Summary Proceedings Act 1957 in respect of a document to which this section applies; or
+- (a) the issue by a District Court Judge of a search warrant under section [198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of a document to which this section applies; or
 - (b) the execution of that warrant in respect of a document to which this section applies; or
 - (c) the admissibility, in a criminal proceeding for an offence described in the warrant, of any evidence that relates to the contents of a document obtained under the warrant.
 
@@ -1048,16 +1095,16 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 #### 56 Privilege for preparatory materials for proceedings
 
-(1) Subsection (2) applies to a communication or information only if the communication or information is made, received, compiled, or prepared for the dominant purpose of preparing for a proceeding or an apprehended proceeding (the **proceeding**).
+(1) Subsection [(2)](#DLM393663) applies to a communication or information only if the communication or information is made, received, compiled, or prepared for the dominant purpose of preparing for a proceeding or an apprehended proceeding (the **proceeding**).
 
 (2) A person (the **party**) who is, or on reasonable grounds contemplates becoming, a party to the proceeding has a privilege in respect of—
 
 - (a) a communication between the party and any other person:
-- (b) a communication between the party’s legal adviser and any other person:
-- (c) information compiled or prepared by the party or the party’s legal adviser:
-- (d) information compiled or prepared at the request of the party, or the party’s legal adviser, by any other person.
+- (b) a communication between the party's legal adviser and any other person:
+- (c) information compiled or prepared by the party or the party's legal adviser:
+- (d) information compiled or prepared at the request of the party, or the party's legal adviser, by any other person.
 
-(3) If the proceeding is under, or to be under, Part II of the Children, Young Persons, and Their Families Act 1989 or the Care of Children Act 2004 (other than a criminal proceeding under that Part or that Act), a Judge may, if satisfied that it is in the best interests of the child to do so, determine that subsection (2) does not apply in respect of any communication or information that the Judge specifies.
+(3) If the proceeding is under, or to be under, Part [2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (other than a criminal proceeding under that Part or that Act), a Judge may, if satisfied that it is in the best interests of the child to do so, determine that subsection [(2)](#DLM393663) does not apply in respect of any communication or information that the Judge specifies.
 
 <a id="DLM393664"></a>
 
@@ -1078,7 +1125,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
   - (i) is expressly stated to be without prejudice except as to costs; and
   - (ii) relates to an issue in the proceeding.
 
-HCR 48G
+HCR [48G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <a id="DLM393665"></a>
 
@@ -1086,12 +1133,12 @@ HCR 48G
 
 (1) A person has a privilege in respect of any communication between that person and a minister of religion if the communication was—
 
-- (a) made in confidence to or by the minister in the minister’s capacity as a minister of religion; and
+- (a) made in confidence to or by the minister in the minister's capacity as a minister of religion; and
 - (b) made for the purpose of the person obtaining or receiving from the minister religious or spiritual advice, benefit, or comfort.
 
 (2) A person is a **minister of religion** for the purposes of this section if the person has a status within a church or other religious or spiritual community that requires or calls for that person—
 
-- (a) to receive confidential communications of the kind described in subsection (1); and
+- (a) to receive confidential communications of the kind described in subsection [(1)](#DLM393665); and
 - (b) to respond with religious or spiritual advice, benefit, or comfort.
 
 <a id="DLM393667"></a>
@@ -1115,10 +1162,10 @@ HCR 48G
 
 **clinical psychologist** means a health practitioner—
 
-- (a) who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology; and
+- (a) who is, or is deemed to be, registered with the Psychologists Board continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of psychology; and
 - (b) who is by his or her scope of practice permitted to diagnose and treat persons suffering from mental and emotional problems
 
-**drug dependency** means the state of periodic or chronic intoxication produced by the repeated consumption, smoking, or other use of a controlled drug (as defined in section 2(1) of the Misuse of Drugs Act 1975) detrimental to the user, and involving a compulsive desire to continue consuming, smoking, or otherwise using the drug or a tendency to increase the dose of the drug.
+**drug dependency** means the state of periodic or chronic intoxication produced by the repeated consumption, smoking, or other use of a controlled drug (as defined in section [2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)) detrimental to the user, and involving a compulsive desire to continue consuming, smoking, or otherwise using the drug or a tendency to increase the dose of the drug.
 
 <a id="DLM393672"></a>
 
@@ -1137,18 +1184,18 @@ HCR 48G
 - (a) has a privilege in respect of the information and cannot be required to provide it; and
 - (b) cannot be prosecuted or penalised for refusing or failing to provide the information, whether or not the person claimed the privilege when the person refused or failed to provide the information.
 
-(3) Subsection (2) has effect—
+(3) Subsection [(2)](#DLM393672) has effect—
 
-- (a) unless an enactment removes the privilege against self-incrimination either expressly or by necessary implication; and
-- (b) to the extent that an enactment does not expressly or by necessary implication remove the privilege against self-incrimination.
+- (a) unless an enactment removes the privilege against self incrimination either expressly or by necessary implication; and
+- (b) to the extent that an enactment does not expressly or by necessary implication remove the privilege against self incrimination.
 
-(4) Subsection (2) does not enable a claim of privilege to be made—
+(4) Subsection [(2)](#DLM393672) does not enable a claim of privilege to be made—
 
 - (a) on behalf of a body corporate; or
 - (b) on behalf of any person other than the person required to provide the information (except by a legal adviser on behalf of a client who is so required); or
 - (c) by a defendant in a criminal proceeding when giving evidence about the matter for which the defendant is being tried.
 
-(5) This section is subject to section 63.
+(5) This section is subject to section [63](#DLM393675).
 
 <a id="DLM393673"></a>
 
@@ -1166,7 +1213,7 @@ HCR 48G
 
 (2) A Judge may direct that the person cannot be required to provide the information if the Judge, after having regard to the likelihood of extradition and other relevant matters, thinks that it would be unreasonable to require the person to incriminate himself or herself by providing the information.
 
-(3) Subsection (2) does not enable a Judge to give a direction in respect of—
+(3) Subsection [(2)](#DLM393673) does not enable a Judge to give a direction in respect of—
 
 - (a) a body corporate; or
 - (b) any person other than the person required to provide the information (except by a legal adviser on behalf of a client who is so required); or
@@ -1176,7 +1223,7 @@ HCR 48G
 
 #### 62 Claiming privilege against self-incrimination in court proceedings
 
-(1) If in a court proceeding it appears to the Judge that a party or witness may have grounds to claim a privilege against self-incrimination in respect of specific information required to be provided by that person, the Judge must satisfy himself or herself that the person is aware of the privilege and its effect.
+(1) If in a court proceeding it appears to the Judge that a party or witness may have grounds to claim a privilege against self incrimination in respect of specific information required to be provided by that person, the Judge must satisfy himself or herself that the person is aware of the privilege and its effect.
 
 (2) A person who claims a privilege against self-incrimination in a court proceeding must offer sufficient evidence to enable the Judge to assess whether self-incrimination is reasonably likely if the person provides the required information.
 
@@ -1191,15 +1238,15 @@ HCR 48G
 - (c) to permit documents or things to be inspected, recorded, copied, or removed; or
 - (d) to secure or produce documents or things.
 
-(2) The person does not have the privilege provided for by section 60 and must comply with the terms of the order.
+(2) The person does not have the privilege provided for by section [60](#DLM393672) and must comply with the terms of the order.
 
-(3) No evidence of any information that has directly or indirectly been obtained as a result of the person’s compliance with the order may be used against the person in any criminal proceeding, except in a criminal proceeding that concerns the falsity of the information.
+(3) No evidence of any information that has directly or indirectly been obtained as a result of the person's compliance with the order may be used against the person in any criminal proceeding, except in a criminal proceeding that concerns the falsity of the information.
 
 <a id="DLM393676"></a>
 
 #### 64 Informers
 
-(1) An informer has a privilege in respect of information that would disclose, or is likely to disclose, the informer’s identity.
+(1) An informer has a privilege in respect of information that would disclose, or is likely to disclose, the informer's identity.
 
 (2) A person is an informer for the purposes of this section if the person—
 
@@ -1212,7 +1259,7 @@ HCR 48G
 
 #### 65 Waiver
 
-(1) A person who has a privilege conferred by any of sections 54 to 60 and 64 may waive that privilege either expressly or impliedly.
+(1) A person who has a privilege conferred by any of sections [54 to 60](#DLM393659) and [64](#DLM393676) may waive that privilege either expressly or impliedly.
 
 (2) A person who has a privilege waives the privilege if that person, or anyone with the authority of that person, voluntarily produces or discloses, or consents to the production or disclosure of, any significant part of the privileged communication, information, opinion, or document in circumstances that are inconsistent with a claim of confidentiality.
 
@@ -1223,46 +1270,46 @@ HCR 48G
 
 (4) A person who has a privilege in respect of a communication, information, opinion, or document that has been disclosed to another person does not waive the privilege if the disclosure occurred involuntarily or mistakenly or otherwise without the consent of the person who has the privilege.
 
-(5) A privilege conferred by section 57 (which relates to settlement negotiations or mediation) may be waived only by all the persons who have that privilege.
+(5) A privilege conferred by section [57](#DLM393664) (which relates to settlement negotiations or mediation) may be waived only by all the persons who have that privilege.
 
 <a id="DLM393678"></a>
 
 #### 66 Joint and successive interests in privileged material
 
-(1) A person who jointly with some other person or persons has a privilege conferred by any of sections 54 to 60 and 64 in respect of a communication, information, opinion, or document—
+(1) A person who jointly with some other person or persons has a privilege conferred by any of sections [54 to 60](#DLM393659) and [64](#DLM393676) in respect of a communication, information, opinion, or document—
 
 - (a) is entitled to assert the privilege against third parties; and
-- (b) is not restricted by any of sections 54 to 60 and 64 from having access or seeking access to the privileged matter; and
+- (b) is not restricted by any of sections [54 to 60](#DLM393659) and [64](#DLM393676) from having access or seeking access to the privileged matter; and
 - (c) may, on the application of a person who has a legitimate interest in maintaining the privilege (including another holder of the privilege), be ordered by a Judge not to disclose the privileged matter in a proceeding.
 
-(2) If a person has a privilege conferred by any of sections 54 to 57 in respect of a communication, information, opinion, or document, the personal representative of the person or other successor in title to property of the person—
+(2) If a person has a privilege conferred by any of sections [54 to 57](#DLM393659) in respect of a communication, information, opinion, or document, the personal representative of the person or other successor in title to property of the person—
 
 - (a) is entitled to assert the privilege against third parties; and
-- (b) is not restricted by any of sections 54 to 57 from having access or seeking access to the privileged matter.
+- (b) is not restricted by any of sections [54 to 57](#DLM393659) from having access or seeking access to the privileged matter.
 
-(3) However, subsection (2) applies only to the extent that a Judge is satisfied that the personal representative or other successor in title to property has a justifiable interest in maintaining the privilege in respect of the communication, information, opinion, or document.
+(3) However, subsection [(2)](#DLM393678) applies only to the extent that a Judge is satisfied that the personal representative or other successor in title to property has a justifiable interest in maintaining the privilege in respect of the communication, information, opinion, or document.
 
-(4) A personal representative of a deceased person who has a privilege conferred by any of sections 54 to 57 in respect of a communication, information, opinion, or document and any other successor in title to property of a person who has such a privilege, may, on the application of a person who has a legitimate interest in maintaining the privilege (including another holder of the privilege), be ordered by a Judge not to disclose the privileged matter in a proceeding.
+(4) A personal representative of a deceased person who has a privilege conferred by any of sections [54 to 57](#DLM393659) in respect of a communication, information, opinion, or document and any other successor in title to property of a person who has such a privilege, may, on the application of a person who has a legitimate interest in maintaining the privilege (including another holder of the privilege), be ordered by a Judge not to disclose the privileged matter in a proceeding.
 
 <a id="DLM393679"></a>
 
 #### 67 Powers of Judge to disallow privilege
 
-(1) A Judge must disallow a claim of privilege conferred by any of sections 54 to 59 and 64 in respect of a communication or information if satisfied there is a prima facie case that the communication was made or received, or the information was compiled or prepared, for a dishonest purpose or to enable or aid anyone to commit or plan to commit what the person claiming the privilege knew, or reasonably should have known, to be an offence.
+(1) A Judge must disallow a claim of privilege conferred by any of sections [54 to 59](#DLM393659) and [64](#DLM393676) in respect of a communication or information if satisfied there is a prima facie case that the communication was made or received, or the information was compiled or prepared, for a dishonest purpose or to enable or aid anyone to commit or plan to commit what the person claiming the privilege knew, or reasonably should have known, to be an offence.
 
-(2) A Judge may disallow a claim of privilege conferred by any of sections 54 to 59 and 64 in respect of a communication or information if the Judge is of the opinion that evidence of the communication or information is necessary to enable the defendant in a criminal proceeding to present an effective defence.
+(2) A Judge may disallow a claim of privilege conferred by any of sections [54 to 59](#DLM393659) and [64](#DLM393676) in respect of a communication or information if the Judge is of the opinion that evidence of the communication or information is necessary to enable the defendant in a criminal proceeding to present an effective defence.
 
-(3) Any communication or information disclosed as the result of the disallowance of a claim of privilege under subsection (2) and any information derived from that disclosure cannot be used against the holder of the privilege in a proceeding in New Zealand.
+(3) Any communication or information disclosed as the result of the disallowance of a claim of privilege under subsection [(2)](#DLM393679) and any information derived from that disclosure cannot be used against the holder of the privilege in a proceeding in New Zealand.
 
 ### Confidentiality
 
 <a id="DLM393681"></a>
 
-#### 68 Protection of journalists’ sources
+#### 68 Protection of journalists' sources
 
-(1) If a journalist has promised an informant not to disclose the informant’s identity, neither the journalist nor his or her employer is compellable in a civil or criminal proceeding to answer any question or produce any document that would disclose the identity of the informant or enable that identity to be discovered.
+(1) If a journalist has promised an informant not to disclose the informant's identity, neither the journalist nor his or her employer is compellable in a civil or criminal proceeding to answer any question or produce any document that would disclose the identity of the informant or enable that identity to be discovered.
 
-(2) A Judge of the High Court may order that subsection (1) is not to apply if satisfied by a party to a civil or criminal proceeding that, having regard to the issues to be determined in that proceeding, the public interest in the disclosure of evidence of the identity of the informant outweighs—
+(2) A Judge of the High Court may order that subsection [(1)](#DLM393681) is not to apply if satisfied by a party to a civil or criminal proceeding that, having regard to the issues to be determined in that proceeding, the public interest in the disclosure of evidence of the identity of the informant outweighs—
 
 - (a) any likely adverse effect of the disclosure on the informant or any other person; and
 - (b) the public interest in the communication of facts and opinion to the public by the news media and, accordingly also, in the ability of the news media to access sources of facts.
@@ -1273,13 +1320,13 @@ HCR 48G
 
 (5) In this section,—
 
-**informant** means a person who gives information to a journalist in the normal course of the journalist’s work in the expectation that the information may be published in a news medium
+**informant** means a person who gives information to a journalist in the normal course of the journalist's work in the expectation that the information may be published in a news medium
 
-**journalist** means a person who in the normal course of that person’s work may be given information by an informant in the expectation that the information may be published in a news medium
+**journalist** means a person who in the normal course of that person's work may be given information by an informant in the expectation that the information may be published in a news medium
 
 **news medium** means a medium for the dissemination to the public or a section of the public of news and observations on news
 
-**public interest in the disclosure of evidence** includes, in a criminal proceeding, the defendant’s right to present an effective defence.
+**public interest in the disclosure of evidence** includes, in a criminal proceeding, the defendant's right to present an effective defence.
 
 <a id="DLM393690"></a>
 
@@ -1296,7 +1343,7 @@ HCR 48G
 - (a) preventing harm to a person by whom, about whom, or on whose behalf the confidential information was obtained, recorded, or prepared or to whom it was communicated; or
 - (b) preventing harm to—
   - (i) the particular relationship in the course of which the confidential communication or confidential information was made, obtained, recorded, or prepared; or
-  - (ii) relationships that are of the same kind as, or of a kind similar to, the relationship referred to in subparagraph (i); or
+  - (ii) relationships that are of the same kind as, or of a kind similar to, the relationship referred to in subparagraph [(i)](#DLM393690); or
 - (c) maintaining activities that contribute to or rely on the free flow of information.
 
 (3) When considering whether to give a direction under this section, the Judge must have regard to—
@@ -1309,9 +1356,9 @@ HCR 48G
 - (f) the sensitivity of the evidence, having regard to—
   - (i) the time that has elapsed since the communication was made or the information was compiled or prepared; and
   - (ii) the extent to which the information has already been disclosed to other persons; and
-- (g) society’s interest in protecting the privacy of victims of offences and, in particular, victims of sexual offences.
+- (g) society's interest in protecting the privacy of victims of offences and, in particular, victims of sexual offences.
 
-(4) The Judge may, in addition to the matters stated in subsection (3), have regard to any other matters that the Judge considers relevant.
+(4) The Judge may, in addition to the matters stated in subsection [(3)](#DLM393690), have regard to any other matters that the Judge considers relevant.
 
 (5) A Judge may give a direction under this section that a communication or information not be disclosed whether or not the communication or information is privileged by another provision of this subpart or would, except for a limitation or restriction imposed by this subpart, be privileged.
 
@@ -1323,8 +1370,8 @@ HCR 48G
 
 (2) A communication or information that relates to matters of State includes a communication or information—
 
-- (a) in respect of which the reason advanced in support of an application for a direction under this section is one of those set out in sections 6 and 7 of the Official Information Act 1982; or
-- (b) that is official information as defined in section 2(1) of the Official Information Act 1982 and in respect of which the reason advanced in support of the application for a direction under this section is one of those set out in section 9(2)(b) to (k) of that Act.
+- (a) in respect of which the reason advanced in support of an application for a direction under this section is one of those set out in sections [6](../1982/156-official-information-act-1982.md#DLM65366) and [7](../1982/156-official-information-act-1982.md#DLM65368) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or
+- (b) that is official information as defined in section [2(1)](../1982/156-official-information-act-1982.md#DLM64790) of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and in respect of which the reason advanced in support of the application for a direction under this section is one of those set out in section [9(2)(b) to (k)](../1982/156-official-information-act-1982.md#DLM65371) of that Act.
 
 (3) A Judge may give a direction under this section that a communication or information not be disclosed whether or not the communication or information is privileged by another provision of this subpart or would, except for a limitation or restriction imposed by this subpart, be privileged.
 
@@ -1345,7 +1392,7 @@ HCR 48G
 - (a) any person is eligible to give evidence; and
 - (b) a person who is eligible to give evidence is compellable to give that evidence.
 
-(2) Subsection (1) is subject to sections 72 to 75.
+(2) Subsection [(1)](#DLM393695) is subject to sections [72 to 75](#DLM393696).
 
 <a id="DLM393696"></a>
 
@@ -1368,7 +1415,7 @@ HCR 48G
 - (a) the associated defendant is being tried separately from the defendant; or
 - (b) the proceeding against the associated defendant has been determined.
 
-(3) A proceeding has been determined for the purposes of subsection (2) if—
+(3) A proceeding has been determined for the purposes of subsection [(2)](#DLM393698) if—
 
 - (a) the proceeding has been stayed or, in a summary proceeding, the information against the associated defendant has been withdrawn or dismissed; or
 - (b) the associated defendant has been acquitted of the offence; or
@@ -1388,7 +1435,7 @@ None of the following persons is compellable to give evidence:
 - (a) the Sovereign:
 - (b) the Governor-General:
 - (c) a Sovereign or Head of State of a foreign country:
-- (d) a Judge, in respect of the Judge’s conduct as a Judge.
+- (d) a Judge, in respect of the Judge's conduct as a Judge.
 
 <a id="DLM393901"></a>
 
@@ -1396,14 +1443,14 @@ None of the following persons is compellable to give evidence:
 
 (1) In any proceedings to which a bank is not a party, no officer of the bank is compellable—
 
-- (a) to produce any banking record of the bank, the contents of which can be proved under section 19; or
+- (a) to produce any banking record of the bank, the contents of which can be proved under section [19](#DLM393593); or
 - (b) to appear as a witness to prove the matters, transactions, and amounts recorded in those records.
 
-(2) Subsection (1) is subject to any contrary order of a Judge made for a special reason.
+(2) Subsection [(1)](#DLM393901) is subject to any contrary order of a Judge made for a special reason.
 
 (3) In this section, **bank** means—
 
-- (a) a registered bank within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989:
+- (a) a registered bank within the meaning of section [2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
 - (b) the Reserve Bank of New Zealand:
 - (c) any other person carrying on in New Zealand the business of banking.
 
@@ -1413,14 +1460,14 @@ None of the following persons is compellable to give evidence:
 
 (1) A person must not give evidence about the deliberations of a jury.
 
-(2) Subsection (1) does not prevent the giving of evidence about matters that do not form part of the deliberations of a jury, including (without limitation)—
+(2) Subsection [(1)](#DLM393903) does not prevent the giving of evidence about matters that do not form part of the deliberations of a jury, including (without limitation)—
 
 - (a) the competency or capacity of a juror; or
 - (b) any conduct of, or knowledge gained by, a juror that is believed to disqualify that juror from holding that position.
 
-(3) Subsection (1) does not prevent a person from giving evidence about the deliberations of a jury if the Judge is satisfied that the particular circumstances are so exceptional that there is a sufficiently compelling reason to allow that evidence to be given.
+(3) Subsection [(1)](#DLM393903) does not prevent a person from giving evidence about the deliberations of a jury if the Judge is satisfied that the particular circumstances are so exceptional that there is a sufficiently compelling reason to allow that evidence to be given.
 
-(4) In determining, under subsection (3), whether to allow evidence to be given in any proceedings, the Judge must weigh—
+(4) In determining, under subsection [(3)](#DLM393903), whether to allow evidence to be given in any proceedings, the Judge must weigh—
 
 - (a) the public interest in protecting the confidentiality of jury deliberations generally:
 - (b) the public interest in ensuring that justice is done in those proceedings.
@@ -1440,13 +1487,13 @@ None of the following persons is compellable to give evidence:
 - (a) must be informed by the Judge of the importance of telling the truth and not telling lies; and
 - (b) must, after being given that information, make a promise to tell the truth, before giving evidence.
 
-(3) Evidence given by a witness to whom subsection (2) applies must be treated in the same manner as if that evidence had been given on oath.
+(3) Evidence given by a witness to whom subsection [(2)](#DLM393905) applies must be treated in the same manner as if that evidence had been given on oath.
 
-(4) Despite subsections (1) and (2), a witness—
+(4) Despite subsections [(1)](#DLM393905) and [(2)](#DLM393905), a witness—
 
 - (a) to whom either of those subsections applies may give evidence without taking an oath, or making an affirmation, or making a promise to tell the truth, with the permission of the Judge; and
-- (b) if the Judge gives permission under paragraph (a), must be informed by the Judge of the importance of telling the truth and not telling lies, before the witness gives evidence; and
-- (c) after being given the information referred to in paragraph (b), may give evidence which must be treated in the same manner as if that evidence had been given on oath.
+- (b) if the Judge gives permission under paragraph [(a)](#DLM393905), must be informed by the Judge of the importance of telling the truth and not telling lies, before the witness gives evidence; and
+- (c) after being given the information referred to in paragraph [(b)](#DLM393905), may give evidence which must be treated in the same manner as if that evidence had been given on oath.
 
 <a id="DLM393906"></a>
 
@@ -1466,7 +1513,7 @@ A person must either take an oath or make an affirmation before acting as an int
 
 (2) Any other witness, when giving evidence in any proceeding, may with the permission of the Judge, have 1 or more support persons near him or her to give support.
 
-(3) Despite subsections (1) and (2), the Judge may, in the interest of justice, direct that support may not be provided to a complainant or to a witness by—
+(3) Despite subsections [(1)](#DLM393908) and [(2)](#DLM393908), the Judge may, in the interest of justice, direct that support may not be provided to a complainant or to a witness by—
 
 - (a) any person; or
 - (b) a particular person.
@@ -1490,7 +1537,7 @@ A person must either take an oath or make an affirmation before acting as an int
 
 (4) Communication assistance may be provided to a witness on the application of the witness or any party to the proceeding or on the initiative of the Judge.
 
-(5) Any statement made in Court to a Judge or a witness by a person providing communication assistance must, if known by the person making that statement to be false and intended by that person to be misleading, be treated as perjury for the purposes of sections 108 and 109 of the Crimes Act 1961.
+(5) Any statement made in Court to a Judge or a witness by a person providing communication assistance must, if known by the person making that statement to be false and intended by that person to be misleading, be treated as perjury for the purposes of sections [108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 <a id="DLM393910"></a>
 
@@ -1514,15 +1561,15 @@ A person must either take an oath or make an affirmation before acting as an int
 - (a) hold a view; or
 - (b) if there is a jury, order a view.
 
-(2) A view may be held or ordered on the application of any party or on the Judge’s own initiative.
+(2) A view may be held or ordered on the application of any party or on the Judge's own initiative.
 
-(3) If there is a jury, a view may be ordered to be held at any time before the jury retires, and the Judge may order a further view of the same place or thing during the jury’s deliberations.
+(3) If there is a jury, a view may be ordered to be held at any time before the jury retires, and the Judge may order a further view of the same place or thing during the jury's deliberations.
 
 (4) If there is not a jury, the Judge may hold a view at any time before judgment is delivered.
 
 (5) Information obtained at a view may be used as though that information had been given in evidence.
 
-(6) Every party, including the defendant in a criminal proceeding, and lawyers for the parties, is entitled to attend a view, but any party, or that party’s lawyer, may waive that entitlement.
+(6) Every party, including the defendant in a criminal proceeding, and lawyers for the parties, is entitled to attend a view, but any party, or that party's lawyer, may waive that entitlement.
 
 (7) In this section, **view** means an inspection by the Judge or, if there is a jury, by the Judge and jury, of a place or thing that is not in the courtroom.
 
@@ -1545,7 +1592,7 @@ A person must either take an oath or make an affirmation before acting as an int
   - (i) rules of court permit or require the giving of evidence in this form; or
   - (ii) both parties consent to the giving of evidence in this form.
 
-(2) An affidavit or a written statement referred to in subsection (1)(b) or (c) may be given in evidence only if it—
+(2) An affidavit or a written statement referred to in subsection [(1)(b)](#DLM393914) or [(c)](#DLM393914) may be given in evidence only if it—
 
 - (a) is the personal statement of the deponent or maker; and
 - (b) does not contain a statement that is otherwise inadmissible under this Act.
@@ -1568,7 +1615,7 @@ A person must either take an oath or make an affirmation before acting as an int
 
 (1) In any proceeding, the Judge may disallow, or direct that a witness is not obliged to answer, any question that the Judge considers improper, unfair, misleading, needlessly repetitive, or expressed in language that is too complicated for the witness to understand.
 
-(2) Without limiting the matters that the Judge may take into account for the purposes of subsection (1), the Judge may have regard to—
+(2) Without limiting the matters that the Judge may take into account for the purposes of subsection [(1)](#DLM393916), the Judge may have regard to—
 
 - (a) the age or maturity of the witness; and
 - (b) any physical, intellectual, psychological, or psychiatric impairment of the witness; and
@@ -1587,31 +1634,31 @@ A person commits a contempt of court who prints or publishes,—
 
 <a id="DLM393918"></a>
 
-#### 87 Privacy as to witness’s precise address
+#### 87 Privacy as to witness's precise address
 
-(1) In any proceeding, the precise particulars of a witness’s address (for example, details of the street and number) may not, without the permission of the Judge, be—
+(1) In any proceeding, the precise particulars of a witness's address (for example, details of the street and number) may not, without the permission of the Judge, be—
 
 - (a) the subject of any question to a witness or included in any evidence given; or
 - (b) included in any statement or remark made by a witness, lawyer, officer of the court, or any other person.
 
-(2) The Judge must not grant permission under subsection (1) unless satisfied that the question to be put, the evidence to be given, or the statement or remark to be made, is of sufficient direct relevance to the facts in issue that to exclude it would be contrary to the interests of justice.
+(2) The Judge must not grant permission under subsection [(1)](#DLM393918) unless satisfied that the question to be put, the evidence to be given, or the statement or remark to be made, is of sufficient direct relevance to the facts in issue that to exclude it would be contrary to the interests of justice.
 
-(3) An application for permission under subsection (1) may be made before or after the commencement of any hearing, and is, where practicable, to be made and dealt with in chambers.
+(3) An application for permission under subsection [(1)](#DLM393918) may be made before or after the commencement of any hearing, and is, where practicable, to be made and dealt with in chambers.
 
-(4) Nothing in subsection (1) applies in a criminal proceeding if it is necessary to disclose the particulars in the charge in order to ensure that the defendant is fully and fairly informed of the charge.
+(4) Nothing in subsection [(1)](#DLM393918) applies in a criminal proceeding if it is necessary to disclose the particulars in the charge in order to ensure that the defendant is fully and fairly informed of the charge.
 
 <a id="DLM393919"></a>
 
-#### 88 Restriction on disclosure of complainant’s occupation in sexual cases
+#### 88 Restriction on disclosure of complainant's occupation in sexual cases
 
 (1) In a sexual case, except with the permission of the Judge,—
 
-- (a) no question may be put to the complainant or any other witness, and no evidence may be given, concerning the complainant’s occupation; and
-- (b) no statement or remark may be made in court by a witness, lawyer, officer of the court, or any other person involved in the proceeding concerning the complainant’s occupation.
+- (a) no question may be put to the complainant or any other witness, and no evidence may be given, concerning the complainant's occupation; and
+- (b) no statement or remark may be made in court by a witness, lawyer, officer of the court, or any other person involved in the proceeding concerning the complainant's occupation.
 
-(2) The Judge must not grant permission under subsection (1) unless satisfied that the question to be put, the evidence to be given, or the statement or remark to be made, is of sufficient direct relevance to the facts in issue that to exclude it would be contrary to the interests of justice.
+(2) The Judge must not grant permission under subsection [(1)](#DLM393919) unless satisfied that the question to be put, the evidence to be given, or the statement or remark to be made, is of sufficient direct relevance to the facts in issue that to exclude it would be contrary to the interests of justice.
 
-(3) An application for permission under subsection (1) may be made before or after the commencement of any hearing, and is, where practicable, to be made and dealt with in chambers.
+(3) An application for permission under subsection [(1)](#DLM393919) may be made before or after the commencement of any hearing, and is, where practicable, to be made and dealt with in chambers.
 
 <a id="DLM393920"></a>
 
@@ -1621,17 +1668,17 @@ A person commits a contempt of court who prints or publishes,—
 
 - (a) the question relates to introductory or undisputed matters; or
 - (b) the question is put with the consent of all other parties; or
-- (c) the Judge, in exercise of the Judge’s discretion, allows the question.
+- (c) the Judge, in exercise of the Judge's discretion, allows the question.
 
-(2) Subsection (1) does not prevent a Judge, if permitted by rules of court, from allowing a written statement or report of a witness to be tendered or treated as the evidence in chief of that person.
+(2) Subsection [(1)](#DLM393920) does not prevent a Judge, if permitted by rules of court, from allowing a written statement or report of a witness to be tendered or treated as the evidence in chief of that person.
 
 <a id="DLM393921"></a>
 
 #### 90 Use of documents in questioning witness or refreshing memory
 
-(1) A party must not, for the purpose of questioning a witness in a proceeding, use a document that has been excluded under section 29 or 30.
+(1) A party must not, for the purpose of questioning a witness in a proceeding, use a document that has been excluded under section [29](#DLM393607) or [30](#DLM393610).
 
-(2) A witness must not consult a document that has been excluded under section 29 or 30 while giving evidence.
+(2) A witness must not consult a document that has been excluded under section [29](#DLM393607) or [30](#DLM393610) while giving evidence.
 
 (3) If when questioning a witness a party proposes to use a document or to show a document to the witness, that document must be shown to every other party to the proceeding.
 
@@ -1640,11 +1687,11 @@ A person commits a contempt of court who prints or publishes,—
 - (a) that document must be shown to every other party to the proceeding; and
 - (b) that document may not be consulted by that witness—
   - (i) without the prior leave of the Judge or the consent of the other parties; or
-  - (ii) if the purpose of consulting that document is to refresh his or her memory while giving evidence, except in accordance with subsection (5).
+  - (ii) if the purpose of consulting that document is to refresh his or her memory while giving evidence, except in accordance with subsection [(5)](#DLM393921).
 
 (5) For the purposes of refreshing his or her memory while giving evidence, a witness may, with the prior leave of the Judge, consult a document made or adopted at a time when his or her memory was fresh.
 
-(6) Subsection (5) is subject to subsection (2).
+(6) Subsection [(5)](#DLM393921) is subject to subsection [(2)](#DLM393921).
 
 <a id="DLM393922"></a>
 
@@ -1652,7 +1699,7 @@ A person commits a contempt of court who prints or publishes,—
 
 (1) If a statement is determined by the Judge to be inadmissible in part in a proceeding, a party who wishes to use an admissible part of the statement may, subject to the direction of the Judge, edit the statement by excluding any part of it that is inadmissible.
 
-(2) A party may not edit a statement under subsection (1) unless, in the opinion of the Judge, the inadmissible parts of the statement can be excluded without obscuring or confusing the meaning of the admissible part of the statement.
+(2) A party may not edit a statement under subsection [(1)](#DLM393922) unless, in the opinion of the Judge, the inadmissible parts of the statement can be excluded without obscuring or confusing the meaning of the admissible part of the statement.
 
 <a id="DLM393923"></a>
 
@@ -1688,9 +1735,9 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (a) a complainant:
 - (b) a child (other than a complainant) who is a witness, unless the Judge gives permission.
 
-(2) In a civil or criminal proceeding, a Judge may, on the application of a witness, or a party calling a witness, or on the Judge’s own initiative, order that a party to the proceeding must not personally cross-examine the witness.
+(2) In a civil or criminal proceeding, a Judge may, on the application of a witness, or a party calling a witness, or on the Judge's own initiative, order that a party to the proceeding must not personally cross-examine the witness.
 
-(3) An order under subsection (2) may be made on 1 or more of the following grounds:
+(3) An order under subsection [(2)](#DLM393926) may be made on 1 or more of the following grounds:
 
 - (a) the age or maturity of the witness:
 - (b) the physical, intellectual, psychological, or psychiatric impairment of the witness:
@@ -1699,7 +1746,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (e) the relationship of the witness to the unrepresented party:
 - (f) any other grounds likely to promote the purpose of the Act.
 
-(4) When considering whether or not to make an order under subsection (2), the Judge must have regard to—
+(4) When considering whether or not to make an order under subsection [(2)](#DLM393926), the Judge must have regard to—
 
 - (a) the need to ensure the fairness of the proceeding and, in a criminal proceeding, that the defendant has a fair trial; and
 - (b) the need to minimise the stress on the complainant or witness; and
@@ -1716,7 +1763,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (b) require the question to be put to the witness in a form rephrased by the Judge; or
 - (c) refuse to allow the question to be put to the witness.
 
-(7) Subsection (1) overrides section 354 of the Crimes Act 1961.
+(7) Subsection [(1)](#DLM393926) overrides section [354](../1961/43-crimes-act-1961.md#DLM331703) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
 
 <a id="DLM393927"></a>
 
@@ -1727,12 +1774,12 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 (2) If a witness does not expressly admit making the statement and the party wishes to prove that the witness did make the statement,—
 
 - (a) the party must show the statement to the witness if it is in writing, or disclose its contents to the witness if the statement was not in writing; and
-- (b) the witness must be given an opportunity to deny making the statement or to explain any inconsistency between the statement and the witness’s testimony.
+- (b) the witness must be given an opportunity to deny making the statement or to explain any inconsistency between the statement and the witness's testimony.
 
 (3) If a document is used by a defendant for the purpose of cross-examining a witness but is not offered as evidence by that defendant, the following rights of the defendant are not affected:
 
-- (a) the defendant’s right to make a no-case application; and
-- (b) the defendant’s rights in relation to the order of addressing the court.
+- (a) the defendant's right to make a no-case application; and
+- (b) the defendant's rights in relation to the order of addressing the court.
 
 <a id="DLM393928"></a>
 
@@ -1743,7 +1790,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 - (a) may be questioned about matters arising out of evidence given by the witness in cross-examination, including any qualification in cross-examination of evidence given by the witness in examination in chief; but
 - (b) may not be questioned about any other matter, except with the permission of the Judge.
 
-(2) If permission is given by the Judge under subsection (1), the Judge—
+(2) If permission is given by the Judge under subsection [(1)](#DLM393928), the Judge—
 
 - (a) must allow other parties to cross-examine the witness on the additional evidence given; and
 - (b) may allow further re-examination on matters arising out of that cross-examination.
@@ -1752,20 +1799,20 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 #### 98 Further evidence after closure of case
 
-(1) In any proceeding, a party may not offer further evidence after closing that party’s case, except with the permission of the Judge.
+(1) In any proceeding, a party may not offer further evidence after closing that party's case, except with the permission of the Judge.
 
-(2) In a civil proceeding, the Judge may not grant permission under subsection (1) if any unfairness caused to any other party by the granting of permission cannot be remedied by an adjournment or an award of costs, or both.
+(2) In a civil proceeding, the Judge may not grant permission under subsection [(1)](#DLM393929) if any unfairness caused to any other party by the granting of permission cannot be remedied by an adjournment or an award of costs, or both.
 
-(3) In a criminal proceeding, the Judge may grant permission to the prosecution under subsection (1) if—
+(3) In a criminal proceeding, the Judge may grant permission to the prosecution under subsection [(1)](#DLM393929) if—
 
 - (a) the further evidence relates to a purely formal matter; or
 - (b) the further evidence relates to a matter arising out of the conduct of the defence, the relevance of which could not reasonably have been foreseen; or
-- (c) the further evidence was not available or admissible before the prosecution’s case was closed; or
+- (c) the further evidence was not available or admissible before the prosecution's case was closed; or
 - (d) for any other reason the interests of justice require the further evidence to be admitted.
 
-(4) In a criminal proceeding, the Judge may grant permission to a defendant under subsection (1) if the interests of justice require the further evidence to be admitted.
+(4) In a criminal proceeding, the Judge may grant permission to a defendant under subsection [(1)](#DLM393929) if the interests of justice require the further evidence to be admitted.
 
-(5) The Judge may grant permission under subsection (1),—
+(5) The Judge may grant permission under subsection [(1)](#DLM393929),—
 
 - (a) if there is a jury, at any time until the jury retires to consider its verdict:
 - (b) in any other proceeding, at any time until judgment is delivered.
@@ -1776,7 +1823,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 (1) In any proceeding, the Judge may recall a witness who has given evidence if the Judge considers that it is in the interests of justice to do so.
 
-(2) The Judge may recall a witness under subsection (1),—
+(2) The Judge may recall a witness under subsection [(1)](#DLM393930),—
 
 - (a) if there is a jury, at any time until the jury retires to consider its verdict:
 - (b) in any other proceeding, at any time until judgment is delivered.
@@ -1789,7 +1836,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 (2) If the Judge questions a witness,—
 
-- (a) every party, other than the party who called the witness, may cross-examine the witness on any matter raised by the Judge’s questions; and
+- (a) every party, other than the party who called the witness, may cross-examine the witness on any matter raised by the Judge's questions; and
 - (b) the party who called the witness may re-examine the witness.
 
 <a id="DLM393932"></a>
@@ -1803,24 +1850,24 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
   - (i) whether and how the question should be put to the witness; and
   - (ii) if the question is to be put to the witness, whether the parties may question the witness about matters raised by the question.
 
-(2) If a question from the jury is put to a witness, then, subject to any determination made by the Judge under subsection (1)(b)(ii),—
+(2) If a question from the jury is put to a witness, then, subject to any determination made by the Judge under subsection [(1)(b)(ii)](#DLM393932),—
 
-- (a) every party, other than the party who called the witness, may cross-examine the witness on any matter raised by the jury’s question; and
+- (a) every party, other than the party who called the witness, may cross-examine the witness on any matter raised by the jury's question; and
 - (b) the party who called the witness may re-examine the witness.
 
 <a id="DLM393933"></a>
 
 ### Subpart 5 Alternative ways of giving evidence
 
-<a id="LMS805198"></a>
+<a id="DLM393934"></a>
 
 #### 102 Application
 
-Sections 103 to 106 (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
+Sections [103 to 106](#DLM393936) (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
 
-- (a) section 107 (which relates to child complainants):
-- (b) sections 108 and 109 (which relate to undercover police officers):
-- (c) sections 110 to 119 (which relate to anonymous witnesses).
+- (a) section [107](#DLM393941) (which relates to child complainants):
+- (b) sections [108](#DLM393943) and [109](#DLM393945) (which relate to undercover police officers):
+- (c) sections [110 to 119](#DLM393947) (which relate to anonymous witnesses).
 
 ### General
 
@@ -1828,16 +1875,16 @@ Sections 103 to 106 (which provide for alternative ways of giving evidence) are 
 
 #### 103 Directions about alternative ways of giving evidence
 
-(1) In any proceeding, the Judge may, either on the application of a party or on the Judge’s own initiative, direct that a witness is to give evidence in chief and be cross-examined in the ordinary way or in an alternative way as provided in section 105.
+(1) In any proceeding, the Judge may, either on the application of a party or on the Judge's own initiative, direct that a witness is to give evidence in chief and be cross-examined in the ordinary way or in an alternative way as provided in section [105](#DLM393938).
 
-(2) An application for directions under subsection (1) must be made to the Judge as early as practicable before the proceeding is to be heard, or at any later time permitted by the court.
+(2) An application for directions under subsection [(1)](#DLM393936) must be made to the Judge as early as practicable before the proceeding is to be heard, or at any later time permitted by the court.
 
-(3) A direction under subsection (1) that a witness is to give evidence in an alternative way, may be made on the grounds of—
+(3) A direction under subsection [(1)](#DLM393936) that a witness is to give evidence in an alternative way, may be made on the grounds of—
 
 - (a) the age or maturity of the witness:
 - (b) the physical, intellectual, psychological, or psychiatric impairment of the witness:
 - (c) the trauma suffered by the witness:
-- (d) the witness’s fear of intimidation:
+- (d) the witness's fear of intimidation:
 - (e) the linguistic or cultural background or religious beliefs of the witness:
 - (f) the nature of the proceeding:
 - (g) the nature of the evidence that the witness is expected to give:
@@ -1845,7 +1892,7 @@ Sections 103 to 106 (which provide for alternative ways of giving evidence) are 
 - (i) the absence or likely absence of the witness from New Zealand:
 - (j) any other ground likely to promote the purpose of the Act.
 
-(4) In giving directions under subsection (1), the Judge must have regard to—
+(4) In giving directions under subsection [(1)](#DLM393936), the Judge must have regard to—
 
 - (a) the need to ensure—
   - (i) the fairness of the proceeding; and
@@ -1859,7 +1906,7 @@ Sections 103 to 106 (which provide for alternative ways of giving evidence) are 
 
 #### 104 Chambers hearing before directions for alternative ways of giving evidence
 
-If an application for directions is made under section 103, before giving any directions about the way in which a witness is to give evidence in chief and be cross-examined, the Judge—
+If an application for directions is made under section [103](#DLM393936), before giving any directions about the way in which a witness is to give evidence in chief and be cross-examined, the Judge—
 
 - (a) must give each party an opportunity to be heard in chambers; and
 - (b) may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the witness of giving evidence in the ordinary way or any alternative way.
@@ -1868,19 +1915,19 @@ If an application for directions is made under section 103, before giving any di
 
 #### 105 Alternative ways of giving evidence
 
-(1) A Judge may direct, under section 103, that the evidence of a witness is to be given in an alternative way so that—
+(1) A Judge may direct, under section [103](#DLM393936), that the evidence of a witness is to be given in an alternative way so that—
 
 - (a) the witness gives evidence—
   - (i) while in the courtroom but unable to see the defendant or some other specified person; or
   - (ii) from an appropriate place outside the courtroom, either in New Zealand or elsewhere; or
   - (iii) by a video record made before the hearing of the proceeding:
-- (b) any appropriate practical and technical means may be used to enable the Judge, the jury (if any), and any lawyers to see and hear the witness giving evidence, in accordance with any regulations made under section 201:
+- (b) any appropriate practical and technical means may be used to enable the Judge, the jury (if any), and any lawyers to see and hear the witness giving evidence, in accordance with any regulations made under section [201](#DLM394532):
 - (c) in a criminal proceeding, the defendant is able to see and hear the witness, except where the Judge directs otherwise:
 - (d) in a proceeding in which a witness anonymity order has been made, effect is given to the terms of that order.
 
-(2) If a video record of the witness’s evidence is to be shown at the hearing of the proceeding, the Judge must give directions under section 103 as to the manner in which cross-examination and re-examination of the witness is to be conducted.
+(2) If a video record of the witness's evidence is to be shown at the hearing of the proceeding, the Judge must give directions under section [103](#DLM393936) as to the manner in which cross-examination and re-examination of the witness is to be conducted.
 
-(3) The Judge may admit evidence that is given substantially in accordance with the terms of a direction under section 103, despite a failure to observe strictly all of those terms.
+(3) The Judge may admit evidence that is given substantially in accordance with the terms of a direction under section [103](#DLM393936), despite a failure to observe strictly all of those terms.
 
 <a id="DLM393939"></a>
 
@@ -1888,7 +1935,7 @@ If an application for directions is made under section 103, before giving any di
 
 (1) In a criminal proceeding tried on indictment, the video record evidence of a witness that is to be offered as an alternative way of giving evidence at the trial—
 
-- (a) must, if a video record of that witness’s evidence was offered in evidence at the preliminary hearing, include the same video record; and
+- (a) must, if a video record of that witness's evidence was offered in evidence at the preliminary hearing, include the same video record; and
 - (b) may include a video record made after the preliminary hearing.
 
 (2) A video record offered as an alternative way of giving evidence must be recorded in compliance with any regulations made under this Act.
@@ -1898,7 +1945,7 @@ If an application for directions is made under section 103, before giving any di
 (4) A copy of any video record that is to be offered as an alternative method of giving evidence in a proceeding—
 
 - (a) must be given to the lawyer for each party before it is offered in evidence, unless the Judge directs otherwise; and
-- (b) must be dealt with in accordance with any requirements set out in regulations made under section 201 concerning the custody or return of copies of video records, or prohibiting or restricting their copying.
+- (b) must be dealt with in accordance with any requirements set out in regulations made under section [201](#DLM394532) concerning the custody or return of copies of video records, or prohibiting or restricting their copying.
 
 (5) All parties must be given the opportunity to make submissions about the admissibility of all or any part of a video record that is to be offered as an alternative way of giving evidence.
 
@@ -1906,9 +1953,9 @@ If an application for directions is made under section 103, before giving any di
 
 (7) The Judge may order to be excised from a video record offered as evidence any material that, if the evidence were given in the ordinary way, would or could be excluded in accordance with this Act.
 
-(8) The Judge may admit a video record that is recorded and offered as evidence substantially in accordance with the terms of any direction under this subpart and the terms of regulations referred to in subsection (2), despite a failure to observe strictly all of those terms.
+(8) The Judge may admit a video record that is recorded and offered as evidence substantially in accordance with the terms of any direction under this subpart and the terms of regulations referred to in subsection [(2)](#DLM393939), despite a failure to observe strictly all of those terms.
 
-### Directions about child complainants’ evidence
+### Directions about child complainants' evidence
 
 <a id="DLM393941"></a>
 
@@ -1916,14 +1963,14 @@ If an application for directions is made under section 103, before giving any di
 
 (1) In a criminal proceeding in which there is a child complainant, the prosecution must apply to the court in which the case will be tried for directions about the way in which the complainant is to give evidence in chief and be cross-examined.
 
-(2) An application for directions under subsection (1) must be made to the court as early as practicable before the case is to be tried, or at any later time permitted by the court.
+(2) An application for directions under subsection [(1)](#DLM393941) must be made to the court as early as practicable before the case is to be tried, or at any later time permitted by the court.
 
-(3) When an application is made for directions under subsection (1), before giving any directions about the way in which the complainant is to give evidence in chief and be cross-examined, the Judge—
+(3) When an application is made for directions under subsection [(1)](#DLM393941), before giving any directions about the way in which the complainant is to give evidence in chief and be cross-examined, the Judge—
 
 - (a) must give each party an opportunity to be heard in chambers; and
 - (b) may call for and receive a report, from any persons considered by the Judge to be qualified to advise, on the effect on the complainant of giving evidence in the ordinary way or any alternative way.
 
-(4) When considering an application under subsection (1), the Judge must have regard to—
+(4) When considering an application under subsection [(1)](#DLM393941), the Judge must have regard to—
 
 - (a) the need to ensure—
   - (i) the fairness of the proceeding; and
@@ -1939,54 +1986,54 @@ If an application for directions is made under section 103, before giving any di
 
 #### 108 Undercover police officers
 
-(1) This section and section 109 apply in any case where a person is being, or is to be, proceeded against by indictment—
+(1) This section and section [109](#DLM393945) apply in any case where a person is being, or is to be, proceeded against by indictment—
 
 - (a) for any offence that is punishable by imprisonment for life or for a term of at least 7 years; or
-- (b) for any other offence against any provisions of the Misuse of Drugs Act 1975, except sections 7 and 13; or
-- (c) for an offence against section 98A of the Crimes Act 1961; or
-- (d) for conspiracy to commit, or for attempting to commit, an offence described in paragraph (a) or (b).
+- (b) for any other offence against any provisions of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), except sections [7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239) and [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407); or
+- (c) for an offence against section [98A](../1961/43-crimes-act-1961.md#DLM328596) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
+- (d) for conspiracy to commit, or for attempting to commit, an offence described in paragraph [(a)](#DLM393943) or [(b)](#DLM393943).
 
 (2) If, in any proceeding to which this section applies, it is intended to call an undercover police officer as a witness for the prosecution, the Commissioner of Police may, at any time before an indictment is presented, file in the court in which the proceedings are to be held a certificate signed by the Commissioner stating, in respect of that witness, the following particulars:
 
 - (a) that during the period specified in the certificate the witness was a member of the police and acted as an undercover police officer:
 - (b) that the witness has not been convicted of any offence or (as the case may require) that the witness has not been convicted of any offence other than the offence, or offences, described in the certificate:
-- (c) that the witness has not been found guilty of an offence of misconduct or neglect of duty under the Police Act 1958, or (as the case may require) that the witness has not been found guilty of any offence of that kind except the offence or offences described in the certificate.
+- (c) that the witness has not been found guilty of an offence of misconduct or neglect of duty under the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), or (as the case may require) that the witness has not been found guilty of any offence of that kind except the offence or offences described in the certificate.
 
 (3) If, to the knowledge of the Commissioner of Police, the credibility of the witness in giving evidence in any other proceeding has been the subject of adverse comment by the Judge, the Commissioner must also include in the certificate a statement of the relevant particulars.
 
-(4) It is sufficient for the purposes of subsections (2) and (3) if the certificate includes a statement of the nature of any offence or comment referred to in the certificate and the year in which the offence was committed or the comment was made, and it is not necessary to include the venue or precise date of the proceedings or any other particulars that might enable the true name or true address of the witness to be discovered.
+(4) It is sufficient for the purposes of subsections [(2)](#DLM393943) and [(3)](#DLM393943) if the certificate includes a statement of the nature of any offence or comment referred to in the certificate and the year in which the offence was committed or the comment was made, and it is not necessary to include the venue or precise date of the proceedings or any other particulars that might enable the true name or true address of the witness to be discovered.
 
-(5) In this section and in section 109, **undercover police officer**, in relation to any proceeding to which this section applies, means a member of the police whose identity was concealed for the purpose of any investigation relevant to the proceedings.
+(5) In this section and in section [109](#DLM393945), **undercover police officer**, in relation to any proceeding to which this section applies, means a member of the police whose identity was concealed for the purpose of any investigation relevant to the proceedings.
 
-1908 No 56 s 13A(1)–(5)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13A(1)-(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393945"></a>
 
 #### 109 Effect of certificate under section 108
 
-(1) If, in any proceeding to which section 108 applies, the Commissioner of Police files a certificate under section 108 relating to any witness, the following provisions apply:
+(1) If, in any proceeding to which section [108](#DLM393943) applies, the Commissioner of Police files a certificate under section [108](#DLM393943) relating to any witness, the following provisions apply:
 
 - (a) if a witness is subsequently called for the prosecution and states that, during the period specified in the certificate, he or she was a member of the police and acted as an undercover police officer under the name specified in the certificate, it must be presumed, in the absence of proof to the contrary, that the certificate has been given in respect of that witness:
-- (b) it is sufficient if the witness is identified by the name by which the witness was known while acting as an undercover police officer, and, except if leave is given under paragraph (d), the witness must not be required to state his or her true name or address, or to give any particulars likely to lead to the discovery of that name or address:
-- (c) except if leave is given under paragraph (d), no lawyer, officer of the court, or other person involved in the proceeding may state in court the true name or the address of the witness, or give any particulars likely to lead to the discovery of that name or address:
+- (b) it is sufficient if the witness is identified by the name by which the witness was known while acting as an undercover police officer, and, except if leave is given under paragraph [(d)](#DLM393945), the witness must not be required to state his or her true name or address, or to give any particulars likely to lead to the discovery of that name or address:
+- (c) except if leave is given under paragraph [(d)](#DLM393945), no lawyer, officer of the court, or other person involved in the proceeding may state in court the true name or the address of the witness, or give any particulars likely to lead to the discovery of that name or address:
 - (d) no evidence may be given, and no question may be put to the witness, or to any other witness, relating directly or indirectly to the true name or the address of the witness, except by leave of the Judge:
-- (e) on an application for leave under paragraph (d), the certificate is, in the absence of evidence to the contrary, sufficient evidence of the particulars stated in it.
+- (e) on an application for leave under paragraph [(d)](#DLM393945), the certificate is, in the absence of evidence to the contrary, sufficient evidence of the particulars stated in it.
 
-(2) The Judge may not grant leave under subsection (1)(d) unless the Judge is satisfied—
+(2) The Judge may not grant leave under subsection [(1)(d)](#DLM393945) unless the Judge is satisfied—
 
 - (a) that there is some evidence before the Judge that, if believed by the jury, could call into question the credibility of the witness; and
 - (b) that it is necessary in the interests of justice that the defendant be enabled to test properly the credibility of the witness; and
 - (c) that it would be impracticable for the defendant to test properly the credibility of the witness if the accused were not informed of the true name or the true address of the witness.
 
-(3) An application for leave under subsection (1)(d)—
+(3) An application for leave under subsection [(1)(d)](#DLM393945)—
 
 - (a) may be made from time to time and at any stage of the proceeding; and
 - (b) must, where practicable, be made and dealt with in chambers; and
 - (c) if the application is made during the trial before a jury, must be dealt with and determined by the Judge in the absence of the jury.
 
-(4) If the Commissioner of Police gives a certificate under section 108 in respect of any witness, the Commissioner must serve a copy of the certificate on the defendant, or on any lawyer acting for the defendant, at least 14 days before the witness is to give evidence.
+(4) If the Commissioner of Police gives a certificate under section [108](#DLM393943) in respect of any witness, the Commissioner must serve a copy of the certificate on the defendant, or on any lawyer acting for the defendant, at least 14 days before the witness is to give evidence.
 
-1908 No 56 s 13A(6)–(9)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13A(6)-(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 ### Giving of evidence by anonymous witnesses
 
@@ -1994,147 +2041,147 @@ If an application for directions is made under section 103, before giving any di
 
 #### 110 Pre-trial witness anonymity order
 
-(1) This section and section 111 apply if a person is charged with an offence and is to be proceeded against by indictment.
+(1) This section and section [111](#DLM393948) apply if a person is charged with an offence and is to be proceeded against by indictment.
 
 (2) At any time after the person is charged, the prosecution or the defendant may apply to a Judge for an order—
 
-- (a) excusing the applicant from disclosing to the other party prior to the preliminary hearing the name, address, and occupation of any witness, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification; and
-- (b) excusing the witness from stating at the preliminary hearing his or her name, address, and occupation, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification.
+- (a) excusing the applicant from disclosing to the other party prior to the preliminary hearing the name, address, and occupation of any witness, and (except with leave of the Judge) any other particulars likely to lead to the witness's identification; and
+- (b) excusing the witness from stating at the preliminary hearing his or her name, address, and occupation, and (except with leave of the Judge) any other particulars likely to lead to the witness's identification.
 
 (3) The Judge must hear and determine the application in chambers, and—
 
 - (a) the Judge must give each party an opportunity to be heard on the application; and
-- (b) neither the party supporting the application nor the witness need disclose any information that might disclose the witness’s identity to any person (other than the Judge) before the application is dealt with.
+- (b) neither the party supporting the application nor the witness need disclose any information that might disclose the witness's identity to any person (other than the Judge) before the application is dealt with.
 
 (4) The Judge may make the order if he or she believes on reasonable grounds that—
 
-- (a) the safety of the witness or of any other person is likely to be endangered, or there is likely to be serious damage to property, if the witness’s identity is disclosed before the trial; and
-- (b) withholding the witness’s identity until the trial would not be contrary to the interests of justice.
+- (a) the safety of the witness or of any other person is likely to be endangered, or there is likely to be serious damage to property, if the witness's identity is disclosed before the trial; and
+- (b) withholding the witness's identity until the trial would not be contrary to the interests of justice.
 
-(5) Without limiting subsection (4), in considering the application, the Judge must have regard to—
+(5) Without limiting subsection [(4)](#DLM393947), in considering the application, the Judge must have regard to—
 
 - (a) the general right of a defendant to know the identity of witnesses; and
 - (b) the principle that witness anonymity orders are justified only in exceptional circumstances; and
 - (c) the gravity of the offence; and
-- (d) the importance of the witness’s evidence to the case of the party who wishes to call the witness; and
+- (d) the importance of the witness's evidence to the case of the party who wishes to call the witness; and
 - (e) whether it is practical for the witness to be protected prior to the trial by any other means; and
-- (f) whether there is other evidence that corroborates the witness’s evidence.
+- (f) whether there is other evidence that corroborates the witness's evidence.
 
 (6) A pre-trial witness anonymity order may be made by—
 
-- (a) a District Court Judge who holds a warrant under the District Courts Act 1947 to conduct trials on indictment:
-- (b) if the preliminary hearing is held in a Youth Court, a Judge referred to in section 274(2)(a) of the Children, Young Persons, and Their Families Act 1989:
+- (a) a District Court Judge who holds a warrant under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to conduct trials on indictment:
+- (b) if the preliminary hearing is held in a Youth Court, a Judge referred to in section [274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (c) a High Court Judge.
 
-1908 No 56 s 13B(1)–(5), (7)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13B(1)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md), [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393948"></a>
 
 #### 111 Effect of pre-trial witness anonymity order
 
-If a pre-trial witness anonymity order is made under section 110,—
+If a pre-trial witness anonymity order is made under section [110](#DLM393947),—
 
 - (a) the party who applied for the order must give the Judge the name, address, and occupation of the witness; and
-- (b) during the course of the preliminary hearing, no lawyer, officer of the court, or other person involved in the preliminary hearing may disclose the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification; and
+- (b) during the course of the preliminary hearing, no lawyer, officer of the court, or other person involved in the preliminary hearing may disclose the name, address, or occupation of the witness, or any other particulars likely to lead to the witness's identification; and
 - (c) during the course of the preliminary hearing,—
   - (i) no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to the name, address, or occupation of the witness who is subject to the order; and
   - (ii) except with leave of the Judge, no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to any other particulars likely to lead to the identification of the witness who is subject to the order; and
-- (d) no person may publish, in any report or account relating to the proceeding, the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification.
+- (d) no person may publish, in any report or account relating to the proceeding, the name, address, or occupation of the witness, or any other particulars likely to lead to the witness's identification.
 
-1908 No 56 s 13B(6)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13B(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393949"></a>
 
 #### 112 Witness anonymity order for purpose of High Court trial
 
-(1) This section and section 113 apply if a person is charged with an indictable offence and is committed to—
+(1) This section and section [113](#DLM393950) apply if a person is charged with an indictable offence and is committed to—
 
 - (a) the High Court for trial; or
-- (b) a District Court for trial and is the subject of an application under section 28J of the District Courts Act 1947 to transfer the proceeding to the High Court.
+- (b) a District Court for trial and is the subject of an application under section [28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to transfer the proceeding to the High Court.
 
 (2) At any time after the person is committed for trial, the prosecution or the accused may apply to a High Court Judge for a witness anonymity order under this section.
 
 (3) The Judge must hear and determine the application in chambers, and—
 
 - (a) the Judge must give each party an opportunity to be heard on the application; and
-- (b) neither the party supporting the application nor the witness need disclose any information that might disclose the witness’s identity to any person (other than the Judge) before the application is dealt with.
+- (b) neither the party supporting the application nor the witness need disclose any information that might disclose the witness's identity to any person (other than the Judge) before the application is dealt with.
 
 (4) The Judge may make a witness anonymity order if satisfied that—
 
-- (a) the safety of the witness or of any other person is likely to be endangered, or there is likely to be serious damage to property, if the witness’s identity is disclosed; and
+- (a) the safety of the witness or of any other person is likely to be endangered, or there is likely to be serious damage to property, if the witness's identity is disclosed; and
 - (b) either—
-  - (i) there is no reason to believe that the witness has a motive or tendency to be dishonest, having regard (where applicable) to the witness’s previous convictions or the witness’s relationship with the accused or any associates of the accused; or
-  - (ii) the witness’s credibility can be tested properly without disclosure of the witness’s identity; and
+  - (i) there is no reason to believe that the witness has a motive or tendency to be dishonest, having regard (where applicable) to the witness's previous convictions or the witness's relationship with the accused or any associates of the accused; or
+  - (ii) the witness's credibility can be tested properly without disclosure of the witness's identity; and
 - (c) the making of the order would not deprive the accused of a fair trial.
 
-(5) Without limiting subsection (4), in considering the application, the Judge must have regard to—
+(5) Without limiting subsection [(4)](#DLM393949), in considering the application, the Judge must have regard to—
 
 - (a) the general right of a defendant to know the identity of witnesses; and
 - (b) the principle that witness anonymity orders are justified only in exceptional circumstances; and
 - (c) the gravity of the offence; and
-- (d) the importance of the witness’s evidence to the case of the party who wishes to call the witness; and
+- (d) the importance of the witness's evidence to the case of the party who wishes to call the witness; and
 - (e) whether it is practical for the witness to be protected by any means other than an anonymity order; and
-- (f) whether there is other evidence that corroborates the witness’s evidence.
+- (f) whether there is other evidence that corroborates the witness's evidence.
 
-1908 No 56 s 13C(1)–(5)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13C(1)-(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393950"></a>
 
 #### 113 Effect of witness anonymity under section 112
 
-If a witness anonymity order is made under section 112,—
+If a witness anonymity order is made under section [112](#DLM393949),—
 
 - (a) the party who applied for the order must give the Judge the name, address, and occupation of the witness; and
 - (b) the witness may not be required to state in court his or her name, address, or occupation; and
 - (c) during the course of the trial no lawyer, officer of the court, or other person involved in the proceeding may disclose—
   - (i) the name, address, or occupation of the witness; or
-  - (ii) except with leave of the Judge, any other particulars likely to lead to the witness’s identification; and
+  - (ii) except with leave of the Judge, any other particulars likely to lead to the witness's identification; and
 - (d) during the course of the trial—
   - (i) no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to the name, address, or occupation of the witness who is subject to the order; and
   - (ii) except with leave of the Judge, no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to any other particulars likely to lead to the identification of the witness who is subject to the order; and
-- (e) no person may publish, in any report or account relating to the proceedings, the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification.
+- (e) no person may publish, in any report or account relating to the proceedings, the name, address, or occupation of the witness, or any other particulars likely to lead to the witness's identification.
 
-1908 No 56 s 13C(6)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13C(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393951"></a>
 
 #### 114 Trial to be held in High Court if witness anonymity order made
 
-(1) If an application to transfer a proceeding to the High Court is made under section 28J of the District Courts Act 1947 and a witness anonymity order is made under section 112 in that case before the application is dealt with, the Judge considering the application must transfer the proceeding to the High Court.
+(1) If an application to transfer a proceeding to the High Court is made under section [28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and a witness anonymity order is made under section [112](#DLM393949) in that case before the application is dealt with, the Judge considering the application must transfer the proceeding to the High Court.
 
-(2) In any other case where a witness who may be called to give evidence in a criminal trial is the subject of a witness anonymity order made under section 112, the trial must be held in the High Court.
+(2) In any other case where a witness who may be called to give evidence in a criminal trial is the subject of a witness anonymity order made under section [112](#DLM393949), the trial must be held in the High Court.
 
-(3) This section has effect despite anything in sections 28A and 28J of the District Courts Act 1947.
+(3) This section has effect despite anything in sections [28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
-1908 No 56 s 13A
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393952"></a>
 
 #### 115 Judge may appoint independent counsel to assist
 
-(1) For the purposes of considering an application for a witness anonymity order under section 112, the Judge may appoint an independent counsel to assist the Judge and, without limiting the directions the Judge may give, the Judge may direct the independent counsel to—
+(1) For the purposes of considering an application for a witness anonymity order under section [112](#DLM393949), the Judge may appoint an independent counsel to assist the Judge and, without limiting the directions the Judge may give, the Judge may direct the independent counsel to—
 
-- (a) inquire into the matters referred to in section 112(4)(a) and (b) and any other matters the Judge thinks relevant; and
-- (b) report the counsel’s findings to the Judge.
+- (a) inquire into the matters referred to in section [112(4)(a)](#DLM393949) and [(b)](#DLM393949) and any other matters the Judge thinks relevant; and
+- (b) report the counsel's findings to the Judge.
 
-(2) The party who applied for the witness anonymity order must make available to the independent counsel all information relating to the proceeding that is in the party’s possession.
+(2) The party who applied for the witness anonymity order must make available to the independent counsel all information relating to the proceeding that is in the party's possession.
 
 (3) Fees for professional services provided by counsel appointed under this section, and reasonable expenses incurred,—
 
-- (a) may be determined in accordance with regulations made under section 201; and
+- (a) may be determined in accordance with regulations made under section [201](#DLM394532); and
 - (b) are payable from money appropriated by Parliament for the purpose.
 
 (4) The bill of costs submitted by a counsel appointed under this section must be given to the Registrar of the High Court in which the proceeding was heard, and the Registrar may tax the bill of costs.
 
 (5) If the counsel is dissatisfied with the decision of the Registrar as to the amount of the bill, the counsel may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision, and the Judge may make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
-1908 No 56 s 13E
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393953"></a>
 
 #### 116 Judge may make orders and give directions to preserve anonymity of witness
 
-(1) A Judge who makes an order under section 110 or 112 may, for the purposes of the preliminary hearing or trial (as the case may be), also make any orders and give any directions that the Judge considers necessary to preserve the anonymity of the witness, including (without limitation) 1 or more of the following directions:
+(1) A Judge who makes an order under section [110](#DLM393947) or [112](#DLM393949) may, for the purposes of the preliminary hearing or trial (as the case may be), also make any orders and give any directions that the Judge considers necessary to preserve the anonymity of the witness, including (without limitation) 1 or more of the following directions:
 
 - (a) that the court be cleared of members of the public:
 - (b) that the witness be screened from the defendant:
@@ -2144,19 +2191,19 @@ If a witness anonymity order is made under section 112,—
 
 (3) This section does not limit—
 
-- (a) section 206 of the Summary Proceedings Act 1957 (which confers power to deal with contempt of court); or
-- (b) section 138 of the Criminal Justice Act 1985 (which confers power to clear the court); or
+- (a) section [206](../1957/87-summary-proceedings-act-1957.md#DLM314081) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (which confers power to deal with contempt of court); or
+- (b) section [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (which confers power to clear the court); or
 - (c) any power of the court to direct that evidence be given, or to permit evidence to be given, by a particular mode.
 
-1908 No 56 s 13G
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393954"></a>
 
 #### 117 Variation or discharge of witness anonymity order during trial
 
-At any time before a witness gives evidence during a trial, a High Court Judge may, on his or her own motion or on the application of either party, vary or discharge a witness anonymity order made for the purposes of the proceeding under section 112.
+At any time before a witness gives evidence during a trial, a High Court Judge may, on his or her own motion or on the application of either party, vary or discharge a witness anonymity order made for the purposes of the proceeding under section [112](#DLM393949).
 
-1908 No 56 s 13H
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393955"></a>
 
@@ -2164,24 +2211,24 @@ At any time before a witness gives evidence during a trial, a High Court Judge m
 
 If, at any time after the events that are the subject of a charge, a witness under a police witness protection programme assumes a new identity, the witness may not be required in any proceeding concerning the charge to disclose his or her assumed name or any particulars likely to disclose his or her new identity.
 
-1908 No 56 s 13I
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM393956"></a>
 
 #### 119 Offences
 
-(1) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 7 years who, with knowledge of a pre-trial witness anonymity order made under section 110, intentionally contravenes section 111(b) or (d).
+(1) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 7 years who, with knowledge of a pre-trial witness anonymity order made under section [110](#DLM393947), intentionally contravenes section [111(b)](#DLM393948) or [(d)](#DLM393948).
 
-(2) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 7 years who, with knowledge of a witness anonymity order made under section 112, intentionally contravenes section 113(c) or (e).
+(2) A person commits an offence and is liable on conviction on indictment to a term of imprisonment not exceeding 7 years who, with knowledge of a witness anonymity order made under section [112](#DLM393949), intentionally contravenes section [113(c)](#DLM393950) or [(e)](#DLM393950).
 
-(3) If a person contravenes section 111(b) or (d) or 113(c) or (e), and that contravention does not constitute an offence against subsection (1) or (2) of this section, the person commits an offence and is liable on summary conviction,—
+(3) If a person contravenes section [111(b)](#DLM393948) or [(d)](#DLM393948) or [113(c)](#DLM393950) or [(e)](#DLM393950), and that contravention does not constitute an offence against subsection [(1)](#DLM393956) or [(2)](#DLM393956) of this section, the person commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $2,000:
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 (4) Nothing in this section limits the power of any court to punish any contempt of court.
 
-1908 No 56 s 13J
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [13J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 ### Signature of statements by assumed name
 
@@ -2191,11 +2238,11 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 (1) A deposition or other written statement of evidence given by an undercover police officer may be given and signed in the name by which the officer was known during the relevant investigation.
 
-(2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under section 112, or who is the subject of an anonymity order made under section 110 or 112, may be given and signed by the witness using the term “witness” followed by an initial or mark.
+(2) A deposition or other written statement given by a witness who is the subject of an application for an anonymity order made under section [112](#DLM393949), or who is the subject of an anonymity order made under section [110](#DLM393947) or [112](#DLM393949), may be given and signed by the witness using the term **witness** followed by an initial or mark.
 
 (3) This section overrides any contrary provision in this Act or any other enactment.
 
-1957 No 87 s 178A
+[1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [178A](../1957/87-summary-proceedings-act-1957.md#DLM313599)
 
 <a id="DLM393959"></a>
 
@@ -2207,12 +2254,12 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 (1) It is not necessary in a criminal proceeding for the evidence on which the prosecution relies to be corroborated, except with respect to the offences of—
 
-- (a) perjury (section 108 of the Crimes Act 1961); and
-- (b) false oaths (section 110 of the Crimes Act 1961); and
-- (c) false statements or declarations (section 111 of the Crimes Act 1961); and
-- (d) treason (section 73 of the Crimes Act 1961).
+- (a) perjury (section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)); and
+- (b) false oaths (section [110](../1961/43-crimes-act-1961.md#DLM328798) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)); and
+- (c) false statements or declarations (section [111](../1961/43-crimes-act-1961.md#DLM328799) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)); and
+- (d) treason (section [73](../1961/43-crimes-act-1961.md#DLM328520) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)).
 
-(2) Subject to subsection (1) and section 122, if in a criminal proceeding there is a jury, it is not necessary for the Judge to—
+(2) Subject to subsection [(1)](#DLM393960) and section [122](#DLM393961), if in a criminal proceeding there is a jury, it is not necessary for the Judge to—
 
 - (a) warn the jury that it is dangerous to act on uncorroborated evidence or to give a warning to the same or similar effect; or
 - (b) give a direction relating to the absence of corroboration.
@@ -2226,7 +2273,7 @@ If, at any time after the events that are the subject of a charge, a witness und
 - (a) whether to accept the evidence:
 - (b) the weight to be given to the evidence.
 
-(2) In a criminal proceeding tried with a jury the Judge must consider whether to give a warning under subsection (1) whenever the following evidence is given:
+(2) In a criminal proceeding tried with a jury the Judge must consider whether to give a warning under subsection [(1)](#DLM393961) whenever the following evidence is given:
 
 - (a) hearsay evidence:
 - (b) evidence of a statement by the defendant, if that evidence is the only evidence implicating the defendant:
@@ -2234,7 +2281,7 @@ If, at any time after the events that are the subject of a charge, a witness und
 - (d) evidence of a statement by the defendant to another person made while both the defendant and the other person were detained in prison, a police station, or another place of detention:
 - (e) evidence about the conduct of the defendant if that conduct is alleged to have occurred more than 10 years previously.
 
-(3) In a criminal proceeding tried with a jury, a party may request the Judge to give a warning under subsection (1) but the Judge need not comply with that request—
+(3) In a criminal proceeding tried with a jury, a party may request the Judge to give a warning under subsection [(1)](#DLM393961) but the Judge need not comply with that request—
 
 - (a) if the Judge is of the opinion that to do so might unnecessarily emphasise evidence; or
 - (b) if the Judge is of the opinion that there is any other good reason not to comply with the request.
@@ -2249,13 +2296,13 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 #### 123 Judicial directions about certain ways of offering evidence
 
-(1) The Judge must give the direction referred to in subsection (2) if, in a criminal proceeding tried with a jury,—
+(1) The Judge must give the direction referred to in subsection [(2)](#DLM393962) if, in a criminal proceeding tried with a jury,—
 
 - (a) a witness offers evidence in an alternative way under this Part; or
 - (b) the defendant is not permitted to personally cross-examine a witness; or
 - (c) a witness offers evidence in accordance with a witness anonymity order.
 
-(2) The direction required by subsection (1) is a direction to the jury that—
+(2) The direction required by subsection [(1)](#DLM393962) is a direction to the jury that—
 
 - (a) the law makes special provision for the manner in which evidence is to be given, or questions are to be asked, in certain circumstances; and
 - (b) the jury must not draw any adverse inference against the defendant because of that manner of giving evidence or questioning.
@@ -2266,19 +2313,19 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 (1) This section applies if evidence offered in a criminal proceeding suggests that a defendant has lied either before or during the proceeding.
 
-(2) If evidence of a defendant’s lie is offered in a criminal proceeding tried with a jury, the Judge is not obliged to give a specific direction as to what inference the jury may draw from that evidence.
+(2) If evidence of a defendant's lie is offered in a criminal proceeding tried with a jury, the Judge is not obliged to give a specific direction as to what inference the jury may draw from that evidence.
 
-(3) Despite subsection (2), if, in a criminal proceeding tried with a jury, the Judge is of the opinion that the jury may place undue weight on evidence of a defendant’s lie, or if the defendant so requests, the Judge must warn the jury that—
+(3) Despite subsection [(2)](#DLM393963), if, in a criminal proceeding tried with a jury, the Judge is of the opinion that the jury may place undue weight on evidence of a defendant's lie, or if the defendant so requests, the Judge must warn the jury that—
 
 - (a) the jury must be satisfied before using the evidence that the defendant did lie; and
 - (b) people lie for various reasons; and
 - (c) the jury should not necessarily conclude that, just because the defendant lied, the defendant is guilty of the offence for which the defendant is being tried.
 
-(4) In a criminal proceeding tried without a jury, the Judge must have regard to the matters set out in paragraphs (a) to (c) of subsection (3) before placing any weight on evidence of a defendant’s lie.
+(4) In a criminal proceeding tried without a jury, the Judge must have regard to the matters set out in paragraphs [(a) to (c)](#DLM393963) of subsection (3) before placing any weight on evidence of a defendant's lie.
 
 <a id="DLM393964"></a>
 
-#### 125 Judicial directions about children’s evidence
+#### 125 Judicial directions about children's evidence
 
 (1) In a criminal proceeding tried with a jury in which the complainant is a child at the time when the proceeding commences, the Judge must not give any warning to the jury about the absence of corroboration of the evidence of the complainant if the Judge would not have given that kind of a warning had the complainant been an adult.
 
@@ -2287,7 +2334,7 @@ If, at any time after the events that are the subject of a charge, a witness und
 - (a) instruct the jury that there is a need to scrutinise the evidence of children generally with special care; or
 - (b) suggest to the jury that children generally have tendencies to invent or distort.
 
-(3) This section does not affect any other power of the Judge to warn or inform the jury about children’s evidence exercised in accordance with the requirements of regulations made under section 201.
+(3) This section does not affect any other power of the Judge to warn or inform the jury about children's evidence exercised in accordance with the requirements of regulations made under section [201](#DLM394532).
 
 <a id="DLM393965"></a>
 
@@ -2305,7 +2352,7 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 #### 127 Delayed complaints or failure to complain in sexual cases
 
-(1) Subsection (2) applies if, in a sexual case tried before a jury, evidence is given or a question is asked or a comment is made that tends to suggest that the person against whom the offence is alleged to have been committed either delayed making or failed to make a complaint in respect of the offence.
+(1) Subsection [(2)](#DLM393966) applies if, in a sexual case tried before a jury, evidence is given or a question is asked or a comment is made that tends to suggest that the person against whom the offence is alleged to have been committed either delayed making or failed to make a complaint in respect of the offence.
 
 (2) If this subsection applies, the Judge may tell the jury that there can be good reasons for the victim of an offence of that kind to delay making or fail to make a complaint in respect of the offence.
 
@@ -2327,7 +2374,7 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 (1) A Judge may, in matters of public history, literature, science, or art, admit as evidence any published documents that the Judge considers to be reliable sources of information on the subjects to which they respectively relate.
 
-(2) Subpart 1 of Part 2 (which relates to hearsay evidence) and subpart 2 of Part 2 (which relates to opinion evidence and expert evidence) do not apply to evidence referred to under subsection (1).
+(2) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) and subpart [2](#DLM393597) of Part 2 (which relates to opinion evidence and expert evidence) do not apply to evidence referred to under subsection [(1)](#DLM393969).
 
 <a id="DLM393970"></a>
 
@@ -2358,9 +2405,9 @@ If, at any time after the events that are the subject of a charge, a witness und
 - (a) in sufficient time before the hearing to provide all the other parties with a fair opportunity to consider the notice; or
 - (b) within the time, whether before or after the commencement of the hearing, that the Judge allows and subject to any conditions that the Judge imposes.
 
-(6) The Judge may dispense with the requirement for a party to give notice under subsection (1) or (2) subject to any conditions that the Judge imposes.
+(6) The Judge may dispense with the requirement for a party to give notice under subsection [(1)](#DLM393972) or [(2)](#DLM393972) subject to any conditions that the Judge imposes.
 
-(7) This section is subject to sections 131 and 132.
+(7) This section is subject to sections [131](#DLM393973) and [132](#DLM393974).
 
 <a id="DLM393973"></a>
 
@@ -2379,7 +2426,7 @@ In a civil proceeding a party may, on any terms that the Judge directs and subje
 
 (2) A document in a common bundle is received in evidence when the relevant conditions set out in rules of court have been complied with.
 
-(3) A document required by rules of court to be included in a party’s affidavit or list made for the purposes of discovery but which has not been so included, may be produced in evidence at the hearing only with—
+(3) A document required by rules of court to be included in a party's affidavit or list made for the purposes of discovery but which has not been so included, may be produced in evidence at the hearing only with—
 
 - (a) the consent of the other party; or
 - (b) the leave of the Judge.
@@ -2395,7 +2442,7 @@ In a civil proceeding a party may, on any terms that the Judge directs and subje
 
 (1) A party may, if notice is given to all other parties in sufficient time before the hearing and with the permission of the Judge, give evidence of the contents of a voluminous document or a voluminous compilation of documents by means of a summary or chart.
 
-(2) A party offering evidence by means of a summary or chart must, if the Judge so directs on the request of another party or on the Judge’s own initiative, either—
+(2) A party offering evidence by means of a summary or chart must, if the Judge so directs on the request of another party or on the Judge's own initiative, either—
 
 - (a) produce the voluminous document or voluminous compilation of documents for examination in court during the hearing; or
 - (b) make it available for examination and copying by other parties at a reasonable time and place.
@@ -2410,7 +2457,7 @@ In a civil proceeding, wherever a party is permitted under rules of court to ins
 - (b) the procedure to be adopted by a party seeking to require proof of the authenticity of the document is that set out in those rules; and
 - (c) the production of secondary evidence to prove the authenticity of the document may be permitted in circumstances described in those rules.
 
-HCR 314
+HCR [314](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <a id="DLM393977"></a>
 
@@ -2419,19 +2466,19 @@ HCR 314
 (1) A party may offer a document that purports to be a translation into English of a document in a language other than English, or a translation into Maori of a document in a language other than Maori, if—
 
 - (a) notice is given to all other parties in sufficient time before the hearing to provide those other parties with a fair opportunity to scrutinise the translation; and
-- (b) all other requirements prescribed in regulations made under section 201 concerning that document are satisfied.
+- (b) all other requirements prescribed in regulations made under section [201](#DLM394532) concerning that document are satisfied.
 
 (2) The translation is presumed to be an accurate translation, in the absence of evidence to the contrary.
 
-(3) A party, if notice is given to all other parties in sufficient time before the hearing to provide those other parties with a fair opportunity to scrutinise the transcript and all other prescribed requirements referred to in subsection (1)(b) are satisfied, may offer a document that purports to be a transcript of information or other matter that is recorded—
+(3) A party, if notice is given to all other parties in sufficient time before the hearing to provide those other parties with a fair opportunity to scrutinise the transcript and all other prescribed requirements referred to in subsection [(1)(b)](#DLM393977) are satisfied, may offer a document that purports to be a transcript of information or other matter that is recorded—
 
 - (a) in a code (including shorthand writing or programming code); or
 - (b) in a way that is capable of being reproduced as sound or script.
 
-(4) A party who offers a transcript of information or other matter in a sound recording under subsection (3) must play all or part of the sound recording in court during the hearing if—
+(4) A party who offers a transcript of information or other matter in a sound recording under subsection [(3)](#DLM393977) must play all or part of the sound recording in court during the hearing if—
 
 - (a) the sound recording is available; and
-- (b) the Judge so directs, either on the application of another party or on the Judge’s own initiative.
+- (b) the Judge so directs, either on the application of another party or on the Judge's own initiative.
 
 <a id="DLM393978"></a>
 
@@ -2453,14 +2500,14 @@ HCR 314
 
 #### 138 Authenticity of public documents
 
-(1) Subsection (2) applies to a document that purports to be a public document, or a copy of or an extract from or a summary of a public document, and to have been—
+(1) Subsection [(2)](#DLM393980) applies to a document that purports to be a public document, or a copy of or an extract from or a summary of a public document, and to have been—
 
 - (a) sealed with the seal of a person or a body that might reasonably be supposed to have the custody of that public document; or
 - (b) certified to be such a copy, extract, or summary by a person who might reasonably be supposed to have the custody of that public document.
 
 (2) If this subsection applies, the document is presumed, unless the Judge decides otherwise, to be a public document or a copy of the public document or an extract from or summary of the public document and may be offered in evidence to prove the truth of its contents.
 
-(3) Subpart 1 of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
+(3) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
 
 <a id="DLM393981"></a>
 
@@ -2475,16 +2522,16 @@ HCR 314
 
 (2) A certificate under this section is sufficient evidence of the facts stated in it without proof of the signature or office of the person appearing to have signed the certificate.
 
-(3) The manner of proving the facts referred to in subsection (1) authorised by this section is in addition to any other manner of proving any of those facts authorised by law.
+(3) The manner of proving the facts referred to in subsection [(1)](#DLM393981) authorised by this section is in addition to any other manner of proving any of those facts authorised by law.
 
-(4) Subsection (5) applies if—
+(4) Subsection [(5)](#DLM393981) applies if—
 
 - (a) a certificate under this section is offered in evidence in a proceeding for the purpose of proving the conviction or acquittal of a person, or the sentence by a court of a person to a penalty, or an order made by a court concerning a person; and
 - (b) the name of the person stated in the certificate is substantially similar to the name of the person concerning whom the evidence is offered.
 
 (5) If this subsection applies, it is presumed, in the absence of evidence to the contrary, that the person whose name is stated in the certificate is the person concerning whom the evidence is offered.
 
-(6) Subpart 1 of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
+(6) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
 
 <a id="DLM393982"></a>
 
@@ -2494,18 +2541,18 @@ HCR 314
 
 - (a) the certificate purports to be signed by a fingerprint examiner; and
 - (b) copies of the fingerprints of the person are exhibited or shown on the certificate; and
-- (c) the certificate certifies that those copies are copies of the fingerprints of a person who was convicted in the fingerprint examiner’s country of the offence of which particulars are given.
+- (c) the certificate certifies that those copies are copies of the fingerprints of a person who was convicted in the fingerprint examiner's country of the offence of which particulars are given.
 
-(2) Subsection (3) applies to a certificate that—
+(2) Subsection [(3)](#DLM393982) applies to a certificate that—
 
 - (a) purports to be signed by a fingerprint examiner; and
-- (b) certifies that the copies of the fingerprints that are exhibited or shown on the certificate made under subsection (1) and the fingerprints of the person in respect of whom a conviction is sought to be proved (a copy of which is exhibited or shown on the certificate made under this subsection) are the fingerprints of the same person.
+- (b) certifies that the copies of the fingerprints that are exhibited or shown on the certificate made under subsection [(1)](#DLM393982) and the fingerprints of the person in respect of whom a conviction is sought to be proved (a copy of which is exhibited or shown on the certificate made under this subsection) are the fingerprints of the same person.
 
-(3) A certificate to which this subsection applies is, unless the Judge decides otherwise, evidence that the person in respect of whom the conviction is sought to be proved was convicted of the offence of which particulars were given in the certificate made under subsection (1).
+(3) A certificate to which this subsection applies is, unless the Judge decides otherwise, evidence that the person in respect of whom the conviction is sought to be proved was convicted of the offence of which particulars were given in the certificate made under subsection [(1)](#DLM393982).
 
 (4) The manner of proving a conviction authorised by this section is in addition to any other manner of proving the conviction authorised by law.
 
-(5) The Governor-General may, by Order in Council, declare that certificates purporting to be made by specified persons or classes of persons in any country other than New Zealand, Australia, United Kingdom, or Canada in respect of convictions for offences committed in that country and to the same effect as certificates under subsection (1) are evidence as if they had been made under subsection (1).
+(5) The Governor-General may, by Order in Council, declare that certificates purporting to be made by specified persons or classes of persons in any country other than New Zealand, Australia, United Kingdom, or Canada in respect of convictions for offences committed in that country and to the same effect as certificates under subsection [(1)](#DLM393982) are evidence as if they had been made under subsection [(1)](#DLM393982).
 
 (6) In this section, **fingerprint examiner** means a fingerprint examiner who is—
 
@@ -2514,46 +2561,46 @@ HCR 314
 - (c) a member or employee of a police force of Australia or the police force of a State or territory of Australia; or
 - (d) a member or employee of a police force of Canada or the police force of a Province or territory of Canada.
 
-(7) Subpart 1 of Part 2 (which relates to hearsay evidence) and subpart 2 of Part 2 (which relates to opinion and expert evidence) do not apply to evidence offered under this section.
+(7) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) and Subpart [2](#DLM393597) of Part 2 (which relates to opinion and expert evidence) do not apply to evidence offered under this section.
 
 <a id="DLM393984"></a>
 
 #### 141 New Zealand and foreign official documents
 
-(1) Subsection (2) applies to a document that purports—
+(1) Subsection [(2)](#DLM393984) applies to a document that purports—
 
-- (a) to have been printed in the *Gazette*; or
+- (a) to have been printed in the *Gazette* ; or
 - (b) to have been printed or published by authority of the New Zealand Government; or
 - (c) to have been printed or published by the Government Printer; or
 - (d) to have been printed or published by order of or under the authority of the House of Representatives.
 
 (2) If this subsection applies, the document is presumed, unless the Judge decides otherwise, to be what it purports to be and to have been so printed and published and to have been published on the date on which it purports to have been published.
 
-(3) Subsection (4) applies to a document that purports—
+(3) Subsection [(4)](#DLM393984) applies to a document that purports—
 
 - (a) to have been printed or published in a government or official gazette (by whatever name called) of a foreign country; or
 - (b) to have been printed or published by the government or official printer of a foreign country; or
 - (c) to have been printed or published by the authority of the legislative, executive, or judicial branch of the government of a foreign country; or
 - (d) to have been printed or published by an international organisation.
 
-(4) If this subsection applies, the document is presumed, unless the contrary is proved, to be what it purports to be and to have been printed or published in the manner provided in subsection (3) and to have been published on the date on which it purports to have been published.
+(4) If this subsection applies, the document is presumed, unless the contrary is proved, to be what it purports to be and to have been printed or published in the manner provided in subsection [(3)](#DLM393984) and to have been published on the date on which it purports to have been published.
 
-(5) Subpart 1 of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
+(5) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
 
 <a id="DLM393985"></a>
 
 #### 142 Notification of acts in official documents
 
-(1) Subsection (2) applies if the doing of an act by the Governor-General or the House of Representatives, or by a person authorised to do the act by the law of New Zealand, is notified or published in—
+(1) Subsection [(2)](#DLM393985) applies if the doing of an act by the Governor-General or the House of Representatives, or by a person authorised to do the act by the law of New Zealand, is notified or published in—
 
-- (a) the *Gazette*; or
+- (a) the *Gazette* ; or
 - (b) a document that was printed or published by authority of the New Zealand Government; or
 - (c) a document that was printed or published by the Government Printer; or
 - (d) a document that was printed or published by order of or under the authority of the House of Representatives.
 
 (2) If this subsection applies, it is presumed, unless the Judge decides otherwise, that the act was done and that it was done on the date (if any) that appears in the *Gazette* or document.
 
-(3) Subsection (4) applies if the doing of an act by a foreign legislature or a person authorised to do the act by the law of a foreign country is notified or published in—
+(3) Subsection [(4)](#DLM393985) applies if the doing of an act by a foreign legislature or a person authorised to do the act by the law of a foreign country is notified or published in—
 
 - (a) a government or official gazette (by whatever name called) of a foreign country; or
 - (b) a document that was printed or published by the government or official printer of a foreign country; or
@@ -2563,17 +2610,17 @@ HCR 314
 
 (5) If the doing of an act by an international organisation is notified or published in a document that was printed or published by the international organisation, it is presumed, unless the contrary is proved, that the act was done and that it was done on the date (if any) that appears in the document.
 
-(6) Subpart 1 of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
+(6) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
 
 <a id="DLM393986"></a>
 
 #### 143 Presumptions as to New Zealand and foreign official seals and signatures
 
-(1) Subsection (4) applies to the imprint of a seal that appears on a document and purports to be the imprint of the Seal of New Zealand, or the former Public Seal of New Zealand, or 1 of the seals of the United Kingdom on a document relating to New Zealand, or the seal of a foreign country.
+(1) Subsection [(4)](#DLM393986) applies to the imprint of a seal that appears on a document and purports to be the imprint of the Seal of New Zealand, or the former Public Seal of New Zealand, or 1 of the seals of the United Kingdom on a document relating to New Zealand, or the seal of a foreign country.
 
-(2) Subsection (4) applies to the imprint of a seal that appears on a document and purports to be the imprint of the seal of a body (including a court or tribunal) exercising a function of a public nature under the law of New Zealand or the law of a foreign country.
+(2) Subsection [(4)](#DLM393986) applies to the imprint of a seal that appears on a document and purports to be the imprint of the seal of a body (including a court or tribunal) exercising a function of a public nature under the law of New Zealand or the law of a foreign country.
 
-(3) Subsection (4) applies to the imprint of a seal that appears on a document and purports to be the imprint of the seal of a person holding a public office or exercising a function of a public nature under the law of New Zealand or the law of a foreign country.
+(3) Subsection [(4)](#DLM393986) applies to the imprint of a seal that appears on a document and purports to be the imprint of the seal of a person holding a public office or exercising a function of a public nature under the law of New Zealand or the law of a foreign country.
 
 (4) If this subsection applies to the imprint of a seal that appears on a document, the imprint is presumed, unless the Judge decides otherwise, to be the imprint of that seal and the document is presumed, unless the contrary is proved, to have been sealed as it purports to have been sealed.
 
@@ -2604,7 +2651,7 @@ HCR 314
 
 (5) A reference in this section to a statute of a foreign country includes a reference to a regulation, rule, bylaw, or other instrument of subordinate legislation of the country.
 
-(6) Subpart 1 of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
+(6) Subpart [1](#DLM393580) of Part 2 (which relates to hearsay evidence) does not apply to evidence offered under this section.
 
 ### Special rules applying where no requirement for legalisation of foreign public document
 
@@ -2612,7 +2659,7 @@ HCR 314
 
 #### 145 Interpretation
 
-In this section and sections 146 and 147,—
+In this section and sections [146](#DLM394202) and [147](#DLM394203),—
 
 **Convention** means the Hague Convention Abolishing the Requirement of Legalisation for Foreign Public Documents, done at The Hague on 5 October 1961
 
@@ -2623,9 +2670,9 @@ In this section and sections 146 and 147,—
 - (a) has to be produced in New Zealand; and
 - (b) was executed in a foreign country that—
   - (i) is a contracting State under the Convention; and
-  - (ii) did not raise an objection to New Zealand’s accession to the Convention
+  - (ii) did not raise an objection to New Zealand's accession to the Convention
 
-**legalisation** means the formality by which New Zealand’s diplomatic or consular agents certify, in relation to a public document that has to be produced in New Zealand and that was executed in a foreign country,—
+**legalisation** means the formality by which New Zealand's diplomatic or consular agents certify, in relation to a public document that has to be produced in New Zealand and that was executed in a foreign country,—
 
 - (a) the authenticity of the signature on the public document; and
 - (b) the capacity in which the person signing the public document has acted; and
@@ -2633,24 +2680,24 @@ In this section and sections 146 and 147,—
 
 **New Zealand authority** means any person in New Zealand (including any court, any person acting judicially, and any person exercising a power or performing a function under a New Zealand law) to whom a foreign public document has to be produced
 
-**public document**—
+**public document** —
 
 - (a) includes any of the following documents:
   - (i) a document emanating from an authority or from an official connected with the courts or tribunals of a State, including a document emanating from a public prosecutor, a clerk of a court, or a process server; and
   - (ii) an administrative document (other than an administrative document dealing directly with commercial or customs operations); and
   - (iii) a notarial act; and
-  - (iv) an official certificate that is placed on a document signed by a person in the person’s private capacity (for example, an official certificate recording the registration of a document or the fact that the document was in existence on a certain date, or an official or notarial authentication of a signature); but
+  - (iv) an official certificate that is placed on a document signed by a person in the person's private capacity (for example, an official certificate recording the registration of a document or the fact that the document was in existence on a certain date, or an official or notarial authentication of a signature); but
 - (b) does not include a document executed by a diplomatic or consular agent.
 
-1908 No 56 s 45A; 2000 No 62 s 3
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [45A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md); [2000 No 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/62-evidence-amendment-act-2000.md) s [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/62-evidence-amendment-act-2000.md)
 
 <a id="DLM394202"></a>
 
 #### 146 Foreign public documents: certificates as to contracting States under Convention
 
-A certificate purporting to be signed by the Secretary of Foreign Affairs and Trade, and stating that a country is a contracting State under the Convention that did not raise an objection to New Zealand’s accession to the Convention, is sufficient evidence of those matters, unless the contrary is proved.
+A certificate purporting to be signed by the Secretary of Foreign Affairs and Trade, and stating that a country is a contracting State under the Convention that did not raise an objection to New Zealand's accession to the Convention, is sufficient evidence of those matters, unless the contrary is proved.
 
-1908 No 56 s 45B; 2000 No 62 s 3
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [45B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md); [2000 No 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/62-evidence-amendment-act-2000.md) s [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/62-evidence-amendment-act-2000.md)
 
 <a id="DLM394203"></a>
 
@@ -2662,13 +2709,13 @@ A certificate purporting to be signed by the Secretary of Foreign Affairs and Tr
 - (b) the capacity in which the person signing the document has acted; and
 - (c) where appropriate, the identity of the seal or stamp that the document bears.
 
-(2) If a foreign public document is not subject to a requirement of legalisation, no New Zealand authority may require, in relation to the document, a Convention certificate as evidence or certification of the matters referred to in paragraphs (a) to (c) of subsection (1).
+(2) If a foreign public document is not subject to a requirement of legalisation, no New Zealand authority may require, in relation to the document, a Convention certificate as evidence or certification of the matters referred to in paragraphs [(a) to (c)](#DLM394203) of subsection (1).
 
-(3) A New Zealand authority must accept, in relation to a foreign public document, a Convention certificate placed on, or attached to, the document as sufficient evidence or certification of the matters referred to in paragraphs (a) to (c) of subsection (1), unless the contrary is proved.
+(3) A New Zealand authority must accept, in relation to a foreign public document, a Convention certificate placed on, or attached to, the document as sufficient evidence or certification of the matters referred to in paragraphs [(a) to (c)](#DLM394203) of subsection (1), unless the contrary is proved.
 
-(4) Subsection (3) does not prevent a New Zealand authority from accepting, in relation to a foreign public document, a lesser formality than a Convention certificate placed on, or attached to, the document as evidence or certification of the matters referred to in paragraphs (a) to (c) of subsection (1).
+(4) Subsection [(3)](#DLM394203) does not prevent a New Zealand authority from accepting, in relation to a foreign public document, a lesser formality than a Convention certificate placed on, or attached to, the document as evidence or certification of the matters referred to in paragraphs [(a) to (c)](#DLM394203) of subsection (1).
 
-1908 No 56 s 45C; Foreign Evidence Act 1994 (Aust) ss 37-39; 2000 No 62 s 3
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [45C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md); Foreign Evidence Act 1994 (Aust) ss 37-39; [2000 No 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/62-evidence-amendment-act-2000.md) s [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/62-evidence-amendment-act-2000.md)
 
 ### Special rules relating to public documents admissible under Australian law
 
@@ -2678,9 +2725,9 @@ A certificate purporting to be signed by the Secretary of Foreign Affairs and Tr
 
 (1) A public document that is admissible in evidence under an Australian Act is admissible in evidence to the same extent and for the same purpose if it appears to be sealed, stamped, signed, signed and sealed, or signed and stamped in accordance with that Act.
 
-(2) A certified copy of, or a certified extract from, a public document that is admissible in evidence under subsection (1) is also admissible in evidence.
+(2) A certified copy of, or a certified extract from, a public document that is admissible in evidence under subsection [(1)](#DLM394205) is also admissible in evidence.
 
-(3) Despite subsection (1), a public document that is admissible in evidence under Australian law, to any extent or for any purpose, without proof of—
+(3) Despite subsection [(1)](#DLM394205), a public document that is admissible in evidence under Australian law, to any extent or for any purpose, without proof of—
 
 - (a) the seal, stamp, or signature that authenticates it; or
 - (b) the judicial or official character of the person who appears to have signed it—
@@ -2689,7 +2736,7 @@ is admissible in evidence to the same extent and for the same purpose without su
 
 (4) In this section, **public document** means an official or public document; and includes a certificate, an entry in a register, and a record of any proceedings.
 
-1990 No 46 s 9
+[1990 No 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/46-evidence-amendment-act-1990.md) s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/46-evidence-amendment-act-1990.md)
 
 <a id="DLM394207"></a>
 
@@ -2700,7 +2747,7 @@ A copy of, or an extract from, an Australian document that is, by reason of its 
 - (a) the copy or extract is proved to be an examined copy or extract; or
 - (b) the copy or extract appears to be signed or certified as a true copy or extract by the person who has custody of the document and that person also certifies that he or she has custody of it.
 
-1990 No 46 s 10
+[1990 No 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/46-evidence-amendment-act-1990.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/46-evidence-amendment-act-1990.md)
 
 <a id="DLM394208"></a>
 
@@ -2718,18 +2765,16 @@ A copy of, or an extract from, an Australian document that is, by reason of its 
 
 In this subpart, unless the context otherwise requires,—
 
-**Australian court** includes a tribunal declared by the Minister of Justice under section 152 to be an Australian court
+**Australian court** includes a tribunal declared by the Minister of Justice under section [152](#DLM394240) to be an Australian court
 
 **Australian subpoena** means a subpoena issued by an Australian court in a proceeding other than a specified proceeding
 
-**document** has the meaning given to it by section 4
+**document** has the meaning given to it by section [4](#DLM393471)
 
 **expenses**, in relation to a subpoena, includes the reasonable costs, necessary for the purposes of complying with the subpoena, of—
 
 - (a) travel to and from, and accommodation at, the place at which compliance with the subpoena is required; and
-- (b) finding, collating, and producing a document or thing—
-
-necessary for the purposes of complying with the subpoena
+- (b) finding, collating, and producing a document or thing necessary for the purposes of complying with the subpoena
 
 **Federal Court** means the Federal Court of Australia
 
@@ -2737,11 +2782,11 @@ necessary for the purposes of complying with the subpoena
 
 **Judge**, in relation to an Australian court, includes a Judicial Registrar, Magistrate, Master, and a member of a tribunal
 
-**New Zealand court** includes a tribunal declared by the Minister of Justice under section 152 to be a New Zealand court
+**New Zealand court** includes a tribunal declared by the Minister of Justice under section [152](#DLM394240) to be a New Zealand court
 
 **New Zealand subpoena** means a subpoena issued by a New Zealand court in a proceeding other than a specified proceeding
 
-**prescribed** means prescribed by rules or regulations made under section 199 or 200
+**prescribed** means prescribed by rules or regulations made under section [199](#DLM394528) or [200](#DLM394529)
 
 **subpoena**—
 
@@ -2757,7 +2802,7 @@ necessary for the purposes of complying with the subpoena
 
 **witness**, in relation to a subpoena, means the person to whom the subpoena is addressed.
 
-1994 No 31 s 2
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394238"></a>
 
@@ -2778,15 +2823,15 @@ For the purposes of this subpart, the Minister of Justice may, by notice in the 
 - (a) any New Zealand tribunal to be a New Zealand court:
 - (b) any tribunal of the Commonwealth of Australia or of a State or a territory of Australia to be an Australian court.
 
-1994 No 31 s 3
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394241"></a>
 
 #### 153 Act not to apply to certain proceedings in High Court of New Zealand and Federal Court of Australia
 
-Nothing in this subpart applies in relation to any proceedings to which Part 1A of the Judicature Act 1908 applies.
+Nothing in this subpart applies in relation to any proceedings to which Part [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) applies.
 
-1994 No 31 s 4
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 ### Service of and compliance with New Zealand subpoenas in Australia
 
@@ -2809,7 +2854,7 @@ Nothing in this subpart applies in relation to any proceedings to which Part 1A 
 
 (6) This section is subject to the applicable rules of court.
 
-1994 No 31 s 5
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394244"></a>
 
@@ -2817,7 +2862,7 @@ Nothing in this subpart applies in relation to any proceedings to which Part 1A 
 
 A New Zealand subpoena served on a witness in Australia may require the witness to give evidence or produce a document or thing or both at a place in New Zealand or Australia.
 
-1994 No 31 s 6
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394245"></a>
 
@@ -2832,42 +2877,42 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
   - (i) sets out the rights and obligations of the witness in relation to the subpoena; and
   - (ii) includes information about the way in which an application may be made to have the subpoena set aside.
 
-(3) Subsection (1) is subject to any directions as to service imposed under section 154(5).
+(3) Subsection [(1)](#DLM394245) is subject to any directions as to service imposed under section [154(5)](#DLM394243).
 
-1994 No 31 s 7
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394246"></a>
 
 #### 157 Expenses
 
-(1) A witness on whom a New Zealand subpoena has been served in Australia is not required to comply with the subpoena unless, at the appropriate time, allowances and travelling expenses or vouchers in substitution for allowances and travelling expenses sufficient to meet the witness’s reasonable expenses of complying with the subpoena are paid or given to the witness.
+(1) A witness on whom a New Zealand subpoena has been served in Australia is not required to comply with the subpoena unless, at the appropriate time, allowances and travelling expenses or vouchers in substitution for allowances and travelling expenses sufficient to meet the witness's reasonable expenses of complying with the subpoena are paid or given to the witness.
 
-(2) Subsection (3) applies to a witness on whom a New Zealand subpoena has been served in Australia that requires the witness to produce documents or things, but does not require the witness to give oral evidence.
+(2) Subsection [(3)](#DLM394246) applies to a witness on whom a New Zealand subpoena has been served in Australia that requires the witness to produce documents or things, but does not require the witness to give oral evidence.
 
-(3) A witness to whom this subsection applies who elects to comply with the subpoena by producing the documents or things at an Australian court, is not required to comply with the subpoena unless, at the appropriate time, expenses sufficient to meet the witness’s reasonable expenses of producing the documents or things to an Australian court and the expenses of transmitting the documents or things to the New Zealand court that issued the subpoena are paid or given to the witness.
+(3) A witness to whom this subsection applies who elects to comply with the subpoena by producing the documents or things at an Australian court, is not required to comply with the subpoena unless, at the appropriate time, expenses sufficient to meet the witness's reasonable expenses of producing the documents or things to an Australian court and the expenses of transmitting the documents or things to the New Zealand court that issued the subpoena are paid or given to the witness.
 
 (4) In this section, the **appropriate time** means the time of service of the subpoena or at some other reasonable time before the witness is required to comply with it.
 
-1994 No 31 s 8
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394248"></a>
 
 #### 158 Payment of additional amounts to witness
 
-(1) A witness who has complied with a New Zealand subpoena that was served on the witness in Australia is entitled to be paid any reasonable expenses incurred by the witness in complying with the subpoena in addition to any expenses paid or given to the witness under section 157.
+(1) A witness who has complied with a New Zealand subpoena that was served on the witness in Australia is entitled to be paid any reasonable expenses incurred by the witness in complying with the subpoena in addition to any expenses paid or given to the witness under section [157](#DLM394246).
 
 (2) The expenses must be paid by the person who obtained the subpoena or, if the subpoena was issued under a direction of a New Zealand court, by the Crown.
 
-(3) Any money required to be paid by the Crown under subsection (2) must be paid out of the Crown bank account.
+(3) Any money required to be paid by the Crown under subsection [(2)](#DLM394248) must be paid out of the Crown bank account.
 
 (4) The court which issued the subpoena may, on the application of the person by whom the subpoena was obtained or the witness, make an order—
 
 - (a) specifying the amount to which the witness is entitled under this section; and
 - (b) requiring the person who obtained the subpoena or the Crown, as the case may be, to pay the amount to the witness.
 
-(5) An order made under subsection (4) by a court which does not have the power to enforce its orders may be filed in any District Court and when filed, is enforceable as a judgment of the District Court.
+(5) An order made under subsection [(4)](#DLM394248) by a court which does not have the power to enforce its orders may be filed in any District Court and when filed, is enforceable as a judgment of the District Court.
 
-1994 No 31 s 9
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394249"></a>
 
@@ -2875,9 +2920,9 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
 
 (1) A New Zealand subpoena that requires a witness in Australia to produce documents or things, but does not require the witness to give oral evidence, must state that the witness may comply with the subpoena by producing the documents or things at any registry of an Australian court not later than 10 days before the date specified in the subpoena as the date on which the documents or things are required for production in the New Zealand court.
 
-(2) For the purposes of subsection (1), **registry**, in relation to an Australian court, means a registry of an Australian court authorised by a law of the Commonwealth of Australia to receive such documents or things.
+(2) For the purposes of subsection [(1)](#DLM394249), **registry**, in relation to an Australian court, means a registry of an Australian court authorised by a law of the Commonwealth of Australia to receive such documents or things.
 
-1994 No 31 s 10
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394251"></a>
 
@@ -2891,10 +2936,10 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
   - (i) the witness does not have, and cannot by the exercise of reasonable diligence within the time required for compliance obtain, the necessary travel documents; or
   - (ii) the witness is liable to be detained in New Zealand for the purpose of serving a sentence; or
   - (iii) the witness is liable to prosecution for an offence, or is being prosecuted for an offence, in New Zealand; or
-  - (iv) the witness is liable to the imposition of a civil penalty in civil proceedings in New Zealand, not being proceedings for a pecuniary penalty under the Commerce Act 1986; or
+  - (iv) the witness is liable to the imposition of a civil penalty in civil proceedings in New Zealand, not being proceedings for a pecuniary penalty under the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622); or
 - (b) the witness is subject to a restriction on his or her movements, imposed by law or by order of a court, that would prevent the witness complying with the subpoena.
 
-(3) Without limiting subsection (1), the High Court may set the subpoena aside if it is satisfied that—
+(3) Without limiting subsection [(1)](#DLM394251), the High Court may set the subpoena aside if it is satisfied that—
 
 - (a) the evidence of the witness could be obtained satisfactorily without significantly greater expense by other means; or
 - (b) compliance with the subpoena would cause hardship or serious inconvenience to the witness; or
@@ -2902,11 +2947,11 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
   - (i) the documents or things should not be taken out of Australia; and
   - (ii) satisfactory evidence of the contents of the documents or evidence of the things can be given by other means.
 
-(4) An application to set aside a subpoena under subsection (1) must be filed in the office of the High Court in which leave to serve the subpoena was given, together with any affidavit setting out facts on which the applicant relies.
+(4) An application to set aside a subpoena under subsection [(1)](#DLM394251) must be filed in the office of the High Court in which leave to serve the subpoena was given, together with any affidavit setting out facts on which the applicant relies.
 
 (5) The Registrar of the High Court in which the application is filed must ensure that a copy of the application and any affidavit setting out facts on which the applicant relies is served on the solicitor on the record for the person who obtained leave to serve the subpoena, or if there is no solicitor on the record, on that person.
 
-1994 No 31 s 11
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394252"></a>
 
@@ -2917,15 +2962,15 @@ If a witness fails to comply with a New Zealand subpoena served in Australia, th
 - (a) a Judge of the High Court has given leave to serve the subpoena issued by the court giving the certificate; and
 - (b) the witness failed to comply with the subpoena.
 
-1994 No 31 s 12
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394253"></a>
 
 #### 162 Other powers not affected
 
-Nothing in sections 154 to 161 limits or affects any other powers of a New Zealand court.
+Nothing in sections [154 to 161](#DLM394243) limits or affects any other powers of a New Zealand court.
 
-1994 No 31 s 13
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 ### Service of and compliance with Australian subpoenas in New Zealand
 
@@ -2940,7 +2985,7 @@ Nothing in sections 154 to 161 limits or affects any other powers of a New Zeala
 - (a) a copy of the order of the Judge of the Federal Court, or of the order of the Judge of the Family Court of Australia, or the order of the Judge of a Supreme Court of a State or a territory of Australia, as the case may be, by whom leave was granted to serve the subpoena in New Zealand; and
 - (b) a statement setting out the rights and obligations of the witness, including information about the way in which an application may be made to the appropriate Australian court to have the subpoena set aside.
 
-1994 No 31 s 14
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394256"></a>
 
@@ -2948,15 +2993,15 @@ Nothing in sections 154 to 161 limits or affects any other powers of a New Zeala
 
 (1) A witness served with an Australian subpoena must comply with the subpoena.
 
-(2) Despite subsection (1) a witness served with an Australian subpoena is not required to comply with the subpoena if—
+(2) Despite subsection [(1)](#DLM394256) a witness served with an Australian subpoena is not required to comply with the subpoena if—
 
-- (a) the subpoena is not served on the witness in accordance with section 163 and the law and rules that apply to the issue and service of the subpoena in the Australian court that issued it; or
-- (b) allowances and travelling expenses or vouchers in substitution for allowances and travelling expenses sufficient to meet the witness’s reasonable expenses of complying with the subpoena are not given or paid to the witness at the appropriate time; or
+- (a) the subpoena is not served on the witness in accordance with section [163](#DLM394255) and the law and rules that apply to the issue and service of the subpoena in the Australian court that issued it; or
+- (b) allowances and travelling expenses or vouchers in substitution for allowances and travelling expenses sufficient to meet the witness's reasonable expenses of complying with the subpoena are not given or paid to the witness at the appropriate time; or
 - (c) the witness is under the age of 18 years.
 
 (3) In this section the **appropriate time** means the time of service of the subpoena or at some other reasonable time before the witness is required to comply with it.
 
-1994 No 31 s 15
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394258"></a>
 
@@ -2980,9 +3025,9 @@ Nothing in sections 154 to 161 limits or affects any other powers of a New Zeala
 
 is sufficient evidence of the matters stated in it unless the witness establishes to the satisfaction of the High Court that the witness did in fact comply with the subpoena.
 
-(5) Without limiting subsection (3), no finding of fact made by the Federal Court or by the Family Court of Australia or by a Supreme Court of an Australian State or a territory on an application to have the subpoena set aside may be challenged by any person alleged to have failed to comply with the subpoena unless the court was deliberately misled in making those findings of fact.
+(5) Without limiting subsection [(3)](#DLM394258), no finding of fact made by the Federal Court or by the Family Court of Australia or by a Supreme Court of an Australian State or a territory on an application to have the subpoena set aside may be challenged by any person alleged to have failed to comply with the subpoena unless the court was deliberately misled in making those findings of fact.
 
-1994 No 31 s 16
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394259"></a>
 
@@ -2995,7 +3040,7 @@ is sufficient evidence of the matters stated in it unless the witness establishe
 
 (2) In this section **the appropriate sum** in relation to a document or thing required to be produced in compliance with an Australian subpoena means a sum that is sufficient to send the document or thing to the Australian court that issued the subpoena by a means that will ensure it is received by the court before the date on which it is required to be produced.
 
-1994 No 31 s 17
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394261"></a>
 
@@ -3003,7 +3048,7 @@ is sufficient evidence of the matters stated in it unless the witness establishe
 
 Nothing in this Act limits or affects any right or power conferred by or under a law of the Commonwealth or a State or a territory of Australia to serve a subpoena in New Zealand on an Australian citizen.
 
-1994 No 31 s 18
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 ### Video link and telephone conferences in New Zealand proceedings
 
@@ -3013,21 +3058,21 @@ Nothing in this Act limits or affects any right or power conferred by or under a
 
 (1) On the application of a party to a proceeding before a New Zealand court, the court may, if it is satisfied that the necessary facilities and equipment are available, or can reasonably be made available, and that evidence or submissions in the proceeding could more conveniently be given or made from Australia, direct that evidence be given from Australia, or submissions be made from Australia, by video link or telephone conference.
 
-(2) Unless the New Zealand court otherwise orders, the costs incurred in giving evidence or making submissions by video link or telephone conference and transmitting the evidence or submissions, in accordance with a direction given under subsection (1), must be paid by the applicant.
+(2) Unless the New Zealand court otherwise orders, the costs incurred in giving evidence or making submissions by video link or telephone conference and transmitting the evidence or submissions, in accordance with a direction given under subsection [(1)](#DLM394263), must be paid by the applicant.
 
-(3) The New Zealand court may make an order specifying the amount payable by a party under subsection (2), and requiring the party to pay that amount.
+(3) The New Zealand court may make an order specifying the amount payable by a party under subsection [(2)](#DLM394263), and requiring the party to pay that amount.
 
-(4) An order made under subsection (3) by a court which does not have the power to enforce its orders may be filed in any District Court and, when filed, is enforceable as a judgment of the District Court.
+(4) An order made under subsection [(3)](#DLM394263) by a court which does not have the power to enforce its orders may be filed in any District Court and, when filed, is enforceable as a judgment of the District Court.
 
-1994 No 31 s 19
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394264"></a>
 
 #### 169 Powers of New Zealand court in Australia
 
-For the purposes of the taking of evidence or the receiving of submissions by video link or telephone conference from Australia under section 168, the New Zealand court may exercise in Australia all its powers which it is permitted to exercise in Australia under Australian law.
+For the purposes of the taking of evidence or the receiving of submissions by video link or telephone conference from Australia under section [168](#DLM394263), the New Zealand court may exercise in Australia all its powers which it is permitted to exercise in Australia under Australian law.
 
-1994 No 31 s 20
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394265"></a>
 
@@ -3038,7 +3083,7 @@ Evidence must not be given or submissions made by video link from Australia unle
 - (a) enable persons present at the place where the court is sitting in New Zealand to see and hear the person giving evidence or making the submissions in Australia; and
 - (b) enable persons present at the place where the evidence is given or the submissions are made in Australia to see and hear persons at the place where the court is sitting in New Zealand.
 
-1994 No 31 s 21
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394266"></a>
 
@@ -3049,7 +3094,7 @@ Evidence must not be given or submissions made by telephone conference from Aust
 - (a) enable persons present at the place where the court is sitting in New Zealand to hear the person giving evidence or making the submissions in Australia; and
 - (b) enable persons present at the place where the evidence is given or the submissions are made in Australia to hear persons at the place where the court is sitting in New Zealand.
 
-1994 No 31 s 22
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394267"></a>
 
@@ -3060,7 +3105,7 @@ A person who is entitled to practise as a barrister, or a solicitor, or both in 
 - (a) the examination, cross-examination, or re-examination of a witness in Australia whose evidence is being given by video link or telephone conference in the proceeding before the New Zealand court; and
 - (b) the making of submissions by video link or telephone conference from Australia in the proceeding before the New Zealand court.
 
-1994 No 31 s 23
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 ### Video link and telephone conferences in Australian proceedings
 
@@ -3068,7 +3113,9 @@ A person who is entitled to practise as a barrister, or a solicitor, or both in 
 
 #### 173 Australian court may take evidence and receive submissions by video link or telephone conference in New Zealand
 
-An Australian court may take evidence or receive submissions from a person in New Zealand by video link or telephone conference for the purposes of a proceeding before that court. Compare: 1994 No 31 s 24
+An Australian court may take evidence or receive submissions from a person in New Zealand by video link or telephone conference for the purposes of a proceeding before that court.
+
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394270"></a>
 
@@ -3079,31 +3126,31 @@ An Australian court may take evidence or receive submissions from a person in Ne
 - (a) punish for contempt; and
 - (b) enforce or execute its judgments or process.
 
-(2) Subject to subsection (1), the Australian law that applies to the proceeding in Australia also applies to the practice and procedure of the Australian court in taking evidence or receiving submissions from a person in New Zealand.
+(2) Subject to subsection [(1)](#DLM394270), the Australian law that applies to the proceeding in Australia also applies to the practice and procedure of the Australian court in taking evidence or receiving submissions from a person in New Zealand.
 
-1994 No 31 s 25
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394271"></a>
 
 #### 175 Orders of Australian court
 
-(1) Without limiting section 174, the Australian court may, by order,—
+(1) Without limiting section [174](#DLM394270), the Australian court may, by order,—
 
 - (a) direct that the hearing or any part of the hearing be held in private; or
 - (b) require any person to leave the place where the evidence is or is to be given or the submissions are or are to be made; or
 - (c) prohibit or restrict the publication of evidence or the name of any party or of any witness.
 
-(2) An order made under subsection (1) may be enforced by a Judge of the High Court who, for that purpose, has and may exercise the powers, including the power to punish for contempt, that would have been available to enforce the order if it had been made by that Judge.
+(2) An order made under subsection [(1)](#DLM394271) may be enforced by a Judge of the High Court who, for that purpose, has and may exercise the powers, including the power to punish for contempt, that would have been available to enforce the order if it had been made by that Judge.
 
-1994 No 31 s 26
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394272"></a>
 
 #### 176 Place where evidence given part of Australian court
 
-For the purposes of sections 174 and 175, the place in New Zealand where the evidence is given or the submissions are made in a proceeding before an Australian court are deemed to be part of that court.
+For the purposes of sections [174](#DLM394270) and [175](#DLM394271), the place in New Zealand where the evidence is given or the submissions are made in a proceeding before an Australian court are deemed to be part of that court.
 
-1994 No 31 s 27
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394273"></a>
 
@@ -3115,7 +3162,7 @@ For the purposes of sections 174 and 175, the place in New Zealand where the evi
 
 (3) Every witness who gives evidence in a proceeding before an Australian court by video link or telephone conference from New Zealand has all the privileges and immunities of a witness in the High Court.
 
-1994 No 31 s 28
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394274"></a>
 
@@ -3123,9 +3170,9 @@ For the purposes of sections 174 and 175, the place in New Zealand where the evi
 
 (1) An Australian court may, for the purpose of obtaining the evidence of a person in New Zealand by video link or telephone conference, administer an oath or affirmation in accordance with the practice and procedure of that court.
 
-(2) Evidence given by a person on oath or affirmation administered by the Australian court under subsection (1) is, for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury), deemed to have been given as evidence in a judicial proceeding on oath.
+(2) Evidence given by a person on oath or affirmation administered by the Australian court under subsection [(1)](#DLM394274) is, for the purposes of section [108](../1961/43-crimes-act-1961.md#DLM328793) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to perjury), deemed to have been given as evidence in a judicial proceeding on oath.
 
-1994 No 31 s 29
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394275"></a>
 
@@ -3136,7 +3183,7 @@ For the purposes of sections 174 and 175, the place in New Zealand where the evi
 - (a) assaults—
   - (i) a person appearing as a barrister, or solicitor, or both in the proceeding; or
   - (ii) a witness in the proceeding; or
-  - (iii) an officer of a New Zealand court giving assistance under section 180; or
+  - (iii) an officer of a New Zealand court giving assistance under section [180](#DLM394276); or
 - (b) threatens or intimidates or wilfully insults—
   - (i) a Judge of the Australian court taking part in the proceeding; or
   - (ii) a Registrar or officer of the Australian court taking part in, or assisting with, the proceeding; or
@@ -3147,7 +3194,7 @@ For the purposes of sections 174 and 175, the place in New Zealand where the evi
 
 (2) Every person who commits an offence against this section is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both.
 
-1994 No 31 s 30
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394276"></a>
 
@@ -3159,7 +3206,7 @@ An officer of a New Zealand court may, at the request of an Australian court,—
 - (b) take any action that the Australian court directs to facilitate the proceeding; and
 - (c) assist with the administering by the Australian court of an oath or affirmation.
 
-1994 No 31 s 31
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 ### Enforcement of Australian orders
 
@@ -3167,19 +3214,19 @@ An officer of a New Zealand court may, at the request of an Australian court,—
 
 #### 181 Enforcement of certain orders made by Australian court
 
-(1) Subsection (2) applies to an order made by an Australian Court under the Evidence and Procedure (New Zealand) Act 1994 of the Commonwealth of Australia for—
+(1) Subsection [(2)](#DLM394278) applies to an order made by an Australian Court under the Evidence and Procedure (New Zealand) Act 1994 of the Commonwealth of Australia for—
 
 - (a) the payment of expenses incurred by a witness in complying with an Australian subpoena served on the witness in New Zealand; or
 - (b) the payment of expenses incurred by a person in connection with the taking of evidence or the making of submissions from New Zealand by video link or telephone, as the case may be.
 
-(2) For the purposes of the Reciprocal Enforcement of Judgments Act 1934, an order to which this subsection applies is deemed,—
+(2) For the purposes of the [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422), an order to which this subsection applies is deemed,—
 
 - (a) if the order was made by an Australian court that is a superior court, to be a money judgment of a superior court that had jurisdiction to make the order; or
 - (b) if the order was made by an Australian court that is not a superior court, to be a money judgment of a specified inferior court that had jurisdiction to make the order.
 
-(3) Nothing in section 6 (except paragraphs (a), and (d) to (f) of subsection (1)) of the Reciprocal Enforcement of Judgments Act 1934 applies to an order referred to in subsection (1) of this section.
+(3) Nothing in section [6](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486) (except paragraphs [(a)](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486), and [(d) to (f)](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486) of subsection (1)) of the [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422) applies to an order referred to in subsection [(1)](#DLM394278) of this section.
 
-1994 No 31 s 32
+[1994 No 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md) s [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <a id="DLM394279"></a>
 
@@ -3215,10 +3262,10 @@ This subpart does not affect the application or operation of subpart 1.
 
 #### 184 Application to High Court for assistance in obtaining evidence for civil proceedings in another court
 
-The High Court or a Judge may exercise the powers conferred by section 185(1) if an application is made to the High Court or a Judge for an order for evidence to be obtained in New Zealand and the court or Judge is satisfied—
+The High Court or a Judge may exercise the powers conferred by section [185(1)](#DLM394296) if an application is made to the High Court or a Judge for an order for evidence to be obtained in New Zealand and the court or Judge is satisfied—
 
 - (a) that the application is made to implement a request issued by or on behalf of a requesting court; and
-- (b) that any requirements prescribed in rules or regulations made under section 200 as to the form of the application and the manner in which it must be made are satisfied; and
+- (b) that any requirements prescribed in rules or regulations made under section [200](#DLM394529) as to the form of the application and the manner in which it must be made are satisfied; and
 - (c) that the evidence to which the application relates is to be obtained for the purposes of civil proceedings which either have been instituted before the requesting court or whose institution before that court is contemplated.
 
 <a id="DLM394296"></a>
@@ -3230,48 +3277,48 @@ The High Court or a Judge may exercise the powers conferred by section 185(1) if
 - (a) order that any provision for the taking of evidence in New Zealand that the High Court or the Judge considers appropriate for giving effect to the request to which the application relates, be made:
 - (b) include in that order a requirement for any specified person to do any specified thing that the High Court or the Judge considers appropriate for that purpose.
 
-(2) An order under subsection (1) may include, without limitation, provision—
+(2) An order under subsection [(1)](#DLM394296) may include, without limitation, provision—
 
 - (a) for the examination of witnesses, either orally or in writing at any agreed time or at any specified time and place:
 - (b) for the production of documents:
 - (c) for the inspection, photographing, preservation, custody, or detention of any property:
 - (d) for the taking of samples of any property and the carrying out of any experiments on or with any property:
 - (e) for the medical examination of any person:
-- (f) without limiting paragraph (e), for the taking and testing of samples of blood from any person.
+- (f) without limiting paragraph [(e)](#DLM394296), for the taking and testing of samples of blood from any person.
 
-(3) An order under subsection (1) may not require any particular steps to be taken unless they are steps which can be required to be taken by way of obtaining evidence for the purposes of civil proceedings in the High Court (whether or not proceedings of the same description as those to which the application for the order relates).
+(3) An order under subsection [(1)](#DLM394296) may not require any particular steps to be taken unless they are steps which can be required to be taken by way of obtaining evidence for the purposes of civil proceedings in the High Court (whether or not proceedings of the same description as those to which the application for the order relates).
 
-(4) Subsection (3) does not preclude the making of an order requiring a person to give evidence (either orally or in writing) otherwise than on oath if this is asked for by the requesting court.
+(4) Subsection [(3)](#DLM394296) does not preclude the making of an order requiring a person to give evidence (either orally or in writing) otherwise than on oath if this is asked for by the requesting court.
 
-(5) An order under subsection (1) may not require a person—
+(5) An order under subsection [(1)](#DLM394296) may not require a person—
 
-- (a) to state what documents relevant to the proceedings to which the application for the order relates are or have been in the person’s possession, custody, or power:
-- (b) to produce any documents other than particular documents specified in the order as being documents appearing to the court making the order to be, or to be likely to be, in the person’s possession, custody, or power and relevant to the proceedings.
+- (a) to state what documents relevant to the proceedings to which the application for the order relates are or have been in the person's possession, custody, or power:
+- (b) to produce any documents other than particular documents specified in the order as being documents appearing to the court making the order to be, or to be likely to be, in the person's possession, custody, or power and relevant to the proceedings.
 
-(6) A person who, pursuant to an order under subsection (1), is required to attend at any place, is entitled to the same conduct money and payment for expenses and loss of time as on attendance as a witness in civil proceedings before the High Court.
+(6) A person who, pursuant to an order under subsection [(1)](#DLM394296), is required to attend at any place, is entitled to the same conduct money and payment for expenses and loss of time as on attendance as a witness in civil proceedings before the High Court.
 
-(7) An order made under subsection (1) may be enforced in the same manner as if it were an order made by the High Court or Judge in proceedings pending in the High Court or before the Judge.
+(7) An order made under subsection [(1)](#DLM394296) may be enforced in the same manner as if it were an order made by the High Court or Judge in proceedings pending in the High Court or before the Judge.
 
 <a id="DLM394297"></a>
 
 #### 186 Privileges of witnesses
 
-(1) A person may not be compelled by an order under section 185(1) to give any evidence which the person could not be compelled to give—
+(1) A person may not be compelled by an order under section [185(1)](#DLM394296) to give any evidence which the person could not be compelled to give—
 
 - (a) in civil proceedings in New Zealand; or
 - (b) in civil proceedings in the country or territory in which the requesting court exercises jurisdiction.
 
-(2) Subsection (1)(b) does not apply unless the person in question claims to be exempt from giving the evidence and the claim is either—
+(2) Subsection [(1)(b)](#DLM394297) does not apply unless the person in question claims to be exempt from giving the evidence and the claim is either—
 
 - (a) supported by a statement contained in the request (whether unconditionally or subject to conditions that are fulfilled); or
-- (b) conceded by the applicant for the order under section 185(1).
+- (b) conceded by the applicant for the order under section [185(1)](#DLM394296).
 
-(3) If a claim is made by a person for exemption under subsection (2) but the High Court or a Judge is not satisfied that subsection (2) applies, the person may be required to give the evidence to which the claim relates but that evidence must not be transmitted to the requesting court if—
+(3) If a claim is made by a person for exemption under subsection [(2)](#DLM394297) but the High Court or a Judge is not satisfied that subsection [(2)](#DLM394297) applies, the person may be required to give the evidence to which the claim relates but that evidence must not be transmitted to the requesting court if—
 
 - (a) the High Court or a Judge refers the claim to the requesting court for consideration and determination; and
 - (b) that court upholds the claim for exemption.
 
-(4) A person may not be compelled by an order under section 185(1) to give any evidence if the giving of that evidence would be prejudicial to the security of New Zealand and a certificate signed by the Attorney-General to the effect that it would be so prejudicial for that person to do so is conclusive evidence of that fact.
+(4) A person may not be compelled by an order under section [185(1)](#DLM394296) to give any evidence if the giving of that evidence would be prejudicial to the security of New Zealand and a certificate signed by the Attorney-General to the effect that it would be so prejudicial for that person to do so is conclusive evidence of that fact.
 
 (5) In this section **giving evidence** includes—
 
@@ -3296,26 +3343,26 @@ No order may be made under this subpart that is binding on the Crown or on any p
 - (b) any deposition so taken be filed in the High Court; and
 - (c) any party to the proceeding be empowered to give that deposition in evidence in the proceeding, on any terms as the High Court or Judge may direct.
 
-(2) In any civil proceeding in the High Court, if the High Court or a Judge thinks fit, instead of making an order for the examination of a witness or person under subsection (1), the High Court or Judge may order that a Letter of Request be issued directed to any overseas court of competent jurisdiction for the examination of a witness or person named in the order.
+(2) In any civil proceeding in the High Court, if the High Court or a Judge thinks fit, instead of making an order for the examination of a witness or person under subsection [(1)](#DLM394501), the High Court or Judge may order that a Letter of Request be issued directed to any overseas court of competent jurisdiction for the examination of a witness or person named in the order.
 
-(3) If an order is made under subsection (2), a Letter of Request must be issued accordingly, and signed by a Judge or Registrar, and sealed with the seal of the High Court in a form—
+(3) If an order is made under subsection [(2)](#DLM394501), a Letter of Request must be issued accordingly, and signed by a Judge or Registrar, and sealed with the seal of the High Court in a form—
 
-- (a) that the High Court or Judge approves or that is prescribed by rules of court or regulations made under section 200; or
+- (a) that the High Court or Judge approves or that is prescribed by rules of court or regulations made under section [200](#DLM394529); or
 - (b) that is consistent with the requirements of any convention to which the country in which the overseas court is, is a party to (for example, the Hague Convention on Evidence Abroad).
 
 (4) Letters of Request must be transmitted to and from an overseas court through any channels—
 
-- (a) that are prescribed by rules of court or regulations made under section 200; or
+- (a) that are prescribed by rules of court or regulations made under section [200](#DLM394529); or
 - (b) that are consistent with the requirements of any convention to which the country in which the overseas court is, is a party to (for example, the Hague Convention on Evidence Abroad).
 
-(5) On the application of any opposite party, and on being satisfied that the party for whose benefit an order under subsection (1) or (2) was made is not proceeding with due diligence to implement the order and the delay is not the responsibility of any other person, the Judge may—
+(5) On the application of any opposite party, and on being satisfied that the party for whose benefit an order under subsection [(1)](#DLM394501) or [(2)](#DLM394501) was made is not proceeding with due diligence to implement the order and the delay is not the responsibility of any other person, the Judge may—
 
 - (a) rescind the order; or
 - (b) make any other order the Judge considers to be in the interests of justice.
 
-(6) This section does not limit sections 103 to 106.
+(6) This section does not limit sections [103 to 106](#DLM393936).
 
-1980 No 27 s 46
+[1980 No 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md)
 
 ### Offences
 
@@ -3323,12 +3370,12 @@ No order may be made under this subpart that is binding on the Crown or on any p
 
 #### 189 False statements
 
-(1) Every person commits an offence who, being required under subsection 185(1) to give evidence (either orally or in writing) otherwise than on oath, makes a statement—
+(1) Every person commits an offence who, being required under subsection [185(1)](#DLM394296) to give evidence (either orally or in writing) otherwise than on oath, makes a statement—
 
 - (a) which he or she knows to be false in a material particular; or
 - (b) which is false in a material particular and which he or she does not believe to be true.
 
-(2) Every person who commits an offence against subsection (1) is liable on summary conviction to imprisonment for a term not exceeding 3 years.
+(2) Every person who commits an offence against subsection [(1)](#DLM394503) is liable on summary conviction to imprisonment for a term not exceeding 3 years.
 
 <a id="DLM394504"></a>
 
@@ -3346,12 +3393,12 @@ In this subpart—
 
 **overseas court** means a court or tribunal exercising jurisdiction in any country outside New Zealand
 
-**overseas representative**—
+**overseas representative** —
 
-- (a) means any Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d’Affaires, Head of Mission, Consular Officer, or Pro-consul of any country other than New Zealand exercising jurisdiction in New Zealand; and
-- (b) includes any person lawfully acting for any of those officers and also includes any Diplomatic Secretary on the staff of any such Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d’Affaires, or Head of Mission.
+- (a) means any Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, Head of Mission, Consular Officer, or Pro-consul of any country other than New Zealand exercising jurisdiction in New Zealand; and
+- (b) includes any person lawfully acting for any of those officers and also includes any Diplomatic Secretary on the staff of any such Ambassador, High Commissioner, Commissioner, Minister, Counsellor, Chargé d'Affaires, or Head of Mission.
 
-1908 No 56 s 48A
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394514"></a>
 
@@ -3365,36 +3412,36 @@ This subpart does not affect the application or operation of subpart 1.
 
 (1) If any criminal proceedings (not being criminal proceedings of a political character) are pending before any overseas court of competent jurisdiction, and that court wishes to obtain the evidence of any witness in New Zealand for the purposes of those proceedings, the High Court or a Judge of that court may order the examination of the witness on oath, by interrogatories, or otherwise, before any person named in the order.
 
-(2) An order under subsection (1) may be made on the application of the parties to the proceeding before the overseas court or on the application of the Solicitor-General.
+(2) An order under subsection [(1)](#DLM394515) may be made on the application of the parties to the proceeding before the overseas court or on the application of the Solicitor-General.
 
-(3) Despite subsection (2),—
+(3) Despite subsection [(2)](#DLM394515),—
 
-- (a) an application for an order under subsection (1) must be made in accordance with any requirements prescribed in regulations made under section 200:
-- (b) the right of the Solicitor-General to make an application of that kind is subject to any restrictions set out in regulations made under section 200.
+- (a) an application for an order under subsection [(1)](#DLM394515) must be made in accordance with any requirements prescribed in regulations made under section [200](#DLM394529):
+- (b) the right of the Solicitor-General to make an application of that kind is subject to any restrictions set out in regulations made under section [200](#DLM394529).
 
-(4) An order made under subsection (1) may be enforced in the same manner as if it were an order made by the High Court or the Judge in proceedings pending in the High Court or before the Judge.
+(4) An order made under subsection [(1)](#DLM394515) may be enforced in the same manner as if it were an order made by the High Court or the Judge in proceedings pending in the High Court or before the Judge.
 
-1908 No 56 s 48A
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394516"></a>
 
 #### 193 Powers may be exercised by Registrar
 
-(1) A Judge may authorise a Registrar of the High Court to exercise the powers of the High Court or the Judge under section 192, either—
+(1) A Judge may authorise a Registrar of the High Court to exercise the powers of the High Court or the Judge under section [192](#DLM394515), either—
 
 - (a) generally; or
 - (b) in respect of a particular case or class of case.
 
-(2) An authorisation under subsection (1) may be revoked at any time by any Judge.
+(2) An authorisation under subsection [(1)](#DLM394516) may be revoked at any time by any Judge.
 
-(3) If, in the opinion of the Registrar, any matter that he or she has jurisdiction to deal with under an authorisation under subsection (1) is of special difficulty, the Registrar may refer the matter to a Judge who may—
+(3) If, in the opinion of the Registrar, any matter that he or she has jurisdiction to deal with under an authorisation under subsection [(1)](#DLM394516) is of special difficulty, the Registrar may refer the matter to a Judge who may—
 
 - (a) dispose of it; or
 - (b) refer it back to the Registrar with any directions that he or she considers appropriate.
 
 (4) Nothing in this section prevents the exercise by the High Court or any Judge of any powers conferred on a Registrar under this section.
 
-1908 No 56 s 48B
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394517"></a>
 
@@ -3404,46 +3451,46 @@ This subpart does not affect the application or operation of subpart 1.
 
 - (a) Letter of Request; or
 - (b) another document issued by that court; or
-- (c) the certificate of an overseas representative given under subsection (3); or
+- (c) the certificate of an overseas representative given under subsection [(3)](#DLM394517); or
 - (d) any other process that the High Court or a Judge may accept.
 
-(2) Any Letter of Request or other document purporting to be sealed with the seal of any overseas court or signed by a Judge or other judicial officer or by a Registrar or other officer of the court must for the purpose of this section and section 192 be received in evidence without proof of—
+(2) Any Letter of Request or other document purporting to be sealed with the seal of any overseas court or signed by a Judge or other judicial officer or by a Registrar or other officer of the court must for the purpose of this section and section [192](#DLM394515) be received in evidence without proof of—
 
 - (a) the seal of the court; or
 - (b) the signature of the Judge or other person; or
 - (c) the judicial or official character of the Judge or other person.
 
-(3) A certificate purporting to be signed by an overseas representative to the effect that any matter in relation to which an application is made under section 192 is a criminal proceeding pending in a court having jurisdiction in the proceeding in the country of which he or she is a representative and that the court having that jurisdiction wishes to obtain the testimony of the witness to whom the application relates, is sufficient evidence of the matters set out in the certificate.
+(3) A certificate purporting to be signed by an overseas representative to the effect that any matter in relation to which an application is made under section [192](#DLM394515) is a criminal proceeding pending in a court having jurisdiction in the proceeding in the country of which he or she is a representative and that the court having that jurisdiction wishes to obtain the testimony of the witness to whom the application relates, is sufficient evidence of the matters set out in the certificate.
 
-(4) A certificate given under subsection (3) must be received in evidence without proof of—
+(4) A certificate given under subsection [(3)](#DLM394517) must be received in evidence without proof of—
 
 - (a) the signature of the person who signed the certificate; and
 - (b) the official character of that person.
 
-1908 No 56 s 48C
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394518"></a>
 
 #### 195 Protection of witnesses
 
-(1) A person may not be compelled by an order under section 192 to give evidence which the person could not be compelled to give in criminal proceedings in New Zealand.
+(1) A person may not be compelled by an order under section [192](#DLM394515) to give evidence which the person could not be compelled to give in criminal proceedings in New Zealand.
 
-(2) A person may not be compelled by an order under section 192 to give any evidence if the giving of that evidence would infringe the jurisdiction of New Zealand or would otherwise be prejudicial to the security or sovereignty of New Zealand or would be likely to be prejudicial to the trading, commercial, or economic interests of New Zealand; and a certificate signed by the Attorney-General to the effect that it would be or, as the case requires, is likely to be so prejudicial for that person to do so is conclusive evidence of that fact.
+(2) A person may not be compelled by an order under section [192](#DLM394515) to give any evidence if the giving of that evidence would infringe the jurisdiction of New Zealand or would otherwise be prejudicial to the security or sovereignty of New Zealand or would be likely to be prejudicial to the trading, commercial, or economic interests of New Zealand; and a certificate signed by the Attorney-General to the effect that it would be or, as the case requires, is likely to be so prejudicial for that person to do so is conclusive evidence of that fact.
 
 (3) In this section **giving evidence** includes—
 
 - (a) answering any question:
 - (b) producing any document.
 
-1908 No 56 s 48D
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394520"></a>
 
-#### 196 Witnesses’ expenses
+#### 196 Witnesses' expenses
 
-Every witness required to attend for examination by an order made under section 192 is entitled to a sum for his or her allowances and travelling expenses and loss of time in accordance with the scale prescribed for the time being by regulations made under the Summary Proceedings Act 1957.
+Every witness required to attend for examination by an order made under section [192](#DLM394515) is entitled to a sum for his or her allowances and travelling expenses and loss of time in accordance with the scale prescribed for the time being by regulations made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-1908 No 56 s 48E
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394521"></a>
 
@@ -3451,16 +3498,16 @@ Every witness required to attend for examination by an order made under section 
 
 (1) It is lawful for any solicitor of the High Court to take the affidavit or declaration of any person in relation to any criminal proceedings that are certified in accordance with this section to be pending in any overseas court.
 
-(2) An affidavit or declaration referred to in subsection (1) must be intituled “In the matter of section 197 of the Evidence Act 2006”, and a declaration referred to in subsection (1) may be expressed to be made under the provisions of this section.
+(2) An affidavit or declaration referred to in subsection [(1)](#DLM394521) must be intituled “In the matter of section 197 of the Evidence Act 2006”, and a declaration referred to in subsection [(1)](#DLM394521) may be expressed to be made under the provisions of this section.
 
-(3) No affidavit or declaration referred to in subsection (1) may be taken unless the solicitor taking it has received a written certificate—
+(3) No affidavit or declaration referred to in subsection [(1)](#DLM394521) may be taken unless the solicitor taking it has received a written certificate—
 
 - (a) from the overseas court that the affidavit or declaration is required for the purpose of criminal proceedings pending in the court; or
 - (b) from an overseas representative of the country in which the overseas court exercises jurisdiction that he or she believes the affidavit or declaration to be required for the purpose of criminal proceedings pending in the overseas court.
 
-(4) A certificate for the purposes of subsection (3)(a) may be given by any Judge or judicial officer of the overseas court, or by any Registrar or other officer of that court.
+(4) A certificate for the purposes of subsection [(3)(a)](#DLM394521) may be given by any Judge or judicial officer of the overseas court, or by any Registrar or other officer of that court.
 
-(5) If a certificate is given under subsection (3)(b), the jurat or attestation of the affidavit or declaration must state the name and official designation of the overseas representative on whose certificate the affidavit or declaration has been taken.
+(5) If a certificate is given under subsection [(3)(b)](#DLM394521), the jurat or attestation of the affidavit or declaration must state the name and official designation of the overseas representative on whose certificate the affidavit or declaration has been taken.
 
 (6) In this section—
 
@@ -3468,17 +3515,17 @@ Every witness required to attend for examination by an order made under section 
 
 **declaration** means any written statement declared by the maker of the statement to be true in the presence of a solicitor of the High Court.
 
-1908 No 56 s 48F(1)–(6)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [48F(1)-(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394526"></a>
 
 #### 198 False affidavit or declaration
 
-(1) Every affidavit or declaration taken under section 197 is deemed to have been made in a judicial proceeding within the meaning of the Crimes Act 1961, and any person who falsely makes an affidavit or declaration of that kind is guilty of perjury or of making a false declaration accordingly.
+(1) Every affidavit or declaration taken under section [197](#DLM394521) is deemed to have been made in a judicial proceeding within the meaning of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), and any person who falsely makes an affidavit or declaration of that kind is guilty of perjury or of making a false declaration accordingly.
 
-(2) In any prosecution in respect of an affidavit or declaration taken under section 197 it must be conclusively presumed that criminal proceedings were actually pending in the overseas court and that a certificate was given in accordance with section 194(3).
+(2) In any prosecution in respect of an affidavit or declaration taken under section [197](#DLM394521) it must be conclusively presumed that criminal proceedings were actually pending in the overseas court and that a certificate was given in accordance with section [194(3)](#DLM394517).
 
-1908 No 56 s 47F(7), (8)
+[1908 No 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) s [47F(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md), [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 <a id="DLM394527"></a>
 
@@ -3488,7 +3535,7 @@ Every witness required to attend for examination by an order made under section 
 
 #### 199 Rules
 
-(1) In the case of the High Court and the Court of Appeal, rules may be made for the purposes of subpart 1 of this Part under section 51C of the Judicature Act 1908 that make provision for or relate to—
+(1) In the case of the High Court and the Court of Appeal, rules may be made for the purposes of subpart [1](#DLM394209) of this Part under section [51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) [of the Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) that make provision for or relate to—
 
 - (a) the issuing of New Zealand subpoenas and the service of those subpoenas:
 - (b) the hearing or disposal of applications for orders under any specified provisions in this Part:
@@ -3497,15 +3544,15 @@ Every witness required to attend for examination by an order made under section 
 - (e) the giving of evidence and the making of submissions by video link or telephone conference in connection with proceedings before a New Zealand court or an Australian court:
 - (f) the receiving of facsimiles of documents or things:
 - (g) the form of New Zealand subpoenas and other documents:
-- (h) such other matters as are contemplated by or necessary for giving full effect to subpart 1 of this Part.
+- (h) such other matters as are contemplated by or necessary for giving full effect to subpart [1](#DLM394209) of this Part.
 
-(2) In the case of any other New Zealand court, rules or, as the case may be, regulations may be made under the authority of any enactment that provides for the making of rules or regulations governing the practice and procedure of the court that make provision for or relate to any of the matters referred to in paragraphs (a), (c), and (e) to (h) of subsection (1).
+(2) In the case of any other New Zealand court, rules or, as the case may be, regulations may be made under the authority of any enactment that provides for the making of rules or regulations governing the practice and procedure of the court that make provision for or relate to any of the matters referred to in paragraphs [(a)](#DLM394528), [(c)](#DLM394528), and [(e) to (h)](#DLM394528) of subsection (1).
 
 <a id="DLM394529"></a>
 
 #### 200 Rules and regulations
 
-(1) Without limiting section 199 or the power to make rules of procedure conferred by the Judicature Act 1908, the District Courts Act 1947, and the Family Courts Act 1980,—
+(1) Without limiting section [199](#DLM394528) or the power to make rules of procedure conferred by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253),—
 
 - (a) rules may be made under those Acts prescribing anything that is required to be prescribed or necessary for carrying this Part into effect:
 - (b) the Governor-General may, by Order in Council, make regulations prescribing anything that is required to be prescribed or necessary for carrying this Part into effect.
@@ -3516,7 +3563,7 @@ Every witness required to attend for examination by an order made under section 
 - (b) prescribing the matters in respect of which fees are payable under this Part and the amounts of those fees:
 - (c) regulating the payment of expenses in respect of expenses incurred in complying with New Zealand subpoenas.
 
-1980 No 27 s 47
+[1980 No 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) s [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md)
 
 <a id="DLM394530"></a>
 
@@ -3530,7 +3577,7 @@ Every witness required to attend for examination by an order made under section 
 
 The Governor-General may, by Order in Council, make regulations—
 
-- (a) prescribing the procedure to be followed, the type of equipment to be used, and the arrangements to be made where a person’s evidence is to be video recorded:
+- (a) prescribing the procedure to be followed, the type of equipment to be used, and the arrangements to be made where a person's evidence is to be video recorded:
 - (b) providing for the approval of interviewers, or classes of interviewers, for child complainants, and providing for such approvals to be proved by production of certificates in the prescribed form:
 - (c) regulating the way in which evidence of a witness may be given in an alternative way:
 - (d) prescribing the form of certificate by which an interviewer is to formally identify a video record:
@@ -3540,10 +3587,10 @@ The Governor-General may, by Order in Council, make regulations—
 - (h) providing for the safe custody of video records intended to be offered as evidence:
 - (i) providing for the preparation of transcripts of video records and for their uses and safe custody:
 - (j) regulating the provision of communication assistance to defendants and witnesses:
-- (k) providing for requirements, in addition to those set out in section 45(3), for formal procedures that are held to obtain visual identification evidence:
-- (l) providing for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by counsel appointed under section 115:
+- (k) providing for requirements, in addition to those set out in section [45(3)](#DLM393637), for formal procedures that are held to obtain visual identification evidence:
+- (l) providing for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by counsel appointed under section [115](#DLM393952):
 - (m) regulating the form of warnings or information that can be given by a Judge in relation to evidence given by children under the age of 6 years in a proceeding tried by a jury:
-- (n) regulating the translation of documents into English or Māori:
+- (n) regulating the translation of documents into English or Maori:
 - (o) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 ### Periodic review of operation of Act
@@ -3562,8 +3609,8 @@ The Governor-General may, by Order in Council, make regulations—
 
 (3) The Minister—
 
-- (a) may not set a date later than 1 December 2011 for the commencement of the initial periodic review of this Act under subsection (1) unless the Minister is satisfied that, because of the limited number of cases concerning the provisions of this Act decided by the superior courts of New Zealand or for any other reason, it is appropriate to defer the date of the initial periodic review; and
-- (b) must not set a date later than 1 December 2014 under subsection (1).
+- (a) may not set a date later than 1 December 2011 for the commencement of the initial periodic review of this Act under subsection [(1)](#DLM394534) unless the Minister is satisfied that, because of the limited number of cases concerning the provisions of this Act decided by the superior courts of New Zealand or for any other reason, it is appropriate to defer the date of the initial periodic review; and
+- (b) must not set a date later than 1 December 2014 under subsection [(1)](#DLM394534).
 
 ### Transitional provisions
 
@@ -3571,85 +3618,87 @@ The Governor-General may, by Order in Council, make regulations—
 
 #### 203 Notice of hearsay before commencement
 
-The requirements of section 22(2) may be complied with before the commencement of that provision, for the purpose of ensuring that compliance with those requirements occurs in sufficient time before a hearing that may or will take place after the commencement of that provision.
+The requirements of section [22(2)](#DLM393596) may be complied with before the commencement of that provision, for the purpose of ensuring that compliance with those requirements occurs in sufficient time before a hearing that may or will take place after the commencement of that provision.
 
 <a id="DLM394537"></a>
 
-#### 204 Notice before commencement relating to co-defendants’ veracity
+#### 204 Notice before commencement relating to co-defendants' veracity
 
-A notice under section 39(2) may be given, before the commencement of that provision, for the purpose of ensuring that it is given in sufficient time before a hearing that may or will take place after the commencement of that provision.
+A notice under section [39(2)](#DLM393627) may be given, before the commencement of that provision, for the purpose of ensuring that it is given in sufficient time before a hearing that may or will take place after the commencement of that provision.
 
 <a id="DLM394538"></a>
 
 #### 205 Notice before commencement concerning propensity evidence about co-defendants
 
-A notice under section 42(2) may be given, before the commencement of that provision, for the purpose of ensuring that it is given in sufficient time before a hearing that may or will take place after the commencement of that provision.
+A notice under section [42(2)](#DLM393632) may be given, before the commencement of that provision, for the purpose of ensuring that it is given in sufficient time before a hearing that may or will take place after the commencement of that provision.
 
 <a id="DLM394539"></a>
 
 #### 206 Identification already carried out
 
-Subpart 6 of Part 2 (identification evidence) does not apply in relation to an identification made before the commencement of that subpart.
+Subpart [6](#DLM393636) of Part 2 (identification evidence) does not apply in relation to an identification made before the commencement of that subpart.
 
 <a id="DLM394540"></a>
 
-#### 207 Transitional provisions relating to Law Practitioners Act 1982
+#### 207 Transitional provisions relating to [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
-(1) Until the commencement of section 6 of the Lawyers and Conveyancers Act 2006, section 51(1) must be read as if for the definition of lawyer there were substituted the following definition:
+(1) Until the commencement of section [6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938), section [51(1)](#DLM393648) must be read as if for the definition of lawyer there were substituted the following definition:
 
-> “**lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982”.
+> **lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
 
-(2) Until the commencement of section 112 of the Lawyers and Conveyancers Act 2006, section 55(1)(a) must be read as if the reference to section 112 of the Lawyers and Conveyancers Act 2006 were a reference to section 89 of the Law Practitioners Act 1982.
+.
 
-(3) Until the commencement of section 96 of the Lawyers and Conveyancers Act 2006, section 55(1) must be read as if for paragraph (b) there were substituted the following paragraph:
+(2) Until the commencement of section [112](1-lawyers-and-conveyancers-act-2006.md#DLM366142) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938), section [55(1)(a)](#DLM393662) must be read as if the reference to section [112](1-lawyers-and-conveyancers-act-2006.md#DLM366142) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938) were a reference to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md).
 
-> - (“(b) by any solicitors’ nominee company operated by a solicitor with the consent of the relevant District Law Society as a nominee in respect of securities and documents of title held for clients.”
+(3) Until the commencement of section [96](1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938), section [55(1)](#DLM393662) must be read as if for paragraph [(b)](#DLM393662) there were substituted the following paragraph:
+
+> - (b) by any solicitors' nominee company operated by a solicitor with the consent of the relevant District Law Society as a nominee in respect of securities and documents of title held for clients.
 
 <a id="DLM394543"></a>
 
 #### 208 Transitional provision relating to communication assistance
 
-(1) A defendant may apply under section 80(2), before the commencement of that provision, for communication assistance after the commencement of that provision in criminal proceedings.
+(1) A defendant may apply under section [80(2)](#DLM393909), before the commencement of that provision, for communication assistance after the commencement of that provision in criminal proceedings.
 
-(2) A witness or a party to civil proceedings may apply under section 80(4), before the commencement of that provision, for communication assistance after the commencement of that provision in civil proceedings.
+(2) A witness or a party to civil proceedings may apply under section [80(4)](#DLM393909), before the commencement of that provision, for communication assistance after the commencement of that provision in civil proceedings.
 
 <a id="DLM394544"></a>
 
 #### 209 Transitional provision relating to cross-examination by unrepresented parties
 
-A witness, or a party calling a witness, may apply under section 95(2), before the commencement of that provision, for an order under that provision, restricting any cross-examination that is to take place after the commencement of that provision.
+A witness, or a party calling a witness, may apply under section [95(2)](#DLM393926), before the commencement of that provision, for an order under that provision, restricting any cross-examination that is to take place after the commencement of that provision.
 
 <a id="DLM394545"></a>
 
 #### 210 Transitional provision concerning alternative ways of giving evidence
 
-A party may make an application for directions under section 103(1), before the commencement of that provision, for the purpose of ensuring that the application for directions permitted under that provision in respect of the giving of evidence in chief by a witness and his or her cross-examination after the commencement of that provision in any proceedings, is made as early as practicable before the proceeding is to be heard.
+A party may make an application for directions under section [103(1)](#DLM393936), before the commencement of that provision, for the purpose of ensuring that the application for directions permitted under that provision in respect of the giving of evidence in chief by a witness and his or her cross-examination after the commencement of that provision in any proceedings, is made as early as practicable before the proceeding is to be heard.
 
 <a id="DLM394546"></a>
 
 #### 211 Transitional provision concerning giving of evidence by child complainants
 
-The prosecution may make an application for directions under section 107(1) before the commencement of that provision, for the purpose of ensuring that the application required under that section in respect of the giving of evidence in chief by the complainant and his or her cross-examination after the commencement of that provision, is made as early as practicable before the case is to be tried.
+The prosecution may make an application for directions under section [107(1)](#DLM393941) before the commencement of that provision, for the purpose of ensuring that the application required under that section in respect of the giving of evidence in chief by the complainant and his or her cross-examination after the commencement of that provision, is made as early as practicable before the case is to be tried.
 
 <a id="DLM394547"></a>
 
 #### 212 Transitional provision relating to offering documents in evidence without calling witness
 
-(1) A party may give notice under section 130(4), before the commencement of that provision, for the purpose of ensuring that the notice is given in sufficient time before a hearing that will or may take place after the commencement of that provision.
+(1) A party may give notice under section [130(4)](#DLM393972), before the commencement of that provision, for the purpose of ensuring that the notice is given in sufficient time before a hearing that will or may take place after the commencement of that provision.
 
-(2) A party may give notice of objection under section 130(5), before the commencement of that provision, for the purpose of ensuring that the notice is given in sufficient time before a hearing that will or may take place after the commencement of that provision.
+(2) A party may give notice of objection under section [130(5)](#DLM393972), before the commencement of that provision, for the purpose of ensuring that the notice is given in sufficient time before a hearing that will or may take place after the commencement of that provision.
 
 <a id="DLM394548"></a>
 
 #### 213 Transitional provision relating to translation and transcripts
 
-A party may give notice under section 135(1) or 135(3) of the translation of the document or the offer of a transcript, before the commencement of those provisions, for the purpose of ensuring that the notice is given in sufficient time before a hearing that will or may take place after the commencement of those provisions.
+A party may give notice under section [135(1)](#DLM393977) or [135(3)](#DLM393977) of the translation of the document or the offer of a transcript, before the commencement of those provisions, for the purpose of ensuring that the notice is given in sufficient time before a hearing that will or may take place after the commencement of those provisions.
 
 <a id="DLM394549"></a>
 
 #### 214 General
 
-If, under any of sections 203 to 213, any person is empowered to apply to a Judge under any provision before its commencement for any order or directions, the Judge also has power, before the commencement of the provision, to exercise any of the powers conferred by that provision on a Judge.
+If, under any of sections [203 to 213](#DLM394536), any person is empowered to apply to a Judge under any provision before its commencement for any order or directions, the Judge also has power, before the commencement of the provision, to exercise any of the powers conferred by that provision on a Judge.
 
 ### Repeal and amendments
 
@@ -3657,407 +3706,411 @@ If, under any of sections 203 to 213, any person is empowered to apply to a Judg
 
 #### 215 Repeal
 
-The enactments specified in Schedule 1 are repealed.
+The enactments specified in Schedule [1](#DLM394553) are repealed.
 
 <a id="DLM394552"></a>
 
 #### 216 Consequential amendments
 
-The enactments specified in Schedule 2 are amended in the manner set out in that schedule.
+The enactments specified in Schedule [2](#DLM394558) are amended in the manner set out in that schedule.
 
 <a id="DLM394553"></a>
 
 ## Schedule 1 Enactments repealed
 
-s 215
+s [215](#DLM394551)
 
-<a id="LMS1250693"></a>
+<a id="DLM394554"></a>
 
-#### Evidence Act 1908 (1908 No 56)
+###### [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) (1908 No 56)
 
-<a id="LMS1250694"></a>
+<a id="DLM394555"></a>
 
-#### Crimes Act 1961 (1961 No 43)
+###### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
 
-Sections 344D, 366(1), and 369.
+Sections [344D](../1961/43-crimes-act-1961.md#DLM331455), [366(1)](../1961/43-crimes-act-1961.md#DLM331739), and [369](../1961/43-crimes-act-1961.md#DLM331752).
 
-<a id="LMS1250695"></a>
+<a id="DLM394556"></a>
 
-#### Juries Act 1981 (1981 No 23)
+###### [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) (1981 No 23)
 
-Section 28.
+Section [28](../1981/23-juries-act-1981.md#DLM44833).
 
-<a id="LMS1250696"></a>
+<a id="DLM394557"></a>
 
-#### Summary Proceedings Act 1957 (1957 No 87)
+###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
 
-Sections 3(1)(k), 60, and 178A.
+Sections [3(1)(k)](../1957/87-summary-proceedings-act-1957.md#DLM311134), [60](../1957/87-summary-proceedings-act-1957.md#DLM311772), and [178A](../1957/87-summary-proceedings-act-1957.md#DLM313599).
 
 <a id="DLM394558"></a>
 
 ## Schedule 2 Amendments to other enactments
 
-s 216
+s [216](#DLM394552)
 
-<a id="DLM1457000"></a>
+<a id="DLM394559"></a>
 
-### Part 1 Amendments to other Acts
+### 1 Amendments to other Acts
 
-<a id="LMS1250710"></a>
+<a id="DLM394560"></a>
 
-#### Acts and Regulations Publication Act 1989 (1989 No 142)
+###### [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) (1989 No 142)
 
-Insert, after section 16:
+Insert, after section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md):
 
-> ### “Judicial notice and evidence of New Zealand legislation
+> ###### Judicial notice and evidence of New Zealand legislation
 >
-> #### “16A Judicial notice of Acts of Parliament
+> #### 16A Judicial notice of Acts of Parliament
 >
 > Judicial notice must be taken by all courts and persons acting judicially of all Acts of Parliament.
 >
-> #### “16B Judicial notice of regulations
+> #### 16B Judicial notice of regulations
 >
-> (“(1) Judicial notice must be taken by all courts and persons acting judicially of all regulations.
+> (1) Judicial notice must be taken by all courts and persons acting judicially of all regulations.
 >
-> (“(2) In subsection (1) and sections 16C and 16D, **regulations—**
+> (2) In subsection (1) and sections 16C and 16D, **regulations**—
 >
-> - (“(a) has the same meaning as in section 2; and
-> - (“(b) includes any instrument that, under section 14, has been printed and published as if it were a regulation.
+> - (a) has the same meaning as in section 2; and
+> - (b) includes any instrument that, under section 14, has been printed and published as if it were a regulation.
 >
-> #### “16C Copy of Act of Parliament, Imperial legislation, and regulations printed as prescribed to be evidence
+> #### 16C Copy of Act of Parliament, Imperial legislation, and regulations printed as prescribed to be evidence
 >
-> (“(1) Every copy of any Act of Parliament or of any Imperial enactment or any Imperial subordinate legislation (as defined in section 2 of the Imperial Laws Application Act 1988) being a copy purporting to be printed or published (whether before or after the commencement of this section) under the authority of the New Zealand Government is, unless the contrary is shown, deemed—
+> (1) Every copy of any Act of Parliament or of any Imperial enactment or any Imperial subordinate legislation (as defined in section 2 of the Imperial Laws Application Act 1988) being a copy purporting to be printed or published (whether before or after the commencement of this section) under the authority of the New Zealand Government is, unless the contrary is shown, deemed—
 >
-> - (“(a) to be a correct copy of that Act of Parliament, enactment, or legislation; and
-> - (“(b) to have been so printed or published.
+> - (a) to be a correct copy of that Act of Parliament, enactment, or legislation; and
+> - (b) to have been so printed or published.
 >
-> (“(2) Every copy of any Imperial enactment or Imperial subordinate legislation (as so defined), being a copy purporting to be printed (whether before or after the commencement of this section) by the Queen’s or King’s Printer or under the superintendence or authority of Her Majesty’s Stationery Office in the United Kingdom, is, unless the contrary is shown, deemed—
+> (2) Every copy of any Imperial enactment or Imperial subordinate legislation (as so defined), being a copy purporting to be printed (whether before or after the commencement of this section) by the Queen's or King's Printer or under the superintendence or authority of Her Majesty's Stationery Office in the United Kingdom, is, unless the contrary is shown, deemed—
 >
-> - (“(a) to be a correct copy of that enactment or legislation; and
-> - (“(b) to have been so printed.
+> - (a) to be a correct copy of that enactment or legislation; and
+> - (b) to have been so printed.
 >
-> (“(3) Every copy of any regulations (as defined in section 16B(2)) purporting to be printed, whether before or after the commencement of this section, under the authority of the New Zealand Government is, unless the contrary is shown, deemed—
+> (3) Every copy of any regulations (as defined in section 16B(2)) purporting to be printed, whether before or after the commencement of this section, under the authority of the New Zealand Government is, unless the contrary is shown, deemed—
 >
-> - (“(a) to be a correct copy of those regulations; and
-> - (“(b) to have been so printed or published; and
-> - (“(c) to be evidence that the regulations were notified in the *Gazette* on the date printed on that copy as the date of their notification in the *Gazette*.
+> - (a) to be a correct copy of those regulations; and
+> - (b) to have been so printed or published; and
+> - (c) to be evidence that the regulations were notified in the *Gazette* on the date printed on that copy as the date of their notification in the *Gazette*.
 >
-> #### “16D Copy of reprint of Act, Imperial legislation, or regulations to be evidence
+> #### 16D Copy of reprint of Act, Imperial legislation, or regulations to be evidence
 >
-> (“(1) This section applies to any copy of a reprint of any legislation, where that copy purports to be printed or published (whether before or after the commencement of this section) under the authority of the New Zealand Government.
+> (1) This section applies to any copy of a reprint of any legislation, where that copy purports to be printed or published (whether before or after the commencement of this section) under the authority of the New Zealand Government.
 >
-> (“(2) Unless the contrary is shown, every copy of a reprint to which this section applies is to be taken—
+> (2) Unless the contrary is shown, every copy of a reprint to which this section applies is to be taken—
 >
-> - (“(a) to be a copy of a reprint that correctly states, as at the date at which it is stated to be reprinted, the law enacted or made by the legislation reprinted and by the amendments (if any) to that legislation; and
-> - (“(b) to have been printed or published under the authority of the New Zealand Government.
+> - (a) to be a copy of a reprint that correctly states, as at the date at which it is stated to be reprinted, the law enacted or made by the legislation reprinted and by the amendments (if any) to that legislation; and
+> - (b) to have been printed or published under the authority of the New Zealand Government.
 >
-> (“(3) To avoid any doubt, the presumption contained in subsection (2) applies to a copy of a reprint in which changes authorised by section 17C have been made.
+> (3) To avoid any doubt, the presumption contained in subsection (2) applies to a copy of a reprint in which changes authorised by section 17C have been made.
 >
-> (“(4) The presumption contained in subsection (2) may be rebutted by the production of the official volume in which the relevant legislation or any amendment to that legislation, as the case requires, is contained.
+> (4) The presumption contained in subsection (2) may be rebutted by the production of the official volume in which the relevant legislation or any amendment to that legislation, as the case requires, is contained.
 >
-> (“(5) Subsection (4) does not limit any other means of rebutting the presumption contained in subsection (2).
+> (5) Subsection (4) does not limit any other means of rebutting the presumption contained in subsection (2).
 >
-> (“(6) In this section, unless the context otherwise requires,—
+> (6) In this section, unless the context otherwise requires,—
 >
-> “**Imperial enactment** and **Imperial subordinate legislation** have the meanings given to them by section 2 of the Imperial Laws Application Act 1988
+> **Imperial enactment** and **Imperial subordinate legislation** have the meanings given to them by section 2 of the Imperial Laws Application Act 1988
 >
-> “**legislation** means any Act, Imperial enactment, Imperial subordinate legislation, or regulations
+> **legislation** means any Act, Imperial enactment, Imperial subordinate legislation, or regulations
 >
-> “**official volume** means any volume containing copies of legislation that are deemed, by section 16C, to be correct copies of that legislation.
+> **official volume** means any volume containing copies of legislation that are deemed, by section 16C, to be correct copies of that legislation.
 >
-> #### “16E Copies of parliamentary Journals to be evidence
+> #### 16E Copies of parliamentary Journals to be evidence
 >
-> All copies of the Journals of the Legislative Council or the House of Representatives, purporting to be printed by the Government Printer or published by order of the House of Representatives, must be admitted as evidence of those matters by all courts and persons acting judicially without proof being given that those copies were so printed or published.”
+> All copies of the Journals of the Legislative Council or the House of Representatives, purporting to be printed by the Government Printer or published by order of the House of Representatives, must be admitted as evidence of those matters by all courts and persons acting judicially without proof being given that those copies were so printed or published.
 
-Omit from the definition of **reprint** in section 17A “section 29A of the Evidence Act 1908” and substitute “section 16D”.
+Omit from the definition of **reprint** in section [17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) “section 29A of the Evidence Act 1908” and substitute “section 16D”.
 
-<a id="LMS1250711"></a>
+<a id="DLM394575"></a>
 
-#### Armed Forces Discipline Act 1971 (1971 No 53)
+###### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
 
-Section 147(1): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [147(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403639): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250719"></a>
+<a id="DLM394576"></a>
 
-#### Commonwealth Countries Act 1977 (1977 No 31)
+###### [Commonwealth Countries Act 1977](../1977/31-commonwealth-countries-act-1977.md#DLM442760) (1977 No 31)
 
-Repeal section 2(5) and substitute:
+Repeal section [2(5)](../1977/31-commonwealth-countries-act-1977.md#DLM442766) and substitute:
 
-> (“(5) For the purposes of this section,—
+> (5) For the purposes of this section,—
 >
-> “**court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+> **court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
 >
-> “**District Court** includes—
+> **District Court** includes—
 >
-> - (“(a) a Family Court; and
-> - (“(b) a Youth Court
+> - (a) a Family Court; and
+> - (b) a Youth Court
 >
-> “**person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
+> **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
 >
-> “**proceeding** means—
+> **proceeding** means—
 >
-> - (“(a) a proceeding conducted by a court; and
-> - (“(b) any interlocutory or other application to a court connected with a proceeding.”
+> - (a) a proceeding conducted by a court; and
+> - (b) any interlocutory or other application to a court connected with a proceeding.
 
-<a id="LMS1250720"></a>
+<a id="DLM394585"></a>
 
-#### Companies (Bondholders Incorporation) Act 1934-35 (1934-35 No 39)
+###### [Companies (Bondholders Incorporation) Act 1934-35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) (1934-35 No 39)
 
-Section 13(2): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250721"></a>
+<a id="DLM394586"></a>
 
-#### Copyright Act 1994 (1994 No 143)
+###### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
 
-Section 215(4): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [215(4)](../1994/143-copyright-act-1994.md#DLM346885): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250722"></a>
+<a id="DLM394587"></a>
 
-#### Crimes Act 1961 (1961 No 43)
+###### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
 
-Section 216C(2)(iii): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [216C(2)(iii)](../1961/43-crimes-act-1961.md#DLM329834): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-Section 369A(1): omit “section 13A(6)(d) of the Evidence Act 1908” and substitute “section 109(1)(d) of the Evidence Act 2006”.
+Section [369A(1)](../1961/43-crimes-act-1961.md#DLM331754): omit “section 13A(6)(d) of the Evidence Act 1908” and substitute “section 109(1)(d) of the Evidence Act 2006”.
 
-Section 379A(1)(e): omit “section 13A(6)(d) of the Evidence Act 1908” and substitute “section 109(1)(d) of the Evidence Act 2006”.
+Section [379A(1)(e)](../1961/43-crimes-act-1961.md#DLM331903): omit “section 13A(6)(d) of the Evidence Act 1908” and substitute “section 109(1)(d) of the Evidence Act 2006”.
 
-Section 379A(1)(f): omit “section 13C of the Evidence Act 1908” and substitute “sections 112 and 113 of the Evidence Act 2006”.
+Section [379A(1)(f)](../1961/43-crimes-act-1961.md#DLM331903): omit “section 13C of the Evidence Act 1908” and substitute “sections 112 and 113 of the Evidence Act 2006”.
 
-Section 379A(1)(g): omit “section 23A of the Evidence Act 1908” and substitute “section 44 of the Evidence Act 2006”.
+Section [379A(1)(g)](../1961/43-crimes-act-1961.md#DLM331903): omit “section 23A of the Evidence Act 1908” and substitute “section 44 of the Evidence Act 2006”.
 
-<a id="LMS1250723"></a>
+<a id="DLM394588"></a>
 
-#### Customs and Excise Act 1996 (1996 No 27)
+###### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
 
-Section 161(2): omit “, despite section 47B or 47C of the Evidence Act 1908,” and substitute “, despite section 75 of the Evidence Act 2006,”.
+Section [161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit “, despite section 47B or 47C of the Evidence Act 1908,” and substitute “, despite section 75 of the Evidence Act 2006,”.
 
-<a id="LMS1250724"></a>
+<a id="DLM394589"></a>
 
-#### Hawke’s Bay Earthquake Act 1931 (1931 No 6)
+###### [Hawke's Bay Earthquake Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) (1931 No 6)
 
-Section 23(2): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/6-hawkes-bay-earthquake-act-1931.md): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250725"></a>
+<a id="DLM394590"></a>
 
-#### Human Rights Act 1993 (1993 No 82)
+###### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
 
-Omit from section 106(4) “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Omit from section [106(4)](../1993/82-human-rights-act-1993.md#DLM305410) “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250726"></a>
+<a id="DLM394591"></a>
 
-#### Immigration Act 1987 (1987 No 74)
+###### [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) (1987 No 74)
 
-Omit from clause 11(2) of the Second Schedule and clause 9(2) of Schedule 3C “Evidence Act 1908” and substitute in each case “Evidence Act 2006”.
+Omit from clause [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Schedule 2 and clause [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of Schedule 3C “Evidence Act 1908” and substitute in each case “Evidence Act 2006”.
 
-<a id="LMS1250727"></a>
+<a id="DLM394592"></a>
 
-#### Judicature Act 1908 (1908 No 89)
+###### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
 
-Repeal section 51A(2) and substitute:
+Repeal section [51A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and substitute:
 
-> (“(2) Sections 16B, 16C(3), and 16D of the Acts and Regulations Publication Act 1989 apply accordingly.”
+> (2) Sections 16B, 16C(3), and 16D of the Acts and Regulations Publication Act 1989 apply accordingly.
 
-<a id="LMS1250728"></a>
+<a id="DLM394593"></a>
 
-#### Land Transport Act 1998 (1998 No 110)
+###### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
 
-Section 209(2): omit “(as defined in section 2 of the Evidence Act 1908)”.
+Section [209(2)](../1998/110-land-transport-act-1998.md#DLM435639): omit “(as defined in section 2 of the Evidence Act 1908)”.
 
-Add to section 209:
+Add to section [209](../1998/110-land-transport-act-1998.md#DLM435639):
 
-> (“(4) For the purposes of this section, a **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence.”
+> (4) For the purposes of this section, a **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence.
 
-<a id="LMS1250729"></a>
+<a id="DLM394595"></a>
 
-#### Lawyers and Conveyancers Act 2006 (2006 No 1)
+###### [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
 
-Section 151(4): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [151(4)](1-lawyers-and-conveyancers-act-2006.md#DLM366190): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-Section 239(4): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [239(4)](1-lawyers-and-conveyancers-act-2006.md#DLM366793): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250730"></a>
+<a id="DLM394596"></a>
 
-#### Local Government Act 2002 (2002 No 84)
+###### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
 
-Section 35(1): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [35(1)](../2002/84-local-government-act-2002.md#DLM171847): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250731"></a>
+<a id="DLM394597"></a>
 
-#### Maori Fisheries Act 2004 (2004 No 78)
+###### [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) (2004 No 78)
 
-Section 203(2): omit “section 48G of the Evidence Act 1908” and substitute “section 4 of the Evidence Act 2006”.
+Section [203(2)](../2004/78-maori-fisheries-act-2004.md#DLM313602): omit “section 48G of the Evidence Act 1908” and substitute “section 4 of the Evidence Act 2006”.
 
-<a id="LMS1250732"></a>
+<a id="DLM394598"></a>
 
-#### Maritime Transport Act 1994 (1994 No 104)
+###### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (1994 No 104)
 
-Clause 9 of Schedule 2: omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Clause [9](../1994/104-maritime-transport-act-1994.md#DLM339539) of Schedule 2: omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250733"></a>
+<a id="DLM394599"></a>
 
-#### Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33)
+###### [Mortgagors and Lessees Rehabilitation Act 1936](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) (1936 No 33)
 
-Section 18(2): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+Section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
 
-<a id="LMS1250735"></a>
+<a id="DLM394600"></a>
 
-#### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
+###### [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) (1992 No 86)
 
-Repeal section 36 and substitute:
+Repeal section [36](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274421) and substitute:
 
-> #### “36 Evidence Act 2006 not affected
+> #### 36 Evidence Act 2006 not affected
 >
-> Nothing in this Act limits or affects the Evidence Act 2006.”
+> Nothing in this Act limits or affects the Evidence Act 2006.
 
-<a id="LMS1250736"></a>
+<a id="DLM394602"></a>
 
-#### Oaths and Declarations Act 1957 (1957 No 88)
+###### [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) (1957 No 88)
 
-Section 13(1): repeal and substitute:
+Section [13(1)](../1957/88-oaths-and-declarations-act-1957.md#DLM316124): repeal and substitute:
 
-> (“(1) A witness under the age of 12 years who is required, under section 77(2) of the Evidence Act 2006, to make a promise to tell the truth, must, before being examined make the promise: ‘I promise to speak the truth, the whole truth, and nothing but the truth’.
+> (1) A witness under the age of 12 years who is required, under section 77(2) of the Evidence Act 2006, to make a promise to tell the truth, must, before being examined make the promise:
 >
-> (“(1A) That promise has the same force and effect as if the witness had taken an oath.”
-
-<a id="LMS1250743"></a>
-
-#### Plant Variety Rights Act 1987 (1987 No 5)
-
-Repeal section 29(3) and substitute:
-
-> (“(3) For the purposes of subsection (2),—
+> I promise to speak the truth, the whole truth, and nothing but the truth
 >
-> “**Court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+> .
 >
-> “**District Court** includes—
+> (1A) That promise has the same force and effect as if the witness had taken an oath.
+
+<a id="DLM394603"></a>
+
+###### [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) (1987 No 5)
+
+Repeal section [29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) and substitute:
+
+> (3) For the purposes of subsection (2),—
 >
-> - (“(a) a Family Court; and
-> - (“(b) a Youth Court
+> **Court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
 >
-> “**person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence.”
-
-<a id="LMS1250744"></a>
-
-#### Reprint of Statutes Act 1931 (1931 No 13)
-
-Section 4: omit “section twenty-nine of the Evidence Act 1908” and substitute “section 16C of the Acts and Regulations Publication Act 1989”.
-
-<a id="LMS1250745"></a>
-
-#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
-
-Section 156A(4)(b): omit “section 47B of the Evidence Act 1908” and substitute “the Evidence Act 2006”.
-
-<a id="LMS1250746"></a>
-
-#### Sale of Liquor Act 1989 (1989 No 63)
-
-Section 109(2): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
-
-<a id="LMS1250747"></a>
-
-#### Social Workers Registration Act 2003 (2003 No 17)
-
-Clause 6(4) of Schedule 2: omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
-
-<a id="LMS1250748"></a>
-
-#### Status of Children Act 1969 (1969 No 18)
-
-Section 8(1): omit “section 44A of the Evidence Act 1908” in both places and substitute in each case “section 141, or any of sections 145 to 149 of the Evidence Act 2006”.
-
-<a id="LMS1250749"></a>
-
-#### Summary Proceedings Act 1957 (1957 No 87)
-
-Omit from sections 157(1A) and 161A “section 13A(6)(d) of the Evidence Act 1908” and substitute in each case “section 109(1)(d) of the Evidence Act 2006”.
-
-Section 168AA(5): omit “section 13C of the Evidence Act 1908” and substitute “section 112 of the Evidence Act 2006”.
-
-Section 178A(1): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(5) of the Evidence Act 2006”.
-
-Section 178A(2): omit “section 13B or section 13C of the Evidence Act 1908” and substitute “sections 110 to 112 of the Evidence Act 2006”.
-
-Section 182(1): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(2) of the Evidence Act 2006”.
-
-<a id="LMS1250758"></a>
-
-#### Tariff Act 1988 (1988 No 155)
-
-Repeal section 7(1C) and substitute:
-
-> (“(1C) For the purposes of this section,—
+> **District Court** includes—
 >
-> “**court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+> - (a) a Family Court; and
+> - (b) a Youth Court
 >
-> “**District Court** includes—
+> **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence.
+
+<a id="DLM394610"></a>
+
+###### [Reprint of Statutes Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/13-reprint-of-statutes-act-1931.md) (1931 No 13)
+
+Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/13-reprint-of-statutes-act-1931.md): omit “section twenty-nine of the Evidence Act 1908” and substitute “section 16C of the Acts and Regulations Publication Act 1989”.
+
+<a id="DLM394611"></a>
+
+###### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+
+Section [156A(4)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201571): omit “section 47B of the Evidence Act 1908” and substitute “the Evidence Act 2006”.
+
+<a id="DLM394612"></a>
+
+###### [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (1989 No 63)
+
+Section [109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+
+<a id="DLM394613"></a>
+
+###### [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) (2003 No 17)
+
+Clause [6(4)](../2003/17-social-workers-registration-act-2003.md#DLM191203) of Schedule 2: omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+
+<a id="DLM394614"></a>
+
+###### [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653) (1969 No 18)
+
+Section [8(1)](../1969/18-status-of-children-act-1969.md#DLM391005): omit “section 44A of the Evidence Act 1908” in both places and substitute in each case “section 141, or any of sections 145 to 149 of the Evidence Act 2006”.
+
+<a id="DLM394615"></a>
+
+###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+
+Omit from sections [157(1A)](../1957/87-summary-proceedings-act-1957.md#DLM313185) and [161A](../1957/87-summary-proceedings-act-1957.md#DLM313199) “section 13A(6)(d) of the Evidence Act 1908” and substitute in each case “section 109(1)(d) of the Evidence Act 2006”.
+
+Section [168AA(5)](../1957/87-summary-proceedings-act-1957.md#DLM313538): omit “section 13C of the Evidence Act 1908” and substitute “section 112 of the Evidence Act 2006”.
+
+Section [178A(1)](../1957/87-summary-proceedings-act-1957.md#DLM313599): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(5) of the Evidence Act 2006”.
+
+Section [178A(2)](../1957/87-summary-proceedings-act-1957.md#DLM313599): omit “section 13B or section 13C of the Evidence Act 1908” and substitute “sections 110 to 112 of the Evidence Act 2006”.
+
+Section [182(1)](../1957/87-summary-proceedings-act-1957.md#DLM313715): omit “section 13A(2) of the Evidence Act 1908” and substitute “section 108(2) of the Evidence Act 2006”.
+
+<a id="DLM394616"></a>
+
+###### [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767) (1988 No 155)
+
+Repeal section [7(1C)](../1988/155-tariff-act-1988.md#DLM137077) and substitute:
+
+> (1C) For the purposes of this section,—
 >
-> - (“(a) a Family Court; and
-> - (“(b) a Youth Court
+> **court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
 >
-> “**person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
+> **District Court** includes—
 >
-> “**proceeding** means—
+> - (a) a Family Court; and
+> - (b) a Youth Court
 >
-> - (“(a) a proceeding conducted by a court; and
-> - (“(b) any interlocutory or other application to a court connected with a proceeding.”
-
-<a id="LMS1250759"></a>
-
-#### Taxation Review Authorities Act 1994 (1994 No 165)
-
-Section 17(3): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
-
-<a id="LMS1250760"></a>
-
-#### Te Ture Whenua Maori Act 1993 (Maori Land Act 1993) (1993 No 4)
-
-Section 69(3): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
-
-<a id="LMS1250761"></a>
-
-#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
-
-Section 63(4): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
-
-<a id="LMS1250762"></a>
-
-#### Treaty of Waitangi Act 1975 (1975 No 114)
-
-Clause 6(3) of Schedule 2: omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
-
-<a id="LMS1250769"></a>
-
-#### United Nations Convention on the Law of the Sea Act 1996 (1996 No 69)
-
-Repeal section 3(5) and substitute:
-
-> (“(5) For the purposes of subsection (4),—
+> **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
 >
-> “**court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+> **proceeding** means—
 >
-> “**person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
+> - (a) a proceeding conducted by a court; and
+> - (b) any interlocutory or other application to a court connected with a proceeding.
+
+<a id="DLM394625"></a>
+
+###### [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) (1994 No 165)
+
+Section [17(3)](../1994/165-taxation-review-authorities-act-1994.md#DLM347495): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+
+<a id="DLM394626"></a>
+
+###### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (Maori Land Act 1993) (1993 No 4)
+
+Section [69(3)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290957): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+
+<a id="DLM394627"></a>
+
+###### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
+
+Section [63(4)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411352): omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+
+<a id="DLM394628"></a>
+
+###### [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) (1975 No 114)
+
+Clause [6(3)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435881) of Schedule 2: omit “Evidence Act 1908” and substitute “Evidence Act 2006”.
+
+<a id="DLM394629"></a>
+
+###### [United Nations Convention on the Law of the Sea Act 1996](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393752) (1996 No 69)
+
+Repeal section [3(5)](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393778) and substitute:
+
+> (5) For the purposes of subsection (4),—
 >
-> “**proceeding** means—
+> **court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
 >
-> - (“(a) a proceeding conducted by a court; and
-> - (“(b) any interlocutory or other application to a court connected with a proceeding.”
+> **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
+>
+> **proceeding** means—
+>
+> - (a) a proceeding conducted by a court; and
+> - (b) any interlocutory or other application to a court connected with a proceeding.
 
-<a id="DLM1457035"></a>
+<a id="DLM394636"></a>
 
-### Part 2 Regulations amended
+### 2 Regulations amended
 
-<a id="LMS1250770"></a>
+<a id="DLM394637"></a>
 
-#### Designs Regulations 1954 (SR 1954/224)
+###### [Designs Regulations 1954](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md#DLM8146) (SR 1954/224)
 
-Regulation 73(1)(a): omit “prescribed by the Justices of the Peace Act 1927 or by the Evidence Act 1908, as the case may be” and substitute “required by the Oaths and Declarations Act 1957”.
+Regulation [73(1)(a)](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md#DLM8430): omit “prescribed by the Justices of the Peace Act 1927 or by the Evidence Act 1908, as the case may be” and substitute “required by the Oaths and Declarations Act 1957”.
 
-<a id="LMS1250771"></a>
+<a id="DLM394638"></a>
 
-#### Patents Regulations 1954 (SR 1954/211)
+###### [Patents Regulations 1954](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md#DLM7254) (SR 1954/211)
 
-Regulation 143(1)(a): omit “prescribed by the Justices of the Peace Act 1927 or by the Evidence Act 1908, as the case may be” and substitute “required by the Oaths and Declarations Act 1957”.
+Regulation [143(1)(a)](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md#DLM7688): omit “prescribed by the Justices of the Peace Act 1927 or by the Evidence Act 1908, as the case may be” and substitute “required by the Oaths and Declarations Act 1957”.
 
 **Legislative history**
 
@@ -4072,7 +4125,3 @@ Regulation 143(1)(a): omit “prescribed by the Justices of the Peace Act 1927 o
 21 November 2006 Committee of the whole House (Bill 256-3)
 
 23 November 2006 Third reading
-
-4 December 2006 Royal assent
-
-This Act is administered by the Ministry of Justice.
