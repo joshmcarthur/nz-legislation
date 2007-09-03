@@ -9,7 +9,7 @@ assent: "1968-12-17"
 
 # Maori Purposes Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/127-maori-purposes-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/127-maori-purposes-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/127-maori-purposes-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/127/en/1968-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/127-maori-purposes-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/127-maori-purposes-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/127-maori-purposes-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/127/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 December 1968
 
@@ -25,7 +25,7 @@ This Act may be cited as the Maori Purposes Act 1968.
 
 <a id="DLM388292"></a>
 
-## Part I Amendments to Maori Affairs Act 1953
+## Part 1 Amendments to Maori Affairs Act 1953
 
 <a id="DLM388293"></a>
 
@@ -37,13 +37,13 @@ This Part of this Act shall be read together with and deemed part of the Maori A
 
 #### 3 Appointment of temporary Judges
 
-Section 16a of the principal Act (as inserted by section 3 of the Maori Purposes Act 1966) is hereby amended by omitting the words “of two years or for two”, and substituting the words “not exceeding twelve months or for two or more such”.
+Section 16A of the principal Act (as inserted by section [3](../1966/106-maori-purposes-act-1966.md#DLM380548) of the [Maori Purposes Act 1966](../1966/106-maori-purposes-act-1966.md#DLM380538)) is hereby amended by omitting the words “of two years or for two”, and substituting the words “not exceeding twelve months or for two or more such”.
 
 <a id="DLM388295"></a>
 
 #### 4 Salaries of Judges
 
-(1) Section 21 of the principal Act (as substituted by section 18 of the Maori Purposes Act 1959 and amended by section 3 of the Maori Purposes Act 1967) is hereby further amended by omitting from paragraph (b) of subsection (2) the word “May”, and substituting the word “April”.
+(1) Section 21 of the principal Act (as substituted by section [18](../1959/90-maori-purposes-act-1959.md#DLM323879) of the [Maori Purposes Act 1959](../1959/90-maori-purposes-act-1959.md#DLM323845) and amended by section [3](../1967/145-maori-purposes-act-1967.md#DLM385099) of the [Maori Purposes Act 1967](../1967/145-maori-purposes-act-1967.md#DLM385091)) is hereby further amended by omitting from paragraph (b) of subsection (2) the word “May”, and substituting the word “April”.
 
 (2) This section shall be deemed to have come into force on the first day of April, nineteen hundred and sixty-eight.
 
@@ -53,17 +53,19 @@ Section 16a of the principal Act (as inserted by section 3 of the Maori Purposes
 
 (1) Section 439 of the principal Act is hereby amended—
 
-- (a) By omitting from subsection (1) and also from subsection (2) the words “The Governor-General may, by Order in Council”, and substituting in each case the words “The Secretary may, by notice in the *Gazette*”:
+- (a) By omitting from subsection (1) and also from sub-section (2) the words “The Governor-General may, by Order in Council”, and substituting in each case the words “The Secretary may, by notice in the *Gazette*”:
 - (b) By omitting from subsection (3) and also from subsection (6) the words “Order in Council”, and substituting in each case the word “notice”.
 
 (2) Section 439 of the principal Act is hereby further amended by repealing subsection (5), and substituting the following subsection:
 
-> (“(5) On the recommendation of the Court the Secretary by notice in the *Gazette*, may, in respect of any Maori reservation made under this section, do any one or more of the following things:
+> (5) On the recommendation of the Court the Secretary by notice in the *Gazette*, may, in respect of any Maori reservation made under this section, do any one or more of the following things:
 >
-> - (“(a) He may exclude from the reservation any part of the land therein comprised:
-> - (“(b) He may cancel the reservation:
-> - (“(c) He may redefine the purposes for which the reservation is made:
-> - (“(d) He may redefine the persons or class of persons for whose use or benefit the reservation is made”.
+> - (a) He may exclude from the reservation any part of the land therein comprised:
+> - (b) He may cancel the reservation:
+> - (c) He may redefine the purposes for which the reservation is made:
+> - (d) He may redefine the persons or class of persons for whose use or benefit the reservation is made
+
+.
 
 (3) Section 439 of the principal Act is hereby further amended by omitting from subsection (8) the words “Where by reason of the revocation or variation of any Order in Council under this section any land ceases to be a Maori reservation or part of a Maori reservation, the land”, and substituting the words “Upon the exclusion of any land from a reservation under this section or the cancellation of any such reservation the land excluded or the land formerly comprised in the cancelled reservation”.
 
@@ -75,7 +77,7 @@ Section 447 of the principal Act (as substituted by section 143 of the Maori Aff
 
 <a id="DLM388298"></a>
 
-#### 7 Investigation of incorporation’s affairs
+#### 7 Investigation of incorporation's affairs
 
 Section 61 of the Maori Affairs Amendment Act 1967 is hereby amended by omitting from subsection (2) the words “shall, after making any other investigations which seem to him desirable, lay the report before the Court”, and substituting the words “shall lay the report, together with his comments thereon, before the Court if, after making such other investigations as seem to him desirable, he considers the report warrants consideration by the Court”.
 
@@ -85,53 +87,57 @@ Section 61 of the Maori Affairs Amendment Act 1967 is hereby amended by omitting
 
 Section 78 of the Maori Affairs Amendment Act 1967 is hereby amended by repealing subsection (4), and substituting the following subsection:
 
-> (“(4) On application by the administrator of an estate the Registrar shall certify as to the value of any undivided freehold interest in Maori freehold land if the value of the interest, in his opinion, does not exceed two thousand dollars. The value so certified shall be accepted for the purposes of the Estate and Gift Duties Act 1955.”
+> (4) On application by the administrator of an estate the Registrar shall certify as to the value of any undivided freehold interest in Maori freehold land if the value of the interest, in his opinion, does not exceed two thousand dollars. The value so certified shall be accepted for the purposes of the Estate and Gift Duties Act 1955.
 
 <a id="DLM388700"></a>
 
-## Part II Miscellaneous Amendments
+## Part 2 Miscellaneous amendments
 
 <a id="DLM388701"></a>
 
 #### 9 Grants from Special Maori Housing Fund towards running costs of hostels
 
-Section 18 of the Maori Housing Amendment Act 1938 (as substituted by section 15 of the Maori Purposes Act 1961) is hereby amended by adding to subsection (4) the following paragraph:
+Section [18](../1938/17-native-housing-amendment-act-1938.md#DLM224941) of the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) (as substituted by section [15](../1961/129-maori-purposes-act-1961.md#DLM338476) of the [Maori Purposes Act 1961](../1961/129-maori-purposes-act-1961.md#DLM338448)) is hereby amended by adding to subsection [(4)](../1938/17-native-housing-amendment-act-1938.md#DLM224941) the following paragraph:
 
-> - (“(h) The making to any body or organisation of grants by way of contribution towards the cost of accommodating in a hostel administered or operated by that body or organisation young Maoris who are undergoing any apprenticeship or other training for any trade or occupation.”
+> - (h) The making to any body or organisation of grants by way of contribution towards the cost of accommodating in a hostel administered or operated by that body or organisation young Maoris who are undergoing any apprenticeship or other training for any trade or occupation.
 
 <a id="DLM388702"></a>
 
-#### 10 Disposal by Maori Trustee of office premises, etc.
+#### 10 Disposal by Maori Trustee of office premises, etc
 
-Section 36 of the Maori Trustee Act 1953 is hereby amended by adding the following subsection:
+Section [36](../1953/95-maori-trustee-act-1953.md#DLM282793) of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) is hereby amended by adding the following subsection:
 
-> (“(3) The Maori Trustee may, in such manner and upon such terms and conditions as he thinks fit, sell, lease, or otherwise dispose of any real or personal property held by him for the purpose of office premises or for purposes related to office premises, whether the property was acquired under this section or otherwise.”
+> (3) The Maori Trustee may, in such manner and upon such terms and conditions as he thinks fit, sell, lease, or otherwise dispose of any real or personal property held by him for the purpose of office premises, or for purposes related to office premises, whether the property was acquired under this section or otherwise.
 
 <a id="DLM388703"></a>
 
 #### 11 Acquisition by Maori Trustee of uneconomic interests
 
-Section 41d of the Maori Trustee Act 1953 (as inserted by section 128 of the Maori Affairs Amendment Act 1967) is hereby amended by repealing subsection (6).
+Section [41D](../1953/95-maori-trustee-act-1953.md#DLM282923) of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) (as inserted by section 128 of the Maori Affairs Amendment Act 1967) is hereby amended by repealing subsection [(6)](../1953/95-maori-trustee-act-1953.md#DLM282923).
 
 <a id="DLM388704"></a>
 
 #### 12 Membership of Tainui Maori Trust Board
 
-Section 7 of the Maori Trust Boards Act 1955 is hereby amended by inserting, after subsection (4), the following subsection:
+<details><summary>Amendment history</summary>
 
-> (“(4a) Notwithstanding the provisions of section 14 of this Act as to the number of members of Boards, there may from time to time be appointed to the Tainui Maori Trust Board by the Governor-General under that section, on the nomination of the Minister, and without election, a member additional to the number of members prescribed pursuant to section 14 and representing the head of the Kahui Ariki for the time being recognised by the Tainui tribes. Except as provided in this subsection, the provisions of sections 14, 15, and 16 of this Act shall apply to any such member”.
+- Section 12 was repealed, as from 30 April 1999, by section [28(4)(b)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370599) Waikato Raupatu Claims Settlement Act 1995 (1995 No 58). *See* clause [2](../../../secondary-legislation/pco-drafted/1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284258) [Waikato Raupatu Claims Settlement Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/110-waikato-raupatu-claims-settlement-act-commencement-order-1999.md#DLM284253) (SR 1999/110).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM388706"></a>
 
 #### 13 Gratuities payable on retirement or death of employees
 
-(1) The Maori Trust Boards Act 1955 is hereby amended by inserting, after section 19, the following section:
+(1) The [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) is hereby amended by inserting, after section [19](../1955/37-maori-trust-boards-act-1955.md#DLM289500), the following section:
 
-> #### “19a
+> #### 19A
 >
-> (“(1) On the retirement from the service of any Board of any employee whose total length of service with the Board has been not less than ten years, the Board may, with the prior approval of the Minister, pay to him, by way of gratuity, an amount not exceeding an amount equal to six months’ pay at the rate payable to him at the time of his retirement.
+> (1) On the retirement from the service of any Board of any employee whose total length of service with the Board has been not less than ten years, the Board may, with the prior approval of the Minister, pay to him, by way of gratuity, an amount not exceeding an amount equal to six months' pay at the rate payable to him at the time of his retirement
 >
-> (“(2) On the death of any such employee (whether before or after his retirement but before he has received a gratuity under subsection (1) of this section) the Board may, with the prior approval of the Minister, pay to his dependants or any of them, by way of gratuity, an amount not exceeding an amount equal to six months’ pay at the rate payable to him at the time of his retirement or (if he died before retirement) at the time of his death.”
+> (2) On the death of any such employee (whether before or after his retirement but before he has received a gratuity under subsection (1) of this section) the Board may, with the prior approval of the Minister, pay to his dependents or any of them, by way of gratuity, an amount not exceeding an amount equal to six months' pay at the rate payable to him at the time of his retirement or (if he died before retirement) at the time of his death.
 
 (2) All payments made by any Board by way of gratuity to retiring employees before the passing of this Act are hereby validated.
 
@@ -139,51 +145,49 @@ Section 7 of the Maori Trust Boards Act 1955 is hereby amended by inserting, aft
 
 #### 14 Annual accounts of Maori Trust Boards
 
-(1) Section 31 of the Maori Trust Boards Act 1955 is hereby amended by omitting from subsection (1) the words “year ending on the thirty-first day of March”, and substituting the words “financial year”.
+(1) Section [31](../1955/37-maori-trust-boards-act-1955.md#DLM289555) of the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) is hereby amended by omitting from subsection [(1)](../1955/37-maori-trust-boards-act-1955.md#DLM289555) the words “year ending on the thirty-first day of March”, and substituting the words “financial year”.
 
-(2) The said section 31 is hereby further amended by adding the following subsection:
+(2) The said section [31](../1955/37-maori-trust-boards-act-1955.md#DLM289555) is hereby further amended by adding the following subsection:
 
-> (“(4) The financial year of each Board shall end on the thirty-first day of March in each year:
+> (4) The financial year of each Board shall end on the thirty-first day of March in each year:
 >
-> “Provided that the Minister may from time to time in respect of any Board fix a financial year ending on some other date.”
+> Provided that the Minister may from time to time in respect of any Board fix a financial year ending on some other date.
 
-(3) Section 32 of the Maori Trust Boards Act 1955 is hereby amended—
+(3) Section [32](../1955/37-maori-trust-boards-act-1955.md#DLM289559) of the [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) is hereby amended—
 
-- (a) By omitting from subsection (1) the words “of April”, and substituting the words “following the close of its financial year”:
-- (b) By omitting from subsection (1) the words “year ending on the thirty-first day of March next following”, and substituting the words “ensuing financial year”.
+- (a) By omitting from subsection [(1)](../1955/37-maori-trust-boards-act-1955.md#DLM289559) the words “of April”, and substituting the words “following the close of its financial year”:
+- (b) By omitting from subsection [(1)](../1955/37-maori-trust-boards-act-1955.md#DLM289559) the words “year ending on the thirty-first day of March next following”, and substituting the words “ensuing financial year”.
 
 <a id="DLM388709"></a>
 
-#### 15 Tarawera Forest Act 1967 amended
+#### 15 [Tarawera Forest Act 1967](../1967/45-tarawera-forest-act-1967.md#DLM382281) amended
 
-(1) The Tarawera Forest Act 1967 is hereby amended by inserting, after section 12, the following section:
+(1) The [Tarawera Forest Act 1967](../1967/45-tarawera-forest-act-1967.md#DLM382281) is hereby amended by inserting, after section [12](../1967/45-tarawera-forest-act-1967.md#DLM382315), the following section:
 
-> #### “12a Succession to certain shareholders deceased before the first day of April, nineteen hundred and sixty-eight
+> #### 12A Succession to certain shareholders deceased before the first day of April, nineteen hundred and sixty-eight
 >
-> (“(1) In this section, unless the context otherwise requires,—
+> (1) In this section, unless the context otherwise requires,—
 >
-> ‘Deceased shareholder’ means a person whose name appears on the list referred to in subsection (1) of section 9 of this Act and who has died before the first day of April, nineteen hundred and sixty-eight:
+> **Deceased shareholder** means a person whose name appears on the list referred to in subsection (1) of section 9 of this Act and who has died before the first day of April, nineteen hundred and sixty-eight
 >
-> ‘Unit of debenture stock’ means debenture stock to the par value of one dollar fifty cents mentioned in paragraph (b) of subsection (1) of *section 8 of* this Act.
+> **Unit of debenture stock** means debenture stock to the par value of one dollar fifty cents mentioned in paragraph (b) of subsection (1) of section 8 of this Act.
 >
-> (“(2) This section shall apply to the shares and units of debenture stock allotted or to be allotted, pursuant to section 8 of this Act to a deceased shareholder.
+> (2) This section shall apply to the shares and units of debenture stock allotted or to be allotted, pursuant to section 8 of this Act to a deceased shareholder.
 >
-> (“(3) The Maori Land Court may, at any time before the first day of April, nineteen hundred and seventy-three, on the application of the Maori Trustee or any person claiming to be interested, determine the persons beneficially entitled to any shares or units of debenture stock of a deceased shareholder and the proportions in which such persons are entitled to hold the same, in the same manner and to the same extent as if the shares or units of debenture stock were beneficial freehold interests in Maori land.
+> (3) The Maori Land Court may, at any time before the first day of April, nineteen hundred and-seventy-three, on the application of the Maori Trustee or any person claiming to be interested, determine the persons beneficially entitled to any shares or units of debenture stock of a deceased shareholder and the proportions in which such persons are entitled to hold the same, in the same manner and to the same extent as if the shares or units of debenture stock were beneficial freehold interests in Maori land.
 >
-> (“(4) The directors of the company may at any time after the thirty-first day of March, nineteen hundred and seventy-three, and before the expiry of the period of ten years referred to in subsection (1) of section 12 of this Act, determine the persons beneficially entitled to any shares or units of debenture stock of a deceased shareholder and the proportions in which such persons are entitled to hold the same, in the same manner and to the same extent as if the shares or units of debenture stock were beneficial freehold interests in Maori land.
+> (4) The directors of the company may at any time after the thirty-first day of March nineteen hundred and-seventy three, and before the expiry of the period of ten years referred to in subsection (1) of section 12 of this Act, determine the persons beneficially entitled to any shares or units of debenture stock of a deceased shareholder and the proportions in which such persons are entitled to hold the same, in the same manner and to the same extent as if the shares or units of debenture stock were beneficial freehold interests in Maori land.
 >
-> (“(5) Any determination made pursuant to subsection (3) of this section shall be duly embodied in an order of the Maori Land Court, and any determination made pursuant to subsection (4) of this section shall be embodied in an instrument in writing under the seal of the company.
+> (5) Any determination made pursuant to subsection (3) of this section shall be duly embodied in an order of the Maori Land Court, and any determination made pursuant to subsection (4) of this section shall be embodied in an instrument in writing under the seal of the company.
 >
-> (“(6) An order or instrument created pursuant to subsection (5) of this section shall, notwithstanding anything contained in the articles of association of the company relating to restrictions on the transfer of shares in the company, be dealt with by the company as if it were a duly executed form of transfer of shares or units of debenture stock valid in all respects transferring the shares or units of debenture stock of the deceased shareholder therein mentioned to the persons and in the proportions therein specified:
+> (6) An order or instrument created pursuant to subsection (5) of this section shall, notwithstanding anything contained in the articles of association of the company relating to restrictions on the transfer of shares in the company, be dealt with by the company as if it were a duly executed form of transfer of shares or units of debenture stock valid in all respects transferring the shares or units of debenture stock of the deceased shareholder therein mentioned to the persons and in the proportions therein specified:
 >
-> “Provided that, notwithstanding the provisions of any such order or instrument as to the entitlement of any person to any shares or units of debenture stock, there shall not be transferred to any person any fractional part of a share or unit (whether by itself or with any whole number of shares or units); and any share or unit which, but for this proviso, would be divided into fractional parts shall be transferred to such of the persons who would be entitled to such fractional parts as the directors, by lot, shall select.
+> Provided that, notwithstanding the provisions of any such order or instrument as to the entitlement of any person to any shares or units of debenture stock, there shall not be transferred to any person any fractional part of a share or unit (whether by itself or with any whole number of shares or units); and any share or unit which, but for this proviso, would be divided into fractional parts shall be transferred to such of the persons who would be entitled to such fractional parts as the directors, by lot, shall select.
 >
-> (“(7) In any case where before the first day of April, nineteen hundred and seventy-three, the Chief Judge of the Maori Land Court may have made an order pursuant to the provisions of section 452 of the Maori Affairs Act 1953 with reference to the beneficial estate or interest of a deceased shareholder held or formerly held by that shareholder in the block then, to give effect to such order, the Registrar shall, under his hand and the seal of the Maori Land Court, issue a certificate specifying the nature of the adjustment to be made by the company to its register of shareholders or its register of holders of debenture stock, and such certificate shall, on presentation to the company, be dealt with by the company, as if the same were an order created pursuant to subsection (5) of this section:
+> (7) In any case where before the first day of April, nineteen hundred and seventy-three, the Chief Judge of the Maori Land Court may have made an order pursuant to the provisions of section 452 of the Maori Affairs Act 1953 with reference to the beneficial estate or interest of a deceased shareholder held or formerly held by that shareholder in the block then, to give effect to such order, the Registrar shall, under his hand and the seal of the Maori Land Court, issue a certificate specifying the nature of the adjustment to be made by the company to its register of shareholders or its register of holders of debenture stock, and such certificate shall, on presentation to the company, be dealt with by the company, as if the same were an order created pursuant to subsection (5) of this section:
 >
-> “Provided that no order made by the Chief Judge of the Maori Land Court pursuant to section 452 of the Maori Affairs Act 1953 shall be capable of derogating from any transfer of any share or unit of debenture stock made in good faith and for valuable consideration and lodged with the company before the date of the receipt, by the company, of the certificate relating to such order.
+> Provided that no order made by the Chief Judge of the Maori Land Court pursuant to section 452 of the Maori Affairs Act 1953 shall be capable of derogating from any transfer of any share or unit of debenture stock made in good faith and for valuable consideration and lodged with the company before the date of the receipt, by the company, of the certificate relating to such order.
 >
-> (“(8) Notwithstanding anything to the contrary in the Estate and Gift Duties Act 1955, shares and units of debenture stock dealt with pursuant to this section shall not, for the purposes of that Act, be deemed to form part of the estate of a deceased shareholder.”
+> (8) Notwithstanding anything to the contrary in the Estate and Gift Duties Act 1955, shares and units of debenture stock dealt with pursuant to this section shall not, for the purposes of that Act, be deemed to form part of the estate of a deceased shareholder.
 
-(2) The Tarawera Forest Act 1967 is hereby further amended by omitting from paragraph (a) of section 13 the words “or section 12”, and substituting the words “section 12, or section 12a”.
-
-This Act is administered in the Maori and Island Affairs Department.
+(2) The [Tarawera Forest Act 1967](../1967/45-tarawera-forest-act-1967.md#DLM382281) is hereby further amended by omitting from paragraph [(a)](../1967/45-tarawera-forest-act-1967.md#DLM382324) of section 13 the words “or section 12”, and substituting the words “section 12, or section 12A”
