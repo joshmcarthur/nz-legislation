@@ -1,0 +1,33 @@
+---
+title: "Revocation of the Securities Act (Private Savings Banks) Exemption Notice 1987"
+work: "secondary-legislation/pco-drafted/1993/333"
+number: "SR 1993/333"
+made: "1993-10-06"
+gazetted: "1993-10-14"
+---
+
+<a id="DLM182277"></a>
+
+# Revocation of the Securities Act (Private Savings Banks) Exemption Notice 1987
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/333/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This notice is administered in the Securities Commission.
+
+PURSUANT to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission, by this notice, which shall come into force on the day after the date of its notification in the *Gazette*, hereby revokes the Securities Act (Private Savings Banks) Exemption Notice 1987 (footnote: SR 1987/296).
+
+<a id="DLM182283"></a>
+
+## Explanatory note
+
+*This note is not part of the notice, but is intended to indicate its general effect.*
+
+This notice revokes the Securities Act (Private Savings Banks) Exemption Notice 1987. That notice exempted private savings bank companies under the Private Savings Banks Act 1983 from compliance with certain provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md).
+
+The [Private Savings Banks (Transfer of Undertakings) Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) provides for the vesting of the undertakings of all savings bank companies in their successor companies on dates appointed by the Governor-General by Order in Council.
+
+Orders in Council have been made under that Act in relation to each savings bank company and the undertaking of each company has vested in its successor company. The current exemption is now no longer required.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 14 October 1993.
