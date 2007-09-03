@@ -9,11 +9,11 @@ assent: "1998-06-03"
 
 # Domestic Violence Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/41-domestic-violence-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/41-domestic-violence-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/41/en/1998-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/41-domestic-violence-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/41-domestic-violence-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 June 1998
 
-An Act to amend the Domestic Violence Act 1995
+An Act to amend the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,22 +21,16 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title
 
-This Act may be cited as the Domestic Violence Amendment Act 1998, and is part of the Domestic Violence Act 1995 (“the principal Act”).
+This Act may be cited as the Domestic Violence Amendment Act 1998, and is part of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (“the principal Act”).
 
 <a id="DLM426478"></a>
 
-#### 2 Programme providers’ fees and expenses
+#### 2 Programme providers' fees and expenses
 
-Section 44 of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
-
-> - (“(b) Are payable out of public money appropriated by Parliament for the purpose.”
+This section substituted s [44(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the principal Act.
 
 <a id="DLM426479"></a>
 
 #### 3 Court may appoint lawyer
 
-Section 81(3) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
-
-> - (“(b) Are payable out of public money appropriated by Parliament for the purpose.”
-
-This Act is administered in the Ministry of Justice.
+This section substituted s [81(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the principal Act.
