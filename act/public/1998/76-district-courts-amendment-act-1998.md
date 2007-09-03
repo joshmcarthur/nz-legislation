@@ -9,11 +9,11 @@ assent: "1998-06-30"
 
 # District Courts Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/76/en/1998-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/76-district-courts-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/76/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 June 1998
 
-An Act to amend the District Courts Act 1947 for the purpose of providing for the appointment of judicial officers, to be known as Community Magistrates, and of specifying their jurisdiction, functions, and powers
+An Act to amend the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) for the purpose of providing for the appointment of judicial officers, to be known as Community Magistrates, and of specifying their jurisdiction, functions, and powers
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,7 +21,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the District Courts Amendment Act 1998, and is part of the District Courts Act 1947 (“the principal Act”).
+(1) This Act may be cited as the District Courts Amendment Act 1998, and is part of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (“the principal Act”).
 
 (2) This Act comes into force on the date on which this Act receives the Royal assent.
 
@@ -29,143 +29,31 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Interpretation
 
-Section 2(1) of the principal Act is amended by inserting, after the definition of the term “bailiff”, the following definition:
-
-> “‘Community Magistrate’ means a Community Magistrate appointed under section 11a; and includes the Chief Community Magistrate:”.
+This section inserted the definition of the term **Community Magistrate** in s [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the principal Act.
 
 <a id="DLM427916"></a>
 
 #### 3 New heading and sections inserted
 
-The principal Act is amended by inserting, after section 11, the following heading and sections:
-
-> ### “Community Magistrates
->
-> #### “11a Appointment of Community Magistrates
->
-> (“(1) The Governor-General may from time to time, by warrant under the Governor-General’s hand and on the advice of the Minister of Justice, appoint to be Community Magistrates such of the persons qualified for appointment as the Governor-General, on the advice of the Minister, thinks fit.
->
-> (“(2) A person is qualified for appointment as a Community Magistrate only if that person—
->
-> - (“(a) Is capable, by reason of that person’s personal qualities, experience, and skills, of performing the functions of a Community Magistrate; and
-> - (“(b) Has been designated, in accordance with a selection process prescribed by regulations made under section 123, as a person qualified for appointment as a Community Magistrate.
->
-> (“(3) The Minister must, before giving advice in relation to any appointment under subsection (1), consult with such persons as the Minister considers appropriate.
->
-> 1988, No. 110, s. 7(1), (2)
->
-> #### “11b Right to hold other office and to engage in other employment
->
-> (“(1) Subject to subsection (2), a Community Magistrate may—
->
-> - (“(a) Hold any other office; and
-> - (“(b) Engage in any other employment or calling—
->
-> that, in the opinion of the Governor-General, will not impair the proper discharge of the functions of a Community Magistrate.
->
-> (“(2) No Community Magistrate may—
->
-> - (“(a) Hold a current practising certificate under the Law Practitioners Act 1982; or
-> - (“(b) Hold office as a member of the Police or as a traffic officer; or
-> - (“(c) Hold office as an employee of the Public Service who is employed—
->   - (“(i) In the Ministry of Justice; or
->   - (“(ii) In the Department of Corrections; or
->   - (“(iii) In the head office of the Department for Courts; or
->   - (“(iv) As an officer of the High Court or of a District Court; or
-> - (“(d) Be a party to a management contract entered into under section 4a of the Penal Institutions Act 1954 or to a security contract entered into under section 36g of that Act; or
-> - (“(e) Be a security officer within the meaning of section 2(1) of the Penal Institutions Act 1954; or
-> - (“(f) Be a social worker within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989.
->
-> 1988, No. 110, s. 7(5)
->
-> #### “11c Functions and powers of Community Magistrates
->
-> (“(1) The functions and powers of Community Magistrates are to carry out such functions and powers as are conferred on Community Magistrates—
->
-> - (“(a) By the Summary Proceedings Act 1957; or
-> - (“(b) By the Summary Offences Act 1981; or
-> - (“(c) By any other enactment.
->
-> (“(2) Each Community Magistrate is to sit in such Courts at such times as the Chief District Court Judge may from time to time direct after consultation with—
->
-> - (“(a) The Chief Community Magistrate; or
-> - (“(b) If the office of Chief Community Magistrate is vacant, such other Community Magistrate as the Chief District Court Judge thinks fit.
->
-> (“(3) The fact that a Community Magistrate sits in any particular Court is conclusive evidence of his or her authority to do so.
->
-> #### “11d Chief Community Magistrate
->
-> (“(1) The Governor-General may from time to time, by warrant under the Governor-General’s hand and on the advice of the Minister of Justice, appoint a Chief Community Magistrate.
->
-> (“(2) No person may be appointed as Chief Community Magistrate unless that person has held a practising certificate as a barrister or solicitor for at least 5 years.
->
-> (“(3) The criteria and procedures for appointment of a person as Chief Community Magistrate may be prescribed by regulations made under section 123; but the failure to make any such regulations does not preclude the appointment of a person as Chief Community Magistrate.
->
-> (“(4) Subject to subsection (5), the Chief Community Magistrate holds office so long as he or she holds office as a Community Magistrate.
->
-> (“(5) With the prior approval of the Governor-General, the Chief Community Magistrate may resign that office without resigning his or her office as a Community Magistrate.
->
-> (“(6) Whenever by reason of illness, absence from New Zealand, or any other cause the Chief Community Magistrate is prevented from exercising the duties of his or her office, the Governor-General may, by writing under his or her hand, appoint one of the other Community Magistrates to act as Chief Community Magistrate until the Chief Community Magistrate resumes his or her duties and, during that period, to execute the duties of that office and to exercise all powers that may be lawfully exercised by the Chief Community Magistrate.
->
-> #### “11e Functions of Chief Community Magistrate
->
-> (“(1) The functions of the Chief Community Magistrate include—
->
-> - (“(a) The undertaking of appropriate measures to ensure that the integrity of the office of Community Magistrate is maintained and that the Community Magistrates operate effectively and efficiently within the framework of the District Courts:
-> - (“(b) Such other functions as are conferred on the Chief Community Magistrate by regulations made under section 123 or by any other enactment.
->
-> (“(2) Without limiting the generality of subsection (1), the Chief Community Magistrate—
->
-> - (“(a) May sit as a Community Magistrate and exercise the jurisdiction specified in this Act:
-> - (“(b) Is to be consulted by the Chief District Court Judge, in accordance with section 11c(2), with regard to the rostering of Community Magistrates:
-> - (“(c) May be involved in the design and implementation of training programmes for Community Magistrates in consultation with the Department for Courts and the Chief District Court Judge:
-> - (“(d) May, where appropriate, liaise with interested persons on matters affecting the office of Community Magistrate.
->
-> #### “11f Tenure of office
->
-> (“(1) Every Community Magistrate must retire from office on attaining the age of 68 years.
->
-> (“(2) The Governor-General may remove a Community Magistrate from office for neglect of duty, inability, disability affecting performance of duty, bankruptcy, or misconduct, proved to the satisfaction of the Governor-General.
->
-> (“(3) Any Community Magistrate may at any time resign the office of Community Magistrate by notice in writing addressed to the Minister of Justice.
->
-> #### “11g Remuneration and allowances of Community Magistrates
->
-> (“(1) There is to be paid to the Chief Community Magistrate, out of public money,—
->
-> - (“(a) Remuneration by way of salary, fees, or allowances at such rate as is determined from time to time by the Higher Salaries Commission in accordance with the Higher Salaries Commission Act 1977; and
-> - (“(b) Such additional allowances, being travelling allowances or other incidental or minor allowances, as may be determined from time to time by the Governor-General by Order in Council.
->
-> (“(2) There is to be paid to each Community Magistrate (other than the Chief Community Magistrate), out of public money,—
->
-> - (“(a) Remuneration by way of fees, salary, or allowances at such rates as are determined from time to time by the Governor-General by Order in Council; and
-> - (“(b) Such additional allowances, being travelling allowances or incidental or minor allowances, as may be determined from time to time by the Governor-General by Order in Council.
->
-> (“(3) The remuneration of a Community Magistrate is not to be diminished during the continuance of the Community Magistrate’s appointment.
->
-> (“(4) Any Order in Council made under subsection (1)(b) or subsection (2), and any provision of any such order, may be made so as to come into force on a date to be specified in that behalf in the order, being the date of the making of the order or any other date, whether before or after the date of the making of the order.
->
-> (“(5) Every such Order in Council, and any provision of any such order, in respect of which no date is specified as aforesaid, comes into force on the date of the making of the order.
->
-> (“(6) Every Order in Council made under subsection (1)(b) or subsection (2) is deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 but not for the purposes of the Regulations (Disallowance) Act 1989.”
+This section inserted sections [11A to 11G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and preceding heading, of the principal Act.
 
 <a id="DLM427917"></a>
 
 #### 4 Place of sittings
 
-Section 21(3) of the principal Act (as amended by section 8(1) of the District Courts Amendment Act 1980) is amended by inserting, after the word “Justices”, the words “or the Community Magistrate or Community Magistrates”.
+This section amended section [21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the principal Act.
 
 <a id="DLM427918"></a>
 
 #### 5 Times of sittings
 
-Section 22(2) of the principal Act is amended by inserting, after the word “Justices”, the words “or any Community Magistrate or Community Magistrates”.
+This section amended section [22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the principal Act.
 
 <a id="DLM427919"></a>
 
 #### 6 Persons who may take affidavits, etc
 
-Section 56 of the principal Act (as substituted by section 3 of the District Courts Amendment Act 1966) is amended by inserting, after the word “Justice,”, the words “or before any Community Magistrate,”.
+This section amended section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the principal Act.
 
 <a id="DLM427920"></a>
 
@@ -175,143 +63,85 @@ The enactments specified in the Schedule are amended in the manner indicated in 
 
 <a id="DLM427921"></a>
 
-## Schedule Enactments Amended
+## Schedule Enactments amended
 
-Section 7
+Section [7](#DLM427920)
 
 | Title of Act | Amendment |
 | --- | --- |
-| 1908, No. 33—The Crown Grants Act 1908 (R.S. Vol. 2, p. 1) | By repealing subsection (4) of section 45, and substituting the following subsection:<br>(“(4) The said fees are recoverable in a summary way by the Director-General on complaint before—<br>- (“(a) A District Court Judge; or<br>- (“(b) Any 2 Justices who, for the purpose of hearing any such complaint, have the same powers and jurisdiction in all respects as Justices have in the case of complaints made under the Summary Proceedings Act 1957; or<br>- (“(c) Any one or more Community Magistrates who, for the purpose of hearing any such complaint, have the same powers and jurisdiction in all respects as 2 or more Justices have in the case of complaints made under the Summary Proceedings Act 1957.” |
-| By inserting in the form numbered (2) in the Second Schedule, after the words “New Zealand”, the expression “\[*or* a Community Magistrate\]”. |  |
-| By adding to the form numbered (2) in the Second Schedule, after the words “Justice of the Peace”, the expression “\[*or* Community Magistrate\]”. |  |
-| 1908, No. 56—The Evidence Act 1908 (R.S. Vol. 28, p. 451) | By inserting in the definition of the term “Judge” in section 2, after the word “Peace”, the words “or any Community Magistrate or Community Magistrates”. |
-| By inserting in section 16(1), after the word “Justices”, the words “or the Community Magistrate or Community Magistrates”. |  |
-| By inserting in section 17(1), after the words “before Justices,”, the words “or before any Community Magistrate or Community Magistrates,”. |  |
-| By inserting in section 17(1), after the words “or Justices”, the words “or Community Magistrate or Community Magistrates”. |  |
-| 1908, No. 81—The Industrial and Provident Societies Act 1908 (R.S. Vol. 7, p. 407) | By adding to section 16(d) the words “or one or more Community Magistrates.” |
-| 1908, No. 96—The Land Drainage Act 1908 (R.S. Vol. 6, p. 641) | By inserting in section 26, and also in section 53(2), after the word “Justice”, the words “or Community Magistrate”. |
-| By omitting from section 81 the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |  |
-| By inserting in section 84, after the word “Justices”, the words “or one or more Community Magistrates”. |  |
-| 1908, No. 141—The Pawnbrokers Act 1908 (R.S. Vol. 10, p. 667) | By inserting in section 29, after the word “Justice” in both places where it appears, the words “or Community Magistrate”. |
-| By inserting in section 37(1), and also in section 37(3), after the words “District Court Judge,”, the words “or one or more Community Magistrates”. |  |
-| By inserting in section 40(1), after the word “Justice”, the words “Community Magistrate,”. |  |
-| By inserting in section 41, after the word “Justices”, the words “or any Community Magistrate or Community Magistrates”. |  |
-| By inserting in the form numbered (4) in the Second Schedule, after the words “Justices of the Peace for New Zealand”, the words “*or* a Community Magistrate”. |  |
-| By inserting in the form numbered (4) in the Second Schedule, after the words “the said Justice”, the words “*or* Community Magistrate”. |  |
-| By adding to the form numbered (4) in the Second Schedule, after the words “Justice of the Peace”, the words “*or* Community Magistrate”. |  |
-| 1908, No. 165—The River Boards Act 1908 (R.S. Vol. 10, p. 765) | By inserting in section 123, after the word “Justices”, the words “or before any Community Magistrate or Community Magistrates”. |
-| By omitting from section 124 the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |  |
-| 1909, No. 13—The Inferior Courts Procedure Act 1909 (R.S. Vol. 28, p. 667) | By inserting in section 2(c) (as enacted by section 82(2) of the Disputes Tribunals Act 1988), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
-| By inserting in section 12, after subsection (1), the following subsection:<br>(“(1a) If any omission or mistake is made in any conviction or order drawn up by any Community Magistrate, and sufficient grounds were in proof before that Community Magistrate to have authorised the drawing up of that conviction or order free from that omission or mistake, that Community Magistrate may at any time thereafter, before the conviction or order has been quashed by a District Court presided over by a District Court Judge or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the District Court, to be filed by that Registrar in accordance with the Summary Proceedings Act 1957. |  |
-| By inserting in section 12(2), and also in section 12(3), after the words “Justice of the Peace”, the words “or Community Magistrate”. |  |
-| 1910, No. 28—The Bylaws Act 1910 (R.S. Vol. 1, p. 411) | By repealing subsection (9) of section 12, and substituting the following subsection: “(9) Every Court, District Court Judge, Justice of the Peace, or Community Magistrate must take judicial notice of every order so made by the High Court quashing or amending a bylaw or any part thereof.” |
-| 1924, No. 11—The Acts Interpretation Act 1924 (R.S. Vol. 31, p. 1) | By inserting in the definition of the term “summary conviction” in section 4, after the words “Justices of the Peace”, the words “or one or more Community Magistrates”. |
-| By inserting in section 25(d), after the words “Justice of the Peace”, the words “or a Community Magistrate”. |  |
-| 1941, No, 12—The Soil Conservation and Rivers Control Act 1941 (R.S. Vol. 36, p. 783) | By omitting from section 158 the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| By inserting in section 159, after the word “Justice”, the words “or Community Magistrate”. |  |
-| 1945, No, 16—The Evidence Amendment Act 1945 (R.S. Vol. 28, p. 493) | By inserting in section 11(1)(f), after the word “Peace”, the words “or Community Magistrate”. |
-| 1949, No. 19—The Forests Act 1949 (R.S. Vol. 34, p. 569) | By inserting in section 71b(1)(e) (as enacted by section 6(1) of the Forests Amendment Act 1983), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
-| 1950, No. 54—The Crown Proceedings Act 1950 (R.S. Vol. 2, p. 23) | By inserting in the definition of the term “officer” in section 2(1), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
-| By inserting in the definition of the term “servant” in section 2(1) (as inserted by section 2 of the Crown Proceedings Amendment Act 1958), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |  |
-| By inserting in section 21(1), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By omitting from section 21(2) the words “or Justice”, and substituting the words “Justice, or Community Magistrate”. |  |
-| By omitting from the form numbered (3) in the Third Schedule the words “*or* Justice”, and substituting the words “Justice, *or* Community Magistrate”. |  |
-| 1953, No. 31—The Wildlife Act 1953 (R.S. Vol. 7, p. 819) | By inserting in the proviso to section 39(1), after the word “Justice”, the words “or Community Magistrate”. |
-| 1953, No. 88—The Physiotherapy Amendment Act 1953 (R.S. Vol. 35, p. 565) | By inserting in section 11(2), after the words “Justice of the Peace”, the words “or a Community Magistrate”. |
-| By inserting in section 11(2), after the words “the Justice”, the words “or Community Magistrate”. |  |
-| 1957, No. 19—The Explosives Act 1957 (R.S. Vol. 6, p. 361) | By inserting in section 9(3), after the word “Justice”, the words “or Community Magistrate”. |
-| By inserting in section 9(4), after the words “Justice of the Peace”, the words “or Community Magistrate”. |  |
-| By inserting in section 9(4), after the words “the Justice”, the words “or Community Magistrate”. |  |
-| 1958, No. 109—The Police Act 1958 (R.S. Vol. 26, p. 669) | By omitting from section 38(1), and also from section 38(2), the words “or Justice”, and substituting in each case the words “, Justice, or Community Magistrate”. |
-| By inserting in subsection (1) of section 39 (as amended by section 2(1) of the Police Amendment Act 1995), and also in subsection (2) of that section (as so amended), after the word “Justice,”, the words “Community Magistrate,”. |  |
-| By inserting in section 50(2), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By inserting in section 58(1), after the word “Justice”, the words “or Community Magistrate”. |  |
-| 1960, No. 30—The Animals Protection Act 1960 (R.S. Vol. 6, p. 1) | By inserting in the proviso to section 10(1), after the word “Justice”, the words “or Community Magistrate”. |
-| By inserting in section 10(3), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By inserting in the proviso to section 10(5), after the word “Justice”, the words “or Community Magistrate”. |  |
-| 1962, No. 135—The Transport Act 1962 (R.S. Vol. 16, p. 659) | By inserting in section 194(2) (as substituted by section 26 of the Transport Amendment Act 1968), after the words “Justices of the Peace”, the words “or one or more Community Magistrates”. |
-| 1965, No. 23—The Radiation Protection Act 1965 (R.S. Vol. 18, p. 673) | By inserting in section 24(2), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
-| By inserting in section 24(2), after the words “the Justice”, the words “or Community Magistrate”. |  |
-| 1965, No. 44—The Extradition Act 1965 (R.S. Vol. 18, p. 113) | By inserting in sections 7 and 8, after the words “or Justice” wherever they occur, the words “or Community Magistrate”. |
-| 1967, No 129—The Costs in Criminal Cases Act 1967 (R.S. Vol. 18, p. 77) | By inserting in section 8(4), after the word “Justice”, the words “or Community Magistrate”. |
-| 1974, No. 26—The Dangerous Goods Act 1974 (R.S. Vol. 24, p. 241) | By inserting in section 20(1), after the words “Justice of the Peace”, me words “or Community Magistrate”. |
-| By inserting in section 20(1), after the words “the Justice”, the words “or Community Magistrate”. |  |
-| 1974, No. 66—The Local Government Act 1974 (R.S. Vol. 25, p. 1) | By omitting from section 700 (as enacted by section 2 of the Local Government Amendment Act 1979) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| By inserting in section 701(2) (as enacted by section 2 of the Local Government Amendment Act 1979), after the word “Justice”, the words “or Community Magistrate”. |  |
-| 1975, No. 1—The Statistics Act 1975 (R.S. Vol. 26, p. 791) | By inserting in section 35(3), after the word “Justice”, the words “or Community Magistrate”. |
-| 1977, No. 84—The Gaming and Lotteries Act 1977 (R.S. Vol. 33, p. 17) | By omitting from section 117(1) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| By inserting in the First Schedule, after the words “Justice of the Peace”, the words “*or* Community Magistrate”. |  |
-| 1977, No. 110—The Higher Salaries Commission Act 1977 (R.S. Vol. 35, p. 307) | By inserting in the Fourth Schedule, after the item relating to the members and associate members of the Commerce Commission, the item “The Chief Community Magistrate.” |
-| 1977, No. 111—The Wild Animal Control Act 1977 (R.S. Vol. 33, p. 957) | By inserting in section 12(11), after the words “or Justice of the Peace” (as inserted by section 6 of the Wild Animal Control Amendment Act 1979), the words “or Community Magistrate”. |
-| By inserting in section 13(6), and also in section 13(7), after the words “or Justice of the Peace” (as inserted by section 6 of the Wild Animal Control Amendment Act 1979), the words “or Community Magistrate”. |  |
-| By inserting in the proviso to section 14(2), after the words “or Justice of the Peace” (as inserted by section 6 of the Wild Animal Control Amendment Act 1979), the words “or Community Magistrate”. |  |
-| 1978, No. 13—The Massage Parlours Act 1978 (R.S. Vol. 34, p. 735) | By omitting from section 36, and also from section 37, the words “or Justice”, and substituting in each case the words “, Justice, or Community Magistrate”. |
-| By inserting in the First Schedule, and also in the Second Schedule, after the words “Justice of the Peace”, the words “*or* Community Magistrate”. |  |
-| 1978, No. 65—The Misuse of Drugs Amendment Act 1978 (R.S. Vol. 26, p. 618) | By inserting in section 34 (as amended by section 11(1) of the Misuse of Drugs Amendment Act (No. 2) 1978), after the word “Justice” in both places where it occurs, the words “or Community Magistrate”. |
-| 1978, No. 80—The Marine Mammals Protection Act 1978 (R.S. Vol. 34, p. 709) | By inserting in section 14(1), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
-| By inserting in section 14(1), after the words “the Justice”, the words “or Community Magistrate”. |  |
-| 1980, No. 94—The Family Proceedings Act 1980 (R.S. Vol. 28, p. 545) | By inserting in section 138(3)(a), after the word “Justice”, the words “or Community Magistrate”. |
-| 1981, No. 23—The Juries Act 1981 | By omitting from section 8(c) the words “and District Court Judges”, and substituting the words “District Court Judges, and Community Magistrates”. |
-| 1981, No. 28—The Boxing and Wrestling Act 1981 | By inserting in section 9, after the word “Justice”, the words “or Community Magistrate”. |
-| 1983, No. 14—The Fisheries Act 1983 (R.S. Vol. 27, p. 137) | By inserting in section 79(2), and also in section 79(2a)(b) (as inserted by section 23 of the Fisheries Amendment Act 1991), after the word “Justice” wherever it appears, the words “or Community Magistrate”. |
-| 1986, No. 5—The Commerce Act 1986 (R.S. Vol. 31, p. 71) | By omitting from section 98a(2) (as enacted by section 34 of the Commerce Amendment Act 1990) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| 1986, No. 6—The Transport (Vehicle and Driver Registration and Licensing) Act 1986 | By inserting in section 50a (as inserted by section 10 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1987), after the word “Justices”, the words “or one or more Community Magistrates”. |
-| 1986, No. 121—The Fair Trading Act 1986 | By inserting in section 47(2) (as enacted by section 3 of the Fair Trading Amendment Act 1990), after the word “Justice,”, the words “or Community Magistrate,”. |
-| 1987, No. 15—The Weights and Measures Act 1987 | By omitting from section 28(3) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| 1987, No. 178—The Fencing of Swimming Pools Act 1987 | By inserting in the definition of the term “judicial officer” in section 2, after the word “justice,”, the words “Community Magistrate,”. |
-| 1988, No. 97—The Rating Powers Act 1988 | By inserting in section 204, after the word “Justice”, the words “or Community Magistrate”. |
-| 1989, No. 18—The Trade in Endangered Species Act 1989 | By inserting in section 38(2), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
-| 1989, No. 24—The Children, Young Persons, and Their Families Act 1989 | By inserting in section 39(1), and also in section 40(1), after the word “Justice”, the words “or any Community Magistrate”. |
-| By inserting in section 274(2)(a), after the word “Justices”, the words “or by one or more Community Magistrates”. |  |
-| By inserting in section 278(1), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By inserting in section 321(5) (as added by section 40 of the Children, Young Persons, and Their Families Amendment Act 1994), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By inserting in section 355(2)(c), after the word “Justices”, the words “or Community Magistrate or Community Magistrates”. |  |
-| By inserting in section 386(1), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By inserting in subsections (2) to (4) of section 445b (as inserted by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996), after the word “Justice,” wherever it appears, the words “Community Magistrate,”. |  |
-| By omitting from clause 2(d) of the First Schedule the words “A Justice shall not”, and substituting the words “Neither a Justice nor a Community Magistrate may”. |  |
-| 1989, No. 63—The Sale of Liquor Act 1989 | By inserting in section 173(1), after the word “Justices”, the words “or any one or more Community Magistrates”. |
-| By inserting in section 174(3), after the word “Justices”, the words “or any one or more Community Magistrates”. |  |
-| By repealing subsection (4) of section 174, and substituting the following subsection:<br>(“(4) The Judge or the Justices or the Community Magistrate or Community Magistrates—<br>- (“(a) May revoke the order either unconditionally or subject to such conditions as the Judge or the Justices or the Community Magistrate or Community Magistrates may think fit to impose; or<br>- (“(b) May refuse to revoke the order.” |  |
-| By omitting from section 177(1) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |  |
-| By inserting in section 177(1), after the word “Justice,” in the second place where it appears, the words “Community Magistrate,”. |  |
-| By inserting in section 177(4), after the word “Justice,”, the words “Community Magistrate,”. |  |
-| 1989, No. 80—The Education Act 1989 (R.S. Vol. 34, p. 17) | By inserting in section 318(5), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
-| 1989, No. 148—The Radiocommunications Act 1989 | By omitting from section 120(3) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| By inserting in section 120(3), after the word “Justice,” in the second place where it appears, the words “Community Magistrate,”. |  |
-| 1990, No. 98—The Civil Aviation Act 1990 (R.S. Vol. 32, p. 1) | By inserting in the definition of the term “judicial officer” in section 2, after the words “a Justice,”, the words “a Community Magistrate,”. |
-| 1990, No. 127—The Commodity Levies Act 1990 | By inserting in section 19(1), after the word “Justice”, the words “a Community Magistrate,”. |
-| By inserting in the form of search warrant in the Schedule, after the words “Justice of the Peace *or*”, the words “Community Magistrate *or*”. |  |
-| 1991, No. 69—The Resource Management Act 1991 (R.S. Vol. 32, p. 131) | By inserting in section 334(1), after the word “Justice”, the words “or any Community Magistrate”. |
-| By inserting in section 352a(2) (as enacted by section 25 of the Resource Management Amendment Act 1994), after the word “Justice”, the words “or Community Magistrate”. |  |
-| 1991, No. 71—The Legal Services Act 1991 | By inserting in section 116(3), after the words “Justice of the Peace,”, the words “a Community Magistrate,”. |
-| 1992, No. 86—The Mutual Assistance in Criminal Matters Act 1992 | By inserting in the definition of the term “process” in section 2, after the word “Justice,”, the words “Community Magistrate,”. |
-| 1992, No. 122—The Electricity Act 1992 | By inserting in section 159(1)(e), after the word “Justice”, the words “or Community Magistrate”. |
-| 1992, No. 124—The Gas Act 1992 | By omitting from section 50(1)(e) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| 1993, No. 84—The Earthquake Commission Act 1993 | By inserting in section 34(1), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
-| 1993, No. 94—The Films, Videos, and Publications Classification Act 1993 | By omitting from section 109(1) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
-| By omitting from section 131(4)(j), and also from section 131(5)(e), the words “or Justice”, and substituting in each case the words “, Justice, or Community Magistrate”. |  |
-| 1993, No. 95—The Biosecurity Act 1993 | By inserting in section 110, and also in section 111(1), after the word “Justice,”, the words “a Community Magistrate,”. |
-| 1994, No. 104—The Maritime Transport Act 1994 | By inserting in section 112(1), after the word “Justice” in both places where it occurs, the words “or Community Magistrate”. |
-| By inserting in section 418(2), after the word “Justice”, the words “or Community Magistrate”. |  |
-| By inserting in section 454, and also in section 455(1), after the word “Justice,”, the words “a Community Magistrate,”. |  |
-| 1994, No. 119—The Antarctica (Environmental Protection) Act 1994 | By inserting in section 42(1), after the word “Justice”, the words “a Community Magistrate,”. |
-| 1994, No. 166—The Tax Administration Act 1994 | By inserting in the definition of the term “judicial officer” in section 16(7), after the word “justice,”, the words “Community Magistrate,”. |
-| 1996, No. 9—The Financial Transactions Reporting Act 1996 | By inserting in section 38(2), and also in section 38(4)(a), after the words “Justice of the Peace”, the words “or a Community Magistrate”. |
-| By inserting in section 38(3), after the words “Justice of the Peace”, the words “or Community Magistrate”. |  |
-| By omitting from section 44 the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |  |
-| 1996, No. 13—The Dog Control Act 1996 | By inserting in section 14(3)(a), after the word “Justice” in both places where it appears, the words “or Community Magistrate”. |
-| By inserting in section 56(3)(a), after the word “Justice” in both places where it appears, the words “or Community Magistrate”. |  |
-| By inserting in section 57(3)(b), after the word “Justice” in both places where it appears, the words “or Community Magistrate”. |  |
-| 1996, No. 27—The Customs and Excise Act 1996 | By inserting in subsections (6) to (8) of section 149, after the words “Justice of the Peace” wherever they appear, the words “or Community Magistrate”. |
-| By inserting in section 167(1), after the words “Justice of the Peace”, the words “or Community Magistrate”. |  |
-| By inserting in subsections (5) to (7) of section 168, after the words “Justice of the Peace” wherever they appear, the words “or Community Magistrate”. |  |
-| By inserting in subsections (1), (4), and (8) of section 171, after the words “or Justice” wherever they appear, the words “or Community Magistrate”. |  |
-| 1996, No. 30—The Hazardous Substances and New Organisms Act 1996 | By inserting in section 119(1), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
-| By inserting in section 119(3), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |  |
-| 1996, No. 37—The Chemical Weapons (Prohibition) Act 1996 | By inserting in section 23(2), after the word “Justice,”, the words “a Community Magistrate,”. |
-| 1996, No. 40—The Ozone Layer Protection Act 1996 | By inserting in section 23(1), after the words “or Justice”, the words “or Community Magistrate”. |
-| By inserting in section 23(3), after the word “Justice”, the words “Community Magistrate,”. |  |
-| 1996, No. 88—The Fisheries Act 1996 | By inserting in subsections (1) to (3) of section 200, after the word “Justice,” wherever it appears, the words “Community Magistrate,”. |
-| By inserting in the Seventh Schedule, after the expression “Justice of the Peace/”, the expression “Community Magistrate/”. |  |
+| 1908, No 33—The [Crown Grants Act 1908](../1908/33-crown-grants-act-1908.md#DLM139195) (RS Vol 2, p 1) | By repealing subsection [(4)](../1908/33-crown-grants-act-1908.md#DLM139598) of section 45 and substituting the following subsection:<br>(4) The said fees are recoverable in a summary way by the Director-General on complaint before—<br>- (a) A District Court Judge; or<br>- (b) Any 2 Justices who, for the purpose of hearing any such complaint, have the same powers and jurisdiction in all respects as Justices have in the case of complaints made under the Summary Proceedings Act 1957; or<br>- (c) Any one or more Community Magistrates who, for the purpose of hearing any such complaint, have the same powers and jurisdiction in all respects as 2 or more Justices have in the case of complaints made under the Summary Proceedings Act 1957.<br>By inserting in the form numbered [(2)](../1908/33-crown-grants-act-1908.md#DLM139808) in Schedule 2, after the words “New Zealand”, the expression “\[*or* a Community Magistrate\]”.<br>By adding to the form numbered [(2)](../1908/33-crown-grants-act-1908.md#DLM139808) in Schedule 2, after the words “Justice of the Peace”, the expression “\[*or* Community Magistrate\]”. |
+| 1908, No 56—The [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) (RS Vol 28, p 451) | By inserting in the definition of the term **Judge** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md), after the word “Peace”, the words “or any Community Magistrate or Community Magistrates”.<br>By inserting in section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md), after the word “Justices”, the words “or the Community Magistrate or Community Magistrates”.<br>By inserting in section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md), after the words “before Justices,”, the words “or before any Community Magistrate or Community Magistrates,”.<br>By inserting in section [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md), after the words “or Justices”, the words “or Community Magistrate or Community Magistrates”. |
+| 1908, No 81—The [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (RS Vol 7, p 407) | By adding to section [16(d)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144639) the words “or one or more Community Magistrates.” |
+| 1908, No 96—The [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) (RS Vol 6, p 641) | By inserting in section [26](../1908/96-land-drainage-act-1908.md#DLM166882), and also in section [53(2)](../1908/96-land-drainage-act-1908.md#DLM167084), after the word “Justice”, the words “or Community Magistrate”.<br>By omitting from section [81](../1908/96-land-drainage-act-1908.md#DLM167354) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in section [84](../1908/96-land-drainage-act-1908.md#DLM167361), after the word “Justices”, the words “or one or more Community Magistrates”. |
+| 1908, No 141—The Pawnbrokers Act 1908 (RS Vol 10, p 667) | By inserting in section 29, after the word “Justice” in both places where it appears, the words “or Community Magistrate”.<br>By inserting in section 37(1), and also in section 37(3), after the words “District Court Judge,”, the words “or one or more Community Magistrates”.<br>By inserting in section 40(1), after the word “Justice,”, the words “Community Magistrate,”.<br>By inserting in section 41, after the word “Justices”, the words “or any Community Magistrate or Community Magistrates”.<br>By inserting in the form numbered (4) in Schedule 2, after the words “Justices of the Peace for New Zealand”, the words “*or* a Community Magistrate”.<br>By inserting in the form numbered (4) in Schedule 2, after the words “the said Justice”, the words “*or* Community Magistrate”.<br>By adding to the form numbered (4) in Schedule 2, after the words “Justice of the Peace”, the words “*or* Community Magistrate”. |
+| 1908, No 165—The [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) (RS Vol 10, p 765) | By inserting in section [123](../1908/165-river-boards-act-1908.md#DLM173940), after the word “Justices”, the words “or before any Community Magistrate or Community Magistrates”.<br>By omitting from section [124](../1908/165-river-boards-act-1908.md#DLM173944) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
+| 1909, No 13—The [Inferior Courts Procedure Act 1909](../1909/13-inferior-courts-procedure-act-1909.md#DLM176584) (RS Vol 28, p 667) | By inserting in section [2(c)](../1909/13-inferior-courts-procedure-act-1909.md#DLM176590) (as enacted by section [82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)), after the words “Justice of the Peace,”, the words “Community Magistrate,”.<br>By inserting in section [12](../1909/13-inferior-courts-procedure-act-1909.md#DLM176906), after subsection [(1)](../1909/13-inferior-courts-procedure-act-1909.md#DLM176906), the following subsection:<br>(1A) If any omission or mistake is made in any conviction or order drawn up by any Community Magistrate, and sufficient grounds were in proof before that Community Magistrate to have authorised the drawing up of that conviction or order free from that omission or mistake, that Community Magistrate may at any time thereafter, before the conviction or order has been quashed by a District Court presided over by a District Court Judge or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the District Court, to be filed by that Registrar in accordance with the Summary Proceedings Act 1957.<br>By inserting in section [12(2)](../1909/13-inferior-courts-procedure-act-1909.md#DLM176906), and also in section [12(3)](../1909/13-inferior-courts-procedure-act-1909.md#DLM176906), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
+| 1910, No 28—The [Bylaws Act 1910](../1910/28-by-laws-act-1910.md#DLM176981) (RS Vol 1, p 411) | By repealing subsection [(9)](../1910/28-by-laws-act-1910.md#DLM177620) of section 12, and substituting the following subsection:<br>(9) Every Court, District Court Judge, Justice of the Peace, or Community Magistrate must take judicial notice of every order so made by the High Court quashing or amending a bylaw or any part thereof. |
+| 1924, No 11—The Acts Interpretation Act 1924 (RS Vol 31, p 1) | By inserting in the definition of the term **summary conviction** in section 4, after the words “Justices of the Peace”, the words “or one or more Community Magistrates”.<br>By inserting in section 25(d), after the words “Justice of the Peace”, the words “or a Community Magistrate”. |
+| 1941, No 12—The [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (RS Vol 36, p 783) | By omitting from section [158](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232854) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in section [159](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM232857), after the word “Justice”, the words “or Community Magistrate”. |
+| 1945, No 16—The [Evidence Amendment Act 1945](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/16-evidence-amendment-act-1945.md) (RS Vol 28, p 493) | By inserting in section [11(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/16-evidence-amendment-act-1945.md), after the word “Peace”, the words “or Community Magistrate”. |
+| 1949, No 19—The [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) (RS Vol 34, p 569) | By inserting in section [71B(1)(e)](../1949/19-forests-act-1949.md#DLM257401) (as enacted by section 6(1) of the Forests Amendment Act 1983), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
+| 1950, No 54—The [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (RS Vol 2, p 23) | By inserting in the definition of the term **officer** in section [2(1)](../1950/54-crown-proceedings-act-1950.md#DLM261472), after the words “Justice of the Peace,”, the words “Community Magistrate,”.<br>By inserting in the definition of the term **servant** in section [2(1)](../1950/54-crown-proceedings-act-1950.md#DLM261472) (as inserted by section 2 of the Crown Proceedings Amendment Act 1958), after the words “Justice of the Peace,”, the words “Community Magistrate,”.<br>By inserting in section [21(1)](../1950/54-crown-proceedings-act-1950.md#DLM261962), after the word “Justice”, the words “or Community Magistrate”.<br>By omitting from section [21(2)](../1950/54-crown-proceedings-act-1950.md#DLM261962) the words “or Justice”, and substituting the words “Justice, or Community Magistrate”.<br>By omitting from the form numbered [(3)](../1950/54-crown-proceedings-act-1950.md#DLM262419) in Schedule 3 the words “*or* Justice”, and substituting the words “Justice, *or* Community Magistrate”. |
+| 1953, No 31—The [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (RS Vol 7, p 819) | By inserting in the proviso to section [39(1)](../1953/31-wildlife-act-1953.md#DLM277812), after the word “Justice”, the words “or Community Magistrate”. |
+| 1953, No 88—The Physiotherapy Amendment Act 1953 (RS Vol 35, p 565) |  |
+| 1957, No 19—The Explosives Act 1957 (RS Vol 6, p 361) | By inserting in section 9(3), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section 9(4), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By inserting in section 9(4), after the words “the Justice”, the words “or Community Magistrate”. |
+| 1958, No 109—The [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (RS Vol 26, p 669) | By omitting from section [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), and also from section [38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), the words “or Justice”, and substituting in each case the words “, Justice, or Community Magistrate”.<br>By inserting in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of section 39 (as amended by section 2(1) of the Police Amendment Act 1995), and also in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of that section (as so amended), after the word “Justice,”, the words “Community Magistrate,”.<br>By inserting in section [50(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), after the word “Justice”, the words “or Community Magistrate”. |
+| 1960, No 30—The Animals Protection Act 1960 (RS Vol 6, p 1) | By inserting in the proviso to section 10(1), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section 10(3), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in the proviso to section 10(5), after the word “Justice”, the words “or Community Magistrate”. |
+| 1962, No 135—The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (RS Vol 16, p 659) | By inserting in section [194(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (as substituted by section 26 of the Transport Amendment Act 1968), after the words “Justices of the Peace”, the words “or one or more Community Magistrates”. |
+| 1965, No 23—The [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) (RS Vol 18, p 673) | By inserting in section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By inserting in section [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), after the words “the Justice”, the words “or Community Magistrate”. |
+| 1965, No 44—The Extradition Act 1965 (RS Vol 18, p 113) |  |
+| 1967, No 129—The [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) (RS Vol 18, p 77) | By inserting in section [8(4)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385058), after the word “Justice”, the words “or Community Magistrate”. |
+| 1974, No 26—The Dangerous Goods Act 1974 (RS Vol 24, p 241) | By inserting in section 20(1), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By inserting in section 20(1), after the words “the Justice”, the words “or Community Magistrate”. |
+| 1974, No 66—The [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (RS Vol 25, p 1) |  |
+| 1975, No 1—The [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) (RS Vol 26, p 791) | By inserting in section [35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md), after the word “Justice”, the words “or Community Magistrate”. |
+| 1977, No 84—The Gaming and Lotteries Act 1977 (RS Vol 33, p 17) | By omitting from section 117(1) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in Schedule 1, after the words “Justice of the Peace”, the words “*or* Community Magistrate”. |
+| 1977, No 110—The [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (RS Vol 35, p 307) | By inserting in Schedule [4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), after the item relating to the members and associate members of the Commerce Commission, the item “The Chief Community Magistrate.” |
+| 1977, No 111—The [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) (RS Vol 33, p 957) | By inserting in section [12(11)](../1977/111-wild-animal-control-act-1977.md#DLM17209), after the words “or Justice of the Peace” (as inserted by section 6 of the Wild Animal Control Amendment Act 1979), the words “or Community Magistrate”.<br>By inserting in section [13(6)](../1977/111-wild-animal-control-act-1977.md#DLM17241), and also in section [13(7)](../1977/111-wild-animal-control-act-1977.md#DLM17241), after the words “or Justice of the Peace” (as inserted by section 6 of the Wild Animal Control Amendment Act 1979), the words “or Community Magistrate”.<br>By inserting in the proviso to section [14(2)](../1977/111-wild-animal-control-act-1977.md#DLM17256) after the words “or Justice of the Peace” (as inserted by section 6 of the Wild Animal Control Amendment Act 1979), the words “or Community Magistrate”. |
+| 1978, No 13—The Massage Parlours Act 1978 (RS Vol 34, p 735) | By omitting from section 36, and also from section 37, the words “or Justice”, and substituting in each case the words “, Justice, or Community Magistrate”.<br>By inserting in Schedule 1, and also in Schedule 2, after the words “Justice of the Peace”, the words “*or* Community Magistrate”. |
+| 1978, No 65—The [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) (RS Vol 26, p 618) |  |
+| 1978, No 80—The [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) (RS Vol 34, p 709) | By inserting in section [14(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25346), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By inserting in section [14(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25346), after the words “the Justice”, the words “or Community Magistrate”. |
+| 1980, No 94—The [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (RS Vol 28, p 545) | By inserting in section [138(3)(a)](../1980/94-family-proceedings-act-1980.md#DLM41421), after the word “Justice”, the words “or Community Magistrate”. |
+| 1981, No 23—The [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) | By omitting from section [8(c)](../1981/23-juries-act-1981.md#DLM44673) the words “and District Court Judges”, and substituting the words “District Court Judges, and Community Magistrates”. |
+| 1981, No 28—The [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | By inserting in section [9](../1981/28-boxing-and-wrestling-act-1981.md#DLM44873), after the word “Justice”, the words “or Community Magistrate”. |
+| 1983, No 14—The [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (RS Vol 27, p 137) | By inserting in section [79(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), and also in section [79(2A)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (as inserted by section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md) of the [Fisheries Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/149-fisheries-amendment-act-1991.md)), after the word “Justice” wherever it appears, the words “or Community Magistrate”. |
+| 1986, No 5—The [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (RS Vol 31, p 71) | By omitting from section [98A(2)](../1986/5-commerce-act-1986.md#DLM89919) (as enacted by section [34](../1990/41-commerce-amendment-act-1990.md#DLM210488) of the [Commerce Amendment Act 1990](../1990/41-commerce-amendment-act-1990.md#DLM210448)) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
+| 1986, No 6—The [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | By inserting in section [50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) (as inserted by section 10 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1987), after the word “Justices”, the words “or one or more Community Magistrates”. |
+| 1986, No 121—The [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) | By inserting in section [47(2)](../1986/121-fair-trading-act-1986.md#DLM97320) (as enacted by section 3 of the Fair Trading Amendment Act 1990), after the word “Justice,”, the words “or Community Magistrate,”. |
+| 1987, No 15—The [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) | By omitting from section [28(3)](../1987/15-weights-and-measures-act-1987.md#DLM102900) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
+| 1987, No 178—The [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) | By inserting in the definition of the term **judicial officer** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md), after the word “justice,”, the words “Community Magistrate,”. |
+| 1988, No 97—The Rating Powers Act 1988 |  |
+| 1989, No 18—The [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) | By inserting in section [38(2)](../1989/18-trade-in-endangered-species-act-1989.md#DLM146592), after the words “Justice of the Peace”, the words “or Community Magistrate”. |
+| 1989, No 24—The [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | By inserting in section [39(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002), and also in section [40(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005), after the word “Justice”, the words “or any Community Magistrate”.<br>By inserting in section [274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420), after the word “Justices”, the words “or by one or more Community Magistrates”.<br>By inserting in section [278(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153425), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [321(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154029) (as added by section [40](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) of the [Children, Young Persons, and Their Families Amendment Act 1994](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [355(2)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154097), after the word “Justices”, the words “or Community Magistrate or Community Magistrates”.<br>By inserting in section [386(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154515), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in subsections [(2) to (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155066) of section 445B (as inserted by section [2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the [Children, Young Persons, and Their Families Amendment Act 1996](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)), after the word “Justice,” wherever it appears, the words “Community Magistrate,”.<br>By omitting from clause [2(d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155343) of Schedule 1 the words “A Justice shall not”, and substituting the words “Neither a Justice nor a Community Magistrate may”. |
+| 1989, No 63—The [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) | By inserting in section [173(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justices”, the words “or any one or more Community Magistrates”.<br>By inserting in section [174(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justices”, the words “or any one or more Community Magistrates”.<br>By repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of section 174, and substituting the following subsection:<br>(4) The Judge or the Justices or the Community Magistrate or Community Magistrates—<br>- (a) May revoke the order either unconditionally or subject to such conditions as the Judge or the Justices or the Community Magistrate or Community Magistrates may think fit to impose; or<br>- (b) May refuse to revoke the order.<br>By omitting from section [177(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in section [177(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justice,” in the second place where it appears, the words “Community Magistrate,”.<br>By inserting in section [177(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), after the word “Justice,”, the words “Community Magistrate,”. |
+| 1989, No 80—The [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (RS Vol 34, p 17) | By inserting in section [318(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
+| 1989, No 148—The [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) | By omitting from section [120(3)](../1989/148-radiocommunications-act-1989.md#DLM197358) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By inserting in section [120(3)](../1989/148-radiocommunications-act-1989.md#DLM197358), after the word “Justice,” in the second place where it appears, the words “Community Magistrate,”. |
+| 1990, No 98—The [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (RS Vol 32, p 1) | By inserting in the definition of the term **judicial officer** in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), after the words “a Justice,”, the words “a Community Magistrate,”. |
+| 1990, No 127—The [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) | By inserting in section [19(1)](../1990/127-commodity-levies-act-1990.md#DLM227348), after the word “Justice,”, the words “a Community Magistrate,”.<br>By inserting in the form of search warrant in the Schedule, after the words “Justice of the Peace *or*”, the words “Community Magistrate *or*”. |
+| 1991, No 69—The [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (RS Vol 32, p 131) | By inserting in section [334(1)](../1991/69-resource-management-act-1991.md#DLM239029), after the word “Justice”, the words “or any Community Magistrate”.<br>By inserting in section 352A(2) (as enacted by section [25](../1994/105-resource-management-amendment-act-1994.md#DLM341426) of the [Resource Management Amendment Act 1994](../1994/105-resource-management-amendment-act-1994.md#DLM339995)), after the word “Justice”, the words “or Community Magistrate”. |
+| 1991, No 71—The Legal Services Act 1991 | By inserting in section 116(3), after the words “Justice of the Peace,”, the words “a Community Magistrate,”. |
+| 1992, No 86—The [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) | By inserting in the definition of the term **process** in section [2](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063), after the word “Justice,”, the words “Community Magistrate,”. |
+| 1992, No 122—The [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) | By inserting in section [159(1)(e)](../1992/122-electricity-act-1992.md#DLM283336), after the word “Justice”, the words “or Community Magistrate”. |
+| 1992, No 124—The [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) | By omitting from section [50(1)(e)](../1992/124-gas-act-1992.md#DLM286522) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
+| 1993, No 84—The [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) | By inserting in section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
+| 1993, No 94—The [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) | By omitting from section [109(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313896) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”.<br>By omitting from section [131(4)(j)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163), and also from section [131(5)(e)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314163), the words “or Justice”, and substituting in each case the words “, Justice, or Community Magistrate”. |
+| 1993, No 95—The [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) | By inserting in section [110](../1993/95-biosecurity-act-1993.md#DLM316094), and also in section [111(1)](../1993/95-biosecurity-act-1993.md#DLM316300), after the word “Justice,”, the words “a Community Magistrate,”. |
+| 1994, No 104—The [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) | By inserting in section [112(1)](../1994/104-maritime-transport-act-1994.md#DLM336297), after the word “Justice” in both places where it occurs, the words “or Community Magistrate”.<br>By inserting in section [418(2)](../1994/104-maritime-transport-act-1994.md#DLM338376), after the word “Justice”, the words “or Community Magistrate”.<br>By inserting in section [454](../1994/104-maritime-transport-act-1994.md#DLM338877), and also in section [455(1)](../1994/104-maritime-transport-act-1994.md#DLM338879), after the word “Justice,”, the words “a Community Magistrate,”. |
+| 1994, No 119—The [Antarctica (Environmental Protection) Act 1994](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342782) | By inserting in section [42(1)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343602), after the word “Justice,”, the words “a Community Magistrate,”. |
+| 1994, No 166—The [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) | By inserting in the definition of the term **judicial officer** in section [16(7)](../1994/166-tax-administration-act-1994.md#DLM350182), after the word “justice,”, the words “Community Magistrate,”. |
+| 1996, No 9—The [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) | By inserting in section [38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), and also in section [38(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), after the words “Justice of the Peace”, the words “or a Community Magistrate”.<br>By inserting in section [38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By omitting from section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) the words “or Justice”, and substituting the words “, Justice, or Community Magistrate”. |
+| 1996, No 13—The [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) | By inserting in section [14(3)(a)](../1996/13-dog-control-act-1996.md#DLM374811), after the word “Justice” in both places where it appears, the words “or Community Magistrate”.<br>By inserting in section [56(3)(a)](../1996/13-dog-control-act-1996.md#DLM375408), after the word “Justice” in both places where it appears, the words “or Community Magistrate”.<br>By inserting in section [57(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), after the word “Justice” in both places where it appears, the words “or Community Magistrate”. |
+| 1996, No 27—The [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | By inserting in subsections [(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of section 149, after the words “Justice of the Peace” wherever they appear, the words “or Community Magistrate”.<br>By inserting in section [167(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By inserting in subsections [(5) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of section 168, after the words “Justice of the Peace” wherever they appear, the words “or Community Magistrate”.<br>By inserting in subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of section 171, after the words “or Justice” wherever they appear, the words “or Community Magistrate”. |
+| 1996, No 30—The [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) | By inserting in section [119(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384930), after the words “Justice of the Peace”, the words “or Community Magistrate”.<br>By inserting in section [119(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384930), after the words “Justice of the Peace,”, the words “Community Magistrate,”. |
+| 1996, No 37—The [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) | By inserting in section [23(2)](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388306), after the word “Justice,”, the words “a Community Magistrate,”. |
+| 1996, No 40—The [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) | By inserting in section [23(1)](../1996/40-ozone-layer-protection-act-1996.md#DLM391922), after the words “or Justice”, the words “or Community Magistrate”.<br>By inserting in section [23(3)](../1996/40-ozone-layer-protection-act-1996.md#DLM391922), after the word “Justice,”, the words “Community Magistrate,”. |
+| 1996, No 88—The [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | By inserting in subsections [(1) to (3)](../1996/88-fisheries-act-1996.md#DLM398610) of section 200, after the word “Justice,” wherever it appears, the words “Community Magistrate,”.<br>By inserting in Schedule [7](../1996/88-fisheries-act-1996.md#DLM401792), after the expression “Justice of the Peace/”, the expression “Community Magistrate/”. |
 
-This Act is administered in the Ministry of Justice and the Department for Courts.
+<details><summary>Amendment history</summary>
+
+- The item relating to the Extradition Act 1965 was repealed, as from 1 September 1999, by section [111](../1999/55-extradition-act-1999.md#DLM27330) Extradition Act 1999 (1999 No 55).
+- The item relating to the Local Government Act 1974 was repealed, as from 1 July 2003, by section [266](../2002/84-local-government-act-2002.md#DLM174092) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- The item relating to the Misuse of Drugs Amendment Act 1978 was repealed, as from 1 January 2001, by section [74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* section [75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- An item relating to the Physiotherapy Amendment Act 1953 was omitted, as from 18 September 2004, by section [175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- The item relating to the Rating Powers Act 1988 was repealed, as from 1 July 2003, by section [138(1)](../2002/6-local-government-rating-act-2002.md#DLM133501) Local Government (Rating) Act 2002 (2002 No 6). *See* section [138(2)](../2002/6-local-government-rating-act-2002.md#DLM133501) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+
+</details>
