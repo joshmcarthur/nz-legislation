@@ -9,11 +9,9 @@ assent: "2005-05-16"
 
 # Racing Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/66-racing-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/66-racing-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/66-racing-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/66/en/2005-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/66-racing-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/66-racing-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/66-racing-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/66/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 16 May 2005
-
-**Commencement:** see section 2
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +21,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Racing Amendment Act 2005.
 
-(2) In this Act, the Racing Act 2003 is called “the principal Act”.
+(2) In this Act, the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) is called “the principal Act”.
 
 <a id="DLM348943"></a>
 
@@ -35,18 +33,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Interpretation
 
-Section 5(1) of the principal Act is amended by omitting from the definition of **totalisator racing betting** the words “racing rules”, and substituting the words “racing betting rules”.
+Section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the principal Act is amended by omitting from the definition of **totalisator racing betting** the words “racing rules”, and substituting the words “racing betting rules”.
 
 <a id="DLM348945"></a>
 
 #### 4 Rules controlling or prohibiting admission to racecourses
 
-Section 34(5)(b) of the principal Act is amended by omitting the word “race”, and substituting the word “racing”.
+Section [34(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the principal Act is amended by omitting the word “race”, and substituting the word “racing”.
 
 **Legislative history**
 
 10 May 2005 Divided from Statutes Amendment Bill (No 4), third reading
-
-16 May 2005 Royal assent
-
-This Act is administered in the Department of Internal Affairs.
