@@ -9,15 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2007-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
-
-**Version as at:** 29 August 2007
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 December 2006
-
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this jeprint.
 
 This Act is administered by the Department of Building and Housing.
 
@@ -204,8 +198,6 @@ In this Act, unless the context otherwise requires,—
 
 **cross-lease complex** means a complex containing dwellinghouses held under the arrangement commonly referred to as a cross-lease title
 
-**damages** means any form of monetary compensation or damages (however described)
-
 **deficiency**, in relation to a building, means any aspect of its design, construction, or alteration, or of materials used in its construction or alteration, that has enabled (or, as the case requires, is likely in future to enable) water to penetrate it
 
 **Department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
@@ -228,11 +220,6 @@ In this Act, unless the context otherwise requires,—
 **eligible claim** means a claim by the owner of a dwellinghouse that has been evaluated under section [48](#DLM403981) by the chief executive, or reconsidered under section [49](#DLM403982) by the chair, as meeting the eligibility criteria
 
 **full assessor's report** means a report of the kind described in section [42](#DLM403975)
-
-**general damages** means damages that—
-
-- (a) cannot be objectively quantified in monetary terms; and therefore
-- (b) are assessed and quantified in broader terms
 
 **invasive testing**—
 
@@ -270,11 +257,6 @@ In this Act, unless the context otherwise requires,—
 
 **member** means a person appointed under section [103](#DLM404154) to be a member of the tribunal
 
-**mental distress** means all or any of the following
-
-- (a) emotional or mental anxiety:
-- (b) distress or stress
-
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
 
 **Ministry** means the Ministry of Justice
@@ -290,8 +272,6 @@ In this Act, unless the context otherwise requires,—
 **parties**, in relation to a claim, means the claimant and any 1 or more respondents in relation to that claim
 
 **prescribed** means prescribed by regulations under this Act
-
-**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in [section 50(1)(a) to (e)](#DLM403984)
 
 **representative**,—
 
@@ -326,15 +306,6 @@ In this Act, unless the context otherwise requires,—
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
 [2002 No 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) s [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 8 **damages**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 **general damages**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 **mental distress**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 **relevant mental distress**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
 
 <a id="DLM403933"></a>
 
@@ -986,26 +957,21 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 
 #### 50 What remedies may be claimed
 
-(1) As long as it is an eligible claim, a claim under this Act may be for any remedy that could be claimed in a court of law in relation to, or for consequences of, all or any of the following:
+(1) As long as it is an eligible claim, a claim under this Act may be for any remedy that could be claimed in a court of law for, or in relation to,—
 
-- (a) deficiencies that enabled the penetration of water into the building concerned:
-- (b) the penetration of water into the building concerned:
-- (c) damage or loss of value caused by the penetration of water into the building concerned:
-- (d) loss of value caused by the fact that there are deficiencies in the building concerned:
-- (e) deficiencies that are likely in future to enable the penetration of water into the building concerned.
+- (a) the penetration of water into the building concerned; or
+- (b) damage or loss of value caused by the penetration of water into the building concerned; or
+- (c) loss of value caused by the fact that the building concerned is not weathertight; or
+- (d) making the building concerned weathertight, whether—
+  - (i) in relation to the deficiencies that enabled the penetration of water into the building concerned; or
+  - (ii) in relation to deficiencies that are likely in future to enable the penetration of water into the building concerned.
 
-(2) **Remedy**, in subsection (1), includes (without limitation) general damages (for example, for relevant mental distress).
+(2) Paragraphs [(c)](#DLM403984) and [(d)](#DLM403984) of subsection (1) apply to the extent only that the building concerned is not weathertight because of some aspect of the design, construction, or alteration of the building, or materials used in its construction or alteration.
 
-(3) Subsections (1) and (2)—
+(3) Subsection [(1)](#DLM403984)—
 
-- (a) are not limited or affected by subsection (2)(d), (3)(d), or (4)(d) of [section 42](#DLM403975); but
-- (b) are subject to [section 91](#DLM404137) (which relates to costs of adjudication proceedings).
-
-<details><summary>Amendment history</summary>
-
-- Section 50: substituted, on 29 August 2007, by [section 7](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967869) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
+- (a) is not limited or affected by subsection [(2)(d)](#DLM403975), [(3)(d)](#DLM403975), or [(4)(d)](#DLM403975) of section 42; but
+- (b) is subject to section [91](#DLM404137) (under which parties must meet their own costs and expenses unless the tribunal determines that a party must meet costs and expenses the party caused to be incurred unnecessarily by bad faith on the part of, or allegations or objections without substantial merit raised by, that party).
 
 ### Lower-value claims
 
@@ -1273,7 +1239,7 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 
 - (a) the date of the application; and
 - (b) the nature and a brief description of the claim and of the parties involved; and
-- (c) the remedy (*see* [section 50](#DLM403984)) that is sought; and
+- (c) the relief or remedy that is sought; and
 - (d) the names and addresses of the parties to the adjudication; and
 - (e) if available, the addresses that the parties have specified for the service of notices.
 
@@ -1282,13 +1248,6 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 (5) Until the commencement of the first regulations prescribing a fee for the purposes of subsection [(2)(b)](#DLM404104), this Act has effect as if a fee of $400 is prescribed.
 
 [2002 No 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) s [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 62(3)(c): amended, on 29 August 2007, by [section 8(a)](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967872) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 62(3)(c): amended, on 29 August 2007, by [section 8(b)](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967872) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
 
 <a id="DLM404105"></a>
 
@@ -1700,11 +1659,7 @@ If, in any particular case, no application has yet been made to the tribunal to 
 
 #### 90 Tribunal's determination: substance
 
-(1) The tribunal may make any order that a court of competent jurisdiction could make in relation to a claim in accordance with principles of law.
-
-(1A) An order under subsection (1) may require the payment of general damages (for example, for relevant mental distress).
-
-(1B) Subsection (1A) does not limit subsection (1).
+(1) A tribunal may make any order that a court of competent jurisdiction could make in relation to a claim in accordance with principles of law.
 
 (2) However, if the tribunal makes an order under subsection [(1)](#DLM404136) that requires a person to take any action other than the payment of money, the tribunal must also determine an amount of money that is payable by the person required to take the action, and a date by which that amount is payable if that person fails or refuses to take the action before that date.
 
@@ -1720,14 +1675,6 @@ If, in any particular case, no application has yet been made to the tribunal to 
 - (b) if requested by the parties, may record the settlement in the form of a determination on agreed terms.
 
 [2002 No 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) s [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 90(1): substituted, on 29 August 2007, by [section 9](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967873) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 90(1A): inserted, on 29 August 2007, by [section 9](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967873) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 90(1B): inserted, on 29 August 2007, by [section 9](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967873) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
 
 <a id="DLM404137"></a>
 
@@ -2587,10 +2534,7 @@ This subpart applies to a claim (the **claim**) if, before the transition date,�
 
 #### 148 Claim may continue under former Act or be withdrawn
 
-(1) The claim must be dealt with—
-
-- (a) as if [Part 1](#DLM403535) had not been enacted; and
-- (b) under the former Act as modified by [section 148A](#DLM996925).
+(1) The claim must be dealt with as if Part [1](#DLM403535) had not been enacted.
 
 (2) Subsection [(1)](#DLM404411) does not prevent the claimant from withdrawing the claim before it has been disposed of under the former Act.
 
@@ -2600,24 +2544,6 @@ This subpart applies to a claim (the **claim**) if, before the transition date,�
 - (b) to be part of, or to join, a new claim, brought, under section [19](#DLM403946), [20](#DLM403947), or [21](#DLM403948), in respect of the same dwellinghouse, common areas, or both, in accordance with section [153(1)(b)](#DLM404417).
 
 (4) Subsection [(3)](#DLM404411) does not limit the application to the claim of section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) of the former Act.
-
-<details><summary>Amendment history</summary>
-
-- Section 148(1): substituted, on 29 August 2007, by [section 10](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967874) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
-
-<a id="DLM996925"></a>
-
-#### 148A How former Act modified for section 148(1)
-
-The former Act must for the purposes of [section 148(1)](#DLM404411) be treated as if it had been amended in the manner specified in [Schedule 4](#DLM996931).
-
-<details><summary>Amendment history</summary>
-
-- Section 148A: inserted, on 29 August 2007, by [section 11](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967875) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
 
 <a id="DLM404412"></a>
 
@@ -2973,122 +2899,12 @@ If, in proceedings before the tribunal, a party to the claim concerned dies,—
 - (a) the proceedings do not abate because of the death; but
 - (b) the legal personal representative of the deceased party must be substituted for that party.
 
-<a id="DLM996931"></a>
+**Legislative history**
 
-## Schedule 4 Modifications to former Act for section 148(1)
+23 August 2006 Introduction (Bill 75-1)
 
-[s 148A](#DLM996925)
+31 August 2006 First reading and referral to Social Services Committee
 
-<details><summary>Amendment history</summary>
+29 November 2006 Reported from Social Services Committee (Bill 75-2)
 
-- Schedule 4: added, on 29 August 2007, by [section 12](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967877) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-
-</details>
-
-**Section 5**
-
-Insert in their appropriate alphabetical order:
-
-> **damages** means any form of monetary compensation or damages (however described)
->
-> **general damages** means damages that—
->
-> - (a) cannot be objectively quantified in monetary terms; and therefore
-> - (b) are assessed and quantified in broader terms
->
-> **mental distress** means all or any of the following
->
-> - (a) emotional or mental anxiety:
-> - (b) distress or stress
->
-> **relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 26A(1)(a) to (d).
-
-**New section 26A**
-
-Insert after section 26:
-
-> #### 26A What remedies may be claimed
->
-> (1) As long as it is an eligible claim, a claim under this Act may be for any remedy that could be claimed in a court of law in relation to, or for consequences of, all or any of the following:
->
-> - (a) deficiencies that enabled the penetration of water into the building concerned:
-> - (b) the penetration of water into the building concerned:
-> - (c) damage or loss of value caused by the penetration of water into the building concerned:
-> - (d) loss of value caused by the fact that there are deficiencies in the building concerned.
->
-> (2) In subsection (1),—
->
-> **deficiency**, in relation to a building, means any aspect of its design, construction, or alteration, or of materials used in its construction or alteration, that has enabled water to penetrate it
->
-> **remedy** includes (without limitation) general damages (for example, for relevant mental distress).
->
-> (3) Subsections (1) and (2)—
->
-> - (a) are not limited or affected by section 7(2); but
-> - (b) are subject to section 43 (which relates to costs of adjudication proceedings).
-
-**Section 42**
-
-Insert after section 42(1):
-
-> (1A) An order under subsection (1) may require the payment of general damages (for example, for relevant mental distress).
->
-> (1B) Subsection (1A) does not limit subsection (1).
-
-**Weathertight Homes Resolution Services (Remedies) Amendment Act 2007**
-
-28 August 2007
-
-See section 2
-
-#### 1 Title
-
-This Act is the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007.
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-## Part 1 Purpose and application of Part 2
-
-#### 5 Claims affected by amendments made by Part 2
-
-(1) The amendments made by [Part 2](#DLM404180) apply only to the following claims:
-
-- (a) claims brought under the principal Act after the commencement of this Act; and
-- (b) claims brought under the principal Act, but not withdrawn, terminated, or otherwise disposed of (for example, through resolution by a settlement agreement, or by a determination by the tribunal), before the commencement of this Act; and
-- (c) claims adjudication of which was initiated under the Weathertight Homes Resolution Services Act 2002 (in this Act called the former Act) before the transition date and that,—
-  - (i) under [section 149](#DLM404412) of the principal Act must, if they are not withdrawn before they are disposed of under the former Act, be dealt with in accordance with [section 148](#DLM404411) of the principal Act by a person specified in section 149(1) of the principal Act; and
-  - (ii) are not withdrawn, terminated, or otherwise disposed of before the commencement of this Act.
-
-(2) The claims in subsection (1)(a) and (b) include claims—
-
-- (a) brought under the **former Act**; and
-- (b) of the kind specified in subsection (1)(c); and
-- (c) that are withdrawn and adjudicated under the principal Act in accordance with [section 150](#DLM404414) or [153](#DLM404417), and subject to the relevant modifications specified in [subpart 6](#DLM404408)of Part 2, of the principal Act.
-
-(3) A reference in subsection (1)(b) to a claim brought under the principal Act includes a claim to which [subpart 3](#DLM404187), [4](#DLM404193), or [5](#DLM404402) of Part 2 of the principal Act applies, and therefore to which [Part 1](#DLM403535) of the principal Act applies—
-
-- (a) as if it were a claim brought under the principal Act; and
-- (b) subject to the relevant modifications specified in [subpart 3](#DLM404187), [4](#DLM404193), or [5](#DLM404402) of Part 2 of the principal Act.
-
-(4) A claim disposed of through resolution by a determination of the tribunal, an adjudicator, or a person specified in [section 149(1)](#DLM404412) of the principal Act is disposed of for the purposes of subsection (1) even if that determination is or may be subject to an appeal, a review proceeding, or both.
-
-(5) If, under subsection (1), the amendments made by [Part 2](#DLM404180) apply or (as the case requires) do not apply to a claim, they apply or (as the case requires) do not apply to it both—
-
-- (a) on adjudication at first instance by the tribunal, an adjudicator, or a person specified in [section 149(1)](#DLM404412) of the principal Act; and
-- (b) on any appeal or rehearing, and for the purposes of any review proceeding.
-
-**Notes**
-
-### 1 General
-
-This is an eprint of the Weathertight Homes Resolution Services Act 2006. It incorporates all the amendments to the Weathertight Homes Resolution Services Act 2006 as at 29 August 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 28 August 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
-
-### 2 About this eprint
-
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
-
-### 3 List of amendments incorporated in this eprint (most recent first)
-
-[Weathertight Homes Resolution Services (Remedies) Amendment Act 2007](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967849) (2007 No 33)
+12 December 2006 Second reading, committee of the whole House, third reading
