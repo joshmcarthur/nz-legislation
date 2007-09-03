@@ -9,9 +9,11 @@ assent: "1971-12-08"
 
 # Layby Sales Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/80-layby-sales-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/80-layby-sales-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/80/en/1971-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/80-layby-sales-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/80-layby-sales-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/80/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 8 December 1971
+
+This Act is administered in the Ministry of Commerce
 
 An Act to reform the law relating to layby sales of certain goods
 
@@ -21,7 +23,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title
 
-This Act may be cited as the Layby Sales Act 1971, and shall be read together with and deemed part of the Sale of Goods Act 1908.
+This Act may be cited as the Layby Sales Act 1971, and shall be read together with and deemed part of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md).
 
 <a id="DLM405086"></a>
 
@@ -29,17 +31,17 @@ This Act may be cited as the Layby Sales Act 1971, and shall be read together wi
 
 In this Act, unless the context otherwise requires,—
 
-“Buyer” means a person who buys or agrees to buy goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights:
+**Buyer** means a person who buys or agrees to buy goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights
 
-“Cancel”, in relation to a layby sale, means cancel, rescind, or terminate by any means whatsoever except by performance; and “cancellation” has a corresponding meaning:
+**Cancel**, in relation to a layby sale, means cancel, rescind, or terminate by any means whatsoever except by performance; and **cancellation** has a corresponding meaning
 
-“Purchase price” means the total sum of money required to be paid by the buyer under a layby sale plus the value of any other consideration provided or required to be provided by the buyer to purchase the goods to which the sale relates:
+**Purchase price** means the total sum of money required to be paid by the buyer under a layby sale plus the value of any other consideration provided or required to be provided by the buyer to purchase the goods to which the sale relates
 
-“Seller” means a person who sells or agrees to sell goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights.
+**Seller** means a person who sells or agrees to sell goods by a layby sale, and, if the rights of that person are assigned or are transferred by operation of law, includes the person for the time being entitled to those rights.
 
 <a id="DLM405096"></a>
 
-#### 3 “Layby sale” defined
+#### 3 **Layby sale** defined
 
 (1) For the purposes of this Act a layby sale is a contract of sale of goods at retail under terms, express or implied, which provide that—
 
@@ -48,11 +50,11 @@ In this Act, unless the context otherwise requires,—
   - (i) Is to be paid by instalments (whether the number of instalments or the amount of all or any of them is fixed by the contract or left at the option of the buyer) payable over a fixed or ascertainable period; or
   - (ii) Is to be paid at the expiration of a fixed or ascertainable period with the option, express or implied, for the buyer to make payments in respect of the purchase price during that period;
 
-but a contract of sale of goods to be delivered by instalments, where the whole of the purchase price of each instalment is payable at the time that instalment is delivered, is not a layby sale.
+  but a contract of sale of goods to be delivered by instalments, where the whole of the purchase price of each instalment is payable at the time that instalment is delivered, is not a layby sale.
 
-(2) Where, by virtue of two or more agreements, none of which by itself constitutes a layby sale, there is a transaction which is in substance or effect a layby sale, the agreements shall be treated for the purposes of this Act as a layby sale made at the time when the last of those agreements was made.
+(2) Where, by virtue of 2 or more agreements, none of which by itself constitutes a layby sale, there is a transaction which is in substance or effect a layby sale, the agreements shall be treated for the purposes of this Act as a layby sale made at the time when the last of those agreements was made.
 
-Lay-by Sales Act, 1943, s. 2(1) (New South Wales)
+Lay-by Sales Act 1943, s 2(1) (New South Wales)
 
 <a id="DLM405097"></a>
 
@@ -60,8 +62,16 @@ Lay-by Sales Act, 1943, s. 2(1) (New South Wales)
 
 This Act does not apply to any layby sale in which—
 
-- (a) The purchase price exceeds $1,000; or
-- (b) The goods sold or agreed to be sold are mainly or wholly vehicles that are motor vehicles for the purposes of the Motor Vehicle Dealers Act 1958 and the seller is a dealer licensed under that Act.
+- (a) The purchase price exceeds $7,500; or
+- (b) The goods sold or agreed to be sold are mainly or wholly vehicles that are motor vehicles for the purposes of the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) and the seller is a motor vehicle trader registered under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was amended, as from 15 November 2000, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/70-layby-sales-amendment-act-2000.md) Layby Sales Amendment Act 2000 (2000 No 70) by substituting the expression “$7,500” for the expression “$1,000”.
+- Paragraph (b) was amended by substituting the reference to the “Motor Vehicle Dealers Act 1975” for the repealed “Motor Vehicle Dealers Act 1958”.
+- Paragraph (b) was amended, as from 15 December 2003, by section [145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words “Motor Vehicle Sales Act 2003 and the seller is a motor vehicle trader registered” for the words “Motor Vehicle Dealers Act 1975 and the seller is a dealer licensed”. *See* sections [148 to 162](../2003/12-motor-vehicle-sales-act-2003.md#DLM188950) of that Act as to the transitional provisions. See clause [2](../../../secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225329) [Motor Vehicle Sales Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225324) (SR 2003/329).
+
+</details>
 
 <a id="DLM405301"></a>
 
@@ -73,7 +83,7 @@ This Act shall bind the Crown.
 
 #### 6 Risk not to pass until goods delivered
 
-Notwithstanding the provisions of section 22 of the Sale of Goods Act 1908, goods that are the subject of a layby sale remain at the seller’s risk until the property therein is transferred to the buyer and the goods are delivered to him:
+Notwithstanding the provisions of section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), goods that are the subject of a layby sale remain at the seller's risk until the property therein is transferred to the buyer and the goods are delivered to him:
 
 Provided that where delivery has been delayed through the fault of the buyer, the goods are at the risk of the buyer as regards any loss which might not have occurred but for such fault.
 
@@ -90,19 +100,19 @@ Provided that where delivery has been delayed through the fault of the buyer, th
 - (e) The balance estimated to be due to the seller or the buyer as the case may be; and
 - (f) If there is a balance due to the seller, particulars of the time and manner within which that balance is required to be paid.
 
-(2) The seller need not comply with a request under subsection (1) of this section if—
+(2) The seller need not comply with a request under subsection [(1)](#DLM405303) of this section if—
 
 - (a) The layby sale has been completed by performance; or
 - (b) He has given the buyer a statement complying with that subsection within the 30 days immediately preceding the receipt of the request; or
 - (c) The layby sale has been cancelled by the buyer and more than 30 days have elapsed since the date of cancellation.
 
-(3) Where the seller cancels a layby sale he shall, upon request, give to the buyer free of charge a statement complying with subsection (1) of this section and, if the address of the buyer is known to the seller, he shall, whether the buyer requests it or not, give to the buyer, free of charge, such a statement within 7 days after the date of cancellation.
+(3) Where the seller cancels a layby sale he shall, upon request, give to the buyer free of charge a statement complying with subsection [(1)](#DLM405303) of this section and, if the address of the buyer is known to the seller, he shall, whether the buyer requests it or not, give to the buyer, free of charge, such a statement within 7 days after the date of cancellation.
 
-(4) Every seller who makes default in complying with subsection (1) or subsection (3) of this section commits an offence and is liable on summary conviction to a fine not exceeding $200.
+(4) Every seller who makes default in complying with subsection [(1)](#DLM405303) or subsection [(3)](#DLM405303) of this section commits an offence and is liable on summary conviction to a fine not exceeding $200.
 
 (5) Nothing in this section shall apply in respect of any layby sale under which the purchase price does not exceed $10.
 
-Lay-by Sales Act, 1943, s. 9(2) (New South Wales)
+Lay-by Sales Act 1943, s 9(2) (New South Wales)
 
 <a id="DLM405304"></a>
 
@@ -110,63 +120,89 @@ Lay-by Sales Act, 1943, s. 9(2) (New South Wales)
 
 (1) The buyer may, at any time before the purchase price has been paid, cancel the layby sale by giving to the seller oral or written notice of his desire to cancel the sale.
 
-(2) Where a layby sale is cancelled under subsection (1) of this section the date of cancellation shall be the date on which the notice is given.
+(2) Where a layby sale is cancelled under subsection [(1)](#DLM405304) of this section the date of cancellation shall be the date on which the notice is given.
 
 (3) Nothing in this section shall prejudice any right of the buyer to cancel a layby sale otherwise than by virtue of this section.
 
-(4) The right of cancellation conferred on the buyer by subsection (1) of this section may be exercised notwithstanding the winding up or bankruptcy of the seller or the appointment of any person to act as the receiver or manager of the property of the seller.
+(4) The right of cancellation conferred on the buyer by subsection [(1)](#DLM405304) of this section may be exercised notwithstanding the winding up or bankruptcy of the seller or the appointment of any person to act as the receiver or manager of the property of the seller.
 
 (5) Nothing in this section shall apply in respect of any layby sale under which the purchase price does not exceed $5.
 
-Lay-by Sales Act, 1943, s. 9(1), (3) (New South Wales)
+Lay-by Sales Act 1943, s 9(1), (3) (New South Wales)
 
 <a id="DLM405305"></a>
 
 #### 9 Rights of seller and buyer on cancellation of layby sale
 
-(1) Where a layby sale is cancelled by the buyer under section 8 of this Act or is cancelled by the seller, the following provisions shall apply:
+(1) Where a layby sale is cancelled by the buyer under section [8](#DLM405304) of this Act or is cancelled by the seller, the following provisions shall apply:
 
-- (a) If the total amount of money paid plus the value of any other consideration provided by the buyer in respect of the layby sale, together with the retail value of the goods at the time when the layby sale is cancelled, exceeds the purchase price and an amount sufficient to recoup the seller for his selling costs in respect of the layby sale, the buyer shall be entitled, subject to subsection (2) of this section, to recover the excess from the seller as a debt due and payable by him to the buyer:
-- (b) If the purchase price and an amount sufficient to recoup the seller for his selling costs in respect of the layby sale exceeds the total amount of money paid plus the value of any other consideration provided by the buyer in respect of the layby sale, together with the retail value of the goods at the time when the sale is cancelled, the seller shall be entitled, subject to subsection (3) of this section, to recover the excess from the buyer as a debt due and payable by him to the seller, but shall not be entitled to recover any additional sum, whether as penalty or compensation or otherwise in consequence of the cancellation of the layby sale.
+- (a) If the total amount of money paid plus the value of any other consideration provided by the buyer in respect of the layby sale, together with the retail value of the goods at the time when the layby sale is cancelled, exceeds the purchase price and an amount sufficient to recoup the seller for his selling costs in respect of the layby sale, the buyer shall be entitled, subject to subsection [(2)](#DLM405305) of this section, to recover the excess from the seller as a debt due and payable by him to the buyer:
+- (b) If the purchase price and an amount sufficient to recoup the seller for his selling costs in respect of the layby sale exceeds the total amount of money paid plus the value of any other consideration provided by the buyer in respect of the layby sale, together with the retail value of the goods at the time when the sale is cancelled, the seller shall be entitled, subject to subsection [(3)](#DLM405305) of this section, to recover the excess from the buyer as a debt due and payable by him to the seller, but shall not be entitled to recover any additional sum, whether as penalty or compensation or otherwise in consequence of the cancellation of the layby sale.
 
 (2) Where a layby sale is cancelled by the buyer, other than by reason of a breach by the seller which entitles the buyer to cancel the sale, the buyer shall not in any case be entitled to a refund exceeding the total amount of money paid plus the value of any other consideration provided by him.
 
-(3) Where the buyer under a layby sale has paid an initial deposit but has made no other payments at the time when the sale is cancelled the amount that the seller shall be entitled to recover under paragraph (b) of subsection (1) of this section shall not exceed the amount of the deposit.
+(3) Where the buyer under a layby sale has paid an initial deposit but has made no other payments at the time when the sale is cancelled the amount that the seller shall be entitled to recover under paragraph [(b)](#DLM405305) of subsection (1) of this section shall not exceed the amount of the deposit.
 
-(4) Where a layby sale of specific goods is cancelled within 1 month after the date of the sale or where any layby sale (not being a sale of specific goods) is cancelled at any time, the retail value of the goods at the time of cancellation shall, for the purposes of this Act, unless the contrary is proved, be deemed to be the retail value of the goods at the time when the layby sale was made; and any loss of value of such goods whether due to deterioration of the goods or otherwise shall be disregarded.
+(4) Where a layby sale of specific goods is cancelled within one month after the date of the sale or where any layby sale (not being a sale of specific goods) is cancelled at any time, the retail value of the goods at the time of cancellation shall, for the purposes of this Act, unless the contrary is proved, be deemed to be the retail value of the goods at the time when the layby sale was made; and any loss of value of such goods whether due to deterioration of the goods or otherwise shall be disregarded.
 
 (5) Nothing in this section shall apply in respect of any layby sale under which the purchase price does not exceed $5.
 
-Lay-by Sales Act, 1943, s. 10 (New South Wales)
+Lay-by Sales Act 1943, s 10 (New South Wales)
 
 <a id="DLM405306"></a>
 
-#### 10 Completion on winding up, bankruptcy, or receivership of seller
+#### 10 Completion on liquidation, bankruptcy, or receivership of seller
 
-(1) If on the winding up or bankruptcy of the seller or on the appointment of any person to act as the receiver or manager of the property of any seller that is a company, the assets of the seller include the goods, or goods of the kind, which the seller has agreed to sell to the buyer, whether those goods have been appropriated to the sale or not, the buyer shall be entitled, on payment of the balance (if any) of the purchase price in the manner and at the times prescribed by the contract, to complete the purchase and obtain the property in, and delivery of, the goods.
+(1) If on the liquidation or bankruptcy of the seller or on the appointment of any person to act as the receiver or manager of the property of any seller that is a company, the assets of the seller include the goods, or goods of the kind, which the seller has agreed to sell to the buyer, whether those goods have been appropriated to the sale or not, the buyer shall be entitled, on payment of the balance (if any) of the purchase price in the manner and at the times prescribed by the contract, to complete the purchase and obtain the property in, and delivery of, the goods.
 
-(2) If there are not enough goods to satisfy all buyers, priority shall be governed by the date of the sale so that goods shall be available to earlier buyers in preference to later buyers. Where two or more buyers agreed to purchase on the same day priority between them shall be determined by lot.
+(2) If there are not enough goods to satisfy all buyers, priority shall be governed by the date of the sale so that goods shall be available to earlier buyers in preference to later buyers. Where 2 or more buyers agreed to purchase on the same day priority between them shall be determined by lot.
 
-(3) No buyer shall be entitled to exercise the right conferred by subsection (1) of this section if—
+(3) No buyer shall be entitled to exercise the right conferred by subsection [(1)](#DLM405306) of this section if—
 
 - (a) In breach of his agreement with the seller, he has made no payment to the seller on account of the purchase price during the 3 months immediately preceding the filing of the petition on which the seller is adjudged bankrupt, the commencement of the winding up, or the appointment; or
-- (b) He is an officer or employee of the seller or the spouse of such an officer or employee.
+- (b) He is an officer or employee of the seller or the spouse, civil union partner, or de facto partner of such an officer or employee.
 
-(4) If any buyer makes any payment on account of the purchase price after the commencement of the bankruptcy or winding up or the appointment he shall be entitled to have that payment refunded in full unless the purchase is completed in accordance with subsection (1) of this section.
+(4) If any buyer makes any payment on account of the purchase price after the commencement of the bankruptcy or liquidation or the appointment he shall be entitled to have that payment refunded in full unless the purchase is completed in accordance with subsection [(1)](#DLM405306) of this section.
+
+<details><summary>Amendment history</summary>
+
+- Subsections (1) and (4) were amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word “liquidation” for the words “winding up”.
+- Subsection (3)(b) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partner, or de facto partner” for the word “spouse”.
+
+</details>
 
 <a id="DLM405309"></a>
 
-#### 11 Preference on winding up, bankruptcy, or receivership of seller
+#### 11 Preference on *liquidation*, bankruptcy, or receivership of seller
 
-(1) If, on the winding up or bankruptcy of any seller or on the appointment of any person to act as the receiver or manager of the property of any seller that is a company, there are no goods or not enough goods to enable the layby sale to be completed, or if any buyer is or becomes entitled under section 9 of this Act to recover any sum of money, then the buyer shall be a creditor in the liquidation, bankruptcy, or receivership to the extent of the payments that he has made to the seller on account of the purchase price of the goods or to the extent of the sum that he is entitled to recover, as the case may require, with priority, subject to subsection (2) of this section, over all other unsecured creditors and over creditors secured by a floating charge.
+(1) If, on the liquidation or bankruptcy of any seller or on the appointment of any person to act as the receiver or manager of the property of any seller that is a company, there are no goods or not enough goods to enable the layby sale to be completed, or if any buyer is or becomes entitled under section [9](#DLM405305) of this Act to recover any sum of money, then the buyer shall be a creditor in the liquidation, bankruptcy, or receivership to the extent of the payments that he has made to the seller on account of the purchase price of the goods or to the extent of the sum that he is entitled to recover, as the case may require, with priority, subject to subsection [(2)](#DLM405309) of this section, over all other unsecured creditors and over creditors secured by the kind of security interest described in subsection [(1A)](#DLM405309).
 
-(2) Debts to which priority is given by subsection (1) of this section shall—
+(1A) The kind of security interest referred to in subsection [(1)](#DLM405309) is a security interest that—
 
-- (a) For the purposes of sections 101 and 308 of the Companies Act 1955, be debts which are to be paid in priority to all other debts in a winding up; and
-- (b) Enjoy a priority second to any other debts which have priority under subsection (1) of section 308 of the Companies Act 1955; and
-- (c) For the purposes of section 104 of the Insolvency Act 1967, rank after debts which are to be paid in the fifth priority but ahead of debts which are to be paid in the sixth priority.
+- (a) is over all or any part of the seller's accounts receivable and inventory or all or any part of either of them; and
+- (b) is not a purchase money security interest; and
+- (c) does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
 
-(3) The rights conferred by subsection (1) of this section shall not be available to any buyer of the kind described in paragraph (a) or paragraph (b) of subsection (3) of section 10 of this Act.
+(2) Debts to which priority is given by subsection [(1)](#DLM405309) of this section shall—
+
+- (a) Be paid in accordance with the requirements of section 286 and Schedule 8C to the Companies Act 1955, or section [312](../1993/105-companies-act-1993.md#DLM322807) and Schedule [7](../1993/105-companies-act-1993.md#DLM323545) to the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or section [30](../1993/122-receiverships-act-1993.md#DLM327741) of the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640), as the case may be; and
+- (b) For the purposes of section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), rank after debts which are to be paid in the fifth priority but ahead of debts which are to be paid in the sixth priority.
+
+(3) The rights conferred by subsection [(1)](#DLM405309) of this section shall not be available to any buyer of the kind described in paragraph [(a)](#DLM405306) or paragraph [(b)](#DLM405306) of subsection (3) of section 10 of this Act.
+
+(4) In subsection [(1)](#DLM405309), the terms **account receivable**, **inventory**, **new value**, **purchase money security interest**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+
+(5) The provisions of this section, as in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continue to apply in respect of a seller's property that was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word “liquidation” for the words “winding up”.
+- Subsection (1) was further amended, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126) by substituting the words “the kind of security interest described in subsection (1A)” for the words “a floating charge”. *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Subsection (1A) was inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+- Subsection (2) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Subsections (4) and (5) were inserted, as from 1 May 2002, by section [191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) Personal Property Securities Act 1999 (1999 No 126). *See* also Part [12](../1999/126-personal-property-securities-act-1999.md#DLM47641) of that Act for transitional provisions.
+
+</details>
 
 <a id="DLM405315"></a>
 
@@ -176,34 +212,45 @@ Lay-by Sales Act, 1943, s. 10 (New South Wales)
 
 (2) If the person is absent from New Zealand, the notice or other document may be given to his agent in New Zealand. If the person is deceased, it may be given to his personal representatives.
 
-(3) If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document shall be given in such manner as may be directed by an order of a Magistrate’s Court.
+(3) If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document shall be given in such manner as may be directed by an order of a District Court.
 
 (4) If any such notice or other document is sent to any person by registered letter it shall be deemed to have been delivered to him on the fourth day after the day on which it was posted, and in proving the delivery it shall be sufficient to prove that the letter was properly addressed and posted.
 
-(5) Notwithstanding anything in the foregoing provisions of this section, a Magistrate’s Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
+(5) Notwithstanding anything in the foregoing provisions of this section, a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
 
 (6) This section does not apply to notices or other documents served in any proceedings in any Court.
 
+<details><summary>Amendment history</summary>
+
+- Subsections (3) and (5) were amended, as from 1 April 1980, pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125), by substituting the references to the “District Court” for references to the “Magistrates' Court”.
+
+</details>
+
 <a id="DLM405317"></a>
 
-#### 13 Buyer’s rights protected
+#### 13 Buyer's rights protected
 
 (1) The provisions of this Act shall have effect in favour of the buyer notwithstanding any provision to the contrary in any agreement.
 
 (2) Nothing in this Act shall prevent any layby sale from having effect according to its tenor in so far as the terms of that sale are more favourable to the buyer than the terms that the buyer would enjoy by virtue of the provisions of this Act.
 
-(3) Section 56 of the Sale of Goods Act 1908 shall be read subject to the provisions of this section.
+(3) Section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) shall be read subject to the provisions of this section.
 
 <a id="DLM405318"></a>
 
 #### 14 Application
 
-Sections 6 to 9 of this Act shall not apply to layby sales made or entered into before the commencement of this Act.
+Sections [6 to 9](#DLM405302) of this Act shall not apply to layby sales made or entered into before the commencement of this Act.
 
 <a id="DLM405319"></a>
 
 #### 15 Savings
 
-Nothing in this Act shall derogate from the provisions of the Door to Door Sales Act 1967 and the Hire Purchase Agreements Act 1939.
+Nothing in this Act shall derogate from the provisions of the [Door to Door Sales Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md).
 
-This Act is administered in the Department of Justice.
+<details><summary>Amendment history</summary>
+
+- Section 15 was amended, as from 1 August 1972, by substituting the reference to the “Hire Purchase Act 1971” for the repealed “Hire Purchase Agreements Act 1939”.
+- Section 15 was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by omitting the words “and the Hire Purchase Act 1971”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+
+</details>
