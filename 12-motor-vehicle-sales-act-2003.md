@@ -9,11 +9,11 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2003-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 9 April 2003
 
-**Commencement:** see section 2
+This Act is administered in the Ministry of Economic Development
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,9 +35,9 @@ This Act is the Motor Vehicle Sales Act 2003.
 
 #### 2 Commencement
 
-(1) This Act (except sections 143 and 144) comes into force on a date to be appointed by the Governor-General by Order in Council.
+(1) This Act (except sections [143](#DLM188941) and [144](#DLM188943)) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-(2) Sections 143 and 144 come into force on the day after the date on which this Act receives the Royal assent.
+(2) Sections [143](#DLM188941) and [144](#DLM188943) come into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM188111"></a>
 
@@ -51,18 +51,18 @@ The purpose of this Act is to promote and protect the interests of consumers in 
 
 In this Act,—
 
-- (a) preliminary matters, such as the purpose, application, and interpretation of the Act, are set out in sections 2 to 9:
-- (b) key provisions about motor vehicle trading are set out in sections 10 to 15:
-- (c) other requirements relating to motor vehicle trading are set out in sections 16 to 22:
-- (d) provisions about the qualifications of motor vehicle traders are set out in sections 23 to 30:
-- (e) a range of matters about the registration of motor vehicle traders is set out in sections 31 to 67:
-- (f) provisions about the banning of persons from participation in the business of motor vehicle trading are set out in sections 68 to 81:
-- (g) provisions about Motor Vehicle Disputes Tribunals are set out in sections 82 to 94 and supplementary provisions are set out in Schedule 1:
-- (h) provisions about offences are set out in sections 95 to 110:
-- (i) provisions about proceedings for offences are set out in sections 111 to 115:
-- (j) provisions about penalties are set out in sections 116 to 119:
-- (k) information-gathering powers are set out in sections 120 to 140:
-- (l) miscellaneous matters, such as regulation-making powers, amendments and repeal, and transitional provisions, are set out in sections 141 to 163.
+- (a) preliminary matters, such as the purpose, application, and interpretation of the Act, are set out in sections [2 to 9](#DLM188110):
+- (b) key provisions about motor vehicle trading are set out in sections [10 to 15](#DLM188547):
+- (c) other requirements relating to motor vehicle trading are set out in sections [16 to 22](#DLM188558):
+- (d) provisions about the qualifications of motor vehicle traders are set out in sections [23 to 30](#DLM188568):
+- (e) a range of matters about the registration of motor vehicle traders is set out in sections [31 to 67](#DLM188581):
+- (f) provisions about the banning of persons from participation in the business of motor vehicle trading are set out in sections [68 to 81](#DLM188836):
+- (g) provisions about Motor Vehicle Disputes Tribunals are set out in sections [82 to 94](#DLM188856) and supplementary provisions are set out in Schedule [1](#DLM188976):
+- (h) provisions about offences are set out in sections [95 to 110](#DLM188875):
+- (i) provisions about proceedings for offences are set out in sections [111 to 115](#DLM188899):
+- (j) provisions about penalties are set out in sections [116 to 119](#DLM188906):
+- (k) information-gathering powers are set out in sections [120 to 140](#DLM188912):
+- (l) miscellaneous matters, such as regulation-making powers, amendments and repeal, and transitional provisions, are set out in sections [141 to 163](#DLM188937).
 
 <a id="DLM188113"></a>
 
@@ -82,13 +82,13 @@ This Act binds the Crown.
 
 (1) In this Act, unless the context otherwise requires,—
 
-**actual distance**, in relation to a motor vehicle’s odometer, means the distance that would otherwise have been recorded on an odometer had it not been tampered with
+**actual distance**, in relation to a motor vehicle's odometer, means the distance that would otherwise have been recorded on an odometer had it not been tampered with
 
 **address for service** means the address of a place in New Zealand at which notices or documents that are required to be served under this Act may be served on the person giving the address
 
-**adjudicator** means an adjudicator of a Disputes Tribunal appointed under section 83
+**adjudicator** means an adjudicator of a Disputes Tribunal appointed under section [83](#DLM188858)
 
-**banned person** means a person banned from participating in the business of motor vehicle trading under section 68 or section 69
+**banned person** means a person banned from participating in the business of motor vehicle trading under section [68](#DLM188836) or section [69](#DLM188839)
 
 **Board** means the Motor Vehicle Dealers Licensing Board constituted under section 6A of the former Act
 
@@ -101,45 +101,45 @@ This Act binds the Crown.
 - (a) relates to the sale or purchase of any motor vehicle by that other person; and
 - (b) does not relate solely to the structural, material, or mechanical condition of the motor vehicle
 
-**car market operator**—
+**car market operator** —
 
 - (a) means a person—
   - (i) who carries on the business of providing any premises or place for a market for the sale by other persons of used motor vehicles (whether or not the vehicles are subject to a bailment to the operator); or
   - (ii) who operates any facility (for example, an Internet web page) for the primary purpose of facilitating the sale of used motor vehicles (which sale is completed through, or by means of, that facility); and
 - (b) includes a person who is commonly referred to in the motor vehicle trading industry as a car fair operator or a display for sale operator
 
-**company** has the meaning given to it by section 2(1) of the Companies Act 1993
+**company** has the meaning given to it by section [2(1)](../1993/105-companies-act-1993.md#DLM319576) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-**crime involving dishonesty** has the meaning given to it by section 2(1) of the Crimes Act 1961
+**crime involving dishonesty** has the meaning given to it by section [2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
 
 **Customs** means the New Zealand Customs Service
 
-**Customs information**—
+**Customs information** —
 
 - (a) means information about any person whom the Comptroller of Customs believes has imported more than 3 motor vehicles during a specified period; and
 - (b) may include,—
-  - (i) in the case of an individual, the person’s full name, residential address, date of birth, and occupation:
-  - (ii) in the case of a company, the company’s name and the address of the company’s registered office:
+  - (i) in the case of an individual, the person's full name, residential address, date of birth, and occupation:
+  - (ii) in the case of a company, the company's name and the address of the company's registered office:
   - (iii) whether the person indicated the purpose for importing the motor vehicles:
-  - (iv) any other particulars that the Comptroller of Customs considers relevant to the purpose set out in section 120
+  - (iv) any other particulars that the Comptroller of Customs considers relevant to the purpose set out in section [120](#DLM188912)
 
-**director** has the meaning set out in section 126 of the Companies Act 1993
+**director** has the meaning set out in section [126](../1993/105-companies-act-1993.md#DLM320630) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
-**Disputes Tribunal** means a Motor Vehicle Disputes Tribunal established under section 82(1)
+**Disputes Tribunal** means a Motor Vehicle Disputes Tribunal established under section [82(1)](#DLM188856)
 
-**existing licence application** means an application for a motor vehicle dealer’s licence, or an application for the renewal of a motor vehicle dealer’s licence, under the former Act that—
+**existing licence application** means an application for a motor vehicle dealer's licence, or an application for the renewal of a motor vehicle dealer's licence, under the former Act that—
 
 - (a) had been received by the Board before the date of commencement of this Act; and
 - (b) had not been granted, refused, or withdrawn before that date
 
-**finance company** includes any person who carries on a business (except the business of motor vehicle trading) and who, in the course of that person’s ordinary business,—
+**finance company** includes any person who carries on a business (except the business of motor vehicle trading) and who, in the course of that person's ordinary business,—
 
 - (a) buys, exchanges, or takes by way of assignment any motor vehicle for any of the following purposes:
   - (i) letting or hiring it to any other person under a hire purchase agreement:
   - (ii) taking or enforcing a security over it:
   - (iii) leasing it to any other person without conferring on that person the right to buy the motor vehicle; or
 - (b) sells any motor vehicle bought, exchanged, or taken by way of assignment for any of the purposes specified in paragraph (a); or
-- (c) sells any motor vehicle under a right of sale conferred by a security interest (within the meaning of section 17(1)(a) of the Personal Property Securities Act 1999)
+- (c) sells any motor vehicle under a right of sale conferred by a security interest (within the meaning of section [17(1)(a)](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599))
 
 **former Act** means the Motor Vehicle Dealers Act 1975
 
@@ -147,17 +147,30 @@ This Act binds the Crown.
 
 **Fund** means the Motor Vehicle Dealers Fidelity Guarantee Fund established under section 30 of the former Act
 
-**hire purchase agreement** has the meaning given to it by section 2(1) of the Hire Purchase Act 1971
+**hire purchase agreement** has the meaning given to it by section [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [139](52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2(1) of the Hire Purchase Act 1971”. *See* sections [141 to 143](52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+
+</details>
 
 **importer** means a person who carries on the business of importing motor vehicles into New Zealand
 
-**infringement offence** means an offence against any of the provisions listed in section 116(2)
+**infringement offence** means an offence against any of the provisions listed in section [116(2)](#DLM188906)
 
 **Institute** means the Motor Vehicle Dealers Institute Incorporated referred to in the former Act
 
-**invalid carriage** has the meaning given to it by section 2(1) of the Land Transport Act 1998
+**invalid carriage**
 
-**licensee** has the corresponding meaning to the definition of **licence** set out in section 2(1) of the former Act
+<details><summary>Amendment history</summary>
+
+- invalid carriage: this definition was repealed, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**licensee** has the corresponding meaning to the definition of licence set out in section 2(1) of the former Act
 
 **licensee company** has the meaning given to it by section 2(1) of the former Act
 
@@ -167,40 +180,64 @@ This Act binds the Crown.
 
 **Ministry** means the Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
 
-**moped** has the meaning given to it by section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+**mobility device** has the same meaning as in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
-**motor cycle**—
+<details><summary>Amendment history</summary>
+
+- mobility device: this definition was inserted, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**moped** has the meaning given to it by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+**motor cycle** —
 
 - (a) means a motor vehicle running on 2 wheels, or on not more than 3 wheels when fitted with a sidecar; and
-- (b) includes any vehicle with motor cycle controls declared by the Director of Land Transport Safety to be a motor cycle; but
+- (b) includes any vehicle with motor cycle controls declared by the Director of Land Transport to be a motor cycle; but
 - (c) does not include a moped
 
-**motor vehicle**—
+<details><summary>Amendment history</summary>
+
+- motor cycle: paragraph (b) of this definition was amended, as from 1 December 2004, by section [19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+
+</details>
+
+**motor vehicle** —
 
 - (a) means any of the following:
   - (i) a road vehicle that is drawn or propelled by mechanical power and is of a kind ordinarily acquired by consumers for personal, domestic, or household use:
   - (ii) a vehicle of any other class or description declared by the Governor-General, by Order in Council, to be a motor vehicle for the purposes of this Act; but
 - (b) does not include any of the following:
-  - (i) an invalid carriage:
+  - (i) *\[Repealed\]*
   - (ii) a moped:
   - (iii) a motor cycle, the total cylinder capacity of which does not exceed 60 cubic centimeters:
   - (iv) a tractor or farm machinery:
   - (v) a trailer:
-  - (vi) a vehicle of any other class or description declared by the Governor-General, by Order in Council, not to be a motor vehicle for the purposes of this Act
+  - (vi) a vehicle of any other class or description declared by the Governor-General, by Order in Council, not to be a motor vehicle for the purposes of this Act:
+  - (vii) a vehicle that the Director has declared is not a motor vehicle under section [168A](../1998/110-land-transport-act-1998.md#DLM435415) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
+  - (viii) a mobility device
 
-**motor vehicle trader** has the meaning given to it by section 7
+<details><summary>Amendment history</summary>
+
+- motor vehicle: paragraph (b)(i) of this definition was repealed, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- motor vehicle: paragraph (b)(vi) of this definition was amended, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77) by adding the expression “:”. *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+- motor vehicle: paragraphs (vii) and (viii) were inserted, as from 22 June 2005, by section [95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96 to 100](../1998/110-land-transport-act-1998.md#DLM353503) of that Act as to the transitional and savings provisions.
+
+</details>
+
+**motor vehicle trader** has the meaning given to it by section [7](#DLM188538)
 
 **motor vehicle trading** means the sale of motor vehicles by a person (whether or not the person is a principal or agent)
 
 **new motor vehicle** means a motor vehicle that is not a used motor vehicle
 
-**partnership** has the meaning set out in section 4 of the Partnership Act 1908; and **partner** has a corresponding meaning
+**partnership** has the meaning set out in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) of the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md); and **partner** has a corresponding meaning
 
 **possession**, in relation to a motor vehicle, includes custody and control of the motor vehicle
 
-**register** means the register of motor vehicle traders established and maintained under section 52
+**register** means the register of motor vehicle traders established and maintained under section [52](#DLM188814)
 
-**Registrar** means the officer appointed under section 60 who is responsible for the register
+**Registrar** means the officer appointed under section [60](#DLM188824) who is responsible for the register
 
 **sale**, in relation to any motor vehicle,—
 
@@ -208,21 +245,21 @@ This Act binds the Crown.
 - (b) includes the display for sale or offer for sale or offer for lease or offer for exchange of that motor vehicle; but
 - (c) does not include a lease or offer for lease of a motor vehicle for a term not exceeding 4 months
 
-**sales by auction** has the meaning given to it by section 2 of the Auctioneers Act 1928
+**sales by auction** has the meaning given to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) of the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md)
 
-**specified offence** means any of the following offences:
+**specified offence** means any of the following offences
 
 - (a) an offence against—
-  - (i) the Crimes Act 1961; or
-  - (ii) the Fair Trading Act 1986; or
-  - (iii) the Customs and Excise Act 1996; or
-  - (iv) the Land Transport Act 1998:
+  - (i) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
+  - (ii) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
+  - (iii) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+  - (iv) the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 - (b) an offence against this Act:
 - (c) an offence punishable by a term of imprisonment
 
 **specified period** means any period of 12 consecutive months that commences after the commencement of this Act
 
-**statutory declaration** means a declaration made before a person authorised under the Oaths and Declarations Act 1957 to take declarations
+**statutory declaration** means a declaration made before a person authorised under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take declarations
 
 **tamper**, in relation to an odometer, means—
 
@@ -231,7 +268,7 @@ This Act binds the Crown.
   - (ii) has travelled a distance more than the actual distance:
 - (b) to remove the odometer
 
-**trailer**—
+**trailer** —
 
 - (a) means a vehicle without motive power that is drawn or propelled or is capable of being drawn or propelled by a motor vehicle from which it is readily detachable; and
 - (b) includes a sidecar for a motor cycle
@@ -241,25 +278,33 @@ This Act binds the Crown.
 - (a) the end of 3 months after the date of commencement of this Act; or
 - (b) a later date fixed by Order in Council
 
-**used motor vehicle**—
+**used motor vehicle** —
 
-- (a) means a vehicle that has, at any time before being offered or displayed for sale,—
+- (a) means a motor vehicle that has, at any time before being offered or displayed for sale,—
   - (i) been registered under—
-    - (A) the Transport Act 1962; or
-    - (B) the Transport (Vehicle and Driver Registration and Licensing) Act 1986; or
+    - (A) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); or
+    - (B) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); or
     - (C) any corresponding enactment of another country:
   - (ii) been used for a purpose not connected with its manufacture or sale; and
-- (b) includes a vehicle that has been used for the purpose of demonstration in connection with the sale of another vehicle
+- (b) includes a motor vehicle that has been used for the purpose of demonstration in connection with the sale of another motor vehicle
+
+<details><summary>Amendment history</summary>
+
+- used motor vehicle: paragraph (a) of this definition was amended, as from 17 May 2005, by section [3(1)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) Motor Vehicle Sales Amendment Act 2005 (2005 No 61) by inserting the word “motor” after the words “means a”.
+- used motor vehicle: paragraph (b) of this definition was amended, as from 17 May 2005, by section [3(2)(a)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) Motor Vehicle Sales Amendment Act 2005 (2005 No 61) by inserting the word “motor” after the words “includes a”.
+- used motor vehicle: paragraph (b) of this definition was amended, as from 17 May 2005, by section [3(2)(b)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) Motor Vehicle Sales Amendment Act 2005 (2005 No 61) by inserting the word “motor” after the word “another”.
+
+</details>
 
 **vehicle** means a machine that is equipped with wheels or revolving runners upon which it moves or is moved
 
-**vehicle registration information**—
+**vehicle registration information** —
 
 - (a) means information about any person whom the Secretary for Transport believes has sold more than 6 motor vehicles during a specified period; and
 - (b) may include,—
-  - (i) in the case of an individual, the person’s full name, residential address, date of birth, and occupation:
-  - (ii) in the case of a company, the company’s name and the address of the company’s registered office:
-  - (iii) any other particulars that the Secretary for Transport considers relevant to the purpose set out in section 122
+  - (i) in the case of an individual, the person's full name, residential address, date of birth, and occupation:
+  - (ii) in the case of a company, the company's name and the address of the company's registered office:
+  - (iii) any other particulars that the Secretary for Transport considers relevant to the purpose set out in section [122](#DLM188914)
 
 **wholesaler** means a person who carries on the business of—
 
@@ -268,7 +313,7 @@ This Act binds the Crown.
 
 **working day** means any day other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, and Labour Day; and
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
@@ -293,7 +338,7 @@ This Act binds the Crown.
 
 #### 7 Meaning of motor vehicle trader
 
-In this Act, **motor vehicle trader—**
+In this Act, **motor vehicle trader** —
 
 - (a) means any person who carries on the business of motor vehicle trading (whether or not that person carries on any other business); and
 - (b) includes—
@@ -311,14 +356,16 @@ In this Act, **motor vehicle trader—**
 
 - (a) the person holds out that the person is carrying on the business of motor vehicle trading; or
 - (b) in any specified period, the person sells more than 6 motor vehicles, unless that person proves that those motor vehicles were not sold for the primary purpose of gain; or
-- (c) in any specified period, the person imports more than 3 motor vehicles, unless that person proves that those motor vehicles were not imported to be sold for the primary purpose of gain.
+- (c) in any specified period, the person imports more than 3 motor
 
-(2) For the purposes of subsection (1)(a), a person holds out that the person is carrying on the business of motor vehicle trading if that person—
+vehicles, unless that person proves that those motor vehicles were not imported to be sold for the primary purpose of gain.
+
+(2) For the purposes of subsection [(1)(a)](#DLM188541), a person holds out that the person is carrying on the business of motor vehicle trading if that person—
 
 - (a) advertises or notifies or states that the person carries on the business of motor vehicle trading; or
 - (b) in any way represents that the person is ready to carry, or is carrying, on the business of motor vehicle trading.
 
-(3) Subsection (1)(b) does not apply to any trustee corporation (within the meaning of section 2(1) of the Trustee Act 1956) acting in the capacity of executor, administrator, trustee, guardian, committee, manager, agent, attorney, or liquidator, or in any fiduciary capacity, unless the trustee corporation is acting on behalf of the same person or estate.
+(3) Subsection [(1)(b)](#DLM188541) does not apply to any trustee corporation (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)) acting in the capacity of executor, administrator, trustee, guardian, committee, manager, agent, attorney, or liquidator, or in any fiduciary capacity, unless the trustee corporation is acting on behalf of the same person or estate.
 
 <a id="DLM188542"></a>
 
@@ -328,20 +375,26 @@ In this Act, **motor vehicle trader—**
 
 - (a) an employee or an agent of a motor vehicle trader; or
 - (b) under a contract for services with a motor vehicle trader; or
-- (c) a solicitor who acts in that capacity as an agent for selling any motor vehicle unless that person is remunerated by commission in addition to, or instead of, that person’s professional charges; or
+- (c) a solicitor who acts in that capacity as an agent for selling any motor vehicle unless that person is remunerated by commission in addition to, or instead of, that person's professional charges; or
 - (d) a liquidator of a company that is a motor vehicle trader registered under this Act; or
 - (e) a manufacturer who sells any motor vehicle to—
   - (i) the Crown; or
   - (ii) a motor vehicle trader registered under this Act; or
   - (iii) any person who is or has been employed by the manufacturer; or
-- (f) the holder of a secondhand dealer’s licence granted under the Secondhand Dealers Act 1963 who buys, in the course of that person’s business as a secondhand dealer, any motor vehicle for wrecking or dismantling by that person; or
+- (f) a licensed secondhand dealer under the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) who buys, in the course of that person's business as a secondhand dealer, any motor vehicle for wrecking or dismantling by that person; or
 - (g) a finance company selling any motor vehicle under a transaction in which a motor vehicle trader acts as an intermediary between the finance company and the buyer (whether or not the motor vehicle trader acts as an agent of the finance company); or
-- (h) a finance company, an insurance company, a rental car company, a storage provider (within the meaning of section 2(1) of the Land Transport Act 1998), or any other person, that sells any motor vehicle as an incidental part of the person’s ordinary business; or
+- (h) a finance company, an insurance company, a rental car company, a storage provider (within the meaning of section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)), or any other person, that sells any motor vehicle as an incidental part of the person's ordinary business; or
 - (i) carrying on any other business besides carrying on the business of motor vehicle trading and who, in the course of that other business,—
   - (i) buys any motor vehicle for use in connection with that business, with or without the intention of reselling it after such use; or
   - (ii) resells the vehicle after using it in connection with that business.
 
-(2) Subsection (1)(d), (h), and (i) applies only if the person sells motor vehicles through a motor vehicle trader registered under this Act who is not a car market operator.
+(2) Subsection [(1)(d)](#DLM188542), [(h)](#DLM188542), and [(i)](#DLM188542) applies only if the person sells motor vehicles through a motor vehicle trader registered under this Act who is not a car market operator.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(f) was amended, as from 1 April 2005, by section [89](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305677) Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70) by substituting the words “a licensed secondhand dealer under the Secondhand Dealers and Pawnbrokers Act 2004” for the words “the holder of a secondhand dealer's licence granted under the Secondhand Dealers Act 1963”.
+
+</details>
 
 <a id="DLM188544"></a>
 
@@ -384,7 +437,7 @@ A person must not employ or engage a banned person in any capacity that involves
 
 #### 13 Tampering with odometers prohibited
 
-A person must not tamper with a motor vehicle’s odometer.
+A person must not tamper with a motor vehicle's odometer.
 
 ### Disclosure requirements
 
@@ -392,34 +445,37 @@ A person must not tamper with a motor vehicle’s odometer.
 
 #### 14 Particulars about used motor vehicle must be displayed
 
-(1) A motor vehicle trader must not offer or display for sale, or cause or permit to be offered or displayed for sale, a used motor vehicle unless there is attached to that motor vehicle in a prominent position a notice containing the particulars set out in section 15(1).
+(1) A motor vehicle trader must not offer or display for sale, or cause or permit to be offered or displayed for sale, a used motor vehicle unless there is attached to that motor vehicle in a prominent position a notice containing the particulars set out in section [15(1)](#DLM188555).
 
-(2) A motor vehicle trader who is a car market operator must take reasonable steps to ensure that a consumer selling a used motor vehicle through the motor vehicle trader attaches to the motor vehicle in a prominent position the notice referred to in subsection (1).
+(2) A motor vehicle trader who is a car market operator must take reasonable steps to ensure that a consumer selling a used motor vehicle through the motor vehicle trader attaches to the motor vehicle in a prominent position the notice referred to in subsection [(1)](#DLM188554).
 
 <a id="DLM188555"></a>
 
 #### 15 Particulars (including statement about buyer taking motor vehicle free of security interests) that must be contained in notice attached to used motor vehicle
 
-(1) All of the following particulars must be contained in every notice that, in accordance with section 14(1), must be attached to a used motor vehicle:
+(1) All of the following particulars must be contained in every notice that, in accordance with section [14(1)](#DLM188554), must be attached to a used motor vehicle:
 
-- (a) a statement that sets out the effect of section 58 of the Personal Property Securities Act 1999. That section, as amended by section 145 of this Act, is as follows:
+- (a) a statement that sets out the effect of section [58](../1999/126-personal-property-securities-act-1999.md#DLM46700) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599). That section, as amended by section [145](#DLM188945) of this Act, is as follows:
 
-  > #### “58 Buyer or lessee of motor vehicle acquired from registered trader takes motor vehicle free of security interest
+  > #### 58 Buyer or lessee of motor vehicle acquired from registered trader takes motor vehicle free of security interest
   >
-  > “A buyer or lessee of a motor vehicle who acquires the motor vehicle for value takes the motor vehicle free of any security interest in the motor vehicle if—
+  > A buyer or lessee of a motor vehicle who acquires the motor vehicle for value takes the motor vehicle free of any security interest in the motor vehicle if—
   >
-  > - (“(a) the buyer or lessee is a consumer who acquires the motor vehicle from a registered trader (whether or not the motor vehicle trader is acting as a principal or as an agent for the seller or lessor in the transaction under which the buyer or lessee, as the case may be, acquires the motor vehicle); and
-  > - (“(b) the security interest was not created or provided for in a transaction to which the buyer or lessee is a party; and
-  > - (“(c) before the transaction to which the buyer or lessee is a party is completed, the security interest was not,—
-  >   - (“(i) in the case of a used motor vehicle, disclosed in accordance with sections 14 and 15 of the Motor Vehicle Sales Act 2003; or
-  >   - (“(ii) in any other case, disclosed in writing to the buyer or lessee.”:
-- (b) particulars (if any) that are contained in a consumer information standard prescribed by regulations made under section 27 of the Fair Trading Act 1986:
+  > - (a) the buyer or lessee is a consumer who acquires the motor vehicle from a registered trader (whether or not the motor vehicle trader is acting as a principal or as an agent for the seller or lessor in the transaction under which the buyer or lessee, as the case may be, acquires the motor vehicle); and
+  > - (b) the security interest was not created or provided for in a transaction to which the buyer or lessee is a party; and
+  > - (c) before the transaction to which the buyer or lessee is a party is completed, the security interest was not,—
+  >   - (i) in the case of a used motor vehicle, disclosed in accordance with sections 14 and 15 of the Motor Vehicle Sales Act 2003; or
+  >   - (ii) in any other case, disclosed in writing to the buyer or lessee:
+
+  .
+
+- (b) particulars (if any) that are contained in a consumer information standard prescribed by regulations made under section [27](../1986/121-fair-trading-act-1986.md#DLM96959) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
 - (c) any other prescribed particulars.
 
-(2) Nothing in this section or section 14 derogates from any other enactment, including—
+(2) Nothing in this section or section [14](#DLM188554) derogates from any other enactment, including—
 
-- (a) section 58 of the Personal Property Securities Act 1999; or
-- (b) section 27 of the Fair Trading Act 1986.
+- (a) section [58](../1999/126-personal-property-securities-act-1999.md#DLM46700) of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); or
+- (b) section [27](../1986/121-fair-trading-act-1986.md#DLM96959) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
 <a id="DLM188557"></a>
 
@@ -433,38 +489,38 @@ A person must not tamper with a motor vehicle’s odometer.
 
 (2) A motor vehicle trader to whom this section applies must—
 
-- (a) obtain a written acknowledgment from the buyer that the buyer has received a copy of the notice referred to in section 14(1),—
+- (a) obtain a written acknowledgment from the buyer that the buyer has received a copy of the notice referred to in section [14(1)](#DLM188554),—
   - (i) in the case of a car auctioneer, as soon as practicable after the sale of the motor vehicle; or
   - (ii) in any other case, immediately before the sale of the motor vehicle; and
 - (b) keep a copy of that notice and acknowledgment for a period of not less than 6 years after the date of the acknowledgment; and
-- (c) make a copy of that notice and acknowledgment available for inspection at all reasonable times by the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with section 125.
+- (c) make a copy of that notice and acknowledgment available for inspection at all reasonable times by the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with section [125](#DLM188918).
 
 <a id="DLM188559"></a>
 
-#### 17 Requirements of section 16 may form part of contract for sale
+#### 17 Requirements of section [16](#DLM188558) may form part of contract for sale
 
-Nothing in section 16 prevents the acknowledgment being contained in the contract for the sale of a used motor vehicle.
+Nothing in section [16](#DLM188558) prevents the acknowledgment being contained in the contract for the sale of a used motor vehicle.
 
 <a id="DLM188560"></a>
 
-#### 18 No contracting out of requirements of section 16
+#### 18 No contracting out of requirements of section [16](#DLM188558)
 
-Section 16 has effect despite any provision to the contrary in any agreement or contract.
+Section [16](#DLM188558) has effect despite any provision to the contrary in any agreement or contract.
 
 <a id="DLM188561"></a>
 
 #### 19 Duty of motor vehicle trader with respect to money received from sales on consignment of used motor vehicles
 
-(1) This section and section 20 apply if a motor vehicle trader acts as an agent for another person (the **principal**) in the sale on consignment of a used motor vehicle.
+(1) This section and section [20](#DLM188563) apply if a motor vehicle trader acts as an agent for another person (the principal) in the sale on consignment of a used motor vehicle.
 
 (2) If this section applies, the motor vehicle trader must pay to the principal all money received by the motor vehicle trader for the sale on consignment of the motor vehicle (less any fee or commission that the motor vehicle trader may lawfully charge for the sale)—
 
 - (a) immediately on demand by the principal; or
 - (b) if no demand is made, within 5 working days after the receipt of the money.
 
-(3) If, after reasonable inquiry, the principal cannot be found, the motor vehicle trader must pay the money to the principal as soon as the motor vehicle trader becomes aware of the principal’s whereabouts.
+(3) If, after reasonable inquiry, the principal cannot be found, the motor vehicle trader must pay the money to the principal as soon as the motor vehicle trader becomes aware of the principal's whereabouts.
 
-(4) The duty of a motor vehicle trader under subsection (2) is subject to any written authority or instruction given to the motor vehicle trader by the principal.
+(4) The duty of a motor vehicle trader under subsection [(2)](#DLM188561) is subject to any written authority or instruction given to the motor vehicle trader by the principal.
 
 (5) The money referred to in this section—
 
@@ -474,7 +530,7 @@ Section 16 has effect despite any provision to the contrary in any agreement or 
   - (i) in the case of a motor vehicle trader who is an individual, to the Official Assignee; or
   - (ii) in the case of a motor vehicle trader that is a company, to the liquidator of that company.
 
-(6) In this section and section 20, **sale on consignment—**
+(6) In this section and section [20](#DLM188563), **sale on consignment** —
 
 - (a) means the sale of a used motor vehicle that has been delivered into the custody of a motor vehicle trader for the purpose of sale; but
 - (b) does not include a sale by auction of that motor vehicle.
@@ -485,10 +541,10 @@ Section 16 has effect despite any provision to the contrary in any agreement or 
 
 (1) If this section applies, the motor vehicle trader must immediately on demand by the principal, or, if no demand is made, within 5 working days after the completion of the sale on consignment, provide to the principal a written account setting out the particulars of—
 
-- (a) all money received by the motor vehicle trader on the principal’s behalf in respect of that sale; and
+- (a) all money received by the motor vehicle trader on the principal's behalf in respect of that sale; and
 - (b) the manner in which the motor vehicle trader has applied the money.
 
-(2) For the purposes of this section, a sale on consignment is completed regardless of the fact that a notice of change of ownership has yet to be given in accordance with section 20 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+(2) For the purposes of this section, a sale on consignment is completed regardless of the fact that a notice of change of ownership has yet to be given in accordance with section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md).
 
 <a id="DLM188564"></a>
 
@@ -501,7 +557,7 @@ Section 16 has effect despite any provision to the contrary in any agreement or 
 - (a) must include the prescribed information; and
 - (b) must be kept for a period of not less than 6 years after it has been made; and
 - (c) must be available for inspection at all reasonable times by—
-  - (i) the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with section 125:
+  - (i) the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with section [125](#DLM188918):
   - (ii) any member of the police (who may make copies of it as he or she thinks fit); and
 - (d) may be kept in electronic form so long as it is readily retrievable.
 
@@ -511,7 +567,7 @@ Section 16 has effect despite any provision to the contrary in any agreement or 
 
 A motor vehicle trader must, if asked by any person, produce for inspection by the person either—
 
-- (a) the trader’s certificate of registration referred to in section 36; or
+- (a) the trader's certificate of registration referred to in section [36](#DLM188588); or
 - (b) a copy of that certificate.
 
 <a id="DLM188566"></a>
@@ -538,22 +594,28 @@ An individual is disqualified from registration if he or she is—
 - (a) under 18 years of age; or
 - (b) a banned person; or
 - (c) an undischarged bankrupt; or
-- (d) a person whose motor vehicle dealer’s licence has been cancelled, or who has been suspended as a licensee, under the former Act within,—
+- (d) a person whose motor vehicle dealer's licence has been cancelled, or who has been suspended as a licensee, under the former Act within,—
   - (i) in the case of a cancellation, the preceding 5 years; or
   - (ii) in the case of a suspension, the preceding 12 months; or
-- (e) a person whose salesman’s registration or certificate of approval has been cancelled, or who has been suspended as a salesman, under the former Act within,—
+- (e) a person whose salesman's registration or certificate of approval has been cancelled, or who has been suspended as a salesman, under the former Act within,—
   - (i) in the case of a cancellation, the preceding 5 years; or
   - (ii) in the case of a suspension, the preceding 12 months; or
 - (f) a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and—
   - (i) in respect of whom the approval of the Board under section 20 or section 21 or section 57(2) of the former Act has been cancelled; or
   - (ii) who has been suspended under the former Act; or
-- (g) a person who held a motor vehicle dealer’s licence under the former Act and who is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
-- (h) a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
-- (i) prohibited or disqualified under any of the provisions of sections 199K, 199L, or 199N of the Companies Act 1955 or any of the provisions of sections 382, 383, or 385 of the Companies Act 1993 from managing a company; or
+- (g) a person who held a motor vehicle dealer's licence under the former Act and who is also a person against whom the Institute may exercise its right of subrogation under section [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
+- (h) a person whose registration as a motor vehicle trader has been cancelled under section [42](#DLM188800) within the preceding 5 years; or
+- (i) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
 - (j) a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
-- (k) a person who has been convicted of an offence against sections 17 to 22 or 24 to 26 of the Fair Trading Act 1986 within the preceding 5 years; or
-- (l) subject to a compulsory treatment order under Part II of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
-- (m) subject to a property order made under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988.
+- (k) a person who has been convicted of an offence against sections [17 to 22](../1986/121-fair-trading-act-1986.md#DLM96942) or [24 to 26](../1986/121-fair-trading-act-1986.md#DLM96950) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) within the preceding 5 years; or
+- (l) subject to a compulsory treatment order under Part [2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
+- (m) subject to a property order made under section [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or section [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (i) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+
+</details>
 
 <a id="DLM188571"></a>
 
@@ -562,14 +624,14 @@ An individual is disqualified from registration if he or she is—
 A company is disqualified from registration if—
 
 - (a) the company is a banned person; or
-- (b) the company’s motor vehicle dealer’s licence has been cancelled, or the company has been suspended as a licensee, under the former Act within,—
+- (b) the company's motor vehicle dealer's licence has been cancelled, or the company has been suspended as a licensee, under the former Act within,—
   - (i) in the case of a cancellation, the preceding 5 years; or
   - (ii) in the case of a suspension, the preceding 12 months; or
-- (c) the company is a licensee under the former Act and is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
+- (c) the company is a licensee under the former Act and is also a person against whom the Institute may exercise its right of subrogation under section [42](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127043) of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
 - (d) the company is in liquidation; or
-- (e) the name of the company has been removed from the register of companies kept under section 360(1)(a) of the Companies Act 1993; or
-- (f) a person concerned in the management of the company is disqualified from registration in his or her own right under section 24; or
-- (g) the company’s registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years.
+- (e) the name of the company has been removed from the register of companies kept under section [360(1)(a)](../1993/105-companies-act-1993.md#DLM323203) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); or
+- (f) a person concerned in the management of the company is disqualified from registration in his or her own right under section [24](#DLM188569); or
+- (g) the company's registration as a motor vehicle trader has been cancelled under section [42](#DLM188800) within the preceding 5 years.
 
 ### Exemptions from registration
 
@@ -583,15 +645,15 @@ Nothing in this Act requires the Crown to be registered as a motor vehicle trade
 
 #### 27 Power to exempt persons from requirement to register by Order in Council
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, exempt any person or class of persons from the requirement to register as a motor vehicle trader under section 10(1)(a), subject to any terms and conditions that may be specified in the order.
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, exempt any person or class of persons from the requirement to register as a motor vehicle trader under section [10(1)(a)](#DLM188547), subject to any terms and conditions that may be specified in the order.
 
-(2) Nothing in section 10(1)(b) applies to a person or class of persons exempted from the requirement to register as a motor vehicle trader by an Order in Council made under this section.
+(2) Nothing in section [10(1)(b)](#DLM188547) applies to a person or class of persons exempted from the requirement to register as a motor vehicle trader by an Order in Council made under this section.
 
 <a id="DLM188575"></a>
 
 #### 28 Exemption may be recommended by Minister on application from any person
 
-(1) The Minister may recommend the making of an order under section 27 on application from any person for an exemption.
+(1) The Minister may recommend the making of an order under section [27](#DLM188574) on application from any person for an exemption.
 
 (2) An application must be in the prescribed form and accompanied by the prescribed fee.
 
@@ -599,9 +661,9 @@ Nothing in this Act requires the Crown to be registered as a motor vehicle trade
 
 #### 29 Matters Minister must take into account in recommending exemption
 
-In determining whether or not to recommend the making of an order under section 27, the Minister must consider the following matters:
+In determining whether or not to recommend the making of an order under section [27](#DLM188574), the Minister must consider the following matters:
 
-- (a) the purpose set out in section 3; and
+- (a) the purpose set out in section [3](#DLM188111); and
 - (b) the manner in which the applicant proposes to carry on the business of motor vehicle trading, including the nature and extent of that business; and
 - (c) whether it is in the public interest to grant an exemption; and
 - (d) any other matters that the Minister considers relevant.
@@ -610,12 +672,12 @@ In determining whether or not to recommend the making of an order under section 
 
 #### 30 Process for making recommendation for exemption
 
-(1) The Minister must not make a recommendation under section 27 unless—
+(1) The Minister must not make a recommendation under section [27](#DLM188574) unless—
 
 - (a) the Minister has consulted with the persons, or representatives of the persons, that the Minister considers will be substantially affected by any order made in accordance with the recommendation, and those persons have had the opportunity to comment to the Minister; and
 - (b) the Minister has considered those comments.
 
-(2) A failure to comply with subsection (1) does not affect the validity of any order made under section 27.
+(2) A failure to comply with subsection [(1)](#DLM188577) does not affect the validity of any order made under section [27](#DLM188574).
 
 <a id="DLM188578"></a>
 
@@ -642,7 +704,7 @@ In determining whether or not to recommend the making of an order under section 
   - (i) in the case of an application made by an individual, that person; or
   - (ii) in the case of an application made by a company, each person concerned in the management of that company; and
 - (b) the prescribed application fee; and
-- (c) the levy imposed under section 143 (if any).
+- (c) the levy imposed under section [143](#DLM188941) (if any).
 
 (3) A statutory declaration must state that the person making the declaration is not disqualified from registration as a motor vehicle trader in his or her own right.
 
@@ -654,20 +716,20 @@ In determining whether or not to recommend the making of an order under section 
 
 - (a) if the application is made by an individual,—
   - (i) the full name, residential address, date of birth, and occupation of that person; and
-  - (ii) the proposed trading name of the applicant’s motor vehicle trading business; and
+  - (ii) the proposed trading name of the applicant's motor vehicle trading business; and
   - (iii) any further information and other material that may be prescribed:
 - (b) if the application is made by a company,—
   - (i) the name of the company, the date of its incorporation, the address of its registered office, and its principal type of business; and
   - (ii) the unique number assigned to the company on its incorporation; and
   - (iii) the full name, residential address, date of birth, and occupation of each person concerned in the management of the company; and
-  - (iv) the proposed trading name of the applicant’s motor vehicle trading business; and
+  - (iv) the proposed trading name of the applicant's motor vehicle trading business; and
   - (v) any further information and other material that may be prescribed.
 
 (2) The application must also—
 
 - (a) state the address for service of the applicant, which address—
   - (i) must identify the place by reference to its location in a street or road; and
-  - (ii) must include, if available, the applicant’s fax number and email address; and
+  - (ii) must include, if available, the applicant's fax number and email address; and
   - (iii) must not be that of a Post Office box, a document exchange, or a rural delivery; and
 - (b) contain a statutory declaration that verifies the matters referred to in this section and is made by,—
   - (i) if the application is made by an individual, that person; or
@@ -692,7 +754,7 @@ The Registrar may accept or refuse an application for registration.
   - (ii) if the application is made by a company, that company and each person concerned in the management of that company are not disqualified from registration; and
 - (b) the application is properly completed.
 
-(2) An application is properly completed only if it complies with section 31 and includes all of the matters required by section 32.
+(2) An application is properly completed only if it complies with section [31](#DLM188581) and includes all of the matters required by section [32](#DLM188582).
 
 <a id="DLM188586"></a>
 
@@ -700,7 +762,7 @@ The Registrar may accept or refuse an application for registration.
 
 (1) If the Registrar refuses an application for registration, the Registrar must notify the applicant in writing of the decision and the reasons for it within 10 working days after the decision is made.
 
-(2) An applicant has the right to appeal, under section 64, the Registrar’s decision to refuse the application for registration.
+(2) An applicant has the right to appeal, under section [64](#DLM188829), the Registrar's decision to refuse the application for registration.
 
 ### Registration
 
@@ -710,9 +772,9 @@ The Registrar may accept or refuse an application for registration.
 
 If the Registrar accepts an application for registration, the Registrar must, as soon as practicable,—
 
-- (a) enter the applicant’s name on the register; and
+- (a) enter the applicant's name on the register; and
 - (b) provide the applicant with a—
-  - (i) written notice of the date on which the applicant’s registration takes effect; and
+  - (i) written notice of the date on which the applicant's registration takes effect; and
   - (ii) certificate of registration; and
   - (iii) registration number or other unique identifier (if any).
 
@@ -722,10 +784,10 @@ If the Registrar accepts an application for registration, the Registrar must, as
 
 (1) The registration of a motor vehicle trader is effective for a period of 12 months commencing on the date of registration unless the registration is—
 
-- (a) cancelled under section 42; or
-- (b) surrendered by the motor vehicle trader in accordance with section 46 or section 47.
+- (a) cancelled under section [42](#DLM188800); or
+- (b) surrendered by the motor vehicle trader in accordance with section [46](#DLM188805) or section [47](#DLM188806).
 
-(2) A motor vehicle trader’s registration may be renewed for further periods, each not exceeding 12 months.
+(2) A motor vehicle trader's registration may be renewed for further periods, each not exceeding 12 months.
 
 <a id="DLM188590"></a>
 
@@ -744,7 +806,7 @@ The registration of a motor vehicle trader—
 
 (1) An application for renewal of the registration of a motor vehicle trader must be made to the Registrar before the date on which the registration expires.
 
-(2) Sections 31 to 38 apply, with any necessary modifications, to an application for renewal of registration as if it were an application for registration.
+(2) Sections [31 to 38](#DLM188581) apply, with any necessary modifications, to an application for renewal of registration as if it were an application for registration.
 
 (3) If an application for renewal of registration has been made but not determined before the date on which the registration would otherwise expire, the registration continues in force until the application is determined.
 
@@ -758,10 +820,10 @@ The registration of a motor vehicle trader—
 - (b) an applicant for renewal of registration:
 - (c) a motor vehicle trader registered under this Act.
 
-(2) In this section, **change in circumstances—**
+(2) In this section, **change in circumstances** —
 
 - (a) means—
-  - (i) any change in the information that a person referred to in subsection (1) has provided under sections 31 and 32:
+  - (i) any change in the information that a person referred to in subsection [(1)](#DLM188593) has provided under sections [31](#DLM188581) and [32](#DLM188582):
   - (ii) any matter that results in that person becoming disqualified for registration under this Act; and
 - (b) includes any change that may be prescribed (if any).
 
@@ -775,11 +837,11 @@ The registration of a motor vehicle trader—
 
 #### 41 Removal from register
 
-The Registrar must remove a motor vehicle trader’s name from the register if the Registrar—
+The Registrar must remove a motor vehicle trader's name from the register if the Registrar—
 
-- (a) cancels that motor vehicle trader’s registration in accordance with section 42; or
-- (b) records the surrender of that motor vehicle trader’s registration in accordance with section 48; or
-- (c) records the expiry of that motor vehicle trader’s registration in accordance with section 50.
+- (a) cancels that motor vehicle trader's registration in accordance with section [42](#DLM188800); or
+- (b) records the surrender of that motor vehicle trader's registration in accordance with section [48](#DLM188807); or
+- (c) records the expiry of that motor vehicle trader's registration in accordance with section [50](#DLM188810).
 
 ### Cancellation of registration
 
@@ -794,7 +856,7 @@ The Registrar must remove a motor vehicle trader’s name from the register if t
 - (c) is disqualified from registration under this Act; or
 - (d) has ceased to carry on the business of motor vehicle trading.
 
-(2) A motor vehicle trader has the right to appeal, under section 64, the Registrar’s decision to cancel the trader’s registration.
+(2) A motor vehicle trader has the right to appeal, under section [64](#DLM188829), the Registrar's decision to cancel the trader's registration.
 
 <a id="DLM188801"></a>
 
@@ -802,19 +864,19 @@ The Registrar must remove a motor vehicle trader’s name from the register if t
 
 (1) The process for cancellation is as follows:
 
-- (a) the Registrar must give the motor vehicle trader written notice of the Registrar’s intention to cancel the registration of the motor vehicle trader; and
+- (a) the Registrar must give the motor vehicle trader written notice of the Registrar's intention to cancel the registration of the motor vehicle trader; and
 - (b) the notice must—
-  - (i) contain or be accompanied by a statement of the Registrar’s reasons for the cancellation; and
-  - (ii) state that the cancellation takes effect on a specified date unless the motor vehicle trader makes, within 10 working days after receiving the notice, written representations to the Registrar as to why that trader’s registration should not be so cancelled; and
-- (c) if any written representations are made by the motor vehicle trader within the 10-working-day period referred to in paragraph (b)(ii), the Registrar must take those representations into account in deciding whether or not to cancel the registration; and
+  - (i) contain or be accompanied by a statement of the Registrar's reasons for the cancellation; and
+  - (ii) state that the cancellation takes effect on a specified date unless the motor vehicle trader makes, within 10 working days after receiving the notice, written representations to the Registrar as to why that trader's registration should not be so cancelled; and
+- (c) if any written representations are made by the motor vehicle trader within the 10-working-day period referred to in paragraph [(b)(ii)](#DLM188801), the Registrar must take those representations into account in deciding whether or not to cancel the registration; and
 - (d) the Registrar must,—
-  - (i) if no written representations are made by the motor vehicle trader within the 10-working-day period referred to in paragraph (b)(ii), record the cancellation on the register as soon as practicable; or
-  - (ii) if written representations are made by the motor vehicle trader within the 10-working-day period referred to in paragraph (b)(ii), give written notice to the motor vehicle trader of the Registrar’s decision as soon as practicable.
+  - (i) if no written representations are made by the motor vehicle trader within the 10-working-day period referred to in paragraph [(b)(ii)](#DLM188801), record the cancellation on the register as soon as practicable; or
+  - (ii) if written representations are made by the motor vehicle trader within the 10-working-day period referred to in paragraph [(b)(ii)](#DLM188801), give written notice to the motor vehicle trader of the Registrar's decision as soon as practicable.
 
 (2) If the Registrar decides to cancel the registration, the Registrar must—
 
-- (a) include in the notice referred to in subsection (1)(d)(ii) a statement indicating—
-  - (i) the grounds on which the Registrar decided to cancel the trader’s registration; and
+- (a) include in the notice referred to in subsection [(1)(d)(ii)](#DLM188801) a statement indicating—
+  - (i) the grounds on which the Registrar decided to cancel the trader's registration; and
   - (ii) the date on which the cancellation takes effect; and
 - (b) record the cancellation on the register as soon as practicable.
 
@@ -822,13 +884,13 @@ The Registrar must remove a motor vehicle trader’s name from the register if t
 
 #### 44 Effective date of cancellation
 
-The cancellation takes effect on the date specified by the Registrar in the last notice given to the motor vehicle trader under section 43, which must be a date after the date of that notice.
+The cancellation takes effect on the date specified by the Registrar in the last notice given to the motor vehicle trader under section [43](#DLM188801), which must be a date after the date of that notice.
 
 <a id="DLM188803"></a>
 
 #### 45 Name must be entered immediately on list of banned persons in certain cases
 
-The Registrar must record the motor vehicle trader’s name on the list referred to in section 73 immediately after completing the process for cancellation set out in section 43 if the Registrar decides to cancel a motor vehicle trader’s registration under section 42(1)(c) because the motor vehicle trader is—
+The Registrar must record the motor vehicle trader's name on the list referred to in section [73](#DLM188844) immediately after completing the process for cancellation set out in section [43](#DLM188801) if the Registrar decides to cancel a motor vehicle trader's registration under section [42(1)(c)](#DLM188800) because the motor vehicle trader is—
 
 - (a) a banned person; and
 - (b) accordingly disqualified from registration.
@@ -839,7 +901,7 @@ The Registrar must record the motor vehicle trader’s name on the list referred
 
 #### 46 Voluntary surrender
 
-A motor vehicle trader may, at any time, surrender that motor vehicle trader’s registration by written notice to the Registrar.
+A motor vehicle trader may, at any time, surrender that motor vehicle trader's registration by written notice to the Registrar.
 
 <a id="DLM188806"></a>
 
@@ -848,13 +910,13 @@ A motor vehicle trader may, at any time, surrender that motor vehicle trader’s
 If a motor vehicle trader ceases to carry on the business of motor vehicle trading, that motor vehicle trader must, within 20 working days of so ceasing,—
 
 - (a) notify the Registrar in writing of that fact; and
-- (b) surrender that motor vehicle trader’s registration to the Registrar.
+- (b) surrender that motor vehicle trader's registration to the Registrar.
 
 <a id="DLM188807"></a>
 
 #### 48 Registrar must record surrender on register
 
-As soon as possible after being notified of a surrender under section 46 or section 47, the Registrar must record the surrender on the register.
+As soon as possible after being notified of a surrender under section [46](#DLM188805) or section [47](#DLM188806), the Registrar must record the surrender on the register.
 
 <a id="DLM188808"></a>
 
@@ -868,7 +930,7 @@ The surrender takes effect from the date stated in the register.
 
 #### 50 Expiry of registration
 
-If no application for the renewal of a motor vehicle trader’s registration is made on or before the date on which that registration would otherwise expire, the Registrar must record the expiry of that registration in the register as soon as practicable after that date.
+If no application for the renewal of a motor vehicle trader's registration is made on or before the date on which that registration would otherwise expire, the Registrar must record the expiry of that registration in the register as soon as practicable after that date.
 
 <a id="DLM188811"></a>
 
@@ -895,7 +957,7 @@ The expiry takes effect from the date stated in the register.
 
 (3) The register must be operated at all times unless—
 
-- (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection (4); or
+- (a) the Registrar suspends the operation of the register, in whole or in part, in accordance with subsection [(4)](#DLM188814); or
 - (b) otherwise provided in regulations made under this Act.
 
 (4) The Registrar may refuse access to the register or otherwise suspend the operation of the register, in whole or in part, if the Registrar considers that it is not practical to provide access to the register.
@@ -922,14 +984,14 @@ The register must contain all of the following information:
 - (a) in the case of a motor vehicle trader who applied for registration as an individual, the full name, residential address, date of birth, and occupation of that person:
 - (b) in the case of a motor vehicle trader who applied for registration as a company,—
   - (i) the name of the company; and
-  - (ii) the address of the company’s registered office; and
+  - (ii) the address of the company's registered office; and
   - (iii) the unique number assigned to the company on its incorporation; and
   - (iv) the full name, residential address, date of birth, and occupation of each person concerned in the management of the company:
-- (c) the registration number or other unique identifier provided to the motor vehicle trader on registration under section 36:
+- (c) the registration number or other unique identifier provided to the motor vehicle trader on registration under section [36](#DLM188588):
 - (d) the address for service of the motor vehicle trader:
-- (e) the name stated in the motor vehicle trader’s application for registration as the trading name of that motor vehicle trader’s business or any other name subsequently notified to the Registrar as the trading name that the motor vehicle trader wishes to use for that business (including, in the case of a motor vehicle trader who has several trading names for that motor vehicle trader’s business, those names):
+- (e) the name stated in the motor vehicle trader's application for registration as the trading name of that motor vehicle trader's business or any other name subsequently notified to the Registrar as the trading name that the motor vehicle trader wishes to use for that business (including, in the case of a motor vehicle trader who has several trading names for that motor vehicle trader's business, those names):
 - (f) the date of registration of the motor vehicle trader and the date of each renewal of registration:
-- (g) if applicable, the date on which the cancellation or surrender of the motor vehicle trader’s registration took effect:
+- (g) if applicable, the date on which the cancellation or surrender of the motor vehicle trader's registration took effect:
 - (h) any other particulars that may be prescribed.
 
 <a id="DLM188817"></a>
@@ -938,7 +1000,7 @@ The register must contain all of the following information:
 
 The Registrar may, at any time, make any amendments to the register that are necessary to—
 
-- (a) reflect any changes in the information referred to in section 54; or
+- (a) reflect any changes in the information referred to in section [54](#DLM188816); or
 - (b) correct a mistake caused by any error or omission on the part of the Registrar or any person to whom the Registrar has delegated his or her functions, duties, or powers.
 
 ### Searches of register
@@ -961,14 +1023,14 @@ The register may be searched only by reference to the following criteria:
   - (iii) the name and residential address of the motor vehicle trader:
 - (b) in the case of a motor vehicle trader who applied for registration as a company,—
   - (i) the name of the company:
-  - (ii) the address of the company’s registered office:
+  - (ii) the address of the company's registered office:
   - (iii) the name of the company and the address of its registered office:
   - (iv) the unique number assigned to the company on its incorporation:
   - (v) the name of a person concerned in the management of the company:
   - (vi) the residential address of a person concerned in the management of the company:
   - (vii) the name and residential address of a person concerned in the management of the company:
-- (c) the registration number or other unique identifier provided to the motor vehicle trader on registration under section 36:
-- (d) the trading name of the motor vehicle trader’s business:
+- (c) the registration number or other unique identifier provided to the motor vehicle trader on registration under section [36](#DLM188588):
+- (d) the trading name of the motor vehicle trader's business:
 - (e) any prescribed criteria.
 
 <a id="DLM188821"></a>
@@ -987,7 +1049,7 @@ A search of the register may be carried out only by the following persons for th
 
 #### 59 When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out in accordance with sections 56 to 58 constitutes an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+A search of the register for personal information that has not been carried out in accordance with sections [56 to 58](#DLM188819) constitutes an action that is an interference with the privacy of an individual under section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 ### Registrar of Motor Vehicle Traders
 
@@ -995,9 +1057,9 @@ A search of the register for personal information that has not been carried out 
 
 #### 60 Appointment of Registrar of Motor Vehicle Traders
 
-(1) The chief executive of the Ministry must appoint, under the State Sector Act 1988, a Registrar of Motor Vehicle Traders.
+(1) The chief executive of the Ministry must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Registrar of Motor Vehicle Traders.
 
-(2) The person holding office as Registrar of Companies under the Companies Act 1993 immediately before the commencement of this Act must be treated as if that person had been appointed as the Registrar of Motor Vehicle Traders in accordance with this section.
+(2) The person holding office as Registrar of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) immediately before the commencement of this Act must be treated as if that person had been appointed as the Registrar of Motor Vehicle Traders in accordance with this section.
 
 <a id="DLM188825"></a>
 
@@ -1006,15 +1068,15 @@ A search of the register for personal information that has not been carried out 
 The functions of the Registrar are—
 
 - (a) to establish and maintain a register of motor vehicle traders; and
-- (b) to enter the name of a motor vehicle trader on the register and to issue a certificate of registration under section 36; and
-- (c) to cancel the registration of a motor vehicle trader under section 42; and
+- (b) to enter the name of a motor vehicle trader on the register and to issue a certificate of registration under section [36](#DLM188588); and
+- (c) to cancel the registration of a motor vehicle trader under section [42](#DLM188800); and
 - (d) to perform any other functions conferred on the Registrar by this Act.
 
 <a id="DLM188826"></a>
 
 #### 62 Power of Registrar to delegate
 
-(1) The Registrar may delegate to any person, either generally or particularly, any of the Registrar’s functions, duties, and powers except the power of delegation.
+(1) The Registrar may delegate to any person, either generally or particularly, any of the Registrar's functions, duties, and powers except the power of delegation.
 
 (2) A delegation—
 
@@ -1031,7 +1093,7 @@ The functions of the Registrar are—
 
 #### 63 Certificate of Registrar is sufficient evidence
 
-(1) A certificate signed by the Registrar in relation to the matters referred to in subsection (2) is for all purposes sufficient evidence, in the absence of proof to the contrary, of those matters specified in the certificate.
+(1) A certificate signed by the Registrar in relation to the matters referred to in subsection [(2)](#DLM188827) is for all purposes sufficient evidence, in the absence of proof to the contrary, of those matters specified in the certificate.
 
 (2) The matters are—
 
@@ -1047,7 +1109,7 @@ The functions of the Registrar are—
 (1) Any person may appeal to a District Court against the following decisions:
 
 - (a) a decision of the Registrar to refuse to register that person as a motor vehicle trader:
-- (b) a decision of the Registrar to cancel that person’s registration as a motor vehicle trader.
+- (b) a decision of the Registrar to cancel that person's registration as a motor vehicle trader.
 
 (2) An appeal under this section must be made by giving notice of appeal within—
 
@@ -1070,10 +1132,10 @@ The functions of the Registrar are—
 
 (1) If an interim order is made allowing the appellant to carry on the business of motor vehicle trading, the Registrar must,—
 
-- (a) in the case of a person who is appealing the Registrar’s decision to refuse to register that person, enter that person’s name on the register; and
-- (b) in the case of a person who is appealing the Registrar’s decision to cancel that person’s registration,—
-  - (i) if the interim order is made before the cancellation takes effect, retain that person’s name on the register; or
-  - (ii) if the interim order is made after the cancellation takes effect, restore that person’s name on the register.
+- (a) in the case of a person who is appealing the Registrar's decision to refuse to register that person, enter that person's name on the register; and
+- (b) in the case of a person who is appealing the Registrar's decision to cancel that person's registration,—
+  - (i) if the interim order is made before the cancellation takes effect, retain that person's name on the register; or
+  - (ii) if the interim order is made after the cancellation takes effect, restore that person's name on the register.
 
 (2) To enable the Registrar to fulfil the duties imposed by this section, the Registrar of the Court in which the interim order is made must send a copy of the order to the Registrar as soon as practicable.
 
@@ -1083,7 +1145,7 @@ The functions of the Registrar are—
 
 (1) In determining an appeal, a District Court may confirm or reverse the decision of the Registrar.
 
-(2) The District Court’s decision in the determination of an appeal is final.
+(2) The District Court's decision in the determination of an appeal is final.
 
 (3) To avoid doubt, nothing in this section affects the right of any person to apply, in accordance with law, for judicial review.
 
@@ -1103,29 +1165,35 @@ The functions of the Registrar are—
 
 (1) The following persons are banned from participating in the business of motor vehicle trading:
 
-- (a) a person who has had 2 or more convictions entered against that person’s name within a period of 10 consecutive years for any of the following offences:
-  - (i) carrying on the business of motor vehicle trading without being registered under this Act, as set out in section 95(1)(a):
-  - (ii) holding out to be a motor vehicle trader without being registered under this Act, as set out in section 95(1)(b):
-  - (iii) failing to pay money to a principal, as set out in section 103:
-  - (iv) entering false information into a record of contracts for sale, as set out in section 105(1)(a):
-  - (v) falsifying any matter recorded in a record of contracts for sale, as set out in section 105(1)(b):
-  - (vi) making a false statutory declaration or providing false information to the Registrar, as set out in section 107:
+- (a) a person who has had 2 or more convictions entered against that person's name within a period of 10 consecutive years for any of the following offences:
+  - (i) carrying on the business of motor vehicle trading without being registered under this Act, as set out in section [95(1)(a)](#DLM188875):
+  - (ii) holding out to be a motor vehicle trader without being registered under this Act, as set out in section [95(1)(b)](#DLM188875):
+  - (iii) failing to pay money to a principal, as set out in section [103](#DLM188888):
+  - (iv) entering false information into a record of contracts for sale, as set out in section [105(1)(a)](#DLM188890):
+  - (v) falsifying any matter recorded in a record of contracts for sale, as set out in section [105(1)(b)](#DLM188890):
+  - (vi) making a false statutory declaration or providing false information to the Registrar, as set out in section [107](#DLM188893):
 - (b) a person who has, more than once within a period of 10 consecutive years, done any of the following things:
   - (i) failed to comply with an order of the Disputes Tribunal:
   - (ii) been concerned in the management of a company that is a banned person:
-  - (iii) been concerned in the management of a company that is registered as a motor vehicle trader under this Act and that has gone into liquidation because of the company’s inability to pay its debts as and when they became due:
+  - (iii) been concerned in the management of a company that is registered as a motor vehicle trader under this Act and that has gone into liquidation because of the company's inability to pay its debts as and when they became due:
   - (iv) been concerned in the management of a company that has failed to provide compensation for any loss incurred by a finance company resulting from the company selling a motor vehicle for which that finance company holds a security interest:
   - (v) been concerned in the management of a company that has failed to comply with an order of the Disputes Tribunal:
 - (c) a person who, while registered as a motor vehicle trader under this Act,—
-  - (i) is disqualified from registration because that person has been prohibited or disqualified under any of the provisions of section 382, section 383, or section 385 of the Companies Act 1993 from managing a company; or
+  - (i) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
   - (ii) is convicted of a crime involving dishonesty; or
-  - (iii) is convicted of an offence against sections 17 to 22 or sections 24 to 26 of the Fair Trading Act 1986:
+  - (iii) is convicted of an offence against sections [17 to 22](../1986/121-fair-trading-act-1986.md#DLM96942) or sections [24 to 26](../1986/121-fair-trading-act-1986.md#DLM96950) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
   - (iv) has, more than once within a period of 10 consecutive years, been adjudged bankrupt or failed to provide compensation for any loss incurred by a finance company resulting from the person selling a motor vehicle for which that finance company holds a security interest:
-- (d) a person who is convicted of the offence of tampering with odometers, as set out in section 99.
+- (d) a person who is convicted of the offence of tampering with odometers, as set out in section [99](#DLM188881).
 
-(2) A ban under subsection (1) has effect for a period of 5 years starting on and from the date of the conviction, failure, or matter, as the case may be, for which the ban is imposed by this Act.
+(2) A ban under subsection [(1)](#DLM188836) has effect for a period of 5 years starting on and from the date of the conviction, failure, or matter, as the case may be, for which the ban is imposed by this Act.
 
-(3) For the purposes of this section, if 2 or more convictions are entered against a person’s name for offences that arise out of the same set of circumstances, those convictions must be treated as a single conviction towards the number of convictions under subsection (1)(a) for which a ban may be imposed by this Act.
+(3) For the purposes of this section, if 2 or more convictions are entered against a person's name for offences that arise out of the same set of circumstances, those convictions must be treated as a single conviction towards the number of convictions under subsection [(1)(a)](#DLM188836) for which a ban may be imposed by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(c)(i) was substituted, as from 25 October 2006, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) Securities Amendment Act 2006 (2006 No 46).
+
+</details>
 
 ### Ban ordered by Court
 
@@ -1136,13 +1204,13 @@ The functions of the Registrar are—
 (1) A District Court may, on the application of any person, make an order banning any person from participating in the business of motor vehicle trading if—
 
 - (a) both of the following circumstances apply:
-  - (i) the person has been convicted of a specified offence but is not banned from participating in the business of motor vehicle trading under section 68; and
+  - (i) the person has been convicted of a specified offence but is not banned from participating in the business of motor vehicle trading under section [68](#DLM188836); and
   - (ii) the District Court considers that the person is not a fit and proper person to participate in that business; or
 - (b) the District Court considers that there is sufficient evidence to indicate that the person is not a fit and proper person to participate in the business of motor vehicle trading.
 
 (2) Every application to a District Court under this section must be made by an originating application.
 
-(3) A ban under this section has effect from the date on which the order is made even though an appeal may have been lodged under section 72.
+(3) A ban under this section has effect from the date on which the order is made even though an appeal may have been lodged under section [72](#DLM188842).
 
 (4) An order may be—
 
@@ -1157,7 +1225,7 @@ The functions of the Registrar are—
 
 #### 70 Notice of hearing
 
-(1) If an application is made for an order under section 69, the Registrar of the District Court must—
+(1) If an application is made for an order under section [69](#DLM188839), the Registrar of the District Court must—
 
 - (a) fix the time and place for the hearing of the application; and
 - (b) as soon as practicable, give notice of the application and of the time and place of hearing in the prescribed form to—
@@ -1169,24 +1237,24 @@ The functions of the Registrar are—
 
 - (a) the applicant must appear and call to the attention of the District Court any matters that seem to the applicant to be relevant, and may give evidence or call witnesses; and
 - (b) the respondent may appear and give evidence or call witnesses; and
-- (c) any person referred to in subsection (1)(b)(iii) may also appear and be heard.
+- (c) any person referred to in subsection [(1)(b)(iii)](#DLM188840) may also appear and be heard.
 
 <a id="DLM188841"></a>
 
 #### 71 District Court may order payment of costs
 
-(1) In any proceedings under section 69, the District Court may,—
+(1) In any proceedings under section [69](#DLM188839), the District Court may,—
 
 - (a) by order, award to any party costs that the Court considers reasonable; and
 - (b) direct how and to which parties the costs must be paid.
 
-(2) A party in whose favour an order under subsection (1) has been made may recover the costs awarded by the District Court as a debt by the party against whom the order has been made.
+(2) A party in whose favour an order under subsection [(1)](#DLM188841) has been made may recover the costs awarded by the District Court as a debt by the party against whom the order has been made.
 
 <a id="DLM188842"></a>
 
 #### 72 Appeals to High Court
 
-(1) Any person who had a right to appear and be heard in any proceedings under section 69 may appeal to the High Court if a District Court—
+(1) Any person who had a right to appear and be heard in any proceedings under section [69](#DLM188839) may appeal to the High Court if a District Court—
 
 - (a) has made or refused to make an order under that section; or
 - (b) has otherwise finally determined or has dismissed the proceedings.
@@ -1198,11 +1266,11 @@ The functions of the Registrar are—
 
 (3) In determining an appeal, the High Court may—
 
-- (a) make any order that a District Court may make under sections 69 and 71; or
+- (a) make any order that a District Court may make under sections [69](#DLM188839) and [71](#DLM188841); or
 - (b) cancel an order made by a District Court; or
 - (c) vary any term or condition of an order made by a District Court.
 
-(4) The High Court’s decision in the determination of an appeal is final.
+(4) The High Court's decision in the determination of an appeal is final.
 
 (5) To avoid doubt, nothing in this section affects the right of any person to apply, in accordance with law, for judicial review.
 
@@ -1221,7 +1289,7 @@ The functions of the Registrar are—
 
 (3) The list must be operated at all times unless—
 
-- (a) the Registrar suspends the operation of the list, in whole or in part, in accordance with subsection (4); or
+- (a) the Registrar suspends the operation of the list, in whole or in part, in accordance with subsection [(4)](#DLM188844); or
 - (b) otherwise provided in regulations made under this Act.
 
 (4) The Registrar may refuse access to the list or otherwise suspend the operation of the list, in whole or in part, if the Registrar considers that it is not practical to provide access to the list.
@@ -1234,7 +1302,7 @@ The purpose of the list is—
 
 - (a) to enable a member of the public to determine whether or not a person is a banned person; and
 - (b) to prevent banned persons from participating in the motor vehicle trading industry; and
-- (c) to facilitate the Ministry’s enforcement, compliance, audit, and other supporting and administrative functions under this Act.
+- (c) to facilitate the Ministry's enforcement, compliance, audit, and other supporting and administrative functions under this Act.
 
 <a id="DLM188846"></a>
 
@@ -1245,14 +1313,14 @@ The list must contain all of the following information about every banned person
 - (a) in the case of an individual, the full name, last known residential address, and date of birth of that person:
 - (b) in the case of a company,—
   - (i) the name of the company; and
-  - (ii) the address of the company’s registered office; and
+  - (ii) the address of the company's registered office; and
   - (iii) the unique number assigned to the company on its incorporation; and
   - (iv) the full name, residential address, and date of birth of each person concerned in the management of the company:
-- (c) if applicable, the registration number or other unique identifier provided to the person on registration under section 36:
-- (d) if applicable, the trading name of the person’s motor vehicle trading business:
+- (c) if applicable, the registration number or other unique identifier provided to the person on registration under section [36](#DLM188588):
+- (d) if applicable, the trading name of the person's motor vehicle trading business:
 - (e) the period of the ban:
 - (f) the reason for the ban:
-- (g) in the case of a person who is banned under section 69, any terms or conditions imposed by the District Court or, as the case may be, the High Court:
+- (g) in the case of a person who is banned under section [69](#DLM188839), any terms or conditions imposed by the District Court or, as the case may be, the High Court:
 - (h) any other particulars that may be prescribed.
 
 <a id="DLM188847"></a>
@@ -1261,8 +1329,8 @@ The list must contain all of the following information about every banned person
 
 The Registrar may, at any time, make any amendments to the list that are necessary to—
 
-- (a) reflect any variations to an order made by the District Court under section 69; or
-- (b) reflect the decision of the High Court in determining an appeal under section 72; or
+- (a) reflect any variations to an order made by the District Court under section [69](#DLM188839); or
+- (b) reflect the decision of the High Court in determining an appeal under section [72](#DLM188842); or
 - (c) correct a mistake caused by any error or omission on the part of the Registrar or any person to whom the Registrar has delegated his or her functions, duties, or powers.
 
 <a id="DLM188848"></a>
@@ -1273,13 +1341,13 @@ The Registrar may, at any time, make any amendments to the list that are necessa
 
 (2) The notice must,—
 
-- (a) in the case of a person who is banned under section 68, refer to the conviction, failure, or matter, as the case may be, that makes the person liable to have his or her name recorded on the list; and
-- (b) in the case of a person who is banned under section 69, describe the order made by the District Court or, as the case may be, the High Court under that section and the date on which the order was made; and
-- (c) state that the banned person may, within 10 working days after the date of the notice, make written representations to the Registrar as to why that person’s name should not be so recorded.
+- (a) in the case of a person who is banned under section [68](#DLM188836), refer to the conviction, failure, or matter, as the case may be, that makes the person liable to have his or her name recorded on the list; and
+- (b) in the case of a person who is banned under section [69](#DLM188839), describe the order made by the District Court or, as the case may be, the High Court under that section and the date on which the order was made; and
+- (c) state that the banned person may, within 10 working days after the date of the notice, make written representations to the Registrar as to why that person's name should not be so recorded.
 
-(3) If, after considering any representations made under subsection (2)(c), the Registrar is satisfied that there are no reasons why the person’s name should not be recorded on the list, the Registrar must record the person’s name and give written notice to the person accordingly.
+(3) If, after considering any representations made under subsection [(2)(c)](#DLM188848), the Registrar is satisfied that there are no reasons why the person's name should not be recorded on the list, the Registrar must record the person's name and give written notice to the person accordingly.
 
-(4) This section is subject to section 45.
+(4) This section is subject to section [45](#DLM188803).
 
 ### Searches of list
 
@@ -1302,15 +1370,15 @@ The list may be searched only by reference to the following criteria:
   - (iv) the name and date of birth of the person:
 - (b) in the case of a banned person that is a company,—
   - (i) the name of the company:
-  - (ii) the address of the company’s registered office:
+  - (ii) the address of the company's registered office:
   - (iii) the name of the company and the address of its registered office:
   - (iv) the unique number assigned to the company on its incorporation:
   - (v) the name of a person concerned in the management of the company:
   - (vi) the residential address of a person concerned in the management of the company:
   - (vii) the name and residential address of a person concerned in the management of the company:
   - (viii) the name and date of birth of a person concerned in the management of the company:
-- (c) if applicable, the registration number or other unique identifier provided to the banned person on registration under section 36:
-- (d) if applicable, the trading name of the banned person’s motor vehicle trading business:
+- (c) if applicable, the registration number or other unique identifier provided to the banned person on registration under section [36](#DLM188588):
+- (d) if applicable, the trading name of the banned person's motor vehicle trading business:
 - (e) any prescribed criteria.
 
 <a id="DLM188852"></a>
@@ -1326,7 +1394,7 @@ A search of the list may be carried out only by the following persons for the fo
 
 #### 81 When search constitutes interference with privacy of individual
 
-A search of the list for personal information that has not been carried out in accordance with sections 78 to 80 constitutes an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+A search of the list for personal information that has not been carried out in accordance with sections [78 to 80](#DLM188850) constitutes an action that is an interference with the privacy of an individual under section [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 <a id="DLM188854"></a>
 
@@ -1347,12 +1415,12 @@ A search of the list for personal information that has not been carried out in a
 
 (3) Each Disputes Tribunal must consist of—
 
-- (a) an adjudicator who must be a barrister or solicitor of the High Court of not less than 5 years’ practice; and
-- (b) an assessor appointed by the adjudicator for the purposes of each hearing from a panel maintained by the Minister under section 88.
+- (a) an adjudicator who must be a barrister or solicitor of the High Court of not less than 5 years' practice; and
+- (b) an assessor appointed by the adjudicator for the purposes of each hearing from a panel maintained by the Minister under section [88](#DLM188864).
 
-(4) The provisions of Schedule 1 apply to every Disputes Tribunal.
+(4) The provisions of Schedule [1](#DLM188976) apply to every Disputes Tribunal.
 
-(5) The Minister may, by notice in the *Gazette,—*
+(5) The Minister may, by notice in the *Gazette*,—
 
 - (a) disestablish a Disputes Tribunal; and
 - (b) direct how the records of that Disputes Tribunal are to be dealt with.
@@ -1365,18 +1433,18 @@ A search of the list for personal information that has not been carried out in a
 
 (1) Every adjudicator must be appointed by the Governor-General on the joint recommendation of the Minister and the Minister of Justice.
 
-(2) No person is to be treated as being employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956 by reason only of that person’s appointment as an adjudicator.
+(2) No person is to be treated as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as an adjudicator.
 
 <a id="DLM188859"></a>
 
 #### 84 Term of office of adjudicators
 
-(1) Except as provided in section 85, every adjudicator—
+(1) Except as provided in section [85](#DLM188860), every adjudicator—
 
 - (a) must hold office for a term not exceeding 5 years; and
 - (b) may be reappointed for 1 further term not exceeding 5 years.
 
-(2) Unless an adjudicator sooner vacates office under section 85, every adjudicator whose term of office has expired must continue to hold office until—
+(2) Unless an adjudicator sooner vacates office under section [85](#DLM188860), every adjudicator whose term of office has expired must continue to hold office until—
 
 - (a) he or she is reappointed; or
 - (b) a successor is appointed; or
@@ -1386,7 +1454,7 @@ A search of the list for personal information that has not been carried out in a
 
 #### 85 Vacation of office
 
-(1) An adjudicator is to be taken to have vacated office if he or she dies or is adjudged bankrupt under the Insolvency Act 1967.
+(1) An adjudicator is to be taken to have vacated office if he or she dies or is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
 
 (2) An adjudicator may, at any time, be removed from office by the Minister for inability to perform the duties of office, neglect of duty, or misconduct proved to the satisfaction of that Minister.
 
@@ -1396,9 +1464,9 @@ A search of the list for personal information that has not been carried out in a
 
 #### 86 Remuneration and allowances of adjudicators
 
-(1) An adjudicator is entitled to receive, out of public money appropriated by Parliament for the purpose, the remuneration that the Higher Salaries Commission determines in accordance with the Higher Salaries Commission Act 1977.
+(1) An adjudicator is entitled to receive, out of public money appropriated by Parliament for the purpose, the remuneration that the Higher Salaries Commission determines in accordance with the [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
-(2) Travelling allowances and expenses must be paid to an adjudicator in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly.
+(2) Travelling allowances and expenses must be paid to an adjudicator in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly.
 
 <a id="DLM188862"></a>
 
@@ -1409,7 +1477,7 @@ A search of the list for personal information that has not been carried out in a
 (2) The report must—
 
 - (a) summarise the applications dealt with during the year; and
-- (b) detail any cases that in the adjudicator’s opinion require special mention; and
+- (b) detail any cases that in the adjudicator's opinion require special mention; and
 - (c) make any recommendations for amendments to this Act (if any) that the adjudicator thinks desirable based on the experience of the Disputes Tribunal.
 
 (3) The Minister must make copies of the report available to the news media within 28 days after the Minister receives the report.
@@ -1420,11 +1488,11 @@ A search of the list for personal information that has not been carried out in a
 
 #### 88 Panel of persons who may be appointed as assessors
 
-(1) The Minister must maintain a panel of persons who may be appointed as assessors under section 82(3)(b).
+(1) The Minister must maintain a panel of persons who may be appointed as assessors under section [82(3)(b)](#DLM188856).
 
 (2) In considering the suitability of any person for inclusion on the panel, the Minister must have regard to—
 
-- (a) the person’s personal attributes, qualifications, and skills; and
+- (a) the person's personal attributes, qualifications, and skills; and
 - (b) the need for persons included on the panel to have between them knowledge of, or experience in, the different aspects of matters likely to come before the Disputes Tribunal.
 
 (3) The name of a person—
@@ -1434,12 +1502,12 @@ A search of the list for personal information that has not been carried out in a
 
 (4) However, the name of a person must be removed from the panel if—
 
-- (a) the person dies or is adjudged bankrupt under the Insolvency Act 1967; or
+- (a) the person dies or is adjudged bankrupt under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); or
 - (b) the Minister directs that the name of the person be removed from the panel for inability to perform the duties of an assessor; or
-- (c) the period during which the person’s name may be included on the panel has expired; or
-- (d) the person requests by writing addressed to the Minister that the person’s name be removed.
+- (c) the period during which the person's name may be included on the panel has expired; or
+- (d) the person requests by writing addressed to the Minister that the person's name be removed.
 
-(5) If subsection (4)(c) or (d) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Disputes Tribunal have concluded.
+(5) If subsection [(4)(c)](#DLM188864) or [(d)](#DLM188864) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Disputes Tribunal have concluded.
 
 ### Jurisdiction
 
@@ -1450,25 +1518,25 @@ A search of the list for personal information that has not been carried out in a
 (1) A Disputes Tribunal has jurisdiction, on the application of any party, to—
 
 - (a) inquire into and determine any application or claim, as the case may be, under any of the following Acts if that application or claim is in respect of the sale of any motor vehicle:
-  - (i) the Sale of Goods Act 1908:
-  - (ii) the Fair Trading Act 1986:
-  - (iii) the Consumer Guarantees Act 1993; and
-- (b) make any order that a Court or a Disputes Tribunal constituted under the Disputes Tribunals Act 1988 may make under,—
-  - (i) in the case of proceedings under the Sale of Goods Act 1908, section 53 of that Act; or
-  - (ii) in the case of proceedings under the Fair Trading Act 1986, section 43(2) of that Act; or
-  - (iii) in the case of proceedings under the Consumer Guarantees Act 1993, section 39 or section 47 of that Act.
+  - (i) the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md):
+  - (ii) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438):
+  - (iii) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052); and
+- (b) make any order that a Court or a Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) may make under,—
+  - (i) in the case of proceedings under the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of that Act; or
+  - (ii) in the case of proceedings under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), section [43(2)](../1986/121-fair-trading-act-1986.md#DLM97304) of that Act; or
+  - (iii) in the case of proceedings under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), section [39](../1993/91-consumer-guarantees-act-1993.md#DLM312853) or section [47](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of that Act.
 
 (2) A Disputes Tribunal may order that the rights and obligations of the buyer of a motor vehicle under a collateral credit agreement vest in a motor vehicle trader if—
 
 - (a) the collateral credit agreement is associated with the contract for the sale of that motor vehicle; and
 - (b) the motor vehicle trader is a party to that contract for sale; and
 - (c) either 1 of the following circumstances applies:
-  - (i) the buyer exercises the right conferred by the Consumer Guarantees Act 1993 to reject that motor vehicle and, on a claim by the buyer under section 47(1) of that Act, the Disputes Tribunal orders the motor vehicle trader to refund any money paid, or other consideration provided, for that motor vehicle; or
-  - (ii) the Disputes Tribunal finds that the buyer has suffered, or is likely to suffer, loss or damage by the conduct of the motor vehicle trader that constitutes, or would constitute, any of the conduct referred to in section 43(1) of the Fair Trading Act 1986 and the Disputes Tribunal makes an order under section 43(2) of that Act declaring the whole or any part of the contract for sale to be void.
+  - (i) the buyer exercises the right conferred by the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) to reject that motor vehicle and, on a claim by the buyer under section [47(1)](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of that Act, the Disputes Tribunal orders the motor vehicle trader to refund any money paid, or other consideration provided, for that motor vehicle; or
+  - (ii) the Disputes Tribunal finds that the buyer has suffered, or is likely to suffer, loss or damage by the conduct of the motor vehicle trader that constitutes, or would constitute, any of the conduct referred to in section [43(1)](../1986/121-fair-trading-act-1986.md#DLM97304) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) and the Disputes Tribunal makes an order under section [43(2)](../1986/121-fair-trading-act-1986.md#DLM97304) of that Act declaring the whole or any part of the contract for sale to be void.
 
-(3) For the purposes of subsection (2), **collateral credit agreement**, in relation to a contract for the sale of a motor vehicle, means a contract or agreement arranged or procured by the motor vehicle trader or the buyer for the provision of credit by a person other than by the motor vehicle trader to enable the buyer to pay the price reserved by the contract for sale in respect of the motor vehicle.
+(3) For the purposes of subsection [(2)](#DLM188866), collateral credit agreement, in relation to a contract for the sale of a motor vehicle, means a contract or agreement arranged or procured by the motor vehicle trader or the buyer for the provision of credit by a person other than by the motor vehicle trader to enable the buyer to pay the price reserved by the contract for sale in respect of the motor vehicle.
 
-(4) This section is subject to section 90.
+(4) This section is subject to section [90](#DLM188867).
 
 <a id="DLM188867"></a>
 
@@ -1479,11 +1547,11 @@ A search of the list for personal information that has not been carried out in a
 - (a) 1 party, but not both parties, to the application or claim is a motor vehicle trader; and
 - (b) the total sum of the application or claim does not exceed $50,000.
 
-(2) Despite subsection (1)(b), the parties to the application or claim may consent in writing to the determination of the application or claim by the Disputes Tribunal.
+(2) Despite subsection [(1)(b)](#DLM188867), the parties to the application or claim may consent in writing to the determination of the application or claim by the Disputes Tribunal.
 
 <a id="DLM188868"></a>
 
-#### 91 Disputes Tribunal’s jurisdiction not excluded
+#### 91 Disputes Tribunal's jurisdiction not excluded
 
 (1) A provision in any contract to exclude or limit the jurisdiction of a Disputes Tribunal or the right of any person to invoke that jurisdiction has no effect.
 
@@ -1492,7 +1560,7 @@ A search of the list for personal information that has not been carried out in a
 - (a) the submission to arbitration of any dispute or difference arising under that contract; or
 - (b) the making of an award upon such a submission to be a condition precedent to any cause of action accruing to a party to that contract.
 
-(3) Subsection (1) does not apply if a cause of action has accrued, or is believed to have accrued, to a person and that person has agreed to the settlement or compromise of the dispute based on that cause of action.
+(3) Subsection [(1)](#DLM188868) does not apply if a cause of action has accrued, or is believed to have accrued, to a person and that person has agreed to the settlement or compromise of the dispute based on that cause of action.
 
 <a id="DLM188869"></a>
 
@@ -1524,18 +1592,18 @@ To avoid doubt, nothing in this Act prevents the parties to a contract for the s
 - (a) that it is made under this Act; and
 - (b) either 1 of the following:
   - (i) in the case of a motor vehicle trader who is an individual, the full name of that individual and the trading name of his or her motor vehicle trading business:
-  - (ii) in the case of a motor vehicle trader that is a company, the name of that company and the trading name of the company’s motor vehicle trading business; and
+  - (ii) in the case of a motor vehicle trader that is a company, the name of that company and the trading name of the company's motor vehicle trading business; and
 - (c) the amount of any award made against the motor vehicle trader; and
-- (d) that a copy of the Disputes Tribunal’s decision may be obtained from the office of the Disputes Tribunal.
+- (d) that a copy of the Disputes Tribunal's decision may be obtained from the office of the Disputes Tribunal.
 
 (3) A notice—
 
-- (a) may only be published in the *Gazette,—*
+- (a) may only be published in the *Gazette*,—
   - (i) if no appeal against the decision of the Disputes Tribunal has been brought, after the time allowed for an appeal has expired; or
   - (ii) if an appeal against the decision of the Disputes Tribunal has been brought, after the appeal has been determined and only if the decision of the Disputes Tribunal has not been quashed; and
 - (b) is protected by qualified privilege.
 
-(4) A Disputes Tribunal may, at any time, direct the chief executive of the Department for Courts to give the news media a copy of the Disputes Tribunal’s decision on the application referred to in subsection (1).
+(4) A Disputes Tribunal may, at any time, direct the chief executive of the Department for Courts to give the news media a copy of the Disputes Tribunal's decision on the application referred to in subsection [(1)](#DLM188872).
 
 <a id="DLM188873"></a>
 
@@ -1552,7 +1620,7 @@ To avoid doubt, nothing in this Act prevents the parties to a contract for the s
 - (a) carries on the business of motor vehicle trading; or
 - (b) holds out that the person is a motor vehicle trader.
 
-(2) The penalty on conviction for an offence against this section is set out in section 118.
+(2) The penalty on conviction for an offence against this section is set out in section [118](#DLM188908).
 
 ### Offences relating to banned persons
 
@@ -1562,15 +1630,15 @@ To avoid doubt, nothing in this Act prevents the parties to a contract for the s
 
 (1) A person commits an offence if the person participates in the business of motor vehicle trading while that person is a banned person.
 
-(2) The penalty on conviction for an offence against this section is set out in section 118.
+(2) The penalty on conviction for an offence against this section is set out in section [118](#DLM188908).
 
 <a id="DLM188878"></a>
 
 #### 97 Offence to contravene conditions imposed on banned person by Court
 
-(1) A banned person commits an offence if the person fails to comply with any conditions of the ban imposed by the District Court or, as the case may be, the High Court under section 69(4)(c).
+(1) A banned person commits an offence if the person fails to comply with any conditions of the ban imposed by the District Court or, as the case may be, the High Court under section [69(4)(c)](#DLM188839).
 
-(2) The penalty on conviction for an offence against this section is set out in section 118.
+(2) The penalty on conviction for an offence against this section is set out in section [118](#DLM188908).
 
 <a id="DLM188879"></a>
 
@@ -1578,9 +1646,9 @@ To avoid doubt, nothing in this Act prevents the parties to a contract for the s
 
 (1) A person commits an offence if the person employs or engages, or continues to employ or engage, a banned person in any capacity that involves participation in the business of motor vehicle trading.
 
-(2) It is a defence to a charge of an offence against this section to prove that the defendant took all reasonable steps to ensure that only persons who are not banned under section 68 or section 69 from participating in the business of motor vehicle trading are employed or engaged by the defendant.
+(2) It is a defence to a charge of an offence against this section to prove that the defendant took all reasonable steps to ensure that only persons who are not banned under section [68](#DLM188836) or section [69](#DLM188839) from participating in the business of motor vehicle trading are employed or engaged by the defendant.
 
-(3) The penalty on conviction for an offence against this section is set out in section 117.
+(3) The penalty on conviction for an offence against this section is set out in section [117](#DLM188907).
 
 ### Offence relating to tampering with odometers
 
@@ -1588,31 +1656,37 @@ To avoid doubt, nothing in this Act prevents the parties to a contract for the s
 
 #### 99 Offence to tamper with odometers
 
-(1) A person commits an offence if, without reasonable excuse, the person tampers with a motor vehicle’s odometer.
+(1) A person commits an offence if, without reasonable excuse, the person tampers with a motor vehicle's odometer.
 
-(2) The penalty on conviction for an offence against this section is set out in section 118.
+(2) The penalty on conviction for an offence against this section is set out in section [118](#DLM188908).
 
 <a id="DLM188882"></a>
 
 #### 100 Evidence in prosecutions for offence of tampering with odometers
 
-In a prosecution for an offence against section 99, evidence that a motor vehicle’s odometer reading when the vehicle was in the possession of any person was less than the reading when that person took possession of the vehicle is evidence that the vehicle’s odometer was tampered with by that person.
+In a prosecution for an offence against section [99](#DLM188881), evidence that a motor vehicle's odometer reading when the vehicle was in the possession of any person was less than the reading when that person took possession of the vehicle is evidence that the vehicle's odometer was tampered with by that person.
 
 ### Offences relating to disclosure requirements
 
 <a id="DLM188884"></a>
 
-#### 101 Failure to display particulars about used motor vehicle offence under Fair Trading Act 1986
+#### 101 Failure to display particulars about used motor vehicle offence under [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
-A person commits an offence against section 27 of the Fair Trading Act 1986 if the person fails to comply with section 14(1).
+A person who fails to comply with section [14(1)](#DLM188554) must be taken to have contravened section [28](../1986/121-fair-trading-act-1986.md#DLM96961) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) for the purposes of section [40](../1986/121-fair-trading-act-1986.md#DLM96990) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 101 was substituted, as from 17 May 2005, by section [4](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348454) Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+
+</details>
 
 <a id="DLM188886"></a>
 
-#### 102 Failure to take reasonable steps to ensure compliance with section 14(2) an offence
+#### 102 Failure to take reasonable steps to ensure compliance with section [14(2)](#DLM188554) an offence
 
-(1) A motor vehicle trader who is a car market operator commits an offence if that motor vehicle trader fails to take reasonable steps to ensure that a consumer complies with section 14(2).
+(1) A motor vehicle trader who is a car market operator commits an offence if that motor vehicle trader fails to take reasonable steps to ensure that a consumer complies with section [14(2)](#DLM188554).
 
-(2) The penalty on conviction for an offence against this section is set out in section 116.
+(2) The penalty on conviction for an offence against this section is set out in section [116](#DLM188906).
 
 ### Offences relating to other requirements for motor vehicle trading
 
@@ -1620,17 +1694,17 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 
 #### 103 Offence to fail to pay money to principal
 
-(1) A person commits an offence if the person fails to pay money to a principal in accordance with section 19.
+(1) A person commits an offence if the person fails to pay money to a principal in accordance with section [19](#DLM188561).
 
-(2) The penalty on conviction for an offence against this section is set out in section 117.
+(2) The penalty on conviction for an offence against this section is set out in section [117](#DLM188907).
 
 <a id="DLM188889"></a>
 
 #### 104 Offence to fail to provide account
 
-(1) A person commits an offence if the person fails to provide an account in accordance with section 20.
+(1) A person commits an offence if the person fails to provide an account in accordance with section [20](#DLM188563).
 
-(2) The penalty on conviction for an offence against this section is set out in section 117.
+(2) The penalty on conviction for an offence against this section is set out in section [117](#DLM188907).
 
 <a id="DLM188890"></a>
 
@@ -1640,17 +1714,17 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 
 - (a) enters any false information into a record of contracts for sale; or
 - (b) falsifies any matter recorded in a record of contracts for sale; or
-- (c) otherwise fails to comply with section 21.
+- (c) otherwise fails to comply with section [21](#DLM188564).
 
-(2) The penalty on conviction for an offence against this section is set out in section 116.
+(2) The penalty on conviction for an offence against this section is set out in section [116](#DLM188906).
 
 <a id="DLM188891"></a>
 
 #### 106 Duty to produce certificate of registration
 
-(1) A person commits an offence if the person fails, without reasonable excuse, to produce for inspection that person’s certificate of registration, or a copy of that certificate, when asked to do so by any person.
+(1) A person commits an offence if the person fails, without reasonable excuse, to produce for inspection that person's certificate of registration, or a copy of that certificate, when asked to do so by any person.
 
-(2) The penalty on conviction for an offence against this section is set out in section 116.
+(2) The penalty on conviction for an offence against this section is set out in section [116](#DLM188906).
 
 ### Offences relating to application for registration
 
@@ -1660,18 +1734,18 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 
 (1) A person commits an offence if the person, for the purposes of any application for registration under this Act,—
 
-- (a) makes a false statutory declaration under section 31 or section 32, knowing it to be false; or
+- (a) makes a false statutory declaration under section [31](#DLM188581) or section [32](#DLM188582), knowing it to be false; or
 - (b) supplies to the Registrar any false or misleading information, knowing it to be false or misleading.
 
-(2) The penalty for an offence against this section is set out in section 118.
+(2) The penalty for an offence against this section is set out in section [118](#DLM188908).
 
 <a id="DLM188894"></a>
 
 #### 108 Offence to fail to notify change in circumstances
 
-(1) A person commits an offence if the person fails, without reasonable excuse, to notify the Registrar of any change in circumstances in accordance with section 40.
+(1) A person commits an offence if the person fails, without reasonable excuse, to notify the Registrar of any change in circumstances in accordance with section [40](#DLM188593).
 
-(2) The penalty on conviction for an offence against this section is set out in section 116.
+(2) The penalty on conviction for an offence against this section is set out in section [116](#DLM188906).
 
 ### Offences relating to inspection and search
 
@@ -1681,11 +1755,11 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 
 (1) A person commits an offence if the person—
 
-- (a) resists, obstructs, deceives, or attempts to deceive any person who is exercising or attempting to exercise any power or function under section 125; or
-- (b) fails to comply in any respect with any requirement under section 125; or
-- (c) gives to any person who is exercising or attempting to exercise any power or function under section 125 any particulars knowing that those particulars are false or misleading in any material respect, or being reckless as to whether those particulars are so false or misleading.
+- (a) resists, obstructs, deceives, or attempts to deceive any person who is exercising or attempting to exercise any power or function under section [125](#DLM188918); or
+- (b) fails to comply in any respect with any requirement under section [125](#DLM188918); or
+- (c) gives to any person who is exercising or attempting to exercise any power or function under section [125](#DLM188918) any particulars knowing that those particulars are false or misleading in any material respect, or being reckless as to whether those particulars are so false or misleading.
 
-(2) The penalty on conviction for an offence against this section is set out in section 116.
+(2) The penalty on conviction for an offence against this section is set out in section [116](#DLM188906).
 
 <a id="DLM188897"></a>
 
@@ -1693,7 +1767,7 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 
 (1) A person commits an offence if the person intentionally resists, obstructs, or delays any person executing, or assisting in the execution of, a search warrant.
 
-(2) The penalty for an offence against this section is set out in section 116.
+(2) The penalty for an offence against this section is set out in section [116](#DLM188906).
 
 ### Proceedings for offences generally
 
@@ -1703,7 +1777,7 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 
 (1) Every offence against this Act is punishable on summary conviction.
 
-(2) Despite section 14 of the Summary Proceedings Act 1957, any information for an offence against section 99 may be laid at any time within 1 year after the facts alleged in the information have been brought to the knowledge of the informant.
+(2) Despite section [14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), any information for an offence against section [99](#DLM188881) may be laid at any time within 1 year after the facts alleged in the information have been brought to the knowledge of the informant.
 
 ### Proceedings for infringement offences
 
@@ -1714,9 +1788,9 @@ A person commits an offence against section 27 of the Fair Trading Act 1986 if t
 (1) If a person is alleged to have committed an infringement offence, that person may either—
 
 - (a) be proceeded against summarily for the offence; or
-- (b) be issued with an infringement notice as provided in section 113.
+- (b) be issued with an infringement notice as provided in section [113](#DLM188902).
 
-(2) If an infringement notice has been issued under section 113, proceedings for the offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with the necessary modifications.
+(2) If an infringement notice has been issued under section [113](#DLM188902), proceedings for the offence to which the notice relates may be commenced in accordance with section [21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and in that case the provisions of that section apply with the necessary modifications.
 
 <a id="DLM188902"></a>
 
@@ -1734,8 +1808,8 @@ An infringement notice must be in the prescribed form and must contain the follo
 - (b) that the infringement fee is $500; and
 - (c) where the infringement fee may be paid; and
 - (d) the time within which the infringement fee must be paid; and
-- (e) a summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
-- (f) a statement of the person’s right to request a hearing; and
+- (e) a summary of the provisions of section [21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and
+- (f) a statement of the person's right to request a hearing; and
 - (g) a statement of what will happen if the person neither pays the fee nor requests a hearing; and
 - (h) any other particulars that may be prescribed.
 
@@ -1751,60 +1825,63 @@ All infringement fees are payable to the Registrar, and the Registrar must pay a
 
 #### 116 Penalty for infringement offences
 
-(1) A person convicted of an infringement offence under any of the provisions listed in subsection (2) is liable to a fine not exceeding $2,000.
+(1) A person convicted of an infringement offence under any of the provisions listed in subsection [(2)](#DLM188906) is liable to a fine not exceeding $2,000.
 
 (2) The provisions are—
 
-- (a) section 102 (which relates to failing to take reasonable steps to ensure that a consumer complies with section 14(2)):
-- (b) section 105(1)(a) (which relates to entering any false information into a record of contracts for sale):
-- (c) section 105(1)(b) (which relates to falsifying any matter recorded in a record of contracts for sale):
-- (d) section 105(1)(c) (which relates to failing to comply with the other requirements of section 21):
-- (e) section 106 (which relates to failing to produce a certificate of registration, or a copy of the certificate, when requested to do so):
-- (f) section 108 (which relates to failing to notify the Registrar of any change in circumstances):
-- (g) section 109(1)(a) (which relates to resisting or obstructing an inspection by the Registrar or any person authorised by the Registrar):
-- (h) section 109(1)(b) (which relates to failing to comply with any requirement made by the Registrar, or a person authorised by the Registrar, during an inspection):
-- (i) section 109(1)(c) (which relates to giving false or misleading information to the Registrar, or any person authorised by the Registrar, during an inspection):
-- (j) section 110 (which relates to resisting or obstructing any person executing, or assisting in the execution of, a search warrant).
+- (a) section [102](#DLM188886) (which relates to failing to take reasonable steps to ensure that a consumer complies with section [14(2)](#DLM188554)):
+- (b) section [105(1)(a)](#DLM188890) (which relates to entering any false information into a record of contracts for sale):
+- (c) section [105(1)(b)](#DLM188890) (which relates to falsifying any matter recorded in a record of contracts for sale):
+- (d) section [105(1)(c)](#DLM188890) (which relates to failing to comply with the other requirements of section [21](#DLM188564)):
+- (e) section [106](#DLM188891) (which relates to failing to produce a certificate of registration, or a copy of the certificate, when requested to do so):
+- (f) section [108](#DLM188894) (which relates to failing to notify the Registrar of any change in circumstances):
+- (g) section [109(1)(a)](#DLM188896) (which relates to resisting or obstructing an inspection by the Registrar or any person authorised by the Registrar):
+- (h) section [109(1)(b)](#DLM188896) (which relates to failing to comply with any requirement made by the Registrar, or a person authorised by the Registrar, during an inspection):
+- (i) section [109(1)(c)](#DLM188896) (which relates to giving false or misleading information to the Registrar, or any person authorised by the Registrar, during an inspection):
+- (j) section [110](#DLM188897) (which relates to resisting or obstructing any person executing, or assisting in the execution of, a search warrant).
 
 <a id="DLM188907"></a>
 
-#### 117 Penalties for offences under sections 98, 103, and 104
+#### 117 Penalties for offences under sections [98](#DLM188879), [103](#DLM188888), and [104](#DLM188889)
 
-(1) A person convicted of an offence under any of the provisions listed in subsection (2) is liable,—
+(1) A person convicted of an offence under any of the provisions listed in subsection [(2)](#DLM188907) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $20,000; or
 - (b) in the case of a company, to a fine not exceeding $40,000.
 
 (2) The provisions are—
 
-- (a) section 98 (which relates to employing or engaging a banned person):
-- (b) section 103 (which relates to failing to pay money to a principal in accordance with section 19):
-- (c) section 104 (which relates to failing to provide an account in accordance with section 20).
+- (a) section [98](#DLM188879) (which relates to employing or engaging a banned person):
+- (b) section [103](#DLM188888) (which relates to failing to pay money to a principal in accordance with section [19](#DLM188561)):
+- (c) section [104](#DLM188889) (which relates to failing to provide an account in accordance with section [20](#DLM188563)).
 
 <a id="DLM188908"></a>
 
 #### 118 Penalties for other offences
 
-(1) A person convicted of an offence under any of the provisions listed in subsection (2) is liable,—
+(1) A person convicted of an offence under any of the provisions listed in subsection [(2)](#DLM188908) is liable,—
 
 - (a) in the case of an individual, to a fine not exceeding $50,000; or
 - (b) in the case of a company, to a fine not exceeding $200,000.
 
 (2) The provisions are—
 
-- (a) section 95(1)(a) (which relates to carrying on the business of motor vehicle trading without being registered under this Act):
-- (b) section 95(1)(b) (which relates to holding out to be a motor vehicle trader without being registered under this Act):
-- (c) section 96 (which relates to a person participating in the business of motor vehicle trading while banned by this Act from doing so):
-- (d) section 97 (which relates to a person failing to comply with any conditions of a ban imposed by the District Court or, as the case may be, the High Court):
-- (e) section 99 (which relates to tampering with odometers):
-- (f) section 107(1)(a) (which relates to making a false statutory declaration to the Registrar):
-- (g) section 107(1)(b) (which relates to supplying false or misleading information to the Registrar).
+- (a) section [95(1)(a)](#DLM188875) (which relates to carrying on the business of motor vehicle trading without being registered under this Act):
+- (b) section [95(1)(b)](#DLM188875) (which relates to holding out to be a motor vehicle trader without being registered under this Act):
+- (c) section [96](#DLM188877) (which relates to a person participating in the business of motor vehicle trading while banned by this Act from doing so):
+- (d) section [97](#DLM188878) (which relates to a person failing to comply with any conditions of a ban imposed by the District Court or, as the case may be, the High Court):
+- (e) section [99](#DLM188881) (which relates to tampering with odometers):
+- (f) section [107(1)(a)](#DLM188893) (which relates to making a false statutory
+
+declaration to the Registrar):
+
+- (g) section [107(1)(b)](#DLM188893) (which relates to supplying false or misleading information to the Registrar).
 
 <a id="DLM188909"></a>
 
 #### 119 Power of District Court to impose additional penalty in certain cases
 
-(1) On the conviction of any person of an offence against section 95(1)(a) or (b), the District Court in which the conviction is entered may, in addition to any penalty that may be imposed under section 118 for the offence, order that any money received by that person as commission or profit for any services or work performed as an unregistered motor vehicle trader be forfeited to the Crown.
+(1) On the conviction of any person of an offence against section [95(1)(a)](#DLM188875) or [(b)](#DLM188875), the District Court in which the conviction is entered may, in addition to any penalty that may be imposed under section [118](#DLM188908) for the offence, order that any money received by that person as commission or profit for any services or work performed as an unregistered motor vehicle trader be forfeited to the Crown.
 
 (2) All money forfeited to the Crown is recoverable by the Crown in any court of competent jurisdiction, or may be assessed by the District Court in which the defendant is convicted and be recoverable in like manner as a fine.
 
@@ -1816,18 +1893,18 @@ All infringement fees are payable to the Registrar, and the Registrar must pay a
 
 <a id="DLM188912"></a>
 
-#### 120 Purpose of disclosure of Customs’ information
+#### 120 Purpose of disclosure of Customs' information
 
-The purpose of section 121 is to facilitate the disclosure of information from Customs to the Registrar for the purposes of—
+The purpose of section [121](#DLM188913) is to facilitate the disclosure of information from Customs to the Registrar for the purposes of—
 
 - (a) identifying any person who imports more than 3 motor vehicles during a specified period; and
 - (b) determining whether or not that person should be registered as a motor vehicle trader under this Act.
 
 <a id="DLM188913"></a>
 
-#### 121 Customs must supply Customs’ information to Registrar
+#### 121 Customs must supply Customs' information to Registrar
 
-(1) The Comptroller of Customs, or any authorised officer of Customs, must supply to the Registrar any Customs’ information for the time being held by Customs at the time and at the intervals agreed to between the Comptroller and the Registrar.
+(1) The Comptroller of Customs, or any authorised officer of Customs, must supply to the Registrar any Customs' information for the time being held by Customs at the time and at the intervals agreed to between the Comptroller and the Registrar.
 
 (2) On receiving information from Customs under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
 
@@ -1835,7 +1912,7 @@ The purpose of section 121 is to facilitate the disclosure of information from C
 
 #### 122 Purpose of disclosure of information by Ministry of Transport
 
-The purpose of section 123 is to facilitate the disclosure of information from the Ministry of Transport to the Registrar for the purposes of—
+The purpose of section [123](#DLM188915) is to facilitate the disclosure of information from the Ministry of Transport to the Registrar for the purposes of—
 
 - (a) identifying any person who sells more than 6 motor vehicles during a specified period; and
 - (b) determining whether or not that person is, or should be, a banned person or registered as a motor vehicle trader under this Act.
@@ -1844,7 +1921,7 @@ The purpose of section 123 is to facilitate the disclosure of information from t
 
 #### 123 Ministry of Transport must supply vehicle registration information to Registrar
 
-(1) The Secretary for Transport, or any person authorised by the Secretary, must supply to the Registrar any vehicle registration information for the time being held under the Transport (Vehicle and Driver Registration and Licensing) Act 1986 at the time and at the intervals agreed to between the Secretary and the Registrar.
+(1) The Secretary for Transport, or any person authorised by the Secretary, must supply to the Registrar any vehicle registration information for the time being held under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) at the time and at the intervals agreed to between the Secretary and the Registrar.
 
 (2) On receiving information from the Ministry of Transport under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
 
@@ -1854,7 +1931,7 @@ The purpose of section 123 is to facilitate the disclosure of information from t
 
 #### 124 Purpose of inspection by Registrar
 
-The powers in section 125 may be used if, in the Registrar’s opinion, it is necessary for the purpose of—
+The powers in section [125](#DLM188918) may be used if, in the Registrar's opinion, it is necessary for the purpose of—
 
 - (a) determining whether a person is complying, or has complied, with this Act; or
 - (b) detecting contraventions of this Act.
@@ -1865,7 +1942,7 @@ The powers in section 125 may be used if, in the Registrar’s opinion, it is ne
 
 The Registrar, or any person authorised by the Registrar, may—
 
-- (a) require a person to produce for inspection relevant documents within that person’s possession or control; or
+- (a) require a person to produce for inspection relevant documents within that person's possession or control; or
 - (b) inspect and take copies of relevant documents; or
 - (c) take possession of relevant documents and remove them from the place where they are kept and retain them for a reasonable time, for the purpose of taking copies; or
 - (d) retain relevant documents for a period that is in all the circumstances reasonable if there are reasonable grounds for believing that they are evidence of the commission of an offence.
@@ -1878,36 +1955,36 @@ The Registrar, or any person authorised by the Registrar, may—
 
 (2) A person authorised by the Registrar to carry out an inspection must, on entering any premises, and when requested at any subsequent time, produce—
 
-- (a) the authorisation referred to in subsection (3); and
-- (b) evidence of that person’s identity.
+- (a) the authorisation referred to in subsection [(3)](#DLM188919); and
+- (b) evidence of that person's identity.
 
 (3) An authorisation must be in writing and must contain—
 
 - (a) a reference to this section; and
 - (b) the full name of the authorised person; and
-- (c) a statement of the powers conferred on the authorised person by section 125; and
+- (c) a statement of the powers conferred on the authorised person by section [125](#DLM188918); and
 - (d) the purpose for which those powers may be exercised.
 
 <a id="DLM188920"></a>
 
-#### 127 Registrar’s entry to premises restricted
+#### 127 Registrar's entry to premises restricted
 
-(1) The Registrar, or any person authorised by the Registrar, may not enter any place except in the circumstances set out in subsection (2).
+(1) The Registrar, or any person authorised by the Registrar, may not enter any place except in the circumstances set out in subsection [(2)](#DLM188920).
 
 (2) The circumstances are—
 
 - (a) the occupier of the place consents to the entry; or
 - (b) the place is a public place and the entry is made when it is open to the public; or
-- (c) the place is a motor vehicle trader’s place of business and it is—
+- (c) the place is a motor vehicle trader's place of business and it is—
   - (i) open for carrying on the business; or
   - (ii) otherwise open to the public; or
-- (d) the entry is authorised by a search warrant issued under section 130.
+- (d) the entry is authorised by a search warrant issued under section [130](#DLM188924).
 
 <a id="DLM188921"></a>
 
 #### 128 Disclosure of information from inspection
 
-On the direction of the Registrar, a person authorised to make an inspection under section 125 must give all records and disclose all information acquired in the course of the inspection to—
+On the direction of the Registrar, a person authorised to make an inspection under section [125](#DLM188918) must give all records and disclose all information acquired in the course of the inspection to—
 
 - (a) the Registrar; or
 - (b) any person specified by the Registrar for the purposes of—
@@ -1922,9 +1999,9 @@ On the direction of the Registrar, a person authorised to make an inspection und
 
 A person must not communicate to any person any information acquired in the course of an inspection except—
 
-- (a) in accordance with section 128; or
+- (a) in accordance with section [128](#DLM188921); or
 - (b) for the purposes of this Act; or
-- (c) in accordance with the Official Information Act 1982 or the Privacy Act 1993; or
+- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
 - (d) for the purposes of any court proceedings; or
 - (e) for any purposes that may be specified in any other Act.
 
@@ -1955,7 +2032,7 @@ A person must not communicate to any person any information acquired in the cour
 - (e) when necessary, to take copies of documents, or extracts from documents, that the person executing the warrant believes on reasonable grounds may be relevant:
 - (f) if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
 
-(2) A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (e).
+(2) A person assisting the person executing the warrant also has the powers referred to in subsection [(1)(c) to (e)](#DLM188925).
 
 (3) The warrant must be executed in accordance with any reasonable conditions that may be specified in the warrant when it is issued.
 
@@ -1970,13 +2047,13 @@ A search warrant must—
   - (i) a member of the police by name; or
   - (ii) any member of the police; or
   - (iii) the Registrar; or
-  - (iv) a person authorised by the Registrar under section 125; and
+  - (iv) a person authorised by the Registrar under section [125](#DLM188918); and
 - (c) contain all of the following particulars:
   - (i) the place or thing that may be searched in accordance with the warrant; and
   - (ii) the offence for which the warrant is issued; and
   - (iii) a description of the kind of property that is authorised to be seized; and
   - (iv) the period during which the warrant may be executed; and
-  - (v) any conditions specified under section 130(2).
+  - (v) any conditions specified under section [130(2)](#DLM188924).
 
 <a id="DLM188927"></a>
 
@@ -2004,7 +2081,7 @@ A person who executes a warrant must, before completing the search, leave in a p
 
 #### 135 When alternative to list of seized documents may be provided
 
-If it is not practicable to prepare a list under section 134 before completing the search, or if the owner or occupier of the place being searched consents, the person executing the warrant—
+If it is not practicable to prepare a list under section [134](#DLM188928) before completing the search, or if the owner or occupier of the place being searched consents, the person executing the warrant—
 
 - (a) may, instead of leaving a list, leave a notice stating that documents or articles or things have been seized during the search and that, within 5 working days of the search, a list will be delivered, left, or sent stating what documents, articles, or things have been seized; and
 - (b) must, within 5 working days of the search,—
@@ -2016,7 +2093,7 @@ If it is not practicable to prepare a list under section 134 before completing t
 
 #### 136 Matters that must be stated in list of documents
 
-A list under section 134 must state—
+A list under section [134](#DLM188928) must state—
 
 - (a) the documents, articles, and things that have been seized; and
 - (b) the location from where they were seized; and
@@ -2040,24 +2117,24 @@ The Registrar, or any person authorised by the Registrar for the purpose, may in
 
 (1) In any proceedings for an offence relating to any thing seized under warrant, the court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
 
-(2) Any member of the police or the Registrar may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
+(2) Any member of the police or the Registrar may, at any time, unless an order has been made under subsection [(1)](#DLM188933), return the thing to the person from whom it was seized, or apply to a District Court Judge for an order for its disposal.
 
-(3) On any such application, the District Court Judge may make any order that a court may make under subsection (1).
+(3) On any such application, the District Court Judge may make any order that a court may make under subsection [(1)](#DLM188933).
 
 (4) If proceedings for an offence relating to the thing are not brought within a period of 3 months of seizure, any person claiming to be entitled to the thing may, after the expiry of that period, apply to a District Court Judge for an order that it be delivered to him or her.
 
 (5) On any such application, the District Court Judge may—
 
 - (a) adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
-- (b) make any order that a court may make under subsection (1).
+- (b) make any order that a court may make under subsection [(1)](#DLM188933).
 
 <a id="DLM188934"></a>
 
 #### 140 Court order for disposal of things seized to be suspended on conviction
 
-(1) If any person is convicted in any proceedings for an offence relating to anything for which a warrant has been issued, and any order is made under section 139, the operation of the order is suspended,—
+(1) If any person is convicted in any proceedings for an offence relating to anything for which a warrant has been issued, and any order is made under section [139](#DLM188933), the operation of the order is suspended,—
 
-- (a) in any case, until the expiration of the time prescribed by the Summary Proceedings Act 1957 for the filing of a notice of appeal or an application for leave to appeal; and
+- (a) in any case, until the expiration of the time prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) for the filing of a notice of appeal or an application for leave to appeal; and
 - (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 - (c) if application for leave to appeal is filed within the time so prescribed, until the application is determined, and, if leave to appeal is granted, until the determination of the appeal.
 
@@ -2071,17 +2148,17 @@ The Registrar, or any person authorised by the Registrar for the purpose, may in
 
 <a id="DLM188937"></a>
 
-#### 141 Exemption for car auctioneers from licensing requirement under Auctioneers Act 1928
+#### 141 Exemption for car auctioneers from licensing requirement under [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md)
 
 (1) If a car auctioneer who is registered as a motor vehicle trader under this Act carries on a business that is limited to conducting sales by auction of motor vehicles only, the car auctioneer—
 
-- (a) is exempt from the requirement to be licensed under section 3 of the Auctioneers Act 1928; and
+- (a) is exempt from the requirement to be licensed under section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) of the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md); and
 - (b) must be treated as if the car auctioneer is a person licensed to conduct sales by auction of motor vehicles for the purposes of that Act.
 
 (2) However, a car auctioneer—
 
-- (a) must continue to comply with the duties imposed on auctioneers by the Auctioneers Act 1928; and
-- (b) may apply for and hold a licence under the Auctioneers Act 1928 if the car auctioneer wishes to do so.
+- (a) must continue to comply with the duties imposed on auctioneers by the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md); and
+- (b) may apply for and hold a licence under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) if the car auctioneer wishes to do so.
 
 ### Service of notices
 
@@ -2092,21 +2169,21 @@ The Registrar, or any person authorised by the Registrar for the purpose, may in
 (1) Any notice or any other document required to be served on, or given to, any person under this Act, or any regulation made under this Act, is sufficiently served if,—
 
 - (a) in the case of an applicant for registration or a motor vehicle trader registered under this Act, the notice or document is—
-  - (i) delivered to the person at the person’s address for service stated in accordance with section 32(2); or
-  - (ii) sent by fax or email to the person’s fax number or email address, as the case may be, stated in accordance with section 32(2); or
-  - (iii) posted in a letter addressed to the person at the person’s address for service stated in accordance with section 32(2); or
+  - (i) delivered to the person at the person's address for service stated in accordance with section [32(2)](#DLM188582); or
+  - (ii) sent by fax or email to the person's fax number or email address, as the case may be, stated in accordance with section [32(2)](#DLM188582); or
+  - (iii) posted in a letter addressed to the person at the person's address for service stated in accordance with section [32(2)](#DLM188582); or
 - (b) in any other case, the notice or document is—
   - (i) delivered to the person; or
-  - (ii) left at the person’s usual or last known place of residence or business in New Zealand; or
-  - (iii) posted in a letter addressed to the person at the person’s place of residence or business in New Zealand.
+  - (ii) left at the person's usual or last known place of residence or business in New Zealand; or
+  - (iii) posted in a letter addressed to the person at the person's place of residence or business in New Zealand.
 
 (2) A notice or document that is sent to a person at a fax number or an email address must be treated as received by that person not later than 2 days after the date on which it is sent.
 
 (3) A notice or document that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
 
-(4) However, a notice or document must not be treated as received if the person to whom it is posted or sent proves that it was not received, otherwise than through fault on the person’s part.
+(4) However, a notice or document must not be treated as received if the person to whom it is posted or sent proves that it was not received, otherwise than through fault on the person's part.
 
-(5) For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under subsection (1) must be treated as having been served on the person on the date that it was posted.
+(5) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice sent to a person by post under subsection [(1)](#DLM188939) must be treated as having been served on the person on the date that it was posted.
 
 ### Levy regulations
 
@@ -2114,7 +2191,7 @@ The Registrar, or any person authorised by the Registrar for the purpose, may in
 
 #### 143 Regulations may impose levy
 
-(1) Every motor vehicle trader, or class of motor vehicle traders, specified in regulations made under subsection (2) must pay to the Minister, for each period of 12 months during which the motor vehicle trader is registered under this Act, a levy of an amount stated in, or calculated or set or reset in accordance with, those regulations for, or in connection with, the costs of the operation and administration of the Disputes Tribunals.
+(1) Every motor vehicle trader, or class of motor vehicle traders, specified in regulations made under subsection [(2)](#DLM188941) must pay to the Minister, for each period of 12 months during which the motor vehicle trader is registered under this Act, a levy of an amount stated in, or calculated or set or reset in accordance with, those regulations for, or in connection with, the costs of the operation and administration of the Disputes Tribunals.
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
@@ -2150,7 +2227,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 145 Amendments to other enactments
 
-The enactments set out in Schedule 2 are amended in the manner set out in that schedule.
+The enactments set out in Schedule [2](#DLM189200) are amended in the manner set out in that schedule.
 
 <a id="DLM188946"></a>
 
@@ -2174,33 +2251,33 @@ The Crown is not liable to make a payment to, or otherwise compensate, any perso
 
 (1) An existing licence application must be treated as if it were an application for registration as a motor vehicle trader made under this Act; and the provisions relating to applications for registration under this Act apply with any necessary modifications.
 
-(2) Subsection (1) applies only if, within 20 working days after receiving the notice referred to in section 150, the applicant—
+(2) Subsection [(1)](#DLM188950) applies only if, within 20 working days after receiving the notice referred to in section [150](#DLM188952), the applicant—
 
 - (a) gives written notice to the Registrar that the applicant wishes to have the application determined under this Act; and
-- (b) provides the Registrar with the information or other matters that are required to ensure that the application complies with sections 31 and 32.
+- (b) provides the Registrar with the information or other matters that are required to ensure that the application complies with sections [31](#DLM188581) and [32](#DLM188582).
 
 <a id="DLM188951"></a>
 
-#### 149 What happens if applicant does not meet requirements of section 148(2)
+#### 149 What happens if applicant does not meet requirements of section [148(2)](#DLM188950)
 
-(1) An existing licence application must be taken to have lapsed and is of no effect if the applicant fails to meet all or any of the requirements of section 148(2).
+(1) An existing licence application must be taken to have lapsed and is of no effect if the applicant fails to meet all or any of the requirements of section [148(2)](#DLM188950).
 
-(2) An applicant to which subsection (1) applies is not entitled to be refunded, in whole or in part, any prescribed fee paid under the former Act in relation to an existing licence application.
+(2) An applicant to which subsection [(1)](#DLM188951) applies is not entitled to be refunded, in whole or in part, any prescribed fee paid under the former Act in relation to an existing licence application.
 
 <a id="DLM188952"></a>
 
-#### 150 Registrar’s requirements for processing existing licence applications
+#### 150 Registrar's requirements for processing existing licence applications
 
 As soon as practicable after the date of commencement of this Act, the Registrar must—
 
 - (a) give written notice to every applicant who made an existing licence application; and
-- (b) describe the status of the applicant’s application and the effect of sections 148 and 149 in that notice.
+- (b) describe the status of the applicant's application and the effect of sections [148](#DLM188950) and [149](#DLM188951) in that notice.
 
 <a id="DLM188953"></a>
 
 #### 151 Payment of prescribed application fee under former Act sufficient for purpose of processing existing licence application
 
-An applicant who has already paid, under the former Act, the prescribed fee for an existing licence application is not required to pay the prescribed fee that would have otherwise been payable under section 31(2)(b).
+An applicant who has already paid, under the former Act, the prescribed fee for an existing licence application is not required to pay the prescribed fee that would have otherwise been payable under section [31(2)(b)](#DLM188581).
 
 ### Transitional provisions for registration
 
@@ -2210,29 +2287,29 @@ An applicant who has already paid, under the former Act, the prescribed fee for 
 
 (1) The following persons are to be treated as motor vehicle traders registered under this Act:
 
-- (a) a person who, immediately before the date of commencement of this Act, held a motor vehicle dealer’s licence that was in force under the former Act:
-- (b) a person who, immediately before the date of commencement of this Act, applied for the renewal of that person’s motor vehicle dealer’s licence under the former Act and whose—
+- (a) a person who, immediately before the date of commencement of this Act, held a motor vehicle dealer's licence that was in force under the former Act:
+- (b) a person who, immediately before the date of commencement of this Act, applied for the renewal of that person's motor vehicle dealer's licence under the former Act and whose—
   - (i) application for renewal had not been determined before that date; and
   - (ii) licence would have expired before that date if not for the application of section 18(10) of the former Act:
 - (c) a person who, immediately before the date of commencement of this Act, was not required to be licensed under the former Act but, with the commencement of this Act, must be registered as a motor vehicle trader under this Act.
 
-(2) A person referred to in subsection (1)(a) must, within 20 working days after receiving a written notice from the Registrar, comply with that notice.
+(2) A person referred to in subsection [(1)(a)](#DLM188955) must, within 20 working days after receiving a written notice from the Registrar, comply with that notice.
 
-(3) For the purposes of subsection (2), the Registrar must, as soon as practicable after the commencement of this Act, request every person referred to in subsection (1)(a), by written notice, to provide the Registrar with the information and other matters required under sections 31 and 32 (except the prescribed application fee referred to in section 31(2)(b)).
+(3) For the purposes of subsection [(2)](#DLM188955), the Registrar must, as soon as practicable after the commencement of this Act, request every person referred to in subsection [(1)(a)](#DLM188955), by written notice, to provide the Registrar with the information and other matters required under sections [31](#DLM188581) and [32](#DLM188582) (except the prescribed application fee referred to in section [31(2)(b)](#DLM188581)).
 
 <a id="DLM188956"></a>
 
-#### 153 When registration under section 152 ceases
+#### 153 When registration under section [152](#DLM188955) ceases
 
-Unless a person referred to in section 152(1) earlier registers under this Act, the registration under that section ceases,—
+Unless a person referred to in section [152(1)](#DLM188955) earlier registers under this Act, the registration under that section ceases,—
 
-- (a) in the case of a person referred to in section 152(1)(a),—
-  - (i) if that person complies with section 152(2), on the later of the following dates:
-    - (A) the expiry of the balance of the term of the motor vehicle dealer’s licence held by that person immediately before the date of commencement of this Act; or
-    - (B) the expiry of the transitional period; or
-  - (ii) if that person does not comply with section 152(2), on the earlier of the following dates:
-    - (A) the expiry of the balance of the term of the motor vehicle dealer’s licence held by that person immediately before the date of commencement of this Act; or
-    - (B) the expiry of the transitional period:
+- (a) in the case of a person referred to in section [152(1)(a)](#DLM188955),—
+  - (i) if that person complies with section [152(2)](#DLM188955), on the later of the following dates:
+  - (A) the expiry of the balance of the term of the motor vehicle dealer's licence held by that person immediately before the date of commencement of this Act; or
+  - (B) the expiry of the transitional period; or
+    - (ii) if that person does not comply with section [152(2)](#DLM188955), on the earlier of the following dates:
+  - (A) the expiry of the balance of the term of the motor vehicle dealer's licence held by that person immediately before the date of commencement of this Act; or
+  - (B) the expiry of the transitional period:
 - (b) in every other case, on the expiry of the transitional period.
 
 ### Transitional provisions for Board
@@ -2245,13 +2322,13 @@ Unless a person referred to in section 152(1) earlier registers under this Act, 
 
 (2) The Governor-General may fix a date only if the Board has certified that—
 
-- (a) the Board has completed its functions in accordance with section 155; and
+- (a) the Board has completed its functions in accordance with section [155](#DLM188959); and
 - (b) all disciplinary proceedings before the Board have been completed; and
 - (c) all appeals relating to those proceedings have been determined.
 
 (3) However, the Governor-General may, at any time, fix a date if the Governor-General is satisfied, at the time of the making of the Order in Council, that—
 
-- (a) a reasonable period of time has elapsed since the commencement of this Act to enable the Board to certify to the Governor-General under subsection (2); and
+- (a) a reasonable period of time has elapsed since the commencement of this Act to enable the Board to certify to the Governor-General under subsection [(2)](#DLM188958); and
 - (b) the matters set out in that subsection will not be unduly prejudiced by the abolition of the Board.
 
 <a id="DLM188959"></a>
@@ -2262,7 +2339,7 @@ As soon as practicable after the commencement of this Act, the Board must delive
 
 - (a) every existing licence application received by the Board; and
 - (b) the Register of Motor Vehicle Dealers maintained under section 6N of the former Act; and
-- (c) any information or documents held by the Board relating to the matters referred to in sections 24(d) to (f) and 25(b); and
+- (c) any information or documents held by the Board relating to the matters referred to in sections [24(d) to (f)](#DLM188569) and [25(b)](#DLM188571); and
 - (d) any other information or documents held by the Board relating to the licensing of motor vehicle dealers under the former Act that the Registrar may, by written notice, request from the Board.
 
 ### Transitional provisions for disciplinary proceedings under former Act
@@ -2271,32 +2348,32 @@ As soon as practicable after the commencement of this Act, the Board must delive
 
 #### 156 Transitional provisions for disciplinary proceedings under former Act
 
-(1) In this section and section 154,—
+(1) In this section and section [154](#DLM188958),—
 
 **Authority** means the Motor Vehicle Salesmen Registration Authority constituted under section 63 of the former Act
 
 **disciplinary proceeding** means a proceeding under the former Act that relates to—
 
-- (a) any application to the Board under section 112 of the former Act for an order cancelling a motor vehicle dealer’s licence or suspending a licensee; or
-- (b) any application to the Authority under section 116 of the former Act for an order cancelling a salesman’s registration or suspending a salesman; or
-- (c) any application to the Board under section 117 of the former Act for an order cancelling a salesman’s certificate of approval or suspending a salesman; or
+- (a) any application to the Board under section 112 of the former Act for an order cancelling a motor vehicle dealer's licence or suspending a licensee; or
+- (b) any application to the Authority under section 116 of the former Act for an order cancelling a salesman's registration or suspending a salesman; or
+- (c) any application to the Board under section 117 of the former Act for an order cancelling a salesman's certificate of approval or suspending a salesman; or
 - (d) any application under section 118A of the former Act in respect of an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager.
 
-(2) If a disciplinary proceeding has been commenced, but not completed, before the date of commencement of this Act, the disciplinary proceeding must be continued and completed in all respects under the former Act, including any appeal under Part IX of that Act relating to the proceeding, as if this Act had not been passed.
+(2) If a disciplinary proceeding has been commenced, but not completed, before the date of commencement of this Act, the disciplinary proceeding must be continued and completed in all respects under the former Act, including any appeal under Part 9 of that Act relating to the proceeding, as if this Act had not been passed.
 
 (3) The Board or the Authority must adopt procedures that are necessary for the expeditious conduct of any disciplinary proceeding before it.
 
-### Transitional provisions for licensees’ obligations
+### Transitional provisions for licensees' obligations
 
 <a id="DLM188967"></a>
 
 #### 157 Obligations of licensees
 
-(1) The repeal of the former Act does not affect the obligations imposed by Part VII of that Act in relation to dealings in motor vehicles that took place before the commencement of this Act.
+(1) The repeal of the former Act does not affect the obligations imposed by Part 7 of that Act in relation to dealings in motor vehicles that took place before the commencement of this Act.
 
 (2) For the purpose of dealing with allegations, complaints, and disputes in relation to those obligations, the former Act continues in force as if this Act had not been passed.
 
-(3) However, a dispute in relation to an obligation to which subsection (1) applies may, after the commencement of this Act, be referred under section 96(4) of the former Act to a Disputes Tribunal constituted under section 82, and the Disputes Tribunal to which the dispute is so referred has the same jurisdiction to deal with that dispute as a Disputes Tribunal established under section 97 of the former Act would have had.
+(3) However, a dispute in relation to an obligation to which subsection [(1)](#DLM188967) applies may, after the commencement of this Act, be referred under section 96(4) of the former Act to a Disputes Tribunal constituted under section [82](#DLM188856), and the Disputes Tribunal to which the dispute is so referred has the same jurisdiction to deal with that dispute as a Disputes Tribunal established under section 97 of the former Act would have had.
 
 (4) If, before the commencement of this Act, a dispute to which section 96 of the former Act applies has, under that section, been referred to a Disputes Tribunal established under section 97 of that Act, that dispute must, if it has not been settled or determined at the commencement of this Act, be dealt with by that Disputes Tribunal as if this Act had not been passed.
 
@@ -2304,9 +2381,9 @@ As soon as practicable after the commencement of this Act, the Board must delive
 
 <a id="DLM188969"></a>
 
-#### 158 Purpose of section 159
+#### 158 Purpose of section [159](#DLM188970)
 
-The purpose of section 159 is to ensure that the Institute is able to carry out its functions and duties in relation to the Fund during the period of 12 months beginning with the date of commencement of this Act.
+The purpose of section [159](#DLM188970) is to ensure that the Institute is able to carry out its functions and duties in relation to the Fund during the period of 12 months beginning with the date of commencement of this Act.
 
 <a id="DLM188970"></a>
 
@@ -2314,7 +2391,7 @@ The purpose of section 159 is to ensure that the Institute is able to carry out 
 
 (1) This section applies to every person who, immediately before the date of commencement of this Act,—
 
-- (a) held a motor vehicle dealer’s licence that was in force under the former Act; and
+- (a) held a motor vehicle dealer's licence that was in force under the former Act; and
 - (b) was a member of the Institute.
 
 (2) Despite the repeal of the former Act, a person to whom this section applies must be treated as a member of the Institute during the period of 12 months beginning with the date of commencement of this Act unless the person resigns from that membership.
@@ -2327,33 +2404,33 @@ The purpose of section 159 is to ensure that the Institute is able to carry out 
 
 (2) No person is entitled to make any claim against the Fund for any act or thing done or omitted to be done before the commencement of this Act unless notice of the claim is given in writing to the Institute within the period of 12 months beginning with the date of the commencement of this Act.
 
-(3) All provisions of Part III of the former Act (except section 35) continue to apply until all claims received in accordance with the provisions of that Part have been fully dealt with.
+(3) All provisions of Part 3 of the former Act (except section 35) continue to apply until all claims received in accordance with the provisions of that Part have been fully dealt with.
 
-(4) Until all claims against the Fund have been fully dealt with, every registered motor vehicle trader who has previously held a motor vehicle dealer’s licence under the former Act must pay to the Institute for payment into the Fund the contribution that the Institute, with the concurrence of the Minister, considers sufficient to satisfy its liabilities under the Fund.
+(4) Until all claims against the Fund have been fully dealt with, every registered motor vehicle trader who has previously held a motor vehicle dealer's licence under the former Act must pay to the Institute for payment into the Fund the contribution that the Institute, with the concurrence of the Minister, considers sufficient to satisfy its liabilities under the Fund.
 
 <a id="DLM188972"></a>
 
 #### 161 Registrar must cancel registration for non-payment of contribution to Fund
 
-(1) If a registered motor vehicle trader referred to in section 160(4) fails to pay a contribution to the Fund within the time specified by the Institute, the Institute must give written notice of that fact to the Registrar.
+(1) If a registered motor vehicle trader referred to in section [160(4)](#DLM188971) fails to pay a contribution to the Fund within the time specified by the Institute, the Institute must give written notice of that fact to the Registrar.
 
-(2) As soon as practicable after receiving a notice under subsection (1), the Registrar must cancel the registration of the person who is the subject of the notice in accordance with the process for cancellation set out in section 43.
+(2) As soon as practicable after receiving a notice under subsection [(1)](#DLM188972), the Registrar must cancel the registration of the person who is the subject of the notice in accordance with the process for cancellation set out in section [43](#DLM188801).
 
-(3) A cancellation under this section must be treated as if it were a cancellation under section 42, and the provisions relating to the cancellation of registration under this Act apply with any necessary modifications.
+(3) A cancellation under this section must be treated as if it were a cancellation under section [42](#DLM188800), and the provisions relating to the cancellation of registration under this Act apply with any necessary modifications.
 
-(4) If the person whose registration has been cancelled pays the contribution to the Fund, that person may apply for re-registration despite, as the case may be, section 24(h) or section 25(g).
+(4) If the person whose registration has been cancelled pays the contribution to the Fund, that person may apply for re-registration despite, as the case may be, section [24(h)](#DLM188569) or section [25(g)](#DLM188571).
 
-(5) An application for re-registration under subsection (4) must be treated as if it were a new application for registration, and the provisions relating to applications for registration under this Act apply with any necessary modifications.
+(5) An application for re-registration under subsection [(4)](#DLM188972) must be treated as if it were a new application for registration, and the provisions relating to applications for registration under this Act apply with any necessary modifications.
 
 <a id="DLM188973"></a>
 
 #### 162 Winding up of Fund
 
-(1) At any time after all the claims against the Fund have been received and fully dealt with, the Institute may, by notice in the *Gazette*, specify a date (being not less than 1 month after the date of the publication of the notice in the *Gazette)* on which the Fund is to be wound up.
+(1) At any time after all the claims against the Fund have been received and fully dealt with, the Institute may, by notice in the *Gazette*, specify a date (being not less than 1 month after the date of the publication of the notice in the *Gazette*) on which the Fund is to be wound up.
 
 (2) On and from the date so specified, any remaining assets of the Fund cease to be held by the Institute and may be used by the Institute for any lawful purpose that it determines.
 
-(3) The Institute must, as soon as practicable after the date so specified, prepare final accounts for the Fund audited by a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) appointed for the purpose by the Institute.
+(3) The Institute must, as soon as practicable after the date so specified, prepare final accounts for the Fund audited by a chartered accountant (within the meaning of section [19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363)) appointed for the purpose by the Institute.
 
 ### Review of Act
 
@@ -2374,9 +2451,11 @@ The purpose of section 159 is to ensure that the Institute is able to carry out 
 
 ## Schedule 1 Procedure of Disputes Tribunals
 
-s 82
+s [82](#DLM188856)
 
-### General
+<a id="DLM188977"></a>
+
+###### General
 
 <a id="DLM188978"></a>
 
@@ -2399,13 +2478,15 @@ Except as otherwise provided in this Act and subject to the rules of natural jus
 (1) The chief executive of the Department for Courts must—
 
 - (a) provide secretarial, recording, and any other services that may be necessary to enable each Disputes Tribunal to exercise its functions and powers; and
-- (b) appoint secretaries of the Disputes Tribunal under the State Sector Act 1988 in the numbers that may be required.
+- (b) appoint secretaries of the Disputes Tribunal under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) in the numbers that may be required.
 
-(2) One person may be appointed secretary of 2 or more Disputes Tribunals under subclause (1)(b).
+(2) One person may be appointed secretary of 2 or more Disputes Tribunals under subclause [(1)(b)](#DLM188980).
 
 (3) The office of secretary may be held either separately or in conjunction with any other office in the Public Service.
 
-### Application
+<a id="DLM188981"></a>
+
+###### Application
 
 <a id="DLM188982"></a>
 
@@ -2424,9 +2505,9 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (2) Every report must—
 
-- (a) be made to the adjudicator within 14 days after receiving the adjudicator’s notice or any further period that the adjudicator may allow; and
+- (a) be made to the adjudicator within 14 days after receiving the adjudicator's notice or any further period that the adjudicator may allow; and
 - (b) contain—
-  - (i) a statement by the applicant that the matter has been settled to the applicant’s satisfaction; or
+  - (i) a statement by the applicant that the matter has been settled to the applicant's satisfaction; or
   - (ii) in any case where no settlement has been reached, a statement by either party that that party requires the matter to be heard by the Disputes Tribunal.
 
 <a id="DLM188984"></a>
@@ -2435,15 +2516,17 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (1) This clause applies if—
 
-- (a) the adjudicator does not receive a report within the period referred to in clause 5(2)(a); or
-- (b) the adjudicator is notified in accordance with clause 5(2)(b)(ii) that either party requires the matter to be heard by the Disputes Tribunal.
+- (a) the adjudicator does not receive a report within the period referred to in clause [5(2)(a)](#DLM188983); or
+- (b) the adjudicator is notified in accordance with clause [5(2)(b)(ii)](#DLM188983) that either party requires the matter to be heard by the Disputes Tribunal.
 
 (2) If this clause applies,—
 
 - (a) the party that requires the matter to be heard must pay the prescribed hearing fee (if any) to the Disputes Tribunal; and
 - (b) as soon as practicable after the payment of that fee, the adjudicator must fix the time and place for the hearing of the application and must notify each party to the application of the time and place fixed.
 
-### Parties
+<a id="DLM188985"></a>
+
+###### Parties
 
 <a id="DLM188986"></a>
 
@@ -2451,15 +2534,17 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (1) If the adjudicator finds that a person who appears to him or her to have sufficient connection with the proceedings in relation to the application has not been given notice of the proceedings, he or she may direct that notice of the proceedings and the date, time, and place for the hearing be given to that person.
 
-(2) A notice referred to in subclause (1) must be in writing and must include all of the following:
+(2) A notice referred to in subclause [(1)](#DLM188986) must be in writing and must include all of the following:
 
 - (a) sufficient particulars to fairly inform the person to whom it is given of the substance of the matters to be dealt with at the hearing:
 - (b) a reference to the relevant provision of this Act under the authority of which the hearing will be held:
 - (c) where information on the procedure of the Disputes Tribunal may be obtained.
 
-(3) For the purposes of this clause, a person has sufficient connection with the proceedings in relation to an application if that person’s presence as a party to the proceedings is necessary to enable the Disputes Tribunal to determine effectively and completely the questions arising on the application or to grant the relief that it considers to be due.
+(3) For the purposes of this clause, a person has sufficient connection with the proceedings in relation to an application if that person's presence as a party to the proceedings is necessary to enable the Disputes Tribunal to determine effectively and completely the questions arising on the application or to grant the relief that it considers to be due.
 
-### Hearings
+<a id="DLM188987"></a>
+
+###### Hearings
 
 <a id="DLM188988"></a>
 
@@ -2485,7 +2570,7 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 - (a) a corporation or an unincorporated body of persons, if the representative is an officer or employee or a member of the corporation or body or holds a majority interest in it:
 - (b) a person jointly liable or entitled with another or others, if the representative is 1 of the persons jointly liable or entitled or, in the case of a partnership, is an employee of those persons:
 - (c) a minor, or other person under disability:
-- (d) any other person, if the adjudicator is satisfied that for sufficient cause that person is unable to appear in person or is unable to present the person’s case adequately.
+- (d) any other person, if the adjudicator is satisfied that for sufficient cause that person is unable to appear in person or is unable to present the person's case adequately.
 
 (4) If any party to any proceedings before the Disputes Tribunal is represented by a representative, any other party to those proceedings may also be represented.
 
@@ -2494,7 +2579,7 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 - (a) who is, or has been, enrolled as a barrister or solicitor; or
 - (b) who, in the opinion of the adjudicator, has been regularly engaged in advocacy work before other tribunals.
 
-(6) Subclause (5) does not apply if—
+(6) Subclause [(5)](#DLM188989) does not apply if—
 
 - (a) the person proposed for approval is a person or 1 of the persons jointly liable or entitled with another; or
 - (b) the party seeking to be represented is a company and the person proposed for approval is the majority shareholder of the company.
@@ -2513,7 +2598,7 @@ Proceedings before the Disputes Tribunal must be commenced by the filing of an a
 
 (3) The failure of an assessor to perform his or her duties does not prevent the adjudicator from making a decision on the application without the input of the assessor.
 
-(4) An adjudicator who is satisfied that it is appropriate to do so may appoint a substitute assessor under section 82(3)(b).
+(4) An adjudicator who is satisfied that it is appropriate to do so may appoint a substitute assessor under section [82(3)(b)](#DLM188856).
 
 <a id="DLM188991"></a>
 
@@ -2532,15 +2617,17 @@ The Department for Courts must pay assessors the remuneration and allowances det
 - (a) any act done or omitted in the course of the exercise or intended exercise of any of their functions, duties, or powers under this Act; or
 - (b) any words spoken or written at, or for the purposes of, any hearing under this Act.
 
-(3) Subclause (2) does not apply if it is proved to the satisfaction of the court before which any proceedings are taken that the adjudicator or the assessor, as the case may be, has acted in bad faith.
+(3) Subclause [(2)](#DLM188992) does not apply if it is proved to the satisfaction of the court before which any proceedings are taken that the adjudicator or the assessor, as the case may be, has acted in bad faith.
 
-### Decisions
+<a id="DLM188993"></a>
+
+###### Decisions
 
 <a id="DLM188994"></a>
 
 #### 13 Decision of Disputes Tribunal
 
-(1) The adjudicator’s decision is the decision of the Disputes Tribunal.
+(1) The adjudicator's decision is the decision of the Disputes Tribunal.
 
 (2) Every decision of a Disputes Tribunal must—
 
@@ -2555,21 +2642,23 @@ The Department for Courts must pay assessors the remuneration and allowances det
 
 - (a) in the opinion of the Disputes Tribunal,—
   - (i) the proceedings are frivolous or vexatious or ought not to have been brought:
-  - (ii) the matter ought reasonably to have been settled before proceeding to a hearing but that the party against whom an award of costs is to be made refused, without reasonable excuse, to take part in the discussions referred to in clause 5(1)(b) or acted in a contemptuous or improper manner during those discussions; or
+  - (ii) the matter ought reasonably to have been settled before proceeding to a hearing but that the party against whom an award of costs is to be made refused, without reasonable excuse, to take part in the discussions referred to in clause [5(1)(b)](#DLM188983) or acted in a contemptuous or improper manner during those discussions; or
 - (b) any applicant to the Disputes Tribunal, after receiving notice of the hearing, fails to attend the hearing without good cause.
 
-(2) In any case to which subclause (1) applies, the Disputes Tribunal may order a party to pay—
+(2) In any case to which subclause [(1)](#DLM188995) applies, the Disputes Tribunal may order a party to pay—
 
 - (a) to the Crown either or both of the following:
   - (i) the reasonable costs of the Disputes Tribunal hearing:
   - (ii) the fees and expenses of any witness that have been paid or are payable by the Crown; or
 - (b) to another party the reasonable costs of that other party in connection with the proceedings.
 
-### Enforcement of decisions
+<a id="DLM188996"></a>
+
+###### Enforcement of decisions
 
 <a id="DLM188997"></a>
 
-#### 15 Enforcement of Disputes Tribunal’s decisions
+#### 15 Enforcement of Disputes Tribunal's decisions
 
 (1) Either party to the proceedings may file a duplicate of any decision of a Disputes Tribunal in the office of the District Court.
 
@@ -2577,9 +2666,11 @@ The Department for Courts must pay assessors the remuneration and allowances det
 
 (3) No decision of a Disputes Tribunal may be filed unless the time allowed for an appeal against the decision has expired and no appeal has been brought.
 
-(4) For the purposes of this clause, **District Court**, in relation to the filing under subclause (1) of a decision of a Disputes Tribunal, means the District Court nearest to the place of business at which the motor vehicle in respect of which the decision is given was sold.
+(4) For the purposes of this clause, District Court, in relation to the filing under subclause [(1)](#DLM188997) of a decision of a Disputes Tribunal, means the District Court nearest to the place of business at which the motor vehicle in respect of which the decision is given was sold.
 
-### Appeals
+<a id="DLM188998"></a>
+
+###### Appeals
 
 <a id="DLM188999"></a>
 
@@ -2589,7 +2680,7 @@ The Department for Courts must pay assessors the remuneration and allowances det
 
 (2) If the amount of the claim exceeds $12,500, the appeal may be brought on either of the following grounds:
 
-- (a) that the Disputes Tribunal’s decision was wrong in fact or law, or in both fact and law; or
+- (a) that the Disputes Tribunal's decision was wrong in fact or law, or in both fact and law; or
 - (b) that the proceedings were conducted by the Disputes Tribunal in a manner that was unfair to the appellant and prejudicially affected the result of the proceedings.
 
 (3) If the amount of the claim does not exceed $12,500, the appeal may be brought on the ground that the proceedings were conducted by the Disputes Tribunal in a manner that was unfair to the appellant and prejudicially affected the result of the proceedings.
@@ -2599,7 +2690,7 @@ The Department for Courts must pay assessors the remuneration and allowances det
 - (a) the Disputes Tribunal fails to have regard to any provision of any enactment that is brought to the attention of the Disputes Tribunal at the hearing; and
 - (b) as a result of that failure, the result of the proceedings is unfair to the appellant.
 
-(5) The District Court’s decision given under this clause is final.
+(5) The District Court's decision given under this clause is final.
 
 (6) To avoid doubt, nothing in this clause affects the right of any person to apply, in accordance with law, for judicial review.
 
@@ -2607,193 +2698,197 @@ The Department for Courts must pay assessors the remuneration and allowances det
 
 ## Schedule 2 Enactments amended
 
-s 145
+s [145](#DLM188945)
 
-<a id="DLM1913911"></a>
+<a id="DLM189201"></a>
 
-### Part 1 Acts amended
+### 1 Acts amended
 
-<a id="LMS1238848"></a>
+<a id="DLM189202"></a>
 
-#### Disputes Tribunals Act 1988 (1988 No 110)
+###### [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) (1988 No 110)
 
-Repeal section 36(3)(a).
+Repeal section [36(3)(a)](../1988/110-disputes-tribunals-act-1988.md#DLM133682).
 
-Omit from section 36(3)(b) the words “section 97 of that Act” and substitute the words “section 82 of the Motor Vehicles Sales Act 2003”.
+Omit from section [36(3)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133682) the words “section 97 of that Act” and substitute the words “section 82 of the Motor Vehicles Sales Act 2003”.
 
-Repeal section 36(4) and substitute:
+Repeal section [36(4)](../1988/110-disputes-tribunals-act-1988.md#DLM133682) and substitute:
 
-> (“(4) Any order made by a Tribunal under subsection (3) is to be treated as if it were an application filed at the office of the Motor Vehicle Disputes Tribunal.”
+> (4) Any order made by a Tribunal under subsection (3) is to be treated as if it were an application filed at the office of the Motor Vehicle Disputes Tribunal.
 
-<a id="LMS1238849"></a>
+<a id="DLM189203"></a>
 
-#### Higher Salaries Commission Act 1977 (1977 No 110)
+###### [Higher Salaries Commission Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636)(1977 No 110)
 
-Add to the Fourth Schedule “The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003.”
+Add to Schedule [4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452) “The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003.”
 
-<a id="LMS1238850"></a>
+<a id="DLM189204"></a>
 
-#### Layby Sales Act 1971 (1971 No 80)
+###### [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md)(1971 No 80)
 
-Omit from section 4(b) the words “Motor Vehicle Dealers Act 1975 and the seller is a dealer licensed” and substitute the words “Motor Vehicle Sales Act 2003 and the seller is a motor vehicle trader registered”.
+Omit from section [4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) the words “Motor Vehicle Dealers Act 1975 and the seller is a dealer licensed” and substitute the words “Motor Vehicle Sales Act 2003 and the seller is a motor vehicle trader registered”.
 
-<a id="LMS1238861"></a>
+<a id="DLM189205"></a>
 
-#### Personal Property Securities Act 1999 (1999 No 126)
+###### [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599)(1999 No 126)
 
-Repeal the definition of **dealer** in section 16(1) and substitute, in the appropriate alphabetical order:
+Repeal the definition of dealer in section [16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) and substitute, in the appropriate alphabetical order:
 
-> **“registered trader** has the meaning set out in section 57”.
+> **registered trader** has the meaning set out in section 57
 
-Omit from the definition of **consumer** in section 57 the word “dealer” and substitute the words “registered trader”.
+.
 
-Repeal the definition of **dealer** in section 57 and substitute, in the appropriate alphabetical order:
+Omit from the definition of **consumer** in section [57](../1999/126-personal-property-securities-act-1999.md#DLM46269) the word “dealer” and substitute the words “registered trader”.
 
-> **“registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003”.
+Repeal the definition of **dealer** in section [57](../1999/126-personal-property-securities-act-1999.md#DLM46269) and substitute, in the appropriate alphabetical order:
 
-Omit from the definition of **finance company** in section 57 the words “section 2(1) of the Motor Vehicle Dealers Act 1975” and substitute the words “section 6(1) of the Motor Vehicle Sales Act 2003”.
+> **registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003
 
-Repeal the definition of **Fund** in section 57.
+.
 
-Insert in section 57, in its appropriate alphabetical order:
+Omit from the definition of **finance company** in section [57](#DLM188820) the words “section 2(1) of the Motor Vehicle Dealers Act 1975” and substitute the words “section 6(1) of the Motor Vehicle Sales Act 2003”.
 
-> **“used motor vehicle** has the meaning given to it by section 6(1) of the Motor Vehicle Sales Act 2003”.
+Repeal the definition of **Fund** in section [57](../1999/126-personal-property-securities-act-1999.md#DLM46269).
 
-Omit from the definition of **wholesaler** in section 57—
+Insert in section [57](#DLM188820), in its appropriate alphabetical order:
 
-- (a) the word “dealers” in both places where it occurs and substitute in each case the words “registered traders”; and
+> **used motor vehicle** has the meaning given to it by section 6(1) of the Motor Vehicle Sales Act 2003
+
+.
+
+Omit from the definition of **wholesaler** in section [57](../1999/126-personal-property-securities-act-1999.md#DLM46269)—
+
+- (a) the word “dealers” in both places where it occurs and substitute in each case the words “registered traders” ; and
 - (b) the words “secondhand motor vehicles” and substitute the words “used motor vehicles”.
 
-Repeal section 58 and substitute:
+Repeal section [58](../1999/126-personal-property-securities-act-1999.md#DLM46700) and substitute:
 
-> #### “58 Buyer or lessee of motor vehicle acquired from registered trader takes motor vehicle free of security interest
+> #### 58 Buyer or lessee of motor vehicle acquired from registered trader takes motor vehicle free of security interest
 >
 > A buyer or lessee of a motor vehicle who acquires the motor vehicle for value takes the motor vehicle free of any security interest in the motor vehicle if—
 >
-> - (“(a) the buyer or lessee is a consumer who acquires the motor vehicle from a registered trader (whether or not the motor vehicle trader is acting as a principal or as an agent for the seller or lessor in the transaction under which the buyer or lessee, as the case may be, acquires the motor vehicle); and
-> - (“(b) the security interest was not created or provided for in a transaction to which the buyer or lessee is a party; and
-> - (“(c) before the transaction to which the buyer or lessee is a party is completed, the security interest was not,—
->   - (“(i) in the case of a used motor vehicle, disclosed in accordance with sections 14 and 15 of the Motor Vehicle Sales Act 2003; or
->   - (“(ii) in any other case, disclosed in writing to the buyer or lessee.”
+> - (a) the buyer or lessee is a consumer who acquires the motor vehicle from a registered trader (whether or not the motor vehicle trader is acting as a principal or as an agent for the seller or lessor in the transaction under which the buyer or lessee, as the case may be, acquires the motor vehicle); and
+> - (b) the security interest was not created or provided for in a transaction to which the buyer or lessee is a party; and
+> - (c) before the transaction to which the buyer or lessee is a party is completed, the security interest was not,—
+>   - (i) in the case of a used motor vehicle, disclosed in accordance with sections 14 and 15 of the Motor Vehicle Sales Act 2003; or
+>   - (ii) in any other case, disclosed in writing to the buyer or lessee.
 
-Omit from section 59 and the heading to that section the word “dealer” wherever it occurs and substitute in each case the words “registered trader”.
+Omit from section [59](../1999/126-personal-property-securities-act-1999.md#DLM46702) and the heading to that section the word “dealer” wherever it occurs and substitute in each case the words “registered trader”.
 
-Insert in section 59(1)(a) after the words “motor vehicle” the words “(whether or not as a principal or as an agent for the seller or lessor)”.
+Insert in section [59(1)(a)](../1999/126-personal-property-securities-act-1999.md#DLM46702) after the words “motor vehicle” the words “(whether or not as a principal or as an agent for the seller or lessor)”.
 
-Repeal section 60.
+Repeal section [60](../1999/126-personal-property-securities-act-1999.md#DLM46706).
 
-Omit from section 61 the expression “or section 60”.
+Omit from section [61](../1999/126-personal-property-securities-act-1999.md#DLM46708) the expression “or section 60”.
 
-Omit from section 61(b) the word “dealer” and substitute the words “registered trader”.
+Omit from section [61(b)](../1999/126-personal-property-securities-act-1999.md#DLM46708) the word “dealer” and substitute the words “registered trader”.
 
-Omit from the heading to section 62 the word **“dealer”** and substitute the words **“registered trader”**.
+Omit from the heading to section [62](../1999/126-personal-property-securities-act-1999.md#DLM46712) the word “dealer” and substitute the words “registered trader”.
 
-Omit from section 62(1) the expression “or section 60”.
+Omit from section [62(1)](../1999/126-personal-property-securities-act-1999.md#DLM46712) the expression “or section 60”.
 
-Omit from section 62(1) the words “dealer or the Fund, as the case may be,” and substitute the words “registered trader”.
+Omit from section [62(1)](../1999/126-personal-property-securities-act-1999.md#DLM46712) the words “dealer or the Fund, as the case may be,” and substitute the words “registered trader”.
 
-Repeal section 62(2).
+Repeal section [62(2)](../1999/126-personal-property-securities-act-1999.md#DLM46712).
 
-Repeal section 63 and substitute:
+Repeal section [63](../1999/126-personal-property-securities-act-1999.md#DLM46717) and substitute:
 
-> #### “63 District Court Judge may declare certain persons responsible for repayment to registered trader
+> #### 63 District Court Judge may declare certain persons responsible for repayment to registered trader
 >
 > Despite anything to the contrary in any other Act or rule of law, a District Court Judge may, on the application of a registered trader, declare that a person is responsible for the repayment to the registered trader of the whole or any part of the amount paid under section 59 if—
 >
-> - (“(a) the claim under that section arose wholly or partly by reason of any act or omission of an officer, employee, or agent of the debtor or the registered trader; and
-> - (“(b) the person was knowingly a party to the act or omission, whether or not that person is a person referred to in paragraph (a).”
+> - (a) the claim under that section arose wholly or partly by reason of any act or omission of an officer, employee, or agent of the debtor or the registered trader; and
+> - (b) the person was knowingly a party to the act or omission, whether or not that person is a person referred to in paragraph (a).
 
-Repeal section 64.
+Repeal section [64](../1999/126-personal-property-securities-act-1999.md#DLM46719).
 
-Omit from section 65 and the heading to that section the word “dealer” wherever it occurs and substitute in each case the words “registered trader”.
+Omit from section [65](../1999/126-personal-property-securities-act-1999.md#DLM46721) and the heading to that section the word “dealer” wherever it occurs and substitute in each case the words “registered trader”.
 
-<a id="LMS1238862"></a>
+<a id="DLM189214"></a>
 
-#### Privacy Act 1993 (1993 No 28)
+###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
 
-Insert in the definition of **specified agency** in section 97, in the appropriate alphabetical order:
+Insert in the definition of specified agency in section [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), in the appropriate alphabetical order:
 
-> - (“(ga) the Ministry of Transport:
-> - (“(ha) the Registrar of Motor Vehicle Traders:”.
+> - (ga) the Ministry of Transport:
+> - (ha) the Registrar of Motor Vehicle Traders:
 
-Add to Part 1 of the Second Schedule:
+.
 
-> Motor Vehicle Sales Act 2003
->
-> Sections 52 and 73
+Add to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2:
 
-Insert in the Third Schedule, in its appropriate alphabetical order:
+> |  |  |
+> | --- | --- |
+> | Motor Vehicle Sales Act 2003 | Sections 52 to 73 |
 
-> Motor Vehicle Sales Act 2003
->
-> Sections 120 to 123
+Insert in Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), in its appropriate alphabetical order:
 
-<a id="LMS1238863"></a>
+> |  |  |
+> | --- | --- |
+> | Motor Vehicle Sales Act 2003 | Sections 120 to 123 |
 
-#### Secondhand Dealers Act 1963 (1963 No 10)
+<a id="DLM189217"></a>
+
+###### Secondhand Dealers Act 1963(1963 No 10)
 
 Omit from section 2(3)(b) the words “motor vehicle dealer within the meaning of the Motor Vehicle Dealers Act 1975” and substitute the words “motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003”.
 
-<a id="LMS1238864"></a>
+<a id="DLM189218"></a>
 
-#### Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6)
+###### [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)(1986 No 6)
 
-Repeal section 30(1)(a) and substitute:
+Repeal section [30(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) and substitute:
 
-> - (“(a) Any trader (being a person carrying on business as a manufacturer or assembler of motor vehicles or a person who is a motor vehicle trader within the meaning of section 7(a) of the Motor Vehicle Sales Act 2003), or any person authorised by a trader in that behalf in writing, in respect of a motor vehicle held by the trader for the purposes of sale or for the purposes of the trader’s business or for a purpose of being serviced or repaired.”
+> - (a) Any trader (being a person carrying on business as a manufacturer or assembler of motor vehicles or a person who is a motor vehicle trader within the meaning of section 7(a) of the Motor Vehicle Sales Act 2003), or any person authorised by a trader in that behalf in writing, in respect of a motor vehicle held by the trader for the purposes of sale or for the purposes of the trader's business or for a purpose of being serviced or repaired.
 
-Omit from section 30(1)(f) the word “dealer” and substitute the word “trader”.
+Omit from section [30(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) the word “dealer” and substitute the word “trader”.
 
-<a id="LMS1238865"></a>
+<a id="DLM189219"></a>
 
-#### Unclaimed Money Act 1971 (1971 No 28)
+###### [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422)(1971 No 28)
 
-Repeal section 5(1)(k) and substitute:
+Repeal section [5(1)(k)](../1971/28-unclaimed-money-act-1971.md#DLM398449) and substitute:
 
-> - (“(k) any motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003, whether or not a company, for money held on behalf of any person for whom the trader has acted as agent in the course of carrying on the business of motor vehicle trading.”
+> - (k) any motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003, whether or not a company, for money held on behalf of any person for whom the trader has acted as agent in the course of carrying on the business of motor vehicle trading.
 
-<a id="DLM1913920"></a>
+<a id="DLM189220"></a>
 
-### Part 2 Regulations amended
+### 2 Regulations amended
 
-<a id="LMS1238868"></a>
+<a id="DLM189221"></a>
 
-#### Transport (Change of Ownership) Regulations 1995 (SR 1995/198)
+###### [Transport (Change of Ownership) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/198-transport-change-of-ownership-regulations-1995.md) (SR 1995/198)
 
-Revoke the definition of **dealer** in regulation 2 and substitute, in the appropriate alphabetical order:
+Revoke the definition of dealer in regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/198-transport-change-of-ownership-regulations-1995.md) and substitute, in the appropriate alphabetical order:
 
-> **“registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003.”
+> **registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003.
 
-Omit from regulation 7(3) the word “dealer” and substitute the words “registered trader”.
+Omit from regulation [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/198-transport-change-of-ownership-regulations-1995.md) the word “dealer” and substitute the words “registered trader”.
 
-<a id="LMS1238871"></a>
+<a id="DLM189224"></a>
 
-#### Transport Services Licensing Regulations 1989 (SR 1989/313)
+###### [Transport Services Licensing Regulations 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) (SR 1989/313)
 
-Insert in regulation 2, in the appropriate alphabetical order:
+Insert in regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), in the appropriate alphabetical order:
 
-> **“registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003.”
+> **registered trader** means a motor vehicle trader registered under the Motor Vehicle Sales Act 2003.
 
-Omit from regulation 9(f) the words “licensed motor vehicle dealers” and substitute the words “registered traders”.
+Omit from regulation [9(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) the words “licensed motor vehicle dealers” and substitute the words “registered traders”.
 
-<a id="LMS1238872"></a>
+<a id="DLM189227"></a>
 
-#### Transport (Vehicle Registration and Licensing) Regulations 1994 (SR 1994/244)
+###### [Transport (Vehicle Registration and Licensing) Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md)(SR 1994/244)
 
-Omit from regulation 3B(h) the words “motor vehicle dealer who is or belongs to a class of motor vehicle dealers” and substitute the words “motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003 who is or belongs to a class of motor vehicle traders”.
+Omit from regulation [3B(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/244-transport-vehicle-registration-and-licensing-regulations-1994.md) the words “motor vehicle dealer who is or belongs to a class of motor vehicle dealers” and substitute the words “motor vehicle trader within the meaning of the Motor Vehicle Sales Act 2003 who is or belongs to a class of motor vehicle traders”.
 
 **Legislative history**
 
-16 November 2001 Introduction (Bill 167–1)
+16 November 2001 Introduction (Bill 167-1)
 
 5 December 2001 First reading and referral to Commerce Committee
 
-4 June 2002 Reported from Commerce Committee (Bill 167–2)
+4 June 2002 Reported from Commerce Committee (Bill 167-2)
 
 19 November 2002 Second reading
 
-1 April 2003 Committee of the whole House, third reading
-
-9 April 2003 Royal assent
-
-This Act is administered in the Ministry of Economic Development.
+1 April 2003 Committee of the whole House, Third reading
