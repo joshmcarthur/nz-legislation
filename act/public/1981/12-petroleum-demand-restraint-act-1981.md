@@ -9,9 +9,11 @@ assent: "1981-07-23"
 
 # Petroleum Demand Restraint Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/1981-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 23 July 1981
+
+This Act is administered in the Ministry of Energy.
 
 An Act to make provision for the imposition of measures restraining the demand for petroleum products or ensuring the equitable distribution in New Zealand of petroleum products that are, or are likely to be, in short supply in New Zealand
 
@@ -29,18 +31,40 @@ This Act may be cited as the Petroleum Demand Restraint Act 1981.
 
 In this Act, unless the context otherwise requires,—
 
-“Administrative regulations” are regulations—
+**Administrative regulations** are regulations—
 
 - (a) Which are of a formal nature or are necessary or desirable for the establishment or administration of any scheme, restrictions, or controls provided for in any petroleum demand restraint regulations; and
-- (b) Which do not—
-  - (i) Impose obligations on persons (other than persons in the service of the Crown); or
-  - (ii) Prescribe offences:
+- (b) which do not impose obligations on—
+  - (i) any body that is not a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); or
+  - (ii) any person other than in his or her capacity as an officer or employee of the Crown or any such body; and
+- (c) Which do not prescribe offences:
+- (c) which do not prescribe offences
 
-“Minister” means the Minister of Energy:
+<details><summary>Amendment history</summary>
 
-“Petroleum demand restraint regulations” means regulations made under this Act; and includes the regulations specified in the Schedule to this Act:
+- Administrative regulations: paragraph (b) of this definition was substituted, and paragraph (c) was inserted, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132).
+- Administrative regulations: paragraph (b) of this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Administrative regulations: paragraph (c) of this definition was inserted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 
-“Petroleum products”—
+</details>
+
+**Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+<details><summary>Amendment history</summary>
+
+- Minister: this definition was substituted, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+
+</details>
+
+**Petroleum demand restraint regulations** means regulations made under this Act
+
+<details><summary>Amendment history</summary>
+
+- Petroleum demand restraint regulations: this definition was amended, as from 23 October 1981, by section [5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116) by omitting the words “; and includes the regulations specified in the Schedule to this Act”.
+
+</details>
+
+**Petroleum products**—
 
 - (a) Means substances, whether refined or semi-refined, produced directly or indirectly from petroleum feedstocks, natural gas, or coal; and
 - (b) Includes—
@@ -58,9 +82,17 @@ In this Act, unless the context otherwise requires,—
   - (xii) Methanol derived from the conversion of natural gas; but
 - (c) Subject to paragraph (b)(xi) and (xii) of this definition, does not include natural gas:
 
-“Production”, in relation to petroleum, includes processing; and “produce” has a corresponding meaning:
+**Production**, in relation to petroleum, includes processing; and **produce** has a corresponding meaning
 
-“Undertaking” includes a business, and also any activity carried on by a body of persons, whether corporate or unincorporate.
+**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+<details><summary>Amendment history</summary>
+
+- Secretary: this definition was inserted, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+
+</details>
+
+**Undertaking** includes a business, and also any activity carried on by a body of persons, whether corporate or unincorporate.
 
 <a id="DLM44026"></a>
 
@@ -68,13 +100,15 @@ In this Act, unless the context otherwise requires,—
 
 This Act shall bind the Crown.
 
-### Petroleum Demand Restraint Regulations
+<a id="DLM44027"></a>
+
+## Part Petroleum demand restraint regulations
 
 <a id="DLM44028"></a>
 
 #### 4 Petroleum demand restraint regulations
 
-(1) Subject to section 5 of this Act, the Governor-General may from time to time, by Order in Council, make regulations (in this Act referred to as petroleum demand restraint regulations) for the purpose of restraining the demand for, or reducing the consumption of, petroleum products in New Zealand or for the purpose of ensuring the equitable distribution in New Zealand of petroleum products that are, or are likely to be, in short supply in New Zealand.
+(1) Subject to section [5](#DLM44033) of this Act, the Governor-General may from time to time, by Order in Council, make regulations (in this Act referred to as petroleum demand restraint regulations) for the purpose of restraining the demand for, or reducing the consumption of, petroleum products in New Zealand or for the purpose of ensuring the equitable distribution in New Zealand of petroleum products that are, or are likely to be, in short supply in New Zealand.
 
 (2) Regulations made under this section may—
 
@@ -83,12 +117,13 @@ This Act shall bind the Crown.
 - (c) Prescribe a scheme for the rationing of petroleum products or of any class of petroleum products:
 - (d) Authorise the Governor-General, by Order in Council, to determine or alter the value of any coupons issued under any rationing scheme or to cancel any such coupons:
 - (e) Enable coupons issued under any rationing scheme to be transferred, with or without consideration:
-- (f) Authorise the Secretary of Energy to buy and sell coupons issued under any rationing scheme:
+- (f) Authorise the Secretary ... to buy and sell coupons issued under any rationing scheme:
 - (g) Provide for appeals against decisions made under the regulations:
 - (h) Provide for exemptions from the regulations:
 - (i) Provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or of any class of crude petroleum, condensate, or petroleum products:
 - (j) Provide for the appointment of officers and committees and other bodies (including tribunals), and define their functions and powers:
-- (k) Deem any tribunal established by the regulations to be a commission of inquiry under the Commissions of Inquiry Act 1908; and apply that Act to any such tribunal with such modifications, if any, as are specified in the regulations:
+- (k) Deem any tribunal established by the regulations to be a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and apply that Act to any such tribunal with such modifications, if any, as are specified in the regulations:
+- (ka) *\[Repealed\]*
 - (l) Prescribe matters in respect of which fees are to be payable under the regulations, the amount of the fees, and the persons liable to pay them; and authorise the refund or remission of any such fees:
 - (m) Prescribe offences in respect of the contravention of, or non-compliance with, any provision of any regulations made under this section or of any direction, requisition, or condition given or imposed under any such regulations:
 - (n) Prescribe the amount of the fines that may be imposed in respect of offences against any regulations made under this section, which fines shall be an amount not exceeding $10,000:
@@ -102,7 +137,16 @@ This Act shall bind the Crown.
 - (b) May relate to particular petroleum products or particular classes of petroleum products; or
 - (c) May make different provision in respect of different classes of persons.
 
-(5) All regulations made under this section shall be laid before Parliament within 16 sitting days after the date of the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within 16 sitting days after the commencement of the next ensuing session.
+(5) All regulations made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(f) was amended, as from 2 January 1990, by section [5](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194767) Ministry of Energy (Abolition) Act 1989 (1989 No 140) by omitting the words “of Energy”. The amending provision referred to subsection (1)(f), apparently in error, and an editorial amendment has been made to subsection (2)(f).
+- Subsection (2)(ka) was inserted, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132). Note: United councils were abolished pursuant to section [2(17)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Subsection (2)(ka) was repealed, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Subsection (5) was substituted, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114).
+
+</details>
 
 <a id="DLM44033"></a>
 
@@ -118,19 +162,25 @@ This Act shall bind the Crown.
 
 - (b) The regulations provide (to the extent that they are not administrative regulations) that they shall come into force on a date to be appointed by Order in Council.
 
-(2) No Order in Council shall be made under any provision to which subsection (1)(b) of this section applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph (i) or subparagraph (ii) of subsection (1)(a) of this section, and so recites in the Order in Council.
+(2) No Order in Council shall be made under any provision to which subsection [(1)(b)](#DLM44033) of this section applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph [(i)](#DLM44033) or subparagraph [(ii)](#DLM44033) of subsection (1)(a) of this section, and so recites in the Order in Council.
 
-(3) Section 24 of the Acts Interpretation Act 1924 shall have effect subject to subsections (1) and (2) of this section.
+(3) Section 24 of the Acts Interpretation Act 1924 shall have effect subject to subsections [(1)](#DLM44033) and [(2)](#DLM44033) of this section.
 
 <a id="DLM44034"></a>
 
 #### 6 Regulations to expire unless confirmed by Act
 
-(1) All regulations laid before Parliament in any session pursuant to section 4(5) of this Act shall expire on the close of the last day of that session except so far as they are expressly validated or confirmed by an Act of Parliament passed during that session.
+(1) All regulations laid before the House of Representatives in any session pursuant to section [4(5)](#DLM44028) of this Act shall expire on the close of the last day of that session except so far as they are expressly validated or confirmed by an Act of Parliament passed during that session.
 
-(2) Subject to sections 9 and 10 of this Act, all petroleum demand restraint regulations shall, while they continue in force, have the force of law.
+(2) Subject to sections [9](#DLM44042) and [10](#DLM44043) of this Act, all petroleum demand restraint regulations shall, while they continue in force, have the force of law.
 
-(3) Unless otherwise provided, the repeal of any Act passed pursuant to subsection (1) of this section shall not, of itself, affect the validity of any regulation validated or confirmed by the Act repealed.
+(3) Unless otherwise provided, the repeal of any Act passed pursuant to subsection [(1)](#DLM44034) of this section shall not, of itself, affect the validity of any regulation validated or confirmed by the Act repealed.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1) was amended, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament” where it first appears.
+
+</details>
 
 <a id="DLM44036"></a>
 
@@ -141,17 +191,23 @@ This Act shall bind the Crown.
 - (a) To any person carrying on an undertaking in the course of which he acquires, supplies, or distributes petroleum products, as to the acquisition, supply, or distribution thereof by him in New Zealand:
 - (b) To any person carrying on an undertaking which involves the use of petroleum products, as to the use thereof by him, whether for purposes specified by the Minister or during periods specified by him or otherwise.
 
-(2) Without restricting the generality of subsection (1)(b) of this section, petroleum demand restraint regulations may authorise the giving, for the purposes of those regulations, of a direction which—
+(2) Without restricting the generality of subsection [(1)(b)](#DLM44036) of this section, petroleum demand restraint regulations may authorise the giving, for the purposes of those regulations, of a direction which—
 
 - (a) Prohibits or restricts the acquisition, supply, or distribution of petroleum products by or to persons specified by the Minister:
 - (b) Requires the supply or distribution of petroleum products to persons specified by the Minister in accordance with requirements specified by him.
 
-(3) For the purpose of subsection (1) of this section, “appropriate consultations” means such consultations as the Minister thinks practicable and appropriate—
+(3) For the purpose of subsection [(1)](#DLM44036) of this section, **appropriate consultations** means such consultations as the Minister thinks practicable and appropriate—
 
 - (a) With persons who appear to him to be representative of those suppliers of petroleum products who are likely, in his opinion, to be affected by the directions or with representatives of those persons; and
 - (b) With persons who appear to him to be representative of those users of petroleum products who are likely, in his opinion, to be affected by the directions or with representatives of those persons.
 
-(4) Where the Minister gives, under any petroleum demand restraint regulations, a direction to which this section applies, he shall, as soon as practicable after the giving of that direction, publish in the *Gazette* and lay before Parliament a copy of the direction.
+(4) Where the Minister gives, under any petroleum demand restraint regulations, a direction to which this section applies, he shall, as soon as practicable after the giving of that direction, publish in the *Gazette* and lay before the House of Representatives a copy of the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4) was amended, as from 1 January 1987, by section [27](../1986/114-constitution-act-1986.md#DLM94261) Constitution Act 1986 (1986 No 114) by substituting the words “the House of Representatives” for the word “Parliament”.
+
+</details>
 
 <a id="DLM44039"></a>
 
@@ -159,16 +215,24 @@ This Act shall bind the Crown.
 
 (1) No petroleum demand restraint regulation shall be held invalid because it is, or authorises any act or omission which is, repugnant to, or inconsistent with,—
 
-- (a) The Motor Spirits (Regulation of Prices) Act 1933; or
-- (b) The Motor Spirits Distribution Act 1953; or
-- (c) The Transport Act 1962.
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); or
+- (d) The [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) Petroleum demand restraint regulations may—
 
 - (a) Provide that a person acting in compliance with any such regulations, or with any direction or other instrument made thereunder, shall not be liable or held to account for contravening or failing to satisfy, whether in whole or in part, the requirements of any other enactment or of any contractual obligation relating to, or involving, the acquisition, distribution, supply, or use of petroleum products:
 - (b) Make any incidental, supplementary, or transitional provision which is necessary or expedient for carrying out the purposes of this Act.
 
-(3) Nothing in section 7 of this Act shall limit the power in section 4 of this Act to make regulations as to any matter mentioned in the said section 7 applicable to all, or any class of, persons to whom, or in respect of whom, directions could be given under, or by virtue of, the said section 7.
+(3) Nothing in section [7](#DLM44036) of this Act shall limit the power in section [4](#DLM44028) of this Act to make regulations as to any matter mentioned in the said section 7 applicable to all, or any class of, persons to whom, or in respect of whom, directions could be given under, or by virtue of, the said section [7](#DLM44036).
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1)(a) and (b) was repealed, as from 5 May 1988, by section [5(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/95-petroleum-sector-reform-act-1988.md) Petroleum Sector Reform Act 1988 (1988 No 95).
+- Subsection (1) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the expression “; or”, and subsection (1)(d) was inserted.
+
+</details>
 
 <a id="DLM44042"></a>
 
@@ -178,7 +242,7 @@ This Act shall bind the Crown.
 
 (2) If at any time while any such regulations apply within any specified district or subdivision of a district of any local authority the boundaries of the district or subdivision are altered, the regulations, unless the context thereof or of any such order as aforesaid otherwise requires, shall thereafter apply within the district or subdivision as so altered.
 
-(3) The operation of any petroleum demand restraint regulations may, if so provided in the regulations, be wholly suspended until they are applied by the Governor-General by Order in Council pursuant to subsection (1) of this section.
+(3) The operation of any petroleum demand restraint regulations may, if so provided in the regulations, be wholly suspended until they are applied by the Governor-General by Order in Council pursuant to subsection [(1)](#DLM44042) of this section.
 
 <a id="DLM44043"></a>
 
@@ -186,13 +250,13 @@ This Act shall bind the Crown.
 
 (1) Where the Minister is satisfied that as a result of exceptional circumstances substantial problems have arisen or will arise in any part of New Zealand from the need to observe all or any of the provisions of any petroleum demand restraint regulations, he may, by public notice, suspend the operation of all or any of those provisions in that part of New Zealand for such period, not exceeding 14 days, as he thinks fit.
 
-(2) The Minister may, by public notice, vary or revoke any notice issued under subsection (1) of this section.
+(2) The Minister may, by public notice, vary or revoke any notice issued under subsection [(1)](#DLM44043) of this section.
 
-(3) No notice under subsection (1) or subsection (2) of this section shall be in force for more than 14 days, without prejudice to the issue of another notice under subsection (1) of this section at or before the end of that period.
+(3) No notice under subsection [(1)](#DLM44043) or subsection [(2)](#DLM44043) of this section shall be in force for more than 14 days, without prejudice to the issue of another notice under subsection [(1)](#DLM44043) of this section at or before the end of that period.
 
-(4) Where the first publication of a notice given under subsection (1) or subsection (2) of this section is in a newspaper or in a radio or television broadcast, the Minister shall cause that notice to be gazetted within 7 days after the date of its first publication.
+(4) Where the first publication of a notice given under subsection [(1)](#DLM44043) or subsection [(2)](#DLM44043) of this section is in a newspaper or in a radio or television broadcast, the Minister shall cause that notice to be gazetted within 7 days after the date of its first publication.
 
-(5) In this section “public notice” means a notice published—
+(5) In this section **public notice** means a notice published—
 
 - (a) In the *Gazette*; or
 - (b) In a newspaper circulating in the part of New Zealand to which the notice relates; or
@@ -202,15 +266,23 @@ This Act shall bind the Crown.
 
 #### 11 Certain stabilisation regulations to continue in force as petroleum demand restraint regulations
 
-Notwithstanding anything in section 5 of this Act, the regulations specified in the Schedule to this Act (being stabilisation regulations within the meaning of the Economic Stabilisation Act 1948) shall continue in force as if they had been made under this Act and confirmed by Act of Parliament.
+<details><summary>Amendment history</summary>
+
+- Section 11 was repealed, as from 23 October 1981, by section [5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM44047"></a>
 
-#### 12 Publication or notification in Gazette to be notice to all persons concerned
+#### 12 Publication or notification in *Gazette* to be notice to all persons concerned
 
 The publication in the *Gazette* or in accordance with the Regulations Act 1936, whether before or after the commencement of this Act, of any petroleum demand restraint regulations, or of any Order in Council, order, notice, warrant, licence, or other act of authority under this Act or under any petroleum demand restraint regulations shall for all purposes be deemed to be notice thereof to all persons concerned, and in any prosecution under this Act the liability of the accused shall be determined accordingly.
 
-### Miscellaneous Provisions
+<a id="DLM44048"></a>
+
+## Part Miscellaneous provisions
 
 <a id="DLM44049"></a>
 
@@ -224,7 +296,7 @@ The publication in the *Gazette* or in accordance with the Regulations Act 1936,
 
 (2) The Minister may, if he thinks fit, require that any written information or particulars or any copies or extracts furnished under this section shall be verified by statutory declaration or otherwise as the Minister may require.
 
-(3) Where any person is exercising any of the powers conferred by paragraphs (a) to (c) of subsection (1) of this section, he shall have with him, and shall produce if required to do so, evidence of—
+(3) Where any person is exercising any of the powers conferred by paragraphs [(a) to (c)](#DLM44049) of subsection (1) of this section, he shall have with him, and shall produce if required to do so, evidence of—
 
 - (a) His identity; and
 - (b) Where applicable, his authorisation.
@@ -233,9 +305,9 @@ The publication in the *Gazette* or in accordance with the Regulations Act 1936,
 
 #### 14 Delegation of powers
 
-(1) Subject to subsection (6) of this section, the Minister or any other person in the service of the Crown with the authority of the Minister may from time to time, either generally or particularly, delegate to any person in the service of the Crown any of the powers conferred by this Act or by any petroleum demand restraint regulations on the person effecting the delegation, but not including the power of delegation conferred by this section.
+(1) Subject to subsection [(6)](#DLM44050) of this section, the Minister or any other person in the service of the Crown with the authority of the Minister may from time to time, either generally or particularly, delegate to any person in the service of the Crown or any local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) any of the powers conferred by this Act or by any petroleum demand restraint regulations on the person effecting the delegation, but not including the power of delegation conferred by this section.
 
-(2) Subject to any general or special directions given or conditions attached by the person effecting the delegation, the person to whom the powers are delegated (being a person in the service of the Crown) may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this Act or by the regulations and not by delegation.
+(2) Subject to any general or special directions given or conditions attached by the person effecting the delegation, the person to whom the powers are delegated under subsection [(1)](#DLM44050) of this section may exercise those powers in the same manner and with the same effect as if they had been conferred on him directly by this Act or by the regulations and not by delegation.
 
 (3) Every person purporting to act pursuant to any delegation under this section shall be presumed to be acting in accordance with the terms of the delegation in the absence of proof to the contrary.
 
@@ -243,7 +315,16 @@ The publication in the *Gazette* or in accordance with the Regulations Act 1936,
 
 (5) The delegation by the Minister or by any other person of any powers conferred on him by or under this Act or by or under any petroleum demand restraint regulations shall not prevent the personal exercise of those powers by the Minister or by that other person.
 
-(6) Subject to section 25(e) of the Acts Interpretation Act 1924 and to sections 14 and 15 of the Civil List Act 1979, the Minister shall not delegate the powers conferred on him by section 7 or section 10 of this Act.
+(6) Subject to section 25(e) of the Acts Interpretation Act 1924 and to sections [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md), the Minister shall not delegate the powers conferred on him by section [7](#DLM44036) or section [10](#DLM44043) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132) by inserting the words “or any regional or united council or territorial authority within the meaning of the Local Government Act 1974”.
+- Subsection (1) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by substituting the words “or any local authority within the meaning of the Local Government Act 2002” for the words “or any regional or united council or territorial authority within the meaning of the Local Government Act 1974”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 14(2) was amended, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132) by substituting the words “under subsection (1) of this section” for the words “(being a person in the service of the Crown)”.
+- Note: the term united council was repealed, as from 1 November 1989, by section [2(17)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) Local Government Amendment Act (No 2) 1989 (1989 No 29).
+
+</details>
 
 <a id="DLM44055"></a>
 
@@ -269,51 +350,64 @@ Any written notice, direction, approval, requisition, or other instrument, given
 
 #### 17 Power of entry
 
-(1) Subject to subsection (2) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products for the purpose of—
+(1) Subject to subsection [(2)](#DLM44057) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products for the purpose of—
 
 - (a) Securing compliance with any petroleum demand restraint regulations or with any direction, requisition, or condition given or imposed under them; or
 - (b) Making enquiries and inspections under the regulations; or
 - (c) Purchasing or taking samples of any substance; or
 - (d) Checking or verifying information and returns required for the purposes of the regulations.
 
-(2) The power of entry set out in subsection (1) of this section—
+(2) The power of entry set out in subsection [(1)](#DLM44057) of this section—
 
 - (a) Shall not apply to premises used only as a dwelling; and
 - (b) May be exercised only at reasonable hours.
 
-(3) Where any person is exercising any of the powers conferred by paragraphs (a) to (d) of subsection (1) of this section, he shall have with him, and shall produce if required to do so, evidence of—
+(3) Where any person is exercising any of the powers conferred by paragraphs [(a)](#DLM44057) to [(d)](#DLM44057) of subsection (1) of this section, he shall have with him, and shall produce if required to do so, evidence of—
 
 - (a) His identity; and
 - (b) His authorisation.
 
-(4) Petroleum demand restraint regulations may provide for the application of sections 198 and 199 of the Summary Proceedings Act 1957 where an offence created by, or pursuant to, this Act or any regulations made under this Act has been or is suspected of having been committed, notwithstanding that the offence is not punishable by imprisonment.
+(4) Petroleum demand restraint regulations may provide for the application of sections [198](../1957/87-summary-proceedings-act-1957.md#DLM314010) and [199](../1957/87-summary-proceedings-act-1957.md#DLM314018) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) where an offence created by, or pursuant to, this Act or any regulations made under this Act has been or is suspected of having been committed, notwithstanding that the offence is not punishable by imprisonment.
 
 <a id="DLM44058"></a>
 
 #### 18 Self-incrimination
 
-No person shall be required, pursuant to section 13 or section 17 of this Act, to answer any question if the answer would or could tend to incriminate that person or the spouse of that person.
+No person shall be required, pursuant to section [13](#DLM44049) or section [17](#DLM44057) of this Act, to answer any question if the answer would or could tend to incriminate that person or the spouse, civil union partner, or de facto partner of that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “, civil union partner, or de facto partner” after the word “spouse”.
+
+</details>
 
 <a id="DLM44060"></a>
 
-#### 19 Powers of traffic officers
+#### 19 Powers of enforcement officers
 
-Every traffic officer within the meaning of section 2(1) of the Transport Act 1962, if for the time being in uniform or in possession of any warrant or other evidence of his authority as a traffic officer, is hereby authorised to enforce the provisions of this Act or any regulations made under this Act on any road as defined in the Transport Act 1962 or on any motorway as defined by the Public Works Amendment Act 1947.
+An enforcement officer under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), if for the time being in uniform or in possession of any warrant or other evidence of his or her authority as an enforcement officer, is authorised to enforce the provisions of this Act or any regulations made under this Act on any road as defined in section [2](../1998/110-land-transport-act-1998.md#DLM433619) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 was substituted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+
+</details>
 
 <a id="DLM44062"></a>
 
 #### 20 Secrecy
 
-No information that is obtained by any person through the exercise of the powers conferred by section 13 or section 17 of this Act shall be disclosed by that person except—
+<details><summary>Amendment history</summary>
 
-- (a) For the purpose of carrying this Act or any petroleum demand restraint regulations into effect; or
-- (b) With a view to the commencement, or otherwise for the purposes, of any criminal proceedings; or
-- (c) With the consent of the person to whom the information relates; or
-- (d) To a Government Department for the purpose of the exercise of any of its functions so far as those functions relate to the performance of New Zealand’s obligations under the International Energy Agreement; or
-- (e) To the International Energy Agency, in pursuance of New Zealand’s obligations under the International Energy Agreement to transmit the information or see to its transmission; or
-- (f) In the form of statistics or otherwise, so that it cannot readily be recognised as relating to any particular person or undertaking.
+- Section 20 was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
 
-### Legal Proceedings
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM44064"></a>
+
+## Part Legal proceedings
 
 <a id="DLM44065"></a>
 
@@ -323,7 +417,13 @@ Every person commits an offence against this Act and is liable on summary convic
 
 - (a) Wilfully resists, obstructs, or deceives, or attempts to deceive any Court, authority, or person that is exercising or attempting to exercise any power or function under this Act or under any petroleum demand restraint regulations:
 - (b) Wilfully makes any false or misleading statement or any material omission in any communication with or application to the Minister or any other person (whether in writing or otherwise) for the purposes of this Act or of any petroleum demand restraint regulations, or in any information, particulars, copy, extract, or return furnished under this Act or under any such regulations:
-- (c) Wilfully discloses any information in contravention of section 20 of this Act.
+- (c) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (c) was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
+
+</details>
 
 <a id="DLM44067"></a>
 
@@ -331,29 +431,35 @@ Every person commits an offence against this Act and is liable on summary convic
 
 (1) In this section,—
 
-“Infringement offence” means an offence against any petroleum demand restraint regulations (being an offence that is punishable by a fine not exceeding $100) which involves the use of a motor vehicle and which is specified in those regulations as an infringement offence:
+**Infringement offence** means an offence against any petroleum demand restraint regulations (being an offence that is punishable by a fine not exceeding $100) which involves the use of a motor vehicle and which is specified in those regulations as an infringement offence
 
-“Proceedings” means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 42A of the Transport Act 1962.
+**Proceedings** means proceedings under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); and includes the issue of an infringement notice under section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or under section [139](../1998/110-land-transport-act-1998.md#DLM435155) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+<details><summary>Amendment history</summary>
+
+- Proceedings: this definition was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the words “or under section 139 of the Land Transport Act 1998”.
+
+</details>
 
 (2) Proceedings for an infringement offence may be taken against any one or more of the following persons:
 
 - (a) The person who allegedly committed the offence:
-- (b) Any person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of the vehicle involved in the offence in a register kept under section 16 of the Transport Act 1962:
+- (b) Any person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of the vehicle involved in the offence in a register kept under section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
 - (c) Any person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not)—
 
-whether or not (in the case of a person referred to in paragraph (b) or paragraph (c) of this subsection) the person is an individual or was the driver, person in charge, or user of the vehicle at the time the alleged offence was committed.
+whether or not (in the case of a person referred to in paragraph [(b)](#DLM44067) or paragraph [(c)](#DLM44067) of this subsection) the person is an individual or was the driver, person in charge, or user of the vehicle at the time the alleged offence was committed.
 
-(3) Subject to subsections (5) and (7) of this section, in any proceedings taken against a person pursuant to paragraph (b) or paragraph (c) of subsection (2) of this section it shall be conclusively presumed that—
+(3) Subject to subsections [(5)](#DLM44067) and [(7)](#DLM44067) of this section, in any proceedings taken against a person pursuant to paragraph [(b)](#DLM44067) or paragraph [(c)](#DLM44067) of subsection [(2)](#DLM44067) of this section it shall be conclusively presumed that—
 
 - (a) The person was the driver, person in charge, and user of the vehicle at the time of the alleged offence (whether or not the person is an individual); and accordingly
 - (b) The acts or omissions of the driver, person in charge, or user of the vehicle at that time were the acts or omissions of the first-mentioned person.
 
-(4) It shall be a defence to proceedings taken under the Summary Proceedings Act 1957 against a person for an infringement offence if the person proves that—
+(4) It shall be a defence to proceedings taken under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a person for an infringement offence if the person proves that—
 
 - (a) An infringement notice has been issued in respect of the offence and the infringement fee specified in the notice has been paid to the enforcement authority before the commencement of the proceedings; or
-- (b) Another person has been ordered to pay an amount in respect of the offence pursuant to section 78A of the Summary Proceedings Act 1957.
+- (b) Another person has been ordered to pay an amount in respect of the offence pursuant to section [78A](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(5) It shall be a defence to proceedings taken under the Summary Proceedings Act 1957 against a person pursuant to paragraph (b) or paragraph (c) of subsection (2) of this section if the person proves that—
+(5) It shall be a defence to proceedings taken under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against a person pursuant to paragraph [(b)](#DLM44067) or paragraph [(c)](#DLM44067) of subsection (2) of this section if the person proves that—
 
 - (a) At the time the alleged offence was committed—
   - (i) He was not lawfully entitled to possession of the vehicle (either jointly with any other person or severally); or
@@ -365,11 +471,26 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (7) Nothing in this section shall limit any defence that is specifically prescribed by any petroleum demand restraint regulations as being available in respect of an offence against those regulations.
 
-(8) Every infringement offence shall be an infringement offence for the purposes of section 42A of the Transport Act 1962 and a minor traffic offence for the purposes of sections 21 and 78A of the Summary Proceedings Act 1957.
+(8) Every infringement offence shall be an infringement offence for the purposes of section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and section [139](../1998/110-land-transport-act-1998.md#DLM435155) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) and a minor traffic offence for the purposes of sections [21](../1957/87-summary-proceedings-act-1957.md#DLM311346) and [78A](../1957/87-summary-proceedings-act-1957.md#DLM311856) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(9) Where any petroleum demand restraint regulations specify that an offence against those regulations is an infringement offence, those regulations shall specify the infringement fee (which shall be an amount not exceeding $100) that is payable in respect of that offence and that infringement fee shall, for the purposes of section 42A of the Transport Act 1962 be deemed to be specified in respect of that offence in the Second Schedule to that Act.
+(9) Where any petroleum demand restraint regulations specify that an offence against those regulations is an infringement offence, those regulations must specify the infringement fee (which fee must not exceed $100) that is payable in respect of that offence and that infringement fee is,—
 
-(10) In this section the term “motor vehicle” and the term “use”, in relation to a motor vehicle, have the meanings given to them by section 2(1) of the Transport Act 1962.
+- (a) For the purposes of section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) deemed to be specified in respect of that offence in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of that Act:
+- (b) For the purposes of sections [138](../1998/110-land-transport-act-1998.md#DLM435154) to [141](../1998/110-land-transport-act-1998.md#DLM435158) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), deemed to be specified in respect of that offence by regulations made under that Act.
+
+(10) In this section,—
+
+**Motor vehicle** has the meaning given to it in section 2(1) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+**Use**, in relation to a motor vehicle, includes driving, drawing, or propelling by means of another vehicle, and permitting to be on a road.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (2)(b) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110), by substituting the words “section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986” for the words “section 16 of the Transport Act 1962”.
+- Subsection (8) was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the words “and section 139 of the Land Transport Act 1998”.
+- Subsections (9) and (10) were substituted, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
+
+</details>
 
 <a id="DLM44080"></a>
 
@@ -383,11 +504,11 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 <a id="DLM44081"></a>
 
-#### 24 Liability of principal for acts of agents, etc.
+#### 24 Liability of principal for acts of agents, etc
 
 (1) Where an offence is committed against this Act or against any petroleum demand restraint regulation by any person acting as the agent or employee of another person, that other person shall, without prejudice to the liability of the first-mentioned person, be liable under this Act in the same manner and to the same extent as if he had personally committed the offence.
 
-(2) Notwithstanding anything in subsection (1) of this section, where any proceedings are brought by virtue of that subsection, it shall be a good defence to the charge if the defendant proves that the offence was committed without his knowledge and that he took all reasonable steps to prevent the commission of the offence.
+(2) Notwithstanding anything in subsection [(1)](#DLM44081) of this section, where any proceedings are brought by virtue of that subsection, it shall be a good defence to the charge if the defendant proves that the offence was committed without his knowledge and that he took all reasonable steps to prevent the commission of the offence.
 
 (3) Where any body corporate is convicted of an offence against this Act or against any regulation made under this Act, every director and every person concerned in the management of the body corporate shall be guilty of a like offence if it is proved that the act that constituted the offence took place with his authority, permission, or consent, or that he knew the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
 
@@ -395,30 +516,36 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 #### 25 Offences to be punishable on summary conviction
 
-Subject to section 22 of this Act, every offence against any petroleum demand restraint regulations shall be punishable on summary conviction.
+Subject to section [22](#DLM44067) of this Act, every offence against any petroleum demand restraint regulations shall be punishable on summary conviction.
 
 <a id="DLM44083"></a>
 
 #### 26 Act not to derogate from certain other Acts
 
-Except as provided in section 11 of this Act, nothing in this Act shall derogate from the provisions of—
+Nothing in this Act shall derogate from the provisions of—
 
-- (a) The Public Safety Conservation Act 1932; or
-- (b) The Economic Stabilisation Act 1948; or
-- (c) The Civil Defence Act 1962; or
-- (d) The International Energy Agreement Act 1976.
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
+- (d) The [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509).
+
+<details><summary>Amendment history</summary>
+
+- Paragraph (a) was repealed, as from 1 September 1987, by section [2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) Public Safety Conservation Act Repeal Act 1987 (1987 No 181).
+- Paragraph (b) was repealed, as from 1 July 1987, by section [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md) Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
+- Section 26 (that part before paragraph (a)) was amended by section [5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116) by omitting the words “Except as provided in section 11 of this Act,”.
+- Paragraph (c) was substituted, as from 1 December 2002, by section [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) Civil Defence Emergency Management Act 2002 (2002 No 33). *See* sections [118 to 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act as to the transitional provisions.
+
+</details>
 
 <a id="DLM44088"></a>
 
-## Schedule Regulations Continued in Force
+## Schedule Regulations continued in force
 
-Section 11
+Section [11](#DLM44045)
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979 | 1979/153 |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979, Amendment No. 1 | 1979/229 |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979, Amendment No. 4 | 1980/137 |
-| The Economic Stabilisation (Conservation of Petroleum) Regulations (No. 3) 1979, Amendment No. 5 | 1980/181 |
+<details><summary>Amendment history</summary>
 
-This Act is administered in the Ministry of Energy.
+- The Schedule was repealed, as from 23 October 1981, by section [5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116).
+
+</details>
