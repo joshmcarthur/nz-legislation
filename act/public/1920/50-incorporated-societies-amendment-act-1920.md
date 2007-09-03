@@ -9,76 +9,109 @@ assent: "1920-11-05"
 
 # Incorporated Societies Amendment Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/50/en/1920-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/50-incorporated-societies-amendment-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/50/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 November 1920
 
-An Act to amend the Incorporated Societies Act, 1908.
+This Act is administered in the Department of Justice.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to amend the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
 
 <a id="DLM192026"></a>
 
-#### 1 Short Title.
+#### 1 Short Title
 
-This Act may be cited as the Incorporated Societies Amendment Act, 1920, and shall be read together with and deemed part of the Incorporated Societies Act, 1908 (hereinafter referred to as the principal Act).
+This Act may be cited as the Incorporated Societies Amendment Act 1920, and shall be read together with and deemed part of the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) (hereinafter referred to as the principal Act).
 
 <a id="DLM192027"></a>
 
-#### 2 Incorporation of branches of registered societies.
+#### 2 Incorporation of branches of registered societies
 
-(1.) Any society registered under the principal Act (whether before or after the passing of this Act) and consisting of not less than five hundred members may apply to the Registrar in accordance with this Act for the incorporation of any local branch or group of such branches of that society.
+(1) Any society registered under the principal Act (whether before or after the passing of this Act) . . . may apply to the Registrar in accordance with this Act for the incorporation of any local branch having not less than 15 members, or for the incorporation of a group or of groups of such branches of that society.
 
-(2.) No application for the incorporation of a local branch shall be made except with the consent of a majority of the members proposed to be incorporated as a local branch, and no application for the incorporation of a group of branches shall be made except with the consent of a majority of the members of each of those branches.
+(2) No application for the incorporation of a local branch shall be made except with the consent of a majority of the members proposed to be incorporated as a local branch, and no application for the incorporation of a group of branches shall be made except with the consent of a majority of the members of each of those branches.
 
-(3.) Any group of local branches may be incorporated notwithstanding that the whole or any number of such branches may be already incorporated.
+(3) Any group of local branches may be incorporated notwithstanding that the whole or any number of such branches may be already incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (1) was amended, as from 1 October 1930, by section 2(a) Incorporated Societies Amendment Act 1930 (1930 No 17) by omitting the words “and consisting of not less than 500 members”.
+- Subsection (1) was further amended, as from 1 October 1930, by section 2(b) Incorporated Societies Amendment Act 1930 (1930 No 17) by substituting the words “having not less than 15 members, or for the incorporation of a group or of groups of such branches of that society” for the words “or group of such branches of that society”.
+
+</details>
 
 <a id="DLM192030"></a>
 
-#### 3 Application for incorporation of branch of registered society.
+#### 3 How to apply for incorporation of branch
 
-Every application for the incorporation of a branch or group of branches of a society registered under the principal Act shall be made to the Registrar in manner following:—
+(1) An application for incorporation of a branch or group of branches of a society registered under the principal Act may be made by sending to the Registrar—
 
-- (a.) Two copies of the rules of the branch or group, having written thereon an application for incorporation, shall be signed by not less than two of the executive officers of the registered society, and also, in the case of a local branch, by not less than fifteen persons being members of that branch, and, in the case of a group of branches, by not less than two members of each of the branches proposed to be incorporated.
-- (b.) Each subscriber to the application shall add to his signature his description and address, and his signature shall be attested by a witness who is not a subscriber.
-- (c.) When any body corporate is a subscriber its seal shall be affixed to the said application.
-- (d.) Two copies of the rules so signed or sealed shall be delivered to the Registrar, together with the prescribed fee, and with a statutory declaration made by an officer of the registered society, or by a solicitor, to the effect that a majority of the members of the branch or branches have consented to the application, and that the rules so signed or sealed are the rules of the branch or group.
+- (a) a copy of the rules of the branch or group on which is written an application for incorporation that is signed, in accordance with subsections [(2)](#DLM192030) and [(3)](#DLM192030),—
+  - (i) by not less than 2 of the executive officers of the society; and
+  - (ii) in the case of a local branch, by not less than 15 members of that branch, or, in the case of a group of branches, by not less than 2 members of each of the branches in the group; and
+- (b) a certificate by an officer of the society or a solicitor certifying that—
+  - (i) a majority of the members of the branch or branches has consented to the application; and
+  - (ii) the rules that are endorsed with the application are the rules of the branch or the group; and
+- (c) the prescribed fee.
+
+(2) The signature of a person signing for the purposes of subsection [(1)(a)](#DLM192030) must be—
+
+- (a) witnessed by a person who has not signed the rules; and
+- (b) accompanied by the address of the person signing.
+
+(3) In the case of a body corporate that has a seal, the seal may also be affixed as part of its signature.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 was substituted, as from 15 December 2005, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+
+</details>
 
 <a id="DLM192032"></a>
 
-#### 4 Registrar to register rules of branch and to issue certificate of incorporation.
+#### 4 Steps that Registrar must take if satisfied that requirements met
 
-The Registrar, on being satisfied that the requirements of this Act have been observed, and that the rules of the branch or group of branches are not inconsistent with the provisions of the principal Act or with the rules of the registered society, shall thereupon do the following things:—
+(1) The Registrar must take the steps set out in subsection [(2)](#DLM192032) if the Registrar is satisfied that—
 
-- (a.) Enter the name of the branch or group of branches in a special register to be kept by him for the purposes of this Act, together with such other particulars with respect to the branch or branches as he thinks fit;
-- (b.) Issue under his seal a certificate that the branch or group of branches is incorporated under this Act;
-- (c.) Register the rules of the branch or group of branches by sealing with his seal the said copies thereof; and
-- (d.) Return one of those copies to the secretary of the registered society and retain the other copy.
+- (a) the requirements of this Act have been met; and
+- (b) the rules of the branch or group of branches are not inconsistent with the provisions of the principal Act or with the rules of the society.
+
+(2) The Registrar must—
+
+- (a) enter the name of the branch or group of branches in a special register to be kept by the Registrar for the purposes of this Act, together with any other information relating to the branch or branches that the Registrar thinks appropriate; and
+- (b) issue a certificate, sealed by the Registrar, that the branch or group of branches is incorporated under this Act; and
+- (c) register the rules of the branch or group of branches by sealing them with the Registrar's seal.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 was substituted, as from 15 December 2005, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/106-incorporated-societies-amendment-act-2005.md) Incorporated Societies Amendment Act 2005 (2005 No 106).
+
+</details>
 
 <a id="DLM192034"></a>
 
-#### 5 Application of provisions of principal Act.
+#### 5 Application of provisions of principal Act
 
 All the provisions of the principal Act relating to societies registered under that Act (including the powers conferred on such societies to hold land) shall, so far as applicable, and with the necessary modifications, apply to branches of societies or to groups of such branches incorporated under this Act.
 
 <a id="DLM192035"></a>
 
-#### 6 Members of branches not to be relieved of obligations as members of societies.
+#### 6 Members of branches not to be relieved of obligations as members of societies
 
 The incorporation of a branch of a society under this Act shall not relieve the members of that branch from any liabilities or obligations incident to their membership of the registered society, whether under the principal Act, or the rules of the society, or otherwise howsoever.
 
 <a id="DLM192036"></a>
 
-#### 7 Evidence of membership of branch.
+#### 7 Evidence of membership of branch
 
 For the purposes of this Act membership of a branch of a society shall be determined in accordance with the general rules of the society and the special rules (if any) of the branch in that behalf, and not otherwise, and every member of a local branch shall be deemed to be a member of the society and liable to all the obligations of membership.
 
 <a id="DLM192037"></a>
 
-#### 8 Governor-General in Council may make regulations.
+#### 8 Governor-General in Council may make regulations
 
 The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a.) Prescribing the fees to be paid by or on behalf of a society or branch in respect of the incorporation of a branch or group of branches under this Act;
-- (b.) Prescribing forms of application for the registration of a branch of a society or group of branches under this Act; and
-- (c.) Prescribing such other matters and things as may in his opinion be necessary for the purpose of giving effect to the provisions of this Act.
+- (a) Prescribing the fees to be paid by or on behalf of a society or branch in respect of the incorporation of a branch or group of branches under this Act;
+- (b) Prescribing forms of application for the registration of a branch of a society or group of branches under this Act; and
+- (c) Prescribing such other matters and things as may in his opinion be necessary for the purpose of giving effect to the provisions of this Act.
