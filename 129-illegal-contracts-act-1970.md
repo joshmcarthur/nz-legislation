@@ -9,13 +9,13 @@ assent: "1970-12-01"
 
 # Illegal Contracts Act 1970
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/129-illegal-contracts-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1970/129-illegal-contracts-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/129/en/1970-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/129-illegal-contracts-act-1970.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1970/129-illegal-contracts-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/129/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 1 December 1970
 
-An Act to reform the law relating to illegal contracts
+This Act is administered in the Ministry of Justice.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+An Act to reform the law relating to illegal contracts
 
 <a id="DLM396439"></a>
 
@@ -29,23 +29,42 @@ This Act may be cited as the Illegal Contracts Act 1970.
 
 In this Act, unless the context otherwise requires,—
 
-“Act” means any Act of the General Assembly; and includes any Act of the Parliament of England, of the Parliament of Great Britain, or of the Parliament of the United Kingdom, which is in force in New Zealand:
+**Act** means any Act of the Parliament of New Zealand; and includes any Act of the Parliament of England, of the Parliament of Great Britain, or of the Parliament of the United Kingdom, which is in force in New Zealand
 
-“Court” means the Supreme Court or a Magistrate’s Court that has jurisdiction under section 9 of this Act:
+<details><summary>Amendment history</summary>
 
-“Enactment” means any provision of any Act, regulations, rules, bylaws, Order in Council, or Proclamation; and includes any provision of any notice, consent, approval, or direction which is given by any person pursuant to a power conferred by any Act or regulations:
+- Act: The words “Parliament of New Zealand” were substituted, as from 1 January 1987, for the words “General Assembly” pursuant to section [29(2)](../1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986 (1986 No 114).
 
-“Property” means land, money, goods, things in action, goodwill, and every valuable thing, whether real or personal, and whether situated in New Zealand or elsewhere; and includes obligations, easements, and every description of estate, interest, and profit, present or future, vested or contingent, arising out of or incident to property.
+</details>
+
+**Court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
+
+<details><summary>Amendment history</summary>
+
+- Court: this definition was substituted, as from 1 March 1989, by section [77](../1988/110-disputes-tribunals-act-1988.md#DLM134157) Disputes Tribunals Act 1988 (1988 No 110).
+- Court: this definition was substituted, as from 19 December 2002, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/82-illegal-contracts-amendment-act-2002.md) Illegal Contracts Amendment Act 2002 (2002 No 82).
+
+</details>
+
+**Enactment** means any provision of any Act, regulations, rules, bylaws, Order in Council, or Proclamation; and includes any provision of any notice, consent, approval, or direction which is given by any person pursuant to a power conferred by any Act or regulations
+
+**Property** means land, money, goods, things in action, goodwill, and every valuable thing, whether real or personal, and whether situated in New Zealand or elsewhere; and includes obligations, easements, and every description of estate, interest, and profit, present or future, vested or contingent, arising out of or incident to property.
 
 <a id="DLM396452"></a>
 
-#### 3 “Illegal contract” defined
+#### 3 **Illegal contract** defined
 
-Subject to section 5 of this Act, for the purposes of this Act the term “illegal contract” means any contract that is illegal at law or in equity, whether the illegality arises from the creation or performance of the contract; and includes a contract which contains an illegal provision, whether that provision is severable or not.
+Subject to section [5](#DLM396456) of this Act, for the purposes of this Act the term **illegal contract** means any contract governed by New Zealand law that is illegal at law or in equity, whether the illegality arises from the creation or performance of the contract; and includes a contract which contains an illegal provision, whether that provision is severable or not.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 was amended, as from 19 December 2002, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/82-illegal-contracts-amendment-act-2002.md) Illegal Contracts Amendment Act 2002 (2002 No 82) by inserting the words “governed by New Zealand law” after the words “means any contract”.
+
+</details>
 
 <a id="DLM396455"></a>
 
-#### 4 Act to bind the Crown
+#### 4 Act to bind Crown
 
 This Act shall bind the Crown.
 
@@ -64,17 +83,17 @@ A contract lawfully entered into shall not become illegal or unenforceable by an
 Provided that nothing in this section shall invalidate—
 
 - (a) Any disposition of property by a party to an illegal contract for valuable consideration; or
-- (b) Any disposition of property made by or through a person who became entitled to the property under a disposition to which paragraph (a) of this proviso applies—
+- (b) Any disposition of property made by or through a person who became entitled to the property under a disposition to which paragraph [(a)](#DLM396457) of this proviso applies—
 
 if the person to whom the disposition was made was not a party to the illegal contract and had not at the time of the disposition notice that the property was the subject of, or the whole or part of the consideration for, an illegal contract and otherwise acts in good faith.
 
-(2) In this section the term “disposition” has the meaning assigned to that term by section 2 of the Insolvency Act 1967.
+(2) In this section the term **disposition** has the meaning assigned to that term by section 2 of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md).
 
 <a id="DLM396459"></a>
 
 #### 7 Court may grant relief
 
-(1) Notwithstanding the provisions of section 6 of this Act, but subject to the express provisions of any other enactment, the Court may in the course of any proceedings, or on application made for the purpose, grant to—
+(1) Notwithstanding the provisions of section [6](#DLM396457) of this Act, but subject to the express provisions of any other enactment, the Court may in the course of any proceedings, or on application made for the purpose, grant to—
 
 - (a) Any party to an illegal contract; or
 - (b) Any party to a contract who is disqualified from enforcing it by reason of the commission of an illegal act in the course of its performance; or
@@ -82,24 +101,32 @@ if the person to whom the disposition was made was not a party to the illegal co
 
 such relief by way of restitution, compensation, variation of the contract, validation of the contract in whole or part or for any particular purpose, or otherwise howsoever as the Court in its discretion thinks just.
 
-(2) An application under subsection (1) of this section may be made by—
+(2) An application under subsection [(1)](#DLM396459) of this section may be made by—
 
-- (a) Any person to whom the Court may grant relief pursuant to subsection (1) of this section; or
+- (a) Any person to whom the Court may grant relief pursuant to subsection [(1)](#DLM396459) of this section; or
 - (b) Any other person where it is material for that person to know whether relief will be granted under that subsection.
 
-(3) In considering whether to grant relief under subsection (1) of this section the Court shall have regard to—
+(3) In considering whether to grant relief under subsection [(1)](#DLM396459) of this section, and the nature and extent of any relief to be granted, the Court shall have regard to—
 
 - (a) The conduct of the parties; and
 - (b) In the case of a breach of an enactment, the object of the enactment and the gravity of the penalty expressly provided for any breach thereof; and
-- (c) Such other matters as it thinks proper; but shall not grant relief if it considers that to do so would not be in the public interest.
+- (c) Such other matters as it thinks proper,—
 
-(4) The Court may make an order under subsection (1) of this section notwithstanding that the person granted relief entered into the contract or committed an unlawful act or unlawfully omitted to do an act with knowledge of the facts or law giving rise to the illegality, but the Court shall take such knowledge into account in exercising its discretion under that subsection.
+but shall not grant relief if it considers that to do so would not be in the public interest.
 
-(5) The Court may by any order made under subsection (1) of this section vest any property that was the subject of, or the whole or part of the consideration for, an illegal contract in any party to the proceedings or may direct any such party to transfer or assign any such property to any other party to the proceedings.
+(4) The Court may make an order under subsection [(1)](#DLM396459) of this section notwithstanding that the person granted relief entered into the contract or committed an unlawful act or unlawfully omitted to do an act with knowledge of the facts or law giving rise to the illegality, but the Court shall take such knowledge into account in exercising its discretion under that subsection.
 
-(6) Any order made under subsection (1) of this section, or any provision of any such order, may be made upon and subject to such terms and conditions as the Court thinks fit.
+(5) The Court may by any order made under subsection [(1)](#DLM396459) of this section vest any property that was the subject of, or the whole or part of the consideration for, an illegal contract in any party to the proceedings or may direct any such party to transfer or assign any such property to any other party to the proceedings.
+
+(6) Any order made under subsection [(1)](#DLM396459) of this section, or any provision of any such order, may be made upon and subject to such terms and conditions as the Court thinks fit.
 
 (7) Subject to the express provisions of any other enactment, no Court shall, in respect of any illegal contract, grant relief to any person otherwise than in accordance with the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Subsection (3) was amended, as from 19 December 2002, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/82-illegal-contracts-amendment-act-2002.md) Illegal Contracts Amendment Act 2002 (2002 No 82) by inserting the words “, and the nature and extent of any relief to be granted,” after the words “under subsection (1) of this section”.
+
+</details>
 
 <a id="DLM396461"></a>
 
@@ -111,19 +138,40 @@ such relief by way of restitution, compensation, variation of the contract, vali
 - (b) So modify the provision that at the time the contract was entered into the provision as modified would have been reasonable, and give effect to the contract as so modified; or
 - (c) Where the deletion or modification of the provision would so alter the bargain between the parties that it would be unreasonable to allow the contract to stand, decline to enforce the contract.
 
-(2) The Court may modify a provision under paragraph (b) of subsection (1) of this section, notwithstanding that the modification cannot be effected by the deletion of words from the provision.
+(2) The Court may modify a provision under paragraph [(b)](#DLM396461) of subsection (1) of this section, notwithstanding that the modification cannot be effected by the deletion of words from the provision.
 
 <a id="DLM396462"></a>
 
-#### 9 Jurisdiction of Magistrates’ Courts
+#### 9 Jurisdiction of District Courts
 
-(1) A Magistrate’s Court Shall have jurisdiction to exercise any of the powers conferred by any of the provisions of sections 7 and 8 of this Act in any case where—
+<details><summary>Amendment history</summary>
 
-- (a) The occasion for the exercise of the power arises in the course of any civil proceedings (other than an application made for the purposes of subsection (1) of section 7 of this Act) properly before the Court; or
-- (b) The value of the consideration for the promise or act of any party to the contract is not more than $2,000; or
-- (c) The parties agree, in accordance with section 37 of the Magistrates’ Courts Act 1947, that a Magistrate’s Court shall have jurisdiction to hear and determine the application.
+- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrate's Court” pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Subsection (1)(b) was amended, as from 1 April 1980, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125) by substituting the expression “$12,000” for the expression “$2,000”.
+- Subsection (1)(b) was amended, as from 13 November 1989, by section 10(1) District Courts Amendment Act 1989 (1989 No 107) by substituting the expression “$50,000” for the expression “$12,000”.
+- Subsection (1)(b) was amended, as from 1 July 1992, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61) by substituting the expression “$200,000” for the expression “$50,000”.
+- In subsections (1)(c) and (2) the references to the District Courts Act 1947 were amended, as from 1 April 1980, by substituting the word “District” for the word “Magistrates'” pursuant to section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Sections 9 and 9A were repealed, as from 19 December 2002, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/82-illegal-contracts-amendment-act-2002.md) Illegal Contracts Amendment Act 2002 (2002 No 82).
 
-(2) For the purposes of section 43 of the Magistrates’ Courts Act 1947, an application made to a Magistrate’s Court pursuant to subsection (1) of section 7 of this Act shall be deemed to be an action.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM396469"></a>
+
+#### 9A Jurisdiction of Disputes Tribunals
+
+<details><summary>Amendment history</summary>
+
+- Section 9A was inserted, as from 1 November 1976, by section 45 Small Claims Tribunals Act 1976 (1976 No 35).
+- The original subsections (1)(b), (2)(a) and (2)(c) were amended, as from 8 March 1985, by section 2 Illegal Contracts Amendment Act 1985 (1985 No 24) by substituting the expression “$1,000” for the expression “$500”.
+- Section 9A was substituted, as from 1 March 1989, by section [78](../1988/110-disputes-tribunals-act-1988.md#DLM134159) Disputes Tribunals Act 1988 (1988 No 110).
+- Section 9A was amended, as from 3 July 1998, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression “$7,500” for the expression “$3,000”. Subsection (3) was amended by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of that Act by substituting the expression “$12,000” for the expression “$5,000”.
+- Sections 9 and 9A were repealed, as from 19 December 2002, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/82-illegal-contracts-amendment-act-2002.md) Illegal Contracts Amendment Act 2002 (2002 No 82).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM396475"></a>
 
@@ -131,19 +179,23 @@ such relief by way of restitution, compensation, variation of the contract, vali
 
 This Act shall apply to contracts whether made before or after the commencement of this Act:
 
-Provided that nothing in section 6 of this Act shall apply to contracts made before the commencement of this Act.
+Provided that nothing in section [6](#DLM396457) of this Act shall apply to contracts made before the commencement of this Act.
 
 <a id="DLM396476"></a>
 
 #### 11 Savings
 
-(1) Except as provided in section 8 of this Act, nothing in this Act shall affect the law relating to:
+(1) Except as provided in section [8](#DLM396461) of this Act, nothing in this Act shall affect the law relating to:
 
 - (a) Contracts, or provisions of contracts, which are in restraint of trade; or
-- (b) Contracts, or provisions of contracts, which purport to oust the jurisdiction of any Court, whether that Court is a Court within the meaning of this Act or not.
+- (b) Contracts, or provisions of contracts, which purport to oust the jurisdiction of any Court, whether that Court is a court within the meaning of this Act or not.
 
-(2) Nothing in this Act shall affect the right of any person to bring an action for breach of promise of marriage and every such action shall be heard and determined as if this Act had not been passed.
+(2) *\[Repealed\]*
 
 (3) Nothing in this Act shall affect the rights of the parties under any judgment given in any Court before the commencement of this Act, or under any judgment given on appeal from any such judgment, whether the appeal is commenced before or after the commencement of this Act.
 
-This Act is administered in the Department of Justice.
+<details><summary>Amendment history</summary>
+
+- Subsection (2) was repealed, as from 3 October 1975, by section [6(7)](../1975/53-domestic-actions-act-1975.md#DLM434483) Domestic Actions Act 1975 (1975 No 53).
+
+</details>
