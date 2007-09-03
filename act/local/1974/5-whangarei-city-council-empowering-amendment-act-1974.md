@@ -9,11 +9,11 @@ assent: "1974-09-12"
 
 # Whangarei City Council Empowering Amendment Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/local/1974/5/en/1974-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/local/1974/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 September 1974
 
-An Act to amend the Whangarei Borough Council Empowering Act 1962
+An Act to amend The [Whangarei Borough Council Empowering Act 1962](../1962/3-whangarei-borough-council-empowering-act-1962.md#DLM59421)
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
@@ -21,7 +21,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 1 Short Title
 
-This Act may be cited as the Whangarei City Council Empowering Amendment Act 1974, and shall be read together with and deemed part of the Whangarei Borough Council Empowering Act 1962 (hereinafter referred to as the principal Act).
+This Act may be cited as the Whangarei City Council Empowering Amendment Act 1974, and shall be read together with and deemed part of The [Whangarei Borough Council Empowering Act 1962](../1962/3-whangarei-borough-council-empowering-act-1962.md#DLM59421) (hereinafter referred to as the principal Act).
 
 <a id="DLM71749"></a>
 
@@ -39,4 +39,4 @@ The preamble to the principal Act is hereby amended by omitting the words “a s
 
 #### 4 Council to keep permanent record of burials
 
-Section 5 of the principal Act is hereby amended by omitting the words “erected on the said land a suitable memorial inscribed with the names of the persons known to be interred therein”, and substituting the words “kept in a specially prepared volume of a suitable type a permanent record of the names of all persons known to be interred therein, such volume to be kept at the Municipal Chambers of the Whangarei City Council and to be available for inspection free of charge by all persons during ordinary office hours”.
+Section [5](../1962/3-whangarei-borough-council-empowering-act-1962.md#DLM59438) of the principal Act is hereby amended by omitting the words “erected on the said land a suitable memorial inscribed with the names of the persons known to be interred therein”, and substituting the words “kept in a specially prepared volume of a suitable type a permanent record of the names of all persons known to be interred therein, such volume to be kept at the Municipal Chambers of the Whangarei City Council and to be available for inspection free of charge by all persons during ordinary office hours”.
