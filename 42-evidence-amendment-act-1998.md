@@ -9,11 +9,19 @@ assent: "1998-06-03"
 
 # Evidence Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/42-evidence-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/42-evidence-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/42-evidence-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/42/en/1998-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/42-evidence-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/42-evidence-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/42-evidence-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/42/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 3 June 1998
 
-An Act to amend the Evidence Act 1908
+This Act is administered in the Ministry of Justice
+
+<details><summary>Amendment history</summary>
+
+- This Act was repealed, as from 1 August 2007, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) Evidence Act 2006 (2006 No 69). *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
+
+An Act to amend the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,37 +29,34 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title
 
-This Act may be cited as the Evidence Amendment Act 1998, and is part of the Evidence Act 1908 (“the principal Act”).
+This Act may be cited as the Evidence Amendment Act 1998, and is part of the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) (“the principal Act”).
+
+<details><summary>Amendment history</summary>
+
+- This Act was repealed, as from 1 August 2007, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) Evidence Act 2006 (2006 No 69). *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
 
 <a id="DLM426488"></a>
 
 #### 2 Copy of Act of Parliament, Imperial legislation, and regulations printed as prescribed to be evidence
 
-Section 29 of the principal Act (as substituted by section 23 of the Acts and Regulations Publication Act 1989) is amended by omitting from subsections (1), (2), and (3) the word “proved”, and substituting in each case the word “shown”.
+This section amended s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) of the principal Act.
+
+<details><summary>Amendment history</summary>
+
+- This Act was repealed, as from 1 August 2007, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) Evidence Act 2006 (2006 No 69). *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
 
 <a id="DLM426490"></a>
 
 #### 3 Copy of reprint of Act, Imperial legislation, or regulations to be evidence
 
-The principal Act is amended by repealing section 29a (as so substituted), and substituting the following section:
+This section substituted s [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) of the principal Act.
 
-> #### “29a
->
-> (“(1) This section applies to any copy of a reprint of any legislation, where that copy purports to be printed or published (whether before or after the commencement of this section) under the authority of the New Zealand Government.
->
-> (“(2) Unless the contrary is shown, every copy of a reprint to which this section applies is to be taken—
->
-> - (“(a) To be a copy of a reprint that correctly states, as at the date at which it is stated to be reprinted, the law enacted or made by the legislation reprinted and by the amendments (if any) to that legislation; and
-> - (“(b) To have been printed or published under the authority of the New Zealand Government.
->
-> (“(3) The presumption contained in subsection (2) may be rebutted by the production of the official volume in which the relevant legislation or any amendment to that legislation, as the case requires, is contained.
->
-> (“(4) Subsection (3) does not limit any other means of rebutting the presumption contained in subsection (2).
->
-> (“(5) In this section, unless the context otherwise requires,—
->
-> - (“(a) The terms ‘Imperial enactment’ and ‘Imperial subordinate legislation’ have the meaning given to them by section 2 of the Imperial Laws Application Act 1988:
-> - (“(b) The term ‘legislation’ means any Act, Imperial enactment, Imperial subordinate legislation, or regulations:
-> - (“(c) The term ‘official volume’ means any volume containing copies of legislation that are deemed, by any provision of section 29, to be correct copies of that legislation.”
+<details><summary>Amendment history</summary>
 
-This Act is administered in the Ministry of Justice.
+- This Act was repealed, as from 1 August 2007, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) Evidence Act 2006 (2006 No 69). *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+
+</details>
