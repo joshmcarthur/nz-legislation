@@ -9,11 +9,11 @@ assent: "1999-03-04"
 
 # Fair Trading Amendment Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/5-fair-trading-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/5-fair-trading-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/5-fair-trading-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/5/en/1999-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/5-fair-trading-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/5-fair-trading-amendment-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/5-fair-trading-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/5/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 4 March 1999
 
-An Act to amend the Fair Trading Act 1986
+An Act to amend the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,7 +21,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Fair Trading Amendment Act 1999, and is part of the Fair Trading Act 1986 (“the principal Act”).
+(1) This Act may be cited as the Fair Trading Amendment Act 1999, and is part of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (“the principal Act”).
 
 (2) This Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -29,11 +29,6 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 2 Other orders
 
-(1) Section 43(4) of the principal Act is amended by omitting the expression “\$3,000” wherever it occurs, and substituting in each case the expression “\$7,500”.
+(1) This subsection amended s [43(4)](../1986/121-fair-trading-act-1986.md#DLM97304) of the principal Act.
 
-(2) Section 43(4a) of the principal Act is amended—
-
-- (a) By omitting the expression “\$3,000”, and substituting the expression “\$7,500”; and
-- (b) By omitting the expression “\$5,000”, and substituting the expression “\$12,000”.
-
-This Act is administered in the Ministry of Commerce.
+(2) This subsection amended s [43(4A)](../1986/121-fair-trading-act-1986.md#DLM97304) of the principal Act.
