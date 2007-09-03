@@ -9,11 +9,11 @@ assent: "2001-09-26"
 
 # Criminal Justice Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/60-criminal-justice-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/60-criminal-justice-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/60-criminal-justice-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/60/en/2001-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/60-criminal-justice-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/60-criminal-justice-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/60-criminal-justice-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/60/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 September 2001
 
-**Commencement:** see section 2
+This Act is administered in the Ministry of Justice, Department of Corrections, and the Department for Courts.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -23,7 +23,7 @@ The Parliament of New Zealand enacts as follows:
 
 (1) This Act is the Criminal Justice Amendment Act 2001.
 
-(2) In this Act, the Criminal Justice Act 1985 is called “the principal Act”.
+(2) In this Act, the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) is called “the principal Act”.
 
 <a id="DLM112111"></a>
 
@@ -35,14 +35,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Determination of application for release to home detention
 
-Section 103B of the principal Act is amended by inserting, after subsection (6), the following subsection:
+Section [103B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the principal Act is amended by inserting, after subsection [(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the following subsection:
 
-> (“(6A) The Board may revoke a direction that an offender be released to serve his or her sentence by way of home detention, at any time before the offender is released.”
+> (6A) The Board may revoke a direction that an offender be released to serve his or her sentence by way of home detention, at any time before the offender is released.
 
 **Legislative history**
 
-20 September 2001 Divided from Statutes Amendment Bill (Bill 97–2), third reading
+20 September 2001 Divided from Statutes Amendment Bill (Bill 97-2), third reading
 
 26 September 2001 Royal assent
-
-This Act is administered in the Ministry of Justice, Department of Corrections, and the Department for Courts.
