@@ -9,11 +9,13 @@ assent: "1988-12-13"
 
 # Post Office Bank Amendment Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/173-post-office-bank-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/173-post-office-bank-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/173-post-office-bank-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/173/en/1988-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/173-post-office-bank-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/173-post-office-bank-amendment-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/173-post-office-bank-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/173/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 13 December 1988
 
-An Act to amend the Post Office Bank Act 1987
+This Act is administered in the Treasury.
+
+An Act to amend the [Post Office Bank Act 1987](../1987/114-post-office-bank-act-1987.md#DLM118758)
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -21,49 +23,72 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Post Office Bank Amendment Act 1988, and shall be read together with and deemed part of the Post Office Bank Act 1987 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the Post Office Bank Amendment Act 1988, and shall be read together with and deemed part of the [Post Office Bank Act 1987](../1987/114-post-office-bank-act-1987.md#DLM118758) (hereinafter referred to as the principal Act).
 
-(2) Subject to subsection (3) of this section, sections 2 to 6 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and one or more Orders in Council may be made under this section bringing different provisions of those sections into force on different dates.
+(2) Subject to subsection [(3)](#DLM139227) of this section, sections [2 to 6](#DLM139228) of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and one or more Orders in Council may be made under this section bringing different provisions of those sections into force on different dates.
 
-(3) In the case of any provision of sections 3 to 6 of this Act, a date may be appointed only where the Governor-General in Council is satisfied, at the time of the making of the Order in Council appointing the date for the coming into force of the provision, that at least 50 percent of the ordinary shares in the capital of Post Office Bank Limited are no longer held on behalf of Her Majesty the Queen.
+(3) In the case of any provision of sections [3 to 6](#DLM139230) of this Act, a date may be appointed only where the Governor-General in Council is satisfied, at the time of the making of the Order in Council appointing the date for the coming into force of the provision, that at least 50 percent of the ordinary shares in the capital of Post Office Bank Limited are no longer held on behalf of Her Majesty the Queen.
 
 <a id="DLM139228"></a>
 
-#### 2 Amendment to State-Owned Enterprises Act 1986
+#### 2 Amendment to [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
 
-(1) The State-Owned Enterprises Act 1986 is hereby amended by omitting from the First Schedule, and also from the Second Schedule, the words “Post Office Bank Limited”.
+(1) *This subsection amended Schedules [1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) and [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) (1986 No 124).*
 
-(2) Notwithstanding the coming into force of subsection (1) of this section, sections 22 and 30 of that Act shall, so long as Ministers of the Crown continue to hold shares in Post Office Bank Limited, continue to apply in relation to Post Office Bank Limited as if it were a State enterprise and a company named in the Second Schedule to that Act.
+(2) Notwithstanding the coming into force of subsection [(1)](#DLM139228) of this section, sections [22](../1986/124-state-owned-enterprises-act-1986.md#DLM98066) and [30](../1986/124-state-owned-enterprises-act-1986.md#DLM98432) of that Act shall, so long as Ministers of the Crown continue to hold shares in Post Office Bank Limited, continue to apply in relation to Post Office Bank Limited as if it were a State enterprise and a company named in Schedule [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) to that Act.
 
-(3) Notwithstanding the coming into force of subsection (1) of this section and whether or not all or any of the shares in Post Office Bank Limited are held by Ministers of the Crown on behalf of the Crown, sections 23 to 29 of the State-Owned Enterprises Act 1986 and any Order in Council made at any time pursuant to any of those sections shall continue to apply after the coming into force of subsection (1) of this section as if—
+(3) Notwithstanding the coming into force of subsection [(1)](#DLM139228) of this section and whether or not all or any of the shares in Post Office Bank Limited are held by Ministers of the Crown on behalf of the Crown, sections [23 to 29](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) and any Order in Council made at any time pursuant to any of those sections shall continue to apply after the coming into force of subsection [(1)](#DLM139228) of this section as if—
 
-- (a) Post Office Bank Limited were a State enterprise named in the Second Schedule to that Act; and
+- (a) Post Office Bank Limited were a State enterprise named in Schedule [2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) to that Act; and
 - (b) The Minister of Finance and the Minister for State-Owned Enterprises were the shareholding Ministers for Post Office Bank Limited.
 
-(4) Each Minister of the Crown who holds shares in Post Office Bank Limited on behalf of Her Majesty the Queen may exercise all or any of Her Majesty’s rights and powers as the holder of those shares.
+(4) Each Minister of the Crown who holds shares in Post Office Bank Limited on behalf of Her Majesty the Queen may exercise all or any of Her Majesty's rights and powers as the holder of those shares.
+
+<details><summary>Amendment history</summary>
+
+- This section came into force as from 28 February 1989; see regulation 2 Post Office Bank Amendment Act Commencement Order 1989 (SR 1989/35).
+
+</details>
 
 <a id="DLM139230"></a>
 
-#### 3 Amendment to Official Information Act 1982
+#### 3
 
-The Official Information Act 1982 is hereby amended by omitting from the First Schedule (as substituted by section 23(1) of the Official Information Amendment Act 1987) the words “Post Office Bank Limited”.
+<details><summary>Amendment history</summary>
+
+- Sections 3 to 6 came into force as from 17 March 1989; see regulation 2 Post Office Bank Amendment Act Commencement Order (No 2) 1989 (SR 1989/60).
+
+</details>
 
 <a id="DLM139232"></a>
 
-#### 4 Amendment to Ombudsmen Act 1975
+#### 4
 
-The Ombudsmen Act 1975 is hereby amended by omitting from Part II of the First Schedule (as amended by section 32(1) of the State-Owned Enterprises Act 1986) the words “Post Office Bank Limited”.
+<details><summary>Amendment history</summary>
+
+- Sections 3 to 6 came into force as from 17 March 1989; see regulation 2 Post Office Bank Amendment Act Commencement Order (No 2) 1989 (SR 1989/60).
+
+</details>
 
 <a id="DLM139234"></a>
 
-#### 5 Amendment to Income Tax Act 1976
+#### 5
 
-The Income Tax Act 1976 is hereby amended by omitting from the Fourteenth Schedule (as substituted by section 23(1) of the State Services Conditions of Employment Amendment Act 1987) the words “Post Office Bank Ltd.s”
+<details><summary>Amendment history</summary>
+
+- Section 5 was repealed, as from 1 April 1995, by section YB 3 Income Tax Act 1994 (1994 No 164). See section 31 Taxation Review Authorities Act 1994 (1994 No 165) as to the savings provisions.
+- Sections 3 to 6 came into force as from 17 March 1989; see regulation 2 Post Office Bank Amendment Act Commencement Order (No 2) 1989 (SR 1989/60).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM139237"></a>
 
-#### 6 Amendment to State Sector Act 1988
+#### 6
 
-The State Sector Act 1988 is hereby amended by omitting from the Second Schedule the words “Post Office Bank Limited”.
+<details><summary>Amendment history</summary>
 
-This Act is administered in the Treasury.
+- Sections 3 to 6 came into force as from 17 March 1989; see regulation 2 Post Office Bank Amendment Act Commencement Order (No 2) 1989 (SR 1989/60).
+
+</details>
